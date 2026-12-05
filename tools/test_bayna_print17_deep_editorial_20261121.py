@@ -52,7 +52,9 @@ class DeepEditorialPrint17(unittest.TestCase):
 
     def test_core_sense_differentiation(self):
         d={x["arabic"]:x for x in self.page}
-        self.assertIn("مُضَافٌ إِلَيْهِ"," ".join(d["إِضَافَةٌ"]["grammar"]))
+        # The grammatical term is inflected according to its sentence context.
+        self.assertRegex(norm(" ".join(d["إِضَافَةٌ"]["grammar"])),
+                         norm(r"مُضَاف[ًٌٍ] إِلَيْهِ"))
         self.assertIn("عَنِ"," ".join(d["أَضْرَبَ"]["collocations"]))
         self.assertIn("إِلَى"," ".join(d["أَضَافَ"]["collocations"]))
         self.assertIn("إِطَارَاتٌ"," ".join(d["إِطَارٌ"]["grammar"]))
