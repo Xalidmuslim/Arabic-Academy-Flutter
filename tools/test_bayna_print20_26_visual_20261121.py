@@ -94,6 +94,11 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected = dict(self.audit["source_editorial_queue_summary"])
         expected["one_grammar_line"] -= 31
         expected["additional_meaning_records"] += 3
+        # Four cards on print page 22 were then rechecked against the scan.
+        expected["one_example_sentence"] -= 4
+        expected["zero_synonyms"] -= 4
+        expected["zero_antonyms"] -= 2
+        expected["additional_meaning_records"] += 3
         self.assertEqual(measured, expected)
 
 
