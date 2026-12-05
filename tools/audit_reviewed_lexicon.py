@@ -57,7 +57,11 @@ def main():
     assert len({e["id"] for e in source_words}) == len(source_words)
     assert len({e["arabic"] for e in source_words}) == len(source_words)
     expected_scan = "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
+    contained_form = "printed_form_attested_within_article"
+    earlier_contained_plural = "printed_plural_and_examples_under_singular_headword"
     review_kinds = {
+        contained_form,
+        earlier_contained_plural,
         "visual_check_of_user_supplied_scan_12383_pdf",
         "scan_page_inspected_first_pass_pending_linguistic_proofread",
         "source_headword_mismatch_requires_relocation",
@@ -118,6 +122,21 @@ def main():
             else:
                 assert prov["text_status"] == "source_headword_mismatch_requires_relocation"
             source_page_mismatches.add(entry["id"])
+        elif proof.get("status") == contained_form:
+            assert entry["id"] == "bayna_scan_v1_223"
+            assert (prov["pdf_page"], prov["printed_page"]) == (15, 11)
+            assert proof["printed_headword"] == "أَرْمَل"
+            assert proof["attested_form"] == entry["arabic"] == "أَرَامِلُ"
+            assert proof["evidence_scope"] == "printed_plural_in_article_not_a_separate_headword"
+            assert prov["text_status"] == article["source_review"] == contained_form
+            assert article["visual_verification"] == proof
+        elif article["source_review"] == earlier_contained_plural:
+            assert entry["arabic"] == "أُجُورٌ"
+            assert (prov["pdf_page"], prov["printed_page"]) == (7, 3)
+            assert proof["status"] == "printed_plural_visible_not_separate_headword"
+            assert proof["printed_headword"] == "أَجْرٌ"
+            assert prov["text_status"] == "plural_attested_under_singular_headword_not_separate_headword"
+            assert article["visual_verification"] == proof
         elif prov["pdf_page"] >= 14:
             assert prov["text_status"] == "arabic_first_pass_page_inspected_pending_independent_proofread"
         assert entry["arabic"] in original
@@ -162,6 +181,12 @@ def main():
                     article["source_printed_page"] >= 1), f"Bad printed page: {word}"
             if article["source_review"] == "visual_check_of_user_supplied_scan_12383_pdf":
                 visually_checked += 1
+            elif article["source_review"] == earlier_contained_plural:
+                assert word == "أُجُورٌ"
+                assert article["visual_verification"]["status"] == "printed_plural_visible_not_separate_headword"
+            elif article["source_review"] == contained_form:
+                assert word == "أَرَامِلُ"
+                assert article["visual_verification"]["status"] == contained_form
             elif article["source_review"] == "scan_page_inspected_first_pass_pending_linguistic_proofread":
                 first_pass += 1
             else:

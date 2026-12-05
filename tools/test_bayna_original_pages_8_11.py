@@ -51,7 +51,12 @@ class PrintedPagesEightToEleven(unittest.TestCase):
                 self.assertEqual(proof["printed_page"], proof["pdf_page"] - 4)
                 self.assertEqual(proof["examples_status"],
                                  "independently_authored_pending_separate_i3rab_review")
-                if key(e["arabic"]) == key(MISMATCH_LEMMA):
+                if e["id"] == "bayna_scan_v1_223":
+                    self.assertEqual(proof["status"], "printed_form_attested_within_article")
+                    self.assertEqual(proof["printed_headword"], "أَرْمَل")
+                    self.assertEqual(proof["attested_form"], e["arabic"])
+                    self.assertEqual(proof["evidence_scope"], "printed_plural_in_article_not_a_separate_headword")
+                elif key(e["arabic"]) == key(MISMATCH_LEMMA):
                     self.assertEqual(proof["status"], MISMATCH_STATUS)
                     self.assertEqual(proof["printed_headword"], MISMATCH_PRINTED)
                     self.assertNotEqual(proof["printed_headword"], e["arabic"])
