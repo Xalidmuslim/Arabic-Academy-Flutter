@@ -68,6 +68,7 @@ class PrintedNineThirteenRestorations(unittest.TestCase):
                     "أَرَاكَةٌ": (("شَجَرَةُ أَرَاكٍ",), ()),
                     "أَرْسُنٌ": (("أَرْسَانٌ", "أَزِمَّةٌ"), ()),
                     "أَرْطَبَ": (("رَطُبَ", "بَلَّ"), ("جَفَّفَ",)),
+                    "أُسَرٌ": (("عَائِلَاتٌ", "فِرَقٌ"), ()),
                 }
                 for field, column in (("synonyms", 0), ("antonyms", 1)):
                     expected = relations.get(nfc(x["arabic"]), ((), ()))[column]
