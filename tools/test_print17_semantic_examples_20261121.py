@@ -59,7 +59,9 @@ class Print17SemanticExamplesTests(unittest.TestCase):
     def test_examples_demonstrate_both_physical_and_figurative_frames(self):
         itar = self.source["bayna_scan_v1_388"]
         itarat = self.source["bayna_scan_v1_389"]
-        self.assertEqual(len(itar["examples_ar"]), 2)
+        self.assertEqual(len(itar["examples_ar"]), 4)
+        self.assertIn(norm("إِطَارُ الصُّورَةِ."), list(map(norm, itar["examples_ar"])))
+        self.assertIn(norm("الْإِطَارُ الْخَارِجِيُّ لِلْعَجَلَةِ."), list(map(norm, itar["examples_ar"])))
         self.assertEqual(len(itarat["examples_ar"]), 2)
         self.assertIn(norm("إِطَارِ الْمَشْرُوعِ"), norm(itar["examples_ar"][1]))
         self.assertIn(norm("إِطَارَاتٍ خَشَبِيَّةٍ"), norm(itarat["examples_ar"][1]))
