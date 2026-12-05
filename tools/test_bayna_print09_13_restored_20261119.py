@@ -58,11 +58,24 @@ class PrintedNineThirteenRestorations(unittest.TestCase):
                 self.assertGreaterEqual(len(x["examples_ar"]), 2)
                 self.assertGreaterEqual(len(x["collocations"]), 1)
                 self.assertTrue(x["usage_note_ar"])
-                self.assertEqual(x["synonyms"], [])
-                self.assertEqual(x["antonyms"], [])
+                # Old scans certify the headings, not the editorial relations.
+                # Independently sourced, sense-specific relations may now be added.
+                relations = {
+                    "أَذْوَاقٌ": (("مُيُولٌ", "مَلَكَاتُ التَّذَوُّقِ"), ()),
+                    "آذَى": (("ضَرَّ", "أَسَاءَ إِلَيْهِ"), ("نَفَعَهُ", "أَحْسَنَ إِلَيْهِ")),
+                    "أَذًى": (("ضَرَرٌ", "مَكْرُوهٌ"), ("نَفْعٌ", "سَلَامَةٌ")),
+                    "أَرَاكٌ": (("شَجَرُ السِّوَاكِ",), ()),
+                    "أَرَاكَةٌ": (("شَجَرَةُ أَرَاكٍ",), ()),
+                }
+                for field, column in (("synonyms", 0), ("antonyms", 1)):
+                    expected = relations.get(nfc(x["arabic"]), ((), ()))[column]
+                    self.assertEqual(len(x[field]), len(expected))
+                    for marker, evidence in zip(expected, x[field]):
+                        self.assertTrue(evidence.startswith(marker), evidence)
+                        self.assertTrue(x["sources"])
                 texts = [x["arabic"], x["meaning_ar"], x["usage_note_ar"],
                          *x["grammar"], *x["examples_ar"], *x["collocations"],
-                         *x["additional_meanings_ar"]]
+                         *x["additional_meanings_ar"], *x["synonyms"], *x["antonyms"]]
                 for word in texts:
                     self.assertEqual(word, nfc(word))
                     self.assertFalse(re.search(r"[A-Za-z\u0400-\u04ff]", word))
