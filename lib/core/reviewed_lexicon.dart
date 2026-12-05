@@ -26,11 +26,12 @@ class ReviewedFact {
           'Reviewed facts must contain Arabic only, without Russian fields');
     }
     final rawAnalysis = json['i3rab_ar'];
-    if (rawAnalysis != null && rawAnalysis is! List) {
+    if (rawAnalysis == null) return ReviewedFact(arabic: arabic);
+    if (rawAnalysis is! List) {
       throw const FormatException('Example analysis must be a list');
     }
     final analysis = <String>[];
-    for (final line in (rawAnalysis as List? ?? const [])) {
+    for (final line in rawAnalysis) {
       if (line is! String ||
           !RegExp(r'[\u0621-\u064A]').hasMatch(line) ||
           RegExp(r'[\u0400-\u04FF]').hasMatch(line)) {
@@ -40,7 +41,7 @@ class ReviewedFact {
     }
     return ReviewedFact(
       arabic: arabic,
-      i3rab: List.unmodifiable(analysis),
+      i3rab: List<String>.unmodifiable(analysis),
       i3rabComplete: analysis.isNotEmpty && json['i3rab_complete'] == true,
     );
   }
@@ -58,6 +59,8 @@ class ReviewedArticle {
     required this.sourceUrls,
     this.sourcePdfPage,
     this.sourcePrintedPage,
+    this.sourceAttributionDisputed = false,
+    this.sourceLabels = const {},
   });
 
   final String arabic;
@@ -69,6 +72,8 @@ class ReviewedArticle {
   final List<ReviewedFact> important;
   final List<String> sourceUrls;
   final int? sourcePdfPage, sourcePrintedPage;
+  final bool sourceAttributionDisputed;
+  final Map<String, String> sourceLabels;
 
   factory ReviewedArticle.fromJson(Map<String, dynamic> json) {
     List<ReviewedFact> facts(String field) =>
@@ -97,6 +102,16 @@ class ReviewedArticle {
         json['source_review'] == 'source_headword_mismatch_requires_relocation' ||
         (visual is Map &&
             visual['status'] == 'source_headword_mismatch_requires_relocation');
+    final labels = <String, String>{};
+    final rawLabels = json['source_labels'];
+    if (rawLabels is Map) {
+      for (final url in sources) {
+        final label = rawLabels[url];
+        if (label is String && label.trim().isNotEmpty) {
+          labels[url] = label.trim();
+        }
+      }
+    }
     int? page(String key) {
       final value = json[key];
       return !disputed && value is int && value > 0 ? value : null;
@@ -112,6 +127,8 @@ class ReviewedArticle {
       sourceUrls: sources,
       sourcePdfPage: page('source_pdf_page'),
       sourcePrintedPage: page('source_printed_page'),
+      sourceAttributionDisputed: disputed,
+      sourceLabels: Map<String, String>.unmodifiable(labels),
     );
   }
 }
