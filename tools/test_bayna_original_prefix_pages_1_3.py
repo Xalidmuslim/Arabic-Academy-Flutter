@@ -85,9 +85,19 @@ class FirstPrintedPagesOriginalAudit(unittest.TestCase):
                     self.assertEqual(evidence["status"], "source_headword_mismatch_requires_relocation")
                     self.assertEqual(evidence["printed_headword"], printed)
                     self.assertIn("unmatched_printed_lemma", x["source_provenance"]["text_status"])
+                elif page == 7 and x["arabic"] == "أُجُورٌ":
+                    self.assertEqual(evidence["status"], "printed_plural_visible_not_separate_headword")
+                    self.assertEqual(evidence["printed_headword"], "أَجْرٌ")
+                    self.assertEqual(x["source_provenance"]["text_status"],
+                                     "plural_attested_under_singular_headword_not_separate_headword")
                 else:
                     self.assertEqual(evidence["status"], STATUS)
-                self.assertEqual(evidence["examples_status"], "independently_authored_pending_separate_i3rab_review")
+                self.assertEqual(
+                    evidence["examples_status"],
+                    "independently_authored_examples_i3rab_reviewed_20261205"
+                    if page == 7 and x["arabic"] == "أُجُورٌ"
+                    else "independently_authored_pending_separate_i3rab_review",
+                )
                 y = self.overlay[norm(x["arabic"])]
                 self.assertEqual(y["visual_verification"]["status"], evidence["status"])
                 self.assertEqual(y["visual_verification"]["pdf_page"], page)
