@@ -74,7 +74,6 @@ def main():
         "bayna_scan_v1_047": None,  # print أَجَّرَ belongs to separate existing ID
         "bayna_scan_v1_179": "أَرْبَع",
         "bayna_scan_v1_204": "أَرْذَل",
-        "bayna_scan_v1_259": "أُسَر",
         "bayna_scan_v1_276": "إِسْكَاف",
         "bayna_scan_v1_286": "أَسْمَعُ",
         "bayna_scan_v1_312": "أَشْبَهَ",
@@ -123,11 +122,21 @@ def main():
                 assert prov["text_status"] == "source_headword_mismatch_requires_relocation"
             source_page_mismatches.add(entry["id"])
         elif proof.get("status") == contained_form:
-            assert entry["id"] == "bayna_scan_v1_223"
-            assert (prov["pdf_page"], prov["printed_page"]) == (15, 11)
-            assert proof["printed_headword"] == "أَرْمَل"
-            assert proof["attested_form"] == entry["arabic"] == "أَرَامِلُ"
-            assert proof["evidence_scope"] == "printed_plural_in_article_not_a_separate_headword"
+            if entry["id"] == "bayna_scan_v1_223":
+                assert (prov["pdf_page"], prov["printed_page"]) == (15, 11)
+                assert proof["printed_headword"] == "أَرْمَل"
+                assert proof["attested_form"] == entry["arabic"] == "أَرَامِلُ"
+                assert proof["evidence_scope"] == "printed_plural_in_article_not_a_separate_headword"
+            else:
+                assert entry["id"] == "bayna_scan_v1_259"
+                assert (prov["pdf_page"], prov["printed_page"]) == (16, 12)
+                assert entry["arabic"] == "أَسْرٌ"
+                assert proof["printed_headword"] == "أَسَرَ"
+                assert proof["attested_form"] == "أَسْرًا"
+                assert proof["evidence_scope"] == "printed_accusative_verbal_noun_in_article_not_a_separate_headword"
+                history = proof["previous_standalone_attribution"]
+                assert history["status"] == "source_headword_mismatch_requires_relocation"
+                assert history["printed_headword"] == "أُسَر"
             assert prov["text_status"] == article["source_review"] == contained_form
             assert article["visual_verification"] == proof
         elif article["source_review"] == earlier_contained_plural:
@@ -185,7 +194,7 @@ def main():
                 assert word == "أُجُورٌ"
                 assert article["visual_verification"]["status"] == "printed_plural_visible_not_separate_headword"
             elif article["source_review"] == contained_form:
-                assert word == "أَرَامِلُ"
+                assert word in {"أَرَامِلُ", "أَسْرٌ"}
                 assert article["visual_verification"]["status"] == contained_form
             elif article["source_review"] == "scan_page_inspected_first_pass_pending_linguistic_proofread":
                 first_pass += 1

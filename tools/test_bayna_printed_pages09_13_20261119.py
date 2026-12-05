@@ -58,10 +58,17 @@ class PrintedPagesNineToThirteen(unittest.TestCase):
                 e = self.scan_by_id[bad["id"]]
                 self.assertEqual(nfc(e["arabic"]), nfc(bad["old_headword"]))
                 self.assertEqual(e["source_provenance"]["pdf_page"], bad["pdf_page"])
-                self.assertIn("unmatched_printed_lemma", e["source_provenance"]["text_status"])
-                self.assertEqual(e["visual_verification"]["status"], MISMATCH)
-                self.assertEqual(nfc(e["visual_verification"]["printed_headword"]), nfc(bad["printed_headword"]))
-                self.assertEqual(e["visual_verification"]["examples_status"],
+                proof = e["visual_verification"]
+                if bad["id"] == "bayna_scan_v1_259":
+                    self.assertEqual(e["source_provenance"]["text_status"], "printed_form_attested_within_article")
+                    self.assertEqual(proof["printed_headword"], "أَسَرَ")
+                    self.assertEqual(proof["attested_form"], "أَسْرًا")
+                    proof = proof["previous_standalone_attribution"]
+                else:
+                    self.assertIn("unmatched_printed_lemma", e["source_provenance"]["text_status"])
+                self.assertEqual(proof["status"], MISMATCH)
+                self.assertEqual(nfc(proof["printed_headword"]), nfc(bad["printed_headword"]))
+                self.assertEqual(proof["examples_status"],
                                  "independently_authored_pending_separate_i3rab_review")
                 self.assertNotEqual(nfc(e["arabic"]), nfc(bad["printed_headword"]))
                 self.assertEqual(self.review_by_word[nfc(e["arabic"])]["visual_verification"],

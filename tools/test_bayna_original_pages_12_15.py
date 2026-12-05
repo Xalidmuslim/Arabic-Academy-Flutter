@@ -16,7 +16,7 @@ SHA="a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
 COUNTS={16:29,17:22,18:28,19:30}
 OK_STATUS="print_headword_and_visible_vowels_compared_examples_unchecked"
 MISMATCH_STATUS="source_headword_mismatch_requires_relocation"
-OTHER_MISMATCHES={"أَسْرٌ": "أُسَر", "إِسْكَانٌ": "إِسْكَاف", "أَشْبَهُ": "أَشْبَهَ"}
+OTHER_MISMATCHES={"إِسْكَانٌ": "إِسْكَاف", "أَشْبَهُ": "أَشْبَهَ"}
 
 def canon(s):
     return unicodedata.normalize("NFC",s)
@@ -42,6 +42,15 @@ class OriginalPrintedPages12To15(unittest.TestCase):
                 self.assertEqual(proof["scan_sha256"],SHA)
                 self.assertEqual(proof["pdf_page"],page)
                 self.assertEqual(proof["printed_page"],page-4)
+                if e["id"] == "bayna_scan_v1_259":
+                    self.assertEqual(e["arabic"], "أَسْرٌ")
+                    self.assertEqual(proof["status"], "printed_form_attested_within_article")
+                    self.assertEqual(proof["printed_headword"], "أَسَرَ")
+                    self.assertEqual(proof["attested_form"], "أَسْرًا")
+                    self.assertEqual(proof["examples_status"], "independently_authored_and_i3rab_reviewed")
+                    self.assertEqual(proof["previous_standalone_attribution"]["printed_headword"], "أُسَر")
+                    self.assertEqual(self.overlays[canon(e["arabic"])]["visual_verification"], proof)
+                    continue
                 self.assertEqual(proof["examples_status"],"independently_authored_pending_separate_i3rab_review")
                 if e["arabic"]=="أَسْمَعَ":
                     self.assertEqual(proof["status"],MISMATCH_STATUS)
