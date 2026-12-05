@@ -1,0 +1,50 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headword_restored_after_visual_comparison",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print22_restored_20261205_001",
+      "arabic": "أَعْنُزٌ",
+      "meaning_ar": "إِنَاثُ الْمَعْزِ أَوِ الظِّبَاءِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعُلٍ»؛ مُفْرَدُهُ «عَنْزٌ»، وَهُوَ اسْمٌ مُؤَنَّثٌ، وَجَذْرُهُ «ع ن ز».",
+        "مِنْ جُمُوعِ «عَنْزٍ» فِي هَذَا الْمَعْنَى أَيْضًا «عُنُوزٌ» وَ«عِنَازٌ»."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "ثَلَاثُ أَعْنُزٍ"
+      ],
+      "examples_ar": [
+        "رَعَتْ ثَلَاثُ أَعْنُزٍ فِي الْحَقْلِ."
+      ],
+      "usage_note_ar": "«أَعْنُزٌ» جَمْعٌ بِضَمِّ النُّونِ، أَمَّا «أَعْنَزَ» بِفَتْحِهَا فَفِعْلٌ آخَرُ. وَمُفْرَدُ الْجَمْعِ «عَنْزٌ» بِسُكُونِ النُّونِ.",
+      "book_references": [],
+      "sources": [
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/العنز"
+      ],
+      "source_group": "original_printed_bayna_page22_restored_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 26,
+        "printed_page": 22,
+        "printed_headword": "أَعْنُز",
+        "text_status": "source_headword_and_brief_gloss_visually_checked_authored_examples_pending_independent_i3rab"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 26,
+        "printed_page": 22,
+        "status": "printed_lemma_and_short_gloss_visually_checked",
+        "checked_on": "2026-12-05",
+        "examples_status": "independently_authored_pending_separate_i3rab_review",
+        "evidence_scope": "original_printed_headword_and_gloss_only_extended_grammar_examples_and_case_endings_not_certified",
+        "editorial_case_ending_not_printed": true
+      }
+    }
+  ]
+}
