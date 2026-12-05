@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Printed pages 18-19 / PDF22-23: 53 independently authored Arabic drafts."""
+"""Remaining scan-backed original drafts for printed 18–19, after source relocation."""
 import json
 import unicodedata
 import unittest
@@ -15,9 +15,9 @@ class DeepEditorialPrint18And19(unittest.TestCase):
         cls.ov={nfc(x["arabic"]):x for x in json.loads((D/"reviewed_articles_v1.json").read_text(encoding="utf-8"))["entries"]}
 
     def test_no_id_loss_and_exact_source_pages(self):
-        self.assertEqual(len(self.rows),53)
-        self.assertEqual({x["id"] for x in self.rows},{f"bayna_scan_v1_{i:03d}" for i in range(398,451)})
-        self.assertEqual({p:sum(x["source_provenance"]["pdf_page"]==p for x in self.rows) for p in (22,23)}, {22:22,23:31})
+        self.assertEqual(len(self.rows),52)
+        self.assertEqual({x["id"] for x in self.rows},{f"bayna_scan_v1_{i:03d}" for i in range(398,451) if i != 435})
+        self.assertEqual({p:sum(x["source_provenance"]["pdf_page"]==p for x in self.rows) for p in (22,23)}, {22:22,23:30})
         for x in self.rows:
             self.assertEqual(x["source_provenance"]["printed_page"],x["source_provenance"]["pdf_page"]-4)
             self.assertEqual(x["visual_verification"]["examples_status"],"independently_authored_pending_separate_i3rab_review")

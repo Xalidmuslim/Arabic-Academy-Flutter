@@ -51,14 +51,20 @@ class OriginalPrintedPagesFifteenNineteen(unittest.TestCase):
         old_ids=set()
         status_counts={}
         for page in self.audit["pages"]:
-            prior_page=[x for x in self.scan if x["source_provenance"]["pdf_page"]==page["pdf_page"]]
+            # Compare the dated inventory with the attribution recorded at that audit.
+            def historical_page(x):
+                prov = x["source_provenance"]
+                if x["id"] == "bayna_scan_v1_435":
+                    return prov["misattribution_history"]["pdf_page"]
+                return prov["pdf_page"]
+            prior_page=[x for x in self.scan if historical_page(x)==page["pdf_page"]]
             self.assertEqual(len(prior_page),page["existing_scan_record_count"] - (1 if page["pdf_page"]==21 else 0))
             for head in page["headings"]:
                 status=head["match_status"]
                 status_counts[status]=status_counts.get(status,0)+1
                 if status in ("original_scan_headword_present","second_printed_meaning_same_lemma_no_second_id"):
                     source=prior[head["existing_scan_id"]]
-                    self.assertEqual(source["source_provenance"]["pdf_page"],page["pdf_page"])
+                    self.assertEqual(historical_page(source),page["pdf_page"])
                     self.assertEqual(nfc(source["arabic"]),nfc(head["headword"]))
                     old_ids.add(source["id"])
                 elif status=="old_scan_source_mismatch_existing_elsewhere":
@@ -82,8 +88,9 @@ class OriginalPrintedPagesFifteenNineteen(unittest.TestCase):
 
     def test_source_page_16_previously_missing_comparative_restored(self):
         self.assertIn(RESTORED,self.manifest)
-        self.assertEqual(len(self.restored),1)
-        x=self.restored[0]
+        restored_page_16 = [x for x in self.restored if x["source_provenance"]["printed_page"] == 16]
+        self.assertEqual(len(restored_page_16),1)
+        x=restored_page_16[0]
         self.assertEqual(x["id"],"bayna_print15_19_restored_20261121_001")
         self.assertEqual(x["arabic"],"أَصْلَحُ")
         self.assertEqual((x["source_provenance"]["pdf_page"],x["source_provenance"]["printed_page"]),(20,16))
@@ -128,7 +135,7 @@ class OriginalPrintedPagesFifteenNineteen(unittest.TestCase):
 
     def test_no_duplicate_or_loss_of_corpus_ids(self):
         self.assertEqual(len(self.manifest),90)
-        self.assertEqual(len(self.reviewed),685)
+        self.assertEqual(len(self.reviewed),687)
         ids=set()
         forms=[]
         for path in self.manifest:

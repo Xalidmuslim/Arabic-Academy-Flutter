@@ -26,7 +26,7 @@ class Print17SemanticExamplesTests(unittest.TestCase):
 
     def test_original_ids_source_page_and_no_duplicate_udhiyah(self):
         self.assertEqual(self.source_count, 571)
-        self.assertEqual(self.review_count, 685)
+        self.assertEqual(self.review_count, 687)
         ids = {x["id"] for x in self.source.values()
                if x.get("source_provenance", {}).get("pdf_page") == 21}
         self.assertEqual(ids, {f"bayna_scan_v1_{i}" for i in range(370, 398) if i != 378})

@@ -76,10 +76,10 @@ class Print16To19SeparateExampleAudit(unittest.TestCase):
                 original = self.source[e["source_entry_id"]]
                 mirror = self.reviewed[original["arabic"]]
                 self.assertEqual(e["headword"], original["arabic"])
-                self.assertEqual(e["source_pdf_page"],
-                                 original["source_provenance"]["pdf_page"])
-                self.assertEqual(e["source_printed_page"],
-                                 original["source_provenance"]["printed_page"])
+                prov = original["source_provenance"]
+                historical = prov["misattribution_history"] if original["id"] == "bayna_scan_v1_435" else prov
+                self.assertEqual(e["source_pdf_page"], historical["pdf_page"])
+                self.assertEqual(e["source_printed_page"], historical["printed_page"])
                 self.assertIn(e["example_ar"], original["examples_ar"])
                 self.assertIn(e["example_ar"], [x["ar"] for x in mirror["examples"]])
                 self.assertEqual(e["source_relationship"],
@@ -101,7 +101,7 @@ class Print16To19SeparateExampleAudit(unittest.TestCase):
             e["id"] for e in self.source.values()
             if e.get("source_provenance", {}).get("pdf_page") in (20,21,22,23)
         }
-        self.assertEqual(set(ids), printed)
+        self.assertEqual(set(ids), printed | {"bayna_scan_v1_435"})
         for group in groups:
             for entry in group:
                 original = self.source[entry["source_entry_id"]]

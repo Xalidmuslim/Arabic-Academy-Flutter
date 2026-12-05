@@ -55,7 +55,9 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         source_by_id = {x["id"]: x for x in self.source}
         registered_ids = set()
         for p in a["lexicon_pages"]:
-            original_page = [x for x in self.source if x["source_provenance"]["pdf_page"] == p["pdf_page"]]
+            # The later verified relocation of ID 435 is tracked in its own regression test.
+            original_page = [x for x in self.source if x["source_provenance"]["pdf_page"] == p["pdf_page"]
+                             and x["id"] != "bayna_scan_v1_435"]
             self.assertEqual(len(original_page), len(p["headings"]))
             self.assertEqual([x["id"] for x in original_page], [x["existing_scan_id"] for x in p["headings"]])
             for i, h in enumerate(p["headings"], 1):
@@ -77,7 +79,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
 
     def test_editorial_queue_counts_are_measured_not_fabricated(self):
         selected = [x for x in self.source
-                    if isinstance(x["source_provenance"]["pdf_page"],int) and 26 <= x["source_provenance"]["pdf_page"] <= 30]
+                    if x["id"] != "bayna_scan_v1_435" and isinstance(x["source_provenance"]["pdf_page"],int)
+                    and 26 <= x["source_provenance"]["pdf_page"] <= 30]
         measured = {
             "one_grammar_line": sum(len(x.get("grammar", [])) == 1 for x in selected),
             "one_example_sentence": sum(len(x.get("examples_ar", [])) == 1 for x in selected),

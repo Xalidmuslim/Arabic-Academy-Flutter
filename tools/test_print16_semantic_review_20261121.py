@@ -26,7 +26,7 @@ class Print16SemanticReviewTests(unittest.TestCase):
 
     def test_legacy_card_counts_and_source_page_unchanged(self):
         self.assertEqual(self.source_count, 571)
-        self.assertEqual(self.reviewed_count, 685)
+        self.assertEqual(self.reviewed_count, 687)
         for n in (347, 368, 369):
             src = self.source[f"bayna_scan_v1_{n}"]
             self.assertEqual(src["source_provenance"]["pdf_page"], 20)
