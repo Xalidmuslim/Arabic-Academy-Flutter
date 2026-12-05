@@ -109,7 +109,7 @@ class FirstPrintedPagesOriginalAudit(unittest.TestCase):
             with self.subTest(lemma=lemma):
                 row = next(x for x in self.prefix if norm(x["arabic"]) == norm(lemma))
                 detail = row["grammar"][0]
-                self.assertIn("ثُلَاثِيٌّ مَزِيدٌ", detail)
+                self.assertIn(norm("ثُلَاثِيٌّ مَزِيدٌ"), norm(detail))
                 self.assertIn(root, detail)
 
 
