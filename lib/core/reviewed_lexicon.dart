@@ -5,9 +5,16 @@ import 'dictionary_data.dart';
 /// Editorial additions are stored separately from the original corpus.
 /// An entry is shown only when its normalized headword is unambiguous.
 class ReviewedFact {
-  const ReviewedFact({required this.arabic});
+  const ReviewedFact({
+    required this.arabic,
+    this.i3rab = const [],
+    this.i3rabComplete = false,
+  });
 
   final String arabic;
+  final List<String> i3rab;
+  /// True only when the stored audit covers the whole example.
+  final bool i3rabComplete;
 
   factory ReviewedFact.fromJson(Map<String, dynamic> json) {
     final arabic = (json['ar'] as String? ?? '').trim();
@@ -18,7 +25,24 @@ class ReviewedFact {
       throw const FormatException(
           'Reviewed facts must contain Arabic only, without Russian fields');
     }
-    return ReviewedFact(arabic: arabic);
+    final rawAnalysis = json['i3rab_ar'];
+    if (rawAnalysis != null && rawAnalysis is! List) {
+      throw const FormatException('Example analysis must be a list');
+    }
+    final analysis = <String>[];
+    for (final line in (rawAnalysis as List? ?? const [])) {
+      if (line is! String ||
+          !RegExp(r'[\u0621-\u064A]').hasMatch(line) ||
+          RegExp(r'[\u0400-\u04FF]').hasMatch(line)) {
+        throw const FormatException('Example analysis must contain Arabic only');
+      }
+      analysis.add(line.trim());
+    }
+    return ReviewedFact(
+      arabic: arabic,
+      i3rab: List.unmodifiable(analysis),
+      i3rabComplete: analysis.isNotEmpty && json['i3rab_complete'] == true,
+    );
   }
 }
 
@@ -32,6 +56,8 @@ class ReviewedArticle {
     required this.examples,
     required this.important,
     required this.sourceUrls,
+    this.sourcePdfPage,
+    this.sourcePrintedPage,
   });
 
   final String arabic;
@@ -42,6 +68,7 @@ class ReviewedArticle {
   final List<ReviewedFact> examples;
   final List<ReviewedFact> important;
   final List<String> sourceUrls;
+  final int? sourcePdfPage, sourcePrintedPage;
 
   factory ReviewedArticle.fromJson(Map<String, dynamic> json) {
     List<ReviewedFact> facts(String field) =>
@@ -65,6 +92,15 @@ class ReviewedArticle {
         important.isEmpty) {
       throw const FormatException('Reviewed article is missing essential explanations');
     }
+    final visual = json['visual_verification'];
+    final disputed =
+        json['source_review'] == 'source_headword_mismatch_requires_relocation' ||
+        (visual is Map &&
+            visual['status'] == 'source_headword_mismatch_requires_relocation');
+    int? page(String key) {
+      final value = json[key];
+      return !disputed && value is int && value > 0 ? value : null;
+    }
     return ReviewedArticle(
       arabic: arabic,
       definition: definition,
@@ -74,6 +110,8 @@ class ReviewedArticle {
       examples: examples,
       important: important,
       sourceUrls: sources,
+      sourcePdfPage: page('source_pdf_page'),
+      sourcePrintedPage: page('source_printed_page'),
     );
   }
 }
