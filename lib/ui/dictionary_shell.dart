@@ -1329,20 +1329,23 @@ class _WordReaderState extends State<WordReader> {
     ].join(' · ');
     return section('09', 'Источники', [
       if (hasPages) 'المعجم العربي بين يديك\n$pages',
+      if (reviewed.sourceAttributionDisputed)
+        'Привязка к печатной странице требует уточнения.',
       ...reviewed.sourceUrls.toSet(),
-    ], textBuilder: sourceText);
+    ], textBuilder: (value) => sourceText(value, reviewed.sourceLabels[value]));
   }
 
-  Widget sourceText(String value) {
+  Widget sourceText(String value, String? recordedName) {
     final scheme = Theme.of(context).colorScheme;
     final isUrl = value.startsWith('https://');
     final host = isUrl ? Uri.tryParse(value)?.host : null;
-    final name = switch (host) {
-      'www.arabicacademy.gov.eg' || 'arabicacademy.gov.eg' =>
-        'مجمع اللغة العربية بالقاهرة',
-      'saaid.org' || 'www.saaid.org' => 'المعجم العربي بين يديك',
-      _ => host,
-    };
+    final name = recordedName ?? (value == 'https://saaid.org/book/open.php?book=11997'
+        ? 'المعجم العربي بين يديك'
+        : switch (host) {
+            'www.arabicacademy.gov.eg' || 'arabicacademy.gov.eg' =>
+              'مجمع اللغة العربية بالقاهرة',
+            _ => host,
+          });
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
