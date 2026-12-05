@@ -16,7 +16,7 @@ class BayanPrint18Followup(unittest.TestCase):
             (398,"أَطْعَمَ","grammar","ثُلَاثِيٌّ مَزِيدٌ"),
             (399,"أَطْعِمَةٌ","usage_note_ar","طَعَامٌ طَيِّبٌ"),
             (401,"أَطْفَالٌ","meaning_ar","مِنَ الْبَنِينَ وَالْبَنَاتِ"),
-            (402,"أَطَلَّ","additional_meanings_ar","أَشْرَفَ عَلَى مَا حَوْلَهُ"),
+            (402,"أَطَلَّ","additional_meanings_ar","إِطْلَالِ الْبَيْتِ عَلَى الْبَحْرِ"),
         ]:
             with self.subTest(word=word):
                 x = raw[f"bayna_scan_v1_{n}"]
