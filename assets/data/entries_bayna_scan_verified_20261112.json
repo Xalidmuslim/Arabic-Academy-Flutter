@@ -15138,23 +15138,37 @@
     {
       "id": "bayna_scan_v1_288",
       "arabic": "أَسْنَانٌ",
-      "meaning_ar": "أَعْضَاءٌ صُلْبَةٌ فِي الْفَمِ تُسَاعِدُ عَلَى الْمَضْغِ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "جَمْعُ سِنٍّ؛ الْمُفْرَدُ: سِنٌّ."
+      "meaning_ar": "أَجْزَاءٌ صُلْبَةٌ تَنْبُتُ فِي الْفَكِّ، وَيُسْتَعَانُ بِهَا عَلَى قَضْمِ الطَّعَامِ وَمَضْغِهِ.",
+      "additional_meanings_ar": [
+        "أَجْزَاءٌ نَاتِئَةٌ تُشْبِهُ السِّنَّ، كَأَسْنَانِ الْمِشْطِ.",
+        "أَعْمَارُ أَشْخَاصٍ فِي نَحْوِ «مُخْتَلِفِي الْأَسْنَانِ».",
+        "فُصُوصُ الثُّومِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ مُنْصَرِفٌ عَلَى وَزْنِ «أَفْعَالٍ»، مُفْرَدُهُ «سِنٌّ»، وَهُوَ مُؤَنَّثٌ مِنَ الْجَذْرِ الْمُضَاعَفِ «س ن ن». وَالْمُثَنَّى «سِنَّانِ» وَ«سِنَّيْنِ».",
+        "مِنْ جُمُوعِ «سِنٍّ» أَيْضًا «أَسُنٌّ». وَفِي «أَسْنَانٌ لَبَنِيَّةٌ» النَّعْتُ مُفْرَدٌ مُؤَنَّثٌ."
+      ],
+      "synonyms": [
+        "أَعْمَارٌ: فِي مَعْنَى الْعُمُرِ. وَفُصُوصٌ: فِي سِيَاقِ الثُّومِ. وَالْأَضْرَاسُ نَوْعٌ مِنْ أَسْنَانِ الْفَمِ فَلَا تُسَاوِيهَا فِي كُلِّ سِيَاقٍ."
+      ],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "نَظَّفَ الطِّفْلُ أَسْنَانَهُ."
+        "نَظَّفَ الطِّفْلُ أَسْنَانَهُ.",
+        "تَكَسَّرَتْ بَعْضُ أَسْنَانِ الْمِشْطِ.",
+        "تُنَاسِبُ الْقِصَّةُ أَطْفَالًا مُخْتَلِفِي الْأَسْنَانِ.",
+        "أَضَافَ الطَّاهِي ثَلَاثَةَ فُصُوصٍ، أَيْ ثَلَاثَ أَسْنَانٍ مِنَ الثُّومِ."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "فِي «أَسْنَانِ الْمِشْطِ» تَشْبِيهٌ بِأَسْنَانِ الْفَمِ مِنْ جِهَةِ الشَّكْلِ. وَفِي «مُخْتَلِفِي الْأَسْنَانِ» الْمَقْصُودُ اخْتِلَافُ الْأَعْمَارِ لَا اخْتِلَافُ أَسْنَانِ الْفَمِ.",
       "book_references": [],
       "sources": [
         "https://aljam3.com/ar/39951/73248/18",
         "https://arabily.app/bayna-yadayk-1/unit-15/",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/%D8%B3%D9%86%D9%86"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/%D8%B3%D9%86%D9%86",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سنن",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرح",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوم"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -15200,36 +15214,48 @@
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 18,
         "printed_page": 14,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "text_status": "unmatched_printed_lemma_source_page_18_relocation_required"
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 18,
         "printed_page": 14,
-        "status": "print_headword_and_visible_vowels_compared_examples_unchecked",
+        "status": "source_headword_mismatch_requires_relocation",
         "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "checked_on": "2026-11-14",
-        "evidence_scope": "printed_lemma_spelling_and_visible_harakat_only_not_independently_created_sentences"
+        "checked_on": "2026-12-05",
+        "evidence_scope": "source_headword_mismatch_only; independently_authored_examples_not_certified",
+        "printed_headword": "أَسْنِمَة",
+        "note": "الْمَطْبُوعُ «أَسْنِمَة» جَمْعُ «سَنَامٍ»، أَمَّا «أَسِنَّةٌ» فَجَمْعُ «سِنَانٍ». وَالْكَلِمَتَانِ مُخْتَلِفَتَانِ؛ فَلَا يُنْسَبُ ضَبْطُ إِحْدَاهُمَا إِلَى الْأُخْرَى."
       }
     },
     {
       "id": "bayna_scan_v1_290",
       "arabic": "إِسْهَامٌ",
-      "meaning_ar": "مُشَارَكَةٌ فِي إِنْجَازِ عَمَلٍ أَوْ تَحْقِيقِ هَدَفٍ.",
+      "meaning_ar": "مُشَارَكَةٌ فِي عَمَلٍ أَوْ فِي تَحْقِيقِ غَايَةٍ بِجُهْدٍ أَوْ بِنَصِيبٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "مَصْدَرُ أَسْهَمَ يُسْهِمُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ» مِنْ «أَسْهَمَ يُسْهِمُ»، وَجَذْرُهُ «س ه م».",
+        "تَدْخُلُ «فِي» عَلَى مِجَالِ الْمُشَارَكَةِ، وَالْبَاءُ عَلَى مَا قُدِّمَ: «إِسْهَامٌ فِي الْمَشْرُوعِ بِفِكْرَةٍ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "مُسَاهَمَةٌ وَمُشَارَكَةٌ: فِي تَقْدِيمِ نَصِيبٍ أَوْ جُهْدٍ."
+      ],
+      "antonyms": [
+        "عَدَمُ الْمُشَارَكَةِ: مُقَابِلٌ مَعْنَوِيٌّ، لَا ضِدٌّ مُفْرَدٌ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "كَانَ لَهُ إِسْهَامٌ فِي نَجَاحِ الْمَشْرُوعِ."
+        "كَانَ لَهُ إِسْهَامٌ فِي نَجَاحِ الْمَشْرُوعِ.",
+        "لِلْمُتَطَوِّعِينَ إِسْهَامٌ فِي تَرْتِيبِ الْمَكْتَبَةِ."
       ],
-      "usage_note_ar": "يَدُلُّ الْمَصْدَرُ عَلَى الْحَدَثِ دُونَ تَقْيِيدِهِ بِزَمَنٍ، بِخِلَافِ الْفِعْلِ.",
+      "usage_note_ar": "لَا يُشْتَرَطُ أَنْ يَكُونَ الْإِسْهَامُ مَالًا؛ قَدْ يَكُونُ فِكْرَةً أَوْ وَقْتًا أَوْ جُهْدًا. وَ«إِسْهَابٌ» بِالْبَاءِ يَدُلُّ عَلَى الْإِطَالَةِ، لَا الْمُشَارَكَةِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سهم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عزل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/منع"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -15252,21 +15278,36 @@
     {
       "id": "bayna_scan_v1_291",
       "arabic": "أَسْهَبَ",
-      "meaning_ar": "أَطَالَ فِي الْكَلَامِ وَالْبَيَانِ.",
+      "meaning_ar": "أَطَالَ الْكَلَامَ وَأَكْثَرَ مِنْ تَفْصِيلِهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُسْهِبُ؛ الْمَصْدَرُ: إِسْهَابٌ."
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «س ه ب».",
+        "الْمَاضِي: أَسْهَبَ؛ الْمُضَارِعُ: يُسْهِبُ؛ الْمَصْدَرُ: إِسْهَابٌ؛ الْأَمْرُ: أَسْهِبْ؛ اسْمُ الْفَاعِلِ: مُسْهِبٌ.",
+        "نُقِلَ فِي الِاسْتِعْمَالِ الْقَدِيمِ أَيْضًا «مُسْهَبٌ» بِفَتْحِ الْهَاءِ، وَفَرَّقَ بَعْضُ اللُّغَوِيِّينَ بَيْنَ الصِّيغَتَيْنِ بِحَسَبِ دِقَّةِ الْكَلَامِ. وَالْكَسْرُ هُوَ الْقِيَاسُ الصَّرْفِيُّ هُنَا.",
+        "يُقَالُ «أَسْهَبَ فِي الْكَلَامِ»، وَيَرِدُ دُونَ الْجَارِّ وَالْمَجْرُورِ إِذَا اتَّضَحَ الْمَوْضُوعُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "أَطَالَ وَأَطْنَبَ: فِي الْكَلَامِ؛ وَقَدْ يُفْرَقُ بَلَاغِيًّا بَيْنَ إِطَالَةٍ مُفِيدَةٍ وَأُخْرَى زَائِدَةٍ."
+      ],
+      "antonyms": [
+        "أَوْجَزَ وَاخْتَصَرَ: فِي مُقَابَلَةِ الْإِطَالَةِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "أَسْهَبَ الْمُحَاضِرُ فِي الشَّرْحِ."
+        "أَسْهَبَ الْمُحَاضِرُ فِي الشَّرْحِ.",
+        "تَحَدَّثَ الْمُحَاضِرُ وَأَسْهَبَ حَتَّى مَلَّ الْحَاضِرُونَ."
       ],
-      "usage_note_ar": "يُقَالُ: أَسْهَبَ الْمُحَاضِرُ فِي الشَّرْحِ؛ فَالْفِعْلُ لَازِمٌ فِي هَذَا السِّيَاقِ، وَ«فِي الشَّرْحِ» تُبَيِّنُ مَوْضُوعَ الْإِطَالَةِ.",
+      "usage_note_ar": "لَا يَلْزَمُ أَنْ يَكُونَ التَّفْصِيلُ مُمِلًّا. وَفِي «حَتَّى مَلَّ الْحَاضِرُونَ» «مَلَّ» فِعْلٌ مَاضٍ يَدُلُّ عَلَى مَا آلَ إِلَيْهِ الْإِسْهَابُ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سهب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طول",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طنب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجز",
+        "https://sina.birzeit.edu/qabas/lemma/2020343000",
+        "https://ar.wikisource.org/wiki/لسان_العرب/سين_-",
+        "https://www.darulkutub.co/pages/updatecounter.php?action=download_part&file=362028574.pdf&item_id=2391&part_id=4119#page=85"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -15289,21 +15330,37 @@
     {
       "id": "bayna_scan_v1_292",
       "arabic": "أَسْهَمَ",
-      "meaning_ar": "شَارَكَ فِي تَحْقِيقِ أَمْرٍ أَوْ دَعْمِهِ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُسْهِمُ؛ الْمَصْدَرُ: إِسْهَامٌ."
+      "meaning_ar": "شَارَكَ فِي أَمْرٍ أَوْ قَدَّمَ فِيهِ نَصِيبًا مِنَ الْجُهْدِ أَوْ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "أَجْرَى قُرْعَةً بَيْنَ أَشْخَاصٍ.",
+        "جَعَلَ الشَّيْءَ حِصَصًا أَوْ أَعْطَى أَحَدًا نَصِيبًا مِنْهُ، بِحَسَبِ التَّرْكِيبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «س ه م».",
+        "الْمَاضِي: أَسْهَمَ؛ الْمُضَارِعُ: يُسْهِمُ؛ الْمَصْدَرُ: إِسْهَامٌ؛ الْأَمْرُ: أَسْهِمْ؛ اسْمُ الْفَاعِلِ: مُسْهِمٌ.",
+        "يُقَالُ «أَسْهَمَ فِي الْعَمَلِ» وَ«أَسْهَمَ بِفِكْرَةٍ»؛ وَفِي الْقُرْعَةِ «أَسْهَمَ بَيْنَهُمْ». وَيَتَعَدَّى بِنَفْسِهِ فِي نَحْوِ «أَسْهَمَ الشَّيْءَ» أَيْ جَعَلَهُ سِهَامًا."
+      ],
+      "synonyms": [
+        "شَارَكَ وَسَاهَمَ: فِي الْمُشَارَكَةِ. وَأَقْرَعَ: فِي إِجْرَاءِ الْقُرْعَةِ. وَقَسَّمَ إِلَى حِصَصٍ: فِي جَعْلِ الشَّيْءِ سِهَامًا. وَمَنَحَهُ نَصِيبًا: فِي إِعْطَاءِ حِصَّةٍ."
+      ],
+      "antonyms": [
+        "امْتَنَعَ عَنِ الْمُشَارَكَةِ: فِي مُقَابَلَةِ تَقْدِيمِ الْجُهْدِ. وَجَمَعَ الْحِصَصَ: مُقَابِلٌ سِيَاقِيٌّ لِتَقْسِيمِ الشَّيْءِ. وَحَرَمَهُ نَصِيبَهُ: فِي مُقَابَلَةِ إِعْطَاءِ حِصَّتِهِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "أَسْهَمَ الْعَمَلُ الْجَمَاعِيُّ فِي النَّجَاحِ."
+        "أَسْهَمَ الْعَمَلُ الْجَمَاعِيُّ فِي النَّجَاحِ.",
+        "أَسْهَمَ الْمُسْلِمُونَ بِنَصِيبٍ كَبِيرٍ فِي نَشْرِ الْعُلُومِ وَالْحَضَارَةِ.",
+        "أَسْهَمَ الْمُعَلِّمُ بَيْنَ الطُّلَّابِ لِتَرْتِيبِ أَدْوَارِهِمْ."
       ],
-      "usage_note_ar": "يُقَالُ: أَسْهَمَ فِي نَجَاحِ الْمَشْرُوعِ؛ فَحَرْفُ الْجَرِّ «فِي» يُدْخِلُ الْعَمَلَ الَّذِي شَارَكَ الْفَاعِلُ فِي تَحْقِيقِهِ.",
+      "usage_note_ar": "«أَسْهَمَ» آخِرُهُ مِيمٌ، وَ«أَسْهَبَ» آخِرُهُ بَاءٌ. وَفِي «أَسْهَمَ بِفِكْرَةٍ فِي الْمَشْرُوعِ» الْبَاءُ لِمَا قَدَّمَهُ، وَ«فِي» لِمَجَالِ مُشَارَكَتِهِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سهم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قسم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/منع"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {

@@ -76,6 +76,7 @@ def main():
         "bayna_scan_v1_204": "أَرْذَل",
         "bayna_scan_v1_276": "إِسْكَاف",
         "bayna_scan_v1_286": "أَسْمَعُ",
+        "bayna_scan_v1_289": "أَسْنِمَة",
         "bayna_scan_v1_312": "أَشْبَهَ",
         "bayna_scan_v1_378": "أُضْحِيَّةٌ",
     }
