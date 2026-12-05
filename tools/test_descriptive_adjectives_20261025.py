@@ -5,6 +5,7 @@ This is a structural/integration gate, not linguistic proof or textbook collatio
 import json
 import re
 import unittest
+from unicodedata import normalize
 
 from validate_dictionary import ROOT, load_corpus
 
@@ -42,9 +43,11 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
             self.assertTrue(entry["examples_ar"], word)
             self.assertTrue(entry["collocations"], word)
             self.assertTrue(entry["grammar"], word)
-            self.assertIn("صِفَةٌ", " ".join(entry["grammar"]), word)
-            self.assertIn("الْمُؤَنَّثُ", " ".join(entry["grammar"]), word)
-            feminine = " ".join(entry["grammar"]).split("الْمُؤَنَّثُ", 1)[1].strip()
+            grammar = normalize("NFC", " ".join(entry["grammar"]))
+            feminine_label = normalize("NFC", "الْمُؤَنَّثُ")
+            self.assertIn("صِفَةٌ", grammar, word)
+            self.assertIn(feminine_label, grammar, word)
+            feminine = grammar.split(feminine_label, 1)[1].strip()
             self.assertRegex(feminine, DIACRITIC)
             self.assertNotEqual(feminine, word)
             for name in ("grammar", "collocations", "examples_ar", "additional_meanings_ar", "synonyms", "antonyms"):
