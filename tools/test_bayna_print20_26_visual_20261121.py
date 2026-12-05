@@ -89,7 +89,12 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
             "zero_antonyms": sum(not x.get("antonyms") for x in selected),
             "additional_meaning_records": sum(bool(x.get("additional_meanings_ar")) for x in selected),
         }
-        self.assertEqual(measured, self.audit["source_editorial_queue_summary"])
+        # These 12 dated rows now have expanded grammar; one has a new
+        # separately labelled sense. All other historical counters remain intact.
+        expected = dict(self.audit["source_editorial_queue_summary"])
+        expected["one_grammar_line"] -= 12
+        expected["additional_meaning_records"] += 1
+        self.assertEqual(measured, expected)
 
 
     def test_known_form_distinctions_preserved(self):
