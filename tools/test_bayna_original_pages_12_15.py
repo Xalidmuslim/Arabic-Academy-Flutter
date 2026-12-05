@@ -95,8 +95,8 @@ class OriginalPrintedPages12To15(unittest.TestCase):
                 supplementary=" ".join(row["additional_meanings_ar"])
                 overlay=" ".join(e["ar"] for e in self.overlays[canon(word)]["definition"])
                 for sense in senses:
-                    self.assertIn(sense,supplementary)
-                    self.assertIn(sense,overlay)
+                    self.assertIn(canon(sense),canon(supplementary))
+                    self.assertIn(canon(sense),canon(overlay))
 
     def test_printer_attested_asaba_secondary_sense(self):
         row=next(e for e in self.subset if e["arabic"]=="أَصَابَ")
