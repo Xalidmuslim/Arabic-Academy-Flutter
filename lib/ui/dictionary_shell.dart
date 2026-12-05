@@ -1067,6 +1067,7 @@ class WordReader extends StatefulWidget {
 class _WordReaderState extends State<WordReader> {
   late bool favorite = widget.favorite, bookmarked = widget.bookmarked;
   final Set<String> expandedSections = {'01', '04', '06', '08'};
+  final Set<int> expandedExampleAnalyses = <int>{};
   @override Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final dark = Theme.of(context).brightness == Brightness.dark;
@@ -1135,10 +1136,13 @@ class _WordReaderState extends State<WordReader> {
               emptyMessage: 'Прямого словарного антонима нет или он не подтверждён.'),
             if (w.collocations.isNotEmpty)
               section('05', 'Словосочетания', w.collocations),
-            reviewedSection('06', 'Примеры', reviewed.examples),
+            reviewedSection('06', 'Примеры', reviewed.examples,
+              showExampleAnalysis: true),
             reviewedSection('08', 'Важно знать', reviewed.important),
             if (w.usage.trim().isNotEmpty)
               section('07', 'Особенности употребления', [w.usage]),
+            if (reviewed.sourceUrls.isNotEmpty)
+              sourcesSection(reviewed),
           ] else ...[
             section('01', 'Значения слова',
               [w.meaning, ...w.additionalMeanings], numbered: true),
@@ -1155,7 +1159,8 @@ class _WordReaderState extends State<WordReader> {
   }
 
   Widget section(String n, String title, List<String> texts, {
-      bool numbered = false, String noData = 'Нет данных'}) {
+      bool numbered = false, String noData = 'Нет данных',
+      Widget Function(String)? textBuilder}) {
     final scheme = Theme.of(context).colorScheme;
     final expanded = expandedSections.contains(n);
     return Padding(
@@ -1198,7 +1203,7 @@ class _WordReaderState extends State<WordReader> {
                         child: Text('Значение ${i + 1}',
                           style: TextStyle(
                             fontSize: 12, color: scheme.primary))),
-                    arabicWords(texts[i]),
+                    textBuilder == null ? arabicWords(texts[i]) : textBuilder(texts[i]),
                     if (i < texts.length - 1)
                       const Padding(
                         padding: EdgeInsets.symmetric(vertical: 8),
@@ -1212,7 +1217,8 @@ class _WordReaderState extends State<WordReader> {
   }
 
   Widget reviewedSection(String n, String title, List<ReviewedFact> facts, {
-      String emptyMessage = 'Раздел требует отдельной словарной сверки.'}) {
+      String emptyMessage = 'Раздел требует отдельной словарной сверки.',
+      bool showExampleAnalysis = false}) {
     final scheme = Theme.of(context).colorScheme;
     final expanded = expandedSections.contains(n);
     return Padding(
@@ -1251,6 +1257,8 @@ class _WordReaderState extends State<WordReader> {
                 else
                   for (var i = 0; i < facts.length; i++) ...[
                     arabicWords(facts[i].arabic),
+                    if (showExampleAnalysis && facts[i].i3rab.isNotEmpty)
+                      exampleAnalysis(i, facts[i]),
                     if (i < facts.length - 1)
                       const Padding(
                         padding: EdgeInsets.symmetric(vertical: 9),
@@ -1260,6 +1268,90 @@ class _WordReaderState extends State<WordReader> {
           ),
         Divider(height: 1, thickness: .6, color: scheme.outlineVariant),
       ]),
+    );
+  }
+
+  Widget exampleAnalysis(int index, ReviewedFact fact) {
+    final scheme = Theme.of(context).colorScheme;
+    final expanded = expandedExampleAnalyses.contains(index);
+    return Padding(
+      padding: const EdgeInsets.only(top: 6),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Material(
+            color: Colors.transparent,
+            child: InkWell(
+              key: ValueKey('i3rab-${widget.word.id}-$index'),
+              onTap: () => setState(() {
+                if (!expandedExampleAnalyses.add(index)) {
+                  expandedExampleAnalyses.remove(index);
+                }
+              }),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 10),
+                child: Row(children: [
+                  Expanded(child: Text(
+                    fact.i3rabComplete
+                        ? 'Разбор предложения — الإِعْرَابُ'
+                        : 'Частичный разбор — الإِعْرَابُ',
+                    style: TextStyle(fontSize: 13, color: scheme.primary),
+                  )),
+                  Icon(expanded ? Icons.expand_less_rounded
+                      : Icons.expand_more_rounded,
+                    size: 18, color: scheme.onSurfaceVariant),
+                ]),
+              ),
+            ),
+          ),
+          if (expanded)
+            for (final line in fact.i3rab)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 6),
+                child: Text(line, textDirection: TextDirection.rtl,
+                  textAlign: TextAlign.right,
+                  style: TextStyle(fontSize: widget.font - 2,
+                    height: widget.lineHeight)),
+              ),
+        ],
+      ),
+    );
+  }
+
+  Widget sourcesSection(ReviewedArticle reviewed) {
+    final hasPages =
+        reviewed.sourcePrintedPage != null || reviewed.sourcePdfPage != null;
+    final pages = [
+      if (reviewed.sourcePrintedPage != null)
+        'Печатная страница: ${reviewed.sourcePrintedPage}',
+      if (reviewed.sourcePdfPage != null)
+        'Страница PDF: ${reviewed.sourcePdfPage}',
+    ].join(' · ');
+    return section('09', 'Источники', [
+      if (hasPages) 'المعجم العربي بين يديك\n$pages',
+      ...reviewed.sourceUrls.toSet(),
+    ], textBuilder: sourceText);
+  }
+
+  Widget sourceText(String value) {
+    final scheme = Theme.of(context).colorScheme;
+    final isUrl = value.startsWith('https://');
+    final host = isUrl ? Uri.tryParse(value)?.host : null;
+    final name = switch (host) {
+      'www.arabicacademy.gov.eg' || 'arabicacademy.gov.eg' =>
+        'مجمع اللغة العربية بالقاهرة',
+      'saaid.org' || 'www.saaid.org' => 'المعجم العربي بين يديك',
+      _ => host,
+    };
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (name != null && name.isNotEmpty)
+          Text(name, style: TextStyle(fontSize: 14, color: scheme.primary)),
+        SelectableText(value, textDirection: TextDirection.ltr,
+          style: TextStyle(fontSize: 13,
+            color: scheme.onSurfaceVariant, height: 1.5)),
+      ],
     );
   }
 
