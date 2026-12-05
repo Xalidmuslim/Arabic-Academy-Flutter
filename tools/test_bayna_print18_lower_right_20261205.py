@@ -14,7 +14,7 @@ class BayanPrint18LowerRight(unittest.TestCase):
         mirror = {x["arabic"]: x for x in load("reviewed_articles_v1.json")}
         for n, word, field, fragment in [
             (404,"أَطْلَالٌ","grammar","ط ل ل"),
-            (405,"أَطْلَسٌ","usage_note_ar","فِي أَطَالِسَ"),
+            (405,"أَطْلَسٌ","grammar","فِي أَطَالِسَ"),
             (406,"أَطْلَعَ","usage_note_ar","اِطَّلَعَ"),
             (407,"أَطْلَقَ","grammar","الْأَمْرُ: أَطْلِقْ"),
         ]:
