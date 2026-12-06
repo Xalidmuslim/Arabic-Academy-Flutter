@@ -414,26 +414,65 @@
     {
       "id": "semantic_polysemy_20261025_018",
       "arabic": "أَمْرٌ",
-      "meaning_ar": "طَلَبٌ مِنْ شَخْصٍ أَنْ يَفْعَلَ شَيْئًا.",
+      "meaning_ar": "طَلَبُ فِعْلِ شَيْءٍ، وَمِنْهُ مَا يَصْدُرُ عَنْ ذِي سُلْطَةٍ.",
       "additional_meanings_ar": [
-        "شَأْنٌ أَوْ مَوْضُوعٌ يَتَعَلَّقُ بِهِ كَلَامٌ أَوْ عَمَلٌ."
+        "حَالٌ أَوْ شَأْنٌ أَوْ مَوْضُوعٌ يَتَعَلَّقُ بِهِ كَلَامٌ أَوْ عَمَلٌ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوَامِرُ وَأُمُورٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، وَجَذْرُهُ «أ م ر».",
+        "الْمُثَنَّى «أَمْرَانِ» وَ«أَمْرَيْنِ».",
+        "جَمْعُهُ «أَوَامِرُ» فِي مَعْنَى الطَّلَبِ، وَ«أُمُورٌ» فِي مَعْنَى الشَّأْنِ. وَ«أَوَامِرُ» مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا لَمْ يُضَفْ وَلَمْ تُلْحَقْهُ «أَلْ»."
       ],
       "collocations": [
-        "أَمْرٌ مُهِمٌّ"
+        "أَمْرٌ مُهِمٌّ",
+        "أَوَامِرُ الْقَاضِي",
+        "أُمُورُ الْعَمَلِ"
       ],
       "examples_ar": [
-        "هَذَا أَمْرٌ مُهِمٌّ يَحْتَاجُ إِلَى قَرَارٍ."
+        "أَطِعْ أَمْرَ رَبِّكَ.",
+        "لَا أَعْرِفُ عَنْ هَذَا الْأَمْرِ شَيْئًا.",
+        "هَذَا أَمْرٌ مُهِمٌّ يَحْتَاجُ إِلَى قَرَارٍ.",
+        "عَمِلَ بِأَوَامِرَ وَاضِحَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "الْأَمْرُ بِمَعْنَى الطَّلَبِ جَمْعُهُ أَوَامِرُ، وَبِمَعْنَى الشَّأْنِ جَمْعُهُ أُمُورٌ.",
+      "synonyms": [
+        "طَلَبٌ: فِيمَا يُطْلَبُ فِعْلُهُ. وَ«تَكْلِيفٌ» فِي مَا يُعْهَدُ بِهِ إِلَى شَخْصٍ.",
+        "شَأْنٌ أَوْ حَالٌ: فِي مَا يُتَحَدَّثُ عَنْهُ."
+      ],
+      "antonyms": [
+        "نَهْيٌ: فِي مُقَابَلَةِ طَلَبِ الْفِعْلِ بِطَلَبِ التَّرْكِ، لَا فِي مَعْنَى الشَّأْنِ."
+      ],
+      "usage_note_ar": "فِي «نَفَّذَ أَوَامِرَ الْقَاضِي» يُرَادُ مَا طَلَبَ فِعْلَهُ، وَفِي «دَبَّرَ أُمُورَ الْعَمَلِ» يُرَادُ شُؤُونُهُ. وَنَقُولُ «بِأَوَامِرَ وَاضِحَةٍ» بِالْفَتْحَةِ، وَ«بِأَوَامِرِ الْقَاضِي» بِالْكَسْرَةِ لِلْإِضَافَةِ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمر"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "printed_headword": "أَمْر",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_019",
