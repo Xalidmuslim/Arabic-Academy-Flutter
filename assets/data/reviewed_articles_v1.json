@@ -40647,23 +40647,37 @@
       "arabic": "مُقَرَّرٌ",
       "definition": [
         {
-          "ar": "مَادَّةٌ دِرَاسِيَّةٌ مُحَدَّدَةٌ يَلْتَزِمُ الطَّالِبُ بِتَعَلُّمِهَا فِي مُدَّةٍ مَعْلُومَةٍ."
+          "ar": "مَا ثَبَتَ تَعْيِينُهُ أَوِ الِاتِّفَاقُ عَلَيْهِ."
+        },
+        {
+          "ar": "مَادَّةٌ دِرَاسِيَّةٌ أَوْ مَوْضُوعَاتٌ مُحَدَّدَةٌ يُدْرَسُ مَحْتَوَاهَا فِي مُدَّةٍ مَعْلُومَةٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ مَفْعُولٍ مِنَ الْفِعْلِ «قَرَّرَ»."
+          "ar": "اِسْمُ مَفْعُولٍ مِنْ «قَرَّرَ يُقَرِّرُ»، عَلَى وَزْنِ «مُفَعَّلٍ»، وَجَذْرُهُ «ق ر ر»."
         },
         {
-          "ar": "الْجَذْرُ: ق ـ ر ـ ر."
+          "ar": "الْمُؤَنَّثُ «مُقَرَّرَةٌ»، وَالْمُثَنَّى «مُقَرَّرَانِ» وَ«مُقَرَّرَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُقَرَّرٌ. الْجَمْعُ: مُقَرَّرَاتٌ."
+          "ar": "جَمْعُ الِاسْمِ بِمَعْنَى الْمَادَّةِ الدِّرَاسِيَّةِ «مُقَرَّرَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "مُحَدَّدٌ: فِيمَا ثَبَتَ تَعْيِينُهُ."
+        },
+        {
+          "ar": "مَادَّةٌ دِرَاسِيَّةٌ: فِي سِيَاقِ مَا يُدَرَّسُ فِي فَصْلٍ أَوْ دَوْرَةٍ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "زُرْتُهُ فِي الْمَوْعِدِ الْمُقَرَّرِ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "أَنْهَى الطَّالِبُ الْمُقَرَّرَ قَبْلَ الِاخْتِبَارِ."
         },
@@ -40673,14 +40687,25 @@
       ],
       "important": [
         {
-          "ar": "الْمُقَرَّرُ الدِّرَاسِيُّ مَادَّةٌ أَوْ مَحْتَوًى مُحَدَّدٌ، أَمَّا الْمَنْهَجُ فَيَشْمَلُ الْخُطَّةَ وَالْأَهْدَافَ وَطَرَائِقَ التَّدْرِيسِ."
+          "ar": "«مُقَرَّرٌ» بِفَتْحِ الرَّاءِ الْمُشَدَّدَةِ، وَ«مُقَرِّرٌ» بِكَسْرِهَا لِمَنْ يُقَرِّرُ. وَالْمُقَرَّرُ الدِّرَاسِيُّ جُزْءٌ مِنَ الْمَنْهَجِ فِي هَذَا السِّيَاقِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 334,
+      "source_printed_page": 331,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 334,
+        "printed_page": 331,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "حِصَّةٌ",
@@ -41566,23 +41591,35 @@
       "arabic": "مُلَخَّصٌ",
       "definition": [
         {
-          "ar": "نَصٌّ قَصِيرٌ يَجْمَعُ الْأَفْكَارَ الرَّئِيسِيَّةَ مِنْ نَصٍّ أَطْوَلَ."
+          "ar": "عَرْضٌ مُوجَزٌ يَجْمَعُ الْأَفْكَارَ الْأَسَاسِيَّةَ فِي نَصٍّ أَوْ حَدِيثٍ أَطْوَلَ، دُونَ سَوْقِ تَفَاصِيلِهِ كُلِّهَا."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ مَفْعُولٍ مِنْ «لَخَّصَ»، وَيُسْتَعْمَلُ اسْمًا لِلنَّصِّ الْمُوجَزِ."
+          "ar": "اِسْمُ مَفْعُولٍ مِنْ «لَخَّصَ يُلَخِّصُ»، عَلَى وَزْنِ «مُفَعَّلٍ»، وَجَذْرُهُ «ل خ ص»."
         },
         {
-          "ar": "الْجَذْرُ: ل ـ خ ـ ص."
+          "ar": "الْمُثَنَّى «مُلَخَّصَانِ» وَ«مُلَخَّصَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُلَخَّصٌ. الْجَمْعُ: مُلَخَّصَاتٌ."
+          "ar": "الْجَمْعُ «مُلَخَّصَاتٌ»."
         }
       ],
-      "synonyms": [],
-      "contrasts": [],
+      "synonyms": [
+        {
+          "ar": "خُلَاصَةٌ وَمُوجَزٌ: فِي مَعْنَى عَرْضِ أَهَمِّ الْمَضَامِينِ."
+        }
+      ],
+      "contrasts": [
+        {
+          "ar": "النَّصُّ الْكَامِلُ: مُقَابِلٌ سِيَاقِيٌّ لِلْمُلَخَّصِ عِنْدَ عَرْضِ النُّسْخَتَيْنِ، لَا ضِدٌّ لُغَوِيٌّ."
+        }
+      ],
       "examples": [
+        {
+          "ar": "اِسْتَمَعْتُ إِلَى مُلَخَّصِ مُحَاضَرَةٍ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "كَتَبَ الطَّالِبُ مُلَخَّصًا لِلْفَصْلِ الْأَوَّلِ."
         },
@@ -41592,34 +41629,55 @@
       ],
       "important": [
         {
-          "ar": "يَحْفَظُ الْمُلَخَّصُ الْأَفْكَارَ الْأَسَاسِيَّةَ دُونَ اسْتِيعَابِ كُلِّ التَّفَاصِيلِ."
+          "ar": "«مُلَخَّصٌ» بِفَتْحِ الْخَاءِ الْمُشَدَّدَةِ لِلنَّتِيجَةِ، وَ«مُلَخِّصٌ» بِكَسْرِهَا لِمَنْ يُلَخِّصُ. وَ«تَلْخِيصٌ» مَصْدَرٌ يَدُلُّ أَصْلًا عَلَى عَمَلِ التَّلْخِيصِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لخص"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 339,
+      "source_printed_page": 336,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 339,
+        "printed_page": 336,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مِلَفٌّ",
       "definition": [
         {
-          "ar": "مَجْمُوعَةٌ مِنَ الْأَوْرَاقِ أَوِ الْبَيَانَاتِ الْمُنَظَّمَةِ وَالْمَحْفُوظَةِ مَعًا."
+          "ar": "غِلَافٌ تُجْمَعُ فِيهِ أَوْرَاقٌ وَوَثَائِقُ، وَيُطْلَقُ أَيْضًا عَلَى مَا جُمِعَ فِيهِ."
+        },
+        {
+          "ar": "مَجْمُوعَةُ بَيَانَاتٍ تُحْفَظُ فِي الْحَاسُوبِ بِاسْمٍ."
+        },
+        {
+          "ar": "شَأْنٌ تُتَابِعُهُ جِهَةٌ وَتَجْمَعُ مَا يَتَّصِلُ بِهِ مِنْ تَفَاصِيلَ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ، وَجَذْرُهُ «ل ف ف»، وَوَزْنُهُ «مِفْعَلٌ» قَبْلَ الْإِدْغَامِ."
         },
         {
-          "ar": "الْجَذْرُ: ل ـ ف ـ ف."
+          "ar": "الْمُثَنَّى «مِلَفَّانِ» وَ«مِلَفَّيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مِلَفٌّ. الْجَمْعُ: مَلَفَّاتٌ."
+          "ar": "الْجَمْعُ «مِلَفَّاتٌ» بِكَسْرِ الْمِيمِ فِي ضَبْطِ الْمَعْجَمِ الْوَسِيطِ."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "إِضْبَارَةٌ: فِي مَعْنَى مَجْمُوعَةِ الْوَثَائِقِ، لَا فِي جَمِيعِ الِاسْتِعْمَالَاتِ الرَّقْمِيَّةِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
@@ -41627,18 +41685,31 @@
         },
         {
           "ar": "أَرْسَلَ الْبَاحِثُ مِلَفًّا رَقْمِيًّا إِلَى الْمُشْرِفِ."
+        },
+        {
+          "ar": "تُتَابِعُ اللَّجْنَةُ مِلَفَّ التَّعْلِيمِ."
         }
       ],
       "important": [
         {
-          "ar": "يُسْتَعْمَلُ «مِلَفٌّ» لِلْأَوْرَاقِ الْمَجْمُوعَةِ وَلِبَيَانَاتِ الْحَاسُوبِ، وَالْجَمْعُ «مَلَفَّاتٌ»."
+          "ar": "«مِلَفٌّ» بِكَسْرِ الْمِيمِ فِي الْمَعْجَمِ الْوَسِيطِ؛ وَتُفَرِّقُ الْقَرِينَةُ بَيْنَ غِلَافِ الْوَثَائِقِ وَمَجْمُوعَةِ بَيَانَاتٍ رَقْمِيَّةٍ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمِلَفُّ?exact_search=true",
+        "https://sina.birzeit.edu/qabas/lemma/2021940400",
+        "https://sina.birzeit.edu/qabas/lemma/2023351963"
       ],
       "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested",
+      "print_vocalization_discrepancy": {
+        "printed_form": "مَلَفّ",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "unresolved_print_fatha_vs_academy_kasra"
+      }
     },
     {
       "arabic": "شَهَادَةٌ",
@@ -42453,41 +42524,72 @@
       "arabic": "مِثَالٌ",
       "definition": [
         {
-          "ar": "حَالَةٌ مُحَدَّدَةٌ تُذْكَرُ لِتَوْضِيحِ فِكْرَةٍ أَوْ قَاعِدَةٍ عَامَّةٍ."
+          "ar": "حَالَةٌ أَوْ عِبَارَةٌ تُذْكَرُ لِتَوْضِيحِ فِكْرَةٍ أَوْ قَاعِدَةٍ."
+        },
+        {
+          "ar": "نَمُوذَجٌ يُقْتَدَى بِهِ أَوْ يُقَاسُ عَلَيْهِ."
+        },
+        {
+          "ar": "فِي الصَّرْفِ: فِعْلٌ مُعْتَلٌّ أَوَّلُهُ، مِثْلُ «وَعَدَ»."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ»، وَجَذْرُهُ «م ث ل»."
         },
         {
-          "ar": "الْجَذْرُ: م ـ ث ـ ل."
+          "ar": "الْمُثَنَّى «مِثَالَانِ» وَ«مِثَالَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مِثَالٌ. الْجَمْعُ: أَمْثِلَةٌ."
+          "ar": "الْجَمْعُ «أَمْثِلَةٌ» عَلَى وَزْنِ «أَفْعِلَةٍ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "نَمُوذَجٌ: فِي التَّوْضِيحِ إِذَا جُعِلَ مَا يُذْكَرُ نَمُوذَجًا، وَفِي الِاقْتِدَاءِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "لِكُلِّ تَدْرِيبٍ فِي الْكِتَابِ أَمْثِلَةٌ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "ذَكَرَ الْمُعَلِّمُ مِثَالًا لِتَوْضِيحِ الْقَاعِدَةِ."
         },
         {
           "ar": "تَتَّضِحُ الْقَاعِدَةُ عِنْدَ ذِكْرِ مِثَالٍ مُنَاسِبٍ."
+        },
+        {
+          "ar": "كَانَتْ فَاطِمَةُ مِثَالًا فِي الِانْضِبَاطِ."
+        },
+        {
+          "ar": "«وَعَدَ» فِعْلٌ مِثَالٌ وَاوِيٌّ."
         }
       ],
       "important": [
         {
-          "ar": "الْمِثَالُ يُوَضِّحُ الْقَاعِدَةَ، وَيَخْتَلِفُ عَنِ «الْمَثَلِ» الَّذِي قَدْ يَكُونُ قَوْلًا مَأْثُورًا."
+          "ar": "«مِثَالٌ» بِكَسْرِ الْمِيمِ يُجْمَعُ عَلَى «أَمْثِلَةٍ»، وَ«مَثَلٌ» بِفَتْحِهَا قَدْ يَدُلُّ عَلَى قَوْلٍ مَأْثُورٍ، وَجَمْعُهُ «أَمْثَالٌ». وَالْمَعْنَى الصَّرْفِيُّ مَعْنًى اصْطِلَاحِيٌّ."
         }
       ],
       "source_urls": [
         "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمِثَالُ"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 307,
+      "source_printed_page": 304,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 307,
+        "printed_page": 304,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "أَسْمَعُ",
