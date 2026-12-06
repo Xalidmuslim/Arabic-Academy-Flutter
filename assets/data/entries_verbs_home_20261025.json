@@ -1083,24 +1083,56 @@
     {
       "id": "editorial_verbs_home_20261025_049",
       "arabic": "أَوْصَدَ",
-      "meaning_ar": "أَغْلَقَ الْبَابَ إِغْلَاقًا مُحْكَمًا يَمْنَعُ فَتْحَهُ بِسُهُولَةٍ.",
+      "meaning_ar": "أَغْلَقَ الْبَابَ أَوْ سَدَّهُ، وَكَثِيرًا مَا يَدُلُّ عَلَى إِحْكَامِ الْإِغْلَاقِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُوصِدُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ، جَذْرُهُ «و ص د»، وَهُوَ مِثَالٌ وَاوِيٌّ عَلَى وَزْنِ «أَفْعَلَ»: «أَوْصَدَ» فِي الْمَاضِي، وَالْمُضَارِعُ «يُوصِدُ»، وَالْمَصْدَرُ «إِيصَادٌ»، وَالْأَمْرُ «أَوْصِدْ»؛ فَهُوَ «مُوصِدٌ»، وَالْبَابُ «مُوصَدٌ».",
+        "يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، نَحْوَ «أَوْصَدَ الْبَابَ»."
       ],
       "collocations": [
-        "أَوْصَدَ الْبَابَ"
+        "أَوْصَدَ الْبَابَ",
+        "بَابٌ مُوصَدٌ"
       ],
       "examples_ar": [
+        "أَوْصَدَ الْبَابَ وَخَرَجَ.",
         "أَوْصَدَ الْحَارِسُ الْبَابَ لَيْلًا."
       ],
-      "usage_note_ar": "هُوَ أَقْوَى مِنْ مُجَرَّدِ إِغْلَاقِ الْبَابِ فِي كَثِيرٍ مِنَ السِّيَاقَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْبَابَ» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي الْمِثَالَيْنِ، وَ«لَيْلًا» ظَرْفُ زَمَانٍ. وَيَكْثُرُ اسْتِعْمَالُ «أَوْصَدَ» حَيْثُ يُرَادُ إِحْكَامُ الْإِغْلَاقِ.",
+      "synonyms": [
+        "أَغْلَقَ؛ وَ«سَدَّ» فِي سِيَاقِ الْمَنْفَذِ."
+      ],
+      "antonyms": [
+        "فَتَحَ: فِي وَصْفِ الْبَابِ أَوِ الْمَنْفَذِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصد"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 36,
+        "pdf_page": 40,
+        "printed_headword": "أَوْصَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 40,
+        "printed_page": 36,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_050",

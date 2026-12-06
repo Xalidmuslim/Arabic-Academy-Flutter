@@ -91,3 +91,21 @@ class Print36Test(unittest.TestCase):
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertIn('أَوْشَكَ الْغَائِبُ أَنْ يَحْضُرَ.',rows[20]['examples_ar'])
         self.assertEqual(rows[20]['visual_verification']['status'],'printed_masdar_unconfirmed')
+
+    def test_left_verbs_and_nested_receipt_keep_older_ids(self):
+        manifest=json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads(Path(f).read_text())['entries']]
+        targets=[('أَوْصَدَ','editorial_verbs_home_20261025_049',1),('أَوْصَلَ','bayna_print36_20261206_023',1),('أَوْصَى','l3u15_029',2),('إِيصَالٌ','editorial_daily_society_20261025_051',1)]
+        for word,card_id,printed in targets:
+            a=next(e for e in rows if e['id']==card_id)
+            self.assertEqual(a['arabic'],word)
+            self.assertEqual(a['source_provenance']['printed_page'],36)
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),printed)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+        receipt=next(e for e in rows if e['id']=='editorial_daily_society_20261025_051')
+        self.assertEqual(receipt['source_provenance']['evidence_scope'],'printed_nested_nominal_subentry')
+        self.assertEqual(receipt['source_provenance']['parent_printed_headword'],'أَوْصَلَ')
+        self.assertTrue(any(e['id']=='ind_noun_commerce_20261026_059' for e in rows))
+        awsa=next(e for e in rows if e['id']=='l3u15_029')
+        self.assertIn('﴿وَأَوْصَانِي بِالصَّلَاةِ وَالزَّكَاةِ مَا دُمْتُ حَيًّا﴾',awsa['examples_ar'])
