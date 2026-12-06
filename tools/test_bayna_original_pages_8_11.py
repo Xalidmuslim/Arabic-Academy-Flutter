@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "assets/data"
 SHA = "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
-PAGE_COUNTS = {12: 25, 13: 23, 14: 27, 15: 26}
+PAGE_COUNTS = {12: 25, 13: 23, 14: 26, 15: 26}
 PRINT_STATUS = "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source"
 MISMATCH_STATUS = "source_headword_mismatch_requires_relocation"
 MISMATCH_LEMMA = "أَرْذَالٌ"
@@ -35,8 +35,8 @@ class PrintedPagesEightToEleven(unittest.TestCase):
         )["entries"]}
 
     def test_the_batch_has_101_existing_lemmas_in_original_order(self):
-        self.assertEqual(len(self.prefix), 101)
-        self.assertEqual(len({key(e["arabic"]) for e in self.prefix}), 101)
+        self.assertEqual(len(self.prefix), 100)
+        self.assertEqual(len({key(e["arabic"]) for e in self.prefix}), 100)
         for page, count in PAGE_COUNTS.items():
             with self.subTest(pdf_page=page):
                 self.assertEqual(len([e for e in self.prefix
@@ -69,7 +69,7 @@ class PrintedPagesEightToEleven(unittest.TestCase):
                 self.assertEqual(self.overlays[key(e["arabic"])]["visual_verification"], proof)
 
     def test_mismatch_lemma_is_not_silently_changed_or_presented_as_verified(self):
-        e = next(x for x in self.prefix if key(x["arabic"]) == key(MISMATCH_LEMMA))
+        e = next(x for x in self.source if key(x["arabic"]) == key(MISMATCH_LEMMA))
         self.assertEqual(e["id"], "bayna_scan_v1_204")
         self.assertEqual(e["arabic"], MISMATCH_LEMMA)
         self.assertIn("أَرْذَل", e["visual_verification"]["note"])

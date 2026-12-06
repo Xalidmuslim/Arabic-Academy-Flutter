@@ -27,4 +27,4 @@ class RecheckPageThirteenPartSeven(unittest.TestCase):
                 self.assertIn(nfc(marker), value if isinstance(value, str) else ' '.join(value))
                 self.assertEqual(raw['examples_ar'], [r['ar'] for r in overlay[word]['examples']])
                 self.assertRegex(ledger, rf'{word}\t[^\n]*\t13/17\tyes\tchecked_2026-12-05\n')
-        self.assertRegex(ledger, r'أَسْمَعَ\t[^\n]*\t13/17\tyes\tpending\n')
+        self.assertRegex(ledger, r'أَسْمَعَ\t[^\n]*\t\tyes\tchecked_2026-12-06\n')

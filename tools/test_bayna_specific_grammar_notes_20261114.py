@@ -59,7 +59,8 @@ class SpecificArabicUsageNotes(unittest.TestCase):
                 )
                 self.assertEqual(
                     src["visual_verification"]["examples_status"],
-                    "independently_authored_pending_separate_i3rab_review",
+                    "independently_authored_examples_i3rab_reviewed_20261206" if word == "أَسْمَعَ"
+                    else "independently_authored_pending_separate_i3rab_review",
                 )
 
     def test_no_boilerplate_note_remains_in_reviewed_articles(self):

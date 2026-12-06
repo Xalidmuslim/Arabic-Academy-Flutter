@@ -88,7 +88,7 @@ def inspect_raw_cards(cards: Iterable[tuple[str, dict[str, Any]]]) -> dict[str, 
                         or
                         # Preserve valid cards whose printed location was disproved,
                         # without inventing a collocation.
-                        (card.get("id") in {"bayna_scan_v1_378", "bayna_scan_v1_503", "bayna_scan_v1_523", "bayna_scan_v1_543", "bayna_scan_v1_548", "bayna_scan_v1_553", "bayna_scan_v1_007", "bayna_scan_v1_032", "bayna_scan_v1_047"}
+                        (card.get("id") in {"bayna_scan_v1_378", "bayna_scan_v1_503", "bayna_scan_v1_523", "bayna_scan_v1_543", "bayna_scan_v1_548", "bayna_scan_v1_553", "bayna_scan_v1_007", "bayna_scan_v1_032", "bayna_scan_v1_047", "bayna_scan_v1_204", "bayna_scan_v1_276", "bayna_scan_v1_286"}
                          and card.get("source_group")
                          == "independently_authored_arabic_card_print_provenance_unverified"
                          and card["source_provenance"].get("pdf_page") is None

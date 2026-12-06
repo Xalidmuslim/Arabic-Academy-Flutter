@@ -80,7 +80,7 @@ class RestoredPrintedLemmaTest(unittest.TestCase):
                 self.assertEqual(len(matches), 1)
                 self.assertEqual(matches[0]["visual_verification"]["status"],
                                  "source_headword_mismatch_requires_relocation")
-                if word=="أَضْحَى":
+                if word in ("أَضْحَى", "أَرْذَالٌ", "أَسْمَعَ"):
                     self.assertEqual(matches[0]["source_provenance"]["text_status"],
                                      "print_dictionary_attribution_revoked_source_not_located")
                     self.assertIsNone(matches[0]["source_provenance"]["pdf_page"])

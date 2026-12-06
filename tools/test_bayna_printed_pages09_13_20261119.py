@@ -43,13 +43,16 @@ class PrintedPagesNineToThirteen(unittest.TestCase):
         self.assertEqual(sum(p["confirmed_source_matches"] for p in pages), 122)
         self.assertEqual(sum(len(p["source_mismatch_ids"]) for p in pages), 5)
         self.assertEqual(sum(len(p["not_in_existing_scan_chunk"]) for p in pages), 18)
+        def historical(e):
+            p = e["source_provenance"]
+            return p.get("misattribution_history", p)
         for p in pages:
-            matches = [e for e in self.scan if e["source_provenance"]["pdf_page"] == p["pdf_page"]]
+            matches = [e for e in self.scan if historical(e)["pdf_page"] == p["pdf_page"]]
             self.assertEqual(len(matches), p["previously_attributed_scan_cards"])
             for headword in p["not_in_existing_scan_chunk"]:
                 self.assertEqual(headword, nfc(headword))
             for e in matches:
-                self.assertEqual(e["source_provenance"]["scan_sha256"], SHA)
+                self.assertEqual(historical(e)["scan_sha256"], SHA)
 
     def test_no_false_scan_attribution_for_five_vowel_sensitive_entries(self):
         self.assertEqual(len(self.audit["source_attribution_mismatches"]), 5)
@@ -57,19 +60,26 @@ class PrintedPagesNineToThirteen(unittest.TestCase):
             with self.subTest(entry_id=bad["id"]):
                 e = self.scan_by_id[bad["id"]]
                 self.assertEqual(nfc(e["arabic"]), nfc(bad["old_headword"]))
-                self.assertEqual(e["source_provenance"]["pdf_page"], bad["pdf_page"])
+                source = e["source_provenance"]
+                detached = bad["id"] in {"bayna_scan_v1_204", "bayna_scan_v1_276", "bayna_scan_v1_286"}
+                self.assertEqual(source.get("misattribution_history", source)["pdf_page"], bad["pdf_page"])
+                if detached:
+                    self.assertIsNone(source["pdf_page"])
                 proof = e["visual_verification"]
                 if bad["id"] == "bayna_scan_v1_259":
                     self.assertEqual(e["source_provenance"]["text_status"], "printed_form_attested_within_article")
                     self.assertEqual(proof["printed_headword"], "أَسَرَ")
                     self.assertEqual(proof["attested_form"], "أَسْرًا")
                     proof = proof["previous_standalone_attribution"]
+                elif detached:
+                    self.assertEqual(source["text_status"], "print_dictionary_attribution_revoked_source_not_located")
                 else:
-                    self.assertIn("unmatched_printed_lemma", e["source_provenance"]["text_status"])
+                    self.assertIn("unmatched_printed_lemma", source["text_status"])
                 self.assertEqual(proof["status"], MISMATCH)
                 self.assertEqual(nfc(proof["printed_headword"]), nfc(bad["printed_headword"]))
                 self.assertEqual(proof["examples_status"],
-                                 "independently_authored_pending_separate_i3rab_review")
+                                 "independently_authored_examples_i3rab_reviewed_20261206" if detached
+                                 else "independently_authored_pending_separate_i3rab_review")
                 self.assertNotEqual(nfc(e["arabic"]), nfc(bad["printed_headword"]))
                 self.assertEqual(self.review_by_word[nfc(e["arabic"])]["visual_verification"],
                                  e["visual_verification"])
