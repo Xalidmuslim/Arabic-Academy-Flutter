@@ -2149,20 +2149,29 @@
     {
       "id": "l3u16_021",
       "arabic": "أَمَلٌ",
-      "meaning_ar": "تَوَقُّعُ حُدُوثِ شَيْءٍ خَيِّرٍ فِي الْمُسْتَقْبَلِ.",
+      "meaning_ar": "رَجَاءُ حُصُولِ شَيْءٍ يَتَطَلَّعُ إِلَيْهِ الْإِنْسَانُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ آمَالٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ»، وَجَذْرُهُ «أ م ل».",
+        "الْمُثَنَّى «أَمَلَانِ» وَ«أَمَلَيْنِ»، وَالْجَمْعُ «آمَالٌ» عَلَى وَزْنِ «أَفْعَالٍ»."
       ],
       "collocations": [
-        "الْأَمَلُ فِي النَّجَاحِ"
+        "الْأَمَلُ فِي النَّجَاحِ",
+        "طُولُ الْأَمَلِ",
+        "آمَالٌ عَرِيضَةٌ"
       ],
       "examples_ar": [
+        "لَدَيَّ أَمَلٌ أَنْ يَنْجَحَ ابْنِي فِي الِامْتِحَانِ.",
+        "﴿ذَرْهُمْ يَأْكُلُوا وَيَتَمَتَّعُوا وَيُلْهِهِمُ الْأَمَلُ فَسَوْفَ يَعْلَمُونَ﴾",
         "يَحْمِلُ وَلِيدٌ أَمَلًا كَبِيرًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "رَجَاءٌ: عِنْدَ انْتِظَارِ حُصُولِ مَا يَسُرُّ. وَ«تَوَقُّعٌ» أَعَمُّ، فَقَدْ يَتَعَلَّقُ بِمَا يُكْرَهُ."
+      ],
+      "antonyms": [
+        "يَأْسٌ: فِي مُقَابَلَةِ الرَّجَاءِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "لَا يَدُلُّ «أَمَلٌ» عَلَى يَقِينٍ بِحُصُولِ الشَّيْءِ. وَيَدُلُّ «طُولُ الْأَمَلِ» عَلَى التَّمَادِي فِي التَّطَلُّعِ إِلَى الْمُسْتَقْبَلِ. وَجَمْعُ «أَمَلٍ» «آمَالٌ»، لَا «أَعْمَالٌ» الَّتِي هِيَ جَمْعُ «عَمَلٍ».",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2186,7 +2195,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya3.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 31,
+        "pdf_page": 35,
+        "printed_headword": "أَمَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u16_022",

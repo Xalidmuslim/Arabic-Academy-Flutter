@@ -44,7 +44,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 text_fields.extend(entry[key])
             self.assertIsNone(re.search(r"[A-Za-zА-Яа-яЁё]", " ".join(text_fields)), lemma)
             self.assertEqual(entry["book_references"], [], lemma)
-            self.assertEqual(entry["sources"], [], lemma)
+            if entry["id"] == "editorial_daily_education_20261025_040":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملو", entry["sources"])
+                self.assertEqual(entry["source_provenance"]["cross_reference"], "أَمْلَى")
+            else:
+                self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
         self.assertTrue(set(words).issubset(indexed))
 

@@ -1,0 +1,29 @@
+"""Printed source roles, Unicode and historic IDs for the start of page 31."""
+import json
+import unicodedata as ud
+import unittest
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+NAME='assets/data/entries_bayna_print31_20261206.json'
+
+class PrintThirtyOneNewWork(unittest.TestCase):
+    def test_book_headwords_and_existing_roles(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        self.assertEqual(manifest.count(NAME),1)
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,id,scope,nprint in [
+            ('أَمْكِنَةٌ','bayna_print31_20261206_001','standalone_headword_and_cross_reference',0),
+            ('أَمَلٌ','l3u16_021','standalone_headword_gloss_and_attributed_examples',2),
+            ('إِمْلَاءٌ','editorial_daily_education_20261025_040','standalone_headword_and_cross_reference',0),
+        ]:
+            with self.subTest(word=word):
+                matches=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in matches],[id])
+                e=matches[0]
+                self.assertEqual(e['source_provenance']['evidence_scope'],scope)
+                self.assertEqual((e['source_provenance']['printed_page'], e['source_provenance']['pdf_page']),(31,35))
+                self.assertEqual(len(e['example_evidence']),len(e['examples_ar']))
+                self.assertEqual(e['example_evidence'].count('printed_source_example'),nprint)
+                for s in [e['arabic'],e['meaning_ar'],e['usage_note_ar'],*e['grammar'],*e['examples_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')

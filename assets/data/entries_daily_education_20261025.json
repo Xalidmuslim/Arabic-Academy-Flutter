@@ -863,24 +863,61 @@
     {
       "id": "editorial_daily_education_20261025_040",
       "arabic": "إِمْلَاءٌ",
-      "meaning_ar": "نُطْقُ الْكَلِمَاتِ لِشَخْصٍ آخَرَ لِيَكْتُبَهَا كَمَا يَسْمَعُهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نُطْقُ الْكَلَامِ لِيَكْتُبَهُ مَنْ يَسْمَعُهُ.",
+      "additional_meanings_ar": [
+        "فِي التَّعْلِيمِ: تَمْرِينٌ عَلَى كِتَابَةِ الْكَلِمَاتِ وَفْقَ قَوَاعِدِ رَسْمِهَا، أَوِ اسْمٌ لِهَذِهِ الْقَوَاعِدِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ»، مِنْ «أَمْلَى يُمْلِي».",
+        "أَوْرَدَ «الْمُعْجَمُ الْوَسِيطُ» «أَمْلَى» فِي مَادَّةِ «م ل و»، وَأَوْرَدَ «أَمَلَّ» بِمَعْنَاهُ فِي مَادَّةِ «م ل ل»."
       ],
       "collocations": [
-        "تَمْرِينُ الْإِمْلَاءِ"
+        "تَمْرِينُ الْإِمْلَاءِ",
+        "قَوَاعِدُ الْإِمْلَاءِ"
       ],
       "examples_ar": [
-        "أَجْرَى الْمُدَرِّسُ اِخْتِبَارَ إِمْلَاءٍ."
+        "أَجْرَى الْمُدَرِّسُ اخْتِبَارَ إِمْلَاءٍ.",
+        "كَتَبَ الطُّلَّابُ النَّصَّ بَعْدَ إِمْلَائِهِ عَلَيْهِمْ.",
+        "تُبَيِّنُ قَوَاعِدُ الْإِمْلَاءِ كَيْفِيَّةَ رَسْمِ الْهَمْزَةِ."
       ],
-      "usage_note_ar": "يَدْخُلُ فِي التَّعْلِيمِ وَفِي قَوَاعِدِ رَسْمِ الْكَلِمَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْإِمْلَاءُ» مِنْ «أَمْلَى»، وَهُوَ غَيْرُ «الْمِلْءِ» مِنْ «مَلَأَ». وَإِمْلَاءُ النَّصِّ إِلْقَاؤُهُ لِيُكْتَبَ، أَمَّا قَوَاعِدُ الْإِمْلَاءِ فَتَضْبِطُ رَسْمَ الْكَلِمَاتِ.",
+      "synonyms": [
+        "«إِمْلَالٌ» فِي مَعْنَى إِلْقَاءِ النَّصِّ لِيُكْتَبَ، لَا فِي مَعْنَى إِثَارَةِ الْمَلَلِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملو",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملل",
+        "https://content.awqaf.gov.kw/LatestReleases/2020/9/dc2a0caa5a6c4765adf5e8bd7a86ab.pdf#page=37"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 31,
+        "pdf_page": 35,
+        "printed_headword": "إِمْلَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَمْلَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_education_20261025_041",

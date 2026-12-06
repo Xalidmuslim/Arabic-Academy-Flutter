@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print31_20261206_001",
+      "arabic": "أَمْكِنَةٌ",
+      "meaning_ar": "مَوَاضِعُ يَشْغَلُهَا شَيْءٌ، أَوْ يَحْدُثُ فِيهَا فِعْلٌ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعِلَةٍ»، وَمُفْرَدُهُ «مَكَانٌ»، وَمُثَنَّاهُ «مَكَانَانِ» وَ«مَكَانَيْنِ».",
+        "جُمِعَ «مَكَانٌ» أَيْضًا عَلَى «أَمَاكِنَ». وَوَرَدَ فِي أَصْلِ الْمِيمِ خِلَافٌ: أَهِيَ أَصْلِيَّةٌ فِي مَادَّةِ «م ك ن»، أَمْ زَائِدَةٌ فِي مَادَّةِ «ك و ن»؟"
+      ],
+      "synonyms": [
+        "مَوَاضِعُ: فِي مَعْنَى الْحَيِّزِ الْمَكَانِيِّ. وَمَوَاقِعُ: حِينَ يُرَادُ تَعْيِينُ الْمَوْضِعِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "أَمْكِنَةٌ مُخْتَلِفَةٌ",
+        "أَمْكِنَةُ الْجُلُوسِ"
+      ],
+      "examples_ar": [
+        "زُرْنَا أَمْكِنَةً مُخْتَلِفَةً فِي الْمَدِينَةِ.",
+        "جَلَسُوا فِي أَمْكِنَةٍ مُتَفَرِّقَةٍ."
+      ],
+      "usage_note_ar": "تَقُولُ «فِي أَمْكِنَةٍ مُتَفَرِّقَةٍ» بِالتَّنْوِينِ، وَ«فِي أَمَاكِنَ مُتَفَرِّقَةٍ» بِالْفَتْحَةِ؛ فَـ«أَمَاكِنُ» مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ. وَ«مَكَانَةٌ» تَدُلُّ عَلَى الْمَنْزِلَةِ، فَلَا تُسْتَعْمَلُ مَكَانَ «مَكَانٍ» فِي هَذَا الْمَعْنَى.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمَكَانُ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن",
+        "https://almntqim.com/٣٩٤٨_لسان-العرب-ابن-منظور-ج-١٣/٣٦٥_الصفحة/فصل-الكاف"
+      ],
+      "source_group": "original_printed_bayna_page30_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "printed_headword": "أَمْكِنَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَكَانٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
+    }
+  ]
+}
