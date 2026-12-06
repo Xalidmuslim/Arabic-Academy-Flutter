@@ -36,7 +36,8 @@ class NewEducationalArticles(unittest.TestCase):
                 self.assertGreaterEqual(len(a["examples"]),2)
                 self.assertGreaterEqual(len(a["important"]),1)
                 self.assertTrue(a["source_urls"])
-                self.assertEqual(a.get("source_text_status"),"existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review")
+                expected_status = "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution" if k in {canonical(x) for x in ("اِخْتِبَارٌ","اِمْتِحَانٌ","اِسْتِثْنَاءٌ")} else "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review"
+                self.assertEqual(a.get("source_text_status"),expected_status)
                 self.assertNotIn("source_review",a)
                 self.assertNotIn("visual_verification",a)
                 for field in ("definition","grammar","synonyms","contrasts","examples","important"):
