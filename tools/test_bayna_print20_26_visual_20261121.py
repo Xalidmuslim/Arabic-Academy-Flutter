@@ -109,6 +109,11 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_synonyms"] -= 3
         expected["zero_antonyms"] -= 2
         expected["additional_meaning_records"] += 2
+        # Left column opens with works, paternal uncles, and poor sight.
+        expected["one_example_sentence"] -= 3
+        expected["zero_synonyms"] -= 3
+        expected["zero_antonyms"] -= 1
+        expected["additional_meaning_records"] += 1
         self.assertEqual(measured, expected)
 
 
