@@ -77,3 +77,17 @@ class Print36Test(unittest.TestCase):
                 self.assertEqual(s,unicodedata.normalize('NFC',s))
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertIn('رَحْمَةُ اللَّهِ أَوْسَعُ مِنْ كُلِّ شَيْءٍ.',rows[17]['examples_ar'])
+
+    def test_left_awards_sashes_proximity_and_joints(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print36_20261206.json').read_text())['entries']
+        expected=[('أَوْسِمَةٌ',0,'وِسَامٌ'),('أَوْشِحَةٌ',0,'وِشَاحٌ'),('أَوْشَكَ',1,None),('أَوْصَالٌ',0,'وَصْلٌ')]
+        for i,(word,n,xref) in enumerate(expected,19):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print36_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('أَوْشَكَ الْغَائِبُ أَنْ يَحْضُرَ.',rows[20]['examples_ar'])
+        self.assertEqual(rows[20]['visual_verification']['status'],'printed_masdar_unconfirmed')
