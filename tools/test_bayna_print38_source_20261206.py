@@ -50,3 +50,19 @@ class TestPage38(unittest.TestCase):
         self.assertEqual(d['other_verified_printed_evidence'][0]['cross_reference'], 'أَوْصَلَ')
         self.assertEqual(len(e['example_evidence']), len(e['examples_ar']))
         self.assertIn(unicodedata.normalize('NFC', 'إِيصَالَ الطَّرْدِ'), e['examples_ar'][-1])
+
+    def test_completion_and_page_39_continuation(self):
+        path = Path('assets/data/entries_bayna_print38_20261206.json')
+        rows = json.loads(path.read_text())['entries']
+        self.assertEqual(len(rows), 18)
+        self.assertEqual(len({r['id'] for r in rows}), 18)
+        self.assertEqual(len({r['arabic'] for r in rows}), 18)
+        self.assertEqual(rows[-1]['arabic'], 'اِبْتَدَعَ')
+        self.assertEqual(rows[-1]['source_provenance']['continued_on_printed_page'], 39)
+        self.assertEqual(rows[-1]['source_provenance']['continued_on_pdf_page'], 43)
+        self.assertEqual(rows[-1]['example_evidence'], ['printed_source_example'] * 2)
+        e = next(e for e in json.loads(Path('assets/data/entries_level2_11_12.json').read_text())['entries']
+                 if e['id'] == 'l2u11_002')
+        self.assertEqual(e['source_provenance']['printed_page'], 38)
+        self.assertTrue(e['book_references'])
+        self.assertEqual(len(e['examples_ar']), 3)
