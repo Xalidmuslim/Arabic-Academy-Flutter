@@ -611,19 +611,26 @@
     {
       "id": "l3u09_015",
       "arabic": "إِنْسَانٌ",
-      "meaning_ar": "مَخْلُوقٌ عَاقِلٌ يَتَكَلَّمُ وَيَتَعَلَّمُ.",
+      "meaning_ar": "فَرْدٌ مِنَ الْبَشَرِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَاسٌ"
+        "اسْمٌ عَلَى وَزْنِ «فِعْلَانٍ» عِنْدَ نِسْبَتِهِ إِلَى الْجَذْرِ «أ ن س»، وَقَدْ اخْتُلِفَ فِي اشْتِقَاقِهِ. يَصْدُقُ عَلَى الذَّكَرِ وَالْأُنْثَى، وَلَفْظُهُ مُذَكَّرٌ.",
+        "جَمْعُ تَكْسِيرِهِ «أَنَاسِيُّ»، وَ«نَاسٌ» اسْمُ جَمْعٍ لِلْبَشَرِ، وَمُثَنَّاهُ «إِنْسَانَانِ»."
       ],
       "collocations": [
-        "حُقُوقُ الْإِنْسَانِ"
+        "حُقُوقُ الْإِنْسَانِ",
+        "إِنْسَانٌ كَرِيمٌ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ كُلُّ إِنْسَانٍ إِلَى الِاحْتِرَامِ."
+        "﴿أَيَحْسَبُ الْإِنْسَانُ أَنْ يُتْرَكَ سُدًى﴾",
+        "لِكُلِّ إِنْسَانٍ حَقٌّ فِي التَّعَلُّمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "بَشَرٌ: يُقَارِبُهُ إِذَا أُرِيدَ بِهِ فَرْدٌ وَاحِدٌ، مِثْلَ «هَذَا بَشَرٌ»."
+      ],
+      "antonyms": [
+        "حَيَوَانٌ: يُقَابِلُ «إِنْسَانًا» عِنْدَ إِرَادَةِ غَيْرِ الْبَشَرِ فِي الِاسْتِعْمَالِ الْعَامِّ، وَلَيْسَ ضِدًّا لُغَوِيًّا مُطْلَقًا."
+      ],
+      "usage_note_ar": "«إِنْسَانٌ» لِلْفَرْدِ، وَ«نَاسٌ» لِلْجَمَاعَةِ. وَقَدْ يَرِدُ «الْإِنْسَانُ» لِلْجِنْسِ، كَمَا فِي الْمِثَالِ الْقُرْآنِيِّ. وَفِي «أَنْ يُتْرَكَ سُدًى» الْفِعْلُ مَبْنِيٌّ لِلْمَجْهُولِ وَ«سُدًى» حَالٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -648,7 +655,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أنس",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura75-aya36.html",
+        "https://wiki.dorar-aliraq.net/lisan-alarab/أنس"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "printed_headword": "إِنْسَان",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u09_016",

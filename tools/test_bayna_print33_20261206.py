@@ -40,3 +40,18 @@ class Print33Test(unittest.TestCase):
                     self.assertTrue(a['examples_ar'][1].endswith('آتِيكُمْ مِنْهَا بِخَبَرٍ﴾'))
                 if i==6:self.assertIn('unresolved_printed_masdar',a['visual_verification'])
                 if i==7:self.assertEqual(a['source_provenance']['cross_reference'],'نَسَبٌ')
+
+    def test_bottom_right_and_original_human_id(self):
+        files=json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in files for e in json.loads(Path(f).read_text())['entries']]
+        for key,word,n in [('l3u09_015','إِنْسَانٌ',1),('bayna_print33_20261206_008','إِنْسَانِيَّةٌ',1),('bayna_print33_20261206_009','أَنْسِجَةٌ',0),('bayna_print33_20261206_010','أَنْسَى',2)]:
+            with self.subTest(word=word):
+                match=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in match],[key])
+                a=match[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(33,37))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                for s in [a['arabic'],a['meaning_ar'],*a['examples_ar'],*a['grammar'],a['usage_note_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')
+                if n==2:self.assertTrue(a['examples_ar'][1].endswith('أَنْ أَذْكُرَهُ﴾'))
