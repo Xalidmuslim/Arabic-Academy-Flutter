@@ -80,11 +80,12 @@ def main():
         "bayna_scan_v1_312": "أَشْبَهَ",
         "bayna_scan_v1_378": "أُضْحِيَّةٌ",
         "bayna_scan_v1_503": "أَفْحَشَ",
+        "bayna_scan_v1_523": "أَفْقَرُ",
     }
     source_page_mismatches = set()
     for entry in source_words:
         prov = entry["source_provenance"]
-        revoked_pages = {"bayna_scan_v1_378": (21, 17), "bayna_scan_v1_503": (28, 24)}
+        revoked_pages = {"bayna_scan_v1_378": (21, 17), "bayna_scan_v1_503": (28, 24), "bayna_scan_v1_523": (28, 24)}
         detached = entry["id"] in revoked_pages
         if detached:
             assert prov["pdf_page"] is None and prov["printed_page"] is None
@@ -179,7 +180,7 @@ def main():
         if "source_review" in article:
             assert article["source_review"] in review_kinds, (
                 f"Unrecognized scan review marker: {word}")
-            if word in {"أَضْحَى", "أَفْحَشُ"}:
+            if word in {"أَضْحَى", "أَفْحَشُ", "أَفْقَرَ"}:
                 assert article.get("source_pdf_page") is None
                 assert article.get("source_printed_page") is None
                 assert article["source_review"] == "source_headword_mismatch_requires_relocation"

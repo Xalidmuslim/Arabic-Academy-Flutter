@@ -55,7 +55,7 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         source_by_id = {x["id"]: x for x in self.source}
         def historical_page(x):
             prov = x["source_provenance"]
-            if x["id"] == "bayna_scan_v1_503":
+            if x["id"] in {"bayna_scan_v1_503", "bayna_scan_v1_523"}:
                 self.assertIsNone(prov["pdf_page"])
                 return prov["misattribution_history"]["pdf_page"]
             return prov["pdf_page"]
@@ -198,6 +198,13 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_synonyms"] -= 3
         expected["zero_antonyms"] -= 2
         expected["additional_meaning_records"] += 3
+        # Final two page-backed cards; ID 523 no longer has a page claim.
+        expected["one_grammar_line"] -= 3
+        expected["one_example_sentence"] -= 3
+        expected["zero_collocations"] -= 1
+        expected["zero_synonyms"] -= 3
+        expected["zero_antonyms"] -= 3
+        expected["additional_meaning_records"] += 1
         self.assertEqual(measured, expected)
 
 

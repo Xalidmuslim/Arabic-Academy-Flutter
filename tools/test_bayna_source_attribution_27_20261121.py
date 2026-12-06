@@ -45,8 +45,8 @@ class IncorrectSourceAttribution(unittest.TestCase):
         self.assertEqual(self.by_id["bayna_scan_v1_379"]["arabic"],"أَضْرَارٌ")
 
     def test_other_records_keep_sources_except_documented_revocations(self):
-        others=[e for e in self.all_entries if e["id"] not in {"bayna_scan_v1_378", "bayna_scan_v1_503"}]
-        self.assertEqual(len(others),569)
+        others=[e for e in self.all_entries if e["id"] not in {"bayna_scan_v1_378", "bayna_scan_v1_503", "bayna_scan_v1_523"}]
+        self.assertEqual(len(others),568)
         self.assertTrue(all(isinstance(e["source_provenance"]["pdf_page"],int) for e in others))
         self.assertEqual(len([e for e in others if e["source_provenance"]["pdf_page"]==21]),27)
 
