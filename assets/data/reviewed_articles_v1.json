@@ -91,58 +91,84 @@
       "arabic": "كِتَابٌ",
       "definition": [
         {
-          "ar": "صَفَحَاتٌ مَجْمُوعَةٌ تَحْتَوِي عَلَى نُصُوصٍ أَوْ صُوَرٍ."
+          "ar": "مُؤَلَّفٌ تُجْمَعُ مَادَّتُهُ لِلْقِرَاءَةِ، وَقَدْ يَكُونُ وَرَقِيًّا أَوْ رَقْمِيًّا."
+        },
+        {
+          "ar": "رِسَالَةٌ مَكْتُوبَةٌ تُوَجَّهُ إِلَى شَخْصٍ أَوْ جِهَةٍ."
+        },
+        {
+          "ar": "فِي السِّيَاقِ الدِّينِيِّ: الْقُرْآنُ أَوْ غَيْرُهُ مِنَ الْكُتُبِ الْمُنَزَّلَةِ، بِحَسَبِ السِّيَاقِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ»، وَجَذْرُهُ «ك ت ب»."
         },
         {
-          "ar": "الْجَذْرُ: ك ـ ت ـ ب."
+          "ar": "الْمُثَنَّى «كِتَابَانِ» وَ«كِتَابَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: كِتَابٌ. الْجَمْعُ: كُتُبٌ وَكُتْبٌ."
+          "ar": "جَمْعُ التَّكْسِيرِ «كُتُبٌ» عَلَى وَزْنِ «فُعُلٍ»."
         },
         {
-          "ar": "الْفِعْلُ الْمُرْتَبِطُ: كَتَبَ — يَكْتُبُ."
+          "ar": "مِنْ مَادَّتِهِ «كَتَبَ يَكْتُبُ»."
         }
       ],
       "synonyms": [
         {
-          "ar": "مُؤَلَّفٌ"
+          "ar": "مُؤَلَّفٌ وَمُصَنَّفٌ: فِي مَعْنَى الْعَمَلِ الْمَكْتُوبِ."
         },
         {
-          "ar": "مُصَنَّفٌ"
+          "ar": "رِسَالَةٌ وَخِطَابٌ: فِي مَعْنَى مَا يُرْسَلُ إِلَى شَخْصٍ أَوْ جِهَةٍ."
         }
       ],
       "contrasts": [],
       "examples": [
         {
+          "ar": "أَيْنَ كِتَابُ الْقَوَاعِدِ؟",
+          "provenance": "printed_source_example"
+        },
+        {
           "ar": "قَرَأْتُ كِتَابًا مُفِيدًا."
         },
         {
-          "ar": "وَضَعَ الطَّالِبُ الْكِتَابَ عَلَى الطَّاوِلَةِ."
+          "ar": "وَضَعَ الطَّالِبُ الْكِتَابَ عَلَى الطَّاوِلَةِ."
         },
         {
           "ar": "فِي الْمَكْتَبَةِ كُتُبٌ كَثِيرَةٌ."
+        },
+        {
+          "ar": "تَسَلَّمَ الْمُدِيرُ كِتَابًا مِنَ الْوِزَارَةِ."
+        },
+        {
+          "ar": "الْقُرْآنُ كِتَابٌ أَنْزَلَهُ اللَّهُ."
         }
       ],
       "important": [
         {
-          "ar": "الْمُفْرَدُ: كِتَابٌ. وَالْجَمْعُ الْأَشْهَرُ: كُتُبٌ."
+          "ar": "«كِتَابٌ» بِكَسْرِ الْكَافِ وَتَخْفِيفِ التَّاءِ، أَمَّا «كُتَّابٌ» فَقَدْ يَدُلُّ عَلَى جَمْعِ «كَاتِبٍ» أَوْ عَلَى مَكَانِ تَعْلِيمِ الصِّغَارِ."
         },
         {
-          "ar": "كِتَابٌ غَيْرُ كُتَّابٍ؛ فَالْكُتَّابُ مَكَانٌ لِتَعْلِيمِ الصِّغَارِ الْقِرَاءَةَ وَالْكِتَابَةَ."
-        },
-        {
-          "ar": "كِتَابُ اللَّهِ تَعْبِيرٌ يَدُلُّ عَلَى الْوَحْيِ فِي السِّيَاقِ الدِّينِيِّ، وَتَتَحَدَّدُ الدَّلَالَةُ بِالسِّيَاقِ."
+          "ar": "فِي جُمْلَةِ «بَلَغَنِي كِتَابُكَ» قَدْ يُرَادُ الْخِطَابُ لَا الْمُؤَلَّفُ."
         }
       ],
       "source_urls": [
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْكِتَابُ",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْكِتَابُ?exact_search=true"
+      ],
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 285,
+      "source_printed_page": 280,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 285,
+        "printed_page": 280,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "بَيْتٌ",
@@ -41596,21 +41622,28 @@
       "arabic": "فِهْرِسٌ",
       "definition": [
         {
-          "ar": "قَائِمَةٌ مُرَتَّبَةٌ تُبَيِّنُ مَوَاضِعَ الْكُتُبِ أَوْ أَجْزَاءِ الْمُؤَلَّفِ."
+          "ar": "قَائِمَةٌ مُرَتَّبَةٌ تَدُلُّ عَلَى أَبْوَابِ كِتَابٍ أَوْ عَلَى مَوَاضِعِ الْمَوْضُوعَاتِ وَالْأَسْمَاءِ فِيهِ."
+        },
+        {
+          "ar": "قَائِمَةٌ تَصِفُ مَا تَضُمُّهُ مَكْتَبَةٌ مِنْ كُتُبٍ وَغَيْرِهَا، وَتُمَكِّنُ مِنَ الْبَحْثِ عَنْهَا."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُعَرَّبٌ يُسْتَعْمَلُ لِقَائِمَةِ الْعَنَاوِينِ وَالْمَوْضُوعَاتِ."
+          "ar": "اِسْمٌ مُذَكَّرٌ مُعَرَّبٌ عَلَى زِنَةِ «فِعْلِلٍ»؛ وَيُسْتَعْمَلُ مِنْهُ الْفِعْلُ الرُّبَاعِيُّ «فَهْرَسَ يُفَهْرِسُ»."
         },
         {
-          "ar": "تَأْتِي الْكَلِمَةُ فِي الِاسْتِعْمَالِ الْحَدِيثِ بِمَعْنًى اِصْطِلَاحِيٍّ."
+          "ar": "الْمُثَنَّى «فِهْرِسَانِ» وَ«فِهْرِسَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: فِهْرِسٌ. الْجَمْعُ: فَهَارِسُ."
+          "ar": "الْجَمْعُ «فَهَارِسُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "قَائِمَةُ الْمُحْتَوَيَاتِ: إِذَا كَانَ الْمَقْصُودُ فِهْرِسَ الْفُصُولِ وَالْأَبْوَابِ، لَا فِهْرِسَ الْأَعْلَامِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
@@ -41618,18 +41651,24 @@
         },
         {
           "ar": "رَاجَعَ الْقَارِئُ فِهْرِسَ الْكِتَابِ لِيَجِدَ الْفَصْلَ."
+        },
+        {
+          "ar": "بَحَثْتُ عَنِ الْكِتَابِ فِي فِهْرِسِ الْمَكْتَبَةِ."
         }
       ],
       "important": [
         {
-          "ar": "يُرْشِدُ الْفِهْرِسُ إِلَى مَوَاضِعِ الْمَوْضُوعَاتِ، وَلَيْسَ هُوَ نَفْسَهُ شَرْحًا لِمَعَانِي الْكَلِمَاتِ."
+          "ar": "يَرِدُ أَيْضًا «فِهْرِسْتٌ» بِالتَّاءِ، وَهُوَ لَفْظٌ مُعَرَّبٌ. وَفِهْرِسُ الْأَبْوَابِ يَتْبَعُ تَرْتِيبَ الْكِتَابِ، بَيْنَمَا قَدْ يُرَتَّبُ فِهْرِسُ الْأَعْلَامِ هِجَائِيًّا."
         }
       ],
       "source_urls": [
         "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهرس"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهرس",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/فَهْرَسَ?exact_search=true",
+        "https://kfpl.org.sa/media-center/",
+        "https://mc.dlib.nyu.edu/files/books/princeton_aco000958/princeton_aco000958_lo.pdf#page=43"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
+      "source_text_status": "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution",
       "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
     },
     {
@@ -41714,21 +41753,34 @@
       "arabic": "قَامُوسٌ",
       "definition": [
         {
-          "ar": "كِتَابٌ أَوْ وَسِيلَةٌ تَجْمَعُ الْكَلِمَاتِ وَتُبَيِّنُ مَعَانِيَهَا أَوْ تَرْجَمَاتِهَا."
+          "ar": "مَرْجِعٌ يُرَتِّبُ أَلْفَاظًا وَيَشْرَحُ مَعَانِيَهَا أَوْ يَذْكُرُ مَا يُقَابِلُهَا فِي لُغَةٍ أُخْرَى."
+        },
+        {
+          "ar": "الْبَحْرُ الْعَظِيمُ؛ مَعْنًى قَدِيمٌ."
+        },
+        {
+          "ar": "عَلَمٌ عَلَى مُعْجَمِ الْفَيْرُوزَآبَادِيِّ الْمُسَمَّى «الْقَامُوسَ الْمُحِيطَ»."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَاعُولٍ»، وَجَذْرُهُ «ق م س»."
         },
         {
-          "ar": "الْجَذْرُ: ق ـ م ـ س."
+          "ar": "الْمُثَنَّى «قَامُوسَانِ» وَ«قَامُوسَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: قَامُوسٌ. الْجَمْعُ: قَوَامِيسُ."
+          "ar": "الْجَمْعُ «قَوَامِيسُ»، عَلَى وَزْنِ «فَوَاعِيلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "مُعْجَمٌ لُغَوِيٌّ: فِي مَعْنَى مَرْجِعِ الْأَلْفَاظِ."
+        },
+        {
+          "ar": "بَحْرٌ عَظِيمٌ: فِي الِاسْتِعْمَالِ الْقَدِيمِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
@@ -41736,19 +41788,36 @@
         },
         {
           "ar": "اِسْتَعْمَلَ الطَّالِبُ قَامُوسًا عَرَبِيًّا لِفَهْمِ الْكَلِمَةِ."
+        },
+        {
+          "ar": "تَوَفَّرَتْ فِي الْمَكْتَبَةِ قَوَامِيسُ حَدِيثَةٌ."
+        },
+        {
+          "ar": "رَاجَعَ الْبَاحِثُ «الْقَامُوسَ الْمُحِيطَ» لِلْفَيْرُوزَآبَادِيِّ."
         }
       ],
       "important": [
         {
-          "ar": "يُطْلَقُ «قَامُوسٌ» فِي الِاسْتِعْمَالِ الْحَدِيثِ عَلَى الْمُعْجَمِ اللُّغَوِيِّ، وَقَدْ يَكُونُ ثُنَائِيَّ اللُّغَةِ."
+          "ar": "فِي «قَامُوسٍ ثُنَائِيِّ اللُّغَةِ» تُذْكَرُ مُقَابِلَاتُ الْأَلْفَاظِ، أَمَّا «الْقَامُوسُ الْمُحِيطُ» فَعُنْوَانُ كِتَابٍ بِعَيْنِهِ."
         }
       ],
       "source_urls": [
         "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمس"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمس",
+        "https://sina.birzeit.edu/qabas/lemma/2022518900"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 270,
+      "source_printed_page": 265,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 270,
+        "printed_page": 265,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُعْجَمٌ",
@@ -41871,43 +41940,72 @@
       "arabic": "قَاعِدَةٌ",
       "definition": [
         {
-          "ar": "حُكْمٌ عَامٌّ يُسْتَفَادُ مِنْهُ فِي فَهْمِ حَالَاتٍ جُزْئِيَّةٍ وَتَطْبِيقِهَا."
+          "ar": "ضَابِطٌ عَامٌّ يَنْطَبِقُ عَلَى عِدَّةِ حَالَاتٍ جُزْئِيَّةٍ."
         },
         {
-          "ar": "الْقَاعِدَةُ أَسَاسٌ يُبْنَى عَلَيْهِ الشَّيْءُ."
+          "ar": "أَسَاسٌ يُبْنَى عَلَيْهِ شَيْءٌ أَوْ يَرْتَكِزُ عَلَيْهِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَاعِلَةٍ»، وَجَذْرُهُ «ق ع د»."
         },
         {
-          "ar": "الْجَذْرُ: ق ـ ع ـ د."
+          "ar": "الْمُثَنَّى «قَاعِدَتَانِ» وَ«قَاعِدَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: قَاعِدَةٌ. الْجَمْعُ: قَوَاعِدُ."
+          "ar": "الْجَمْعُ «قَوَاعِدُ»، عَلَى وَزْنِ «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا لَمْ يُضَفْ وَلَمْ تُلْحَقْهُ «أَلْ»."
         }
       ],
-      "synonyms": [],
-      "contrasts": [],
+      "synonyms": [
+        {
+          "ar": "ضَابِطٌ: فِيمَا يَحْكُمُ الْحَالَاتِ الْجُزْئِيَّةَ."
+        },
+        {
+          "ar": "أَسَاسٌ: فِي مَعْنَى مَا يَقُومُ عَلَيْهِ الْبِنَاءُ."
+        }
+      ],
+      "contrasts": [
+        {
+          "ar": "اِسْتِثْنَاءٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْقَاعِدَةِ الْعَامَّةِ، لَا ضِدٌّ لَهَا فِي كُلِّ مَعَانِيهَا."
+        }
+      ],
       "examples": [
+        {
+          "ar": "دَرَسْنَا قَوَاعِدَ اللُّغَةِ الْعَرَبِيَّةِ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "تَعَلَّمَ الطِّفْلُ قَاعِدَةً جَدِيدَةً."
         },
         {
           "ar": "طَبَّقَ الطَّالِبُ الْقَاعِدَةَ النَّحْوِيَّةَ عَلَى ثَلَاثِ جُمَلٍ."
+        },
+        {
+          "ar": "فَحَصَ الْمُهَنْدِسُ قَوَاعِدَ الْبِنَاءِ."
         }
       ],
       "important": [
         {
-          "ar": "تُسْتَعْمَلُ «قَاعِدَةٌ» فِي النَّحْوِ وَالْعُلُومِ، وَقَدْ تَدُلُّ عَلَى أَسَاسِ الْبِنَاءِ."
+          "ar": "يُقَالُ «تَنْطَبِقُ الْقَاعِدَةُ عَلَى هَذِهِ الْحَالَةِ» وَ«طَبَّقْتُ الْقَاعِدَةَ عَلَيْهَا». وَالْجَرُّ فِي «بِقَوَاعِدَ وَاضِحَةٍ» بِالْفَتْحَةِ، وَفِي «بِقَوَاعِدِ النَّحْوِ» بِالْكَسْرَةِ لِلْإِضَافَةِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/القاعدة"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 270,
+      "source_printed_page": 265,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 270,
+        "printed_page": 265,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "اِسْتِثْنَاءٌ",
