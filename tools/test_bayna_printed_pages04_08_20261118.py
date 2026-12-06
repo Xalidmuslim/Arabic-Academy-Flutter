@@ -55,20 +55,26 @@ class FivePrintedPagesBatch(unittest.TestCase):
         self.assertTrue(all(e == nfc(e) for e in seen))
 
     def test_all_112_old_scan_entries_remain_and_none_is_falsely_restored(self):
-        old = [x for x in self.original if x["source_provenance"]["pdf_page"] in COUNTS]
+        def historical(e):
+            p = e["source_provenance"]
+            if e["id"] == "bayna_scan_v1_047":
+                self.assertIsNone(p["pdf_page"])
+                return p["misattribution_history"]
+            return p
+        old = [x for x in self.original if historical(x)["pdf_page"] in COUNTS]
         self.assertEqual(len(old), sum(OLD_COUNTS.values()))
         for pdf,count in OLD_COUNTS.items():
-            self.assertEqual(len([e for e in old if e["source_provenance"]["pdf_page"] == pdf]), count)
+            self.assertEqual(len([e for e in old if historical(e)["pdf_page"] == pdf]), count)
         by_page = {p["pdf_page"]: p for p in self.report["pages"]}
         for e in old:
-            page = e["source_provenance"]["pdf_page"]
+            page = historical(e)["pdf_page"]
             headwords = {nfc(row["headword"]) for row in by_page[page]["headings"]}
             if e["id"] == "bayna_scan_v1_047":
                 self.assertNotIn(nfc(e["arabic"]), headwords)
                 self.assertEqual(e["visual_verification"]["status"], "source_headword_mismatch_requires_relocation")
             else:
                 self.assertIn(nfc(e["arabic"]), headwords)
-            self.assertEqual(e["source_provenance"]["scan_sha256"], SHA)
+            self.assertEqual(historical(e)["scan_sha256"], SHA)
             self.assertIn("bayna_scan_v1_", e["id"])
         self.assertEqual(len({e["id"] for e in old}), len(old))
 

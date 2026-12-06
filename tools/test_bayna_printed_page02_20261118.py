@@ -55,8 +55,9 @@ class PrintedPageTwoRestoration(unittest.TestCase):
         self.assertEqual(proof["printed_headword"], "أَبْغَضُ")
         self.assertEqual(proof["pdf_page"], 6)
         self.assertEqual(proof["printed_page"], 2)
-        self.assertEqual(proof["examples_status"], "independently_authored_pending_separate_i3rab_review")
-        self.assertIn("unmatched_printed_lemma", verb["source_provenance"]["text_status"])
+        self.assertEqual(proof["examples_status"], "independently_authored_examples_i3rab_reviewed_20261206")
+        self.assertEqual(verb["source_provenance"]["text_status"], "print_dictionary_attribution_revoked_source_not_located")
+        self.assertIsNone(verb["source_provenance"]["pdf_page"])
         overlay = next(x for x in self.overlay if x["arabic"] == "أَبْغَضَ")
         self.assertEqual(overlay["visual_verification"], proof)
 

@@ -72,8 +72,9 @@ class PrintedPageThreeTest(unittest.TestCase):
         self.assertEqual(proof["status"], "source_headword_mismatch_requires_relocation")
         self.assertEqual(proof["printed_headword"], "إِثْمٌ")
         self.assertEqual((proof["pdf_page"], proof["printed_page"]), (7, 3))
-        self.assertEqual(proof["examples_status"], "independently_authored_pending_separate_i3rab_review")
-        self.assertIn("unmatched_printed_lemma", verb["source_provenance"]["text_status"])
+        self.assertEqual(proof["examples_status"], "independently_authored_examples_i3rab_reviewed_20261206")
+        self.assertEqual(verb["source_provenance"]["text_status"], "print_dictionary_attribution_revoked_source_not_located")
+        self.assertIsNone(verb["source_provenance"]["pdf_page"])
         reviewed_verb = next(e for e in self.review if e["arabic"] == "أَثِمَ")
         self.assertEqual(reviewed_verb["visual_verification"], proof)
 

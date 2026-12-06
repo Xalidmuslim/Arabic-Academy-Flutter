@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "assets/data"
 SHA256 = "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
 STATUS = "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source"
-COUNTS = {8: 20, 9: 18, 10: 29, 11: 20}
+COUNTS = {8: 19, 9: 18, 10: 29, 11: 20}
 VOWEL_CRITICAL = {
     "آخِرٌ": 11,
     "آخَرُ": 11,
@@ -45,7 +45,7 @@ class OriginalPrintedPagesFourToSeven(unittest.TestCase):
         }
 
     def test_no_omissions_in_this_previously_added_batch(self):
-        self.assertEqual(len(self.selected), 87)
+        self.assertEqual(len(self.selected), 86)
         for p, count in COUNTS.items():
             self.assertEqual(len([r for r in self.selected if r["source_provenance"]["pdf_page"] == p]), count)
 

@@ -26,9 +26,11 @@ class PagesFourEightDeepReview(unittest.TestCase):
         cls.reviewed={unicodedata.normalize("NFC",e["arabic"]):e for e in cls.overlay}
 
     def test_source_mismatch_does_not_relabel_old_id(self):
-        old=next(x for x in self.selected if x["id"]=="bayna_scan_v1_047")
+        old=next(x for x in self.original if x["id"]=="bayna_scan_v1_047")
         self.assertEqual(old["arabic"],"أَجَرَ")
-        self.assertEqual(old["source_provenance"]["text_status"],MISMATCH)
+        self.assertEqual(old["source_provenance"]["text_status"],"print_dictionary_attribution_revoked_source_not_located")
+        self.assertIsNone(old["source_provenance"]["pdf_page"])
+        self.assertEqual(old["source_provenance"]["misattribution_history"]["pdf_page"],8)
         self.assertEqual(old["visual_verification"]["status"],MISMATCH)
         self.assertEqual(self.reviewed[old["arabic"]]["visual_verification"],old["visual_verification"])
         print4=self.inventory["pages"][0]
@@ -52,7 +54,7 @@ class PagesFourEightDeepReview(unittest.TestCase):
         self.assertEqual(overlay["visual_verification"]["examples_status"],"independently_authored_pending_separate_i3rab_review")
 
     def test_111_preserved_entries_get_individual_clarifications_and_context(self):
-        self.assertEqual(len(self.selected),112)
+        self.assertEqual(len(self.selected),111)
         valid=[e for e in self.selected if e["id"]!="bayna_scan_v1_047"]
         self.assertEqual(len(valid),111)
         remarks=set()

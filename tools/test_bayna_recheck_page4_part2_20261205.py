@@ -42,4 +42,4 @@ class RecheckPageFourPartTwo(unittest.TestCase):
         self.assertIn('إِرْهَاقٌ', ' '.join(alias['synonyms']))
         self.assertIn('يَحْتَاجُ الشَّخْصُ إِلَى الرَّاحَةِ بَعْدَ الْإِجْهَادِ.', alias['examples_ar'])
         self.assertNotIn('حَانَ أَجْلُ', ' '.join(scan['bayna_scan_v1_055']['examples_ar']))
-        self.assertRegex(ledger, r'أَجَرَ\t[^\n]*\tpending')
+        self.assertRegex(ledger, r'أَجَرَ\t[^\n]*\t\tyes\tchecked_2026-12-06')
