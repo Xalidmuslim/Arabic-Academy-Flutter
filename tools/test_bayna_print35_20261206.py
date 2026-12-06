@@ -57,3 +57,17 @@ class Print35Test(unittest.TestCase):
             for s in match[0]['examples_ar']:
                 self.assertEqual(s,unicodedata.normalize('NFC',s))
         self.assertIn('سَأَقُومُ بِعَمَلِ الْأَهَمِّ فَالْمُهِمِّ.',next(e for e in rows if e['arabic']=='أَهَمُّ')['examples_ar'])
+
+    def test_right_end_cross_column(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print35_20261206.json').read_text())['entries']
+        expected=[('أَهَمِّيَّةٌ',2,None),('أَهْوَالٌ',0,'هَوْلٌ'),('أَهْوَجُ',1,None),('أَهْوَنُ',2,None)]
+        for i,(word,n,xref) in enumerate(expected,8):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print35_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('بَدَلًا مِنْ أَنْ يَمْشِيَ فِي النَّارِ.', rows[10]['examples_ar'][0])
+        self.assertTrue(rows[10]['examples_ar'][1].endswith('وَهُوَ أَهْوَنُ عَلَيْهِ﴾'))
