@@ -35,6 +35,7 @@ class PrintThirtyOneNewWork(unittest.TestCase):
             ('أَمِينٌ','ind_adjective_character_20261025_010','standalone_headword_gloss_and_attributed_examples',2),
             ('آنَ','bayna_print31_20261206_015','standalone_headword_gloss_and_attributed_examples',3),
             ('الْآنَ','bayna_print31_20261206_016','standalone_headword_gloss_and_attributed_examples',1),
+            ('أَنَّ / إِنَّ','bayna_print31_20261206_017','standalone_headword_gloss_and_attributed_examples',2),
         ]:
             with self.subTest(word=word):
                 matches=[e for e in rows if e['arabic']==word]
