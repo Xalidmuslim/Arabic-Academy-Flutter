@@ -36,7 +36,7 @@ class NewEducationalArticles(unittest.TestCase):
                 self.assertGreaterEqual(len(a["examples"]),2)
                 self.assertGreaterEqual(len(a["important"]),1)
                 self.assertTrue(a["source_urls"])
-                expected_status = "printed_headword_verified_editorial_enrichment_reviewed" if k in {canonical(x) for x in ("اِخْتِبَارٌ","اِمْتِحَانٌ","اِسْتِثْنَاءٌ","تَعْرِيفٌ","تَمْرِينٌ","حِصَّةٌ","دَرَجَةٌ","شَهَادَةٌ","قَاعِدَةٌ","قَامُوسٌ")} else "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution" if k == canonical("فِهْرِسٌ") else "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review"
+                expected_status = "printed_headword_verified_editorial_enrichment_reviewed" if k in {canonical(x) for x in ("اِخْتِبَارٌ","اِمْتِحَانٌ","اِسْتِثْنَاءٌ","تَعْرِيفٌ","تَمْرِينٌ","حِصَّةٌ","دَرَجَةٌ","شَهَادَةٌ","قَاعِدَةٌ","قَامُوسٌ","مَكْتَبَةٌ","مَنْهَجٌ")} else "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution" if k in {canonical("فِهْرِسٌ"), canonical("مَرْجِعٌ")} else "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review"
                 self.assertEqual(a.get("source_text_status"),expected_status)
                 if expected_status.startswith("printed_"):
                     self.assertIn("visual_verification",a)
@@ -48,7 +48,7 @@ class NewEducationalArticles(unittest.TestCase):
                     for fact in a[field]:
                         self.assertSetEqual(set(fact), {"ar","provenance"} if "provenance" in fact else {"ar"})
                         if "provenance" in fact:
-                            self.assertIn(word, {"تَمْرِينٌ", "حِصَّةٌ", "دَرَجَةٌ", "شَهَادَةٌ", "قَاعِدَةٌ"})
+                            self.assertIn(word, {"تَمْرِينٌ", "حِصَّةٌ", "دَرَجَةٌ", "شَهَادَةٌ", "قَاعِدَةٌ", "مَكْتَبَةٌ"})
                             self.assertEqual((field,fact["provenance"]),("examples","printed_source_example"))
                         s=fact["ar"]
                         self.assertRegex(s,r"[\u0621-\u064A]")

@@ -40584,23 +40584,29 @@
       "arabic": "مَنْهَجٌ",
       "definition": [
         {
-          "ar": "خُطَّةٌ مُنَظَّمَةٌ تَتَضَمَّنُ مَوَادَّ الدِّرَاسَةِ وَأَهْدَافَهَا وَطَرَائِقَ تَعْلِيمِهَا."
+          "ar": "خُطَّةٌ مُنَظَّمَةٌ لِلتَّعْلِيمِ، تُبَيِّنُ مَا يُدْرَسُ وَالْغَايَاتِ مِنْ دِرَاسَتِهِ."
+        },
+        {
+          "ar": "طَرِيقٌ وَاضِحٌ أَوْ طَرِيقَةٌ مُنَظَّمَةٌ تُتَّبَعُ فِي عَمَلٍ أَوْ بَحْثٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «مَفْعَلٍ»، وَجَذْرُهُ «ن ه ج»."
         },
         {
-          "ar": "الْجَذْرُ: ن ـ ه ـ ج."
+          "ar": "الْمُثَنَّى «مَنْهَجَانِ» وَ«مَنْهَجَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مَنْهَجٌ. الْجَمْعُ: مَنَاهِجُ."
+          "ar": "الْجَمْعُ «مَنَاهِجُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
         }
       ],
       "synonyms": [
         {
-          "ar": "مِنْهَاجٌ: يُقَارِبُهُ فِي مَعْنَى الطَّرِيقَةِ الْوَاضِحَةِ."
+          "ar": "بَرْنَامَجٌ دِرَاسِيٌّ: إِذَا دَلَّ عَلَى خُطَّةِ التَّعْلِيمِ لَا عَلَى الْجَدْوَلِ فَقَطْ."
+        },
+        {
+          "ar": "مِنْهَاجٌ وَطَرِيقٌ وَاضِحٌ: فِي مَعْنَى السَّبِيلِ، وَ«طَرِيقَةٌ» فِي سِيَاقِ الْبَحْثِ."
         }
       ],
       "contrasts": [],
@@ -40610,19 +40616,32 @@
         },
         {
           "ar": "يَتَّبِعُ الْبَاحِثُ مَنْهَجًا وَاضِحًا فِي دِرَاسَتِهِ."
+        },
+        {
+          "ar": "قَارَنَ الْمُعَلِّمُ بَيْنَ مَنْهَجَيْنِ دِرَاسِيَّيْنِ."
         }
       ],
       "important": [
         {
-          "ar": "الْمَنْهَجُ خُطَّةٌ مُنَظَّمَةٌ لِلْعَمَلِ أَوِ الدِّرَاسَةِ؛ وَيُقَالُ: مَنْهَجُ الْبَحْثِ وَالْمَنْهَجُ الدِّرَاسِيُّ."
+          "ar": "الْمُقَرَّرُ قَدْ يَكُونُ مَادَّةً وَاحِدَةً مِنَ الْمَنْهَجِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ الْمَطْبُوعِ فِي الْمَعْجَمِ جَاءَ «مِنْهَاجًا» بِأَلِفٍ بَعْدَ الْهَاءِ، لَا «مَنْهَجًا»."
         }
       ],
       "source_urls": [
         "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهج"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 345,
+      "source_printed_page": 342,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 345,
+        "printed_page": 342,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُقَرَّرٌ",
@@ -41583,23 +41602,41 @@
       "arabic": "مَكْتَبَةٌ",
       "definition": [
         {
-          "ar": "مَكَانٌ تُجْمَعُ فِيهِ الْكُتُبُ وَتُنَظَّمُ لِلْقِرَاءَةِ أَوِ الِاسْتِعَارَةِ."
+          "ar": "مَكَانٌ تُنَظَّمُ فِيهِ الْكُتُبُ وَغَيْرُهَا لِلْقِرَاءَةِ أَوِ الِاسْتِعَارَةِ."
+        },
+        {
+          "ar": "مَحَلٌّ تُبَاعُ فِيهِ الْكُتُبُ، وَقَدْ تُبَاعُ فِيهِ أَدَوَاتٌ مَكْتَبِيَّةٌ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «مَفْعَلَةٍ»، وَجَذْرُهُ «ك ت ب»."
         },
         {
-          "ar": "الْجَذْرُ: ك ـ ت ـ ب."
+          "ar": "الْمُثَنَّى «مَكْتَبَتَانِ» وَ«مَكْتَبَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مَكْتَبَةٌ. الْجَمْعُ: مَكْتَبَاتٌ."
+          "ar": "الْجَمْعُ «مَكْتَبَاتٌ»، وَهُوَ جَمْعٌ بِالْأَلِفِ وَالتَّاءِ."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "دَارُ الْكُتُبِ: لِمُؤَسَّسَةٍ تَحْفَظُ الْكُتُبَ وَتُتِيحُ الِاطِّلَاعَ عَلَيْهَا."
+        },
+        {
+          "ar": "مَتْجَرُ كُتُبٍ: عِنْدَ إِرَادَةِ مَحَلِّ الْبَيْعِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "اِشْتَرَيْتُ الْمُعْجَمَ مِنَ الْمَكْتَبَةِ الْكُبْرَى.",
+          "provenance": "printed_source_example"
+        },
+        {
+          "ar": "يُمَارِسُ الطُّلَّابُ الْقِرَاءَةَ فِي مَكْتَبَةِ الْجَامِعَةِ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "اِسْتَعَارَ الْقَارِئُ كِتَابًا مِنَ الْمَكْتَبَةِ."
         },
@@ -41609,14 +41646,25 @@
       ],
       "important": [
         {
-          "ar": "الْمَكْتَبَةُ مَكَانٌ لِحِفْظِ الْكُتُبِ وَقِرَاءَتِهَا، وَقَدْ تُسَمَّى بِهِ مَحَلَّاتُ بَيْعِ الْكُتُبِ."
+          "ar": "السِّيَاقُ يُمَيِّزُ مَكْتَبَةَ الْبَيْعِ مِنْ مَكْتَبَةِ الْقِرَاءَةِ وَالْإِعَارَةِ. وَلَا تَخْلِطْ بَيْنَ «مَكْتَبَةٍ» وَ«مَكْتَبٍ»؛ فَالْمَكْتَبُ قَدْ يَكُونُ طَاوِلَةً لِلْكِتَابَةِ أَوْ مَكَانًا لِلْعَمَلِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمَكْتَبَةُ?exact_search=true"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 336,
+      "source_printed_page": 333,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 336,
+        "printed_page": 333,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "فِهْرِسٌ",
@@ -41675,21 +41723,40 @@
       "arabic": "مَرْجِعٌ",
       "definition": [
         {
-          "ar": "كِتَابٌ أَوْ مَصْدَرٌ يَعُودُ إِلَيْهِ الْبَاحِثُ لِلتَّحَقُّقِ مِنْ مَعْلُومَةٍ."
+          "ar": "مَصْدَرٌ يُرْجَعُ إِلَيْهِ لِمَعْرِفَةِ أَمْرٍ أَوِ التَّثَبُّتِ مِنْهُ، كَكِتَابٍ أَوْ وَثِيقَةٍ، وَيُقَالُ أَيْضًا لِمَنْ يُرْجَعُ إِلَيْهِ مِنَ الْعُلَمَاءِ."
+        },
+        {
+          "ar": "الرُّجُوعُ وَالْعَوْدَةُ."
+        },
+        {
+          "ar": "الْمَكَانُ الَّذِي يُرْجَعُ إِلَيْهِ."
+        },
+        {
+          "ar": "أَصْلُ الشَّيْءِ الَّذِي يُرَدُّ إِلَيْهِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «مَفْعِلٍ»، وَجَذْرُهُ «ر ج ع»، وَيَأْتِي مَصْدَرًا مِيمِيًّا أَوِ اسْمَ مَكَانٍ بِحَسَبِ السِّيَاقِ."
         },
         {
-          "ar": "الْجَذْرُ: ر ـ ج ـ ع."
+          "ar": "الْمُثَنَّى «مَرْجِعَانِ» وَ«مَرْجِعَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مَرْجِعٌ. الْجَمْعُ: مَرَاجِعُ."
+          "ar": "الْجَمْعُ «مَرَاجِعُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "مَصْدَرٌ يُعْتَمَدُ عَلَيْهِ: عِنْدَ الْحَدِيثِ عَنْ مَادَّةِ الْبَحْثِ."
+        },
+        {
+          "ar": "رُجُوعٌ: فِي مَعْنَى الْعَوْدَةِ، لَا مَكَانِهَا."
+        },
+        {
+          "ar": "أَصْلٌ: فِيمَا يُرَدُّ إِلَيْهِ الشَّيْءُ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
@@ -41697,17 +41764,30 @@
         },
         {
           "ar": "رَجَعَ الْبَاحِثُ إِلَى مَرْجِعَيْنِ قَبْلَ كِتَابَةِ الْفَصْلِ."
+        },
+        {
+          "ar": "هَذَا الْعَالِمُ مَرْجِعٌ فِي النَّحْوِ."
+        },
+        {
+          "ar": "كَانَ مَرْجِعُنَا مِنَ السَّفَرِ لَيْلًا."
+        },
+        {
+          "ar": "كَانَ الْمُخَيَّمُ مَرْجِعَ الْفَرِيقِ بَعْدَ كُلِّ جَوْلَةٍ."
+        },
+        {
+          "ar": "التَّجْرِبَةُ مَرْجِعُ هَذَا الرَّأْيِ."
         }
       ],
       "important": [
         {
-          "ar": "الْمَرْجِعُ مَصْدَرٌ يُعْتَمَدُ عَلَيْهِ فِي التَّحَقُّقِ، وَقَدْ يَكُونُ كِتَابًا أَوْ دِرَاسَةً أَوْ وَثِيقَةً."
+          "ar": "نَقُولُ «رَجَعَ إِلَى الْمَرْجِعِ» وَ«اِسْتَعَانَ بِالْمَرْجِعِ». وَالْفَتْحَةُ فِي «فِي مَرَاجِعَ مُخْتَلِفَةٍ»، وَالْكَسْرَةُ فِي «فِي مَرَاجِعِ النَّحْوِ» لِلْإِضَافَةِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجع"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
+      "source_text_status": "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution",
       "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
     },
     {
