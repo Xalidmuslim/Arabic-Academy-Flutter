@@ -53,7 +53,11 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
             for name in ("grammar", "collocations", "examples_ar", "additional_meanings_ar", "synonyms", "antonyms"):
                 self.assertIsInstance(entry[name], list, word)
             self.assertEqual(entry["book_references"], [], word)
-            self.assertEqual(entry["sources"], [], word)
+            if entry["id"] == "ind_adjective_material_20261025_006":
+                self.assertIn("https://www.islamweb.net/ar/library/content/122/7960/ملس", entry["sources"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 31)
+            else:
+                self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
             for name in ("grammar", "collocations", "examples_ar", "additional_meanings_ar", "synonyms", "antonyms"):
                 arabic_content += entry[name]

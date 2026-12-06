@@ -36,6 +36,9 @@ class VerbLexiconTests(unittest.TestCase):
             if e["id"] == "editorial_verbs_home_20261025_080":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 30)
+            elif e["id"] == "editorial_verbs_learning_20261025_046":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملو", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 31)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
