@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 NAME='assets/data/entries_bayna_print30_20261206.json'
-WORDS=['إِمْتَاعٌ','أَمْتَعَ','أَمْثَالٌ','أَمْثِلَةٌ']
+WORDS=['إِمْتَاعٌ','أَمْتَعَ','أَمْثَالٌ','أَمْثِلَةٌ','أَمَدَّ','إِمْدَادٌ']
 
 class PrintThirtyNewWork(unittest.TestCase):
     def test_exact_new_records_loaded_once(self):
@@ -14,7 +14,7 @@ class PrintThirtyNewWork(unittest.TestCase):
         self.assertEqual(manifest.count(NAME),1)
         rows=json.loads((ROOT/NAME).read_text())['entries']
         self.assertEqual([x['arabic'] for x in rows],WORDS)
-        self.assertEqual(len({x['id'] for x in rows}),4)
+        self.assertEqual(len({x['id'] for x in rows}),6)
         counts={w:0 for w in WORDS}
         for path in manifest:
             for e in json.loads((ROOT/path).read_text())['entries']:
@@ -25,7 +25,7 @@ class PrintThirtyNewWork(unittest.TestCase):
             self.assertEqual((p['printed_page'],p['pdf_page']),(30,34))
             self.assertEqual(len(e['examples_ar']),len(set(e['examples_ar'])))
             self.assertEqual(len(e['examples_ar']),len(e['example_evidence']))
-            self.assertEqual(sum(r=='printed_source_example' for r in e['example_evidence']),2 if i==1 else 0)
+            self.assertEqual(sum(r=='printed_source_example' for r in e['example_evidence']),2 if i in (1,4) else 0)
             for s in [e['arabic'],e['meaning_ar'],e['usage_note_ar'],*e['grammar'],*e['examples_ar']]:
                 self.assertEqual(s,ud.normalize('NFC',s))
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
