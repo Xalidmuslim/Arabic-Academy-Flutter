@@ -28967,58 +28967,91 @@
     {
       "id": "bayna_scan_v1_553",
       "arabic": "أَقْصَى",
-      "meaning_ar": "أَبْعَدُ مَكَانًا أَوْ دَرَجَةً.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "اِسْمُ تَفْضِيلٍ مُعْتَلُّ الْآخِرِ."
+      "meaning_ar": "أَبْعَدُ مِنْ غَيْرِهِ فِي الْمَكَانِ، أَوْ أَبْعَدُ مَا يُمْكِنُ بُلُوغُهُ.",
+      "additional_meanings_ar": [
+        "فِي الدَّرَجَاتِ وَالْمَقَادِيرِ: الْبَالِغُ أَعْلَى حَدٍّ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "grammar": [
+        "اِسْمُ تَفْضِيلٍ عَلَى وَزْنِ «أَفْعَلَ» قَبْلَ الْإِعْلَالِ، وَجَذْرُهُ «ق ص و».",
+        "اِسْمٌ مَقْصُورٌ؛ حَرَكَاتُ الْإِعْرَابِ مُقَدَّرَةٌ عَلَى الْأَلِفِ. وَمُؤَنَّثُهُ «قُصْوَى»، وَمِنْ جَمْعِهِ «أَقَاصٍ»."
+      ],
+      "synonyms": [
+        "أَبْعَدُ: فِي الْمُفَاضَلَةِ بَيْنَ الْأَمَاكِنِ.",
+        "الْحَدُّ الْأَعْلَى: فِي تَرْكِيبٍ مِثْلِ «أَقْصَى دَرَجَةٍ»."
+      ],
+      "antonyms": [
+        "أَقْرَبُ وَأَدْنَى: فِي مُقَابَلَةِ الْبُعْدِ الْمَكَانِيِّ.",
+        "أَدْنَى: فِي مُقَابَلَةِ «أَقْصَى» عِنْدَ الْحَدِّ الْأَعْلَى لِلدَّرَجَةِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "سَافَرَ إِلَى أَقْصَى الشَّمَالِ."
+        "سَافَرَ إِلَى أَقْصَى الشَّمَالِ.",
+        "عَمِلَ بِأَقْصَى طَاقَتِهِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ اسْمُ التَّفْضِيلِ لِلْمُقَارَنَةِ، وَيَأْتِي مَعَ «مِنْ» فِي كَثِيرٍ مِنَ الْجُمَلِ.",
+      "usage_note_ar": "لَفْظُ «أَقْصَى» يَحْتَمِلُ اسْمَ التَّفْضِيلِ وَالْفِعْلَ الْمَاضِيَ. فَفِي «إِلَى أَقْصَى الشَّمَالِ» هُوَ اسْمٌ مُضَافٌ، وَفِي «أَقْصَى الْمُدِيرُ الْمُوَظَّفَ» هُوَ فِعْلٌ بِمَعْنَى «أَبْعَدَ».",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصو",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دنو"
       ],
-      "source_group": "original_arabic_editorial_after_visual_review_of_scan",
+      "source_group": "independently_authored_arabic_card_print_provenance_unverified",
       "source_provenance": {
-        "source": "المعجم العربي بين يديك",
-        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
-        "pdf_page": 30,
-        "printed_page": 26,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "source": "مَادَّةٌ عَرَبِيَّةٌ مُسْتَقِلَّةٌ؛ لَمْ يُثْبَتْ مَوْضِعُهَا فِي الْمَعْجَمِ الْمَطْبُوعِ",
+        "scan_sha256": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "text_status": "print_dictionary_attribution_revoked_source_not_located",
+        "misattribution_history": {
+          "pdf_page": 30,
+          "printed_page": 26,
+          "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+          "printed_headword": "أَقْصَى",
+          "printed_part_of_speech": "verb",
+          "printed_present": "يُقْصِي"
+        }
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 30,
         "printed_page": 26,
-        "checked_on": "2026-11-14",
-        "status": "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source",
+        "checked_on": "2026-12-06",
+        "status": "source_headword_mismatch_requires_relocation",
         "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "evidence_scope": "printed_headword_and_visible_harakat_not_an_independent_validation_of_created_examples"
+        "evidence_scope": "same_spelling_different_part_of_speech_on_pdf30",
+        "printed_headword": "أَقْصَى",
+        "printed_part_of_speech": "verb",
+        "note": "الْمَطْبُوعُ فِي الصَّفْحَةِ ٢٦ فِعْلٌ مَاضٍ يُضَارِعُهُ «يُقْصِي»، لَا اسْمُ التَّفْضِيلِ «أَقْصَى».",
+        "revoked_attribution": true
       }
     },
     {
       "id": "bayna_scan_v1_554",
       "arabic": "أَقْطَارٌ",
-      "meaning_ar": "بِلَادٌ أَوْ نَوَاحٍ وَمَنَاطِقُ مُخْتَلِفَةٌ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "جَمْعُ قُطْرٍ؛ الْمُفْرَدُ: قُطْرٌ."
+      "meaning_ar": "بِلَادٌ أَوْ نَوَاحٍ مِنَ الْأَرْضِ.",
+      "additional_meanings_ar": [
+        "فِي الْهَنْدَسَةِ: قِطَعٌ مُسْتَقِيمَةٌ تَصِلُ بَيْنَ نُقْطَتَيْنِ عَلَى مُحِيطِ الدَّائِرَةِ وَتَمُرُّ بِالْمَرْكَزِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ» لِـ«قُطْرٍ» بِضَمِّ الْقَافِ، وَمُفْرَدُهُ مُذَكَّرٌ؛ وَجَذْرُهُ «ق ط ر».",
+        "الْمُثَنَّى «قُطْرَانِ» وَ«قُطْرَيْنِ»، وَالْجَمْعُ «أَقْطَارٌ» مُنْصَرِفٌ."
+      ],
+      "synonyms": [
+        "بِلَادٌ وَنَوَاحٍ: فِي السِّيَاقِ الْجُغْرَافِيِّ، وَيُقَالُ «نَوَاحٍ» خُصُوصًا لِلْجِهَاتِ وَالْمَنَاطِقِ."
+      ],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "قَدِمَ الزُّوَّارُ مِنْ أَقْطَارٍ كَثِيرَةٍ."
+        "قَدِمَ الزُّوَّارُ مِنْ أَقْطَارٍ كَثِيرَةٍ.",
+        "قَاسَ الطَّالِبُ أَقْطَارَ ثَلَاثِ دَوَائِرَ."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "«أَقْطَارُ الْأَرْضِ» نَوَاحِيهَا، وَ«أَقْطَارُ الدَّوَائِرِ» مِنْ «قُطْرِ الدَّائِرَةِ» فِي الْهَنْدَسَةِ. وَالْمُفْرَدُ «قُطْرٌ» غَيْرُ «قِطَارٍ»، وَجَمْعُ «قِطَارٍ» فِي النَّقْلِ «قِطَارَاتٌ».",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحو"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -29041,21 +29074,36 @@
     {
       "id": "bayna_scan_v1_555",
       "arabic": "أَقْعَدَ",
-      "meaning_ar": "جَعَلَ شَخْصًا يَجْلِسُ أَوْ مَنَعَهُ مِنَ الْحَرَكَةِ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُقْعِدُ؛ الْمَصْدَرُ: إِقْعَادٌ."
+      "meaning_ar": "جَعَلَ شَخْصًا يَقْعُدُ عَلَى شَيْءٍ أَوْ فِي مَكَانٍ.",
+      "additional_meanings_ar": [
+        "مَنَعَ شَخْصًا مِنَ الْقِيَامِ أَوْ حَبَسَهُ عَنْ عَمَلِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ق ع د».",
+        "الْمَاضِي: أَقْعَدَ؛ الْمُضَارِعُ: يُقْعِدُ؛ الْمَصْدَرُ: إِقْعَادٌ؛ الْأَمْرُ: أَقْعِدْ؛ اسْمُ الْفَاعِلِ: مُقْعِدٌ؛ اسْمُ الْمَفْعُولِ: مُقْعَدٌ.",
+        "يَتَعَدَّى بِنَفْسِهِ. وَتَأْتِي «عَلَى» لِمَوْضِعِ الْجُلُوسِ وَ«عَنْ» لِذِكْرِ مَا مُنِعَ الشَّخْصُ مِنْهُ."
+      ],
+      "synonyms": [
+        "أَجْلَسَ: فِي مَعْنَى جَعْلِهِ يَقْعُدُ.",
+        "مَنَعَهُ وَحَبَسَهُ عَنْ: فِي مَعْنَى مَنْعِهِ مِنَ الْعَمَلِ وَنَحْوِهِ."
+      ],
+      "antonyms": [
+        "أَقَامَهُ: فِي مُقَابَلَةِ إِجْلَاسِهِ.",
+        "مَكَّنَهُ مِنْ: مُقَابِلٌ سِيَاقِيٌّ لِمَنْعِهِ مِنَ الْعَمَلِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "أَقْعَدَ الْمَرَضُ الرَّجُلَ عَنِ الْعَمَلِ."
+        "أَقْعَدْتُ الطِّفْلَ عَلَى الدَّرَّاجَةِ.",
+        "أَقْعَدَهُ الْمَرَضُ عَنِ الْعَمَلِ.",
+        "أَقْعَدَ الْمَرَضُ الرَّجُلَ عَنِ الْعَمَلِ."
       ],
-      "usage_note_ar": "يُقَالُ: أَقْعَدَهُ الْمَرَضُ عَنِ الْعَمَلِ؛ فَالضَّمِيرُ مَفْعُولٌ بِهِ، وَ«عَنِ الْعَمَلِ» تُبَيِّنُ مَا مَنَعَهُ الْمَرَضُ مِنْهُ.",
+      "usage_note_ar": "فِي «أَقْعَدْتُ الطِّفْلَ عَلَى الدَّرَّاجَةِ» السَّبَبُ فَاعِلٌ عَاقِلٌ، وَفِي «أَقْعَدَهُ الْمَرَضُ» الْمَرَضُ هُوَ الْفَاعِلُ وَالْهَاءُ مَفْعُولٌ بِهِ. وَ«مُقْعِدٌ» لِلسَّبَبِ وَ«مُقْعَدٌ» لِمَنْ وَقَعَ عَلَيْهِ الْإِقْعَادُ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قعد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/منع"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -29078,21 +29126,25 @@
     {
       "id": "bayna_scan_v1_556",
       "arabic": "أَقْفَاصٌ",
-      "meaning_ar": "أَوْعِيَةٌ أَوْ حَوَاجِزُ تُوضَعُ فِيهَا الطُّيُورُ وَالْحَيَوَانَاتُ.",
+      "meaning_ar": "أَوْعِيَةٌ ذَاتُ قُضْبَانٍ أَوْ شَبَكٍ تُحْجَزُ فِيهَا الطُّيُورُ وَبَعْضُ الْحَيَوَانَاتِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ قَفَصٍ؛ الْمُفْرَدُ: قَفَصٌ."
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ» لِـ«قَفَصٍ»، وَمُفْرَدُهُ مُذَكَّرٌ؛ وَجَذْرُهُ «ق ف ص».",
+        "الْمُثَنَّى «قَفَصَانِ» وَ«قَفَصَيْنِ»، وَالْجَمْعُ «أَقْفَاصٌ» مُنْصَرِفٌ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "وُضِعَتِ الْعَصَافِيرُ فِي أَقْفَاصٍ وَاسِعَةٍ."
+        "وُضِعَتِ الْعَصَافِيرُ فِي أَقْفَاصٍ وَاسِعَةٍ.",
+        "نَظَّفَ الْعَامِلُ أَقْفَاصَ الطُّيُورِ."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "«أَقْفَاصُ الطُّيُورِ» أَوْعِيَةٌ لِحَجْزِهَا. وَفِي «قَفْصِ الصَّدْرِ» لَا يُرَادُ وِعَاءٌ مَصْنُوعٌ، بَلْ هَيْكَلُ الصَّدْرِ الْعَظْمِيُّ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قفص",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجز"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
