@@ -59,3 +59,28 @@ class PrintThirtyTwoNewWork(unittest.TestCase):
                 self.assertTrue(all(ud.normalize('NFC',x)==x for x in a[0]['examples_ar']))
                 if word in ('أَنْتِ','أَنْتَ'):
                     self.assertFalse(a[0]['antonyms'])
+
+    def test_left_next_articles_keep_existing_ids_and_source_limits(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,ids,n in [
+            ('أَنْتَجَ',['l2u06_034','editorial_verbs_social_20261025_086'],2),
+            ('إِنْجَازٌ',['l2u08_007','editorial_time_20261026_069'],0),
+            ('أَنْجَبَ',['bayna_print32_20261206_014'],1),
+        ]:
+            with self.subTest(word=word):
+                found=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in found],ids)
+                a=found[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(32,36))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                self.assertEqual(len(a['example_evidence']),len(a['examples_ar']))
+                for s in [a['arabic'],a['meaning_ar'],a['usage_note_ar'],*a['grammar'],*a['examples_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')
+                if word=='أَنْتَجَ':
+                    self.assertEqual(a['visual_verification']['unresolved_printed_example'],
+                                     'specific_active_use_with_sheep_not_independently_verified')
+                    self.assertFalse(any('الشَّاةُ' in s for s in a['examples_ar']))
+                if word=='إِنْجَازٌ':
+                    self.assertEqual(a['source_provenance']['cross_reference'],'أَنْجَزَ')
