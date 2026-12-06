@@ -2127,20 +2127,26 @@
     {
       "id": "l4draft04_016",
       "arabic": "إِهْدَارٌ",
-      "meaning_ar": "تَضْيِيعُ مَالٍ أَوْ مَوَارِدَ دُونَ فَائِدَةٍ.",
+      "meaning_ar": "إِضَاعَةُ شَيْءٍ نَافِعٍ أَوْ صَرْفُهُ دُونَ فَائِدَةٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ»، مِنْ «أَهْدَرَ يُهْدِرُ»، جَذْرُهُ «ه د ر». يُضَافُ إِلَى الشَّيْءِ الَّذِي يُهْدَرُ."
       ],
       "collocations": [
-        "إِهْدَارُ الْمَوَارِدِ"
+        "إِهْدَارُ الْمَوَارِدِ",
+        "إِهْدَارُ الْوَقْتِ"
       ],
       "examples_ar": [
-        "نُحَاوِلُ مَنْعَ إِهْدَارِ الْمَاءِ."
+        "نُحَاوِلُ مَنْعَ إِهْدَارِ الْمَاءِ.",
+        "يُؤَدِّي تَرْكُ الصُّنْبُورِ مَفْتُوحًا إِلَى إِهْدَارِ الْمَاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "إِضَاعَةٌ. وَ«تَبْذِيرٌ» فِي سِيَاقِ صَرْفِ الْمَالِ أَوِ الْمَوَارِدِ فِي غَيْرِ حَاجَةٍ."
+      ],
+      "antonyms": [
+        "تَرْشِيدٌ: فِي سِيَاقِ اسْتِعْمَالِ الْمَوَارِدِ. وَ«حِفْظٌ» إِذَا قُوبِلَ بِإِضَاعَةِ شَيْءٍ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْإِهْدَارُ» فِعْلُ مَنْ أَضَاعَ الشَّيْءَ، وَ«الضَّيَاعُ» مَا حَصَلَ لِلشَّيْءِ. وَلَا يَخْتَصُّ الْإِهْدَارُ بِالْمَالِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2164,7 +2170,35 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضيع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 34,
+        "pdf_page": 38,
+        "printed_headword": "إِهْدَار",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَهْدَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 38,
+        "printed_page": 34,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft04_017",

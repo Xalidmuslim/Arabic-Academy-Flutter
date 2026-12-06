@@ -100,3 +100,21 @@ class Print34Test(unittest.TestCase):
                 self.assertEqual(e['example_evidence'].count('printed_source_example'),1)
         self.assertIn('بِأَهَازِيجَ شَعْبِيَّةٍ',rows[16]['examples_ar'][1])
         self.assertIn('هُبْلٌ',' '.join(rows[18]['grammar']))
+
+    def test_left_final_four_with_original_masdar_ids(self):
+        manifest = json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows = [e for p in manifest for e in json.loads(Path(p).read_text())['entries']]
+        targets = [
+            ('أَهْتَمُ',['bayna_print34_20261206_020'],None,1),
+            ('أَهْدَابٌ',['bayna_print34_20261206_021'],'هَدَبٌ / هُدْبٌ',0),
+            ('إِهْدَارٌ',['l4draft04_016','l4u11_022','lexical_enrichment_017'],'أَهْدَرَ',0),
+            ('أَهْدَافٌ',['bayna_print34_20261206_022'],'هَدَفٌ',0),
+        ]
+        for word,ids,xref,n in targets:
+            with self.subTest(word=word):
+                match = [e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in match],ids)
+                e = match[0]
+                self.assertEqual(e['source_provenance'].get('cross_reference'),xref)
+                self.assertEqual((e['source_provenance']['printed_page'],e['source_provenance']['pdf_page']),(34,38))
+                self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
