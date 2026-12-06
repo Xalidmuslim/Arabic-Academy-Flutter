@@ -1,0 +1,18 @@
+import json
+from pathlib import Path
+import unittest
+import unicodedata
+
+class TestPage42(unittest.TestCase):
+    def test_right_column_six_headings_and_legacy_id(self):
+        data=Path('assets/data')
+        path='assets/data/entries_bayna_print42_20261207.json'
+        self.assertIn(path,json.loads((data/'corpus_manifest.json').read_text())['files'])
+        rows=json.loads(Path(path).read_text())['entries']
+        self.assertEqual([x['arabic'] for x in rows[:5]],[unicodedata.normalize('NFC',w) for w in ['اِحْتِلَالٌ','اِحْتَمَلَ','اِحْتَوَى','اِحْتِيَاجٌ','اِحْتِيَاطٌ']])
+        for e,n in zip(rows,[0,4,1,0,0]):
+            self.assertEqual((e['source_provenance']['printed_page'],e['source_provenance']['pdf_page']),(42,46))
+            self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
+        e=next(x for x in json.loads((data/'entries_advanced_reasoning_20261025.json').read_text())['entries'] if x['id']=='editorial_reasoning_20261025_018')
+        self.assertEqual(e['source_provenance']['printed_page'],42)
+        self.assertTrue(e['additional_meanings_ar'])

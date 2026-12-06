@@ -23,7 +23,11 @@ class AdvancedSemanticExpansionTests(unittest.TestCase):
                 names.append(e["arabic"])
                 ids.append(e["id"])
                 self.assertEqual(e.get("book_references"), [])
-                self.assertEqual(e.get("sources"), [])
+                if e["id"] == "editorial_reasoning_20261025_018":
+                    self.assertIn("https://sina.birzeit.edu/qabas/lemma/202000786", e["sources"])
+                    self.assertEqual(e["source_provenance"]["printed_page"], 42)
+                else:
+                    self.assertEqual(e.get("sources"), [])
                 self.assertGreaterEqual(len(e["meaning_ar"]), 35, e["arabic"])
                 self.assertTrue(e["grammar"])
                 self.assertTrue(e["collocations"])
