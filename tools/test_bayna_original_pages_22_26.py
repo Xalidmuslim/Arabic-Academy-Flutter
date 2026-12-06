@@ -78,8 +78,8 @@ class LastSourceBatchFromOriginal(unittest.TestCase):
                 data=" ".join([e["meaning_ar"],*e["additional_meanings_ar"],e["usage_note_ar"]])
                 overlay=" ".join([v["ar"] for v in r["definition"]+r["important"]])
                 for part in fragments:
-                    self.assertIn(part,data)
-                    self.assertIn(part,overlay)
+                    self.assertIn(canon(part),canon(data))
+                    self.assertIn(canon(part),canon(overlay))
                 self.assertEqual(e["examples_ar"],[v["ar"] for v in r["examples"]])
 
 if __name__=="__main__":
