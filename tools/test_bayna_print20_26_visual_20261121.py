@@ -119,6 +119,10 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_synonyms"] -= 3
         expected["zero_antonyms"] -= 2
         expected["additional_meaning_records"] += 2
+        # Three more original scan IDs; the restored goat plural is separate.
+        expected["one_example_sentence"] -= 3
+        expected["zero_synonyms"] -= 3
+        expected["zero_antonyms"] -= 1
         self.assertEqual(measured, expected)
 
 
