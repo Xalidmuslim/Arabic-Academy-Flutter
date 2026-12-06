@@ -106,3 +106,25 @@ class PrintThirtyTwoNewWork(unittest.TestCase):
                     self.assertNotRegex(s,r'[\u0400-\u04ff]')
                 if word=='أَنْجَى':
                     self.assertEqual(a['source_provenance']['cross_reference'],'نَجَّى')
+
+    def test_last_three_nouns_and_precise_quran_excerpt(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,key,n,cross in [
+            ('إِنْجِيلٌ',18,1,None),
+            ('أَنْحَاءٌ',19,0,'نَحْوٌ'),
+            ('أَنْدِيَةٌ',20,0,'نَادٍ'),
+        ]:
+            with self.subTest(word=word):
+                found=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in found],[f'bayna_print32_20261206_{key:03}'])
+                a=found[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(32,36))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                self.assertEqual(a['source_provenance'].get('cross_reference'),cross)
+                for s in [a['arabic'],a['meaning_ar'],a['usage_note_ar'],*a['grammar'],*a['examples_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')
+                if n:
+                    self.assertTrue(a['examples_ar'][0].endswith('وَآتَيْنَاهُ الْإِنْجِيلَ﴾'))
+                    self.assertNotIn('وَجَعَلْنَا',a['examples_ar'][0])
