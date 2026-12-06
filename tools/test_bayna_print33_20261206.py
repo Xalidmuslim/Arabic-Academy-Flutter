@@ -55,3 +55,23 @@ class Print33Test(unittest.TestCase):
                     self.assertEqual(s,ud.normalize('NFC',s))
                     self.assertNotRegex(s,r'[\u0400-\u04ff]')
                 if n==2:self.assertTrue(a['examples_ar'][1].endswith('أَنْ أَذْكُرَهُ﴾'))
+
+    def test_first_left_and_attribution_boundary(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print33_20261206.json').read_text())['entries']
+        words=[('أَنْشَأَ',3,None),('إِنْشَاءٌ',1,'أَنْشَأَ'),('إِنْشَادٌ',0,'أَنْشَدَ'),('أَنْشَدَ',1,None)]
+        for i,(word,n,cross) in enumerate(words,11):
+            with self.subTest(word=word):
+                matches=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in matches],[f'bayna_print33_20261206_{i:03}'])
+                a=matches[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(33,37))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                self.assertEqual(a['source_provenance'].get('cross_reference'),cross)
+                if i==11:self.assertTrue(a['examples_ar'][2].endswith('مِنْ نَفْسٍ وَاحِدَةٍ﴾'))
+                if i==12:self.assertEqual(a['source_provenance']['printed_example_at_headword'],'أَنْشَأَ')
+                if i==14:
+                    self.assertIn('unresolved_printed_example',a['visual_verification'])
+                    self.assertFalse(any('الْبَدْرُ' in s for s in a['examples_ar']))
+                for s in [a['arabic'],a['meaning_ar'],*a['examples_ar'],*a['grammar'],a['usage_note_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')

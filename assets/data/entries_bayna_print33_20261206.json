@@ -566,6 +566,232 @@
         "printed_source_example",
         "editorial_example_i3rab_reviewed"
       ]
+    },
+    {
+      "id": "bayna_print33_20261206_011",
+      "arabic": "أَنْشَأَ",
+      "meaning_ar": "أَقَامَ شَيْئًا أَوْ أَوْجَدَهُ، مِثْلَ تَأْسِيسِ مَدْرَسَةٍ.",
+      "additional_meanings_ar": [
+        "أَلَّفَ كَلَامًا أَوْ كَتَبَ مَقَالَةً.",
+        "خَلَقَ وَأَوْجَدَ، كَمَا فِي قَوْلِنَا «أَنْشَأَ اللَّهُ الْخَلْقَ»."
+      ],
+      "grammar": [
+        "فِعْلٌ مَاضٍ مَزِيدٌ بِالْهَمْزَةِ عَلَى «أَفْعَلَ»، جَذْرُهُ «ن ش أ». الْمُضَارِعُ «يُنْشِئُ»، وَالْمَصْدَرُ «إِنْشَاءٌ»، وَالْأَمْرُ «أَنْشِئْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُنْشِئٌ / مُنْشَأٌ».",
+        "مَهْمُوزُ اللَّامِ، وَيَتَعَدَّى إِلَى مَفْعُولٍ فِي هَذِهِ الْمَعَانِي."
+      ],
+      "synonyms": [
+        "أَسَّسَ: فِي إِقَامَةِ الْمُؤَسَّسَاتِ.",
+        "أَلَّفَ: فِي تَأْلِيفِ النُّصُوصِ.",
+        "خَلَقَ: فِي إِيجَادِ الْخَلْقِ."
+      ],
+      "antonyms": [
+        "هَدَمَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْبِنَاءِ. وَ«أَهْلَكَ» مُقَابِلٌ سِيَاقِيٌّ فِيمَا يَتَعَلَّقُ بِالْخَلْقِ، لَا بِالتَّأْلِيفِ."
+      ],
+      "collocations": [
+        "أَنْشَأَ مَدْرَسَةً",
+        "أَنْشَأَ مَقَالَةً",
+        "أَنْشَأَ الْخَلْقَ"
+      ],
+      "examples_ar": [
+        "أَنْشَأَتِ الدَّوْلَةُ كَثِيرًا مِنَ الْمُسْتَشْفَيَاتِ.",
+        "أَنْشَأَ الْكَاتِبُ مَقَالَةً جَيِّدَةً.",
+        "﴿وَهُوَ الَّذِي أَنْشَأَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ﴾"
+      ],
+      "usage_note_ar": "لَا تَدُلُّ «أَنْشَأَ» فِي جَمِيعِ الْمَوَاضِعِ عَلَى الْبِنَاءِ؛ فَإِنْشَاءُ الْمَقَالَةِ تَأْلِيفُهَا. وَذِكْرُ «التَّعْبِيرِ الْكِتَابِيِّ» فِي الصَّفْحَةِ تَفْسِيرٌ لِلِاسْمِ «الْإِنْشَاءُ»، لَا لِلْفِعْلِ وَحْدَهُ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya98.html"
+      ],
+      "source_group": "original_printed_bayna_page33_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "printed_headword": "أَنْشَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
+      ]
+    },
+    {
+      "id": "bayna_print33_20261206_012",
+      "arabic": "إِنْشَاءٌ",
+      "meaning_ar": "إِقَامَةُ شَيْءٍ أَوْ إِيجَادُهُ.",
+      "additional_meanings_ar": [
+        "تَأْلِيفُ النُّصُوصِ وَالتَّعْبِيرُ الْكِتَابِيُّ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ» مِنْ «أَنْشَأَ»، وَجَذْرُهُ «ن ش أ»."
+      ],
+      "synonyms": [
+        "تَأْسِيسٌ: فِي إِنْشَاءِ الْمُؤَسَّسَاتِ. وَ«تَأْلِيفٌ» أَوْ «تَعْبِيرٌ كِتَابِيٌّ» فِي سِيَاقِ الْكِتَابَةِ."
+      ],
+      "antonyms": [
+        "هَدْمٌ: يُقَابِلُ الْإِنْشَاءَ فِي سِيَاقِ الْبِنَاءِ، لَا فِي سِيَاقِ التَّعْبِيرِ."
+      ],
+      "collocations": [
+        "مَادَّةُ الْإِنْشَاءِ",
+        "إِنْشَاءُ مَدْرَسَةٍ"
+      ],
+      "examples_ar": [
+        "مَادَّةُ الْإِنْشَاءِ مِنْ أَهَمِّ مَوَادِّ اللُّغَةِ.",
+        "بَدَأَ إِنْشَاءُ الْمَدْرَسَةِ."
+      ],
+      "usage_note_ar": "«إِنْشَاءُ مَدْرَسَةٍ» إِقَامَتُهَا؛ وَ«مَادَّةُ الْإِنْشَاءِ» مَادَّةُ التَّعْبِيرِ الْكِتَابِيِّ. وَ«إِنْ شَاءَ» كَلِمَتَانِ، وَلَيْسَ هُوَ الْمَصْدَرَ «إِنْشَاءٌ».",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدم"
+      ],
+      "source_group": "original_printed_bayna_page33_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "printed_headword": "إِنْشَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_cross_reference_with_printed_example_under_referenced_headword",
+        "cross_reference": "أَنْشَأَ",
+        "printed_example_at_headword": "أَنْشَأَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_cross_reference_with_printed_example_under_referenced_headword",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
+    },
+    {
+      "id": "bayna_print33_20261206_013",
+      "arabic": "إِنْشَادٌ",
+      "meaning_ar": "إِلْقَاءُ الشِّعْرِ بِصَوْتٍ مَسْمُوعٍ، وَقَدْ يَكُونُ بِتَغَنٍّ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ» مِنْ «أَنْشَدَ»، وَجَذْرُهُ «ن ش د»."
+      ],
+      "synonyms": [
+        "إِلْقَاءُ الشِّعْرِ: فِي قِرَاءَتِهِ جَهْرًا. وَ«التَّغَنِّي بِالشِّعْرِ» إِذَا صَاحَبَهُ تَلْحِينٌ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "إِنْشَادُ قَصِيدَةٍ",
+        "إِنْشَادُ الشِّعْرِ"
+      ],
+      "examples_ar": [
+        "اِسْتَمَعَ الطُّلَّابُ إِلَى إِنْشَادِ قَصِيدَةٍ.",
+        "سَرَّهُمْ إِنْشَادُ الطِّفْلِ لِلْقَصِيدَةِ."
+      ],
+      "usage_note_ar": "«إِنْشَادُ» مَصْدَرٌ يَدُلُّ عَلَى فِعْلِ الْإِلْقَاءِ، وَ«نَشِيدٌ» اسْمٌ لِمَا يُنْشَدُ. وَلَا يَلْزَمُ فِي كُلِّ إِنْشَادٍ تَلْحِينٌ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشد"
+      ],
+      "source_group": "original_printed_bayna_page33_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "printed_headword": "إِنْشَاد",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَنْشَدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
+    },
+    {
+      "id": "bayna_print33_20261206_014",
+      "arabic": "أَنْشَدَ",
+      "meaning_ar": "أَلْقَى شِعْرًا بِصَوْتٍ مَسْمُوعٍ.",
+      "additional_meanings_ar": [
+        "تَغَنَّى بِالشِّعْرِ."
+      ],
+      "grammar": [
+        "فِعْلٌ مَاضٍ مُتَعَدٍّ مَزِيدٌ بِالْهَمْزَةِ عَلَى «أَفْعَلَ»، جَذْرُهُ «ن ش د». الْمُضَارِعُ «يُنْشِدُ»، وَالْمَصْدَرُ «إِنْشَادٌ»، وَالْأَمْرُ «أَنْشِدْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُنْشِدٌ / مُنْشَدٌ»."
+      ],
+      "synonyms": [
+        "أَلْقَى الشِّعْرَ: فِي الْقِرَاءَةِ الْمَسْمُوعَةِ. وَ«تَغَنَّى بِهِ» فِي الْقِرَاءَةِ الْمُلَحَّنَةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "أَنْشَدَ قَصِيدَةً",
+        "أَنْشَدَ بِصَوْتٍ مَسْمُوعٍ"
+      ],
+      "examples_ar": [
+        "أَنْشَدَ الشَّاعِرُ عَدَدًا مِنْ قَصَائِدِهِ الْجَدِيدَةِ فِي الْحَفْلِ.",
+        "أَنْشَدَ الطَّالِبُ بَيْتًا مِنَ الشِّعْرِ."
+      ],
+      "usage_note_ar": "الْإِنْشَادُ إِلْقَاءٌ مَسْمُوعٌ، لَا قِرَاءَةٌ صَامِتَةٌ. وَالْمِثَالُ التَّارِيخِيُّ الْمَطْبُوعُ يَحْتَاجُ إِلَى تَحَقُّقٍ مِنْ نِسْبَتِهِ إِلَى وَقْتٍ مُعَيَّنٍ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشد",
+        "https://dorar.net/h/R7XHwhDF?osoul=1"
+      ],
+      "source_group": "original_printed_bayna_page33_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "printed_headword": "أَنْشَدَ",
+        "text_status": "printed_headword_verified_editorial_review_partial",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "status": "printed_headword_verified_one_example_pending",
+        "checked_on": "2026-12-06",
+        "examples_status": "verified_examples_reviewed_one_printed_example_pending",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "unresolved_printed_example": "arrival_story_specific_occasion_not_verified"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     }
   ]
 }
