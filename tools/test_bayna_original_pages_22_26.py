@@ -13,7 +13,7 @@ from pathlib import Path
 DATA=Path(__file__).resolve().parents[1]/"assets/data"
 SCAN="a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
 STATUS="printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source"
-COUNTS={26:24,27:27,28:21,29:25,30:24}
+COUNTS={26:24,27:27,28:21,29:23,30:24}
 
 def canon(s):
     return unicodedata.normalize("NFC",s)
@@ -30,8 +30,8 @@ class LastSourceBatchFromOriginal(unittest.TestCase):
 
     def test_current_page_attributions_after_documented_revocation(self):
         self.assertEqual(len(self.prefix),571)
-        self.assertEqual(len(self.batch),121)
-        self.assertEqual(len(self.byword),121)
+        self.assertEqual(len(self.batch),119)
+        self.assertEqual(len(self.byword),119)
         for p,n in COUNTS.items():
             self.assertEqual(sum(e["source_provenance"]["pdf_page"]==p for e in self.batch),n)
 
@@ -54,7 +54,7 @@ class LastSourceBatchFromOriginal(unittest.TestCase):
     def test_homographs_not_collapsed(self):
         for a,b in [
             ("أَعْلَى","أَعْلَنَ"),
-            ("أَقْدَرُ","أَقْدَمَ"),
+
             ("إِقْلَاعٌ","أَقْلَعَ"),
             ("أَفْلَحَ","أَفْلَسَ"),
         ]:
@@ -65,6 +65,11 @@ class LastSourceBatchFromOriginal(unittest.TestCase):
         detached = next(x for x in self.prefix if x["id"] == "bayna_scan_v1_523")
         self.assertEqual(detached["arabic"], "أَفْقَرَ")
         self.assertIn(canon("أَفْقَدَ"), self.byword)
+        for id_, lemma in (("bayna_scan_v1_543", "أَقْدَرُ"), ("bayna_scan_v1_548", "أَقْرَانٌ")):
+            row = next(x for x in self.prefix if x["id"] == id_)
+            self.assertEqual(row["arabic"], lemma)
+            self.assertNotIn(canon(lemma), self.byword)
+        self.assertIn(canon("أَقْدَمَ"), self.byword)
         self.assertIsNone(detached["source_provenance"]["pdf_page"])
 
     def test_attested_source_meanings_added_without_fake_verb_homonyms(self):

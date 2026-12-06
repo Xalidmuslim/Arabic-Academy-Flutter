@@ -28479,58 +28479,84 @@
     {
       "id": "bayna_scan_v1_543",
       "arabic": "أَقْدَرُ",
-      "meaning_ar": "أَكْثَرُ قُدْرَةً عَلَى الْعَمَلِ.",
+      "meaning_ar": "أَكْثَرُ قُدْرَةً عَلَى أَمْرٍ مِنْ غَيْرِهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمُ تَفْضِيلٍ عَلَى وَزْنِ أَفْعَلَ."
+        "اِسْمُ تَفْضِيلٍ مِنْ «قَدَرَ عَلَى الشَّيْءِ» عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ق د ر».",
+        "مَمْنُوعٌ مِنَ الصَّرْفِ لِلْوَصْفِيَّةِ وَوَزْنِ الْفِعْلِ. وَيَلْزَمُ الْإِفْرَادَ وَالتَّذْكِيرَ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "أَكْثَرُ اسْتِطَاعَةً: فِي مَعْنَى زِيَادَةِ الْقُدْرَةِ."
+      ],
+      "antonyms": [
+        "أَقَلُّ قُدْرَةً: فِي الْمُفَاضَلَةِ نَفْسِهَا."
+      ],
       "collocations": [],
       "examples_ar": [
-        "هَذَا الْعَامِلُ أَقْدَرُ عَلَى الْمُهِمَّةِ."
+        "هَذَا الْعَامِلُ أَقْدَرُ عَلَى الْمُهِمَّةِ.",
+        "هِيَ أَقْدَرُ مِنْ زَمِيلِهَا عَلَى شَرْحِ الدَّرْسِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ اسْمُ التَّفْضِيلِ لِلْمُقَارَنَةِ، وَيَأْتِي مَعَ «مِنْ» فِي كَثِيرٍ مِنَ الْجُمَلِ.",
+      "usage_note_ar": "يُقَالُ «أَقْدَرُ عَلَى الْعَمَلِ مِنْ غَيْرِهِ»؛ فَـ«عَلَى» تُدْخِلُ الْعَمَلَ الْمَقْدُورَ عَلَيْهِ، وَ«مِنْ» تُدْخِلُ الْمُفَضَّلَ عَلَيْهِ. وَ«أَقْدَرَ» بِفَتْحِ الرَّاءِ فِعْلٌ مَاضٍ مَعْنَاهُ جَعَلَ غَيْرَهُ قَادِرًا.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
+        "https://mc.dlib.nyu.edu/files/books/columbia_aco001293/columbia_aco001293_lo.pdf#page=78"
       ],
-      "source_group": "original_arabic_editorial_after_visual_review_of_scan",
+      "source_group": "independently_authored_arabic_card_print_provenance_unverified",
       "source_provenance": {
-        "source": "المعجم العربي بين يديك",
-        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
-        "pdf_page": 29,
-        "printed_page": 25,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "source": "مَادَّةٌ عَرَبِيَّةٌ مُسْتَقِلَّةٌ؛ لَمْ يُثْبَتْ مَوْضِعُهَا فِي الْمَعْجَمِ الْمَطْبُوعِ",
+        "scan_sha256": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "text_status": "print_dictionary_attribution_revoked_source_not_located",
+        "misattribution_history": {
+          "pdf_page": 29,
+          "printed_page": 25,
+          "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+          "printed_headword": "أَقْدَرَ"
+        }
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 29,
         "printed_page": 25,
-        "checked_on": "2026-11-14",
-        "status": "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source",
+        "checked_on": "2026-12-06",
+        "status": "source_headword_mismatch_requires_relocation",
         "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "evidence_scope": "printed_headword_and_visible_harakat_not_an_independent_validation_of_created_examples"
+        "evidence_scope": "historical_visual_discrepancy_only_no_claim_this_headword_is_printed_on_pdf29",
+        "printed_headword": "أَقْدَرَ",
+        "note": "الْمَطْبُوعُ فِي الصَّفْحَةِ ٢٥ فِعْلٌ مَاضٍ «أَقْدَرَ» بِفَتْحِ الرَّاءِ، لَا اسْمُ التَّفْضِيلِ «أَقْدَرُ».",
+        "revoked_attribution": true
       }
     },
     {
       "id": "bayna_scan_v1_544",
       "arabic": "أَقْدَمَ",
-      "meaning_ar": "بَدَأَ فِي عَمَلٍ وَلَمْ يَتَرَدَّدْ.",
+      "meaning_ar": "شَرَعَ فِي أَمْرٍ دُونَ إِحْجَامٍ أَوْ تَرَدُّدٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُقْدِمُ؛ الْمَصْدَرُ: إِقْدَامٌ."
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ق د م».",
+        "الْمَاضِي: أَقْدَمَ؛ الْمُضَارِعُ: يُقْدِمُ؛ الْمَصْدَرُ: إِقْدَامٌ؛ الْأَمْرُ: أَقْدِمْ؛ اسْمُ الْفَاعِلِ: مُقْدِمٌ.",
+        "يَأْتِي مَعَ «عَلَى» فِي مَعْنَى الشُّرُوعِ؛ نَحْوَ «أَقْدَمَ عَلَى الْعَمَلِ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "شَرَعَ فِيهِ وَبَادَرَ إِلَيْهِ: عِنْدَ الدَّلَالَةِ عَلَى بَدْءِ الْفِعْلِ."
+      ],
+      "antonyms": [
+        "أَحْجَمَ عَنْهُ: فِي مُقَابَلَةِ الشُّرُوعِ فِيهِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "أَقْدَمَ الشَّابُّ عَلَى مَشْرُوعٍ جَدِيدٍ."
+        "أَقْدَمْتُ عَلَى تَنْفِيذِ الْمَشْرُوعِ دُونَ تَرَدُّدٍ.",
+        "أَقْدَمَ الشَّابُّ عَلَى مَشْرُوعٍ جَدِيدٍ."
       ],
-      "usage_note_ar": "يُقَالُ: أَقْدَمَ عَلَى مَشْرُوعٍ جَدِيدٍ، أَيْ بَاشَرَهُ بِجُرْأَةٍ؛ وَحَرْفُ الْجَرِّ «عَلَى» يُدْخِلُ الْأَمْرَ الَّذِي أَقْدَمَ عَلَيْهِ.",
+      "usage_note_ar": "«أَقْدَمَ عَلَى الْمَشْرُوعِ» بَدَأَ فِيهِ بِجُرْأَةٍ، وَ«قَدِمَ مِنَ السَّفَرِ» جَاءَ وَوَصَلَ. وَفِي «دُونَ تَرَدُّدٍ» «تَرَدُّدٍ» مُضَافٌ إِلَيْهِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أقدم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرع"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -28553,21 +28579,37 @@
     {
       "id": "bayna_scan_v1_545",
       "arabic": "أَقَرَّ",
-      "meaning_ar": "وَافَقَ عَلَى أَمْرٍ وَاعْتَرَفَ بِهِ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُقِرُّ؛ الْمَصْدَرُ: إِقْرَارٌ."
+      "meaning_ar": "رَضِيَ بِالْأَمْرِ وَوَافَقَ عَلَيْهِ، أَوْ أَمْضَاهُ بَعْدَ النَّظَرِ فِيهِ.",
+      "additional_meanings_ar": [
+        "اِعْتَرَفَ بِأَمْرٍ وَأَثْبَتَهُ عَلَى نَفْسِهِ أَوْ لِغَيْرِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ق ر ر»، وَهُوَ مُضَعَّفٌ.",
+        "الْمَاضِي: أَقَرَّ؛ الْمُضَارِعُ: يُقِرُّ؛ الْمَصْدَرُ: إِقْرَارٌ؛ الْأَمْرُ: أَقِرَّ؛ اسْمُ الْفَاعِلِ: مُقِرٌّ؛ اسْمُ الْمَفْعُولِ: مُقَرٌّ.",
+        "يَتَعَدَّى بِنَفْسِهِ فِي مِثْلِ «أَقَرَّ الْمِيزَانِيَّةَ»، وَيَأْتِي مَعَ الْبَاءِ فِي مَعْنَى الِاعْتِرَافِ، نَحْوَ «أَقَرَّ بِالْخَطَإِ»."
+      ],
+      "synonyms": [
+        "وَافَقَ عَلَى وَأَمْضَى: فِي مَعْنَى الْمُوَافَقَةِ.",
+        "اِعْتَرَفَ بِـ: فِي مَعْنَى إِثْبَاتِ مَا يُقِرُّ بِهِ."
+      ],
+      "antonyms": [
+        "رَفَضَ: فِي مُقَابَلَةِ الْمُوَافَقَةِ.",
+        "أَنْكَرَ: فِي مُقَابَلَةِ الِاعْتِرَافِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "أَقَرَّ الرَّجُلُ بِخَطَئِهِ."
+        "أَقَرَّ الْوُزَرَاءُ الْمِيزَانِيَّةَ بَعْدَ نِقَاشٍ طَوِيلٍ.",
+        "أَقَرَّ الْعَدُوُّ بِالْهَزِيمَةِ.",
+        "أَقَرَّ الرَّجُلُ بِخَطَئِهِ."
       ],
-      "usage_note_ar": "يُقَالُ: أَقَرَّ بِخَطَئِهِ وَأَقَرَّ بِالْحَقِّ؛ فَالْبَاءُ تَدْخُلُ عَلَى الْأَمْرِ الَّذِي اعْتَرَفَ بِهِ.",
+      "usage_note_ar": "فِي «أَقَرَّ الْوُزَرَاءُ الْمِيزَانِيَّةَ» الْمِيزَانِيَّةُ هِيَ الشَّيْءُ الَّذِي وَافَقُوا عَلَيْهِ، وَفِي «أَقَرَّ بِخَطَئِهِ» الْبَاءُ تُدْخِلُ مَا اعْتَرَفَ بِهِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نكر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفض"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -28590,21 +28632,32 @@
     {
       "id": "bayna_scan_v1_546",
       "arabic": "أَقْرَأَ",
-      "meaning_ar": "جَعَلَ غَيْرَهُ يَقْرَأُ شَيْئًا.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُقْرِئُ؛ الْمَصْدَرُ: إِقْرَاءٌ."
+      "meaning_ar": "جَعَلَ شَخْصًا يَقْرَأُ نَصًّا.",
+      "additional_meanings_ar": [
+        "عَلَّمَهُ تِلَاوَةَ الْقُرْآنِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ق ر أ»، وَهُوَ مَهْمُوزُ اللَّامِ.",
+        "الْمَاضِي: أَقْرَأَ؛ الْمُضَارِعُ: يُقْرِئُ؛ الْمَصْدَرُ: إِقْرَاءٌ؛ الْأَمْرُ: أَقْرِئْ؛ اسْمُ الْفَاعِلِ: مُقْرِئٌ؛ اسْمُ الْمَفْعُولِ: مُقْرَأٌ.",
+        "يَتَعَدَّى بِنَفْسِهِ إِلَى الْقَارِئِ، وَيَأْخُذُ مَفْعُولًا ثَانِيًا لِلنَّصِّ، مِثْلَ «أَقْرَأَ الْمُعَلِّمُ التَّلَامِيذَ الدَّرْسَ»."
+      ],
+      "synonyms": [
+        "جَعَلَهُ يَقْرَأُ: فِي مَعْنَى التَّسَبُّبِ فِي الْقِرَاءَةِ.",
+        "عَلَّمَهُ الْقُرْآنَ: فِي مَعْنَى تَعْلِيمِ تِلَاوَتِهِ."
+      ],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "أَقْرَأَ الْمُعَلِّمُ التَّلَامِيذَ النَّصَّ."
+        "أَقْرَأَ الْمُعَلِّمُ التَّلَامِيذَ الدَّرْسَ وَاحِدًا بَعْدَ الْآخَرِ.",
+        "﴿سَنُقْرِئُكَ فَلَا تَنْسَى﴾",
+        "أَقْرَأَ الْمُعَلِّمُ التَّلَامِيذَ النَّصَّ."
       ],
-      "usage_note_ar": "فِي «أَقْرَأَ الْمُعَلِّمُ التَّلَامِيذَ النَّصَّ» مَفْعُولَانِ بِهِ: «التَّلَامِيذَ» وَ«النَّصَّ»؛ وَهَذَا غَيْرُ «قَرَأَ التَّلَامِيذُ النَّصَّ».",
+      "usage_note_ar": "«قَرَأَ التِّلْمِيذُ» يُسْنَدُ إِلَى مَنْ قَرَأَ، وَ«أَقْرَأَ الْمُعَلِّمُ التِّلْمِيذَ» يُسْنَدُ إِلَى مَنْ جَعَلَهُ يَقْرَأُ. وَالْهَمْزَةُ عَلَى نَبْرَةٍ فِي «يُقْرِئُ» وَ«أَقْرِئْ»، وَعَلَى السَّطْرِ بَعْدَ الْأَلِفِ فِي «إِقْرَاءٌ».",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرأ",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura87-aya6.html"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -28627,23 +28680,36 @@
     {
       "id": "bayna_scan_v1_547",
       "arabic": "أَقْرَضَ",
-      "meaning_ar": "أَعْطَى غَيْرَهُ مَالًا لِيَرُدَّهُ لَاحِقًا.",
+      "meaning_ar": "أَعْطَى شَخْصًا مَالًا أَوْ شَيْئًا عَلَى أَنْ يَرُدَّ مِثْلَهُ.",
       "additional_meanings_ar": [
-        "أَقْرَضَ اللَّهَ: تَصَدَّقَ عَلَى الْفُقَرَاءِ وَأَنْفَقَ ابْتِغَاءَ ثَوَابِ اللَّهِ."
+        "فِي «أَقْرَضَ اللَّهَ»: أَنْفَقَ مَالَهُ ابْتِغَاءَ ثَوَابِ اللَّهِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ: يُقْرِضُ؛ الْمَصْدَرُ: إِقْرَاضٌ."
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ق ر ض».",
+        "الْمَاضِي: أَقْرَضَ؛ الْمُضَارِعُ: يُقْرِضُ؛ الْمَصْدَرُ: إِقْرَاضٌ وَقَرْضٌ؛ الْأَمْرُ: أَقْرِضْ؛ اسْمُ الْفَاعِلِ: مُقْرِضٌ؛ اسْمُ الْمَفْعُولِ: مُقْرَضٌ.",
+        "يَتَعَدَّى إِلَى مَفْعُولَيْنِ: الْمُقْتَرِضِ وَمَا يُعْطَاهُ قَرْضًا. وَيُقَالُ أَيْضًا: «أَقْرَضَهُ مِنْ مَالِهِ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "أَسْلَفَهُ وَأَعْطَاهُ قَرْضًا: فِي الْمُعَامَلَةِ الْمَالِيَّةِ.",
+        "تَصَدَّقَ وَأَنْفَقَ فِي سَبِيلِ اللَّهِ: فِي الِاسْتِعْمَالِ الْقُرْآنِيِّ."
+      ],
+      "antonyms": [
+        "اِقْتَرَضَ مِنْهُ: مُقَابِلٌ مِنْ جِهَةِ دَوْرِ الْآخِذِ، لَا ضِدٌّ فِي الدَّلَالَةِ الْمُطْلَقَةِ.",
+        "أَمْسَكَ مَالَهُ عَنِ الصَّدَقَةِ: مُقَابِلٌ سِيَاقِيٌّ لِلْإِنْفَاقِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "أَقْرَضَ الرَّجُلُ صَدِيقَهُ مَالًا."
+        "سَأَلْتُهُ أَنْ يُقْرِضَنِي بَعْضَ الْمَالِ فَوَافَقَ.",
+        "﴿وَأَقْرِضُوا اللَّهَ قَرْضًا حَسَنًا﴾",
+        "أَقْرَضَ الرَّجُلُ صَدِيقَهُ مَالًا."
       ],
-      "usage_note_ar": "يُقَالُ: أَقْرَضَ صَدِيقَهُ مَالًا لِيَرُدَّهُ، وَفِي التَّعْبِيرِ أَقْرَضَ اللَّهَ يُرَادُ بِهِ الْإِنْفَاقُ وَالصَّدَقَةُ، لَا الْإِقْرَاضُ الْحِسِّيُّ.",
+      "usage_note_ar": "الْمُقْرِضُ هُوَ الْمُعْطِي، وَالْمُقْتَرِضُ هُوَ الْآخِذُ؛ وَ«اِسْتَقْرَضَ» طَلَبَ الْقَرْضَ، وَلَا يَلْزَمُ مِنْهُ أَنَّهُ أَخَذَهُ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ الصَّدَقَةُ هِيَ الْمُرَادُ فِي سِيَاقِ الْإِنْفَاقِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرض",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلف",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura73-aya20.html"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -28666,38 +28732,52 @@
     {
       "id": "bayna_scan_v1_548",
       "arabic": "أَقْرَانٌ",
-      "meaning_ar": "أَشْخَاصٌ يَتَقَارَبُونَ فِي السِّنِّ أَوِ الْمَنْزِلَةِ.",
+      "meaning_ar": "أَشْخَاصٌ يَتَمَاثَلُونَ أَوْ يَتَقَارَبُونَ فِي السِّنِّ أَوِ الْمَنْزِلَةِ أَوِ الْقُدْرَةِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ قَرِينٍ؛ الْمُفْرَدُ: قَرِينٌ."
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ» لِـ«قِرْنٍ» فِي مَعْنَى الْمِثْلِ وَالنَّظِيرِ؛ وَجَذْرُهُ «ق ر ن»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نُظَرَاءُ: فِي تَمَاثُلِ الْمَنْزِلَةِ. وَأَنْدَادٌ: فِي التَّكَافُؤِ. وَأَتْرَابٌ: إِذَا كَانَ الْمَقْصُودُ التَّقَارُبَ فِي السِّنِّ."
+      ],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "يَلْعَبُ الطِّفْلُ مَعَ أَقْرَانِهِ."
+        "يَلْعَبُ الطِّفْلُ مَعَ أَقْرَانِهِ.",
+        "قَارَنَ الْبَاحِثُ عَمَلَهُ بِأَعْمَالِ أَقْرَانِهِ."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "«قِرْنٌ» بِكَسْرِ الْقَافِ يَدُلُّ عَلَى النَّظِيرِ، وَ«قَرْنٌ» بِفَتْحِهَا هُوَ مِثْلُ قَرْنِ الْحَيَوَانِ، وَمِنْ جَمْعِهِ «قُرُونٌ». وَفِي «مَعَ أَقْرَانِهِ» «أَقْرَانِ» مُضَافٌ إِلَيْهِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرن",
+        "https://ablibrary.net/book_content/b/3501/337?lang=ar",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندد"
       ],
-      "source_group": "original_arabic_editorial_after_visual_review_of_scan",
+      "source_group": "independently_authored_arabic_card_print_provenance_unverified",
       "source_provenance": {
-        "source": "المعجم العربي بين يديك",
-        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
-        "pdf_page": 29,
-        "printed_page": 25,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "source": "مَادَّةٌ عَرَبِيَّةٌ مُسْتَقِلَّةٌ؛ لَمْ يُثْبَتْ مَوْضِعُهَا فِي الْمَعْجَمِ الْمَطْبُوعِ",
+        "scan_sha256": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "text_status": "print_dictionary_attribution_revoked_source_not_located",
+        "misattribution_history": {
+          "pdf_page": 29,
+          "printed_page": 25,
+          "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+          "printed_headword": "أَقْزَامٌ"
+        }
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 29,
         "printed_page": 25,
-        "checked_on": "2026-11-14",
-        "status": "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source",
+        "checked_on": "2026-12-06",
+        "status": "source_headword_mismatch_requires_relocation",
         "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "evidence_scope": "printed_headword_and_visible_harakat_not_an_independent_validation_of_created_examples"
+        "evidence_scope": "historical_visual_discrepancy_only_no_claim_this_headword_is_printed_on_pdf29",
+        "printed_headword": "أَقْزَامٌ",
+        "note": "الْمَطْبُوعُ فِي آخِرِ الصَّفْحَةِ ٢٥ «أَقْزَامٌ»، جَمْعُ «قَزَمٍ»، لَا «أَقْرَانٌ».",
+        "revoked_attribution": true
       }
     },
     {
