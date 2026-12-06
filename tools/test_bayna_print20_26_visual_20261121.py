@@ -132,6 +132,11 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["one_example_sentence"] -= 4
         expected["zero_synonyms"] -= 4
         expected["zero_antonyms"] -= 2
+        # Four cards on page 23, including the nominal/verb pair.
+        expected["one_example_sentence"] -= 4
+        expected["zero_synonyms"] -= 4
+        expected["zero_antonyms"] -= 2
+        expected["additional_meaning_records"] += 1
         self.assertEqual(measured, expected)
 
 
