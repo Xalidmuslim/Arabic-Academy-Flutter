@@ -203,24 +203,64 @@
     {
       "id": "ind_adjective_character_20261025_010",
       "arabic": "أَمِينٌ",
-      "meaning_ar": "يَحْفَظُ مَا يُؤْتَمَنُ عَلَيْهِ وَلَا يَخُونُ الثِّقَةَ الْمَوْضُوعَةَ فِيهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَنْ يُوثَقُ بِهِ فَيَحْفَظُ مَا يُؤْتَمَنُ عَلَيْهِ وَلَا يَخُونُ الْأَمَانَةَ.",
+      "additional_meanings_ar": [
+        "مَنْ يُعْهَدُ إِلَيْهِ بِحِفْظِ شَيْءٍ أَوْ بِمَسْؤُولِيَّةٍ، كَأَمِينِ الْمَكْتَبَةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ أَمِينَةٌ"
+        "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «أَمُنَ»، وَجَذْرُهَا «أ م ن».",
+        "الْمُؤَنَّثُ «أَمِينَةٌ»، وَالْمُثَنَّى «أَمِينَانِ» وَ«أَمِينَيْنِ»، وَالْجَمْعُ «أُمَنَاءُ»، وَلِلْمُؤَنَّثِ «أَمِينَاتٌ»."
       ],
       "collocations": [
-        "عَامِلٌ أَمِينٌ"
+        "عَامِلٌ أَمِينٌ",
+        "أَمِينُ الْمَكْتَبَةِ",
+        "أَمِينٌ عَلَى الْوَدِيعَةِ"
       ],
       "examples_ar": [
+        "كَانَ الرَّسُولُ ﷺ يُدْعَى فِي الْجَاهِلِيَّةِ بِالصَّادِقِ الْأَمِينِ.",
+        "﴿إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ الْأَمِينُ﴾",
         "أَعَادَ الْعَامِلُ الْأَمِينُ الْمَالَ إِلَى صَاحِبِهِ."
       ],
-      "usage_note_ar": "تَشْمَلُ الْأَمَانَةُ الْحُقُوقَ وَالْأَسْرَارَ وَالْوَدَائِعَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«أَمِينٌ» يَدُلُّ عَلَى الْأَمَانَةِ أَوْ عَلَى مَنْصِبٍ يُؤْتَمَنُ صَاحِبُهُ عَلَيْهِ. وَهُوَ غَيْرُ «آمِينَ» اللَّفْظِ الَّذِي يُقَالُ عَقِبَ الدُّعَاءِ، وَغَيْرُ «آمِنٍ» فِي مَعْنَى غَيْرِ الْخَائِفِ.",
+      "synonyms": [
+        "ثِقَةٌ: فِيمَنْ يُوثَقُ بِهِ. وَصَادِقٌ: فِيمَا يَتَعَلَّقُ بِصِدْقِ الْقَوْلِ، وَلَيْسَ مُرَادِفًا فِي كُلِّ مَعَانِي الْأَمَانَةِ.",
+        "مُؤْتَمَنٌ: فِيمَنْ أُسْنِدَ إِلَيْهِ حِفْظُ شَيْءٍ، لَا بَدِيلًا مِنْ كُلِّ لَقَبٍ وَظِيفِيٍّ."
+      ],
+      "antonyms": [
+        "خَائِنٌ: فِي وَصْفِ مَنْ لَا يَحْفَظُ الْأَمَانَةَ، لَا فِي مُقَابَلَةِ الْمَنْصِبِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya26.html",
+        "https://upload.wikimedia.org/wikisource/ar/0/0d/سيرة_ابن_هشام_1.pdf#page=191"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 31,
+        "pdf_page": 35,
+        "printed_headword": "أَمِين",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_character_20261025_011",
