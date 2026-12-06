@@ -39,3 +39,14 @@ class TestPage38(unittest.TestCase):
         self.assertEqual(d['l1u12_016']['example_evidence'].count('printed_source_example'), 4)
         self.assertEqual(d['l3u10_022']['source_provenance']['cross_reference'], 'آذَى')
         self.assertEqual(sum(r['arabic'] == 'أَيْدٍ' for r in rows), 1)
+
+    def test_receipt_and_masdar_preserve_separate_evidence(self):
+        rows = json.loads(Path('assets/data/entries_daily_society_20261025.json').read_text())['entries']
+        e = next(row for row in rows if row['id'] == 'editorial_daily_society_20261025_051')
+        d = e['source_provenance']
+        self.assertEqual(d['printed_page'], 36)
+        self.assertEqual(d['other_verified_printed_evidence'][0]['printed_page'], 38)
+        self.assertEqual(d['other_verified_printed_evidence'][0]['pdf_page'], 42)
+        self.assertEqual(d['other_verified_printed_evidence'][0]['cross_reference'], 'أَوْصَلَ')
+        self.assertEqual(len(e['example_evidence']), len(e['examples_ar']))
+        self.assertIn(unicodedata.normalize('NFC', 'إِيصَالَ الطَّرْدِ'), e['examples_ar'][-1])

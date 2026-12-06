@@ -11977,19 +11977,24 @@
     {
       "id": "l1u8_028",
       "arabic": "أَيْضًا",
-      "meaning_ar": "كَلِمَةٌ نَسْتَعْمِلُهَا لِإِضَافَةِ شَيْءٍ إِلَى مَا ذُكِرَ قَبْلَهُ.",
+      "meaning_ar": "كَلِمَةٌ تُفِيدُ إِضَافَةَ شَخْصٍ أَوْ شَيْءٍ أَوْ فِعْلٍ إِلَى مَا سَبَقَ ذِكْرُهُ.",
       "grammar": [
-        "ظَرْفٌ"
+        "مَصْدَرُ «آضَ يَئِيضُ» عَلَى «فَعْلٍ» مِنْ «أ ي ض»، وَيَلْزَمُ النَّصْبَ فِي هَذَا الِاسْتِعْمَالِ. وَمِنْ أَوْجُهِ إِعْرَابِهِ أَنَّهُ مَفْعُولٌ مُطْلَقٌ لِعَامِلٍ مَحْذُوفٍ، فَلَا يُعَدُّ فِي هَذَا التَّخْرِيجِ ظَرْفَ زَمَانٍ أَوْ مَكَانٍ."
       ],
       "collocations": [
-        "أَنَا أَيْضًا"
+        "أَنَا أَيْضًا",
+        "وَقَالَ أَيْضًا"
       ],
       "examples_ar": [
-        "أُحِبُّ الدِّرَاسَةَ أَيْضًا."
+        "أَتَى مُحَمَّدٌ وَشَقِيقُهُ أَيْضًا.",
+        "سَأُسَافِرُ إِلَى لُبْنَانَ وَإِلَى سُورِيَا أَيْضًا.",
+        "أُحِبُّ الدِّرَاسَةَ أَيْضًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كَذَلِكَ: إِذَا دَلَّتْ فِي السِّيَاقِ عَلَى إِلْحَاقِ شَيْءٍ بِغَيْرِهِ، وَلَيْسَتْ بَدِيلًا فِي كُلِّ مَوْضِعٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مُحَمَّدٌ» فَاعِلٌ وَ«شَقِيقُهُ» مَعْطُوفٌ مَرْفُوعٌ. وَ«لُبْنَانَ» مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«سُورِيَا» مَجْرُورٌ بِحَرَكَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. وَ«الدِّرَاسَةَ» مَفْعُولٌ بِهِ. وَ«أَيْضًا» مَنْصُوبَةٌ فِي الْأَمْثِلَةِ الثَّلَاثَةِ وَتُفِيدُ إِلْحَاقَ مَذْكُورٍ بِمَا سَبَقَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
@@ -12012,7 +12017,34 @@
           "order_note": "curated education and work glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://ar.wikisource.org/wiki/لسان_العرب/أمل-أيم",
+        "https://library.ksaa.gov.sa/links/epubs/allahn_book_08_09_2024_.pdf#page=218"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 42,
+        "printed_page": 38,
+        "printed_headword": "أَيْضًا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 42,
+        "printed_page": 38,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u8_029",
