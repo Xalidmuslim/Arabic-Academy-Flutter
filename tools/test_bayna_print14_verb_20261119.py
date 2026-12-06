@@ -47,8 +47,9 @@ class PrintedPageFourteenCollation(unittest.TestCase):
     def test_existing_comparative_keeps_its_id_and_rejects_false_source_page(self):
         old=next(x for x in self.scan if x["id"]=="bayna_scan_v1_312")
         self.assertEqual(old["arabic"],"أَشْبَهُ")
-        self.assertEqual(old["source_provenance"]["pdf_page"],18)
-        self.assertEqual(old["source_provenance"]["text_status"],"unmatched_printed_lemma_source_page_18_relocation_required")
+        self.assertIsNone(old["source_provenance"]["pdf_page"])
+        self.assertEqual(old["source_provenance"]["misattribution_history"]["pdf_page"],18)
+        self.assertEqual(old["source_provenance"]["text_status"],"print_dictionary_attribution_revoked_source_not_located")
         self.assertEqual(old["visual_verification"]["status"],MISMATCH)
         self.assertEqual(old["visual_verification"]["printed_headword"],"أَشْبَهَ")
         self.assertEqual(self.review[nfc(old["arabic"])]["visual_verification"],old["visual_verification"])

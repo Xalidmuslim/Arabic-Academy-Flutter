@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/"assets/data"
 SHA="a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
-COUNTS={16:29,17:20,18:28,19:30}
+COUNTS={16:29,17:20,18:26,19:30}
 OK_STATUS="print_headword_and_visible_vowels_compared_examples_unchecked"
 MISMATCH_STATUS="source_headword_mismatch_requires_relocation"
 OTHER_MISMATCHES={"أَسِنَّةٌ": "أَسْنِمَة", "إِسْكَانٌ": "إِسْكَاف", "أَشْبَهُ": "أَشْبَهَ"}
@@ -29,8 +29,8 @@ class OriginalPrintedPages12To15(unittest.TestCase):
         cls.overlays={canon(e["arabic"]):e for e in json.loads((DATA/"reviewed_articles_v1.json").read_text(encoding="utf-8"))["entries"]}
 
     def test_109_source_records_have_exact_page_provenance(self):
-        self.assertEqual(len(self.subset),107)
-        self.assertEqual(len({canon(e["arabic"]) for e in self.subset}),107)
+        self.assertEqual(len(self.subset),105)
+        self.assertEqual(len({canon(e["arabic"]) for e in self.subset}),105)
         for p,count in COUNTS.items():
             self.assertEqual(sum(e["source_provenance"]["pdf_page"]==p for e in self.subset),count)
 

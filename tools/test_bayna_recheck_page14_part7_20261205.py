@@ -28,4 +28,4 @@ class RecheckPageFourteenPartSeven(unittest.TestCase):
                 self.assertIn(nfc(marker), ' '.join(raw[field]))
                 self.assertEqual(raw['examples_ar'], [r['ar'] for r in overlay[word]['examples']])
                 self.assertRegex(ledger, rf'{word}\t[^\n]*\t14/18\tyes\tchecked_2026-12-05\n')
-        self.assertRegex(ledger, r'أَشْبَهُ\t[^\n]*\t14/18\tyes\tpending\n')
+        self.assertRegex(ledger, r'أَشْبَهُ\t[^\n]*\t\tyes\tchecked_2026-12-06\n')

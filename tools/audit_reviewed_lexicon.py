@@ -90,6 +90,7 @@ def main():
         prov = entry["source_provenance"]
         revoked_pages = {"bayna_scan_v1_007": (6, 2), "bayna_scan_v1_032": (7, 3), "bayna_scan_v1_047": (8, 4),
                          "bayna_scan_v1_204": (14, 10), "bayna_scan_v1_276": (17, 13), "bayna_scan_v1_286": (17, 13),
+                         "bayna_scan_v1_289": (18, 14), "bayna_scan_v1_312": (18, 14),
                          "bayna_scan_v1_378": (21, 17), "bayna_scan_v1_503": (28, 24), "bayna_scan_v1_523": (28, 24),
                          "bayna_scan_v1_543": (29, 25), "bayna_scan_v1_548": (29, 25),
                          "bayna_scan_v1_553": (30, 26)}
@@ -187,7 +188,7 @@ def main():
         if "source_review" in article:
             assert article["source_review"] in review_kinds, (
                 f"Unrecognized scan review marker: {word}")
-            if word in {"أَضْحَى", "أَفْحَشُ", "أَفْقَرَ", "أَقْدَرُ", "أَقْرَانٌ", "أَقْصَى", "أَبْغَضَ", "أَثِمَ", "أَجَرَ", "أَرْذَالٌ", "إِسْكَانٌ", "أَسْمَعَ"}:
+            if word in {"أَضْحَى", "أَفْحَشُ", "أَفْقَرَ", "أَقْدَرُ", "أَقْرَانٌ", "أَقْصَى", "أَبْغَضَ", "أَثِمَ", "أَجَرَ", "أَرْذَالٌ", "إِسْكَانٌ", "أَسْمَعَ", "أَسِنَّةٌ", "أَشْبَهُ"}:
                 assert article.get("source_pdf_page") is None
                 assert article.get("source_printed_page") is None
                 assert article["source_review"] == "source_headword_mismatch_requires_relocation"
