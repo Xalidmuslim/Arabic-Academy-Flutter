@@ -59,6 +59,9 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
             elif entry["id"] in {"ind_adjective_context_20261025_040", "ind_adjective_character_20261025_010"}:
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن", entry["sources"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 31)
+            elif entry["id"] == "ind_adjective_character_20261025_056":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتمع", entry["sources"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 40)
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

@@ -273,24 +273,62 @@
     {
       "id": "editorial_verbs_nature_20261025_013",
       "arabic": "اِجْتَازَ",
-      "meaning_ar": "مَرَّ خِلَالَ مَوْضِعٍ أَوْ تَغَلَّبَ عَلَى عَقَبَةٍ حَتَّى تَجَاوَزَهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَبَرَ مَكَانًا أَوْ تَخَطَّى حَدًّا.",
+      "additional_meanings_ar": [
+        "تَغَلَّبَ عَلَى عَقَبَةٍ أَوْ خَرَجَ مِنْ مِحْنَةٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَجْتَازُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ج و ز»، عَلَى بَابِ «اِفْتَعَلَ». فِعْلٌ أَجْوَفُ وَاوِيٌّ. الْمُضَارِعُ «يَجْتَازُ»، وَالْمَصْدَرُ «اجْتِيَازٌ»، وَالْأَمْرُ «اِجْتَزْ»، وَاسْمُ الْفَاعِلِ «مُجْتَازٌ».",
+        "يَتَعَدَّى بِنَفْسِهِ إِلَى الْمَكَانِ أَوِ الْعَقَبَةِ."
       ],
       "collocations": [
-        "اِجْتَازَ الْجِسْرَ"
+        "اجْتَازَ الشَّارِعَ",
+        "اجْتَازَ عَقَبَةً",
+        "اجْتَازَ الْجِسْرَ"
       ],
       "examples_ar": [
-        "اِجْتَازَ الْمُسَافِرُ الْحُدُودَ بِسَلَامٍ."
+        "اجْتَازَتِ الْأُسْرَةُ مِحْنَةً كَبِيرَةً، بَعْدَ مَوْتِ عَائِلِهَا.",
+        "اجْتَازَ مُحَمَّدٌ الشَّارِعَ دُونَ صُعُوبَةٍ.",
+        "اجْتَازَ الْمُسَافِرُ الْحُدُودَ بِسَلَامٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْنَّجَاحِ فِي اخْتِبَارٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْأُسْرَةُ» فَاعِلٌ وَ«مِحْنَةً» مَفْعُولٌ بِهِ وَ«كَبِيرَةً» نَعْتٌ. وَ«مُحَمَّدٌ» فَاعِلٌ وَ«الشَّارِعَ» مَفْعُولٌ بِهِ وَ«دُونَ» ظَرْفٌ مُضَافٌ. وَ«اجْتَازَ» فِي مِثَالِ الْمِحْنَةِ مَجَازٌ، لَا يَدُلُّ عَلَى مُرُورٍ فِي مَكَانٍ. وَ«الْحُدُودَ» فِي الثَّالِثِ مَفْعُولٌ بِهِ. وَيُسْتَعْمَلُ الْفِعْلُ أَيْضًا فِي النَّجَاحِ فِي الِاخْتِبَارِ.",
+      "synonyms": [
+        "عَبَرَ وَقَطَعَ: فِي الْمُرُورِ مِنْ مَكَانٍ.",
+        "تَخَطَّى وَتَغَلَّبَ عَلَى: فِي الْعَقَبَةِ."
+      ],
+      "antonyms": [
+        "أَخْفَقَ فِي تَجَاوُزِهَا: فِي مَعْنَى الْعَقَبَةِ، لَا فِي عُبُورِ الْمَكَانِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتاز"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "printed_headword": "اجْتَازَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_014",

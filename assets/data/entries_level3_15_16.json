@@ -409,20 +409,28 @@
     {
       "id": "l3u15_010",
       "arabic": "اجْتِهَادٌ",
-      "meaning_ar": "بَذْلُ الْجُهْدِ فِي عَمَلٍ لِلْوُصُولِ إِلَى نَتِيجَةٍ.",
+      "meaning_ar": "بَذْلُ الْوُسْعِ فِي طَلَبِ غَايَةٍ أَوْ إِتْمَامِ عَمَلٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «اجْتَهَدَ يَجْتَهِدُ»، عَلَى «افْتِعَالٍ» مِنْ «ج ه د». وَيُجْمَعُ عَلَى «اجْتِهَادَاتٍ» إِذَا أُرِيدَتْ مَوَاضِعُ الِاجْتِهَادِ أَوْ مَا نَتَجَ عَنْهُ."
       ],
       "collocations": [
-        "الِاجْتِهَادُ فِي الْعِلْمِ"
+        "الِاجْتِهَادُ فِي الْعِلْمِ",
+        "بَابُ الِاجْتِهَادِ"
       ],
       "examples_ar": [
-        "يَصِلُ الْمُجْتَهِدُ إِلَى أَهْدَافِهِ."
+        "يَصِلُ الْمُجْتَهِدُ إِلَى أَهْدَافِهِ.",
+        "اخْتَلَفَ الْفُقَهَاءُ فِي مَسْأَلَةٍ تَقْبَلُ الِاجْتِهَادَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "بَذْلُ الْوُسْعِ: فِي الْمَعْنَى الْعَامِّ."
+      ],
+      "antonyms": [
+        "تَقَاعُسٌ وَتَوَانٍ: فِي الْمَعْنَى الْعَامِّ."
+      ],
+      "additional_meanings_ar": [
+        "فِي أُصُولِ الْفِقْهِ: بَذْلُ الْمُجْتَهِدِ وُسْعَهُ فِي طَلَبِ حُكْمٍ شَرْعِيٍّ."
+      ],
+      "usage_note_ar": "«الْمُجْتَهِدُ» فَاعِلٌ وَهُوَ اسْمُ الْفَاعِلِ مِنَ الْفِعْلِ، وَلَيْسَ الْمَصْدَرَ. وَ«الْفُقَهَاءُ» فَاعِلٌ فِي الثَّانِي، وَجُمْلَةُ «تَقْبَلُ الِاجْتِهَادَ» نَعْتٌ لِـ«مَسْأَلَةٍ»، وَ«الِاجْتِهَادَ» مَفْعُولٌ بِهِ. وَلَا يُرَادُ بِالِاجْتِهَادِ الْفِقْهِيِّ مُجَرَّدُ الِانْشِغَالِ بِالدِّرَاسَةِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -446,7 +454,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتهد",
+        "https://www.ghazali.org/books/mustasfa/mustasfa4.pdf#page=4"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "printed_headword": "اجْتِهَاد",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اجْتَهَدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u15_011",
@@ -1141,20 +1176,30 @@
     {
       "id": "l3u15_027",
       "arabic": "اجْتَهَدَ",
-      "meaning_ar": "بَذَلَ جُهْدًا كَبِيرًا فِي عَمَلٍ.",
+      "meaning_ar": "بَذَلَ مَا فِي وُسْعِهِ فِي عَمَلٍ أَوْ فِي طَلَبِ غَايَةٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَجْتَهِدُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ج ه د»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَجْتَهِدُ»، وَالْمَصْدَرُ «اجْتِهَادٌ»، وَالْأَمْرُ «اِجْتَهِدْ»، وَاسْمُ الْفَاعِلِ «مُجْتَهِدٌ».",
+        "فِعْلٌ لَازِمٌ، وَيُقَالُ «اجْتَهَدَ فِي الْأَمْرِ»."
       ],
       "collocations": [
-        "اجْتَهَدَ فِي الدِّرَاسَةِ"
+        "اجْتَهَدَ فِي الدِّرَاسَةِ",
+        "اجْتَهَدَ فِي الْمَسْأَلَةِ"
       ],
       "examples_ar": [
-        "اجْتَهَدَ الِابْنُ فِي دِرَاسَتِهِ."
+        "اجْتَهَدَ الِابْنُ فِي دِرَاسَتِهِ.",
+        "اجْتَهَدَ الطَّالِبُ فِي دِرَاسَتِهِ.",
+        "بَابُ الِاجْتِهَادِ فِي الْإِسْلَامِ مَفْتُوحٌ لِمَنْ تَعَمَّقَ فِي الدِّينِ وَتَفَقَّهَ فِيهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "جَدَّ وَبَذَلَ وُسْعَهُ: فِي الْمَعْنَى الْعَامِّ."
+      ],
+      "antonyms": [
+        "تَقَاعَسَ وَتَوَانَى: فِي الْمَعْنَى الْعَامِّ."
+      ],
+      "additional_meanings_ar": [
+        "بَذَلَ وُسْعَهُ فِي طَلَبِ حُكْمٍ شَرْعِيٍّ، فِي اسْتِعْمَالِ الْفُقَهَاءِ."
+      ],
+      "usage_note_ar": "«الطَّالِبُ» فِي الثَّانِي فَاعِلٌ وَ«دِرَاسَتِهِ» مَجْرُورَةٌ بِـ«فِي». وَ«بَابُ» فِي الثَّالِثِ مُبْتَدَأٌ، وَ«مَفْتُوحٌ» خَبَرُهُ، وَ«الِاجْتِهَادِ» مُضَافٌ إِلَيْهِ وَهُوَ الْمَصْدَرُ. وَ«الِابْنُ» فِي الْأَوَّلِ فَاعِلٌ. وَفِي الِاسْتِعْمَالِ الْفِقْهِيِّ يَدُلُّ الْفِعْلُ عَلَى الطَّلَبِ وَبَذْلِ الْوُسْعِ، لَا عَلَى ضَمَانِ إِصَابَةِ الْحُكْمِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1178,7 +1223,42 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتهد",
+        "https://www.ghazali.org/books/mustasfa/mustasfa4.pdf#page=4"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "printed_headword": "اجْتَهَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continuation": {
+          "printed_page": 41,
+          "pdf_page": 45
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "continuation": {
+          "printed_page": 41,
+          "pdf_page": 45
+        }
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example",
+        "printed_source_example"
+      ]
     },
     {
       "id": "l3u15_028",

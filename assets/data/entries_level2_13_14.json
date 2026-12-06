@@ -2773,20 +2773,33 @@
     {
       "id": "l2u14_036",
       "arabic": "اتَّهَمَ",
-      "meaning_ar": "نَسَبَ إِلَى شَخْصٍ فِعْلًا خَاطِئًا لَا يَعْنِي ذَلِكَ ثُبُوتَهُ.",
+      "meaning_ar": "نَسَبَ إِلَى شَخْصٍ ذَنْبًا أَوْ خَطَأً، وَلَا يَلْزَمُ مِنْ ذَلِكَ ثُبُوتُهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَّهِمُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «و ه م»، عَلَى بَابِ «اِفْتَعَلَ». أُبْدِلَتِ الْوَاوُ تَاءً وَأُدْغِمَتْ. الْمُضَارِعُ «يَتَّهِمُ»، وَالْمَصْدَرُ «اتِّهَامٌ»، وَالْأَمْرُ «اِتَّهِمْ»، وَاسْمُ الْفَاعِلِ «مُتَّهِمٌ»، وَاسْمُ الْمَفْعُولِ «مُتَّهَمٌ».",
+        "يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ وَإِلَى التُّهْمَةِ بِالْبَاءِ، وَيُقَالُ فِي مَعْنَى الشَّكِّ: «اتَّهَمَهُ فِي قَوْلِهِ»."
       ],
       "collocations": [
-        "اتَّهَمَ شَخْصًا"
+        "اتَّهَمَهُ بِالسَّرِقَةِ",
+        "اتَّهَمَهُ فِي قَوْلِهِ",
+        "اتَّهَمَ شَخْصًا"
       ],
       "examples_ar": [
-        "اتَّهَمَ الرَّجُلُ آخَرَ دُونَ دَلِيلٍ."
+        "اتَّهَمَ الرَّجُلُ الصَّبِيَّ بِالسَّرِقَةِ.",
+        "أَتَّهِمُ هَذَا الرَّجُلَ فِي قَوْلِهِ، فَأَنَا لَا أُصَدِّقُهُ.",
+        "اتَّهَمَ الرَّجُلُ آخَرَ دُونَ دَلِيلٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "نَسَبَ إِلَيْهِ الذَّنْبَ: فِي مَعْنَى إِلْقَاءِ التُّهْمَةِ.",
+        "شَكَّ فِي صِدْقِهِ: فِي مَعْنَى عَدَمِ التَّصْدِيقِ."
+      ],
+      "antonyms": [
+        "بَرَّأَهُ: فِي مُقَابِلِ اتِّهَامِهِ بِذَنْبٍ.",
+        "صَدَّقَهُ: فِي مُقَابِلِ الشَّكِّ فِي صِدْقِهِ."
+      ],
+      "additional_meanings_ar": [
+        "شَكَّ فِي صِدْقِ شَخْصٍ فِيمَا يَقُولُ."
+      ],
+      "usage_note_ar": "«الرَّجُلُ» فَاعِلٌ وَ«الصَّبِيَّ» مَفْعُولٌ بِهِ. وَ«هَذَا» فِي الثَّانِي مَفْعُولٌ بِهِ وَ«الرَّجُلَ» بَدَلٌ مَنْصُوبٌ. وَ«أَتَّهِمُ» بِهَمْزَةِ قَطْعٍ لِأَنَّهُ مُضَارِعُ الْمُتَكَلِّمِ، بِخِلَافِ «اتَّهَمَ» الْمَاضِي. وَ«آخَرَ» فِي الثَّالِثِ مَفْعُولٌ بِهِ مَمْنُوعٌ مِنَ الصَّرْفِ، وَ«دَلِيلٍ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2810,7 +2823,33 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اتهم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "printed_headword": "اتَّهَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u14_037",
