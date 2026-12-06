@@ -33,7 +33,11 @@ class VerbLexiconTests(unittest.TestCase):
             self.assertGreaterEqual(len(e["meaning_ar"]), 32, e["arabic"])
             self.assertGreaterEqual(len(e["usage_note_ar"]), 20, e["arabic"])
             self.assertEqual(e["book_references"], [], e["arabic"])
-            self.assertEqual(e["sources"], [], e["arabic"])
+            if e["id"] == "editorial_verbs_home_20261025_080":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 30)
+            else:
+                self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
                 self.assertTrue(e[key], e["arabic"])
             for key in ("synonyms", "antonyms", "additional_meanings_ar"):

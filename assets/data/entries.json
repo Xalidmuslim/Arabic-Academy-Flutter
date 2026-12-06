@@ -14276,20 +14276,33 @@
     {
       "id": "l1u10_023",
       "arabic": "أَمْسِ",
-      "meaning_ar": "الْيَوْمُ الَّذِي سَبَقَ الْيَوْمَ الْحَالِيَّ.",
+      "meaning_ar": "الْيَوْمُ الَّذِي سَبَقَ الْيَوْمَ الْحَالِيَّ مُبَاشَرَةً.",
       "grammar": [
-        "ظَرْفُ زَمَانٍ"
+        "اِسْمُ زَمَانٍ مُذَكَّرٌ، وَجَذْرُهُ «أ م س»، وَوَزْنُهُ «فَعْلٌ» قَبْلَ اعْتِبَارِ حَرَكَةِ الْبِنَاءِ.",
+        "يُبْنَى عَلَى الْكَسْرِ فِي لُغَةِ أَهْلِ الْحِجَازِ إِذَا أُرِيدَ بِهِ الْيَوْمُ السَّابِقُ بِعَيْنِهِ، وَلَمْ يَدْخُلْهُ «أَلْ» وَلَمْ يُضَفْ. وَلِبَنِي تَمِيمٍ تَفْصِيلٌ فِي إِعْرَابِهِ عِنْدَمَا لَا يَقَعُ ظَرْفًا.",
+        "يُعْرَبُ إِذَا نُكِّرَ أَوْ أُضِيفَ أَوْ دَخَلَتْ عَلَيْهِ «أَلْ». وَمِنْ جُمُوعِهِ الْمَعْجَمِيَّةِ «أُمُوسٌ» وَ«آمُسٌ» وَ«آمَاسٌ»."
       ],
       "collocations": [
-        "أَمْسِ مَسَاءً"
+        "أَمْسِ مَسَاءً",
+        "أَوَّلَ أَمْسِ",
+        "أَيَّامُ الْأَمْسِ"
       ],
       "examples_ar": [
-        "كَانَ الْجَوُّ بَارِدًا أَمْسِ."
+        "الْيَوْمُ الْجُمُعَةُ، وَغَدًا السَّبْتُ، وَأَمْسِ كَانَ الْخَمِيسُ.",
+        "كَأَنَّكَ لَمْ تَكُنْ صَدِيقِي بِالْأَمْسِ.",
+        "﴿فَجَعَلْنَاهَا حَصِيدًا كَأَنْ لَمْ تَغْنَ بِالْأَمْسِ﴾",
+        "كَانَ الْجَوُّ بَارِدًا أَمْسِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "الْيَوْمُ السَّابِقُ مُبَاشَرَةً: فِي الْمَعْنَى الْأَوَّلِ. وَالْمَاضِي: فِي الِاسْتِعْمَالِ الْأَعَمِّ."
+      ],
+      "antonyms": [
+        "«غَدٌ» مُقَابِلٌ زَمَنِيٌّ لِـ«أَمْسِ» بِالنِّسْبَةِ إِلَى الْيَوْمِ، وَ«الْمُسْتَقْبَلُ» يُقَابِلُ «الْمَاضِيَ» فِي الْمَعْنَى الْأَعَمِّ."
+      ],
+      "usage_note_ar": "فِي «وَصَلْتُ أَمْسِ» تَكُونُ «أَمْسِ» فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ. وَفِي «كَانَ الْأَمْسُ هَادِئًا» تُرْفَعُ لِأَنَّهَا اسْمُ «كَانَ». وَ«أَوَّلُ أَمْسِ» هُوَ الْيَوْمُ الَّذِي قَبْلَ أَمْسِ مُبَاشَرَةً.",
+      "additional_meanings_ar": [
+        "الْمَاضِي مُطْلَقًا، لَا الْيَوْمُ السَّابِقُ وَحْدَهُ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -14311,7 +14324,37 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمس",
+        "https://ablibrary.net/book_content/b/11419/273?lang=ar",
+        "https://ablibrary.net/book_content/b/11463/133?lang=ar",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura10-aya24.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "printed_headword": "أَمْسِ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 34,
+        "printed_page": 30,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u10_024",

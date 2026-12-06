@@ -1024,24 +1024,69 @@
     {
       "id": "ind_noun_health_20261025_047",
       "arabic": "إِمْسَاكٌ",
-      "meaning_ar": "صُعُوبَةٌ فِي إِخْرَاجِ الْبُرَازِ أَوْ قِلَّةُ عَدَدِ مَرَّاتِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صُعُوبَةٌ فِي إِخْرَاجِ الْبُرَازِ أَوْ قِلَّةُ عَدَدِ مَرَّاتِهِ.",
+      "additional_meanings_ar": [
+        "الْقَبْضُ عَلَى شَيْءٍ وَحَبْسُهُ عَنِ الْحَرَكَةِ أَوِ الْإِفْلَاتِ.",
+        "الْكَفُّ عَنْ فِعْلِ شَيْءٍ أَوْ تَرْكُهُ، كَالْكَفِّ عَنِ الطَّعَامِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ»، مِنْ «أَمْسَكَ يُمْسِكُ»، وَجَذْرُهُ «م س ك».",
+        "يَتَّصِلُ بِالْبَاءِ لِلشَّيْءِ الْمَقْبُوضِ عَلَيْهِ، وَبِـ«عَنْ» لِمَا يُتْرَكُ: «إِمْسَاكٌ بِالْحَبْلِ» وَ«إِمْسَاكٌ عَنِ الطَّعَامِ»."
       ],
       "collocations": [
-        "إِمْسَاكٌ مُزْمِنٌ"
+        "إِمْسَاكٌ مُزْمِنٌ",
+        "الْإِمْسَاكُ بِالْحَبْلِ",
+        "الْإِمْسَاكُ عَنِ الطَّعَامِ"
       ],
       "examples_ar": [
-        "شَرَحَ الْمَرِيضُ مَشْكِلَةَ الْإِمْسَاكِ."
+        "شَرَحَ الْمَرِيضُ مَشْكِلَةَ الْإِمْسَاكِ.",
+        "سَاعَدَهُ الْإِمْسَاكُ بِالْحَبْلِ عَلَى الثَّبَاتِ.",
+        "اعْتَادَ الصَّائِمُ الْإِمْسَاكَ عَنِ الطَّعَامِ وَالشَّرَابِ."
       ],
-      "usage_note_ar": "لَهُ مَعْنًى آخَرُ هُوَ الِاحْتِفَاظُ بِالشَّيْءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "كَثْرَةُ اسْتِعْمَالِ «الْإِمْسَاكِ» فِي الطِّبِّ لَا تَمْنَعُ مَعْنَاهُ الْأَصْلِيَّ. وَيُعْرَفُ الْمَقْصُودُ بِالسِّيَاقِ: «إِمْسَاكٌ مُزْمِنٌ» غَيْرُ «إِمْسَاكٍ بِالْحَبْلِ». وَالْإِسْهَالُ مُقَابِلَةٌ سَرِيرِيَّةٌ، لَا ضِدٌّ دَقِيقٌ لِكُلِّ حَالَةٍ.",
+      "synonyms": [
+        "صُعُوبَةُ التَّبَرُّزِ: تَقْرِيبٌ لِأَحَدِ مَظَاهِرِ الْمَعْنَى الطِّبِّيِّ.",
+        "قَبْضٌ عَلَى الشَّيْءِ: فِي مَعْنَى الْأَخْذِ بِهِ. وَكَفٌّ أَوِ امْتِنَاعٌ: فِي مَعْنَى التَّرْكِ."
+      ],
+      "antonyms": [
+        "إِطْلَاقٌ: فِي مُقَابَلَةِ حَبْسِ الشَّيْءِ. وَإِفْطَارٌ: فِي سِيَاقِ تَرْكِ الْإِمْسَاكِ عَنِ الطَّعَامِ فِي الصِّيَامِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أطلق",
+        "https://www.moh.gov.sa/healthawareness/educationalcontent/diseases/gastroenterology/pages/constipation-in-adults.aspx"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "printed_headword": "إِمْسَاكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَمْسَكَ",
+        "editorial_meanings_not_attributed_to_scan": [
+          "medical_constipation"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 34,
+        "printed_page": 30,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_048",

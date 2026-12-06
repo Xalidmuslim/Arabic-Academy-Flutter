@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 NAME='assets/data/entries_bayna_print30_20261206.json'
-WORDS=['إِمْتَاعٌ','أَمْتَعَ','أَمْثَالٌ','أَمْثِلَةٌ','أَمَدَّ','إِمْدَادٌ','أَمَرَ']
+WORDS=['إِمْتَاعٌ','أَمْتَعَ','أَمْثَالٌ','أَمْثِلَةٌ','أَمَدَّ','إِمْدَادٌ','أَمَرَ','أُمَرَاءُ','أَمْرَاضٌ']
 
 class PrintThirtyNewWork(unittest.TestCase):
     def test_exact_new_records_loaded_once(self):
@@ -14,7 +14,7 @@ class PrintThirtyNewWork(unittest.TestCase):
         self.assertEqual(manifest.count(NAME),1)
         rows=json.loads((ROOT/NAME).read_text())['entries']
         self.assertEqual([x['arabic'] for x in rows],WORDS)
-        self.assertEqual(len({x['id'] for x in rows}),7)
+        self.assertEqual(len({x['id'] for x in rows}),9)
         counts={w:0 for w in WORDS}
         for path in manifest:
             for e in json.loads((ROOT/path).read_text())['entries']:
@@ -43,3 +43,26 @@ class PrintThirtyNewWork(unittest.TestCase):
         self.assertIn('أَوَامِرُ', ' '.join(noun[0]['grammar']))
         self.assertIn('أُمُورٌ', ' '.join(noun[0]['grammar']))
         self.assertIn('مُرْ', ' '.join(verb[0]['grammar']))
+
+    def test_existing_right_column_ids_keep_their_roles(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,id,scope in [
+            ('أَمْسِ','l1u10_023','standalone_headword_gloss_and_attributed_examples'),
+            ('إِمْسَاكٌ','ind_noun_health_20261025_047','standalone_headword_and_cross_reference'),
+            ('أَمْسَكَ','editorial_verbs_home_20261025_080','standalone_headword_gloss_and_attributed_examples'),
+        ]:
+            with self.subTest(word=word):
+                matches=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in matches],[id])
+                e=matches[0]
+                self.assertEqual(e['source_provenance']['evidence_scope'],scope)
+                self.assertEqual((e['source_provenance']['printed_page'], e['source_provenance']['pdf_page']),(30,34))
+                self.assertEqual(len(e['example_evidence']),len(e['examples_ar']))
+                for s in [e['arabic'],e['meaning_ar'],e['usage_note_ar'],*e['grammar'],*e['examples_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')
+                if word=='إِمْسَاكٌ':
+                    self.assertIn('الْبُرَازِ',e['meaning_ar'])
+                    self.assertEqual(e['source_provenance']['cross_reference'],'أَمْسَكَ')
+                    self.assertTrue(all(x=='editorial_example_i3rab_reviewed' for x in e['example_evidence']))

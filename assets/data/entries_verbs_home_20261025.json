@@ -1817,24 +1817,69 @@
     {
       "id": "editorial_verbs_home_20261025_080",
       "arabic": "أَمْسَكَ",
-      "meaning_ar": "قَبَضَ عَلَى شَيْءٍ بِيَدِهِ وَحَفِظَهُ مِنَ السُّقُوطِ أَوِ الْحَرَكَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَبَضَ عَلَى شَيْءٍ أَوْ تَعَلَّقَ بِهِ.",
+      "additional_meanings_ar": [
+        "أَمْسَكَ عَنْ شَيْءٍ: كَفَّ عَنْهُ وَامْتَنَعَ مِنْ فِعْلِهِ.",
+        "أَمْسَكَ الشَّيْءَ: حَبَسَهُ أَوْ مَنَعَهُ مِنَ الْحُدُوثِ، مِثْلَ إِمْسَاكِ الْغَيْثِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُمْسِكُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «م س ك».",
+        "الْمُضَارِعُ «يُمْسِكُ»، وَالْمَصْدَرُ «إِمْسَاكٌ»، وَالْأَمْرُ «أَمْسِكْ»، وَاسْمُ الْفَاعِلِ «مُمْسِكٌ»، وَاسْمُ الْمَفْعُولِ «مُمْسَكٌ».",
+        "يَتَعَدَّى بِنَفْسِهِ وَبِالْبَاءِ فِي مَعْنَى الْقَبْضِ، وَبِـ«عَنْ» فِي مَعْنَى الْكَفِّ."
       ],
       "collocations": [
-        "أَمْسَكَ الْحَبْلَ"
+        "أَمْسَكَ الْحَبْلَ",
+        "أَمْسَكَ بِالْخَشَبَةِ",
+        "أَمْسَكَ عَنِ الطَّعَامِ"
       ],
       "examples_ar": [
-        "أَمْسَكَ الْوَلَدُ كِتَابَهُ بِيَدٍ وَاحِدَةٍ."
+        "أَمْسَكَ الْغَرِيقُ بِالْخَشَبَةِ.",
+        "أَمْسَكَ الصَّائِمُ عَنِ الطَّعَامِ وَالشَّرَابِ.",
+        "أَمْسَكَ الْوَلَدُ كِتَابَهُ بِيَدٍ وَاحِدَةٍ.",
+        "أَمْسَكَ اللَّهُ الْغَيْثَ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلِامْتِنَاعِ عَنِ الْإِنْفَاقِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "تَغْيِيرُ حَرْفِ الْجَرِّ يُغَيِّرُ الْمَعْنَى: «أَمْسَكَ بِالْحَبْلِ» تَعَلَّقَ بِهِ، وَ«أَمْسَكَ عَنِ الْكَلَامِ» كَفَّ عَنْهُ. وَالْبَاءُ فِي «أَمْسَكَ كِتَابَهُ بِيَدِهِ» لِلْآلَةِ هُنَا؛ فَالْكِتَابُ هُوَ الْمَفْعُولُ بِهِ.",
+      "synonyms": [
+        "قَبَضَ عَلَى وَتَمَسَّكَ بِـ: فِي مَعْنَى الْأَخْذِ وَالتَّعَلُّقِ.",
+        "كَفَّ عَنْ وَامْتَنَعَ عَنْ: فِي مَعْنَى التَّرْكِ.",
+        "حَبَسَ وَمَنَعَ: فِي مَعْنَى الْحَبْسِ وَالْمَنْعِ."
+      ],
+      "antonyms": [
+        "أَطْلَقَ: فِي مُقَابَلَةِ الْحَبْسِ أَوِ الْقَبْضِ عَلَى شَيْءٍ يُطْلَقُ.",
+        "بَاشَرَ الْفِعْلَ: مُقَابَلَةٌ سِيَاقِيَّةٌ لِلْكَفِّ عَنْهُ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أطلق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "printed_headword": "أَمْسَكَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 34,
+        "printed_page": 30,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_081",

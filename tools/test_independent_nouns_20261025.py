@@ -41,7 +41,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
             for field in ("grammar","collocations","examples_ar"):
                 self.assertTrue(entry[field],lemma)
             self.assertEqual(entry["book_references"],[],lemma)
-            self.assertEqual(entry["sources"],[],lemma)
+            if entry["id"] == "ind_noun_health_20261025_047":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك", entry["sources"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 30)
+            else:
+                self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
                 self.assertIsInstance(entry[field],list,lemma)
             arabic=[lemma,entry["meaning_ar"],entry["usage_note_ar"]]
