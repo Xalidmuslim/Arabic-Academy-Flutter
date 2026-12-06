@@ -92,3 +92,20 @@ class Print33Test(unittest.TestCase):
         anis=next(e for e in rows if e['id']=='bayna_print33_20261206_006')
         self.assertIn('unresolved_printed_masdar',anis['visual_verification'])
         self.assertIn('أَنِسَ يَأْنَسُ أُنْسًا',anis['usage_note_ar'])
+
+    def test_end_of_page_and_continued_examples(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print33_20261206.json').read_text())['entries']
+        for i,word,n in [(18,'أَنْضَجَ',1),(19,'أَنْطَقَ',2),(20,'أَنْظَارٌ',0),(21,'أَنْعَمَ',3)]:
+            with self.subTest(word=word):
+                match=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in match],[f'bayna_print33_20261206_{i:03}'])
+                a=match[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(33,37))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                self.assertEqual(len(a['example_evidence']),len(a['examples_ar']))
+                self.assertTrue(all(ud.normalize('NFC',x)==x for x in a['examples_ar']))
+                if i==19:self.assertTrue(a['examples_ar'][1].endswith('أَنْطَقَ كُلَّ شَيْءٍ﴾'))
+                if i==21:
+                    self.assertEqual(a['source_provenance']['printed_continuation'],{'printed_page':34,'pdf_page':38})
+                    self.assertTrue(a['examples_ar'][1].endswith('أَنْعَمْتَ عَلَيْهِمْ﴾'))
+                    self.assertTrue(a['examples_ar'][2].endswith('وَنَأَى بِجَانِبِهِ﴾'))
