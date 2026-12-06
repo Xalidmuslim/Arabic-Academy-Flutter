@@ -64,3 +64,16 @@ class Print36Test(unittest.TestCase):
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertIn('﴿فَأَوْرَدَهُمُ النَّارَ﴾',rows[9]['examples_ar'])
         self.assertEqual(rows[12]['visual_verification']['status'],'printed_secondary_masdar_unconfirmed')
+
+    def test_right_end_and_left_start(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print36_20261206.json').read_text())['entries']
+        expected=[('أُورُوبَّا',0,None),('أَوْزَانٌ',0,'وَزْنٌ'),('أَوْسَاخٌ',0,'وَسَخٌ'),('أَوْسَاطٌ',0,'وَسَطٌ'),('أَوْسَعُ',2,None)]
+        for i,(word,n,xref) in enumerate(expected,14):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print36_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('رَحْمَةُ اللَّهِ أَوْسَعُ مِنْ كُلِّ شَيْءٍ.',rows[17]['examples_ar'])
