@@ -114,6 +114,11 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_synonyms"] -= 3
         expected["zero_antonyms"] -= 1
         expected["additional_meaning_records"] += 1
+        # Three further original page-22 IDs; relocated ID 435 is separate.
+        expected["one_example_sentence"] -= 3
+        expected["zero_synonyms"] -= 3
+        expected["zero_antonyms"] -= 2
+        expected["additional_meaning_records"] += 2
         self.assertEqual(measured, expected)
 
 
