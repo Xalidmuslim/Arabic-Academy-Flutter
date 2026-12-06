@@ -69,7 +69,8 @@ class FirstPassArabicEditorialTest(unittest.TestCase):
     def test_amanah_third_source_sense_is_retained(self):
         article = next(e for e in self.batch if e["arabic"] == "أَمَانَةٌ")
         meanings = " ".join(f["ar"] for f in article["definition"])
-        self.assertIn("مَسْؤُولِيَّةٌ", meanings)
+        from unicodedata import normalize
+        self.assertIn(normalize("NFC", "مَسْؤُولِيَّةٌ"), normalize("NFC", meanings))
 
     def test_original_eating_entry_includes_backbiting_sense(self):
         article = next(e for e in self.batch if e["arabic"] == "أَكَلَ")
@@ -118,7 +119,7 @@ class FirstPassArabicEditorialTest(unittest.TestCase):
                     for fact in e.get(key, []):
                         if "provenance" in fact:
                             self.assertEqual(key, "examples")
-                            self.assertIn(e["arabic"], {"أَكْثَرَ","أَكَّدَ","أُكْذُوبَةٌ","أَكْرَمَ","أَكَلَ","أَكْمَلَ","آلَةٌ","أَلْغَى","أَلْفٌ","أُلْفَةٌ","أَلْقَى","أَلْهَمَ","أَلِيمٌ","أَمَاتَ","إِمَارَةٌ","أَمَاطَ","أَمَامَ"})
+                            self.assertIn(e["arabic"], {"أَكْثَرَ","أَكَّدَ","أُكْذُوبَةٌ","أَكْرَمَ","أَكَلَ","أَكْمَلَ","آلَةٌ","أَلْغَى","أَلْفٌ","أُلْفَةٌ","أَلْقَى","أَلْهَمَ","أَلِيمٌ","أَمَاتَ","إِمَارَةٌ","أَمَاطَ","أَمَامَ","إِمَامٌ","أَمَانَةٌ","أُمَّةٌ"})
                             self.assertEqual(fact["provenance"], "printed_source_example")
                             self.assertEqual(set(fact), {"ar", "provenance"})
                         else:
