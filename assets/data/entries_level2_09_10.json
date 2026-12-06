@@ -445,20 +445,30 @@
     {
       "id": "l2u09_011",
       "arabic": "اتِّصَالٌ",
-      "meaning_ar": "وُجُودُ صِلَةٍ أَوْ تَبَادُلِ الْكَلَامِ وَالْمَعْلُومَاتِ.",
+      "meaning_ar": "تَوَاصُلُ شَخْصٍ مَعَ غَيْرِهِ بِحَدِيثٍ أَوْ بِوَسِيلَةِ اتِّصَالٍ كَالْهَاتِفِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اتِّصَالَاتٌ"
+        "مَصْدَرُ «اتَّصَلَ يَتَّصِلُ» عَلَى «افْتِعَالٍ» مِنْ «و ص ل»، وَفِيهِ إِبْدَالُ الْوَاوِ تَاءً ثُمَّ الْإِدْغَامُ. وَمِنْ جُمُوعِهِ «اتِّصَالَاتٌ». وَيَرِدُ مَعَ «بِـ» أَوْ «بَيْنَ»."
       ],
       "collocations": [
-        "وَسَائِلُ الِاتِّصَالِ"
+        "وَسَائِلُ الِاتِّصَالِ",
+        "اتِّصَالٌ هَاتِفِيٌّ"
       ],
       "examples_ar": [
-        "تَطَوَّرَتْ وَسَائِلُ الِاتِّصَالِ."
+        "تَطَوَّرَتْ وَسَائِلُ الِاتِّصَالِ.",
+        "جَرَى اتِّصَالٌ بَيْنَ الْفَرِيقَيْنِ لِتَنْسِيقِ الْعَمَلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَوَاصُلٌ وَمُكَالَمَةٌ: وَالثَّانِي فِي الِاتِّصَالِ الصَّوْتِيِّ.",
+        "ارْتِبَاطٌ وَصِلَةٌ: فِي مَعْنَى عَدَمِ الِانْفِصَالِ."
+      ],
+      "antonyms": [
+        "انْقِطَاعٌ: فِي التَّوَاصُلِ.",
+        "انْفِصَالٌ: فِي الِارْتِبَاطِ."
+      ],
+      "usage_note_ar": "«وَسَائِلُ» فَاعِلٌ وَ«الِاتِّصَالِ» مُضَافٌ إِلَيْهِ. وَ«اتِّصَالٌ» فِي الثَّانِي فَاعِلٌ مَرْفُوعٌ، وَ«الْفَرِيقَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَالْمُكَالَمَةُ أَخَصُّ مِنْ مُطْلَقِ الِاتِّصَالِ.",
+      "additional_meanings_ar": [
+        "ارْتِبَاطُ شَيْءٍ بِشَيْءٍ أَوْ اسْتِمْرَارُ الصِّلَةِ بَيْنَهُمَا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -482,7 +492,33 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "printed_headword": "اتِّصَال",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اتَّصَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 44,
+        "printed_page": 40,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u09_012",

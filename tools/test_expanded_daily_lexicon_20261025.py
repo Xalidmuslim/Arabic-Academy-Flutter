@@ -51,12 +51,15 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["source_provenance"]["evidence_scope"], "printed_nested_nominal_subentry")
                 self.assertEqual(entry["source_provenance"]["parent_printed_headword"], "أَوْصَلَ")
                 self.assertTrue(entry["sources"])
+            elif entry["id"] == "editorial_daily_travel_20261025_031":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 39)
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه", "https://www.arabdict.com/ar/عربي-عربي/اتجاه"])
+            elif entry["id"] == "editorial_daily_society_20261025_064":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 40)
+                self.assertEqual(entry["source_provenance"]["cross_reference"], "اتَّفَقَ")
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق"])
             else:
-                if entry["id"] == "editorial_daily_travel_20261025_031":
-                    self.assertEqual(entry["source_provenance"]["printed_page"], 39)
-                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه", "https://www.arabdict.com/ar/عربي-عربي/اتجاه"])
-                else:
-                    self.assertEqual(entry["sources"], [], lemma)
+                self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
         self.assertTrue(set(words).issubset(indexed))
 
