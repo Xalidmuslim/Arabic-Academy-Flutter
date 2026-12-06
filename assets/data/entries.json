@@ -14359,20 +14359,31 @@
     {
       "id": "l1u10_024",
       "arabic": "أَمْطَرَ",
-      "meaning_ar": "نَزَلَ الْمَطَرُ مِنَ السَّمَاءِ.",
+      "meaning_ar": "هَطَلَ مَطَرُ السَّمَاءِ، أَوْ أَنْزَلَتِ السُّحُبُ مَطَرًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُمْطِرُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «م ط ر».",
+        "الْمُضَارِعُ «يُمْطِرُ»، وَالْمَصْدَرُ «إِمْطَارٌ»، وَفِي الْمَطْبُوعِ أَيْضًا «مَطَرٌ». وَفِعْلُ الْأَمْرِ «أَمْطِرْ»، وَاسْمُ الْفَاعِلِ «مُمْطِرٌ».",
+        "يَرِدُ لَازِمًا فِي «أَمْطَرَتِ السَّمَاءُ»، وَمُتَعَدِّيًا فِي «أَمْطَرَتِ السَّمَاءُ الْقَوْمَ» وَ«أَمْطَرَ عَلَيْهِمْ حِجَارَةً»."
       ],
       "collocations": [
-        "أَمْطَرَتِ السَّمَاءُ"
+        "أَمْطَرَتِ السَّمَاءُ",
+        "أَمْطَرَ عَلَيْهِمْ مَطَرًا"
       ],
       "examples_ar": [
-        "أَمْطَرَتِ السَّمَاءُ فِي الصَّبَاحِ."
+        "﴿وَأَمْطَرْنَا عَلَيْهِمْ مَطَرًا فَسَاءَ مَطَرُ الْمُنْذَرِينَ﴾",
+        "أَمْطَرَتِ السَّمَاءُ فِي الصَّبَاحِ.",
+        "أَمْطَرَتِ السَّمَاءُ طَوَالَ اللَّيْلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "مَطَرَتِ السَّمَاءُ: فِي مَعْنَى هُطُولِ مَطَرِهَا. وَ«أَصَابَهُمْ بِالْمَطَرِ» فِي الِاسْتِعْمَالِ الْمُتَعَدِّي."
+      ],
+      "antonyms": [
+        "«انْقَطَعَ الْمَطَرُ» مُقَابِلٌ سِيَاقِيٌّ لِاسْتِمْرَارِ هُطُولِهِ، وَلَيْسَ ضِدًّا دَقِيقًا لِلْفِعْلِ فِي جَمِيعِ اسْتِعْمَالَاتِهِ."
+      ],
+      "usage_note_ar": "يَصِحُّ «أَمْطَرَتِ السَّمَاءُ» فِي وَصْفِ الطَّقْسِ. وَفِي «أَمْطَرَتِ السُّحُبُ الْقَوْمَ» يَكُونُ «الْقَوْمُ» مَفْعُولًا بِهِ، وَفِي «أَمْطَرَ عَلَيْهِمْ حِجَارَةً» تُفِيدُ «عَلَى» الْجِهَةَ الَّتِي وَقَعَ عَلَيْهَا الْإِمْطَارُ.",
+      "additional_meanings_ar": [
+        "أَصَابَ قَوْمًا بِالْمَطَرِ، أَوْ أَنْزَلَ عَلَيْهِمْ مَا يَنْهَمِرُ كَالْمَطَرِ، كَالْحِجَارَةِ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -14394,7 +14405,34 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مطر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya58.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "printed_headword": "أَمْطَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 34,
+        "printed_page": 30,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u10_025",

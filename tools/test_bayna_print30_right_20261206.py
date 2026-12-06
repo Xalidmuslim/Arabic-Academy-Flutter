@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 NAME='assets/data/entries_bayna_print30_20261206.json'
-WORDS=['إِمْتَاعٌ','أَمْتَعَ','أَمْثَالٌ','أَمْثِلَةٌ','أَمَدَّ','إِمْدَادٌ','أَمَرَ','أُمَرَاءُ','أَمْرَاضٌ','أَمْسَى','إِمْضَاءٌ','أَمْضَى']
+WORDS=['إِمْتَاعٌ','أَمْتَعَ','أَمْثَالٌ','أَمْثِلَةٌ','أَمَدَّ','إِمْدَادٌ','أَمَرَ','أُمَرَاءُ','أَمْرَاضٌ','أَمْسَى','إِمْضَاءٌ','أَمْضَى','أَمْطَارٌ','أَمْعَنَ']
 
 class PrintThirtyNewWork(unittest.TestCase):
     def test_exact_new_records_loaded_once(self):
@@ -14,7 +14,7 @@ class PrintThirtyNewWork(unittest.TestCase):
         self.assertEqual(manifest.count(NAME),1)
         rows=json.loads((ROOT/NAME).read_text())['entries']
         self.assertEqual([x['arabic'] for x in rows],WORDS)
-        self.assertEqual(len({x['id'] for x in rows}),12)
+        self.assertEqual(len({x['id'] for x in rows}),14)
         counts={w:0 for w in WORDS}
         for path in manifest:
             for e in json.loads((ROOT/path).read_text())['entries']:
@@ -25,7 +25,7 @@ class PrintThirtyNewWork(unittest.TestCase):
             self.assertEqual((p['printed_page'],p['pdf_page']),(30,34))
             self.assertEqual(len(e['examples_ar']),len(set(e['examples_ar'])))
             self.assertEqual(len(e['examples_ar']),len(e['example_evidence']))
-            self.assertEqual(sum(r=='printed_source_example' for r in e['example_evidence']),2 if i in (1,4,6,9,11) else 0)
+            self.assertEqual(sum(r=='printed_source_example' for r in e['example_evidence']),1 if i == 13 else 2 if i in (1,4,6,9,11) else 0)
             for s in [e['arabic'],e['meaning_ar'],e['usage_note_ar'],*e['grammar'],*e['examples_ar']]:
                 self.assertEqual(s,ud.normalize('NFC',s))
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
@@ -66,3 +66,16 @@ class PrintThirtyNewWork(unittest.TestCase):
                     self.assertIn('الْبُرَازِ',e['meaning_ar'])
                     self.assertEqual(e['source_provenance']['cross_reference'],'أَمْسَكَ')
                     self.assertTrue(all(x=='editorial_example_i3rab_reviewed' for x in e['example_evidence']))
+
+    def test_rain_preserves_both_legacy_ids_and_intestines_stays_unique(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        verbs=[e for e in rows if e['arabic']=='أَمْطَرَ']
+        self.assertEqual([e['id'] for e in verbs],['l1u10_024','editorial_verbs_nature_20261025_047'])
+        self.assertEqual(verbs[0]['source_provenance']['printed_page'],30)
+        self.assertEqual(verbs[0]['meaning_ar'],verbs[1]['meaning_ar'])
+        self.assertIn('أَمْطَرَتِ السَّمَاءُ طَوَالَ اللَّيْلِ.',verbs[0]['examples_ar'])
+        nouns=[e for e in rows if e['arabic']=='أَمْعَاءُ']
+        self.assertEqual([e['id'] for e in nouns],['ind_noun_health_20261025_075'])
+        self.assertEqual(nouns[0]['source_provenance']['printed_page'],30)
+        self.assertIn('مِعًى',' '.join(nouns[0]['grammar']))

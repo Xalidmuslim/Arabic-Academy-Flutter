@@ -1692,24 +1692,60 @@
     {
       "id": "ind_noun_health_20261025_075",
       "arabic": "أَمْعَاءُ",
-      "meaning_ar": "أَعْضَاءٌ أُنْبُوبِيَّةٌ فِي الْبَطْنِ تَتِمُّ فِيهَا مَرَاحِلُ الْهَضْمِ وَالِامْتِصَاصِ.",
+      "meaning_ar": "جُزْءٌ أُنْبُوبِيٌّ مِنَ الْقَنَاةِ الْهَضْمِيَّةِ يَلِي الْمَعِدَةَ، وَيُسْهِمُ فِي الْهَضْمِ وَالِامْتِصَاصِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ»، وَمُفْرَدُهُ «مِعًى»، وَجَذْرُهُ «م ع ي».",
+        "وَرَدَ «مَعًى» بِفَتْحِ الْمِيمِ أَيْضًا، وَيُذَكَّرُ الْمُفْرَدُ وَقَدْ يُؤَنَّثُ.",
+        "هَمْزَةُ «أَمْعَاءٍ» مُنْقَلِبَةٌ عَنْ يَاءٍ مِنَ الْجَذْرِ؛ فَالْجَمْعُ مَصْرُوفٌ، نَحْوَ «سَبْعَةِ أَمْعَاءٍ»."
       ],
       "collocations": [
-        "حَرَكَةُ الْأَمْعَاءِ"
+        "حَرَكَةُ الْأَمْعَاءِ",
+        "الْأَمْعَاءُ الدَّقِيقَةُ",
+        "الْأَمْعَاءُ الْغَلِيظَةُ"
       ],
       "examples_ar": [
-        "دَرَسَ الطَّالِبُ وَظِيفَةَ الْأَمْعَاءِ."
+        "هُنَاكَ أَمْرَاضٌ تُصِيبُ الْأَمْعَاءَ الدَّقِيقَةَ وَالْأَمْعَاءَ الْغَلِيظَةَ فِي الْإِنْسَانِ.",
+        "«الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ، وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ».",
+        "دَرَسَ الطَّالِبُ وَظِيفَةَ الْأَمْعَاءِ."
       ],
-      "usage_note_ar": "تُذْكَرُ غَالِبًا بِصِيغَةِ الْجَمْعِ.",
-      "synonyms": [],
+      "usage_note_ar": "الْأَمْعَاءُ تَلِي الْمَعِدَةَ وَلَيْسَتْ هِيَ الْمَعِدَةَ. وَصِفَتُهَا فِي «الْأَمْعَاءُ الدَّقِيقَةُ» مُفْرَدَةٌ مُؤَنَّثَةٌ، وَ«أَمْعَاءٍ» فِي «فِي سَبْعَةِ أَمْعَاءٍ» مُضَافٌ إِلَيْهِ مَجْرُورٌ.",
+      "synonyms": [
+        "الْمَصَارِينُ: فِي الْمَعْنَى التَّشْرِيحِيِّ. وَالْمَفْرَدُ «مِعًى» يُسَمَّى «مُصْرَانًا»."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معى-الغضى",
+        "https://lisan.digital/ar/kok/معي/sozluk/lisan",
+        "https://dorar.net/h/qC9PKatA/osoul"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 30,
+        "pdf_page": 34,
+        "printed_headword": "أَمْعَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 34,
+        "printed_page": 30,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_076",
