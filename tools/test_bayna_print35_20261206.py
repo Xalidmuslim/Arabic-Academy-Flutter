@@ -98,3 +98,14 @@ class Print35Test(unittest.TestCase):
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertEqual(rows[16]['visual_verification']['status'],'printed_number_direction_discrepancy')
         self.assertIn('جَمْعُهُ «آوِنَةٌ»',' '.join(rows[16]['grammar']))
+
+    def test_four_left_plural_crossrefs(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print35_20261206.json').read_text())['entries']
+        expected=[('أَوْتَادٌ','وَتِدٌ'),('أَوْتَارٌ','وَتَرٌ'),('أَوْثَانٌ','وَثَنٌ'),('أَوْجَاعٌ','وَجَعٌ')]
+        for i,(word,xref) in enumerate(expected,21):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print35_20261206_{i:03}',word))
+            self.assertNotIn('printed_source_example',a['example_evidence'])
+            self.assertEqual(a['source_provenance']['cross_reference'],xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
