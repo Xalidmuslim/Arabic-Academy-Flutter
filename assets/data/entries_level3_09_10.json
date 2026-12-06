@@ -1162,19 +1162,26 @@
     {
       "id": "l3u09_027",
       "arabic": "أَنْصَفَ",
-      "meaning_ar": "أَعْطَى شَخْصًا حَقَّهُ دُونَ ظُلْمٍ.",
+      "meaning_ar": "عَدَلَ فِي حُكْمِهِ أَوْ مُعَامَلَتِهِ، وَأَعْطَى صَاحِبَ الْحَقِّ حَقَّهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُنْصِفُ"
+        "فِعْلٌ مَاضٍ عَلَى «أَفْعَلَ»، جَذْرُهُ «ن ص ف». الْمُضَارِعُ «يُنْصِفُ»، وَالْمَصْدَرُ «إِنْصَافٌ»، وَالْأَمْرُ «أَنْصِفْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُنْصِفٌ / مُنْصَفٌ» فِي الْمُتَعَدِّي.",
+        "يَرِدُ لَازِمًا مَعَ «فِي» لِبَيَانِ الْمَجَالِ، وَمُتَعَدِّيًا إِلَى صَاحِبِ الْحَقِّ."
       ],
       "collocations": [
+        "أَنْصَفَ فِي حُكْمِهِ",
         "أَنْصَفَ الْمَظْلُومَ"
       ],
       "examples_ar": [
-        "أَنْصَفَ الْقَاضِي الْمَظْلُومَ."
+        "أَنْصَفَ الْقَاضِي فِي حُكْمِهِ.",
+        "أَنْصَفَ الْحَكَمُ الْفَرِيقَيْنِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "عَدَلَ: فِي الْحُكْمِ. وَ«أَعْطَاهُ حَقَّهُ» فِي الْمُعَامَلَةِ."
+      ],
+      "antonyms": [
+        "ظَلَمَ: فِي الْحُكْمِ أَوْ سَلْبِ الْحَقِّ."
+      ],
+      "usage_note_ar": "«أَنْصَفَ» هُنَا مِنَ الْإِنْصَافِ وَالْعَدْلِ، وَلَا يُرَادُ بِهِ جَعْلُ الشَّيْءِ نِصْفَيْنِ. وَفِي «أَنْصَفَ الْقَاضِي» الْفَاعِلُ اسْمٌ مَنْقُوصٌ ضَمَّتُهُ مُقَدَّرَةٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1199,7 +1206,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 33,
+        "pdf_page": 37,
+        "printed_headword": "أَنْصَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 37,
+        "printed_page": 33,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u09_028",

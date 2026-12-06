@@ -75,3 +75,20 @@ class Print33Test(unittest.TestCase):
                 for s in [a['arabic'],a['meaning_ar'],*a['examples_ar'],*a['grammar'],a['usage_note_ar']]:
                     self.assertEqual(s,ud.normalize('NFC',s))
                     self.assertNotRegex(s,r'[\u0400-\u04ff]')
+
+    def test_middle_left_and_confirmed_variant_evidence(self):
+        files=json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in files for e in json.loads(Path(f).read_text())['entries']]
+        targets=[('أَنْشِطَةٌ','bayna_print33_20261206_015',0),('أَنْصَارٌ','bayna_print33_20261206_016',0),('أَنْصَتَ','bayna_print33_20261206_017',2),('أَنْصَفَ','l3u09_027',1)]
+        for word,key,n in targets:
+            with self.subTest(word=word):
+                match=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in match],[key])
+                a=match[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(33,37))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                self.assertTrue(all(ud.normalize('NFC',x)==x for x in a['examples_ar']))
+                if n==2:self.assertTrue(a['examples_ar'][1].endswith('لَعَلَّكُمْ تُرْحَمُونَ﴾'))
+        anis=next(e for e in rows if e['id']=='bayna_print33_20261206_006')
+        self.assertIn('unresolved_printed_masdar',anis['visual_verification'])
+        self.assertIn('أَنِسَ يَأْنَسُ أُنْسًا',anis['usage_note_ar'])
