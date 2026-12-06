@@ -44,6 +44,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
             if entry["id"] in {"ind_noun_health_20261025_047", "ind_noun_health_20261025_075"}:
                 self.assertTrue(any(url.startswith("https://www.arabicacademy.gov.eg/") for url in entry["sources"]))
                 self.assertEqual(entry["source_provenance"]["printed_page"], 30)
+            elif entry["id"] == "ind_noun_community_20261026_096":
+                self.assertTrue(entry["sources"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 42)
             else:
                 self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

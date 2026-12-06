@@ -38,3 +38,20 @@ class TestPage42(unittest.TestCase):
         e=next(x for x in json.loads((data/'entries_verbs_learning_20261025.json').read_text())['entries'] if x['id']=='editorial_verbs_learning_20261025_050')
         self.assertEqual(e['example_evidence'].count('printed_source_example'),2)
         self.assertEqual(e['source_provenance']['printed_page'],42)
+
+    def test_left_column_complete_and_no_loss_of_ids(self):
+        data=Path('assets/data')
+        rows=json.loads((data/'entries_bayna_print42_20261207.json').read_text())['entries']
+        self.assertEqual(len(rows),13)
+        self.assertEqual(len({x['id'] for x in rows}),13)
+        self.assertEqual([x['arabic'] for x in rows[9:]], [unicodedata.normalize('NFC',w) for w in ['اِخْتِفَاءٌ','اِخْتِلَاجَاتٌ','اِخْتِلَاطٌ','اِخْتَلَطَ']])
+        self.assertIn('treatment_example_not_adopted',rows[10]['visual_verification']['examples_status'])
+        for file,key,n in (
+            ('entries.json','l2u03_037',3),('entries_advanced_astronomy_20261025.json','editorial_astronomy_20261025_064',2),
+            ('entries_nouns_community_20261025.json','ind_noun_community_20261026_096',0),
+        ):
+            e=next(x for x in json.loads((data/file).read_text())['entries'] if x['id']==key)
+            self.assertEqual(e['source_provenance']['printed_page'],42)
+            self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
+            if key=='l2u03_037':
+                self.assertEqual(e['source_provenance']['continuation'],{'printed_page':43,'pdf_page':47})

@@ -2124,24 +2124,60 @@
     {
       "id": "ind_noun_community_20261026_096",
       "arabic": "اِخْتِلَافٌ",
-      "meaning_ar": "عَدَمُ تَطَابُقِ الْآرَاءِ أَوِ الصِّفَاتِ بَيْنَ أَشْخَاصٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَدَمُ تَطَابُقِ شَيْئَيْنِ أَوْ أَكْثَرَ فِي صِفَةٍ.",
+      "additional_meanings_ar": [
+        "عَدَمُ اتِّفَاقِ شَخْصَيْنِ أَوْ أَكْثَرَ فِي رَأْيٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اخْتِلَافَاتٌ"
+        "مَصْدَرُ «اخْتَلَفَ يَخْتَلِفُ»، عَلَى «افْتِعَالٍ» مِنْ «خ ل ف». وَالْجَمْعُ «اخْتِلَافَاتٌ» لِأَوْجُهِ الِاخْتِلَافِ. وَيُقَالُ «اخْتِلَافٌ بَيْنَ شَيْئَيْنِ» وَ«اخْتِلَافٌ فِي الْآرَاءِ»."
       ],
       "collocations": [
-        "اخْتِلَافٌ فِي الرَّأْيِ"
+        "اخْتِلَافُ الصِّفَاتِ",
+        "اخْتِلَافٌ فِي الرَّأْيِ"
       ],
       "examples_ar": [
-        "احْتَرَمَ الصَّدِيقَانِ اخْتِلَافَهُمَا."
+        "احْتَرَمَ الصَّدِيقَانِ اخْتِلَافَهُمَا.",
+        "لَاحَظْنَا اخْتِلَافًا بَيْنَ اللَّوْنَيْنِ."
       ],
-      "usage_note_ar": "لَا يَلْزَمُ مِنَ الِاخْتِلَافِ حُدُوثُ خِلَافٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الصَّدِيقَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«اخْتِلَافَهُمَا» مَفْعُولٌ بِهِ. وَ«اخْتِلَافًا» كَذَلِكَ فِي الثَّانِي، وَ«اللَّوْنَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَاخْتِلَافُ الْآرَاءِ لَا يَعْنِي بِالضَّرُورَةِ وُقُوعَ خُصُومَةٍ.",
+      "synonyms": [
+        "تَبَايُنٌ: فِي الصِّفَاتِ.",
+        "خِلَافٌ: فِي الرَّأْيِ."
+      ],
+      "antonyms": [
+        "تَطَابُقٌ: فِي الصِّفَاتِ.",
+        "اتِّفَاقٌ: فِي الرَّأْيِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "printed_headword": "اخْتِلَاف",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اخْتَلَفَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_097",

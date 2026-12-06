@@ -26996,21 +26996,39 @@
     {
       "id": "l2u03_037",
       "arabic": "اِخْتَلَفَ",
-      "meaning_ar": "لَمْ يَتَّفِقْ مَعَ غَيْرِهِ فِي الرَّأْيِ.",
+      "meaning_ar": "لَمْ يَتَّفِقْ مَعَ غَيْرِهِ فِي رَأْيٍ أَوْ أَمْرٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَخْتَلِفُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «خ ل ف»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَخْتَلِفُ»، وَالْمَصْدَرُ «اخْتِلَافٌ»، وَالْأَمْرُ «اِخْتَلِفْ»، وَاسْمُ الْفَاعِلِ «مُخْتَلِفٌ».",
+        "يُقَالُ «اخْتَلَفَ مَعَهُ فِي الرَّأْيِ»، وَ«اخْتَلَفَ هَذَا عَنْ ذَاكَ»."
       ],
       "collocations": [
-        "اِخْتَلَفَ فِي الرَّأْيِ"
+        "اخْتَلَفَ فِي الرَّأْيِ",
+        "اخْتَلَفَ عَنْ غَيْرِهِ"
       ],
       "examples_ar": [
-        "اِخْتَلَفَ الصَّدِيقَانِ ثُمَّ تَصَالَحَا."
+        "اخْتَلَفَ النَّاسُ فِي مَنْ يَخْلُفُ الرَّئِيسَ الَّذِي مَاتَ.",
+        "﴿فَاخْتَلَفَ الْأَحْزَابُ مِنْ بَيْنِهِمْ﴾",
+        "﴿وَلَوْ كَانَ مِنْ عِنْدِ غَيْرِ اللَّهِ لَوَجَدُوا فِيهِ اخْتِلَافًا كَثِيرًا﴾",
+        "اِخْتَلَفَ الصَّدِيقَانِ ثُمَّ تَصَالَحَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "تَخَالَفَ: فِي الْآرَاءِ.",
+        "تَبَايَنَ: فِي الصِّفَاتِ."
+      ],
+      "antonyms": [
+        "اتَّفَقَ: فِي الرَّأْيِ.",
+        "تَطَابَقَ: فِي الصِّفَاتِ."
+      ],
+      "additional_meanings_ar": [
+        "تَبَايَنَ وَكَانَ عَلَى صِفَةٍ غَيْرِ صِفَةِ غَيْرِهِ."
+      ],
+      "usage_note_ar": "«النَّاسُ» فَاعِلٌ، وَ«مَنْ» اسْمٌ مَوْصُولٌ مَجْرُورٌ بِـ«فِي»، وَ«الرَّئِيسَ» مَفْعُولُ «يَخْلُفُ». وَ«الْأَحْزَابُ» فَاعِلٌ فِي الشَّاهِدِ الْأَوَّلِ. وَ«اخْتِلَافًا» مَفْعُولٌ بِهِ وَ«كَثِيرًا» نَعْتٌ فِي الشَّاهِدِ الثَّانِي. وَ«الصَّدِيقَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ فِي الْأَخِيرِ. وَالْخِلَافُ فِي الرَّأْيِ غَيْرُ الِاخْتِلَافِ فِي صِفَةٍ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya37.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura43-aya65.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya82.html"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -27033,6 +27051,39 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "printed_headword": "اخْتَلَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continuation": {
+          "printed_page": 43,
+          "pdf_page": 47
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "continuation": {
+          "printed_page": 43,
+          "pdf_page": 47
+        }
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

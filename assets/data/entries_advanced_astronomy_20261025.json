@@ -1489,24 +1489,62 @@
     {
       "id": "editorial_astronomy_20261025_064",
       "arabic": "اِخْتَفَى",
-      "meaning_ar": "لَمْ يَعُدْ الشَّيْءُ ظَاهِرًا أَوْ مَرْئِيًّا لِلنَّاظِرِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "غَابَ عَنْ نَظَرِ مَنْ كَانَ يَرَاهُ، أَوِ اسْتَتَرَ وَرَاءَ حَاجِزٍ.",
+      "additional_meanings_ar": [
+        "زَالَ أَوِ انْتَهَى حَتَّى لَمْ يَبْقَ ظَاهِرًا."
+      ],
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَخْتَفِي"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «خ ف ي»، عَلَى بَابِ «اِفْتَعَلَ». لَامُهُ يَاءٌ. الْمُضَارِعُ «يَخْتَفِي»، وَالْمَصْدَرُ «اخْتِفَاءٌ»، وَالْأَمْرُ «اِخْتَفِ»، وَاسْمُ الْفَاعِلِ «مُخْتَفٍ».",
+        "فِعْلٌ لَازِمٌ. وَيُقَالُ «اخْتَفَى عَنِ النَّظَرِ»، وَ«اخْتَفَى خَلْفَ الْبَابِ»."
       ],
       "collocations": [
-        "اِخْتَفَى خَلْفَ السُّحُبِ"
+        "اخْتَفَى خَلْفَ الْبَابِ",
+        "اخْتَفَى الْأَثَرُ"
       ],
       "examples_ar": [
-        "اخْتَفَى الْقَمَرُ خَلْفَ السُّحُبِ."
+        "اخْتَفَى اللِّصُّ خَلْفَ الْبَابِ.",
+        "اخْتَفَتْ آثَارُ الْحُرُوقِ مِنْ جِسْمِ الرَّجُلِ الْمُصَابِ.",
+        "اخْتَفَى الْقَمَرُ خَلْفَ السُّحُبِ."
       ],
-      "usage_note_ar": "قَدْ يَبْقَى الشَّيْءُ مَوْجُودًا وَلَكِنَّهُ لَا يُرَى.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اللِّصُّ» فَاعِلٌ، وَ«خَلْفَ» ظَرْفٌ. وَ«آثَارُ» فَاعِلٌ فِي الثَّانِي، وَ«الْحُرُوقِ» مُضَافٌ إِلَيْهِ وَ«الْمُصَابِ» نَعْتٌ لِـ«الرَّجُلِ». وَ«الْقَمَرُ» فَاعِلٌ فِي الثَّالِثِ. وَ«أَخْفَى» مُتَعَدٍّ إِلَى الشَّيْءِ، بِخِلَافِ «اخْتَفَى».",
+      "synonyms": [
+        "اسْتَتَرَ وَغَابَ عَنِ النَّظَرِ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "زَالَ وَانْتَهَى: فِي الْمَعْنَى الثَّانِي."
+      ],
+      "antonyms": [
+        "ظَهَرَ وَبَدَا: فِي الرُّؤْيَةِ.",
+        "بَقِيَ: فِي الْمُقَابِلِ لِلزَّوَالِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/خَفِيَ?exact_search=true"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "printed_headword": "اخْتَفَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_astronomy_20261025_065",
