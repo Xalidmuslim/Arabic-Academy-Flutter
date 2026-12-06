@@ -40835,23 +40835,31 @@
       "arabic": "نَدْوَةٌ",
       "definition": [
         {
-          "ar": "لِقَاءٌ يَتَحَدَّثُ فِيهِ عِدَّةُ مُتَخَصِّصِينَ عَنْ مَوْضُوعٍ وَاحِدٍ وَيَتَنَاقَشُونَ."
+          "ar": "اِجْتِمَاعٌ يُخَصَّصُ لِبَحْثِ مَوْضُوعٍ وَمُنَاقَشَتِهِ، وَيُطْلَقُ اللَّفْظُ أَيْضًا عَلَى الْمُجْتَمِعِينَ لِلْبَحْثِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعْلَةٍ»، وَجَذْرُهُ «ن د و»."
         },
         {
-          "ar": "الْجَذْرُ: ن ـ د ـ و."
+          "ar": "الْمُثَنَّى «نَدْوَتَانِ» وَ«نَدْوَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: نَدْوَةٌ. الْجَمْعُ: نَدَوَاتٌ."
+          "ar": "الْجَمْعُ «نَدَوَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "لِقَاءٌ حِوَارِيٌّ أَوْ مَجْلِسٌ لِلْمُنَاقَشَةِ: فِي سِيَاقِ الِاجْتِمَاعِ لِبَحْثِ مَوْضُوعٍ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "تُعْقَدُ فِي الْجَامِعَةِ نَدَوَاتٌ مُخْتَلِفَةٌ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "نَظَّمَتِ الْمَكْتَبَةُ نَدْوَةً لِلْقُرَّاءِ."
         },
@@ -40861,40 +40869,61 @@
       ],
       "important": [
         {
-          "ar": "فِي النَّدْوَةِ يَجْتَمِعُ الْمُتَحَدِّثُونَ لِلْحِوَارِ حَوْلَ مَوْضُوعٍ، وَلَا تُسَاوِي الْمُحَاضَرَةَ فِي جَمِيعِ السِّيَاقَاتِ."
+          "ar": "تُعْقَدُ النَّدْوَةُ وَيُشَارَكُ فِيهَا. وَفِيهَا مُنَاقَشَةٌ عَادَةً، وَأَمَّا الْمُحَاضَرَةُ فَالْأَصْلُ فِيهَا عَرْضٌ يُلْقِيهِ الْمُحَاضِرُ."
         }
       ],
       "source_urls": [
         "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندو"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 357,
+      "source_printed_page": 354,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 357,
+        "printed_page": 354,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "وَرْشَةٌ",
       "definition": [
         {
-          "ar": "لِقَاءٌ عَمَلِيٌّ يَتَدَرَّبُ فِيهِ الْمُشَارِكُونَ عَلَى مَهَارَةٍ مُحَدَّدَةٍ."
+          "ar": "مَكَانٌ يُعَدُّ لِصِنَاعَةِ الْأَشْيَاءِ أَوْ إِصْلَاحِهَا."
         },
         {
-          "ar": "الْوَرْشَةُ مَكَانٌ تُنْجَزُ فِيهِ أَعْمَالٌ حِرَفِيَّةٌ أَوْ صِنَاعِيَّةٌ."
+          "ar": "فِي «وَرْشَةِ عَمَلٍ»: لِقَاءٌ يُشَارِكُ فِيهِ الْحَاضِرُونَ فِي تَدْرِيبٍ أَوْ عَمَلٍ تَطْبِيقِيٍّ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ يُطْلَقُ عَلَى مَكَانِ الْعَمَلِ الْحِرَفِيِّ وَالنَّشَاطِ التَّدْرِيبِيِّ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى زِنَةِ «فَعْلَةٍ»."
         },
         {
-          "ar": "تَأْتِي الْكَلِمَةُ فِي الِاسْتِعْمَالِ الْحَدِيثِ بِمَعْنًى اِصْطِلَاحِيٍّ."
+          "ar": "الْمُثَنَّى «وَرْشَتَانِ» وَ«وَرْشَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: وَرْشَةٌ. الْجَمْعُ: وَرْشَاتٌ."
+          "ar": "جَمْعُ التَّكْسِيرِ «وِرَشٌ»، وَيَرِدُ جَمْعُهَا بِالْأَلِفِ وَالتَّاءِ «وَرْشَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "مَشْغَلٌ: فِي مَعْنَى مَكَانِ الْعَمَلِ الْحِرَفِيِّ."
+        },
+        {
+          "ar": "لِقَاءٌ تَطْبِيقِيٌّ: فِي مَعْنَى وَرْشَةِ الْعَمَلِ التَّدْرِيبِيَّةِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "خُذْ سَيَّارَتَكَ لِلْوَرْشَةِ وَأَصْلِحْهَا.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "حَضَرَتِ الطَّالِبَةُ وَرْشَةً لِتَعَلُّمِ الْخَطِّ."
         },
@@ -40904,14 +40933,26 @@
       ],
       "important": [
         {
-          "ar": "«وَرْشَةُ عَمَلٍ» نَشَاطٌ تَطْبِيقِيٌّ، أَمَّا «وَرْشَةُ نِجَارَةٍ» فَمَكَانٌ لِمُمَارَسَةِ الْحِرْفَةِ."
+          "ar": "إِذَا قِيلَ «وَرْشَةُ تَصْلِيحِ السَّيَّارَاتِ» فَالْمُرَادُ الْمَكَانُ، وَإِذَا قِيلَ «وَرْشَةُ عَمَلٍ لِلطُّلَّابِ» فَالْمُرَادُ اللِّقَاءُ التَّطْبِيقِيُّ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://sina.birzeit.edu/qabas/lemma/2023006500",
+        "https://cb.kku.edu.sa/index.php/ar/node/568"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 380,
+      "source_printed_page": 377,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 380,
+        "printed_page": 377,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُدَرِّسٌ",
@@ -41219,40 +41260,72 @@
       "arabic": "وَاجِبٌ",
       "definition": [
         {
-          "ar": "عَمَلٌ يُطْلَبُ مِنَ الطَّالِبِ أَنْ يُنْجِزَهُ خَارِجَ الْحِصَّةِ أَوْ دَاخِلَهَا."
+          "ar": "مَا يَلْزَمُ الشَّخْصَ فِعْلُهُ، وَيُقَالُ أَيْضًا وَصْفًا لِمَا يَجِبُ فِعْلُهُ."
+        },
+        {
+          "ar": "عَمَلٌ دِرَاسِيٌّ يُكَلَّفُ الطَّالِبُ بِإِنْجَازِهِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ فَاعِلٍ مِنْ «وَجَبَ»، وَيُسْتَعْمَلُ اسْمًا لِلْمُهِمَّةِ الْمَطْلُوبَةِ."
+          "ar": "اِسْمُ فَاعِلٍ مِنْ «وَجَبَ يَجِبُ»، عَلَى وَزْنِ «فَاعِلٍ»، وَجَذْرُهُ «و ج ب»."
         },
         {
-          "ar": "الْجَذْرُ: و ـ ج ـ ب."
+          "ar": "الْمُؤَنَّثُ «وَاجِبَةٌ»، وَالْمُثَنَّى «وَاجِبَانِ» وَ«وَاجِبَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: وَاجِبٌ. الْجَمْعُ: وَاجِبَاتٌ."
+          "ar": "جَمْعُ الِاسْمِ «وَاجِبَاتٌ»."
         }
       ],
-      "synonyms": [],
-      "contrasts": [],
+      "synonyms": [
+        {
+          "ar": "لَازِمٌ أَوْ إِلْزَامِيٌّ: فِي الْوَصْفِ."
+        },
+        {
+          "ar": "مُهِمَّةٌ دِرَاسِيَّةٌ: إِذَا كُلِّفَ الطَّالِبُ بِهَا."
+        }
+      ],
+      "contrasts": [
+        {
+          "ar": "اِخْتِيَارِيٌّ: ضِدٌّ سِيَاقِيٌّ لِلْوَصْفِ فِي بَابِ الْإِلْزَامِ. وَ«حَقٌّ» يُقَابِلُ «وَاجِبًا» فِي سِيَاقِ الْحُقُوقِ وَالْوَاجِبَاتِ، لَا عَلَى أَنَّ أَحَدَهُمَا ضِدُّ الْآخَرِ."
+        }
+      ],
       "examples": [
+        {
+          "ar": "لَكَ حُقُوقٌ، وَعَلَيْكَ وَاجِبَاتٌ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "سَلَّمَ الطَّالِبُ وَاجِبَهُ فِي الْمَوْعِدِ."
         },
         {
           "ar": "كَتَبَ الطَّالِبُ وَاجِبَهُ الْمَنْزِلِيَّ فِي دَفْتَرِهِ."
+        },
+        {
+          "ar": "الْحُضُورُ وَاجِبٌ."
         }
       ],
       "important": [
         {
-          "ar": "يُقَالُ: «وَاجِبٌ مَنْزِلِيٌّ» فِي الدِّرَاسَةِ، وَ«وَاجِبٌ أَخْلَاقِيٌّ» فِي مَجَالِ الْمَسْؤُولِيَّةِ."
+          "ar": "يُقَالُ «وَاجِبٌ عَلَى فُلَانٍ» لِمَا يَلْزَمُهُ. وَ«الْوَاجِبُ الْمَنْزِلِيُّ» لِمَا يُكَلَّفُ بِهِ الطَّالِبُ لِيَعْمَلَهُ خَارِجَ الدَّرْسِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجب"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 376,
+      "source_printed_page": 373,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 376,
+        "printed_page": 373,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "اِخْتِبَارٌ",
@@ -41473,40 +41546,68 @@
       "arabic": "نَتِيجَةٌ",
       "definition": [
         {
-          "ar": "مَا يَظْهَرُ بَعْدَ عَمَلٍ أَوْ تَجْرِبَةٍ أَوْ اِخْتِبَارٍ مِنْ أَثَرٍ مَعْلُومٍ."
+          "ar": "مَا يَتَرَتَّبُ عَلَى عَمَلٍ أَوْ سَبَبٍ، أَوْ يَظْهَرُ بَعْدَ تَجْرِبَةٍ أَوْ اخْتِبَارٍ."
+        },
+        {
+          "ar": "فِي الِاسْتِدْلَالِ: مَا يُسْتَنْبَطُ مِنَ الْمُقَدِّمَاتِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعِيلَةٍ»، وَجَذْرُهُ «ن ت ج»."
         },
         {
-          "ar": "الْجَذْرُ: ن ـ ت ـ ج."
+          "ar": "الْمُثَنَّى «نَتِيجَتَانِ» وَ«نَتِيجَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: نَتِيجَةٌ. الْجَمْعُ: نَتَائِجُ."
+          "ar": "الْجَمْعُ «نَتَائِجُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا لَمْ يُضَفْ وَلَمْ تُلْحَقْهُ «أَلْ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "حَصِيلَةٌ: فِي مَا تَمَخَّضَ عَنْ عَمَلٍ، وَثَمَرَةٌ: عِنْدَ إِرَادَةِ الْأَثَرِ النَّافِعِ."
+        },
+        {
+          "ar": "مُسْتَنْتَجٌ: فِي سِيَاقِ الِاسْتِدْلَالِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "لَمْ يُحَقِّقْ فَرِيقُنَا النَّتِيجَةَ الْمُنْتَظَرَةَ مِنْهُ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "ظَهَرَتْ نَتِيجَةُ الِاخْتِبَارِ الْيَوْمَ."
         },
         {
           "ar": "أَعْلَنَتِ الْمَدْرَسَةُ نَتَائِجَ الِاخْتِبَارِ."
+        },
+        {
+          "ar": "تَلْزَمُ هَذِهِ النَّتِيجَةُ عَنْ تِلْكَ الْمُقَدِّمَاتِ."
         }
       ],
       "important": [
         {
-          "ar": "تَكُونُ النَّتِيجَةُ مَا يَتَرَتَّبُ عَلَى عَمَلٍ أَوْ تَجْرِبَةٍ، وَلَا تَقْتَصِرُ عَلَى عَلامَاتِ الطُّلَّابِ."
+          "ar": "«نَتِيجَةٌ» قَدْ تَكُونُ حَسَنَةً أَوْ سَيِّئَةً. وَ«السَّبَبُ» مَا أَدَّى إِلَيْهَا، فَلَيْسَ ضِدًّا لَهَا. وَيُقَالُ «نَتَجَ الشَّيْءُ عَنْ كَذَا»."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 355,
+      "source_printed_page": 352,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 355,
+        "printed_page": 352,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُرَاجَعَةٌ",
