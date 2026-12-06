@@ -11,7 +11,7 @@ class PrintThirtyTwoNewWork(unittest.TestCase):
         manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
         self.assertEqual(manifest.count(NAME),1)
         rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
-        for word,i,count in [('إِنْ',1,3),('آنَئِذٍ',2,1),('أَنَا',3,0),('إِنَاءٌ',4,1)]:
+        for word,i,count in [('إِنْ',1,3),('آنَئِذٍ',2,1),('أَنَا',3,0),('إِنَاءٌ',4,1),('أَنَابَ',5,2),('أَنَارَ',6,1),('أُنَاسٌ',7,2)]:
             with self.subTest(word=word):
                 matches=[e for e in rows if e['arabic']==word]
                 self.assertEqual([e['id'] for e in matches],[f'bayna_print32_20261206_{i:03}'])
