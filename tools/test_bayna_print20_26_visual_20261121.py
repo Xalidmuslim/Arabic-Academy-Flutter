@@ -99,6 +99,11 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_synonyms"] -= 4
         expected["zero_antonyms"] -= 2
         expected["additional_meaning_records"] += 3
+        # Four further cards: media, announcement, announce, and higher.
+        expected["one_example_sentence"] -= 4
+        expected["zero_synonyms"] -= 4
+        expected["zero_antonyms"] -= 4
+        expected["additional_meaning_records"] += 3
         self.assertEqual(measured, expected)
 
 
