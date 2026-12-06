@@ -30,3 +30,17 @@ class Print35Test(unittest.TestCase):
         self.assertIn('الْإِسْرَافُ فِي الْمَالِ إِهْدَارٌ لِثَرْوَةِ الْأُمَّةِ.', hedar['examples_ar'])
         self.assertEqual(next(e for e in rows if e['arabic'] == 'أَهْدَى')['examples_ar'][0],
                          'أَهْدَانِي أَبِي كِتَابًا مُفِيدًا.')
+
+    def test_family_greeting_and_crescent(self):
+        rows = json.loads(Path('assets/data/entries_bayna_print35_20261206.json').read_text())['entries']
+        expected = [('أَهْلٌ',3,None),('أَهْلًا',1,None),('أَهِلَّةٌ',0,'هِلَالٌ')]
+        for i,(word,n,xref) in enumerate(expected,4):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print35_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('﴿إِنَّ ذَلِكَ لَحَقٌّ تَخَاصُمُ أَهْلِ النَّارِ﴾',rows[3]['examples_ar'])
+        self.assertIn('﴿فَأَنْجَيْنَاهُ وَأَهْلَهُ إِلَّا امْرَأَتَهُ كَانَتْ مِنَ الْغَابِرِينَ﴾',rows[3]['examples_ar'])
