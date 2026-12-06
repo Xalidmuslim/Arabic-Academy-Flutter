@@ -23,6 +23,9 @@ class PrintThirtyOneNewWork(unittest.TestCase):
             ('أُمَنَاءُ','bayna_print31_20261206_003','standalone_headword_and_cross_reference',0),
             ('أُمْنِيَّةٌ','bayna_print31_20261206_004','standalone_headword_gloss_and_attributed_examples',2),
             ('أُمَّهَاتٌ','bayna_print31_20261206_005','standalone_headword_and_cross_reference',0),
+            ('أَمْهَلَ','bayna_print31_20261206_006','standalone_headword_gloss_and_attributed_examples',2),
+            ('أَمْوَاتٌ','bayna_print31_20261206_007','standalone_headword_and_cross_reference',0),
+            ('أَمْوَاجٌ','bayna_print31_20261206_008','standalone_headword_and_cross_reference',0),
         ]:
             with self.subTest(word=word):
                 matches=[e for e in rows if e['arabic']==word]
@@ -42,3 +45,9 @@ class PrintThirtyOneNewWork(unittest.TestCase):
         self.assertEqual(row['visual_verification']['unresolved_printed_example'],
                          'hadith_wording_not_matched_to_verified_transmission')
         self.assertFalse(any('سِرْبِهِ' in example for example in row['examples_ar']))
+
+    def test_keep_intransitive_evidence_gap_and_wave_cross_reference_separate(self):
+        rows={r['id']:r for r in json.loads((ROOT/NAME).read_text())['entries']}
+        self.assertEqual(rows['bayna_print31_20261206_006']['visual_verification']['unresolved_printed_sense'],
+                         'intransitive_gloss_requires_independent_confirmation')
+        self.assertEqual(rows['bayna_print31_20261206_008']['source_provenance']['cross_reference'], 'مَوْجَةٌ')
