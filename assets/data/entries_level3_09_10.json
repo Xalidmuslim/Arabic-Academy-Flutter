@@ -2258,20 +2258,30 @@
     {
       "id": "l3u10_022",
       "arabic": "إِيذَاءٌ",
-      "meaning_ar": "إِلْحَاقُ أَلَمٍ أَوْ ضَرَرٍ بِشَخْصٍ أَوْ حَيَوَانٍ.",
+      "meaning_ar": "إِلْحَاقُ أَذًى بِشَخْصٍ أَوْ حَيَوَانٍ، بِمَا يُسَبِّبُ أَلَمًا أَوْ ضَرَرًا.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «آذَى يُؤْذِي» عَلَى «إِفْعَالٍ» مَعَ إِعْلَالِ اللَّامِ وَإِبْدَالِ هَمْزَةِ الْأَصْلِ السَّاكِنَةِ يَاءً، وَجَذْرُهُ «أ ذ ي». الْفِعْلُ مُتَعَدٍّ، يُقَالُ «آذَاهُ بِكَلَامِهِ»، فَهُوَ «مُؤْذٍ»، وَمَنْ وَقَعَ عَلَيْهِ الْأَذَى «مُؤْذًى»."
       ],
       "collocations": [
-        "إِيذَاءُ الْحَيَوَانِ"
+        "إِيذَاءُ الْحَيَوَانِ",
+        "إِيذَاءٌ لَفْظِيٌّ"
       ],
       "examples_ar": [
-        "يَجِبُ تَجَنُّبُ إِيذَاءِ الْحَيَوَانَاتِ."
+        "يَجِبُ تَجَنُّبُ إِيذَاءِ الْحَيَوَانَاتِ.",
+        "يَرْفُضُ الْمُعَلِّمُ إِيذَاءَ الطُّلَّابِ بِالْكَلَامِ الْجَارِحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "إِضْرَارٌ: إِذَا حَصَلَ ضَرَرٌ.",
+        "إِسَاءَةٌ: إِذَا وَقَعَ أَذًى بِقَوْلٍ أَوْ سُلُوكٍ."
+      ],
+      "antonyms": [
+        "حِمَايَةٌ مِنَ الْأَذَى: فِي سِيَاقِ الدَّفْعِ وَالْمَنْعِ.",
+        "إِحْسَانٌ: فِي مُقَابِلِ الْإِسَاءَةِ فِي الْمُعَامَلَةِ."
+      ],
+      "usage_note_ar": "«تَجَنُّبُ» فَاعِلٌ، وَ«إِيذَاءِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْحَيَوَانَاتِ». وَفِي الثَّانِي «إِيذَاءَ» مَفْعُولٌ بِهِ، وَ«الطُّلَّابِ» مُضَافٌ إِلَيْهِ. وَلَا تَخْلِطْ بَيْنَ «إِيذَاءٍ» بِالذَّالِ وَ«إِيدَاعٍ» بِالدَّالِ.",
+      "additional_meanings_ar": [
+        "إِسَاءَةٌ تُؤْلِمُ النَّفْسَ بِقَوْلٍ أَوْ تَصَرُّفٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2295,7 +2305,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أذي"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 42,
+        "printed_page": 38,
+        "printed_headword": "إِيذَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "آذَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 42,
+        "printed_page": 38,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u10_023",
