@@ -79,20 +79,20 @@ def main():
         "bayna_scan_v1_289": "أَسْنِمَة",
         "bayna_scan_v1_312": "أَشْبَهَ",
         "bayna_scan_v1_378": "أُضْحِيَّةٌ",
+        "bayna_scan_v1_503": "أَفْحَشَ",
     }
     source_page_mismatches = set()
     for entry in source_words:
         prov = entry["source_provenance"]
-        detached = entry["id"] == "bayna_scan_v1_378"
+        revoked_pages = {"bayna_scan_v1_378": (21, 17), "bayna_scan_v1_503": (28, 24)}
+        detached = entry["id"] in revoked_pages
         if detached:
-            # Preserve this valid verb but never cite print 17's unrelated noun
-            # as its own source. PDF21 remains only in the audit history.
             assert prov["pdf_page"] is None and prov["printed_page"] is None
             assert prov["scan_sha256"] is None
             assert prov["text_status"] == "print_dictionary_attribution_revoked_source_not_located"
             history = prov["misattribution_history"]
-            assert (history["pdf_page"], history["printed_page"]) == (21, 17)
-            assert history["printed_headword"] == "أُضْحِيَّةٌ"
+            assert (history["pdf_page"], history["printed_page"]) == revoked_pages[entry["id"]]
+            assert history["printed_headword"] == expected_mismatches[entry["id"]]
         else:
             assert 5 <= prov["pdf_page"] <= 30 and prov["pdf_page"] not in (24, 25), (
                 f"Uninspected source page: {entry['arabic']}")
@@ -179,7 +179,7 @@ def main():
         if "source_review" in article:
             assert article["source_review"] in review_kinds, (
                 f"Unrecognized scan review marker: {word}")
-            if word == "أَضْحَى":
+            if word in {"أَضْحَى", "أَفْحَشُ"}:
                 assert article.get("source_pdf_page") is None
                 assert article.get("source_printed_page") is None
                 assert article["source_review"] == "source_headword_mismatch_requires_relocation"

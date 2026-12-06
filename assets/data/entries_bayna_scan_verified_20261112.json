@@ -26507,58 +26507,85 @@
     {
       "id": "bayna_scan_v1_503",
       "arabic": "أَفْحَشُ",
-      "meaning_ar": "أَشَدُّ قُبْحًا فِي الْقَوْلِ أَوِ الْفِعْلِ.",
+      "meaning_ar": "أَشَدُّ قُبْحًا فِي الْقَوْلِ أَوِ الْفِعْلِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمُ تَفْضِيلٍ عَلَى وَزْنِ أَفْعَلَ."
+        "اِسْمُ تَفْضِيلٍ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ف ح ش». وَالصِّفَةُ غَيْرُ الْمُقَارِنَةِ «فَاحِشٌ»، وَمُؤَنَّثُهَا «فَاحِشَةٌ».",
+        "يَلْزَمُ الْإِفْرَادَ وَالتَّذْكِيرَ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ. وَفِي مِثَالِ «هَذَا الْقَوْلُ أَفْحَشُ مِنْ ذَاكَ» جَاءَ خَبَرًا مَرْفُوعًا، وَدَخَلَتْ «مِنْ» عَلَى الْمُفَضَّلِ عَلَيْهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "أَقْبَحُ وَأَشَدُّ قُبْحًا: فِي الْمُقَارَنَةِ مِنْ جِهَةِ الْقُبْحِ."
+      ],
+      "antonyms": [
+        "أَقَلُّ فُحْشًا: فِي دَرَجَةِ الْفُحْشِ. وَ«أَحْسَنُ» مُقَابِلٌ عِنْدَ الْمُقَارَنَةِ بَيْنَ قُبْحِ الْقَوْلِ وَحُسْنِهِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "هَذَا الْقَوْلُ أَفْحَشُ مِنْ ذَاكَ."
+        "هَذَا الْقَوْلُ أَفْحَشُ مِنْ ذَاكَ.",
+        "لَمْ أَسْمَعْ كَلَامًا أَفْحَشَ مِنْ هَذَا."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ اسْمُ التَّفْضِيلِ لِلْمُقَارَنَةِ، وَيَأْتِي مَعَ «مِنْ» فِي كَثِيرٍ مِنَ الْجُمَلِ.",
+      "usage_note_ar": "يُفَرَّقُ بَيْنَ «أَفْحَشُ» بِضَمِّ الشِّينِ حَالَ رَفْعِ اسْمِ التَّفْضِيلِ، وَ«أَفْحَشَ» بِفَتْحِهَا فِعْلًا مَاضِيًا بِمَعْنَى أَتَى بِالْفُحْشِ. وَقَدْ يَأْتِي اسْمُ التَّفْضِيلِ نَفْسُهُ مَفْتُوحَ الْآخِرِ فِي النَّصْبِ، فَالسِّيَاقُ هُوَ الْفَارِقُ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فحش",
+        "https://islamweb.net/ar/library/content/122/6117/فحش",
+        "https://najafdesertlibrary.com/book/شرح-ابن-عقيل/v/2/p/178",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبح",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن"
       ],
-      "source_group": "original_arabic_editorial_after_visual_review_of_scan",
+      "source_group": "independently_authored_arabic_card_print_provenance_unverified",
       "source_provenance": {
-        "source": "المعجم العربي بين يديك",
-        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
-        "pdf_page": 28,
-        "printed_page": 24,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "source": "مَادَّةٌ عَرَبِيَّةٌ مُسْتَقِلَّةٌ؛ لَمْ يُثْبَتْ مَوْضِعُهَا فِي الْمَعْجَمِ الْمَطْبُوعِ",
+        "scan_sha256": null,
+        "pdf_page": null,
+        "printed_page": null,
+        "text_status": "print_dictionary_attribution_revoked_source_not_located",
+        "misattribution_history": {
+          "pdf_page": 28,
+          "printed_page": 24,
+          "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+          "printed_headword": "أَفْحَشَ"
+        }
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 28,
         "printed_page": 24,
-        "checked_on": "2026-11-14",
-        "status": "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source",
+        "checked_on": "2026-12-06",
+        "status": "source_headword_mismatch_requires_relocation",
         "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "evidence_scope": "printed_headword_and_visible_harakat_not_an_independent_validation_of_created_examples"
+        "evidence_scope": "historical_visual_discrepancy_only_no_claim_this_comparative_is_printed_on_pdf28",
+        "printed_headword": "أَفْحَشَ",
+        "note": "الْمَطْبُوعُ فِي الصَّفْحَةِ ٢٤ فِعْلٌ مَاضٍ «أَفْحَشَ»، لَا اسْمُ تَفْضِيلٍ.",
+        "revoked_attribution": true
       }
     },
     {
       "id": "bayna_scan_v1_504",
       "arabic": "أَفْخَاذٌ",
-      "meaning_ar": "أَجْزَاءٌ مِنَ السَّاقَيْنِ بَيْنَ الْحَوْضِ وَالرُّكْبَتَيْنِ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "جَمْعُ فَخِذٍ؛ الْمُفْرَدُ: فَخِذٌ."
+      "meaning_ar": "أَجْزَاءُ الرِّجْلِ الْوَاقِعَةُ بَيْنَ الرُّكْبَةِ وَالْوَرِكِ.",
+      "additional_meanings_ar": [
+        "فَصَائِلُ مِنْ بَطْنٍ وَاحِدٍ مِنَ الْعَشِيرَةِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «أَفْعَالٍ» لِـ«فَخِذٍ» وَ«فَخْذٍ»، وَجَذْرُهُ «ف خ ذ».",
+        "الْمُفْرَدُ مُؤَنَّثٌ لِعُضْوِ الْجِسْمِ، وَمُذَكَّرٌ فِي مَعْنَى الْفَصِيلَةِ مِنَ الْعَشِيرَةِ. وَالْجَمْعُ مُنْصَرِفٌ."
+      ],
+      "synonyms": [
+        "فَصَائِلُ: فِي سِيَاقِ تَفْرِيعِ الْعَشِيرَةِ، لَا فِي مَعْنَى أَعْضَاءِ الْجِسْمِ."
+      ],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "تَقْوَى عَضَلَاتُ الْأَفْخَاذِ بِالتَّدْرِيبِ."
+        "تَقْوَى عَضَلَاتُ الْأَفْخَاذِ بِالتَّدْرِيبِ.",
+        "تَضُمُّ الْعَشِيرَةُ أَفْخَاذًا مُتَعَدِّدَةً."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "تُقَالُ «فَخِذُ الرِّجْلِ» لِمَا فَوْقَ الرُّكْبَةِ، وَالسَّاقُ مَا دُونَهَا. وَفِي «عَضَلَاتُ الْأَفْخَاذِ» كَلِمَةُ «الْأَفْخَاذِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فخذ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطن"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -26581,21 +26608,34 @@
     {
       "id": "bayna_scan_v1_505",
       "arabic": "أَفْرَادٌ",
-      "meaning_ar": "أَشْخَاصٌ مُنْفَصِلُونَ أَوْ أَعْضَاءُ جَمَاعَةٍ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "جَمْعُ فَرْدٍ؛ الْمُفْرَدُ: فَرْدٌ."
+      "meaning_ar": "أَشْخَاصٌ يُنْظَرُ إِلَيْهِمْ وَاحِدًا وَاحِدًا، أَوْ أَعْضَاءُ جَمَاعَةٍ.",
+      "additional_meanings_ar": [
+        "آحَادٌ مِنَ الْأَشْيَاءِ تُؤْخَذُ أَوْ تُعَدُّ وَاحِدًا وَاحِدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ مُنْصَرِفٌ عَلَى «أَفْعَالٍ»؛ مُفْرَدُهُ «فَرْدٌ» عَلَى «فَعْلٍ»، وَجَذْرُهُ «ف ر د». وَيَرِدُ «فَرْدَةٌ» لِلْمُؤَنَّثِ فِي سِيَاقِ الِانْفِرَادِ، وَيُقَالُ «فَرْدَةُ حِذَاءٍ» لِوَاحِدَةٍ مِنْ زَوْجٍ.",
+        "يَأْتِي الْجَمْعُ مُضَافًا فِي «أَفْرَادُ الْأُسْرَةِ»، وَيَرِدُ مَنْصُوبًا عَلَى الْحَالِ فِي «عَدَدْتُ الْجَوْزَ أَفْرَادًا»."
+      ],
+      "synonyms": [
+        "أَشْخَاصٌ: فِيمَنْ يُعَدُّونَ عَلَى حِدَةٍ. وَأَعْضَاءٌ: عِنْدَ الِانْتِسَابِ إِلَى جَمَاعَةٍ.",
+        "وَاحِدًا وَاحِدًا: فِي سِيَاقِ الْعَدِّ."
+      ],
+      "antonyms": [
+        "جَمَاعَاتٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ الْمُقَابَلَةِ بَيْنَ النَّاسِ فُرَادَى وَمُجْتَمِعِينَ، لَا ضِدٌّ لِأَعْضَاءِ الْجَمَاعَةِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "حَضَرَ أَفْرَادُ الْأُسْرَةِ."
+        "حَضَرَ أَفْرَادُ الْأُسْرَةِ.",
+        "عَدَدْتُ الْجَوْزَ أَفْرَادًا."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "«أَفْرَادٌ» جَمْعُ «فَرْدٍ»، أَمَّا «إِفْرَادٌ» بِكَسْرِ الْهَمْزَةِ فَمَصْدَرُ «أَفْرَدَ». وَ«أَفْرَادًا» فِي سِيَاقِ الْعَدِّ تَعْنِي «وَاحِدًا وَاحِدًا».",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شخص",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عضو",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -26618,21 +26658,30 @@
     {
       "id": "bayna_scan_v1_506",
       "arabic": "إِفْرَاطٌ",
-      "meaning_ar": "تَجَاوُزُ الْحَدِّ الْمُعْتَدِلِ فِي الْأَمْرِ.",
+      "meaning_ar": "مُجَاوَزَةُ الْحَدِّ فِي قَوْلٍ أَوْ فِعْلٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "مَصْدَرُ أَفْرَطَ يُفْرِطُ."
+        "مَصْدَرُ «أَفْرَطَ يُفْرِطُ» عَلَى وَزْنِ «إِفْعَالٍ»، وَجَذْرُهُ «ف ر ط».",
+        "اِسْمٌ مُذَكَّرٌ مُنْصَرِفٌ، وَيَأْتِي مَعَ «فِي» لِذِكْرِ مَجَالِ الْمُجَاوَزَةِ، كَـ«الْإِفْرَاطُ فِي اللَّوْمِ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "غُلُوٌّ وَمُجَاوَزَةُ الْحَدِّ: فِي مَعْنَى الزِّيَادَةِ عَنِ الْحَدِّ الْمُعْتَادِ."
+      ],
+      "antonyms": [
+        "تَفْرِيطٌ: فِي جَانِبِ التَّقْصِيرِ. وَ«اعْتِدَالٌ» مُقَابِلٌ لِلْإِفْرَاطِ فِي سِيَاقِ التَّوَازُنِ بَيْنَ الزِّيَادَةِ وَالتَّقْصِيرِ."
+      ],
       "collocations": [],
       "examples_ar": [
-        "يَضُرُّ الْإِفْرَاطُ فِي الطَّعَامِ بِالْجِسْمِ."
+        "الْإِفْرَاطُ فِي الْأَكْلِ ضَارٌّ.",
+        "نَحْتَاجُ إِلَى اعْتِدَالٍ، فَلَا إِفْرَاطَ وَلَا تَفْرِيطَ."
       ],
-      "usage_note_ar": "يَدُلُّ الْمَصْدَرُ عَلَى الْحَدَثِ دُونَ تَقْيِيدِهِ بِزَمَنٍ، بِخِلَافِ الْفِعْلِ.",
+      "usage_note_ar": "«إِفْرَاطٌ» زِيَادَةٌ تُجَاوِزُ الْحَدَّ، وَ«تَفْرِيطٌ» تَقْصِيرٌ وَتَضْيِيعٌ. وَفِي «لَا إِفْرَاطَ وَلَا تَفْرِيطَ» بُنِيَ كُلٌّ مِنَ الِاسْمَيْنِ عَلَى الْفَتْحِ بَعْدَ «لَا» النَّافِيَةِ لِلْجِنْسِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرط",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -26655,21 +26704,27 @@
     {
       "id": "bayna_scan_v1_507",
       "arabic": "أَفْرَانٌ",
-      "meaning_ar": "أَجْهِزَةٌ تُسْتَعْمَلُ لِلْخَبْزِ وَالطَّهْيِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَجْهِزَةٌ أَوْ مَوَاضِعُ مُهَيَّأَةٌ لِلْخَبْزِ أَوِ الطَّهْيِ بِالْحَرَارَةِ.",
+      "additional_meanings_ar": [
+        "مَوَاضِعُ تُسْتَعْمَلُ فِيهَا الْحَرَارَةُ الصِّنَاعِيَّةُ، كَأَفْرَانِ الصَّهْرِ."
+      ],
       "grammar": [
-        "جَمْعُ فُرْنٍ؛ الْمُفْرَدُ: فُرْنٌ."
+        "جَمْعُ تَكْسِيرٍ مُنْصَرِفٌ عَلَى «أَفْعَالٍ»، مُفْرَدُهُ الْمُذَكَّرُ «فُرْنٌ» عَلَى «فُعْلٍ».",
+        "يُسْتَعْمَلُ مَعَ هَذَا الْجَمْعِ فِي الْأَمْثِلَةِ وَصْفٌ مُفْرَدٌ مُؤَنَّثٌ: «أَفْرَانٌ كَهْرَبَائِيَّةٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "تُخْبَزُ الْأَرْغِفَةُ فِي الْأَفْرَانِ."
+        "يُخْبَزُ الْخُبْزُ فِي أَفْرَانٍ كَهْرَبَائِيَّةٍ.",
+        "تَعْمَلُ أَفْرَانُ الصَّهْرِ بِحَرَارَةٍ شَدِيدَةٍ."
       ],
-      "usage_note_ar": "هَذِهِ صِيغَةُ جَمْعٍ؛ وَتَعْيِينُ مُفْرَدِهَا يُسَاعِدُ عَلَى فَهْمِ بِنْيَةِ الْكَلِمَةِ.",
+      "usage_note_ar": "«الْفُرْنُ» مَا يُخْبَزُ فِيهِ، وَ«الْمَخْبَزُ» مَكَانٌ لِإِعْدَادِ الْخُبْزِ، وَقَدْ يَضُمُّ أَفْرَانًا. وَيَدُلُّ السِّيَاقُ عَلَى الْفَرْقِ بَيْنَ أَفْرَانِ الْخَبْزِ وَأَفْرَانِ الصِّنَاعَةِ.",
       "book_references": [],
       "sources": [
-        "https://saaid.org/book/open.php?book=11997"
+        "https://saaid.org/book/open.php?book=11997",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرن",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبز"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {

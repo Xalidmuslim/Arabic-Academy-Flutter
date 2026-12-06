@@ -13,7 +13,7 @@ from pathlib import Path
 DATA=Path(__file__).resolve().parents[1]/"assets/data"
 SCAN="a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995"
 STATUS="printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source"
-COUNTS={26:24,27:27,28:23,29:25,30:24}
+COUNTS={26:24,27:27,28:22,29:25,30:24}
 
 def canon(s):
     return unicodedata.normalize("NFC",s)
@@ -28,10 +28,10 @@ class LastSourceBatchFromOriginal(unittest.TestCase):
         cls.review={canon(e["arabic"]):e for e in json.loads(
             (DATA/"reviewed_articles_v1.json").read_text(encoding="utf-8"))["entries"]}
 
-    def test_exactly_123_existing_records_no_mutation_of_ids(self):
+    def test_current_page_attributions_after_documented_revocation(self):
         self.assertEqual(len(self.prefix),571)
-        self.assertEqual(len(self.batch),123)
-        self.assertEqual(len(self.byword),123)
+        self.assertEqual(len(self.batch),122)
+        self.assertEqual(len(self.byword),122)
         for p,n in COUNTS.items():
             self.assertEqual(sum(e["source_provenance"]["pdf_page"]==p for e in self.batch),n)
 

@@ -53,10 +53,17 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         self.assertEqual(a["existing_lexicon_headwords_total"], 122)
         self.assertEqual([len(p["headings"]) for p in a["lexicon_pages"]], [23, 27, 23, 25, 24])
         source_by_id = {x["id"]: x for x in self.source}
+        def historical_page(x):
+            prov = x["source_provenance"]
+            if x["id"] == "bayna_scan_v1_503":
+                self.assertIsNone(prov["pdf_page"])
+                return prov["misattribution_history"]["pdf_page"]
+            return prov["pdf_page"]
+
         registered_ids = set()
         for p in a["lexicon_pages"]:
             # The later verified relocation of ID 435 is tracked in its own regression test.
-            original_page = [x for x in self.source if x["source_provenance"]["pdf_page"] == p["pdf_page"]
+            original_page = [x for x in self.source if historical_page(x) == p["pdf_page"]
                              and x["id"] != "bayna_scan_v1_435"]
             self.assertEqual(len(original_page), len(p["headings"]))
             self.assertEqual([x["id"] for x in original_page], [x["existing_scan_id"] for x in p["headings"]])
@@ -66,7 +73,7 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
                 x = source_by_id[h["existing_scan_id"]]
                 self.assertNotIn(x["id"], registered_ids)
                 registered_ids.add(x["id"])
-                self.assertEqual(x["source_provenance"]["pdf_page"], p["pdf_page"])
+                self.assertEqual(historical_page(x), p["pdf_page"])
                 self.assertEqual(nfc(h["headword"]), nfc(x["arabic"]))
         self.assertEqual(len(registered_ids), 122)
 
@@ -166,6 +173,13 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["one_example_sentence"] -= 2
         expected["zero_synonyms"] -= 2
         expected["additional_meaning_records"] += 1
+        # Four page-24 cards reread; ID 503 is no longer counted as page-backed.
+        expected["one_grammar_line"] -= 5
+        expected["one_example_sentence"] -= 5
+        expected["zero_collocations"] -= 1
+        expected["zero_synonyms"] -= 4
+        expected["zero_antonyms"] -= 3
+        expected["additional_meaning_records"] += 3
         self.assertEqual(measured, expected)
 
 
