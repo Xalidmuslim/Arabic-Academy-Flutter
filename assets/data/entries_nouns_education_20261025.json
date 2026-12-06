@@ -2148,24 +2148,61 @@
     {
       "id": "ind_noun_education_20261025_098",
       "arabic": "ارْتِبَاطٌ",
-      "meaning_ar": "صِلَةٌ تُظْهِرُ أَنَّ تَغَيُّرَ شَيْءٍ يَصْحَبُهُ تَغَيُّرُ آخَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صِلَةٌ تَرْبِطُ شَخْصَيْنِ أَوْ شَيْئَيْنِ.",
+      "additional_meanings_ar": [
+        "الْتِزَامٌ بِمَوْعِدٍ أَوْ عَمَلٍ.",
+        "عَلَاقَةٌ بَيْنَ مُتَغَيِّرَيْنِ يُصَاحِبُ فِيهَا تَغَيُّرُ أَحَدِهِمَا تَغَيُّرَ الْآخَرِ، وَلَا تَدُلُّ بِنَفْسِهَا عَلَى سَبَبِيَّةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ارْتِبَاطَاتٌ"
+        "مَصْدَرُ «ارْتَبَطَ يَرْتَبِطُ»، عَلَى «افْتِعَالٍ» مِنْ «ر ب ط». وَجَمْعُهُ «ارْتِبَاطَاتٌ» عِنْدَ تَعَدُّدِ الصِّلَاتِ أَوِ الِالْتِزَامَاتِ. وَيُقَالُ «ارْتِبَاطٌ بِشَيْءٍ» وَ«ارْتِبَاطٌ بَيْنَ شَيْئَيْنِ»."
       ],
       "collocations": [
-        "ارْتِبَاطٌ إِحْصَائِيٌّ"
+        "ارْتِبَاطٌ بَيْنَ مُتَغَيِّرَيْنِ",
+        "ارْتِبَاطٌ بِمَوْعِدٍ"
       ],
       "examples_ar": [
-        "وَجَدَ الْبَاحِثُ ارْتِبَاطًا بَيْنَ الْمُتَغَيِّرَيْنِ."
+        "وَجَدَ الْبَاحِثُ ارْتِبَاطًا بَيْنَ الْمُتَغَيِّرَيْنِ.",
+        "مَنَعَنِي ارْتِبَاطٌ سَابِقٌ مِنْ حُضُورِ اللِّقَاءِ."
       ],
-      "usage_note_ar": "لَا يُثْبِتُ الِارْتِبَاطُ السَّبَبِيَّةَ بِمُجَرَّدِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«ارْتِبَاطًا» مَفْعُولٌ بِهِ، وَ«الْمُتَغَيِّرَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«ارْتِبَاطٌ» فَاعِلٌ فِي الثَّانِي وَ«سَابِقٌ» نَعْتٌ لَهُ. وَفِي الْإِحْصَاءِ يُقَابِلُ الِارْتِبَاطَ «انْعِدَامُ الِارْتِبَاطِ»، وَلَا يُجْعَلُ مَجَرَّدُ الِارْتِبَاطِ دَلِيلًا عَلَى أَنَّ أَحَدَ الْمُتَغَيِّرَيْنِ سَبَبٌ لِلْآخَرِ.",
+      "synonyms": [
+        "صِلَةٌ وَعَلَاقَةٌ: فِي التَّرَابُطِ.",
+        "الْتِزَامٌ: فِي الْمَوَاعِيدِ وَالْأَعْمَالِ."
+      ],
+      "antonyms": [
+        "انْفِصَالٌ: فِي سِيَاقِ الصِّلَةِ.",
+        "تَحَلُّلٌ مِنَ الِالْتِزَامِ: فِي سِيَاقِ الْوَاجِبِ، مُقَابِلٌ وَصْفِيٌّ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربط"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 47,
+        "printed_page": 43,
+        "printed_headword": "ارْتِبَاط",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ارْتَبَطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 47,
+        "printed_page": 43,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_099",

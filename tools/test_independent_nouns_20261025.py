@@ -47,6 +47,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
             elif entry["id"] == "ind_noun_community_20261026_096":
                 self.assertTrue(entry["sources"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 42)
+            elif entry["id"] == "ind_noun_education_20261025_098":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربط", entry["sources"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 43)
             else:
                 self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
