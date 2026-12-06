@@ -20890,20 +20890,31 @@
     {
       "id": "l1u15_029",
       "arabic": "اِرْتَفَعَ",
-      "meaning_ar": "صَارَ أَعْلَى أَوْ أَكْثَرَ مِنْ قَبْلُ.",
+      "meaning_ar": "صَعِدَ أَوْ صَارَ فِي مَكَانٍ أَعْلَى.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَرْتَفِعُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ر ف ع»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَرْتَفِعُ»، وَالْمَصْدَرُ «ارْتِفَاعٌ»، وَالْأَمْرُ «اِرْتَفِعْ»، وَاسْمُ الْفَاعِلِ «مُرْتَفِعٌ».",
+        "فِعْلٌ لَازِمٌ. يُقَالُ «ارْتَفَعَ الطَّائِرُ فِي السَّمَاءِ» وَ«ارْتَفَعَتِ الدَّرَجَةُ»."
       ],
       "collocations": [
-        "اِرْتَفَعَ الضَّغْطُ"
+        "ارْتَفَعَ فِي السَّمَاءِ",
+        "ارْتَفَعَتْ دَرَجَةُ الْحَرَارَةِ"
       ],
       "examples_ar": [
+        "ارْتَفَعَ الطَّائِرُ فِي السَّمَاءِ.",
         "اِرْتَفَعَتْ دَرَجَةُ الْحَرَارَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "صَعِدَ وَعَلَا: فِي الْمَكَانِ.",
+        "زَادَ: فِي الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "هَبَطَ: فِي الْمَكَانِ.",
+        "انْخَفَضَ وَنَقَصَ: فِي الْمِقْدَارِ."
+      ],
+      "usage_note_ar": "«الطَّائِرُ» فَاعِلٌ وَ«السَّمَاءِ» مَجْرُورَةٌ. وَ«دَرَجَةُ» فَاعِلٌ فِي الثَّانِي، وَ«الْحَرَارَةِ» مُضَافٌ إِلَيْهِ. وَ«رَفَعَ الْمِقْدَارَ» يَتَعَدَّى إِلَى مَا يُجْعَلُ أَعْلَى، أَمَّا فِي «ارْتَفَعَ الْمِقْدَارُ» فَالْمِقْدَارُ فَاعِلٌ.",
+      "additional_meanings_ar": [
+        "زَادَ مِقْدَارُهُ أَوْ صَارَ مُسْتَوَاهُ أَعْلَى."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20925,7 +20936,32 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفع"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 47,
+        "printed_page": 43,
+        "printed_headword": "ارْتَفَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 47,
+        "printed_page": 43,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u15_030",
