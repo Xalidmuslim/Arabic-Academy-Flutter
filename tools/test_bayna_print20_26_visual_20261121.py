@@ -205,6 +205,12 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_synonyms"] -= 3
         expected["zero_antonyms"] -= 3
         expected["additional_meaning_records"] += 1
+        # Four initial heads on printed page 25.
+        expected["one_grammar_line"] -= 4
+        expected["one_example_sentence"] -= 4
+        expected["zero_synonyms"] -= 4
+        expected["zero_antonyms"] -= 3
+        expected["additional_meaning_records"] += 3
         self.assertEqual(measured, expected)
 
 
