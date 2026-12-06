@@ -222,6 +222,9 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["one_example_sentence"] -= 4
         expected["zero_synonyms"] -= 4
         expected["zero_antonyms"] -= 2
+        # Final two heads of the right column; both already had several examples.
+        expected["zero_synonyms"] -= 2
+        expected["zero_antonyms"] -= 2
         self.assertEqual(measured, expected)
 
 
