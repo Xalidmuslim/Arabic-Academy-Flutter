@@ -25,3 +25,16 @@ class Print36Test(unittest.TestCase):
         self.assertTrue(wahey['examples_ar'][0].endswith('مِنَ الْجِبَالِ بُيُوتًا﴾'))
         self.assertTrue(wahey['examples_ar'][1].endswith('بُكْرَةً وَعَشِيًّا﴾'))
         self.assertEqual(wahey['examples_ar'][2],'﴿فَأَوْحَى إِلَى عَبْدِهِ مَا أَوْحَى﴾')
+
+    def test_right_three_more(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print36_20261206.json').read_text())['entries']
+        expected=[('أَوْدَى',1,None),('أَوْدِيَةٌ',0,'وَادٍ'),('أَوْرَاقٌ',0,'وَرَقَةٌ')]
+        for i,(word,n,xref) in enumerate(expected,4):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print36_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('تَنَاوَلَ الْمُخَدِّرَاتِ فَأَوْدَتْ بِحَيَاتِهِ.',rows[3]['examples_ar'])
