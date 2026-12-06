@@ -22,7 +22,7 @@ class IncorrectSourceAttribution(unittest.TestCase):
         e=self.by_id["bayna_scan_v1_378"]
         v=self.reviews["أَضْحَى"]
         self.assertEqual(e["arabic"],"أَضْحَى")
-        self.assertEqual(e["examples_ar"],["أَضْحَى الْجَوُّ صَافِيًا."])
+        self.assertEqual(e["examples_ar"],["أَضْحَى الْجَوُّ صَافِيًا.", "أَضْحَيْنَا وَنَحْنُ فِي الطَّرِيقِ."])
         self.assertIsNone(e["source_provenance"]["pdf_page"])
         self.assertIsNone(e["source_provenance"]["printed_page"])
         self.assertIsNone(v["source_pdf_page"])
