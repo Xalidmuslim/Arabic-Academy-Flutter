@@ -76,3 +76,16 @@ class Print34Test(unittest.TestCase):
                 if i==10:
                     self.assertEqual(e['visual_verification']['status'],'printed_meaning_grouping_discrepancy')
                     self.assertFalse(any('يَنْهَى' in text for text in e['examples_ar']))
+
+    def test_left_elegance_and_two_hollow_verbs(self):
+        rows = json.loads(Path('assets/data/entries_bayna_print34_20261206.json').read_text())['entries']
+        expected = [(14,'أَنِيقٌ',1),(15,'أَهَابَ',1),(16,'أَهَاجَ',2)]
+        for i,word,n in expected:
+            with self.subTest(word=word):
+                e = rows[i-1]
+                self.assertEqual((e['id'],e['arabic']), (f'bayna_print34_20261206_{i:03}',word))
+                self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
+                self.assertEqual((e['source_provenance']['printed_page'],e['source_provenance']['pdf_page']),(34,38))
+        self.assertIn('إِهَابَةٌ',' '.join(rows[14]['grammar']))
+        self.assertIn('إِهَاجَةٌ',' '.join(rows[15]['grammar']))
+        self.assertIn('الشِّعْرُ',rows[15]['examples_ar'][1])
