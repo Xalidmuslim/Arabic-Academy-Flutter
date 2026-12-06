@@ -1,0 +1,28 @@
+"""Printed roles, verified examples, and NFC in the head of page 32."""
+import json
+import unicodedata as ud
+import unittest
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+NAME='assets/data/entries_bayna_print32_20261206.json'
+
+class PrintThirtyTwoNewWork(unittest.TestCase):
+    def test_book_headwords_sources_and_hadith_gap(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        self.assertEqual(manifest.count(NAME),1)
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,i,count in [('إِنْ',1,3),('آنَئِذٍ',2,1),('أَنَا',3,0),('إِنَاءٌ',4,1)]:
+            with self.subTest(word=word):
+                matches=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in matches],[f'bayna_print32_20261206_{i:03}'])
+                a=matches[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(32,36))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),count)
+                self.assertEqual(len(a['example_evidence']),len(a['examples_ar']))
+                for s in [a['arabic'],a['meaning_ar'],a['usage_note_ar'],*a['grammar'],*a['examples_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')
+                if word=='أَنَا':
+                    self.assertEqual(a['visual_verification']['unresolved_printed_example'],
+                                     'hadith_wording_not_matched_to_verified_transmission')
+                    self.assertFalse(any('وَلَدِ' in x for x in a['examples_ar']))

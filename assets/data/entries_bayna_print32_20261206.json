@@ -1,0 +1,222 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print32_20261206_001",
+      "arabic": "إِنْ",
+      "meaning_ar": "أَدَاةُ شَرْطٍ تَرْبِطُ حُصُولَ الْجَوَابِ بِحُصُولِ الشَّرْطِ.",
+      "additional_meanings_ar": [
+        "حَرْفُ نَفْيٍ بِمَعْنَى «مَا» فِي سِيَاقِ النَّفْيِ.",
+        "حَرْفٌ زَائِدٌ لِلتَّوْكِيدِ بَعْدَ «مَا» النَّافِيَةِ."
+      ],
+      "grammar": [
+        "«إِنْ» الشَّرْطِيَّةُ تَجْزِمُ فِعْلَ الشَّرْطِ وَجَوَابَهُ إِذَا كَانَا مُضَارِعَيْنِ صَالِحَيْنِ لِلْجَزْمِ.",
+        "«إِنْ» النَّافِيَةُ فِي مِثْلِ «إِنْ أَنْتُمْ إِلَّا فِي ضَلَالٍ مُبِينٍ» لَا تَجْزِمُ، وَلَا تَعْمَلُ فِي الْمُبْتَدَإِ وَالْخَبَرِ فِي هَذَا الْمِثَالِ.",
+        "فِي «مَا إِنْ فَعَلْتُ» النَّفْيُ بِـ«مَا»، وَ«إِنْ» لِتَوْكِيدِهِ؛ لَا تَعْمَلُ فِي الْفِعْلِ هُنَا."
+      ],
+      "synonyms": [
+        "«مَا» النَّافِيَةُ: فِي مَعْنَى النَّفْيِ فَقَطْ. وَ«إِذْمَا» تُشَارِكُ «إِنْ» فِي الشَّرْطِ وَالْجَزْمِ، لَا فِي الْوَظَائِفِ الْأُخْرَى."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "إِنْ تَفْعَلْ",
+        "إِنْ أَنْتُمْ إِلَّا",
+        "مَا إِنْ فَعَلْتُ"
+      ],
+      "examples_ar": [
+        "إِنْ تَحْضُرْ مُبَكِّرًا تَأْخُذْ مَا تُرِيدُ.",
+        "﴿إِنْ أَنْتُمْ إِلَّا فِي ضَلَالٍ مُبِينٍ﴾",
+        "مَا إِنْ فَعَلْتُ شَيْئًا خَطِيرًا."
+      ],
+      "usage_note_ar": "لَا تُخْلَطُ «إِنْ» سَاكِنَةُ النُّونِ بِـ«إِنَّ» الْمُشَدَّدَةِ النُّونِ. وَ«إِنْ» الْمَذْكُورَةُ هُنَا زَائِدَةٌ بَعْدَ «مَا» النَّافِيَةِ لِلتَّوْكِيدِ، فَلَا تُعَدُّ أَدَاةَ شَرْطٍ فِي ذَلِكَ التَّرْكِيبِ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ان-",
+        "https://ketabonline.com/ar/books/6982/read?index=2284812%2F2284814&page=1039&part=4",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura36-aya47.html"
+      ],
+      "source_group": "original_printed_bayna_page32_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "printed_headword": "إِنْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
+      ]
+    },
+    {
+      "id": "bayna_print32_20261206_002",
+      "arabic": "آنَئِذٍ",
+      "meaning_ar": "فِي ذَلِكَ الْوَقْتِ الَّذِي تَقَدَّمَ ذِكْرُهُ أَوْ دَلَّ عَلَيْهِ السِّيَاقُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "تَرْكِيبٌ ظَرْفِيٌّ مِنْ «آنَ» وَ«إِذٍ». وَ«إِذٍ» فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ، وَتَنْوِينُهَا عِوَضٌ عَنْ جُمْلَةٍ مَحْذُوفَةٍ يُفْهِمُهَا السِّيَاقُ."
+      ],
+      "synonyms": [
+        "حِينَئِذٍ، آنَذَاكَ: فِي الْإِشَارَةِ إِلَى وَقْتٍ سَبَقَ ذِكْرُهُ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "كَانَ آنَئِذٍ",
+        "فَهِمَ آنَئِذٍ"
+      ],
+      "examples_ar": [
+        "عِنْدَمَا نَشِبَتِ الْحَرْبُ، كَانَ عُمْرِي آنَئِذٍ خَمْسَةَ عَشَرَ عَامًا.",
+        "انْقَطَعَ الْمَطَرُ، فَخَرَجْنَا آنَئِذٍ."
+      ],
+      "usage_note_ar": "«آنَئِذٍ» تَعُودُ عَلَى وَقْتٍ مَذْكُورٍ، أَمَّا «الْآنَ» فَتَدُلُّ عَلَى الْوَقْتِ الْحَاضِرِ. وَتُكْتَبُ هَمْزَةُ «إِذٍ» عَلَى نَبْرَةٍ فِي هَذَا التَّرْكِيبِ: «آنَئِذٍ».",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ان-"
+      ],
+      "source_group": "original_printed_bayna_page32_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "printed_headword": "آنَئِذٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
+    },
+    {
+      "id": "bayna_print32_20261206_003",
+      "arabic": "أَنَا",
+      "meaning_ar": "ضَمِيرٌ يَدُلُّ عَلَى الْمُتَكَلِّمِ الْوَاحِدِ، سَوَاءٌ أَكَانَ مُذَكَّرًا أَمْ مُؤَنَّثًا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "ضَمِيرُ رَفْعٍ مُنْفَصِلٌ مَبْنِيٌّ. يَكُونُ فِي مَحَلِّ رَفْعٍ عِنْدَ وُقُوعِهِ مُبْتَدَأً، نَحْوَ «أَنَا حَاضِرٌ».",
+        "صِيغَتُهُ وَاحِدَةٌ لِلْمُتَكَلِّمِ وَالْمُتَكَلِّمَةِ، وَيَتَغَيَّرُ الْخَبَرُ بِحَسَبِ الْجِنْسِ. وَ«نَحْنُ» ضَمِيرٌ آخَرُ، لَا تَثْنِيَةٌ لِلَفْظِ «أَنَا»."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "أَنَا حَاضِرٌ",
+        "أَنَا حَاضِرَةٌ",
+        "أَنَا أَقْرَأُ"
+      ],
+      "examples_ar": [
+        "أَنَا طَالِبٌ فِي هَذِهِ الْمَدْرَسَةِ.",
+        "أَنَا طَالِبَةٌ فِي هَذِهِ الْمَدْرَسَةِ."
+      ],
+      "usage_note_ar": "لَا تَتَغَيَّرُ صِيغَةُ «أَنَا» بِتَغَيُّرِ جِنْسِ الْمُتَكَلِّمِ؛ فَيَقُولُ الذَّكَرُ «أَنَا حَاضِرٌ»، وَتَقُولُ الْأُنْثَى «أَنَا حَاضِرَةٌ».",
+      "book_references": [],
+      "sources": [
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/النكرة_والمعرفة",
+        "https://dorar.net/h/fdWY8cac?osoul=1"
+      ],
+      "source_group": "original_printed_bayna_page32_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "printed_headword": "أَنَا",
+        "text_status": "printed_headword_verified_editorial_review_partial",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_verified_editorial_review_partial",
+        "checked_on": "2026-12-06",
+        "examples_status": "published_editorial_examples_checked_printed_hadith_wording_unresolved",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "unresolved_printed_example": "hadith_wording_not_matched_to_verified_transmission"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
+    },
+    {
+      "id": "bayna_print32_20261206_004",
+      "arabic": "إِنَاءٌ",
+      "meaning_ar": "وِعَاءٌ يُوضَعُ فِيهِ طَعَامٌ أَوْ شَرَابٌ أَوْ نَحْوُهُمَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ مَمْدُودٌ عَلَى وَزْنِ «فِعَالٍ» بَعْدَ الْإِعْلَالِ، مِنْ مَادَّةِ «أ ن ي».",
+        "الْمُثَنَّى «إِنَاءَانِ» وَ«إِنَاءَيْنِ». وَالْجَمْعُ «آنِيَةٌ»، وَجَمْعُ الْجَمْعِ «أَوَانٍ» وَمَعَ «أَلْ» «الْأَوَانِي»."
+      ],
+      "synonyms": [
+        "وِعَاءٌ: أَعَمُّ، وَيُسْتَعْمَلُ فِي مَعْنَى «إِنَاءٍ» عِنْدَ الْحَدِيثِ عَمَّا يَحْوِي الطَّعَامَ أَوِ الشَّرَابَ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "إِنَاءُ الْمَاءِ",
+        "إِنَاءٌ زُجَاجِيٌّ",
+        "أَوَانِي الْمَطْبَخِ"
+      ],
+      "examples_ar": [
+        "اشْتَرَيْنَا أَوَانِيَ لِلْمَطْبَخِ؛ كَالْمَلَاعِقِ وَالْأَطْبَاقِ وَالسَّكَاكِينِ وَغَيْرِهَا.",
+        "مَلَأْتُ الْإِنَاءَ بِالْمَاءِ."
+      ],
+      "usage_note_ar": "قَدْ تُسْتَعْمَلُ «أَوَانِي الْمَطْبَخِ» اسْمًا عَامًّا لِأَدَوَاتِهِ، وَلِذَلِكَ ذُكِرَتِ الْمَلَاعِقُ وَالسَّكَاكِينُ فِي مِثَالِ الْكِتَابِ. أَمَّا الْإِنَاءُ فِي الْمَعْنَى الدَّقِيقِ فَهُوَ مَا يَحْوِي شَيْئًا. وَ«آنِيَةٌ» قَدْ تَكُونُ صِفَةً فِي سِيَاقٍ آخَرَ.",
+      "book_references": [],
+      "sources": [
+        "https://ar.wikisource.org/wiki/لسان_العرب/أتي-أيا",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أني"
+      ],
+      "source_group": "original_printed_bayna_page32_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "printed_headword": "إِنَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
+    }
+  ]
+}
