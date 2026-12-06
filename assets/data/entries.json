@@ -10242,20 +10242,27 @@
     {
       "id": "l1u7_011",
       "arabic": "اِخْتِبَارٌ",
-      "meaning_ar": "أَسْئِلَةٌ أَوْ مَهَامُّ نَعْرِفُ بِهَا مِقْدَارَ فَهْمِ الطَّالِبِ.",
+      "meaning_ar": "مَجْمُوعَةُ أَسْئِلَةٍ أَوْ مَهَامَّ يُقَاسُ بِهَا مَا فَهِمَهُ الْمُتَعَلِّمُ أَوْ مَا يُحْسِنُ أَدَاءَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اِخْتِبَارَاتٌ"
+        "مَصْدَرُ «اخْتَبَرَ يَخْتَبِرُ»، عَلَى «افْتِعَالٍ» مِنْ «خ ب ر»، وَيُسْتَعْمَلُ اسْمًا لِمَا يُمْتَحَنُ بِهِ الطَّالِبُ. وَجَمْعُهُ «اخْتِبَارَاتٌ»."
       ],
       "collocations": [
-        "اِخْتِبَارٌ نِهَائِيٌّ"
+        "الِاخْتِبَارُ النِّهَائِيُّ",
+        "اخْتِبَارُ الْجِهَازِ"
       ],
       "examples_ar": [
-        "سَيَبْدَأُ الِاخْتِبَارُ غَدًا."
+        "سَيَبْدَأُ الِاخْتِبَارُ غَدًا.",
+        "أَجْرَى الْفَنِّيُّ اخْتِبَارًا لِلْجِهَازِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "امْتِحَانٌ: فِي التَّعْلِيمِ.",
+        "فَحْصٌ أَوْ تَجْرِبَةٌ: فِي التَّحَقُّقِ مِنَ الصَّلَاحِيَّةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الِاخْتِبَارُ» فَاعِلٌ وَ«غَدًا» ظَرْفُ زَمَانٍ. وَ«الْفَنِّيُّ» فَاعِلٌ وَ«اخْتِبَارًا» مَفْعُولٌ بِهِ. وَالِاخْتِبَارُ أَعَمُّ مِنَ الِامْتِحَانِ الْمَدْرَسِيِّ، فَيُقَالُ أَيْضًا «اخْتِبَارُ جِهَازٍ».",
+      "additional_meanings_ar": [
+        "فَحْصٌ مُنَظَّمٌ لِمَعْرِفَةِ حَالِ شَيْءٍ أَوْ مَدَى صَلَاحِيَّتِهِ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10277,7 +10284,33 @@
           "order_note": "curated independent glossary vocabulary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "printed_headword": "اخْتِبَار",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اخْتَبَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u7_012",
@@ -10842,20 +10875,30 @@
     {
       "id": "l1u7_028",
       "arabic": "اِخْتَبَرَ",
-      "meaning_ar": "سَأَلَ شَخْصًا أَسْئِلَةً لِيَعْرِفَ مَا تَعَلَّمَهُ.",
+      "meaning_ar": "امْتَحَنَ شَخْصًا لِيَعْرِفَ مَا يَعْلَمُهُ أَوْ مَا يَقْدِرُ عَلَيْهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَخْتَبِرُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «خ ب ر»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَخْتَبِرُ»، وَالْمَصْدَرُ «اخْتِبَارٌ»، وَالْأَمْرُ «اِخْتَبِرْ»، وَاسْمُ الْفَاعِلِ «مُخْتَبِرٌ»، وَاسْمُ الْمَفْعُولِ «مُخْتَبَرٌ».",
+        "يَتَعَدَّى إِلَى الشَّخْصِ أَوِ الشَّيْءِ بِنَفْسِهِ، وَيُقَالُ «اخْتَبَرَهُ فِي مَادَّةٍ»."
       ],
       "collocations": [
-        "اِخْتَبَرَ الطُّلَّابَ"
+        "اخْتَبَرَ الطُّلَّابَ فِي اللُّغَةِ",
+        "اخْتَبَرَ الْجِهَازَ"
       ],
       "examples_ar": [
-        "اِخْتَبَرَ الْمُعَلِّمُ الطُّلَّابَ."
+        "اخْتَبَرَ الْمُعَلِّمُ ذَكَاءَ الطُّلَّابِ.",
+        "اخْتَبَرْتُ الطُّلَّابَ فِي اللُّغَةِ الْعَرَبِيَّةِ.",
+        "اِخْتَبَرَ الْمُعَلِّمُ الطُّلَّابَ.",
+        "اخْتَبَرَ الْفَنِّيُّ الْجِهَازَ قَبْلَ تَشْغِيلِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "امْتَحَنَ: فِي التَّعْلِيمِ.",
+        "فَحَصَ وَجَرَّبَ: فِي التَّحَقُّقِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«ذَكَاءَ» مَفْعُولٌ بِهِ وَ«الطُّلَّابِ» مُضَافٌ إِلَيْهِ. وَ«الطُّلَّابَ» فِي الثَّانِي وَالثَّالِثِ مَفْعُولٌ بِهِ، وَ«الْعَرَبِيَّةِ» نَعْتٌ مَجْرُورٌ. وَ«الْجِهَازَ» مَفْعُولٌ بِهِ فِي الرَّابِعِ. وَ«اخْتَبَرَ» فَحَصَ أَوِ امْتَحَنَ، بِخِلَافِ «أَخْبَرَ» أَيْ أَعْلَمَ.",
+      "additional_meanings_ar": [
+        "فَحَصَ شَيْئًا أَوْ جَرَّبَهُ لِيَعْرِفَ صِفَتَهُ أَوْ صَلَاحِيَّتَهُ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10877,7 +10920,34 @@
           "order_note": "curated independent glossary vocabulary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "printed_headword": "اخْتَبَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u7_029",
@@ -17461,19 +17531,28 @@
     {
       "id": "l1u12_024",
       "arabic": "اِخْتَارَ",
-      "meaning_ar": "قَرَّرَ أَنْ يَأْخُذَ شَيْئًا مِنْ بَيْنِ أَشْيَاءَ.",
+      "meaning_ar": "انْتَقَى شَيْئًا أَوْ شَخْصًا مِنْ بَيْنِ خِيَارَاتٍ بِإِرَادَتِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَخْتَارُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «خ ي ر»، عَلَى بَابِ «اِفْتَعَلَ». فِعْلٌ أَجْوَفُ يَائِيٌّ. الْمُضَارِعُ «يَخْتَارُ»، وَالْمَصْدَرُ «اخْتِيَارٌ»، وَالْأَمْرُ «اِخْتَرْ». وَيَتَّحِدُ اسْمُ الْفَاعِلِ وَاسْمُ الْمَفْعُولِ فِي الصُّورَةِ «مُخْتَارٌ».",
+        "يَتَعَدَّى إِلَى الْمُخْتَارِ بِنَفْسِهِ، وَتَدْخُلُ «مِنْ» عَلَى مَا يَقَعُ الِاخْتِيَارُ مِنْ بَيْنِهِ."
       ],
       "collocations": [
-        "اِخْتَارَ كِتَابًا"
+        "اخْتَارَ مِنْ بَيْنِ الْبَدَائِلِ",
+        "أَحْسَنَ الِاخْتِيَارَ"
       ],
       "examples_ar": [
+        "لَكَ أَنْ تَخْتَارَ الْأَكْلَ هُنَا أَوْ فِي الْمَطْعَمِ.",
+        "﴿وَاخْتَارَ مُوسَى قَوْمَهُ سَبْعِينَ رَجُلًا﴾",
+        "أَحْسَنْتَ الِاخْتِيَارَ بِزَوَاجِكَ مِنْ هَذِهِ الْفَتَاةِ الْمُتَمَسِّكَةِ بِإِسْلَامِهَا.",
         "اِخْتَرْتُ هَذَا الْكِتَابَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "انْتَقَى وَاصْطَفَى؛ وَالثَّانِي فِي الِاخْتِيَارِ مَعَ تَفْضِيلٍ."
+      ],
+      "antonyms": [
+        "أُجْبِرَ عَلَيْهِ: مُقَابِلٌ سِيَاقِيٌّ لِحُرِّيَّةِ الِاخْتِيَارِ، لَا لِمُجَرَّدِ تَعْيِينِ شَيْءٍ."
+      ],
+      "usage_note_ar": "«تَخْتَارَ» مَنْصُوبٌ بِـ«أَنْ»، وَ«الْأَكْلَ» مَفْعُولٌ بِهِ. وَ«مُوسَى» فَاعِلٌ فِي الشَّاهِدِ، وَ«قَوْمَهُ» عَلَى تَقْدِيرِ «مِنْ قَوْمِهِ»، وَ«رَجُلًا» تَمْيِيزٌ. وَ«الِاخْتِيَارَ» مَفْعُولٌ بِهِ فِي الثَّالِثِ، وَ«الْمُتَمَسِّكَةِ» نَعْتٌ مَجْرُورٌ. وَالتَّاءُ فِي «اخْتَرْتُ» فَاعِلٌ، وَ«هَذَا» مَفْعُولٌ بِهِ. وَتَبْقَى «مِنْ» فِي الِاسْتِعْمَالِ الْمُعْتَادِ، نَحْوَ «اخْتَارَ مِنَ الْكُتُبِ كِتَابًا».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -17496,7 +17575,35 @@
           "order_note": "curated hobby lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya155.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "printed_headword": "اخْتَارَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 46,
+        "printed_page": 42,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u12_025",

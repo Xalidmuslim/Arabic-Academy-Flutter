@@ -16,3 +16,15 @@ class TestPage42(unittest.TestCase):
         e=next(x for x in json.loads((data/'entries_advanced_reasoning_20261025.json').read_text())['entries'] if x['id']=='editorial_reasoning_20261025_018')
         self.assertEqual(e['source_provenance']['printed_page'],42)
         self.assertTrue(e['additional_meanings_ar'])
+
+    def test_right_column_completed_preserving_six_legacy_ids(self):
+        data=Path('assets/data')
+        for file,key,n in (
+            ('entries.json','l1u12_024',3),('entries.json','l1u7_011',0),
+            ('entries.json','l1u7_028',2),('entries_verbs_home_20261025.json','editorial_verbs_home_20261025_031',1),
+            ('entries_level2_15_16.json','l2u16_019',0),('entries_level2_15_16.json','l2u16_040',1),
+        ):
+            e=next(x for x in json.loads((data/file).read_text())['entries'] if x['id']==key)
+            p=e['source_provenance']
+            self.assertEqual((p['printed_page'],p['pdf_page']),(42,46))
+            self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
