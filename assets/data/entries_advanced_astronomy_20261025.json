@@ -1403,26 +1403,66 @@
     {
       "id": "editorial_astronomy_20261025_062",
       "arabic": "اِبْتَعَدَ",
-      "meaning_ar": "صَارَ عَلَى مَسَافَةٍ أَكْبَرَ مِنْ شَيْءٍ أَوْ مَكَانٍ.",
+      "meaning_ar": "صَارَ عَلَى مَسَافَةٍ أَبْعَدَ مِنْ شَيْءٍ أَوْ مَكَانٍ.",
       "additional_meanings_ar": [
-        "تَرَكَ شَيْئًا ضَارًّا وَتَجَنَّبَ الْقُرْبَ مِنْهُ."
+        "تَرَكَ شَيْئًا أَوْ تَجَنَّبَهُ."
       ],
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَبْتَعِدُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ب ع د»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَبْتَعِدُ»، وَالْمَصْدَرُ «ابْتِعَادٌ»، وَالْأَمْرُ «اِبْتَعِدْ»، وَاسْمُ الْفَاعِلِ «مُبْتَعِدٌ».",
+        "فِعْلٌ لَازِمٌ يَأْتِي مَعَ «عَنْ»."
       ],
       "collocations": [
-        "اِبْتَعَدَ عَنِ الْأَرْضِ"
+        "ابْتَعَدَ عَنِ الطَّرِيقِ",
+        "ابْتَعَدَ عَنِ الضَّرَرِ"
       ],
       "examples_ar": [
+        "مِنَ الْخَيْرِ أَنْ تَبْتَعِدَ عَنْ مَصْدَرِ الْخَطَرِ.",
+        "ابْتَعِدْ عَمَّا يَضُرُّكَ.",
         "ابْتَعَدَتِ الْمَرْكَبَةُ عَنِ الْأَرْضِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي النَّصِيحَةِ «ابْتَعِدْ عَنِ الضَّرَرِ» بِمَعْنَى تَجَنَّبْهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«تَبْتَعِدَ» مَنْصُوبٌ بِـ«أَنْ»، وَ«مَصْدَرِ» مَجْرُورٌ بِـ«عَنْ». وَ«ابْتَعِدْ» أَمْرٌ مَبْنِيٌّ عَلَى السُّكُونِ، وَ«مَا» فِي «عَمَّا» مَوْصُولَةٌ، وَالْكَافُ مَفْعُولٌ بِهِ. وَ«الْمَرْكَبَةُ» فَاعِلٌ وَ«الْأَرْضِ» مَجْرُورَةٌ. لَا تُخْلَطُ دَلَالَةُ الْفِعْلِ بِـ«أَبْعَدَ» الَّذِي يَدُلُّ عَلَى جَعْلِ غَيْرِهِ بَعِيدًا.",
+      "synonyms": [
+        "بَعُدَ وَنَأَى: فِي الْمَسَافَةِ.",
+        "تَجَنَّبَ وَأَعْرَضَ عَنْ: فِي تَرْكِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "اقْتَرَبَ: فِي الْمَسَافَةِ.",
+        "أَقْبَلَ عَلَى: فِي سِيَاقِ الْإِعْرَاضِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعد"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "ابْتَعَدَ",
+        "text_status": "printed_headword_manually_verified_one_contextual_example_not_adopted",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "excluded_example_reason_ar": "فِي الْأَصْلِ مِثَالٌ يَذْكُرُ مُدَّةَ غِيَابِ الزَّوْجِ. لَمْ يُنْقَلْ هُنَا بِصِيغَةِ حُكْمٍ عَامٍّ؛ فَالْمَسْأَلَةُ فِقْهِيَّةٌ مُخْتَلَفٌ فِيهَا."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_review_partial",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "unresolved": [
+          "one_printed_example_excluded_across_juristic_views"
+        ]
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_astronomy_20261025_063",

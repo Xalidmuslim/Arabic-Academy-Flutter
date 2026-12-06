@@ -19,7 +19,11 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
         multi = 0
         for e in entries:
             self.assertEqual(e["book_references"], [], e["arabic"])
-            self.assertEqual(e["sources"], [], e["arabic"])
+            if e["id"] == "editorial_astronomy_20261025_062":
+                self.assertEqual(e["source_provenance"]["printed_page"], 39)
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعد"])
+            else:
+                self.assertEqual(e["sources"], [], e["arabic"])
             self.assertEqual(e["editorial_level_hint"], 4)
             self.assertGreater(len(e["meaning_ar"]), 37, e["arabic"])
             self.assertGreaterEqual(len(e["meaning_ar"].split()), 7, e["arabic"])
