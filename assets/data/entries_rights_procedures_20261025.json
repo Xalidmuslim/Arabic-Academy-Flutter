@@ -409,24 +409,57 @@
     {
       "id": "editorial_procedures_20261025_019",
       "arabic": "إِهْمَالٌ",
-      "meaning_ar": "تَرْكُ الْعِنَايَةِ بِشَيْءٍ أَوْ عَدَمُ الِانْتِبَاهِ إِلَى مَا يَجِبُ فِعْلُهُ.",
+      "meaning_ar": "تَرْكُ الْعِنَايَةِ بِشَيْءٍ أَوْ تَرْكُ مَا يَنْبَغِي فِعْلُهُ بِسَبَبِ الْغَفْلَةِ أَوِ التَّقْصِيرِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ مَصْدَرُ أَهْمَلَ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ»، مِنْ «أَهْمَلَ يُهْمِلُ». جَذْرُهُ «ه م ل». يُضَافُ إِلَى الشَّيْءِ الْمُهْمَلِ، نَحْوَ «إِهْمَالُ الْوَاجِبِ»."
       ],
       "collocations": [
-        "إِهْمَالُ التَّعْلِيمَاتِ"
+        "إِهْمَالُ التَّعْلِيمَاتِ",
+        "إِهْمَالُ الْوَاجِبِ"
       ],
       "examples_ar": [
-        "أَدَّى الْإِهْمَالُ إِلَى تَلَفِ الْجِهَازِ."
+        "أَدَّى الْإِهْمَالُ إِلَى تَلَفِ الْجِهَازِ.",
+        "لَا يَنْبَغِي إِهْمَالُ الْوَاجِبِ."
       ],
-      "usage_note_ar": "يُرَادُ بِهِ ضَعْفُ الْعِنَايَةِ وَقَدْ تَنْتُجُ عَنْهُ أَضْرَارٌ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْإِهْمَالُ» تَرْكُ الْعِنَايَةِ، وَ«الْإِمْهَالُ» إِعْطَاءُ مُهْلَةٍ. فِي الْمِثَالِ الْأَوَّلِ «الْإِهْمَالُ» فَاعِلٌ لِـ«أَدَّى»، وَفِي الثَّانِي «إِهْمَالُ» فَاعِلٌ لِـ«يَنْبَغِي».",
+      "synonyms": [
+        "تَرْكُ الْعِنَايَةِ؛ وَ«التَّقْصِيرُ» فِي سِيَاقِ مَا يَنْبَغِي فِعْلُهُ."
+      ],
+      "antonyms": [
+        "الْعِنَايَةُ وَالِاعْتِنَاءُ: فِي مُقَابَلَةِ تَرْكِ الرِّعَايَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همل",
+        "https://www.arabicterminology.com/content/أهملَ-يُهمل،-إهمالاً،-فهو-مُهمِل،-والمفعول-مُهمَل-للمتعدِّي"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "printed_headword": "إِهْمَال",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَهْمَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 39,
+        "printed_page": 35,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_procedures_20261025_020",

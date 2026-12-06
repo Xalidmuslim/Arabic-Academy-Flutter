@@ -44,3 +44,16 @@ class Print35Test(unittest.TestCase):
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertIn('﴿إِنَّ ذَلِكَ لَحَقٌّ تَخَاصُمُ أَهْلِ النَّارِ﴾',rows[3]['examples_ar'])
         self.assertIn('﴿فَأَنْجَيْنَاهُ وَأَهْلَهُ إِلَّا امْرَأَتَهُ كَانَتْ مِنَ الْغَابِرِينَ﴾',rows[3]['examples_ar'])
+
+    def test_importance_and_stable_neglect_ids(self):
+        manifest=json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads(Path(f).read_text())['entries']]
+        targets=[('أَهَمُّ','bayna_print35_20261206_007',2),('إِهْمَالٌ','editorial_procedures_20261025_019',0),('أَهْمَلَ','l2u10_027',2)]
+        for word,card_id,printed in targets:
+            match=[e for e in rows if e['arabic']==word]
+            self.assertEqual([e['id'] for e in match],[card_id])
+            self.assertEqual(match[0]['source_provenance']['printed_page'],35)
+            self.assertEqual(match[0]['example_evidence'].count('printed_source_example'),printed)
+            for s in match[0]['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+        self.assertIn('سَأَقُومُ بِعَمَلِ الْأَهَمِّ فَالْمُهِمِّ.',next(e for e in rows if e['arabic']=='أَهَمُّ')['examples_ar'])

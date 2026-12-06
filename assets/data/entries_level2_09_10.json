@@ -2446,19 +2446,27 @@
     {
       "id": "l2u10_027",
       "arabic": "أَهْمَلَ",
-      "meaning_ar": "تَرَكَ عَمَلًا وَاجِبًا وَلَمْ يَعْتَنِ بِهِ.",
+      "meaning_ar": "تَرَكَ الشَّيْءَ الَّذِي يَنْبَغِي أَنْ يَفْعَلَهُ أَوْ يَعْتَنِيَ بِهِ، غَفْلَةً أَوْ كَسَلًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُهْمِلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ، جَذْرُهُ «ه م ل»، وَوَزْنُهُ «أَفْعَلَ». يُقَالُ: «أَهْمَلَ، يُهْمِلُ، إِهْمَالًا، أَهْمِلْ»؛ فَهُوَ «مُهْمِلٌ»، وَالشَّيْءُ «مُهْمَلٌ».",
+        "فِعْلٌ مُتَعَدٍّ فِي هَذَا الْمَعْنَى؛ فَيُقَالُ «أَهْمَلَ دِرَاسَتَهُ» بِغَيْرِ حَرْفِ جَرٍّ."
       ],
       "collocations": [
-        "أَهْمَلَ النَّظَافَةَ"
+        "أَهْمَلَ دِرَاسَتَهُ",
+        "أَهْمَلَ النَّظَافَةَ"
       ],
       "examples_ar": [
+        "أَهْمَلَ الطَّالِبُ دِرَاسَتَهُ.",
+        "لَا تُهْمِلْ تَنَاوُلَ الدَّوَاءِ فِي مَوَاعِيدِهِ.",
         "لَا تُهْمِلْ نَظَافَةَ الْمَكَانِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَرَكَ الْعِنَايَةَ بِهِ؛ وَ«أَغْفَلَهُ» فِي سِيَاقِ عَدَمِ الِانْتِبَاهِ."
+      ],
+      "antonyms": [
+        "اعْتَنَى بِهِ: فِي سِيَاقِ الرِّعَايَةِ."
+      ],
+      "usage_note_ar": "«دِرَاسَتَهُ» وَ«تَنَاوُلَ» وَ«نَظَافَةَ» مَفَاعِيلُ بِهَا مَنْصُوبَةٌ، وَ«تُهْمِلْ» مَجْزُومٌ بَعْدَ «لَا» النَّاهِيَةِ. لَا تَخْلِطْ بَيْنَ «أَهْمَلَ» وَ«أَمْهَلَ»؛ فَالثَّانِي يَدُلُّ عَلَى إِعْطَاءِ مُهْلَةٍ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -2483,7 +2491,34 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همل",
+        "https://www.arabicterminology.com/content/أهملَ-يُهمل،-إهمالاً،-فهو-مُهمِل،-والمفعول-مُهمَل-للمتعدِّي"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 35,
+        "pdf_page": 39,
+        "printed_headword": "أَهْمَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 39,
+        "printed_page": 35,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u10_028",
