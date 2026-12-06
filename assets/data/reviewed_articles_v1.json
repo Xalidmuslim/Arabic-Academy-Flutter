@@ -40912,21 +40912,28 @@
       "arabic": "مُتَعَلِّمٌ",
       "definition": [
         {
-          "ar": "شَخْصٌ يَكْتَسِبُ الْعِلْمَ أَوِ الْمَهَارَةَ بِالدِّرَاسَةِ وَالْمُمَارَسَةِ."
+          "ar": "مَنْ يَكْتَسِبُ عِلْمًا أَوْ مَهَارَةً بِالدِّرَاسَةِ أَوِ التَّدَرُّبِ."
+        },
+        {
+          "ar": "وَصْفٌ لِمَنْ حَصَلَ عَلَى تَعْلِيمٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ فَاعِلٍ مِنْ «تَعَلَّمَ»، وَمُؤَنَّثُهُ «مُتَعَلِّمَةٌ»."
+          "ar": "اِسْمُ فَاعِلٍ مِنْ «تَعَلَّمَ يَتَعَلَّمُ»، عَلَى وَزْنِ «مُتَفَعِّلٍ»، وَجَذْرُهُ «ع ل م»."
         },
         {
-          "ar": "الْجَذْرُ: ع ـ ل ـ م."
+          "ar": "الْمُؤَنَّثُ «مُتَعَلِّمَةٌ»، وَالْمُثَنَّى «مُتَعَلِّمَانِ» وَ«مُتَعَلِّمَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُتَعَلِّمٌ. الْجَمْعُ: مُتَعَلِّمُونَ."
+          "ar": "الْجَمْعُ «مُتَعَلِّمُونَ» وَ«مُتَعَلِّمِينَ»، وَلِلْمُؤَنَّثِ «مُتَعَلِّمَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "دَارِسٌ: لِمَنْ يَتَعَلَّمُ بِالدِّرَاسَةِ، لَا لِكُلِّ مُتَعَلِّمٍ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
@@ -40934,41 +40941,49 @@
         },
         {
           "ar": "يَسْأَلُ الْمُتَعَلِّمُ عَنْ مَعْنَى الْكَلِمَةِ الْجَدِيدَةِ."
+        },
+        {
+          "ar": "هُوَ رَجُلٌ مُتَعَلِّمٌ أَتَمَّ دِرَاسَتَهُ."
         }
       ],
       "important": [
         {
-          "ar": "يَصْلُحُ هَذَا الِاسْمُ لِمَنْ يَتَعَلَّمُ فِي الْمَدْرَسَةِ أَوْ خَارِجَهَا."
+          "ar": "«الْمُتَعَلِّمُ» يَكْتَسِبُ الْعِلْمَ، وَ«الْمُعَلِّمُ» يَنْقُلُهُ. وَهُمَا دَوْرَانِ، لَا ضِدَّانِ؛ فَقَدْ يُعَلِّمُ الشَّخْصُ شَيْئًا وَيَتَعَلَّمُ شَيْئًا آخَرَ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
+      "source_text_status": "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution",
       "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
     },
     {
       "arabic": "مُبْتَدِئٌ",
       "definition": [
         {
-          "ar": "شَخْصٌ دَخَلَ فِي تَعَلُّمِ شَيْءٍ حَدِيثًا وَلَمْ يَكْتَسِبْ فِيهِ خِبْرَةً كَبِيرَةً."
+          "ar": "مَنْ بَدَأَ تَعَلُّمَ فَنٍّ أَوْ مُزَاوَلَةَ عَمَلٍ وَلَمْ يَكْتَسِبْ فِيهِ خِبْرَةً كَافِيَةً بَعْدُ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ فَاعِلٍ مِنْ «اِبْتَدَأَ»، وَمُؤَنَّثُهُ «مُبْتَدِئَةٌ»."
+          "ar": "اِسْمُ فَاعِلٍ مِنْ «اِبْتَدَأَ يَبْتَدِئُ»، عَلَى وَزْنِ «مُفْتَعِلٍ»، وَجَذْرُهُ «ب د أ»."
         },
         {
-          "ar": "الْجَذْرُ: ب ـ د ـ أ."
+          "ar": "الْمُؤَنَّثُ «مُبْتَدِئَةٌ»، وَالْمُثَنَّى «مُبْتَدِئَانِ» وَ«مُبْتَدِئَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُبْتَدِئٌ. الْجَمْعُ: مُبْتَدِئُونَ."
+          "ar": "الْجَمْعُ «مُبْتَدِئُونَ» وَ«مُبْتَدِئِينَ»، وَلِلْمُؤَنَّثِ «مُبْتَدِئَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "حَدِيثُ الْعَهْدِ بِالْفَنِّ: فِي مَعْنَى قِلَّةِ الْخِبْرَةِ بِهِ."
+        }
+      ],
       "contrasts": [
         {
-          "ar": "مُتَقَدِّمٌ: مُقَابِلٌ فِي سِيَاقِ مُسْتَوَى التَّعَلُّمِ."
+          "ar": "مُتَقَدِّمٌ: فِي سُلَّمِ الْمُسْتَوَيَاتِ التَّعْلِيمِيَّةِ، لَا فِي كُلِّ اسْتِعْمَالٍ."
         }
       ],
       "examples": [
@@ -40977,46 +40992,67 @@
         },
         {
           "ar": "يَحْتَاجُ الْمُبْتَدِئُ إِلَى شَرْحٍ بَسِيطٍ وَأَمْثِلَةٍ وَاضِحَةٍ."
+        },
+        {
+          "ar": "هِيَ مُبْتَدِئَةٌ فِي تَعَلُّمِ الْعَرَبِيَّةِ."
         }
       ],
       "important": [
         {
-          "ar": "«مُبْتَدِئٌ» يَدُلُّ عَلَى قِلَّةِ الْخِبْرَةِ فِي مَجَالٍ مُعَيَّنٍ، لَا عَلَى قِلَّةِ الْعِلْمِ مُطْلَقًا."
+          "ar": "«مُبْتَدِئٌ» بِهَمْزَةٍ عَلَى نَبْرَةٍ لِكَسْرِ الدَّالِ؛ أَمَّا «مُبْتَدَأٌ» فَبِهَمْزَةٍ عَلَى أَلِفٍ لِفَتْحِ الدَّالِ، وَمِنْ مَعَانِيهِ الِاسْمُ الَّذِي يُسْنَدُ إِلَيْهِ الْخَبَرُ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدأ"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
+      "source_text_status": "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution",
       "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
     },
     {
       "arabic": "مُتَقَدِّمٌ",
       "definition": [
         {
-          "ar": "شَخْصٌ بَلَغَ مَرْحَلَةً عَالِيَةً فِي تَعَلُّمِ مَجَالٍ أَوْ مُمَارَسَتِهِ."
+          "ar": "سَابِقٌ غَيْرَهُ فِي زَمَنٍ أَوْ تَرْتِيبٍ أَوْ سِبَاقٍ."
+        },
+        {
+          "ar": "وَاصِلٌ إِلَى مَرْحَلَةٍ عَالِيَةٍ فِي التَّعَلُّمِ أَوِ التَّطَوُّرِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ فَاعِلٍ مِنْ «تَقَدَّمَ»، وَمُؤَنَّثُهُ «مُتَقَدِّمَةٌ»."
+          "ar": "اِسْمُ فَاعِلٍ مِنْ «تَقَدَّمَ يَتَقَدَّمُ»، عَلَى وَزْنِ «مُتَفَعِّلٍ»، وَجَذْرُهُ «ق د م»."
         },
         {
-          "ar": "الْجَذْرُ: ق ـ د ـ م."
+          "ar": "الْمُؤَنَّثُ «مُتَقَدِّمَةٌ»، وَالْمُثَنَّى «مُتَقَدِّمَانِ» وَ«مُتَقَدِّمَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُتَقَدِّمٌ. الْجَمْعُ: مُتَقَدِّمُونَ."
+          "ar": "الْجَمْعُ «مُتَقَدِّمُونَ» وَ«مُتَقَدِّمِينَ»، وَلِلْمُؤَنَّثِ «مُتَقَدِّمَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "سَابِقٌ: فِي مَعْنَى السَّبْقِ."
+        },
+        {
+          "ar": "مُتَطَوِّرٌ: فِي وَصْفِ مَا بَلَغَ مَرْحَلَةً عَالِيَةً مِنَ التَّطَوُّرِ، لَا فِي تَرْتِيبِ السِّبَاقِ."
+        }
+      ],
       "contrasts": [
         {
-          "ar": "مُبْتَدِئٌ: مُقَابِلٌ فِي سِيَاقِ دَرَجَةِ الْخِبْرَةِ."
+          "ar": "مُتَأَخِّرٌ: فِي الزَّمَنِ وَالتَّرْتِيبِ، وَفِي الْمُقَارَنَةِ فِي التَّطَوُّرِ."
+        },
+        {
+          "ar": "مُبْتَدِئٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْمُتَقَدِّمِ فِي سُلَّمِ التَّعَلُّمِ."
         }
       ],
       "examples": [
         {
-          "ar": "يَحْلُّ الْمُتَقَدِّمُ مَسَائِلَ مُعَقَّدَةً."
+          "ar": "أَحْمَدُ مُتَقَدِّمٌ عَلَى زُمَلَائِهِ فِي الِاخْتِبَارِ.",
+          "provenance": "printed_source_example"
+        },
+        {
+          "ar": "يَحُلُّ الْمُتَقَدِّمُ مَسَائِلَ مُعَقَّدَةً."
         },
         {
           "ar": "يَقْرَأُ الْمُتَقَدِّمُ نُصُوصًا أَطْوَلَ وَأَشَدَّ تَعْقِيدًا."
@@ -41024,14 +41060,25 @@
       ],
       "important": [
         {
-          "ar": "قَدْ يَدُلُّ «مُتَقَدِّمٌ» عَلَى الْمُسْتَوَى الْعَالِي أَوْ عَلَى السَّبْقِ فِي الزَّمَنِ وَالتَّرْتِيبِ."
+          "ar": "فِي «مُتَقَدِّمٌ عَلَى زُمَلَائِهِ» الْمُرَادُ السَّبْقُ، وَفِي «مُتَقَدِّمٌ فِي الْعَرَبِيَّةِ» الْمُرَادُ الْمُسْتَوَى الْعَالِي. وَ«مُتَقَدِّمٌ لِوَظِيفَةٍ» لَهُ مَعْنًى آخَرُ، أَيْ طَالِبُهَا."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 306,
+      "source_printed_page": 303,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 306,
+        "printed_page": 303,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "تَمْرِينٌ",
@@ -41794,23 +41841,31 @@
       "arabic": "مَوْسُوعَةٌ",
       "definition": [
         {
-          "ar": "مُؤَلَّفٌ وَاسِعٌ يَضُمُّ مَعْلُومَاتٍ عَنْ مَوْضُوعَاتٍ كَثِيرَةٍ بِتَرْتِيبٍ مُنَظَّمٍ."
+          "ar": "مَرْجِعٌ يَجْمَعُ مَوَادَّ مُرَتَّبَةً تُعَرِّفُ بِمَوْضُوعَاتٍ فِي مَجَالٍ وَاحِدٍ أَوْ فِي مَجَالَاتٍ شَتَّى."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «مَفْعُولَةٍ»، وَجَذْرُهُ «و س ع»."
         },
         {
-          "ar": "الْجَذْرُ: و ـ س ـ ع."
+          "ar": "الْمُثَنَّى «مَوْسُوعَتَانِ» وَ«مَوْسُوعَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مَوْسُوعَةٌ. الْجَمْعُ: مَوْسُوعَاتٌ."
+          "ar": "الْجَمْعُ «مَوْسُوعَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "دَائِرَةُ الْمَعَارِفِ: فِي مَعْنَى الْمَرْجِعِ الْمَوْسُوعِيِّ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "اِبْحَثْ عَنْ هَذَا الْمَوْضُوعِ فِي الْمَوْسُوعَةِ الْعَرَبِيَّةِ الْعَالَمِيَّةِ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "رَجَعَتِ الْبَاحِثَةُ إِلَى الْمَوْسُوعَةِ لِمَعْرِفَةِ الْمُصْطَلَحِ."
         },
@@ -41820,14 +41875,26 @@
       ],
       "important": [
         {
-          "ar": "تَجْمَعُ الْمَوْسُوعَةُ مَعْلُومَاتٍ وَاسِعَةً، أَمَّا الْمُعْجَمُ فَيَرْكِّزُ عَلَى الْمُفْرَدَاتِ وَدَلَالَاتِهَا."
+          "ar": "تُعْنَى الْمَوْسُوعَةُ بِشَرْحِ الْمَوْضُوعَاتِ، وَيُعْنَى الْمُعْجَمُ اللُّغَوِيُّ بِالْأَلْفَاظِ وَمَعَانِيهَا. وَقَدْ تَخْتَصُّ الْمَوْسُوعَةُ بِعِلْمٍ وَاحِدٍ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arab-ency.com.sy/aboutus/",
+        "https://arab-ency.com.sy/law/aboutus/"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 348,
+      "source_printed_page": 345,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 348,
+        "printed_page": 345,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "قَامُوسٌ",
