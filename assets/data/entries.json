@@ -26831,21 +26831,37 @@
     {
       "id": "l2u03_041",
       "arabic": "أَنْفَقَ",
-      "meaning_ar": "صَرَفَ مَالًا لِشِرَاءِ شَيْءٍ أَوْ لِرِعَايَةِ شَخْصٍ.",
+      "meaning_ar": "صَرَفَ مَالًا فِي غَرَضٍ أَوْ بَذَلَهُ فِي وَجْهٍ مِنَ الْوُجُوهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُنْفِقُ"
+        "فِعْلٌ مَاضٍ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، جَذْرُهُ «ن ف ق». الْمُضَارِعُ «يُنْفِقُ»، وَالْمَصْدَرُ «إِنْفَاقٌ»، وَالْأَمْرُ «أَنْفِقْ»، وَاسْمُ الْفَاعِلِ «مُنْفِقٌ»، وَاسْمُ الْمَفْعُولِ «مُنْفَقٌ».",
+        "يَتَعَدَّى إِلَى الْمَالِ بِنَفْسِهِ. وَتَدُلُّ «عَلَى» عَلَى مَنْ أَوْ مَا يُنْفَقُ لِأَجْلِهِ، وَتَدُلُّ «فِي» عَلَى الْمَجَالِ أَوِ الْغَرَضِ. وَيَجُوزُ حَذْفُ مَفْعُولِهِ إِذَا دَلَّ عَلَيْهِ السِّيَاقُ."
       ],
       "collocations": [
-        "أَنْفَقَ عَلَى الْأُسْرَةِ"
+        "أَنْفَقَ عَلَى الْأُسْرَةِ",
+        "أَنْفَقَ فِي سَبِيلِ اللَّهِ"
       ],
       "examples_ar": [
+        "أَنْفَقَ أَبُو بَكْرٍ مَالَهُ كُلَّهُ فِي سَبِيلِ اللَّهِ.",
+        "﴿لَا يَسْتَوِي مِنْكُمْ مَنْ أَنْفَقَ مِنْ قَبْلِ الْفَتْحِ﴾",
+        "﴿إِذًا لَأَمْسَكْتُمْ خَشْيَةَ الْإِنْفَاقِ﴾",
         "يُنْفِقُ الْأَبُ عَلَى بَيْتِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "صَرَفَ الْمَالَ، وَبَذَلَ الْمَالَ."
+      ],
+      "antonyms": [
+        "أَمْسَكَ عَنِ الْإِنْفَاقِ: فِي سِيَاقِ مَنْعِ بَذْلِ الْمَالِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "الْجُمْلَةُ عَنْ أَبِي بَكْرٍ مِثَالٌ مَطْبُوعٌ، وَلَيْسَتْ نَصَّ حَدِيثٍ. وَ«كُلَّهُ» فِيهَا تَوْكِيدٌ لِـ«مَالَهُ». وَفِي الشَّاهِدِ الْأَخِيرِ وَرَدَ الْمَصْدَرُ «الْإِنْفَاقِ»، لَا الْفِعْلُ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أنفق",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صرف",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أمسك",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura57-aya10.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya100.html",
+        "https://dorar.net/h/6iu8R5wO"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -26868,6 +26884,31 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 34,
+        "pdf_page": 38,
+        "printed_headword": "أَنْفَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 38,
+        "printed_page": 34,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

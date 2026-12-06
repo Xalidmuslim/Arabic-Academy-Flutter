@@ -29,3 +29,24 @@ class Print34Test(unittest.TestCase):
                 for s in [entry['meaning_ar'], *entry['examples_ar'], *entry['grammar'], entry['usage_note_ar']]:
                     self.assertEqual(s, unicodedata.normalize('NFC', s))
                     self.assertNotRegex(s, r'[\u0400-\u04ff]')
+
+    def test_middle_right(self):
+        manifest = json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows = [e for p in manifest for e in json.loads(Path(p).read_text())['entries']]
+        targets = [
+            ('أَنْفَقَ', ['l2u03_041', 'editorial_verbs_social_20261025_079'], 3, 'خَشْيَةَ الْإِنْفَاقِ﴾'),
+            ('أَنْقَاضٌ', ['bayna_print34_20261206_004'], 1, 'الْأَنْقَاضُ.'),
+            ('أَنْقَذَ', ['editorial_verbs_social_20261025_031'], 2, 'فَأَنْقَذَكُمْ مِنْهَا﴾'),
+            ('أَنْكَحَ', ['bayna_print34_20261206_005'], 1, 'الْأَيَامَى مِنْكُمْ﴾'),
+        ]
+        for word, ids, n, ending in targets:
+            with self.subTest(word=word):
+                match = [e for e in rows if e['arabic'] == word]
+                self.assertEqual([e['id'] for e in match], ids)
+                a = match[0]
+                self.assertEqual((a['source_provenance']['printed_page'], a['source_provenance']['pdf_page']), (34, 38))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'), n)
+                self.assertTrue(a['examples_ar'][n-1].endswith(ending))
+                for s in [a['meaning_ar'], *a['examples_ar'], *a['grammar'], a['usage_note_ar']]:
+                    self.assertEqual(s, unicodedata.normalize('NFC', s))
+                    self.assertNotRegex(s, r'[\u0400-\u04ff]')
