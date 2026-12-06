@@ -109,3 +109,16 @@ class Print35Test(unittest.TestCase):
             self.assertEqual(a['source_provenance']['cross_reference'],xref)
             for s in a['examples_ar']:
                 self.assertEqual(s,unicodedata.normalize('NFC',s))
+
+    def test_final_verbs_and_size(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print35_20261206.json').read_text())['entries']
+        self.assertEqual(len(rows),27)
+        for i,(word,n) in enumerate([('أَوْجَبَ',2),('أَوْجَدَ',2),('أَوْجَزَ',1)],25):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print35_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertEqual(rows[24]['source_provenance']['see_also'],'وَجَبَ')
+        self.assertEqual(rows[26]['examples_ar'][0],'أَلْقَى الْمُعَلِّمُ مُحَاضَرَةً أَوْجَزَ فِيهَا.')
