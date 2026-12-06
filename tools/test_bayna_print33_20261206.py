@@ -21,3 +21,22 @@ class Print33Test(unittest.TestCase):
                 for s in [a['arabic'],a['meaning_ar'],*a['examples_ar'],*a['grammar'],a['usage_note_ar']]:
                     self.assertEqual(s,ud.normalize('NFC',s))
                     self.assertNotRegex(s,r'[\u0400-\u04ff]')
+
+    def test_distinct_hamza_forms_and_nasab(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print33_20261206.json').read_text())['entries']
+        for i,word,n in [(5,'آنَسَ',2),(6,'أَنِسَ',1),(7,'أَنْسَابٌ',0)]:
+            with self.subTest(word=word):
+                match=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in match],[f'bayna_print33_20261206_{i:03}'])
+                a=match[0]
+                self.assertEqual((a['source_provenance']['printed_page'],a['source_provenance']['pdf_page']),(33,37))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+                for s in [a['arabic'],a['meaning_ar'],*a['examples_ar'],*a['grammar'],a['usage_note_ar']]:
+                    self.assertEqual(s,ud.normalize('NFC',s))
+                    self.assertNotRegex(s,r'[\u0400-\u04ff]')
+                if i==5:
+                    self.assertIn('يُؤْنِسُ',' '.join(a['grammar']))
+                    self.assertIn('يُؤَانِسُ',' '.join(a['grammar']))
+                    self.assertTrue(a['examples_ar'][1].endswith('آتِيكُمْ مِنْهَا بِخَبَرٍ﴾'))
+                if i==6:self.assertIn('unresolved_printed_masdar',a['visual_verification'])
+                if i==7:self.assertEqual(a['source_provenance']['cross_reference'],'نَسَبٌ')
