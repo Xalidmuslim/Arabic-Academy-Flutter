@@ -2377,20 +2377,26 @@
     {
       "id": "l2u16_021",
       "arabic": "اِبْتِكَارٌ",
-      "meaning_ar": "إِيجَادُ فِكْرَةٍ أَوْ وَسِيلَةٍ جَدِيدَةٍ وَمُفِيدَةٍ.",
+      "meaning_ar": "إِيجَادُ فِكْرَةٍ جَدِيدَةٍ أَوْ إِحْدَاثُ طَرِيقَةٍ أَوْ عَمَلٍ لَمْ يُسْبَقْ إِلَيْهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ابْتِكَارَاتٌ"
+        "مَصْدَرُ «ابْتَكَرَ يَبْتَكِرُ» عَلَى «افْتِعَالٍ» مِنْ «ب ك ر». وَإِذَا دَلَّ عَلَى شَيْءٍ جَدِيدٍ مُعَيَّنٍ أَتَى عَلَى صِيغَةِ «ابْتِكَارٌ»، وَيُجْمَعُ بِالْأَلِفِ وَالتَّاءِ: «ابْتِكَارَاتٌ»."
       ],
       "collocations": [
-        "ابْتِكَارٌ تِقْنِيٌّ"
+        "ابْتِكَارُ طَرِيقَةٍ",
+        "ابْتِكَارَاتٌ عِلْمِيَّةٌ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ الِابْتِكَارُ إِلَى تَجْرِبَةٍ."
+        "يَحْتَاجُ الِابْتِكَارُ إِلَى تَجْرِبَةٍ.",
+        "شَجَّعَ الْمُعَلِّمُ الطُّلَّابَ عَلَى ابْتِكَارِ طَرِيقَةٍ جَدِيدَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "إِبْدَاعٌ؛ وَ«اخْتِرَاعٌ» إِذَا كَانَ فِي جِهَازٍ أَوْ وَسِيلَةٍ مُسْتَحْدَثَةٍ."
+      ],
+      "antonyms": [
+        "تَقْلِيدٌ: فِي مُقَابِلِ إِحْدَاثِ عَمَلٍ جَدِيدٍ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الِابْتِكَارُ» فَاعِلٌ مَرْفُوعٌ، وَ«تَجْرِبَةٍ» مَجْرُورَةٌ بِـ«إِلَى». وَ«ابْتِكَارِ» مَجْرُورٌ بِـ«عَلَى»، وَ«طَرِيقَةٍ» مُضَافٌ إِلَيْهِ. وَلَا يَخْتَصُّ الِابْتِكَارُ بِالْأَجْهِزَةِ، بَلْ يَكُونُ فِي الْأَفْكَارِ وَالطُّرُقِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2414,7 +2420,34 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكر",
+        "https://www.arabdict.com/ar/عربي-عربي/ابتكار"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "ابْتِكَار",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ابْتَكَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u16_022",

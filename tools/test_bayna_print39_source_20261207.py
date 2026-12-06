@@ -20,3 +20,13 @@ class TestPage39(unittest.TestCase):
         e=dataset['editorial_astronomy_20261025_062']
         self.assertIn('one_printed_example_excluded_across_juristic_views',e['visual_verification']['unresolved'])
         self.assertEqual(e['example_evidence'].count('printed_source_example'),2)
+
+    def test_right_column_variants_and_continuation(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print39_20261207.json').read_text())['entries']
+        self.assertEqual([e['arabic'] for e in rows[3:5]], ['اِبْتِلَاءٌ','اِبْتَلَى'])
+        tail=rows[4]
+        self.assertTrue(tail['source_provenance']['continued_in_left_column'])
+        self.assertEqual(tail['example_evidence'], ['printed_source_example']*3)
+        e=next(e for e in json.loads(Path('assets/data/entries.json').read_text())['entries'] if e['id']=='l1u10_026')
+        self.assertIn('printed_secondary_masdar_unconfirmed',e['visual_verification']['unresolved'])
+        self.assertNotEqual(e['arabic'],tail['arabic'])

@@ -2577,20 +2577,27 @@
     },
     {
       "id": "l3u06_030",
-      "arabic": "ابْتَكَرَ",
-      "meaning_ar": "أَوْجَدَ فِكْرَةً أَوْ وَسِيلَةً جَدِيدَةً.",
+      "arabic": "اِبْتَكَرَ",
+      "meaning_ar": "أَوْجَدَ فِكْرَةً أَوْ طَرِيقَةً أَوْ عَمَلًا جَدِيدًا لَمْ يُسْبَقْ إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَبْتَكِرُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ب ك ر»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَبْتَكِرُ»، وَالْمَصْدَرُ «ابْتِكَارٌ»، وَالْأَمْرُ «اِبْتَكِرْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُبْتَكِرٌ» وَ«مُبْتَكَرٌ».",
+        "يَتَعَدَّى بِنَفْسِهِ. وَيُقَالُ «ابْتَكَرَ طَرِيقَةً لِلْقِيَاسِ»؛ فَاللَّامُ تُبَيِّنُ الْغَرَضَ مِنَ الطَّرِيقَةِ."
       ],
       "collocations": [
+        "ابْتَكَرَ حَلًّا",
         "ابْتَكَرَ طَرِيقَةً"
       ],
       "examples_ar": [
+        "ابْتَكَرَ الْمُسْلِمُونَ كَثِيرًا مِنَ الصِّنَاعَاتِ.",
         "ابْتَكَرَ الْبَاحِثُ طَرِيقَةً لِلْقِيَاسِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "ابْتَدَعَ؛ وَ«اخْتَرَعَ» فِي سِيَاقِ أَدَاةٍ أَوْ وَسِيلَةٍ جَدِيدَةٍ."
+      ],
+      "antonyms": [
+        "قَلَّدَ: فِي سِيَاقِ اتِّبَاعِ مِثَالٍ سَابِقٍ."
+      ],
+      "usage_note_ar": "«الْمُسْلِمُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«كَثِيرًا» مَفْعُولٌ بِهِ، وَالْجَارُّ وَالْمَجْرُورُ بَيَانٌ لَهُ. وَ«طَرِيقَةً» فِي الثَّانِي مَفْعُولٌ بِهِ. وَيَخْتَلِفُ «ابْتَكَرَ» فِي هَذَا الْمَعْنَى عَنْ «أَبْكَرَ» الَّذِي يَدُلُّ عَلَى الْخُرُوجِ فِي وَقْتٍ مُبَكِّرٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2615,7 +2622,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكر",
+        "https://www.arabdict.com/ar/عربي-عربي/ابتكر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "ابْتَكَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u06_031",

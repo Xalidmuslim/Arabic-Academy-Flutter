@@ -14586,19 +14586,26 @@
     {
       "id": "l1u10_026",
       "arabic": "اِبْتَلَّ",
-      "meaning_ar": "أَصَابَهُ الْمَاءُ فَصَارَ مُبْتَلًّا.",
+      "meaning_ar": "تَبَلَّلَ؛ أَصَابَهُ مَاءٌ أَوْ رُطُوبَةٌ فَصَارَ غَيْرَ جَافٍّ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَبْتَلُّ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ب ل ل»، عَلَى بَابِ «اِفْتَعَلَ». هُوَ مُضَعَّفُ الْعَيْنِ وَاللَّامِ. الْمُضَارِعُ «يَبْتَلُّ»، وَالْمَصْدَرُ الْقِيَاسِيُّ «ابْتِلَالٌ»، وَالْأَمْرُ «اِبْتَلِلْ» بِفَكِّ الْإِدْغَامِ، وَاسْمُ الْفَاعِلِ «مُبْتَلٌّ».",
+        "يَأْتِي لَازِمًا، وَيُقَالُ «ابْتَلَّ بِالْمَاءِ» أَوْ «مِنَ الْمَطَرِ»."
       ],
       "collocations": [
-        "اِبْتَلَّ بِالْمَطَرِ"
+        "ابْتَلَّ الثَّوْبُ",
+        "ابْتَلَّ مِنَ الْمَطَرِ"
       ],
       "examples_ar": [
-        "اِبْتَلَّ ثَوْبِي بِالْمَطَرِ."
+        "لَعِبَ الطِّفْلُ خَارِجَ الْبَيْتِ؛ فَابْتَلَّ ثَوْبُهُ مِنَ الْمَطَرِ.",
+        "ابْتَلَّ ثَوْبِي بِالْمَطَرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَبَلَّلَ وَتَنَدَّى."
+      ],
+      "antonyms": [
+        "جَفَّ وَيَبِسَ: بِحَسَبِ الشَّيْءِ."
+      ],
+      "usage_note_ar": "«الطِّفْلُ» فَاعِلُ «لَعِبَ»، وَ«خَارِجَ» ظَرْفٌ وَهُوَ مُضَافٌ. وَ«ثَوْبُهُ» فَاعِلُ «ابْتَلَّ». وَ«ثَوْبِي» فِي الْمِثَالِ الثَّانِي مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ. وَذَكَرَ الْمَطْبُوعُ «بَلَلًا» بَعْدَ «ابْتِلَالًا»؛ وَالْبَلَلُ يُطْلَقُ عَلَى النَّدَى أَوْ أَثَرِ الْمَاءِ، وَلَمْ نَتَحَقَّقْ مِنْ ثُبُوتِهِ مَصْدَرًا لِـ«ابْتَلَّ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -14621,7 +14628,38 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلل",
+        "https://www.islamweb.net/ar/library/content/122/655/بلل",
+        "https://almutadaber.com/index.php/mojam/بله"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "ابْتَلَّ",
+        "text_status": "printed_headword_manually_verified_printed_secondary_masdar_unconfirmed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_masdar": "ابْتِلَالًا وَبَلَلًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_review_partial",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "unresolved": [
+          "printed_secondary_masdar_unconfirmed"
+        ]
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u10_027",
