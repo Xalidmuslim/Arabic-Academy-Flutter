@@ -1,0 +1,32 @@
+"""Printed p. 35: verified headings, forms and example attribution."""
+import json
+from pathlib import Path
+import unicodedata
+import unittest
+
+
+class Print35Test(unittest.TestCase):
+    def test_right_start(self):
+        manifest = json.loads(Path('assets/data/corpus_manifest.json').read_text())['files']
+        rows = [e for p in manifest for e in json.loads(Path(p).read_text())['entries']]
+        targets = [
+            ('أَهْدَامٌ', 'هِدْمٌ', 0),
+            ('أَهْدَرَ', None, 3),
+            ('أَهْدَى', None, 1),
+        ]
+        for n, (word, xref, printed) in enumerate(targets, 1):
+            with self.subTest(word=word):
+                match = [e for e in rows if e['arabic'] == word]
+                self.assertEqual([e['id'] for e in match], [f'bayna_print35_20261206_{n:03}'])
+                a = match[0]
+                self.assertEqual((a['source_provenance']['printed_page'], a['source_provenance']['pdf_page']), (35, 39))
+                self.assertEqual(a['source_provenance'].get('cross_reference'), xref)
+                self.assertEqual(a['example_evidence'].count('printed_source_example'), printed)
+                for s in [a['arabic'], a['meaning_ar'], *a['examples_ar'], *a['grammar'], a['usage_note_ar']]:
+                    self.assertEqual(s, unicodedata.normalize('NFC', s))
+                    self.assertNotRegex(s, r'[\u0400-\u04ff]')
+        hedar = next(e for e in rows if e['arabic'] == 'أَهْدَرَ')
+        self.assertIn('أَهْدَرَ الْغَنِيُّ مَالَهُ.', hedar['examples_ar'])
+        self.assertIn('الْإِسْرَافُ فِي الْمَالِ إِهْدَارٌ لِثَرْوَةِ الْأُمَّةِ.', hedar['examples_ar'])
+        self.assertEqual(next(e for e in rows if e['arabic'] == 'أَهْدَى')['examples_ar'][0],
+                         'أَهْدَانِي أَبِي كِتَابًا مُفِيدًا.')
