@@ -1425,20 +1425,36 @@
     {
       "id": "l2u11_034",
       "arabic": "آمَنَ",
-      "meaning_ar": "صَدَّقَ بِمَا جَاءَ بِهِ الرُّسُلُ وَأَقَرَّ بِهِ.",
+      "meaning_ar": "آمَنَ بِاللَّهِ وَرُسُلِهِ: صَدَّقَ بِمَا جَاءَ بِهِ الرُّسُلُ وَأَقَرَّ بِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُؤْمِنُ"
+        "فِعْلٌ مَاضٍ مَزِيدٌ بِالْهَمْزَةِ، عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «أ م ن». أَصْلُ الْمَدَّةِ اجْتِمَاعُ هَمْزَتَيْنِ أُولَاهُمَا مَفْتُوحَةٌ وَالثَّانِيَةُ سَاكِنَةٌ.",
+        "الْمُضَارِعُ «يُؤْمِنُ»، وَالْمَصْدَرُ «إِيمَانٌ»، وَالْأَمْرُ «آمِنْ»، وَاسْمُ الْفَاعِلِ «مُؤْمِنٌ». وَاسْمُ الْمَفْعُولِ «مُؤْمَنٌ» فِي مَعْنَى إِعْطَاءِ الْأَمَانِ.",
+        "يَتَعَدَّى بِالْبَاءِ إِلَى مَا يُصَدَّقُ بِهِ، وَبِنَفْسِهِ إِلَى مَنْ يُعْطَى الْأَمَانَ، وَبِـ«مِنْ» إِلَى مَا يَأْمَنُ مِنْهُ."
       ],
       "collocations": [
-        "آمَنَ بِاللَّهِ"
+        "آمَنَ بِاللَّهِ",
+        "آمَنَ بِمَا سَمِعَ",
+        "آمَنَهُ مِنْ خَوْفٍ"
       ],
       "examples_ar": [
-        "آمَنَّا بِاللَّهِ وَرُسُلِهِ."
+        "آمَنَ عَلِيُّ بْنُ أَبِي طَالِبٍ، وَهُوَ صَبِيٌّ صَغِيرٌ.",
+        "﴿آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ﴾",
+        "﴿يَا أَيُّهَا الَّذِينَ آمَنُوا آمِنُوا بِاللَّهِ﴾",
+        "﴿وَآمَنَهُمْ مِنْ خَوْفٍ﴾"
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "صَدَّقَ بِهِ: فِي التَّصْدِيقِ. وَوَثِقَ بِهِ: إِذَا كَانَ الْمُرَادُ الثِّقَةَ.",
+        "أَمَّنَهُ: فِي مَعْنَى جَعَلَهُ فِي أَمْنٍ."
+      ],
+      "antonyms": [
+        "كَفَرَ بِهِ: فِي مُقَابَلَةِ الْإِيمَانِ الدِّينِيِّ. وَكَذَّبَ بِهِ: فِي مُقَابَلَةِ التَّصْدِيقِ.",
+        "أَخَافَهُ: فِي مُقَابَلَةِ جَعْلِهِ آمِنًا."
+      ],
+      "usage_note_ar": "«آمَنَ» بِفَتْحِ الْمِيمِ وَالنُّونِ فِعْلٌ مَاضٍ، وَ«آمِنْ» بِكَسْرِ الْمِيمِ وَسُكُونِ النُّونِ فِعْلُ أَمْرٍ، وَ«آمِنٌ» بِكَسْرِ الْمِيمِ وَتَنْوِينِ النُّونِ صِفَةٌ مِنْ «أَمِنَ». وَاخْتِلَافُ الْحَرْفِ فِي «آمَنَ بِهِ» وَ«آمَنَهُ مِنْ خَوْفٍ» يُغَيِّرُ الْمَعْنَى.",
+      "additional_meanings_ar": [
+        "آمَنَ بِالشَّيْءِ: صَدَّقَ بِهِ أَوْ وَثِقَ بِهِ.",
+        "آمَنَ فُلَانًا مِنْ خَوْفٍ: جَعَلَهُ يَأْمَنُ وَزَالَ عَنْهُ الْخَوْفُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1462,7 +1478,37 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura2-aya285.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura4-aya136.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura106-aya4.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 31,
+        "pdf_page": 35,
+        "printed_headword": "آمَنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u11_035",

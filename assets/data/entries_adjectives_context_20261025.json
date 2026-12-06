@@ -863,24 +863,61 @@
     {
       "id": "ind_adjective_context_20261025_040",
       "arabic": "آمِنٌ",
-      "meaning_ar": "لَا يَتَعَرَّضُ لِخَطَرٍ ظَاهِرٍ فِي الظُّرُوفِ الْمَعْرُوفَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُطْمَئِنٌّ لَا يَخَافُ، أَوْ سَالِمٌ مِنْ خَطَرٍ يُخْشَى عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "يُوصَفُ بِهِ الْمَكَانُ أَوِ الطَّرِيقُ إِذَا اطْمَأَنَّ فِيهِ النَّاسُ وَلَمْ يَخَافُوا فِيهِ عَلَى أَنْفُسِهِمْ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ آمِنَةٌ"
+        "صِفَةٌ هِيَ اسْمُ الْفَاعِلِ مِنْ «أَمِنَ يَأْمَنُ»، وَزْنُهَا «فَاعِلٌ» وَجَذْرُهَا «أ م ن».",
+        "الْمُؤَنَّثُ «آمِنَةٌ»، وَالْمُثَنَّى «آمِنَانِ» وَ«آمِنَيْنِ»، وَالْجَمْعُ «آمِنُونَ» وَ«آمِنِينَ»، وَلِلْمُؤَنَّثِ «آمِنَاتٌ»."
       ],
       "collocations": [
-        "مَكَانٌ آمِنٌ"
+        "مَكَانٌ آمِنٌ",
+        "طَرِيقٌ آمِنٌ",
+        "آمِنٌ مِنَ الْخَوْفِ"
       ],
       "examples_ar": [
+        "كَثِيرٌ مِنَ النَّاسِ يَعِيشُونَ غَيْرَ آمِنِينَ فِي بِلْدَانِهِمْ؛ فَهُمْ فِي خَوْفٍ دَائِمٍ مِنَ الْحُرُوبِ.",
         "اخْتَارَتِ الْأُسْرَةُ طَرِيقًا آمِنًا."
       ],
-      "usage_note_ar": "يَرِدُ لِحَالَةِ السَّلَامَةِ وَلَيْسَ ضَمَانًا مُطْلَقًا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«آمِنٌ» اسْمُ الْفَاعِلِ مِنْ «أَمِنَ»، أَمَّا «مُؤْمِنٌ» فَمِنْ «آمَنَ». وَالْأَمْنُ فِي وَصْفِ الطَّرِيقِ لَا يَعْنِي انْتِفَاءَ كُلِّ خَطَرٍ مُحْتَمَلٍ.",
+      "synonyms": [
+        "مُطْمَئِنٌّ: فِي وَصْفِ مَنْ لَا يَخَافُ. وَمَأْمُونٌ: فِي وَصْفِ طَرِيقٍ لَا يُخْشَى فِيهِ خَطَرٌ."
+      ],
+      "antonyms": [
+        "خَائِفٌ: فِي وَصْفِ الشَّخْصِ. وَخَطِرٌ: فِي وَصْفِ الطَّرِيقِ أَوِ الْمَكَانِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya126.html"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 31,
+        "pdf_page": 35,
+        "printed_headword": "آمِنٌ",
+        "text_status": "printed_headword_verified_editorial_review_partial",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 35,
+        "printed_page": 31,
+        "status": "printed_headword_verified_editorial_review_partial",
+        "checked_on": "2026-12-06",
+        "examples_status": "published_examples_checked_another_printed_example_unresolved",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "unresolved_printed_example": "hadith_wording_not_matched_to_verified_transmission"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_context_20261025_041",

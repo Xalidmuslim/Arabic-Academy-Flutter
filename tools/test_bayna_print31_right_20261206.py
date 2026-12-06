@@ -17,6 +17,9 @@ class PrintThirtyOneNewWork(unittest.TestCase):
             ('إِمْلَاءٌ','editorial_daily_education_20261025_040','standalone_headword_and_cross_reference',0),
             ('أَمْلَسُ','ind_adjective_material_20261025_006','standalone_headword_gloss_and_attributed_examples',1),
             ('أَمْلَى','editorial_verbs_learning_20261025_046','standalone_headword_gloss_and_attributed_examples',2),
+            ('أُمَمٌ','bayna_print31_20261206_002','standalone_headword_and_cross_reference',0),
+            ('آمَنَ','l2u11_034','standalone_headword_gloss_and_attributed_examples',3),
+            ('آمِنٌ','ind_adjective_context_20261025_040','standalone_headword_gloss_and_attributed_examples',1),
         ]:
             with self.subTest(word=word):
                 matches=[e for e in rows if e['arabic']==word]
@@ -29,3 +32,10 @@ class PrintThirtyOneNewWork(unittest.TestCase):
                 for s in [e['arabic'],e['meaning_ar'],e['usage_note_ar'],*e['grammar'],*e['examples_ar']]:
                     self.assertEqual(s,ud.normalize('NFC',s))
                     self.assertNotRegex(s,r'[\u0400-\u04ff]')
+
+    def test_safety_adjective_does_not_assert_unverified_hadith_wording(self):
+        path=ROOT/'assets/data/entries_adjectives_context_20261025.json'
+        row=next(e for e in json.loads(path.read_text())['entries'] if e['id']=='ind_adjective_context_20261025_040')
+        self.assertEqual(row['visual_verification']['unresolved_printed_example'],
+                         'hadith_wording_not_matched_to_verified_transmission')
+        self.assertFalse(any('سِرْبِهِ' in example for example in row['examples_ar']))
