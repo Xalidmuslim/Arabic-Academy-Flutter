@@ -84,3 +84,17 @@ class Print35Test(unittest.TestCase):
                 self.assertEqual(s,unicodedata.normalize('NFC',s))
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertIn('﴿وَأَرْسَلْنَاهُ إِلَى مِائَةِ أَلْفٍ أَوْ يَزِيدُونَ﴾',rows[12]['examples_ar'])
+
+    def test_homographs_and_print_error(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print35_20261206.json').read_text())['entries']
+        expected=[('أَوَانٌ',2,None),('أَوَانٍ',0,'إِنَاءٌ'),('أَوْبِئَةٌ',0,'وَبَاءٌ'),('أَوْبَاشٌ',1,None)]
+        for i,(word,n,xref) in enumerate(expected,17):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print35_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertEqual(rows[16]['visual_verification']['status'],'printed_number_direction_discrepancy')
+        self.assertIn('جَمْعُهُ «آوِنَةٌ»',' '.join(rows[16]['grammar']))
