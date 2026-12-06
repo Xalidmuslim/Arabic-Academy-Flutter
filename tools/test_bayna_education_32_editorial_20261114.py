@@ -36,7 +36,7 @@ class NewEducationalArticles(unittest.TestCase):
                 self.assertGreaterEqual(len(a["examples"]),2)
                 self.assertGreaterEqual(len(a["important"]),1)
                 self.assertTrue(a["source_urls"])
-                expected_status = "printed_headword_verified_editorial_enrichment_reviewed" if k in {canonical(x) for x in ("اِخْتِبَارٌ","اِمْتِحَانٌ","اِسْتِثْنَاءٌ","تَعْرِيفٌ","تَمْرِينٌ")} else "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review"
+                expected_status = "printed_headword_verified_editorial_enrichment_reviewed" if k in {canonical(x) for x in ("اِخْتِبَارٌ","اِمْتِحَانٌ","اِسْتِثْنَاءٌ","تَعْرِيفٌ","تَمْرِينٌ","حِصَّةٌ","دَرَجَةٌ","شَهَادَةٌ")} else "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review"
                 self.assertEqual(a.get("source_text_status"),expected_status)
                 if expected_status.startswith("printed_"):
                     self.assertIn("visual_verification",a)
@@ -48,7 +48,8 @@ class NewEducationalArticles(unittest.TestCase):
                     for fact in a[field]:
                         self.assertSetEqual(set(fact), {"ar","provenance"} if "provenance" in fact else {"ar"})
                         if "provenance" in fact:
-                            self.assertEqual((word,field,fact["provenance"]),("تَمْرِينٌ","examples","printed_source_example"))
+                            self.assertIn(word, {"تَمْرِينٌ", "حِصَّةٌ", "دَرَجَةٌ", "شَهَادَةٌ"})
+                            self.assertEqual((field,fact["provenance"]),("examples","printed_source_example"))
                         s=fact["ar"]
                         self.assertRegex(s,r"[\u0621-\u064A]")
                         self.assertRegex(s,r"[\u064B-\u065F]")

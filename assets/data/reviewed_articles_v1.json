@@ -40641,26 +40641,37 @@
       "arabic": "حِصَّةٌ",
       "definition": [
         {
-          "ar": "فَتْرَةٌ زَمَنِيَّةٌ مُخَصَّصَةٌ لِتَدْرِيسِ مَادَّةٍ أَوْ مُزَاوَلَةِ نَشَاطٍ."
+          "ar": "نَصِيبٌ مُخَصَّصٌ لِشَخْصٍ أَوْ جِهَةٍ مِنْ شَيْءٍ مُشْتَرَكٍ."
         },
         {
-          "ar": "الْحِصَّةُ هِيَ النَّصِيبُ الْمُخَصَّصُ لِشَخْصٍ مِنْ شَيْءٍ."
+          "ar": "فَتْرَةٌ زَمَنِيَّةٌ مُحَدَّدَةٌ فِي جَدْوَلٍ، تُخَصَّصُ لِدَرْسٍ أَوْ نَشَاطٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ، وَجَذْرُهُ «ح ص ص»؛ وَزْنُهُ «فِعْلَةٌ» قَبْلَ الْإِدْغَامِ."
         },
         {
-          "ar": "الْجَذْرُ: ح ـ ص ـ ص."
+          "ar": "الْمُثَنَّى «حِصَّتَانِ» وَ«حِصَّتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: حِصَّةٌ. الْجَمْعُ: حِصَصٌ."
+          "ar": "الْجَمْعُ «حِصَصٌ» عَلَى وَزْنِ «فِعَلٍ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "نَصِيبٌ: فِيمَا يُخَصَّصُ لِشَخْصٍ مِنْ شَيْءٍ. وَسَهْمٌ: فِي الْقِسْمَةِ."
+        },
+        {
+          "ar": "دَرْسٌ: فِي جَدْوَلِ الدِّرَاسَةِ إِذَا أُرِيدَ وَقْتُ التَّدْرِيسِ، لَا مَضْمُونُهُ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "أَعْطَاهُ حِصَّتَهُ مِنَ الْأَرْضِ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "بَدَأَتْ حِصَّةُ الْعَرَبِيَّةِ فِي الصَّبَاحِ."
         },
@@ -40670,15 +40681,27 @@
       ],
       "important": [
         {
-          "ar": "تَأْتِي «حِصَّةٌ» بِمَعْنَى وَقْتِ الدَّرْسِ أَوْ نَصِيبِ الشَّخْصِ مِنْ شَيْءٍ؛ فَيُحَدِّدُ السِّيَاقُ الْمَعْنَى."
+          "ar": "نَقُولُ «حِصَّةٌ مِنَ الْمِيرَاثِ» لِلنَّصِيبِ، وَ«حِصَّةٌ فِي الرِّيَاضِيَّاتِ» لِلْوَقْتِ الْمُخَصَّصِ لِلدَّرْسِ. وَ«حِصَّةٌ» بِكَسْرِ الْحَاءِ وَتَشْدِيدِ الصَّادِ، غَيْرُ «حَصْبَةٍ» اسْمِ الْمَرَضِ."
         }
       ],
       "source_urls": [
         "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصص"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصص",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحصة",
+        "https://www.moe.gov.sa/ar/updates-and-media/updates/5-m-e"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 123,
+      "source_printed_page": 119,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 123,
+        "printed_page": 119,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُحَاضَرَةٌ",
@@ -41225,43 +41248,71 @@
       "arabic": "دَرَجَةٌ",
       "definition": [
         {
-          "ar": "عَلَامَةٌ رَقْمِيَّةٌ أَوْ وَصْفِيَّةٌ تُبَيِّنُ مُسْتَوَى أَدَاءِ الطَّالِبِ."
+          "ar": "مَنْزِلَةٌ أَوْ رُتْبَةٌ فِي تَرْتِيبٍ."
         },
         {
-          "ar": "الدَّرَجَةُ مِقْدَارٌ يُسْتَعْمَلُ لِقِيَاسِ الْحَرَارَةِ أَوْ تَحْدِيدِ مَرْتَبَةٍ."
+          "ar": "عَلَامَةٌ تُقَدَّرُ بِهَا نَتِيجَةُ الطَّالِبِ فِي عَمَلٍ أَوِ اخْتِبَارٍ."
+        },
+        {
+          "ar": "وَحْدَةٌ أَوْ مِقْدَارٌ عَلَى مِقْيَاسٍ، مِثْلَ مِقْيَاسِ الْحَرَارَةِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعَلَةٍ»، وَجَذْرُهُ «د ر ج»."
         },
         {
-          "ar": "الْجَذْرُ: د ـ ر ـ ج."
+          "ar": "الْمُثَنَّى «دَرَجَتَانِ» وَ«دَرَجَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: دَرَجَةٌ. الْجَمْعُ: دَرَجَاتٌ."
+          "ar": "الْجَمْعُ «دَرَجَاتٌ». وَيَرِدُ «دَرَجٌ» فِي سِيَاقِ السُّلَّمِ."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "مَرْتَبَةٌ وَمَنْزِلَةٌ وَرُتْبَةٌ: فِي التَّرْتِيبِ."
+        },
+        {
+          "ar": "عَلَامَةٌ: فِي تَقْوِيمِ عَمَلِ الطَّالِبِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "أَحْرَزَ أَخِي أَفْضَلَ دَرَجَةٍ فِي الِاخْتِبَارِ.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "حَصَلَتِ الطَّالِبَةُ عَلَى دَرَجَةٍ مُرْتَفِعَةٍ."
         },
         {
-          "ar": "حَصَلَ الْمُتَعَلِّمُ عَلَى دَرَجَةٍ مُرْتَفِعَةٍ فِي الِاخْتِبَارِ."
+          "ar": "بَلَغَتْ دَرَجَةُ الْحَرَارَةِ ثَلَاثِينَ دَرَجَةً مِئَوِيَّةً."
+        },
+        {
+          "ar": "بَلَغَ دَرَجَةً رَفِيعَةً فِي الْعِلْمِ."
         }
       ],
       "important": [
         {
-          "ar": "تَدُلُّ «دَرَجَةٌ» عَلَى عَلَامَةِ الِاخْتِبَارِ أَوِ الْمَرْتَبَةِ أَوْ مِقْدَارِ الْحَرَارَةِ."
+          "ar": "«الدَّرَجَةُ الْعِلْمِيَّةُ» مَرْتَبَةٌ أَكَادِيمِيَّةٌ؛ وَلَيْسَتْ «دَرَجَةَ الِاخْتِبَارِ». وَفِي الْمَطْبُوعِ يَرِدُ مِثَالُ الِاخْتِبَارِ ضِمْنَ مَعْنَى الْمَنْزِلَةِ؛ فُصِلَ هُنَا لِتَيْسِيرِ التَّعَلُّمِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدرجة"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 145,
+      "source_printed_page": 141,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 145,
+        "printed_page": 141,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "نَتِيجَةٌ",
@@ -41423,43 +41474,84 @@
       "arabic": "شَهَادَةٌ",
       "definition": [
         {
-          "ar": "وَثِيقَةٌ رَسْمِيَّةٌ تُثْبِتُ إِتْمَامَ دِرَاسَةٍ أَوْ بُلُوغَ مُسْتَوًى مُحَدَّدٍ."
+          "ar": "إِخْبَارٌ بِمَا رَآهُ الشَّاهِدُ أَوْ عَلِمَهُ، وَمِنْهُ مَا يُؤَدَّى أَمَامَ الْقَاضِي."
         },
         {
-          "ar": "الشَّهَادَةُ إِخْبَارٌ عَنْ أَمْرٍ شَهِدَهُ الْإِنْسَانُ أَوْ عَلِمَهُ."
+          "ar": "فِي السِّيَاقِ الدِّينِيِّ: الْمَوْتُ فِي سَبِيلِ اللَّهِ."
+        },
+        {
+          "ar": "مَا يَحْضُرُ وَيَظْهَرُ، فِي مُقَابِلِ الْغَيْبِ."
+        },
+        {
+          "ar": "وَثِيقَةٌ تُعْطَى لِإِثْبَاتِ أَمْرٍ، مِثْلَ إِتْمَامِ الدِّرَاسَةِ أَوْ حُسْنِ السِّيرَةِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرُ «شَهِدَ يَشْهَدُ» عَلَى وَزْنِ «فَعَالَةٍ»، وَجَذْرُهُ «ش ه د»."
         },
         {
-          "ar": "الْجَذْرُ: ش ـ ه ـ د."
+          "ar": "الْمُثَنَّى «شَهَادَتَانِ» وَ«شَهَادَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: شَهَادَةٌ. الْجَمْعُ: شَهَادَاتٌ."
+          "ar": "الْجَمْعُ «شَهَادَاتٌ» عِنْدَ إِرَادَةِ الْوَثَائِقِ أَوِ الْأَقْوَالِ الْمُتَعَدِّدَةِ."
         }
       ],
-      "synonyms": [],
-      "contrasts": [],
+      "synonyms": [
+        {
+          "ar": "إِدْلَاءٌ بِمَا يَعْلَمُهُ الشَّاهِدُ: فِي مَعْنَى التَّأْدِيَةِ أَمَامَ الْقَاضِي."
+        },
+        {
+          "ar": "اِسْتِشْهَادٌ: فِي سِيَاقِ الْمَوْتِ فِي سَبِيلِ اللَّهِ."
+        },
+        {
+          "ar": "وَثِيقَةُ إِثْبَاتٍ: فِي مَعْنَى الْوَثِيقَةِ، وَلَيْسَتْ كُلُّ وَثِيقَةٍ شَهَادَةً."
+        }
+      ],
+      "contrasts": [
+        {
+          "ar": "غَيْبٌ: ضِدُّ الشَّهَادَةِ فِي مَعْنَى مَا يَظْهَرُ وَيُشَاهَدُ، لَا فِي مَعْنَى الْوَثِيقَةِ أَوْ قَوْلِ الشَّاهِدِ."
+        }
+      ],
       "examples": [
+        {
+          "ar": "كَانَتْ شَهَادَتِي أَمَامَ الْقَاضِي صَادِقَةً.",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "تَسَلَّمَ شَهَادَتَهُ بَعْدَ التَّخَرُّجِ."
         },
         {
           "ar": "قَدَّمَ الْخَرِّيجُ شَهَادَةَ التَّخَرُّجِ عِنْدَ التَّوْظِيفِ."
+        },
+        {
+          "ar": "يَتَحَدَّثُ الْمُعَلِّمُ عَنْ عَالَمِ الْغَيْبِ وَعَالَمِ الشَّهَادَةِ."
+        },
+        {
+          "ar": "ذَكَرَ الْكَاتِبُ الشَّهَادَةَ فِي سَبِيلِ اللَّهِ."
         }
       ],
       "important": [
         {
-          "ar": "قَدْ تَكُونُ «الشَّهَادَةُ» وَثِيقَةً رَسْمِيَّةً أَوْ إِخْبَارًا عَمَّا شَاهَدَهُ الْإِنْسَانُ."
+          "ar": "يُقَالُ «شَهِدَ بِالْحَقِّ» لِمَضْمُونِ الشَّهَادَةِ، وَ«شَهِدَ عَلَى فُلَانٍ» لِمَنْ تَتَعَلَّقُ بِهِ الشَّهَادَةُ. وَالْوَثِيقَةُ تُسَلَّمُ، أَمَّا الشَّهَادَةُ أَمَامَ الْقَاضِي فَتُؤَدَّى."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شهد"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 198,
+      "source_printed_page": 194,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 198,
+        "printed_page": 194,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مَكْتَبَةٌ",
