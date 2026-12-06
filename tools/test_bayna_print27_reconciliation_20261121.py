@@ -29,7 +29,7 @@ class PrintedPage27CorpusReconciliation(unittest.TestCase):
         r=self.report
         self.assertEqual((r["pdf_page"],r["printed_page"]),(31,27))
         self.assertEqual(r["source_sha256"],"a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995")
-        self.assertEqual(len(self.files),95)
+        self.assertEqual(len(self.files),96)
         self.assertEqual(len(r["headings"]),23)
         self.assertEqual([h["position"] for h in r["headings"]],list(range(1,24)))
         self.assertEqual(len({norm(h["headword"]) for h in r["headings"]}),23)
