@@ -53,7 +53,7 @@ class Print34Test(unittest.TestCase):
 
     def test_end_right_and_cross_column(self):
         rows = json.loads(Path('assets/data/entries_bayna_print34_20261206.json').read_text())['entries']
-        self.assertEqual(len(rows), 8)
+        self.assertGreaterEqual(len(rows), 8)
         for i, word, n in [(6, 'أَنْكَرَ', 3), (7, 'أَنْمَاطٌ', 0), (8, 'أَنْمُلَةٌ', 1)]:
             with self.subTest(word=word):
                 a = rows[i-1]
@@ -63,3 +63,16 @@ class Print34Test(unittest.TestCase):
                 self.assertTrue(all(unicodedata.normalize('NFC', s) == s for s in a['examples_ar']))
         self.assertEqual(rows[6]['source_provenance']['cross_reference'], 'نَمَطٌ')
         self.assertEqual(rows[7]['examples_ar'][0], '﴿وَإِذَا خَلَوْا عَضُّوا عَلَيْكُمُ الْأَنَامِلَ مِنَ الْغَيْظِ﴾')
+
+    def test_left_cross_references_and_mixed_verb_in_print(self):
+        rows = json.loads(Path('assets/data/entries_bayna_print34_20261206.json').read_text())['entries']
+        expected = [(9,'أَنْهَارٌ','نَهْرٌ'),(10,'أَنْهَى',None),(11,'أَنْوَارٌ','نُورٌ'),(12,'أَنْوَاعٌ','نَوْعٌ'),(13,'أُنُوفٌ','أَنْفٌ')]
+        for i,word,xref in expected:
+            with self.subTest(word=word):
+                e = rows[i-1]
+                self.assertEqual((e['id'],e['arabic']), (f'bayna_print34_20261206_{i:03}',word))
+                self.assertEqual(e['source_provenance'].get('cross_reference'),xref)
+                self.assertEqual(e['example_evidence'].count('printed_source_example'),int(i==10))
+                if i==10:
+                    self.assertEqual(e['visual_verification']['status'],'printed_meaning_grouping_discrepancy')
+                    self.assertFalse(any('يَنْهَى' in text for text in e['examples_ar']))
