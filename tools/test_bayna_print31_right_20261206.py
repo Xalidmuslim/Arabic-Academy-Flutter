@@ -29,6 +29,9 @@ class PrintThirtyOneNewWork(unittest.TestCase):
             ('أَمْوَالٌ','bayna_print31_20261206_009','standalone_headword_and_cross_reference',0),
             ('أُمُورٌ','bayna_print31_20261206_010','standalone_headword_and_cross_reference',0),
             ('أُمُومَةٌ','bayna_print31_20261206_011','standalone_headword_gloss_and_attributed_examples',1),
+            ('أُمِّيٌّ','bayna_print31_20261206_012','standalone_headword_gloss_and_attributed_examples',2),
+            ('أَمِيرٌ','bayna_print31_20261206_013','standalone_headword_gloss_and_attributed_examples',2),
+            ('آمِينَ','bayna_print31_20261206_014','standalone_headword_gloss_and_attributed_examples',0),
         ]:
             with self.subTest(word=word):
                 matches=[e for e in rows if e['arabic']==word]
