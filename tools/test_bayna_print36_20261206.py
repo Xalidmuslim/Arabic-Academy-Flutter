@@ -109,3 +109,19 @@ class Print36Test(unittest.TestCase):
         self.assertTrue(any(e['id']=='ind_noun_commerce_20261026_059' for e in rows))
         awsa=next(e for e in rows if e['id']=='l3u15_029')
         self.assertIn('﴿وَأَوْصَانِي بِالصَّلَاةِ وَالزَّكَاةِ مَا دُمْتُ حَيًّا﴾',awsa['examples_ar'])
+
+    def test_left_end_and_next_page_merge(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print36_20261206.json').read_text())['entries']
+        self.assertEqual(len(rows),30)
+        expected=[('أَوْضَاعٌ',0,'وَضْعٌ'),('أَوْطَارٌ',0,'وَطَرٌ'),('أَوْطَانٌ',0,'وَطَنٌ'),('أَوْعَزَ',1,None),('أَوْعِيَةٌ',0,'وِعَاءٌ'),('أَوْغَادٌ',0,'وَغْدٌ'),('أَوْغَرَ',2,None)]
+        for i,(word,n,xref) in enumerate(expected,24):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print36_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertEqual(rows[29]['source_provenance']['continued_on_printed_page'],37)
+        self.assertEqual(rows[29]['source_provenance']['continued_on_pdf_page'],41)
+        self.assertIn('لَا تُوغِرْ صَدْرَ زَمِيلِي عَلَيَّ.',rows[29]['examples_ar'])
