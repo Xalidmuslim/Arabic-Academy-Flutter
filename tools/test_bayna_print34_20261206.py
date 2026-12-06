@@ -89,3 +89,14 @@ class Print34Test(unittest.TestCase):
         self.assertIn('إِهَابَةٌ',' '.join(rows[14]['grammar']))
         self.assertIn('إِهَاجَةٌ',' '.join(rows[15]['grammar']))
         self.assertIn('الشِّعْرُ',rows[15]['examples_ar'][1])
+
+    def test_left_diptotes_and_humiliation(self):
+        rows = json.loads(Path('assets/data/entries_bayna_print34_20261206.json').read_text())['entries']
+        expected = [(17,'أَهَازِيجُ'),(18,'أَهَانَ'),(19,'أَهْبَلُ')]
+        for i,word in expected:
+            with self.subTest(word=word):
+                e = rows[i-1]
+                self.assertEqual((e['id'],e['arabic']), (f'bayna_print34_20261206_{i:03}',word))
+                self.assertEqual(e['example_evidence'].count('printed_source_example'),1)
+        self.assertIn('بِأَهَازِيجَ شَعْبِيَّةٍ',rows[16]['examples_ar'][1])
+        self.assertIn('هُبْلٌ',' '.join(rows[18]['grammar']))
