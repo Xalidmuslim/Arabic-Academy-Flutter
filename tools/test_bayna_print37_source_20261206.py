@@ -22,3 +22,26 @@ class TestPage37(unittest.TestCase):
         self.assertIn('أَطْفَأَهَا', rows[2]['examples_ar'][1])
         self.assertEqual(len(rows[3]['additional_meanings_ar']), 2)
         self.assertTrue(all('أَوْغَرَ' != e['arabic'] for e in rows))
+
+    def test_left_column_and_cross_page_continuation(self):
+        rows = json.loads(Path('assets/data/entries_bayna_print37_20261206.json').read_text())['entries']
+        self.assertEqual(len(rows), 19)
+        self.assertEqual(len({e['id'] for e in rows}), 19)
+        self.assertEqual(len({e['arabic'] for e in rows}), 19)
+        by_word = {e['arabic']: e for e in rows}
+        nfc = lambda s: unicodedata.normalize('NFC', s)
+        self.assertIn('أَحَقُّ', by_word[nfc('أَوْلَى')]['meaning_ar'])
+        self.assertEqual(by_word['أُولَى']['source_provenance']['cross_reference'], nfc('أَوَّلُ'))
+        self.assertEqual(by_word['آوِنَةٌ']['source_provenance']['cross_reference'], 'أَوَانٌ')
+        self.assertEqual(
+            {e['arabic'] for e in rows if e['visual_verification']['status'].endswith('_partial')},
+            {'أَوْكَى', 'أَوْلَمَ'},
+        )
+        self.assertNotIn(nfc('أَيٌّ'), by_word)
+        legacy = json.loads(Path('assets/data/entries.json').read_text())['entries']
+        q = next(e for e in legacy if e['id'] == 'l1u3_044')
+        self.assertEqual(q['book_reference']['source_type'], 'independent_secondary_unit_glossary')
+        self.assertEqual(q['source_provenance']['continued_on_printed_page'], 38)
+        self.assertEqual(q['source_provenance']['continued_on_pdf_page'], 42)
+        self.assertEqual(len(q['examples_ar']), 6)
+        self.assertIn('عَلَيَّ', q['examples_ar'][3])
