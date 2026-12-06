@@ -50,3 +50,16 @@ class Print34Test(unittest.TestCase):
                 for s in [a['meaning_ar'], *a['examples_ar'], *a['grammar'], a['usage_note_ar']]:
                     self.assertEqual(s, unicodedata.normalize('NFC', s))
                     self.assertNotRegex(s, r'[\u0400-\u04ff]')
+
+    def test_end_right_and_cross_column(self):
+        rows = json.loads(Path('assets/data/entries_bayna_print34_20261206.json').read_text())['entries']
+        self.assertEqual(len(rows), 8)
+        for i, word, n in [(6, 'أَنْكَرَ', 3), (7, 'أَنْمَاطٌ', 0), (8, 'أَنْمُلَةٌ', 1)]:
+            with self.subTest(word=word):
+                a = rows[i-1]
+                self.assertEqual((a['id'], a['arabic']), (f'bayna_print34_20261206_{i:03}', word))
+                self.assertEqual((a['source_provenance']['printed_page'], a['source_provenance']['pdf_page']), (34, 38))
+                self.assertEqual(a['example_evidence'].count('printed_source_example'), n)
+                self.assertTrue(all(unicodedata.normalize('NFC', s) == s for s in a['examples_ar']))
+        self.assertEqual(rows[6]['source_provenance']['cross_reference'], 'نَمَطٌ')
+        self.assertEqual(rows[7]['examples_ar'][0], '﴿وَإِذَا خَلَوْا عَضُّوا عَلَيْكُمُ الْأَنَامِلَ مِنَ الْغَيْظِ﴾')
