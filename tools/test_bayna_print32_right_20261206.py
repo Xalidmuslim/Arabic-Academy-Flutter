@@ -42,3 +42,20 @@ class PrintThirtyTwoNewWork(unittest.TestCase):
                 self.assertEqual(a[0]['example_evidence'].count('printed_source_example'),printed_count)
                 self.assertEqual(len(a[0]['example_evidence']),len(a[0]['examples_ar']))
                 self.assertTrue(all(ud.normalize('NFC',x)==x for x in a[0]['examples_ar']))
+
+    def test_left_column_pronouns_not_antonyms_and_original_ids(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,key,printed_count in [
+            ('أَنْتِ','bayna_print32_20261206_013',1),
+            ('أَنْتَ','level1_topic1_052',2),
+            ('إِنْتَاجٌ','l2u06_021',0),
+        ]:
+            with self.subTest(word=word):
+                a=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in a],[key])
+                self.assertEqual((a[0]['source_provenance']['printed_page'],a[0]['source_provenance']['pdf_page']),(32,36))
+                self.assertEqual(a[0]['example_evidence'].count('printed_source_example'),printed_count)
+                self.assertTrue(all(ud.normalize('NFC',x)==x for x in a[0]['examples_ar']))
+                if word in ('أَنْتِ','أَنْتَ'):
+                    self.assertFalse(a[0]['antonyms'])

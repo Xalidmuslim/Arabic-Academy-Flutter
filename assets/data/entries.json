@@ -2302,23 +2302,29 @@
     {
       "id": "level1_topic1_052",
       "arabic": "أَنْتَ",
-      "meaning_ar": "كَلِمَةٌ نُخَاطِبُ بِهَا رَجُلًا أَوْ وَلَدًا وَاحِدًا.",
+      "meaning_ar": "ضَمِيرٌ يُخَاطَبُ بِهِ شَخْصٌ وَاحِدٌ مُذَكَّرٌ.",
       "synonyms": [],
-      "antonyms": [
-        "أَنْتِ"
-      ],
+      "antonyms": [],
       "grammar": [
-        "ضَمِيرٌ مُنْفَصِلٌ لِلْمُخَاطَبِ الْمُذَكَّرِ"
+        "ضَمِيرُ رَفْعٍ مُنْفَصِلٌ مَبْنِيٌّ، يَقَعُ فِي مَحَلِّ رَفْعٍ إِذَا كَانَ مُبْتَدَأً. وَتُفْتَحُ تَاؤُهُ فِي خِطَابِ الْمُذَكَّرِ.",
+        "لِخِطَابِ اثْنَيْنِ تُسْتَعْمَلُ «أَنْتُمَا»، وَلِجَمْعِ الْمُذَكَّرِينَ «أَنْتُمْ»."
       ],
       "collocations": [
-        "أَنْتَ طَالِبٌ"
-      ],
-      "examples_ar": [
+        "أَنْتَ طَالِبٌ",
+        "أَنْتَ الَّذِي",
         "مِنْ أَيْنَ أَنْتَ؟"
       ],
-      "usage_note_ar": "",
+      "examples_ar": [
+        "أَنْتَ رَجُلٌ كَرِيمٌ.",
+        "﴿أَأَنْتَ قُلْتَ لِلنَّاسِ اتَّخِذُونِي وَأُمِّيَ إِلَهَيْنِ مِنْ دُونِ اللَّهِ﴾",
+        "مِنْ أَيْنَ أَنْتَ؟"
+      ],
+      "usage_note_ar": "«أَنْتَ» بِفَتْحِ التَّاءِ لِلْمُذَكَّرِ، وَ«أَنْتِ» بِكَسْرِهَا لِلْمُؤَنَّثَةِ، لَا عَلَى سَبِيلِ التَّضَادِّ. وَتَظْهَرُ هَمْزَتَا الِاسْتِفْهَامِ وَالضَّمِيرِ فِي «أَأَنْتَ» فِي الْكِتَابَةِ الْمُعْتَادَةِ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/النكرة_والمعرفة",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya116.html"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2327,7 +2333,31 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 52,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "printed_headword": "أَنْتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "level1_topic1_053",
@@ -31458,21 +31488,34 @@
     {
       "id": "l2u06_021",
       "arabic": "إِنْتَاجٌ",
-      "meaning_ar": "صُنْعُ السِّلَعِ أَوْ تَقْدِيمُ الْخَدَمَاتِ بِاسْتِعْمَالِ الْمَوَادِّ وَالْعَمَلِ.",
+      "meaning_ar": "إِخْرَاجُ مَا يَتَوَلَّدُ عَنْ عَمَلٍ، مِثْلَ صُنْعِ السِّلَعِ وَتَقْدِيمِ الْخَدَمَاتِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «إِفْعَالٍ» مِنْ «أَنْتَجَ يُنْتِجُ»، وَجَذْرُهُ «ن ت ج».",
+        "يُسْتَعْمَلُ مَصْدَرًا لِلْعَمَلِ، وَيُسْتَعْمَلُ فِي بَعْضِ السِّيَاقَاتِ لِلدَّلَالَةِ عَلَى نَتِيجَتِهِ."
       ],
       "collocations": [
-        "زِيَادَةُ الْإِنْتَاجِ"
+        "زِيَادَةُ الْإِنْتَاجِ",
+        "الْإِنْتَاجُ الصِّنَاعِيُّ",
+        "الْإِنْتَاجُ الْأَدَبِيُّ"
       ],
       "examples_ar": [
-        "زَادَ إِنْتَاجُ الْمَصْنَعِ."
+        "زَادَ إِنْتَاجُ الْمَصْنَعِ.",
+        "يَتَطَلَّبُ إِنْتَاجُ الْقُطْنِ وَقْتًا وَعَمَلًا.",
+        "قَرَأْتُ بَعْضَ إِنْتَاجِ الْكَاتِبِ الْأَدَبِيِّ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "صُنْعٌ: فِي مَعْنَى إِنْتَاجِ السِّلَعِ، لَا فِي كُلِّ مَجَالٍ. وَ«مُنْتَجَاتٌ» فِيمَا يَتَعَلَّقُ بِمَا أُخْرِجَ مِنْ سِلَعٍ."
+      ],
+      "antonyms": [
+        "اسْتِهْلَاكٌ: مُقَابِلٌ اقْتِصَادِيٌّ لِلْإِنْتَاجِ، لَا ضِدٌّ دَقِيقٌ فِي جَمِيعِ الْمَعَانِي."
+      ],
+      "additional_meanings_ar": [
+        "مَا يُنْتَجُ مِنْ ثَمَرَاتِ الْعَمَلِ، وَمِنْهُ «إِنْتَاجُ الْكَاتِبِ الْأَدَبِيُّ»."
+      ],
+      "usage_note_ar": "«الْإِنْتَاجُ» قَدْ يَدُلُّ عَلَى الْعَمَلِ نَفْسِهِ، وَقَدْ يَدُلُّ عَلَى مَا يَخْرُجُ مِنْهُ. وَالْمُنْتَجُ هُوَ الشَّيْءُ الَّذِي أُنْتِجَ، فَلَا يُسْتَعْمَلُ بَدَلَ الْمَصْدَرِ فِي كُلِّ سِيَاقٍ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -31495,6 +31538,31 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "printed_headword": "إِنْتَاج",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَنْتَجَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
