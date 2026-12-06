@@ -30,3 +30,15 @@ class TestPage39(unittest.TestCase):
         e=next(e for e in json.loads(Path('assets/data/entries.json').read_text())['entries'] if e['id']=='l1u10_026')
         self.assertIn('printed_secondary_masdar_unconfirmed',e['visual_verification']['unresolved'])
         self.assertNotEqual(e['arabic'],tail['arabic'])
+
+    def test_left_column_distinguishes_printed_variants(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print39_20261207.json').read_text())['entries']
+        self.assertEqual(len(rows),10)
+        self.assertEqual(len({e['id'] for e in rows}),10)
+        b=next(e for e in rows if e['arabic']=='اِبْنُ آدَمَ')
+        self.assertEqual(b['example_evidence'].count('printed_source_example'),1)
+        self.assertIn('printed_hadith_variant_unconfirmed',b['visual_verification']['unresolved'])
+        d={e['id']:e for e in json.loads(Path('assets/data/entries_level3_03_04.json').read_text())['entries']}
+        self.assertEqual(d['l3u04_022']['source_provenance']['printed_page'],39)
+        self.assertIn('printed_example_uses_form_i_not_form_viii',d['l3u04_033']['visual_verification']['unresolved'])
+        self.assertEqual(d['l3u04_033']['example_evidence'].count('printed_source_example'),2)

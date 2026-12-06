@@ -3095,21 +3095,25 @@
     {
       "id": "l1u2_016",
       "arabic": "اِبْنٌ",
-      "meaning_ar": "وَلَدٌ ذَكَرٌ لِأَبٍ أَوْ أُمٍّ.",
+      "meaning_ar": "الْوَلَدُ الذَّكَرُ بِالنِّسْبَةِ إِلَى أَحَدِ وَالِدَيْهِ.",
       "synonyms": [
-        "وَلَدٌ"
+        "وَلَدٌ ذَكَرٌ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَبْنَاءٌ"
+        "اسْمٌ مُذَكَّرٌ؛ مُؤَنَّثُهُ «ابْنَةٌ» وَ«بِنْتٌ»، وَمُثَنَّاهُ «ابْنَانِ»، وَجَمْعُهُ «أَبْنَاءٌ» وَ«بَنُونَ». مَادَّتُهُ «ب ن و» عَلَى الْمَشْهُورِ، وَحُذِفَتْ لَامُهُ وَجِيءَ بِهَمْزَةِ الْوَصْلِ. وَ«بَنُونَ» مُلْحَقٌ بِجَمْعِ الْمُذَكَّرِ السَّالِمِ."
       ],
       "collocations": [
-        "اِبْنُ الْأُسْرَةِ"
+        "ابْنُ الرَّجُلِ",
+        "ابْنُ السَّبِيلِ"
       ],
       "examples_ar": [
-        "هَذَا ابْنِي الصَّغِيرُ."
+        "إِذَا رُزِقْتُ ابْنًا سَأُسَمِّيهِ مُحَمَّدًا إِنْ شَاءَ اللَّهُ.",
+        "﴿وَقَفَّيْنَا بِعِيسَى ابْنِ مَرْيَمَ﴾",
+        "﴿قَالَ يَا ابْنَ أُمَّ لَا تَأْخُذْ بِلِحْيَتِي وَلَا بِرَأْسِي إِنِّي خَشِيتُ أَنْ تَقُولَ فَرَّقْتَ بَيْنَ بَنِي إِسْرَائِيلَ وَلَمْ تَرْقُبْ قَوْلِي﴾",
+        "هَذَا ابْنِي الصَّغِيرُ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«ابْنًا» مَفْعُولٌ ثَانٍ لِـ«رُزِقْتُ»، وَالتَّاءُ نَائِبُ فَاعِلٍ. وَ«ابْنِ» فِي شَاهِدِ الْبَقَرَةِ تَابِعٌ مَجْرُورٌ، وَ«مَرْيَمَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ. وَ«ابْنَ» فِي «يَا ابْنَ أُمَّ» مُنَادًى مُضَافٌ مَنْصُوبٌ، وَ«بَنِي» فِي «بَيْنَ بَنِي إِسْرَائِيلَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«ابْنِي» خَبَرٌ مَرْفُوعٌ فِي الْمِثَالِ الْأَخِيرِ. وَ«بِنْتٌ» صِيغَةُ الْمُؤَنَّثِ لَا ضِدُّ الْكَلِمَةِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -3130,7 +3134,36 @@
           "official_end_glossary_checked": false
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بنو",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya87.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya94.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "ابْن",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u2_017",

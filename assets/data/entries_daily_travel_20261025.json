@@ -670,24 +670,60 @@
     {
       "id": "editorial_daily_travel_20261025_031",
       "arabic": "اِتِّجَاهٌ",
-      "meaning_ar": "الْجِهَةُ الَّتِي يَسِيرُ نَحْوَهَا الشَّخْصُ أَوْ يَنْتَقِلُ إِلَيْهَا شَيْءٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَصْدُ جِهَةٍ وَالذَّهَابُ إِلَيْهَا.",
+      "additional_meanings_ar": [
+        "الْجِهَةُ الَّتِي يَتَحَرَّكُ إِلَيْهَا شَخْصٌ أَوْ شَيْءٌ؛ وَيُسْتَعْمَلُ مَجَازًا لِلْمَيْلِ نَحْوَ فِكْرَةٍ أَوْ هَدَفٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «اتَّجَهَ يَتَّجِهُ» عَلَى «افْتِعَالٍ» مِنْ «و ج ه». أُبْدِلَتْ فَاؤُهُ تَاءً ثُمَّ أُدْغِمَتْ فِي تَاءِ الِافْتِعَالِ. وَيُجْمَعُ بِالْأَلِفِ وَالتَّاءِ: «اتِّجَاهَاتٌ»."
       ],
       "collocations": [
-        "اِتِّجَاهُ الشَّمَالِ"
+        "اتِّجَاهُ الرِّيحِ",
+        "اتِّجَاهٌ عِلْمِيٌّ"
       ],
       "examples_ar": [
-        "سَارَتِ السَّيَّارَةُ فِي اتِّجَاهِ الْمَدِينَةِ."
+        "سَارَتِ السَّيَّارَةُ فِي اتِّجَاهِ الْمَدِينَةِ.",
+        "بَدَأَ اتِّجَاهٌ جَدِيدٌ نَحْوَ تَرْشِيدِ الِاسْتِهْلَاكِ."
       ],
-      "usage_note_ar": "يَأْتِي أَيْضًا بِمَعْنَى الْمَيْلِ الْفِكْرِيِّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اتِّجَاهِ» مَجْرُورٌ بِـ«فِي»، وَ«الْمَدِينَةِ» مُضَافٌ إِلَيْهِ. وَ«اتِّجَاهٌ» فِي الثَّانِي فَاعِلٌ وَ«جَدِيدٌ» نَعْتُهُ. يُعْرَفُ مِنَ السِّيَاقِ أَهُوَ مَصْدَرُ الْحَرَكَةِ أَمِ اسْمُ الْجِهَةِ أَمْ مَيْلٌ فِكْرِيٌّ.",
+      "synonyms": [
+        "تَوَجُّهٌ: فِي مَعْنَى الْقَصْدِ.",
+        "جِهَةٌ: إِذَا أُرِيدَ الْمَكَانُ. وَ«مَيْلٌ» فِي التَّعْبِيرِ الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "انْصِرَافٌ عَنْ: فِي مُقَابِلِ التَّوَجُّهِ إِلَى شَيْءٍ، لَا لِمُطْلَقِ الْجِهَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه",
+        "https://www.arabdict.com/ar/عربي-عربي/اتجاه"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "اتِّجَاه",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اتَّجَهَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_travel_20261025_032",

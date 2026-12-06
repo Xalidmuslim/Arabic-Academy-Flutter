@@ -52,7 +52,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["source_provenance"]["parent_printed_headword"], "أَوْصَلَ")
                 self.assertTrue(entry["sources"])
             else:
-                self.assertEqual(entry["sources"], [], lemma)
+                if entry["id"] == "editorial_daily_travel_20261025_031":
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 39)
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه", "https://www.arabdict.com/ar/عربي-عربي/اتجاه"])
+                else:
+                    self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
         self.assertTrue(set(words).issubset(indexed))
 

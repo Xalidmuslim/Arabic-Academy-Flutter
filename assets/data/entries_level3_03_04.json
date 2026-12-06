@@ -2285,21 +2285,31 @@
     },
     {
       "id": "l3u04_022",
-      "arabic": "اتِّبَاعٌ",
-      "meaning_ar": "الْعَمَلُ بِمَا يَأْمُرُ بِهِ الشَّخْصُ أَوْ النَّصُّ.",
+      "arabic": "اِتِّبَاعٌ",
+      "meaning_ar": "السَّيْرُ وَرَاءَ شَخْصٍ أَوِ اللَّحَاقُ بِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «اتَّبَعَ يَتَّبِعُ» عَلَى «افْتِعَالٍ» مِنْ «ت ب ع»، أُدْغِمَتْ تَاءُ الِافْتِعَالِ فِي التَّاءِ الْأَصْلِيَّةِ. وَيُضَافُ إِلَى مَنْ يُتَّبَعُ أَوْ إِلَى الْمَنْهَجِ الْمُتَّبَعِ."
       ],
       "collocations": [
-        "اتِّبَاعُ السُّنَّةِ"
+        "اتِّبَاعُ السُّنَّةِ",
+        "اتِّبَاعُ الدَّلِيلِ"
       ],
       "examples_ar": [
-        "يَحْرِصُ الْمُسْلِمُ عَلَى اتِّبَاعِ السُّنَّةِ."
+        "يَحْرِصُ الْمُسْلِمُ عَلَى اتِّبَاعِ السُّنَّةِ.",
+        "سَاعَدَ اتِّبَاعُ الْمُرْشِدِ الْفَرِيقَ عَلَى بُلُوغِ الْقَرْيَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "لَحَاقٌ: فِيمَنْ يَسِيرُ وَرَاءَ غَيْرِهِ.",
+        "اقْتِدَاءٌ: فِي اتِّخَاذِ الْقُدْوَةِ."
+      ],
+      "antonyms": [
+        "مُفَارَقَةٌ: مُقَابِلٌ سِيَاقِيٌّ فِي السَّيْرِ.",
+        "مُخَالَفَةٌ: فِي قَوْلٍ أَوْ مَنْهَجٍ."
+      ],
+      "usage_note_ar": "«اتِّبَاعِ» فِي الْأَوَّلِ مَجْرُورٌ بِـ«عَلَى»، وَفِي الثَّانِي «اتِّبَاعُ» فَاعِلٌ وَ«الْفَرِيقَ» مَفْعُولٌ بِهِ. وَيُفْرَقُ بَيْنَ «اتِّبَاعِ الدَّلِيلِ» وَ«اتِّبَاعِ الظَّنِّ» بِمَا يُضَافُ إِلَيْهِ الْمَصْدَرُ.",
+      "additional_meanings_ar": [
+        "الِاقْتِدَاءُ بِشَخْصٍ أَوِ الْعَمَلُ بِقَوْلٍ أَوْ مَنْهَجٍ، حَقًّا كَانَ أَوْ بَاطِلًا."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2323,7 +2333,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تبع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya157.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "اتِّبَاع",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اتَّبَعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u04_023",
@@ -2747,21 +2784,34 @@
     },
     {
       "id": "l3u04_033",
-      "arabic": "اتَّبَعَ",
-      "meaning_ar": "عَمِلَ بِمَا قَالَهُ شَخْصٌ أَوْ سَارَ عَلَى طَرِيقَتِهِ.",
+      "arabic": "اِتَّبَعَ",
+      "meaning_ar": "سَارَ وَرَاءَ شَخْصٍ أَوْ لَحِقَ بِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَّبِعُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ت ب ع»، عَلَى بَابِ «اِفْتَعَلَ». أُدْغِمَتْ تَاءُ الِافْتِعَالِ فِي التَّاءِ الْأَصْلِيَّةِ. الْمُضَارِعُ «يَتَّبِعُ»، وَالْمَصْدَرُ «اتِّبَاعٌ»، وَالْأَمْرُ «اِتَّبِعْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُتَّبِعٌ» وَ«مُتَّبَعٌ».",
+        "يَتَعَدَّى بِنَفْسِهِ إِلَى الْمُتَّبَعِ."
       ],
       "collocations": [
-        "اتَّبَعَ السُّنَّةَ"
+        "اتَّبَعَ الْمُرْشِدَ",
+        "اتَّبَعَ الدَّلِيلَ"
       ],
       "examples_ar": [
-        "اتَّبَعَ الْمُسْلِمُ هَدْيَ النَّبِيِّ."
+        "﴿فَاتَّبِعُوا مِلَّةَ إِبْرَاهِيمَ﴾",
+        "﴿مَا لَهُمْ بِهِ مِنْ عِلْمٍ إِلَّا اتِّبَاعَ الظَّنِّ﴾",
+        "اتَّبَعَ الْمُسْلِمُ هَدْيَ النَّبِيِّ.",
+        "اتَّبَعَ الْوَلَدُ وَالِدَهُ إِلَى الْحَقْلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَبِعَ وَلَحِقَ بِهِ: فِي السَّيْرِ.",
+        "اقْتَدَى بِـ: فِي الْعَمَلِ بِالْمَنْهَجِ."
+      ],
+      "antonyms": [
+        "فَارَقَ: فِي مُقَابِلِ اتِّبَاعِ الشَّخْصِ فِي السَّيْرِ.",
+        "خَالَفَ: فِي مُقَابِلِ الِاقْتِدَاءِ."
+      ],
+      "usage_note_ar": "«مِلَّةَ» مَفْعُولٌ بِهِ، وَوَاوُ الْجَمَاعَةِ فَاعِلٌ. وَ«اتِّبَاعَ» فِي الثَّانِي مَنْصُوبٌ عَلَى الِاسْتِثْنَاءِ الْمُنْقَطِعِ فِي وَجْهٍ؛ فَاتِّبَاعُ الظَّنِّ لَيْسَ عِلْمًا. وَ«هَدْيَ» وَ«وَالِدَهُ» مَفْعُولَانِ فِي الْمِثَالَيْنِ الْأَخِيرَيْنِ. وَفِي الْمَطْبُوعِ «فَتَبِعْتُهُ» مِنَ الثُّلَاثِيِّ «تَبِعَ»، وَهُوَ مُرَادِفٌ هُنَا لَكِنَّهُ لَيْسَ مِنْ تَصْرِيفِ «اتَّبَعَ».",
+      "additional_meanings_ar": [
+        "اقْتَدَى بِغَيْرِهِ أَوْ عَمِلَ بِطَرِيقَةٍ أَوْ قَوْلٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2785,7 +2835,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تبع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya95.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya157.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "printed_headword": "اتَّبَعَ",
+        "text_status": "printed_headword_manually_verified_printed_example_different_form",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "unresolved_printed_example": "ذَهَبَ وَالِدِي إِلَى الْحَقْلِ، فَتَبِعْتُهُ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 43,
+        "printed_page": 39,
+        "status": "printed_headword_visually_verified_editorial_review_partial",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "unresolved": [
+          "printed_example_uses_form_i_not_form_viii"
+        ]
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     }
   ]
 }
