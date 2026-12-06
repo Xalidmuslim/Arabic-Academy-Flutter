@@ -118,7 +118,7 @@ class FirstPassArabicEditorialTest(unittest.TestCase):
                     for fact in e.get(key, []):
                         if "provenance" in fact:
                             self.assertEqual(key, "examples")
-                            self.assertIn(e["arabic"], {"أَكْثَرَ","أَكَّدَ","أُكْذُوبَةٌ","أَكْرَمَ","أَكَلَ","أَكْمَلَ","آلَةٌ","أَلْغَى","أَلْفٌ","أُلْفَةٌ","أَلْقَى","أَلْهَمَ","أَلِيمٌ"})
+                            self.assertIn(e["arabic"], {"أَكْثَرَ","أَكَّدَ","أُكْذُوبَةٌ","أَكْرَمَ","أَكَلَ","أَكْمَلَ","آلَةٌ","أَلْغَى","أَلْفٌ","أُلْفَةٌ","أَلْقَى","أَلْهَمَ","أَلِيمٌ","أَمَاتَ","إِمَارَةٌ","أَمَاطَ","أَمَامَ"})
                             self.assertEqual(fact["provenance"], "printed_source_example")
                             self.assertEqual(set(fact), {"ar", "provenance"})
                         else:
