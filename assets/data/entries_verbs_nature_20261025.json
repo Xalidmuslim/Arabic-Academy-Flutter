@@ -803,24 +803,58 @@
     {
       "id": "editorial_verbs_nature_20261025_035",
       "arabic": "اِحْتَرَقَ",
-      "meaning_ar": "تَفَاعَلَتْ مَادَّةٌ مَعَ الْأُكْسِجِينِ مُطْلِقَةً حَرَارَةً وَضَوْءًا غَالِبًا.",
+      "meaning_ar": "اشْتَعَلَتِ النَّارُ فِي الشَّيْءِ أَوْ أَتْلَفَتْهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْتَرِقُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ح ر ق»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَحْتَرِقُ»، وَالْمَصْدَرُ «احْتِرَاقٌ»، وَالْأَمْرُ «اِحْتَرِقْ» صِيغَةً، وَاسْمُ الْفَاعِلِ «مُحْتَرِقٌ».",
+        "يُسْتَعْمَلُ لَازِمًا، فَيَكُونُ الشَّيْءُ الَّذِي أَصَابَتْهُ النَّارُ فَاعِلًا."
       ],
       "collocations": [
-        "اِحْتَرَقَ الْخَشَبُ"
+        "احْتَرَقَ الْخَشَبُ",
+        "مَادَّةٌ غَيْرُ قَابِلَةٍ لِلِاحْتِرَاقِ"
       ],
       "examples_ar": [
+        "احْتَرَقَ الْبَيْتُ وَنَجَّى اللَّهُ أَهْلَهُ.",
+        "صَنَعَ الْعُلَمَاءُ مَادَّةً غَيْرَ قَابِلَةٍ لِلِاحْتِرَاقِ؛ لَا تَشْتَعِلُ فِيهَا النَّارُ.",
         "اِحْتَرَقَ الْخَشَبُ فِي الْمَوْقِدِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلنَّارِ وَقَدْ يُسْتَعْمَلُ مَجَازًا لِلْأَلَمِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْبَيْتُ» فَاعِلُ «احْتَرَقَ»، وَ«أَهْلَهُ» مَفْعُولُ «نَجَّى». وَ«مَادَّةً» مَفْعُولٌ بِهِ، وَ«غَيْرَ» نَعْتٌ مَنْصُوبٌ وَ«قَابِلَةٍ» مُضَافٌ إِلَيْهِ. وَ«النَّارُ» فَاعِلُ «تَشْتَعِلُ». وَ«الْخَشَبُ» فَاعِلٌ فِي الثَّالِثِ. وَيُقَالُ «أَحْرَقَتِ النَّارُ الْخَشَبَ»، فَيَكُونُ الْخَشَبُ مَفْعُولًا بِهِ مَعَ «أَحْرَقَ».",
+      "synonyms": [
+        "اشْتَعَلَ: إِذَا كَانَ الْمُرَادُ تَوَقُّدَ النَّارِ فِي الشَّيْءِ."
+      ],
+      "antonyms": [
+        "انْطَفَأَ: فِي سِيَاقِ الِاشْتِعَالِ، لَا فِي سِيَاقِ التَّلَفِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/احترق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 45,
+        "printed_page": 41,
+        "printed_headword": "احْتَرَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 45,
+        "printed_page": 41,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_036",
