@@ -50,3 +50,17 @@ class Print36Test(unittest.TestCase):
             for s in a['examples_ar']:
                 self.assertEqual(s,unicodedata.normalize('NFC',s))
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
+
+    def test_right_verb_veins_and_two_homographs(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print36_20261206.json').read_text())['entries']
+        expected=[('أَوْرَدَ',2,None),('أَوْرِدَةٌ',0,'وَرِيدٌ'),('أَوْرَقُ',1,None),('أَوْرَقَ',1,None)]
+        for i,(word,n,xref) in enumerate(expected,10):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print36_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('﴿فَأَوْرَدَهُمُ النَّارَ﴾',rows[9]['examples_ar'])
+        self.assertEqual(rows[12]['visual_verification']['status'],'printed_secondary_masdar_unconfirmed')
