@@ -28,3 +28,14 @@ class TestPage43(unittest.TestCase):
             e=next(x for x in json.loads((data/file).read_text())['entries'] if x['id']==key)
             self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
             self.assertEqual(e['source_provenance']['printed_page'],43)
+
+    def test_left_tail_complete_and_source_examples_distinct(self):
+        data=Path('assets/data')
+        rows=json.loads((data/'entries_bayna_print43_20261207.json').read_text())['entries']
+        self.assertEqual(len(rows),13)
+        self.assertEqual(len({x['id'] for x in rows}),13)
+        self.assertEqual([x['arabic'] for x in rows[10:]],[unicodedata.normalize('NFC',w) for w in ['اِرْتِمَاءٌ','اِرْتَمَى','اِزْدَادَ']])
+        self.assertEqual([x['example_evidence'].count('printed_source_example') for x in rows[10:]],[0,1,1])
+        e=next(x for x in json.loads((data/'entries.json').read_text())['entries'] if x['id']=='l1u11_025')
+        self.assertEqual(e['source_provenance']['printed_page'],43)
+        self.assertEqual(e['example_evidence'].count('printed_source_example'),2)
