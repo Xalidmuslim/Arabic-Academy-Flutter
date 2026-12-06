@@ -42048,23 +42048,31 @@
       "arabic": "مُعْجَمٌ",
       "definition": [
         {
-          "ar": "مَرْجِعٌ يَضُمُّ أَلْفَاظَ لُغَةٍ وَيُرَتِّبُهَا لِشَرْحِ مَعَانِيهَا وَاسْتِعْمَالَاتِهَا."
+          "ar": "مَرْجِعٌ يَجْمَعُ أَلْفَاظًا وَيُرَتِّبُهَا عَلَى نِظَامٍ مُعَيَّنٍ، وَيُبَيِّنُ مَعَانِيَهَا أَوْ صِيَغَهَا أَوْ مَا يُقَابِلُهَا فِي لُغَةٍ أُخْرَى."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُذَكَّرٌ."
+          "ar": "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «مُفْعَلٍ»، وَجَذْرُهُ «ع ج م»."
         },
         {
-          "ar": "الْجَذْرُ: ع ـ ج ـ م."
+          "ar": "الْمُثَنَّى «مُعْجَمَانِ» وَ«مُعْجَمَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُعْجَمٌ. الْجَمْعُ: مَعَاجِمُ."
+          "ar": "الْجَمْعُ «مَعَاجِمُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا خَلَا مِنَ الْإِضَافَةِ وَ«أَلْ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "قَامُوسٌ: فِي مَعْنَى مَرْجِعِ الْأَلْفَاظِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
+        {
+          "ar": "هَلْ لَدَيْكَ مُعْجَمُ أَلْفَاظِ الْقُرْآنِ؟",
+          "provenance": "printed_source_example"
+        },
         {
           "ar": "بَحَثَ عَنِ الْفِعْلِ فِي الْمُعْجَمِ."
         },
@@ -42074,34 +42082,49 @@
       ],
       "important": [
         {
-          "ar": "يَرْتِّبُ الْمُعْجَمُ الْأَلْفَاظَ لِتَوْضِيحِ مَعَانِيهَا وَاسْتِعْمَالَاتِهَا؛ وَتَخْتَلِفُ طَرَائِقُ تَرْتِيبِ الْمَدَاخِلِ."
+          "ar": "تُرَتَّبُ بَعْضُ الْمَعَاجِمِ بِحَسَبِ أَوَائِلِ الْأَلْفَاظِ، وَبَعْضُهَا بِحَسَبِ الْجُذُورِ. وَنَقُولُ «فِي مَعَاجِمَ مُتَخَصِّصَةٍ» بِالْفَتْحَةِ، وَ«فِي مَعَاجِمِ اللُّغَةِ» بِالْكَسْرَةِ لِلْإِضَافَةِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجم"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 329,
+      "source_printed_page": 326,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 329,
+        "printed_page": 326,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُفْرَدَةٌ",
       "definition": [
         {
-          "ar": "كَلِمَةٌ وَاحِدَةٌ تُدْرَسُ ضِمْنَ مَجْمُوعَةِ أَلْفَاظِ اللُّغَةِ."
+          "ar": "كَلِمَةٌ مِنْ كَلِمَاتِ لُغَةٍ، تُذْكَرُ وَحْدَهَا عِنْدَ التَّعْلِيمِ أَوِ الْبَحْثِ فِي الْأَلْفَاظِ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ مُؤَنَّثٌ."
+          "ar": "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «مُفْعَلَةٍ»، وَجَذْرُهُ «ف ر د»."
         },
         {
-          "ar": "الْجَذْرُ: ف ـ ر ـ د."
+          "ar": "الْمُثَنَّى «مُفْرَدَتَانِ» وَ«مُفْرَدَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُفْرَدَةٌ. الْجَمْعُ: مُفْرَدَاتٌ."
+          "ar": "الْجَمْعُ «مُفْرَدَاتٌ»، وَيُقَالُ «مُفْرَدَاتُ اللُّغَةِ» لِمَجْمُوعِ أَلْفَاظِهَا."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "كَلِمَةٌ: فِي مَعْنَى الْوَحْدَةِ اللَّفْظِيَّةِ، وَهِيَ أَعَمُّ اسْتِعْمَالًا."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
@@ -42109,57 +42132,87 @@
         },
         {
           "ar": "تَعَلَّمَ الطُّلَّابُ مُفْرَدَاتٍ جَدِيدَةً فِي الدَّرْسِ."
+        },
+        {
+          "ar": "بَحَثْتُ عَنْ مَعْنَى مُفْرَدَةٍ فِي الْمُعْجَمِ."
         }
       ],
       "important": [
         {
-          "ar": "تَدُلُّ «مُفْرَدَةٌ» عَلَى كَلِمَةٍ وَاحِدَةٍ، أَمَّا «مُفْرَدَاتٌ» فَتُسْتَعْمَلُ لِمَجْمُوعَةٍ مِنَ الْكَلِمَاتِ."
+          "ar": "«مُفْرَدَةٌ» فِي دَرْسِ اللُّغَةِ كَلِمَةٌ بِعَيْنِهَا، وَقَدْ تَكُونُ فِي صِيغَةِ الْجَمْعِ، مِثْلَ «كُتُبٍ». أَمَّا «مُفْرَدٌ» فِي بَابِ الْعَدَدِ فَمَا يَدُلُّ عَلَى وَاحِدٍ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرد",
+        "https://old.albayan.edu.sa/imgweb/1446/3e410bb6-GE-ME-K07-SM3-SCIN.pdf#page=38"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
+      "source_text_status": "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution",
       "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
     },
     {
       "arabic": "مُصْطَلَحٌ",
       "definition": [
         {
-          "ar": "لَفْظٌ اتَّفَقَ أَهْلُ تَخَصُّصٍ عَلَى اسْتِعْمَالِهِ لِمَعْنًى مُحَدَّدٍ."
+          "ar": "لَفْظٌ أَوْ تَرْكِيبٌ يَتَّفِقُ أَهْلُ تَخَصُّصٍ عَلَى اسْتِعْمَالِهِ فِي مَعْنًى مُحَدَّدٍ."
+        },
+        {
+          "ar": "مُتَّفَقٌ عَلَيْهِ؛ وَصْفٌ لِشَيْءٍ جَرَى عَلَيْهِ اتِّفَاقٌ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمٌ يَدُلُّ عَلَى لَفْظٍ اتَّفَقَ الْمُتَخَصِّصُونَ عَلَى مَعْنَاهُ."
+          "ar": "عَلَى وَزْنِ «مُفْتَعَلٍ» مِنْ «اِصْطَلَحَ يَصْطَلِحُ»، وَجَذْرُهُ «ص ل ح»، وَالطَّاءُ بَدَلٌ مِنْ تَاءِ الِافْتِعَالِ."
         },
         {
-          "ar": "الْجَذْرُ: ص ـ ل ـ ح."
+          "ar": "يُسْتَعْمَلُ اسْمًا مُذَكَّرًا لِلَّفْظِ الْفَنِّيِّ، وَيَرِدُ فِي الْوَصْفِ مَعَ «عَلَيْهِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُصْطَلَحٌ. الْجَمْعُ: مُصْطَلَحَاتٌ."
+          "ar": "الْمُثَنَّى «مُصْطَلَحَانِ» وَ«مُصْطَلَحَيْنِ»، وَالْجَمْعُ «مُصْطَلَحَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "اِصْطِلَاحٌ: إِذَا أُرِيدَ اللَّفْظُ الْفَنِّيُّ، لَا مُجَرَّدُ الِاتِّفَاقِ."
+        },
+        {
+          "ar": "مُتَّفَقٌ عَلَيْهِ: فِي الْوَصْفِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
-          "ar": "شَرَحَ الْأُسْتَاذُ مَصْطَلَحًا جَدِيدًا."
+          "ar": "تُوجَدُ مَعَاجِمُ لِلْمُصْطَلَحَاتِ الْعِلْمِيَّةِ الْحَدِيثَةِ.",
+          "provenance": "printed_source_example"
         },
         {
-          "ar": "يَحْمِلُ الْمُصْطَلَحُ مَعْنًى دَقِيقًا فِي مَجَالِهِ الْعِلْمِيِّ."
+          "ar": "شَرَحَ الْأُسْتَاذُ مُصْطَلَحًا جَدِيدًا."
+        },
+        {
+          "ar": "هَذَا تَرْتِيبٌ مُصْطَلَحٌ عَلَيْهِ بَيْنَ الْبَاحِثِينَ."
         }
       ],
       "important": [
         {
-          "ar": "قَدْ يَخْتَلِفُ مَعْنَى الْمُصْطَلَحِ عَنْ مَعْنَى الْكَلِمَةِ فِي الِاسْتِعْمَالِ الْعَامِّ."
+          "ar": "الطَّاءُ مَفْتُوحَةٌ فِي «مُصْطَلَحٍ» لِلَّفْظِ الْمُتَّفَقِ عَلَيْهِ، وَمَكْسُورَةٌ فِي «مُصْطَلِحٍ» إِذَا أُرِيدَ مَنْ يَصْطَلِحُ. وَقَدْ يَكُونُ لِلْكَلِمَةِ مَعْنًى عَامٌّ وَمَعْنًى خَاصٌّ فِي عِلْمٍ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 325,
+      "source_printed_page": 322,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 325,
+        "printed_page": 322,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "قَاعِدَةٌ",
