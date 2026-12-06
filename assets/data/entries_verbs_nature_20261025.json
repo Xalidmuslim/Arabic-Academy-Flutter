@@ -1375,24 +1375,60 @@
     {
       "id": "editorial_verbs_nature_20261025_062",
       "arabic": "أَنْبَتَ",
-      "meaning_ar": "جَعَلَ شَيْئًا يَنْبُتُ وَيَخْرُجُ مِنَ الْأَرْضِ.",
+      "meaning_ar": "جَعَلَ النَّبَاتَ يَنْبُتُ وَيَخْرُجُ مِنَ الْأَرْضِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُنْبِتُ"
+        "فِعْلٌ مَاضٍ مَزِيدٌ بِالْهَمْزَةِ عَلَى وَزْنِ «أَفْعَلَ»، وَجَذْرُهُ «ن ب ت»، وَهُوَ صَحِيحٌ سَالِمٌ.",
+        "الْمُضَارِعُ «يُنْبِتُ»، وَالْمَصْدَرُ «إِنْبَاتٌ»، وَالْأَمْرُ «أَنْبِتْ»، وَاسْمُ الْفَاعِلِ «مُنْبِتٌ»، وَاسْمُ الْمَفْعُولِ «مُنْبَتٌ».",
+        "يَتَعَدَّى فِي هَذَا الْمَعْنَى إِلَى النَّبَاتِ الَّذِي يَخْرُجُ، مِثْلَ «أَنْبَتَ الْعُشْبَ»."
       ],
       "collocations": [
-        "أَنْبَتَ الزَّرْعَ"
+        "أَنْبَتَ الزَّرْعَ",
+        "أَنْبَتَ الْعُشْبَ",
+        "إِنْبَاتُ الْبُذُورِ"
       ],
       "examples_ar": [
+        "﴿يُنْبِتُ لَكُمْ بِهِ الزَّرْعَ وَالزَّيْتُونَ وَالنَّخِيلَ وَالْأَعْنَابَ﴾",
         "أَنْبَتَ الْمَطَرُ عُشْبًا فِي الْحَقْلِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى النَّبَاتِ الَّذِي بَدَأَ نُمُوُّهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«نَبَتَ الْعُشْبُ» أَيْ بَدَأَ يَنْمُو، وَ«أَنْبَتَ الْمَطَرُ الْعُشْبَ» أَيْ كَانَ سَبَبًا فِي نُمُوِّهِ. وَ«زَرَعَ الْبَذْرَ» يَدُلُّ عَلَى وَضْعِهِ فِي الْأَرْضِ، وَلَا يَسْتَلْزِمُ أَنَّهُ نَبَتَ.",
+      "synonyms": [
+        "أَخْرَجَ النَّبَاتَ: فِي مَعْنَى إِظْهَارِهِ مِنَ الْأَرْضِ."
+      ],
+      "antonyms": [
+        "أَذْبَلَ النَّبَاتَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْحَدِيثِ عَنْ أَثَرِ الْعَوَامِلِ فِي نُمُوِّهِ، لَا ضِدٌّ دَقِيقٌ لِبَدْءِ نُمُوِّهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبت",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذبل",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura16-aya11.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 32,
+        "pdf_page": 36,
+        "printed_headword": "أَنْبَتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 36,
+        "printed_page": 32,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-06",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_063",

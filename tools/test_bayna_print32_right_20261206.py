@@ -26,3 +26,19 @@ class PrintThirtyTwoNewWork(unittest.TestCase):
                     self.assertEqual(a['visual_verification']['unresolved_printed_example'],
                                      'hadith_wording_not_matched_to_verified_transmission')
                     self.assertFalse(any('وَلَدِ' in x for x in a['examples_ar']))
+
+    def test_right_column_final_headwords_and_stable_id(self):
+        manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
+        rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
+        for word,key,printed_count in [
+            ('أَنْبَاءٌ','bayna_print32_20261206_011',0),
+            ('أَنْبَتَ','editorial_verbs_nature_20261025_062',1),
+            ('أَنْبِيَاءُ','bayna_print32_20261206_012',0),
+        ]:
+            with self.subTest(word=word):
+                a=[e for e in rows if e['arabic']==word]
+                self.assertEqual([e['id'] for e in a],[key])
+                self.assertEqual((a[0]['source_provenance']['printed_page'],a[0]['source_provenance']['pdf_page']),(32,36))
+                self.assertEqual(a[0]['example_evidence'].count('printed_source_example'),printed_count)
+                self.assertEqual(len(a[0]['example_evidence']),len(a[0]['examples_ar']))
+                self.assertTrue(all(ud.normalize('NFC',x)==x for x in a[0]['examples_ar']))
