@@ -40752,40 +40752,59 @@
       "arabic": "مُحَاضَرَةٌ",
       "definition": [
         {
-          "ar": "حَدِيثٌ عِلْمِيٌّ مُنَظَّمٌ يُلْقِيهِ مُتَخَصِّصٌ أَمَامَ مُسْتَمِعِينَ."
+          "ar": "عَرْضٌ شَفَهِيٌّ مُنَظَّمٌ فِي مَوْضُوعٍ، يُلْقَى أَمَامَ جَمَاعَةٍ، وَقَدْ يَكُونُ جُزْءًا مِنْ دِرَاسَةٍ جَامِعِيَّةٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "مَصْدَرٌ لِلْفِعْلِ «حَاضَرَ»، وَيُسْتَعْمَلُ اسْمًا لِلدَّرْسِ الْمُلْقَى."
+          "ar": "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرُ «حَاضَرَ يُحَاضِرُ»، عَلَى وَزْنِ «مُفَاعَلَةٍ»، وَجَذْرُهُ «ح ض ر»."
         },
         {
-          "ar": "الْجَذْرُ: ح ـ ض ـ ر."
+          "ar": "الْمُثَنَّى «مُحَاضَرَتَانِ» وَ«مُحَاضَرَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُحَاضَرَةٌ. الْجَمْعُ: مُحَاضَرَاتٌ."
+          "ar": "الْجَمْعُ «مُحَاضَرَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "دَرْسٌ: إِذَا كَانَ الْعَرْضُ جُزْءًا مِنَ التَّعْلِيمِ، وَلَيْسَ كُلُّ دَرْسٍ مُحَاضَرَةً."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
-          "ar": "حَضَرَ الطُّلَّابُ مُحَاضَرَةً عَنِ التَّارِيخِ."
+          "ar": "اِسْتَمَعْنَا إِلَى مُحَاضَرَةٍ مُفِيدَةٍ عَنْ حِمَايَةِ الْبِيئَةِ.",
+          "provenance": "printed_source_example"
         },
         {
-          "ar": "أَلْقَى الْأُسْتَاذُ مُحَاضَرَةً فِي عِلْمِ اللُّغَةِ."
+          "ar": "أَلْقَى الْأُسْتَاذُ مُحَاضَرَةً فِي تَارِيخِ اللُّغَةِ."
+        },
+        {
+          "ar": "حَضَرْتُ مُحَاضَرَتَيْنِ فِي الْجَامِعَةِ."
         }
       ],
       "important": [
         {
-          "ar": "تُرَكِّزُ الْمُحَاضَرَةُ غَالِبًا عَلَى الْعَرْضِ وَالشَّرْحِ، أَمَّا النَّدْوَةُ فَقَدْ يَشْتَرِكُ فِيهَا عِدَّةُ مُتَحَدِّثِينَ."
+          "ar": "الْمُحَاضِرُ يُلْقِي الْمُحَاضَرَةَ، وَالْمُسْتَمِعُ يَحْضُرُهَا أَوْ يَسْتَمِعُ إِلَيْهَا. وَلَيْسَتْ مُحَاضَرَةٌ كَمُحَاوَرَةٍ تَقُومُ عَلَى تَبَادُلِ الْكَلَامِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 309,
+      "source_printed_page": 306,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 309,
+        "printed_page": 306,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "نَدْوَةٌ",
@@ -40873,40 +40892,59 @@
       "arabic": "مُدَرِّسٌ",
       "definition": [
         {
-          "ar": "شَخْصٌ يَقُومُ بِشَرْحِ الْمَعْلُومَاتِ وَتَدْرِيبِ الطُّلَّابِ عَلَى فَهْمِهَا."
+          "ar": "مَنْ يُعَلِّمُ الطُّلَّابَ مَادَّةً أَوْ مَهَارَةً فِي دُرُوسٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "اِسْمُ فَاعِلٍ مِنَ الْفِعْلِ «دَرَّسَ»، وَمُؤَنَّثُهُ «مُدَرِّسَةٌ»."
+          "ar": "اِسْمُ فَاعِلٍ مِنْ «دَرَّسَ يُدَرِّسُ»، عَلَى وَزْنِ «مُفَعِّلٍ»، وَجَذْرُهُ «د ر س»."
         },
         {
-          "ar": "الْجَذْرُ: د ـ ر ـ س."
+          "ar": "الْمُؤَنَّثُ «مُدَرِّسَةٌ»، وَالْمُثَنَّى «مُدَرِّسَانِ» وَ«مُدَرِّسَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُدَرِّسٌ. الْجَمْعُ: مُدَرِّسُونَ."
+          "ar": "الْجَمْعُ «مُدَرِّسُونَ» وَ«مُدَرِّسِينَ»، وَلِلْمُؤَنَّثِ «مُدَرِّسَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "مُعَلِّمٌ: فِيمَنْ يُعَلِّمُ الطُّلَّابَ، وَقَدْ يُسْتَعْمَلُ «أُسْتَاذٌ» فِي سِيَاقِ التَّدْرِيسِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
-          "ar": "شَرَحَ الْمُدَرِّسُ الْمَسْأَلَةَ بِوُضُوحٍ."
+          "ar": "وَالِدِي مُدَرِّسٌ فِي الْجَامِعَةِ.",
+          "provenance": "printed_source_example"
         },
         {
-          "ar": "يَشْرَحُ الْمُدَرِّسُ الْقَاعِدَةَ ثُمَّ يَطْلُبُ أَمْثِلَةً."
+          "ar": "شَرَحَ مُدَرِّسُ الْعَرَبِيَّةِ الْقَاعِدَةَ."
+        },
+        {
+          "ar": "حَضَرَتْ مُدَرِّسَةُ الرِّيَاضِيَّاتِ إِلَى الصَّفِّ."
         }
       ],
       "important": [
         {
-          "ar": "«مُدَرِّسٌ» مَنْ يَقُومُ بِالتَّدْرِيسِ، وَ«مُتَعَلِّمٌ» مَنْ يَتَلَقَّى الْعِلْمَ."
+          "ar": "«مُدَرِّسَةٌ» بِضَمِّ الْمِيمِ وَتَشْدِيدِ الرَّاءِ الْمَكْسُورَةِ: امْرَأَةٌ تُدَرِّسُ. وَ«مَدْرَسَةٌ» بِفَتْحِ الْمِيمِ وَتَخْفِيفِ الرَّاءِ: مَكَانُ التَّعْلِيمِ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 313,
+      "source_printed_page": 310,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 313,
+        "printed_page": 310,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُتَعَلِّمٌ",
@@ -41449,40 +41487,80 @@
       "arabic": "مُرَاجَعَةٌ",
       "definition": [
         {
-          "ar": "إِعَادَةُ النَّظَرِ فِي مَعْلُومَاتٍ سَابِقَةٍ لِتَثْبِيتِهَا أَوْ تَصْحِيحِهَا."
+          "ar": "إِعَادَةُ النَّظَرِ فِي نَصٍّ أَوْ حِسَابٍ لِلتَّحَقُّقِ مِنْهُ أَوْ تَصْحِيحِهِ."
+        },
+        {
+          "ar": "إِعَادَةُ اسْتِذْكَارِ دَرْسٍ بَعْدَ تَعَلُّمِهِ."
+        },
+        {
+          "ar": "زِيَارَةُ شَخْصٍ أَوْ جِهَةٍ مَرَّةً أُخْرَى لِلْمُتَابَعَةِ."
+        },
+        {
+          "ar": "مُعَاوَدَةُ السُّؤَالِ أَوْ الرُّجُوعُ إِلَى شَخْصٍ فِي أَمْرٍ."
         }
       ],
       "grammar": [
         {
-          "ar": "مَصْدَرٌ لِلْفِعْلِ «رَاجَعَ»، وَالْمُضَارِعُ «يُرَاجِعُ»."
+          "ar": "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرُ «رَاجَعَ يُرَاجِعُ»، عَلَى وَزْنِ «مُفَاعَلَةٍ»، وَجَذْرُهُ «ر ج ع»."
         },
         {
-          "ar": "الْجَذْرُ: ر ـ ج ـ ع."
+          "ar": "الْمُثَنَّى «مُرَاجَعَتَانِ» وَ«مُرَاجَعَتَيْنِ»."
         },
         {
-          "ar": "الْمُفْرَدُ: مُرَاجَعَةٌ. الْجَمْعُ: مُرَاجَعَاتٌ."
+          "ar": "الْجَمْعُ «مُرَاجَعَاتٌ»."
         }
       ],
-      "synonyms": [],
+      "synonyms": [
+        {
+          "ar": "تَدْقِيقٌ: عِنْدَ فَحْصِ النَّصِّ أَوِ الْحِسَابِ."
+        },
+        {
+          "ar": "اِسْتِذْكَارٌ: فِي إِعَادَةِ تَثْبِيتِ الدَّرْسِ."
+        },
+        {
+          "ar": "زِيَارَةٌ لَاحِقَةٌ: فِي الْمُتَابَعَةِ، مِثْلَ مُرَاجَعَةِ الطَّبِيبِ."
+        },
+        {
+          "ar": "إِعَادَةُ السُّؤَالِ: فِي سِيَاقِ مُعَاوَدَتِهِ."
+        }
+      ],
       "contrasts": [],
       "examples": [
         {
-          "ar": "خَصَّصَ وَقْتًا لِمُرَاجَعَةِ الْكَلِمَاتِ."
+          "ar": "طَلَبَ الطَّبِيبُ مِنَ الْمَرِيضِ مُرَاجَعَتَهُ بَعْدَ أُسْبُوعٍ.",
+          "provenance": "printed_source_example"
         },
         {
-          "ar": "يُخَصِّصُ الطَّالِبُ سَاعَةً لِمُرَاجَعَةِ الدُّرُوسِ كُلَّ يَوْمٍ."
+          "ar": "رَاجَعَ الْمُحَرِّرُ النَّصَّ قَبْلَ نَشْرِهِ."
+        },
+        {
+          "ar": "خَصَّصْتُ سَاعَةً لِمُرَاجَعَةِ الدُّرُوسِ."
+        },
+        {
+          "ar": "رَاجَعَ الطَّالِبُ أُسْتَاذَهُ فِي الْمَسْأَلَةِ."
         }
       ],
       "important": [
         {
-          "ar": "تَشْمَلُ الْمُرَاجَعَةُ تَثْبِيتَ الْمَعْلُومَاتِ وَتَصْحِيحَ الْأَخْطَاءِ وَإِعَادَةَ النَّظَرِ فِي الْوَثَائِقِ."
+          "ar": "نَقُولُ «رَاجَعَ النَّصَّ» إِذَا فَحَصَهُ، وَ«رَاجَعَ الطَّبِيبَ» إِذَا ذَهَبَ إِلَيْهِ لِلْمُتَابَعَةِ، وَ«رَاجَعَ فُلَانًا فِي الْأَمْرِ» إِذَا عَادَ إِلَيْهِ فِيهِ. وَلَا تَسْتَلْزِمُ مُرَاجَعَةُ النَّصِّ تَغْيِيرَهُ."
         }
       ],
       "source_urls": [
-        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json"
+        "https://github.com/Xalidmuslim/Arabic-Academy-Flutter/blob/codex/bayna-lexicon-reviewed-details-20261112/assets/data/entries_daily_education_20261025.json",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجع"
       ],
-      "source_text_status": "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review",
-      "source_origin": "existing_app_education_lexicon_not_automatically_original_print_attested"
+      "source_text_status": "printed_headword_verified_editorial_enrichment_reviewed",
+      "source_origin": "source_lemma_checked_in_print_editorial_enrichment_not_printed",
+      "source_pdf_page": 315,
+      "source_printed_page": 312,
+      "source_review": "visual_check_of_user_supplied_scan_12383_pdf",
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 315,
+        "printed_page": 312,
+        "status": "printed_headword_visually_verified_editorial_enrichment_reviewed",
+        "evidence_scope": "standalone_headword_and_primary_sense"
+      }
     },
     {
       "arabic": "مُلَخَّصٌ",
