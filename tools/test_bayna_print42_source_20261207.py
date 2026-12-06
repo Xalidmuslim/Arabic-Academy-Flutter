@@ -28,3 +28,13 @@ class TestPage42(unittest.TestCase):
             p=e['source_provenance']
             self.assertEqual((p['printed_page'],p['pdf_page']),(42,46))
             self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
+
+    def test_left_opening_and_reused_id(self):
+        data=Path('assets/data')
+        rows=json.loads((data/'entries_bayna_print42_20261207.json').read_text())['entries']
+        self.assertEqual([x['arabic'] for x in rows[5:9]],[unicodedata.normalize('NFC',w) for w in ['اِخْتَرَقَ','اِخْتَزَنَ','اِخْتِصَارٌ','اِخْتِصَاصِيٌّ']])
+        self.assertEqual([x['example_evidence'].count('printed_source_example') for x in rows[5:9]],[0,2,0,1])
+        self.assertIn('not_adopted',rows[5]['visual_verification']['examples_status'])
+        e=next(x for x in json.loads((data/'entries_verbs_learning_20261025.json').read_text())['entries'] if x['id']=='editorial_verbs_learning_20261025_050')
+        self.assertEqual(e['example_evidence'].count('printed_source_example'),2)
+        self.assertEqual(e['source_provenance']['printed_page'],42)
