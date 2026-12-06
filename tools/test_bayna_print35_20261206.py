@@ -71,3 +71,16 @@ class Print35Test(unittest.TestCase):
                 self.assertNotRegex(s,r'[\u0400-\u04ff]')
         self.assertIn('بَدَلًا مِنْ أَنْ يَمْشِيَ فِي النَّارِ.', rows[10]['examples_ar'][0])
         self.assertTrue(rows[10]['examples_ar'][1].endswith('وَهُوَ أَهْوَنُ عَلَيْهِ﴾'))
+
+    def test_left_start(self):
+        rows=json.loads(Path('assets/data/entries_bayna_print35_20261206.json').read_text())['entries']
+        expected=[('أَهْيَفُ',1,None),('أَوْ',3,None),('أَوَائِلُ',0,'أَوَّلُ'),('أَوَاقٍ',0,'أُوقِيَّةٌ'),('أَوَامِرُ',0,'أَمْرٌ')]
+        for i,(word,n,xref) in enumerate(expected,12):
+            a=rows[i-1]
+            self.assertEqual((a['id'],a['arabic']), (f'bayna_print35_20261206_{i:03}',word))
+            self.assertEqual(a['example_evidence'].count('printed_source_example'),n)
+            self.assertEqual(a['source_provenance'].get('cross_reference'),xref)
+            for s in a['examples_ar']:
+                self.assertEqual(s,unicodedata.normalize('NFC',s))
+                self.assertNotRegex(s,r'[\u0400-\u04ff]')
+        self.assertIn('﴿وَأَرْسَلْنَاهُ إِلَى مِائَةِ أَلْفٍ أَوْ يَزِيدُونَ﴾',rows[12]['examples_ar'])
