@@ -116,7 +116,13 @@ class FirstPassArabicEditorialTest(unittest.TestCase):
                     self.assertTrue(e.get(key), f'{e["arabic"]}: {key} is empty')
                 for key in ("definition", "grammar", "examples", "important", "synonyms", "contrasts"):
                     for fact in e.get(key, []):
-                        self.assertEqual(set(fact), {"ar"})
+                        if "provenance" in fact:
+                            self.assertEqual(key, "examples")
+                            self.assertIn(e["arabic"], {"أَكْثَرَ","أَكَّدَ","أُكْذُوبَةٌ","أَكْرَمَ"})
+                            self.assertEqual(fact["provenance"], "printed_source_example")
+                            self.assertEqual(set(fact), {"ar", "provenance"})
+                        else:
+                            self.assertEqual(set(fact), {"ar"})
                         value = fact["ar"]
                         self.assertRegex(value, arabic)
                         self.assertRegex(value, diacritics)
