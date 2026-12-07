@@ -1104,24 +1104,61 @@
     {
       "id": "editorial_verbs_nature_20261025_038",
       "arabic": "اِنْطَفَأَ",
-      "meaning_ar": "تَوَقَّفَ ضَوْءٌ أَوْ لَهَبٌ عَنِ الظُّهُورِ بَعْدَ أَنْ كَانَ مُشْتَعِلًا.",
+      "meaning_ar": "ذَهَبَ ضَوْءُ الشَّيْءِ أَوْ زَالَ لَهَبُهُ بَعْدَ أَنْ كَانَ مُشْتَعِلًا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْطَفِئُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ط ف أ»، عَلَى «اِنْفَعَلَ». الْمَاضِي «اِنْطَفَأَ»، وَالْمُضَارِعُ «يَنْطَفِئُ»، وَالْمَصْدَرُ «انْطِفَاءٌ»، وَالْأَمْرُ «اِنْطَفِئْ»، وَاسْمُ الْفَاعِلِ «مُنْطَفِئٌ».",
+        "فِعْلٌ مَهْمُوزُ اللَّامِ. وَهُوَ مُطَاوِعٌ لِـ«أَطْفَأَ»: أَطْفَأْتُ الْمِصْبَاحَ فَانْطَفَأَ."
       ],
       "collocations": [
-        "اِنْطَفَأَ الْمِصْبَاحُ"
+        "اِنْطَفَأَ الْمِصْبَاحُ",
+        "اِنْطَفَأَتِ النَّارُ"
       ],
       "examples_ar": [
+        "اِنْطَفَأَتِ الْأَنْوَارُ لَيْلًا؛ فَبِتْنَا فِي ظَلَامٍ شَدِيدٍ.",
         "اِنْطَفَأَ الْمِصْبَاحُ عِنْدَ انْقِطَاعِ الْكَهْرَبَاءِ."
       ],
-      "usage_note_ar": "يَأْتِي لِلنَّارِ وَالْأَضْوَاءِ وَالْأَجْهِزَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْأَنْوَارُ» فَاعِلٌ، وَجَاءَ فِعْلُهُ مُؤَنَّثًا مُفْرَدًا لِأَنَّهُ جَمْعٌ لِغَيْرِ عَاقِلٍ. «لَيْلًا» ظَرْفٌ، وَ«نَا» اسْمُ «بَاتَ» فِي «بِتْنَا»، وَ«فِي ظَلَامٍ» خَبَرُهُ. «الْمِصْبَاحُ» فَاعِلٌ فِي الْمِثَالِ التَّعْلِيمِيِّ.",
+      "synonyms": [
+        "خَمَدَ: فِي النَّارِ.",
+        "ذَهَبَ ضَوْؤُهُ: فِي الْمِصْبَاحِ."
+      ],
+      "antonyms": [
+        "اِشْتَعَلَ: فِي النَّارِ.",
+        "أَضَاءَ: فِي الْمِصْبَاحِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طفأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شعل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضوأ"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "printed_headword": "انْطَفَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_039",

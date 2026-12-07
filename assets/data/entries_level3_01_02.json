@@ -1685,20 +1685,29 @@
     {
       "id": "l3u02_007",
       "arabic": "انْضِبَاطٌ",
-      "meaning_ar": "الْمُحَافَظَةُ عَلَى النِّظَامِ وَالْمَوَاعِيدِ.",
+      "meaning_ar": "الْتِزَامُ الْقَوَاعِدِ وَالْمَوَاعِيدِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِنْضَبَطَ»، مِنْ «ض ب ط»، عَلَى «انْفِعَالٍ»."
       ],
       "collocations": [
-        "الِانْضِبَاطُ فِي الْعَمَلِ"
+        "الِانْضِبَاطُ فِي الْمَوَاعِيدِ",
+        "قَلِيلُ الِانْضِبَاطِ"
       ],
       "examples_ar": [
-        "يُسَاعِدُ الِانْضِبَاطُ عَلَى النَّجَاحِ."
+        "يُسَاعِدُ الِانْضِبَاطُ عَلَى النَّجَاحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "اِلْتِزَامٌ: فِي النِّظَامِ وَالْمَوَاعِيدِ.",
+        "ضَبْطُ النَّفْسِ: فِي السُّلُوكِ."
+      ],
+      "antonyms": [
+        "اِنْفِلَاتٌ: فِي السُّلُوكِ وَتَرْكِ الضَّوَابِطِ.",
+        "تَسَيُّبٌ: فِي الْمَوَاعِيدِ وَالْقَوَاعِدِ."
+      ],
+      "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى «اِنْضَبَطَ»، وَالْمِثَالُ تَعْلِيمِيٌّ. «الِانْضِبَاطُ» فَاعِلٌ، وَ«النَّجَاحِ» مَجْرُورٌ بِـ«عَلَى». قَدْ يَنْضَبِطُ الْمَرْءُ فِي الْوَقْتِ دُونَ أَنْ يُحْسِنَ ضَبْطَ انْفِعَالِهِ.",
+      "additional_meanings_ar": [
+        "ضَبْطُ النَّفْسِ وَكَفُّهَا عَنِ الِانْدِفَاعِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1722,7 +1731,35 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلت",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سيب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "printed_headword": "انْضِبَاط",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِنْضَبَطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u02_008",
@@ -2806,20 +2843,32 @@
     {
       "id": "l3u02_031",
       "arabic": "اِنْضَبَطَ",
-      "meaning_ar": "الْتَزَمَ بِالنِّظَامِ وَالْمَوَاعِيدِ.",
+      "meaning_ar": "اِلْتَزَمَ نِظَامًا أَوْ مَوَاعِيدَ مُعَيَّنَةً.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْضَبِطُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ض ب ط»، عَلَى «اِنْفَعَلَ». الْمَاضِي «اِنْضَبَطَ»، وَالْمُضَارِعُ «يَنْضَبِطُ»، وَالْمَصْدَرُ «انْضِبَاطٌ»، وَالْأَمْرُ «اِنْضَبِطْ»، وَاسْمُ الْفَاعِلِ «مُنْضَبِطٌ».",
+        "تَذْكُرُ «فِي» مَجَالَ الِالْتِزَامِ، وَقَدْ يَأْتِي الْفِعْلُ مُطَاوِعًا لِـ«ضَبَطَ»."
       ],
       "collocations": [
-        "اِنْضَبَطَ فِي الْعَمَلِ"
+        "اِنْضَبَطَ فِي دِرَاسَتِهِ",
+        "اِنْضَبَطَ فِي مَوَاعِيدِهِ"
       ],
       "examples_ar": [
-        "اِنْضَبَطَ الطَّالِبُ فِي دِرَاسَتِهِ."
+        "صَدِيقِي يَتَمَيَّزُ بِانْضِبَاطٍ فِي سُلُوكِهِ وَمَوَاعِيدِهِ.",
+        "الطَّالِبُ الْكَسُولُ قَلِيلُ الِانْضِبَاطِ.",
+        "اِنْضَبَطَ الطَّالِبُ فِي دِرَاسَتِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "اِلْتَزَمَ: فِي الْقَوَاعِدِ وَالْمَوَاعِيدِ.",
+        "ضَبَطَ نَفْسَهُ: فِي الِانْفِعَالِ."
+      ],
+      "antonyms": [
+        "تَسَيَّبَ: فِي الْمَوَاعِيدِ وَالنِّظَامِ.",
+        "اِنْفَلَتَ: فِي تَرْكِ ضَبْطِ السُّلُوكِ."
+      ],
+      "usage_note_ar": "«صَدِيقِي» مُبْتَدَأٌ وَ«يَتَمَيَّزُ» فِعْلٌ فِي جُمْلَةِ الْخَبَرِ. «قَلِيلُ» خَبَرٌ مُضَافٌ، وَ«الِانْضِبَاطِ» مُضَافٌ إِلَيْهِ. «الطَّالِبُ» فَاعِلٌ فِي الْمِثَالِ التَّعْلِيمِيِّ، وَالْمِثَالَانِ الْمَطْبُوعَانِ يَشْتَمِلَانِ عَلَى الْمَصْدَرِ.",
+      "additional_meanings_ar": [
+        "سَيْطَرَ عَلَى نَفْسِهِ فَأَمْسَكَ عَنْ رَدِّ الْفِعْلِ الْمُتَعَجِّلِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2843,7 +2892,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلت",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سيب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "printed_headword": "انْضَبَطَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u02_032",

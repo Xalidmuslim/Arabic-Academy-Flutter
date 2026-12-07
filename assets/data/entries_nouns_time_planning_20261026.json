@@ -1627,24 +1627,61 @@
     {
       "id": "editorial_time_20261026_073",
       "arabic": "انْضِبَاطٌ",
-      "meaning_ar": "الْتِزَامُ الشَّخْصِ بِقَوَاعِدَ وَمَوَاعِيدَ مُحَدَّدَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "الْتِزَامُ الْقَوَاعِدِ وَالْمَوَاعِيدِ.",
+      "additional_meanings_ar": [
+        "ضَبْطُ النَّفْسِ وَكَفُّهَا عَنِ الِانْدِفَاعِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِنْضَبَطَ»، مِنْ «ض ب ط»، عَلَى «انْفِعَالٍ»."
       ],
       "collocations": [
-        "انْضِبَاطٌ فِي الْمَوَاعِيدِ"
+        "الِانْضِبَاطُ فِي الْمَوَاعِيدِ",
+        "قَلِيلُ الِانْضِبَاطِ"
       ],
       "examples_ar": [
-        "يُعْرَفُ الْمُوَظَّفُ بِالِانْضِبَاطِ."
+        "يُعْرَفُ الْمُوَظَّفُ بِالِانْضِبَاطِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي السُّلُوكِ وَالتَّعْلِيمِ وَالْعَمَلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى «اِنْضَبَطَ»، وَالْمِثَالُ تَعْلِيمِيٌّ. «الْمُوَظَّفُ» نَائِبُ فَاعِلٍ، وَ«الِانْضِبَاطِ» مَجْرُورٌ بِالْبَاءِ. قَدْ يَنْضَبِطُ الْمَرْءُ فِي الْوَقْتِ دُونَ أَنْ يُحْسِنَ ضَبْطَ انْفِعَالِهِ.",
+      "synonyms": [
+        "اِلْتِزَامٌ: فِي النِّظَامِ وَالْمَوَاعِيدِ.",
+        "ضَبْطُ النَّفْسِ: فِي السُّلُوكِ."
+      ],
+      "antonyms": [
+        "اِنْفِلَاتٌ: فِي السُّلُوكِ وَتَرْكِ الضَّوَابِطِ.",
+        "تَسَيُّبٌ: فِي الْمَوَاعِيدِ وَالْقَوَاعِدِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلت",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سيب"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "printed_headword": "انْضِبَاط",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِنْضَبَطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_time_20261026_074",

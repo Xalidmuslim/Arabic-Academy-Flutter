@@ -134,7 +134,7 @@ class OriginalPrintedPagesFifteenNineteen(unittest.TestCase):
         self.assertEqual([e["ar"] for e in article["definition"]],defs)
 
     def test_no_duplicate_or_loss_of_corpus_ids(self):
-        self.assertEqual(len(self.manifest),121)
+        self.assertEqual(len(self.manifest),122)
         self.assertEqual(len(self.reviewed),688)
         ids=set()
         forms=[]
