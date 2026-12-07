@@ -35,6 +35,15 @@ class PracticalCraftCorpusTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
                 ])
                 self.assertEqual(item["source_provenance"]["printed_page"], 55)
+            elif item["id"] == "editorial_crafts_20261025_063":
+                self.assertEqual(item["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوي",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يسر",
+                    "https://www.mayoclinic.org/ar/diseases-conditions/sprains/symptoms-causes/syc-20377938",
+                ])
+                self.assertEqual(item["source_provenance"]["printed_page"], 56)
+                self.assertEqual(item["example_evidence"].count("printed_source_example"), 2)
             else:
                 self.assertEqual(item["sources"], [], item["arabic"])
             self.assertEqual(item["editorial_level_hint"], 4)
