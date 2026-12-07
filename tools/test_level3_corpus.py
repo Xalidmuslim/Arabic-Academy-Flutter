@@ -1,6 +1,6 @@
 """Regression test for provisional third-level Arabic-to-Arabic corpus."""
 import unittest
-from validate_dictionary import load_corpus
+from validate_dictionary import load_corpus, textbook_position, TEXTBOOK_INDEX_SOURCE
 
 class ThirdLevelCorpusTests(unittest.TestCase):
     def test_sixteen_advanced_topics_have_explanatory_cards(self):
@@ -15,6 +15,9 @@ class ThirdLevelCorpusTests(unittest.TestCase):
                     continue
                 chapter = ref["chapter"]
                 groups.setdefault(chapter, []).append(ref["index"])
+                if ref.get("source_type") == TEXTBOOK_INDEX_SOURCE:
+                    textbook_position(ref)
+                    continue
                 self.assertFalse(ref["official_end_glossary_checked"])
                 self.assertGreater(len(entry["meaning_ar"]), 14)
                 self.assertTrue(entry["grammar"], entry["arabic"])

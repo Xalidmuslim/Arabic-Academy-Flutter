@@ -5,7 +5,7 @@ No textbook chapter attribution is implied. Check does not build APK.
 import json
 import re
 import unittest
-from validate_dictionary import ROOT, load_corpus
+from validate_dictionary import ROOT, load_corpus, textbook_position
 
 CHUNKS = [
     "assets/data/entries_nouns_health_20261025.json",
@@ -40,7 +40,8 @@ class IndependentNounVocabularyTest(unittest.TestCase):
             self.assertGreaterEqual(len(entry["usage_note_ar"]),15,lemma)
             for field in ("grammar","collocations","examples_ar"):
                 self.assertTrue(entry[field],lemma)
-            self.assertEqual(entry["book_references"],[],lemma)
+            for ref in entry["book_references"]:
+                textbook_position(ref)
             if entry["id"] in {"ind_noun_health_20261025_047", "ind_noun_health_20261025_075"}:
                 self.assertTrue(any(url.startswith("https://www.arabicacademy.gov.eg/") for url in entry["sources"]))
                 self.assertEqual(entry["source_provenance"]["printed_page"], 30)

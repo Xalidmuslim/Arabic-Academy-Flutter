@@ -2,7 +2,7 @@
 import json
 import unittest
 from pathlib import Path
-from validate_dictionary import load_corpus, ROOT, MANIFEST
+from validate_dictionary import load_corpus, ROOT, MANIFEST, textbook_position
 
 NEW_CHUNKS = (
     "assets/data/entries_advanced_research_editing_20261025.json",
@@ -20,7 +20,8 @@ class IndependentAdvancedArticlesTests(unittest.TestCase):
             all_articles.extend(doc["entries"])
         self.assertGreaterEqual(len(all_articles), 110)
         for item in all_articles:
-            self.assertEqual(item.get("book_references"), [])
+            for ref in item["book_references"]:
+                textbook_position(ref)
             self.assertNotIn("book_reference", item)
             self.assertEqual(item.get("editorial_level_hint"), 4)
             self.assertGreater(len(item["meaning_ar"]), 18)

@@ -3,7 +3,7 @@ import json
 import re
 import unittest
 
-from validate_dictionary import ROOT, load_corpus
+from validate_dictionary import ROOT, load_corpus, textbook_position
 
 FILES = [
     "assets/data/entries_verbs_home_20261025.json",
@@ -32,7 +32,8 @@ class VerbLexiconTests(unittest.TestCase):
             self.assertTrue(re.search(r"[\u064b-\u0652]", e["arabic"]), e["arabic"])
             self.assertGreaterEqual(len(e["meaning_ar"]), 32, e["arabic"])
             self.assertGreaterEqual(len(e["usage_note_ar"]), 20, e["arabic"])
-            self.assertEqual(e["book_references"], [], e["arabic"])
+            for ref in e["book_references"]:
+                textbook_position(ref)
             if e["id"] == "editorial_verbs_home_20261025_080":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 30)

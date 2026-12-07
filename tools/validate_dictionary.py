@@ -18,6 +18,26 @@ ARABIC_LETTER = re.compile(r"[\u0621-\u064A]")
 CASE_ENDINGS = re.compile(r"[\u064B-\u065F\u0670\u06D6-\u06ED]+$")
 
 
+TEXTBOOK_INDEX_SOURCE = "print_textbook_index_position"
+TEXTBOOK_INDEX_PAGES = {
+    (3, 2, 14): (385, 201, 76),
+}
+
+
+def textbook_position(ref: dict) -> int:
+    """Check positional evidence, not the lexicographic accuracy of an entry."""
+    assert ref["source_type"] == TEXTBOOK_INDEX_SOURCE, ref
+    key = (ref["book"], ref["part"], ref["chapter"])
+    printed, pdf, count = TEXTBOOK_INDEX_PAGES[key]
+    assert ref["printed_glossary_page"] == printed, ref
+    assert ref["pdf_glossary_page"] == pdf, ref
+    assert ref["source_url"].endswith(f".pdf#page={pdf}"), ref
+    assert bool(ref["attribution_note"]), ref
+    pos = ref["printed_glossary_position"]
+    assert type(pos) is int and 1 <= pos <= count, ref
+    return pos
+
+
 def load_corpus() -> dict:
     """Read the manifest in a stable order, preserving the first headword ID."""
     doc = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -85,6 +105,7 @@ def validate() -> dict:
     exact_words: set[str] = set()
     positions: dict[tuple[int, int], dict[int, str]] = defaultdict(dict)
     referenced = set()
+    textbook_positions: dict[tuple[int, int], set[int]] = defaultdict(set)
 
     for item in entries:
         wid = item.get("id")
@@ -130,6 +151,10 @@ def validate() -> dict:
             referenced.add(wid)
             assert not ref.get("official_end_glossary_checked", False), (
                 f"Unverified chapter marked official: {word}")
+            if ref.get("source_type") == TEXTBOOK_INDEX_SOURCE:
+                pos = textbook_position(ref)
+                assert pos not in textbook_positions[key], (key, pos, word)
+                textbook_positions[key].add(pos)
 
     for (book, chapter), values in sorted(positions.items()):
         assert sorted(values) == list(range(1, len(values) + 1)), (

@@ -77,7 +77,10 @@ void main() {
         expect(entry.id, source['id']);
         expect(entry.meaning, source['meaning_ar']);
         expect(entry.examples, source['examples_ar']);
-        expect(entry.bookReferences, isEmpty);
+        for (final ref in entry.bookReferences) {
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], isA<int>());
+        }
       } else {
         expect(entry.id, original.id);
       }
