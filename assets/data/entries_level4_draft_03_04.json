@@ -3109,20 +3109,29 @@
     {
       "id": "l4draft04_035",
       "arabic": "انْتِعَاشٌ",
-      "meaning_ar": "عَوْدَةُ النَّشَاطِ إِلَى الِاقْتِصَادِ بَعْدَ فَتْرَةِ ضَعْفٍ.",
+      "meaning_ar": "عَوْدَةُ النَّشَاطِ بَعْدَ فُتُورٍ أَوْ ضَعْفٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِنْتَعَشَ»، مِنْ «ن ع ش»، عَلَى «افْتِعَالٍ». وَيَجْرِي مُفْرَدًا عِنْدَ الدَّلَالَةِ عَلَى الْحَدَثِ."
       ],
       "collocations": [
-        "الِانْتِعَاشُ الْاقْتِصَادِيُّ"
+        "اِنْتِعَاشٌ اقْتِصَادِيٌّ",
+        "اِنْتِعَاشُ الْأَسْوَاقِ"
       ],
       "examples_ar": [
         "بَدَأَتِ الْأَسْوَاقُ مَرْحَلَةَ انْتِعَاشٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَجَدُّدُ النَّشَاطِ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "تَعَافٍ: فِي سِيَاقِ الِاقْتِصَادِ بَعْدَ ضَعْفٍ."
+      ],
+      "antonyms": [
+        "فُتُورٌ: مُقَابِلٌ لِلنَّشَاطِ الْمُتَجَدِّدِ.",
+        "رُكُودٌ: فِي السُّوقِ وَالِاقْتِصَادِ."
+      ],
+      "additional_meanings_ar": [
+        "تَحَسُّنُ حَرَكَةِ التِّجَارَةِ أَوِ الِاقْتِصَادِ بَعْدَ ضَعْفٍ أَوْ رُكُودٍ."
+      ],
+      "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى «اِنْتَعَشَ»، وَالْمِثَالُ هُنَا تَعْلِيمِيٌّ. «الْأَسْوَاقُ» فَاعِلٌ، وَ«مَرْحَلَةَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «انْتِعَاشٍ». وَلَا يُخْلَطُ بَيْنَ الِانْتِعَاشِ وَالْإِنْعَاشِ، فَالثَّانِي مَصْدَرُ «أَنْعَشَ» الْمُتَعَدِّي.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3146,7 +3155,35 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://ektab.com/ar/sample/almaagm-alosyt-algzaa-alrabaa-2",
+        "https://www.arabdict.com/ar/عربي-عربي/انتعاش",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 62,
+        "printed_page": 58,
+        "printed_headword": "انْتِعَاش",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِنْتَعَشَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 62,
+        "printed_page": 58,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft04_036",
