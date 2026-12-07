@@ -2082,24 +2082,58 @@
     {
       "id": "editorial_verbs_social_20261025_076",
       "arabic": "اِقْتَرَضَ",
-      "meaning_ar": "أَخَذَ مَالًا مِنْ غَيْرِهِ عَلَى أَنْ يَرُدَّ مِثْلَهُ فِي وَقْتٍ آخَرَ.",
+      "meaning_ar": "أَخَذَ مَالًا مِنْ غَيْرِهِ عَلَى أَنْ يَرُدَّ مِثْلَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَقْتَرِضُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ق ر ض»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَقْتَرِضُ»، وَالْمَصْدَرُ «اقْتِرَاضٌ»، وَالْأَمْرُ «اِقْتَرِضْ»؛ «مُقْتَرِضٌ» لِلْفَاعِلِ وَ«مُقْتَرَضٌ» لِلْمَفْعُولِ.",
+        "يَنْصِبُ الْمَبْلَغَ، وَيَدُلُّ حَرْفُ الْجَرِّ «مِنْ» عَلَى مَنْ أَعْطَى الْقَرْضَ."
       ],
       "collocations": [
-        "اِقْتَرَضَ مَالًا"
+        "اقْتَرَضَ مَبْلَغًا",
+        "اقْتَرَضَ مِنْ صَدِيقِهِ"
       ],
       "examples_ar": [
-        "اِقْتَرَضَ الرَّجُلُ مَبْلَغًا لِشِرَاءِ أَدَاةٍ."
+        "اِقْتَرَضْتُ مِنْ صَدِيقِي أَلْفَ دِينَارٍ، وَسَأَرُدُّهَا إِلَيْهِ عَلَى أَقْسَاطٍ، إِنْ شَاءَ اللَّهُ.",
+        "اِقْتَرَضَ الرَّجُلُ مَبْلَغًا لِشِرَاءِ أَدَاةٍ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِمِنْ إِلَى مَنْ أَعْطَى الْقَرْضَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "تَاءُ «اقْتَرَضْتُ» فَاعِلٌ، وَ«أَلْفَ» مَفْعُولٌ بِهِ، وَ«دِينَارٍ» مُضَافٌ إِلَيْهِ، وَضَمِيرُ «سَأَرُدُّهَا» لِلدَّنَانِيرِ. وَ«إِنْ شَاءَ اللَّهُ» جُمْلَةٌ شَرْطِيَّةٌ جَوَابُهَا مَحْذُوفٌ يَدُلُّ عَلَيْهِ مَا قَبْلَهَا. وَفِي الْمِثَالِ الثَّانِي «الرَّجُلُ» فَاعِلٌ، وَ«مَبْلَغًا» مَفْعُولٌ بِهِ، وَاللَّامُ فِي «لِشِرَاءِ» لِلتَّعْلِيلِ. «اسْتَقْرَضَ» طَلَبَ الْقَرْضَ، وَلَا يَلْزَمُ مِنَ الطَّلَبِ أَخْذُهُ. «أَقْرَضَهُ» أَعْطَاهُ قَرْضًا، وَ«سَدَّدَ الدَّيْنَ» رَدَّهُ بَعْدَ أَخْذِهِ.",
+      "synonyms": [
+        "اسْتَدَانَ.",
+        "أَخَذَ قَرْضًا."
+      ],
+      "antonyms": [
+        "أَقْرَضَ: مُقَابِلٌ مِنْ جِهَةِ الْمُعْطِي."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرض"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 57,
+        "printed_page": 53,
+        "printed_headword": "اقْتَرَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_see_also_ar": "أَقْرَضَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 57,
+        "printed_page": 53,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_077",
