@@ -46,3 +46,18 @@ class Print48(unittest.TestCase):
             self.assertEqual(e["source_provenance"]["printed_page"], 48)
             self.assertEqual(e["examples_ar"][0], "يَسْتَنْبِطُ الطُّلَّابُ قَوَاعِدَ اللُّغَةِ دُونَ صُعُوبَةٍ.")
             self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+
+    def test_left_opening_distinguishes_inference_aid_depletion_and_inhaling(self):
+        rows = self.rows(self.name)[7:10]
+        self.assertEqual([e["arabic"] for e in rows], ["اِسْتَنْجَدَ", "اِسْتَنْزَفَ", "اِسْتَنْشَقَ"])
+        self.assertIn("بِرِجَالِ الْأَمْنِ", rows[0]["examples_ar"][0])
+        self.assertEqual(rows[2]["example_evidence"].count("printed_source_example"), 2)
+        for fn, ident, n in [
+            ("entries.json","l2u05_041",1),
+            ("entries_verbs_learning_20261025.json","editorial_verbs_learning_20261025_069",1),
+            ("entries_level4_draft_03_04.json","l4draft04_020",0),
+            ("entries_level4_draft_11_12.json","l4u11_012",0),
+        ]:
+            e = next(x for x in self.rows(fn) if x["id"] == ident)
+            self.assertEqual(e["source_provenance"]["printed_page"],48)
+            self.assertEqual(e["example_evidence"].count("printed_source_example"),n)
