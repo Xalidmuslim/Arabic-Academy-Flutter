@@ -1137,21 +1137,32 @@
     {
       "id": "level1_topic1_003",
       "arabic": "اِسْمٌ",
-      "meaning_ar": "كَلِمَةٌ نُعَرِّفُ بِهَا شَخْصًا أَوْ شَيْئًا.",
-      "synonyms": [],
+      "meaning_ar": "كَلِمَةٌ يُعْرَفُ بِهَا شَخْصٌ أَوْ شَيْءٌ، أَوْ يُشَارُ بِهَا إِلَيْهِ فِي الْحَدِيثِ.",
+      "synonyms": [
+        "تَسْمِيَةٌ: فِيمَا يُطْلَقُ عَلَى الْمُسَمَّى. وَ«عَلَمٌ» نَوْعٌ مِنَ الِاسْمِ، لَا مُرَادِفٌ لَهُ فِي كُلِّ مَوْضِعٍ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسْمَاءٌ"
+        "اسْمٌ مُذَكَّرٌ؛ مُثَنَّاهُ «اسْمَانِ»، وَجَمْعُ التَّكْسِيرِ «أَسْمَاءٌ»، وَجَمْعُ الْجَمْعِ «أَسَامٍ» وَ«أَسَامِيُّ». هَمْزَتُهُ هَمْزَةُ وَصْلٍ.",
+        "عِنْدَ الْبَصْرِيِّينَ أَصْلُهُ مِنْ «س م و» وَوَزْنُهُ بَعْدَ حَذْفِ لَامِهِ «اِفْعٌ»، وَعِنْدَ الْكُوفِيِّينَ مِنْ «و س م» وَوَزْنُهُ «اِعْلٌ» بَعْدَ حَذْفِ فَائِهِ. وَيُورِدُ «الْوَسِيطُ» الْمَدْخَلَ فِي مَادَّةِ «س م و»."
       ],
       "collocations": [
-        "اِسْمُ الطَّالِبِ"
+        "اِسْمُ الطَّالِبِ",
+        "اسْمُ عَلَمٍ",
+        "اسْمُ جِنْسٍ"
       ],
       "examples_ar": [
-        "اِسْمِي أَحْمَدُ."
+        "اِسْمِي أَحْمَدُ.",
+        "«شَجَرَةٌ» اسْمُ جِنْسٍ، وَ«مُحَمَّدٌ» اسْمُ عَلَمٍ."
       ],
-      "usage_note_ar": "فِي النَّحْوِ الِاسْمُ نَوْعٌ مِنْ أَنْوَاعِ الْكَلِمَةِ.",
-      "additional_meanings_ar": [],
-      "sources": [],
+      "usage_note_ar": "«اسْمِي» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«أَحْمَدُ» خَبَرٌ مَرْفُوعٌ بِلَا تَنْوِينٍ لِلْعَلَمِيَّةِ وَوَزْنِ الْفِعْلِ. وَفِي الْمِثَالِ الثَّانِي حُكِيَ اللَّفْظَانِ كَمَا هُمَا، وَ«اسْمُ» خَبَرٌ فِي كُلٍّ مِنَ الْجُمْلَتَيْنِ. يُورِدُ الْمَطْبُوعُ «مُحَمَّدٌ، شَجَرَةٌ، أَسَدٌ، عَائِلَةٌ» أَمْثِلَةً مُفْرَدَةً بِلَا جُمَلٍ. وَ«الْفِعْلُ» قِسْمٌ آخَرُ مِنَ الْكَلِمَةِ، لَا ضِدٌّ لِلِاسْمِ.",
+      "additional_meanings_ar": [
+        "فِي النَّحْوِ: كَلِمَةٌ تَدُلُّ عَلَى مَعْنًى فِي نَفْسِهَا مِنْ غَيْرِ اقْتِرَانٍ بِزَمَنٍ."
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمو",
+        "https://www.islambook.com/sd/library/heritage-0577abubarakatanbari-insaffimasail?section=2"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1160,7 +1171,30 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 3,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "printed_headword": "اسْم",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "level1_topic1_004",
