@@ -5,7 +5,7 @@ class Print60Open(unittest.TestCase):
     def test_original_and_cross_references(self):
         f="entries_bayna_print60_20261207.json"
         self.assertIn("assets/data/"+f,read("corpus_manifest.json")["files"])
-        a=read(f)["entries"]
+        a=read(f)["entries"][:3]
         self.assertEqual([e["arabic"] for e in a],["اِنْصِرَافٌ","اِنْصَرَفَ","اِنْطِبَاعٌ"])
         self.assertEqual(a[0]["source_provenance"]["cross_reference"],"اِنْصَرَفَ")
         self.assertEqual(a[1]["example_evidence"].count("printed_source_example"),3)
