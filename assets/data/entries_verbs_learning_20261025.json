@@ -2510,24 +2510,69 @@
     {
       "id": "editorial_verbs_learning_20261025_095",
       "arabic": "اِنْفَصَلَ",
-      "meaning_ar": "ابْتَعَدَ جُزْءٌ عَنْ جُزْءٍ كَانَ مُتَّصِلًا بِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فَارَقَ مَا كَانَ مُتَّصِلًا بِهِ، أَوِ ابْتَعَدَ عَنْ جَمَاعَتِهِ.",
+      "additional_meanings_ar": [
+        "تَرَكَ أَحَدُ الزَّوْجَيْنِ الْعَيْشَ مَعَ الْآخَرِ، أَوِ انْقَطَعَتِ الْعِلَاقَةُ بَيْنَهُمَا."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْفَصِلُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ف ص ل»، عَلَى «اِنْفَعَلَ». الْمَاضِي «اِنْفَصَلَ»، وَالْمُضَارِعُ «يَنْفَصِلُ»، وَالْمَصْدَرُ «انْفِصَالٌ»، وَالْأَمْرُ «اِنْفَصِلْ»، وَاسْمُ الْفَاعِلِ «مُنْفَصِلٌ».",
+        "تَدْخُلُ «عَنْ» عَلَى مَا وَقَعَتْ مُفَارَقَتُهُ. وَيُقَالُ: «فَصَلَ الشَّيْءَ فَانْفَصَلَ»."
       ],
       "collocations": [
-        "اِنْفَصَلَ عَنِ الْفَرِيقِ"
+        "اِنْفَصَلَ عَنِ الْقَطِيعِ",
+        "اِنْفَصَلَ عَنْ زَوْجِهِ"
       ],
       "examples_ar": [
+        "اِنْفَصَلَتِ الشَّاةُ عَنِ الْقَطِيعِ.",
+        "اِنْفَصَلَتِ الزَّوْجَةُ عَنْ زَوْجِهَا بَعْدَ قَرَارِ الْمَحْكَمَةِ.",
+        "اِنْفِصَالُ الْأَبِ عَنِ الْأُمِّ يَدْفَعُ ثَمَنَهُ الْأَطْفَالُ.",
         "اِنْفَصَلَ الْعُضْوُ عَنِ الْمَجْمُوعَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَادِّيًّا وَفِي عَلَاقَاتِ الْعَمَلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الشَّاةُ» وَ«الزَّوْجَةُ» وَ«الْعُضْوُ» فَوَاعِلُ. «بَعْدَ» ظَرْفٌ، وَ«قَرَارِ الْمَحْكَمَةِ» إِضَافَةٌ. «اِنْفِصَالُ» مُبْتَدَأٌ، وَالْجُمْلَةُ «يَدْفَعُ ثَمَنَهُ الْأَطْفَالُ» خَبَرُهُ؛ «ثَمَنَهُ» مَفْعُولٌ بِهِ مُقَدَّمٌ عَلَى فَاعِلِهِ «الْأَطْفَالُ». دَفْعُ الثَّمَنِ هُنَا تَحَمُّلُ الْأَثَرِ، وَلَيْسَ مُعَامَلَةً مَالِيَّةً.",
+      "synonyms": [
+        "فَارَقَ: يُوَافِقُهُ فِي الْمَعْنَى وَيَتَعَدَّى إِلَى الْمَفْعُولِ بِلَا «عَنْ».",
+        "اِفْتَرَقَا: فِي وَصْفِ الزَّوْجَيْنِ مَعًا."
+      ],
+      "antonyms": [
+        "اِتَّصَلَ بِـ: فِي الْأَشْيَاءِ.",
+        "اِنْضَمَّ إِلَى: فِي الْجَمَاعَةِ.",
+        "اِجْتَمَعَ الزَّوْجَانِ: مُقَابَلَةٌ فِي سِيَاقِ الِافْتِرَاقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "printed_headword": "انْفَصَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 64,
+        "printed_page": 60,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_096",
