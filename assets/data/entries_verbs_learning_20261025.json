@@ -626,24 +626,63 @@
     {
       "id": "editorial_verbs_learning_20261025_028",
       "arabic": "اِعْتَرَضَ",
-      "meaning_ar": "أَظْهَرَ عَدَمَ مُوَافَقَتِهِ عَلَى رَأْيٍ أَوْ قَرَارٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَنْكَرَ قَوْلًا أَوْ فِعْلًا، وَأَظْهَرَ أَنَّهُ لَا يُوَافِقُ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "وَقَفَ فِي طَرِيقِ غَيْرِهِ فَحَالَ دُونَ مُرُورِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَعْتَرِضُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ع ر ض»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَعْتَرِضُ»، وَالْمَصْدَرُ «اعْتِرَاضٌ»، وَالْأَمْرُ «اِعْتَرِضْ»، وَاسْمُ الْفَاعِلِ «مُعْتَرِضٌ»، وَاسْمُ الْمَفْعُولِ «مُعْتَرَضٌ».",
+        "«اعْتَرَضَ عَلَى قَوْلِهِ» لِلْإِنْكَارِ، وَ«اعْتَرَضَ طَرِيقَهُ» لِمَنْعِهِ مِنَ الْمُرُورِ. وَيُقَالُ «اعْتَرَضَ دُونَهُ» أَيْ حَالَ دُونَهُ."
       ],
       "collocations": [
-        "اِعْتَرَضَ عَلَى الْقَرَارِ"
+        "اعْتَرَضَ عَلَى الْقَرَارِ",
+        "اعْتَرَضَ طَرِيقَهُ"
       ],
       "examples_ar": [
-        "اِعْتَرَضَ الْبَاحِثُ عَلَى التَّفْسِيرِ."
+        "اِعْتَرَضَ الْمُجْتَمِعُونَ عَلَى كَلَامِ الرَّئِيسِ، وَلَمْ يُوَافِقُوا عَلَيْهِ.",
+        "اِعْتَرَضَ اللُّصُوصُ طَرِيقَ التَّاجِرِ وَسَرَقُوا أَمْوَالَهُ.",
+        "اِعْتَرَضَ الْبَاحِثُ عَلَى التَّفْسِيرِ."
       ],
-      "usage_note_ar": "غَالِبًا يَتَعَدَّى بِعَلَى فِي مَعْنَى الْمُخَالَفَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «الْمُجْتَمِعُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«كَلَامِ» مَجْرُورٌ وَهُوَ مُضَافٌ، وَ«يُوَافِقُوا» مَجْزُومٌ بِحَذْفِ النُّونِ. وَفِي الثَّانِي «اللُّصُوصُ» فَاعِلٌ، وَ«طَرِيقَ» مَفْعُولٌ بِهِ، وَ«التَّاجِرِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّالِثِ «الْبَاحِثُ» فَاعِلٌ وَ«التَّفْسِيرِ» مَجْرُورٌ. وَلَا يُفْهَمُ مِنْ «اعْتَرَضَ عَلَى كَلَامِهِ» أَنَّهُ قَاطَعَهُ فِي أَثْنَاءِ الْكَلَامِ.",
+      "synonyms": [
+        "أَنْكَرَ: فِي قَوْلٍ أَوْ فِعْلٍ.",
+        "حَالَ دُونَ مُرُورِهِ: فِي مَنْعِ السَّيْرِ."
+      ],
+      "antonyms": [
+        "وَافَقَ عَلَى: فِي الرَّأْيِ وَالْقَرَارِ.",
+        "أَفْسَحَ لَهُ الطَّرِيقَ: فِي مُقَابِلِ مَنْعِ الْمُرُورِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
+        "https://www.arabdict.com/ar/عربي-عربي/اعترض"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 55,
+        "printed_page": 51,
+        "printed_headword": "اعْتَرَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 55,
+        "printed_page": 51,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_029",
