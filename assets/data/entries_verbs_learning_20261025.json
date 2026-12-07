@@ -1481,24 +1481,65 @@
     {
       "id": "editorial_verbs_learning_20261025_059",
       "arabic": "اِقْتَبَسَ",
-      "meaning_ar": "نَقَلَ كَلَامًا أَوْ فِكْرَةً مِنْ مَصْدَرٍ لِلِاسْتِشْهَادِ بِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَخَذَ قَبَسًا مِنْ نَارٍ، أَوِ اسْتَمَدَّ نُورًا.",
+      "additional_meanings_ar": [
+        "اسْتَفَادَ عِلْمًا مِنْ شَخْصٍ أَوْ مَصْدَرٍ.",
+        "نَقَلَ كَلَامًا مِنْ نَصٍّ آخَرَ، وَقَدْ يَسْتَشْهِدُ بِهِ فِي كَلَامِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَقْتَبِسُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ق ب س»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَقْتَبِسُ»، وَالْمَصْدَرُ «اقْتِبَاسٌ»، وَالْأَمْرُ «اِقْتَبِسْ»؛ «مُقْتَبِسٌ» لِلْفَاعِلِ وَ«مُقْتَبَسٌ» لِلْمَفْعُولِ.",
+        "يَنْصِبُ الْمَأْخُوذَ أَوِ الْمَنْقُولَ، وَيُذْكَرُ مَصْدَرُهُ بِـ«مِنْ»."
       ],
       "collocations": [
-        "اِقْتَبَسَ مِنَ الْكِتَابِ"
+        "اقْتَبَسَ مِنَ الْكِتَابِ",
+        "اقْتَبَسَ الْعِلْمَ",
+        "اقْتَبَسَ مِنَ النُّورِ"
       ],
       "examples_ar": [
+        "نَقْتَبِسُ الْعِلْمَ مِنْ أَسَاتِذَتِنَا.",
+        "﴿يَوْمَ يَقُولُ الْمُنَافِقُونَ وَالْمُنَافِقَاتُ لِلَّذِينَ آمَنُوا انْظُرُونَا نَقْتَبِسْ مِنْ نُورِكُمْ﴾",
+        "اِقْتَبَسَ الْكَاتِبُ بَعْضَ الْآيَاتِ وَالْأَحَادِيثِ فِي بَحْثِهِ.",
         "اِقْتَبَسَ الْبَاحِثُ جُمْلَةً مِنَ الْمَرْجِعِ."
       ],
-      "usage_note_ar": "يَحْسُنُ ذِكْرُ الْمَصْدَرِ عِنْدَ نَقْلِ الْكَلَامِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْعِلْمَ» مَفْعُولٌ بِهِ، وَ«أَسَاتِذَتِنَا» مَجْرُورٌ بِـ«مِنْ». وَفِي الْآيَةِ «الْمُنَافِقُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«الْمُنَافِقَاتُ» مَعْطُوفَةٌ عَلَيْهِ، وَ«نَقْتَبِسْ» مَجْزُومٌ فِي جَوَابِ الطَّلَبِ. وَ«بَعْضَ» وَ«جُمْلَةً» مَفْعُولَانِ بِهِ فِي مِثَالَيْهِمَا. وَأَخْذُ الْعِلْمِ أَوْ طَلَبُ النُّورِ لَا يَلْزَمُ مِنْهُ نَقْلُ اللَّفْظِ. وَالْمِثَالُ الْأَخِيرُ تَحْرِيرِيٌّ.",
+      "synonyms": [
+        "اسْتَمَدَّ: فِي أَخْذِ النُّورِ.",
+        "اسْتَفَادَ: فِي أَخْذِ الْعِلْمِ.",
+        "نَقَلَ: فِي أَخْذِ الْكَلَامِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبس",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura57-aya13.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 57,
+        "printed_page": 53,
+        "printed_headword": "اقْتَبَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 57,
+        "printed_page": 53,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_060",

@@ -819,24 +819,62 @@
     {
       "id": "ind_noun_education_20261025_038",
       "arabic": "اِقْتِبَاسٌ",
-      "meaning_ar": "نَقْلُ أَلْفَاظٍ أَوْ مَعَانٍ مِنْ مَصْدَرٍ آخَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَقْلُ كَلَامٍ مِنْ نَصٍّ آخَرَ، وَمِنْ أَغْرَاضِهِ الِاسْتِشْهَادُ بِهِ.",
+      "additional_meanings_ar": [
+        "اسْتِفَادَةُ عِلْمٍ أَوِ اسْتِمْدَادُ نُورٍ مِنْ مَصْدَرٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اِقْتِبَاسَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اقْتَبَسَ»، مِنْ «ق ب س»، عَلَى «افْتِعَالٍ». وَيُجْمَعُ عَلَى «اقْتِبَاسَاتٍ» إِذَا أُرِيدَتِ النُّقُولُ الْمُتَعَدِّدَةُ."
       ],
       "collocations": [
-        "اِقْتِبَاسٌ مُبَاشِرٌ"
+        "اقْتِبَاسٌ مُبَاشِرٌ",
+        "اقْتِبَاسٌ مِنْ كِتَابٍ",
+        "اقْتِبَاسُ الْعِلْمِ"
       ],
       "examples_ar": [
+        "أَضَافَ الْبَاحِثُ اقْتِبَاسًا قَصِيرًا.",
+        "وَضَعَ الْكَاتِبُ اقْتِبَاسًا فِي مَقَالِهِ.",
+        "وَضَعَ الْبَاحِثُ الِاقْتِبَاسَ بَيْنَ عَلَامَتَيِ التَّنْصِيصِ.",
         "وَضَعَ الْبَاحِثُ الِاقْتِبَاسَ بَيْنَ عَلَامَتَيْنِ."
       ],
-      "usage_note_ar": "يَلْزَمُ تَمْيِيزُ الْمَنْقُولِ عَنْ كَلَامِ الْمُؤَلِّفِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «اقْتِبَاسًا» مَفْعُولٌ بِهِ وَ«قَصِيرًا» نَعْتٌ. وَفِي الثَّانِي «الْكَاتِبُ» فَاعِلٌ وَ«اقْتِبَاسًا» مَفْعُولٌ بِهِ. وَ«بَيْنَ» ظَرْفُ مَكَانٍ، وَ«عَلَامَتَيِ» وَ«عَلَامَتَيْنِ» مَجْرُورَانِ بِالْيَاءِ؛ وَالنُّونُ مَحْذُوفَةٌ فِي الْمُضَافِ. وَمِنْ أَدَبِ النَّقْلِ أَنْ يُنْسَبَ الْكَلَامُ إِلَى صَاحِبِهِ.",
+      "synonyms": [
+        "نَقْلُ الْكَلَامِ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "اسْتِفَادَةٌ أَوِ اسْتِمْدَادٌ: بِحَسَبِ السِّيَاقِ فِي الْمَعْنَى الثَّانِي."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبس"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 57,
+        "printed_page": 53,
+        "printed_headword": "اقْتِبَاس",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اقْتَبَسَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 57,
+        "printed_page": 53,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_039",
