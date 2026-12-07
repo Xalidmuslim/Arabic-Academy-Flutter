@@ -48,6 +48,7 @@ void main() {
         12: 'bayna_print33_20261206_009',
         14: 'bayna_print36_20261206_015',
         17: 'bayna_textbook_v3u14_017',
+        18: 'bayna_textbook_v3u14_018',
         19: 'l4independent_20261025_b_014',
         22: 'l4independent_20261025_b_034',
         23: 'ind_noun_environment_20261026_096',
@@ -56,9 +57,12 @@ void main() {
         29: 'bayna_textbook_v3u14_029',
         30: 'l2u15_022',
         31: 'editorial_verbs_nature_20261025_071',
+        32: 'bayna_textbook_v3u14_032',
         39: 'ind_noun_health_20261025_082',
+        42: 'bayna_textbook_v3u14_042',
         44: 'ind_noun_health_20261025_054',
         46: 'l2u15_017',
+        52: 'bayna_textbook_v3u14_052',
         55: 'ind_noun_health_20261025_044',
         56: 'ind_noun_health_20261025_133',
         60: 'editorial_culinary_20261026_175',
@@ -71,6 +75,10 @@ void main() {
         expect(verified[pair.key], pair.value, reason: 'Position ${pair.key}');
       }
       for (final (id, word) in const [
+        ('bayna_textbook_v3u14_018', 'بَوْلٌ'),
+        ('bayna_textbook_v3u14_032', 'جِلْدٌ'),
+        ('bayna_textbook_v3u14_042', 'دُمُوعٌ'),
+        ('bayna_textbook_v3u14_052', 'ظَمَأٌ'),
         ('bayna_textbook_v3u14_017', 'بُذُورٌ'),
         ('bayna_textbook_v3u14_028', 'ثِمَارٌ'),
         ('bayna_textbook_v3u14_029', 'جِسْمٌ'),
