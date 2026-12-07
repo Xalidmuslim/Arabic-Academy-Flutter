@@ -34,3 +34,14 @@ class Print46(unittest.TestCase):
         e=self.row('entries_level3_01_02.json','l3u02_033')
         self.assertEqual(e['source_provenance']['continuation'],{'printed_page':46,'pdf_page':50,'column':'left'})
         self.assertEqual(e['example_evidence'].count('printed_source_example'),2)
+
+    def test_left_opening_preserves_cross_refs_and_source_examples(self):
+        rows=json.loads((self.p/'entries_bayna_print46_20261207.json').read_text())['entries'][8:13]
+        self.assertEqual([e['arabic'] for e in rows],['اِسْتِغْلَالٌ','اِسْتَفَادَ','اِسْتِفَادَةٌ','اِسْتِفْتَاحٌ','اِسْتَفْتَحَ'])
+        self.assertEqual(rows[1]['example_evidence'].count('printed_source_example'),2)
+        self.assertEqual(rows[2]['source_provenance']['cross_reference'],'اسْتَفَادَ')
+        self.assertEqual(rows[-1]['examples_ar'][2],'﴿وَاسْتَفْتَحُوا وَخَابَ كُلُّ جَبَّارٍ عَنِيدٍ﴾')
+        self.assertEqual(rows[-1]['example_evidence'].count('printed_source_example'),3)
+        e=self.row('entries_verbs_social_20261025.json','editorial_verbs_social_20261025_064')
+        self.assertEqual(e['source_provenance']['printed_page'],46)
+        self.assertEqual(e['example_evidence'],['printed_source_example','editorial_example_i3rab_reviewed'])

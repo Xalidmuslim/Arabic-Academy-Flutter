@@ -1588,24 +1588,60 @@
     {
       "id": "editorial_verbs_social_20261025_064",
       "arabic": "اِسْتَغْنَى",
-      "meaning_ar": "صَارَ غَيْرَ مُحْتَاجٍ إِلَى شَيْءٍ كَانَ يَسْتَعْمِلُهُ أَوْ يَطْلُبُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صَارَ غَنِيًّا، فَأَصْبَحَ لَهُ مِنَ الْمَالِ مَا يَكْفِيهِ.",
+      "additional_meanings_ar": [
+        "لَمْ يَعُدْ مُحْتَاجًا إِلَى شَيْءٍ أَوْ إِلَى شَخْصٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَسْتَغْنِي"
+        "فِعْلٌ مِنْ «غ ن ي» عَلَى بَابِ «اِسْتَفْعَلَ». فِعْلٌ نَاقِصٌ يَائِيٌّ. الْمُضَارِعُ «يَسْتَغْنِي»، وَالْمَصْدَرُ «اسْتِغْنَاءٌ»، وَالْأَمْرُ «اِسْتَغْنِ»، وَاسْمُ الْفَاعِلِ «مُسْتَغْنٍ».",
+        "يَجِيءُ لَازِمًا فِي مَعْنَى الْغِنَى، وَيُعَدَّى بِـ«عَنْ» فِي نَفْيِ الْحَاجَةِ؛ وَقَدْ يُذْكَرُ مَا يَكْفِي بَعْدَ الْبَاءِ."
       ],
       "collocations": [
-        "اِسْتَغْنَى عَنِ الْمُسَاعَدَةِ"
+        "اسْتَغْنَى عَنِ الْمُسَاعَدَةِ",
+        "اسْتَغْنَى بِمَا عِنْدَهُ"
       ],
       "examples_ar": [
+        "اسْتَغْنَى ذَلِكَ الْفَقِيرُ؛ فَتَرَكَ الْمَجِيءَ لِدَارِنَا.",
         "اِسْتَغْنَى الْعَامِلُ عَنِ الْأَدَاةِ الْقَدِيمَةِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِعَنْ لِلشَّيْءِ الَّذِي تُرِكَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «ذَلِكَ» فَاعِلٌ وَ«الْفَقِيرُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«الْمَجِيءَ» مَفْعُولُ «تَرَكَ». وَفِي الثَّانِي «الْقَدِيمَةِ» نَعْتٌ مَجْرُورٌ. وَقَدْ يَسْتَغْنِي مَنْ لَيْسَ غَنِيًّا عَنْ شَيْءٍ بِعَيْنِهِ؛ فَلَا تَحْمِلِ التَّرْكِيبَ مَعَ «عَنْ» عَلَى غِنَى الْمَالِ.",
+      "synonyms": [
+        "صَارَ غَنِيًّا: فِي الْمَعْنَى الْأَوَّلِ.",
+        "غَنِيَ عَنْهُ: فِي الْمَعْنَى الثَّانِي."
+      ],
+      "antonyms": [
+        "افْتَقَرَ: فِي الْمَعْنَى الْمَالِيِّ.",
+        "احْتَاجَ إِلَيْهِ: فِي مُقَابِلِ «اسْتَغْنَى عَنْهُ»."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/استغنى"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 50,
+        "printed_page": 46,
+        "printed_headword": "اسْتَغْنَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 50,
+        "printed_page": 46,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_065",
