@@ -173,6 +173,14 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
                 ])
                 self.assertEqual(e["source_provenance"]["printed_page"], 55)
+            elif e["id"] == "editorial_verbs_nature_20261025_016":
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفت",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
+                    "https://quran.com/11/81",
+                ])
+                self.assertEqual(e["source_provenance"]["printed_page"], 55)
+                self.assertEqual(e["example_evidence"].count("printed_source_example"), 1)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

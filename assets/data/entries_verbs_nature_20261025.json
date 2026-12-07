@@ -377,24 +377,61 @@
     {
       "id": "editorial_verbs_nature_20261025_016",
       "arabic": "اِلْتَفَتَ",
-      "meaning_ar": "حَرَّكَ رَأْسَهُ أَوْ جِسْمَهُ لِيَنْظُرَ إِلَى جِهَةٍ أُخْرَى.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَدَارَ رَأْسَهُ أَوْ وَجْهَهُ لِيَنْظُرَ فِي جِهَةٍ أُخْرَى.",
+      "additional_meanings_ar": [
+        "وَجَّهَ اهْتِمَامَهُ إِلَى أَمْرٍ؛ وَهَذَا اسْتِعْمَالٌ مَجَازِيٌّ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلْتَفِتُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ل ف ت»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ يَلْتَفِتُ، وَالْمَصْدَرُ الْتِفَاتٌ، وَالْأَمْرُ اِلْتَفِتْ؛ وَاسْمُ الْفَاعِلِ «مُلْتَفِتٌ».",
+        "لَازِمٌ؛ يُذْكَرُ الْمُتَّجَهُ إِلَيْهِ بِـ«إِلَى»، وَيَأْتِي «الْتَفَتَ عَنْهُ» بِمَعْنَى «أَعْرَضَ عَنْهُ»."
       ],
       "collocations": [
-        "اِلْتَفَتَ إِلَى الْخَلْفِ"
+        "اِلْتَفَتَ إِلَى الْخَلْفِ",
+        "اِلْتَفَتَ إِلَى التَّفَاصِيلِ"
       ],
       "examples_ar": [
-        "اِلْتَفَتَ الطِّفْلُ عِنْدَ سَمَاعِ اسْمِهِ."
+        "﴿وَلَا يَلْتَفِتْ مِنْكُمْ أَحَدٌ﴾",
+        "اِلْتَفَتَ الطِّفْلُ عِنْدَ سَمَاعِ اسْمِهِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَجَازًا لِتَوْجِيهِ الِاهْتِمَامِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الشَّاهِدِ مِنْ سُورَةِ هُودٍ «لَا» نَاهِيَةٌ، وَ«يَلْتَفِتْ» مُضَارِعٌ مَجْزُومٌ بِالسُّكُونِ، وَ«أَحَدٌ» فَاعِلٌ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «الطِّفْلُ» فَاعِلٌ، وَ«عِنْدَ» ظَرْفُ زَمَانٍ مُضَافٌ، وَ«سَمَاعِ اسْمِهِ» إِضَافَةٌ دَاخِلَ إِضَافَةٍ؛ وَ«اسْمِ» مَجْرُورٌ لَفْظًا وَهُوَ الْمَسْمُوعُ مَعْنًى.",
+      "synonyms": [
+        "أَدَارَ رَأْسَهُ: لِلْمَعْنَى الْحِسِّيِّ.",
+        "وَجَّهَ اهْتِمَامَهُ إِلَيْهِ: لِلْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "أَعْرَضَ عَنْهُ: فِي مُقَابَلَةِ «الْتَفَتَ إِلَيْهِ» فِي الِاهْتِمَامِ، لَا فِي مُطْلَقِ حَرَكَةِ الرَّأْسِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفت",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
+        "https://quran.com/11/81"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "printed_headword": "الْتَفَتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_017",
