@@ -20,3 +20,17 @@ class Print46(unittest.TestCase):
             e=self.row(fn,key)
             self.assertEqual((e['source_provenance']['printed_page'],e['source_provenance']['pdf_page']),(46,50))
             self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed')
+
+    def test_right_tail_retains_sources_and_existing_ids(self):
+        rows=json.loads((self.p/'entries_bayna_print46_20261207.json').read_text())['entries']
+        self.assertEqual([e['arabic'] for e in rows[4:8]],['اِسْتِغْرَابٌ','اِسْتِغْرَاقٌ','اِسْتَغْرَبَ','اِسْتِغْفَارٌ'])
+        self.assertEqual(rows[5]['source_provenance']['cross_reference'],'اسْتَغْرَقَ')
+        for fn,key in [('entries.json','l1u11_019'),('entries_advanced_verbs_20261025.json','l4independent_20261025_b_042')]:
+            e=self.row(fn,key)
+            self.assertEqual(e['example_evidence'].count('printed_source_example'),3)
+            self.assertEqual(e['source_provenance']['printed_page'],46)
+        e=self.row('entries_level2_11_12.json','l2u11_036')
+        self.assertEqual(e['examples_ar'][0],'﴿فَاسْتَغْفَرَ رَبَّهُ وَخَرَّ رَاكِعًا وَأَنَابَ﴾')
+        e=self.row('entries_level3_01_02.json','l3u02_033')
+        self.assertEqual(e['source_provenance']['continuation'],{'printed_page':46,'pdf_page':50,'column':'left'})
+        self.assertEqual(e['example_evidence'].count('printed_source_example'),2)
