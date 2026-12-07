@@ -88,6 +88,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                 elif entry["id"] == "ind_noun_education_20261025_059":
                     self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/محن"])
                     self.assertEqual(entry["source_provenance"]["printed_page"], 56)
+                elif entry["id"] == "ind_noun_environment_20261026_157":
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 63)
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/بأر", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
