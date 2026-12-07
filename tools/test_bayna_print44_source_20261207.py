@@ -64,3 +64,16 @@ class Print44(unittest.TestCase):
         self.assertEqual(old['source_provenance']['printed_page'],44)
         self.assertEqual(old['example_evidence'].count('printed_source_example'),3)
         self.assertEqual(old['examples_ar'][-1],'اسْتَحَقَّتِ الْفَائِزَةُ التَّكْرِيمَ.')
+
+    def test_page_end_keeps_source_boundary_and_old_ids(self):
+        p=Path('assets/data')
+        rows=json.loads((p/'entries_bayna_print44_20261207.json').read_text())['entries'][12:14]
+        self.assertEqual([e['arabic'] for e in rows],['اِسْتَخَارَ','اِسْتِخْدَامٌ'])
+        original=next(e for e in json.loads((p/'entries.json').read_text())['entries'] if e['id']=='l2u04_042')
+        self.assertEqual(original['source_provenance']['continuation'],{'printed_page':45,'pdf_page':49,'column':'right'})
+        self.assertTrue(original['examples_ar'][1].endswith('السِّلْمِيَّةِ عَمَلٌ طَيِّبٌ.'))
+        self.assertIn('أَسْتَخْدِمُ الْحَاسُوبَ فِي الْعَمَلِ.',original['examples_ar'])
+        original=next(e for e in json.loads((p/'entries_verbs_social_20261025.json').read_text())['entries'] if e['id']=='editorial_verbs_social_20261025_046')
+        self.assertEqual(original['source_provenance']['printed_gloss_scope'],'preserving_life_only')
+        self.assertEqual(original['examples_ar'][1],'﴿وَنَسْتَحْيِي نِسَاءَهُمْ﴾')
+        self.assertTrue(original['meaning_ar'].startswith('خَجِلَ'))

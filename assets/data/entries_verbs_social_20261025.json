@@ -1106,24 +1106,64 @@
     {
       "id": "editorial_verbs_social_20261025_046",
       "arabic": "اِسْتَحْيَا",
-      "meaning_ar": "شَعَرَ بِالْحَيَاءِ فَامْتَنَعَ عَنْ فِعْلٍ أَوْ كَلَامٍ لِمَا فِيهِ مِنْ حَرَجٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "خَجِلَ مِنْ شَخْصٍ أَوْ مِنْ أَمْرٍ.",
+      "additional_meanings_ar": [
+        "أَبْقَى شَخْصًا حَيًّا وَلَمْ يَقْتُلْهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَسْتَحْيِي"
+        "فِعْلٌ نَاقِصٌ مِنْ «ح ي ي» عَلَى «اسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَحْيِي»، وَالْمَصْدَرُ «اسْتِحْيَاءٌ»، وَالْأَمْرُ «اِسْتَحْيِ»، وَاسْمُ الْفَاعِلِ «مُسْتَحْيٍ».",
+        "يُقَالُ فِي الْخَجَلِ «اسْتَحْيَا مِنْهُ»، وَيَرِدُ مُتَعَدِّيًا بِنَفْسِهِ أَيْضًا. وَفِي الْإِبْقَاءِ عَلَى الْحَيَاةِ يَنْصِبُ مَفْعُولًا بِهِ."
       ],
       "collocations": [
-        "اِسْتَحْيَا مِنَ السُّؤَالِ"
+        "اسْتَحْيَا مِنَ الْمَوْقِفِ",
+        "اسْتَحْيَا الْأَسِيرَ"
       ],
       "examples_ar": [
+        "اسْتَحْيَا الْقَائِدُ الْأَسِيرَ.",
+        "﴿وَنَسْتَحْيِي نِسَاءَهُمْ﴾",
         "اِسْتَحْيَا الْفَتَى مِنَ الْمَوْقِفِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْحَيَاءِ فِي الْمُعَامَلَةِ وَالْكَلَامِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْقَائِدُ» فَاعِلٌ وَ«الْأَسِيرَ» مَفْعُولٌ بِهِ. وَفِي قِطْعَةِ الْآيَةِ (الْأَعْرَافُ: ١٢٧) «نِسَاءَ» مَفْعُولٌ بِهِ، وَالضَّمِيرُ مُضَافٌ إِلَيْهِ؛ وَالْمَعْنَى الْإِبْقَاءُ عَلَى الْحَيَاةِ، لَا الْخَجَلُ. وَفِي الثَّالِثِ «الْفَتَى» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الْمَوْقِفِ» مَجْرُورٌ بِـ«مِنْ». وَيُفَرَّقُ بَيْنَ الْمَعْنَيَيْنِ بِالتَّرْكِيبِ وَالسِّيَاقِ.",
+      "synonyms": [
+        "خَجِلَ مِنْهُ: فِي مَعْنَى الْحَيَاءِ.",
+        "أَبْقَاهُ حَيًّا: فِي الْمَعْنَى الْمَطْبُوعِ."
+      ],
+      "antonyms": [
+        "تَجَرَّأَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْإِقْدَامِ عَلَى مَا كَانَ يَسْتَحْيِي مِنْهُ.",
+        "لَمْ يُبْقِهِ حَيًّا: نَفْيٌ يَخُصُّ الْمَعْنَى الثَّانِي."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya127.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 48,
+        "printed_page": 44,
+        "printed_headword": "اسْتَحْيَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_gloss_scope": "preserving_life_only"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 48,
+        "printed_page": 44,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_excerpt_visually_checked",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_047",
