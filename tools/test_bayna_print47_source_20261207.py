@@ -66,3 +66,18 @@ class Print47(unittest.TestCase):
         e = next(x for x in self.rows("entries_level2_11_12.json") if x["id"] == "l2u12_008")
         self.assertEqual(e["source_provenance"]["cross_reference"], "اسْتَقَلَّ")
         self.assertTrue(all(n == "editorial_example_i3rab_reviewed" for n in e["example_evidence"]))
+
+    def test_left_tail_retains_ids_and_separates_sleep_from_posture(self):
+        for fn, key, n in [
+            ("entries_verbs_learning_20261025.json", "editorial_verbs_learning_20261025_070", 1),
+            ("entries_verbs_home_20261025.json", "editorial_verbs_home_20261025_014", 2),
+        ]:
+            e = next(x for x in self.rows(fn) if x["id"] == key)
+            self.assertEqual(e["source_provenance"]["printed_page"], 47)
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), n)
+        lie = next(x for x in self.rows("entries_verbs_home_20261025.json") if x["id"] == "editorial_verbs_home_20261025_014")
+        self.assertIn("وَإِنْ لَمْ يَنَمْ", lie["meaning_ar"])
+        self.assertIn("عَلَى قَفَاهُ", lie["examples_ar"][1])
+        last = self.rows(self.name)[8]
+        self.assertEqual(last["arabic"], "اِسْتَمَاتَ")
+        self.assertEqual(last["example_evidence"], ["editorial_example_i3rab_reviewed"] * 2)

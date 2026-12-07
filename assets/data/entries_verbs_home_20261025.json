@@ -362,24 +362,60 @@
     {
       "id": "editorial_verbs_home_20261025_014",
       "arabic": "اِسْتَلْقَى",
-      "meaning_ar": "تَمَدَّدَ عَلَى ظَهْرِهِ عَلَى أَرْضٍ أَوْ سَرِيرٍ.",
+      "meaning_ar": "اضْطَجَعَ عَلَى ظَهْرِهِ وَإِنْ لَمْ يَنَمْ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَسْتَلْقِي"
+        "فِعْلٌ مِنْ «ل ق ي» عَلَى بَابِ «اِسْتَفْعَلَ». فِعْلٌ نَاقِصٌ يَائِيٌّ. الْمُضَارِعُ «يَسْتَلْقِي»، وَالْمَصْدَرُ «اسْتِلْقَاءٌ»، وَالْأَمْرُ «اِسْتَلْقِ»، وَاسْمُ الْفَاعِلِ «مُسْتَلْقٍ».",
+        "لَازِمٌ؛ تُذْكَرُ الْهَيْئَةُ مَعَ «عَلَى»، وَالْمَكَانُ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
-        "اِسْتَلْقَى عَلَى السَّرِيرِ"
+        "اسْتَلْقَى عَلَى ظَهْرِهِ",
+        "اسْتَلْقَى تَحْتَ الشَّجَرَةِ"
       ],
       "examples_ar": [
-        "اِسْتَلْقَى الْمَرِيضُ قَلِيلًا لِلرَّاحَةِ."
+        "اسْتَلْقَى الْعَامِلُ تَحْتَ ظِلِّ الشَّجَرَةِ وَاسْتَغْرَقَ فِي النَّوْمِ.",
+        "ضَحِكَ الرَّجُلُ حَتَّى اسْتَلْقَى عَلَى قَفَاهُ.",
+        "اِسْتَلْقَى الْمَرِيضُ قَلِيلًا لِلرَّاحَةِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنْ الِاضْطِجَاعِ عَلَى الْجَنْبِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «الْعَامِلُ» فَاعِلٌ، وَ«تَحْتَ» ظَرْفُ مَكَانٍ، وَ«اسْتَغْرَقَ» مَعْطُوفٌ عَلَى «اسْتَلْقَى». وَفِي الثَّانِي «الرَّجُلُ» فَاعِلٌ، وَ«قَفَاهُ» اسْمٌ مَجْرُورٌ بِـ«عَلَى» وَعَلَامَةُ جَرِّهِ كَسْرَةٌ مُقَدَّرَةٌ عَلَى الْأَلِفِ. وَفِي الثَّالِثِ «الْمَرِيضُ» فَاعِلٌ وَ«قَلِيلًا» يَدُلُّ عَلَى قِصَرِ الْمُدَّةِ. وَالِاسْتِلْقَاءُ وَصْفٌ لِلْهَيْئَةِ، أَمَّا النَّوْمُ فَأَمْرٌ آخَرُ قَدْ يَحْصُلُ بَعْدَهُ.",
+      "synonyms": [
+        "رَقَدَ عَلَى ظَهْرِهِ.",
+        "اضْطَجَعَ عَلَى قَفَاهُ."
+      ],
+      "antonyms": [
+        "جَلَسَ: فِي مُقَابَلَةِ هَيْئَةِ الْجُلُوسِ بِالِاضْطِجَاعِ.",
+        "نَهَضَ: عِنْدَ تَرْكِ هَيْئَةِ الِاسْتِلْقَاءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لقي"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتَلْقَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_015",
