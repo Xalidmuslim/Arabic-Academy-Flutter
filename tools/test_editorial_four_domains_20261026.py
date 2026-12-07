@@ -7,7 +7,7 @@ import re
 import unittest
 import unicodedata
 
-from validate_dictionary import ROOT, load_corpus
+from validate_dictionary import ROOT, load_corpus, textbook_position
 
 DOMAINS = ("architecture", "culinary", "agriculture", "astronomy")
 CHUNKS = [f"assets/data/entries_editorial_{name}_20261026.json" for name in DOMAINS]
@@ -42,7 +42,8 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             self.assertTrue(entry["grammar"], word)
             self.assertTrue(entry["collocations"], word)
             self.assertTrue(entry["examples_ar"], word)
-            self.assertEqual(entry["book_references"], [], word)
+            for ref in entry["book_references"]:
+                textbook_position(ref)
             self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
                 self.assertIsInstance(entry[field], list, (word, field))

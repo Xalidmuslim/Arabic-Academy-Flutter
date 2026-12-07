@@ -2296,14 +2296,28 @@
       },
       "book_references": [
         {
-          "source_type": "topic_headings_cross_checked_lexemes_unverified",
-          "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
           "book": 3,
           "part": 2,
           "chapter": 14,
           "index": 24,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Verifiable TOC topic; lexical selections and explanatory definitions authored independently"
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 312,
+          "pdf_lesson_page": 128,
+          "attribution_note": "Headword and in-context sense verified visually against the second-edition textbook. Dictionary exposition is independently edited.",
+          "prior_attribution": {
+            "source_type": "topic_headings_cross_checked_lexemes_unverified",
+            "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+            "book": 3,
+            "part": 2,
+            "chapter": 14,
+            "index": 24,
+            "official_end_glossary_checked": false,
+            "attribution_note": "Verifiable TOC topic; lexical selections and explanatory definitions authored independently"
+          }
         }
       ],
       "source_group": "level3_topic_curated_unverified",

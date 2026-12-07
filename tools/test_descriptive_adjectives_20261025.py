@@ -7,7 +7,7 @@ import re
 import unittest
 from unicodedata import normalize
 
-from validate_dictionary import ROOT, load_corpus
+from validate_dictionary import ROOT, load_corpus, textbook_position
 
 CHUNKS = [
     "assets/data/entries_adjectives_character_20261025.json",
@@ -52,7 +52,8 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
             self.assertNotEqual(feminine, word)
             for name in ("grammar", "collocations", "examples_ar", "additional_meanings_ar", "synonyms", "antonyms"):
                 self.assertIsInstance(entry[name], list, word)
-            self.assertEqual(entry["book_references"], [], word)
+            for ref in entry["book_references"]:
+                textbook_position(ref)
             if entry["id"] == "ind_adjective_material_20261025_006":
                 self.assertIn("https://www.islamweb.net/ar/library/content/122/7960/ملس", entry["sources"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 31)
