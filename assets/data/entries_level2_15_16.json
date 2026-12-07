@@ -3151,20 +3151,37 @@
     {
       "id": "l2u16_037",
       "arabic": "اِنْقَطَعَ",
-      "meaning_ar": "تَوَقَّفَ عَنِ الِاسْتِمْرَارِ أَوِ الِاتِّصَالِ.",
+      "meaning_ar": "اِنْفَصَلَ بَعْضُ الشَّيْءِ عَنْ بَعْضٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْقَطِعُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ق ط ع»، عَلَى «اِنْفَعَلَ». الْمَاضِي «اِنْقَطَعَ»، وَالْمُضَارِعُ «يَنْقَطِعُ»، وَالْمَصْدَرُ «انْقِطَاعٌ»، وَالْأَمْرُ «اِنْقَطِعْ»، وَاسْمُ الْفَاعِلِ «مُنْقَطِعٌ».",
+        "يُلْحَقُ بِهِ «عَنْ» عِنْدَ ذِكْرِ الْعَمَلِ الْمَتْرُوكِ، وَيَكُونُ الْحَبْلُ أَوِ التَّيَّارُ فَاعِلًا فِي مَعْنَاهُ الْحِسِّيِّ."
       ],
       "collocations": [
-        "اِنْقَطَعَتِ الْكَهْرَبَاءُ"
+        "اِنْقَطَعَ الْحَبْلُ",
+        "اِنْقَطَعَ التَّيَّارُ",
+        "اِنْقَطَعَ عَنِ الدِّرَاسَةِ"
       ],
       "examples_ar": [
-        "اِنْقَطَعَ التَّيَّارُ لِسَاعَةٍ."
+        "اِنْقَطَعَ الْحَبْلُ.",
+        "اِنْقَطَعَ الْمَاءُ وَالتَّيَّارُ الْكَهْرَبَائِيُّ.",
+        "اِنْقَطَعَ عَنِ الدِّرَاسَةِ.",
+        "اِنْقَطَعَ التَّيَّارُ لِسَاعَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اِنْفَصَلَ: فِي الْحَبْلِ.",
+        "تَوَقَّفَ: فِي وُصُولِ التَّيَّارِ وَغَيْرِهِ.",
+        "تَرَكَ: فِي الدِّرَاسَةِ، وَهُوَ مُتَعَدٍّ."
+      ],
+      "antonyms": [
+        "اِتَّصَلَ: فِي مُقَابَلَةِ الْقَطْعِ.",
+        "اِسْتَمَرَّ: فِي التَّيَّارِ وَنَحْوِهِ.",
+        "وَاصَلَ: فِي الدِّرَاسَةِ، وَهُوَ مُتَعَدٍّ."
+      ],
+      "additional_meanings_ar": [
+        "تَوَقَّفَ وُصُولُ مَا كَانَ يَصِلُ بِاسْتِمْرَارٍ.",
+        "تَوَقَّفَ الشَّخْصُ عَنْ عَمَلٍ كَانَ يُوَاصِلُهُ."
+      ],
+      "usage_note_ar": "«الْحَبْلُ» وَ«الْمَاءُ» فَاعِلَانِ فِي مِثَالَيْهِمَا، وَ«التَّيَّارُ» فِي الثَّانِي مَعْطُوفٌ عَلَى الْفَاعِلِ وَمَرْفُوعٌ، وَ«الْكَهْرَبَائِيُّ» نَعْتُهُ. فِي الثَّالِثِ الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ، وَ«الدِّرَاسَةِ» مَجْرُورَةٌ بِـ«عَنْ». فِي الْمِثَالِ الْأَخِيرِ «لِسَاعَةٍ» تُبَيِّنُ مُدَّةَ الِانْقِطَاعِ. انْقِطَاعُ التَّيَّارِ لَا يَقْتَضِي قَطْعَ سِلْكٍ بِعَيْنِهِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3188,7 +3205,38 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 65,
+        "printed_page": 61,
+        "printed_headword": "انْقَطَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 65,
+        "printed_page": 61,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u16_038",
