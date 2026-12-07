@@ -1354,24 +1354,53 @@
     {
       "id": "ind_noun_education_20261025_059",
       "arabic": "اِمْتِحَانٌ",
-      "meaning_ar": "تَقْيِيمٌ رَسْمِيٌّ لِمَعْرِفَةِ مَدَى تَمَكُّنِ الطَّالِبِ مِنْ مَادَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَصْدَرٌ يَدُلُّ عَلَى اخْتِبَارِ حَالِ شَخْصٍ أَوْ مَدَى تَمَكُّنِهِ مِنْ شَيْءٍ.",
+      "additional_meanings_ar": [
+        "إِجْرَاءٌ تُقَوَّمُ فِيهِ مَعْرِفَةُ الطَّالِبِ أَوْ مَهَارَتُهُ بِأَسْئِلَةٍ أَوْ أَعْمَالٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اِمْتِحَانَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِمْتَحَنَ»، مِنَ الْجَذْرِ «م ح ن»، عَلَى وَزْنِ «اِفْتِعَالٍ». جَمْعُهُ «امْتِحَانَاتٌ» عِنْدَ إِرَادَةِ الِاخْتِبَارَاتِ الْمُعَيَّنَةِ."
       ],
       "collocations": [
-        "اِمْتِحَانٌ نِهَائِيٌّ"
+        "اِمْتِحَانٌ نِهَائِيٌّ"
       ],
       "examples_ar": [
-        "اجْتَازَتِ الطَّالِبَةُ الِامْتِحَانَ."
+        "اجْتَازَتِ الطَّالِبَةُ الِامْتِحَانَ."
       ],
-      "usage_note_ar": "يَقْتَرِبُ مِنَ الِاخْتِبَارِ فِي سِيَاقِ التَّعْلِيمِ.",
-      "synonyms": [],
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «اِمْتَحَنَ» وَلَا يَسُوقُ مِثَالًا تَحْتَ هَذَا الْعُنْوَانِ. وَالنَّجَاحُ وَالرُّسُوبُ نَتِيجَتَانِ لِلِامْتِحَانِ، لَا ضِدَّانِ لَهُ. «الطَّالِبَةُ» فَاعِلٌ وَ«الِامْتِحَانَ» مَفْعُولٌ بِهِ.",
+      "synonyms": [
+        "اِخْتِبَارٌ: فِي الْمَعْنَيَيْنِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/محن"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 60,
+        "printed_page": 56,
+        "printed_headword": "امْتِحَان",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِمْتَحَنَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 60,
+        "printed_page": 56,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_060",
