@@ -136,20 +136,32 @@
     {
       "id": "l3u07_004",
       "arabic": "اسْتِيقَاظٌ",
-      "meaning_ar": "الِانْتِقَالُ مِنْ حَالَةِ النَّوْمِ إِلَى الْيَقَظَةِ.",
+      "meaning_ar": "الِانْتِقَالُ مِنْ حَالَةِ النَّوْمِ إِلَى الْيَقَظَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَيْقَظَ»، مِنْ «ي ق ظ»، عَلَى «اسْتِفْعَالٍ». الْيَاءُ أَصْلِيَّةٌ فِي الْجَذْرِ."
       ],
       "collocations": [
-        "الِاسْتِيقَاظُ الْمُبَكِّرُ"
+        "الِاسْتِيقَاظُ الْمُبَكِّرُ",
+        "وَقْتُ الِاسْتِيقَاظِ",
+        "الِاسْتِيقَاظُ مِنَ النَّوْمِ"
       ],
       "examples_ar": [
-        "أُحَاوِلُ الِاسْتِيقَاظَ فِي وَقْتٍ مُنَاسِبٍ."
+        "أُحَاوِلُ الِاسْتِيقَاظَ فِي وَقْتٍ مُنَاسِبٍ.",
+        "يَخْتَلِفُ وَقْتُ الِاسْتِيقَاظِ فِي الْعُطْلَةِ.",
+        "كَانَ ذَلِكَ اسْتِيقَاظًا مِنْ غَفْلَةٍ طَوِيلَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "صَحْوٌ: فِي الْخُرُوجِ مِنَ النَّوْمِ.",
+        "تَنَبُّهٌ: فِي زَوَالِ الْغَفْلَةِ."
+      ],
+      "antonyms": [
+        "نَوْمٌ: مُقَابِلٌ فِي حَالَةِ الْجِسْمِ.",
+        "غَفْلَةٌ: فِي مُقَابِلِ التَّنَبُّهِ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «وَقْتُ» فَاعِلٌ، وَ«الِاسْتِيقَاظِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «ذَلِكَ» اسْمُ «كَانَ»، وَ«اسْتِيقَاظًا» خَبَرُهَا، وَ«طَوِيلَةٍ» نَعْتٌ مَجْرُورٌ. وَالِاسْتِيقَاظُ حُصُولُ الصَّحْوِ، أَمَّا الْإِيقَاظُ فَجَعْلُ النَّائِمِ يَصْحُو. فِي الْمِثَالِ الْمَحْفُوظِ «الِاسْتِيقَاظَ» مَفْعُولٌ بِهِ، وَ«مُنَاسِبٍ» نَعْتٌ لِـ«وَقْتٍ».",
+      "additional_meanings_ar": [
+        "تَنَبُّهٌ بَعْدَ غَفْلَةٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -173,7 +185,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقظ"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "printed_headword": "اسْتِيقَاظ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَيْقَظَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "retained_editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u07_005",
@@ -1289,20 +1328,33 @@
     {
       "id": "l3u07_031",
       "arabic": "اِسْتَيْقَظَ",
-      "meaning_ar": "تَوَقَّفَ عَنِ النَّوْمِ وَعَادَ إِلَى الْيَقَظَةِ.",
+      "meaning_ar": "صَحَا مِنْ نَوْمِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَسْتَيْقِظُ"
+        "فِعْلٌ مِنْ «ي ق ظ» عَلَى بَابِ «اِسْتَفْعَلَ». فِعْلٌ مِثَالٌ يَائِيٌّ. الْمُضَارِعُ «يَسْتَيْقِظُ»، وَالْمَصْدَرُ «اسْتِيقَاظٌ»، وَالْأَمْرُ «اِسْتَيْقِظْ»، وَاسْمُ الْفَاعِلِ «مُسْتَيْقِظٌ».",
+        "فِعْلٌ لَازِمٌ، وَيُذْكَرُ مَا خَرَجَ مِنْهُ بِـ«مِنْ»."
       ],
       "collocations": [
-        "اِسْتَيْقَظَ صَبَاحًا"
+        "اسْتَيْقَظَ مِنَ النَّوْمِ",
+        "اسْتَيْقَظَ مِنْ غَفْلَتِهِ"
       ],
       "examples_ar": [
+        "اِسْتَيْقَظَ الطَّالِبُ الْمُجْتَهِدُ قَبْلَ أَذَانِ الْفَجْرِ.",
+        "اِسْتَيْقَظَ الْمُهْمِلُ مِنْ غَفْلَتِهِ.",
+        "عِنْدَ الِاسْتِيقَاظِ صَبَاحًا يَدْعُو الْمُسْلِمُ بِالْأَدْعِيَةِ الْمَأْثُورَةِ.",
         "اِسْتَيْقَظْتُ قَبْلَ الْفَجْرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "صَحَا: مِنْ نَوْمٍ.",
+        "تَنَبَّهَ: بَعْدَ غَفْلَةٍ."
+      ],
+      "antonyms": [
+        "نَامَ: فِي الْمَعْنَى الْحِسِّيِّ.",
+        "غَفَلَ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «الطَّالِبُ» فَاعِلٌ وَ«الْمُجْتَهِدُ» نَعْتٌ، وَ«قَبْلَ» ظَرْفٌ مُضَافٌ إِلَى «أَذَانِ». وَفِي الثَّانِي «الْمُهْمِلُ» فَاعِلٌ، وَ«غَفْلَتِهِ» مَجْرُورَةٌ بِـ«مِنْ». وَفِي الثَّالِثِ «عِنْدَ» وَ«صَبَاحًا» ظَرْفَا زَمَانٍ، وَ«الْمُسْلِمُ» فَاعِلٌ، وَ«الْمَأْثُورَةِ» نَعْتٌ لِلْأَدْعِيَةِ. وَ«اسْتَيْقَظَ» لَا يَنْصِبُ مَفْعُولًا كَمَا يَفْعَلُ «أَيْقَظَ». فِي الْمِثَالِ الْمَحْفُوظِ التَّاءُ فَاعِلٌ، وَ«قَبْلَ الْفَجْرِ» ظَرْفٌ وَمُضَافٌ إِلَيْهِ.",
+      "additional_meanings_ar": [
+        "تَنَبَّهَ بَعْدَ غَفْلَةٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1326,7 +1378,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقظ"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "printed_headword": "اسْتَيْقَظَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "retained_editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u08_001",

@@ -761,20 +761,31 @@
     {
       "id": "l3u05_019",
       "arabic": "اِسْتِيعَابٌ",
-      "meaning_ar": "فَهْمُ الْمَعْلُومَاتِ وَالْقُدْرَةُ عَلَى الِاسْتِفَادَةِ مِنْهَا.",
+      "meaning_ar": "فَهْمُ الْكَلَامِ أَوِ الدَّرْسِ وَإِدْرَاكُ مَضْمُونِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَوْعَبَ»، مِنْ «و ع ب»، عَلَى «اسْتِفْعَالٍ». انْقَلَبَتِ الْوَاوُ يَاءً لِسُكُونِهَا وَانْكِسَارِ مَا قَبْلَهَا."
       ],
       "collocations": [
-        "اسْتِيعَابُ النَّصِّ"
+        "أَسْئِلَةُ الِاسْتِيعَابِ",
+        "طَاقَةُ الِاسْتِيعَابِ"
       ],
       "examples_ar": [
+        "أَجِبْ عَنْ أَسْئِلَةِ الِاسْتِيعَابِ التَّالِيَةِ.",
+        "تَكْفِي طَاقَةُ اسْتِيعَابِ الْقَاعَةِ لِلْفَرِيقَيْنِ.",
         "يَقِيسُ الْمُعَلِّمُ اسْتِيعَابَ الطَّالِبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "فَهْمٌ وَإِدْرَاكٌ: فِي الْمَادَّةِ الْمَقْرُوءَةِ.",
+        "سَعَةٌ وَطَاقَةٌ: فِي قُدْرَةِ الْمَكَانِ."
+      ],
+      "antonyms": [
+        "سُوءُ الْفَهْمِ: مُقَابِلٌ سِيَاقِيٌّ لِإِدْرَاكِ الْمَعْنَى.",
+        "ضِيقٌ: فِي مُقَابِلِ السَّعَةِ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «أَجِبْ» فِعْلُ أَمْرٍ، وَ«أَسْئِلَةِ» مَجْرُورَةٌ بِـ«عَنْ»، وَ«الِاسْتِيعَابِ» مُضَافٌ إِلَيْهِ، وَ«التَّالِيَةِ» نَعْتٌ لِلْأَسْئِلَةِ. وَفِي الثَّانِي «طَاقَةُ» فَاعِلٌ، وَ«اسْتِيعَابِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْقَاعَةِ». تَدُلُّ «أَسْئِلَةُ الِاسْتِيعَابِ» عَلَى الْفَهْمِ، وَ«طَاقَةُ اسْتِيعَابِ الْقَاعَةِ» عَلَى السَّعَةِ. فِي الْمِثَالِ الْمَحْفُوظِ «الْمُعَلِّمُ» فَاعِلٌ، وَ«اسْتِيعَابَ» مَفْعُولٌ بِهِ، وَ«الطَّالِبِ» مُضَافٌ إِلَيْهِ.",
+      "additional_meanings_ar": [
+        "قُدْرَةُ مَكَانٍ أَوْ وِعَاءٍ عَلَى أَنْ يَسَعَ عَدَدًا أَوْ كَمِّيَّةً."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -798,7 +809,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "printed_headword": "اسْتِيعَاب",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "retained_editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u05_020",

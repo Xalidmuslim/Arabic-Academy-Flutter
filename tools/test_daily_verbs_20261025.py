@@ -121,6 +121,9 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 49)
                 self.assertIn("retained_editorial_example_i3rab_reviewed", e["example_evidence"])
+            elif e["id"] == "editorial_verbs_home_20261025_001":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقظ", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 49)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
