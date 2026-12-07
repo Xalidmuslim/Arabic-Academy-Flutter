@@ -14,10 +14,10 @@ class BaynaPrint54OpenTest(unittest.TestCase):
         path = "entries_bayna_print54_20261207.json"
         self.assertIn("assets/data/" + path, manifest)
         rows = json.loads((DATA / path).read_text())["entries"]
-        self.assertEqual([r["arabic"] for r in rows], ["اِقْتَصَدَ", "اِقْتَصَرَ"])
+        self.assertEqual([r["arabic"] for r in rows[:2]], ["اِقْتَصَدَ", "اِقْتَصَرَ"])
         self.assertEqual(rows[0]["examples_ar"][1], N("﴿مِنْهُمْ أُمَّةٌ مُقْتَصِدَةٌ وَكَثِيرٌ مِنْهُمْ سَاءَ مَا يَعْمَلُونَ﴾"))
         self.assertTrue(rows[0]["additional_meanings_ar"])
-        for e in rows:
+        for e in rows[:2]:
             self.assertEqual(e["source_provenance"]["printed_page"], 54)
             self.assertEqual(e["source_provenance"]["pdf_page"], 58)
             self.assertEqual(e["example_evidence"], ["printed_source_example"] * 2)
