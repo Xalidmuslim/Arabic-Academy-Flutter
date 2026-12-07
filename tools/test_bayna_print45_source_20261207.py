@@ -50,3 +50,16 @@ class Print45(unittest.TestCase):
         self.assertIn('مَا خَابَ مَنِ اسْتَشَارَ.',x['examples_ar'])
         self.assertTrue(x['examples_ar'][0].startswith('اسْتَشَرْتُ وَالِدِي '))
         self.assertEqual(x['example_evidence'][-1],'editorial_example_i3rab_reviewed')
+
+    def test_left_tail_distinguishes_verse_quotes_and_editorial_examples(self):
+        old=self.row('entries.json','l1u6_012')
+        self.assertEqual(old['source_provenance']['printed_page'],45)
+        self.assertEqual(old['examples_ar'][0],'﴿هَلْ يَسْتَطِيعُ رَبُّكَ أَنْ يُنَزِّلَ عَلَيْنَا مَائِدَةً مِنَ السَّمَاءِ﴾')
+        self.assertIn('لَا أَسْتَطِيعُ الِاسْتِيقَاظَ مُبَكِّرًا.',old['examples_ar'])
+        e=self.row('entries_advanced_verbs_20261025.json','l4independent_20261025_b_053')
+        self.assertEqual(e['examples_ar'][1],'﴿وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ﴾')
+        self.assertEqual(e['example_evidence'].count('printed_source_example'),3)
+        rows=self.rows('entries_bayna_print45_20261207.json')
+        self.assertEqual(len(rows),9)
+        self.assertEqual(rows[-1]['arabic'],'اِسْتَعْبَدَ')
+        self.assertTrue(all(e=='editorial_example_i3rab_reviewed' for e in rows[-1]['example_evidence']))

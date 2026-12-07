@@ -9118,19 +9118,27 @@
     {
       "id": "l1u6_012",
       "arabic": "اِسْتَطَاعَ",
-      "meaning_ar": "كَانَ قَادِرًا عَلَى فِعْلِ شَيْءٍ.",
+      "meaning_ar": "قَدَرَ عَلَى فِعْلِ شَيْءٍ أَوْ تَمَكَّنَ مِنْ فِعْلِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَسْتَطِيعُ"
+        "فِعْلٌ أَجْوَفُ وَاوِيٌّ مِنْ «ط و ع» عَلَى بَابِ «اسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَطِيعُ»، وَالْمَصْدَرُ «اسْتِطَاعَةٌ»، وَالْأَمْرُ «اِسْتَطِعْ»، وَاسْمُ الْفَاعِلِ «مُسْتَطِيعٌ» وَاسْمُ الْمَفْعُولِ «مُسْتَطَاعٌ».",
+        "يَنْصِبُ مَفْعُولًا بِهِ، وَقَدْ يَكُونُ الْمَفْعُولُ مَصْدَرًا مُؤَوَّلًا مِنْ «أَنْ» وَالْفِعْلِ."
       ],
       "collocations": [
-        "اِسْتَطَاعَ الْعَمَلَ"
+        "اسْتَطَاعَ حَلَّ الْمَسْأَلَةِ",
+        "اسْتَطَاعَ أَنْ يُكْمِلَ الْعَمَلَ"
       ],
       "examples_ar": [
-        "لَا أَسْتَطِيعُ الِاسْتِيقَاظَ مُبَكِّرًا."
+        "﴿هَلْ يَسْتَطِيعُ رَبُّكَ أَنْ يُنَزِّلَ عَلَيْنَا مَائِدَةً مِنَ السَّمَاءِ﴾",
+        "لَا أَسْتَطِيعُ الِاسْتِيقَاظَ مُبَكِّرًا.",
+        "اسْتَطَاعَ الطَّالِبُ أَنْ يُكْمِلَ الْعَمَلَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "قَدَرَ عَلَى، وَتَمَكَّنَ مِنْ."
+      ],
+      "antonyms": [
+        "عَجَزَ عَنْ."
+      ],
+      "usage_note_ar": "فِي الشَّاهِدِ (الْمَائِدَةُ: ١١٢) «رَبُّكَ» فَاعِلٌ فِي الْقِرَاءَةِ الْمَطْبُوعَةِ، وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنْ يُنَزِّلَ» مَفْعُولٌ بِهِ، وَ«مَائِدَةً» مَفْعُولُ «يُنَزِّلَ». وَفِي الثَّانِي «الِاسْتِيقَاظَ» مَفْعُولٌ بِهِ، وَ«مُبَكِّرًا» حَالٌ. وَفِي الثَّالِثِ «الطَّالِبُ» فَاعِلٌ وَ«يُكْمِلَ» مَنْصُوبٌ بِـ«أَنْ». وَتَسْقُطُ يَاءُ الْمُضَارِعِ الْأَجْوَفِ فِي نَحْوِ «لَمْ يَسْتَطِعْ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
@@ -9153,7 +9161,34 @@
           "order_note": "curated noun verb prayer terms order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya112.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "printed_headword": "اسْتَطَاعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u6_013",
