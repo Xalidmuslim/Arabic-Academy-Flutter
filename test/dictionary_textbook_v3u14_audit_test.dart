@@ -96,12 +96,20 @@ void main() {
         59: 'bayna_textbook_v3u14_059',
         33: 'l2u07_024',
         41: 'editorial_daily_food_20261025_006',
+        20: 'bayna_textbook_v3u14_020',
+        61: 'bayna_textbook_v3u14_061',
+        69: 'editorial_daily_food_20261025_005',
+        71: 'bayna_textbook_v3u14_071',
         75: 'ind_noun_health_20261025_139',
       };
       for (final pair in firstBatch.entries) {
         expect(verified[pair.key], pair.value, reason: 'Position ${pair.key}');
       }
       for (final (id, word) in const [
+        ('bayna_textbook_v3u14_020', 'تَذَوَّقَ'),
+        ('bayna_textbook_v3u14_061', 'كَائِنٌ'),
+        ('editorial_daily_food_20261025_005', 'مُكَوِّنٌ'),
+        ('bayna_textbook_v3u14_071', 'مُنَظِّمٌ'),
         ('bayna_textbook_v3u14_018', 'بَوْلٌ'),
         ('bayna_textbook_v3u14_032', 'جِلْدٌ'),
         ('bayna_textbook_v3u14_042', 'دُمُوعٌ'),
@@ -143,6 +151,16 @@ void main() {
           hasLength(id == 'ind_noun_health_20261025_139' ? 3 : 2),
         );
       }
+      final originalIngredient = words.singleWhere(
+        (w) => w.id == 'editorial_daily_food_20261025_005',
+      );
+      expect(originalIngredient.meaning, contains('إِعْدَادِ طَعَامٍ'));
+      expect(words.where((w) => w.arabic == 'مَكَوِّنٌ'), isEmpty);
+      final organized = words.singleWhere(
+        (w) => w.id == 'ind_adjective_context_20261025_085',
+      );
+      expect(organized.arabic, 'مُنَظَّمٌ');
+      expect(verified[71], isNot(organized.id));
       final vein = words.singleWhere((w) => w.id == 'l3u09_018');
       expect(vein.arabic, 'عِرْقٌ');
       expect(vein.isInChapter(3, 9), isTrue);

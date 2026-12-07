@@ -92,23 +92,52 @@
     },
     {
       "id": "editorial_daily_food_20261025_005",
-      "arabic": "مَكَوِّنٌ",
+      "arabic": "مُكَوِّنٌ",
       "meaning_ar": "مَادَّةٌ تَدْخُلُ مَعَ غَيْرِهَا فِي تَكْوِينِ شَيْءٍ أَوْ إِعْدَادِ طَعَامٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يُؤَلِّفُ بَيْنَ أَجْزَاءٍ لِيُرَكِّبَ مِنْهَا شَيْئًا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «كَوَّنَ يُكَوِّنُ تَكْوِينًا»، عَلَى «مُفَعِّلٍ»، وَجَذْرُهُ «ك و ن».",
+        "الْمُؤَنَّثُ «مُكَوِّنَةٌ»، وَالْمُثَنَّى «مُكَوِّنَانِ» وَ«مُكَوِّنَيْنِ»، وَجَمْعُ الْأَجْزَاءِ «مُكَوِّنَاتٌ». وَيُضَافُ إِلَى الْكُلِّ: «مُكَوِّنُ الْخَلِيطِ»."
       ],
       "collocations": [
-        "مَكَوِّنٌ طَبِيعِيٌّ"
+        "مُكَوِّنٌ طَبِيعِيٌّ",
+        "مُكَوِّنٌ أَسَاسِيٌّ",
+        "مُكَوِّنَاتُ الْخَلِيطِ",
+        "مُكَوِّنٌ غِذَائِيٌّ"
       ],
       "examples_ar": [
-        "يُعَدُّ الدَّقِيقُ مَكَوِّنًا أَسَاسِيًّا فِي الْخُبْزِ."
+        "يُعَدُّ الدَّقِيقُ مُكَوِّنًا أَسَاسِيًّا فِي الْخُبْزِ.",
+        "قَرَأْتُ مُكَوِّنَاتِ الْمُنْتَجِ قَبْلَ شِرَائِهِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي الْغِذَاءِ وَالصِّنَاعَةِ وَالْعُلُومِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مُكَوِّنٌ» بِكَسْرِ الْوَاوِ، وَ«مُكَوَّنٌ» بِفَتْحِهَا. فَالدَّقِيقُ مُكَوِّنٌ مِنْ مُكَوِّنَاتِ الْعَجِينِ، وَالْعَجِينُ مُكَوَّنٌ مِنْ عِدَّةِ مَوَادَّ.",
+      "synonyms": [
+        "عُنْصُرٌ، وَجُزْءٌ: إِذَا أُرِيدَ مَا يَدْخُلُ فِي التَّرْكِيبِ.",
+        "مُرَكِّبٌ: إِذَا أُرِيدَ مَنْ يُؤَلِّفُ بَيْنَ الْأَجْزَاءِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 14,
+          "index": 96,
+          "printed_glossary_position": 69,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 312,
+          "pdf_lesson_page": 128,
+          "attribution_note": "Printed headword and contextual sense collated. Definitions and examples below are independently authored."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=128",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
       "editorial_level_hint": 2
     },
