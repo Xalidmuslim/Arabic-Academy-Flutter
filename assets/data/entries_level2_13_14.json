@@ -681,20 +681,30 @@
     {
       "id": "l2u13_017",
       "arabic": "اِقْتِصَادٌ",
-      "meaning_ar": "نِظَامُ إِنْتَاجِ السِّلَعِ وَتَوْزِيعِهَا وَاسْتِهْلَاكِهَا.",
+      "meaning_ar": "مَصْدَرُ «اقْتَصَدَ»؛ وَمِنْ مَعَانِيهِ الِاعْتِدَالُ فِي النَّفَقَةِ وَتَدْبِيرُهَا مِنْ غَيْرِ إِسْرَافٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «افْتِعَالٍ» مِنْ «ق ص د». وَيُجْمَعُ عَلَى «اقْتِصَادَاتٍ» عِنْدَ الْحَدِيثِ عَنْ أَنْظِمَةٍ أَوْ اقْتِصَادَاتِ بُلْدَانٍ، لَا عَنْ مَجَرَّدِ الِاعْتِدَالِ."
       ],
       "collocations": [
-        "نُمُوُّ الِاقْتِصَادِ"
+        "الِاقْتِصَادُ فِي النَّفَقَةِ",
+        "نُمُوُّ الِاقْتِصَادِ",
+        "الِاقْتِصَادُ الْمَحَلِّيُّ"
       ],
       "examples_ar": [
-        "يَتَطَوَّرُ اقْتِصَادُ الْبَلَدِ."
+        "الِاقْتِصَادُ فِي النَّفَقَةِ يُسَاعِدُ عَلَى الِادِّخَارِ.",
+        "يَتَطَوَّرُ اقْتِصَادُ الْبَلَدِ.",
+        "تَأَثَّرَ الِاقْتِصَادُ بِتَغَيُّرِ الْأَسْعَارِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اعْتِدَالٌ فِي الْإِنْفَاقِ: لِلْمَعْنَى الْأَوَّلِ."
+      ],
+      "antonyms": [
+        "إِسْرَافٌ فِي الْإِنْفَاقِ: لِلْمَعْنَى الْأَوَّلِ."
+      ],
+      "additional_meanings_ar": [
+        "نِظَامُ إِنْتَاجِ السِّلَعِ وَالْخَدَمَاتِ وَتَوْزِيعِهَا وَاسْتِهْلَاكِهَا، أَوْ مَجْمُوعُ هَذِهِ الْأَنْشِطَةِ فِي بَلَدٍ أَوْ مِنْطَقَةٍ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «الِاقْتِصَادُ» مُبْتَدَأٌ وَجُمْلَةُ «يُسَاعِدُ» خَبَرُهُ. وَفِي الثَّانِي «اقْتِصَادُ» فَاعِلٌ مُضَافٌ، وَ«الْبَلَدِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّالِثِ «الِاقْتِصَادُ» فَاعِلٌ، وَ«الْأَسْعَارِ» مُضَافٌ إِلَيْهِ. فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى الْفِعْلِ، وَأَمَّا مَعْنَى النِّظَامِ فَزِيَادَةٌ تَحْرِيرِيَّةٌ، وَلَا يَعْنِي بِذَاتِهِ تَقْلِيلَ النَّفَقَةِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -718,7 +728,35 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصد",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/economic%2Bsystem"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 58,
+        "printed_page": 54,
+        "printed_headword": "اقْتِصَاد",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اقْتَصَدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 58,
+        "printed_page": 54,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u13_018",
