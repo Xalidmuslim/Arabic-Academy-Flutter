@@ -1990,19 +1990,26 @@
     {
       "id": "l3u06_016",
       "arabic": "اسْتِقْطَابٌ",
-      "meaning_ar": "جَذْبُ الْأَشْخَاصِ أَوِ الْكَفَاءَاتِ إِلَى مَكَانٍ أَوْ عَمَلٍ.",
+      "meaning_ar": "جَذْبُ أَشْخَاصٍ أَوْ جَمَاعَاتٍ إِلَى مَكَانٍ أَوْ عَمَلٍ أَوْ طَرَفٍ مُعَيَّنٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَقْطَبَ»، مِنْ «ق ط ب»، عَلَى «اسْتِفْعَالٍ»."
       ],
       "collocations": [
-        "اسْتِقْطَابُ الْعُلَمَاءِ"
+        "اسْتِقْطَابُ الْعُلَمَاءِ",
+        "اسْتِقْطَابُ الْكَفَاءَاتِ"
       ],
       "examples_ar": [
-        "تُحَاوِلُ الْجَامِعَةُ اسْتِقْطَابَ الْبَاحِثِينَ."
+        "تُحَاوِلُ الْجَامِعَةُ اسْتِقْطَابَ الْبَاحِثِينَ.",
+        "سَاعَدَ الْإِعْلَانُ عَلَى اسْتِقْطَابِ مُتَطَوِّعِينَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "جَذْبٌ: فِي جَمْعِ الْأَشْخَاصِ أَوِ الْكَفَاءَاتِ.",
+        "اسْتِمَالَةٌ: فِي سِيَاقِ كَسْبِ التَّأْيِيدِ."
+      ],
+      "antonyms": [
+        "تَنْفِيرٌ: حِينَ يُرَادُ إِبْعَادُ النَّاسِ بَدَلًا مِنْ جَذْبِهِمْ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «الْجَامِعَةُ» فَاعِلٌ وَ«اسْتِقْطَابَ» مَفْعُولٌ بِهِ، وَ«الْبَاحِثِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَفِي الثَّانِي «الْإِعْلَانُ» فَاعِلٌ، وَ«اسْتِقْطَابِ» مَجْرُورٌ بِـ«عَلَى»، وَ«مُتَطَوِّعِينَ» مُضَافٌ إِلَيْهِ. وَالِاسْتِقْطَابُ قَدْ يَدُلُّ عَلَى جَذْبِ الْكَفَاءَاتِ، فَلَا يَلْزَمُ مِنْهُ فِي هَذَا السِّيَاقِ انْقِسَامٌ بَيْنَ طَرَفَيْنِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2027,7 +2034,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://arabacademy-sy.org/uploads/academy_publication/books/decisions-2.pdf#page=13"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتِقْطَاب",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَقْطَبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u06_017",
@@ -2531,20 +2564,31 @@
     {
       "id": "l3u06_028",
       "arabic": "اِسْتَقْطَبَ",
-      "meaning_ar": "جَذَبَ شَخْصًا أَوْ جَمَاعَةً إِلَى مَكَانٍ أَوْ مَشْرُوعٍ.",
+      "meaning_ar": "جَذَبَ شَخْصًا أَوْ جَمَاعَةً إِلَى عَمَلٍ أَوْ مَكَانٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَسْتَقْطِبُ"
+        "فِعْلٌ مِنْ «ق ط ب» عَلَى بَابِ «اِسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَقْطِبُ»، وَالْمَصْدَرُ «اسْتِقْطَابٌ»، وَالْأَمْرُ «اِسْتَقْطِبْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُسْتَقْطِبٌ» وَ«مُسْتَقْطَبٌ».",
+        "يَنْصِبُ مَنْ يُرَادُ جَذْبُهُ، وَتَدْخُلُ «إِلَى» عَلَى الْجِهَةِ الَّتِي يُجْذَبُ نَحْوَهَا."
       ],
       "collocations": [
-        "اِسْتَقْطَبَ الْعُلَمَاءَ"
+        "اسْتَقْطَبَ الْعُلَمَاءَ",
+        "اسْتَقْطَبَ إِلَى جَانِبِهِ"
       ],
       "examples_ar": [
+        "تَعْمَلُ بَعْضُ الدُّوَلِ الْكَبِيرَةِ عَلَى اسْتِقْطَابِ الدُّوَلِ الصَّغِيرَةِ إِلَى جَانِبِهَا؛ لِلْوُصُولِ إِلَى مَطَامِعِهَا.",
+        "اسْتَقْطَبَ الْمُدِيرُ بَعْضَ الْأَعْضَاءِ إِلَى جَانِبِهِ، لِيُصَوِّتُوا لَهُ فِي الِانْتِخَابَاتِ.",
         "اسْتَقْطَبَتِ الْجَامِعَةُ خُبَرَاءَ جُدُدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "جَذَبَ: فِي مَعْنَى ضَمِّ الْأَشْخَاصِ إِلَى مَكَانٍ أَوْ عَمَلٍ.",
+        "اسْتَمَالَ: فِي طَلَبِ التَّأْيِيدِ."
+      ],
+      "antonyms": [
+        "نَفَّرَ: فِي سِيَاقِ جَذْبِ النَّاسِ أَوْ إِبْعَادِهِمْ."
+      ],
+      "usage_note_ar": "«بَعْضُ» فَاعِلُ «تَعْمَلُ»، وَ«الدُّوَلِ» بَعْدَ «اسْتِقْطَابِ» مُضَافٌ إِلَيْهِ، وَاللَّامُ فِي «لِلْوُصُولِ» لِلتَّعْلِيلِ. وَفِي الثَّانِي «بَعْضَ» مَفْعُولٌ بِهِ، وَ«يُصَوِّتُوا» مَنْصُوبٌ بِحَذْفِ النُّونِ بَعْدَ لَامِ التَّعْلِيلِ. وَفِي الثَّالِثِ «الْجَامِعَةُ» فَاعِلٌ، وَ«خُبَرَاءَ» مَفْعُولٌ بِهِ، وَ«جُدُدًا» نَعْتٌ. وَاسْتِقْطَابُ الْخُبَرَاءِ يَرْتَبِطُ بِجَذْبِهِمْ إِلَى الْعَمَلِ؛ وَاسْتِقْطَابُ الْمُؤَيِّدِينَ يَرْتَبِطُ بِاسْتِمَالَتِهِمْ.",
+      "additional_meanings_ar": [
+        "اسْتَمَالَ شَخْصًا أَوْ جَمَاعَةً إِلَى جَانِبِهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2568,7 +2612,43 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://arabacademy-sy.org/uploads/academy_publication/books/decisions-2.pdf#page=13"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتَقْطَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continuation": {
+          "printed_page": 47,
+          "pdf_page": 51,
+          "column": "left"
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "continuation": {
+          "printed_page": 47,
+          "pdf_page": 51,
+          "column": "left"
+        }
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u06_029",

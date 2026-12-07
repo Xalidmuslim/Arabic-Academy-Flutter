@@ -45,3 +45,12 @@ class Print47(unittest.TestCase):
             e = next(x for x in self.rows(fn) if x["id"] == key)
             self.assertEqual(e["source_provenance"]["printed_page"], 47)
             self.assertEqual(e["example_evidence"].count("printed_source_example"), n)
+
+    def test_right_tail_examples_continue_at_top_left(self):
+        rows = self.rows("entries_level3_05_06.json")
+        noun, verb = (next(e for e in rows if e["id"] == k) for k in ("l3u06_016", "l3u06_028"))
+        self.assertEqual(noun["source_provenance"]["cross_reference"], "اسْتَقْطَبَ")
+        self.assertEqual(noun["example_evidence"].count("printed_source_example"), 0)
+        self.assertEqual(verb["source_provenance"]["continuation"], {"printed_page": 47, "pdf_page": 51, "column": "left"})
+        self.assertEqual(verb["example_evidence"].count("printed_source_example"), 2)
+        self.assertTrue(verb["examples_ar"][0].startswith("تَعْمَلُ بَعْضُ الدُّوَلِ"))
