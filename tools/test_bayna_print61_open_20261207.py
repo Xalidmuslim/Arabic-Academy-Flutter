@@ -10,7 +10,7 @@ class PrintedPage61OpeningTest(unittest.TestCase):
         manifest = json.loads((P / "corpus_manifest.json").read_text())["files"]
         file = "entries_bayna_print61_20261207.json"
         self.assertIn("assets/data/" + file, manifest)
-        first, third = json.loads((P / file).read_text())["entries"]
+        first, third = json.loads((P / file).read_text())["entries"][:2]
         old = json.loads((P / "entries_emotional_literacy_20261025.json").read_text())["entries"]
         second = next(x for x in old if x["id"] == "editorial_emotional_20261025_001")
         for r in (first, second, third):

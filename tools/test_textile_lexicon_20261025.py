@@ -28,7 +28,11 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
             for key in ("synonyms", "antonyms", "additional_meanings_ar"):
                 self.assertIsInstance(e[key], list, e["arabic"])
             self.assertEqual(e["book_references"], [])
-            self.assertEqual(e["sources"], [])
+            if e["id"] == "editorial_textiles_20261025_076":
+                self.assertEqual(e["source_provenance"]["printed_page"], 61)
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/فكك", e["sources"])
+            else:
+                self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)
             text_fields = [e["arabic"], e["meaning_ar"], e["usage_note_ar"]]
             for key in ("grammar", "collocations", "examples_ar", "additional_meanings_ar"):
