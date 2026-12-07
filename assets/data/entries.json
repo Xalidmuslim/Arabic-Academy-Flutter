@@ -24289,21 +24289,41 @@
     {
       "id": "l2u01_040",
       "arabic": "اِهْتَمَّ",
-      "meaning_ar": "أَعْطَى شَيْئًا عِنَايَتَهُ وَحَاوَلَ حِفْظَهُ وَتَحْسِينَهُ.",
+      "meaning_ar": "عُنِيَ بِالشَّيْءِ وَأَوْلَاهُ عِنَايَةً.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَهْتَمُّ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ه م م»، عَلَى بَابِ «اِفْتَعَلَ». الْمَاضِي «اِهْتَمَّ»، وَالْمُضَارِعُ «يَهْتَمُّ»، وَالْمَصْدَرُ «اهْتِمَامٌ»، وَالْأَمْرُ «اِهْتَمِمْ»، وَاسْمُ الْفَاعِلِ «مُهْتَمٌّ».",
+        "فِعْلٌ مُضَعَّفٌ. تُذْكَرُ الْعِنَايَةُ مَعَ الْبَاءِ، وَتَدْخُلُ اللَّامُ عَلَى سَبَبِ الْحُزْنِ."
       ],
       "collocations": [
-        "اِهْتَمَّ بِالصِّحَّةِ"
+        "اِهْتَمَّ بِدُرُوسِهِ",
+        "اِهْتَمَّ لِمَرَضِ أُمِّهِ"
       ],
       "examples_ar": [
-        "يَهْتَمُّ الطَّبِيبُ بِصِحَّةِ الْمَرِيضِ."
+        "اِهْتَمَّ أَخِي بِدُرُوسِهِ بَعْدَ أَنْ أَهْمَلَهَا كَثِيرًا.",
+        "يَنْبَغِي أَنْ تَهْتَمَّ بِطَعَامِكَ وَشَرَابِكَ وَنَوْمِكَ وَقَبْلَ ذَلِكَ بِصَلَاتِكَ.",
+        "صَدِيقِي لَدَيْهِ اهْتِمَامٌ كَبِيرٌ بِالْحَاسُوبِ وَالرِّيَاضِيَّاتِ.",
+        "اِهْتَمَّ الصَّبِيُّ لِمَرَضِ أُمِّهِ.",
+        "يَهْتَمُّ الطَّبِيبُ بِصِحَّةِ الْمَرِيضِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "عُنِيَ بِـ: فِي الْعِنَايَةِ.",
+        "اِغْتَمَّ لِـ: فِي الْحُزْنِ."
+      ],
+      "antonyms": [
+        "أَهْمَلَ: ضِدُّ الْعِنَايَةِ، وَهُوَ مُتَعَدٍّ.",
+        "فَرِحَ بِـ: مُقَابَلَةٌ لِلْحُزْنِ، لَا لِلْعِنَايَةِ."
+      ],
+      "additional_meanings_ar": [
+        "حَزِنَ أَوِ اغْتَمَّ لِمَا حَدَثَ."
+      ],
+      "usage_note_ar": "«أَخِي» فَاعِلٌ، وَ«أَنْ أَهْمَلَهَا» فِي تَأْوِيلِ مَصْدَرٍ مُضَافٍ إِلَيْهِ بَعْدَ «بَعْدَ». «تَهْتَمَّ» مَنْصُوبٌ بِـ«أَنْ»، وَ«شَرَابِكَ» وَ«نَوْمِكَ» مَعْطُوفَانِ عَلَى «طَعَامِكَ». «صَدِيقِي» مُبْتَدَأٌ، وَ«لَدَيْهِ اهْتِمَامٌ كَبِيرٌ» جُمْلَةٌ اسْمِيَّةٌ خَبَرُهُ. «الصَّبِيُّ» وَ«الطَّبِيبُ» فَاعِلَانِ لِفِعْلَيْنِ، وَ«لِمَرَضِ» لِبَيَانِ سَبَبِ الْحُزْنِ، وَ«بِصِحَّةِ» لِبَيَانِ مَوْضُوعِ الْعِنَايَةِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عني",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غمم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -24326,6 +24346,32 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 66,
+        "printed_page": 62,
+        "printed_headword": "اهْتَمَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 66,
+        "printed_page": 62,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
