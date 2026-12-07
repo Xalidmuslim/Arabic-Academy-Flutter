@@ -1173,21 +1173,50 @@
       "id": "editorial_daily_food_20261025_052",
       "arabic": "حُمُوضَةٌ",
       "meaning_ar": "صِفَةُ طَعْمٍ حَامِضٍ يُشْبِهُ طَعْمَ اللَّيْمُونِ وَبَعْضِ الْفَوَاكِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "خَاصِّيَّةٌ تُبَيِّنُ دَرَجَةَ كَوْنِ مَحْلُولٍ مَا حَامِضِيًّا، وَيَدُلُّ عَلَيْهَا فِي هَذَا السِّيَاقِ الْأُسُّ الْهِيدْرُوجِينِيُّ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ",
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ»، مِنْ «حَمُضَ يَحْمُضُ» وَجَذْرُهُ «ح م ض». وَالْوَصْفُ «حَامِضٌ» وَ«حَامِضَةٌ». تَرِدُ مُضَافَةً: «حُمُوضَةُ الْمَحْلُولِ»."
       ],
       "collocations": [
-        "حُمُوضَةُ اللَّيْمُونِ"
+        "حُمُوضَةُ اللَّيْمُونِ",
+        "دَرَجَةُ الْحُمُوضَةِ"
       ],
       "examples_ar": [
-        "ظَهَرَتْ حُمُوضَةٌ وَاضِحَةٌ فِي الْعَصِيرِ."
+        "ظَهَرَتْ حُمُوضَةٌ وَاضِحَةٌ فِي الْعَصِيرِ.",
+        "قَاسَ الْبَاحِثُ دَرَجَةَ الْحُمُوضَةِ فِي عَيِّنَتَيْنِ مِنَ الْمَاءِ."
       ],
-      "usage_note_ar": "تَرِدُ أَيْضًا فِي الْكِيمِيَاءِ لِصِفَةِ الْمَوَادِّ الْحَامِضِيَّةِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "تَرِدُ أَيْضًا فِي الْكِيمِيَاءِ لِصِفَةِ الْمَوَادِّ الْحَامِضِيَّةِ. فِي الدَّرْسِ «دَرَجَةُ الْحُمُوضَةِ» خَاصِّيَّةٌ تُقَاسُ؛ لَا يُرَادُ بِهَا مَا يَشْعُرُ بِهِ الْمَرْءُ عِنْدَ تَذَوُّقِ شَرَابٍ.",
+      "synonyms": [
+        "حَامِضِيَّةٌ: فِي وَصْفِ الْمَحَالِيلِ، لَا فِي وَصْفِ الطَّعْمِ بِالضَّرُورَةِ."
+      ],
+      "antonyms": [
+        "قَاعِدِيَّةٌ: فِي الْمُقَابَلَةِ الْكِيمِيَائِيَّةِ، لَا فِي وَصْفِ الطَّعْمِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 14,
+          "index": 99,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 313,
+          "pdf_lesson_page": 129,
+          "attribution_note": "Printed headword and contextual sense collated; newly added examples independently authored."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=129",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمض",
+        "https://www.stats.gov.sa/ar/w/methodology-and-quality-report-of-environment-statistics"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
       "editorial_level_hint": 2
     },

@@ -100,6 +100,9 @@ void main() {
         61: 'bayna_textbook_v3u14_061',
         69: 'editorial_daily_food_20261025_005',
         71: 'bayna_textbook_v3u14_071',
+        13: 'bayna_print62_20261207_005',
+        34: 'editorial_daily_food_20261025_052',
+        76: 'l2u09_022',
         75: 'ind_noun_health_20261025_139',
       };
       for (final pair in firstBatch.entries) {
@@ -165,6 +168,19 @@ void main() {
       expect(vein.arabic, 'عِرْقٌ');
       expect(vein.isInChapter(3, 9), isTrue);
       expect(verified[53], isNot(vein.id));
+      for (final (id, sense) in const [
+        ('bayna_print62_20261207_005', 'ضَعْفٌ'),
+        ('editorial_daily_food_20261025_052', 'الْأُسُّ الْهِيدْرُوجِينِيُّ'),
+        ('l2u09_022', 'الْمَاءِ'),
+      ]) {
+        final entry = chapter.singleWhere((word) => word.id == id);
+        expect(entry.additionalMeanings, contains(contains(sense)));
+        expect(entry.examples.length, greaterThanOrEqualTo(2));
+      }
+      expect(
+        words.singleWhere((w) => w.id == 'l2u09_022').isInChapter(2, 9),
+        isTrue,
+      );
       final movement = chapter.singleWhere((w) => w.id == 'l2u07_024');
       expect(
         movement.additionalMeanings,

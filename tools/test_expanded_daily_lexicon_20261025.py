@@ -43,7 +43,7 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             for key in ("grammar", "examples_ar", "collocations", "additional_meanings_ar"):
                 text_fields.extend(entry[key])
             self.assertIsNone(re.search(r"[A-Za-zА-Яа-яЁё]", " ".join(text_fields)), lemma)
-            if entry["id"] in {"editorial_daily_food_20261025_005", "editorial_daily_food_20261025_006"}:
+            if entry["id"] in {"editorial_daily_food_20261025_005", "editorial_daily_food_20261025_006", "editorial_daily_food_20261025_052"}:
                 refs = entry["book_references"]
                 self.assertEqual(len(refs), 1)
                 self.assertEqual(
@@ -52,13 +52,16 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                      for r in refs],
                     [("print_textbook_index_position", 3, 2, 14,
                       {"editorial_daily_food_20261025_005": 69,
-                       "editorial_daily_food_20261025_006": 41}[entry["id"]], 385)],
+                       "editorial_daily_food_20261025_006": 41,
+                       "editorial_daily_food_20261025_052": 34}[entry["id"]], 385)],
                 )
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
                 self.assertTrue(lemma.startswith("مُ"))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون", entry["sources"])
+            elif entry["id"] == "editorial_daily_food_20261025_052":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمض", entry["sources"])
             elif entry["id"] == "editorial_daily_education_20261025_040":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملو", entry["sources"])
                 self.assertEqual(entry["source_provenance"]["cross_reference"], "أَمْلَى")
