@@ -47,10 +47,13 @@ void main() {
         11: 'bayna_print32_20261206_011',
         12: 'bayna_print33_20261206_009',
         14: 'bayna_print36_20261206_015',
+        17: 'bayna_textbook_v3u14_017',
         19: 'l4independent_20261025_b_014',
         22: 'l4independent_20261025_b_034',
         23: 'ind_noun_environment_20261026_096',
         25: 'l4u11_021',
+        28: 'bayna_textbook_v3u14_028',
+        29: 'bayna_textbook_v3u14_029',
         30: 'l2u15_022',
         31: 'editorial_verbs_nature_20261025_071',
         39: 'ind_noun_health_20261025_082',
@@ -66,6 +69,16 @@ void main() {
       };
       for (final pair in firstBatch.entries) {
         expect(verified[pair.key], pair.value, reason: 'Position ${pair.key}');
+      }
+      for (final (id, word) in const [
+        ('bayna_textbook_v3u14_017', 'بُذُورٌ'),
+        ('bayna_textbook_v3u14_028', 'ثِمَارٌ'),
+        ('bayna_textbook_v3u14_029', 'جِسْمٌ'),
+      ]) {
+        final card = chapter.singleWhere((w) => w.id == id);
+        expect(card.arabic, word);
+        expect(card.grammar, isNotEmpty);
+        expect(card.examples, hasLength(2));
       }
       final dryness = chapter.singleWhere((w) => w.id == 'l2u15_022');
       expect(
