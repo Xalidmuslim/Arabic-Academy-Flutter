@@ -83,6 +83,9 @@ void main() {
         63: 'bayna_textbook_v3u14_063',
         64: 'bayna_textbook_v3u14_064',
         65: 'bayna_textbook_v3u14_065',
+        53: 'bayna_textbook_v3u14_053',
+        62: 'bayna_textbook_v3u14_062',
+        66: 'bayna_textbook_v3u14_066',
         75: 'ind_noun_health_20261025_139',
       };
       for (final pair in firstBatch.entries) {
@@ -107,6 +110,9 @@ void main() {
         ('bayna_textbook_v3u14_063', 'مُتَدَثِّرٌ'),
         ('bayna_textbook_v3u14_064', 'مَحْمُولٌ'),
         ('bayna_textbook_v3u14_065', 'مِصْدَاقٌ'),
+        ('bayna_textbook_v3u14_053', 'عَرَقٌ'),
+        ('bayna_textbook_v3u14_062', 'كَامِنٌ'),
+        ('bayna_textbook_v3u14_066', 'مُضِرٌّ'),
         ('bayna_textbook_v3u14_017', 'بُذُورٌ'),
         ('bayna_textbook_v3u14_028', 'ثِمَارٌ'),
         ('bayna_textbook_v3u14_029', 'جِسْمٌ'),
@@ -119,6 +125,10 @@ void main() {
           hasLength(id == 'ind_noun_health_20261025_139' ? 3 : 2),
         );
       }
+      final vein = words.singleWhere((w) => w.id == 'l3u09_018');
+      expect(vein.arabic, 'عِرْقٌ');
+      expect(vein.isInChapter(3, 9), isTrue);
+      expect(verified[53], isNot(vein.id));
       final dryness = chapter.singleWhere((w) => w.id == 'l2u15_022');
       expect(
         dryness.additionalMeanings,
