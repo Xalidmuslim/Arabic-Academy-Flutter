@@ -53,3 +53,14 @@ class Print44(unittest.TestCase):
                 self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed',e['id'])
                 self.assertEqual(e['example_evidence'].count('printed_source_example'),{'استثمر':2,'استثنى':1}.get(plain,0))
         self.assertEqual(actual,expected)
+
+    def test_left_middle_arabic_and_original_examples(self):
+        p=Path('assets/data')
+        rows=json.loads((p/'entries_bayna_print44_20261207.json').read_text())['entries'][8:12]
+        self.assertEqual([e['arabic'] for e in rows],[ud.normalize('NFC',x) for x in ['اِسْتَجَابَ','اِسْتَحَدَّ','اِسْتِحْدَادٌ','اِسْتَحَلَّ']])
+        self.assertEqual(rows[0]['examples_ar'][:2],['﴿فَاسْتَجَابَ لَكُمْ أَنِّي مُمِدُّكُمْ﴾','﴿فَلْيَسْتَجِيبُوا لِي﴾'])
+        self.assertEqual(rows[2]['source_provenance']['cross_reference'],'اسْتَحَدَّ')
+        old=next(e for e in json.loads((p/'entries_level2_07_08.json').read_text())['entries'] if e['id']=='l2u08_034')
+        self.assertEqual(old['source_provenance']['printed_page'],44)
+        self.assertEqual(old['example_evidence'].count('printed_source_example'),3)
+        self.assertEqual(old['examples_ar'][-1],'اسْتَحَقَّتِ الْفَائِزَةُ التَّكْرِيمَ.')
