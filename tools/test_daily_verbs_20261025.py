@@ -128,6 +128,12 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya106.html", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 49)
                 self.assertEqual(e["example_evidence"].count("printed_source_example"), 2)
+            elif e["id"] == "editorial_verbs_nature_20261025_052":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/شدد", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 50)
+            elif e["id"] == "editorial_verbs_social_20261025_069":
+                self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya111.html", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 50)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
