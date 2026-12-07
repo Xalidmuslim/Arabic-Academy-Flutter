@@ -2498,24 +2498,55 @@
     {
       "id": "ind_noun_community_20261026_110",
       "arabic": "انْتِخَابٌ",
-      "meaning_ar": "اخْتِيَارُ أَشْخَاصٍ لِمَهَامَّ عَنْ طَرِيقِ التَّصْوِيتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اخْتِيَارُ شَيْءٍ أَوِ انْتِقَاؤُهُ.",
+      "additional_meanings_ar": [
+        "اخْتِيَارُ شَخْصٍ لِمَنْصِبٍ أَوْ مَهَمَّةٍ بِالتَّصْوِيتِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ انْتِخَابَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِنْتَخَبَ»، مِنَ الْجَذْرِ «ن خ ب»، عَلَى وَزْنِ «اِفْتِعَالٍ».",
+        "يُجْمَعُ عَلَى «انْتِخَابَاتٍ» عِنْدَ إِرَادَةِ عَمَلِيَّاتِ التَّصْوِيتِ."
       ],
       "collocations": [
-        "انْتِخَابٌ مَحَلِّيٌّ"
+        "مَوَاعِيدُ الِانْتِخَابَاتِ"
       ],
       "examples_ar": [
         "أُعْلِنَتْ مَوَاعِيدُ الِانْتِخَابَاتِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ طُرُقُهُ بِحَسَبِ النِّظَامِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى الْفِعْلِ. «أُعْلِنَتْ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَوَاعِيدُ» نَائِبُ فَاعِلٍ مُضَافٌ إِلَى «الِانْتِخَابَاتِ». وَ«التَّعْيِينُ» طَرِيقَةٌ أُخْرَى لِشَغْلِ الْمَنْصِبِ، لَا ضِدٌّ لِكُلِّ انْتِخَابٍ.",
+      "synonyms": [
+        "اِخْتِيَارٌ، اِنْتِقَاءٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "اِخْتِيَارٌ بِالتَّصْوِيتِ: فِي الْمَعْنَى الثَّانِي."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخب"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 61,
+        "printed_page": 57,
+        "printed_headword": "انْتِخَاب",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِنْتَخَبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 61,
+        "printed_page": 57,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_111",

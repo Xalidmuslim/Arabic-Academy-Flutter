@@ -81,6 +81,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     ])
                     self.assertEqual(entry["source_provenance"]["printed_page"], 55)
                     self.assertEqual(entry["source_provenance"]["cross_reference"], "الْتَهَبَ")
+                elif entry["id"] == "ind_noun_community_20261026_110":
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخب"])
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 57)
+                    self.assertEqual(entry["source_provenance"]["cross_reference"], "اِنْتَخَبَ")
                 elif entry["id"] == "ind_noun_education_20261025_059":
                     self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/محن"])
                     self.assertEqual(entry["source_provenance"]["printed_page"], 56)
