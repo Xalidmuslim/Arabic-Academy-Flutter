@@ -28,6 +28,9 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
             elif e["id"] == "editorial_astronomy_20261025_061":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 53)
+            elif e["id"] == "editorial_astronomy_20261025_063":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/كشف", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 54)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             self.assertEqual(e["editorial_level_hint"], 4)
