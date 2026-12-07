@@ -51,6 +51,7 @@ void main() {
         17: 'bayna_textbook_v3u14_017',
         18: 'bayna_textbook_v3u14_018',
         19: 'l4independent_20261025_b_014',
+        21: 'bayna_textbook_v3u14_021',
         22: 'l4independent_20261025_b_034',
         23: 'ind_noun_environment_20261026_096',
         25: 'l4u11_021',
@@ -68,11 +69,14 @@ void main() {
         52: 'bayna_textbook_v3u14_052',
         55: 'ind_noun_health_20261025_044',
         56: 'ind_noun_health_20261025_133',
+        57: 'bayna_textbook_v3u14_057',
         60: 'editorial_culinary_20261026_175',
         67: 'ind_adjective_context_20261025_149',
         70: 'l2u01_020',
+        72: 'bayna_textbook_v3u14_072',
         73: 'l4draft04_004',
         74: 'ind_noun_health_20261025_081',
+        75: 'ind_noun_health_20261025_139',
       };
       for (final pair in firstBatch.entries) {
         expect(verified[pair.key], pair.value, reason: 'Position ${pair.key}');
@@ -85,6 +89,10 @@ void main() {
         ('bayna_textbook_v3u14_016', 'بَدِيعٌ'),
         ('bayna_textbook_v3u14_027', 'ثَدْيٌ'),
         ('bayna_textbook_v3u14_045', 'سَائِغٌ'),
+        ('bayna_textbook_v3u14_021', 'تَشَنُّجَاتٌ'),
+        ('bayna_textbook_v3u14_057', 'فِيتَامِينَاتٌ'),
+        ('bayna_textbook_v3u14_072', 'نُطْفَةٌ'),
+        ('ind_noun_health_20261025_139', 'هَضْمٌ'),
         ('bayna_textbook_v3u14_017', 'بُذُورٌ'),
         ('bayna_textbook_v3u14_028', 'ثِمَارٌ'),
         ('bayna_textbook_v3u14_029', 'جِسْمٌ'),
@@ -92,7 +100,10 @@ void main() {
         final card = chapter.singleWhere((w) => w.id == id);
         expect(card.arabic, word);
         expect(card.grammar, isNotEmpty);
-        expect(card.examples, hasLength(2));
+        expect(
+          card.examples,
+          hasLength(id == 'ind_noun_health_20261025_139' ? 3 : 2),
+        );
       }
       final dryness = chapter.singleWhere((w) => w.id == 'l2u15_022');
       expect(

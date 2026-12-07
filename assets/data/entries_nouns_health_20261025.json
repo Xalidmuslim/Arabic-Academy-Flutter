@@ -3270,25 +3270,72 @@
     },
     {
       "id": "ind_noun_health_20261025_139",
-      "arabic": "هِضْمٌ",
-      "meaning_ar": "عَمَلِيَّةُ تَفْكِيكِ الطَّعَامِ وَامْتِصَاصِ مُكَوِّنَاتِهِ فِي الْجِسْمِ.",
-      "additional_meanings_ar": [],
+      "arabic": "هَضْمٌ",
+      "meaning_ar": "تَفْكِيكُ الطَّعَامِ فِي الْجِسْمِ إِلَى مُكَوِّنَاتٍ صَغِيرَةٍ يُمْكِنُ امْتِصَاصُهَا.",
+      "additional_meanings_ar": [
+        "اِسْتِيعَابُ دَرْسٍ أَوْ فِكْرَةٍ وَفَهْمُهَا فَهْمًا جَيِّدًا.",
+        "إِنْقَاصُ حَقِّ شَخْصٍ أَوْ عَدَمُ إِعْطَائِهِ مَا يَسْتَحِقُّهُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «هَضَمَ يَهْضِمُ»، وَجَذْرُهُ «ه ض م».",
+        "يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ الْفِعْلُ: «هَضْمُ الطَّعَامِ» وَ«هَضْمُ الْحَقِّ». وَالنِّسْبَةُ «هَضْمِيٌّ»."
       ],
       "collocations": [
-        "عُسْرُ الْهَضْمِ"
+        "عُسْرُ الْهَضْمِ",
+        "مَرَاحِلُ الْهَضْمِ",
+        "هَضْمُ الْحَقِّ"
       ],
       "examples_ar": [
-        "شَرَحَ الطَّبِيبُ مَرَاحِلَ الْهَضْمِ."
+        "شَرَحَ الطَّبِيبُ مَرَاحِلَ الْهَضْمِ.",
+        "أَعَادَ الطَّالِبُ قِرَاءَةَ الْفِقْرَةِ لِهَضْمِ فِكْرَتِهَا.",
+        "رَفَضَ الْقَاضِي هَضْمَ حَقِّ أَحَدِ الطَّرَفَيْنِ."
       ],
-      "usage_note_ar": "يَبْدَأُ مِنَ الْفَمِ وَيَسْتَمِرُّ فِي الْأَمْعَاءِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
-      "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "usage_note_ar": "يَبْدَأُ هَضْمُ الطَّعَامِ فِي الْفَمِ وَيَسْتَمِرُّ فِي الْجِهَازِ الْهَضْمِيِّ. وَهُوَ غَيْرُ الِامْتِصَاصِ. وَ«الْهِضْمُ» بِكَسْرِ الْهَاءِ لَفْظٌ آخَرُ، مِنْ مَعَانِيهِ الْمُنْخَفَضُ مِنَ الْأَرْضِ.",
+      "synonyms": [
+        "اِسْتِيعَابٌ: فِي مَعْنَى فَهْمِ الدَّرْسِ.",
+        "اِنْتِقَاصُ الْحَقِّ: فِي مَعْنَى إِنْقَاصِ مَا يَسْتَحِقُّهُ صَاحِبُ الْحَقِّ."
+      ],
+      "antonyms": [
+        "إِعْطَاءُ الْحَقِّ كَامِلًا: فِي مُقَابَلَةِ هَضْمِ الْحَقِّ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 14,
+          "index": 73,
+          "printed_glossary_position": 75,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 312,
+          "pdf_lesson_page": 128,
+          "attribution_note": "Printed headword and contextual sense collated. Definitions and examples below are independently authored."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=128",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هضم",
+        "https://www.islamweb.net/ar/library/content/122/8680/هضم"
+      ],
+      "source_group": "print_textbook_index_independent_article",
+      "editorial_level_hint": 2,
+      "book_reference": {
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "book": 3,
+        "part": 2,
+        "chapter": 14,
+        "index": 73,
+        "printed_glossary_position": 75,
+        "printed_glossary_page": 385,
+        "pdf_glossary_page": 201,
+        "printed_lesson_page": 312,
+        "pdf_lesson_page": 128,
+        "attribution_note": "Printed headword and contextual sense collated. Definitions and examples below are independently authored."
+      }
     },
     {
       "id": "ind_noun_health_20261025_140",
