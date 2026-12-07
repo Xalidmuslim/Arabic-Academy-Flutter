@@ -45,3 +45,14 @@ class Print46(unittest.TestCase):
         e=self.row('entries_verbs_social_20261025.json','editorial_verbs_social_20261025_064')
         self.assertEqual(e['source_provenance']['printed_page'],46)
         self.assertEqual(e['example_evidence'],['printed_source_example','editorial_example_i3rab_reviewed'])
+
+    def test_left_tail_preserves_three_existing_ids_and_excerpt_boundary(self):
+        rows=json.loads((self.p/'entries_bayna_print46_20261207.json').read_text())['entries'][13:]
+        self.assertEqual([e['arabic'] for e in rows],['اِسْتَفْتَى','اِسْتِفْهَامٌ','اِسْتَفْهَمَ','اِسْتِقَالَةٌ'])
+        self.assertEqual(rows[0]['examples_ar'][1],'﴿يَسْتَفْتُونَكَ قُلِ اللَّهُ يُفْتِيكُمْ فِي الْكَلَالَةِ﴾')
+        self.assertEqual(rows[1]['source_provenance']['cross_reference'],'اسْتَفْهَمَ')
+        self.assertEqual(rows[-1]['source_provenance']['cross_reference'],'اسْتَقَالَ')
+        for fn,key in [('entries.json','l2u05_042'),('entries.json','l2u06_039'),('entries_verbs_social_20261025.json','editorial_verbs_social_20261025_106')]:
+            e=self.row(fn,key)
+            self.assertEqual(e['source_provenance']['printed_page'],46)
+            self.assertEqual(e['example_evidence'],['printed_source_example','printed_source_example','editorial_example_i3rab_reviewed'])
