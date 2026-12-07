@@ -10,7 +10,7 @@ class Print50Right(unittest.TestCase):
         f = "assets/data/entries_bayna_print50_20261207.json"
         self.assertIn(f, json.loads((BASE / "corpus_manifest.json").read_text())["files"])
         rows = json.loads((BASE / Path(f).name).read_text())["entries"]
-        self.assertEqual(len(rows), 3)
+        self.assertEqual(len(rows), 4)
         self.assertTrue(all(x["source_provenance"]["pdf_page"] == 54 for x in rows))
         self.assertEqual(rows[0]["source_provenance"]["cross_reference"], "اشْتَغَلَ")
         self.assertEqual(sum("sura6-aya14" in s for s in rows[2]["sources"]), 2)
