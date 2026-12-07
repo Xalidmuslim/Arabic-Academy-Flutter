@@ -79,6 +79,10 @@ void main() {
         72: 'bayna_textbook_v3u14_072',
         73: 'l4draft04_004',
         74: 'ind_noun_health_20261025_081',
+        54: 'bayna_textbook_v3u14_054',
+        63: 'bayna_textbook_v3u14_063',
+        64: 'bayna_textbook_v3u14_064',
+        65: 'bayna_textbook_v3u14_065',
         75: 'ind_noun_health_20261025_139',
       };
       for (final pair in firstBatch.entries) {
@@ -99,6 +103,10 @@ void main() {
         ('bayna_textbook_v3u14_024', 'تَلَاصَقَ'),
         ('bayna_textbook_v3u14_026', 'تَيَبَّسَ'),
         ('bayna_textbook_v3u14_068', 'مَفَاصِلُ'),
+        ('bayna_textbook_v3u14_054', 'عُنْصُرٌ'),
+        ('bayna_textbook_v3u14_063', 'مُتَدَثِّرٌ'),
+        ('bayna_textbook_v3u14_064', 'مَحْمُولٌ'),
+        ('bayna_textbook_v3u14_065', 'مِصْدَاقٌ'),
         ('bayna_textbook_v3u14_017', 'بُذُورٌ'),
         ('bayna_textbook_v3u14_028', 'ثِمَارٌ'),
         ('bayna_textbook_v3u14_029', 'جِسْمٌ'),
