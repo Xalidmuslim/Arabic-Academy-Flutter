@@ -1345,24 +1345,66 @@
     {
       "id": "editorial_crafts_20261025_060",
       "arabic": "اِلْتَصَقَ",
-      "meaning_ar": "اتَّصَلَ شَيْءٌ بِسَطْحِ شَيْءٍ آخَرَ اتِّصَالًا يَصْعُبُ فَصْلُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَلِقَ شَيْءٌ بِشَيْءٍ وَلَزِقَ بِهِ بَعْدَ مُلَامَسَتِهِ.",
+      "additional_meanings_ar": [
+        "لَازَمَ شَخْصًا وَلَمْ يُفَارِقْهُ أَوْ تَشَبَّثَ بِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلْتَصِقُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ل ص ق»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ يَلْتَصِقُ، وَالْمَصْدَرُ الْتِصَاقٌ، وَالْأَمْرُ اِلْتَصِقْ؛ وَاسْمُ الْفَاعِلِ «مُلْتَصِقٌ».",
+        "لَازِمٌ؛ يَتَعَلَّقُ بِمَا يَلْزَقُ بِهِ بِحَرْفِ الْبَاءِ."
       ],
       "collocations": [
-        "اِلْتَصَقَ بِالْجِدَارِ"
+        "اِلْتَصَقَ بِالْجِدَارِ",
+        "الْتَصَقَ الطَّابِعُ بِالظَّرْفِ"
       ],
       "examples_ar": [
+        "اِلْتَصَقَ اللَّحْمُ بِالْعَظْمِ.",
+        "اِلْتَصَقَ الطِّفْلُ بِأَبِيهِ وَأَبَى أَنْ يُفَارِقَهُ.",
+        "اِلْتَصَقَ طَابِعُ الْبَرِيدِ بِالظَّرْفِ.",
         "اِلْتَصَقَتِ الْوَرَقَةُ بِالْجِدَارِ."
       ],
-      "usage_note_ar": "يَرِدُ كَثِيرًا مَعَ حَرْفِ الْجَرِّ الْبَاءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اللَّحْمُ» فَاعِلٌ، وَ«الْعَظْمِ» مَجْرُورٌ بِالْبَاءِ؛ وَتَتِمَّةُ هَذَا الْمِثَالِ فِي أَعْلَى الْعَمُودِ الْأَيْسَرِ. وَ«الطِّفْلُ» فَاعِلٌ، وَ«أَبِيهِ» مَجْرُورٌ بِالْيَاءِ فِي الْأَسْمَاءِ الْخَمْسَةِ، وَ«يُفَارِقَهُ» مَنْصُوبٌ بِـ«أَنْ». وَ«طَابِعُ» فَاعِلٌ مُضَافٌ إِلَى «الْبَرِيدِ»، وَ«الظَّرْفِ» مَجْرُورٌ بِالْبَاءِ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «الْوَرَقَةُ» فَاعِلٌ، وَ«الْجِدَارِ» مَجْرُورٌ بِالْبَاءِ، وَكُسِرَتْ تَاءُ التَّأْنِيثِ السَّاكِنَةُ فِي الْوَصْلِ. يَخْتَلِفُ «أَلْصَقَ» الْمُتَعَدِّي عَنْ «الْتَصَقَ» اللَّازِمِ.",
+      "synonyms": [
+        "لَزِقَ بِهِ: فِي الِاتِّصَالِ الْحِسِّيِّ.",
+        "تَشَبَّثَ بِهِ: إِذَا كَانَ الِالْتِصَاقُ بِشَخْصٍ مَعَ تَمَسُّكٍ."
+      ],
+      "antonyms": [
+        "انْفَصَلَ عَنْهُ: لِلْمَعْنَى الْأَوَّلِ.",
+        "فَارَقَهُ: فِي لُزُومِ شَخْصٍ وَعَدَمِ مُفَارَقَتِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لصق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "printed_headword": "الْتَصَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_crafts_20261025_061",

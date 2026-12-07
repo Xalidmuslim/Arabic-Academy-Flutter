@@ -26,7 +26,14 @@ class AdvancedEditorialBatchTests(unittest.TestCase):
                     self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني"])
                     self.assertEqual(e["source_provenance"]["printed_page"], 44)
                 else:
-                    self.assertFalse(e["sources"], e["arabic"])
+                    if e["id"] == "editorial_communication_20261025_025":
+                        self.assertEqual(e["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل",
+                        ])
+                        self.assertEqual(e["source_provenance"]["printed_page"], 55)
+                    else:
+                        self.assertFalse(e["sources"], e["arabic"])
                 self.assertGreater(len(e["meaning_ar"]), 30)
                 self.assertTrue(e["grammar"], e["arabic"])
                 self.assertTrue(e["collocations"], e["arabic"])

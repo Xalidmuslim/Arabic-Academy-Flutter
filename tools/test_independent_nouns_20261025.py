@@ -66,7 +66,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبس"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 53)
             else:
-                self.assertEqual(entry["sources"],[],lemma)
+                if entry["id"] == "ind_noun_commerce_20261026_076":
+                    self.assertEqual(entry["sources"], [
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل",
+                    ])
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 55)
+                else:
+                    self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
                 self.assertIsInstance(entry[field],list,lemma)
             arabic=[lemma,entry["meaning_ar"],entry["usage_note_ar"]]

@@ -1654,20 +1654,30 @@
     {
       "id": "l4draft06_006",
       "arabic": "اِلْتِزَامٌ",
-      "meaning_ar": "وَاجِبٌ يَتَعَهَّدُ شَخْصٌ بِأَدَائِهِ.",
+      "meaning_ar": "مَصْدَرُ «الْتَزَمَ»؛ أَيْ تَعَهُّدُ الْمَرْءِ بِأَمْرٍ أَوْ مُوَاظَبَتُهُ عَلَى مَا أَوْجَبَهُ عَلَى نَفْسِهِ أَوْ وَجَبَ عَلَيْهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ الْتِزَامَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «افْتِعَالٍ» مِنْ «ل ز م». وَجَمْعُ الْوَاجِبِ الْمُعَيَّنِ «الْتِزَامَاتٌ»، أَمَّا الْمَصْدَرُ فَيَرِدُ مُفْرَدًا فِي وَصْفِ السُّلُوكِ."
       ],
       "collocations": [
-        "الِالْتِزَامُ بِالْعَقْدِ"
+        "الِالْتِزَامُ بِالْعَقْدِ",
+        "الْتِزَامٌ تَعَاقُدِيٌّ"
       ],
       "examples_ar": [
-        "نَفَّذَتِ الشَّرِكَةُ الْتِزَامَاتِهَا."
+        "نَفَّذَتِ الشَّرِكَةُ الْتِزَامَاتِهَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَعَهُّدٌ: عِنْدَ أَخْذِ الْعَهْدِ عَلَى النَّفْسِ.",
+        "مُوَاظَبَةٌ: عِنْدَ الدَّوَامِ عَلَى الْعَمَلِ.",
+        "وَاجِبٌ: لِلْمَعْنَى الثَّانِي."
+      ],
+      "antonyms": [
+        "إِخْلَالٌ بِالْعَهْدِ: مُقَابِلٌ سِيَاقِيٌّ لِلْمَعْنَى الْأَوَّلِ.",
+        "تَحَلُّلٌ مِنَ الْوَاجِبِ: مُقَابِلٌ لِبَقَائِهِ، لَا ضِدٌّ مُطْلَقٌ لِلْوَاجِبِ."
+      ],
+      "additional_meanings_ar": [
+        "وَاجِبٌ يَقْبَلُ شَخْصٌ أَوْ جِهَةٌ أَدَاءَهُ، كَوَاجِبٍ نَاشِئٍ عَنْ عَقْدٍ."
+      ],
+      "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى الْفِعْلِ فَقَطْ. وَ«وَاجِبٌ مُعَيَّنٌ» اسْتِعْمَالٌ اسْمِيٌّ مُوَضَّحٌ تَحْرِيرِيًّا، فَلَا يُخْلَطُ بَيْنَهُ وَبَيْنَ وَصْفِ الِاسْتِمْرَارِ عَلَى الْعَمَلِ. «الشَّرِكَةُ» فَاعِلٌ، وَ«الْتِزَامَاتِهَا» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَهَاءُ الضَّمِيرِ مُضَافٌ إِلَيْهِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1691,7 +1701,33 @@
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "printed_headword": "الْتِزَام",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "الْتَزَمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft06_007",

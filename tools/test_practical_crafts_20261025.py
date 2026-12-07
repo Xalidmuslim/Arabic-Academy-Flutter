@@ -28,7 +28,15 @@ class PracticalCraftCorpusTests(unittest.TestCase):
             self.assertTrue(item["collocations"], item["arabic"])
             self.assertTrue(item["examples_ar"], item["arabic"])
             self.assertEqual(item["book_references"], [], item["arabic"])
-            self.assertEqual(item["sources"], [], item["arabic"])
+            if item["id"] == "editorial_crafts_20261025_060":
+                self.assertEqual(item["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لصق",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
+                ])
+                self.assertEqual(item["source_provenance"]["printed_page"], 55)
+            else:
+                self.assertEqual(item["sources"], [], item["arabic"])
             self.assertEqual(item["editorial_level_hint"], 4)
             for key in ("synonyms", "antonyms", "additional_meanings_ar"):
                 self.assertIsInstance(item[key], list)
