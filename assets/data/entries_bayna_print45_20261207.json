@@ -166,6 +166,120 @@
       "example_evidence": [
         "printed_source_example"
       ]
+    },
+    {
+      "id": "bayna_print45_20261207_004",
+      "arabic": "اِسْتَدْبَرَ",
+      "meaning_ar": "أَتَى الشَّخْصَ أَوِ الشَّيْءَ مِنْ خَلْفِهِ.",
+      "additional_meanings_ar": [
+        "وَلَّى الشَّيْءَ ظَهْرَهُ وَجَعَلَهُ وَرَاءَهُ."
+      ],
+      "grammar": [
+        "فِعْلٌ مِنْ «د ب ر» عَلَى «اسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَدْبِرُ»، وَالْمَصْدَرُ «اسْتِدْبَارٌ»، وَالْأَمْرُ «اِسْتَدْبِرْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُسْتَدْبِرٌ» وَ«مُسْتَدْبَرٌ». وَهُوَ فِعْلٌ مُتَعَدٍّ بِنَفْسِهِ."
+      ],
+      "synonyms": [
+        "أَتَاهُ مِنْ وَرَائِهِ: فِي الْمَجِيءِ.",
+        "وَلَّاهُ ظَهْرَهُ: فِي تَغْيِيرِ الِاتِّجَاهِ."
+      ],
+      "antonyms": [
+        "أَتَاهُ مِنْ أَمَامِهِ: مُقَابِلٌ وَصْفِيٌّ لِلْمَعْنَى الْأَوَّلِ.",
+        "اسْتَقْبَلَهُ: فِي تَوْجِيهِ الْوَجْهِ إِلَيْهِ."
+      ],
+      "collocations": [
+        "اسْتَدْبَرَ الْقِبْلَةَ",
+        "اسْتَدْبَرَ الْبَابَ"
+      ],
+      "examples_ar": [
+        "لَا تَسْتَقْبِلُوا الْقِبْلَةَ وَلَا تَسْتَدْبِرُوهَا.",
+        "اسْتَدْبَرَ الرَّجُلُ صَدِيقَهُ؛ أَتَاهُ مِنْ خَلْفِهِ.",
+        "اسْتَدْبَرَ الطِّفْلُ الْبَابَ وَوَاجَهَ النَّافِذَةَ."
+      ],
+      "usage_note_ar": "فِي الْمُقْتَطَفِ الْأَوَّلِ «لَا» نَاهِيَةٌ وَالْفِعْلَانِ مَجْزُومَانِ بِحَذْفِ النُّونِ. وَ«الْقِبْلَةَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَهَاءُ «تَسْتَدْبِرُوهَا» مَفْعُولٌ بِهِ فِي الثَّانِي. وَفِي الْمِثَالِ الثَّانِي «صَدِيقَهُ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «أَتَاهُ مِنْ خَلْفِهِ» تُفَسِّرُ الِاتِّجَاهَ. وَفِي الثَّالِثِ «الْبَابَ» وَ«النَّافِذَةَ» مَفْعُولَانِ لِفِعْلَيْنِ مُخْتَلِفَيْنِ. وَقَدْ تَجْعَلُ شَيْئًا وَرَاءَكَ مِنْ غَيْرِ أَنْ تَأْتِيَهُ مِنْ خَلْفِهِ؛ فَالْمَعْنَيَانِ مُتَمَايِزَانِ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دبر",
+        "https://sunnah.com/bukhari:394",
+        "https://dorar.net/h/Frut23eI?osoul=1"
+      ],
+      "source_group": "original_printed_bayna_page45_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "printed_headword": "اسْتَدْبَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_excerpt_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_excerpt_visually_checked",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
+    },
+    {
+      "id": "bayna_print45_20261207_005",
+      "arabic": "اِسْتَدْعَى",
+      "meaning_ar": "طَلَبَ حُضُورَ شَخْصٍ.",
+      "additional_meanings_ar": [
+        "اقْتَضَى أَمْرًا أَوِ احْتَاجَ إِلَيْهِ."
+      ],
+      "grammar": [
+        "فِعْلٌ نَاقِصٌ وَاوِيٌّ مِنْ «د ع و» عَلَى «اسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَدْعِي»، وَالْمَصْدَرُ «اسْتِدْعَاءٌ»، وَالْأَمْرُ «اِسْتَدْعِ»، وَاسْمُ الْفَاعِلِ «مُسْتَدْعٍ» وَاسْمُ الْمَفْعُولِ «مُسْتَدْعًى».",
+        "يَنْصِبُ مَفْعُولًا بِهِ؛ فَالشَّخْصُ مَطْلُوبُ الْحُضُورِ، وَالشَّيْءُ يَكُونُ مِمَّا يَقْتَضِيهِ الْأَمْرُ."
+      ],
+      "synonyms": [
+        "طَلَبَ حُضُورَهُ وَدَعَاهُ إِلَى الْحُضُورِ: فِي الْأَوَّلِ.",
+        "اقْتَضَى وَتَطَلَّبَ: فِي الثَّانِي."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "اسْتَدْعَى السَّفِيرَ",
+        "اسْتَدْعَى الْأَمْرُ سَفَرًا"
+      ],
+      "examples_ar": [
+        "اسْتَدْعَى الرَّئِيسُ سَفِيرَ بِلَادِهِ لِلْمُفَاهَمَةِ.",
+        "هَلْ يَسْتَدْعِي الْأَمْرُ سَفَرِي الْيَوْمَ؟"
+      ],
+      "usage_note_ar": "«الرَّئِيسُ» فَاعِلٌ، وَ«سَفِيرَ» مَفْعُولٌ بِهِ، وَ«بِلَادِهِ» مُضَافٌ إِلَيْهِ، وَاللَّامُ فِي «لِلْمُفَاهَمَةِ» لِلتَّعْلِيلِ. وَفِي الثَّانِي «الْأَمْرُ» فَاعِلٌ، وَ«سَفَرِي» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ الْمُقَدَّرَةِ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«الْيَوْمَ» ظَرْفُ زَمَانٍ. وَفِي مَعْنَى الِاقْتِضَاءِ لَا طَلَبَ لِحُضُورِ شَخْصٍ بِالضَّرُورَةِ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو"
+      ],
+      "source_group": "original_printed_bayna_page45_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "printed_headword": "اسْتَدْعَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ]
     }
   ]
 }

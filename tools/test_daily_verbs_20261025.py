@@ -93,6 +93,9 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_nature_20261025_088":
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرج"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 45)
+            elif e["id"] == "editorial_verbs_home_20261025_013":
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 45)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

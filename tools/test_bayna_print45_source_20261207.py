@@ -21,3 +21,21 @@ class Print45(unittest.TestCase):
             self.assertEqual((e['source_provenance']['printed_page'],e['source_provenance']['pdf_page']),(45,49))
             self.assertEqual(e['example_evidence'].count('printed_source_example'),n)
             self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed')
+
+    def test_right_tail_and_textbook_ids(self):
+        rows=self.rows('entries_bayna_print45_20261207.json')[3:5]
+        self.assertEqual([e['arabic'] for e in rows],['اِسْتَدْبَرَ','اِسْتَدْعَى'])
+        self.assertEqual(rows[0]['example_evidence'][0],'printed_excerpt_visually_checked')
+        self.assertEqual(rows[0]['examples_ar'][0],'لَا تَسْتَقْبِلُوا الْقِبْلَةَ وَلَا تَسْتَدْبِرُوهَا.')
+        for filename,k,is_verb in [
+            ('entries.json','l1u7_021',False),('entries.json','l1u7_027',True),
+            ('entries_level3_01_02.json','l3u02_018',False),
+            ('entries_verbs_home_20261025.json','editorial_verbs_home_20261025_013',True),
+            ('entries_nouns_time_planning_20261026.json','editorial_time_20261026_065',False),
+        ]:
+            e=self.row(filename,k)
+            self.assertEqual(e['source_provenance']['printed_page'],45)
+            self.assertEqual(e['example_evidence'].count('printed_source_example'),int(is_verb))
+            self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed')
+            if not is_verb:
+                self.assertEqual(e['source_provenance']['cross_reference'],'اسْتَرَاحَ')

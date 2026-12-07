@@ -10671,20 +10671,29 @@
     {
       "id": "l1u7_021",
       "arabic": "اِسْتِرَاحَةٌ",
-      "meaning_ar": "وَقْتٌ يَتَوَقَّفُ فِيهِ الْإِنْسَانُ عَنِ الْعَمَلِ لِيَرْتَاحَ.",
+      "meaning_ar": "تَوَقُّفٌ مُؤَقَّتٌ عَنِ الْجُهْدِ لِنَيْلِ الرَّاحَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اِسْتِرَاحَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«اسْتَرَاحَ يَسْتَرِيحُ»، مِنَ الْجِذْرِ «ر و ح»، وَجَمْعُهُ «اسْتِرَاحَاتٌ» عِنْدَ تَعَدُّدِ فَتَرَاتِ الرَّاحَةِ."
       ],
       "collocations": [
+        "اسْتِرَاحَةٌ قَصِيرَةٌ",
         "وَقْتُ الِاسْتِرَاحَةِ"
       ],
       "examples_ar": [
+        "تَحْتَاجُ بَعْضُ الْأَعْمَالِ إِلَى اسْتِرَاحَاتٍ مُنْتَظِمَةٍ.",
         "أَذْهَبُ إِلَى الْمَكْتَبَةِ فِي الِاسْتِرَاحَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَوَقُّفٌ لِلرَّاحَةِ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "فَتْرَةُ رَاحَةٍ: فِي الدَّلَالَةِ عَلَى الْوَقْتِ."
+      ],
+      "antonyms": [
+        "مُوَاصَلَةُ الْعَمَلِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّوَقُّفِ، وَلَا يُطْلَقُ عَلَى الْمُدَّةِ نَفْسِهَا."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «بَعْضُ» فَاعِلٌ وَ«الْأَعْمَالِ» مُضَافٌ إِلَيْهِ، وَ«اسْتِرَاحَاتٍ» مَجْرُورٌ بِـ«إِلَى»، وَ«مُنْتَظِمَةٍ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي الثَّانِي «الِاسْتِرَاحَةِ» مَجْرُورَةٌ بِـ«فِي» وَالْمُرَادُ وَقْتُ الرَّاحَةِ. وَفِي «أَخَذَ اسْتِرَاحَةً» نَنْظُرُ إِلَى الْفِعْلِ، وَفِي «وَقْتُ الِاسْتِرَاحَةِ» نَنْظُرُ إِلَى مُدَّتِهِ.",
+      "additional_meanings_ar": [
+        "مُدَّةٌ مُخَصَّصَةٌ لِهَذَا التَّوَقُّفِ، كَالْفَتْرَةِ بَيْنَ الدُّرُوسِ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10706,7 +10715,33 @@
           "order_note": "curated independent glossary vocabulary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "printed_headword": "اسْتِرَاحَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَرَاحَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u7_023",
@@ -10871,20 +10906,30 @@
     {
       "id": "l1u7_027",
       "arabic": "اِسْتَرَاحَ",
-      "meaning_ar": "تَوَقَّفَ عَنِ الْجُهْدِ فَتْرَةً لِيَسْتَعِيدَ نَشَاطَهُ.",
+      "meaning_ar": "تَوَقَّفَ عَنِ الْعَمَلِ مُدَّةً لِيَخِفَّ تَعَبُهُ أَوْ لِيَسْتَعِيدَ نَشَاطَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَسْتَرِيحُ"
+        "فِعْلٌ أَجْوَفُ وَاوِيٌّ مِنْ «ر و ح»، عَلَى بَابِ «اسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَرِيحُ»، وَالْمَصْدَرُ «اسْتِرَاحَةٌ»، وَالْأَمْرُ «اِسْتَرِحْ»، وَاسْمُ الْفَاعِلِ «مُسْتَرِيحٌ». وَهُوَ لَازِمٌ؛ يُقَالُ «اسْتَرَاحَ مِنْ عَمَلِهِ»."
       ],
       "collocations": [
-        "اِسْتَرَاحَ بَعْدَ الدَّرْسِ"
+        "اسْتَرَاحَ بَعْدَ الْعَمَلِ",
+        "اسْتَرَاحَ اسْتِرَاحَةً قَصِيرَةً"
       ],
       "examples_ar": [
-        "أَسْتَرِيحُ بَعْدَ الدِّرَاسَةِ."
+        "اسْتَرَاحَ اسْتِرَاحَةً قَصِيرَةً بَيْنَ الدُّرُوسِ.",
+        "أَسْتَرِيحُ بَعْدَ الدِّرَاسَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَخَذَ قِسْطًا مِنَ الرَّاحَةِ: فِي التَّوَقُّفِ الْمُؤَقَّتِ.",
+        "ارْتَاحَ: فِي وُجُودِ الرَّاحَةِ."
+      ],
+      "antonyms": [
+        "وَاصَلَ الْعَمَلَ: فِي مُقَابِلِ التَّوَقُّفِ.",
+        "تَعِبَ أَوْ تَضَايَقَ: فِي مُقَابِلِ الشُّعُورِ بِالرَّاحَةِ حَسَبَ السِّيَاقِ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «اسْتِرَاحَةً» مَفْعُولٌ مُطْلَقٌ، وَ«قَصِيرَةً» نَعْتٌ يُبَيِّنُ النَّوْعَ، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ إِلَى «الدُّرُوسِ». وَفِي الثَّانِي فَاعِلُ «أَسْتَرِيحُ» ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنَا»، وَ«الدِّرَاسَةِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ». وَالرَّاحَةُ لَا تَسْتَلْزِمُ النَّوْمَ.",
+      "additional_meanings_ar": [
+        "وَجَدَ رَاحَةً بَعْدَ شُعُورٍ بِالتَّعَبِ أَوِ الضِّيقِ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10906,7 +10951,32 @@
           "order_note": "curated independent glossary vocabulary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "printed_headword": "اسْتَرَاحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u7_028",

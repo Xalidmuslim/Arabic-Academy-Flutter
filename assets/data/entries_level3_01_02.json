@@ -2147,20 +2147,29 @@
     {
       "id": "l3u02_018",
       "arabic": "اِسْتِرَاحَةٌ",
-      "meaning_ar": "وَقْتٌ يَتَوَقَّفُ فِيهِ الْإِنْسَانُ عَنِ الْعَمَلِ لِيَسْتَرِيحَ.",
+      "meaning_ar": "تَوَقُّفٌ مُؤَقَّتٌ عَنِ الْجُهْدِ لِنَيْلِ الرَّاحَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«اسْتَرَاحَ يَسْتَرِيحُ»، مِنَ الْجِذْرِ «ر و ح»، وَجَمْعُهُ «اسْتِرَاحَاتٌ» عِنْدَ تَعَدُّدِ فَتَرَاتِ الرَّاحَةِ."
       ],
       "collocations": [
-        "فَتْرَةُ الِاسْتِرَاحَةِ"
+        "اسْتِرَاحَةٌ قَصِيرَةٌ",
+        "وَقْتُ الِاسْتِرَاحَةِ"
       ],
       "examples_ar": [
-        "نَخْرُجُ إِلَى السَّاحَةِ وَقْتَ الِاسْتِرَاحَةِ."
+        "تَحْتَاجُ بَعْضُ الْأَعْمَالِ إِلَى اسْتِرَاحَاتٍ مُنْتَظِمَةٍ.",
+        "نَخْرُجُ إِلَى السَّاحَةِ وَقْتَ الِاسْتِرَاحَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَوَقُّفٌ لِلرَّاحَةِ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "فَتْرَةُ رَاحَةٍ: فِي الدَّلَالَةِ عَلَى الْوَقْتِ."
+      ],
+      "antonyms": [
+        "مُوَاصَلَةُ الْعَمَلِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّوَقُّفِ، وَلَا يُطْلَقُ عَلَى الْمُدَّةِ نَفْسِهَا."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «بَعْضُ» فَاعِلٌ وَ«الْأَعْمَالِ» مُضَافٌ إِلَيْهِ، وَ«اسْتِرَاحَاتٍ» مَجْرُورٌ بِـ«إِلَى»، وَ«مُنْتَظِمَةٍ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي الثَّانِي «وَقْتَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَ«الِاسْتِرَاحَةِ» مُضَافٌ إِلَيْهِ. وَفِي «أَخَذَ اسْتِرَاحَةً» نَنْظُرُ إِلَى الْفِعْلِ، وَفِي «وَقْتُ الِاسْتِرَاحَةِ» نَنْظُرُ إِلَى مُدَّتِهِ.",
+      "additional_meanings_ar": [
+        "مُدَّةٌ مُخَصَّصَةٌ لِهَذَا التَّوَقُّفِ، كَالْفَتْرَةِ بَيْنَ الدُّرُوسِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2184,7 +2193,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "printed_headword": "اسْتِرَاحَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَرَاحَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 49,
+        "printed_page": 45,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u02_019",
