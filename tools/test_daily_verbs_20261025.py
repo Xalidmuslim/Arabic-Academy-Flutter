@@ -148,6 +148,11 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 51)
                 self.assertEqual(e["example_evidence"].count("printed_source_example"), 2)
+            elif e["id"] == "editorial_verbs_home_20261025_005":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/غسل", e["sources"])
+                self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya43.html", e["sources"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 52)
+                self.assertEqual(e["example_evidence"].count("printed_source_example"), 2)
             elif e["id"] == "editorial_verbs_social_20261025_055":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 51)

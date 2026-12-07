@@ -2305,19 +2305,27 @@
     {
       "id": "l2u10_023",
       "arabic": "اِغْتَسَلَ",
-      "meaning_ar": "غَسَلَ جِسْمَهُ بِالْمَاءِ.",
+      "meaning_ar": "غَسَلَ جِسْمَهُ كُلَّهُ بِالْمَاءِ لِلنَّظَافَةِ أَوِ الطَّهَارَةِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَغْتَسِلُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «غ س ل»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَغْتَسِلُ»، وَالْمَصْدَرُ «اغْتِسَالٌ»، وَالْأَمْرُ «اِغْتَسِلْ»؛ وَاسْمُ الْفَاعِلِ «مُغْتَسِلٌ».",
+        "لَازِمٌ؛ تُذْكَرُ الْوَسِيلَةُ بِالْبَاءِ، وَالسَّبَبُ بِـ«مِنْ» فِي «اغْتَسَلَ مِنَ الْجَنَابَةِ»."
       ],
       "collocations": [
-        "اغْتَسَلَ بِالْمَاءِ"
+        "اغْتَسَلَ بِالْمَاءِ",
+        "اغْتَسَلَ مِنَ الْجَنَابَةِ"
       ],
       "examples_ar": [
-        "اغْتَسَلْتُ قَبْلَ النَّوْمِ."
+        "اِغْتَسَلَ الزَّوْجَانِ مِنَ الْجَنَابَةِ صَبَاحًا.",
+        "﴿وَلَا جُنُبًا إِلَّا عَابِرِي سَبِيلٍ حَتَّى تَغْتَسِلُوا﴾",
+        "اغْتَسَلْتُ قَبْلَ النَّوْمِ.",
+        "اِغْتَسَلَ الطِّفْلُ بَعْدَ اللَّعِبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "اِسْتَحَمَّ: فِي مَعْنَى غَسْلِ الْجِسْمِ.",
+        "تَطَهَّرَ بِالْمَاءِ: فِي سِيَاقِ الطَّهَارَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الزَّوْجَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«صَبَاحًا» ظَرْفُ زَمَانٍ. «جُنُبًا» حَالٌ، وَ«عَابِرِي» مَنْصُوبٌ بِالْيَاءِ وَحُذِفَتْ نُونُهُ لِلْإِضَافَةِ، وَ«تَغْتَسِلُوا» مَنْصُوبٌ بِحَذْفِ النُّونِ بَعْدَ «حَتَّى». وَالتَّاءُ فِي «اغْتَسَلْتُ» فَاعِلٌ، وَ«الطِّفْلُ» فَاعِلُ الْمِثَالِ الْآخَرِ. وَ«قَبْلَ» وَ«بَعْدَ» ظَرْفَانِ مَنْصُوبَانِ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -2342,7 +2350,35 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غسل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya43.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 56,
+        "printed_page": 52,
+        "printed_headword": "اغْتَسَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 56,
+        "printed_page": 52,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u10_024",
