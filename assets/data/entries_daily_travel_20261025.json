@@ -1442,24 +1442,53 @@
     {
       "id": "editorial_daily_travel_20261025_062",
       "arabic": "اِنْتِظَارٌ",
-      "meaning_ar": "الْبَقَاءُ فِي مَكَانٍ أَوْ حَالَةٍ حَتَّى يَحْدُثَ أَمْرٌ مُتَوَقَّعٌ.",
+      "meaning_ar": "تَرَقُّبُ مَجِيءِ شَخْصٍ أَوْ حُدُوثِ شَيْءٍ، مَعَ الْبَقَاءِ إِلَى أَنْ يَحْدُثَ مَا يُتَرَقَّبُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِنْتَظَرَ» مِنَ الْجَذْرِ «ن ظ ر»، عَلَى «افْتِعَالٍ»، وَيُسْتَعْمَلُ هُنَا لِلدَّلَالَةِ عَلَى حُدُوثِ الْفِعْلِ وَمُدَّتِهِ."
       ],
       "collocations": [
-        "قَاعَةُ الِانْتِظَارِ"
+        "غُرْفَةُ الِانْتِظَارِ",
+        "مُدَّةُ الِانْتِظَارِ"
       ],
       "examples_ar": [
-        "طَالَ الِانْتِظَارُ فِي الْمَحَطَّةِ."
+        "طَالَ الِانْتِظَارُ فِي الْمَحَطَّةِ."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِوَقْتِ حُدُوثِ أَمْرٍ لَمْ يَقَعْ بَعْدُ.",
-      "synonyms": [],
+      "usage_note_ar": "وَرَدَتِ الْإِحَالَةُ إِلَى الْفِعْلِ فِي الْأَصْلِ، وَالْمِثَالُ هُنَا تَعْلِيمِيٌّ. «الِانْتِظَارُ» فَاعِلٌ، وَ«الْمَحَطَّةِ» مَجْرُورَةٌ بِـ«فِي». «التَّوَقُّعُ» لَا يَسْتَلْزِمُ أَنْ يَبْقَى الْمَرْءُ حَتَّى يَقَعَ مَا يَتَوَقَّعُهُ.",
+      "synonyms": [
+        "تَرَقُّبٌ: إِذَا كَانَ الْمَقْصُودُ تَرَقُّبَ الْحُدُوثِ، وَلَا يَدُلُّ بِذَاتِهِ عَلَى الْبَقَاءِ فِي مَكَانٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقب"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 62,
+        "printed_page": 58,
+        "printed_headword": "انْتِظَار",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِنْتَظَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 62,
+        "printed_page": 58,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     }
   ]
 }
