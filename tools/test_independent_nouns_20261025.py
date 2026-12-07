@@ -72,6 +72,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل",
                     ])
                     self.assertEqual(entry["source_provenance"]["printed_page"], 55)
+                elif entry["id"] == "ind_noun_health_20261025_101":
+                    self.assertEqual(entry["sources"], [
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لهب",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقد",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمد",
+                        "https://www.mayoclinic.org/ar/diseases-conditions/pneumonitis/symptoms-causes/syc-20352623",
+                    ])
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 55)
+                    self.assertEqual(entry["source_provenance"]["cross_reference"], "الْتَهَبَ")
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

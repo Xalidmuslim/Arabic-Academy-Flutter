@@ -135,20 +135,28 @@
     {
       "id": "l4draft05_004",
       "arabic": "اِلْتِهَابٌ",
-      "meaning_ar": "اسْتِجَابَةٌ فِي الْجِسْمِ تَحْدُثُ بِسَبَبِ إِصَابَةٍ أَوْ مَرَضٍ.",
+      "meaning_ar": "مَصْدَرُ «الْتَهَبَ»؛ وَمِنْ مَعَانِيهِ اتِّقَادُ النَّارِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ الْتِهَابَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «ل ه ب» عَلَى وَزْنِ «افْتِعَالٍ». وَالْجَمْعُ فِي الِاسْتِعْمَالِ الطِّبِّيِّ «الْتِهَابَاتٌ» عِنْدَ تَعَدُّدِ الْحَالَاتِ أَوِ الْأَنْوَاعِ."
       ],
       "collocations": [
-        "الْتِهَابُ الْحَلْقِ"
+        "اِلْتِهَابُ الْحَلْقِ",
+        "اِلْتِهَابُ الْأُذُنِ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ مَوْضِعَ الِالْتِهَابِ."
+        "فَحَصَ الطَّبِيبُ مَوْضِعَ الِالْتِهَابِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اِتِّقَادٌ: لِمَعْنَى اشْتِعَالِ النَّارِ."
+      ],
+      "antonyms": [
+        "خُمُودٌ: فِي مَعْنَى اتِّقَادِ النَّارِ.",
+        "زَوَالُ الِالْتِهَابِ: مُقَابِلٌ سِيَاقِيٌّ فِي الطِّبِّ، لَا ضِدٌّ مُعْجَمِيٌّ مُفْرَدٌ."
+      ],
+      "additional_meanings_ar": [
+        "اسْتِجَابَةٌ فِي أَنْسِجَةِ الْجِسْمِ لِمُؤَثِّرٍ ضَارٍّ، وَقَدْ يَصْحَبُهَا أَلَمٌ أَوِ احْمِرَارٌ أَوْ تَوَرُّمٌ."
+      ],
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «الْتَهَبَ»، وَفِيهِ يَرِدُ الْمَصْدَرُ فِي مِثَالِ الْعُيُونِ. وَلَا تَعْنِي كُلُّ حَالَةِ الْتِهَابٍ وُجُودَ عَدْوًى؛ وَالْأَلَمُ وَالتَّوَرُّمُ مِنْ أَعْرَاضِهِ الْمُمْكِنَةِ، وَلَيْسَا مُرَادِفَيْنِ لَهُ. «الطَّبِيبُ» فَاعِلٌ، وَ«مَوْضِعَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الِالْتِهَابِ» مُضَافٌ إِلَيْهِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -172,7 +180,35 @@
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لهب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمد",
+        "https://www.mayoclinic.org/ar/diseases-conditions/pneumonitis/symptoms-causes/syc-20352623"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "printed_headword": "الْتِهَاب",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "الْتَهَبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 59,
+        "printed_page": 55,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft05_005",
