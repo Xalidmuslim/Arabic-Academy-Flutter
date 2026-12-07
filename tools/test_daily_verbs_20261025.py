@@ -84,6 +84,15 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya127.html",
                 ])
                 self.assertEqual(e["source_provenance"]["printed_page"], 44)
+            elif e["id"] == "editorial_verbs_nature_20261025_017":
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور",
+                    "https://sunnah.com/bukhari:4662",
+                ])
+                self.assertEqual(e["source_provenance"]["printed_page"], 45)
+            elif e["id"] == "editorial_verbs_nature_20261025_088":
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرج"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 45)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
