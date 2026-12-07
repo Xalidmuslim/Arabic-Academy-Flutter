@@ -24,4 +24,4 @@ class EducationNoPrintTest(unittest.TestCase):
     def test_usage_example_corrected_without_changing_id(self):
         raw=json.loads((DATA/"entries_advanced_communication_20261025.json").read_text())["entries"]
         row=next(e for e in raw if e["id"]=="editorial_communication_20261025_012")
-        self.assertIn("تَنْطَبِقُ",row["examples_ar"][0])
+        self.assertIn("تَنْطَبِقُ الْقَاعِدَةُ عَلَى الْجَمِيعِ مَعَ اسْتِثْنَاءٍ وَاحِدٍ.",row["examples_ar"])

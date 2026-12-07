@@ -75,6 +75,9 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya26.html",
                 ])
                 self.assertEqual(e["source_provenance"]["printed_page"], 44)
+            elif e["id"] == "editorial_verbs_social_20261025_084":
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمر"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 44)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

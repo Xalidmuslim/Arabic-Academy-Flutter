@@ -50,6 +50,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
             elif entry["id"] == "ind_noun_education_20261025_098":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربط", entry["sources"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 43)
+            elif entry["id"] == "ind_noun_education_20261025_051":
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 44)
+            elif entry["id"] == "ind_noun_commerce_20261026_045":
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمر"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 44)
             else:
                 self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

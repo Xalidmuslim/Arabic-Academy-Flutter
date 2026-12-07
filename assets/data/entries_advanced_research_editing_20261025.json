@@ -144,27 +144,59 @@
     {
       "id": "l4independent_20261025_a_007",
       "arabic": "اِسْتِثْنَاءٌ",
-      "meaning_ar": "إِخْرَاجُ شَيْءٍ أَوْ شَخْصٍ مِنْ حُكْمٍ يَشْمَلُ غَيْرَهُ.",
+      "meaning_ar": "إِخْرَاجُ شَخْصٍ أَوْ شَيْءٍ مِنْ حُكْمٍ عَامٍّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ اِسْتِثْنَاءَاتٌ",
-        "الْجَذْرُ: ث ـ ن ـ ي"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَثْنَى»، مِنْ «ث ن ي»، عَلَى وَزْنِ «اسْتِفْعَالٍ». أُبْدِلَتِ الْيَاءُ هَمْزَةً لِتَطَرُّفِهَا بَعْدَ أَلِفٍ زَائِدَةٍ. وَيُجْمَعُ عَلَى «اسْتِثْنَاءَاتٍ»، خَاصَّةً عِنْدَ تَعَدُّدِ الْحَالَاتِ الْمُسْتَثْنَاةِ."
       ],
       "collocations": [
-        "اِسْتِثْنَاءٌ مِنَ الْقَاعِدَةِ"
+        "دُونَ اسْتِثْنَاءٍ",
+        "اسْتِثْنَاءٌ مِنَ الْقَاعِدَةِ"
       ],
       "examples_ar": [
+        "وَصَلَ الطُّلَّابُ إِلَّا طَالِبًا.",
         "تَشْمَلُ الْقَاعِدَةُ الْجَمِيعَ دُونَ اسْتِثْنَاءٍ."
       ],
       "synonyms": [
-        "إِخْرَاجٌ"
+        "إِخْرَاجٌ مِنَ الْحُكْمِ: فِي عَمَلِيَّةِ الِاسْتِثْنَاءِ.",
+        "حَالَةٌ مُسْتَثْنَاةٌ: فِي الدَّلَالَةِ عَلَى مَا لَا يَشْمَلُهُ الْحُكْمُ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "يُقَالُ «الْجَمِيعُ حَضَرُوا إِلَّا زَيْدًا»؛ فَزَيْدٌ مُسْتَثْنًى.",
+      "antonyms": [
+        "شُمُولُ الْحُكْمِ لِلْجَمِيعِ: تَقَابُلٌ سِيَاقِيٌّ، لَا ضِدٌّ لَفْظِيٌّ."
+      ],
+      "additional_meanings_ar": [
+        "شَخْصٌ أَوْ شَيْءٌ أَوْ حَالَةٌ لَا يَشْمَلُهَا حُكْمٌ عَامٌّ."
+      ],
+      "usage_note_ar": "«الطُّلَّابُ» فَاعِلٌ، وَ«إِلَّا» أَدَاةُ اسْتِثْنَاءٍ، وَ«طَالِبًا» مُسْتَثْنًى مَنْصُوبٌ فِي هَذَا الْمِثَالِ التَّامِّ الْمُثْبَتِ. وَلَيْسَ النَّصْبُ حُكْمَ كُلِّ مَا بَعْدَ «إِلَّا»؛ بَلْ يَخْتَلِفُ بِاخْتِلَافِ التَّرْكِيبِ. وَفِي الثَّانِي «الْجَمِيعَ» مَفْعُولٌ بِهِ، وَ«اسْتِثْنَاءٍ» مُضَافٌ إِلَيْهِ بَعْدَ «دُونَ».",
       "book_references": [],
       "editorial_level_hint": 4,
       "source_group": "independent_advanced_lexicon_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 48,
+        "printed_page": 44,
+        "printed_headword": "اسْتِثْنَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَثْنَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 48,
+        "printed_page": 44,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4independent_20261025_a_008",

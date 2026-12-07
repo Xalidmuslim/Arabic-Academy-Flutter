@@ -35,3 +35,21 @@ class Print44(unittest.TestCase):
         self.assertEqual(rows[2]['examples_ar'][1],'زَارَنِي أَحَدُ إِخْوَانِي فَاسْتَبْقَيْتُهُ عِنْدِي فِي الْبَيْتِ.')
         r=next(e for e in json.loads((p/'entries_advanced_verbs_20261025.json').read_text())['entries'] if e['id']=='l4independent_20261025_b_045')
         self.assertEqual(r['example_evidence'],['printed_source_example','printed_source_example','editorial_example_i3rab_reviewed'])
+
+    def test_left_opening_uses_existing_ids_without_duplicate_records(self):
+        p=Path('assets/data')
+        files=json.loads((p/'corpus_manifest.json').read_text())['files']
+        expected={'استثمار':4,'استثمر':1,'استثناء':6,'استثنى':1}
+        actual=dict.fromkeys(expected,0)
+        for f in files:
+            for e in json.loads(Path(f).read_text())['entries']:
+                plain=''.join(c for c in e['arabic'] if ud.category(c)!='Mn')
+                if plain not in expected:
+                    continue
+                actual[plain]+=1
+                self.assertEqual(e['source_provenance']['printed_page'],44,e['id'])
+                self.assertEqual(e['source_provenance']['pdf_page'],48,e['id'])
+                self.assertEqual(len(e['example_evidence']),len(e['examples_ar']),e['id'])
+                self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed',e['id'])
+                self.assertEqual(e['example_evidence'].count('printed_source_example'),{'استثمر':2,'استثنى':1}.get(plain,0))
+        self.assertEqual(actual,expected)
