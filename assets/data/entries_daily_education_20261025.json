@@ -1177,24 +1177,59 @@
     {
       "id": "editorial_daily_education_20261025_048",
       "arabic": "اِنْتِبَاهٌ",
-      "meaning_ar": "تَوَجُّهُ الذِّهْنِ أَوِ الْحَوَاسِّ نَحْوَ شَيْءٍ مُعَيَّنٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَوَجُّهُ الذِّهْنِ أَوِ الْحَوَاسِّ إِلَى شَيْءٍ وَمُلَاحَظَتُهُ.",
+      "additional_meanings_ar": [
+        "تَيَقُّظٌ مِنْ غَفْلَةٍ أَوْ مِنْ نَوْمٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «ن ب ه» عَلَى «اِفْتِعَالٍ»، وَفِعْلُهُ «اِنْتَبَهَ»."
       ],
       "collocations": [
-        "اِنْتِبَاهُ الطُّلَّابِ"
+        "اِنْتِبَاهٌ شَدِيدٌ",
+        "جَذَبَ الِانْتِبَاهَ"
       ],
       "examples_ar": [
-        "جَذَبَ السُّؤَالُ اِنْتِبَاهَ الطُّلَّابِ."
+        "جَذَبَ السُّؤَالُ اِنْتِبَاهَ الطُّلَّابِ."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ أَيْضًا عَلَى الْحَذَرِ مِنْ خَطَرٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «اِنْتَبَهَ»، وَمِثَالُ «اسْتَمَعْتُ إِلَى الدَّرْسِ بِانْتِبَاهٍ شَدِيدٍ» مَطْبُوعٌ تَحْتَ الْفِعْلِ، لَا تَحْتَ الْمَصْدَرِ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «السُّؤَالُ» فَاعِلٌ، وَ«انْتِبَاهَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الطُّلَّابِ».",
+      "synonyms": [
+        "تَنَبُّهٌ: عِنْدَ مُلَاحَظَةِ أَمْرٍ.",
+        "تَيَقُّظٌ: فِي الْمَعْنَى الثَّانِي."
+      ],
+      "antonyms": [
+        "غَفْلَةٌ: فِي مُقَابَلَةِ التَّيَقُّظِ وَالْمُلَاحَظَةِ.",
+        "نَوْمٌ: مُقَابِلٌ فِي سِيَاقِ الِاسْتِيقَاظِ فَقَطْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبه",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 61,
+        "printed_page": 57,
+        "printed_headword": "انْتِبَاه",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِنْتَبَهَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 61,
+        "printed_page": 57,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_education_20261025_049",

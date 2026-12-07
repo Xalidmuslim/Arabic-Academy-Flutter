@@ -82,6 +82,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
                 ])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 55)
+            elif entry["id"] == "editorial_daily_education_20261025_048":
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبه",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل",
+                ])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 57)
             elif entry["id"] == "editorial_daily_education_20261025_014":
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/محن"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 56)
