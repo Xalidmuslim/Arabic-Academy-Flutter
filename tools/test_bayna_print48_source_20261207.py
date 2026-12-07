@@ -36,3 +36,13 @@ class Print48(unittest.TestCase):
         legacy = next(x for x in self.rows("entries.json") if x["id"] == "level1_topic1_033")
         self.assertNotIn("book_references", legacy)
         self.assertEqual(legacy["book_reference"]["index"], 33)
+
+    def test_right_tail_preserves_two_existing_inference_cards(self):
+        e = self.rows(self.name)[6]
+        self.assertEqual(e["arabic"], "اِسْتَمْهَلَ")
+        self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+        for fn, ident in (("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_002"), ("entries_verbs_learning_20261025.json", "editorial_verbs_learning_20261025_062")):
+            e = next(x for x in self.rows(fn) if x["id"] == ident)
+            self.assertEqual(e["source_provenance"]["printed_page"], 48)
+            self.assertEqual(e["examples_ar"][0], "يَسْتَنْبِطُ الطُّلَّابُ قَوَاعِدَ اللُّغَةِ دُونَ صُعُوبَةٍ.")
+            self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
