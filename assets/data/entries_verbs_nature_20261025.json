@@ -898,26 +898,62 @@
     {
       "id": "editorial_verbs_nature_20261025_036",
       "arabic": "اِشْتَعَلَ",
-      "meaning_ar": "بَدَأَتِ النَّارُ تَحْتَرِقُ فِي شَيْءٍ وَظَهَرَ لَهَا لَهَبٌ.",
+      "meaning_ar": "تَوَقَّدَ وَظَهَرَ فِيهِ اللَّهَبُ.",
       "additional_meanings_ar": [
-        "اشْتَدَّ خِلَافٌ أَوْ نِزَاعٌ وَزَادَتْ حِدَّتُهُ."
+        "انْتَشَرَ فِيهِ الشَّيْبُ وَظَهَرَ بِوُضُوحٍ، إِذَا أُسْنِدَ إِلَى الرَّأْسِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَشْتَعِلُ"
+        "فِعْلٌ مَزِيدٌ بِالْهَمْزَةِ وَالتَّاءِ، مِنْ «ش ع ل»، عَلَى بَابِ «اِفْتَعَلَ». الْمُضَارِعُ «يَشْتَعِلُ»، وَالْمَصْدَرُ «اشْتِعَالٌ»، وَالْأَمْرُ «اِشْتَعِلْ»، وَاسْمُ الْفَاعِلِ «مُشْتَعِلٌ».",
+        "فِعْلٌ لَازِمٌ، وَيُقَالُ «اشْتَعَلَ الشَّيْءُ بِالنَّارِ»."
       ],
       "collocations": [
-        "اِشْتَعَلَ الْحَطَبُ"
+        "اشْتَعَلَ الْحَطَبُ",
+        "اشْتَعَلَ الرَّأْسُ شَيْبًا"
       ],
       "examples_ar": [
-        "اِشْتَعَلَ الْحَطَبُ بَعْدَ إِيقَادِ النَّارِ."
+        "اِشْتَعَلَتْ مَحَطَّةُ الْوَقُودِ بِالنِّيرَانِ.",
+        "وَاشْتَعَلَ الرَّأْسُ شَيْبًا.",
+        "اِشْتَعَلَ الْحَطَبُ بَعْدَ إِيقَادِ النَّارِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَجَازًا لِاشْتِدَادِ الْخِلَافِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «مَحَطَّةُ» فَاعِلٌ وَ«الْوَقُودِ» مُضَافٌ إِلَيْهِ. وَفِي الشَّاهِدِ «الرَّأْسُ» فَاعِلٌ وَ«شَيْبًا» تَمْيِيزٌ مَنْصُوبٌ، وَالِاشْتِعَالُ صُورَةٌ لِانْتِشَارِ الشَّيْبِ لَا حَرِيقٌ. وَفِي الثَّالِثِ «الْحَطَبُ» فَاعِلٌ وَ«بَعْدَ» ظَرْفُ زَمَانٍ. وَ«أَشْعَلَ» فِعْلٌ مُتَعَدٍّ يَدُلُّ عَلَى التَّسَبُّبِ فِي الِاشْتِعَالِ.",
+      "synonyms": [
+        "تَوَقَّدَ وَالْتَهَبَ: فِي النَّارِ.",
+        "انْتَشَرَ الشَّيْبُ فِيهِ: فِي الرَّأْسِ."
+      ],
+      "antonyms": [
+        "انْطَفَأَ: فِي النَّارِ. وَلَيْسَ ضِدًّا لِانْتِشَارِ الشَّيْبِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شعل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya4.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 54,
+        "printed_page": 50,
+        "printed_headword": "اشْتَعَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 54,
+        "printed_page": 50,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_037",
