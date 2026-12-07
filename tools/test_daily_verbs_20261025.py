@@ -102,6 +102,9 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_social_20261025_106":
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/استقال", "https://khzanah.com/books/7517/text/ar/84"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 46)
+            elif e["id"] == "editorial_verbs_social_20261025_005":
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"])
+                self.assertEqual(e["source_provenance"]["printed_page"], 47)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

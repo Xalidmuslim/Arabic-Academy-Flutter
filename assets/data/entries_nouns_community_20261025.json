@@ -2842,24 +2842,60 @@
     {
       "id": "ind_noun_community_20261026_127",
       "arabic": "اِسْتِقْبَالٌ",
-      "meaning_ar": "اسْتِلَامُ الْوَافِدِينَ وَتَوْجِيهُهُمْ أَوِ التَّرْحِيبُ بِهِمْ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لِقَاءُ الْقَادِمِ وَالتَّرْحِيبُ بِهِ.",
+      "additional_meanings_ar": [
+        "التَّوَجُّهُ نَحْوَ شَيْءٍ بِالْوَجْهِ أَوْ بِالْجِسْمِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَقْبَلَ»، مِنْ «ق ب ل»، عَلَى «اسْتِفْعَالٍ»."
       ],
       "collocations": [
-        "مَكْتَبُ الِاسْتِقْبَالِ"
+        "مَوَظَّفُ الِاسْتِقْبَالِ",
+        "اسْتِقْبَالُ الْقِبْلَةِ"
       ],
       "examples_ar": [
-        "سَأَلَ الْمُرَاجِعُ مُوَظَّفَ الِاسْتِقْبَالِ."
+        "سَأَلَ الْمُرَاجِعُ مُوَظَّفَ الِاسْتِقْبَالِ.",
+        "يُحَدِّدُ الْمُصَلِّي جِهَةَ الْقِبْلَةِ لِاسْتِقْبَالِهَا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِاسْتِلَامِ الرَّسَائِلِ وَالْإِشَارَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُرَاجِعُ» فَاعِلٌ، وَ«مُوَظَّفَ» مَفْعُولٌ بِهِ، وَ«الِاسْتِقْبَالِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «جِهَةَ» مَفْعُولٌ بِهِ وَ«الْقِبْلَةِ» مُضَافٌ إِلَيْهِ، وَاللَّامُ لِلتَّعْلِيلِ. وَ«مَوَظَّفُ الِاسْتِقْبَالِ» يُبَيِّنُ وَظِيفَةَ مُلَاقَاةِ الزُّوَّارِ، لَا مَعْنَى اتِّجَاهِ الْوَجْهِ.",
+      "synonyms": [
+        "تَلَقٍّ وَتَرْحِيبٌ: فِي لِقَاءِ الْقَادِمِ.",
+        "تَوَجُّهٌ: فِي مَعْنَى مُوَاجَهَةِ جِهَةٍ."
+      ],
+      "antonyms": [
+        "تَوْدِيعٌ: فِي الدُّخُولِ وَالْمُغَادَرَةِ.",
+        "اسْتِدْبَارٌ: فِي الِاتِّجَاهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتِقْبَال",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَقْبَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_128",
