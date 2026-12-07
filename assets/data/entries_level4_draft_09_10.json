@@ -975,20 +975,31 @@
     {
       "id": "l4u09_024",
       "arabic": "اِمْتِيَازٌ",
-      "meaning_ar": "حَقٌّ خَاصٌّ يُعْطَى لِشَخْصٍ دُونَ جَمِيعِ النَّاسِ.",
+      "meaning_ar": "تَفَوُّقٌ عَلَى الْغَيْرِ فِي صِفَةٍ أَوْ عَمَلٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ امْتِيَازَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اِمْتَازَ»، مِنْ «م ي ز». أَصْلُ وَزْنِهِ «اِفْتِعَالٌ». وَيُجْمَعُ عَلَى «امْتِيَازَاتٍ» عِنْدَ إِرَادَةِ الْحُقُوقِ وَالْمَزَايَا الْمُعَيَّنَةِ."
       ],
       "collocations": [
-        "امْتِيَازَاتُ الْمُدِيرِ"
+        "اِمْتِيَازٌ دِرَاسِيٌّ",
+        "اِمْتِيَازَاتُ الْحِسَابِ"
       ],
       "examples_ar": [
-        "قَلَّلَ الْمُدِيرُ امْتِيَازَاتِ الْحِسَابِ."
+        "قَلَّلَ الْمُدِيرُ امْتِيَازَاتِ الْحِسَابِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَفَوُّقٌ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "اِنْفِصَالٌ: فِي الْمَعْنَى الثَّانِي.",
+        "مَزِيَّةٌ أَوْ حَقٌّ خَاصٌّ: فِي الْمَعْنَى الثَّالِثِ."
+      ],
+      "antonyms": [
+        "التَّخَلُّفُ عَنِ الْأَقْرَانِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّفَوُّقِ.",
+        "اِخْتِلَاطٌ: فِي مُقَابَلَةِ الِانْفِصَالِ."
+      ],
+      "additional_meanings_ar": [
+        "اِنْفِصَالُ شَيْءٍ عَنْ غَيْرِهِ وَتَمَيُّزُهُ مِنْهُ.",
+        "حَقٌّ أَوْ مَزِيَّةٌ خَاصَّةٌ تُعْطَى لِشَخْصٍ أَوْ جِهَةٍ."
+      ],
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «اِمْتَازَ». وَالْمِثَالُ التَّحْرِيرِيُّ لِلْحُقُوقِ الْخَاصَّةِ، لَا لِلتَّفَوُّقِ: «الْمُدِيرُ» فَاعِلٌ وَ«امْتِيَازَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَ«الْحِسَابِ» مُضَافٌ إِلَيْهِ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1012,7 +1023,35 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ميز",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلط",
+        "https://institutes.abu.edu.ng/idr/public/assets/docs/Arabic_English%20dictionary%20%28%20PDFDrive%20%29.pdf#page=167"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 61,
+        "printed_page": 57,
+        "printed_headword": "امْتِيَاز",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِمْتَازَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 61,
+        "printed_page": 57,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4u09_025",
