@@ -625,24 +625,60 @@
     {
       "id": "editorial_computing_20261025_b_029",
       "arabic": "اِسْتِقْرَارٌ",
-      "meaning_ar": "بَقَاءُ الشَّيْءِ عَلَى حَالَةٍ مُنْتَظِمَةٍ دُونَ تَغَيُّرَاتٍ مُفَاجِئَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "بَقَاءٌ فِي مَكَانٍ دُونَ تَنَقُّلٍ مُتَكَرِّرٍ.",
+      "additional_meanings_ar": [
+        "ثَبَاتٌ بَعْدَ تَغَيُّرٍ أَوْ غِيَابُ اضْطِرَابٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَقَرَّ»، مِنْ «ق ر ر»، عَلَى «اسْتِفْعَالٍ». ظَهَرَتِ الرَّاءَانِ فِي الْمَصْدَرِ، وَأُدْغِمَتَا فِي الْمَاضِي."
       ],
       "collocations": [
-        "اسْتِقْرَارُ النِّظَامِ"
+        "اسْتِقْرَارُ الْأُسْرَةِ",
+        "اسْتِقْرَارُ الْأَوْضَاعِ"
       ],
       "examples_ar": [
-        "تَحَسَّنَ اسْتِقْرَارُ الْبَرْنَامَجِ بَعْدَ الْإِصْلَاحِ."
+        "تَحَسَّنَ اسْتِقْرَارُ الْبَرْنَامَجِ بَعْدَ الْإِصْلَاحِ.",
+        "آثَرَتِ الْأُسْرَةُ الِاسْتِقْرَارَ فِي مَدِينَةٍ وَاحِدَةٍ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ فِي الْحَيَاةِ أَوِ السُّوقِ أَوِ الْأَنْظِمَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اسْتِقْرَارُ» فَاعِلٌ وَ«الْبَرْنَامَجِ» مُضَافٌ إِلَيْهِ وَ«بَعْدَ» ظَرْفٌ. وَفِي الثَّانِي «الْأُسْرَةُ» فَاعِلٌ، وَ«الِاسْتِقْرَارَ» مَفْعُولٌ بِهِ، وَ«وَاحِدَةٍ» نَعْتٌ مَجْرُورٌ. وَاسْتِقْرَارُ السُّكْنَى لَيْسَ مُجَرَّدَ الْوُصُولِ؛ فَالْمُرَادُ الْبَقَاءُ.",
+      "synonyms": [
+        "إِقَامَةٌ: فِي السُّكْنَى.",
+        "ثَبَاتٌ: فِي الْمَعْنَى الثَّانِي."
+      ],
+      "antonyms": [
+        "تَرَحُّلٌ: فِي مُقَابِلِ السُّكْنَى.",
+        "اضْطِرَابٌ: فِي مُقَابِلِ الثَّبَاتِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتِقْرَار",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَقَرَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_computing_20261025_b_030",

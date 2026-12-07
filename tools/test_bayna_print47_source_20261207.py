@@ -30,3 +30,18 @@ class Print47(unittest.TestCase):
         self.assertEqual(e["examples_ar"][0], "اسْتَقْبَلَ الْوَزِيرُ ضُيُوفَهُ فِي الْمَطَارِ.")
         self.assertIn("اتَّجَهَ", e["additional_meanings_ar"][0])
         self.assertNotIn("اسْتِقْدَام", " ".join(e["grammar"]))
+
+    def test_right_middle_keeps_printed_order_and_old_ids(self):
+        rows = self.rows(self.name)[2:4]
+        self.assertEqual([e["arabic"] for e in rows], ["اِسْتَقْدَمَ", "اِسْتَقْرَأَ"])
+        self.assertIn("وَلَا يَسْتَقْدِمُونَ﴾", rows[0]["examples_ar"][1])
+        self.assertEqual(rows[1]["example_evidence"].count("printed_source_example"), 2)
+        for fn, key, n in [
+            ("entries_level3_03_04.json", "l3u03_033", 2),
+            ("entries_level3_05_06.json", "l3u06_020", 0),
+            ("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_004", 1),
+            ("entries_advanced_computing_20261025_b.json", "editorial_computing_20261025_b_029", 0),
+        ]:
+            e = next(x for x in self.rows(fn) if x["id"] == key)
+            self.assertEqual(e["source_provenance"]["printed_page"], 47)
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), n)

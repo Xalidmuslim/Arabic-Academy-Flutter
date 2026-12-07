@@ -118,6 +118,117 @@
         "printed_source_example",
         "editorial_example_i3rab_reviewed"
       ]
+    },
+    {
+      "id": "bayna_print47_20261207_003",
+      "arabic": "اِسْتَقْدَمَ",
+      "meaning_ar": "طَلَبَ قُدُومَ شَخْصٍ أَوْ دَعَاهُ إِلَى الْمَجِيءِ.",
+      "additional_meanings_ar": [
+        "سَبَقَ غَيْرَهُ وَتَقَدَّمَ عَلَيْهِ؛ وَقَدْ يَدُلُّ عَلَى التَّقَدُّمِ فِي الزَّمَنِ."
+      ],
+      "grammar": [
+        "فِعْلٌ مِنْ «ق د م» عَلَى بَابِ «اِسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَقْدِمُ»، وَالْمَصْدَرُ «اسْتِقْدَامٌ»، وَالْأَمْرُ «اِسْتَقْدِمْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُسْتَقْدِمٌ» وَ«مُسْتَقْدَمٌ».",
+        "يَنْصِبُ مَنْ طُلِبَ قُدُومُهُ، وَيَنْصِبُ مَنْ سَبَقَهُ. وَيُسْتَعْمَلُ مِنْ غَيْرِ مَفْعُولٍ ظَاهِرٍ لِلتَّقَدُّمِ فِي الزَّمَنِ."
+      ],
+      "synonyms": [
+        "اسْتَدْعَاهُ: فِي طَلَبِ الْقُدُومِ.",
+        "تَقَدَّمَ: فِي مَعْنَى السَّبْقِ."
+      ],
+      "antonyms": [
+        "اسْتَأْخَرَ: فِي التَّقَدُّمِ الزَّمَنِيِّ، لَا فِي مَعْنَى طَلَبِ الْقُدُومِ."
+      ],
+      "collocations": [
+        "اسْتَقْدَمَ خَبِيرًا",
+        "اسْتَقْدَمَ الْقَوْمَ"
+      ],
+      "examples_ar": [
+        "اسْتَقْدَمَتِ الشَّرِكَةُ عِشْرِينَ مُهَنْدِسًا مِنَ الْخَارِجِ.",
+        "﴿وَلِكُلِّ أُمَّةٍ أَجَلٌ فَإِذَا جَاءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً وَلَا يَسْتَقْدِمُونَ﴾"
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «الشَّرِكَةُ» فَاعِلٌ، وَ«عِشْرِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ، وَ«مُهَنْدِسًا» تَمْيِيزٌ. وَفِي الْآيَةِ «أَجَلٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«سَاعَةً» ظَرْفُ زَمَانٍ، وَوَاوُ الْجَمَاعَةِ فَاعِلٌ فِي كُلٍّ مِنَ الْفِعْلَيْنِ. وَطَلَبُ الْقُدُومِ لَا يَسْتَلْزِمُ أَنَّ الْمَطْلُوبَ قَدْ حَضَرَ.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya34.html"
+      ],
+      "source_group": "original_printed_bayna_page47_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتَقْدَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ]
+    },
+    {
+      "id": "bayna_print47_20261207_004",
+      "arabic": "اِسْتَقْرَأَ",
+      "meaning_ar": "طَلَبَ مِنْ شَخْصٍ أَنْ يَقْرَأَ.",
+      "additional_meanings_ar": [
+        "تَتَبَّعَ الْجُزْئِيَّاتِ وَدَرَسَهَا لِيَعْرِفَ خَصَائِصَ مَوْضُوعٍ أَوْ يَسْتَخْلِصَ مِنْهَا حُكْمًا."
+      ],
+      "grammar": [
+        "فِعْلٌ مِنْ «ق ر أ» عَلَى بَابِ «اِسْتَفْعَلَ». فِعْلٌ مَهْمُوزُ اللَّامِ. الْمُضَارِعُ «يَسْتَقْرِئُ»، وَالْمَصْدَرُ «اسْتِقْرَاءٌ»، وَالْأَمْرُ «اِسْتَقْرِئْ»، وَاسْمُ الْفَاعِلِ «مُسْتَقْرِئٌ».",
+        "يَنْصِبُ مَنْ طُلِبَتْ مِنْهُ الْقِرَاءَةُ، أَوِ الشَّيْءَ الَّذِي جَرَى تَتَبُّعُهُ."
+      ],
+      "synonyms": [
+        "طَلَبَ الْقِرَاءَةَ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "تَتَبَّعَ: فِي مَعْنَى فَحْصِ الْجُزْئِيَّاتِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "اسْتَقْرَأَ الطُّلَّابَ",
+        "اسْتَقْرَأَ الشَّوَاهِدَ"
+      ],
+      "examples_ar": [
+        "اسْتَقْرَأَ الْمُعَلِّمُ الطُّلَّابَ.",
+        "لَا بُدَّ أَنْ تَسْتَقْرِئَ كُلَّ مَا لَهُ عَلَاقَةٌ بِالْمَوْضُوعِ؛ لِلْوُصُولِ إِلَى الْحَقِيقَةِ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «الْمُعَلِّمُ» فَاعِلٌ وَ«الطُّلَّابَ» مَفْعُولٌ بِهِ. وَفِي الثَّانِي «بُدَّ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَ«تَسْتَقْرِئَ» مَنْصُوبٌ بِـ«أَنْ»، وَ«كُلَّ» مَفْعُولٌ بِهِ، وَ«عَلَاقَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي الصِّلَةِ. وَتُكْتَبُ هَمْزَةُ الْمَاضِي عَلَى أَلِفٍ، وَهَمْزَةُ الْمُضَارِعِ عَلَى نَبْرَةٍ لِكَسْرِ مَا قَبْلَهَا.",
+      "book_references": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرأ"
+      ],
+      "source_group": "original_printed_bayna_page47_editorial",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتَقْرَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ]
     }
   ]
 }

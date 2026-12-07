@@ -2158,20 +2158,31 @@
     {
       "id": "l3u06_020",
       "arabic": "اِسْتِقْرَارٌ",
-      "meaning_ar": "الْبَقَاءُ فِي حَالٍ أَوْ مَكَانٍ بِأَمَانٍ وَانْتِظَامٍ.",
+      "meaning_ar": "بَقَاءٌ فِي مَكَانٍ دُونَ تَنَقُّلٍ مُتَكَرِّرٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَقَرَّ»، مِنْ «ق ر ر»، عَلَى «اسْتِفْعَالٍ». ظَهَرَتِ الرَّاءَانِ فِي الْمَصْدَرِ، وَأُدْغِمَتَا فِي الْمَاضِي."
       ],
       "collocations": [
-        "الِاسْتِقْرَارُ الْمِهْنِيُّ"
+        "الِاسْتِقْرَارُ الْمِهْنِيُّ",
+        "اسْتِقْرَارُ الْأُسْرَةِ",
+        "اسْتِقْرَارُ الْأَوْضَاعِ"
       ],
       "examples_ar": [
-        "يَبْحَثُ الْمُوَظَّفُ عَنِ الِاسْتِقْرَارِ."
+        "يَبْحَثُ الْمُوَظَّفُ عَنِ الِاسْتِقْرَارِ.",
+        "آثَرَتِ الْأُسْرَةُ الِاسْتِقْرَارَ فِي مَدِينَةٍ وَاحِدَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "إِقَامَةٌ: فِي السُّكْنَى.",
+        "ثَبَاتٌ: فِي الْمَعْنَى الثَّانِي."
+      ],
+      "antonyms": [
+        "تَرَحُّلٌ: فِي مُقَابِلِ السُّكْنَى.",
+        "اضْطِرَابٌ: فِي مُقَابِلِ الثَّبَاتِ."
+      ],
+      "usage_note_ar": "«الْمُوَظَّفُ» فَاعِلٌ، وَ«الِاسْتِقْرَارِ» اسْمٌ مَجْرُورٌ بِـ«عَنْ». وَفِي الثَّانِي «الْأُسْرَةُ» فَاعِلٌ، وَ«الِاسْتِقْرَارَ» مَفْعُولٌ بِهِ، وَ«وَاحِدَةٍ» نَعْتٌ مَجْرُورٌ. وَاسْتِقْرَارُ السُّكْنَى لَيْسَ مُجَرَّدَ الْوُصُولِ؛ فَالْمُرَادُ الْبَقَاءُ.",
+      "additional_meanings_ar": [
+        "ثَبَاتٌ بَعْدَ تَغَيُّرٍ أَوْ غِيَابُ اضْطِرَابٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2195,7 +2206,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "printed_headword": "اسْتِقْرَار",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَقَرَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 51,
+        "printed_page": 47,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u06_021",
