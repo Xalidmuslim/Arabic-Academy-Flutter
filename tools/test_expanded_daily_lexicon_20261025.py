@@ -43,7 +43,17 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             for key in ("grammar", "examples_ar", "collocations", "additional_meanings_ar"):
                 text_fields.extend(entry[key])
             self.assertIsNone(re.search(r"[A-Za-zА-Яа-яЁё]", " ".join(text_fields)), lemma)
-            self.assertEqual(entry["book_references"], [], lemma)
+            if entry["id"] == "editorial_daily_food_20261025_006":
+                refs = entry["book_references"]
+                self.assertEqual(len(refs), 1)
+                self.assertEqual(
+                    [(r["source_type"], r["book"], r["part"], r["chapter"],
+                      r["printed_glossary_position"], r["printed_glossary_page"])
+                     for r in refs],
+                    [("print_textbook_index_position", 3, 2, 14, 41, 385)],
+                )
+            else:
+                self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_education_20261025_040":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملو", entry["sources"])
                 self.assertEqual(entry["source_provenance"]["cross_reference"], "أَمْلَى")

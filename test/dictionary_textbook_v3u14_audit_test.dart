@@ -94,6 +94,8 @@ void main() {
         49: 'bayna_textbook_v3u14_049',
         50: 'bayna_textbook_v3u14_050',
         59: 'bayna_textbook_v3u14_059',
+        33: 'l2u07_024',
+        41: 'editorial_daily_food_20261025_006',
         75: 'ind_noun_health_20261025_139',
       };
       for (final pair in firstBatch.entries) {
@@ -145,6 +147,16 @@ void main() {
       expect(vein.arabic, 'عِرْقٌ');
       expect(vein.isInChapter(3, 9), isTrue);
       expect(verified[53], isNot(vein.id));
+      final movement = chapter.singleWhere((w) => w.id == 'l2u07_024');
+      expect(
+        movement.additionalMeanings,
+        contains(contains('جِسْمٍ مِنْ مَكَانٍ')),
+      );
+      expect(movement.isInChapter(2, 7), isTrue);
+      final precise = chapter.singleWhere(
+        (w) => w.id == 'editorial_daily_food_20261025_006',
+      );
+      expect(precise.additionalMeanings, contains(contains('التَّفَاصِيلَ')));
       final dryness = chapter.singleWhere((w) => w.id == 'l2u15_022');
       expect(
         dryness.additionalMeanings,
