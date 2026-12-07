@@ -61,3 +61,14 @@ class Print48(unittest.TestCase):
             e = next(x for x in self.rows(fn) if x["id"] == ident)
             self.assertEqual(e["source_provenance"]["printed_page"],48)
             self.assertEqual(e["example_evidence"].count("printed_source_example"),n)
+
+    def test_left_tail_preserves_quran_reading_and_previous_id(self):
+        rows = self.rows(self.name)[10:14]
+        self.assertEqual([e["arabic"] for e in rows], ["اِسْتَنْفَرَ", "اِسْتَنْكَفَ", "اِسْتَهَانَ", "اِسْتَهْتَرَ"])
+        self.assertEqual(rows[0]["examples_ar"][0],"﴿كَأَنَّهُمْ حُمُرٌ مُسْتَنْفِرَةٌ فَرَّتْ مِنْ قَسْوَرَةٍ﴾")
+        self.assertEqual(rows[0]["source_provenance"]["printed_examples_omitted"],1)
+        self.assertTrue(rows[1]["examples_ar"][1].endswith("فَسَيَحْشُرُهُمْ إِلَيْهِ جَمِيعًا﴾"))
+        self.assertIn("لَا يُسْتَهَانُ بِهِ",rows[2]["examples_ar"][1])
+        e=next(x for x in self.rows("entries_advanced_verbs_20261025.json") if x["id"] == "l4independent_20261025_b_041")
+        self.assertEqual(e["source_provenance"]["printed_page"],48)
+        self.assertEqual(e["example_evidence"],["printed_source_example","editorial_example_i3rab_reviewed"])
