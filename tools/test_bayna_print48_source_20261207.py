@@ -21,3 +21,18 @@ class Print48(unittest.TestCase):
         e = next(e for e in self.rows("entries.json") if e["id"] == "l2u02_033")
         self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
         self.assertIn("إِلَى مَكَّةَ", e["examples_ar"][0])
+
+    def test_middle_distinguishes_printed_and_editorial_examples(self):
+        rows = self.rows(self.name)[3:6]
+        self.assertEqual([e["arabic"] for e in rows], ["اِسْتَمَرَّ", "اِسْتِمْرَارٌ", "اِسْتَمْسَكَ"])
+        self.assertEqual(rows[0]["example_evidence"].count("printed_source_example"), 3)
+        self.assertIn("الذَّاهِبِ", rows[0]["usage_note_ar"])
+        self.assertEqual(rows[1]["source_provenance"]["cross_reference"], "اسْتَمَرَّ")
+        self.assertEqual(rows[2]["examples_ar"][1], "﴿فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَى لَا انْفِصَامَ لَهَا﴾")
+        for fn, ident in (("entries.json", "level1_topic1_033"), ("entries_verbs_learning_20261025.json", "editorial_verbs_learning_20261025_040")):
+            e = next(x for x in self.rows(fn) if x["id"]==ident)
+            self.assertEqual(e["source_provenance"]["printed_page"],48)
+            self.assertEqual(e["example_evidence"].count("printed_source_example"),3)
+        legacy = next(x for x in self.rows("entries.json") if x["id"] == "level1_topic1_033")
+        self.assertNotIn("book_references", legacy)
+        self.assertEqual(legacy["book_reference"]["index"], 33)

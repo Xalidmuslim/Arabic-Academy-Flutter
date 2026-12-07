@@ -1760,23 +1760,35 @@
     {
       "id": "level1_topic1_033",
       "arabic": "اِسْتَمَعَ",
-      "meaning_ar": "أَصْغَى إِلَى كَلَامٍ أَوْ صَوْتٍ بِانْتِبَاهٍ.",
+      "meaning_ar": "أَصْغَى وَوَجَّهَ سَمْعَهُ إِلَى مَا يُرِيدُ سَمَاعَهُ.",
       "synonyms": [
-        "أَصْغَى"
+        "أَصْغَى إِلَيْهِ.",
+        "أَنْصَتَ: إِذَا سَكَتَ لِيَسْمَعَ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "أَعْرَضَ عَنِ الْحَدِيثِ: مُقَابِلُ الْإِصْغَاءِ فِي السِّيَاقِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَسْتَمِعُ؛ الْأَمْرُ اِسْتَمِعْ"
+        "فِعْلٌ مِنْ «س م ع» عَلَى «اِفْتَعَلَ». الْمُضَارِعُ «يَسْتَمِعُ»، وَالْمَصْدَرُ «اسْتِمَاعٌ»، وَالْأَمْرُ «اِسْتَمِعْ»، وَاسْمُ الْفَاعِلِ «مُسْتَمِعٌ».",
+        "يُقَالُ «اسْتَمَعَ إِلَى الْحَدِيثِ» وَ«اسْتَمَعَ لَهُ»، وَقَدْ يَجِيءُ دُونَ ذِكْرِ الْمَسْمُوعِ."
       ],
       "collocations": [
-        "اِسْتَمَعَ إِلَى الدَّرْسِ"
+        "اسْتَمَعَ إِلَى الْحَدِيثِ",
+        "اسْتَمَعَ لِلْقِرَاءَةِ"
       ],
       "examples_ar": [
+        "لَا تَسْتَمِعْ إِلَى كُلِّ مَا يُقَالُ.",
+        "﴿قُلْ أُوحِيَ إِلَيَّ أَنَّهُ اسْتَمَعَ نَفَرٌ مِنَ الْجِنِّ﴾",
+        "﴿وَإِذَا قُرِئَ الْقُرْآنُ فَاسْتَمِعُوا لَهُ وَأَنْصِتُوا لَعَلَّكُمْ تُرْحَمُونَ﴾",
         "اِسْتَمَعْتُ إِلَى الْمُدَرِّسِ."
       ],
-      "usage_note_ar": "يَأْتِي غَالِبًا مَعَ «إِلَى».",
+      "usage_note_ar": "فِي الْأَوَّلِ «لَا» نَاهِيَةٌ وَ«تَسْتَمِعْ» مَجْزُومٌ بِهَا، وَ«يُقَالُ» مَبْنِيٌّ لِلْمَجْهُولِ. وَفِي شَاهِدِ الْجِنِّ «نَفَرٌ» فَاعِلُ «اسْتَمَعَ». وَفِي شَاهِدِ الْأَعْرَافِ «الْقُرْآنُ» نَائِبُ فَاعِلٍ، وَ«اسْتَمِعُوا» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى حَذْفِ النُّونِ. وَفِي الْأَخِيرِ التَّاءُ فَاعِلٌ، وَ«الْمُدَرِّسِ» مَجْرُورٌ بِـ«إِلَى». وَقَدْ يَسْمَعُ الْمَرْءُ صَوْتًا دُونَ قَصْدٍ؛ أَمَّا الِاسْتِمَاعُ فَفِيهِ تَوْجِيهُ السَّمْعِ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura72-aya1.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya204.html"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1785,7 +1797,32 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 33,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 52,
+        "printed_page": 48,
+        "printed_headword": "اسْتَمَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 52,
+        "printed_page": 48,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "level1_topic1_034",
