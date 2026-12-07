@@ -189,6 +189,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/katheer/sura33-aya53.html",
                 ])
                 self.assertEqual(e["source_provenance"]["printed_page"], 57)
+            elif e["id"] in ("editorial_verbs_social_20261025_104", "editorial_verbs_nature_20261025_015"):
+                self.assertEqual(e["source_provenance"]["printed_page"], 59)
+                root = "نهي" if e["id"] == "editorial_verbs_social_20261025_104" else "حرف"
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

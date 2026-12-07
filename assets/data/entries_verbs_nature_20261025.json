@@ -355,24 +355,66 @@
     {
       "id": "editorial_verbs_nature_20261025_015",
       "arabic": "اِنْحَرَفَ",
-      "meaning_ar": "غَيَّرَ اتِّجَاهَهُ عَنْ مَسَارٍ كَانَ يَسِيرُ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَالَ عَنْ مَسَارِهِ أَوْ خَرَجَ عَنْ طَرِيقِهِ.",
+      "additional_meanings_ar": [
+        "خَرَجَ عَنِ الِاسْتِقَامَةِ فِي سُلُوكِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْحَرِفُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ح ر ف»، عَلَى «اِنْفَعَلَ»: الْمَاضِي «اِنْحَرَفَ»، وَالْمُضَارِعُ «يَنْحَرِفُ»، وَالْمَصْدَرُ «انْحِرَافٌ»، وَالْأَمْرُ «اِنْحَرِفْ»، وَاسْمُ الْفَاعِلِ «مُنْحَرِفٌ».",
+        "تَدْخُلُ «عَنْ» عَلَى الْمَسَارِ الَّذِي تُرِكَ، وَ«فِي» عَلَى مَجَالِ السُّلُوكِ."
       ],
       "collocations": [
-        "اِنْحَرَفَ عَنِ الطَّرِيقِ"
+        "اِنْحَرَفَ عَنِ الطَّرِيقِ",
+        "اِنْحَرَفَ فِي سُلُوكِهِ"
       ],
       "examples_ar": [
-        "اِنْحَرَفَتِ السَّيَّارَةُ عَنِ الْمَسَارِ."
+        "اِنْحَرَفَ السَّائِقُ انْحِرَافًا شَدِيدًا؛ فَسَقَطَتِ السَّيَّارَةُ فِي الْوَادِي.",
+        "الْخُمُورُ وَالْخُمُولُ وَالْمَالُ الْكَثِيرُ، تُؤَدِّي إِلَى انْحِرَافِ الشَّبَابِ.",
+        "اِنْحَرَفَتِ السَّيَّارَةُ عَنِ الْمَسَارِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِعَنْ إِلَى الْمَسَارِ الْمَتْرُوكِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«انْحِرَافًا» مَفْعُولٌ مُطْلَقٌ، وَ«شَدِيدًا» نَعْتٌ لَهُ. «تُؤَدِّي» فِي الْمِثَالِ الثَّانِي خَبَرٌ لِلْمُبْتَدَإِ وَمَا عُطِفَ عَلَيْهِ، وَ«انْحِرَافِ الشَّبَابِ» إِضَافَةٌ بَعْدَ «إِلَى». فِي الْمِثَالِ التَّعْلِيمِيِّ «السَّيَّارَةُ» فَاعِلٌ. قَدْ يَكُونُ الِانْحِرَافُ حِسِّيًّا أَوْ مَجَازِيًّا؛ فَلَا يُحْمَلُ الْأَوَّلُ عَلَى مَعْنَى الذَّمِّ.",
+      "synonyms": [
+        "مَالَ عَنْ، حَادَ عَنْ: فِي الْمَسَارِ.",
+        "زَاغَ: فِي السُّلُوكِ عَنِ الِاسْتِقَامَةِ."
+      ],
+      "antonyms": [
+        "ثَبَتَ عَلَى مَسَارِهِ: فِي الْحَرَكَةِ.",
+        "اِسْتَقَامَ: فِي السُّلُوكِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ميل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيغ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 63,
+        "printed_page": 59,
+        "printed_headword": "انْحَرَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 63,
+        "printed_page": 59,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_016",
