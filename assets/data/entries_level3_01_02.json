@@ -2649,19 +2649,26 @@
     {
       "id": "l3u02_029",
       "arabic": "اِسْتَعَدَّ",
-      "meaning_ar": "جَهَّزَ نَفْسَهُ أَوْ أَشْيَاءَهُ لِعَمَلٍ قَادِمٍ.",
+      "meaning_ar": "تَهَيَّأَ لِأَمْرٍ وَجَهَّزَ مَا يَلْزَمُهُ لَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَسْتَعِدُّ"
+        "فِعْلٌ مُضَعَّفٌ مِنْ «ع د د»، عَلَى «اسْتَفْعَلَ». الْمُضَارِعُ «يَسْتَعِدُّ»، وَالْمَصْدَرُ «اسْتِعْدَادٌ»، وَالْأَمْرُ بِفَكِّ الْإِدْغَامِ «اِسْتَعْدِدْ»، وَاسْمُ الْفَاعِلِ «مُسْتَعِدٌّ». وَهُوَ لَازِمٌ، وَيُسْتَعْمَلُ مَعَ اللَّامِ وَ«لِأَنْ» لِبَيَانِ مَا يَتَهَيَّأُ لَهُ."
       ],
       "collocations": [
-        "اِسْتَعَدَّ لِلِاخْتِبَارِ"
+        "اسْتَعَدَّ لِلِاخْتِبَارِ",
+        "اسْتَعَدَّ لِلسَّفَرِ"
       ],
       "examples_ar": [
-        "اِسْتَعَدَّ النَّاشِئُ لِلْمَدْرَسَةِ."
+        "الطَّالِبُ الْمُجْتَهِدُ يَسْتَعِدُّ لِلِاخْتِبَارِ قَبْلَ وَقْتٍ كَافٍ.",
+        "تَجْرِي الِاسْتِعْدَادَاتُ لِلْحَفْلِ عَلَى قَدَمٍ وَسَاقٍ.",
+        "اِسْتَعَدَّ النَّاشِئُ لِلْمَدْرَسَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَهَيَّأَ وَتَجَهَّزَ."
+      ],
+      "antonyms": [
+        "أَهْمَلَ التَّحَضُّرَ: تَقَابُلٌ وَصْفِيٌّ فِي سِيَاقِ الْإِعْدَادِ."
+      ],
+      "usage_note_ar": "«الطَّالِبُ» مُبْتَدَأٌ وَ«الْمُجْتَهِدُ» نَعْتٌ، وَجُمْلَةُ «يَسْتَعِدُّ» خَبَرٌ. وَ«كَافٍ» نَعْتٌ مَجْرُورٌ وَحُذِفَتْ يَاؤُهُ لِلتَّنْكِيرِ. وَفِي الثَّانِي «الِاسْتِعْدَادَاتُ» فَاعِلٌ، وَ«عَلَى قَدَمٍ وَسَاقٍ» تَعْبِيرٌ عَنِ الْجِدِّ وَالنَّشَاطِ. وَفِي الثَّالِثِ «النَّاشِئُ» فَاعِلٌ وَ«الْمَدْرَسَةِ» مَجْرُورٌ بِاللَّامِ. وَ«أَعَدَّ الْأَدَوَاتِ» يَنْصِبُ مَفْعُولًا، أَمَّا «اسْتَعَدَّ» فَيَصِفُ تَهَيُّؤَ الشَّخْصِ نَفْسِهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2686,7 +2693,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 50,
+        "printed_page": 46,
+        "printed_headword": "اسْتَعَدَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 50,
+        "printed_page": 46,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u02_030",
