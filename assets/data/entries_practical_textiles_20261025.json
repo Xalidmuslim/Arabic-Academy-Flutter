@@ -1632,26 +1632,59 @@
     {
       "id": "editorial_textiles_20261025_072",
       "arabic": "اِنْكَمَشَ",
-      "meaning_ar": "صَارَ حَجْمُ شَيْءٍ أَصْغَرَ أَوْ قَلَّ طُولُهُ وَعَرْضُهُ بَعْدَ تَغَيُّرِ حَالَتِهِ.",
-      "additional_meanings_ar": [
-        "تَرَاجَعَ حَجْمُ النَّشَاطِ وَالْإِنْتَاجِ."
-      ],
+      "meaning_ar": "تَقَبَّضَ النَّسِيجُ أَوْ نَحْوُهُ وَاجْتَمَعَ بَعْضُهُ إِلَى بَعْضٍ.",
+      "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْكَمِشُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ك م ش»، عَلَى «اِنْفَعَلَ». الْمَاضِي «اِنْكَمَشَ»، وَالْمُضَارِعُ «يَنْكَمِشُ»، وَالْمَصْدَرُ «انْكِمَاشٌ»، وَالْأَمْرُ «اِنْكَمِشْ»، وَاسْمُ الْفَاعِلِ «مُنْكَمِشٌ».",
+        "فِعْلٌ لَازِمٌ يُسْنَدُ إِلَى مَا تَقَبَّضَ مِنَ النَّسِيجِ وَنَحْوِهِ."
       ],
       "collocations": [
-        "اِنْكَمَشَ الْقُمَاشُ"
+        "اِنْكَمَشَ الثَّوْبُ",
+        "اِنْكَمَاشُ النَّسِيجِ"
       ],
       "examples_ar": [
+        "اِنْكَمَشَ الثَّوْبُ بَعْدَ دُخُولِهِ فِي الْمَاءِ.",
         "اِنْكَمَشَ الْقَمِيصُ بَعْدَ الْغَسْلِ."
       ],
-      "usage_note_ar": "يَرِدُ مَجَازًا لِتَرَاجُعِ النَّشَاطِ الِاقْتِصَادِيِّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الثَّوْبُ» وَ«الْقَمِيصُ» فَاعِلَانِ. «بَعْدَ» ظَرْفٌ مُضَافٌ إِلَى «دُخُولِهِ» أَوْ «الْغَسْلِ»، وَالضَّمِيرُ فِي «دُخُولِهِ» عَائِدٌ إِلَى الثَّوْبِ. الْمَعْنَى تَنَاقُصُ أَبْعَادِ النَّسِيجِ، لَا مُجَرَّدُ اِنْثِنَائِهِ.",
+      "synonyms": [
+        "تَقَبَّضَ.",
+        "تَكَمَّشَ."
+      ],
+      "antonyms": [
+        "تَمَدَّدَ: فِي مُقَابَلَةِ تَقَبُّضِ النَّسِيجِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كمش",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبض",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 66,
+        "printed_page": 62,
+        "printed_headword": "انْكَمَشَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 66,
+        "printed_page": 62,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_073",
