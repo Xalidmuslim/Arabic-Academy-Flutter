@@ -54,3 +54,15 @@ class Print47(unittest.TestCase):
         self.assertEqual(verb["source_provenance"]["continuation"], {"printed_page": 47, "pdf_page": 51, "column": "left"})
         self.assertEqual(verb["example_evidence"].count("printed_source_example"), 2)
         self.assertTrue(verb["examples_ar"][0].startswith("تَعْمَلُ بَعْضُ الدُّوَلِ"))
+
+    def test_left_opening_distinguishes_polysemy_and_verse_limits(self):
+        rows = self.rows(self.name)[4:8]
+        self.assertEqual([e["arabic"] for e in rows], ["اِسْتَقَلَّ", "اِسْتَكَانَ", "اِسْتِكْبَارٌ", "اِسْتَكْبَرَ"])
+        self.assertEqual(rows[0]["example_evidence"].count("printed_source_example"), 4)
+        self.assertEqual(rows[1]["examples_ar"][1], "﴿وَمَا ضَعُفُوا وَمَا اسْتَكَانُوا﴾")
+        self.assertIn("ك ي ن", " ".join(rows[1]["grammar"]))
+        self.assertEqual(rows[2]["source_provenance"]["cross_reference"], "اسْتَكْبَرَ")
+        self.assertEqual(rows[3]["example_evidence"].count("printed_source_example"), 2)
+        e = next(x for x in self.rows("entries_level2_11_12.json") if x["id"] == "l2u12_008")
+        self.assertEqual(e["source_provenance"]["cross_reference"], "اسْتَقَلَّ")
+        self.assertTrue(all(n == "editorial_example_i3rab_reviewed" for n in e["example_evidence"]))
