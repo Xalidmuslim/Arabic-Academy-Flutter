@@ -39,3 +39,14 @@ class Print45(unittest.TestCase):
             self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed')
             if not is_verb:
                 self.assertEqual(e['source_provenance']['cross_reference'],'اسْتَرَاحَ')
+
+    def test_left_opening_retains_printed_uses_and_old_ids(self):
+        rows=self.rows('entries_bayna_print45_20261207.json')[5:8]
+        self.assertEqual([e['arabic'] for e in rows],['اِسْتَرْخَى','اِسْتَرْشَدَ','اِسْتَرْضَى'])
+        self.assertEqual([e['example_evidence'].count('printed_source_example') for e in rows],[1,2,1])
+        x=self.row('entries_emotional_literacy_20261025.json','editorial_emotional_20261025_039')
+        self.assertEqual(x['source_provenance']['cross_reference'],'اسْتَرْخَى')
+        x=self.row('entries_advanced_verbs_20261025.json','l4independent_20261025_b_052')
+        self.assertIn('مَا خَابَ مَنِ اسْتَشَارَ.',x['examples_ar'])
+        self.assertTrue(x['examples_ar'][0].startswith('اسْتَشَرْتُ وَالِدِي '))
+        self.assertEqual(x['example_evidence'][-1],'editorial_example_i3rab_reviewed')
