@@ -11,7 +11,7 @@ class Print49Opening(unittest.TestCase):
         asset = "assets/data/entries_bayna_print49_20261207.json"
         self.assertIn(asset, json.loads((BASE / "assets/data/corpus_manifest.json").read_text())["files"])
         entries = json.loads((BASE / asset).read_text())["entries"]
-        self.assertEqual(len(entries), 3)
+        self.assertEqual(len(entries), 4)
         for item in entries:
             p = item["source_provenance"]
             self.assertEqual((p["printed_page"], p["pdf_page"]), (49, 53))

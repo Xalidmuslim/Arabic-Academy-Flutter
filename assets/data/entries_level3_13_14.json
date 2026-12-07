@@ -2364,20 +2364,31 @@
     {
       "id": "l3u14_027",
       "arabic": "اِسْتِهْلَاكٌ",
-      "meaning_ar": "اسْتِعْمَالُ مَادَّةٍ أَوْ طَاقَةٍ حَتَّى تَنْقُصَ.",
+      "meaning_ar": "إِنْفَاقُ الْمَالِ أَوِ اسْتِعْمَالُ الشَّيْءِ بِحَيْثُ يَنْقُصُ الْمَخْزُونُ مِنْهُ أَوْ يَنْفَدُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«اسْتَهْلَكَ»، مِنْ «ه ل ك»، عَلَى «اسْتِفْعَالٍ»."
       ],
       "collocations": [
-        "اسْتِهْلَاكُ الْمِيَاهِ"
+        "اسْتِهْلَاكُ الْمَاءِ",
+        "الِاسْتِهْلَاكُ الْمَحَلِّيُّ"
       ],
       "examples_ar": [
+        "زَادَ اسْتِهْلَاكُ الْمَاءِ فِي الصَّيْفِ.",
         "نُحَاوِلُ تَقْلِيلَ اسْتِهْلَاكِ الْمَاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "إِنْفَاقٌ: فِي الْمَالِ.",
+        "اسْتِنْفَادٌ: إِذَا نَفِدَ الشَّيْءُ.",
+        "انْتِفَاعٌ مُبَاشِرٌ: فِي الِاصْطِلَاحِ الِاقْتِصَادِيِّ."
+      ],
+      "antonyms": [
+        "ادِّخَارٌ: فِي سِيَاقِ الْمَالِ.",
+        "إِنْتَاجٌ: مُقَابِلٌ اقْتِصَادِيٌّ، لَا ضِدٌّ لِجَمِيعِ مَعَانِي الْكَلِمَةِ."
+      ],
+      "usage_note_ar": "«اسْتِهْلَاكُ» فَاعِلٌ مَرْفُوعٌ مُضَافٌ، وَ«الْمَاءِ» مُضَافٌ إِلَيْهِ. وَقَدْ يُقَاسُ الِاسْتِهْلَاكُ وَإِنْ لَمْ يَنْفَدِ الْمَخْزُونُ كُلُّهُ. فِي الْمِثَالِ الْآخَرِ «تَقْلِيلَ» مَفْعُولٌ بِهِ وَ«اسْتِهْلَاكِ الْمَاءِ» إِضَافَتَانِ مُتَتَالِيَتَانِ.",
+      "additional_meanings_ar": [
+        "فِي الِاقْتِصَادِ: انْتِفَاعٌ مُبَاشِرٌ بِسِلْعَةٍ أَوْ خِدْمَةٍ، لَا اسْتِخْدَامُهَا فِي إِنْتَاجِ سِلْعَةٍ أَوْ خِدْمَةٍ أُخْرَى."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2401,7 +2412,35 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دخر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "printed_headword": "اسْتِهْلَاك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اسْتَهْلَكَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 53,
+        "printed_page": 49,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "retained_editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u14_028",
