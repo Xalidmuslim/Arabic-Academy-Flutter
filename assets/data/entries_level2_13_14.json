@@ -1090,20 +1090,29 @@
     {
       "id": "l2u13_025",
       "arabic": "اِنْتَمَى",
-      "meaning_ar": "كَانَ جُزْءًا مِنْ جَمَاعَةٍ أَوْ بَلَدٍ.",
+      "meaning_ar": "اِنْتَسَبَ إِلَى أُسْرَةٍ أَوْ جَمَاعَةٍ أَوْ بَلَدٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْتَمِي"
+        "فِعْلٌ مَزِيدٌ عَلَى «اِفْتَعَلَ» مِنْ جَذْرٍ مُعْتَلِّ اللَّامِ، أَوْرَدَهُ الْوَسِيطُ فِي مَادَّةِ «ن م و». اِنْتَمَى، يَنْتَمِي، انْتِمَاءٌ، اِنْتَمِ، وَاسْمُ الْفَاعِلِ «مُنْتَمٍ».",
+        "يَتَعَدَّى بِـ«إِلَى» فِي الْمَعْنَيَيْنِ، وَلَا يُنْصَبُ الْمُنْتَمَى إِلَيْهِ بِنَفْسِ الْفِعْلِ."
       ],
       "collocations": [
-        "اِنْتَمَى إِلَى الْجَمَاعَةِ"
+        "اِنْتَمَى إِلَى وَطَنِهِ",
+        "تَنْتَمِي الشَّجَرَةُ إِلَى فَصِيلَةٍ"
       ],
       "examples_ar": [
-        "يَنْتَمِي الطَّالِبُ إِلَى بَلَدِهِ."
+        "تَنْتَمِي هَذِهِ الْأُسْرَةُ إِلَى الرَّسُولِ ﷺ.",
+        "تَنْتَمِي هَذِهِ الشَّجَرَةُ إِلَى فَصِيلَةِ الْأَزْهَارِ.",
+        "يَنْتَمِي الطَّالِبُ إِلَى بَلَدِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "اِنْتَسَبَ إِلَى: فِي النَّسَبِ وَالِارْتِبَاطِ.",
+        "كَانَ مِنْ: فِي التَّصْنِيفِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "كَانَ مِنْ فِئَةٍ أَوْ نَوْعٍ مُعَيَّنٍ؛ وَمِنْهُ انْتِمَاءُ شَجَرَةٍ إِلَى فَصِيلَةٍ."
+      ],
+      "usage_note_ar": "«هَذِهِ» فِي مَحَلِّ رَفْعٍ فَاعِلٌ، وَ«الْأُسْرَةُ» أَوِ «الشَّجَرَةُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«فَصِيلَةِ الْأَزْهَارِ» إِضَافَةٌ. ذِكْرُ «فَصِيلَةِ الْأَزْهَارِ» شَاهِدٌ لُغَوِيٌّ مَطْبُوعٌ، لَا اسْمٌ عِلْمِيٌّ لِفَصِيلَةٍ نَبَاتِيَّةٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1127,7 +1136,34 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نمو",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 62,
+        "printed_page": 58,
+        "printed_headword": "انْتَمَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 62,
+        "printed_page": 58,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-07",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u13_026",
