@@ -25,3 +25,13 @@ class Print44(unittest.TestCase):
             self.assertEqual(len(row['additional_meanings_ar']),1)
             self.assertEqual(row['example_evidence'],['printed_source_example','printed_source_example','editorial_example_i3rab_reviewed'])
             self.assertIn(ud.normalize('NFC',phrase),row['examples_ar'][-1])
+
+    def test_right_column_tail_and_cross_column_example(self):
+        p=Path('assets/data')
+        rows=json.loads((p/'entries_bayna_print44_20261207.json').read_text())['entries'][5:8]
+        self.assertEqual([r['arabic'] for r in rows], [ud.normalize('NFC',w) for w in ['اِسْتَأْصَلَ','اِسْتَبَدَّ','اِسْتَبْقَى']])
+        self.assertEqual(rows[1]['example_evidence'][0],'printed_excerpt_visually_checked')
+        self.assertEqual(rows[2]['source_provenance']['continuation'],{'printed_page':44,'pdf_page':48,'column':'left'})
+        self.assertEqual(rows[2]['examples_ar'][1],'زَارَنِي أَحَدُ إِخْوَانِي فَاسْتَبْقَيْتُهُ عِنْدِي فِي الْبَيْتِ.')
+        r=next(e for e in json.loads((p/'entries_advanced_verbs_20261025.json').read_text())['entries'] if e['id']=='l4independent_20261025_b_045')
+        self.assertEqual(r['example_evidence'],['printed_source_example','printed_source_example','editorial_example_i3rab_reviewed'])
