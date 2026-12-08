@@ -51,7 +51,7 @@ void main() {
               (r) =>
                   r['book'] == 3 &&
                   r['chapter'] == 15 &&
-                  const [21, 37].contains(r['printed_glossary_position']),
+                  const [21, 37, 44].contains(r['printed_glossary_position']),
             ),
         isEmpty,
       );
@@ -95,6 +95,13 @@ void main() {
         ('bayna_textbook_v3u15_041', 41, 'مُغَطًّى'),
         ('bayna_textbook_v3u15_042', 42, 'مُكَشِّرٌ'),
         ('bayna_textbook_v3u15_043', 43, 'مُكْفَهِرٌّ'),
+        ('bayna_textbook_v3u15_045', 45, 'مَلِيءٌ'),
+        ('l2u02_006', 46, 'نُزْهَةٌ'),
+        ('bayna_textbook_v3u15_047', 47, 'نَغَّصَ'),
+        ('bayna_textbook_v3u15_048', 48, 'نَوَادٍ'),
+        ('l2u12_009', 49, 'هُوِيَّةٌ'),
+        ('l1u14_024', 50, 'وَدَّعَ'),
+        ('bayna_textbook_v3u15_051', 51, 'وَزِيرٌ'),
       ]) {
         final card = nextChapter.singleWhere((w) => w.id == id);
         expect(card.arabic, label);
@@ -128,6 +135,12 @@ void main() {
           expect(card.bookReferences.single['pdf_lesson_page'], 148);
           expect(card.grammar, contains(contains('أَطْلَقَ')));
         }
+        if (pos == 46) expect(card.isInChapter(2, 2), isTrue);
+        if (pos == 49) {
+          expect(card.isInChapter(2, 12), isTrue);
+          expect(card.isInChapter(3, 3), isTrue);
+        }
+        if (pos == 50) expect(card.isInChapter(1, 14), isTrue);
         if (pos == 14) expect(card.isInChapter(2, 3), isTrue);
         if (pos == 1) {
           expect(card.isInChapter(2, 14), isTrue);
