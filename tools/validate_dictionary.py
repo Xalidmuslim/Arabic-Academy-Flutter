@@ -22,6 +22,7 @@ TEXTBOOK_INDEX_SOURCE = "print_textbook_index_position"
 TEXTBOOK_INDEX_PAGES = {
     (3, 2, 14): (385, 201, 76),
     (3, 2, 15): (385, 201, 52),
+    (3, 2, 16): (385, 201, 65),
 }
 
 

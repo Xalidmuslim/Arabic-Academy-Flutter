@@ -37,6 +37,12 @@ class VerbLexiconTests(unittest.TestCase):
             if e["id"] == "editorial_verbs_home_20261025_080":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 30)
+            elif e["id"] == "editorial_verbs_learning_20261025_076":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري", e["sources"])
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual(ref["printed_glossary_position"], 3)
+                self.assertEqual(ref["printed_lesson_page"], 353)
             elif e["id"] == "editorial_verbs_learning_20261025_046":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملو", e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 31)
