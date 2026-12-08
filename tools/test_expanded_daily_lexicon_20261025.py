@@ -55,6 +55,14 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                        "editorial_daily_food_20261025_006": 41,
                        "editorial_daily_food_20261025_052": 34}[entry["id"]], 385)],
                 )
+            elif entry["id"] == "editorial_daily_travel_20261025_062":
+                refs = entry["book_references"]
+                self.assertEqual(
+                    [(r["source_type"], r["book"], r["part"], r["chapter"],
+                      r["printed_glossary_position"], r["printed_glossary_page"],
+                      r["printed_lesson_page"]) for r in refs],
+                    [("print_textbook_index_position", 3, 2, 16, 15, 385, 353)],
+                )
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -113,6 +121,8 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقب",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
                 ])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 58)
             else:
