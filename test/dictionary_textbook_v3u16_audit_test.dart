@@ -43,6 +43,9 @@ void main() {
       ('bayna_textbook_v3u16_020', 20),
       ('bayna_textbook_v3u16_021', 21),
       ('l4u14_011', 22),
+      ('bayna_textbook_v3u16_023', 23),
+      ('bayna_textbook_v3u16_024', 24),
+      ('bayna_textbook_v3u16_025', 25),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(
