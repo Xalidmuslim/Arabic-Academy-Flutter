@@ -2873,18 +2873,27 @@
       "arabic": "دَائِرَةٌ",
       "meaning_ar": "مَسَارٌ مُغْلَقٌ يَمُرُّ فِيهِ التَّيَّارُ الْكَهْرَبَائِيُّ، أَوْ شَكْلٌ مُسْتَدِيرٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دَوَائِرُ"
+        "اِسْمٌ؛ الْجَمْعُ دَوَائِرُ",
+        "فِي هَذَا الْمَعْنَى هِيَ مُؤَنَّثُ «دَائِرٍ»، وَهُوَ اسْمُ الْفَاعِلِ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «دَارَ يَدُورُ»، وَجَذْرُهُ «د و ر». يُقَالُ «عَمَلِيَّتَانِ دَائِرَتَانِ» وَ«عَمَلِيَّاتٌ دَائِرَةٌ»؛ فَجَمْعُ غَيْرِ الْعَاقِلِ يُوصَفُ بِالْمُفْرَدِ الْمُؤَنَّثِ."
       ],
       "collocations": [
-        "دَائِرَةٌ كَهْرَبَائِيَّةٌ"
+        "دَائِرَةٌ كَهْرَبَائِيَّةٌ",
+        "الْعَمَلِيَّاتُ الدَّائِرَةُ"
       ],
       "examples_ar": [
-        "فَحَصَ الْمُهَنْدِسُ الدَّائِرَةَ الْكَهْرَبَائِيَّةَ."
+        "فَحَصَ الْمُهَنْدِسُ الدَّائِرَةَ الْكَهْرَبَائِيَّةَ.",
+        "شَرَحَ الْمُعَلِّمُ الْعَمَلِيَّاتِ الدَّائِرَةَ فِي خَلَايَا الْجِسْمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "جَارِيَةٌ: فِي وَصْفِ عَمَلِيَّةٍ تَحْدُثُ، لَا فِي مَعْنَى الشَّكْلِ الْهَنْدَسِيِّ."
+      ],
+      "antonyms": [
+        "مُتَوَقِّفَةٌ: فِي وَصْفِ عَمَلِيَّةٍ تَوَقَّفَتْ، لَا فِي وَصْفِ الشَّكْلِ الْهَنْدَسِيِّ."
+      ],
+      "additional_meanings_ar": [
+        "جَارِيَةٌ أَوْ حَادِثَةٌ، كَقَوْلِنَا «عَمَلِيَّةٌ دَائِرَةٌ» أَيْ عَمَلِيَّةٌ تَجْرِي."
+      ],
+      "usage_note_ar": "فِي «عَمَلِيَّاتِ الِاحْتِرَاقِ الدَّائِرَةِ فِي الْجِسْمِ» تَصِفُ «الدَّائِرَةِ» الْعَمَلِيَّاتِ؛ فَلَيْسَتِ الْكَلِمَةُ اسْمًا لِشَكْلٍ أَوْ مَسَارٍ كَهْرَبَائِيٍّ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2905,10 +2914,28 @@
           "index": 30,
           "official_end_glossary_checked": false,
           "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 14,
+          "index": 102,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 313,
+          "pdf_lesson_page": 129,
+          "attribution_note": "Printed headword and contextual sense collated; newly added examples independently authored."
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=129",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور"
+      ]
     },
     {
       "id": "l2u16_031",

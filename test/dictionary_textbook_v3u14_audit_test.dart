@@ -37,6 +37,7 @@ void main() {
         }
       }
       const firstBatch = <int, String>{
+        1: 'bayna_print41_20261207_005',
         2: 'bayna_scan_v1_086',
         3: 'bayna_print42_20261207_011',
         4: 'bayna_scan_v1_123',
@@ -64,6 +65,7 @@ void main() {
         31: 'editorial_verbs_nature_20261025_071',
         32: 'bayna_textbook_v3u14_032',
         39: 'ind_noun_health_20261025_082',
+        40: 'l2u16_030',
         42: 'bayna_textbook_v3u14_042',
         44: 'ind_noun_health_20261025_054',
         45: 'bayna_textbook_v3u14_045',
@@ -181,6 +183,15 @@ void main() {
         words.singleWhere((w) => w.id == 'l2u09_022').isInChapter(2, 9),
         isTrue,
       );
+      final combustion = chapter.singleWhere(
+        (w) => w.id == 'bayna_print41_20261207_005',
+      );
+      expect(combustion.meaning, contains('النَّارِ'));
+      expect(combustion.additionalMeanings, contains(contains('تَتَأَكْسَدُ')));
+      final ongoing = chapter.singleWhere((w) => w.id == 'l2u16_030');
+      expect(ongoing.isInChapter(2, 16), isTrue);
+      expect(ongoing.meaning, contains('كَهْرَبَائِيّ'));
+      expect(ongoing.additionalMeanings, contains(contains('جَارِيَةٌ')));
       final movement = chapter.singleWhere((w) => w.id == 'l2u07_024');
       expect(
         movement.additionalMeanings,
