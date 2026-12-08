@@ -104,6 +104,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual(ref["printed_glossary_position"], 75)
                     self.assertEqual(ref["printed_lesson_page"], 312)
+                elif entry["id"] == "ind_noun_education_20261025_161":
+                    self.assertEqual(lemma, "ضِدٌّ")
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=148",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضدد",
+                    ])
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual(ref["printed_glossary_position"], 19)
+                    self.assertEqual(ref["printed_lesson_page"], 332)
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

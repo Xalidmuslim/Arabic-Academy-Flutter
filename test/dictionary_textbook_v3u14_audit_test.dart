@@ -44,6 +44,17 @@ void main() {
           isNotEmpty,
         );
       }
+      expect(
+        nextChapter
+            .expand((w) => w.bookReferences)
+            .where(
+              (r) =>
+                  r['book'] == 3 &&
+                  r['chapter'] == 15 &&
+                  r['printed_glossary_position'] == 21,
+            ),
+        isEmpty,
+      );
       for (final (id, pos, label) in const [
         ('l2u14_016', 1, 'حُكْمٌ'),
         ('bayna_textbook_v3u15_002', 2, 'حُلْوَةٌ'),
@@ -61,6 +72,10 @@ void main() {
         ('l2u03_031', 14, 'شَرِيكٌ'),
         ('bayna_textbook_v3u15_016', 16, 'صَبَّحَ'),
         ('bayna_textbook_v3u15_018', 18, 'ضُحًى'),
+        ('ind_noun_education_20261025_161', 19, 'ضِدٌّ'),
+        ('bayna_textbook_v3u15_020', 20, 'طَاهِيَةٌ'),
+        ('bayna_textbook_v3u15_022', 22, 'ظُرُوفٌ'),
+        ('bayna_textbook_v3u15_023', 23, 'عَابِسٌ'),
       ]) {
         final card = nextChapter.singleWhere((w) => w.id == id);
         expect(card.arabic, label);
