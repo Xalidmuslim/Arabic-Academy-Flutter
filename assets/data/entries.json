@@ -2595,7 +2595,8 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "تَرْكِيبُ اسْتِفْهَامٍ"
+        "تَرْكِيبُ اسْتِفْهَامٍ",
+        "فِي أَحَدِ أَوْجُهِ الْإِعْرَابِ، «مَا» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعِ خَبَرٍ مُقَدَّمٍ، وَ«اسْمُ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ، وَكَافُ الْخِطَابِ الْمَفْتُوحَةُ فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ."
       ],
       "collocations": [
         "مَا اسْمُكَ يَا صَدِيقِي؟"
@@ -2605,7 +2606,11 @@
       ],
       "usage_note_ar": "لِلْمُؤَنَّثِ «مَا اسْمُكِ؟».",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=25",
+        "https://lib.rafed.net/view.php?b_id=2710&page=397&type=c_fbook"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2614,7 +2619,23 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 53,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 53,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 3,
+          "pdf_lesson_page": 25,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ]
     },
     {
       "id": "level1_topic1_054",
@@ -2623,7 +2644,8 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "تَرْكِيبُ اسْتِفْهَامٍ"
+        "تَرْكِيبُ اسْتِفْهَامٍ",
+        "«كَيْفَ» خَبَرٌ مُقَدَّمٌ فِي مَحَلِّ رَفْعٍ، وَ«حَالُ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ، وَكَافُ الْخِطَابِ فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ. تُفْتَحُ الْكَافُ لِلْمُخَاطَبِ الْمُفْرَدِ الْمُذَكَّرِ."
       ],
       "collocations": [
         "كَيْفَ حَالُكَ الْيَوْمَ؟"
@@ -2633,7 +2655,11 @@
       ],
       "usage_note_ar": "لِلْمُؤَنَّثِ «كَيْفَ حَالُكِ؟».",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=25",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيف"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2642,7 +2668,23 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 54,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 54,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 3,
+          "pdf_lesson_page": 25,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ]
     },
     {
       "id": "level1_topic1_055",
@@ -7319,13 +7361,15 @@
       "arabic": "مَا",
       "meaning_ar": "كَلِمَةٌ تُسْتَعْمَلُ لِلسُّؤَالِ عَنْ شَيْءٍ أَوْ نَفْيِهِ بِحَسَبِ السِّيَاقِ.",
       "grammar": [
-        "اِسْمُ اِسْتِفْهَامٍ أَوْ أَدَاةُ نَفْيٍ"
+        "اِسْمُ اِسْتِفْهَامٍ أَوْ أَدَاةُ نَفْيٍ",
+        "«مَا» فِي سُؤَالِ الدَّرْسِ اسْمُ اسْتِفْهَامٍ مَبْنِيٌّ عَلَى السُّكُونِ. وَ«مَا» النَّافِيَةُ حَرْفٌ فِي نَحْوِ «مَا حَضَرَ خَالِدٌ»."
       ],
       "collocations": [
         "مَا اسْمُكَ؟"
       ],
       "examples_ar": [
-        "مَا هَذَا؟"
+        "مَا هَذَا؟",
+        "مَا حَضَرَ خَالِدٌ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -7349,10 +7393,28 @@
           "index": 30,
           "official_end_glossary_checked": false,
           "order_note": "curated author order from secondary lesson glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 1,
+          "index": 80,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 3,
+          "pdf_lesson_page": 25,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=25",
+        "https://lib.rafed.net/view.php?b_id=2710&page=397&type=c_fbook"
+      ]
     },
     {
       "id": "l1u4_031",
