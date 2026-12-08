@@ -50,6 +50,9 @@ void main() {
       ('bayna_textbook_v3u16_028', 28),
       ('bayna_textbook_v3u16_029', 29),
       ('bayna_textbook_v3u16_030', 30),
+      ('bayna_textbook_v3u16_031', 31),
+      ('bayna_textbook_v3u16_032', 32),
+      ('bayna_textbook_v3u16_033', 33),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -60,7 +63,7 @@ void main() {
       );
       expect(ref['printed_glossary_position'], pos);
       expect(ref['pdf_glossary_page'], 201);
-      expect(ref['pdf_lesson_page'], [7, 8, 10, 11, 14, 17, 20].contains(pos) ? 168 : 169);
+      expect(ref['pdf_lesson_page'], [7, 8, 10, 11, 14, 17, 20, 32, 33].contains(pos) ? 168 : 169);
       if (pos == 1) expect(word.isInChapter(3, 8), isTrue);
       if (pos == 2) expect(word.isInChapter(1, 1), isTrue);
       if (pos == 3) expect(word.meaning, contains('عَمَلٍ'));
