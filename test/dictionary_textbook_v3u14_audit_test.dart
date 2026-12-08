@@ -48,6 +48,10 @@ void main() {
         ('l2u14_016', 1, 'حُكْمٌ'),
         ('bayna_textbook_v3u15_002', 2, 'حُلْوَةٌ'),
         ('bayna_textbook_v3u15_003', 3, 'حُلِيٌّ'),
+        ('bayna_textbook_v3u15_004', 4, 'خَاطِئٌ'),
+        ('bayna_textbook_v3u15_005', 5, 'دَاعٍ'),
+        ('bayna_textbook_v3u15_006', 6, 'دَافِئَةٌ'),
+        ('l1u12_022', 7, 'دَبَّرَ'),
       ]) {
         final card = nextChapter.singleWhere((w) => w.id == id);
         expect(card.arabic, label);
