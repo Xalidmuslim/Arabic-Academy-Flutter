@@ -21,7 +21,7 @@ void main() {
         .where((ref) => ref['book'] == 3 && ref['chapter'] == 16 &&
             ref['source_type'] == 'print_textbook_index_position')
         .map((ref) => ref['printed_glossary_position']).toList();
-    expect(linkedPositions, isNot(contains(anyOf(5, 6, 27, 41, 48))));
+    expect(linkedPositions, isNot(contains(anyOf(5, 6, 27, 41, 48, 52))));
     for (final (id, pos) in const [
       ('l3u08_007', 1),
       ('level1_topic1_042', 2),
@@ -69,6 +69,10 @@ void main() {
       ('bayna_textbook_v3u16_049', 49),
       ('bayna_textbook_v3u16_050', 50),
       ('bayna_textbook_v3u16_051', 51),
+      ('bayna_textbook_v3u16_053', 53),
+      ('bayna_textbook_v3u16_054', 54),
+      ('bayna_textbook_v3u16_055', 55),
+      ('bayna_textbook_v3u16_056', 56),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -79,7 +83,7 @@ void main() {
       );
       expect(ref['printed_glossary_position'], pos);
       expect(ref['pdf_glossary_page'], 201);
-      expect(ref['pdf_lesson_page'], pos == 45 ? 172 : [7, 8, 10, 11, 14, 17, 20, 32, 33, 35, 39, 40, 42, 43, 50, 51].contains(pos) ? 168 : 169);
+      expect(ref['pdf_lesson_page'], pos == 45 ? 172 : [7, 8, 10, 11, 14, 17, 20, 32, 33, 35, 39, 40, 42, 43, 50, 51, 55, 56].contains(pos) ? 168 : 169);
       if (pos == 1) expect(word.isInChapter(3, 8), isTrue);
       if (pos == 2) expect(word.isInChapter(1, 1), isTrue);
       if (pos == 3) expect(word.meaning, contains('عَمَلٍ'));
