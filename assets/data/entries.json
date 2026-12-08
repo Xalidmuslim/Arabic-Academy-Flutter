@@ -526,7 +526,26 @@
       "source_chapter_number": 1,
       "source_chapter_order": 14,
       "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
+      ],
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 14,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 7,
+          "pdf_lesson_page": 29,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ]
     },
     {
       "id": "demo16",
@@ -557,7 +576,26 @@
       "source_chapter_number": 1,
       "source_chapter_order": 15,
       "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
+      ],
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 15,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 7,
+          "pdf_lesson_page": 29,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ]
     },
     {
       "id": "demo17",
@@ -1161,7 +1199,9 @@
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمو",
-        "https://www.islambook.com/sd/library/heritage-0577abubarakatanbari-insaffimasail?section=2"
+        "https://www.islambook.com/sd/library/heritage-0577abubarakatanbari-insaffimasail?section=2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=24"
       ],
       "book_reference": {
         "book": 1,
@@ -1194,6 +1234,22 @@
       "example_evidence": [
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
+      ],
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 3,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 2,
+          "pdf_lesson_page": 24,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
       ]
     },
     {

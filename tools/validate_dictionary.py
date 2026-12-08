@@ -20,6 +20,7 @@ CASE_ENDINGS = re.compile(r"[\u064B-\u065F\u0670\u06D6-\u06ED]+$")
 
 TEXTBOOK_INDEX_SOURCE = "print_textbook_index_position"
 TEXTBOOK_INDEX_PAGES = {
+    (1, 1, 1): (235, 257, 48),
     (3, 2, 14): (385, 201, 76),
     (3, 2, 15): (385, 201, 52),
     (3, 2, 16): (385, 201, 65),
