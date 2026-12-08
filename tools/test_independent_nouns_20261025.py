@@ -115,6 +115,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual(ref["printed_glossary_position"], 19)
                     self.assertEqual(ref["printed_lesson_page"], 332)
+                elif entry["id"] == "ind_noun_technology_20261026_069":
+                    self.assertIn("https://www.islamarchive.cc/maagem?search=فيديو", entry["sources"])
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual(ref["printed_glossary_position"], 27)
+                    self.assertEqual(ref["printed_lesson_page"], 333)
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

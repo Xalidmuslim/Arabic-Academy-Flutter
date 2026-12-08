@@ -1510,21 +1510,50 @@
       "id": "ind_noun_technology_20261026_069",
       "arabic": "فِيدْيُو",
       "meaning_ar": "مُحْتَوًى رَقْمِيٌّ يَعْرِضُ صُوَرًا مُتَحَرِّكَةً وَقَدْ يَصْحَبُهَا صَوْتٌ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جِهَازٌ يُسَجِّلُ الصَّوْتَ وَالصُّورَةَ عَلَى شَرِيطٍ مِغْنَاطِيسِيٍّ وَيُعِيدُ عَرْضَ مَا سُجِّلَ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَقَاطِعُ فِيدْيُو"
+        "جَمْعُهُ «فِيدْيُوهَاتٌ». وَيُقَالُ «مَقَاطِعُ فِيدْيُو» لِلتَّسْجِيلَاتِ، وَ«أَجْهِزَةُ فِيدْيُو» لِلْآلَاتِ.",
+        "اِسْمٌ مُذَكَّرٌ دَخِيلٌ، لَا يُنْسَبُ إِلَى جَذْرٍ أَوْ وَزْنٍ عَرَبِيٍّ. يُقَالُ «جِهَازَا فِيدْيُو» وَ«مَقْطَعَا فِيدْيُو» لِلتَّثْنِيَةِ حَسَبَ الْمَعْنَى."
       ],
       "collocations": [
-        "مَقْطَعُ فِيدْيُو"
+        "مَقْطَعُ فِيدْيُو",
+        "جِهَازُ فِيدْيُو",
+        "شَرِيطُ فِيدْيُو"
       ],
       "examples_ar": [
-        "شَاهَدَ الطِّفْلُ فِيدْيُو تَعْلِيمِيًّا."
+        "شَاهَدَ الطِّفْلُ فِيدْيُو تَعْلِيمِيًّا.",
+        "وَصَلَ الْفَنِّيُّ جِهَازَ الْفِيدْيُو بِالتِّلْفَازِ لِعَرْضِ شَرِيطٍ قَدِيمٍ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ لَهُ أَيْضًا عِبَارَةُ مَقْطَعٍ مَرْئِيٍّ.",
-      "synonyms": [],
+      "usage_note_ar": "اقْتَرَنَ الْفِيدْيُو فِي الدَّرْسِ بِالتِّلْفَازِ وَالسَّيَّارَةِ؛ فَالْمَقْصُودُ جِهَازٌ مَنْزِلِيٌّ، لَا مَقْطَعٌ مَرْئِيٌّ. وَفِي الِاسْتِعْمَالِ الرَّقْمِيِّ يَشِيعُ إِطْلَاقُهُ عَلَى الْمَقْطَعِ نَفْسِهِ.",
+      "synonyms": [
+        "مَقْطَعٌ مَرْئِيٌّ: فِي مَعْنَى الْمُحْتَوَى الْمُسَجَّلِ.",
+        "مُسَجِّلُ الصَّوْتِ وَالصُّورَةِ عَلَى شَرِيطٍ: تَوْضِيحٌ لِنَوْعِ الْجِهَازِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 15,
+          "index": 56,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 333,
+          "pdf_lesson_page": 149,
+          "attribution_note": "Printed headword and contextual sense collated. Definitions and examples are independently authored."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=149",
+        "https://www.islamarchive.cc/maagem?search=فيديو",
+        "https://e-biblio.univ-mosta.dz/server/api/core/bitstreams/d2bb943d-5c92-4866-9bc9-8556dd252021/content#page=93"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },

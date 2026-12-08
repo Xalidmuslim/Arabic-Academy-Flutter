@@ -79,6 +79,10 @@ void main() {
         ('bayna_textbook_v3u15_024', 24, 'عَاطِفَةٌ'),
         ('bayna_textbook_v3u15_025', 25, 'عَشِيَّةٌ'),
         ('bayna_textbook_v3u15_026', 26, 'عَوَاطِفُ'),
+        ('ind_noun_technology_20261026_069', 27, 'فِيدْيُو'),
+        ('bayna_textbook_v3u15_028', 28, 'قَاذُورَاتٌ'),
+        ('ind_adjective_material_20261025_003', 29, 'قَاسٍ'),
+        ('l1u14_020', 30, 'قَصَّرَ'),
       ]) {
         final card = nextChapter.singleWhere((w) => w.id == id);
         expect(card.arabic, label);
@@ -92,6 +96,17 @@ void main() {
         }
         if (pos == 26) {
           expect(card.bookReferences.single['pdf_lesson_page'], 148);
+        }
+        if (pos == 27) {
+          expect(card.meaning, contains('رَقْمِي'));
+          expect(card.additionalMeanings, contains(contains('جِهَازٌ')));
+        }
+        if (pos == 29) {
+          expect(card.additionalMeanings, contains(contains('الظُّرُوفِ')));
+        }
+        if (pos == 30) {
+          expect(card.isInChapter(1, 14), isTrue);
+          expect(card.additionalMeanings, contains(contains('الِانْتِظَارِ')));
         }
         if (pos == 14) expect(card.isInChapter(2, 3), isTrue);
         if (pos == 1) {
