@@ -24,7 +24,7 @@ void main() {
             ref['chapter'] == 1 &&
             ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List<int>.generate(14, (i) => i + 1)));
+        unorderedEquals(List<int>.generate(19, (i) => i + 1)));
     for (final (id, position, index, lessonPage) in const [
       ('bayna_print40_20261207_010', 1, 63, 31),
       ('demo15', 2, 14, 29),
@@ -40,6 +40,11 @@ void main() {
       ('bayna_textbook_v1u1_012', 12, 69, 24),
       ('bayna_textbook_v1u1_013', 13, 70, 31),
       ('level1_topic1_007', 14, 7, 27),
+      ('bayna_textbook_v1u1_015', 15, 71, 24),
+      ('bayna_textbook_v1u1_016', 16, 72, 31),
+      ('bayna_textbook_v1u1_017', 17, 73, 24),
+      ('demo11', 18, 17, 29),
+      ('level1_topic1_018', 19, 18, 29),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere((ref) =>
@@ -52,6 +57,7 @@ void main() {
       expect(ref['pdf_glossary_page'], 257);
       expect(ref['pdf_lesson_page'], lessonPage);
       if (position == 14) expect(word.isInChapter(3, 3), isTrue);
+      if (position == 18) expect(word.isInChapter(3, 15), isTrue);
     }
   });
 }
