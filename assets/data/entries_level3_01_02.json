@@ -1559,19 +1559,24 @@
     {
       "id": "l3u02_004",
       "arabic": "يَوْمِيَّاتٌ",
-      "meaning_ar": "أَخْبَارٌ وَأَحْدَاثٌ يَكْتُبُهَا الْإِنْسَانُ عَنْ أَيَّامِهِ.",
+      "meaning_ar": "سِجِلٌّ يُدَوِّنُ فِيهِ صَاحِبُهُ أَحْدَاثَ أَيَّامِهِ وَمَا يَشْعُرُ بِهِ أَوْ يُفَكِّرُ فِيهِ.",
       "grammar": [
-        "اِسْمُ جَمْعٍ؛ الْمُفْرَدُ يَوْمِيَّةٌ"
+        "جَمْعُ مُؤَنَّثٍ سَالِمٌ مِنْ «يَوْمِيَّةٍ»، مَنْسُوبٌ إِلَى «يَوْمٍ»، جَذْرُهُ «ي و م». يُسْتَعْمَلُ الْجَمْعُ لِلسِّجِلِّ كُلِّهِ، وَيُقَالُ «مِنْ يَوْمِيَّاتِ فُلَانٍ» بِالْجَرِّ وَالْإِضَافَةِ."
       ],
       "collocations": [
-        "كِتَابَةُ الْيَوْمِيَّاتِ"
+        "كِتَابَةُ الْيَوْمِيَّاتِ",
+        "كَتَبَ يَوْمِيَّاتِهِ",
+        "مِنْ يَوْمِيَّاتِ طَالِبٍ"
       ],
       "examples_ar": [
-        "كَتَبْتُ مَا حَدَثَ فِي يَوْمِيَّاتِي."
+        "كَتَبْتُ مَا حَدَثَ فِي يَوْمِيَّاتِي.",
+        "دَوَّنَتْ مَرْيَمُ رِحْلَتَهَا فِي يَوْمِيَّاتِهَا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُذَكَّرَاتٌ يَوْمِيَّةٌ: إِذَا رُتِّبَتْ بِحَسَبِ الْأَيَّامِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "تَدُلُّ «الْيَوْمِيَّاتُ» عَلَى مَا يُكْتَبُ عَنِ الْأَيَّامِ، لَا عَلَى «الْيَوْمِيَّةِ» بِمَعْنَى أَجْرِ يَوْمٍ وَاحِدٍ. وَقَدْ يَكُونُ سِجِلُّ الْيَوْمِيَّاتِ وَرَقِيًّا أَوْ رَقْمِيًّا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1593,10 +1598,29 @@
           "index": 4,
           "official_end_glossary_checked": false,
           "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 16,
+          "index": 1,
+          "printed_glossary_position": 65,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 352,
+          "pdf_lesson_page": 168,
+          "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=168",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يوم",
+        "https://www.arabdict.com/ar/عربي-عربي/اليوميات"
+      ]
     },
     {
       "id": "l3u02_005",
