@@ -51,7 +51,7 @@ void main() {
               (r) =>
                   r['book'] == 3 &&
                   r['chapter'] == 15 &&
-                  r['printed_glossary_position'] == 21,
+                  const [21, 37, 40].contains(r['printed_glossary_position']),
             ),
         isEmpty,
       );
@@ -87,6 +87,10 @@ void main() {
         ('bayna_textbook_v3u15_032', 32, 'كَآبَةٌ'),
         ('bayna_textbook_v3u15_033', 33, 'كِيَانٌ'),
         ('bayna_textbook_v3u15_034', 34, 'لَبِثَ'),
+        ('ind_adjective_context_20261025_147', 35, 'مَأْلُوفٌ'),
+        ('bayna_textbook_v3u15_036', 36, 'مَتَاعِبُ'),
+        ('bayna_textbook_v3u15_038', 38, 'مَسَّى'),
+        ('bayna_textbook_v3u15_039', 39, 'مُشْرِقٌ'),
       ]) {
         final card = nextChapter.singleWhere((w) => w.id == id);
         expect(card.arabic, label);
