@@ -754,21 +754,47 @@
       "id": "editorial_daily_food_20261025_033",
       "arabic": "شَوْكَةٌ",
       "meaning_ar": "أَدَاةٌ لَهَا أَسْنَانٌ رَفِيعَةٌ تُسْتَعْمَلُ لِحَمْلِ الطَّعَامِ عِنْدَ الْأَكْلِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "نَتْوَءٌ دَقِيقٌ مُدَبَّبٌ فِي بَعْضِ النَّبَاتِ، يَخِزُ مَنْ يُصِيبُهُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ",
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»، جَذْرُهُ «ش و ك». «شَوْكَةٌ» وَاحِدَةُ «الشَّوْكِ» فِي النَّبَاتِ، وَمِنْ جَمْعِهَا «أَشْوَاكٌ». وَيُقَالُ «شَوْكَتَانِ» وَ«شَوْكَتَيْنِ»، وَتُجْمَعُ أَدَاةُ الطَّعَامِ عَلَى «شَوْكَاتٍ»."
       ],
       "collocations": [
-        "شَوْكَةُ الطَّعَامِ"
+        "شَوْكَةُ الطَّعَامِ",
+        "شَوْكَةُ الْوَرْدِ",
+        "شَاكَتْهُ شَوْكَةٌ"
       ],
       "examples_ar": [
-        "تَنَاوَلَ الْخُضْرَوَاتِ بِالشَّوْكَةِ."
+        "تَنَاوَلَ الْخُضْرَوَاتِ بِالشَّوْكَةِ.",
+        "أَزَلْتُ شَوْكَةً صَغِيرَةً مِنْ إِصْبَعِي."
       ],
-      "usage_note_ar": "تَدُلُّ الْكَلِمَةُ أَيْضًا عَلَى الشَّوْكِ الْمُدَبَّبِ.",
+      "usage_note_ar": "«الشَّوْكَةُ» فِي الدَّرْسِ هِيَ الشَّوْكَةُ الْمُدَبَّبَةُ، لَا أَدَاةُ الطَّعَامِ. فِي «شَوْكَةٌ وَاحِدَةٌ» يَدُلُّ الْمُفْرَدُ عَلَى وَاحِدَةٍ مِنَ الشَّوْكِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 16,
+          "index": 66,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 353,
+          "pdf_lesson_page": 169,
+          "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّوْكَةُ?exact_search=true",
+        "https://lisan.digital/ar/kok/شوك/sozluk/lisan"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
       "editorial_level_hint": 2
     },

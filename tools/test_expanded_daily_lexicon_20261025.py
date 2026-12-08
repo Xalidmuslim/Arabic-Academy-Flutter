@@ -63,6 +63,15 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                       r["printed_lesson_page"]) for r in refs],
                     [("print_textbook_index_position", 3, 2, 16, 15, 385, 353)],
                 )
+            elif entry["id"] == "editorial_daily_food_20261025_033":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "index",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page")),
+                    (3, 2, 16, 66, 37, 201, 169),
+                )
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -125,6 +134,13 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
                 ])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 58)
+            elif entry["id"] == "editorial_daily_food_20261025_033":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّوْكَةُ?exact_search=true",
+                    "https://lisan.digital/ar/kok/شوك/sozluk/lisan",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

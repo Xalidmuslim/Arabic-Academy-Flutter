@@ -215,6 +215,19 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_nature_20261025_079":
                 self.assertEqual(e["source_provenance"]["printed_page"], 62)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/هور", e["sources"])
+            elif e["id"] == "editorial_verbs_home_20261025_022":
+                ref, = e["book_references"]
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "index",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page")),
+                    (3, 2, 16, 67, 38, 201, 169),
+                )
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَرَخَ?exact_search=true",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
