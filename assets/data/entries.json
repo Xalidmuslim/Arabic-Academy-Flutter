@@ -271,7 +271,32 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 8,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 8
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 2,
+          "index": 48,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 51,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51"
+      ]
     },
     {
       "id": "demo8",
@@ -1698,7 +1723,11 @@
       ],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1715,12 +1744,19 @@
           "index": 23
         },
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 2,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 23,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 51,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ]
     },
@@ -3446,15 +3482,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 12,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 31,
+          "pdf_lesson_page": 53,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=53"
+      ]
     },
     {
       "id": "l1u2_013",
@@ -3484,15 +3531,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 13,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 31,
+          "pdf_lesson_page": 53,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=53"
+      ]
     },
     {
       "id": "l1u2_014",
@@ -4399,15 +4457,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 36,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l1u2_033",

@@ -24,7 +24,7 @@ void main() {
             ref['chapter'] == 2 &&
             ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List<int>.generate(20, (i) => i + 1)));
+        unorderedEquals(List<int>.generate(27, (i) => i + 1)));
     expect(
       filterWordsByChapter(words, 1, 4).any((w) => w.id == 'l1u4_033'),
       isTrue,
@@ -51,6 +51,13 @@ void main() {
       ('bayna_textbook_v1u2_018', 18, 45, 57),
       ('bayna_textbook_v1u2_019', 19, 46, 57),
       ('l1u2_023', 20, 23, 52),
+      ('l1u2_036', 21, 36, 54),
+      ('bayna_textbook_v1u2_022', 22, 47, 52),
+      ('level1_topic1_023', 23, 2, 51),
+      ('demo7', 24, 48, 51),
+      ('bayna_textbook_v1u2_025', 25, 49, 57),
+      ('l1u2_012', 26, 12, 53),
+      ('l1u2_013', 27, 13, 53),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere((ref) =>

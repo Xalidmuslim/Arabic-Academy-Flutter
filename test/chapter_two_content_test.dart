@@ -16,6 +16,13 @@ void main() {
         final ref = raw as Map<String, dynamic>;
         if (ref['book'] != 1 || ref['chapter'] != 2) continue;
         final index = ref['index'] as int;
+        if (entry['id'] == 'demo7') {
+          expect(index, 48);
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], 24);
+          expect((entry['book_reference'] as Map)['chapter'], 1);
+          continue;
+        }
         if (entry['id'] == 'l1u4_033') {
           expect(index, 39);
           expect(ref['source_type'], 'print_textbook_index_position');
@@ -37,6 +44,10 @@ void main() {
           'l1u2_009': 15,
           'l1u2_026': 16,
           'l1u2_023': 20,
+          'l1u2_036': 21,
+          'level1_topic1_023': 23,
+          'l1u2_012': 26,
+          'l1u2_013': 27,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
@@ -44,8 +55,14 @@ void main() {
           expect(ref['source_url'],
               'https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257');
           final earlier = entry['book_reference'] as Map<String, dynamic>;
-          expect(earlier['index'], index);
-          expect(earlier['source_url'], 'https://www.isalkini.com/6837/');
+          if (entry['id'] == 'level1_topic1_023') {
+            expect(earlier['chapter'], 1);
+            expect(earlier['index'], 23);
+            expect(entry['sources'], contains('https://www.isalkini.com/6837/'));
+          } else {
+            expect(earlier['index'], index);
+            expect(earlier['source_url'], 'https://www.isalkini.com/6837/');
+          }
         } else {
           expect(ref['source_url'], 'https://www.isalkini.com/6837/');
         }
