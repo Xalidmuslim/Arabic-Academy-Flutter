@@ -21,7 +21,7 @@ void main() {
         .where((ref) => ref['book'] == 3 && ref['chapter'] == 16 &&
             ref['source_type'] == 'print_textbook_index_position')
         .map((ref) => ref['printed_glossary_position']).toList();
-    expect(linkedPositions, isNot(contains(anyOf(5, 6))));
+    expect(linkedPositions, isNot(contains(anyOf(5, 6, 27))));
     for (final (id, pos) in const [
       ('l3u08_007', 1),
       ('level1_topic1_042', 2),
@@ -46,6 +46,10 @@ void main() {
       ('bayna_textbook_v3u16_023', 23),
       ('bayna_textbook_v3u16_024', 24),
       ('bayna_textbook_v3u16_025', 25),
+      ('bayna_textbook_v3u16_026', 26),
+      ('bayna_textbook_v3u16_028', 28),
+      ('bayna_textbook_v3u16_029', 29),
+      ('bayna_textbook_v3u16_030', 30),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(
