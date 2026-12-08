@@ -75,7 +75,8 @@ class PrintThirtyNewWork(unittest.TestCase):
         self.assertEqual(verbs[0]['source_provenance']['printed_page'],30)
         self.assertEqual(verbs[0]['meaning_ar'],verbs[1]['meaning_ar'])
         self.assertIn('أَمْطَرَتِ السَّمَاءُ طَوَالَ اللَّيْلِ.',verbs[0]['examples_ar'])
-        nouns=[e for e in rows if e['arabic']=='أَمْعَاءُ']
+        nouns=[e for e in rows if e['arabic'] in {'أَمْعَاءٌ', 'أَمْعَاءُ'}]
         self.assertEqual([e['id'] for e in nouns],['ind_noun_health_20261025_075'])
+        self.assertEqual(nouns[0]['arabic'],'أَمْعَاءٌ')
         self.assertEqual(nouns[0]['source_provenance']['printed_page'],30)
         self.assertIn('مِعًى',' '.join(nouns[0]['grammar']))

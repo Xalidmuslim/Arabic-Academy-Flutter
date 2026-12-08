@@ -1721,7 +1721,7 @@
     },
     {
       "id": "ind_noun_health_20261025_075",
-      "arabic": "أَمْعَاءُ",
+      "arabic": "أَمْعَاءٌ",
       "meaning_ar": "جُزْءٌ أُنْبُوبِيٌّ مِنَ الْقَنَاةِ الْهَضْمِيَّةِ يَلِي الْمَعِدَةَ، وَيُسْهِمُ فِي الْهَضْمِ وَالِامْتِصَاصِ.",
       "additional_meanings_ar": [],
       "grammar": [
@@ -1744,11 +1744,30 @@
         "الْمَصَارِينُ: فِي الْمَعْنَى التَّشْرِيحِيِّ. وَالْمَفْرَدُ «مِعًى» يُسَمَّى «مُصْرَانًا»."
       ],
       "antonyms": [],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 14,
+          "index": 103,
+          "printed_glossary_position": 10,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 313,
+          "pdf_lesson_page": 129,
+          "attribution_note": "Printed ending confirms tanwin; Lisan al-Arab and Mu'jam al-Sawab al-Lughawi attest triptote declension. Original ID and p. 30 dictionary attribution retained."
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معى-الغضى",
         "https://lisan.digital/ar/kok/معي/sozluk/lisan",
-        "https://dorar.net/h/qC9PKatA/osoul"
+        "https://dorar.net/h/qC9PKatA/osoul",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=129",
+        "https://app.turath.io/book/7517?page=521",
+        "https://sunnah.com/muslim%3A2061"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 2,

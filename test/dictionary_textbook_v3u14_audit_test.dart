@@ -45,6 +45,7 @@ void main() {
         6: 'bayna_scan_v1_414',
         7: 'bayna_scan_v1_475',
         8: 'bayna_scan_v1_482',
+        10: 'ind_noun_health_20261025_075',
         11: 'bayna_print32_20261206_011',
         12: 'bayna_print33_20261206_009',
         14: 'bayna_print36_20261206_015',
@@ -183,6 +184,12 @@ void main() {
         words.singleWhere((w) => w.id == 'l2u09_022').isInChapter(2, 9),
         isTrue,
       );
+      final intestines = chapter.singleWhere(
+        (w) => w.id == 'ind_noun_health_20261025_075',
+      );
+      expect(intestines.arabic, 'أَمْعَاءٌ');
+      expect(words.where((w) => w.arabic == 'أَمْعَاءُ'), isEmpty);
+      expect(intestines.grammar, contains(contains('سَبْعَةِ أَمْعَاءٍ')));
       final combustion = chapter.singleWhere(
         (w) => w.id == 'bayna_print41_20261207_005',
       );
