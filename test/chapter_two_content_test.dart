@@ -58,6 +58,10 @@ void main() {
           'l1u2_013': 27,
           'l1u2_027': 28,
           'demo31': 31,
+          'l1u2_031': 34,
+          'l1u2_028': 35,
+          'l1u2_029': 36,
+          'l1u2_007': 37,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
