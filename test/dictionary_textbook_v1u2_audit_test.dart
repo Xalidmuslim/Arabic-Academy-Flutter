@@ -24,13 +24,25 @@ void main() {
             ref['chapter'] == 2 &&
             ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List<int>.generate(5, (i) => i + 1)));
+        unorderedEquals(List<int>.generate(12, (i) => i + 1)));
+    expect(
+      filterWordsByChapter(words, 1, 4).any((w) => w.id == 'l1u4_033'),
+      isTrue,
+      reason: 'Existing Unit 4 reference must survive',
+    );
     for (final (id, position, index, lessonPage) in const [
       ('demo13', 1, 10, 55),
       ('l1u2_016', 2, 16, 53),
       ('bayna_print39_20261207_009', 3, 37, 53),
       ('l1u2_025', 4, 25, 55),
       ('demo12', 5, 1, 51),
+      ('bayna_textbook_v1u2_006', 6, 38, 54),
+      ('l1u4_033', 7, 39, 54),
+      ('demo14', 8, 11, 55),
+      ('bayna_print37_20261206_012', 9, 40, 54),
+      ('bayna_print38_20261206_014', 10, 41, 54),
+      ('bayna_textbook_v1u2_011', 11, 42, 57),
+      ('l1u2_034', 12, 34, 54),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere((ref) =>
