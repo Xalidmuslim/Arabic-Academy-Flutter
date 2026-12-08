@@ -19,6 +19,31 @@ void main() {
             .map((path) => File(path).readAsStringSync())
             .toList(),
       );
+      final nextChapter = filterWordsByChapter(words, 3, 15);
+      for (final (id, pos, pdf) in const [
+        ('l2u11_026', 17, 149),
+        ('l3u15_001', 52, 148),
+      ]) {
+        final word = nextChapter.singleWhere((w) => w.id == id);
+        final refs = word.bookReferences.where(
+          (ref) =>
+              ref['book'] == 3 &&
+              ref['chapter'] == 15 &&
+              ref['source_type'] == 'print_textbook_index_position',
+        );
+        expect(refs, hasLength(1));
+        expect(refs.single['printed_glossary_position'], pos);
+        expect(refs.single['printed_glossary_page'], 385);
+        expect(refs.single['pdf_lesson_page'], pdf);
+        expect(
+          word.bookReferences.where(
+            (ref) =>
+                ref['source_type'] ==
+                'topic_headings_cross_checked_lexemes_unverified',
+          ),
+          isNotEmpty,
+        );
+      }
       final chapter = filterWordsByChapter(words, 3, 14);
       final verified = <int, String>{};
       for (final word in chapter) {
