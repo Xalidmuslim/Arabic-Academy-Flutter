@@ -76,6 +76,9 @@ void main() {
         ('bayna_textbook_v3u15_020', 20, 'طَاهِيَةٌ'),
         ('bayna_textbook_v3u15_022', 22, 'ظُرُوفٌ'),
         ('bayna_textbook_v3u15_023', 23, 'عَابِسٌ'),
+        ('bayna_textbook_v3u15_024', 24, 'عَاطِفَةٌ'),
+        ('bayna_textbook_v3u15_025', 25, 'عَشِيَّةٌ'),
+        ('bayna_textbook_v3u15_026', 26, 'عَوَاطِفُ'),
       ]) {
         final card = nextChapter.singleWhere((w) => w.id == id);
         expect(card.arabic, label);
@@ -84,6 +87,12 @@ void main() {
           contains(containsPair('printed_glossary_position', pos)),
         );
         expect(card.examples.length, greaterThanOrEqualTo(2));
+        if (pos == 24) {
+          expect(card.bookReferences.single['pdf_lesson_page'], 227);
+        }
+        if (pos == 26) {
+          expect(card.bookReferences.single['pdf_lesson_page'], 148);
+        }
         if (pos == 14) expect(card.isInChapter(2, 3), isTrue);
         if (pos == 1) {
           expect(card.isInChapter(2, 14), isTrue);
