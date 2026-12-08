@@ -44,6 +44,24 @@ void main() {
           isNotEmpty,
         );
       }
+      for (final (id, pos, label) in const [
+        ('l2u14_016', 1, 'حُكْمٌ'),
+        ('bayna_textbook_v3u15_002', 2, 'حُلْوَةٌ'),
+        ('bayna_textbook_v3u15_003', 3, 'حُلِيٌّ'),
+      ]) {
+        final card = nextChapter.singleWhere((w) => w.id == id);
+        expect(card.arabic, label);
+        expect(
+          card.bookReferences,
+          contains(containsPair('printed_glossary_position', pos)),
+        );
+        expect(card.examples.length, greaterThanOrEqualTo(2));
+        if (pos == 1) {
+          expect(card.isInChapter(2, 14), isTrue);
+          expect(card.meaning, contains('الْقَاضِي'));
+          expect(card.additionalMeanings, contains(contains('الْقَاعِدَةِ')));
+        }
+      }
       final chapter = filterWordsByChapter(words, 3, 14);
       final verified = <int, String>{};
       for (final word in chapter) {

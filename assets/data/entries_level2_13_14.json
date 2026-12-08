@@ -2085,18 +2085,25 @@
       "arabic": "حُكْمٌ",
       "meaning_ar": "قَرَارٌ يُصْدِرُهُ الْقَاضِي فِي قَضِيَّةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْكَامٌ"
+        "اِسْمٌ؛ الْجَمْعُ أَحْكَامٌ",
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرُ «حَكَمَ يَحْكُمُ» مِنْ «ح ك م» عَلَى «فُعْلٍ». وَالْمُثَنَّى «حُكْمَانِ» وَ«حُكْمَيْنِ»، وَالْجَمْعُ «أَحْكَامٌ» عَلَى «أَفْعَالٍ». يُقَالُ «حُكْمُ الْقَاضِي» بِالْإِضَافَةِ، وَ«حُكْمٌ عَلَى شَخْصٍ»."
       ],
       "collocations": [
-        "حُكْمُ الْقَاضِي"
+        "حُكْمُ الْقَاضِي",
+        "حُكْمُ الْحَالَةِ الشَّاذَّةِ"
       ],
       "examples_ar": [
-        "أَصْدَرَ الْقَاضِي حُكْمًا."
+        "أَصْدَرَ الْقَاضِي حُكْمًا.",
+        "لَا يُؤْخَذُ الْحُكْمُ الْعَامُّ مِنْ حَالَةٍ شَاذَّةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَضَاءٌ: فِي مَعْنَى الْحُكْمِ الْقَضَائِيِّ. وَيُقَالُ «مَا يُقَرَّرُ لِحَالَةٍ» فِي الْمَعْنَى الْعَامِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَا يُقَرَّرُ لِحَالَةٍ بِحَسَبِ الْقَاعِدَةِ الَّتِي تَنْطَبِقُ عَلَيْهَا؛ وَلَا يَخْتَصُّ ذَلِكَ بِالْمَحْكَمَةِ."
+      ],
+      "usage_note_ar": "فِي الدَّرْسِ لَا يُعْتَدُّ بِالْحَالَةِ الشَّاذَّةِ عِنْدَ الْحُكْمِ عَلَى الْغَالِبِ. وَ«الْحُكْمُ» غَيْرُ «الْحَكَمِ» الَّذِي يَفْصِلُ بَيْنَ الْمُتَنَافِسِينَ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2117,10 +2124,29 @@
           "index": 16,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 15,
+          "index": 33,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_lesson_page": 332,
+          "pdf_lesson_page": 148,
+          "attribution_note": "Printed headword and contextual sense collated. Definitions and new examples are independently authored."
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=148",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحكم",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أَصْلُ-الحُكْمِ?exact_search=true"
+      ]
     },
     {
       "id": "l2u14_017",
