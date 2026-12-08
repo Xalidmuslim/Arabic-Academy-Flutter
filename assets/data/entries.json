@@ -1094,13 +1094,25 @@
           "index": 43
         },
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 35,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
+      ],
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
       ]
     },
     {
@@ -4167,15 +4179,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 27,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l1u2_028",
@@ -10335,9 +10358,27 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "order_note": "curated noun verb prayer terms order"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 2,
+          "index": 50,
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "The printed definite form is linked to the same existing indefinite lexeme in its verified contextual sense, not a duplicate article.",
+          "printed_headword": "الْفَجْرُ"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l1u6_022",
@@ -11965,9 +12006,26 @@
           "index": 29,
           "official_end_glossary_checked": false,
           "order_note": "curated independent glossary vocabulary order"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 2,
+          "index": 51,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l1u7_030",

@@ -16,6 +16,14 @@ void main() {
         final ref = raw as Map<String, dynamic>;
         if (ref['book'] != 1 || ref['chapter'] != 2) continue;
         final index = ref['index'] as int;
+        if (entry['id'] == 'l1u6_021' || entry['id'] == 'l1u7_029') {
+          final isDawn = entry['id'] == 'l1u6_021';
+          expect(index, isDawn ? 50 : 51);
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], isDawn ? 29 : 30);
+          expect((entry['book_reference'] as Map)['chapter'], isDawn ? 6 : 7);
+          continue;
+        }
         if (entry['id'] == 'demo7') {
           expect(index, 48);
           expect(ref['source_type'], 'print_textbook_index_position');
@@ -48,6 +56,8 @@ void main() {
           'level1_topic1_023': 23,
           'l1u2_012': 26,
           'l1u2_013': 27,
+          'l1u2_027': 28,
+          'demo31': 31,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
@@ -58,6 +68,10 @@ void main() {
           if (entry['id'] == 'level1_topic1_023') {
             expect(earlier['chapter'], 1);
             expect(earlier['index'], 23);
+            expect(entry['sources'], contains('https://www.isalkini.com/6837/'));
+          } else if (entry['id'] == 'demo31') {
+            expect(earlier['chapter'], 1);
+            expect(earlier['index'], 43);
             expect(entry['sources'], contains('https://www.isalkini.com/6837/'));
           } else {
             expect(earlier['index'], index);

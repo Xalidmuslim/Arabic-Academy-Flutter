@@ -335,9 +335,27 @@
           "index": 7,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 2,
+          "index": 52,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "The printed definite form is linked to the same existing indefinite lexeme in its verified contextual sense, not a duplicate article.",
+          "printed_headword": "الْقُرْآنُ"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l2u11_008",
