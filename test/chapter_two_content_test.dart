@@ -26,7 +26,17 @@ void main() {
         expect(grouped.containsKey(index), false, reason: 'Duplicate index $index');
         grouped[index] = entry;
         expect(ref['official_end_glossary_checked'], false);
-        const verified = {'demo13': 1, 'l1u2_016': 2, 'l1u2_025': 4, 'demo12': 5, 'demo14': 8, 'l1u2_034': 12};
+        const verified = {
+          'demo13': 1,
+          'l1u2_016': 2,
+          'l1u2_025': 4,
+          'demo12': 5,
+          'demo14': 8,
+          'l1u2_034': 12,
+          'l1u2_008': 14,
+          'l1u2_009': 15,
+          'l1u2_026': 16,
+        };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
           expect(ref['printed_glossary_position'], verified[entry['id']]);
