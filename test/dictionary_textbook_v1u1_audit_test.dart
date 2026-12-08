@@ -24,13 +24,17 @@ void main() {
             ref['chapter'] == 1 &&
             ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        containsAll(<int>[1, 2, 3, 4, 5]));
+        containsAll(<int>[1, 2, 3, 4, 5, 6, 7, 8, 9]));
     for (final (id, position, index, lessonPage) in const [
       ('bayna_print40_20261207_010', 1, 63, 31),
       ('demo15', 2, 14, 29),
       ('demo16', 3, 15, 29),
       ('bayna_scan_v1_179', 4, 64, 31),
       ('level1_topic1_003', 5, 3, 24),
+      ('bayna_textbook_v1u1_006', 6, 65, 24),
+      ('bayna_print32_20261206_003', 7, 66, 27),
+      ('level1_topic1_052', 8, 52, 25),
+      ('bayna_print32_20261206_013', 9, 67, 25),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere((ref) =>
