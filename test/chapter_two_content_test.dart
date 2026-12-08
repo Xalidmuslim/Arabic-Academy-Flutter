@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Family chapter has 36 ordered independently indexed entries', () async {
+  test('Family chapter retains 36 original entries and their source history', () async {
     final db = jsonDecode(await File('assets/data/entries.json').readAsString())
         as Map<String, dynamic>;
     final rows = (db['entries'] as List<dynamic>).cast<Map<String, dynamic>>();
@@ -19,7 +19,18 @@ void main() {
         expect(grouped.containsKey(index), false, reason: 'Duplicate index $index');
         grouped[index] = entry;
         expect(ref['official_end_glossary_checked'], false);
-        expect(ref['source_url'], 'https://www.isalkini.com/6837/');
+        const verified = {'demo13': 1, 'l1u2_016': 2, 'l1u2_025': 4, 'demo12': 5};
+        if (verified.containsKey(entry['id'])) {
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], verified[entry['id']]);
+          expect(ref['source_url'],
+              'https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257');
+          final earlier = entry['book_reference'] as Map<String, dynamic>;
+          expect(earlier['index'], index);
+          expect(earlier['source_url'], 'https://www.isalkini.com/6837/');
+        } else {
+          expect(ref['source_url'], 'https://www.isalkini.com/6837/');
+        }
       }
     }
     expect(grouped.length, 36);

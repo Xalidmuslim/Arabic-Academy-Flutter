@@ -1,0 +1,47 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Unit 2 official glossary links retain IDs and index order', () {
+    final manifest =
+        jsonDecode(File('assets/data/corpus_manifest.json').readAsStringSync())
+            as Map<String, dynamic>;
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List<dynamic>)
+          .cast<String>()
+          .map((path) => File(path).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 1, 2);
+    final indexed = unit
+        .expand((word) => word.bookReferences)
+        .where((ref) =>
+            ref['book'] == 1 &&
+            ref['part'] == 1 &&
+            ref['chapter'] == 2 &&
+            ref['source_type'] == 'print_textbook_index_position');
+    expect(indexed.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List<int>.generate(5, (i) => i + 1)));
+    for (final (id, position, index, lessonPage) in const [
+      ('demo13', 1, 10, 55),
+      ('l1u2_016', 2, 16, 53),
+      ('bayna_print39_20261207_009', 3, 37, 53),
+      ('l1u2_025', 4, 25, 55),
+      ('demo12', 5, 1, 51),
+    ]) {
+      final word = unit.singleWhere((w) => w.id == id);
+      final ref = word.bookReferences.singleWhere((ref) =>
+          ref['book'] == 1 &&
+          ref['chapter'] == 2 &&
+          ref['source_type'] == 'print_textbook_index_position');
+      expect(ref['index'], index);
+      expect(ref['printed_glossary_position'], position);
+      expect(ref['printed_glossary_page'], 235);
+      expect(ref['pdf_glossary_page'], 257);
+      expect(ref['pdf_lesson_page'], lessonPage);
+    }
+  });
+}
