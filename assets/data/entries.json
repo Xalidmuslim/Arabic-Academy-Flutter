@@ -1361,7 +1361,10 @@
       ],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=27"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1370,7 +1373,23 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 7,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 7,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 5,
+          "pdf_lesson_page": 27,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ]
     },
     {
       "id": "level1_topic1_010",
@@ -2831,7 +2850,27 @@
         "book": 1,
         "chapter": 1,
         "index": 62
-      }
+      },
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 62,
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "part": 1,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 4,
+          "pdf_lesson_page": 26,
+          "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=26"
+      ]
     },
     {
       "id": "l1u2_003",
