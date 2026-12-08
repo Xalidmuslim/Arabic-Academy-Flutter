@@ -24,7 +24,7 @@ void main() {
             ref['chapter'] == 2 &&
             ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List<int>.generate(16, (i) => i + 1)));
+        unorderedEquals(List<int>.generate(20, (i) => i + 1)));
     expect(
       filterWordsByChapter(words, 1, 4).any((w) => w.id == 'l1u4_033'),
       isTrue,
@@ -47,6 +47,10 @@ void main() {
       ('l1u2_008', 14, 8, 51),
       ('l1u2_009', 15, 9, 51),
       ('l1u2_026', 16, 26, 54),
+      ('l2u11_009', 17, 44, 52),
+      ('bayna_textbook_v1u2_018', 18, 45, 57),
+      ('bayna_textbook_v1u2_019', 19, 46, 57),
+      ('l1u2_023', 20, 23, 52),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere((ref) =>
@@ -58,6 +62,12 @@ void main() {
       expect(ref['printed_glossary_page'], 235);
       expect(ref['pdf_glossary_page'], 257);
       expect(ref['pdf_lesson_page'], lessonPage);
+      if (position == 17) {
+        expect(ref['printed_headword'], 'الرَّسُولُ');
+        expect(word.bookReferences.any((ref) =>
+            ref['book'] == 2 && ref['chapter'] == 11 && ref['index'] == 9),
+            isTrue);
+      }
     }
   });
 }

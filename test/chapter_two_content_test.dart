@@ -36,6 +36,7 @@ void main() {
           'l1u2_008': 14,
           'l1u2_009': 15,
           'l1u2_026': 16,
+          'l1u2_023': 20,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
