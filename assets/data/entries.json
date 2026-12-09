@@ -2268,20 +2268,33 @@
       "id": "level1_topic1_032",
       "arabic": "نَظَرَ",
       "meaning_ar": "وَجَّهَ عَيْنَيْهِ نَحْوَ شَيْءٍ لِيَرَاهُ.",
-      "synonyms": [],
+      "synonyms": [
+        "تَأَمَّلَ: إِذَا صَحِبَ النَّظَرَ تَمَهُّلٌ وَانْتِبَاهٌ.",
+        "تَدَبَّرَ: فِي «نَظَرَ فِي الْأَمْرِ»."
+      ],
       "antonyms": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْظُرُ؛ الْأَمْرُ اُنْظُرْ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، جَذْرُهُ «ن ظ ر»، وَوَزْنُ الْمَاضِي «فَعَلَ». الْمُضَارِعُ «يَنْظُرُ»، وَالْأَمْرُ «اُنْظُرْ»، وَالْمَصْدَرُ «نَظَرٌ»، وَاسْمُ الْفَاعِلِ «نَاظِرٌ».",
+        "يَأْتِي مَعَ «إِلَى» فِي تَوْجِيهِ الْبَصَرِ، وَمَعَ «فِي» فِي مَعْنَى التَّدَبُّرِ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
         "نَظَرَ إِلَى الصُّورَةِ"
       ],
       "examples_ar": [
-        "نَظَرَ الطَّالِبُ إِلَى السَّبُّورَةِ."
+        "نَظَرَ الطَّالِبُ إِلَى اللَّوْحَةِ.",
+        "اُنْظُرْ إِلَى الصُّورَةِ.",
+        "سَنَنْظُرُ فِي هَذَا الِاقْتِرَاحِ."
       ],
-      "usage_note_ar": "يَأْتِي مَعَ «إِلَى».",
-      "additional_meanings_ar": [],
-      "sources": [],
+      "usage_note_ar": "قَدْ يَنْظُرُ الشَّخْصُ إِلَى شَيْءٍ وَلَا يَرَاهُ بِوُضُوحٍ؛ فَالنَّظَرُ تَوْجِيهُ الْبَصَرِ وَالرُّؤْيَةُ إِدْرَاكٌ بِهِ. وَالنَّظَرُ فِي اقْتِرَاحٍ هُنَا تَفْكِيرٌ، لَا نَظَرٌ بِالْعَيْنِ.",
+      "additional_meanings_ar": [
+        "تَدَبَّرَ أَمْرًا وَفَكَّرَ فِيهِ، نَحْوَ «نَظَرَ فِي الْأَمْرِ»."
+      ],
+      "sources": [
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2298,13 +2311,20 @@
           "index": 32
         },
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 22,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 164,
+          "pdf_lesson_page": 186,
+          "printed_headword": "نَظَرَ / يَنْظُرُ",
+          "attribution_note": "The first dialogue says to look at the board and the next illustration labels the present. The chapter 1 link stays."
         }
       ]
     },
@@ -3625,19 +3645,21 @@
       "arabic": "مُعَلِّمٌ",
       "meaning_ar": "شَخْصٌ يُسَاعِدُ الطُّلَّابَ عَلَى تَعَلُّمِ الْمَعْرِفَةِ وَالْمَهَارَاتِ.",
       "synonyms": [
-        "مُدَرِّسٌ"
+        "مُدَرِّسٌ: فِي سِيَاقِ تَدْرِيسِ الْمَوَادِّ الدِّرَاسِيَّةِ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُعَلِّمُونَ؛ الْمُؤَنَّثُ مُعَلِّمَةٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «عَلَّمَ يُعَلِّمُ»، عَلَى وَزْنِ «مُفَعِّلٍ»، وَجَذْرُهُ «ع ل م». الْمُؤَنَّثُ «مُعَلِّمَةٌ»، وَالْجَمْعُ «مُعَلِّمُونَ» وَ«مُعَلِّمَاتٌ»."
       ],
       "collocations": [
         "مُعَلِّمُ الْمَدْرَسَةِ"
       ],
       "examples_ar": [
-        "يَشْرَحُ الْمُعَلِّمُ الدَّرْسَ."
+        "حَضَرَ الْمُعَلِّمُ قَبْلَ بَدْءِ الدَّرْسِ.",
+        "شَرَحَتِ الْمُعَلِّمَةُ الْمَسْأَلَةَ.",
+        "تَعَلَّمْتُ الْقِرَاءَةَ عَلَى يَدِ مُعَلِّمٍ مَاهِرٍ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مُعَلِّمٌ» بِتَشْدِيدِ اللَّامِ الْمَكْسُورَةِ مَنْ يُعَلِّمُ غَيْرَهُ، أَمَّا «مَعْلَمٌ» بِسُكُونِ الْعَيْنِ فَيَدُلُّ عَلَى عَلَامَةٍ أَوْ مَوْضِعٍ مَعْرُوفٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -3656,9 +3678,28 @@
           "chapter": 2,
           "index": 6,
           "official_end_glossary_checked": false
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 51,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 164,
+          "pdf_lesson_page": 186,
+          "printed_headword": "مُعَلِّمٌ",
+          "attribution_note": "The teacher has arrived; the word denotes a person who teaches, not a landmark. Chapter 2 remains linked."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
+      ]
     },
     {
       "id": "l1u2_007",
@@ -7484,17 +7525,19 @@
       "arabic": "مَدْرَسَةٌ",
       "meaning_ar": "مَكَانٌ يَتَعَلَّمُ فِيهِ الْأَطْفَالُ وَالطُّلَّابُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَدَارِسُ"
+        "اِسْمُ مَكَانٍ مُؤَنَّثٌ عَلَى وَزْنِ «مَفْعَلَةٍ»، مِنَ الْجَذْرِ «د ر س». الْجَمْعُ «مَدَارِسُ»."
       ],
       "collocations": [
         "مَدْرَسَةٌ قَرِيبَةٌ"
       ],
       "examples_ar": [
-        "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا."
+        "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا.",
+        "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.",
+        "زَارَ الْمُعَلِّمُ ثَلَاثَ مَدَارِسَ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مَدْرَسَةٌ» بِفَتْحِ الْمِيمِ وَسُكُونِ الدَّالِ مَكَانُ التَّعَلُّمِ، وَ«مُدَرِّسَةٌ» بِضَمِّ الْمِيمِ وَتَشْدِيدِ الرَّاءِ الْمَكْسُورَةِ امْرَأَةٌ تُدَرِّسُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -7521,13 +7564,31 @@
           "printed_lesson_page": 82,
           "pdf_lesson_page": 104,
           "attribution_note": "The pupil goes to school. Not the homographic unvocalized word for a female teacher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 50,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 168,
+          "pdf_lesson_page": 190,
+          "printed_headword": "مَدْرَسَةٌ",
+          "attribution_note": "The boy goes to school and says it is far from home. Different from مُدَرِّسَةٌ. Chapter 4 remains linked."
         }
       ],
       "source_group": "book1_chapter4_secondary",
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
       ]
     },
     {
@@ -13263,18 +13324,25 @@
       "arabic": "مَكْتَبَةٌ",
       "meaning_ar": "مَكَانٌ تُوجَدُ فِيهِ كُتُبٌ كَثِيرَةٌ لِلْقِرَاءَةِ أَوِ الِاسْتِعَارَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَكْتَبَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «مَفْعَلَةٍ»، مِنَ الْجَذْرِ «ك ت ب». الْجَمْعُ «مَكْتَبَاتٌ»."
       ],
       "collocations": [
         "مَكْتَبَةُ الْجَامِعَةِ"
       ],
       "examples_ar": [
-        "أَقْرَأُ فِي الْمَكْتَبَةِ."
+        "اِسْتَعَرْتُ كِتَابًا مِنَ الْمَكْتَبَةِ.",
+        "قَرَأَتْ سَلْمَى فِي مَكْتَبَةِ الْمَدْرَسَةِ.",
+        "اِشْتَرَيْتُ كِتَابًا مِنْ مَكْتَبَةٍ فِي السُّوقِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَارُ كُتُبٍ: عِنْدَ الْحَدِيثِ عَنْ مَكَانِ الْقِرَاءَةِ وَالِاسْتِعَارَةِ.",
+        "مَحَلُّ بَيْعِ الْكُتُبِ: فِي الْمَعْنَى التِّجَارِيِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «اِسْتَعَرْتُ كِتَابًا» يُرَادُ مَكَانُ الْإِعَارَةِ، وَفِي «اِشْتَرَيْتُ كِتَابًا» يُرَادُ مَحَلُّ الْبَيْعِ. أَمَّا «الْمَكْتَبُ» فَلَيْسَ مُرَادِفًا لِـ«الْمَكْتَبَةِ».",
+      "additional_meanings_ar": [
+        "مَحَلٌّ تُبَاعُ فِيهِ الْكُتُبُ، وَقَدْ تُبَاعُ فِيهِ أَدَوَاتُ الْكِتَابَةِ أَيْضًا."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -13287,33 +13355,49 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 15,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 38,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 168,
+          "pdf_lesson_page": 190,
+          "printed_headword": "مَكْتَبَةٌ",
+          "attribution_note": "The student goes to the library during the break, with the shelves illustrated. Not necessarily a shop."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب"
+      ]
     },
     {
       "id": "l1u7_016",
       "arabic": "مُخْتَبَرٌ",
-      "meaning_ar": "غُرْفَةٌ فِيهَا أَدَوَاتٌ لِلتَّجَارِبِ الْعِلْمِيَّةِ.",
+      "meaning_ar": "مَكَانٌ مُجَهَّزٌ لِإِجْرَاءِ التَّجَارِبِ أَوِ الْفُحُوصِ الْعِلْمِيَّةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُخْتَبَرَاتٌ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى وَزْنِ «مُفْتَعَلٍ»، مِنْ «اِخْتَبَرَ» وَجَذْرُهُ «خ ب ر». الْجَمْعُ «مُخْتَبَرَاتٌ»."
       ],
       "collocations": [
         "مُخْتَبَرُ الْعُلُومِ"
       ],
       "examples_ar": [
-        "نَذْهَبُ إِلَى الْمُخْتَبَرِ."
+        "أَجْرَيْنَا تَجْرِبَةً فِي الْمُخْتَبَرِ.",
+        "الْمُخْتَبَرُ بِجَانِبِ الْمَكْتَبَةِ.",
+        "تَضُمُّ الْمَدْرَسَةُ مُخْتَبَرَاتٍ عِلْمِيَّةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَعْمَلٌ: فِي سِيَاقِ التَّجَارِبِ أَوِ الْفُحُوصِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مُخْتَبَرٌ» بِفَتْحِ الْبَاءِ يَدُلُّ هُنَا عَلَى الْمَكَانِ، وَ«مُخْتَبِرٌ» بِكَسْرِهَا اسْمُ فَاعِلٍ يَدُلُّ عَلَى مَنْ يُجْرِي الِاخْتِبَارَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
@@ -13327,16 +13411,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 16,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 168,
+          "pdf_lesson_page": 190,
+          "printed_headword": "مُخْتَبَرٌ",
+          "attribution_note": "The student mentions the laboratory as a place to visit during the break; it is illustrated."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المختبر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر"
+      ]
     },
     {
       "id": "l1u7_017",
@@ -18656,19 +18753,24 @@
     {
       "id": "l1u11_004",
       "arabic": "وَقْتٌ",
-      "meaning_ar": "جُزْءٌ مِنَ الزَّمَنِ نُحَدِّدُ فِيهِ عَمَلًا أَوْ حَدَثًا.",
+      "meaning_ar": "مِقْدَارٌ مِنَ الزَّمَنِ، أَوْ زَمَنٌ مُعَيَّنٌ يَقَعُ فِيهِ أَمْرٌ أَوْ يُحَدَّدُ لَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوْقَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنَ الْجَذْرِ «و ق ت». جَمْعُ التَّكْسِيرِ «أَوْقَاتٌ». وَيَأْتِي ظَرْفًا فِي مِثْلِ «وَقْتَ الْغُرُوبِ»."
       ],
       "collocations": [
         "وَقْتُ الدِّرَاسَةِ"
       ],
       "examples_ar": [
-        "أَقْضِي وَقْتِي مَعَ الْأُسْرَةِ."
+        "الْوَقْتُ مُبَكِّرٌ.",
+        "حَدَّدْنَا وَقْتَ الِاجْتِمَاعِ.",
+        "اِجْتَمَعْنَا وَقْتَ الْغُرُوبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "زَمَنٌ: فِي مَعْنَى الْمُدَّةِ.",
+        "مَوْعِدٌ: إِذَا حُدِّدَ وَقْتٌ لِلِقَاءٍ أَوْ عَمَلٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "قَدْ يَكُونُ الْوَقْتُ مُدَّةً فِي «وَقْتٌ طَوِيلٌ»، أَوْ زَمَنًا مُحَدَّدًا فِي «وَقْتُ الِاجْتِمَاعِ». وَ«مَوْعِدٌ» لَا يُؤَدِّي مَعْنَى مُطْلَقِ الزَّمَنِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -18689,9 +18791,28 @@
           "index": 4,
           "official_end_glossary_checked": false,
           "order_note": "curated location and people glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 53,
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 168,
+          "pdf_lesson_page": 190,
+          "printed_headword": "وَقْتٌ",
+          "attribution_note": "The student is told that it is early; the next page illustrates the word with a clock. The chapter 11 link stays."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الوقت"
+      ]
     },
     {
       "id": "l1u11_005",

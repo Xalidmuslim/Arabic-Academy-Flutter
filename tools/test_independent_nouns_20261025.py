@@ -127,6 +127,18 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 1, 7))
                     self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (25, 164))
+                elif entry["id"] == "ind_noun_education_20261025_008":
+                    self.assertEqual(lemma, "مَادَّةٌ دِرَاسِيَّةٌ")
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس",
+                    ])
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 1, 7))
+                    self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (39, 164))
                 elif entry["id"] == "ind_noun_education_20261025_009":
                     self.assertEqual(lemma, "جَدْوَلٌ دِرَاسِيٌّ")
                     self.assertEqual(entry["sources"], [

@@ -23,8 +23,9 @@ void main() {
     final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       indexed.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(34, (i) => i + 1)),
+      unorderedEquals(List.generate(42, (i) => i + 1)),
     );
+    expect(unit.where((word) => word.bookReferences.any(isIndex)), hasLength(41));
     for (final (id, position, index, page) in const [
       ('l1u7_011', 1, 11, 186),
       ('l1u3_025', 2, 33, 186),
@@ -60,6 +61,14 @@ void main() {
       ('bayna_textbook_v1u7_032', 32, 48, 188),
       ('bayna_textbook_v1u7_033', 33, 49, 186),
       ('l1u7_001', 34, 1, 187),
+      ('l1u7_016', 35, 16, 190),
+      ('l1u4_002', 36, 50, 190),
+      ('l1u2_006', 37, 51, 186),
+      ('l1u7_015', 38, 15, 190),
+      ('ind_noun_education_20261025_008', 39, 52, 186),
+      ('level1_topic1_032', 40, 22, 186),
+      ('l1u11_004', 41, 53, 190),
+      ('bayna_textbook_v1u7_042', 42, 54, 190),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -86,6 +95,12 @@ void main() {
       }
       if (position == 34) {
         expect(word.additionalMeanings, anyElement(startsWith('عَمَلٌ فَنِّيٌّ')));
+      }
+      if (position == 39) {
+        expect(ref['printed_headword'], 'مَوَادُّ دِرَاسِيَّةٌ');
+      }
+      if (position == 42) {
+        expect(word.antonyms, anyElement(startsWith('يَوْمُ عُطْلَةٍ')));
       }
       if (position == 4) {
         expect(word.arabic, 'أَشْهُرٌ');
