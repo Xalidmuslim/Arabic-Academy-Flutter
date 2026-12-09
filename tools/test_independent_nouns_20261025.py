@@ -121,6 +121,20 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual(ref["printed_glossary_position"], 27)
                     self.assertEqual(ref["printed_lesson_page"], 333)
+                elif entry["id"] in {
+                    "ind_noun_commerce_20261026_143",
+                    "ind_noun_commerce_20261026_144",
+                }:
+                    tenant = entry["id"].endswith("_143")
+                    self.assertEqual(lemma, "مُسْتَأْجِرٌ" if tenant else "مُؤَجِّرٌ")
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80",
+                    ])
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual(ref["printed_glossary_position"], 47 if tenant else 43)
+                    self.assertEqual(ref["printed_lesson_page"], 58)
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

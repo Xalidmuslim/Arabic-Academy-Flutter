@@ -22,7 +22,7 @@ void main() {
         ref['chapter'] == 3 &&
         ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(40, (i) => i + 1)));
+        unorderedEquals(List.generate(52, (i) => i + 1)));
     for (final (id, position, index, page) in const [
       ('l1u3_012', 1, 12, 82),
       ('l1u3_048', 2, 48, 85),
@@ -64,6 +64,18 @@ void main() {
       ('l1u3_018', 38, 18, 83),
       ('bayna_textbook_v1u3_039', 39, 63, 80),
       ('l1u3_043', 40, 43, 80),
+      ('l1u5_037', 41, 64, 78),
+      ('l1u3_045', 42, 45, 80),
+      ('ind_noun_commerce_20261026_144', 43, 65, 80),
+      ('l1u4_030', 44, 66, null),
+      ('l1u4_029', 45, 67, 82),
+      ('l1u3_021', 46, 21, 83),
+      ('ind_noun_commerce_20261026_143', 47, 68, 80),
+      ('bayna_textbook_v1u3_048', 48, 69, 80),
+      ('l1u9_016', 49, 70, 82),
+      ('l1u3_002', 50, 2, 79),
+      ('demo_new2', 51, 17, 83),
+      ('bayna_textbook_v1u3_052', 52, 71, 80),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere((r) =>
@@ -75,7 +87,19 @@ void main() {
       expect(ref['printed_glossary_position'], position);
       expect(ref['printed_glossary_page'], 235);
       expect(ref['pdf_glossary_page'], 257);
-      expect(ref['printed_lesson_page'], page - 22);
+      expect(ref['printed_lesson_page'], page == null ? null : page - 22);
+      if (position == 44) {
+        expect(ref.containsKey('pdf_lesson_page'), isFalse);
+        expect(ref.containsKey('printed_lesson_page'), isFalse);
+        expect(ref['context_status'], 'printed_grammar_label_only');
+        expect(word.bookReferences.any((r) =>
+            r['book'] == 1 && r['chapter'] == 1 &&
+            r['printed_glossary_position'] == 27), isTrue);
+      }
+      if (position == 41) {
+        expect(word.additionalMeanings, anyElement(contains('جَوَاب')));
+        expect(word.antonyms, anyElement(startsWith('نَعَمْ')));
+      }
       expect(ref['pdf_lesson_page'], page);
       if (position == 35) {
         expect(ref['printed_headword'], 'غُرَفٌ');

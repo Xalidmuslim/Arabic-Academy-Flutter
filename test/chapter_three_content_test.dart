@@ -22,6 +22,10 @@ void main() {
           'demo3': (10, 55),
           'l1u5_035': (11, 56),
           'l1u2_027': (35, 60),
+          'l1u5_037': (41, 64),
+          'l1u4_030': (44, 66),
+          'l1u4_029': (45, 67),
+          'l1u9_016': (49, 70),
         };
         final newLink = addedLinks[entry['id']];
         if (newLink != null) {
@@ -63,6 +67,10 @@ void main() {
           'l1u3_022': 34,
           'l1u3_018': 38,
           'l1u3_043': 40,
+          'l1u3_045': 42,
+          'l1u3_021': 46,
+          'l1u3_002': 50,
+          'demo_new2': 51,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
