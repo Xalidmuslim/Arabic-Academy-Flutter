@@ -2725,7 +2725,10 @@
       ],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2734,7 +2737,27 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 38,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 38
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 16,
+          "index": 53,
+          "printed_glossary_position": 38,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_headword": "قَالَ / يَقُولُ",
+          "attribution_note": "Verified as one printed glossary pair. The exact lesson occurrence has not been located; no lesson page is claimed."
+        }
+      ]
     },
     {
       "id": "level1_topic1_039",
@@ -22927,17 +22950,23 @@
       "arabic": "غَالٍ",
       "meaning_ar": "مَا كَانَ ثَمَنُهُ مُرْتَفِعًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ غَالِيَةٌ"
+        "صِفَةٌ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «غ ل و»، وَهِيَ اسْمٌ مَنْقُوصٌ. الْمُؤَنَّثُ «غَالِيَةٌ»، وَفِي النَّصْبِ مَعَ التَّنْكِيرِ «غَالِيًا»."
       ],
       "collocations": [
         "كِتَابٌ غَالٍ"
       ],
       "examples_ar": [
-        "هَذَا الْكِتَابُ غَالٍ."
+        "هَذَا الْكِتَابُ غَالٍ.",
+        "السَّفَرُ بِالطَّائِرَةِ غَالٍ هَذَا الْأُسْبُوعَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُرْتَفِعُ الثَّمَنِ",
+        "بَاهِظٌ: لِشِدَّةِ غَلَاءِ الثَّمَنِ."
+      ],
+      "antonyms": [
+        "رَخِيصٌ"
+      ],
+      "usage_note_ar": "«غَالٍ» فِي الدَّرْسِ وَصْفٌ لِلسِّعْرِ؛ وَفِي «صَدِيقٌ غَالٍ» يَدُلُّ عَلَى عِزَّةِ الْمَكَانَةِ، لَا الثَّمَنِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -22958,9 +22987,28 @@
           "index": 26,
           "official_end_glossary_checked": false,
           "order_note": "curated hobby lexicon"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 16,
+          "index": 50,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 430,
+          "pdf_lesson_page": 214,
+          "printed_headword": "غَال",
+          "attribution_note": "The dialogue opposes expensive air travel to cheaper sea travel."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلو"
+      ]
     },
     {
       "id": "l1u12_027",
@@ -27742,17 +27790,20 @@
       "arabic": "فَرِيقٌ",
       "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ يَعْمَلُونَ أَوْ يَلْعَبُونَ مَعًا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فِرَقٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ف ر ق». وَفِي مَعْنَى الْجَمَاعَةِ يُجْمَعُ عَلَى «فِرَقٍ» وَ«أَفْرِقَةٍ»."
       ],
       "collocations": [
         "فَرِيقُ الرِّحْلَةِ"
       ],
       "examples_ar": [
-        "نَحْنُ فَرِيقٌ وَاحِدٌ."
+        "نَحْنُ فَرِيقٌ وَاحِدٌ.",
+        "تَدَرَّبَ الْفَرِيقُ قَبْلَ الْمُبَارَاةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جَمَاعَةٌ: إِذَا جَمَعَ أَفْرَادَهَا عَمَلٌ وَاحِدٌ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يَدُلُّ «فَرِيقٌ» عَلَى جَمَاعَةٍ فِي هَذَا الدَّرْسِ، وَقَدْ يُطْلَقُ فِي سِيَاقٍ آخَرَ لَقَبًا عَسْكَرِيًّا.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
@@ -27766,16 +27817,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6867/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 16,
           "index": 8,
-          "official_end_glossary_checked": false,
-          "order_note": "curated holiday and summer vacation glossary"
+          "order_note": "curated holiday and summer vacation glossary",
+          "part": 2,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 432,
+          "pdf_lesson_page": 216,
+          "printed_headword": "فَرِيق",
+          "attribution_note": "A group undertaking an activity together, specifically فريق الجوالة in the dialogue."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6867/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق"
+      ]
     },
     {
       "id": "l1u16_009",

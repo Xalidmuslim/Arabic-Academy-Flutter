@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(32, (i) => i + 1)),
+        unorderedEquals(List.generate(41, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('l3u13_002', 1, 22, 216),
@@ -62,6 +62,15 @@ void main() {
         ('bayna_textbook_v1u16_030', 30, 46, 216),
         ('bayna_textbook_v1u16_031', 31, 47, 216),
         ('bayna_textbook_v1u16_032', 32, 48, 212),
+        ('bayna_textbook_v1u16_033', 33, 49, 212),
+        ('l1u12_026', 34, 50, 214),
+        ('bayna_textbook_v1u16_035', 35, 51, 212),
+        ('l1u16_008', 36, 8, 216),
+        ('bayna_textbook_v1u16_037', 37, 52, 213),
+        ('level1_topic1_038', 38, 53, 0),
+        ('bayna_textbook_v1u16_035', 39, 54, 230),
+        ('bayna_textbook_v1u16_040', 40, 55, 216),
+        ('bayna_textbook_v1u16_041', 41, 56, 219),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -70,8 +79,8 @@ void main() {
         expect(ref['index'], ix);
         expect(ref['printed_glossary_page'], 476);
         expect(ref['pdf_glossary_page'], 260);
-        expect(ref['printed_lesson_page'], pdf + 216);
-        expect(ref['pdf_lesson_page'], pdf);
+        expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf + 216);
+        expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
         if (pos == 1) {
           expect(word.bookReferences.any((ref) => ref['book'] == 3), isTrue);
         }
@@ -108,6 +117,15 @@ void main() {
         }
         if (pos == 32) {
           expect(unit.any((other) => other.id == 'l1u16_001'), isTrue);
+        }
+        if (pos == 35 || pos == 39) {
+          expect(word.bookReferences.where(isIndex).map((r) => r['printed_glossary_position']), unorderedEquals([35, 39]));
+        }
+        if (pos == 37) {
+          expect(unit.any((other) => other.id == 'l1u16_002'), isTrue);
+        }
+        if (pos == 40) {
+          expect(unit.any((other) => other.id == 'l1u16_006'), isTrue);
         }
         if (pos == 8) {
           expect(word.arabic, 'جِبَالٌ');
