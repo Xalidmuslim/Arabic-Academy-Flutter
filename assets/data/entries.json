@@ -25629,7 +25629,7 @@
       "arabic": "مَوْعِدٌ",
       "meaning_ar": "وَقْتٌ نَتَّفِقُ عَلَيْهِ لِلِّقَاءِ أَوْ لِلْقِيَامِ بِعَمَلٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاعِيدُ"
+        "اِسْمُ زَمَانٍ مِنْ «و ع د» عَلَى وَزْنِ «مَفْعِلٍ». الْجَمْعُ «مَوَاعِيدُ»."
       ],
       "collocations": [
         "مَوْعِدُ الطَّبِيبِ"
@@ -25637,9 +25637,11 @@
       "examples_ar": [
         "عِنْدِي مَوْعِدٌ مَعَ الطَّبِيبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَقْتٌ مُتَّفَقٌ عَلَيْهِ: فِي سِيَاقِ اللِّقَاءِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «مَوْعِدِي السَّاعَةُ الْعَاشِرَةُ» الْمَقْصُودُ زَمَنُ اللِّقَاءِ، لَا مُدَّتُهُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -25653,16 +25655,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 6,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 48,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 402,
+          "pdf_lesson_page": 186,
+          "printed_headword": "مَوْعِد",
+          "attribution_note": "Time of a scheduled meeting with the doctor; not duration."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=186",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعد"
+      ]
     },
     {
       "id": "l1u15_007",
@@ -25898,7 +25912,7 @@
       "arabic": "قَلْبٌ",
       "meaning_ar": "عُضْوٌ فِي الصَّدْرِ يَدْفَعُ الدَّمَ إِلَى أَجْزَاءِ الْجِسْمِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قُلُوبٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ق ل ب» عَلَى وَزْنِ «فَعْلٍ». الْجَمْعُ «قُلُوبٌ»."
       ],
       "collocations": [
         "نَبْضُ الْقَلْبِ"
@@ -25908,7 +25922,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْقَلْبُ» فِي سِيَاقِ الْفَحْصِ عُضْوٌ، وَ«قَلْبُ الْمَدِينَةِ» يَدُلُّ عَلَى وَسَطِهَا فِي سِيَاقٍ آخَرَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -25922,23 +25936,37 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 12,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 407,
+          "pdf_lesson_page": 191,
+          "printed_headword": "قَلْب",
+          "attribution_note": "Anatomical heart in the image and the dialogue. Other senses are not attributed to this lesson."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192"
+      ]
     },
     {
       "id": "l1u15_013",
       "arabic": "كُلْيَةٌ",
       "meaning_ar": "عُضْوٌ فِي الْجِسْمِ يُنَقِّي الدَّمَ وَيُسَاعِدُ عَلَى إِخْرَاجِ الْفَضَلَاتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كُلًى"
+        "اِسْمٌ مُؤَنَّثٌ؛ الْمُثَنَّى «كُلْيَتَانِ» وَ«كُلْيَتَيْنِ»، وَالْجَمْعُ «كُلًى»."
       ],
       "collocations": [
         "فَحْصُ الْكُلْيَةِ"
@@ -25948,7 +25976,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«كُلْيَةٌ» بِسُكُونِ اللَّامِ عُضْوٌ فِي الْجِسْمِ، وَ«كُلِّيَّةٌ» بِتَشْدِيدِ اللَّامِ وَالْيَاءِ وَحْدَةٌ تَعْلِيمِيَّةٌ فِي الْجَامِعَةِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -25962,16 +25990,30 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 13,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 407,
+          "pdf_lesson_page": 191,
+          "printed_headword": "كُلْيَة",
+          "attribution_note": "Anatomical kidney, not college; forms differ in gemination and vowel."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192"
+      ]
     },
     {
       "id": "l1u15_014",
@@ -26036,7 +26078,7 @@
       "arabic": "نَتِيجَةٌ",
       "meaning_ar": "مَا يَحْدُثُ بَعْدَ عَمَلٍ أَوْ فَحْصٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَتَائِجُ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ن ت ج»، وَمِنْ جُمُوعِهِ «نَتَائِجُ»."
       ],
       "collocations": [
         "نَتِيجَةُ الْفَحْصِ"
@@ -26044,9 +26086,11 @@
       "examples_ar": [
         "مَتَى تَظْهَرُ نَتِيجَةُ الْفَحْصِ؟"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حَصِيلَةٌ: فِي سِيَاقِ فَحْصٍ أَوْ عَمَلٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«نَتِيجَةُ الْفَحْصِ» مَا يَظْهَرُ بَعْدَهُ. وَ«سَبَبُ الْفَحْصِ» مَا دَعَا إِلَيْهِ، وَلَيْسَ مُرَادِفًا لِلنَّتِيجَةِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -26060,16 +26104,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 15,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 49,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 407,
+          "pdf_lesson_page": 191,
+          "printed_headword": "نَتِيجَة",
+          "attribution_note": "Result of the examination, and the standalone image label."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190"
+      ]
     },
     {
       "id": "l1u15_016",
@@ -26815,7 +26872,8 @@
       "arabic": "قَابَلَ",
       "meaning_ar": "لَقِيَ شَخْصًا وَتَكَلَّمَ مَعَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُقَابِلُ"
+        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى وَزْنِ «فَاعَلَ» مِنْ «ق ب ل»: قَابَلَ، يُقَابِلُ، مُقَابَلَةٌ، قَابِلْ؛ مُقَابِلٌ.",
+        "مُتَعَدٍّ فِي مَعْنَى لِقَاءِ شَخْصٍ: «قَابَلَ الطَّبِيبَ»."
       ],
       "collocations": [
         "قَابَلَ الطَّبِيبَ"
@@ -26823,9 +26881,11 @@
       "examples_ar": [
         "قَابَلْتُ الطَّبِيبَ صَبَاحًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "لَقِيَ: فِي سِيَاقِ اللِّقَاءِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«قَابَلْتُ الطَّبِيبَ» أَيْ لَقِيتُهُ. وَلَا يَلْزَمُ أَنْ تَعْنِيَ «أَجْرَيْتُ مُقَابَلَةً صَحَفِيَّةً مَعَهُ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -26839,16 +26899,30 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 30,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 406,
+          "pdf_lesson_page": 190,
+          "printed_headword": "قَابَلَ / يُقَابِلُ",
+          "attribution_note": "Meeting the doctor, not correspondence or being situated opposite something."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189"
+      ]
     },
     {
       "id": "l1u15_031",
@@ -26895,7 +26969,8 @@
       "arabic": "نَصَحَ",
       "meaning_ar": "قَالَ لِشَخْصٍ مَا يَنْفَعُهُ لِيَعْمَلَ بِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْصَحُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ص ح»: نَصَحَ، يَنْصَحُ، نُصْحٌ وَنَصِيحَةٌ، اِنْصَحْ. اِسْمُ الْفَاعِلِ «نَاصِحٌ».",
+        "يُقَالُ «نَصَحَهُ بِكَذَا» وَ«نَصَحَ لَهُ»."
       ],
       "collocations": [
         "نَصَحَهُ بِالرَّاحَةِ"
@@ -26903,9 +26978,11 @@
       "examples_ar": [
         "نَصَحَنِي الطَّبِيبُ بِالرَّاحَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَرْشَدَهُ: فِي سِيَاقِ التَّوْجِيهِ إِلَى مَا يَنْفَعُهُ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «نَصَحَنِي بِالرَّاحَةِ» الْيَاءُ مَفْعُولٌ بِهِ، وَالْبَاءُ تُبَيِّنُ بِمَ نَصَحَنِي.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -26919,16 +26996,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 32,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 50,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 404,
+          "pdf_lesson_page": 188,
+          "printed_headword": "نَصَحَ / يَنْصَحُ",
+          "attribution_note": "One pair; the dialogue uses نَصَحَنِي بِـ, and the caption presents the present form."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصح",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189"
+      ]
     },
     {
       "id": "l1u15_033",
@@ -26990,7 +27080,7 @@
       "arabic": "قَاسَ",
       "meaning_ar": "عَرَفَ مِقْدَارَ شَيْءٍ بِآلَةٍ أَوْ طَرِيقَةٍ مُحَدَّدَةٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَقِيسُ"
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مِنْ «ق ي س»: قَاسَ، يَقِيسُ، قِيَاسٌ، قِسْ. اِسْمُ الْفَاعِلِ «قَائِسٌ»، وَالْمَفْعُولُ «مَقِيسٌ»."
       ],
       "collocations": [
         "قَاسَ الضَّغْطَ"
@@ -26998,9 +27088,11 @@
       "examples_ar": [
         "قَاسَ الطَّبِيبُ الضَّغْطَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حَدَّدَ الْمِقْدَارَ: فِي سِيَاقِ الْقِيَاسِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«قَاسَ الضَّغْطَ» أَيْ حَدَّدَ قِيمَتَهُ، لَا أَنَّهُ زَادَهُ أَوْ خَفَّضَهُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -27014,16 +27106,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 34,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 406,
+          "pdf_lesson_page": 190,
+          "printed_headword": "قَاسَ / يَقِيسُ",
+          "attribution_note": "Measurement in the dialogue; the present form labels the pressure examination."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيس",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191"
+      ]
     },
     {
       "id": "l1u15_035",
