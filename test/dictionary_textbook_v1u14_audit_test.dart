@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(8, (i) => i + 1)),
+        unorderedEquals(List.generate(12, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('bayna_textbook_v1u14_001', 1, 25, 165),
@@ -38,6 +38,10 @@ void main() {
         ('bayna_textbook_v1u14_006', 6, 30, 160),
         ('bayna_textbook_v1u14_007', 7, 31, 165),
         ('bayna_textbook_v1u14_008', 8, 32, 162),
+        ('bayna_textbook_v1u14_009', 9, 33, 162),
+        ('bayna_textbook_v1u14_010', 10, 34, 165),
+        ('bayna_textbook_v1u14_011', 11, 35, 165),
+        ('bayna_textbook_v1u14_012', 12, 36, 166),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -55,6 +59,14 @@ void main() {
         if (pos == 5) {
           expect(ref['printed_headword'], 'اِعْتَمَرَ / يَعْتَمِرُ');
           expect(word.synonyms, anyElement(contains('تَعَمَّرَ')));
+        }
+        if (pos == 9) {
+          expect(word.arabic, 'ثَانِيَ عَشَرَ');
+          expect(word.grammar, anyElement(contains('ثَانِيَةَ عَشْرَةَ')));
+        }
+        if (pos == 11) {
+          expect(word.arabic, 'ثَمَانِيَةَ عَشَرَ');
+          expect(word.grammar, anyElement(contains('ثَمَانِيَ عَشْرَةَ')));
         }
         if (pos == 8) {
           expect(word.arabic, 'ثَالِثَ عَشَرَ');
