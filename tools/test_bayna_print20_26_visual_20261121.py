@@ -270,6 +270,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["additional_meaning_records"] += 4
         # Textbook 2.2 verifies the collocations of existing أُغْمِيَ and أَفَاقَ.
         expected["zero_collocations"] -= 2
+        # Textbook 2.3 verifies the collocations of existing أَفْرَاد on PDF 91.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 
