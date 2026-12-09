@@ -4894,14 +4894,32 @@
         "أَحْسَنَ الْمُعَلِّمُ إِلَى طُلَّابِهِ وَعَامَلَهُمْ بِرِفْقٍ.",
         "أَحْسَنَ النَّجَّارُ صُنْعَ الْبَابِ."
       ],
-      "usage_note_ar": "«أَحْسَنَ إِلَى جَارِهِ» غَيْرُ «أَحْسَنَ صُنْعَ شَيْءٍ». وَ«أَحْسَنَ» بِفَتْحِ النُّونِ فِعْلٌ مَاضٍ، وَ«أَحْسَنُ» قَدْ تَكُونُ اسْمَ تَفْضِيلٍ.",
-      "book_references": [],
+      "usage_note_ar": "«أَحْسَنَ إِلَى جَارِهِ» غَيْرُ «أَحْسَنَ صُنْعَ شَيْءٍ». وَ«أَحْسَنَ» بِفَتْحِ النُّونِ فِعْلٌ مَاضٍ، وَ«أَحْسَنُ» قَدْ تَكُونُ اسْمَ تَفْضِيلٍ. وَيُقَالُ «أَحْسَنْتَ!» لِلثَّنَاءِ عَلَى فِعْلِ الْمُخَاطَبِ، دُونَ ذِكْرِ الْفِعْلِ الَّذِي أَجَادَهُ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 45,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_lesson_page": 67,
+          "pdf_lesson_page": 39,
+          "printed_headword": "أَحْسَنَ / يُحْسِنُ",
+          "attribution_note": "The doctor says أَحْسَنْتَ in praise; not the adjective أَحْسَنُ or kindness toward someone in this context."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوأ",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جود",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تقن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تقن",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=39"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -6601,20 +6619,24 @@
       "arabic": "أَخَذَ",
       "meaning_ar": "تَنَاوَلَ شَيْئًا أَوْ قَبَضَهُ أَوْ حَصَلَ عَلَيْهِ.",
       "additional_meanings_ar": [
-        "تَلَقَّى عِلْمًا أَوْ خَبَرًا عَنْ شَخْصٍ."
+        "تَلَقَّى عِلْمًا أَوْ خَبَرًا عَنْ شَخْصٍ.",
+        "بَدَأَ فِعْلَ شَيْءٍ، نَحْوَ «أَخَذَ يَقْرَأُ»."
       ],
       "grammar": [
         "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مَهْمُوزُ الْفَاءِ، عَلَى وَزْنِ «فَعَلَ»، وَجَذْرُهُ «أ خ ذ».",
         "الْمَاضِي: أَخَذَ؛ الْمُضَارِعُ: يَأْخُذُ؛ الْمَصْدَرُ: أَخْذٌ؛ الْأَمْرُ: خُذْ؛ اسْمُ الْفَاعِلِ: آخِذٌ؛ اسْمُ الْمَفْعُولِ: مَأْخُوذٌ.",
-        "يَتَعَدَّى بِنَفْسِهِ، وَتُبَيِّنُ «مِنْ» الْمَصْدَرَ أَوِ الْمَكَانَ، وَ«عَنْ» مَنْ تُلُقِّيَ مِنْهُ الْعِلْمُ."
+        "يَتَعَدَّى بِنَفْسِهِ، وَتُبَيِّنُ «مِنْ» الْمَصْدَرَ أَوِ الْمَكَانَ، وَ«عَنْ» مَنْ تُلُقِّيَ مِنْهُ الْعِلْمُ.",
+        "يَكُونُ مِنْ أَفْعَالِ الشُّرُوعِ فِي هَذَا الْمَعْنَى؛ يَرْفَعُ اسْمًا، وَخَبَرُهُ جُمْلَةٌ فِعْلِيَّةٌ فِعْلُهَا مُضَارِعٌ مُجَرَّدٌ مِنْ «أَنْ»."
       ],
       "synonyms": [
         "تَنَاوَلَ، وَقَبَضَ: فِي أَخْذِ الشَّيْءِ بِالْيَدِ.",
-        "تَلَقَّى: فِي أَخْذِ الْعِلْمِ عَنِ الْغَيْرِ."
+        "تَلَقَّى: فِي أَخْذِ الْعِلْمِ عَنِ الْغَيْرِ.",
+        "بَدَأَ، وَشَرَعَ: فِي مَعْنَى الشُّرُوعِ فِي الْفِعْلِ."
       ],
       "antonyms": [
         "أَعْطَى: فِي مُقَابِلِ أَخْذِ الشَّيْءِ مِنْ جِهَةِ الدَّوْرِ.",
-        "عَلَّمَ: مُقَابِلٌ مِنْ جِهَةِ الدَّوْرِ فِي نَقْلِ الْعِلْمِ، لَا ضِدٌّ مُطْلَقٌ."
+        "عَلَّمَ: مُقَابِلٌ مِنْ جِهَةِ الدَّوْرِ فِي نَقْلِ الْعِلْمِ، لَا ضِدٌّ مُطْلَقٌ.",
+        "تَوَقَّفَ عَنِ الْفِعْلِ: مُقَابِلٌ سِيَاقِيٌّ لِلشُّرُوعِ."
       ],
       "collocations": [
         "أَخَذَ الْكِتَابَ"
@@ -6622,16 +6644,37 @@
       "examples_ar": [
         "أَخَذَ الطَّالِبُ الْكِتَابَ مِنَ الْمَكْتَبَةِ.",
         "أَخَذَ الطِّفْلُ الْقَلَمَ مِنَ الطَّاوِلَةِ.",
-        "أَخَذَ الطَّالِبُ عَنْ مُعَلِّمِهِ قَوَاعِدَ النَّحْوِ."
+        "أَخَذَ الطَّالِبُ عَنْ مُعَلِّمِهِ قَوَاعِدَ النَّحْوِ.",
+        "أَخَذَ الطِّفْلُ يَقْرَأُ الْقِصَّةَ."
       ],
-      "usage_note_ar": "لَا يَلْزَمُ مِنْ «أَخَذَ الْكِتَابَ» أَنْ يَمْلِكَهُ. وَالْأَمْرُ الشَّائِعُ «خُذْ» بِحَذْفِ الْهَمْزَةِ. وَ«أَخَذَ عَنْهُ» يَدُلُّ عَلَى مَنْ تَلَقَّى مِنْهُ الْعِلْمَ.",
-      "book_references": [],
+      "usage_note_ar": "لَا يَلْزَمُ مِنْ «أَخَذَ الْكِتَابَ» أَنْ يَمْلِكَهُ. وَالْأَمْرُ الشَّائِعُ «خُذْ» بِحَذْفِ الْهَمْزَةِ. وَ«أَخَذَ عَنْهُ» يَدُلُّ عَلَى مَنْ تَلَقَّى مِنْهُ الْعِلْمَ. فِي «أَخَذَ الطِّفْلُ يَقْرَأُ»، «الطِّفْلُ» اسْمُ «أَخَذَ» مَرْفُوعٌ، وَ«يَقْرَأُ» مَعَ فَاعِلِهِ الْمُسْتَتِرِ خَبَرُهُ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 47,
+          "printed_glossary_position": 4,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 35,
+          "printed_headword": "أَخَذَ / يَأْخُذُ",
+          "attribution_note": "The unit uses أَخَذَ + an imperfect as a verb of inception; it also displays bare أَخَذَ in the hamza exercise."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أخذ",
         "https://www.islamweb.net/ar/library/content/122/62/أخذ",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطو",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لقي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لقي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
+        "https://ablibrary.net/book_content/b/5484/25",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=32"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -9094,17 +9137,39 @@
         "عَقَاقِيرُ: إِذَا أُرِيدَتِ الْمَوَادُّ الدَّوَائِيَّةُ. وَمُسْتَحْضَرَاتٌ دَوَائِيَّةٌ: لِمَا حُضِّرَ مِنْهَا."
       ],
       "antonyms": [],
-      "collocations": [],
+      "collocations": [
+        "أَدْوِيَةٌ مُخْتَلِفَةٌ"
+      ],
       "examples_ar": [
         "وَصَفَ الطَّبِيبُ أَدْوِيَةً لِلْمَرِيضِ."
       ],
       "usage_note_ar": "«أَدْوِيَةٌ» جَمْعُ «دَوَاءٍ»، وَ«أَدْوَاءٌ» جَمْعُ «دَاءٍ». وَالْعِلَاجُ أَعَمُّ مِنَ الدَّوَاءِ؛ فَقَدْ يَكُونُ بِدَوَاءٍ أَوْ بِغَيْرِهِ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 48,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_lesson_page": 59,
+          "pdf_lesson_page": 31,
+          "printed_headword": "أَدْوِيَة",
+          "attribution_note": "An exercise explicitly gives the broken plural corresponding to دَوَاء, not a medical instruction."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الدواء",
         "https://islamweb.net/ar/library/content/122/2848/دوا",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علج"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علج",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=31",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دوي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=42"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -15271,21 +15336,42 @@
         "ذُو سُمْرَةٍ: تَفْسِيرٌ مُكَافِئٌ لِلصِّفَةِ. وَمَائِلٌ إِلَى السَّوَادِ: وَصْفٌ تَقْرِيبِيٌّ فِي بَعْضِ السِّيَاقَاتِ."
       ],
       "antonyms": [
-        "فَاتِحُ اللَّوْنِ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ الْمُقَارَنَةِ بَيْنَ دَرَجَاتِ اللَّوْنِ."
+        "فَاتِحُ اللَّوْنِ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ الْمُقَارَنَةِ بَيْنَ دَرَجَاتِ اللَّوْنِ.",
+        "أَبْيَضُ: فِي مُقَابِلِ «أَسْمَرُ» عِنْدَ وَصْفِ لَوْنِ الْخُبْزِ."
       ],
-      "collocations": [],
+      "collocations": [
+        "خُبْزٌ أَسْمَرُ"
+      ],
       "examples_ar": [
         "وَصَفَ الْقَمِيصَ بِأَنَّهُ أَسْمَرُ.",
         "هَذِهِ بَشَرَةٌ سَمْرَاءُ.",
         "لَوْنُ الرَّمَادِ أَسْمَرُ."
       ],
-      "usage_note_ar": "يَنْقُلُ الْمَطْبُوعُ «لَوْنُ الرَّمَادِ أَسْمَرُ». وَفِي الِاسْتِعْمَالِ الْمُعَاصِرِ يُقَالُ «رَمَادِيٌّ» عِنْدَ تَعْيِينِ لَوْنٍ كَلَوْنِ الرَّمَادِ؛ فَلَا يُجْعَلُ «أَسْمَرُ» وَ«رَمَادِيٌّ» مُتَرَادِفَيْنِ.",
-      "book_references": [],
+      "usage_note_ar": "يَنْقُلُ الْمَطْبُوعُ «لَوْنُ الرَّمَادِ أَسْمَرُ». وَفِي الِاسْتِعْمَالِ الْمُعَاصِرِ يُقَالُ «رَمَادِيٌّ» عِنْدَ تَعْيِينِ لَوْنٍ كَلَوْنِ الرَّمَادِ؛ فَلَا يُجْعَلُ «أَسْمَرُ» وَ«رَمَادِيٌّ» مُتَرَادِفَيْنِ. وَفِي وَصْفِ الْخُبْزِ يُقَابِلُ «أَسْمَرُ» لَفْظَ «أَبْيَضُ» لَوْنًا، وَلَا يُعَيِّنُ هَذَا الْوَصْفُ وَحْدَهُ نَوْعَ الدَّقِيقِ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 49,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_lesson_page": 72,
+          "pdf_lesson_page": 44,
+          "printed_headword": "أَسْمَر",
+          "attribution_note": "The worksheet uses خُبْزٌ أَسْمَرُ contrasted with أَبْيَضُ. The color word does not mean whole-grain by itself."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمر",
         "https://islamweb.net/ar/library/content/122/3974/سمر",
-        "https://sina.birzeit.edu/qabas/lemma/202006943"
+        "https://sina.birzeit.edu/qabas/lemma/202006943",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -18134,13 +18220,33 @@
         "أَخَذْتُ صُورَةً لِبَعْضِ أَشْيَاءِ الطِّفْلِ."
       ],
       "usage_note_ar": "«أَشْيَاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ؛ فَيُقَالُ «فِي أَشْيَاءَ مُهِمَّةٍ»، وَتَعُودُ الْكَسْرَةُ مَعَ «أَلْ» أَوِ الْإِضَافَةِ، نَحْوَ «مِنَ الْأَشْيَاءِ» وَ«مِنْ أَشْيَاءِ الطِّفْلِ». وَالنَّعْتُ الْمُنْصَرِفُ مَجْرُورٌ بِالتَّبَعِيَّةِ، فَتَظْهَرُ الْكَسْرَةُ فِي «مُهِمَّةٍ».",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 50,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_lesson_page": 59,
+          "pdf_lesson_page": 31,
+          "printed_headword": "أَشْيَاء",
+          "attribution_note": "The plural is explicitly printed opposite شَيْء, and in PDF 35 refers to things shared in common."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشيء",
         "https://www.islamarchive.cc/ketab_content/5605/p-659",
         "https://quranpedia.net/tafsir/al-maida/101/book-475",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya101.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya101.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=31",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شيء",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {

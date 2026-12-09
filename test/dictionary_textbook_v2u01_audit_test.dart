@@ -1,0 +1,63 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test(
+    'Level two health index keeps verified senses and all previous IDs',
+    () {
+      final manifest =
+          jsonDecode(
+                File('assets/data/corpus_manifest.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      final words = decodeAndMergeCorpora(
+        (manifest['files'] as List)
+            .cast<String>()
+            .map((path) => File(path).readAsStringSync())
+            .toList(),
+      );
+      final unit = filterWordsByChapter(words, 2, 1);
+      bool isIndex(Map<String, dynamic> ref) =>
+          ref['book'] == 2 &&
+          ref['chapter'] == 1 &&
+          ref['part'] == 1 &&
+          ref['source_type'] == 'print_textbook_index_position';
+      final refs = unit.expand((word) => word.bookReferences).where(isIndex);
+      expect(
+        refs.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List.generate(8, (i) => i + 1)),
+      );
+      for (final (id, pos, ix, pdf) in const [
+        ('l3u04_033', 1, 44, 39),
+        ('bayna_scan_v1_090', 2, 45, 39),
+        ('l2u03_037', 3, 46, 35),
+        ('bayna_scan_v1_119', 4, 47, 35),
+        ('bayna_scan_v1_159', 5, 48, 31),
+        ('bayna_scan_v1_285', 6, 49, 44),
+        ('l2u01_038', 7, 38, 30),
+        ('bayna_scan_v1_339', 8, 50, 31),
+      ]) {
+        final word = unit.singleWhere((word) => word.id == id);
+        final ref = word.bookReferences.singleWhere(
+          (ref) => isIndex(ref) && ref['printed_glossary_position'] == pos,
+        );
+        expect(ref['index'], ix);
+        expect(ref['printed_glossary_page'], 200);
+        expect(ref['pdf_glossary_page'], 228);
+        expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf + 28);
+        expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
+        if (pos == 1) {
+          expect(word.bookReferences.any((ref) => ref['book'] == 3 && ref['chapter'] == 4), isTrue);
+        }
+        if (pos == 3) {
+          expect(word.bookReferences.any((ref) => ref['book'] == 2 && ref['chapter'] == 3), isTrue);
+        }
+        if (pos == 4) {
+          expect(word.additionalMeanings.any((meaning) => meaning.contains('بَدَأَ')), isTrue);
+        }
+      }
+    },
+  );
+}

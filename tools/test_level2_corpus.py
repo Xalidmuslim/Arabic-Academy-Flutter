@@ -1,7 +1,7 @@
 """Corpus extension regression: second level must not overwrite level one."""
 import json
 
-from validate_dictionary import load_corpus
+from validate_dictionary import TEXTBOOK_INDEX_SOURCE, load_corpus, textbook_position
 import unittest
 from pathlib import Path
 
@@ -20,7 +20,11 @@ class SecondLevelContentTests(unittest.TestCase):
                 if ref["book"] == 2:
                     chapter = ref["chapter"]
                     level2_refs.setdefault(chapter, []).append((ref["index"], item))
-                    self.assertFalse(ref["official_end_glossary_checked"])
+                    if ref.get("source_type") == TEXTBOOK_INDEX_SOURCE:
+                        self.assertFalse(ref.get("official_end_glossary_checked", False))
+                        textbook_position(ref)
+                    else:
+                        self.assertFalse(ref["official_end_glossary_checked"])
                     self.assertTrue(item["meaning_ar"])
                     self.assertTrue(item["grammar"])
                     self.assertTrue(item["collocations"])
