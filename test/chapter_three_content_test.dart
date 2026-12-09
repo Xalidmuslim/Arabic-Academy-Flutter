@@ -20,7 +20,26 @@ void main() {
         expect(positions.containsKey(index), isFalse,
           reason: 'Repeated third-unit position $index');
         expect(ref['official_end_glossary_checked'], isFalse);
-        expect(ref['source_url'], 'https://www.isalkini.com/6840/');
+        const verified = {
+          'l1u3_012': 1,
+          'l1u3_048': 2,
+          'l1u3_047': 3,
+          'l1u3_023': 4,
+          'l1u3_032': 5,
+          'l1u3_050': 6,
+          'l1u3_015': 7,
+        };
+        if (verified.containsKey(entry['id'])) {
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], verified[entry['id']]);
+          expect(ref['source_url'],
+              'https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257');
+          final earlier = entry['book_reference'] as Map<String, dynamic>;
+          expect(earlier['index'], index);
+          expect(earlier['source_url'], 'https://www.isalkini.com/6840/');
+        } else {
+          expect(ref['source_url'], 'https://www.isalkini.com/6840/');
+        }
         positions[index] = entry;
         for (final key in [
           'synonyms', 'antonyms', 'grammar', 'collocations',
