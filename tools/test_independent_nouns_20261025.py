@@ -115,6 +115,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual(ref["printed_glossary_position"], 19)
                     self.assertEqual(ref["printed_lesson_page"], 332)
+                elif entry["id"] == "ind_noun_education_20261025_009":
+                    self.assertEqual(lemma, "جَدْوَلٌ دِرَاسِيٌّ")
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/جدول",
+                    ])
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 1, 7))
+                    self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (13, 164))
                 elif entry["id"] == "ind_noun_technology_20261026_069":
                     self.assertIn("https://www.islamarchive.cc/maagem?search=فيديو", entry["sources"])
                     ref, = entry["book_references"]
