@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(31, (i) => i + 1)),
+        unorderedEquals(List.generate(39, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('bayna_textbook_v1u14_001', 1, 25, 165),
@@ -61,6 +61,14 @@ void main() {
         ('l2u12_027', 29, 50, 160),
         ('bayna_textbook_v1u14_030', 30, 51, 162),
         ('l3u02_015', 31, 52, 162),
+        ('bayna_textbook_v1u14_032', 32, 53, 158),
+        ('editorial_astronomy_20261026_014', 33, 54, 163),
+        ('editorial_sports_20261026_013', 34, 55, 160),
+        ('l2u11_029', 35, 56, 164),
+        ('l1u14_006', 36, 6, 160),
+        ('bayna_textbook_v1u14_037', 37, 57, 158),
+        ('bayna_textbook_v1u14_038', 38, 58, 162),
+        ('bayna_textbook_v1u14_039', 39, 59, 162),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(

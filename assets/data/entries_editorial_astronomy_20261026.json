@@ -294,7 +294,7 @@
       "meaning_ar": "النَّجْمُ الَّذِي تَدُورُ حَوْلَهُ الْأَرْضُ وَبَقِيَّةُ كَوَاكِبِ مَجْمُوعَتِنَا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ش م س» عَلَى وَزْنِ «فَعْلٍ». الْجَمْعُ «شُمُوسٌ». وَاللَّامُ فِي «الشَّمْسِ» تُدْغَمُ فِي الشِّينِ."
       ],
       "collocations": [
         "ضَوْءُ الشَّمْسِ"
@@ -305,8 +305,29 @@
       "usage_note_ar": "هِيَ مَصْدَرُ الضَّوْءِ وَالطَّاقَةِ الْأَسَاسِيَّةِ لِلْأَرْضِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 14,
+          "index": 54,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 379,
+          "pdf_lesson_page": 163,
+          "printed_headword": "الشَّمْس",
+          "attribution_note": "The definite noun is printed separately and used in sunrise/sunset captions."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162"
+      ],
       "source_group": "independently_written_arabic_astronomy_lexicon",
       "editorial_level_hint": 3
     },

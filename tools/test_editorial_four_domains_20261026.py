@@ -44,7 +44,14 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             self.assertTrue(entry["examples_ar"], word)
             for ref in entry["book_references"]:
                 textbook_position(ref)
-            self.assertEqual(entry["sources"], [], word)
+            if entry["id"] == "editorial_astronomy_20261026_014":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 14))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (33, 163))
+                self.assertIn(ref["source_url"], entry["sources"])
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس", entry["sources"])
+            else:
+                self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
                 self.assertIsInstance(entry[field], list, (word, field))
             prose = [word, entry["meaning_ar"], entry["usage_note_ar"]]

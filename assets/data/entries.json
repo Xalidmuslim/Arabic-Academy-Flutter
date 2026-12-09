@@ -24361,7 +24361,7 @@
       "arabic": "الصَّفَا",
       "meaning_ar": "مَوْضِعٌ مُعَيَّنٌ فِي الْمَسْعَى بِمَكَّةَ يَبْدَأُ مِنْهُ السَّعْيُ.",
       "grammar": [
-        "اِسْمُ عَلَمٍ"
+        "عَلَمُ مَكَانٍ مَقْصُورٌ، تُقَدَّرُ حَرَكَةُ إِعْرَابِهِ عَلَى الْأَلِفِ."
       ],
       "collocations": [
         "جَبَلُ الصَّفَا"
@@ -24371,7 +24371,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الصَّفَا» عَلَمٌ لِلْمَوْضِعِ فِي «بَيْنَ الصَّفَا وَالْمَرْوَةِ»، فَلَا يُرَادُ بِهِ هُنَا الْحَجَرُ الْأَمْلَسُ عَلَى الْإِطْلَاقِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
@@ -24385,16 +24385,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6863/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 14,
           "index": 6,
-          "official_end_glossary_checked": false,
-          "order_note": "curated pilgrimage vocabulary list"
+          "order_note": "curated pilgrimage vocabulary list",
+          "part": 2,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 376,
+          "pdf_lesson_page": 160,
+          "printed_headword": "الصَّفَا",
+          "attribution_note": "The specific place paired with al-Marwa; not the generic smooth rock."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6863/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفو"
+      ]
     },
     {
       "id": "l1u14_007",
