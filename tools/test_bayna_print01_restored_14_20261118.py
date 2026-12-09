@@ -44,7 +44,14 @@ class RestoredPageOneTest(unittest.TestCase):
                 self.assertEqual(r["source_provenance"]["scan_sha256"],SHA)
                 self.assertEqual((r["source_provenance"]["pdf_page"],r["source_provenance"]["printed_page"]),(5,1))
                 self.assertEqual(r["visual_verification"]["examples_status"],"independently_authored_pending_separate_i3rab_review")
-                self.assertEqual(r["book_references"],[])
+                if r["id"] == "bayna_print01_restored_20261118_002":
+                    ref, = r["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 43))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (1, 228, 63, 91))
+                else:
+                    self.assertEqual(r["book_references"], [])
                 self.assertGreaterEqual(len(r["examples_ar"]),2)
                 self.assertGreaterEqual(len(r["grammar"]),2)
                 for s in [r["arabic"],r["meaning_ar"],r["usage_note_ar"],*r["additional_meanings_ar"],*r["grammar"],*r["collocations"],*r["synonyms"],*r["antonyms"],*r["examples_ar"]]:

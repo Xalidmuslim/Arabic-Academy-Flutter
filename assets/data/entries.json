@@ -2511,7 +2511,10 @@
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمع",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura72-aya1.html",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya204.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya204.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=82"
       ],
       "book_reference": {
         "book": 1,
@@ -2546,6 +2549,28 @@
         "printed_source_example",
         "printed_source_example",
         "editorial_example_i3rab_reviewed"
+      ],
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 33
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 49,
+          "printed_glossary_position": 7,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "اِسْتَمَعَ / يَسْتَمِعُ",
+          "attribution_note": "The lesson’s تَسْتَمِعُ إِلَيَّ describes paying attention to a speaker; an exercise on PDF82 uses the imperative.",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
+        }
       ]
     },
     {

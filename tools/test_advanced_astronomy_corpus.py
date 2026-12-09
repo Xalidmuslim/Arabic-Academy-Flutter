@@ -18,7 +18,14 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
         self.assertEqual(len({e["arabic"] for e in entries}), len(entries))
         multi = 0
         for e in entries:
-            self.assertEqual(e["book_references"], [], e["arabic"])
+            if e["id"] == "editorial_astronomy_20261025_064":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 47))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (5, 228, 63, 91))
+            else:
+                self.assertEqual(e["book_references"], [], e["arabic"])
             if e["id"] == "editorial_astronomy_20261025_062":
                 self.assertEqual(e["source_provenance"]["printed_page"], 39)
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعد"])

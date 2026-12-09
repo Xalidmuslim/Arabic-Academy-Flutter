@@ -2191,20 +2191,30 @@
     {
       "id": "l4draft02_012",
       "arabic": "اِخْتِلَافٌ",
-      "meaning_ar": "عَدَمُ التَّشَابُهِ بَيْنَ شَيْئَيْنِ أَوْ عَدَمُ اتِّفَاقِ شَخْصَيْنِ.",
+      "meaning_ar": "تَبَايُنُ شَيْئَيْنِ أَوْ أَكْثَرَ فِي صِفَةٍ أَوْ حَالٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «اخْتَلَفَ يَخْتَلِفُ» مِنْ «خ ل ف»، عَلَى وَزْنِ «افْتِعَالٍ». وَيَرِدُ بِصِيغَةِ «اخْتِلَافَاتٍ» لِلدَّلَالَةِ عَلَى جَوَانِبِ التَّبَايُنِ الْمُتَعَدِّدَةِ."
       ],
       "collocations": [
-        "اخْتِلَافُ الْآرَاءِ"
+        "اخْتِلَافُ الْآرَاءِ",
+        "اخْتِلَافُ الْعَادَاتِ"
       ],
       "examples_ar": [
-        "لَا يَجِبُ أَنْ يَمْنَعَ الِاخْتِلَافُ التَّعَاوُنَ."
+        "لَا يَجِبُ أَنْ يَمْنَعَ الِاخْتِلَافُ التَّعَاوُنَ.",
+        "لَاحَظْتُ اخْتِلَافًا بَيْنَ الطَّرِيقَتَيْنِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَبَايُنٌ: فِي الصِّفَاتِ وَالْأَحْوَالِ.",
+        "خِلَافٌ: فِي الْآرَاءِ، وَلَا يَسْتَلْزِمُ خِصَامًا."
+      ],
+      "antonyms": [
+        "تَشَابُهٌ: فِي مُقَابَلَةِ اخْتِلَافِ الصِّفَاتِ.",
+        "اتِّفَاقٌ: فِي مُقَابَلَةِ اخْتِلَافِ الْآرَاءِ."
+      ],
+      "additional_meanings_ar": [
+        "عَدَمُ اتِّفَاقِ النَّاسِ فِي رَأْيٍ أَوْ أَمْرٍ."
+      ],
+      "usage_note_ar": "يَخْتَلِفُ الشَّيْءُ عَنْ غَيْرِهِ فِي صِفَةٍ، وَيَخْتَلِفُ الشَّخْصُ مَعَ غَيْرِهِ فِي رَأْيٍ. الْأَوَّلُ تَبَايُنٌ، وَالثَّانِي عَدَمُ اتِّفَاقٍ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2226,9 +2236,29 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 48,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "اِخْتِلَاف",
+          "attribution_note": "The reading contrasts family structure in past and present; glossary lists the verbal noun, not the verb.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 91
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83"
+      ]
     },
     {
       "id": "l4draft02_013",

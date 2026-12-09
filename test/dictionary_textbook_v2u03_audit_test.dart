@@ -1,0 +1,55 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test(
+    'Level two married life index preserves confirmed forms and IDs',
+    () {
+      final manifest =
+          jsonDecode(
+                File('assets/data/corpus_manifest.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      final words = decodeAndMergeCorpora(
+        (manifest['files'] as List)
+            .cast<String>()
+            .map((path) => File(path).readAsStringSync())
+            .toList(),
+      );
+      final unit = filterWordsByChapter(words, 2, 3);
+      bool isIndex(Map<String, dynamic> ref) =>
+          ref['book'] == 2 &&
+          ref['chapter'] == 3 &&
+          ref['part'] == 1 &&
+          ref['source_type'] == 'print_textbook_index_position';
+      final refs = unit.expand((word) => word.bookReferences).where(isIndex);
+      expect(
+        refs.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List.generate(7, (i) => i + 1)),
+      );
+      for (final (id, pos, ix, pdf) in [
+        ('bayna_print01_restored_20261118_002', 1, 43, 91),
+        ('l3u13_002', 2, 44, 91),
+        ('bayna_textbook_v2u03_003', 3, 45, 83),
+        ('bayna_print42_20261207_010', 4, 46, 91),
+        ('editorial_astronomy_20261025_064', 5, 47, 91),
+        ('l4draft02_012', 6, 48, 91),
+        ('level1_topic1_033', 7, 49, 83),
+      ]) {
+        final word = unit.singleWhere((word) => word.id == id);
+        final ref = word.bookReferences.singleWhere(
+          (ref) => isIndex(ref) && ref['printed_glossary_position'] == pos,
+        );
+        expect(ref['index'], ix);
+        expect(ref['printed_glossary_page'], 200);
+        expect(ref['pdf_glossary_page'], 228);
+        expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
+        expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
+      }
+      expect(unit.length, 49);
+      expect(unit.any((word) => word.id == 'l2u03_037'), isTrue);
+    },
+  );
+}

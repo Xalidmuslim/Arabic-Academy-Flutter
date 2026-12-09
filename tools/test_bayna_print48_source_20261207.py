@@ -34,7 +34,12 @@ class Print48(unittest.TestCase):
             self.assertEqual(e["source_provenance"]["printed_page"],48)
             self.assertEqual(e["example_evidence"].count("printed_source_example"),3)
         legacy = next(x for x in self.rows("entries.json") if x["id"] == "level1_topic1_033")
-        self.assertNotIn("book_references", legacy)
+        old, ref = legacy["book_references"]
+        self.assertEqual(old, legacy["book_reference"])
+        self.assertEqual(ref["source_type"], "print_textbook_index_position")
+        self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 49))
+        self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                          ref["printed_lesson_page"], ref["pdf_lesson_page"]), (7, 228, 55, 83))
         self.assertEqual(legacy["book_reference"]["index"], 33)
 
     def test_right_tail_preserves_two_existing_inference_cards(self):
