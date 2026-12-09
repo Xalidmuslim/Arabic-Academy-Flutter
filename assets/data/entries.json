@@ -27742,16 +27742,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6867/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 16,
           "index": 11,
-          "official_end_glossary_checked": false,
-          "order_note": "curated holiday and summer vacation glossary"
+          "order_note": "curated holiday and summer vacation glossary",
+          "part": 2,
+          "printed_glossary_position": 4,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 428,
+          "pdf_lesson_page": 212,
+          "printed_headword": "أُضْحِيَّة",
+          "attribution_note": "The animal offering named in the dialogue; keep lexical meaning and old ID, not an instruction about the ritual."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6867/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=212",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضحو"
+      ]
     },
     {
       "id": "l1u16_012",
@@ -27945,17 +27957,23 @@
       "arabic": "اِقْتَرَبَ",
       "meaning_ar": "صَارَ قَرِيبًا مِنْ شَيْءٍ فِي الْمَكَانِ أَوِ الزَّمَانِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَقْتَرِبُ"
+        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «اِفْتَعَلَ» مِنْ «ق ر ب»: اِقْتَرَبَ، يَقْتَرِبُ، اقْتِرَابٌ، اِقْتَرِبْ؛ مُقْتَرِبٌ.",
+        "فِعْلٌ لَازِمٌ؛ يُقَالُ «اقْتَرَبَ مِنَ الْبَيْتِ» وَ«اقْتَرَبَ الْمَوْعِدُ»."
       ],
       "collocations": [
         "اِقْتَرَبَ الْعِيدُ"
       ],
       "examples_ar": [
+        "اِقْتَرَبَتِ الْعُطْلَةُ.",
         "اِقْتَرَبَتِ الْعُطْلَةُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "دَنَا"
+      ],
+      "antonyms": [
+        "ابْتَعَدَ: فِي مَعْنَى الْبُعْدِ الْمَكَانِيِّ."
+      ],
+      "usage_note_ar": "فِي «اقْتَرَبَتِ الْعُطْلَةُ» الْقُرْبُ زَمَانِيٌّ، وَفِي «اقْتَرَبَ مِنَ الْبَيْتِ» الْقُرْبُ مَكَانِيٌّ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
@@ -27969,16 +27987,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6867/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 16,
           "index": 16,
-          "official_end_glossary_checked": false,
-          "order_note": "curated holiday and summer vacation glossary"
+          "order_note": "curated holiday and summer vacation glossary",
+          "part": 2,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 430,
+          "pdf_lesson_page": 214,
+          "printed_headword": "اِقْتَرَبَ / يَقْتَرِبُ",
+          "attribution_note": "The vacation is drawing near in time; the existing spatial sense and index are retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6867/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب"
+      ]
     },
     {
       "id": "l1u16_017",
