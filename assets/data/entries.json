@@ -6686,19 +6686,25 @@
     {
       "id": "l1u3_034",
       "arabic": "رَأَى",
-      "meaning_ar": "أَدْرَكَ شَيْئًا بِعَيْنَيْهِ وَنَظَرَ إِلَيْهِ.",
-      "synonyms": [],
+      "meaning_ar": "أَدْرَكَ شَيْئًا بِعَيْنَيْهِ.",
+      "synonyms": [
+        "أَبْصَرَ: فِي الرُّؤْيَةِ بِالْعَيْنِ.",
+        "شَاهَدَ: إِذَا كَانَ الْمُرَادُ الْمُعَايَنَةَ."
+      ],
       "antonyms": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَرَى؛ الْمَصْدَرُ رُؤْيَةٌ"
+        "فِعْلٌ ثُلَاثِيٌّ مَهْمُوزُ الْعَيْنِ، نَاقِصٌ يَائِيٌّ مِنْ «ر أ ي»: رَأَى، يَرَى، رُؤْيَةٌ. وَالْأَمْرُ «رَ» فِي الْوَصْلِ، وَ«رَهْ» عِنْدَ الْوَقْفِ. وَاسْمُ الْفَاعِلِ رَاءٍ، وَاسْمُ الْمَفْعُولِ مَرْئِيٌّ.",
+        "يَتَعَدَّى إِلَى مَفْعُولٍ وَاحِدٍ فِي مَعْنَى الْإِبْصَارِ. تَسْقُطُ هَمْزَتُهُ فِي الْمُضَارِعِ وَالْأَمْرِ."
       ],
       "collocations": [
-        "رَأَى الْبَيْتَ"
+        "رَأَى الْبَيْتَ",
+        "رَأَى الْمَدِينَةَ"
       ],
       "examples_ar": [
-        "رَأَيْتُ الْمِرْآةَ فِي الْحَمَّامِ."
+        "رَأَيْتُ الْمِرْآةَ فِي الْحَمَّامِ.",
+        "سَافَرْنَا لِنَرَى مِصْرَ وَنَهْرَ النِّيلِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«رَأَى الْمَدِينَةَ» رُؤْيَةٌ بِالْعَيْنِ. أَمَّا فِي «رَأَى الْأَمْرَ سَهْلًا» فَالْفِعْلُ لِلرَّأْيِ وَيَنْصِبُ مَفْعُولَيْنِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -6719,9 +6725,29 @@
           "index": 34,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 16,
+          "index": 35,
+          "printed_glossary_position": 16,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 430,
+          "pdf_lesson_page": 214,
+          "printed_headword": "رَأَى / يَرَى",
+          "attribution_note": "One printed past/present pair across two lines; لِنَرَى مِصْرَ is a visual sense, not opinion."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://darsenizamipdf.com/wp-content/uploads/2026/04/Shaza-al-Urf-fi-Fann-al-Sarf.pdf#page=19"
+      ]
     },
     {
       "id": "l1u3_035",
@@ -17759,20 +17785,24 @@
       "arabic": "جَوٌّ",
       "meaning_ar": "حَالُ الْهَوَاءِ مِنْ حَيْثُ الْحَرَارَةُ وَالْبُرُودَةُ وَالْمَطَرُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَجْوَاءٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «ج و و»؛ جَمْعُهُ «أَجْوَاءٌ»."
       ],
       "collocations": [
-        "جَوٌّ مُعْتَدِلٌ"
+        "جَوٌّ مُعْتَدِلٌ",
+        "السَّفَرُ بِالْجَوِّ"
       ],
       "examples_ar": [
-        "الْجَوُّ بَارِدٌ الْيَوْمَ."
+        "الْجَوُّ بَارِدٌ الْيَوْمَ.",
+        "سَافَرَتِ الْأُسْرَةُ إِلَى مِصْرَ بِالْجَوِّ."
       ],
       "synonyms": [
         "الطَّقْسُ: فِي وَصْفِ حَالِ الْهَوَاءِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْجَوُّ بَارِدٌ» وَصْفٌ لِلطَّقْسِ. أَمَّا فِي «حَلَّقَ الطَّائِرُ فِي الْجَوِّ» فَالْجَوُّ هُوَ الْفَضَاءُ الْمُحِيطُ، لَا الطَّقْسُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْجَوُّ بَارِدٌ» وَصْفٌ لِلطَّقْسِ. أَمَّا فِي «حَلَّقَ الطَّائِرُ فِي الْجَوِّ» فَالْجَوُّ هُوَ الْفَضَاءُ الْمُحِيطُ، لَا الطَّقْسُ. وَالسَّفَرُ بِالْبَحْرِ وَالسَّفَرُ بِالْجَوِّ طَرِيقَتَانِ لِلسَّفَرِ؛ وَلَيْسَ الْبَحْرُ ضِدًّا لِلْجَوِّ فِي جَمِيعِ اسْتِعْمَالَاتِهِ.",
+      "additional_meanings_ar": [
+        "الْفَضَاءُ الْمُحِيطُ بِالْأَرْضِ؛ وَ«السَّفَرُ بِالْجَوِّ» هُوَ السَّفَرُ بِالطَّائِرَةِ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -17799,6 +17829,21 @@
           "pdf_lesson_page": 50,
           "printed_headword": "الْجَوُّ (الطَّقْسُ)",
           "attribution_note": "The spouses ask about the weather outside. The word in parentheses is the glossary explanation, not a second numbered item."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 16,
+          "index": 30,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 430,
+          "pdf_lesson_page": 214,
+          "printed_headword": "الْجَوُّ (السَّفَر)",
+          "attribution_note": "The parenthetic word specifies air travel here, unlike the weather sense in unit 10."
         }
       ],
       "sources": [
@@ -17808,7 +17853,9 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الجو",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طقس",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=51",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214"
       ]
     },
     {

@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(8, (i) => i + 1)),
+        unorderedEquals(List.generate(16, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('l3u13_002', 1, 22, 216),
@@ -38,6 +38,14 @@ void main() {
         ('l1u16_016', 6, 16, 214),
         ('bayna_print35_20261206_004', 7, 26, 212),
         ('bayna_textbook_v1u16_008', 8, 27, 216),
+        ('bayna_textbook_v1u16_009', 9, 28, 219),
+        ('bayna_textbook_v1u16_010', 10, 29, 219),
+        ('l1u10_001', 11, 30, 214),
+        ('bayna_textbook_v1u16_012', 12, 31, 216),
+        ('bayna_textbook_v1u16_013', 13, 32, 216),
+        ('bayna_textbook_v1u16_014', 14, 33, 212),
+        ('bayna_textbook_v1u16_015', 15, 34, 219),
+        ('l1u3_034', 16, 35, 214),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -50,6 +58,22 @@ void main() {
         expect(ref['pdf_lesson_page'], pdf);
         if (pos == 1) {
           expect(word.bookReferences.any((ref) => ref['book'] == 3), isTrue);
+        }
+        if (pos == 11) {
+          expect(word.meaning, contains('الْحَرَارَةُ'));
+          expect(word.additionalMeanings.any((meaning) => meaning.contains('ائِرَةِ')), isTrue);
+          expect(word.bookReferences.any((ref) => ref['chapter'] == 10), isTrue);
+        }
+        if (pos == 12) {
+          expect(unit.any((other) => other.id == 'l1u16_009'), isTrue);
+          expect(word.id, isNot('l1u16_009'));
+        }
+        if (pos == 13) {
+          expect(unit.any((other) => other.id == 'l1u14_001'), isTrue);
+          expect(word.id, isNot('l1u14_001'));
+        }
+        if (pos == 16) {
+          expect(word.bookReferences.any((ref) => ref['chapter'] == 3), isTrue);
         }
         if (pos == 8) {
           expect(word.arabic, 'جِبَالٌ');
