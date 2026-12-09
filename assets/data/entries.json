@@ -25599,16 +25599,30 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 5,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 18,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 410,
+          "pdf_lesson_page": 194,
+          "printed_headword": "حَنْجَرَة",
+          "attribution_note": "Anatomical larynx in the pictures and the ENT specialty in the dialogue."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=194",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حنجر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=186",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192"
+      ]
     },
     {
       "id": "l1u15_006",
@@ -25703,7 +25717,9 @@
       "examples_ar": [
         "وَصَفَ الطَّبِيبُ دَوَاءً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عِلَاجٌ دَوَائِيٌّ: فِي سِيَاقِ الدَّوَاءِ لَا فِي كُلِّ مَعَانِي الْعِلَاجِ."
+      ],
       "antonyms": [],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
@@ -25719,16 +25735,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 8,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 405,
+          "pdf_lesson_page": 189,
+          "printed_headword": "دَوَاء",
+          "attribution_note": "Medication as pictured and in the dialogue, not a medical instruction."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دوي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188"
+      ]
     },
     {
       "id": "l1u15_009",
@@ -26396,8 +26425,12 @@
       "examples_ar": [
         "تَغَيَّبَ الْمُوَظَّفُ بِسَبَبِ الْمَرَضِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "غَابَ عَنْهُ: فِي مَعْنَى عَدَمِ الْحُضُورِ."
+      ],
+      "antonyms": [
+        "حَضَرَ: فِي مُقَابَلَةِ الْغِيَابِ."
+      ],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
@@ -26412,16 +26445,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6865/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 15,
           "index": 24,
-          "official_end_glossary_checked": false,
-          "order_note": "curated health lesson lexicon"
+          "order_note": "curated health lesson lexicon",
+          "part": 2,
+          "printed_glossary_position": 15,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 404,
+          "pdf_lesson_page": 188,
+          "printed_headword": "تَغَيَّبَ / يَتَغَيَّبُ",
+          "attribution_note": "Absence from class, paired present indexed and past seen in exercise."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6865/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189"
+      ]
     },
     {
       "id": "l1u15_025",

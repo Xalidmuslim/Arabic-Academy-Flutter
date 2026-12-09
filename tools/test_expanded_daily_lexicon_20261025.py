@@ -81,6 +81,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                           "pdf_lesson_page", "printed_headword")),
                     (1, 1, 5, 58, 47, 258, 134, "مُضِيفَةٌ"),
                 )
+            elif entry["id"] == "editorial_daily_food_20261025_061":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 15))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (17, 188))
+                self.assertIn("الدَّوَاءِ", " ".join(entry["additional_meanings_ar"]))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -156,6 +162,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المضيف",
                 ])
+            elif entry["id"] == "editorial_daily_food_20261025_061":
+                self.assertIn(ref["source_url"], entry["sources"])
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/نول", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

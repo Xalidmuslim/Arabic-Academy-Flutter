@@ -1426,7 +1426,9 @@
       "id": "editorial_daily_food_20261025_061",
       "arabic": "تَنَاوُلٌ",
       "meaning_ar": "أَخْذُ الطَّعَامِ أَوِ الشَّرَابِ وَإِدْخَالُهُ إِلَى الْفَمِ لِلْأَكْلِ أَوِ الشُّرْبِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَخْذُ الدَّوَاءِ وَاسْتِعْمَالُهُ، نَحْوُ «تَنَاوُلُ الدَّوَاءِ»."
+      ],
       "grammar": [
         "اِسْمٌ"
       ],
@@ -1434,13 +1436,35 @@
         "تَنَاوُلُ الْفُطُورِ"
       ],
       "examples_ar": [
-        "تَنَاوَلَتِ الْأُسْرَةُ الْفُطُورَ مَعًا."
+        "تَنَاوَلَتِ الْأُسْرَةُ الْفُطُورَ مَعًا.",
+        "تَحَدَّثَ الطَّبِيبُ عَنْ تَنَاوُلِ الدَّوَاءِ."
       ],
       "usage_note_ar": "قَدْ يُسْتَعْمَلُ لِبَحْثِ مَوْضُوعٍ أَوْ مَعَالَجَتِهِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 15,
+          "index": 49,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 404,
+          "pdf_lesson_page": 188,
+          "printed_headword": "تَنَاوُل",
+          "attribution_note": "Verbal noun for taking medicine in the dialogue, not restricted to food and drink."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نول",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
       "editorial_level_hint": 2
     },
