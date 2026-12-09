@@ -349,13 +349,29 @@
           "printed_lesson_page": 9,
           "pdf_lesson_page": 31,
           "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 3,
+          "index": 58,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 58,
+          "pdf_lesson_page": 80,
+          "attribution_note": "The textbook prints the cardinal form without ta before the feminine counted noun. This form is already explicitly covered under the existing entry.",
+          "printed_headword": "خَمْسٌ"
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=31",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمس",
-        "https://books.rafed.net/view/1870/page/405"
+        "https://books.rafed.net/view/1870/page/405",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

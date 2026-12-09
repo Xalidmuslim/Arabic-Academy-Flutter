@@ -17,6 +17,18 @@ void main() {
         final ref = raw as Map<String, dynamic>;
         if (ref['book'] != 1 || ref['chapter'] != 3) continue;
         final index = ref['index'] as int;
+        const addedLinks = {
+          'l1u9_015': (9, 54),
+          'demo3': (10, 55),
+          'l1u5_035': (11, 56),
+        };
+        final newLink = addedLinks[entry['id']];
+        if (newLink != null) {
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], newLink.$1);
+          expect(index, newLink.$2);
+          continue;
+        }
         expect(positions.containsKey(index), isFalse,
           reason: 'Repeated third-unit position $index');
         expect(ref['official_end_glossary_checked'], isFalse);
@@ -28,6 +40,15 @@ void main() {
           'l1u3_032': 5,
           'l1u3_050': 6,
           'l1u3_015': 7,
+          'demo1': 12,
+          'l1u3_035': 13,
+          'l1u3_049': 14,
+          'l1u3_019': 15,
+          'demo5': 16,
+          'l1u3_052': 17,
+          'l1u3_008': 18,
+          'l1u3_001': 19,
+          'l1u3_051': 22,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
