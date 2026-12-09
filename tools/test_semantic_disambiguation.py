@@ -19,7 +19,14 @@ class SemanticDisambiguationTests(unittest.TestCase):
             self.assertTrue(e["collocations"], e["arabic"])
             self.assertTrue(e["examples_ar"], e["arabic"])
             self.assertGreaterEqual(len(e["usage_note_ar"]), 25, e["arabic"])
-            self.assertFalse(e["book_references"], e["arabic"])
+            if e["id"] == "semantic_polysemy_20261025_002":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 14))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (20, 160))
+                self.assertIn("anatomical sense", ref["attribution_note"])
+            else:
+                self.assertFalse(e["book_references"], e["arabic"])
             for item in [e["meaning_ar"], e["usage_note_ar"], *e["additional_meanings_ar"]]:
                 self.assertIsNotNone(ARABIC_LETTER.search(item))
                 self.assertIsNone(INVALID_SCRIPT.search(item))

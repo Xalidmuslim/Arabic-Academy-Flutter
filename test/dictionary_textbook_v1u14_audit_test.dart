@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(17, (i) => i + 1)),
+        unorderedEquals(List.generate(24, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('bayna_textbook_v1u14_001', 1, 25, 165),
@@ -47,6 +47,13 @@ void main() {
         ('bayna_textbook_v1u14_015', 15, 39, 160),
         ('bayna_textbook_v1u14_016', 16, 40, 158),
         ('editorial_textiles_20261025_059', 17, 41, 160),
+        ('bayna_textbook_v1u14_018', 18, 42, 165),
+        ('l1u14_022', 19, 22, 162),
+        ('semantic_polysemy_20261025_002', 20, 43, 160),
+        ('bayna_textbook_v1u14_021', 21, 44, 163),
+        ('bayna_textbook_v1u14_022', 22, 45, 163),
+        ('bayna_textbook_v1u14_023', 23, 46, 158),
+        ('l1u14_021', 24, 21, 162),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -86,6 +93,21 @@ void main() {
           expect(ref['printed_headword'], 'خَلَعَ / يَخْلَعُ');
           expect(word.additionalMeanings, anyElement(contains('مَنْصِبٍ')));
           expect(word.antonyms, anyElement(contains('لَبِسَ')));
+        }
+        if (pos == 20) {
+          expect(word.arabic, 'رَأْسٌ');
+          expect(word.additionalMeanings, isNotEmpty);
+        }
+        if (pos == 21) {
+          expect(word.arabic, 'رُؤُوسٌ');
+          expect(ref['printed_headword'], 'رُؤُوس');
+          expect(word.synonyms, anyElement(contains('أَرْؤُسٌ')));
+        }
+        if (pos == 22) {
+          expect(word.arabic, 'رَجُلٌ');
+        }
+        if (pos == 24) {
+          expect(ref['printed_headword'], 'رَمَى / يَرْمِي');
         }
         if (pos == 8) {
           expect(word.arabic, 'ثَالِثَ عَشَرَ');
