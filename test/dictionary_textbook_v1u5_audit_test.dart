@@ -27,8 +27,16 @@ void main() {
           ref['source_type'] == 'print_textbook_index_position';
       final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
+        unit.where((word) => word.bookReferences.any(isIndex)),
+        hasLength(54),
+      );
+      expect(
+        unit.where((word) => !word.bookReferences.any(isIndex)),
+        hasLength(8),
+      );
+      expect(
         indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(46, (i) => i + 1)),
+        unorderedEquals(List.generate(55, (i) => i + 1)),
       );
       for (final (id, position, index, page) in const [
         ('l1u5_008', 1, 8, 133),
@@ -77,9 +85,20 @@ void main() {
         ('l1u5_013', 44, 13, 134),
         ('l1u5_019', 45, 19, 136),
         ('l1u13_009', 46, 56, 134),
+        ('editorial_daily_society_20261025_009', 47, 58, 134),
+        ('l1u5_001', 48, 1, 132),
+        ('bayna_textbook_v1u5_049', 49, 59, 136),
+        ('l1u5_024', 50, 24, 138),
+        ('bayna_textbook_v1u1_044', 51, 60, 132),
+        ('l1u5_002', 52, 61, 132),
+        ('l1u5_002', 53, 2, 132),
+        ('l1u15_021', 54, 62, 132),
+        ('l1u3_024', 55, 63, 132),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
-        final ref = word.bookReferences.singleWhere(isIndex);
+        final ref = word.bookReferences.singleWhere(
+          (ref) => isIndex(ref) && ref['printed_glossary_position'] == position,
+        );
         expect(ref['index'], index);
         expect(ref['printed_glossary_position'], position);
         expect(ref['printed_glossary_page'], 236);
@@ -140,7 +159,10 @@ void main() {
         }
         if (position == 40) {
           expect(ref['printed_headword'], 'لَا (نَاهِيَةٌ)');
-          expect(word.bookReferences.where((r) => r['book'] == 1), hasLength(3));
+          expect(
+            word.bookReferences.where((r) => r['book'] == 1),
+            hasLength(3),
+          );
         }
         if (position == 43) {
           expect(word.arabic, 'مِئَةٌ');
@@ -149,6 +171,26 @@ void main() {
         if (position == 46) {
           expect(ref['printed_headword'], 'مُسَافِرَةٌ');
           expect(word.grammar, anyElement(contains('مُسَافِرَةٌ')));
+        }
+        if (position == 47) {
+          expect(ref['printed_headword'], 'مُضِيفَةٌ');
+          expect(word.grammar, anyElement(contains('مُضِيفَةٌ')));
+        }
+        if (position == 49) {
+          expect(word.arabic, 'نَا');
+          expect(word.grammar.single, contains('جَرٍّ'));
+        }
+        if (position == 50) {
+          expect(word.antonyms, anyElement(startsWith('سَمِينٌ')));
+        }
+        if (position == 52 || position == 53) {
+          expect(
+            ref['printed_headword'],
+            position == 52 ? 'وَجَبَاتٌ' : 'وَجْبَةٌ',
+          );
+          expect(word.bookReferences.where(isIndex), hasLength(2));
+          expect(word.chapterOrderFor(1, 5), 2);
+          expect(unit.where((word) => word.id == 'l1u5_002'), hasLength(1));
         }
         if (position == 4) {
           expect(word.meaning, startsWith('وَحْدَةٌ زَمَنِيَّةٌ'));

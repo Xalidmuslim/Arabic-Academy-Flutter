@@ -1269,13 +1269,30 @@
           "printed_lesson_page": 9,
           "pdf_lesson_page": 31,
           "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 60,
+          "printed_glossary_position": 51,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 110,
+          "pdf_lesson_page": 132,
+          "attribution_note": "The printed feminine numeral modifies وجبة in the lesson; the masculine card explicitly records that feminine.",
+          "printed_headword": "وَاحِدَةٌ"
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=31",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وحد",
-        "https://books.rafed.net/view/1870/page/405"
+        "https://books.rafed.net/view/1870/page/405",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

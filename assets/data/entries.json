@@ -5798,9 +5798,26 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 63,
+          "printed_glossary_position": 55,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 110,
+          "pdf_lesson_page": 132,
+          "attribution_note": "The speakers ask how many meals are eaten in a day. The earlier housing reference is retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
+      ]
     },
     {
       "id": "l1u3_025",
@@ -8976,17 +8993,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 1,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 48,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 110,
+          "pdf_lesson_page": 132,
+          "attribution_note": "The first speaker says he is going to a restaurant, followed by an illustrated label on the next page."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
+      ]
     },
     {
       "id": "l1u5_002",
@@ -9016,17 +9043,43 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 2,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 53,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 110,
+          "pdf_lesson_page": 132,
+          "attribution_note": "One meal is the example of the singular. The spelled-out plural is separately indexed as position 52 on the same ID.",
+          "printed_headword": "وَجْبَةٌ"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 61,
+          "printed_glossary_position": 52,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 110,
+          "pdf_lesson_page": 132,
+          "attribution_note": "The same lesson gives the sound feminine plural in a count of meals. It is also a separate glossary position. Preserve both position records, one stable vocabulary ID.",
+          "printed_headword": "وَجَبَاتٌ"
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
+      ]
     },
     {
       "id": "l1u5_003",
@@ -10116,7 +10169,9 @@
         "صِفَةٌ؛ الْمُؤَنَّثُ نَحِيفَةٌ"
       ],
       "synonyms": [],
-      "antonyms": [],
+      "antonyms": [
+        "سَمِينٌ: فِي وَصْفِ الْجِسْمِ."
+      ],
       "collocations": [
         "جِسْمٌ نَحِيفٌ"
       ],
@@ -10136,17 +10191,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 24,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 50,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 116,
+          "pdf_lesson_page": 138,
+          "attribution_note": "The antonym-matching exercise explicitly pairs this adjective with سَمِينٌ."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138"
+      ]
     },
     {
       "id": "l1u5_025",
@@ -23274,9 +23339,26 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "order_note": "curated health lesson lexicon"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 62,
+          "printed_glossary_position": 54,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 110,
+          "pdf_lesson_page": 132,
+          "attribution_note": "The characters ask one another their weight. The chapter 15 reference is retained; the word is not the verb وَزَنَ or a morphological pattern."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
+      ]
     },
     {
       "id": "l1u15_022",

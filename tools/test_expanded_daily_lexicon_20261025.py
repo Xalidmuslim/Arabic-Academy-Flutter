@@ -72,6 +72,15 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                           "pdf_lesson_page")),
                     (3, 2, 16, 66, 37, 201, 169),
                 )
+            elif entry["id"] == "editorial_daily_society_20261025_009":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "index",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page", "printed_headword")),
+                    (1, 1, 5, 58, 47, 258, 134, "مُضِيفَةٌ"),
+                )
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -140,6 +149,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّوْكَةُ?exact_search=true",
                     "https://lisan.digital/ar/kok/شوك/sozluk/lisan",
+                ])
+            elif entry["id"] == "editorial_daily_society_20261025_009":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المضيف",
                 ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
