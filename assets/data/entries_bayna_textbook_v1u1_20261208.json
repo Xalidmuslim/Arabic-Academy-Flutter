@@ -753,7 +753,9 @@
       "grammar": [
         "لَامُ الْجَرِّ حَرْفٌ يَدْخُلُ عَلَى الِاسْمِ الظَّاهِرِ فَيَجُرُّهُ، وَعَلَى الضَّمِيرِ الْمُتَّصِلِ فَيَكُونُ فِي مَحَلِّ جَرٍّ. تُكْسَرُ مَعَ الِاسْمِ الظَّاهِرِ فِي «لِلطَّالِبِ»، وَتُفْتَحُ مَعَ ضَمَائِرَ مِثْلِ «لَكَ» وَ«لَهُ»، وَتَبْقَى مَكْسُورَةً مَعَ يَاءِ الْمُتَكَلِّمِ فِي «لِي»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مِنْ أَجْلِ: عِنْدَ الدَّلَالَةِ عَلَى الْغَايَةِ، لَا فِي الْمِلْكِ وَالِاسْتِحْقَاقِ."
+      ],
       "antonyms": [],
       "collocations": [
         "الْحَمْدُ لِلَّهِ",
@@ -764,7 +766,7 @@
         "هَذَا الدَّفْتَرُ لِمَرْيَمَ.",
         "جِئْتُ لِلدِّرَاسَةِ صَبَاحًا."
       ],
-      "usage_note_ar": "فِي «الْحَمْدُ لِلَّهِ» اللَّامُ تَدُلُّ عَلَى اسْتِحْقَاقِ الْحَمْدِ. وَهِيَ حَرْفُ جَرٍّ فِي هَذِهِ الْبِطَاقَةِ، فَلَا تَخْلِطْ بَيْنَهَا وَبَيْنَ لَامِ الْأَمْرِ فِي «لِيَكْتُبْ».",
+      "usage_note_ar": "فِي «الْحَمْدُ لِلَّهِ» اللَّامُ لِلِاسْتِحْقَاقِ، وَفِي «سَافَرْتُ لِلصَّلَاةِ» لِلتَّعْلِيلِ؛ فَهِيَ تُبَيِّنُ غَايَةَ السَّفَرِ. وَهِيَ حَرْفُ جَرٍّ فِي الْمِثَالَيْنِ، فَلَا تَخْلِطْ بَيْنَهَا وَبَيْنَ لَامِ الْأَمْرِ فِي «لِيَكْتُبْ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
@@ -793,12 +795,29 @@
           "printed_lesson_page": 2,
           "pdf_lesson_page": 24,
           "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 6,
+          "index": 49,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 138,
+          "pdf_lesson_page": 160,
+          "printed_headword": "لِـ (التَّعْلِيلُ)",
+          "attribution_note": "The second dialogue answers why the travellers are going: لِلصَّلَاةِ. The older possession and entitlement entry stays in chapter 1."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=24",
-        "https://www.islamarchive.cc/ketab_content/891/p-94"
+        "https://www.islamarchive.cc/ketab_content/891/p-94",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=160"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

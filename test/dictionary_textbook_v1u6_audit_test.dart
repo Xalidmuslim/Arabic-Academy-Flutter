@@ -23,7 +23,7 @@ void main() {
     final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       indexed.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(22, (i) => i + 1)),
+      unorderedEquals(List.generate(30, (i) => i + 1)),
     );
     for (final (id, position, index, page) in const [
       ('l1u6_012', 1, 12, 158),
@@ -48,6 +48,14 @@ void main() {
       ('bayna_textbook_v1u6_020', 20, 46, 165),
       ('l1u6_025', 21, 25, 158),
       ('l1u6_023', 22, 23, 158),
+      ('l1u4_015', 23, 47, 158),
+      ('bayna_textbook_v1u6_024', 24, 48, 158),
+      ('demo20', 25, 10, 162),
+      ('l1u6_027', 26, 27, 162),
+      ('bayna_textbook_v1u1_026', 27, 49, 160),
+      ('l1u6_001', 28, 1, 158),
+      ('l1u6_032', 29, 32, 160),
+      ('l1u6_007', 30, 7, 162),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(isIndex);
@@ -98,6 +106,21 @@ void main() {
           expect(word.additionalMeanings, anyElement(startsWith('فَتْرَةٌ')));
           expect(word.additionalMeanings, anyElement(startsWith('الضَّغْطُ')));
         }
+      }
+      if (position == 24) {
+        expect(word.arabic, 'فِكْرَةٌ طَيِّبَةٌ');
+        expect(unit.any((other) => other.id == 'l1u6_003'), isTrue);
+      }
+      if (position == 26) {
+        expect(word.antonyms, contains('نَشِيطٌ'));
+      }
+      if (position == 27) {
+        expect(word.arabic, 'لِـ');
+        expect(word.synonyms, anyElement(startsWith('مِنْ أَجْلِ')));
+        expect(filterWordsByChapter(words, 1, 1).any((other) => other.id == id), isTrue);
+      }
+      if (position == 28) {
+        expect(word.antonyms, contains('نَهَارٌ'));
       }
       if (position == 2) {
         expect(word.arabic, 'آسِفٌ');
