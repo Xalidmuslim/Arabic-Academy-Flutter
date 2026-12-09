@@ -1356,7 +1356,8 @@
         "أَزَالَ شَخْصًا مِنْ مَنْصِبٍ أَوْ وِلَايَةٍ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَخْلَعُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «خ ل ع» عَلَى وَزْنِ «فَعَلَ يَفْعَلُ»: خَلَعَ، يَخْلَعُ، خَلْعٌ، اِخْلَعْ.",
+        "اِسْمُ الْفَاعِلِ «خَالِعٌ»، وَاسْمُ الْمَفْعُولِ «مَخْلُوعٌ»."
       ],
       "collocations": [
         "خَلَعَ الْمِعْطَفَ"
@@ -1365,10 +1366,36 @@
         "خَلَعَ حِذَاءَهُ عِنْدَ الْبَابِ."
       ],
       "usage_note_ar": "يَسْتَعْمِلُ الْفِعْلَ أَيْضًا مَعَ خَلْعِ شَخْصٍ مِنْ مَنْصِبِهِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "synonyms": [
+        "نَزَعَ: فِي مَعْنَى خَلْعِ اللِّبَاسِ.",
+        "عَزَلَ: فِي مَعْنَى إِزَالَةِ شَخْصٍ مِنْ مَنْصِبِهِ."
+      ],
+      "antonyms": [
+        "لَبِسَ: فِي سِيَاقِ اللِّبَاسِ.",
+        "وَلَّى: فِي مُقَابَلَةِ الْعَزْلِ بِالتَّوْلِيَةِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 14,
+          "index": 41,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 376,
+          "pdf_lesson_page": 160,
+          "printed_headword": "خَلَعَ / يَخْلَعُ",
+          "attribution_note": "Removing clothes in the dialogue. The past/present pair is one position; both existing meanings are retained."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلع"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
       "editorial_level_hint": 2
     },
