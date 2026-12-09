@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(46, (i) => i + 1)),
+        unorderedEquals(List.generate(49, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in [
         ('bayna_scan_v1_016', 1, 41, 61),
@@ -76,6 +76,9 @@ void main() {
         ('bayna_textbook_v2u02_044', 44, 80, 57),
         ('l4draft06_010', 45, 81, 57),
         ('semantic_polysemy_20261025_037', 46, 82, 57),
+        ('bayna_textbook_v2u02_047', 47, 83, 61),
+        ('bayna_textbook_v2u02_048', 48, 84, 61),
+        ('l2u02_007', 49, 7, 57),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(

@@ -30796,19 +30796,29 @@
       "arabic": "مُتْعَةٌ",
       "meaning_ar": "شُعُورٌ بِالسُّرُورِ عِنْدَ فِعْلِ شَيْءٍ مَحْبُوبٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «م ت ع»، عَلَى وَزْنِ «فُعْلَةٍ»، وَجَمْعُهُ «مُتَعٌ»."
       ],
       "collocations": [
         "مُتْعَةُ الْقِرَاءَةِ"
       ],
       "examples_ar": [
-        "وَجَدْتُ مُتْعَةً فِي تَعَلُّمِ اللُّغَةِ."
+        "وَجَدْتُ مُتْعَةً فِي تَعَلُّمِ اللُّغَةِ.",
+        "تَزْدَادُ مُتْعَةُ الْقِرَاءَةِ حِينَ نَخْتَارُ كِتَابًا نُحِبُّهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "لَذَّةٌ: فِيمَا يَسُرُّ مِنْ نَشَاطٍ."
+      ],
+      "antonyms": [
+        "مَلَلٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ وَصْفِ نَشَاطٍ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«مُتْعَةُ الْقِرَاءَةِ» هِيَ مَا فِيهَا مِنْ لَذَّةٍ، أَمَّا «فَائِدَتُهَا» فَهِيَ مَا يَحْصُلُ مِنْهَا مِنْ نَفْعٍ. وَقَدْ يَجْتَمِعَانِ.",
+      "sources": [
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=57",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المتعة"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -30822,14 +30832,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 2,
           "index": 7,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+          "attribution_note": "Existing position: the text pairs enjoyment with usefulness as two qualities of reading.",
+          "printed_glossary_position": 49,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مُتْعَة",
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 57
         }
       ]
     },
