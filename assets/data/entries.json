@@ -12676,6 +12676,21 @@
           "pdf_lesson_page": 158,
           "printed_headword": "الْعَصْرُ",
           "attribution_note": "The speaker enumerates the prayers. The separate era and squeezing senses remain outside this reference."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 84,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَصْر",
+          "attribution_note": "Grammar lesson has صَلَّتِ الْمُسْلِمَةُ الْعَصْرَ; prayer sense confirmed, unlike the period or squeezing senses. Prior level-one reference preserved.",
+          "printed_lesson_page": 61,
+          "pdf_lesson_page": 89
         }
       ],
       "sources": [
@@ -12683,7 +12698,10 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/صلاة-الظهر",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العصر"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العصر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=89",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصر"
       ]
     },
     {
@@ -33197,19 +33215,32 @@
       "arabic": "عَلَاقَةٌ",
       "meaning_ar": "صِلَةٌ تَرْبِطُ بَيْنَ شَخْصَيْنِ أَوْ أَكْثَرَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَلَاقَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعَالَةٍ» مِنْ «ع ل ق»، وَالْجَمْعُ «عَلَاقَاتٌ». يُسْتَعْمَلُ مَعَ «بَيْنَ» لِلطَّرَفَيْنِ، وَمَعَ «مَعَ» لِلطَّرَفِ الْآخَرِ."
       ],
       "collocations": [
-        "عَلَاقَةٌ طَيِّبَةٌ"
+        "عَلَاقَةٌ طَيِّبَةٌ",
+        "عَلَاقَةُ الْأَبْنَاءِ بِالْآبَاءِ"
       ],
       "examples_ar": [
-        "بَيْنَ الْجَارَيْنِ عَلَاقَةٌ طَيِّبَةٌ."
+        "بَيْنَ الْجَارَيْنِ عَلَاقَةٌ طَيِّبَةٌ.",
+        "تَقْوَى الْعَلَاقَةُ بَيْنَ أَفْرَادِ الْأُسْرَةِ بِالْحِوَارِ.",
+        "دَرَسَتِ الطَّالِبَةُ الْعَلَاقَةَ بَيْنَ النَّوْمِ وَالتَّرْكِيزِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "صِلَةٌ: فِي ارْتِبَاطِ شَخْصَيْنِ أَوْ شَيْئَيْنِ.",
+        "رَابِطَةٌ: فِيمَا يَجْمَعُ بَيْنَ أَطْرَافٍ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "صِلَةٌ بَيْنَ شَيْئَيْنِ أَوْ أَمْرَيْنِ."
+      ],
+      "usage_note_ar": "قَدْ تَكُونُ الْعَلَاقَةُ بَيْنَ أَشْخَاصٍ، أَوْ بَيْنَ أَشْيَاءَ وَأَحْوَالٍ. وَ«لَا عَلَاقَةَ لَهُ بِالْأَمْرِ» تَنْفِي الصِّلَةَ، لَا تَدُلُّ عَلَى قَطْعِ صِلَةٍ سَابِقَةٍ.",
+      "sources": [
+        "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علق"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -33223,14 +33254,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 3,
           "index": 12,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+          "attribution_note": "Family ties between parents and children and between family members, not a physical attachment; existing app order retained.",
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَلَاقَة",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 91
         }
       ]
     },
