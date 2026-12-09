@@ -23,7 +23,7 @@ void main() {
     final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       indexed.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(14, (i) => i + 1)),
+      unorderedEquals(List.generate(22, (i) => i + 1)),
     );
     for (final (id, position, index, page) in const [
       ('l1u6_012', 1, 12, 158),
@@ -40,6 +40,14 @@ void main() {
       ('bayna_textbook_v1u6_012', 12, 42, 162),
       ('bayna_textbook_v1u6_013', 13, 43, 165),
       ('bayna_textbook_v1u6_014', 14, 44, 165),
+      ('level1_topic1_037', 15, 11, 158),
+      ('l1u6_008', 16, 8, 162),
+      ('l1u4_001', 17, 45, 158),
+      ('l1u6_006', 18, 6, 160),
+      ('l1u6_022', 19, 22, 158),
+      ('bayna_textbook_v1u6_020', 20, 46, 165),
+      ('l1u6_025', 21, 25, 158),
+      ('l1u6_023', 22, 23, 158),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(isIndex);
@@ -74,6 +82,22 @@ void main() {
       }
       if (position == 11) {
         expect(word.arabic, 'جَزَاكَ اللَّهُ خَيْرًا');
+      }
+      if (position == 16) {
+        expect(word.antonyms, contains('خَاطِئٌ'));
+      }
+      if (position == 17) {
+        expect(word.arabic, 'صَلَاةٌ');
+        expect(ref['printed_headword'], 'صَلَوَاتٌ');
+        expect(filterWordsByChapter(words, 1, 4).any((other) => other.id == id), isTrue);
+      }
+      if (const [19, 21, 22].contains(position)) {
+        expect(word.additionalMeanings, anyElement(startsWith('صَلَاةٌ مَفْرُوضَةٌ')));
+        expect(word.synonyms, anyElement(startsWith('صَلَاةُ')));
+        if (position == 22) {
+          expect(word.additionalMeanings, anyElement(startsWith('فَتْرَةٌ')));
+          expect(word.additionalMeanings, anyElement(startsWith('الضَّغْطُ')));
+        }
       }
       if (position == 2) {
         expect(word.arabic, 'آسِفٌ');
