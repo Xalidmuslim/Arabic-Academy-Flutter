@@ -16172,7 +16172,7 @@
       "arabic": "قَمِيصٌ",
       "meaning_ar": "لِبَاسٌ يُغَطِّي الْجِزْءَ الْعُلْوِيَّ مِنَ الْجَسَدِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قُمْصَانٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ق م ص». الْجَمْعُ «قُمْصَانٌ» وَ«أَقْمِصَةٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -16180,9 +16180,10 @@
         "قَمِيصٌ أَزْرَقُ"
       ],
       "examples_ar": [
-        "أُرِيدُ قَمِيصًا أَبْيَضَ."
+        "أُرِيدُ قَمِيصًا أَبْيَضَ.",
+        "عَلَّقَ الْبَائِعُ قُمْصَانًا مُلَوَّنَةً."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي حِوَارِ التَّسَوُّقِ يُفَرَّقُ بَيْنَ «الْقَمِيصِ» الَّذِي يُلْبَسُ عَلَى الْجُزْءِ الْعُلْوِيِّ، وَ«الثَّوْبِ» الطَّوِيلِ. وَ«لِبَاسٌ» أَعَمُّ مِنْهُمَا.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -16196,34 +16197,67 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 10,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "قَمِيصٌ",
+          "attribution_note": "Headword in the shop dialogue and labelled illustration, alongside the separate glossary position for its plural."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 9,
+          "index": 45,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "قُمْصَانٌ",
+          "attribution_note": "The plural is printed in the dialogue as قِسْمُ الْقُمْصَانِ; PDF 29 labels the group. Same lemma and existing card as position 28."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/القميص",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29"
+      ]
     },
     {
       "id": "l1u9_011",
       "arabic": "قِسْمٌ",
       "meaning_ar": "جُزْءٌ مُنْفَصِلٌ مِنْ مَكَانٍ أَوْ مَجْمُوعَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَقْسَامٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ»، مِنْ «ق س م». الْجَمْعُ «أَقْسَامٌ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جُزْءٌ"
+      ],
       "antonyms": [],
       "collocations": [
         "قِسْمُ الْمَلَابِسِ"
       ],
       "examples_ar": [
-        "أَيْنَ قِسْمُ الْقُمُصِ؟"
+        "أَيْنَ قِسْمُ الْقُمْصَانِ؟",
+        "قَرَأْتُ الْقِسْمَ الْأَوَّلَ مِنَ الْكِتَابِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«جُزْءٌ» قَرِيبٌ فِي مَعْنَى الْحِصَّةِ مِنَ الْكُلِّ؛ وَلَا يُسَمَّى بِهِ عَادَةً قِسْمُ الْبَيْعِ. «قِسْمٌ» بِكَسْرِ الْقَافِ، وَ«قَسَمٌ» بِفَتْحِهَا فِي مَعْنَى الْيَمِينِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُخَصَّصٌ لِنَوْعٍ مِنَ السِّلَعِ أَوْ لِعَمَلٍ مُعَيَّنٍ فِي مَتْجَرٍ أَوْ مُؤَسَّسَةٍ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -16236,16 +16270,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 11,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "قِسْمٌ",
+          "attribution_note": "The shop department is specified as the shirt department; the label is on PDF 29."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قسم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29"
+      ]
     },
     {
       "id": "l1u9_012",
@@ -16933,19 +16980,22 @@
     {
       "id": "l1u9_026",
       "arabic": "طَمَاطِمُ",
-      "meaning_ar": "خُضْرَةٌ أَوْ ثَمَرَةٌ حَمْرَاءُ نَأْكُلُهَا فِي السَّلَطَةِ أَوْ نَطْبُخُهَا.",
+      "meaning_ar": "ثِمَارُ نَبَاتٍ مِنَ الْفَصِيلَةِ الْبَاذِنْجَانِيَّةِ، تُؤْكَلُ نَيِّئَةً أَوْ مَطْبُوخَةً.",
       "grammar": [
-        "اِسْمُ جِنْسٍ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ، يُسَمَّى بِهِ الثَّمَرُ وَالنَّبَاتُ، وَتُسَمَّى الثَّمَرَةُ الْوَاحِدَةُ «حَبَّةَ طَمَاطِمَ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بَنَدُورَةٌ"
+      ],
       "antonyms": [],
       "collocations": [
         "طَمَاطِمُ حَمْرَاءُ"
       ],
       "examples_ar": [
-        "وَضَعْتُ الطَّمَاطِمَ فِي السَّلَطَةِ."
+        "وَضَعْتُ الطَّمَاطِمَ فِي السَّلَطَةِ.",
+        "اِشْتَرَيْتُ حَبَّةَ طَمَاطِمَ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "تُسَمَّى «بَنَدُورَةً» فِي بَعْضِ الْبِلَادِ الْعَرَبِيَّةِ. وَلَا تُنَوَّنُ «طَمَاطِمُ» فِي هَذَا الِاسْتِعْمَالِ؛ فِي الدَّرْسِ: «أُرِيدُ خِيَارًا وَبَصَلًا وَطَمَاطِمَ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -16959,16 +17009,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 26,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 23,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 242,
+          "pdf_lesson_page": 26,
+          "printed_headword": "طَمَاطِمُ",
+          "attribution_note": "The seller supplies the tomatoes in lesson 74; PDF 27 labels their photograph."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
+        "https://www.fao.org/fileadmin/templates/ess/ess_test_folder/World_Census_Agriculture/Country_info_2010/Reports/Reports_6/SAU_ARA_REP.final_2015.pdf#page=394",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
+      ]
     },
     {
       "id": "l1u9_027",

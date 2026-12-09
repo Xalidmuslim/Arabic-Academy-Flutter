@@ -23,7 +23,7 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(22, (i) => i + 1)),
+      unorderedEquals([...List.generate(25, (i) => i + 1), 27, 28, 29, 30]),
     );
     for (final (id, pos, ix, pdf) in const [
       ('l1u9_027', 1, 27, 28),
@@ -48,6 +48,13 @@ void main() {
       ('l1u9_005', 20, 5, 24),
       ('l1u9_022', 21, 22, 26),
       ('bayna_textbook_v1u9_022', 22, 43, 26),
+      ('l1u9_026', 23, 26, 26),
+      ('bayna_textbook_v1u9_024', 24, 44, 26),
+      ('l1u9_011', 25, 11, 28),
+      ('l1u9_010', 27, 45, 28),
+      ('l1u9_010', 28, 10, 28),
+      ('bayna_textbook_v1u9_029', 29, 46, 24),
+      ('bayna_textbook_v1u9_030', 30, 47, 24),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -58,6 +65,14 @@ void main() {
       expect(ref['pdf_glossary_page'], 259);
       expect(ref['printed_lesson_page'], pdf + 216);
       expect(ref['pdf_lesson_page'], pdf);
+      if (pos == 27) {
+        expect(ref['printed_headword'], 'قُمْصَانٌ');
+        expect(word.arabic, 'قَمِيصٌ');
+      }
+      if (pos == 30) {
+        expect(word.arabic, 'كِتَابُ قَوَاعِدَ');
+        expect(word.examples, anyElement(contains('الْقَوَاعِدِ')));
+      }
       if (pos == 2) {
         expect(word.arabic, 'أَثْوَابٌ');
         expect(word.additionalMeanings, anyElement(contains('طَوِيلَةٌ')));
