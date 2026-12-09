@@ -1,0 +1,64 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test(
+    'Travel index distinguishes forms and preserves original identities',
+    () {
+      final manifest =
+          jsonDecode(
+                File('assets/data/corpus_manifest.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      final words = decodeAndMergeCorpora(
+        (manifest['files'] as List)
+            .cast<String>()
+            .map((path) => File(path).readAsStringSync())
+            .toList(),
+      );
+      final unit = filterWordsByChapter(words, 1, 13);
+      bool isIndex(Map<String, dynamic> ref) =>
+          ref['book'] == 1 &&
+          ref['chapter'] == 13 &&
+          ref['part'] == 2 &&
+          ref['source_type'] == 'print_textbook_index_position';
+      final refs = unit.expand((word) => word.bookReferences).where(isIndex);
+      expect(
+        refs.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List.generate(8, (i) => i + 1)),
+      );
+      for (final (id, pos, ix, pdf) in const [
+        ('bayna_scan_v1_238', 1, 25, 134),
+        ('l1u13_015', 2, 15, 134),
+        ('bayna_textbook_v1u13_003', 3, 27, 134),
+        ('l1u2_017', 4, 26, 132),
+        ('bayna_textbook_v1u13_005', 5, 28, 132),
+        ('bayna_textbook_v1u13_006', 6, 29, 132),
+        ('bayna_textbook_v1u13_007', 7, 30, 132),
+        ('bayna_textbook_v1u13_008', 8, 31, 132),
+      ]) {
+        final word = unit.singleWhere((word) => word.id == id);
+        final ref = word.bookReferences.singleWhere(
+          (ref) => isIndex(ref) && ref['printed_glossary_position'] == pos,
+        );
+        expect(ref['index'], ix);
+        expect(ref['printed_glossary_page'], 476);
+        expect(ref['pdf_glossary_page'], 260);
+        expect(ref['printed_lesson_page'], pdf + 216);
+        expect(ref['pdf_lesson_page'], pdf);
+        if (pos == 3) {
+          expect(word.arabic, 'إِقَامَةً طَيِّبَةً');
+        }
+        if (pos == 4) {
+          expect(word.bookReferences.any((ref) => ref['chapter'] == 2), isTrue);
+        }
+        if (pos == 8) {
+          expect(word.arabic, 'تَذَاكِرُ');
+          expect(unit.any((item) => item.id == 'l1u13_003'), isTrue);
+        }
+      }
+    },
+  );
+}
