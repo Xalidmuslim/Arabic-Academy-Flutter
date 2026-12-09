@@ -52,7 +52,18 @@ class PrintedNineThirteenRestorations(unittest.TestCase):
                 self.assertEqual(prov["printed_page"], prov["pdf_page"] - 4)
                 self.assertEqual(proof["pdf_page"], prov["pdf_page"])
                 self.assertIn("pending", proof["examples_status"])
-                self.assertEqual(x["book_references"], [])
+                if x["id"] == "bayna_print09_13_restored_20261119_007":
+                    # Independent textbook index evidence, not lexicon scan provenance.
+                    refs = x["book_references"]
+                    self.assertEqual(len(refs), 1)
+                    self.assertEqual(
+                        tuple(refs[0][key] for key in ("book", "part", "chapter",
+                                                      "source_type", "printed_glossary_position",
+                                                      "pdf_lesson_page")),
+                        (1, 2, 14, "print_textbook_index_position", 3, 165),
+                    )
+                else:
+                    self.assertEqual(x["book_references"], [])
                 self.assertTrue(x["meaning_ar"])
                 self.assertGreaterEqual(len(x["grammar"]), 2)
                 self.assertGreaterEqual(len(x["examples_ar"]), 2)
