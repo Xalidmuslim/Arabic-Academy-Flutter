@@ -8325,10 +8325,27 @@
           "index": 26,
           "official_end_glossary_checked": false,
           "order_note": "curated author order from secondary lesson glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 55,
+          "printed_glossary_position": 42,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 114,
+          "pdf_lesson_page": 136,
+          "attribution_note": "The husband asks why he should not eat. The prior link to Unit 4 remains."
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136"
+      ]
     },
     {
       "id": "l1u4_027",
@@ -9189,17 +9206,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 6,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 115,
+          "pdf_lesson_page": 137,
+          "attribution_note": "The lesson labels a dish of meat."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137"
+      ]
     },
     {
       "id": "l1u5_007",
@@ -9549,17 +9576,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 13,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 112,
+          "pdf_lesson_page": 134,
+          "attribution_note": "The passenger asks for water in response to a question about a drink."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134"
+      ]
     },
     {
       "id": "l1u5_014",
@@ -9814,11 +9851,13 @@
     {
       "id": "l1u5_019",
       "arabic": "مَائِدَةٌ",
-      "meaning_ar": "شَيْءٌ مُسَطَّحٌ نَضَعُ عَلَيْهِ الطَّعَامَ عِنْدَ الْأَكْلِ.",
+      "meaning_ar": "مَا يُوضَعُ عَلَيْهِ الطَّعَامُ وَالشَّرَابُ لِيَتَنَاوَلَهُمَا النَّاسُ.",
       "grammar": [
         "اِسْمٌ؛ الْجَمْعُ مَوَائِدُ"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خِوَانٌ عَلَيْهِ طَعَامٌ: فِي مَعْنَى الْمَائِدَةِ الْمُعَدَّةِ لِلْأَكْلِ."
+      ],
       "antonyms": [],
       "collocations": [
         "مَائِدَةُ الطَّعَامِ"
@@ -9826,7 +9865,7 @@
       "examples_ar": [
         "جَلَسْنَا حَوْلَ الْمَائِدَةِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي هَذَا الدَّرْسِ الْمَائِدَةُ مَا وُضِعَ عَلَيْهِ الْغَدَاءُ، لَا الطَّعَامُ نَفْسُهُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -9839,17 +9878,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 19,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 114,
+          "pdf_lesson_page": 136,
+          "attribution_note": "The dialogue locates lunch on a table already laid with food; the illustrated label also appears on printed p. 115."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَائِدَةُ?exact_search=true"
+      ]
     },
     {
       "id": "l1u5_020",
@@ -10668,7 +10718,8 @@
       "meaning_ar": "أَدَاةٌ نَسْتَعْمِلُهَا لِنَفْيِ الْخَبَرِ أَوْ لِمَنْعِ فِعْلٍ بِحَسَبِ الْجُمْلَةِ.",
       "grammar": [
         "حَرْفُ نَفْيٍ أَوْ نَهْيٍ",
-        "«لَا» الْجَوَابِيَّةُ حَرْفٌ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ، وَلَا يَعْمَلُ فِيمَا بَعْدَهُ. وَيَجُوزُ الِاكْتِفَاءُ بِهِ فِي الْجَوَابِ."
+        "«لَا» الْجَوَابِيَّةُ حَرْفٌ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ، وَلَا يَعْمَلُ فِيمَا بَعْدَهُ. وَيَجُوزُ الِاكْتِفَاءُ بِهِ فِي الْجَوَابِ.",
+        "«لَا» النَّاهِيَةُ تَدْخُلُ عَلَى الْفِعْلِ الْمُضَارِعِ فَتَجْزِمُهُ. فِي «لَا تَأْكُلْ» عَلَامَةُ الْجَزْمِ السُّكُونُ، وَفِي «لَا تَأْكُلُوا» عَلَامَتُهُ حَذْفُ النُّونِ."
       ],
       "synonyms": [],
       "antonyms": [
@@ -10680,11 +10731,13 @@
       "examples_ar": [
         "لَا أَشْرَبُ الْقَهْوَةَ لَيْلًا.",
         "هَلْ هَذَا بَيْتُكَ؟ لَا، هَذَا بَيْتُ جَارِي.",
-        "هَلِ الْمَكْتَبُ مَفْتُوحٌ؟ لَا."
+        "هَلِ الْمَكْتَبُ مَفْتُوحٌ؟ لَا.",
+        "لَا تَأْكُلْ حَتَّى يَحْضُرَ الضُّيُوفُ."
       ],
       "usage_note_ar": "«لَا» فِي جَوَابِ «هَلْ» غَيْرُهَا فِي «لَا تَأْكُلْ» الَّتِي تَدُلُّ عَلَى النَّهْيِ، وَغَيْرُهَا فِي «لَا أَشْرَبُ الْقَهْوَةَ لَيْلًا» الَّتِي تَنْفِي الْخَبَرَ.",
       "additional_meanings_ar": [
-        "حَرْفُ جَوَابٍ يُنْفَى بِهِ مَا يُسْأَلُ عَنْهُ فِي سُؤَالٍ مُثْبَتٍ."
+        "حَرْفُ جَوَابٍ يُنْفَى بِهِ مَا يُسْأَلُ عَنْهُ فِي سُؤَالٍ مُثْبَتٍ.",
+        "حَرْفُ نَهْيٍ يُطْلَبُ بِهِ تَرْكُ الْفِعْلِ؛ يَجْزِمُ الْمُضَارِعَ بَعْدَهُ."
       ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10697,13 +10750,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 37,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 114,
+          "pdf_lesson_page": 136,
+          "attribution_note": "The wife tells her husband not to eat before the guests arrive. The prohibition is explicitly specified in the index, rather than a negative answer.",
+          "printed_headword": "لَا (نَاهِيَةٌ)"
         },
         {
           "source_type": "print_textbook_index_position",
@@ -10741,7 +10801,11 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لا",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104",
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136",
+        "https://ablibrary.net/book_content/b/11419/420?lang=ar"
       ]
     },
     {
@@ -20623,13 +20687,15 @@
       "arabic": "مُسَافِرٌ",
       "meaning_ar": "شَخْصٌ يَنْتَقِلُ مِنْ بَلَدٍ إِلَى بَلَدٍ أَوْ مِنْ مَدِينَةٍ إِلَى أُخْرَى.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُسَافِرُونَ"
+        "اِسْمٌ؛ الْجَمْعُ مُسَافِرُونَ",
+        "«مُسَافِرٌ» اِسْمُ فَاعِلٍ مِنْ «سَافَرَ يُسَافِرُ»، جَذْرُهُ «س ف ر»، وَوَزْنُهُ «مُفَاعِلٌ». مُؤَنَّثُهُ «مُسَافِرَةٌ»، وَجَمْعُ الْمُؤَنَّثِ «مُسَافِرَاتٌ»."
       ],
       "collocations": [
         "مُسَافِرٌ قَادِمٌ"
       ],
       "examples_ar": [
-        "الْمُسَافِرُ فِي الْمَطَارِ."
+        "الْمُسَافِرُ فِي الْمَطَارِ.",
+        "طَلَبَتِ الْمُسَافِرَةُ مَاءً فِي الطَّائِرَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -20654,9 +20720,28 @@
           "index": 9,
           "official_end_glossary_checked": false,
           "order_note": "curated travel vocabulary selection"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 56,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 112,
+          "pdf_lesson_page": 134,
+          "attribution_note": "The air passenger is explicitly female. The existing headword now teaches the feminine and its sound plural, without replacing the stable ID.",
+          "printed_headword": "مُسَافِرَةٌ"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر"
+      ]
     },
     {
       "id": "l1u13_011",
