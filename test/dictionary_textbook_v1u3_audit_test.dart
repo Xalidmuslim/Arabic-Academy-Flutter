@@ -22,7 +22,7 @@ void main() {
         ref['chapter'] == 3 &&
         ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(22, (i) => i + 1)));
+        unorderedEquals(List.generate(31, (i) => i + 1)));
     for (final (id, position, index, page) in const [
       ('l1u3_012', 1, 12, 82),
       ('l1u3_048', 2, 48, 85),
@@ -46,6 +46,15 @@ void main() {
       ('bayna_textbook_v1u3_020', 20, 57, 80),
       ('bayna_textbook_v1u1_016', 21, 58, 80),
       ('l1u3_051', 22, 51, 85),
+      ('demo28', 23, 36, 81),
+      ('l1u3_010', 24, 10, 81),
+      ('level1_topic1_028', 25, 6, 78),
+      ('l1u3_046', 26, 46, 85),
+      ('l1u3_014', 27, 14, 83),
+      ('l1u3_016', 28, 16, 83),
+      ('l1u3_020', 29, 20, 83),
+      ('l1u3_013', 30, 13, 83),
+      ('l1u3_029', 31, 29, 79),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere((r) =>
@@ -59,6 +68,12 @@ void main() {
       expect(ref['pdf_glossary_page'], 257);
       expect(ref['printed_lesson_page'], page - 22);
       expect(ref['pdf_lesson_page'], page);
+      if (position == 25) {
+        expect(word.meaning, startsWith('رَمْزٌ'));
+        expect(word.additionalMeanings, anyElement(contains('الشَّقَّةِ')));
+        expect(word.bookReferences.any((r) =>
+            r['book'] == 1 && r['chapter'] == 1 && r['index'] == 28), isTrue);
+      }
       if (position == 21) {
         expect(ref['printed_headword'], 'خَمْسٌ');
         expect(word.bookReferences.any((r) =>
