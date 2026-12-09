@@ -1733,11 +1733,12 @@
       "arabic": "بَلَدٌ",
       "meaning_ar": "مَكَانٌ يَعِيشُ فِيهِ النَّاسُ وَلَهُ اسْمٌ وَحُدُودٌ.",
       "synonyms": [
-        "وَطَنٌ"
+        "دَوْلَةٌ: إِذَا كَانَ الْمُرَادُ كِيَانًا سِيَاسِيًّا.",
+        "وَطَنٌ: إِذَا نُسِبَ الْبَلَدُ إِلَى أَهْلِهِ عَلَى وَجْهِ الِانْتِمَاءِ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بِلَادٌ وَبُلْدَانٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «ب ل د»، وَجَمْعُهُ «بِلَادٌ» وَ«بُلْدَانٌ»."
       ],
       "collocations": [
         "بَلَدٌ جَمِيلٌ"
@@ -1745,9 +1746,14 @@
       "examples_ar": [
         "مِنْ أَيِّ بَلَدٍ أَنْتَ؟"
       ],
-      "usage_note_ar": "قَدْ تَدُلُّ عَلَى دَوْلَةٍ أَوْ مَدِينَةٍ.",
+      "usage_note_ar": "«الْعِرَاقُ بَلَدٌ» مِثَالٌ لِلْبَلَدِ بِمَعْنَى الدَّوْلَةِ. وَقَدْ يَدُلُّ «الْبَلَدُ» فِي سِيَاقٍ آخَرَ عَلَى مَدِينَةٍ. لَا يَلْزَمُ أَنْ يَكُونَ كُلُّ بَلَدٍ يَزُورُهُ الشَّخْصُ وَطَنًا لَهُ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1756,7 +1762,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 6,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 6
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 11,
+          "index": 34,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 294,
+          "pdf_lesson_page": 78,
+          "printed_headword": "بَلَدٌ",
+          "attribution_note": "Iraq described as a country. The same word can denote a town elsewhere; here not Jeddah or city size. Prior unit 1 link preserved."
+        }
+      ]
     },
     {
       "id": "level1_topic1_007",
@@ -18550,7 +18578,7 @@
       "arabic": "بَحْرٌ",
       "meaning_ar": "مَاءٌ مَالِحٌ كَثِيرٌ يَشْغَلُ مَسَاحَةً كَبِيرَةً مِنَ الْأَرْضِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بِحَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ب ح ر». مِنْ جُمُوعِهِ «بِحَارٌ» وَ«أَبْحُرٌ» وَ«بُحُورٌ»."
       ],
       "collocations": [
         "سَاحِلُ الْبَحْرِ"
@@ -18560,7 +18588,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْبَحْرُ» هُنَا مَاءٌ مَالِحٌ. أَمَّا فِي «بَحْرُ الطَّوِيلِ» فَالْبَحْرُ وَزْنٌ مِنْ أَوْزَانِ الشِّعْرِ، لَا مَكَانٌ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18581,9 +18609,29 @@
           "index": 19,
           "official_end_glossary_checked": false,
           "order_note": "curated text, weather terms and independent unit glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 11,
+          "index": 33,
+          "printed_glossary_position": 7,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 294,
+          "pdf_lesson_page": 78,
+          "printed_headword": "بَحْر",
+          "attribution_note": "Sea in the expression شَاطِئُ الْبَحْرِ. The existing weather unit link is preserved."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79"
+      ]
     },
     {
       "id": "l1u10_020",
@@ -20071,16 +20119,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 8,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 296,
+          "pdf_lesson_page": 80,
+          "printed_headword": "أُسْتَاذٌ",
+          "attribution_note": "The speaker teaches at a university; the exchange does not specify a formal academic rank."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=94"
+      ]
     },
     {
       "id": "l1u11_009",
@@ -20367,7 +20428,7 @@
       "arabic": "اِزْدِحَامٌ",
       "meaning_ar": "وُجُودُ أَعْدَادٍ كَبِيرَةٍ مِنَ النَّاسِ أَوِ السَّيَّارَاتِ فِي مَكَانٍ وَاحِدٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «اِزْدَحَمَ» مِنْ «ز ح م». أَصْلُ وَزْنِهِ «اِفْتِعَالٌ»، وَقُلِبَتْ تَاءُ الِافْتِعَالِ دَالًا بَعْدَ الزَّايِ."
       ],
       "collocations": [
         "اِزْدِحَامُ الطُّرُقِ"
@@ -20375,9 +20436,12 @@
       "examples_ar": [
         "الِازْدِحَامُ شَدِيدٌ صَبَاحًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "زِحَامٌ",
+        "تَزَاحُمٌ: إِذَا اجْتَمَعَ النَّاسُ أَوِ الْمَرْكَبَاتُ فِي حَيِّزٍ ضَيِّقٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "قَدْ يَكُونُ الِازْدِحَامُ فِي طَرِيقٍ أَوْ فِي مَكَانٍ يَجْتَمِعُ فِيهِ النَّاسُ، وَلَا يَلْزَمُ مِنْهُ تَوَقُّفُ السَّيْرِ تَمَامًا.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -20391,16 +20455,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 16,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 298,
+          "pdf_lesson_page": 82,
+          "printed_headword": "اِزْدِحَامٌ",
+          "attribution_note": "Traffic congestion named in the city, with illustration on PDF 83."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زحم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83"
+      ]
     },
     {
       "id": "l1u11_017",
@@ -20442,13 +20519,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 17,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 294,
+          "pdf_lesson_page": 78,
+          "printed_headword": "اِنْتَقَلَ / يَنْتَقِلُ",
+          "attribution_note": "The company relocated to Jeddah; PDF 79 gives the illustrated present-tense form."
         }
       ],
       "sources": [
@@ -20457,7 +20541,12 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقي",
         "https://www.masaha.org/book/view/2943/page/107",
-        "https://a7walhistory.com/wp-content/uploads/2024/06/جدة-الجزء-الأول-low-.pdf#page=35"
+        "https://a7walhistory.com/wp-content/uploads/2024/06/جدة-الجزء-الأول-low-.pdf#page=35",
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=87"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -20574,17 +20663,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 19,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 294,
+          "pdf_lesson_page": 78,
+          "printed_headword": "اِسْتَغْرَقَ / يَسْتَغْرِقُ",
+          "attribution_note": "The trip takes approximately one hour. This belongs to the existing second sense of duration, not absorption in an activity."
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرق",
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=88"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
