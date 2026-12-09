@@ -8647,7 +8647,7 @@
       "arabic": "كَيْفَ",
       "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنِ الْحَالِ أَوِ الطَّرِيقَةِ.",
       "grammar": [
-        "اِسْمُ اِسْتِفْهَامٍ"
+        "اِسْمُ اسْتِفْهَامٍ مَبْنِيٌّ عَلَى الْفَتْحِ. يَكُونُ خَبَرًا مُقَدَّمًا فِي «كَيْفَ الْجَوُّ؟»، وَحَالًا فِي «كَيْفَ ذَهَبْتَ؟»."
       ],
       "collocations": [
         "كَيْفَ حَالُكَ؟"
@@ -8657,7 +8657,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "نَسْأَلُ بِـ«كَيْفَ» عَنِ الْحَالِ أَوِ الطَّرِيقَةِ، وَبِـ«أَيْنَ» عَنِ الْمَكَانِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -8677,10 +8677,29 @@
           "index": 25,
           "official_end_glossary_checked": false,
           "order_note": "curated author order from secondary lesson glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 10,
+          "index": 55,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "كَيْفَ؟",
+          "attribution_note": "Asks about the state of the weather in the first dialogue; unit 4 kept."
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52"
+      ]
     },
     {
       "id": "l1u4_026",
@@ -17737,7 +17756,7 @@
       "arabic": "مِظَلَّةٌ",
       "meaning_ar": "أَدَاةٌ نَحْمِلُهَا فَوْقَ رُؤُوسِنَا لِتَقِينَا الْمَطَرَ أَوِ الشَّمْسَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مِظَلَّاتٌ"
+        "اِسْمُ آلَةٍ مُؤَنَّثٌ عَلَى وَزْنِ «مِفْعَلَةٍ» قَبْلَ الْإِدْغَامِ، مِنْ «ظ ل ل». الْجَمْعُ «مِظَلَّاتٌ»."
       ],
       "collocations": [
         "مِظَلَّةُ الْمَطَرِ"
@@ -17747,7 +17766,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مِظَلَّةُ الْمَطَرِ» آلَةٌ مَحْمُولَةٌ، وَ«مِظَلَّةُ الْهُبُوطِ» آلَةٌ تُبَطِّئُ النُّزُولَ فِي الْهَوَاءِ؛ فَالْإِضَافَةُ تُحَدِّدُ الْمَعْنَى.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -17761,16 +17780,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 4,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "مِظَلَّة",
+          "attribution_note": "The portable umbrella left in the car in rainy weather."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=59"
+      ]
     },
     {
       "id": "l1u10_005",
@@ -18288,7 +18320,7 @@
       "arabic": "مُعْتَدِلٌ",
       "meaning_ar": "مَا لَمْ يَكُنْ شَدِيدَ الْحَرَارَةِ وَلَا شَدِيدَ الْبُرُودَةِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُعْتَدِلَةٌ"
+        "اِسْمُ فَاعِلٍ عَلَى وَزْنِ «مُفْتَعِلٍ» مِنْ «اِعْتَدَلَ»، وَجَذْرُهُ «ع د ل». الْمُؤَنَّثُ «مُعْتَدِلَةٌ»."
       ],
       "collocations": [
         "جَوٌّ مُعْتَدِلٌ"
@@ -18297,8 +18329,10 @@
         "الْجَوُّ مُعْتَدِلٌ فِي الرَّبِيعِ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "antonyms": [
+        "شَدِيدُ الْحَرِّ أَوْ شَدِيدُ الْبَرْدِ: طَرَفَا الْمُقَابَلَةِ فِي الطَّقْسِ."
+      ],
+      "usage_note_ar": "«مُعْتَدِلٌ» فِي الطَّقْسِ يَدُلُّ عَلَى التَّوَسُّطِ بَيْنَ الْحَرِّ الشَّدِيدِ وَالْبَرْدِ الشَّدِيدِ، أَمَّا «دَافِئٌ» فَيَدُلُّ عَلَى وُجُودِ الدِّفْءِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18312,23 +18346,36 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 15,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 268,
+          "pdf_lesson_page": 52,
+          "printed_headword": "مُعْتَدِل",
+          "attribution_note": "The present moderate air temperature contrasts with past heat; illustrated on PDF 53."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=53",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54"
+      ]
     },
     {
       "id": "l1u10_016",
       "arabic": "مُبْتَلٌّ",
       "meaning_ar": "مَا أَصَابَهُ مَاءٌ فَصَارَ غَيْرَ جَافٍّ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُبْتَلَّةٌ"
+        "اِسْمُ فَاعِلٍ مِنَ الْفِعْلِ اللَّازِمِ «اِبْتَلَّ» عَلَى وَزْنِ «مُفْتَعِلٍ» قَبْلَ الْإِدْغَامِ، مِنْ «ب ل ل». الْمُؤَنَّثُ «مُبْتَلَّةٌ»."
       ],
       "collocations": [
         "ثَوْبٌ مُبْتَلٌّ"
@@ -18336,9 +18383,13 @@
       "examples_ar": [
         "ثَوْبِي مُبْتَلٌّ بِالْمَطَرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَبْلُولٌ: فِي وَصْفِ مَا أَصَابَهُ الْمَاءُ."
+      ],
+      "antonyms": [
+        "جَافٌّ"
+      ],
+      "usage_note_ar": "«مُبْتَلٌّ» مِنْ «اِبْتَلَّ الثَّوْبُ»؛ فَالثَّوْبُ هُوَ الَّذِي صَارَ مَبْلُولًا، لَا الَّذِي بَلَّ شَيْئًا آخَرَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18352,16 +18403,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 16,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "مُبْتَلٌّ",
+          "attribution_note": "The garment is wet from the rain in the first dialogue; not an active soaking agent."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50"
+      ]
     },
     {
       "id": "l1u10_017",
@@ -19281,7 +19343,7 @@
       "arabic": "قَضَى",
       "meaning_ar": "أَمْضَى وَقْتًا أَوْ أَنْهَى أَمْرًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَقْضِي"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ، مِنْ «ق ض ي»: قَضَى، يَقْضِي، قَضَاءٌ، اِقْضِ؛ قَاضٍ، مَقْضِيٌّ. يَتَعَدَّى إِلَى الْمَفْعُولِ نَحْوَ «قَضَى الْعُطْلَةَ»."
       ],
       "collocations": [
         "قَضَى الْعُطْلَةَ"
@@ -19289,9 +19351,12 @@
       "examples_ar": [
         "سَنَقْضِي الْعُطْلَةَ فِي تُونِسَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَمْضَى: إِذَا كَانَ الْمَفْعُولُ وَقْتًا.",
+        "أَتَمَّ: فِي مَعْنَى إِنْهَاءِ أَمْرٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«قَضَى الْعُطْلَةَ» أَمْضَى وَقْتَهَا، وَ«قَضَى الْأَمْرَ» أَتَمَّهُ. وَالْفِعْلُ فِي «قَضَى عَلَى الْمَرَضِ» مُقَيَّدٌ بِحَرْفِ الْجَرِّ، وَمَعْنَاهُ أَزَالَهُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -19305,13 +19370,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 32,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 268,
+          "pdf_lesson_page": 52,
+          "printed_headword": "قَضَى / يَقْضِي",
+          "attribution_note": "To spend the vacation; PDF 53 shows the present form. Existing unit 16 reference retained."
         },
         {
           "source_type": "independent_secondary_unit_glossary",
@@ -19323,7 +19395,14 @@
           "order_note": "curated holiday and summer vacation glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قضي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=53",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54"
+      ]
     },
     {
       "id": "l1u10_033",
