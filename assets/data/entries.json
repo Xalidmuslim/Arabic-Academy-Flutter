@@ -1793,7 +1793,7 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جِنْسِيَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ بِصِيغَةِ الْمَصْدَرِ الصِّنَاعِيِّ مِنْ «جِنْسٍ»، وَجَمْعُهُ «جِنْسِيَّاتٌ»."
       ],
       "collocations": [
         "الْجِنْسِيَّةُ الْمِصْرِيَّةُ"
@@ -1801,11 +1801,16 @@
       "examples_ar": [
         "مَا جِنْسِيَّتُكَ؟"
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«جِنْسِيَّةُ الشَّخْصِ» انْتِمَاؤُهُ الْقَانُونِيُّ إِلَى دَوْلَةٍ. وَ«وَثِيقَةُ الْجِنْسِيَّةِ» تُثْبِتُ هَذَا الِانْتِمَاءَ، فَهِيَ لَيْسَتْ نَفْسَ الْجِنْسِيَّةِ. وَجَوَازُ السَّفَرِ وَثِيقَةٌ تُسْتَعْمَلُ فِي السَّفَرِ.",
       "additional_meanings_ar": [],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=27"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=27",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجنسية",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=86"
       ],
       "book_reference": {
         "book": 1,
@@ -1830,6 +1835,21 @@
           "printed_lesson_page": 5,
           "pdf_lesson_page": 27,
           "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 11,
+          "index": 36,
+          "printed_glossary_position": 13,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 296,
+          "pdf_lesson_page": 80,
+          "printed_headword": "جِنْسِيَّةٌ (وَثِيقَة)",
+          "attribution_note": "Glossary parenthesis preserved as a gloss. Lesson asks whether he has Yemeni nationality and he gives his Yemeni passport as the answer. PDF 81 separately asks what his nationality is. Passport is position 14, not a synonym."
         }
       ]
     },
@@ -19815,7 +19835,7 @@
       "arabic": "رَأْيٌ",
       "meaning_ar": "فِكْرَةٌ يُكَوِّنُهَا شَخْصٌ عَنْ شَيْءٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ آرَاءٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ر أ ي». جَمْعُهُ «آرَاءٌ»."
       ],
       "collocations": [
         "مَا رَأْيُكَ؟"
@@ -19823,9 +19843,11 @@
       "examples_ar": [
         "مَا رَأْيُكَ فِي هَذِهِ الْمَدِينَةِ؟"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وِجْهَةُ نَظَرٍ: فِي الْحُكْمِ عَلَى أَمْرٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الرَّأْيُ» مَا يَعْتَقِدُهُ صَاحِبُهُ فِي أَمْرٍ، وَ«الرُّؤْيَةُ» قَدْ تَدُلُّ عَلَى الْإِبْصَارِ، فَلَا يُخْلَطُ بَيْنَهُمَا فِي سُؤَالِ «مَا رَأْيُكَ؟».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -19839,16 +19861,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 2,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 295,
+          "pdf_lesson_page": 79,
+          "printed_headword": "رَأْيٌ",
+          "attribution_note": "Opinion about Jeddah; the exercise prints the masculine possessive form in the question. The complete question is separately listed at position 33."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78"
+      ]
     },
     {
       "id": "l1u11_003",
@@ -20388,7 +20423,7 @@
       "arabic": "تَلَوُّثٌ",
       "meaning_ar": "دُخُولُ مَوَادَّ ضَارَّةٍ فِي الْهَوَاءِ أَوِ الْمَاءِ أَوِ الْأَرْضِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «تَلَوَّثَ» مِنْ «ل و ث» عَلَى وَزْنِ «تَفَعُّلٍ»."
       ],
       "collocations": [
         "تَلَوُّثُ الْهَوَاءِ"
@@ -20397,8 +20432,10 @@
         "يُوجَدُ تَلَوُّثٌ فِي بَعْضِ الْمُدُنِ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "antonyms": [
+        "نَقَاءٌ: فِي وَصْفِ الْهَوَاءِ أَوِ الْمَاءِ."
+      ],
+      "usage_note_ar": "التَّلَوُّثُ الْبِيئِيُّ قَدْ يَكُونُ غَيْرَ مَرْئِيٍّ، كَتَلَوُّثِ الْمَاءِ بِمَادَّةٍ مُذَابَةٍ فِيهِ؛ فَلَا يَصِحُّ حَصْرُهُ فِي الْأَوْسَاخِ الظَّاهِرَةِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -20412,16 +20449,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 15,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 298,
+          "pdf_lesson_page": 82,
+          "printed_headword": "تَلَوُّثٌ",
+          "attribution_note": "City pollution alongside noise and congestion; PDF 83 depicts emissions, not the general noise sense."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوث",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83"
+      ]
     },
     {
       "id": "l1u11_016",
@@ -20717,7 +20767,8 @@
       "arabic": "تَزَوَّجَ",
       "meaning_ar": "صَارَ زَوْجًا لِشَخْصٍ آخَرَ بِعَقْدِ زَوَاجٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَزَوَّجُ"
+        "فِعْلٌ مَزِيدٌ مِنْ «ز و ج» عَلَى وَزْنِ «تَفَعَّلَ»: تَزَوَّجَ، يَتَزَوَّجُ، تَزَوُّجٌ، تَزَوَّجْ؛ وَاسْمُ الْفَاعِلِ «مُتَزَوِّجٌ».",
+        "يُسْتَعْمَلُ دُونَ مَفْعُولٍ فِي «تَزَوَّجَ بَعْدَ الدِّرَاسَةِ»، وَمَعَ مَفْعُولٍ فِي «تَزَوَّجَ فُلَانَةَ»."
       ],
       "collocations": [
         "تَزَوَّجَ بَعْدَ الدِّرَاسَةِ"
@@ -20725,9 +20776,13 @@
       "examples_ar": [
         "تَزَوَّجَ أَخِي فِي الصَّيْفِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَأَهَّلَ: فِي مَعْنَى عَقْدِ الزَّوَاجِ."
+      ],
+      "antonyms": [
+        "طَلَّقَ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ الْحَدِيثِ عَنْ بَدْءِ الزَّوَاجِ وَإِنْهَائِهِ."
+      ],
+      "usage_note_ar": "«تَزَوَّجَ» يَدُلُّ عَلَى دُخُولِ الْفَاعِلِ فِي الزَّوَاجِ، وَ«زَوَّجَ» يَدُلُّ عَلَى أَنَّهُ عَقَدَ الزَّوَاجَ لِغَيْرِهِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -20741,16 +20796,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 20,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 10,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 296,
+          "pdf_lesson_page": 80,
+          "printed_headword": "تَزَوَّجَ / يَتَزَوَّجُ",
+          "attribution_note": "The speaker got married after his studies; PDF 81 illustrates the present-tense form."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زوج",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81"
+      ]
     },
     {
       "id": "l1u11_021",

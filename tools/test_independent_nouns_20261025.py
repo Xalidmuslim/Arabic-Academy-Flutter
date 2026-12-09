@@ -170,6 +170,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual(ref["printed_glossary_position"], 47 if tenant else 43)
                     self.assertEqual(ref["printed_lesson_page"], 58)
+                elif entry["id"] == "ind_noun_transport_20261026_109":
+                    self.assertEqual(lemma, "جَوَازُ سَفَرٍ")
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 11))
+                    self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (14, 297))
+                    self.assertEqual([url.rsplit("#page=", 1)[-1] for url in entry["sources"]], ["259", "81", "80", "86"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(9, (i) => i + 1)),
+        unorderedEquals(List.generate(17, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('l1u11_016', 1, 16, 82),
@@ -39,6 +39,14 @@ void main() {
         ('l1u10_019', 7, 33, 78),
         ('level1_topic1_006', 8, 34, 78),
         ('bayna_textbook_v1u11_009', 9, 35, 85),
+        ('l1u11_020', 10, 20, 80),
+        ('bayna_textbook_v1u11_011', 11, 38, 78),
+        ('l1u11_015', 12, 15, 82),
+        ('level1_topic1_007', 13, 36, 80),
+        ('ind_noun_transport_20261026_109', 14, 37, 81),
+        ('bayna_textbook_v1u11_015', 15, 39, 85),
+        ('bayna_textbook_v1u11_016', 16, 40, 85),
+        ('l1u11_002', 17, 2, 79),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -56,13 +64,17 @@ void main() {
           expect(word.arabic, 'أَسْوَاقٌ');
           expect(words.any((item) => item.arabic == 'سُوقٌ'), isTrue);
         }
-        if (pos == 7 || pos == 8) {
+        if (pos == 7 || pos == 8 || pos == 13) {
           expect(
             word.bookReferences.any(
               (ref) => ref['chapter'] == (pos == 7 ? 10 : 1),
             ),
             isTrue,
           );
+        }
+        if (pos == 13) {
+          expect(ref['printed_headword'], 'جِنْسِيَّةٌ (وَثِيقَة)');
+          expect(word.id, isNot('ind_noun_transport_20261026_109'));
         }
         if (pos == 9) {
           expect(word.arabic, 'بَيْضَاءُ');
