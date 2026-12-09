@@ -24,7 +24,7 @@ void main() {
     final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       indexed.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(24, (i) => i + 1)),
+      unorderedEquals(List.generate(36, (i) => i + 1)),
     );
     for (final (id, position, index, page) in const [
       ('l1u4_012', 1, 12, 104),
@@ -51,6 +51,18 @@ void main() {
       ('l1u4_017', 22, 17, 106),
       ('l1u4_013', 23, 13, 104),
       ('demo0', 24, 11, 108),
+      ('demo2', 25, 10, 109),
+      ('l1u4_016', 26, 16, 106),
+      ('l1u4_018', 27, 18, 106),
+      ('l1u5_037', 28, 51, 104),
+      ('l1u4_035', 29, 35, 108),
+      ('l1u4_036', 30, 36, 108),
+      ('l1u4_024', 31, 24, 104),
+      ('l1u4_002', 32, 2, 104),
+      ('bayna_textbook_v1u4_033', 33, 52, 106),
+      ('l1u3_040', 34, 53, 104),
+      ('bayna_textbook_v1u4_035', 35, 54, 106),
+      ('bayna_textbook_v1u4_036', 36, 55, 106),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(isIndex);
@@ -74,6 +86,26 @@ void main() {
           ),
           isTrue,
         );
+      }
+      if (position == 28) {
+        expect(ref['printed_headword'], 'لَا (نَافِيَةٌ)');
+        expect(
+          word.bookReferences.any(
+            (ref) =>
+                ref['book'] == 1 &&
+                ref['chapter'] == 3 &&
+                ref['printed_glossary_position'] == 41,
+          ),
+          isTrue,
+        );
+      }
+      if (position == 29) {
+        expect(ref['printed_headword'], 'مُبَكِّرًا');
+        expect(word.antonyms, anyElement(startsWith('مُتَأَخِّرًا')));
+      }
+      if (position == 30) {
+        expect(ref['printed_headword'], 'مُتَأَخِّرًا');
+        expect(word.antonyms, anyElement(startsWith('مُبَكِّرًا')));
       }
       if (position == 10) {
         expect(word.arabic, 'ثَانٍ');
