@@ -6763,13 +6763,27 @@
           "pdf_lesson_page": 214,
           "printed_headword": "رَأَى / يَرَى",
           "attribution_note": "One printed past/present pair across two lines; لِنَرَى مِصْرَ is a visual sense, not opinion."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 72,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "رَأَى / يَرَى",
+          "attribution_note": "The past/present pair is clear in the printed index. No exact occurrence established in the inspected lesson pages or its audio transcripts; no lesson page claimed."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
-        "https://darsenizamipdf.com/wp-content/uploads/2026/04/Shaza-al-Urf-fi-Fann-al-Sarf.pdf#page=19"
+        "https://darsenizamipdf.com/wp-content/uploads/2026/04/Shaza-al-Urf-fi-Fann-al-Sarf.pdf#page=19",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228"
       ]
     },
     {
@@ -27344,13 +27358,18 @@
         "فِعْلٌ؛ الْمُضَارِعُ يَزِيدُ"
       ],
       "collocations": [
+        "زَادَ الْوَزْنُ",
         "زَادَ الْوَزْنُ"
       ],
       "examples_ar": [
         "زَادَ وَزْنِي هَذَا الشَّهْرَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "ازْدَادَ: فِي الِاسْتِعْمَالِ اللَّازِمِ."
+      ],
+      "antonyms": [
+        "نَقَصَ: فِي الْمِقْدَارِ أَوِ الْعَدَدِ."
+      ],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
@@ -27372,9 +27391,29 @@
           "index": 36,
           "official_end_glossary_checked": false,
           "order_note": "curated health lesson lexicon"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 75,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "زَادَ / يَزِيدُ",
+          "attribution_note": "Used in زاد وزنها: the weight increased (intransitive), not someone adding a substance.",
+          "printed_lesson_page": 7,
+          "pdf_lesson_page": 35
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=36"
+      ]
     },
     {
       "id": "l1u15_037",
@@ -32178,7 +32217,11 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زوج"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -32200,6 +32243,21 @@
           "index": 1,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 76,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "زَوَاج",
+          "attribution_note": "The reading refers to marriage in الزواج بالمرأة; prior topic 2.3 reference retained.",
+          "printed_lesson_page": 15,
+          "pdf_lesson_page": 43
         }
       ]
     },
