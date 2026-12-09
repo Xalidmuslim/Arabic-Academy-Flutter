@@ -768,7 +768,7 @@
         "وَسِيلَةٌ يَسْتَعِينُ بِهَا الْإِنْسَانُ لِلْوُصُولِ إِلَى غَايَةٍ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسْبَابٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنَ «س ب ب» عَلَى وَزْنِ «فَعَلٍ». جَمْعُهُ «أَسْبَابٌ»."
       ],
       "collocations": [
         "أَسْبَابُ النَّجَاحِ"
@@ -776,11 +776,33 @@
       "examples_ar": [
         "الْعِلْمُ وَالْعَمَلُ مِنْ أَسْبَابِ النَّجَاحِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عِلَّةٌ: فِي بَعْضِ سِيَاقَاتِ التَّعْلِيلِ."
+      ],
       "antonyms": [],
       "usage_note_ar": "فِي «سَبَبِ الْحَادِثِ» نَسْأَلُ عَمَّا أَدَّى إِلَيْهِ، وَفِي «أَسْبَابِ النَّجَاحِ» نَذْكُرُ وَسَائِلَ تَحْقِيقِهِ.",
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 15,
+          "index": 55,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 406,
+          "pdf_lesson_page": 190,
+          "printed_headword": "سَبَب",
+          "attribution_note": "Cause of the just-mentioned situation; retain all other senses."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبب"
+      ],
       "editorial_level_hint": 4,
       "source_group": "independent_arabic_polysemy_unverified"
     },
