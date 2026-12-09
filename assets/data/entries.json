@@ -6608,9 +6608,27 @@
           "index": 41,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 43,
+          "printed_glossary_position": 9,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 115,
+          "pdf_lesson_page": 137,
+          "attribution_note": "Illustration explicitly names the act of sitting in the present tense. The printed past/present pair is one position.",
+          "printed_headword": "جَلَسَ / يَجْلِسُ"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137"
+      ]
     },
     {
       "id": "l1u3_042",
@@ -9158,18 +9176,24 @@
       "arabic": "دَجَاجٌ",
       "meaning_ar": "نَوْعٌ مِنَ الطُّيُورِ الدَّاجِنَةِ الَّتِي نَأْكُلُ لَحْمَهَا وَبَيْضَهَا.",
       "grammar": [
-        "اِسْمُ جِنْسٍ"
+        "اِسْمُ جِنْسٍ",
+        "«دَجَاجٌ» اِسْمُ جِنْسٍ جَمْعِيٌّ؛ وَاحِدَتُهُ «دَجَاجَةٌ»، وَجَذْرُهُ «د ج ج». وَيُطْلَقُ فِي سِيَاقِ الطَّعَامِ عَلَى لَحْمِ هَذَا الطَّائِرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "لَحْمُ الدَّجَاجِ: فِي سِيَاقِ الطَّعَامِ."
+      ],
       "antonyms": [],
       "collocations": [
         "لَحْمُ الدَّجَاجِ"
       ],
       "examples_ar": [
-        "طَبَخْنَا الدَّجَاجَ لِلْغَدَاءِ."
+        "طَبَخْنَا الدَّجَاجَ لِلْغَدَاءِ.",
+        "قَدَّمَ الطَّبَّاخُ الدَّجَاجَ مَعَ الْأَرُزِّ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«رَبَّى الدَّجَاجَ» يَدُلُّ عَلَى الطَّيْرِ، وَ«أَكَلَ الدَّجَاجَ» يَدُلُّ عَلَى لَحْمِهِ؛ فَالسِّيَاقُ هُوَ الَّذِي يُعَيِّنُ الْمَعْنَى.",
+      "additional_meanings_ar": [
+        "لَحْمُ هَذَا الطَّائِرِ فِي سِيَاقِ الْأَكْلِ وَالطَّهْيِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -9181,17 +9205,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 7,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 115,
+          "pdf_lesson_page": 137,
+          "attribution_note": "The picture labels cooked chicken; this particular sense is now explicit without removing the original collective sense."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دجج"
+      ]
     },
     {
       "id": "l1u5_008",
@@ -9276,17 +9311,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 9,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 13,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 111,
+          "pdf_lesson_page": 133,
+          "attribution_note": "The image shows bread as food, not the process of baking denoted by خَبْزٌ."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=133"
+      ]
     },
     {
       "id": "l1u5_010",
@@ -9646,17 +9691,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6844/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 5,
           "index": 18,
-          "official_end_glossary_checked": false,
-          "order_note": "curated vocabulary teaching order"
+          "order_note": "curated vocabulary teaching order",
+          "part": 1,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 113,
+          "pdf_lesson_page": 135,
+          "attribution_note": "The label under the illustration identifies milk."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6844/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=135"
+      ]
     },
     {
       "id": "l1u5_019",
@@ -28230,7 +28285,10 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -28252,6 +28310,20 @@
           "index": 2,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 47,
+          "printed_glossary_position": 16,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 115,
+          "pdf_lesson_page": 137,
+          "attribution_note": "Illustrated label identifies the husband. The separate level 2 link remains unchanged."
         }
       ]
     },
@@ -28272,7 +28344,10 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -28294,6 +28369,20 @@
           "index": 3,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 48,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 115,
+          "pdf_lesson_page": 137,
+          "attribution_note": "Illustrated label identifies the wife. The separate level 2 link remains unchanged."
         }
       ]
     },

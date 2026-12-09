@@ -109,13 +109,30 @@
           "printed_lesson_page": 58,
           "pdf_lesson_page": 80,
           "attribution_note": "Printed index position and lesson form verified. Arabic explanations and examples independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 45,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 117,
+          "pdf_lesson_page": 139,
+          "attribution_note": "The exercise explicitly pairs feminine fifth with its masculine form; existing morphology teaches both.",
+          "printed_headword": "خَامِسَةٌ"
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الخامس",
-        "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726"
+        "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=139"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

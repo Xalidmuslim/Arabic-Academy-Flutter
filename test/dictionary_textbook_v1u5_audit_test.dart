@@ -28,7 +28,7 @@ void main() {
       final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(7, (i) => i + 1)),
+        unorderedEquals(List.generate(17, (i) => i + 1)),
       );
       for (final (id, position, index, page) in const [
         ('l1u5_008', 1, 8, 133),
@@ -38,6 +38,16 @@ void main() {
         ('l1u5_014', 5, 14, 135),
         ('bayna_textbook_v1u4_009', 6, 40, 139),
         ('bayna_textbook_v1u1_013', 7, 41, 132),
+        ('bayna_textbook_v1u5_008', 8, 42, 132),
+        ('l1u3_041', 9, 43, 137),
+        ('bayna_textbook_v1u5_010', 10, 44, 137),
+        ('l1u5_018', 11, 18, 135),
+        ('bayna_textbook_v1u3_020', 12, 45, 139),
+        ('l1u5_009', 13, 9, 133),
+        ('l1u5_007', 14, 7, 137),
+        ('bayna_textbook_v1u4_013', 15, 46, 139),
+        ('l2u03_002', 16, 47, 137),
+        ('l2u03_003', 17, 48, 137),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(isIndex);
@@ -47,6 +57,24 @@ void main() {
         expect(ref['pdf_glossary_page'], 258);
         expect(ref['printed_lesson_page'], page - 22);
         expect(ref['pdf_lesson_page'], page);
+        if (position == 8) {
+          expect(word.arabic, 'جِدًّا');
+          expect(word.antonyms, isEmpty);
+        }
+        if (position == 10) {
+          expect(word.arabic, 'جَوْعَانُ');
+          expect(word.synonyms, contains('جَائِعٌ'));
+          expect(word.antonyms, contains('شَبْعَانُ'));
+        }
+        if (position == 12) {
+          expect(ref['printed_headword'], 'خَامِسَةٌ');
+        }
+        if (position == 14) {
+          expect(word.additionalMeanings, anyElement(startsWith('لَحْمُ')));
+        }
+        if (position == 15) {
+          expect(ref['printed_headword'], 'رَابِعَةٌ');
+        }
         if (position == 4) {
           expect(word.meaning, startsWith('وَحْدَةٌ زَمَنِيَّةٌ'));
           expect(word.additionalMeanings, anyElement(startsWith('صِفَةٌ')));
