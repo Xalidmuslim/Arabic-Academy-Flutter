@@ -93,6 +93,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 15))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (39, 190))
                 self.assertEqual(ref["printed_headword"], "طَلَبٌ")
+            elif entry["id"] == "editorial_daily_food_20261025_069":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 1))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"]), (64, 228))
+                self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (7, 35))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -174,6 +180,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_society_20261025_056":
                 self.assertIn(ref["source_url"], entry["sources"])
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلب", entry["sources"])
+            elif entry["id"] == "editorial_daily_food_20261025_069":
+                self.assertIn(ref["source_url"], entry["sources"])
+                self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35", entry["sources"])
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشا", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

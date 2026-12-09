@@ -30381,7 +30381,14 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقص",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=36",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -30395,14 +30402,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 1,
           "index": 43,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+          "attribution_note": "Weight decreases with an intransitive verb; preserve the prior reference and the distinction from نَقْصٌ.",
+          "printed_glossary_position": 65,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَقَصَ / يَنْقُصُ",
+          "printed_lesson_page": 7,
+          "pdf_lesson_page": 35
         }
       ]
     },
@@ -37736,7 +37748,8 @@
         "فِعْلٌ؛ الْمُضَارِعُ يَنْجَحُ"
       ],
       "collocations": [
-        "نَجَحَ فِي الِامْتِحَانِ"
+        "نَجَحَ فِي الِامْتِحَانِ",
+        "نَجَحَ فِي تَحْقِيقِ هَدَفِهِ"
       ],
       "examples_ar": [
         "نَجَحَ الطَّالِبُ بِدَرَجَةٍ عَالِيَةٍ."
@@ -37744,8 +37757,14 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": " «نَجَحَ فِي الْعَمَلِ» يَدُلُّ عَلَى تَحَقُّقِ غَايَةٍ، وَلَا يَخْتَصُّ بِالنَّجَاحِ فِي الِامْتِحَانِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجح",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=37",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=41"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -37767,6 +37786,21 @@
           "index": 30,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 104,
+          "printed_glossary_position": 63,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَجَحَ / يَنْجَحُ",
+          "attribution_note": "The story has لَمْ تَنْجَحْ for not achieving the intended result, not taking an examination.",
+          "printed_lesson_page": 7,
+          "pdf_lesson_page": 35
         }
       ]
     },
