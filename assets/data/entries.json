@@ -1768,23 +1768,31 @@
       "arabic": "خَيْرٌ",
       "meaning_ar": "مَا فِيهِ نَفْعٌ وَصَلَاحٌ.",
       "synonyms": [
-        "نَفْعٌ"
+        "نَفْعٌ: فِيمَا يَعُودُ بِالْفَائِدَةِ.",
+        "صَلَاحٌ: فِيمَا يُقَابِلُ الْفَسَادَ."
       ],
       "antonyms": [
-        "شَرٌّ"
+        "شَرٌّ: فِي مُقَابَلَةِ الْخَيْرِ عُمُومًا.",
+        "ضَرَرٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا كَانَ الْمَقْصُودُ النَّفْعَ."
       ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «خ ي ر»، يُسْتَعْمَلُ لِمَعْنًى عَامٍّ فِي «خَيْرٌ كَثِيرٌ»."
       ],
       "collocations": [
-        "عَمَلُ الْخَيْرِ"
+        "عَمَلُ الْخَيْرِ",
+        "خَيْرٌ كَثِيرٌ"
       ],
       "examples_ar": [
-        "أَنَا بِخَيْرٍ، الْحَمْدُ لِلَّهِ."
+        "أَنَا بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
+        "فِي مُسَاعَدَةِ الْجَارِ خَيْرٌ كَثِيرٌ."
       ],
-      "usage_note_ar": "تَأْتِي فِي جَوَابِ سُؤَالِ «كَيْفَ حَالُكَ؟».",
+      "usage_note_ar": "«أَنَا بِخَيْرٍ» جَوَابٌ عَنِ الْحَالِ. وَفِي «فِيهِ خَيْرٌ كَثِيرٌ» يَدُلُّ الِاسْمُ عَلَى النَّفْعِ. أَمَّا فِي «هَذَا خَيْرٌ مِنْ ذَاكَ» فَالْكَلِمَةُ لِلتَّفْضِيلِ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1793,7 +1801,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 5,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 5
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 62,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "خَيْر",
+          "attribution_note": "The reading has خَيْرٌ كَثِيرٌ, a noun meaning benefit, not a comparative.",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
+        }
+      ]
     },
     {
       "id": "level1_topic1_006",
@@ -24384,17 +24414,24 @@
       "arabic": "خُرُوجٌ",
       "meaning_ar": "الِانْتِقَالُ مِنْ دَاخِلِ مَكَانٍ إِلَى خَارِجِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فُعُولٍ» مِنْ «خ ر ج»، وَهُوَ مَصْدَرُ «خَرَجَ يَخْرُجُ».",
+        "يَرِدُ مَعَ «مِنْ» لِمَكَانِ الِابْتِدَاءِ وَ«إِلَى» لِلْوِجْهَةِ."
       ],
       "collocations": [
-        "تَأْشِيرَةُ الْخُرُوجِ"
+        "تَأْشِيرَةُ الْخُرُوجِ",
+        "الْخُرُوجُ مِنَ الْبَيْتِ إِلَى الْعَمَلِ"
       ],
       "examples_ar": [
-        "مَتَى مَوْعِدُ الْخُرُوجِ؟"
+        "مَتَى مَوْعِدُ الْخُرُوجِ؟",
+        "يَخْتَلِفُ مَوْعِدُ الْخُرُوجِ مِنَ الْمَنْزِلِ فِي أَيَّامِ الْعُطْلَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُغَادَرَةٌ: إِذَا كَانَ الْمَقْصُودُ تَرْكَ الْمَكَانِ."
+      ],
+      "antonyms": [
+        "دُخُولٌ: فِي الِانْتِقَالِ مِنَ الْخَارِجِ إِلَى الدَّاخِلِ."
+      ],
+      "usage_note_ar": "«خُرُوجُ الطُّلَّابِ» مَا يَقُومُ بِهِ الطُّلَّابُ، وَ«إِخْرَاجُ الطُّلَّابِ» مَا يَفْعَلُهُ مَنْ يُخْرِجُهُمْ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter13_secondary",
       "book_reference": {
@@ -24415,9 +24452,28 @@
           "index": 23,
           "official_end_glossary_checked": false,
           "order_note": "curated travel vocabulary selection"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 61,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "خُرُوج",
+          "attribution_note": "The lesson uses خُرُوجُ بَعْضِ النِّسَاءِ مِنَ الْبَيْتِ إِلَى الْعَمَلِ, movement from inside to outside.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 91
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرج"
+      ]
     },
     {
       "id": "l1u13_024",
@@ -33207,19 +33263,34 @@
       "arabic": "خِلَافٌ",
       "meaning_ar": "عَدَمُ اتِّفَاقٍ بَيْنَ شَخْصَيْنِ فِي الرَّأْيِ أَوِ الْعَمَلِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خِلَافَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ» مِنْ «خ ل ف»، وَهُوَ مِنْ مَصَادِرِ «خَالَفَ». وَجَمْعُهُ فِي هَذَا الْمَعْنَى «خِلَافَاتٌ»."
       ],
       "collocations": [
-        "خِلَافٌ بَسِيطٌ"
+        "خِلَافٌ بَسِيطٌ",
+        "خِلَافٌ بَيْنَ الطَّرَفَيْنِ",
+        "خِلَافٌ عَلَى تَفْصِيلٍ"
       ],
       "examples_ar": [
-        "حَلَّ الزَّوْجَانِ الْخِلَافَ بِالْحِوَارِ."
+        "حَلَّ الزَّوْجَانِ الْخِلَافَ بِالْحِوَارِ.",
+        "نَشَأَ خِلَافٌ بَيْنَ الطَّرَفَيْنِ عَلَى تَفْصِيلٍ صَغِيرٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "اِخْتِلَافٌ: فِيمَا يَتَّصِلُ بِالْآرَاءِ.",
+        "نِزَاعٌ: إِذَا تَحَوَّلَ الْخِلَافُ إِلَى مُخَاصَمَةٍ."
+      ],
+      "antonyms": [
+        "اِتِّفَاقٌ",
+        "وِفَاقٌ: فِي حُسْنِ التَّفَاهُمِ بَيْنَ الطَّرَفَيْنِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "قَدْ يَخْتَلِفُ شَخْصَانِ فِي رَأْيٍ مِنْ غَيْرِ أَنْ يَتَخَاصَمَا؛ فَلَيْسَ كُلُّ خِلَافٍ نِزَاعًا.",
+      "sources": [
+        "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -33233,14 +33304,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 3,
           "index": 16,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+          "attribution_note": "The reading uses the plural خِلَافَاتٌ بَيْنَ الزَّوْجَيْنِ; prior app order and other links preserved.",
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "خِلَاف",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
         }
       ]
     },
