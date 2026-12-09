@@ -23,7 +23,14 @@ class EditorialSupplementTests(unittest.TestCase):
             for e in cards:
                 self.assertNotIn(e["id"], ids)
                 ids.add(e["id"])
-                self.assertEqual(e["book_references"], [])
+                if e["id"] == "editorial_earth_20261025_b_016":
+                    ref, = e["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 57))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (15, 228, 55, 83))
+                else:
+                    self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["editorial_level_hint"], 4)
                 self.assertGreater(len(e["meaning_ar"]), 20, e["arabic"])
                 for key in ("grammar", "collocations", "examples_ar"):
