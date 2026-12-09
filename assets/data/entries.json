@@ -4327,12 +4327,28 @@
           "printed_lesson_page": 32,
           "pdf_lesson_page": 54,
           "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 3,
+          "index": 60,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 58,
+          "pdf_lesson_page": 80,
+          "attribution_note": "The printed headword is the plural already described under the existing singular article; the distinct chapter link is retained.",
+          "printed_headword": "غُرَفٌ"
         }
       ],
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80"
       ]
     },
     {
@@ -4840,16 +4856,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6840/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 3,
           "index": 5,
           "official_end_glossary_checked": false,
-          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source",
+          "part": 1,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 56,
+          "pdf_lesson_page": 78,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6840/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78"
+      ]
     },
     {
       "id": "l1u3_007",
@@ -5365,16 +5392,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6840/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 3,
           "index": 18,
           "official_end_glossary_checked": false,
-          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source",
+          "part": 1,
+          "printed_glossary_position": 38,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 61,
+          "pdf_lesson_page": 83,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6840/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83"
+      ]
     },
     {
       "id": "l1u3_019",
@@ -5547,16 +5585,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6840/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 3,
           "index": 22,
           "official_end_glossary_checked": false,
-          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source",
+          "part": 1,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 60,
+          "pdf_lesson_page": 82,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6840/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82"
+      ]
     },
     {
       "id": "l1u3_023",
@@ -6498,16 +6547,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6840/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 3,
           "index": 43,
           "official_end_glossary_checked": false,
-          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+          "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source",
+          "part": 1,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 58,
+          "pdf_lesson_page": 80,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained.",
+          "printed_headword": "كَمْ؟"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6840/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80"
+      ]
     },
     {
       "id": "l1u3_044",

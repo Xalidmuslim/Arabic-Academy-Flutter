@@ -21,6 +21,7 @@ void main() {
           'l1u9_015': (9, 54),
           'demo3': (10, 55),
           'l1u5_035': (11, 56),
+          'l1u2_027': (35, 60),
         };
         final newLink = addedLinks[entry['id']];
         if (newLink != null) {
@@ -58,6 +59,10 @@ void main() {
           'l1u3_020': 29,
           'l1u3_013': 30,
           'l1u3_029': 31,
+          'l1u3_005': 32,
+          'l1u3_022': 34,
+          'l1u3_018': 38,
+          'l1u3_043': 40,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');
