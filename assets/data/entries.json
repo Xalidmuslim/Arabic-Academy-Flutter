@@ -2369,14 +2369,22 @@
         "اِسْمٌ؛ الْجَمْعُ عَلَامَاتٌ"
       ],
       "collocations": [
-        "عَلَامَةُ السُّؤَالِ"
+        "عَلَامَةُ السُّؤَالِ",
+        "عَلَامَةٌ عَلَى تَغَيُّرٍ",
+        "عَلَامَاتُ التَّرْقِيمِ"
       ],
       "examples_ar": [
         "ضَعْ عَلَامَةَ السُّؤَالِ."
       ],
       "usage_note_ar": "قَدْ تَعْنِي دَرَجَةَ الطَّالِبِ فِي الِامْتِحَانِ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=48"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2385,7 +2393,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 30,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 30
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 85,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَلَامَة",
+          "attribution_note": "An indicator in the reading, and a punctuation mark in the section on writing. Preserve the earlier reference.",
+          "printed_lesson_page": 15,
+          "pdf_lesson_page": 43
+        }
+      ]
     },
     {
       "id": "level1_topic1_032",
