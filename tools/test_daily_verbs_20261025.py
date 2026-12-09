@@ -242,6 +242,16 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ساعد",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217",
                 ])
+            elif e["id"] in {"editorial_verbs_learning_20261025_034", "editorial_verbs_learning_20261025_085"}:
+                ref, = e["book_references"]
+                expected_position = 22 if e["id"].endswith("_034") else 18
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "printed_lesson_page", "pdf_lesson_page")),
+                    (2, 1, 1, expected_position, 228, 15, 43),
+                )
+                self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
