@@ -7527,18 +7527,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6842/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 4,
           "index": 12,
           "official_end_glossary_checked": false,
-          "order_note": "curated author order from secondary lesson glossary"
+          "order_note": "curated author order from secondary lesson glossary",
+          "part": 1,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 82,
+          "pdf_lesson_page": 104,
+          "attribution_note": "The printed past/present pair is one position; the lesson uses second and first person of the same verb.",
+          "printed_headword": "اِسْتَيْقَظَ / يَسْتَيْقِظُ"
         }
       ],
       "source_group": "book1_chapter4_secondary",
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقظ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقظ",
+        "https://www.isalkini.com/6842/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -13794,11 +13805,27 @@
           "index": 28,
           "official_end_glossary_checked": false,
           "order_note": "curated education and work glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 40,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 86,
+          "pdf_lesson_page": 108,
+          "attribution_note": "The dialogue adds a second person who performs the same action in the same mosque."
         }
       ],
       "sources": [
         "https://ar.wikisource.org/wiki/لسان_العرب/أمل-أيم",
-        "https://library.ksaa.gov.sa/links/epubs/allahn_book_08_09_2024_.pdf#page=218"
+        "https://library.ksaa.gov.sa/links/epubs/allahn_book_08_09_2024_.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=108"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -18289,9 +18316,26 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "order_note": "curated location and people glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 42,
+          "printed_glossary_position": 7,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 82,
+          "pdf_lesson_page": 104,
+          "attribution_note": "The dialogue illustrates temporal succession in بَعْدَ الصَّلَاةِ."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+      ]
     },
     {
       "id": "l1u11_028",
