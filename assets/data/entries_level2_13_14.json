@@ -1665,18 +1665,27 @@
       "arabic": "نِظَامٌ",
       "meaning_ar": "مَجْمُوعَةُ قَوَاعِدَ تُرَتِّبُ الْعَمَلَ أَوِ الْحَيَاةَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْظِمَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ» مِنْ «ن ظ م»، وَالْجَمْعُ «أَنْظِمَةٌ» وَ«نُظُمٌ»."
       ],
       "collocations": [
-        "النِّظَامُ الْعَامُّ"
+        "النِّظَامُ الْعَامُّ",
+        "نِظَامُ الْأُسْرَةِ"
       ],
       "examples_ar": [
-        "يُسَاعِدُ النِّظَامُ عَلَى الْعَمَلِ."
+        "يُسَاعِدُ النِّظَامُ عَلَى الْعَمَلِ.",
+        "يَخْتَلِفُ نِظَامُ الْأُسْرَةِ بَيْنَ الْمُجْتَمَعَاتِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَنْظِيمٌ: فِي تَرْتِيبِ الْعَمَلِ.",
+        "نَسَقٌ: فِي تَرَابُطِ الْأَجْزَاءِ."
+      ],
+      "antonyms": [
+        "فَوْضَى: فِي مُقَابَلَةِ حُسْنِ التَّرْتِيبِ، لَا فِي كُلِّ مَعَانِي النِّظَامِ."
+      ],
+      "additional_meanings_ar": [
+        "طَرِيقَةُ تَرْتِيبِ الْأَجْزَاءِ أَوْ تَنْظِيمِ الْحَيَاةِ فِي جَمَاعَةٍ."
+      ],
+      "usage_note_ar": "«نِظَامُ الْأُسْرَةِ» طَرِيقَةُ تَرْتِيبِ حَيَاتِهَا وَالْعَلَاقَاتِ بَيْنَ أَفْرَادِهَا، وَلَا يَلْزَمُ أَنْ يَكُونَ قَانُونًا مَكْتُوبًا.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1697,10 +1706,29 @@
           "index": 6,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 109,
+          "printed_glossary_position": 70,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نِظَام",
+          "attribution_note": "The reading speaks about نِظَامُ الْأُسْرَةِ now and before; social organization.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 91
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظم"
+      ]
     },
     {
       "id": "l2u14_007",

@@ -4722,19 +4722,23 @@
       "arabic": "وَلَدٌ",
       "meaning_ar": "طِفْلٌ أَوْ شَخْصٌ مِنْ أَبْنَاءِ الْأُسْرَةِ.",
       "synonyms": [
-        "اِبْنٌ"
+        "طِفْلٌ: عِنْدَ الدَّلَالَةِ عَلَى صِغَرِ السِّنِّ.",
+        "اِبْنٌ: فِي الْخِطَابِ وَفِي ذِكْرِ الذَّكَرِ مِنَ الْأَوْلَادِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "بِنْتٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ إِرَادَةِ الذَّكَرِ، لَا عِنْدَ عُمُومِ الْوَلَدِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوْلَادٌ"
+        "اِسْمٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «و ل د». الْمُثَنَّى «وَلَدَانِ» وَ«وَلَدَيْنِ»، وَالْجَمْعُ «أَوْلَادٌ»."
       ],
       "collocations": [
         "وَلَدٌ صَغِيرٌ"
       ],
       "examples_ar": [
-        "يَلْعَبُ الْوَلَدُ فِي الْحَدِيقَةِ."
+        "يَلْعَبُ الْوَلَدُ فِي الْحَدِيقَةِ.",
+        "سَافَرَتِ الْأُمُّ مَعَ وَلَدَيْهَا."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ عَلَى الِابْنِ خَاصَّةً أَوْ عَلَى الْأَوْلَادِ عَامَّةً.",
+      "usage_note_ar": "يُطْلَقُ «وَلَدٌ» عَلَى الذَّكَرِ خَاصَّةً فِي بَعْضِ السِّيَاقَاتِ، وَيَشْمَلُ الذَّكَرَ وَالْأُنْثَى فِي سِيَاقَاتٍ أُخْرَى. وَ«يَا وَلَدِي» تُسْتَعْمَلُ لِخِطَابِ الِابْنِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -4753,9 +4757,29 @@
           "chapter": 2,
           "index": 24,
           "official_end_glossary_checked": false
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 110,
+          "printed_glossary_position": 71,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "وَلَد",
+          "attribution_note": "The reading distinguishes الْوَلَد and الْوَلَدَيْنِ; PDF 78 has يَا وَلَدِي addressing a son. Not the verb وَلَدَ.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 91
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=78"
+      ]
     },
     {
       "id": "l1u2_025",
@@ -29766,19 +29790,30 @@
       "arabic": "نَظَافَةٌ",
       "meaning_ar": "خُلُوُّ الْجِسْمِ أَوِ الْمَكَانِ مِنَ الْأَوْسَاخِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعَالَةٍ» مِنْ «ن ظ ف»، وَهُوَ مَصْدَرُ «نَظُفَ يَنْظُفُ». وَالصِّفَةُ «نَظِيفٌ» وَمُؤَنَّثُهَا «نَظِيفَةٌ»."
       ],
       "collocations": [
-        "نَظَافَةُ الْجِسْمِ"
+        "نَظَافَةُ الْجِسْمِ",
+        "نَظَافَةُ الْمَكَانِ"
       ],
       "examples_ar": [
-        "نُحَافِظُ عَلَى نَظَافَةِ الْمَنْزِلِ."
+        "نُحَافِظُ عَلَى نَظَافَةِ الْمَنْزِلِ.",
+        "اعْتَنَى الطُّلَّابُ بِنَظَافَةِ فَصْلِهِمْ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "نَقَاءٌ: فِي الْخُلُوِّ مِنَ الشَّوَائِبِ أَوِ الْأَوْسَاخِ."
+      ],
+      "antonyms": [
+        "وَسَاخَةٌ",
+        "قَذَارَةٌ"
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«نَظَافَةُ الْمَكَانِ» حَالُهُ إِذَا خَلَا مِنَ الْأَوْسَاخِ، وَ«تَنْظِيفُ الْمَكَانِ» الْعَمَلُ الَّذِي تُزَالُ بِهِ الْأَوْسَاخُ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظف"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -29800,6 +29835,21 @@
           "index": 26,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 108,
+          "printed_glossary_position": 69,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَظَافَة",
+          "attribution_note": "Family reading lists مِنْ نَظَافَةٍ وَإِعْدَادٍ, the context is domestic cleanliness/cleaning.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 91
         }
       ]
     },
@@ -37900,19 +37950,31 @@
       "arabic": "نَجَاحٌ",
       "meaning_ar": "وُصُولُ الشَّخْصِ إِلَى الْهَدَفِ الَّذِي سَعَى إِلَيْهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَالٍ» مِنْ «ن ج ح»، وَهُوَ مَصْدَرُ «نَجَحَ يَنْجَحُ»."
       ],
       "collocations": [
-        "النَّجَاحُ فِي الدِّرَاسَةِ"
+        "النَّجَاحُ فِي الدِّرَاسَةِ",
+        "السَّبِيلُ إِلَى النَّجَاحِ"
       ],
       "examples_ar": [
-        "يَفْرَحُ الطَّالِبُ بِنَجَاحِهِ."
+        "يَفْرَحُ الطَّالِبُ بِنَجَاحِهِ.",
+        "تَسْعَى الْأُسْرَةُ إِلَى نَجَاحِ الْحِوَارِ بَيْنَ أَفْرَادِهَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَوْفِيقٌ: فِي بُلُوغِ الْغَايَةِ.",
+        "فَوْزٌ: فِي سِيَاقِ الْمُنَافَسَةِ."
+      ],
+      "antonyms": [
+        "فَشَلٌ",
+        "إِخْفَاقٌ"
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«النَّجَاحُ» بُلُوغُ الْمَقْصُودِ، وَ«التَّفَوُّقُ» زِيَادَةٌ عَلَى مُجَرَّدِ النَّجَاحِ فِي سِيَاقِ الدِّرَاسَةِ وَنَحْوِهَا.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجح"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -37934,6 +37996,21 @@
           "index": 22,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 105,
+          "printed_glossary_position": 66,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَجَاح",
+          "attribution_note": "The reading uses السَّبِيلُ إِلَى النَّجَاحِ in married life, not only school marks.",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
         }
       ]
     },
