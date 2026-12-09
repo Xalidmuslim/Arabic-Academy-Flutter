@@ -27,8 +27,17 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertTrue(e[key], e["arabic"])
             for key in ("synonyms", "antonyms", "additional_meanings_ar"):
                 self.assertIsInstance(e[key], list, e["arabic"])
-            self.assertEqual(e["book_references"], [])
-            if e["id"] == "editorial_textiles_20261025_076":
+            if e["id"] == "editorial_textiles_20261025_021":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 12))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (14, 324))
+                self.assertIn(ref["source_url"], e["sources"])
+            else:
+                self.assertEqual(e["book_references"], [])
+            if e["id"] == "editorial_textiles_20261025_021":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيط", e["sources"])
+            elif e["id"] == "editorial_textiles_20261025_076":
                 self.assertEqual(e["source_provenance"]["printed_page"], 61)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/فكك", e["sources"])
             elif e["id"] == "editorial_textiles_20261025_072":
