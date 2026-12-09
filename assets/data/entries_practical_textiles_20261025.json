@@ -1332,7 +1332,7 @@
       "meaning_ar": "وَضَعَ الثِّيَابَ أَوِ الْحِذَاءَ عَلَى جِسْمِهِ لِيَسْتُرَهُ أَوْ يَحْمِيَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلْبَسُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ل ب س»: لَبِسَ، يَلْبَسُ، لُبْسٌ، اِلْبَسْ. اِسْمُ الْفَاعِلِ «لَابِسٌ»، وَاسْمُ الْمَفْعُولِ «مَلْبُوسٌ»."
       ],
       "collocations": [
         "لَبِسَ قَمِيصًا"
@@ -1340,11 +1340,35 @@
       "examples_ar": [
         "لَبِسَ الطِّفْلُ مِعْطَفَهُ فِي الشِّتَاءِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ هَذَا الْفِعْلُ عَنْ لَبَسَ الْأَمْرَ بِفَتْحِ الْبَاءِ بِمَعْنَى خَلَطَهُ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "«لَبِسَ الثَّوْبَ» بِكَسْرِ الْبَاءِ، وَ«لَبَسَ عَلَيْهِ الْأَمْرَ» بِفَتْحِهَا، أَيْ خَلَطَهُ وَأَشْكَلَهُ.",
+      "synonyms": [
+        "اِرْتَدَى: فِي سِيَاقِ الثِّيَابِ."
+      ],
+      "antonyms": [
+        "خَلَعَ: فِي سِيَاقِ الثِّيَابِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 14,
+          "index": 65,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 376,
+          "pdf_lesson_page": 160,
+          "printed_headword": "لَبِسَ / يَلْبَسُ",
+          "attribution_note": "One pair spans two lines of the glossary; the dialogue uses the past form in wearing ihram garments."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبس"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
       "editorial_level_hint": 2
     },

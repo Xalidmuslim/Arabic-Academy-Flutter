@@ -33,6 +33,12 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 12))
                 self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (14, 324))
                 self.assertIn(ref["source_url"], e["sources"])
+            elif e["id"] == "editorial_textiles_20261025_058":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 14))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (47, 376))
+                self.assertIn(ref["source_url"], e["sources"])
             elif e["id"] == "editorial_textiles_20261025_059":
                 ref, = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")
@@ -43,6 +49,8 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertEqual(e["book_references"], [])
             if e["id"] == "editorial_textiles_20261025_021":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيط", e["sources"])
+            elif e["id"] == "editorial_textiles_20261025_058":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبس", e["sources"])
             elif e["id"] == "editorial_textiles_20261025_059":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلع", e["sources"])
             elif e["id"] == "editorial_textiles_20261025_076":

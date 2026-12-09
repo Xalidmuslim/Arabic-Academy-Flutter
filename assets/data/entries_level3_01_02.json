@@ -2151,7 +2151,7 @@
       "arabic": "غُرُوبٌ",
       "meaning_ar": "اخْتِفَاءُ الشَّمْسِ تَحْتَ الْأُفُقِ فِي نِهَايَةِ النَّهَارِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «غَرَبَ يَغْرُبُ» مِنْ «غ ر ب» عَلَى وَزْنِ «فُعُولٍ»."
       ],
       "collocations": [
         "غُرُوبُ الشَّمْسِ"
@@ -2159,9 +2159,13 @@
       "examples_ar": [
         "نَرْجِعُ إِلَى الْمَنْزِلِ قَبْلَ الْغُرُوبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَغِيبُ الشَّمْسِ"
+      ],
+      "antonyms": [
+        "شُرُوقُ الشَّمْسِ"
+      ],
+      "usage_note_ar": "«غُرُوبُ الشَّمْسِ» مَغِيبُهَا، أَمَّا «الْغَرْبُ» فَيَدُلُّ أَيْضًا عَلَى الْجِهَةِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2183,10 +2187,31 @@
           "index": 16,
           "official_end_glossary_checked": false,
           "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 14,
+          "index": 63,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 378,
+          "pdf_lesson_page": 162,
+          "printed_headword": "غُرُوب",
+          "attribution_note": "The parenthetical sun is not an independent position. The level 3 link remains."
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرق",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163"
+      ]
     },
     {
       "id": "l3u02_017",
