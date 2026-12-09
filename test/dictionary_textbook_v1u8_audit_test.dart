@@ -23,11 +23,11 @@ void main() {
     final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       indexed.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(18, (i) => i + 1)),
+      unorderedEquals(List.generate(29, (i) => i + 1)),
     );
     expect(
       unit.where((word) => word.bookReferences.any(isIndex)),
-      hasLength(16),
+      hasLength(27),
     );
     for (final (id, position, index, page) in const [
       ('l1u8_022', 1, 22, 212),
@@ -48,6 +48,17 @@ void main() {
       ('l1u8_007', 16, 7, 214),
       ('l1u8_018', 17, 18, 214),
       ('l1u4_006', 18, 36, 212),
+      ('bayna_textbook_v1u8_019', 19, 37, 214),
+      ('bayna_textbook_v1u8_020', 20, 38, 214),
+      ('bayna_textbook_v1u8_021', 21, 39, 214),
+      ('bayna_textbook_v1u8_022', 22, 40, 214),
+      ('l1u8_009', 23, 9, 216),
+      ('bayna_textbook_v1u8_024', 24, 41, 216),
+      ('bayna_textbook_v1u8_025', 25, 42, 216),
+      ('l1u8_002', 26, 2, 212),
+      ('l1u8_013', 27, 13, 214),
+      ('l1u8_008', 28, 8, 216),
+      ('l1u8_015', 29, 15, 214),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -80,6 +91,13 @@ void main() {
           word.additionalMeanings,
           anyElement(contains('بِتَشْغِيلِ الطَّائِرَاتِ')),
         );
+      }
+      if (position == 22) {
+        expect(word.examples, hasLength(2));
+      }
+      if (position == 26) {
+        expect(word.synonyms, contains('مَشْفًى'));
+        expect(word.grammar, anyElement(contains('مُسْتَشْفَيَاتٌ')));
       }
       if (position == 4) {
         expect(word.arabic, 'حَادِيَةَ عَشْرَةَ');
