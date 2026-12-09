@@ -1484,10 +1484,28 @@
         "كَذَّبَ: فِي مُقَابِلِ التَّصْدِيقِ.",
         "شَكَّ فِي: فِي مُقَابِلِ الِاعْتِقَادِ الرَّاسِخِ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 53,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_lesson_page": 11,
+          "pdf_lesson_page": 39,
+          "printed_headword": "اِعْتَقَدَ / يَعْتَقِدُ",
+          "attribution_note": "In the dialogue the doctor states an assessment with أَنَّ, not a religious belief or certainty."
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد",
-        "https://www.arabdict.com/ar/عربي-عربي/اعتقد"
+        "https://www.arabdict.com/ar/عربي-عربي/اعتقد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=39"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2,

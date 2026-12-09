@@ -41,6 +41,12 @@ class PrintedPage27CorpusReconciliation(unittest.TestCase):
         for h in self.report["headings"]:
             with self.subTest(headword=h["headword"]):
                 actual=self.existing.get(norm(h["headword"]),[])
+                if h["headword"] == "آلَامٌ":
+                    # Added later from the level-two textbook, not attributed to this page.
+                    self.assertEqual(actual, [("bayna_textbook_v2u01_012",
+                                             "assets/data/entries_bayna_textbook_v2u01_20261209.json")])
+                    self.assertEqual(h["existing_corpus_matches"], [])
+                    actual = []
                 self.assertEqual(
                     {item["id"] for item in h["existing_corpus_matches"]},
                     {id for id,_ in actual}
