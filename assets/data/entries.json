@@ -910,7 +910,7 @@
     {
       "id": "demo21",
       "arabic": "بَعِيدٌ",
-      "meaning_ar": "مَا تَفْصِلُهُ مَسَافَةٌ كَبِيرَةٌ.",
+      "meaning_ar": "وَصْفٌ لِمَا تَفْصِلُهُ عَنْ مَكَانٍ أَوْ شَخْصٍ مَسَافَةٌ كَبِيرَةٌ.",
       "antonyms": [
         "قَرِيبٌ"
       ],
@@ -921,23 +921,40 @@
         "مَكَانٌ بَعِيدٌ"
       ],
       "examples_ar": [
-        "الْمَدِينَةُ بَعِيدَةٌ."
+        "الْمَدِينَةُ بَعِيدَةٌ.",
+        "يَسْكُنُ صَدِيقِي فِي حَيٍّ بَعِيدٍ عَنِ الْمَدْرَسَةِ.",
+        "رَأَيْنَا سَفِينَةً بَعِيدَةً عَنِ الشَّاطِئِ."
       ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ بَعِيدَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ مِنْ «بَعُدَ يَبْعُدُ بُعْدًا»، جَذْرُهَا «ب ع د»، وَوَزْنُهَا «فَعِيلٌ». الْمُؤَنَّثُ «بَعِيدَةٌ»، وَمِنْ جُمُوعِ الْمُذَكَّرِ «بُعَدَاءُ».",
+        "يُذْكَرُ الْمَكَانُ الَّذِي تُقَاسُ مِنْهُ الْمَسَافَةُ بَعْدَ «عَنْ»، نَحْوَ «بَعِيدٌ عَنِ الْبَيْتِ»."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "الْبُعْدُ نِسْبِيٌّ؛ فَقَدْ يَكُونُ الْمَكَانُ بَعِيدًا عَنْ بَيْتِكَ وَقَرِيبًا مِنْ بَيْتِ غَيْرِكَ. فِي «حَيٍّ بَعِيدٍ» تَتْبَعُ الصِّفَةُ الِاسْمَ فِي الْجَرِّ، وَفِي «الْمَدِينَةُ بَعِيدَةٌ» تَكُونُ خَبَرًا مَرْفُوعًا.",
       "additional_meanings_ar": [],
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6846/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 6,
           "index": 9,
-          "official_end_glossary_checked": false,
-          "order_note": "curated noun verb prayer terms order"
+          "order_note": "curated noun verb prayer terms order",
+          "part": 1,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 140,
+          "pdf_lesson_page": 162,
+          "printed_headword": "بَعِيدٌ",
+          "attribution_note": "The third dialogue states that the mosque is far, and the reply contrasts it with قَرِيبٌ."
         }
+      ],
+      "sources": [
+        "https://www.isalkini.com/6846/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بعد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نأي"
       ]
     },
     {
@@ -11557,13 +11574,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6846/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 6,
           "index": 19,
-          "official_end_glossary_checked": false,
-          "order_note": "curated noun verb prayer terms order"
+          "order_note": "curated noun verb prayer terms order",
+          "part": 1,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 140,
+          "pdf_lesson_page": 162,
+          "printed_headword": "اِنْتَظَرَ / يَنْتَظِرُ",
+          "attribution_note": "The final line in the third dialogue uses the singular imperative اِنْتَظِرْ. The index supplies past and present. The existing printed dictionary attribution is independent."
         }
       ],
       "sources": [
@@ -11571,7 +11595,11 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقب",
         "https://quran.com/al-araf/71",
         "https://quran.ksu.edu.sa/tafseer/qortobi/sura10-aya20.html",
-        "https://quran.ksu.edu.sa/tafseer/qortobi/sura10-aya102.html"
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura10-aya102.html",
+        "https://www.isalkini.com/6846/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/انْتَظَرَ?exact_search=true"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
