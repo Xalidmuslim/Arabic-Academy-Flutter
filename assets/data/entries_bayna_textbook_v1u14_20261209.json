@@ -900,13 +900,30 @@
           "pdf_lesson_page": 163,
           "printed_headword": "رَجُل",
           "attribution_note": "Label of a man in PDF 163; dialogue speaker in PDF 162. Not the body part."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 67,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "رَجُل",
+          "attribution_note": "The reading contrasts الرَّجُل and الْمَرْأَة. Existing level-one link and card preserved.",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجل",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
