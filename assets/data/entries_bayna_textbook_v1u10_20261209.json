@@ -438,7 +438,9 @@
       "id": "bayna_textbook_v1u10_026",
       "arabic": "شِمَالٌ",
       "meaning_ar": "الْجَانِبُ الْمُقَابِلُ لِلْيَمِينِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الْجِهَةُ الْمُقَابِلَةُ لِلْجَنُوبِ."
+      ],
       "grammar": [
         "اِسْمٌ عَلَى وَزْنِ «فِعَالٍ» مِنْ «ش م ل». يُسْتَعْمَلُ ظَرْفَ مَكَانٍ فِي نَحْوِ «شِمَالَ الْبَابِ»، وَاسْمًا مَجْرُورًا فِي نَحْوِ «عَنِ الشِّمَالِ»."
       ],
@@ -446,7 +448,8 @@
         "يَسَارٌ"
       ],
       "antonyms": [
-        "يَمِينٌ"
+        "يَمِينٌ",
+        "جَنُوبٌ: فِي الِاتِّجَاهَاتِ الْجُغْرَافِيَّةِ."
       ],
       "collocations": [
         "عَلَى الشِّمَالِ",
@@ -454,9 +457,10 @@
       ],
       "examples_ar": [
         "وَضَعْتُ الْكِتَابَ عَلَى الشِّمَالِ.",
-        "الْمِفْتَاحُ شِمَالَ الْبَابِ."
+        "الْمِفْتَاحُ شِمَالَ الْبَابِ.",
+        "يَقَعُ الْبَحْرُ شِمَالَ الْمَدِينَةِ."
       ],
-      "usage_note_ar": "هُنَا الْمُرَادُ جَانِبُ الْيَسَارِ. أَمَّا فِي «شِمَالُ الْبِلَادِ» فَقَدْ يُرَادُ الِاتِّجَاهُ الْجُغْرَافِيُّ الْمُقَابِلُ لِلْجَنُوبِ.",
+      "usage_note_ar": "«شِمَالُ الشَّخْصِ» جَانِبُهُ الْأَيْسَرُ. وَ«شِمَالُ الْبِلَادِ» الْجِهَةُ الْجُغْرَافِيَّةُ الْمُقَابِلَةُ لِلْجَنُوبِ. فَلِكُلِّ مَعْنًى مُقَابِلٌ مُخْتَلِفٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -487,12 +491,29 @@
           "pdf_lesson_page": 57,
           "printed_headword": "شمال",
           "attribution_note": "The ball is on the person’s left in the illustration of relative positions; not the compass direction."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 13,
+          "index": 33,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 355,
+          "pdf_lesson_page": 139,
+          "printed_headword": "شِمَال",
+          "attribution_note": "Geographical north on the compass diagram, opposed to south. The verified unit 10 relative-left sense remains."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=57",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الشمال"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الشمال",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=139"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
