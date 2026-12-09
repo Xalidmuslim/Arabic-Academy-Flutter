@@ -15808,17 +15808,20 @@
       "arabic": "مُعْجَمٌ",
       "meaning_ar": "كِتَابٌ نَبْحَثُ فِيهِ عَنْ مَعَانِي الْكَلِمَاتِ وَشَرْحِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَاجِمُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «مُفْعَلٍ»، مِنَ الْجَذْرِ «ع ج م». الْجَمْعُ «مَعَاجِمُ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَامُوسٌ"
+      ],
       "antonyms": [],
       "collocations": [
         "مُعْجَمٌ عَرَبِيٌّ"
       ],
       "examples_ar": [
-        "أَسْتَعْمِلُ الْمُعْجَمَ لِفَهْمِ الْكَلِمَاتِ."
+        "أَسْتَعْمِلُ الْمُعْجَمَ لِفَهْمِ الْكَلِمَاتِ.",
+        "بَحَثْتُ عَنْ مَعْنَى الْكَلِمَةِ فِي مُعْجَمٍ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«قَامُوسٌ» مُرَادِفٌ شَائِعٌ فِي مَعْنَى كِتَابِ الْأَلْفَاظِ. وَلَا يُشْتَرَطُ أَنْ تَتَّبِعَ الْمَعَاجِمُ كُلُّهَا طَرِيقَةً وَاحِدَةً فِي التَّرْتِيبِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -15832,16 +15835,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 1,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 240,
+          "pdf_lesson_page": 24,
+          "printed_headword": "مُعْجَمٌ",
+          "attribution_note": "The student asks for a dictionary in the first dialogue; PDF 25 labels the book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=24",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=25"
+      ]
     },
     {
       "id": "l1u9_002",
@@ -16832,19 +16848,22 @@
     {
       "id": "l1u9_023",
       "arabic": "مِلْحٌ",
-      "meaning_ar": "مَادَّةٌ بَيْضَاءُ نُضِيفُهَا إِلَى الطَّعَامِ لِتَغْيِيرِ طَعْمِهِ.",
+      "meaning_ar": "مَادَّةٌ مَعْدِنِيَّةٌ تُضَافُ إِلَى الطَّعَامِ لِتَطْيِيبِهِ، وَتُسْتَعْمَلُ أَيْضًا فِي حِفْظِ بَعْضِ الْأَطْعِمَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ جِنْسٍ عَلَى وَزْنِ «فِعْلٍ»، مِنَ الْجَذْرِ «م ل ح». وَ«أَمْلَاحٌ» جَمْعٌ يُسْتَعْمَلُ عِنْدَ تَعَدُّدِ الْأَنْوَاعِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مِلْحُ الطَّعَامِ: تَقْيِيدٌ لِلْمَعْنَى فِي سِيَاقِ الطَّبْخِ."
+      ],
       "antonyms": [],
       "collocations": [
         "قَلِيلٌ مِنَ الْمِلْحِ"
       ],
       "examples_ar": [
-        "ضَعْ قَلِيلًا مِنَ الْمِلْحِ."
+        "ضَعْ قَلِيلًا مِنَ الْمِلْحِ.",
+        "أَضَفْتُ مِلْحًا إِلَى الْحَسَاءِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "لَا يُعَدُّ السُّكَّرُ ضِدًّا لِلْمِلْحِ؛ فَهُمَا مَادَّتَانِ مُخْتَلِفَتَانِ. وَيُقَالُ «حَبَّةُ مِلْحٍ» إِذَا أُرِيدَتْ وَاحِدَةٌ مِنْ حَبَّاتِهِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -16858,16 +16877,32 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 23,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 250,
+          "pdf_lesson_page": 34,
+          "printed_headword": "مِلْحٌ",
+          "attribution_note": "PDF 34 gives the standalone food noun in the substitution dialogue; PDF 26–27 show it in the package phrase."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=34",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملح",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=40",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=47"
+      ]
     },
     {
       "id": "l1u9_024",

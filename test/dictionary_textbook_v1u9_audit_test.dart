@@ -23,7 +23,7 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals([...List.generate(25, (i) => i + 1), 27, 28, 29, 30]),
+      unorderedEquals(List.generate(38, (i) => i + 1)),
     );
     for (final (id, pos, ix, pdf) in const [
       ('l1u9_027', 1, 27, 28),
@@ -51,10 +51,19 @@ void main() {
       ('l1u9_026', 23, 26, 26),
       ('bayna_textbook_v1u9_024', 24, 44, 26),
       ('l1u9_011', 25, 11, 28),
+      ('bayna_textbook_v1u9_026', 26, 48, 0),
       ('l1u9_010', 27, 45, 28),
       ('l1u9_010', 28, 10, 28),
       ('bayna_textbook_v1u9_029', 29, 46, 24),
       ('bayna_textbook_v1u9_030', 30, 47, 24),
+      ('bayna_textbook_v1u9_031', 31, 49, 28),
+      ('bayna_print57_20261207_002', 32, 50, 26),
+      ('bayna_textbook_v1u9_033', 33, 51, 26),
+      ('ind_adjective_context_20261025_110', 34, 52, 24),
+      ('l1u9_001', 35, 1, 24),
+      ('bayna_textbook_v1u9_036', 36, 53, 24),
+      ('l1u9_023', 37, 23, 34),
+      ('bayna_textbook_v1u9_038', 38, 54, 28),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -63,8 +72,25 @@ void main() {
       expect(ref['index'], ix);
       expect(ref['printed_glossary_page'], 475);
       expect(ref['pdf_glossary_page'], 259);
-      expect(ref['printed_lesson_page'], pdf + 216);
-      expect(ref['pdf_lesson_page'], pdf);
+      if (pos == 26) {
+        expect(ref.containsKey('printed_lesson_page'), isFalse);
+        expect(ref.containsKey('pdf_lesson_page'), isFalse);
+        expect(ref['context_status'], 'printed_grammar_label_only');
+        expect(word.arabic, 'لَمْ');
+      } else {
+        expect(ref['printed_lesson_page'], pdf + 216);
+        expect(ref['pdf_lesson_page'], pdf);
+      }
+      if (pos == 30) {
+        expect(ref['printed_headword'], 'كِتَابُ قَوَاعِدِ');
+      }
+      if (pos == 34) {
+        expect(word.additionalMeanings, anyElement(contains('دَفْعُهُ')));
+        expect(word.meaning, contains('تَقْدِيمُهُ'));
+      }
+      if (pos == 38) {
+        expect(word.antonyms, contains('هُنَاكَ'));
+      }
       if (pos == 27) {
         expect(ref['printed_headword'], 'قُمْصَانٌ');
         expect(word.arabic, 'قَمِيصٌ');
