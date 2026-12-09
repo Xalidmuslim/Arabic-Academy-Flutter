@@ -1,0 +1,67 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test(
+    'Level two recreation index preserves confirmed forms and IDs',
+    () {
+      final manifest =
+          jsonDecode(
+                File('assets/data/corpus_manifest.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      final words = decodeAndMergeCorpora(
+        (manifest['files'] as List)
+            .cast<String>()
+            .map((path) => File(path).readAsStringSync())
+            .toList(),
+      );
+      final unit = filterWordsByChapter(words, 2, 2);
+      bool isIndex(Map<String, dynamic> ref) =>
+          ref['book'] == 2 &&
+          ref['chapter'] == 2 &&
+          ref['part'] == 1 &&
+          ref['source_type'] == 'print_textbook_index_position';
+      final refs = unit.expand((word) => word.bookReferences).where(isIndex);
+      expect(
+        refs.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List.generate(9, (i) => i + 1)),
+      );
+      for (final (id, pos, ix, pdf) in [
+        ('bayna_scan_v1_016', 1, 41, 61),
+        ('editorial_verbs_social_20261025_063', 2, 42, 52),
+        ('bayna_textbook_v2u02_003', 3, 43, 55),
+        ('bayna_scan_v1_163', 4, 44, 65),
+        ('bayna_scan_v1_172', 5, 45, 61),
+        ('l3u01_017', 6, 46, 52),
+        ('bayna_print50_20261207_007', 7, 47, 65),
+        ('bayna_scan_v1_429', 8, 48, 65),
+        ('ind_noun_technology_20261026_063', 9, 49, 65),
+      ]) {
+        final word = unit.singleWhere((word) => word.id == id);
+        final ref = word.bookReferences.singleWhere(
+          (ref) => isIndex(ref) && ref['printed_glossary_position'] == pos,
+        );
+        expect(ref['index'], ix);
+        expect(ref['printed_glossary_page'], 200);
+        expect(ref['pdf_glossary_page'], 228);
+        expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
+        expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
+        if (pos == 1) {
+          expect(word.collocations.any((x) => x.contains('الْأَبْوَابِ')), isTrue);
+        }
+        if (pos == 3) {
+          expect(word.additionalMeanings, isNotEmpty);
+        }
+        if (pos == 6) {
+          expect(word.bookReferences.any((ref) => ref['book'] == 3 && ref['chapter'] == 1), isTrue);
+        }
+        if (pos == 9) {
+          expect(word.collocations.any((x) => x.contains('الطَّعَامِ')), isTrue);
+        }
+      }
+    },
+  );
+}

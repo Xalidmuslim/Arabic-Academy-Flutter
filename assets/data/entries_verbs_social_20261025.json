@@ -1701,7 +1701,8 @@
       ],
       "collocations": [
         "احْتَاجَ إِلَى مُسَاعَدَةٍ",
-        "الِاحْتِيَاجَاتُ الضَّرُورِيَّةُ"
+        "الِاحْتِيَاجَاتُ الضَّرُورِيَّةُ",
+        "اِحْتَاجَ إِلَى التَّرْوِيحِ"
       ],
       "examples_ar": [
         "تَحْتَاجُ الْأُمَّةُ الْمُسْلِمَةُ إِلَى الشَّبَابِ النَّشِيطِ الْعَامِلِ.",
@@ -1715,9 +1716,27 @@
       "antonyms": [
         "اسْتَغْنَى عَنْ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 2,
+          "index": 42,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "اِحْتَاجَ / يَحْتَاجُ",
+          "attribution_note": "Title and lesson use يحتاج إلى الترويح. The preposition is part of the attested construction.",
+          "printed_lesson_page": 24,
+          "pdf_lesson_page": 52
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوج"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوج",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2,
