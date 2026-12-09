@@ -10997,17 +10997,22 @@
       "arabic": "سَافَرَ",
       "meaning_ar": "ذَهَبَ مِنْ بَلَدٍ أَوْ مَدِينَةٍ إِلَى مَكَانٍ بَعِيدٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُسَافِرُ"
+        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «فَاعَلَ» مِنْ «س ف ر»: سَافَرَ، يُسَافِرُ، سَفَرٌ وَمُسَافَرَةٌ، سَافِرْ؛ وَاسْمُ الْفَاعِلِ «مُسَافِرٌ».",
+        "فِعْلٌ لَازِمٌ؛ «مِنْ» لِمَبْدَإِ السَّفَرِ، وَ«إِلَى» لِلْوِجْهَةِ، وَالْبَاءُ لِلْوَسِيلَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "ارْتَحَلَ: فِي مَعْنَى الِانْتِقَالِ مِنْ مَكَانٍ إِلَى آخَرَ."
+      ],
       "antonyms": [],
       "collocations": [
-        "سَافَرَ إِلَى مِصْرَ"
+        "سَافَرَ إِلَى مِصْرَ",
+        "سَافَرَ بِالْجَوِّ"
       ],
       "examples_ar": [
-        "سَافَرْنَا بِالطَّائِرَةِ."
+        "سَافَرْنَا بِالطَّائِرَةِ.",
+        "سَافَرْنَا إِلَى مِصْرَ بِالْبَحْرِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«سَافَرَ إِلَى مِصْرَ» يُبَيِّنُ الْوِجْهَةَ، وَ«سَافَرَ بِالْبَحْرِ» يُبَيِّنُ طَرِيقَ السَّفَرِ. وَ«عَادَ» يُقَابِلُ الذَّهَابَ فِي سِيَاقِ رِحْلَةٍ، وَلَا يُضَادُّ «سَافَرَ» فِي جَمِيعِ السِّيَاقَاتِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -11027,10 +11032,29 @@
           "index": 29,
           "official_end_glossary_checked": false,
           "order_note": "curated vocabulary teaching order"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 16,
+          "index": 42,
+          "printed_glossary_position": 23,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 430,
+          "pdf_lesson_page": 214,
+          "printed_headword": "سَافَرَ / يُسَافِرُ",
+          "attribution_note": "Printed pair. The dialogue distinguishes destination with إلى and route or means with باء."
         }
       ],
       "source_group": "book1_chapter5_secondary",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر"
+      ]
     },
     {
       "id": "l1u5_030",
@@ -22943,17 +22967,25 @@
       "arabic": "رَخِيصٌ",
       "meaning_ar": "مَا كَانَ ثَمَنُهُ قَلِيلًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ رَخِيصَةٌ"
+        "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ر خ ص»؛ الْمُؤَنَّثُ «رَخِيصَةٌ»."
       ],
       "collocations": [
-        "كِتَابٌ رَخِيصٌ"
+        "كِتَابٌ رَخِيصٌ",
+        "سِعْرٌ رَخِيصٌ"
       ],
       "examples_ar": [
-        "اِشْتَرَيْتُ كِتَابًا رَخِيصًا."
+        "اِشْتَرَيْتُ كِتَابًا رَخِيصًا.",
+        "تَذْكِرَةُ السَّفَرِ بِالْبَحْرِ رَخِيصَةٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "قَلِيلُ الثَّمَنِ",
+        "زَهِيدُ الثَّمَنِ"
+      ],
+      "antonyms": [
+        "غَالٍ",
+        "مُرْتَفِعُ الثَّمَنِ"
+      ],
+      "usage_note_ar": "وَصْفُ الشَّيْءِ بِأَنَّهُ «رَخِيصٌ» فِي سِيَاقِ الْأَسْعَارِ لَا يَقْتَضِي أَنْ تَكُونَ جَوْدَتُهُ رَدِيئَةً.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -22974,9 +23006,28 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "order_note": "curated hobby lexicon"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+          "book": 1,
+          "part": 2,
+          "chapter": 16,
+          "index": 39,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 430,
+          "pdf_lesson_page": 214,
+          "printed_headword": "رَخِيص",
+          "attribution_note": "The sea journey costs little. The dialogue gives its contrasting غَالٍ in the same price context."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رخص"
+      ]
     },
     {
       "id": "l1u12_028",
@@ -27481,17 +27532,21 @@
       "arabic": "شَخْصٌ",
       "meaning_ar": "إِنْسَانٌ وَاحِدٌ نَتَحَدَّثُ عَنْهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَشْخَاصٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «ش خ ص»؛ الْجَمْعُ «أَشْخَاصٌ». وَيُطْلَقُ عَلَى رَجُلٍ أَوِ امْرَأَةٍ."
       ],
       "collocations": [
-        "شَخْصٌ طَيِّبٌ"
+        "شَخْصٌ طَيِّبٌ",
+        "كُلُّ شَخْصٍ"
       ],
       "examples_ar": [
-        "هَذَا شَخْصٌ جَيِّدٌ."
+        "هَذَا شَخْصٌ جَيِّدٌ.",
+        "حَصَلَ كُلُّ شَخْصٍ عَلَى تَذْكِرَةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فَرْدٌ: حِينَ يُرَادُ وَاحِدٌ مِنْ جَمَاعَةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«كُلُّ شَخْصٍ» تَتَنَاوَلُ كُلَّ فَرْدٍ عَلَى حِدَةٍ. وَ«شَخْصِيَّةٌ» لَفْظٌ آخَرُ، قَدْ يَدُلُّ عَلَى صِفَاتِ الْإِنْسَانِ، فَلَا يُسْتَبْدَلُ بِـ«شَخْصٍ» فِي هَذَا التَّرْكِيبِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
@@ -27505,16 +27560,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6867/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 16,
           "index": 4,
-          "official_end_glossary_checked": false,
-          "order_note": "curated holiday and summer vacation glossary"
+          "order_note": "curated holiday and summer vacation glossary",
+          "part": 2,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 428,
+          "pdf_lesson_page": 212,
+          "printed_headword": "شَخْص",
+          "attribution_note": "The expression كُلِّ شَخْصٍ in the dialogue counts a person; this is not the scope of the whole quantifier."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6867/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=212",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شخص"
+      ]
     },
     {
       "id": "l1u16_005",

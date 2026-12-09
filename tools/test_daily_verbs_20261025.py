@@ -228,6 +228,20 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَرَخَ?exact_search=true",
                 ])
+            elif e["id"] == "editorial_verbs_social_20261025_029":
+                ref, = e["book_references"]
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "index",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page")),
+                    (1, 2, 16, 41, 22, 260, 216),
+                )
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ساعد",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
