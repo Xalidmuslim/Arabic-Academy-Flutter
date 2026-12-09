@@ -32,4 +32,12 @@ class RecheckPageThreePartTwo(unittest.TestCase):
                 self.assertIn(word, checked)
                 if word in overlay:
                     for left, right in [('grammar','grammar'),('synonyms','synonyms'),('antonyms','contrasts'),('examples_ar','examples')]:
-                        self.assertEqual(raw[left], [v['ar'] for v in overlay[word][right]])
+                        expected = [v['ar'] for v in overlay[word][right]]
+                        if id_ == 'bayna_scan_v1_036' and left == 'examples_ar':
+                            self.assertTrue(any(
+                                r.get('part') == 2 and r.get('chapter') == 9
+                                and r.get('printed_glossary_position') == 2
+                                for r in raw['book_references']
+                            ))
+                            expected.append('عَرَضَ الْبَائِعُ أَثْوَابًا طَوِيلَةً.')
+                        self.assertEqual(raw[left], expected)

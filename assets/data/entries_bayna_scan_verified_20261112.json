@@ -1717,7 +1717,9 @@
       "id": "bayna_scan_v1_036",
       "arabic": "أَثْوَابٌ",
       "meaning_ar": "مَلَابِسُ يَلْبَسُهَا الْإِنْسَانُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَلَابِسُ طَوِيلَةٌ تُسَمَّى «أَثْوَابًا» فِي سِيَاقِ بَيْعِ الْمَلَابِسِ، وَمِنْهَا أَثْوَابُ الرِّجَالِ."
+      ],
       "grammar": [
         "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ»، وَمُفْرَدُهُ «ثَوْبٌ» وَهُوَ مُذَكَّرٌ، وَجَذْرُهُ «ث و ب».",
         "مِنْ جُمُوعِ «ثَوْبٍ» أَيْضًا «ثِيَابٌ»."
@@ -1729,14 +1731,34 @@
       "antonyms": [],
       "collocations": [],
       "examples_ar": [
-        "غَسَلَتِ الْأُمُّ أَثْوَابَ الْأَطْفَالِ."
+        "غَسَلَتِ الْأُمُّ أَثْوَابَ الْأَطْفَالِ.",
+        "عَرَضَ الْبَائِعُ أَثْوَابًا طَوِيلَةً."
       ],
-      "usage_note_ar": "«أَثْوَابٌ» جَمْعُ «ثَوْبٍ»، وَأَمَّا «ثَوَابٌ» فَجَزَاءُ الْعَمَلِ. تَغْيِيرُ حَرَكَةِ الثَّاءِ وَمَوْضِعِ الْأَلِفِ يُغَيِّرُ الصِّيغَةَ وَالْمَعْنَى.",
-      "book_references": [],
+      "usage_note_ar": "«أَثْوَابٌ» جَمْعُ «ثَوْبٍ»، وَأَمَّا «ثَوَابٌ» فَجَزَاءُ الْعَمَلِ. وَفِي دَرْسِ التَّسَوُّقِ تُرَادُ بِالْأَثْوَابِ مَلَابِسُ طَوِيلَةٌ تَخْتَلِفُ عَنِ الْقُمْصَانِ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 9,
+          "index": 37,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 245,
+          "pdf_lesson_page": 29,
+          "printed_headword": "أَثْوَابٌ",
+          "attribution_note": "Plural on the illustration of long garments and in the PDF 28 dialogue. The alphabetic dictionary provenance is independent and unchanged."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوب",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الثوب"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الثوب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {

@@ -1,0 +1,66 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Shopping index matches part 2 and keeps existing word identities', () {
+    final manifest =
+        jsonDecode(File('assets/data/corpus_manifest.json').readAsStringSync())
+            as Map<String, dynamic>;
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .cast<String>()
+          .map((path) => File(path).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 1, 9);
+    bool isIndex(Map<String, dynamic> ref) =>
+        ref['book'] == 1 &&
+        ref['chapter'] == 9 &&
+        ref['part'] == 2 &&
+        ref['source_type'] == 'print_textbook_index_position';
+    final refs = unit.expand((word) => word.bookReferences).where(isIndex);
+    expect(
+      refs.map((ref) => ref['printed_glossary_position']),
+      unorderedEquals(List.generate(11, (i) => i + 1)),
+    );
+    for (final (id, pos, ix, pdf) in const [
+      ('l1u9_027', 1, 27, 28),
+      ('bayna_scan_v1_036', 2, 37, 29),
+      ('l1u9_031', 3, 31, 28),
+      ('l1u9_032', 4, 32, 31),
+      ('l1u9_030', 5, 30, 28),
+      ('l1u9_028', 6, 28, 28),
+      ('l1u3_037', 7, 38, 28),
+      ('l1u9_029', 8, 29, 28),
+      ('l1u9_025', 9, 25, 26),
+      ('bayna_textbook_v1u9_010', 10, 39, 28),
+      ('l1u9_020', 11, 20, 26),
+    ]) {
+      final word = unit.singleWhere((word) => word.id == id);
+      final ref = word.bookReferences.singleWhere(
+        (ref) => isIndex(ref) && ref['printed_glossary_position'] == pos,
+      );
+      expect(ref['index'], ix);
+      expect(ref['printed_glossary_page'], 475);
+      expect(ref['pdf_glossary_page'], 259);
+      expect(ref['printed_lesson_page'], pdf + 216);
+      expect(ref['pdf_lesson_page'], pdf);
+      if (pos == 2) {
+        expect(word.arabic, 'أَثْوَابٌ');
+        expect(word.additionalMeanings, anyElement(contains('طَوِيلَةٌ')));
+      }
+      if (pos == 7) {
+        expect(
+          filterWordsByChapter(words, 1, 3).any((w) => w.id == id),
+          isTrue,
+        );
+      }
+      if (pos == 10) {
+        expect(word.arabic, 'بِكَمْ');
+        expect(word.examples, hasLength(2));
+      }
+    }
+  });
+}

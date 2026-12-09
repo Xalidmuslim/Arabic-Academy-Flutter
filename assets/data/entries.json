@@ -6665,12 +6665,30 @@
           "index": 37,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 9,
+          "index": 38,
+          "printed_glossary_position": 7,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "اِشْتَرَى / يَشْتَرِي",
+          "attribution_note": "Future of the present stem in the third dialogue (سأشتري); past is printed in the true/false exercise on PDF 29. Prior unit 3 reference and examples preserved."
         }
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شري",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيع",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya111.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya111.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -16545,7 +16563,7 @@
       "arabic": "بُنٌّ",
       "meaning_ar": "حُبُوبُ نَبَاتٍ نَطْحَنُهَا لِنَصْنَعَ مِنْهَا الْقَهْوَةَ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ"
+        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى وَزْنِ «فُعْلٍ» مَعَ إِدْغَامِ النُّونَيْنِ، وَجَذْرُهُ «ب ن ن». وَلِلْعَدِّ نَقُولُ «حَبَّةُ بُنٍّ» وَ«حَبَّاتُ بُنٍّ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -16553,9 +16571,10 @@
         "حُبُوبُ الْبُنِّ"
       ],
       "examples_ar": [
-        "اِشْتَرَيْتُ بُنًّا لِلْقَهْوَةِ."
+        "اِشْتَرَيْتُ بُنًّا لِلْقَهْوَةِ.",
+        "طَحَنْتُ حَبَّاتِ الْبُنِّ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْبُنُّ» اسْمُ الْحُبُوبِ أَوِ النَّبَاتِ، وَ«الْقَهْوَةُ» فِي هَذَا السِّيَاقِ اسْمُ الشَّرَابِ الَّذِي يُعَدُّ مِنْهَا.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -16569,16 +16588,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 20,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 242,
+          "pdf_lesson_page": 26,
+          "printed_headword": "بُنٌّ",
+          "attribution_note": "Coffee beans ordered with sugar and tea; pictured on PDF 27 as beans, not a prepared drink."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بنن",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
+      ]
     },
     {
       "id": "l1u9_021",
@@ -16745,7 +16777,7 @@
       "arabic": "بَصَلٌ",
       "meaning_ar": "نَبَاتٌ لَهُ رَأْسٌ ذُو طَعْمٍ قَوِيٍّ نَضَعُهُ فِي الطَّعَامِ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ؛ الْمُفْرَدُ بَصَلَةٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى وَزْنِ «فَعَلٍ»، مِنَ الْجَذْرِ «ب ص ل». وَاحِدَتُهُ «بَصَلَةٌ» بِالتَّاءِ، وَجَمْعُهَا «بَصَلَاتٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -16753,9 +16785,10 @@
         "بَصَلٌ مَفْرُومٌ"
       ],
       "examples_ar": [
-        "قَطَّعْتُ الْبَصَلَ لِلطَّبْخِ."
+        "قَطَّعْتُ الْبَصَلَ لِلطَّبْخِ.",
+        "اِشْتَرَيْتُ ثَلَاثَ بَصَلَاتٍ مِنَ السُّوقِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«بَصَلٌ» اسْمٌ لِلْجِنْسِ، وَنَقُولُ «بَصَلَةٌ» إِذَا أَرَدْنَا وَاحِدَةً مِنْهُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -16769,16 +16802,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 25,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 9,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 242,
+          "pdf_lesson_page": 26,
+          "printed_headword": "بَصَلٌ",
+          "attribution_note": "The customer asks for onions alongside cucumber and tomatoes; their own label is on PDF 27."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بصل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
+      ]
     },
     {
       "id": "l1u9_026",
@@ -16854,16 +16900,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 27,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "أَبْيَضُ",
+          "attribution_note": "White shirt and white garment in the shopping conversation; the colour is labelled on PDF 31."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيض",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=31"
+      ]
     },
     {
       "id": "l1u9_028",
@@ -16899,21 +16958,34 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 28,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "أَسْوَدُ",
+          "attribution_note": "The seller points out a black shirt; the colour is also labelled on PDF 31."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سود",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=31"
+      ]
     },
     {
       "id": "l1u9_029",
       "arabic": "أَصْفَرُ",
-      "meaning_ar": "لَوْنٌ يُشْبِهُ لَوْنَ الشَّمْسِ أَوِ اللَّيْمُونِ.",
+      "meaning_ar": "ذُو لَوْنٍ يُشْبِهُ لَوْنَ قِشْرِ الْمَوْزِ النَّاضِجِ.",
       "grammar": [
         "صِفَةُ لَوْنٍ عَلَى وَزْنِ «أَفْعَلُ» مِنْ «ص ف ر». الْمُؤَنَّثُ «صَفْرَاءُ»، وَجَمْعُ التَّكْسِيرِ «صُفْرٌ».",
         "يُمْنَعُ «أَصْفَرُ» مِنَ الصَّرْفِ لِلْوَصْفِيَّةِ وَوَزْنِ الْفِعْلِ، وَ«صَفْرَاءُ» لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ. وَفِي «فَاقِعٌ لَوْنُهَا» جَاءَ «فَاقِعٌ» مُذَكَّرًا لِأَنَّهُ يَصِفُ «اللَّوْنَ»."
@@ -16940,16 +17012,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 29,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "أَصْفَرُ",
+          "attribution_note": "The seller points out a yellow shirt in the dialogue; the colour is labelled on PDF 31."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=31"
+      ]
     },
     {
       "id": "l1u9_030",
@@ -16983,16 +17068,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 30,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "أَزْرَقُ",
+          "attribution_note": "The buyer chooses a blue shirt in the dialogue; the colour is labelled on PDF 31."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرق",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=31"
+      ]
     },
     {
       "id": "l1u9_031",
@@ -17024,16 +17122,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 31,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 244,
+          "pdf_lesson_page": 28,
+          "printed_headword": "أَحْمَرُ",
+          "attribution_note": "The seller points out a red shirt in the dialogue; the colour is labelled on PDF 31."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=31"
+      ]
     },
     {
       "id": "l1u9_032",
@@ -17065,16 +17176,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6853/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 9,
           "index": 32,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text and independent glossary order"
+          "order_note": "curated text and independent glossary order",
+          "part": 2,
+          "printed_glossary_position": 4,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 247,
+          "pdf_lesson_page": 31,
+          "printed_headword": "أَخْضَرُ",
+          "attribution_note": "The green swatch is explicitly labelled in the illustrated vocabulary on PDF 31; not attributed to the shirt dialogue."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6853/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=31",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خضر"
+      ]
     },
     {
       "id": "l1u9_033",
