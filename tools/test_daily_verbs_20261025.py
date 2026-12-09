@@ -252,6 +252,12 @@ class VerbLexiconTests(unittest.TestCase):
                     (2, 1, 1, expected_position, 228, 15, 43),
                 )
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228", e["sources"])
+            elif e["id"] == "editorial_verbs_home_20261025_064":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 2))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (21, 65))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

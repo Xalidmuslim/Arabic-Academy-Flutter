@@ -177,6 +177,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 11))
                     self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (14, 297))
                     self.assertEqual([url.rsplit("#page=", 1)[-1] for url in entry["sources"]], ["259", "81", "80", "86"])
+                elif entry["id"] == "ind_noun_environment_20261026_064":
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 2))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (29, 65))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحر", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

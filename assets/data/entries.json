@@ -20095,7 +20095,8 @@
         "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ر أ ي». جَمْعُهُ «آرَاءٌ»."
       ],
       "collocations": [
-        "مَا رَأْيُكَ؟"
+        "مَا رَأْيُكَ؟",
+        "رَأْيُ الطَّبِيبِ"
       ],
       "examples_ar": [
         "مَا رَأْيُكَ فِي هَذِهِ الْمَدِينَةِ؟"
@@ -20132,6 +20133,21 @@
           "pdf_lesson_page": 79,
           "printed_headword": "رَأْيٌ",
           "attribution_note": "Opinion about Jeddah; the exercise prints the masculine possessive form in the question. The complete question is separately listed at position 33."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 2,
+          "index": 62,
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "رَأْي",
+          "attribution_note": "The doctor’s assessment (وما رأي الطبيب), not sight or a dream.",
+          "printed_lesson_page": 24,
+          "pdf_lesson_page": 52
         }
       ],
       "sources": [
@@ -20139,7 +20155,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52"
       ]
     },
     {
@@ -22833,9 +22851,11 @@
       "examples_ar": [
         "أَسْبَحُ فِي الْبَحْرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَامَ: فِي مَعْنَى السِّبَاحَةِ فِي الْمَاءِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": " «سَبَحَ فِي الْبَحْرِ» مِنَ السِّبَاحَةِ، وَ«سَبَّحَ» بِشَدَّةٍ فِعْلٌ آخَرُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -22856,9 +22876,28 @@
           "index": 23,
           "official_end_glossary_checked": false,
           "order_note": "curated hobby lexicon"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 2,
+          "index": 64,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "سَبَحَ / يَسْبَحُ",
+          "attribution_note": "فِي الْبَحْرِ, swimming, not the doubled verb سَبَّحَ.",
+          "printed_lesson_page": 33,
+          "pdf_lesson_page": 61
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=61",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبح"
+      ]
     },
     {
       "id": "l1u12_024",
@@ -30827,11 +30866,18 @@
       "examples_ar": [
         "يَلْعَبُ الْأَطْفَالُ فِي الْحَدِيقَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بُسْتَانٌ: فِي مَعْنَى الْمَكَانِ الْمَزْرُوعِ بِالنَّبَاتِ وَالشَّجَرِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«حَدِيقَةُ الْبَيْتِ» غَيْرُ «الْحَدِيقَةِ الْعَامَّةِ» الَّتِي يَزُورُهَا النَّاسُ.",
+      "sources": [
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=61",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدق"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -30845,14 +30891,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 2,
           "index": 9,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+          "attribution_note": "Family proposes making a garden at home. Old chapter index retained.",
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "حَدِيقَة",
+          "printed_lesson_page": 33,
+          "pdf_lesson_page": 61
         }
       ]
     },
@@ -33253,9 +33304,15 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "طَرِيقَةُ الْعَيْشِ وَمَا يَجْرِي فِيهَا مِنْ أَعْمَالٍ، نَحْوَ «أُسْلُوبُ الْحَيَاةِ»."
+      ],
+      "usage_note_ar": " وَلَا يُرَادُ بِأُسْلُوبِ الْحَيَاةِ مُجَرَّدُ الْبَقَاءِ حَيًّا.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -33277,6 +33334,21 @@
           "index": 23,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 2,
+          "index": 59,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "حَيَاة",
+          "attribution_note": "أسلوب حياتي: way of living, distinct from biological condition. Original 2.3 reference retained.",
+          "printed_lesson_page": 24,
+          "pdf_lesson_page": 52
         }
       ]
     },
