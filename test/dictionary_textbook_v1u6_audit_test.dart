@@ -23,7 +23,7 @@ void main() {
     final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       indexed.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(8, (i) => i + 1)),
+      unorderedEquals(List.generate(14, (i) => i + 1)),
     );
     for (final (id, position, index, page) in const [
       ('l1u6_012', 1, 12, 158),
@@ -34,6 +34,12 @@ void main() {
       ('l1u6_019', 6, 19, 162),
       ('bayna_textbook_v1u6_007', 7, 38, 158),
       ('demo21', 8, 9, 162),
+      ('bayna_textbook_v1u6_009', 9, 39, 165),
+      ('bayna_textbook_v1u6_010', 10, 40, 165),
+      ('bayna_textbook_v1u6_011', 11, 41, 158),
+      ('bayna_textbook_v1u6_012', 12, 42, 162),
+      ('bayna_textbook_v1u6_013', 13, 43, 165),
+      ('bayna_textbook_v1u6_014', 14, 44, 165),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(isIndex);
@@ -58,6 +64,16 @@ void main() {
       if (position == 8) {
         expect(word.antonyms, contains('قَرِيبٌ'));
         expect(word.synonyms, contains('نَاءٍ'));
+      }
+      if (const [9, 10, 13, 14].contains(position)) {
+        expect(word.synonyms, isEmpty);
+        expect(word.antonyms, isEmpty);
+      }
+      if (position == 10) {
+        expect(word.arabic, 'ثَامِنٌ');
+      }
+      if (position == 11) {
+        expect(word.arabic, 'جَزَاكَ اللَّهُ خَيْرًا');
       }
       if (position == 2) {
         expect(word.arabic, 'آسِفٌ');
