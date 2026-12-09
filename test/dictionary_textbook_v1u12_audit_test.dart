@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(23, (i) => i + 1)),
+        unorderedEquals(List.generate(31, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('bayna_scan_v1_070', 1, 30, 108),
@@ -53,6 +53,14 @@ void main() {
         ('l1u12_008', 21, 8, 106),
         ('bayna_textbook_v1u12_022', 22, 47, 108),
         ('bayna_textbook_v1u12_023', 23, 48, 106),
+        ('bayna_textbook_v1u12_024', 24, 49, 106),
+        ('bayna_textbook_v1u12_025', 25, 50, 104),
+        ('bayna_textbook_v1u12_026', 26, 51, 106),
+        ('l1u12_002', 27, 2, 104),
+        ('demo25', 28, 52, 111),
+        ('bayna_textbook_v1u12_029', 29, 53, 104),
+        ('bayna_textbook_v1u12_030', 30, 54, 104),
+        ('bayna_textbook_v1u12_031', 31, 55, 105),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -76,6 +84,13 @@ void main() {
         if (pos == 23) {
           expect(word.arabic, 'طَوَابِعُ');
           expect(unit.any((item) => item.id == 'l1u12_008'), isTrue);
+        }
+        if (pos == 28) {
+          expect(word.antonyms.single, 'طَوِيلٌ');
+        }
+        if (pos == 29) {
+          expect(word.arabic, 'كُتُبٌ');
+          expect(words.any((item) => item.arabic == 'كَتَبَ'), isTrue);
         }
         if (pos == 4) {
           expect(word.arabic, 'أَهْوَى');
