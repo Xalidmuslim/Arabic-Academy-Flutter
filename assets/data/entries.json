@@ -474,7 +474,7 @@
       "meaning_ar": "أَصْوَاتٌ وَكَلِمَاتٌ يَسْتَعْمِلُهَا النَّاسُ لِلتَّفَاهُمِ.",
       "antonyms": [],
       "synonyms": [
-        "لِسَانٌ"
+        "لِسَانٌ: فِي مَعْنَى لُغَةِ قَوْمٍ."
       ],
       "collocations": [
         "اللُّغَةُ الْعَرَبِيَّةُ"
@@ -483,9 +483,9 @@
         "أَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ لُغَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «لُغَاتٌ». فِي «بِجَمِيعِ اللُّغَاتِ» جُرَّتْ «اللُّغَاتِ» بِالْإِضَافَةِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«اللُّغَةُ» وَسِيلَةُ تَوَاصُلٍ، وَ«الْخَطُّ» طَرِيقَةُ كِتَابَةِ حُرُوفِهَا. وَقَدْ تُكْتَبُ اللُّغَةُ بِأَكْثَرَ مِنْ نَوْعٍ مِنَ الْخَطِّ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "book": 1,
@@ -510,7 +510,27 @@
           "index": 8,
           "official_end_glossary_checked": false,
           "order_note": "curated independent glossary vocabulary order"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 12,
+          "index": 56,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 322,
+          "pdf_lesson_page": 106,
+          "printed_headword": "لُغَة / لُغَات",
+          "attribution_note": "One paired index position. The exhibition says in all languages and the illustration labels the plural. Preserve level 1 units 1 and 7."
         }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107"
       ]
     },
     {
@@ -21562,7 +21582,7 @@
       "arabic": "هِوَايَةٌ",
       "meaning_ar": "عَمَلٌ يُحِبُّ الْإِنْسَانُ أَنْ يَفْعَلَهُ فِي وَقْتِ فَرَاغِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ هِوَايَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ه و ي»، وَجَمْعُهُ «هِوَايَاتٌ»."
       ],
       "collocations": [
         "هِوَايَةُ الْقِرَاءَةِ"
@@ -21572,7 +21592,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْهِوَايَةُ» عَمَلٌ يُمَارَسُ فِي وَقْتِ الْفَرَاغِ عَادَةً، وَ«الْمِهْنَةُ» عَمَلٌ يَتَّخِذُهُ الْإِنْسَانُ لِكَسْبِ رِزْقِهِ. وَقَدْ يَتَحَوَّلُ النَّشَاطُ نَفْسُهُ مِنْ هِوَايَةٍ إِلَى مِهْنَةٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -21586,16 +21606,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6859/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 12,
           "index": 1,
-          "official_end_glossary_checked": false,
-          "order_note": "curated hobby lexicon"
+          "order_note": "curated hobby lexicon",
+          "part": 2,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 320,
+          "pdf_lesson_page": 104,
+          "printed_headword": "هِوَايَة",
+          "attribution_note": "An activity chosen in free time, named in questions and illustrated on the next page."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6859/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=104",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هوي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=105"
+      ]
     },
     {
       "id": "l1u12_002",
@@ -21709,7 +21742,7 @@
       "arabic": "مُرَاسَلَةٌ",
       "meaning_ar": "إِرْسَالُ الرَّسَائِلِ بَيْنَ شَخْصَيْنِ أَوْ أَكْثَرَ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «رَاسَلَ» عَلَى وَزْنِ «مُفَاعَلَةٍ» مِنْ «ر س ل». وَمِنْ جُمُوعِهِ «مُرَاسَلَاتٌ» إِذَا أُرِيدَتِ الرَّسَائِلُ الْمُتَبَادَلَةُ."
       ],
       "collocations": [
         "مُرَاسَلَةُ الْأَصْدِقَاءِ"
@@ -21717,9 +21750,11 @@
       "examples_ar": [
         "أُحِبُّ مُرَاسَلَةَ أَصْدِقَائِي."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "تَبَادُلُ الرَّسَائِلِ"
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الرِّسَالَةُ» مَا يُرْسَلُ، وَ«الْمُرَاسَلَةُ» عَمَلِيَّةُ التَّوَاصُلِ بِالرَّسَائِلِ بَيْنَ طَرَفَيْنِ أَوْ بَيْنَ أَطْرَافٍ عِدَّةٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -21733,23 +21768,36 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6859/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 12,
           "index": 4,
-          "official_end_glossary_checked": false,
-          "order_note": "curated hobby lexicon"
+          "order_note": "curated hobby lexicon",
+          "part": 2,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 320,
+          "pdf_lesson_page": 104,
+          "printed_headword": "مُرَاسَلَةٌ",
+          "attribution_note": "Correspondence as a hobby in the dialogue, illustrated with postcards on the following page."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6859/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=104",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=105"
+      ]
     },
     {
       "id": "l1u12_005",
       "arabic": "مَجَلَّةٌ",
       "meaning_ar": "مَطْبُوعٌ يَصْدُرُ دَوْرِيًّا وَفِيهِ مَقَالَاتٌ وَصُوَرٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَجَلَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «مَجَلَّاتٌ». تُنْصَبُ «مَجَلَّاتٌ» بِالْكَسْرَةِ، نَحْوُ «قَرَأْتُ مَجَلَّاتٍ مُفِيدَةً»."
       ],
       "collocations": [
         "مَجَلَّةٌ عِلْمِيَّةٌ"
@@ -21759,7 +21807,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْمَجَلَّةُ» إِصْدَارٌ دَوْرِيٌّ، وَ«الْعَدَدُ» إِصْدَارٌ وَاحِدٌ مِنْهَا، نَحْوُ «الْعَدَدُ الْأَخِيرُ مِنَ الْمَجَلَّةِ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -21773,23 +21821,36 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6859/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 12,
           "index": 5,
-          "official_end_glossary_checked": false,
-          "order_note": "curated hobby lexicon"
+          "order_note": "curated hobby lexicon",
+          "part": 2,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 320,
+          "pdf_lesson_page": 104,
+          "printed_headword": "مَجَلَّة / مَجَلَّات",
+          "attribution_note": "One paired index position. Magazines read in the dialogue and plural in the illustrated vocabulary on PDF 105."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6859/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=104",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=105"
+      ]
     },
     {
       "id": "l1u12_006",
       "arabic": "مَعْرِضٌ",
       "meaning_ar": "مَكَانٌ تُعْرَضُ فِيهِ أَشْيَاءُ لِيَرَاهَا النَّاسُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَارِضُ"
+        "اِسْمُ مَكَانٍ عَلَى وَزْنِ «مَفْعِلٍ» مِنْ «عَرَضَ يَعْرِضُ». الْجَمْعُ «مَعَارِضُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
         "مَعْرِضُ الْكُتُبِ"
@@ -21799,7 +21860,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مَعْرِضُ الْهِوَايَاتِ» مَكَانُ الْعَرْضِ أَوْ فَعَالِيَّتُهُ، وَ«جَنَاحٌ» قِسْمٌ مِنْ أَقْسَامِ الْمَعْرِضِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -21813,16 +21874,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6859/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 12,
           "index": 6,
-          "official_end_glossary_checked": false,
-          "order_note": "curated hobby lexicon"
+          "order_note": "curated hobby lexicon",
+          "part": 2,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 322,
+          "pdf_lesson_page": 106,
+          "printed_headword": "مَعْرِضٌ",
+          "attribution_note": "Hobbies exhibition, organised in named sections, not the adjective meaning exposed to danger. PDF 107 shows the venue."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6859/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107"
+      ]
     },
     {
       "id": "l1u12_007",
