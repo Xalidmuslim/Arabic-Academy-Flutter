@@ -17817,7 +17817,7 @@
       "arabic": "صِفْرٌ",
       "meaning_ar": "عَدَدٌ يَدُلُّ عَلَى عَدَمِ وُجُودِ شَيْءٍ مَعْدُودٍ.",
       "grammar": [
-        "اِسْمٌ؛ رَمْزُهُ ٠"
+        "اِسْمُ عَدَدٍ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ»، مِنْ «ص ف ر». رَمْزُهُ «٠»، وَجَمْعُهُ «أَصْفَارٌ» عِنْدَ الْحَدِيثِ عَنِ الرُّمُوزِ الْمَكْتُوبَةِ."
       ],
       "collocations": [
         "تَحْتَ الصِّفْرِ"
@@ -17827,7 +17827,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«صِفْرٌ» بِكَسْرِ الصَّادِ هُوَ الْعَدَدُ. وَ«صَفَرٌ» بِفَتْحِ الصَّادِ وَالْفَاءِ اسْمُ شَهْرٍ هِجْرِيٍّ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -17841,16 +17841,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 6,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 272,
+          "pdf_lesson_page": 56,
+          "printed_headword": "صِفْر",
+          "attribution_note": "Standalone number in the matching exercise; PDF 52 supplies the zero point of the temperature scale."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=56",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الصفر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52"
+      ]
     },
     {
       "id": "l1u10_007",
@@ -17910,7 +17923,7 @@
       "arabic": "صَيْفٌ",
       "meaning_ar": "فَصْلٌ مِنْ فُصُولِ السَّنَةِ يَكُونُ الْجَوُّ فِيهِ حَارًّا غَالِبًا.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ص ي ف». وَالنِّسْبَةُ «صَيْفِيٌّ»."
       ],
       "collocations": [
         "فَصْلُ الصَّيْفِ"
@@ -17918,9 +17931,13 @@
       "examples_ar": [
         "الْجَوُّ حَارٌّ فِي الصَّيْفِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "فَصْلُ الصَّيْفِ"
+      ],
+      "antonyms": [
+        "شِتَاءٌ: مُقَابِلٌ مَوْسِمِيٌّ."
+      ],
+      "usage_note_ar": "«الصَّيْفُ» اسْمُ الْفَصْلِ، وَ«الْحَرُّ» وَصْفٌ لِارْتِفَاعِ الْحَرَارَةِ، وَقَدْ يَكُونُ فِي فَصْلٍ آخَرَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -17934,16 +17951,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 8,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 270,
+          "pdf_lesson_page": 54,
+          "printed_headword": "صَيْف",
+          "attribution_note": "Summer on its own, mentioned before heat. The phrase فصل الصيف is not a separate index position."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الصَّيْفُ",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
+      ]
     },
     {
       "id": "l1u10_009",
@@ -18498,7 +18528,7 @@
       "arabic": "فَوْقَ",
       "meaning_ar": "كَلِمَةٌ تَدُلُّ عَلَى أَنَّ شَيْئًا أَعْلَى مِنْ شَيْءٍ آخَرَ.",
       "grammar": [
-        "ظَرْفُ مَكَانٍ"
+        "ظَرْفُ مَكَانٍ يُضَافُ إِلَى مَا بَعْدَهُ فِي نَحْوِ «فَوْقَ الْبَيْتِ». وَيُجَرُّ فِي نَحْوِ «مِنْ فَوْقِ الْجِسْرِ»."
       ],
       "collocations": [
         "فَوْقَ الطَّاوِلَةِ"
@@ -18506,9 +18536,13 @@
       "examples_ar": [
         "الْكِتَابُ فَوْقَ الطَّاوِلَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "أَعْلَى: فِي تَحْدِيدِ الْمَكَانِ."
+      ],
+      "antonyms": [
+        "تَحْتَ"
+      ],
+      "usage_note_ar": "فِي «طَارَ الطَّائِرُ فَوْقَ الْبَيْتِ» لَا يَلْزَمُ أَنْ يُلَامِسَ الطَّائِرُ السَّطْحَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18522,16 +18556,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 20,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 273,
+          "pdf_lesson_page": 57,
+          "printed_headword": "فَوْقَ",
+          "attribution_note": "The ball is above the person in the illustrated vocabulary list."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=57"
+      ]
     },
     {
       "id": "l1u10_021",
@@ -18593,7 +18638,7 @@
       "arabic": "غَدًا",
       "meaning_ar": "الْيَوْمُ الَّذِي يَأْتِي بَعْدَ الْيَوْمِ الْحَالِيِّ.",
       "grammar": [
-        "ظَرْفُ زَمَانٍ"
+        "ظَرْفُ زَمَانٍ مَنْصُوبٌ مِنَ الِاسْمِ «غَدٌ». وَتَتَغَيَّرُ حَرَكَتُهُ بِتَغَيُّرِ مَوْقِعِهِ، نَحْوُ «إِلَى غَدٍ»."
       ],
       "collocations": [
         "غَدًا صَبَاحًا"
@@ -18602,8 +18647,10 @@
         "سَنَذْهَبُ إِلَى السُّوقِ غَدًا."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "antonyms": [
+        "أَمْسِ: مُقَابِلٌ زَمَنِيٌّ."
+      ],
+      "usage_note_ar": "«غَدًا» الْيَوْمُ التَّالِي مُبَاشَرَةً، وَ«بَعْدَ غَدٍ» الْيَوْمُ الَّذِي يَلِيهِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18617,16 +18664,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 22,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "غَدًا",
+          "attribution_note": "Tomorrow, contrasted in the dialogue with الآن."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=66"
+      ]
     },
     {
       "id": "l1u10_023",
