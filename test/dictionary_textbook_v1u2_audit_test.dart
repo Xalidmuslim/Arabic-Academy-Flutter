@@ -24,7 +24,7 @@ void main() {
             ref['chapter'] == 2 &&
             ref['source_type'] == 'print_textbook_index_position');
     expect(indexed.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List<int>.generate(37, (i) => i + 1)));
+        unorderedEquals(List<int>.generate(45, (i) => i + 1)));
     expect(
       filterWordsByChapter(words, 1, 4).any((w) => w.id == 'l1u4_033'),
       isTrue,
@@ -68,6 +68,14 @@ void main() {
       ('l1u2_028', 35, 28, 54),
       ('l1u2_029', 36, 29, 55),
       ('l1u2_007', 37, 7, 51),
+      ('l1u4_027', 38, 54, 50),
+      ('l1u2_030', 39, 30, 54),
+      ('bayna_textbook_v1u2_040', 40, 55, 60),
+      ('bayna_textbook_v1u2_041', 41, 56, 62),
+      ('bayna_textbook_v1u2_042', 42, 57, 54),
+      ('l1u2_003', 43, 3, 51),
+      ('l1u2_004', 44, 4, 51),
+      ('l1u4_031', 45, 58, 54),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere((ref) =>
@@ -79,6 +87,11 @@ void main() {
       expect(ref['printed_glossary_page'], 235);
       expect(ref['pdf_glossary_page'], 257);
       expect(ref['pdf_lesson_page'], lessonPage);
+      if (position == 38 || position == 45) {
+        expect(ref['printed_headword'], position == 38 ? 'مَنْ؟' : 'يَا (النِّدَاءُ)');
+        expect(word.bookReferences.any((ref) =>
+            ref['book'] == 1 && ref['chapter'] == 4), isTrue);
+      }
       if (position == 29) {
         expect(ref['printed_headword'], 'الْفَجْرُ');
         expect(word.bookReferences.any((ref) =>

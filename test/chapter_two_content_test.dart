@@ -24,6 +24,14 @@ void main() {
           expect((entry['book_reference'] as Map)['chapter'], isDawn ? 6 : 7);
           continue;
         }
+        if (entry['id'] == 'l1u4_027' || entry['id'] == 'l1u4_031') {
+          final isQuestion = entry['id'] == 'l1u4_027';
+          expect(index, isQuestion ? 54 : 58);
+          expect(ref['source_type'], 'print_textbook_index_position');
+          expect(ref['printed_glossary_position'], isQuestion ? 38 : 45);
+          expect((entry['book_reference'] as Map)['chapter'], 4);
+          continue;
+        }
         if (entry['id'] == 'demo7') {
           expect(index, 48);
           expect(ref['source_type'], 'print_textbook_index_position');
@@ -62,6 +70,9 @@ void main() {
           'l1u2_028': 35,
           'l1u2_029': 36,
           'l1u2_007': 37,
+          'l1u2_030': 39,
+          'l1u2_003': 43,
+          'l1u2_004': 44,
         };
         if (verified.containsKey(entry['id'])) {
           expect(ref['source_type'], 'print_textbook_index_position');

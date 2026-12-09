@@ -3196,15 +3196,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 3,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 51,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51"
+      ]
     },
     {
       "id": "l1u2_004",
@@ -3236,15 +3247,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 4,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 51,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51"
+      ]
     },
     {
       "id": "l1u2_005",
@@ -4337,15 +4359,26 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_vocabulary_glossary",
-          "source_url": "https://www.isalkini.com/6837/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
           "book": 1,
           "chapter": 2,
           "index": 30,
-          "official_end_glossary_checked": false
+          "official_end_glossary_checked": false,
+          "part": 1,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6837/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l1u2_031",
@@ -7648,10 +7681,28 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "order_note": "curated author order from secondary lesson glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 2,
+          "index": 54,
+          "printed_glossary_position": 38,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 28,
+          "pdf_lesson_page": 50,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained.",
+          "printed_headword": "مَنْ؟"
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=50"
+      ]
     },
     {
       "id": "l1u4_028",
@@ -7845,10 +7896,28 @@
           "index": 31,
           "official_end_glossary_checked": false,
           "order_note": "curated author order from secondary lesson glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+          "book": 1,
+          "part": 1,
+          "chapter": 2,
+          "index": 58,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 235,
+          "pdf_glossary_page": 257,
+          "printed_lesson_page": 32,
+          "pdf_lesson_page": 54,
+          "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained.",
+          "printed_headword": "يَا (النِّدَاءُ)"
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ]
     },
     {
       "id": "l1u4_032",
