@@ -96,6 +96,14 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 1))
                 self.assertEqual(textbook_position(ref), 57)
                 self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (15, 43))
+            elif entry["id"] == "ind_adjective_character_20261025_054":
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلق", entry["sources"])
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 94))
+                self.assertEqual(textbook_position(ref), 55)
+                self.assertEqual((ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                  ref["pdf_lesson_page"]), (228, 50, 78))
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
