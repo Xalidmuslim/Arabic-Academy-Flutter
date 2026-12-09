@@ -3682,15 +3682,17 @@
     {
       "id": "l1u2_005",
       "arabic": "سَعِيدٌ",
-      "meaning_ar": "شَخْصٌ يَشْعُرُ بِالْفَرَحِ وَالسُّرُورِ.",
+      "meaning_ar": "مَنْ يَشْعُرُ بِالْفَرَحِ وَالسُّرُورِ.",
       "synonyms": [
+        "مَسْرُورٌ",
         "فَرِحٌ"
       ],
       "antonyms": [
-        "حَزِينٌ"
+        "تَعِيسٌ",
+        "حَزِينٌ: فِي مُقَابَلَةِ الْفَرَحِ بِالْحُزْنِ."
       ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ سَعِيدَةٌ"
+        "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «س ع د». الْمُؤَنَّثُ «سَعِيدَةٌ»، وَمِنْ جُمُوعِهِ «سُعَدَاءُ»."
       ],
       "collocations": [
         "رَجُلٌ سَعِيدٌ"
@@ -3698,7 +3700,7 @@
       "examples_ar": [
         "أَنَا سَعِيدٌ بِلِقَائِكَ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ أَيْضًا اسْمًا لِلرِّجَالِ.",
+      "usage_note_ar": "«أَنْتَ سَعِيدٌ» فِيهَا «سَعِيدٌ» خَبَرٌ مَرْفُوعٌ، وَ«كُنْتَ سَعِيدًا» فِيهَا «سَعِيدًا» خَبَرُ «كَانَ» مَنْصُوبٌ. الْمَعْنَى لَمْ يَتَغَيَّرْ وَإِنْ تَغَيَّرَ آخِرُ الْكَلِمَةِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -3717,9 +3719,30 @@
           "chapter": 2,
           "index": 5,
           "official_end_glossary_checked": false
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 11,
+          "index": 41,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 294,
+          "pdf_lesson_page": 78,
+          "printed_headword": "سَعِيدًا",
+          "attribution_note": "Accusative predicate after كُنْتَ in the first dialogue, and nominative adjective in other parts of the unit. Existing headword and unit 2 retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80"
+      ]
     },
     {
       "id": "l1u2_006",
@@ -6200,10 +6223,12 @@
       "id": "l1u3_027",
       "arabic": "سَنَةٌ",
       "meaning_ar": "مُدَّةٌ مِنَ الزَّمَنِ تَسَاوِي اِثْنَيْ عَشَرَ شَهْرًا.",
-      "synonyms": [],
+      "synonyms": [
+        "عَامٌ: فِي مَعْنَى مُدَّةِ اثْنَيْ عَشَرَ شَهْرًا."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سَنَوَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ، وَمِنْ جُمُوعِهِ «سَنَوَاتٌ» وَ«سِنُونَ» فِي الرَّفْعِ، وَ«سِنِينَ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "collocations": [
         "سَنَةٌ جَدِيدَةٌ"
@@ -6211,7 +6236,7 @@
       "examples_ar": [
         "سَكَنْتُ فِي هَذَا الْحَيِّ سَنَةً كَامِلَةً."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "مَعَ الثَّلَاثَةِ إِلَى الْعَشَرَةِ يُقَالُ «ثَلَاثُ سَنَوَاتٍ» وَ«عَشْرُ سَنَوَاتٍ»، وَمَعَ الْعِشْرِينَ يُقَالُ «عِشْرُونَ سَنَةً».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -6232,9 +6257,28 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 11,
+          "index": 42,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 296,
+          "pdf_lesson_page": 80,
+          "printed_headword": "سَنَة / سَنَوَات",
+          "attribution_note": "Singular and plural are one official position. The dialogue uses the plural after ten; PDF 86 repeats it with other numerals."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=86"
+      ]
     },
     {
       "id": "l1u3_028",
@@ -20034,7 +20078,7 @@
       "arabic": "رِحْلَةٌ",
       "meaning_ar": "اِنْتِقَالٌ إِلَى مَكَانٍ آخَرَ لِلسَّفَرِ أَوِ الزِّيَارَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رِحْلَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فِعْلَةٍ»، مِنْ «ر ح ل». الْجَمْعُ «رِحْلَاتٌ»."
       ],
       "collocations": [
         "رِحْلَةٌ قَصِيرَةٌ"
@@ -20042,9 +20086,11 @@
       "examples_ar": [
         "كَانَتْ رِحْلَتُنَا جَمِيلَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَفْرَةٌ: إِذَا كَانَ الْمَقْصُودُ سَفَرَةً وَاحِدَةً."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الرِّحْلَةُ» انْتِقَالٌ لَهُ وِجْهَةٌ أَوْ غَرَضٌ. وَ«النُّزْهَةُ» تَكُونُ لِلتَّرْوِيحِ، فَلَا تُسَمَّى كُلُّ رِحْلَةٍ نُزْهَةً.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -20058,13 +20104,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 6,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 18,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 294,
+          "pdf_lesson_page": 78,
+          "printed_headword": "رِحْلَة",
+          "attribution_note": "The journey to Mecca, illustrated on PDF 79. Prior unit 13 reference preserved."
         },
         {
           "source_type": "independent_secondary_unit_glossary",
@@ -20076,7 +20129,13 @@
           "order_note": "curated travel vocabulary selection"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79"
+      ]
     },
     {
       "id": "l1u11_007",
@@ -20383,7 +20442,7 @@
       "arabic": "ضَوْضَاءُ",
       "meaning_ar": "أَصْوَاتٌ كَثِيرَةٌ مُزْعِجَةٌ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ يَدُلُّ عَلَى اخْتِلَاطِ الْأَصْوَاتِ، مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
         "ضَوْضَاءُ الْمَدِينَةِ"
@@ -20391,9 +20450,14 @@
       "examples_ar": [
         "لَا أُحِبُّ الضَّوْضَاءَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "ضَجِيجٌ",
+        "صَخَبٌ: فِي سِيَاقِ الْأَصْوَاتِ الْمُرْتَفِعَةِ الْمُزْعِجَةِ."
+      ],
+      "antonyms": [
+        "هُدُوءٌ: فِي الْمُقَابَلَةِ بَيْنَ الْمَكَانِ الْمُزْعِجِ وَالْمَكَانِ الْهَادِئِ."
+      ],
+      "usage_note_ar": "«الضَّوْضَاءُ» لِمَا يُسْمَعُ مِنَ الْأَصْوَاتِ الْمُزْعِجَةِ، أَمَّا «الِازْدِحَامُ» فَلِكَثْرَةِ النَّاسِ أَوِ الْمَرْكَبَاتِ فِي الْمَكَانِ، وَقَدْ يَجْتَمِعَانِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -20407,16 +20471,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 14,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 298,
+          "pdf_lesson_page": 82,
+          "printed_headword": "ضَوْضَاءُ",
+          "attribution_note": "City noise, listed separately from pollution and congestion; shown with a street scene on PDF 83."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83"
+      ]
     },
     {
       "id": "l1u11_015",
@@ -20825,7 +20901,7 @@
       "arabic": "زَارَ",
       "meaning_ar": "ذَهَبَ إِلَى شَخْصٍ أَوْ مَكَانٍ لِيَلْقَاهُ أَوْ يَرَاهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَزُورُ"
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «ز و ر»: زَارَ، يَزُورُ، زِيَارَةٌ، زُرْ؛ زَائِرٌ، مَزُورٌ. يَتَعَدَّى إِلَى الْمَفْعُولِ بِنَفْسِهِ."
       ],
       "collocations": [
         "زَارَ الْقَرْيَةَ"
@@ -20835,7 +20911,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُقَالُ «زَارَ صَدِيقَهُ» لِلشَّخْصِ وَ«زَارَ الْيَمَنَ» لِلْمَكَانِ. وَ«زَارَ» أَخَصُّ مِنْ «ذَهَبَ»؛ لِأَنَّ الذَّهَابَ قَدْ يَكُونُ لِغَرَضٍ آخَرَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -20849,13 +20925,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6857/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 11,
           "index": 21,
-          "official_end_glossary_checked": false,
-          "order_note": "curated location and people glossary"
+          "order_note": "curated location and people glossary",
+          "part": 2,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 296,
+          "pdf_lesson_page": 80,
+          "printed_headword": "زَارَ / يَزُورُ",
+          "attribution_note": "A visit to Yemen; the illustrated present-tense form on PDF 81 shows visiting a person. Older level 1 unit 16 and level 2 unit 4 references retained."
         },
         {
           "source_type": "independent_secondary_unit_glossary",
@@ -20877,7 +20960,13 @@
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6857/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زور",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81"
+      ]
     },
     {
       "id": "l1u11_022",
