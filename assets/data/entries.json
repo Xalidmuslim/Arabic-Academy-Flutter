@@ -16568,7 +16568,7 @@
       "arabic": "سُوقٌ",
       "meaning_ar": "مَكَانٌ فِيهِ مَحَلَّاتٌ لِبَيْعِ السِّلَعِ وَشِرَائِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسْوَاقٌ"
+        "اِسْمٌ مِنْ «س و ق»، يُذَكَّرُ وَيُؤَنَّثُ، وَجَمْعُهُ «أَسْوَاقٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -16578,7 +16578,7 @@
       "examples_ar": [
         "ذَهَبْنَا إِلَى السُّوقِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«السُّوقُ» مَكَانُ الْبَيْعِ وَالشِّرَاءِ، وَ«الْمَحَلُّ» مَتْجَرٌ وَاحِدٌ قَدْ يَكُونُ فِي السُّوقِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -16599,9 +16599,29 @@
           "index": 17,
           "official_end_glossary_checked": false,
           "order_note": "curated text and independent glossary order"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+          "book": 1,
+          "part": 2,
+          "chapter": 10,
+          "index": 48,
+          "printed_glossary_position": 23,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "سُوق",
+          "attribution_note": "A visit to a place of shopping; previous unit 1.9 reference retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/السوق",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=58"
+      ]
     },
     {
       "id": "l1u9_018",
@@ -17623,7 +17643,7 @@
       "arabic": "سَمَاءٌ",
       "meaning_ar": "الْمَكَانُ الْعَالِي الَّذِي نَرَى فِيهِ الشَّمْسَ وَالْقَمَرَ وَالنُّجُومَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سَمَاوَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «س م و». الْجَمْعُ «سَمَاوَاتٌ»."
       ],
       "collocations": [
         "سَمَاءٌ صَافِيَةٌ"
@@ -17632,8 +17652,10 @@
         "السَّمَاءُ مُمْطِرَةٌ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "antonyms": [
+        "أَرْضٌ: فِي الْمُقَابَلَةِ بَيْنَ الْعُلُوِّ وَالسُّفْلِ."
+      ],
+      "usage_note_ar": "«السَّمَاءُ صَافِيَةٌ» وَصْفٌ لِمَا نَرَاهُ فَوْقَنَا، وَ«الْجَوُّ بَارِدٌ» وَصْفٌ لِحَالِ الْهَوَاءِ، فَلَا يَتَطَابَقُ اللَّفْظَانِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -17647,16 +17669,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 2,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "سَمَاءٌ",
+          "attribution_note": "The sky from which rain is falling."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/السماء"
+      ]
     },
     {
       "id": "l1u10_003",
@@ -17823,7 +17857,7 @@
       "arabic": "خَيْمَةٌ",
       "meaning_ar": "مَسْكَنٌ مِنْ قُمَاشٍ يُثَبَّتُ عَلَى الْأَرْضِ وَيَسْهُلُ نَقْلُهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خِيَامٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعْلَةٍ»، مِنْ «خ ي م». الْجَمْعُ «خِيَامٌ» وَ«خَيْمَاتٌ» وَ«خِيَمٌ» وَ«خَيْمٌ»."
       ],
       "collocations": [
         "خَيْمَةُ الرِّحْلَةِ"
@@ -17833,7 +17867,7 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُقَالُ «نَصَبَ الْخَيْمَةَ» عِنْدَ تَثْبِيتِهَا، وَ«طَوَى الْخَيْمَةَ» عِنْدَ تَجْهِيزِهَا لِلنَّقْلِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -17847,16 +17881,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 7,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 270,
+          "pdf_lesson_page": 54,
+          "printed_headword": "خَيْمَة",
+          "attribution_note": "A tent taken for the outing; pictured with the term on PDF 55."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
+      ]
     },
     {
       "id": "l1u10_008",
@@ -17943,7 +17990,7 @@
       "arabic": "شِتَاءٌ",
       "meaning_ar": "فَصْلٌ مِنَ السَّنَةِ يَكُونُ الْجَوُّ فِيهِ بَارِدًا غَالِبًا.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ»، مِنْ «ش ت و». الْجَمْعُ «أَشْتِيَةٌ»، وَالنِّسْبَةُ «شَتَوِيٌّ»."
       ],
       "collocations": [
         "فَصْلُ الشِّتَاءِ"
@@ -17951,9 +17998,13 @@
       "examples_ar": [
         "نَلْبَسُ الْمَعَاطِفَ فِي الشِّتَاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "فَصْلُ الشِّتَاءِ"
+      ],
+      "antonyms": [
+        "صَيْفٌ: مُقَابِلٌ مَوْسِمِيٌّ."
+      ],
+      "usage_note_ar": "تَدُلُّ «الشِّتَاءُ» وَحْدَهَا عَلَى الْفَصْلِ، وَفِي «فَصْلِ الشِّتَاءِ» يُذْكَرُ نَوْعُ الْمُدَّةِ صَرَاحَةً.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -17967,16 +18018,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 10,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 270,
+          "pdf_lesson_page": 54,
+          "printed_headword": "شِتَاء",
+          "attribution_note": "The winter season without فصل in the dialogue."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشِّتَاءُ",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=72"
+      ]
     },
     {
       "id": "l1u10_011",
@@ -18140,7 +18204,7 @@
       "arabic": "دَافِئٌ",
       "meaning_ar": "مَا كَانَتْ حَرَارَتُهُ مُرِيحَةً بَيْنَ الْحَرِّ وَالْبَرْدِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ دَافِئَةٌ"
+        "صِفَةٌ عَلَى وَزْنِ «فَاعِلٍ»، مِنْ «د ف أ». الْمُؤَنَّثُ «دَافِئَةٌ»."
       ],
       "collocations": [
         "شَايٌ دَافِئٌ"
@@ -18149,8 +18213,10 @@
         "اِشْرَبْ هَذَا الشَّايَ الدَّافِئَ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "antonyms": [
+        "بَارِدٌ"
+      ],
+      "usage_note_ar": "فِي وَصْفِ الشَّرَابِ، «دَافِئٌ» أَخَفُّ حَرَارَةً مِنْ «سَاخِنٌ». وَفِي وَصْفِ الْجَوِّ، يَدُلُّ عَلَى دِفْءٍ لَا عَلَى حَرٍّ شَدِيدٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18164,16 +18230,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 14,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 50,
+          "printed_headword": "دَافِئٌ",
+          "attribution_note": "The adjective modifies tea in the dialogue, not just weather."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=65"
+      ]
     },
     {
       "id": "l1u10_015",
@@ -18260,7 +18338,7 @@
       "arabic": "شَاطِئٌ",
       "meaning_ar": "حَافَّةُ الْأَرْضِ عِنْدَ الْبَحْرِ أَوِ النَّهْرِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ شَوَاطِئُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «ش ط أ». الْجَمْعُ «شَوَاطِئُ» وَ«شُطْآنٌ». وَ«شَوَاطِئُ» مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
         "شَاطِئُ الْبَحْرِ"
@@ -18268,9 +18346,12 @@
       "examples_ar": [
         "نَذْهَبُ إِلَى الشَّاطِئِ فِي الْعُطْلَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "شَطٌّ: فِي مَعْنَى حَافَّةِ الْمَاءِ.",
+        "ضَفَّةٌ: فِي سِيَاقِ النَّهْرِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُسْتَعْمَلُ «الشَّاطِئُ» لِلْبَحْرِ وَلِلنَّهْرِ، وَ«الضَّفَّةُ» أَشْيَعُ فِي وَصْفِ جَانِبِ النَّهْرِ. وَقَدْ يَشْمَلُ «السَّاحِلُ» مِنْطَقَةً أَوْسَعَ مِنْ حَافَّةِ الْمَاءِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -18284,16 +18365,30 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6855/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
           "book": 1,
           "chapter": 10,
           "index": 17,
-          "official_end_glossary_checked": false,
-          "order_note": "curated text, weather terms and independent unit glossary"
+          "order_note": "curated text, weather terms and independent unit glossary",
+          "part": 2,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 475,
+          "pdf_glossary_page": 259,
+          "printed_lesson_page": 270,
+          "pdf_lesson_page": 54,
+          "printed_headword": "شَاطِئ",
+          "attribution_note": "Seashore as a destination for the outing, illustrated on PDF 55."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6855/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/شط",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شطأ",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
+      ]
     },
     {
       "id": "l1u10_018",
