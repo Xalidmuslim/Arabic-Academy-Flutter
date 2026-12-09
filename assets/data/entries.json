@@ -12178,13 +12178,16 @@
         "فِعْلٌ؛ الْمُضَارِعُ يَصْدُقُ"
       ],
       "collocations": [
-        "صَدَقَ فِي كَلَامِهِ"
+        "صَدَقَ فِي كَلَامِهِ",
+        "صَدَقَ فِي قَوْلِهِ"
       ],
       "examples_ar": [
         "صَدَقَ الطَّالِبُ فِي جَوَابِهِ."
       ],
       "synonyms": [],
-      "antonyms": [],
+      "antonyms": [
+        "كَذَبَ: فِي الْإِخْبَارِ عَنْ شَيْءٍ."
+      ],
       "usage_note_ar": "",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter6_secondary",
@@ -12206,9 +12209,28 @@
           "index": 17,
           "official_end_glossary_checked": false,
           "order_note": "curated noun verb prayer terms order"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 2,
+          "index": 67,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "صَدَقَ / يَصْدُقُ",
+          "attribution_note": "The patient agrees that the doctor spoke truthfully (صدق الطبيب).",
+          "printed_lesson_page": 24,
+          "pdf_lesson_page": 52
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدق"
+      ]
     },
     {
       "id": "l1u6_018",
@@ -31318,11 +31340,18 @@
       "examples_ar": [
         "يُحِبُّ جَدِّي صَيْدَ السَّمَكِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "اِصْطِيَادٌ: فِي مَعْنَى عَمَلِ الصَّائِدِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«صَيْدُ السَّمَكِ» هُنَا اِصْطِيَادُهُ، وَ«الصَّيْدُ» قَدْ يُرَادُ بِهِ أَيْضًا مَا صِيدَ.",
+      "sources": [
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=57",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيد"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -31336,14 +31365,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 2,
           "index": 19,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+          "attribution_note": "صَيْد السمك is the activity of catching fish. Earlier topic link kept.",
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "صَيْد",
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 57
         }
       ]
     },
@@ -38602,9 +38636,15 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَنْ يَقُومُ بِعَمَلٍ، وَلَا يَشْتَرِطُ هَذَا الْمَعْنَى ذِكْرَ أُجْرَةٍ."
+      ],
+      "usage_note_ar": "«الْعَامِلُ الَّذِي يَعْمَلُ كَثِيرًا» شَخْصٌ، وَ«عَامِلُ النَّجَاحِ» قَدْ يَدُلُّ عَلَى سَبَبٍ غَيْرِ شَخْصِيٍّ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=57",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -38626,6 +38666,21 @@
           "index": 2,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 2,
+          "index": 70,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَامِل",
+          "attribution_note": "The text contrasts one who works and one who studies; not a causal factor.",
+          "printed_lesson_page": 29,
+          "pdf_lesson_page": 57
         }
       ]
     },
