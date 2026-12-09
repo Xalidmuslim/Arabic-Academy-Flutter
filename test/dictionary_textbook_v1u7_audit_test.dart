@@ -1,0 +1,60 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Study index links exact forms without splitting existing cards', () {
+    final manifest =
+        jsonDecode(File('assets/data/corpus_manifest.json').readAsStringSync())
+            as Map<String, dynamic>;
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List<dynamic>)
+          .cast<String>()
+          .map((path) => File(path).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 1, 7);
+    bool isIndex(Map<String, dynamic> ref) =>
+        ref['book'] == 1 &&
+        ref['part'] == 1 &&
+        ref['chapter'] == 7 &&
+        ref['source_type'] == 'print_textbook_index_position';
+    final indexed = unit.expand((word) => word.bookReferences).where(isIndex);
+    expect(
+      indexed.map((ref) => ref['printed_glossary_position']),
+      unorderedEquals(List.generate(10, (i) => i + 1)),
+    );
+    for (final (id, position, index, page) in const [
+      ('l1u7_011', 1, 11, 186),
+      ('l1u3_025', 2, 33, 186),
+      ('l1u7_021', 3, 21, 190),
+      ('bayna_scan_v1_336', 4, 34, 186),
+      ('bayna_print31_20261206_016', 5, 35, 190),
+      ('l1u7_024', 6, 24, 186),
+      ('bayna_print38_20261206_004', 7, 36, 186),
+      ('l1u7_023', 8, 23, 186),
+      ('bayna_textbook_v1u6_009', 9, 37, 193),
+      ('bayna_textbook_v1u6_010', 10, 38, 193),
+    ]) {
+      final word = unit.singleWhere((word) => word.id == id);
+      final ref = word.bookReferences.singleWhere(isIndex);
+      expect(ref['index'], index);
+      expect(ref['printed_glossary_position'], position);
+      expect(ref['printed_glossary_page'], 236);
+      expect(ref['pdf_glossary_page'], 258);
+      expect(ref['printed_lesson_page'], page - 22);
+      expect(ref['pdf_lesson_page'], page);
+      if (position == 4) {
+        expect(word.arabic, 'أَشْهُرٌ');
+      }
+      if (position == 8) {
+        expect(word.antonyms, anyElement(startsWith('اِنْتَهَى')));
+      }
+      if (position == 9 || position == 10) {
+        expect(ref['printed_headword'], position == 9 ? 'تَاسِعَةٌ' : 'ثَامِنَةٌ');
+        expect(filterWordsByChapter(words, 1, 6).any((other) => other.id == id), isTrue);
+      }
+    }
+  });
+}

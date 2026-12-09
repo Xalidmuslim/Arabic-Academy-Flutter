@@ -5939,9 +5939,28 @@
           "index": 25,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 33,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 164,
+          "pdf_lesson_page": 186,
+          "printed_headword": "أُسْبُوعٌ",
+          "attribution_note": "The number of school days is stated per week. The chapter 3 reference stays."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الأسبوع"
+      ]
     },
     {
       "id": "l1u3_026",
@@ -12839,17 +12858,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 11,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 164,
+          "pdf_lesson_page": 186,
+          "printed_headword": "اِخْتِبَارَاتٌ",
+          "attribution_note": "Asked when the school tests begin. The index position is the plural, linked to the existing singular."
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر",
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -13234,17 +13263,27 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 21,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 168,
+          "pdf_lesson_page": 190,
+          "printed_headword": "اِسْتِرَاحَةٌ",
+          "attribution_note": "Asked what the student does during the school break; the sense is a period of rest."
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح",
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=190"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -13274,20 +13313,31 @@
     {
       "id": "l1u7_023",
       "arabic": "بَدَأَ",
-      "meaning_ar": "شَرَعَ فِي عَمَلٍ أَوْ دَرْسٍ.",
+      "meaning_ar": "شَرَعَ فِي عَمَلٍ أَوْ أَخَذَ فِي أَدَائِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَبْدَأُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَهْمُوزُ اللَّامِ، جَذْرُهُ «ب د أ»، وَوَزْنُ الْمَاضِي «فَعَلَ». الْمُضَارِعُ «يَبْدَأُ»، وَالْمَصْدَرُ «بَدْءٌ»، وَالْأَمْرُ «اِبْدَأْ». اِسْمُ الْفَاعِلِ «بَادِئٌ»، وَاسْمُ الْمَفْعُولِ «مَبْدُوءٌ».",
+        "يَأْتِي لَازِمًا فِي «بَدَأَ الدَّرْسُ»، وَمُتَعَدِّيًا فِي «بَدَأَ الْمُعَلِّمُ الدَّرْسَ»، وَيُسْتَعْمَلُ مَعَ «فِي» فِي «بَدَأَ فِي الْقِرَاءَةِ»."
       ],
       "collocations": [
         "بَدَأَ الدَّرْسَ"
       ],
       "examples_ar": [
-        "يَبْدَأُ الدَّرْسُ فِي السَّابِعَةِ."
+        "بَدَأَ الدَّرْسُ فِي السَّاعَةِ الثَّامِنَةِ.",
+        "بَدَأَتِ الْمُعَلِّمَةُ الدَّرْسَ بِسُؤَالٍ.",
+        "يَبْدَأُ الطَّالِبُ فِي الْقِرَاءَةِ بَعْدَ الِاسْتِرَاحَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "شَرَعَ فِي: لِمَنْ أَخَذَ فِي الْعَمَلِ.",
+        "اِبْتَدَأَ: لِدُخُولِ الْعَمَلِ أَوِ الزَّمَنِ فِي أَوَّلِهِ."
+      ],
+      "antonyms": [
+        "اِنْتَهَى: فِي مُقَابَلَةِ بَدْءِ الشَّيْءِ.",
+        "أَنْهَى: فِي مُقَابَلَةِ بَدْءِ شَخْصٍ عَمَلًا."
+      ],
+      "usage_note_ar": "«الدَّرْسُ» فَاعِلٌ فِي «بَدَأَ الدَّرْسُ»، وَمَفْعُولٌ بِهِ فِي «بَدَأَتِ الْمُعَلِّمَةُ الدَّرْسَ». تَتَغَيَّرُ كِتَابَةُ الْهَمْزَةِ فِي «بَدَأَ» وَ«بَدْءٌ» وَ«بَادِئٌ» بِحَسَبِ الْبِنْيَةِ وَالضَّبْطِ.",
+      "additional_meanings_ar": [
+        "دَخَلَ الشَّيْءُ فِي أَوَّلِ وَقْتِهِ أَوْ أَوَّلِ مَرَاحِلِهِ، نَحْوَ «بَدَأَ الدَّرْسُ»."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -13300,16 +13350,29 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 23,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 164,
+          "pdf_lesson_page": 186,
+          "printed_headword": "بَدَأَ / يَبْدَأُ",
+          "attribution_note": "The dialogue asks when the tests begin and later announces the class has begun. Both forms are in the index."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهي"
+      ]
     },
     {
       "id": "l1u7_024",
@@ -13357,13 +13420,20 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6849/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
           "book": 1,
           "chapter": 7,
           "index": 24,
-          "official_end_glossary_checked": false,
-          "order_note": "curated independent glossary vocabulary order"
+          "order_note": "curated independent glossary vocabulary order",
+          "part": 1,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 164,
+          "pdf_lesson_page": 186,
+          "printed_headword": "اِنْتَهَى / يَنْتَهِي",
+          "attribution_note": "The dialogue asks when the academic year ends. The index lists both forms."
         }
       ],
       "sources": [
@@ -13372,7 +13442,10 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرغ",
         "https://quran.com/al-ahzab/60",
-        "https://www.noaa.gov/education/multimedia/infographic/infographic-meteorological-and-astronomical-seasons"
+        "https://www.noaa.gov/education/multimedia/infographic/infographic-meteorological-and-astronomical-seasons",
+        "https://www.isalkini.com/6849/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
