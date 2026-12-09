@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(5, (i) => i + 1)),
+        unorderedEquals(List.generate(13, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('bayna_scan_v1_070', 1, 30, 108),
@@ -35,6 +35,14 @@ void main() {
         ('bayna_textbook_v1u12_003', 3, 31, 104),
         ('bayna_textbook_v1u12_004', 4, 32, 109),
         ('bayna_print38_20261206_002', 5, 33, 108),
+        ('bayna_textbook_v1u12_006', 6, 34, 106),
+        ('bayna_textbook_v1u12_007', 7, 35, 106),
+        ('bayna_textbook_v1u12_008', 8, 36, 106),
+        ('bayna_textbook_v1u12_009', 9, 37, 106),
+        ('l1u12_007', 10, 7, 106),
+        ('bayna_textbook_v1u12_011', 11, 38, 106),
+        ('bayna_textbook_v1u12_012', 12, 39, 106),
+        ('bayna_textbook_v1u12_013', 13, 40, 106),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -47,6 +55,10 @@ void main() {
         expect(ref['pdf_lesson_page'], pdf);
         if (pos == 1 || pos == 5) {
           expect(word.additionalMeanings, isNotEmpty);
+        }
+        if (pos == 10) {
+          expect(word.meaning, contains('ائِرِ'));
+          expect(word.additionalMeanings, anyElement(contains('مَعْرِضٍ')));
         }
         if (pos == 4) {
           expect(word.arabic, 'أَهْوَى');
