@@ -1218,6 +1218,21 @@
           "pdf_lesson_page": 230,
           "printed_headword": "كُلّ",
           "attribution_note": "Second printed occurrence of the same word. Compare the unit’s exercise construction كُلُّ النَّاسِ. No duplicate dictionary card."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 93,
+          "printed_glossary_position": 52,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "كُلٌّ",
+          "attribution_note": "In كُلُّ وَاحِدٍ the noun exhausts the set person by person; retain both earlier glossary slots on the same ID.",
+          "printed_lesson_page": 14,
+          "pdf_lesson_page": 42
         }
       ],
       "sources": [
@@ -1225,7 +1240,10 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=212",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلل",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/كَلَّ?exact_search=true",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=230"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=230",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=42",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=38"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

@@ -474,13 +474,32 @@
           "printed_lesson_page": 110,
           "pdf_lesson_page": 132,
           "attribution_note": "The index spells كيل without vowels. In the dialogue the word has an initial kasra and is inflected after 60 and 100. In the weight context it is used for the kilogram, distinct from كَيْلٌ with a fatḥa."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 94,
+          "printed_glossary_position": 53,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "كِيلٌ (كيلو)",
+          "attribution_note": "The parenthetic كيلو glosses the headword, not an additional item. The listening text also confirms the kilogram usage, distinct from كَيْل measure.",
+          "printed_lesson_page": 6,
+          "pdf_lesson_page": 34
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
         "https://www.almougem.com/search.php?mdatabase=lmougem&query=%D9%83%D9%8F%D9%8A%D9%91%D9%90%D9%84%D9%8E",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيلو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيلو",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=34",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
