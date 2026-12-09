@@ -1,6 +1,6 @@
 """Acceptance: independent Arabic-Arabic lexicon for arts, sport and planning.
 
-These entries are original explanatory cards, NOT checked textbook vocabulary.
+Original independent cards; a documented later textbook link may apply to a specific sense.
 CI is intentionally content-only: no Flutter or Android build.
 """
 import json
@@ -38,8 +38,20 @@ class NewDomainNounsTest(unittest.TestCase):
             self.assertGreaterEqual(len(entry["usage_note_ar"]), 18, lemma)
             for field in ("grammar", "collocations", "examples_ar"):
                 self.assertTrue(entry[field], (lemma, field))
-            self.assertEqual(entry["book_references"], [], lemma)
-            if entry["id"] == "editorial_time_20261026_065":
+            if entry["id"] == "editorial_time_20261026_004":
+                (ref,) = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 1, 5))
+                self.assertEqual(ref["printed_glossary_position"], 4)
+                self.assertEqual(ref["printed_lesson_page"], 117)
+                self.assertIn(ref["source_url"], entry["sources"])
+                self.assertTrue(entry["meaning_ar"].startswith("وَحْدَةٌ"))
+                self.assertTrue(any(x.startswith("صِفَةٌ") for x in entry["additional_meanings_ar"]))
+            else:
+                self.assertEqual(entry["book_references"], [], lemma)
+            if entry["id"] == "editorial_time_20261026_004":
+                self.assertIn("https://www.masaha.org/book/view/2505/page/518", entry["sources"])
+            elif entry["id"] == "editorial_time_20261026_065":
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 45)
             else:

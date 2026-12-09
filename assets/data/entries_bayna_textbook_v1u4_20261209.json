@@ -47,13 +47,30 @@
           "printed_lesson_page": 89,
           "pdf_lesson_page": 111,
           "attribution_note": "Printed index and lesson context verified. Arabic explanations and examples are independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+          "book": 1,
+          "part": 1,
+          "chapter": 5,
+          "index": 40,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 236,
+          "pdf_glossary_page": 258,
+          "printed_lesson_page": 117,
+          "pdf_lesson_page": 139,
+          "attribution_note": "The printed feminine ordinal is explicitly taught on the existing masculine card. Unit 4 index position 9 remains distinct.",
+          "printed_headword": "ثَالِثَةٌ"
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=111",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الثَّالِثُ?exact_search=true",
-        "https://www.masaha.org/book/view/2505/page/518"
+        "https://www.masaha.org/book/view/2505/page/518",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=139"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
