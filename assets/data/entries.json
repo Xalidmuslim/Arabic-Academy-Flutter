@@ -24681,7 +24681,7 @@
       "arabic": "سُرُورٌ",
       "meaning_ar": "شُعُورٌ بِالْفَرَحِ وَالرِّضَا.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «سَرَّ يَسُرُّ» مِنَ «س ر ر» عَلَى وَزْنِ «فُعُولٍ». يُسْتَعْمَلُ اسْمًا لِهَذَا الشُّعُورِ."
       ],
       "collocations": [
         "شَعُورُ السُّرُورِ"
@@ -24689,9 +24689,14 @@
       "examples_ar": [
         "شَعَرَ الْحَاجُّ بِالسُّرُورِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "فَرَحٌ",
+        "بَهْجَةٌ: فِي مَعْنَى الْفَرَحِ."
+      ],
+      "antonyms": [
+        "حُزْنٌ"
+      ],
+      "usage_note_ar": "«شَعَرَ بِالسُّرُورِ» أَيْ فَرِحَ. وَ«سَرَّهُ الْخَبَرُ» أَيْ أَفْرَحَهُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
@@ -24705,16 +24710,28 @@
       },
       "book_references": [
         {
-          "source_type": "independent_secondary_unit_glossary",
-          "source_url": "https://www.isalkini.com/6863/",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
           "book": 1,
           "chapter": 14,
           "index": 14,
-          "official_end_glossary_checked": false,
-          "order_note": "curated pilgrimage vocabulary list"
+          "order_note": "curated pilgrimage vocabulary list",
+          "part": 2,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 476,
+          "pdf_glossary_page": 260,
+          "printed_lesson_page": 374,
+          "pdf_lesson_page": 158,
+          "printed_headword": "سُرُور",
+          "attribution_note": "Joy in the answer أشعر بالسرور, not mere absence of distress."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.isalkini.com/6863/",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=158",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر"
+      ]
     },
     {
       "id": "l1u14_015",

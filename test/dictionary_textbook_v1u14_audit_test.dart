@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(24, (i) => i + 1)),
+        unorderedEquals(List.generate(31, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in const [
         ('bayna_textbook_v1u14_001', 1, 25, 165),
@@ -54,6 +54,13 @@ void main() {
         ('bayna_textbook_v1u14_022', 22, 45, 163),
         ('bayna_textbook_v1u14_023', 23, 46, 158),
         ('l1u14_021', 24, 21, 162),
+        ('bayna_textbook_v1u14_025', 25, 47, 162),
+        ('bayna_textbook_v1u14_026', 26, 48, 165),
+        ('bayna_textbook_v1u14_027', 27, 49, 165),
+        ('l1u14_014', 28, 14, 158),
+        ('l2u12_027', 29, 50, 160),
+        ('bayna_textbook_v1u14_030', 30, 51, 162),
+        ('l3u02_015', 31, 52, 162),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -108,6 +115,18 @@ void main() {
         }
         if (pos == 24) {
           expect(ref['printed_headword'], 'رَمَى / يَرْمِي');
+        }
+        if (pos == 25) {
+          expect(word.arabic, 'الزَّوَالُ');
+          expect(word.meaning, contains('انْتِصَافِ النَّهَارِ'));
+        }
+        if (pos == 29) {
+          expect(word.bookReferences.any((ref) => ref['book'] == 2), isTrue);
+          expect(word.additionalMeanings, anyElement(contains('الْمَرْوَةِ')));
+        }
+        if (pos == 31) {
+          expect(word.bookReferences.any((ref) => ref['book'] == 3), isTrue);
+          expect(word.antonyms, contains('غُرُوبُ الشَّمْسِ'));
         }
         if (pos == 8) {
           expect(word.arabic, 'ثَالِثَ عَشَرَ');
