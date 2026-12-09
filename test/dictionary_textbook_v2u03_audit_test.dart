@@ -27,7 +27,7 @@ void main() {
       final refs = unit.expand((word) => word.bookReferences).where(isIndex);
       expect(
         refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(31, (i) => i + 1)),
+        unorderedEquals(List.generate(39, (i) => i + 1)),
       );
       for (final (id, pos, ix, pdf) in [
         ('bayna_print01_restored_20261118_002', 1, 43, 91),
@@ -61,6 +61,14 @@ void main() {
         ('bayna_textbook_v2u03_029', 29, 70, 87),
         ('semantic_polysemy_20261025_060', 30, 71, 83),
         ('l2u12_001', 31, 72, 83),
+        ('l2u12_007', 32, 73, 83),
+        ('l2u01_037', 33, 74, 83),
+        ('l2u01_011', 34, 75, 83),
+        ('bayna_textbook_v2u03_035', 35, 76, 91),
+        ('bayna_textbook_v2u03_036', 36, 77, 91),
+        ('bayna_textbook_v2u03_037', 37, 78, 91),
+        ('ind_noun_community_20261026_194', 38, 79, 83),
+        ('l2u03_025', 39, 25, 83),
       ]) {
         final word = unit.singleWhere((word) => word.id == id);
         final ref = word.bookReferences.singleWhere(
@@ -72,7 +80,7 @@ void main() {
         expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
         expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
       }
-      expect(unit.length, 72);
+      expect(unit.length, 79);
       expect(unit.any((word) => word.id == 'l2u03_037'), isTrue);
     },
   );

@@ -29063,19 +29063,27 @@
       "arabic": "شَكْوَى",
       "meaning_ar": "كَلَامٌ يُخْبِرُ فِيهِ الشَّخْصُ عَنْ أَلَمٍ أَوْ مُشْكِلَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ شَكَاوَى"
+        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ عَلَى وَزْنِ «فَعْلَى» مِنْ «ش ك و». وَهُوَ مِنْ مَصَادِرِ «شَكَا يَشْكُو». الْجَمْعُ «شَكَاوَى»."
       ],
       "collocations": [
-        "شَكْوَى الْمَرِيضِ"
+        "شَكْوَى الْمَرِيضِ",
+        "شَكْوَى مِنَ الضَّوْضَاءِ"
       ],
       "examples_ar": [
-        "اِسْتَمَعَ الطَّبِيبُ إِلَى شَكْوَى الْمَرِيضِ."
+        "اِسْتَمَعَ الطَّبِيبُ إِلَى شَكْوَى الْمَرِيضِ.",
+        "نَقَلَ السَّاكِنُ شَكْوَاهُ إِلَى صَاحِبِ الْبِنَايَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "شِكَايَةٌ: فِي نَقْلِ مَا يُؤْلِمُ أَوْ يُزْعِجُ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«شَكْوَى الْمَرِيضِ» مَا يُخْبِرُ بِهِ مِمَّا يُؤْلِمُهُ. وَلَا تَسْتَلْزِمُ «الشَّكْوَى» أَنْ تَكُونَ وَثِيقَةً رَسْمِيَّةً.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكو"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -29097,6 +29105,21 @@
           "index": 11,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 75,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "شَكْوَى",
+          "attribution_note": "The lesson uses فِي الشَّكْوَى about expressing grievances; preserve the prior medical sense.",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
         }
       ]
     },
@@ -30226,19 +30249,30 @@
       "arabic": "شَكَا",
       "meaning_ar": "أَخْبَرَ شَخْصًا بِمَا يُؤْلِمُهُ أَوْ يُزْعِجُهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَشْكُو"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ نَاقِصٌ وَاوِيٌّ مِنْ «ش ك و» عَلَى وَزْنِ «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَشْكُو»، وَمِنْ مَصَادِرِهِ «شَكْوَى» وَ«شَكْوٌ» وَ«شِكَايَةٌ». وَالْأَمْرُ «اُشْكُ»، وَاسْمُ الْفَاعِلِ «شَاكٍ».",
+        "نَقُولُ: «شَكَا الْأَلَمَ» أَوْ «شَكَا مِنَ الْأَلَمِ»، وَ«شَكَا إِلَى الطَّبِيبِ»."
       ],
       "collocations": [
-        "شَكَا مِنَ الْأَلَمِ"
+        "شَكَا مِنَ الْأَلَمِ",
+        "شَكَا إِلَى صَدِيقِهِ"
       ],
       "examples_ar": [
-        "شَكَا الْمَرِيضُ مِنْ أَلَمٍ فِي رَأْسِهِ."
+        "شَكَا الْمَرِيضُ مِنْ أَلَمٍ فِي رَأْسِهِ.",
+        "شَكَا الْجَارُ إِلَى الْمَسْؤُولِ مِنَ الضَّوْضَاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "اِشْتَكَى: فِي الْإِخْبَارِ عَنْ أَلَمٍ أَوْ ضِيقٍ."
+      ],
+      "antonyms": [
+        "كَتَمَ شَكْوَاهُ: مُقَابِلٌ سِيَاقِيٌّ فِي عَدَمِ إِظْهَارِ الضِّيقِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«مِنْ» تُبَيِّنُ مَا يُسَبِّبُ الضِّيقَ، وَ«إِلَى» تُبَيِّنُ مَنْ يُخْبَرُ بِهِ. وَتَثْبُتُ الْوَاوُ فِي «يَشْكُو»، وَتُحْذَفُ فِي «لَمْ يَشْكُ».",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكو"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -30260,6 +30294,21 @@
           "index": 37,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 3,
+          "index": 74,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "شَكَا / يَشْكُو",
+          "attribution_note": "The wife and husband both express what troubles them; distinct from the separate noun in position 34.",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
         }
       ]
     },
@@ -33693,7 +33742,7 @@
       "arabic": "طَلَاقٌ",
       "meaning_ar": "إِنْهَاءُ عَلَاقَةِ الزَّوَاجِ بِحُكْمِ الشَّرْعِ أَوِ النِّظَامِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَالٍ» مِنْ «ط ل ق». وَمِنْ تَرَاكِيبِهِ «وَقَعَ الطَّلَاقُ» وَ«طَلَاقُ الزَّوْجَةِ»."
       ],
       "collocations": [
         "وُقُوعُ الطَّلَاقِ"
@@ -33701,11 +33750,20 @@
       "examples_ar": [
         "يَبْحَثُ الزَّوْجَانِ عَنْ حَلٍّ قَبْلَ الطَّلَاقِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "فِرَاقٌ: إِذَا دَلَّ السِّيَاقُ عَلَى إِنْهَاءِ الزَّوَاجِ؛ وَقَدْ يَكُونُ الْفِرَاقُ مِنْ غَيْرِ طَلَاقٍ."
+      ],
+      "antonyms": [
+        "زَوَاجٌ: مُقَابِلٌ سِيَاقِيٌّ مِنْ جِهَةِ إِنْشَاءِ عِلَاقَةِ الزَّوَاجِ وَإِنْهَائِهَا."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "لَا يَدُلُّ «الطَّلَاقُ» عَلَى مُجَرَّدِ خِلَافٍ بَيْنَ الزَّوْجَيْنِ، وَلَا عَلَى سَفَرِ أَحَدِهِمَا وَابْتِعَادِهِ عَنِ الْآخَرِ.",
+      "sources": [
+        "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلق"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -33719,14 +33777,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 3,
           "index": 25,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+          "attribution_note": "The opening questions and reading use الطَّلَاق in the marriage context; preserve original technical index 25.",
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "طَلَاق",
+          "printed_lesson_page": 55,
+          "pdf_lesson_page": 83
         }
       ]
     },

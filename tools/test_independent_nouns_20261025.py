@@ -183,6 +183,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 2))
                     self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (29, 65))
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحر", entry["sources"])
+                elif entry["id"] == "ind_noun_community_20261026_194":
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 79))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (38, 228, 55, 83))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/طفل", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
