@@ -29829,7 +29829,8 @@
       "arabic": "عَالَجَ",
       "meaning_ar": "قَدَّمَ عِلَاجًا لِلْمَرِيضِ لِيُسَاعِدَهُ عَلَى التَّعَافِي.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُعَالِجُ"
+        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «فَاعَلَ» مِنْ «ع ل ج»: عَالَجَ، يُعَالِجُ، مُعَالَجَةٌ وَعِلَاجٌ، عَالِجْ؛ مُعَالِجٌ وَمُعَالَجٌ.",
+        "يَتَعَدَّى بِنَفْسِهِ، نَحْوَ «عَالَجَ الْمَرِيضَ»."
       ],
       "collocations": [
         "عَالَجَ الْمَرِيضَ"
@@ -29837,11 +29838,18 @@
       "examples_ar": [
         "عَالَجَ الطَّبِيبُ الطِّفْلَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَاوَى: فِي مَعْنَى تَقْدِيمِ الْعِلَاجِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«عَالَجَهُ» يَدُلُّ عَلَى بَذْلِ أَسْبَابِ الْعِلَاجِ، وَلَا يَدُلُّ وَحْدَهُ عَلَى أَنَّهُ شُفِيَ.",
+      "sources": [
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علج"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -29855,14 +29863,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 1,
           "index": 35,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+          "attribution_note": "In the dialogue the verb has its medical-treatment sense. This does not imply that care guarantees recovery.",
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَالَجَ / يُعَالِجُ",
+          "printed_lesson_page": 2,
+          "pdf_lesson_page": 30
         }
       ]
     },

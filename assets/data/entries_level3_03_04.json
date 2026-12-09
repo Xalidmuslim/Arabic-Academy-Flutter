@@ -2268,10 +2268,29 @@
           "index": 18,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 1,
+          "index": 79,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "صَحَابِيّ",
+          "attribution_note": "The book refers to a companion of the Prophet in the story, not any companion.",
+          "printed_lesson_page": 2,
+          "pdf_lesson_page": 30
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحب"
+      ]
     },
     {
       "id": "l3u04_019",
