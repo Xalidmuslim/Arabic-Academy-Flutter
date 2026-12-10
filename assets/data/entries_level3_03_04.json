@@ -355,17 +355,21 @@
       "arabic": "مُوَاطِنٌ",
       "meaning_ar": "شَخْصٌ يَنْتَمِي إِلَى دَوْلَةٍ وَلَهُ حُقُوقٌ وَوَاجِبَاتٌ فِيهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُوَاطِنُونَ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «مُفَاعِلٍ» مِنْ «و ط ن». الْمُؤَنَّثُ «مُوَاطِنَةٌ»، وَالْجَمْعُ «مُوَاطِنُونَ» وَ«مُوَاطِنَاتٌ»."
       ],
       "collocations": [
-        "حُقُوقُ الْمُوَاطِنِ"
+        "حُقُوقُ الْمُوَاطِنِ",
+        "وَاجِبَاتُ الْمُوَاطِنِ"
       ],
       "examples_ar": [
-        "يَحْتَرِمُ الْمُوَاطِنُ قَوَانِينَ بَلَدِهِ."
+        "يَحْتَرِمُ الْمُوَاطِنُ قَوَانِينَ بَلَدِهِ.",
+        "يُسَاهِمُ الْمُوَاطِنُ فِي حِمَايَةِ الْمَرَافِقِ الْعَامَّةِ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "antonyms": [
+        "غَيْرُ مُوَاطِنٍ: فِي سِيَاقِ الْمُوَاطَنَةِ فِي دَوْلَةٍ مُعَيَّنَةٍ."
+      ],
+      "usage_note_ar": "«مُقِيمٌ» يَدُلُّ عَلَى مَنْ يُقِيمُ فِي الْمَكَانِ، وَقَدْ لَا يَكُونُ مُوَاطِنًا فِيهِ. وَ«الْعَامَّةِ» فِي «الْمَرَافِقِ الْعَامَّةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ مَجْرُورٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -387,10 +391,29 @@
           "index": 8,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 10,
+          "index": 80,
+          "printed_glossary_position": 50,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مُواطِن",
+          "attribution_note": "Print 267 يُشَارِكُ الْمُوَاطِنُ الدَّوْلَةَ. Citizen is not necessarily resident or native-born.",
+          "printed_lesson_page": 267,
+          "pdf_lesson_page": 61
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وطن"
+      ]
     },
     {
       "id": "l3u03_009",

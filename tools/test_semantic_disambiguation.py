@@ -68,6 +68,18 @@ class SemanticDisambiguationTests(unittest.TestCase):
                                                         "printed_lesson_page", "pdf_lesson_page")),
                                  (2, 2, 9, "print_textbook_index_position", 41, 228, 237, 31))
                 self.assertIn("ظُهُورُ النَّجْمِ", e["usage_note_ar"])
+            elif e["id"] == "semantic_polysemy_20261025_003":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 10))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (58, 228, 259, 53))
+                self.assertEqual(ref["printed_headword"], "يَد")
+            elif e["id"] == "semantic_polysemy_20261025_004":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 10))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (56, 228, 259, 53))
+                self.assertEqual(ref["printed_headword"], "وَجْه")
             else:
                 self.assertFalse(e["book_references"], e["arabic"])
             for item in [e["meaning_ar"], e["usage_note_ar"], *e["additional_meanings_ar"]]:

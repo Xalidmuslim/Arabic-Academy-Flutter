@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(47, (i) => i + 1)));
-    expect(unit.length, 71);
+    expect(byPosition.keys, unorderedEquals(List.generate(58, (i) => i + 1)));
+    expect(unit.length, 81);
     for (final (id, pos, pdf, headword) in [
       ('l4draft03_024', 1, 53, 'أَداء'),
       ('bayna_scan_v1_170', 2, 57, 'إِذَنْ'),
@@ -76,6 +76,17 @@ void main() {
       ('ind_adjective_context_20261025_018', 45, 53, 'مُسْتَمِرَّة'),
       ('bayna_textbook_v2u10_046', 46, 53, 'مَسْكَن'),
       ('bayna_textbook_v2u10_047', 47, 48, 'مَلْبَس'),
+      ('bayna_textbook_v2u10_048', 48, null, 'مِنْ أَدَب (= مِنْ أَخْلاق)'),
+      ('ind_adjective_context_20261025_153', 49, 48, 'مُهِمّ'),
+      ('l3u03_008', 50, 61, 'مُواطِن'),
+      ('editorial_verbs_nature_20261025_011', 51, 54, 'نَزَلَ / يَنْزِلُ'),
+      ('bayna_textbook_v2u10_052', 52, 57, 'نَظِيف'),
+      ('bayna_textbook_v2u10_053', 53, 53, 'نِفاس'),
+      ('l2u10_012', 54, 61, 'نُفَايَات'),
+      ('ind_noun_environment_20261026_090', 55, 61, 'نَوْعانِ'),
+      ('semantic_polysemy_20261025_004', 56, 53, 'وَجْه'),
+      ('bayna_textbook_v2u10_057', 57, 53, 'وُضُوء'),
+      ('semantic_polysemy_20261025_003', 58, 53, 'يَد'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -100,6 +111,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 47);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 58);
   });
 }
