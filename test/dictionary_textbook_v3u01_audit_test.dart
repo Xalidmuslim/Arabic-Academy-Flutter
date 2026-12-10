@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(33, (i) => i + 1)));
-    expect(unit.length, 62);
+    expect(byPosition.keys, unorderedEquals(List.generate(41, (i) => i + 1)));
+    expect(unit.length, 70);
     for (final (id, pos, pdf, headword) in [
       ('l2u14_038', 1, null, 'أَثْبَتَ / يُثْبِتُ'),
       ('bayna_textbook_v3u01_002', 2, null, 'الْأَحْرُفُ السَّبْعَةُ'),
@@ -62,6 +62,14 @@ void main() {
       ('l3u01_028', 31, 29, 'مُصْحَفٌ'),
       ('l2u05_009', 32, 29, 'مَعَارِفُ'),
       ('l3u01_001', 33, 28, 'مُعْجِزَةٌ'),
+      ('bayna_textbook_v3u01_034', 34, null, 'مَعْنَوِيٌّ'),
+      ('ind_noun_environment_20261026_072', 35, null, 'مَنْجَمٌ'),
+      ('bayna_textbook_v3u01_036', 36, 29, 'مَوْقِعَةٌ'),
+      ('bayna_textbook_v3u01_037', 37, 28, 'نَاقَةٌ'),
+      ('bayna_textbook_v3u01_038', 38, 29, 'نُزُولٌ'),
+      ('l4draft08_018', 39, 29, 'نُسْخَةٌ'),
+      ('bayna_textbook_v3u01_040', 40, null, 'وَحْدَانِيَّةُ اللَّهِ'),
+      ('bayna_textbook_v2u11_050', 41, 28, 'يَوْمُ الْقِيَامَةِ'),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(index1);
@@ -72,7 +80,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf - 26);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index1)).length, 33);
+    expect(unit.where((word) => word.bookReferences.any(index1)).length, 41);
     final sura = unit.singleWhere((w) => w.id == 'l3u01_008');
     expect(sura.bookReferences.singleWhere(index1)['index'], 8);
     for (final (id, index) in [
@@ -93,6 +101,19 @@ void main() {
       heart.bookReferences.any(
         (ref) => ref['book'] == 1 && ref['chapter'] == 15,
       ),
+      isTrue,
+    );
+    final mine = unit.singleWhere(
+      (w) => w.id == 'ind_noun_environment_20261026_072',
+    );
+    expect(mine.arabic, 'مَنْجَمٌ');
+    expect(
+      mine.bookReferences.singleWhere(index1).containsKey('pdf_lesson_page'),
+      isFalse,
+    );
+    final day = unit.singleWhere((w) => w.id == 'bayna_textbook_v2u11_050');
+    expect(
+      day.bookReferences.any((ref) => ref['book'] == 2 && ref['chapter'] == 11),
       isTrue,
     );
     final wisdom = unit.singleWhere((w) => w.id == 'l3u01_025');

@@ -381,6 +381,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                   entry["sources"])
                     self.assertIn("وَحْدَةٌ", entry["meaning_ar"])
                     self.assertTrue(entry["additional_meanings_ar"])
+                elif entry["id"] == "ind_noun_environment_20261026_072":
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (3, 1, 1))
+                    self.assertEqual((textbook_position(ref), ref["printed_headword"]), (35, "مَنْجَمٌ"))
+                    self.assertNotIn("pdf_lesson_page", ref)
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجم", entry["sources"])
                 elif entry["id"] == "ind_noun_transport_20261026_078":
                     ref, = entry["book_references"]
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 16))
