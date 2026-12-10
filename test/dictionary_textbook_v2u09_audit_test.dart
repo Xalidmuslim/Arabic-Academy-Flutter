@@ -26,6 +26,9 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
+    expect(byPosition.keys, unorderedEquals(List.generate(11, (i) => i + 1)));
+    expect(unit.length, 42);
+
     for (final (id, pos, pdf, headword) in [
       ('l2u03_038', 1, 35, 'اِتَّفَقَ / يَتَّفِقُ'),
       ('bayna_scan_v1_115', 2, 31, 'أَخْبَار'),
@@ -34,14 +37,18 @@ void main() {
       ('bayna_print09_13_restored_20261119_014', 5, 39, 'أَسْرَعُ'),
       ('bayna_scan_v1_346', 6, 39, 'أَصِحَّاء'),
       ('bayna_scan_v1_493', 7, 39, 'أَغْنِيَاء'),
+      ('bayna_textbook_v2u09_008', 8, 0, 'أَقَلُّ'),
+      ('bayna_textbook_v2u09_009', 9, 39, 'أَقَلّ (مَا أَقَلَّ)'),
+      ('l2u04_044', 10, 39, 'اِنْطَلَقَ / يَنْطَلِقُ'),
+      ('bayna_textbook_v2u09_011', 11, 26, 'بَرِيد إِلِكْتُرُونِيّ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(index9);
       expect(ref, equals(byPosition[pos]));
       expect(ref['printed_glossary_page'], 434);
       expect(ref['pdf_glossary_page'], 228);
-      expect(ref['pdf_lesson_page'], pdf);
-      expect(ref['printed_lesson_page'], pdf + 206);
+      expect(ref['pdf_lesson_page'], pdf == 0 ? null : pdf);
+      expect(ref['printed_lesson_page'], pdf == 0 ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
     expect(
