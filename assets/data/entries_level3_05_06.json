@@ -1116,17 +1116,23 @@
       "arabic": "مُنَاسِبٌ",
       "meaning_ar": "مَا يَصْلُحُ لِشَخْصٍ أَوْ لِغَرَضٍ مُعَيَّنٍ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُنَاسِبَةٌ"
+        "صِفَةٌ؛ الْمُؤَنَّثُ «مُنَاسِبَةٌ». وَهُوَ اسْمُ فَاعِلٍ مِنْ «نَاسَبَ يُنَاسِبُ» عَلَى «مُفَاعِلٍ» مِنْ «ن س ب»."
       ],
       "collocations": [
-        "كِتَابٌ مُنَاسِبٌ"
+        "كِتَابٌ مُنَاسِبٌ",
+        "أَجْرٌ مُنَاسِبٌ لِلْعَمَلِ"
       ],
       "examples_ar": [
         "هَذَا الْكِتَابُ مُنَاسِبٌ لِلْأَطْفَالِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُلَائِمٌ",
+        "صَالِحٌ لِـ: فِي سِيَاقِ تَحْقِيقِ غَرَضٍ."
+      ],
+      "antonyms": [
+        "غَيْرُ مُلَائِمٍ"
+      ],
+      "usage_note_ar": "«مُنَاسِبٌ» خَبَرٌ مَرْفُوعٌ فِي «هَذَا الْكِتَابُ مُنَاسِبٌ لِلْأَطْفَالِ»، وَاللَّامُ تُبَيِّنُ مَا تُقَاسُ بِهِ الْمُلَاءَمَةُ. وَالْمُنَاسِبُ لِغَرَضٍ قَدْ لَا يُنَاسِبُ غَرَضًا آخَرَ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1148,10 +1154,29 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic confirmed in TOC, candidate original definitions, headwords not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 74,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "مُنَاسِبٌ",
+          "attribution_note": "Print 109 has مُنَاسِبًا لِلشَّهَادَةِ, commensurate or suitable.",
+          "printed_lesson_page": 109,
+          "pdf_lesson_page": 135
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب"
+      ]
     },
     {
       "id": "l3u05_025",

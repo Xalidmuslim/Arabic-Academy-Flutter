@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(38, (i) => i + 1)));
-    expect(unit.length, 67);
+    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
+    expect(unit.length, 75);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print01_restored_20261118_009', 1, 135, 'أَبْحَاثٌ'),
       ('bayna_scan_v1_029', 2, 135, 'إِثْرَاءٌ'),
@@ -67,6 +67,14 @@ void main() {
       ('l3u06_002', 36, 134, 'عُقُولٌ'),
       ('bayna_textbook_v3u06_037', 37, 134, 'عَوْدَةٌ'),
       ('l2u12_011', 38, null, 'فُرْصَةٌ'),
+      ('bayna_textbook_v3u06_039', 39, 134, 'فِيزِيَاء'),
+      ('l2u05_024', 40, 134, 'مُرَاجَعَةٌ'),
+      ('bayna_textbook_v3u06_041', 41, 135, 'مَرْمُوقٌ'),
+      ('bayna_textbook_v3u06_042', 42, 134, 'مُطْلَقًا'),
+      ('bayna_textbook_v3u06_043', 43, 135, 'مُعْتَقَلٌ'),
+      ('l3u09_012', 44, 135, 'مَكَانَةٌ'),
+      ('l3u05_024', 45, 135, 'مُنَاسِبٌ'),
+      ('editorial_verbs_social_20261025_094', 46, null, 'نَفَّذَ / يُنَفِّذُ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -79,6 +87,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index6)).length, 38);
+    expect(unit.where((word) => word.bookReferences.any(index6)).length, 46);
   });
 }

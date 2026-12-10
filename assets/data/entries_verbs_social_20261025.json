@@ -2936,7 +2936,7 @@
       "meaning_ar": "حَوَّلَ خُطَّةً أَوْ قَرَارًا إِلَى عَمَلٍ حَقِيقِيٍّ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُنَفِّذُ"
+        "فِعْلٌ مُتَعَدٍّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «ن ف ذ». الْمَاضِي «نَفَّذَ»، وَالْمُضَارِعُ «يُنَفِّذُ»، وَالْأَمْرُ «نَفِّذْ»، وَالْمَصْدَرُ «تَنْفِيذٌ»، وَاسْمُ الْفَاعِلِ «مُنَفِّذٌ»، وَاسْمُ الْمَفْعُولِ «مُنَفَّذٌ». وَالْمُضَارِعُ لِلْمَجْهُولِ «يُنَفَّذُ»."
       ],
       "collocations": [
         "نَفَّذَ الْخُطَّةَ",
@@ -2945,9 +2945,14 @@
       "examples_ar": [
         "نَفَّذَ الْعَامِلُ التَّعْلِيمَاتِ بِدِقَّةٍ."
       ],
-      "usage_note_ar": "«نَفَّذَ الْقَرَارَ» بِتَشْدِيدِ الْفَاءِ يَعْنِي أَجْرَاهُ. وَالْمُضَارِعُ الْمَبْنِيُّ لِلْمَجْهُولِ «يُنَفَّذُ». وَ«نَفَذَ» بِغَيْرِ تَشْدِيدٍ فِعْلٌ آخَرُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«التَّعْلِيمَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَ«نَفَّذَ» بِالذَّالِ وَتَشْدِيدِ الْفَاءِ يَعْنِي أَجْرَى الْقَرَارَ. أَمَّا «نَفَذَ» دُونَ تَشْدِيدٍ فَقَدْ يَدُلُّ عَلَى الِاخْتِرَاقِ، وَ«نَفِدَ» بِالدَّالِ يَعْنِي انْتَهَى مَا كَانَ مَوْجُودًا.",
+      "synonyms": [
+        "أَجْرَى: فِي إِنْفَاذِ الْقَرَارِ.",
+        "طَبَّقَ: فِي تَنْفِيذِ التَّعْلِيمَاتِ."
+      ],
+      "antonyms": [
+        "عَطَّلَ: فِي سِيَاقِ مَنْعِ إِجْرَاءِ الْقَرَارِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -2963,12 +2968,28 @@
           "attribution_note": "Print 355 has the passive present in the sense of implementing a decision. Different from نَفَذَ.",
           "printed_lesson_page": 355,
           "pdf_lesson_page": 149
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 75,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "نَفَّذَ / يُنَفِّذُ",
+          "attribution_note": "Enlarged index shows dotted ذ and geminated ف in both forms. The lesson has يَنْفَدُ صَبْرُهُمْ, with undotted د and simple ف, a different verb. Keep exact lesson link open."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفذ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفذ",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفد",
+        "https://iifa-aifi.org/wp-content/uploads/2025/11/20.%D9%85%D8%AC%D9%85%D9%88%D8%B9-%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%88%D8%A7%D9%84%D9%84%D8%BA%D8%A9.pdf#page=270"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2

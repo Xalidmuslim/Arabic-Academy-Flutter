@@ -434,7 +434,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور",
                 ])
             elif e["id"] == "editorial_verbs_social_20261025_094":
-                ref, = e["book_references"]
+                ref, added = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
                                  (2, 2, 14, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
@@ -445,7 +445,16 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفذ",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفد",
+                    "https://iifa-aifi.org/wp-content/uploads/2025/11/20.%D9%85%D8%AC%D9%85%D9%88%D8%B9-%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%86%D8%AD%D9%88-%D9%88%D8%A7%D9%84%D9%84%D8%BA%D8%A9.pdf#page=270",
                 ])
+                self.assertEqual((added["book"], added["part"], added["chapter"], added["source_type"]),
+                                 (3, 1, 6, "print_textbook_index_position"))
+                self.assertEqual((added["printed_headword"], added["printed_glossary_position"],
+                                  added["printed_glossary_page"], added["pdf_glossary_page"]),
+                                 ("نَفَّذَ / يُنَفِّذُ", 46, 174, 201))
+                self.assertIsNone(added.get("pdf_lesson_page"))
             elif e["id"] == "editorial_verbs_home_20261025_077":
                 ref, = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
