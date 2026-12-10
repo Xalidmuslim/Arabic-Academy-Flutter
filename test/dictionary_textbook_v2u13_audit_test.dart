@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(8, (i) => i + 1)));
-    expect(unit.length, 37);
+    expect(byPosition.keys, unorderedEquals(List.generate(16, (i) => i + 1)));
+    expect(unit.length, 45);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print39_20261207_001', 1, 131, 'اِبْتِعاد'),
       ('l2u13_026', 2, 131, 'اِتَّحَدَ / يَتَّحِدُ'),
@@ -37,6 +37,14 @@ void main() {
       ('bayna_scan_v1_282', 6, 135, 'أَسْماك'),
       ('bayna_print50_20261207_002', 7, null, 'اِشْتَغَلَ / يَشْتَغِلُ'),
       ('bayna_scan_v1_355', 8, 122, 'أَصْغَر'),
+      ('ind_adjective_context_20261025_121', 9, null, 'أَصْلِيَّة'),
+      ('editorial_verbs_social_20261025_031', 10, 122, 'أَنْقَذَ / يُنْقِذُ'),
+      ('bayna_print42_20261207_008', 11, 135, 'بِاخْتِصار'),
+      ('level1_topic1_004', 12, 131, 'حالٌ'),
+      ('l2u12_026', 13, 127, 'حَقَّقَ / يُحَقِّقُ'),
+      ('l2u05_029', 14, 122, 'حَلَّ / يَحُلُّ'),
+      ('l3u12_025', 15, 123, 'حَلّ'),
+      ('bayna_textbook_v2u13_016', 16, 127, 'حَيَوانِيَّة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -53,6 +61,6 @@ void main() {
       (w) => w.id == 'editorial_verbs_learning_20261025_052',
     );
     expect(verb.bookReferences.any(index13), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index13)).length, 8);
+    expect(unit.where((word) => word.bookReferences.any(index13)).length, 16);
   });
 }

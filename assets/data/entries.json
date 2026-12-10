@@ -1885,14 +1885,19 @@
         "اِسْمٌ؛ الْجَمْعُ أَحْوَالٌ"
       ],
       "collocations": [
-        "كَيْفَ الْحَالُ؟"
+        "كَيْفَ الْحَالُ؟",
+        "حَالُ الْمَرِيضِ"
       ],
       "examples_ar": [
         "سَأَلَنِي عَنْ حَالِي."
       ],
       "usage_note_ar": "تُسْتَعْمَلُ لِلسُّؤَالِ عَنِ الصِّحَّةِ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=131",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -1901,7 +1906,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 4,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 4
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 42,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حالٌ",
+          "attribution_note": "Print 337: condition or state of people, not syntactic circumstance or an adverb meaning immediately. Preserve stable card and both older meanings.",
+          "printed_lesson_page": 337,
+          "pdf_lesson_page": 131
+        }
+      ]
     },
     {
       "id": "level1_topic1_005",
@@ -39740,7 +39767,8 @@
         "فِعْلٌ؛ الْمُضَارِعُ يَحُلُّ"
       ],
       "collocations": [
-        "حَلَّ الْمُشْكِلَةَ"
+        "حَلَّ الْمُشْكِلَةَ",
+        "حَلَّ سُؤَالًا"
       ],
       "examples_ar": [
         "حَلَّ الطَّالِبُ الْمَسْأَلَةَ."
@@ -39749,7 +39777,11 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=122",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -39771,6 +39803,21 @@
           "index": 29,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 44,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حَلَّ / يَحُلُّ",
+          "attribution_note": "Print 328 witnesses present with a feminine object suffix in a quiz; print 329 explicitly uses the verb with سؤال. Not the verbal noun in the next position.",
+          "printed_lesson_page": 328,
+          "pdf_lesson_page": 122
         }
       ]
     },

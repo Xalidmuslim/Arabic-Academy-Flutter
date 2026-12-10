@@ -2468,18 +2468,21 @@
       "arabic": "حَلٌّ",
       "meaning_ar": "طَرِيقَةٌ تُزِيلُ مُشْكِلَةً أَوْ تُجِيبُ عَنْ سُؤَالٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حُلُولٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِلْفِعْلِ «حَلَّ يَحُلُّ»، مِنْ «ح ل ل». وَيَأْتِي اسْمًا لِلطَّرِيقَةِ، وَجَمْعُهُ بِهَذَا الْمَعْنَى «حُلُولٌ»."
       ],
       "collocations": [
-        "حَلُّ الْمُشْكِلَةِ"
+        "حَلُّ الْمُشْكِلَةِ",
+        "حَلُّ الْمُسَابَقَةِ"
       ],
       "examples_ar": [
         "وَجَدَا حَلًّا مُنَاسِبًا."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَلَّ» بِفَتْحَةٍ عَلَى اللَّامِ فِعْلٌ مَاضٍ. أَمَّا «حَلٌّ» فَاسْمٌ تَتَغَيَّرُ حَرَكَتُهُ بِحَسَبِ الْإِعْرَابِ، كَمَا فِي «اِتَّفَقْنَا عَلَى حَلِّ الْمَسْأَلَةِ».",
+      "additional_meanings_ar": [
+        "إِيجَادُ جَوَابٍ عَنْ سُؤَالٍ أَوْ طَرِيقَةٍ لِإِزَالَةِ مُشْكِلَةٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2500,10 +2503,29 @@
           "index": 25,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 45,
+          "printed_glossary_position": 15,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حَلّ",
+          "attribution_note": "Print 329: action noun in the construct حَلِّ الْمُسَابَقَةِ, not a conjugated verb. Keep existing solution sense and add action sense separately.",
+          "printed_lesson_page": 329,
+          "pdf_lesson_page": 123
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=123",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل"
+      ]
     },
     {
       "id": "l3u12_026",
