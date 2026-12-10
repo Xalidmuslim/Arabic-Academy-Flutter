@@ -2145,20 +2145,28 @@
       "id": "level1_topic1_022",
       "arabic": "عَدَدٌ",
       "meaning_ar": "مِقْدَارٌ نَعْرِفُهُ بِالْعَدِّ.",
-      "synonyms": [],
+      "synonyms": [
+        "كَمِّيَّةٌ: فِي حَصْرِ مَا يُعَدُّ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْدَادٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «ع د د»، وَجَمْعُهُ «أَعْدَادٌ»."
       ],
       "collocations": [
-        "عَدَدُ الطُّلَّابِ"
+        "عَدَدُ الطُّلَّابِ",
+        "عَدَدُ السُّكَّانِ"
       ],
       "examples_ar": [
-        "عَدَدُ الطُّلَّابِ عِشْرُونَ."
+        "عَدَدُ الطُّلَّابِ عِشْرُونَ.",
+        "زَادَ عَدَدُ السُّكَّانِ فِي الْمَدِينَةِ."
       ],
-      "usage_note_ar": "الْعَدَدُ لِلْكَمِّيَّةِ، وَالرَّقْمُ رَمْزٌ لِكِتَابَتِهَا.",
+      "usage_note_ar": "«عَدَدُ الطُّلَّابِ» مِقْدَارُهُمْ بِالْعَدِّ، وَ«الرَّقْمُ» رَمْزٌ يُكْتَبُ بِهِ الْعَدَدُ. وَ«تَعْدَادُ السُّكَّانِ» عَمَلِيَّةُ حَصْرِهِمْ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2167,7 +2175,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 22,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 22
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 82,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَدَد",
+          "attribution_note": "The reading uses عَدَدُ سُكَّانِ الْعَالَمِ, the quantity of people, not a written symbol.",
+          "printed_lesson_page": 77,
+          "pdf_lesson_page": 105
+        }
+      ]
     },
     {
       "id": "level1_topic1_023",
@@ -13562,6 +13592,21 @@
           "pdf_lesson_page": 186,
           "printed_headword": "عُلُومٌ",
           "attribution_note": "The curriculum lists العلوم separately from mathematics; a school science book appears in the illustration. Secure the curricular sense on the singular card."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 83,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عِلْم",
+          "attribution_note": "The New York passage names طَلَبِ الْعِلْمِ, knowledge or learning; keep separate school sense and earlier glossary reference.",
+          "printed_lesson_page": 85,
+          "pdf_lesson_page": 113
         }
       ],
       "sources": [
@@ -13569,7 +13614,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العلوم-الإنسانية"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العلوم-الإنسانية",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113"
       ]
     },
     {
