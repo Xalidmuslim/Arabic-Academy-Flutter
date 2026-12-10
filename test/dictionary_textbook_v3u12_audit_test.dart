@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
-    expect(unit.length, 79);
+    expect(byPosition.keys, unorderedEquals(List.generate(56, (i) => i + 1)));
+    expect(unit.length, 89);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print02_restored_20261118_005', 1, 82, 'إِبْقَاءٌ'),
       ('editorial_daily_society_20261025_064', 2, 83, 'اِتِّفَاقٌ'),
@@ -75,6 +75,16 @@ void main() {
       ('bayna_textbook_v3u12_044', 44, 83, 'مُؤَثِّرٌ'),
       ('bayna_textbook_v3u12_045', 45, 83, 'مُؤْلِمٌ'),
       ('bayna_textbook_v3u12_046', 46, 82, 'مَحَبَّةٌ'),
+      ('bayna_textbook_v3u12_047', 47, 83, 'مُخْطِئٌ'),
+      ('bayna_textbook_v3u12_048', 48, 83, 'مَشْهَدٌ'),
+      ('l4draft02_004', 49, 83, 'مَصْلَحَةٌ'),
+      ('bayna_textbook_v3u12_050', 50, 83, 'مَظْلُومٌ'),
+      ('ind_adjective_cognition_20261025_034', 51, 83, 'مَكْتُوبٌ'),
+      ('l4u13_012', 52, 82, 'مُنَاقَشَةٌ'),
+      ('bayna_textbook_v3u12_053', 53, 83, 'مُوَاجَهَةٌ'),
+      ('bayna_textbook_v3u12_054', 54, 83, 'مَوْضِعٌ'),
+      ('l4draft01_022', 55, 82, 'مَوْضُوعِيَّةٌ'),
+      ('bayna_textbook_v3u12_056', 56, 83, 'مَيَّالٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -87,6 +97,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 46);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 56);
   });
 }

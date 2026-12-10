@@ -948,18 +948,25 @@
       "arabic": "مَوْضُوعِيَّةٌ",
       "meaning_ar": "النَّظَرُ إِلَى الْحَقَائِقِ دُونَ أَنْ تَتَحَكَّمَ فِيهَا الْمَيُولُ الشَّخْصِيَّةُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ صِنَاعِيٌّ مُؤَنَّثٌ مِنْ «مَوْضُوعٍ»، وَجَذْرُهُ «و ض ع». زِيدَتْ يَاءُ النِّسْبَةِ وَالتَّاءُ لِلدَّلَالَةِ عَلَى الْمَعْنَى الْمُجَرَّدِ."
       ],
       "collocations": [
-        "مَوْضُوعِيَّةُ الْبَاحِثِ"
+        "مَوْضُوعِيَّةُ الْبَاحِثِ",
+        "نَاقَشَهُ بِمَوْضُوعِيَّةٍ",
+        "مَوْضُوعِيَّةُ الْحُكْمِ"
       ],
       "examples_ar": [
         "تَتَطَلَّبُ الدِّرَاسَةُ مَوْضُوعِيَّةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَجَرُّدٌ مِنَ الْمَيْلِ: فِي الْحُكْمِ."
+      ],
+      "antonyms": [
+        "تَحَيُّزٌ",
+        "ذَاتِيَّةٌ: فِي سِيَاقِ الْحُكْمِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الدِّرَاسَةُ» فَاعِلٌ، وَ«مَوْضُوعِيَّةً» مَفْعُولٌ بِهِ. وَالْمَوْضُوعِيَّةُ لَا تَعْنِي تَرْكَ الْحُكْمِ، بَلْ بِنَاءَهُ عَلَى الْحَقَائِقِ دُونَ تَحَيُّزٍ. وَفِي «مَسْأَلَةٌ مَوْضُوعِيَّةٌ» قَدْ تَكُونُ الْكَلِمَةُ نَعْتًا لَا مَصْدَرًا.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -981,9 +988,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 12,
+          "index": 88,
+          "printed_glossary_position": 55,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مَوْضُوعِيَّةٌ",
+          "attribution_note": "Print 266 بِصَرَاحَةٍ وَصِدْقٍ وَمَوْضُوعِيَّةٍ.",
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 82
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الموضوعية"
+      ]
     },
     {
       "id": "l4draft01_023",
@@ -2004,18 +2030,28 @@
       "arabic": "مَصْلَحَةٌ",
       "meaning_ar": "مَنْفَعَةٌ يَسْعَى الْإِنْسَانُ أَوِ الْمُجْتَمَعُ إِلَى تَحْقِيقِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَصَالِحُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «ص ل ح». جَمْعُ التَّكْسِيرِ «مَصَالِحُ»، عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "الْمَصْلَحَةُ الْعَامَّةُ"
+        "الْمَصْلَحَةُ الْعَامَّةُ",
+        "مَصْلَحَةُ الْأُسْرَةِ",
+        "مَصْلَحَةُ الضَّرَائِبِ"
       ],
       "examples_ar": [
         "قَدَّمَ الْفَرِيقُ الْمَصْلَحَةَ الْعَامَّةَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَنْفَعَةٌ: فِي الْفَائِدَةِ.",
+        "هَيْئَةٌ: فِي السِّيَاقِ الْإِدَارِيِّ."
+      ],
+      "antonyms": [
+        "مَفْسَدَةٌ",
+        "مَضَرَّةٌ: فِي مُقَابَلَةِ الْمَنْفَعَةِ."
+      ],
+      "additional_meanings_ar": [
+        "هَيْئَةٌ إِدَارِيَّةٌ تَتَوَلَّى شُؤُونًا مُعَيَّنَةً."
+      ],
+      "usage_note_ar": "«الْفَرِيقُ» فَاعِلٌ، وَ«الْمَصْلَحَةَ» مَفْعُولٌ بِهِ، وَ«الْعَامَّةَ» نَعْتٌ. وَفِي «مَصْلَحَةِ الضَّرَائِبِ» تُسَمَّى هَيْئَةٌ، لَا مَنْفَعَةٌ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2037,9 +2073,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 12,
+          "index": 82,
+          "printed_glossary_position": 49,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مَصْلَحَةٌ",
+          "attribution_note": "Print 267 فِي مَصْلَحَتِهِ وَلَا مَصْلَحَةِ الْأُسْرَةِ.",
+          "printed_lesson_page": 267,
+          "pdf_lesson_page": 83
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح"
+      ]
     },
     {
       "id": "l4draft02_005",
