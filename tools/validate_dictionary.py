@@ -48,6 +48,7 @@ TEXTBOOK_INDEX_PAGES = {
     (2, 2, 10): (434, 228, 58),
     (2, 2, 11): (434, 228, 61),
     (2, 2, 12): (434, 228, 53),
+    (2, 2, 13): (435, 229, 48),
     (3, 2, 14): (385, 201, 76),
     (3, 2, 15): (385, 201, 52),
     (3, 2, 16): (385, 201, 65),
@@ -82,6 +83,10 @@ def textbook_position(ref: dict) -> int:
     if key == (2, 2, 12) and ref.get("pdf_lesson_page") is not None:
         lesson_pdf = ref["pdf_lesson_page"]
         assert type(lesson_pdf) is int and 96 <= lesson_pdf <= 115, ref
+        assert ref["printed_lesson_page"] == lesson_pdf + 206, ref
+    if key == (2, 2, 13) and ref.get("pdf_lesson_page") is not None:
+        lesson_pdf = ref["pdf_lesson_page"]
+        assert type(lesson_pdf) is int and 122 <= lesson_pdf <= 141, ref
         assert ref["printed_lesson_page"] == lesson_pdf + 206, ref
     pos = ref["printed_glossary_position"]
     assert type(pos) is int and 1 <= pos <= count, ref
