@@ -675,17 +675,22 @@
       "arabic": "حَلَالٌ",
       "meaning_ar": "مَا أَبَاحَهُ اللَّهُ وَلَمْ يَمْنَعْهُ الشَّرْعُ.",
       "grammar": [
-        "صِفَةٌ"
+        "لَفْظٌ عَلَى «فَعَالٍ» مِنْ «ح ل ل». يَأْتِي نَعْتًا فِي «طَعَامٌ حَلَالٌ»، وَخَبَرًا فِي «هٰذَا حَلَالٌ»."
       ],
       "collocations": [
         "طَعَامٌ حَلَالٌ"
       ],
       "examples_ar": [
-        "يَبْحَثُ الرَّجُلُ عَنْ طَعَامٍ حَلَالٍ."
+        "يَبْحَثُ الرَّجُلُ عَنْ طَعَامٍ حَلَالٍ.",
+        "يَبْحَثُ الْمُسَافِرُ عَنْ طَعَامٍ حَلَالٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُبَاحٌ: فِيمَا أَبَاحَهُ الشَّرْعُ."
+      ],
+      "antonyms": [
+        "حَرَامٌ: فِي تَقَابُلِ الْحُكْمَيْنِ الشَّرْعِيَّيْنِ."
+      ],
+      "usage_note_ar": "«حَلَالٌ» فِي «هٰذَا حَلَالٌ» يُفِيدُ الْإِبَاحَةَ، لَا الْوُجُوبَ. وَيَرِدُ نَعْتًا فِي «طَعَامٌ حَلَالٌ».",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -708,26 +713,51 @@
           "index": 15,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 64,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حَلَال",
+          "attribution_note": "The speaker uses the religious sense opposed to حرام. The reference does not endorse a ruling.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 157
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل"
+      ]
     },
     {
       "id": "l2u11_016",
       "arabic": "حَرَامٌ",
       "meaning_ar": "مَا مَنَعَهُ اللَّهُ وَنَهَى عَنْ فِعْلِهِ.",
       "grammar": [
-        "صِفَةٌ"
+        "لَفْظٌ عَلَى «فَعَالٍ» مِنْ «ح ر م». يَأْتِي نَعْتًا فِي «عَمَلٌ حَرَامٌ»، وَخَبَرًا فِي «هٰذَا حَرَامٌ»."
       ],
       "collocations": [
-        "مَالٌ حَرَامٌ"
+        "مَالٌ حَرَامٌ",
+        "عَمَلٌ حَرَامٌ"
       ],
       "examples_ar": [
-        "يَجِبُ الِابْتِعَادُ عَنِ الْحَرَامِ."
+        "يَجِبُ الِابْتِعَادُ عَنِ الْحَرَامِ.",
+        "يَسْأَلُ الْمَرْءُ عَمَّا إِذَا كَانَ هٰذَا الْعَمَلُ حَرَامًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَحْظُورٌ: فِيمَا مَنَعَهُ الشَّرْعُ."
+      ],
+      "antonyms": [
+        "حَلَالٌ: فِي تَقَابُلِ الْحُكْمَيْنِ الشَّرْعِيَّيْنِ."
+      ],
+      "usage_note_ar": "«حَرَامٌ» بِأَلِفٍ بَعْدَ الرَّاءِ يَدُلُّ هُنَا عَلَى مَا لَا يَجُوزُ. وَ«الْحَرَمُ» بِلَا أَلِفٍ بَعْدَ الرَّاءِ يَدُلُّ فِي «حَرَمِ مَكَّةَ» عَلَى مَكَانٍ لَهُ حُرْمَةٌ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -750,9 +780,28 @@
           "index": 16,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 62,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حَرَام",
+          "attribution_note": "The speaker uses the religious sense in a contrast with حلال. The reference does not endorse a ruling.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 157
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم"
+      ]
     },
     {
       "id": "l2u11_017",
