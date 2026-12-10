@@ -62,6 +62,10 @@ void main() {
         ('ind_noun_community_20261026_197', 41, 'شَيْخُوخَةٌ'),
         ('l2u01_002', 42, 'صِحَّةٌ'),
         ('bayna_textbook_v4u01_043', 43, 'صِغَارٌ'),
+        ('bayna_textbook_v4u01_044', 44, 'ضِرَارٌ'),
+        ('l4draft02_022', 45, 'ضَرَرٌ'),
+        ('bayna_textbook_v4u01_046', 46, 'ضَرُورِيَّةٌ'),
+        ('bayna_textbook_v4u01_047', 47, 'طِبْقًا'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         expect(card.arabic, word);
