@@ -53,6 +53,15 @@ class PrintedPage27CorpusReconciliation(unittest.TestCase):
                                                "assets/data/entries_bayna_textbook_v2u10_20261210.json")])
                     self.assertEqual(h["existing_corpus_matches"], [])
                     actual = []
+                if h["headword"] == "أَكْثَرُ":
+                    # The textbook homograph is a separate, independently sourced elative.
+                    path = "assets/data/entries_bayna_textbook_v2u12_20261210.json"
+                    self.assertEqual(actual, [("bayna_textbook_v2u12_007", path)])
+                    entry = next(e for e in json.loads((ROOT/path).read_text())["entries"]
+                                 if e["id"] == "bayna_textbook_v2u12_007")
+                    self.assertEqual(entry["book_reference"]["printed_lesson_page"], 307)
+                    self.assertEqual(h["existing_corpus_matches"], [])
+                    actual = []
                 self.assertEqual(
                     {item["id"] for item in h["existing_corpus_matches"]},
                     {id for id,_ in actual}

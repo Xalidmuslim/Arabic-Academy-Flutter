@@ -711,14 +711,16 @@
       "arabic": "اِنْتِشَارٌ",
       "meaning_ar": "تَفَرُّقُ النَّاسِ أَوِ امْتِدَادُ الشَّيْءِ فِي أَمَاكِنَ عِدَّةٍ.",
       "additional_meanings_ar": [
-        "ذُيُوعُ خَبَرٍ أَوْ فِكْرَةٍ بَيْنَ النَّاسِ."
+        "ذُيُوعُ خَبَرٍ أَوْ فِكْرَةٍ بَيْنَ النَّاسِ.",
+        "شُيُوعُ ظَاهِرَةٍ فِي مُجْتَمَعٍ أَوْ فِي أَمَاكِنَ كَثِيرَةٍ."
       ],
       "grammar": [
         "مَصْدَرٌ مُذَكَّرٌ لِـ«اِنْتَشَرَ»، مِنْ «ن ش ر»، عَلَى «اِفْتِعَالٍ»."
       ],
       "synonyms": [
         "تَفَرُّقٌ: لِلنَّاسِ فِي الْمَعْنَى الْمَكَانِيِّ.",
-        "ذُيُوعٌ: فِي الْأَخْبَارِ وَالْأَفْكَارِ."
+        "ذُيُوعٌ: فِي الْأَخْبَارِ وَالْأَفْكَارِ.",
+        "شُيُوعٌ: فِي وَصْفِ ظَاهِرَةٍ."
       ],
       "antonyms": [
         "اِجْتِمَاعٌ: فِي مُقَابَلَةِ تَفَرُّقِ النَّاسِ.",
@@ -732,11 +734,29 @@
         "زَادَ اِنْتِشَارُ الْخَبَرِ بَيْنَ النَّاسِ."
       ],
       "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى «اِنْتَشَرَ»، وَالْأَمْثِلَةُ الْمَطْبُوعَةُ الَّتِي فِيهَا الْمَصْدَرُ جَاءَتْ تَحْتَ الْفِعْلِ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «انْتِشَارُ» فَاعِلٌ وَ«الْخَبَرِ» مُضَافٌ إِلَيْهِ وَ«بَيْنَ» ظَرْفٌ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 39,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "اِنْتِشار",
+          "attribution_note": "Print 315: increasing prevalence in society. Distinct from dispersion of people and public circulation of news; original lexicon reference retained.",
+          "printed_lesson_page": 315,
+          "pdf_lesson_page": 109
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109"
       ],
       "source_group": "original_printed_bayna_page57_editorial",
       "source_provenance": {

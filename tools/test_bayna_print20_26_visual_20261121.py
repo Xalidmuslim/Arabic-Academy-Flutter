@@ -282,6 +282,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 2.9 supplies a monetary-wealth collocation for أَغْنِيَاءُ.
         expected["zero_collocations"] -= 1
+        # Textbook 2.12 verifies the figurative collocation of the elative أَغْلَى.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 

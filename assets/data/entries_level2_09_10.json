@@ -826,18 +826,26 @@
       "arabic": "إِعْلَامٌ",
       "meaning_ar": "نَقْلُ الْأَخْبَارِ وَالْمَعْلُومَاتِ إِلَى النَّاسِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِلْفِعْلِ «أَعْلَمَ يُعْلِمُ»، عَلَى وَزْنِ «إِفْعَالٍ» مِنْ «ع ل م». وَ«الْإِعْلَامُ» اسْمٌ لِمَجَالِ نَقْلِ الْأَخْبَارِ إِلَى الْجُمْهُورِ."
       ],
       "collocations": [
-        "وَسَائِلُ الْإِعْلَامِ"
+        "وَسَائِلُ الْإِعْلَامِ",
+        "إِعْلَامُ الْمَعْنِيِّينَ بِالْقَرَارِ"
       ],
       "examples_ar": [
         "تُقَدِّمُ وَسَائِلُ الْإِعْلَامِ الْأَخْبَارَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "نَشْرُ الْأَخْبَارِ: تَقْرِيبٌ فِي سِيَاقِ وَسَائِلِ الْإِعْلَامِ.",
+        "إِبْلَاغٌ: فِي مَعْنَى إِيصَالِ خَبَرٍ إِلَى شَخْصٍ."
+      ],
+      "antonyms": [
+        "كِتْمَانٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْإِبْلَاغِ، وَلَيْسَ ضِدًّا لِمَجَالِ الْإِعْلَامِ."
+      ],
+      "usage_note_ar": "«الْإِعْلَامُ» غَيْرُ «الْإِعْلَانِ»؛ فَالْإِعْلَانُ قَدْ يَكُونُ رِسَالَةً وَاحِدَةً، وَأَمَّا الْإِعْلَامُ فِي «وَسَائِلِ الْإِعْلَامِ» فَمَجَالٌ يَشْمَلُ نَشْرَ مَضَامِينَ مُتَنَوِّعَةٍ. وَفِي الْمِثَالِ «وَسَائِلُ» فَاعِلٌ وَ«الْأَخْبَارَ» مَفْعُولٌ بِهِ.",
+      "additional_meanings_ar": [
+        "إِطْلَاعُ شَخْصٍ عَلَى أَمْرٍ لَمْ يَكُنْ يَعْلَمُهُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -859,9 +867,28 @@
           "index": 15,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 36,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "إِعْلام",
+          "attribution_note": "Print 315: mass communication in وَسَائِلُ الْإِعْلَامِ; retain earlier topic and distinguish notifying one person from the public sense.",
+          "printed_lesson_page": 315,
+          "pdf_lesson_page": 109
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
+      ]
     },
     {
       "id": "l2u09_016",
