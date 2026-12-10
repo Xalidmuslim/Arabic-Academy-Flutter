@@ -301,18 +301,23 @@
       "arabic": "حَاوِيَةٌ",
       "meaning_ar": "وِعَاءٌ كَبِيرٌ لِحِفْظِ الْأَشْيَاءِ أَوْ جَمْعِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَاوِيَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ح و ي»، وَجَمْعُهُ «حَاوِيَاتٌ»."
       ],
       "collocations": [
-        "حَاوِيَةُ النُّفَايَاتِ"
+        "حَاوِيَةُ النُّفَايَاتِ",
+        "حَاوِيَاتُ النُّفَايَاتِ"
       ],
       "examples_ar": [
-        "وَضَعَ الْعَامِلُ النُّفَايَاتِ فِي الْحَاوِيَةِ."
+        "وَضَعَ الْعَامِلُ النُّفَايَاتِ فِي الْحَاوِيَةِ.",
+        "جَمَعَ الْعَامِلُ الْوَرَقَ فِي حَاوِيَةٍ مُخَصَّصَةٍ لَهُ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وِعَاءٌ: لَفْظٌ أَعَمُّ يَصْدُقُ عَلَى الْحَاوِيَةِ.",
+        "وِعَاءُ النُّفَايَاتِ: فِي سِيَاقِ جَمْعِ النُّفَايَاتِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يَدُلُّ اللَّفْظُ فِي دَرْسِ النَّظَافَةِ عَلَى وِعَاءٍ لِجَمْعِ النُّفَايَاتِ. وَيَرِدُ أَيْضًا فِي نَقْلِ الْبَضَائِعِ. وَ«مُخَصَّصَةٍ» نَعْتٌ مَجْرُورٌ لِـ«حَاوِيَةٍ» فِي الْمِثَالِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -333,10 +338,30 @@
           "index": 8,
           "official_end_glossary_checked": false,
           "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 10,
+          "index": 50,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "حاوِيَة",
+          "attribution_note": "Print 267 حَاوِيَاتِ النَّظَافَةِ and فِي الْحَاوِيَاتِ: waste receptacle. Retain the former ID and chapter 15 reference.",
+          "printed_lesson_page": 267,
+          "pdf_lesson_page": 61
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوي",
+        "https://momah.gov.sa/sites/default/files/2025-04/V17.17122024%20dlyl%20akhtyar%20mwaq%60%20alhawyat%20.pdf#page=9"
+      ]
     },
     {
       "id": "l2u15_009",

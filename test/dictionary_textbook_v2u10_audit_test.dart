@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(19, (i) => i + 1)));
-    expect(unit.length, 46);
+    expect(byPosition.keys, unorderedEquals(List.generate(28, (i) => i + 1)));
+    expect(unit.length, 55);
     for (final (id, pos, pdf, headword) in [
       ('l4draft03_024', 1, 53, 'أَداء'),
       ('bayna_scan_v1_170', 2, 57, 'إِذَنْ'),
@@ -48,14 +48,25 @@ void main() {
       ('bayna_textbook_v2u10_017', 17, 53, 'جَسَد'),
       ('bayna_textbook_v2u10_018', 18, 53, 'جَنَابَة'),
       ('bayna_textbook_v2u10_019', 19, 57, 'حالًا'),
+      ('l2u15_008', 20, 61, 'حاوِيَة'),
+      ('bayna_textbook_v2u10_021', 21, 48, 'حَثَّ / يَحُثُّ'),
+      ('l2u02_009', 22, 61, 'حَدائِق'),
+      ('bayna_textbook_v2u10_023', 23, 61, 'حَرَقَ / يَحْرِقُ'),
+      ('bayna_textbook_v2u10_024', 24, null, 'حَطَّ / يَحُطُّ'),
+      ('bayna_textbook_v2u10_025', 25, 53, 'حَيْض'),
+      ('ind_adjective_context_20261025_032', 26, 61, 'خاصَّة'),
+      ('l2u09_005', 27, 61, 'دَوْلَة'),
+      ('bayna_textbook_v2u10_028', 28, null, 'ذُباب'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
-      final ref = word.bookReferences.singleWhere(index10);
+      final ref = word.bookReferences.singleWhere(
+        (r) => index10(r) && r['printed_glossary_position'] == pos,
+      );
       expect(ref, equals(byPosition[pos]));
       expect(ref['printed_glossary_page'], 434);
       expect(ref['pdf_glossary_page'], 228);
       expect(ref['pdf_lesson_page'], pdf);
-      expect(ref['printed_lesson_page'], pdf + 206);
+      expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
     final replyParticle = unit.singleWhere(
@@ -70,6 +81,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 19);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 28);
   });
 }
