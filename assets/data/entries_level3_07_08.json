@@ -2846,19 +2846,24 @@
     {
       "id": "l3u08_026",
       "arabic": "غَفْلَةٌ",
-      "meaning_ar": "عَدَمُ الِانْتِبَاهِ إِلَى شَيْءٍ أَوْ نِسْيَانُهُ.",
+      "meaning_ar": "عَدَمُ الِانْتِبَاهِ إِلَى شَيْءٍ فِي وَقْتٍ يَنْبَغِي فِيهِ التَّنَبُّهُ لَهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «غ ف ل»، لِـ«غَفَلَ عَنْهُ». وَيُجْمَعُ عَلَى «غَفْلَاتٍ» إِذَا عُدَّتِ الْوَقَائِعُ."
       ],
       "collocations": [
-        "لَحْظَةُ غَفْلَةٍ"
+        "لَحْظَةُ غَفْلَةٍ",
+        "اِنْتَهَزَ غَفْلَتَهُ"
       ],
       "examples_ar": [
         "نَسِيَ الْمَوْعِدَ فِي لَحْظَةِ غَفْلَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "سَهْوٌ: فِي عَدَمِ الِانْتِبَاهِ."
+      ],
+      "antonyms": [
+        "يَقَظَةٌ: فِي الِانْتِبَاهِ وَالتَّحَفُّظِ."
+      ],
+      "usage_note_ar": "فِي «نَسِيَ الْمَوْعِدَ فِي لَحْظَةِ غَفْلَةٍ» فَاعِلُ «نَسِيَ» ضَمِيرٌ مُسْتَتِرٌ، وَ«الْمَوْعِدَ» مَفْعُولٌ بِهِ، وَ«غَفْلَةٍ» مُضَافٌ إِلَيْهِ. وَقَدْ تُؤَدِّي الْغَفْلَةُ إِلَى النِّسْيَانِ، وَلَيْسَتْ هِيَ النِّسْيَانَ فِي كُلِّ سِيَاقٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2880,10 +2885,29 @@
           "index": 26,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed unit name but unverified candidate lexical list, original Arabic explanation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 11,
+          "index": 69,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "غَفْلَةٌ",
+          "attribution_note": "Print 247 اِنْتَهَزَ … غَفْلَةً. Momentary inattention, not necessarily forgetting; prior ID and level3 part1 chapter kept.",
+          "printed_lesson_page": 247,
+          "pdf_lesson_page": 63
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل"
+      ]
     },
     {
       "id": "l3u08_027",

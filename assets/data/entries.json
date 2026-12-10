@@ -35486,19 +35486,30 @@
       "arabic": "صُلْحٌ",
       "meaning_ar": "إِنْهَاءُ الْخِلَافِ وَالْعَوْدَةُ إِلَى الْوِفَاقِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ص ل ح». وَيَرِدُ مَعَ «بَيْنَ» لِذِكْرِ الطَّرَفَيْنِ."
       ],
       "collocations": [
-        "إِصْلَاحُ ذَاتِ الْبَيْنِ"
+        "إِصْلَاحُ ذَاتِ الْبَيْنِ",
+        "الصُّلْحُ بَيْنَ الطَّرَفَيْنِ",
+        "عَقْدُ صُلْحٍ"
       ],
       "examples_ar": [
         "سَعَى الْكِبَارُ إِلَى الصُّلْحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "مُصَالَحَةٌ: فِي إِنْهَاءِ الْخِلَافِ.",
+        "وِفَاقٌ: فِي حَالِ مَا بَعْدَ الْخِلَافِ."
+      ],
+      "antonyms": [
+        "خِصَامٌ: فِي مُقَابَلَةِ الْوِفَاقِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«الْكِبَارُ» فَاعِلٌ فِي «سَعَى الْكِبَارُ إِلَى الصُّلْحِ»، وَ«الصُّلْحِ» مَجْرُورٌ بِـ«إِلَى». وَ«الصُّلْحُ» إِنْهَاءُ الْخِلَافِ، أَمَّا «الصَّلَاحُ» فَمِنْ مَعَانِيهِ الْاِسْتِقَامَةُ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -35520,6 +35531,21 @@
           "index": 26,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 11,
+          "index": 64,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "صُلْحٌ",
+          "attribution_note": "Print 247 تَكَلَّمُوا فِي الصُّلْحِ. Preserve l2u03 ID and its prior provisional chapter membership.",
+          "printed_lesson_page": 247,
+          "pdf_lesson_page": 63
         }
       ]
     },
