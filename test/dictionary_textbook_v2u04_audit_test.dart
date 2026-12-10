@@ -1,0 +1,53 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test(
+    'Level two city life index preserves confirmed forms and IDs',
+    () {
+      final manifest =
+          jsonDecode(
+                File('assets/data/corpus_manifest.json').readAsStringSync(),
+              )
+              as Map<String, dynamic>;
+      final words = decodeAndMergeCorpora(
+        (manifest['files'] as List)
+            .cast<String>()
+            .map((path) => File(path).readAsStringSync())
+            .toList(),
+      );
+      final unit = filterWordsByChapter(words, 2, 4);
+      bool isIndex(Map<String, dynamic> ref) =>
+          ref['book'] == 2 &&
+          ref['chapter'] == 4 &&
+          ref['part'] == 1 &&
+          ref['source_type'] == 'print_textbook_index_position';
+      final refs = unit.expand((word) => word.bookReferences).where(isIndex);
+      expect(
+        refs.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List.generate(5, (i) => i + 1)),
+      );
+      for (final (id, pos, ix, pdf) in [
+        ('bayna_print39_20261207_010', 1, 50, 109),
+        ('bayna_scan_v1_022', 2, 51, 113),
+        ('bayna_print48_20261207_004', 3, 52, 109),
+        ('bayna_textbook_v2u04_004', 4, 53, 109),
+        ('l3u11_030', 5, 54, 113),
+      ]) {
+        final word = unit.singleWhere((word) => word.id == id);
+        final ref = word.bookReferences.singleWhere(
+          (ref) => isIndex(ref) && ref['printed_glossary_position'] == pos,
+        );
+        expect(ref['index'], ix);
+        expect(ref['printed_glossary_page'], 200);
+        expect(ref['pdf_glossary_page'], 228);
+        expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
+        expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
+      }
+      expect(unit.length, 54);
+      expect(unit.any((word) => word.id == 'l2u04_004'), isTrue);
+    },
+  );
+}
