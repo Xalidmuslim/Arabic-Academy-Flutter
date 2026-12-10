@@ -784,18 +784,28 @@
       "arabic": "مَعْرُوفٌ",
       "meaning_ar": "مَا يَعْرِفُهُ النَّاسُ وَلَا يَجْهَلُونَهُ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَعْرُوفَةٌ"
+        "اسْمُ مَفْعُولٍ مُذَكَّرٌ عَلَى «مَفْعُولٍ» مِنْ «عَرَفَ يَعْرِفُ»، وَجَذْرُهُ «ع ر ف». الْمُؤَنَّثُ «مَعْرُوفَةٌ». وَيَرِدُ اسْمًا لِلْخَيْرِ، لَا صِفَةً فَقَطْ."
       ],
       "collocations": [
-        "مَثَلٌ مَعْرُوفٌ"
+        "مَثَلٌ مَعْرُوفٌ",
+        "الْأَمْرُ بِالْمَعْرُوفِ",
+        "صَنَعَ مَعْرُوفًا"
       ],
       "examples_ar": [
         "هَذَا الْمَثَلُ مَعْرُوفٌ فِي بَلَدِنَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "مَأْلُوفٌ: فِيمَا اعْتَادَ النَّاسُ مَعْرِفَتَهُ.",
+        "خَيْرٌ: فِي السِّيَاقِ الدِّينِيِّ."
+      ],
+      "antonyms": [
+        "مَجْهُولٌ: فِي مُقَابَلَةِ مَا يُعْرَفُ.",
+        "مُنْكَرٌ: فِي مُقَابَلَةِ الْخَيْرِ."
+      ],
+      "usage_note_ar": "«هَذَا» مُبْتَدَأٌ، وَ«الْمَثَلُ» بَدَلٌ، وَ«مَعْرُوفٌ» خَبَرٌ. وَ«مَثَلٌ مَعْرُوفٌ» يَدُلُّ عَلَى مَعْرِفَةِ النَّاسِ بِهِ، أَمَّا «الْأَمْرُ بِالْمَعْرُوفِ» فَأَمْرٌ بِمَا يُقَرُّ حُسْنُهُ.",
+      "additional_meanings_ar": [
+        "مَا عُرِفَ حُسْنُهُ مِنْ قَوْلٍ أَوْ عَمَلٍ، وَيُقَابِلُهُ الْمُنْكَرُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -816,10 +826,29 @@
           "index": 18,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 92,
+          "printed_glossary_position": 62,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "مَعْرُوفٌ",
+          "attribution_note": "Print 292 بِالْمَعْرُوفِ, meaning good conduct rather than merely known.",
+          "printed_lesson_page": 292,
+          "pdf_lesson_page": 108
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف"
+      ]
     },
     {
       "id": "l3u11_019",

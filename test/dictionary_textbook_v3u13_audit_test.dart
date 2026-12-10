@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(61, (i) => i + 1)));
-    expect(unit.length, 91);
+    expect(byPosition.keys, unorderedEquals(List.generate(66, (i) => i + 1)));
+    expect(unit.length, 96);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_015', 1, 108, 'أُبُوَّةٌ'),
       ('bayna_print03_restored_20261118_001', 2, 109, 'إِثْمٌ'),
@@ -95,6 +95,11 @@ void main() {
       ('bayna_textbook_v3u13_059', 59, 108, 'مُحْسِنٌ'),
       ('bayna_textbook_v3u13_060', 60, 108, 'مُخْتَالٌ'),
       ('bayna_textbook_v3u13_061', 61, 108, 'مِشْيَةٌ'),
+      ('l3u11_018', 62, 108, 'مَعْرُوفٌ'),
+      ('bayna_textbook_v3u13_063', 63, 108, 'مَنَامٌ'),
+      ('bayna_textbook_v3u13_064', 64, 108, 'مُنْكَرٌ'),
+      ('bayna_textbook_v3u13_065', 65, 108, 'نَجَاةٌ'),
+      ('bayna_textbook_v3u13_066', 66, 108, 'وَعَظَ / يَعِظُ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -107,6 +112,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index13)).length, 61);
+    expect(unit.where((word) => word.bookReferences.any(index13)).length, 66);
   });
 }
