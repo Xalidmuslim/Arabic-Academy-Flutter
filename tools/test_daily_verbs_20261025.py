@@ -618,6 +618,28 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكي",
                 ])
+            elif e["id"] in {"editorial_verbs_nature_20261025_086", "editorial_verbs_social_20261025_082",
+                             "editorial_verbs_social_20261025_081"}:
+                expected = {
+                    "editorial_verbs_nature_20261025_086": (22, "حَفَرَ / يَحْفُرُ", None, None, "حفر"),
+                    "editorial_verbs_social_20261025_082": (24, "خَسِرَ / يَخْسَرُ", 149, 175, "خسر"),
+                    "editorial_verbs_social_20261025_081": (26, "رَبِحَ / يَرْبَحُ", 149, 175, "ربح"),
+                }
+                pos, form, print_page, pdf_page, root = expected[e["id"]]
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 8, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_headword"], ref["printed_glossary_page"],
+                                  ref["pdf_glossary_page"], ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")),
+                                 (pos, form, 174, 201, print_page, pdf_page))
+                sources = [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root,
+                ]
+                if pos == 22:
+                    sources.append("https://ibnalarabi.com/books/qamus-muhit.php?id=3094")
+                    self.assertIn("يَحْفِرُ", ' '.join(e["grammar"]))
+                self.assertEqual(e["sources"], sources)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
