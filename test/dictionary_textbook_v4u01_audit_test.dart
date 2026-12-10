@@ -42,6 +42,9 @@ void main() {
         ('bayna_textbook_v4u01_021', 21, 'تَبْغٌ'),
         ('bayna_textbook_v4u01_022', 22, 'تَحْرِيمٌ'),
         ('bayna_textbook_v4u01_023', 23, 'تَدْخِينٌ'),
+        ('bayna_textbook_v4u01_024', 24, 'تَعَارَضَ'),
+        ('bayna_textbook_v4u01_025', 25, 'تَهْلُكَةٌ'),
+        ('bayna_textbook_v4u01_026', 26, 'ثَبَتَ'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         expect(card.arabic, word);
