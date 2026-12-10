@@ -1436,18 +1436,28 @@
       "arabic": "خَصْمٌ",
       "meaning_ar": "نَقْصٌ مِنَ السِّعْرِ أَوْ مَبْلَغٌ يُطْرَحُ مِنَ الْقِيمَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خُصُومٌ"
+        "اِسْمٌ عَلَى «فَعْلٍ» مِنْ «خ ص م». وَإِذَا دَلَّ عَلَى الطَّرَفِ فِي النِّزَاعِ جُمِعَ عَلَى «خُصُومٍ»، وَإِذَا دَلَّ عَلَى الْحَطِّ مِنَ الثَّمَنِ فَهُوَ مَصْدَرٌ."
       ],
       "collocations": [
-        "خَصْمٌ مِنَ السِّعْرِ"
+        "خَصْمٌ مِنَ السِّعْرِ",
+        "خَصْمٌ فِي النِّزَاعِ",
+        "خَصْمٌ مِنَ الثَّمَنِ"
       ],
       "examples_ar": [
         "حَصَلَ الْمُشْتَرِي عَلَى خَصْمٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُنَازِعٌ: فِي النِّزَاعِ.",
+        "تَخْفِيضٌ: فِي السِّعْرِ."
+      ],
+      "antonyms": [
+        "حَلِيفٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْخَصْمِ فِي النِّزَاعِ.",
+        "زِيَادَةٌ: فِي مُقَابَلَةِ التَّخْفِيضِ."
+      ],
+      "additional_meanings_ar": [
+        "طَرَفٌ يُنَازِعُ طَرَفًا آخَرَ أَوْ يُقَابِلُهُ فِي خُصُومَةٍ."
+      ],
+      "usage_note_ar": "«الْمُشْتَرِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«خَصْمٍ» مَجْرُورٌ بِـ«عَلَى». وَ«خَصْمٌ مِنَ الثَّمَنِ» غَيْرُ «خَصْمٍ فِي النِّزَاعِ»، وَالْجَمْعُ «خُصُومٌ» لِلْأَشْخَاصِ فِي هَذَا السِّيَاقِ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1458,6 +1468,21 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 9,
+          "index": 54,
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "خَصْمٌ",
+          "attribution_note": "Print 207 uses خَصْمِكَ of a party to a dispute, not a financial discount. The earlier merged ID and commercial sense remain.",
+          "printed_lesson_page": 207,
+          "pdf_lesson_page": 23
         }
       ],
       "book_reference": {
@@ -1471,7 +1496,11 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصم"
+      ]
     },
     {
       "id": "l4u10_009",

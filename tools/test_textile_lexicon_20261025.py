@@ -56,6 +56,13 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                                  (3, 1, 5, "print_textbook_index_position"))
                 pos, pdf, head = (27, 115, "مَدَّ / يَمُدُّ") if e["id"].endswith("_067") else (30, 114, "مَزَّقَ / يُمَزِّقُ")
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"], ref["printed_headword"]), (pos, pdf, head))
+            elif e["id"] == "editorial_textiles_20261025_039":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 2, 9, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_glossary_page"],
+                                  ref["pdf_glossary_page"], ref["printed_headword"]), (27, 384, 200, "زِيٌّ"))
+                self.assertNotIn("pdf_lesson_page", ref)
             else:
                 self.assertEqual(e["book_references"], [])
             if e["id"] == "editorial_textiles_20261025_021":
@@ -78,6 +85,11 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     f"https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page={pdf}",
                     f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}",
+                ])
+            elif e["id"] == "editorial_textiles_20261025_039":
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيى",
                 ])
             else:
                 self.assertEqual(e["sources"], [])
