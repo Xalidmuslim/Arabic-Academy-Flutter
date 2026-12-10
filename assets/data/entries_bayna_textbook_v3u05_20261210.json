@@ -561,12 +561,28 @@
           "attribution_note": "Print 89 has الظَّوَاهِرِ الْوَاقِعِيَّةِ; a broken plural governed by وَرَاء.",
           "printed_lesson_page": 89,
           "pdf_lesson_page": 115
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 65,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "ظَاهِرَةٌ",
+          "attribution_note": "Print 108 uses ظَاهِرَةٌ غَرِيبَةٌ. Reuse the linked broken-plural card, which already gives the singular, instead of duplicating the lemma.",
+          "printed_lesson_page": 108,
+          "pdf_lesson_page": 134
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظهر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظهر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

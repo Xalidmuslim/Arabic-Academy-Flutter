@@ -1305,18 +1305,26 @@
       "arabic": "سَاوَى",
       "meaning_ar": "جَعَلَ شَيْئَيْنِ فِي مِقْدَارٍ أَوْ مَرْتَبَةٍ وَاحِدَةٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُسَاوِي"
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ عَلَى «فَاعَلَ» مِنْ «س و ي»: سَاوَى، يُسَاوِي، مُسَاوَاةٌ، سَاوِ. وَاسْمُ الْفَاعِلِ «مُسَاوٍ»، وَاسْمُ الْمَفْعُولِ «مُسَاوًى»."
       ],
       "collocations": [
-        "سَاوَى بَيْنَ الْأَشْخَاصِ"
+        "سَاوَى بَيْنَ الْأَشْخَاصِ",
+        "سَاوَى الْمَبْلَغُ نِصْفَ الْأَجْرِ",
+        "سَاوَى بَيْنَ الشَّخْصَيْنِ"
       ],
       "examples_ar": [
         "سَاوَى الْمُعَلِّمُ بَيْنَ الطُّلَّابِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "عَادَلَ: فِي تَسَاوِي الْمَقْدَارِ."
+      ],
+      "antonyms": [
+        "فَاوَتَ بَيْنَ: فِي مُقَابَلَةِ التَّسْوِيَةِ."
+      ],
+      "usage_note_ar": "يَتَعَدَّى بِنَفْسِهِ فِي «سَاوَى الْمَبْلَغُ نِصْفَ الْأَجْرِ». وَ«سَاوَى بَيْنَ الشَّخْصَيْنِ» جَعَلَهُمَا سَوَاءً فِي أَمْرٍ. «الْمُعَلِّمُ» فَاعِلٌ وَ«بَيْنَ» ظَرْفٌ. وَفِي «سَاوِ» حُذِفَتْ يَاءُ الْمُضَارِعِ فِي صِيغَةِ الْأَمْرِ.",
+      "additional_meanings_ar": [
+        "كَانَ بِمِقْدَارِ شَيْءٍ آخَرَ أَوْ بِقِيمَتِهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1337,10 +1345,29 @@
           "index": 28,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic title verified; original learner-focused definitions; lexemes require official glossary check"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 61,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "سَاوَى / يُسَاوِي",
+          "attribution_note": "Print 109 has لَا يُسَاوِي عُشْرَ رَاتِبِهِ, numerical equality.",
+          "printed_lesson_page": 109,
+          "pdf_lesson_page": 135
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوي"
+      ]
     },
     {
       "id": "l3u09_029",
