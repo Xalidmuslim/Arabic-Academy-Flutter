@@ -1524,22 +1524,29 @@
       "id": "editorial_agriculture_20261026_070",
       "arabic": "رَعْيٌ",
       "meaning_ar": "أَكْلُ الْحَيَوَانَاتِ الْعُشْبَ مِنَ الْمَرَاعِي أَوْ قِيَادَتُهَا إِلَيْهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَعَهُّدُ الْحَيَوَانِ وَحِفْظُهُ وَالْقِيَامُ بِحَاجَتِهِ."
+      ],
       "grammar": [
         "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «ر ع ي»، وَهُوَ مَصْدَرُ «رَعَى يَرْعَى». وَ«رَاعٍ» اسْمُ الْفَاعِلِ."
       ],
       "collocations": [
-        "رَعْيُ الْأَغْنَامِ"
+        "رَعْيُ الْأَغْنَامِ",
+        "رَعْيُ الْحَيَوَانَاتِ",
+        "رَعْيُ الْمَوَاشِي"
       ],
       "examples_ar": [
         "خَرَجَ الرَّاعِي مَعَ الْغَنَمِ.",
         "يَخْرُجُ الرَّاعِي لِرَعْيِ الْأَغْنَامِ."
       ],
-      "usage_note_ar": "فِي «رَعْيُ الْمَاشِيَةِ» قَدْ يُرَادُ إِطْعَامُهَا فِي الْمَرْعَى وَالْعِنَايَةُ بِهَا. وَفِي «رَعْيُ الْمَاشِيَةِ لِلْعُشْبِ» الْمَاشِيَةُ هِيَ الَّتِي تَأْكُلُ.",
+      "usage_note_ar": "قَدْ يَدُلُّ «رَعْيُ الْمَوَاشِي» عَلَى رَعْيِهَا الْعُشْبَ أَوْ سَوْقِهَا إِلَيْهِ، وَقَدْ يُرَادُ بِـ«رَعْيِ الْحَيَوَانَاتِ» تَعَهُّدُهَا وَرِعَايَتُهَا.",
       "synonyms": [
+        "رِعَايَةٌ: فِي تَعَهُّدِ الْحَيَوَانِ وَحِفْظِهِ.",
         "سَرْحُ الْمَاشِيَةِ: فِي ذَهَابِهَا إِلَى الْمَرْعَى."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "إِهْمَالٌ: فِي مُقَابَلَةِ التَّعَهُّدِ وَالْحِفْظِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1555,12 +1562,29 @@
           "attribution_note": "The city reading coordinates agriculture and herding as rural work; both livestock grazing and tending are retained.",
           "printed_lesson_page": 77,
           "pdf_lesson_page": 105
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 54,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "رَعْيٌ",
+          "attribution_note": "Print 227 لِرَعْيِ الْحَيَوَانَاتِ, in this endowment context tending the animals, not merely grazing; earlier level 2 link retained.",
+          "printed_lesson_page": 227,
+          "pdf_lesson_page": 43
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43"
       ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
       "editorial_level_hint": 3

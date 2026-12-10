@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(19, (i) => i + 1)));
-    expect(unit.length, 48);
+    expect(byPosition.keys, unorderedEquals(List.generate(28, (i) => i + 1)));
+    expect(unit.length, 56);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_044', 1, null, 'أَجْبَرَ / يُجْبِرُ'),
       ('l2u11_025', 2, 43, 'إِحْسَانٌ'),
@@ -48,6 +48,15 @@ void main() {
       ('bayna_textbook_v3u10_017', 17, null, 'تَحْرِيشٌ'),
       ('bayna_textbook_v3u10_018', 18, 42, 'تَحْمِيلٌ'),
       ('bayna_textbook_v3u10_019', 19, 42, 'ثَرًى'),
+      ('bayna_textbook_v3u10_020', 20, 43, 'حَنَّ / يَحِنُّ'),
+      ('bayna_textbook_v3u10_021', 21, 42, 'خَصَائِصُ'),
+      ('bayna_textbook_v3u10_022', 22, 42, 'خُفٌّ'),
+      ('bayna_textbook_v3u10_023', 23, 43, 'ذَرَفَ / يَذْرِفُ'),
+      ('editorial_verbs_learning_20261025_068', 24, 42, 'رَبَطَ / يَرْبُطُ'),
+      ('l2u03_014', 25, 42, 'رَحْمَةٌ'),
+      ('editorial_agriculture_20261026_070', 26, 43, 'رَعْيٌ'),
+      ('bayna_textbook_v3u10_027', 27, null, 'رَقِيَ / يَرْقَى'),
+      ('bayna_textbook_v3u10_028', 28, 42, 'رُكُوبٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -60,6 +69,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 19);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 28);
   });
 }
