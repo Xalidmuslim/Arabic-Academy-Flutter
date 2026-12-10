@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(8, (i) => i + 1)));
-    expect(unit.length, 47);
+    expect(byPosition.keys, unorderedEquals(List.generate(16, (i) => i + 1)));
+    expect(unit.length, 54);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_023', 1, 157, 'أَثارَ / يُثِيرُ'),
       ('bayna_scan_v1_114', 2, null, 'أَخافَ / يُخِيفُ'),
@@ -37,6 +37,14 @@ void main() {
       ('bayna_print51_20261207_003', 6, null, 'اِطْمِئْنان'),
       ('l2u14_001', 7, 149, 'أَمْن'),
       ('bayna_print37_20261206_004', 8, 157, 'أَوْقَفَ / يُوقِفُ'),
+      ('bayna_print38_20261206_008', 9, 153, 'أَيَّدَ / يُؤَيِّدُ'),
+      ('bayna_textbook_v2u14_010', 10, 153, 'بال'),
+      ('l2u05_028', 11, 149, 'بَحَثَ / يَبْحَثُ'),
+      ('l4draft07_027', 12, 157, 'بِناء'),
+      ('l3u01_026', 13, 149, 'تارِيخ'),
+      ('l2u14_021', 14, 149, 'تَحْقِيق'),
+      ('l2u02_039', 15, 153, 'تَعاوَنَ / يَتَعاوَنُ'),
+      ('bayna_textbook_v2u14_016', 16, 149, 'تَمَتَّعَ / يَتَمَتَّعُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -49,7 +57,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index14)).length, 8);
+    expect(unit.where((word) => word.bookReferences.any(index14)).length, 16);
     final safety = unit.singleWhere((w) => w.id == 'l2u14_002');
     expect(safety.bookReferences.any(index14), isFalse);
     final stable = unit.singleWhere((w) => w.id == 'l3u06_020');
