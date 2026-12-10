@@ -32161,19 +32161,32 @@
       "arabic": "فَرَاغٌ",
       "meaning_ar": "وَقْتٌ لَا يَكُونُ فِيهِ الْإِنْسَانُ مَشْغُولًا بِعَمَلٍ وَاجِبٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «ف ر غ» عَلَى «فَعَالٍ». وَيُجْمَعُ عَلَى «فَرَاغَاتٍ» إِذَا أُرِيدَتِ الْفُسَحُ الْخَالِيَةُ الْمَعْدُودَةُ."
       ],
       "collocations": [
-        "وَقْتُ الْفَرَاغِ"
+        "وَقْتُ الْفَرَاغِ",
+        "الْفَرَاغُ قَبْلَ الشُّغْلِ",
+        "فَرَاغٌ بَيْنَ سَطْرَيْنِ"
       ],
       "examples_ar": [
         "أَقْرَأُ فِي وَقْتِ الْفَرَاغِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "وَقْتٌ حُرٌّ: إِذَا أُرِيدَ عَدَمُ الِانْشِغَالِ.",
+        "فُسْحَةٌ خَالِيَةٌ: فِي مَعْنَى الْمَكَانِ."
+      ],
+      "antonyms": [
+        "شُغْلٌ: فِي وَصْفِ الْوَقْتِ."
+      ],
+      "additional_meanings_ar": [
+        "مَكَانٌ خَالٍ فِي شَيْءٍ أَوْ بَيْنَ شَيْئَيْنِ."
+      ],
+      "usage_note_ar": "«وَقْتِ» مَجْرُورٌ بِـ«فِي» وَهُوَ مُضَافٌ إِلَى «الْفَرَاغِ». وَفَرَاغُ الْوَقْتِ عَدَمُ الِانْشِغَالِ، وَفَرَاغُ الْمَكَانِ خُلُوُّهُ مِمَّا يَشْغَلُهُ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرغ"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -32195,6 +32208,21 @@
           "index": 4,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 4,
+          "index": 63,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "فَرَاغٌ",
+          "attribution_note": "Print 63 contrasts فَرَاغَكَ with شُغْلِكَ. Use runtime canonical ID and preserve other cards.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 89
         }
       ]
     },
