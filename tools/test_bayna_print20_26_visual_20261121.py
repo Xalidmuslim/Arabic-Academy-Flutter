@@ -278,6 +278,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 2.6 verifies the conduct sense of أَفْسَدَ on PDF 153.
         expected["zero_collocations"] -= 1
+        # Textbook 2.8 adds collocations to the existing elative أَعْظَمُ.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 

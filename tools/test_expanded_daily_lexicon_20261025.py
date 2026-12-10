@@ -111,6 +111,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 6, 96))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (56, 229, 120, 148))
+            elif entry["id"] == "editorial_daily_travel_20261025_026":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 8, 47))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (13, 229, 177, 205))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -202,6 +208,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_society_20261025_020":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد", entry["sources"])
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=163", entry["sources"])
+            elif entry["id"] == "editorial_daily_travel_20261025_026":
+                self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205", entry["sources"])
+                self.assertIn("https://up.4read.net/zahef/books/1653671647.pdf#page=145", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
