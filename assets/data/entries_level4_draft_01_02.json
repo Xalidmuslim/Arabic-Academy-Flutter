@@ -1519,7 +1519,8 @@
       ],
       "collocations": [
         "دُونَ اسْتِثْنَاءٍ",
-        "اسْتِثْنَاءٌ مِنَ الْقَاعِدَةِ"
+        "اسْتِثْنَاءٌ مِنَ الْقَاعِدَةِ",
+        "بِلَا اسْتِثْنَاءٍ"
       ],
       "examples_ar": [
         "وَصَلَ الطُّلَّابُ إِلَّا طَالِبًا.",
@@ -1557,10 +1558,27 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 9,
+          "index": 33,
+          "printed_glossary_position": 4,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "اِسْتِثْنَاءٌ",
+          "attribution_note": "Print 206 gives both مِنْ دُونِ اسْتِثْنَاءِ أَحَدٍ and بِلَا اسْتِثْنَاءٍ; general exclusion, not just a grammar term.",
+          "printed_lesson_page": 206,
+          "pdf_lesson_page": 22
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=22"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
