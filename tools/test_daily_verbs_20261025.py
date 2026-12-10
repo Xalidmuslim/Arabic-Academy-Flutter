@@ -753,6 +753,13 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  (3, 2, 13, 54, 292, 108))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب", e["sources"])
+            elif e["id"] == "editorial_verbs_home_20261025_043":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref)),
+                                 (3, 2, 14, 48))
+                self.assertEqual(ref["printed_headword"], "سَكَبَ / يَسْكُبُ")
+                self.assertNotIn("pdf_lesson_page", ref)
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سكب", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

@@ -299,6 +299,30 @@ void main() {
       expect(oxygenIndex['printed_headword'], 'أُكْسُجِين');
       expect(oxygenIndex['pdf_lesson_page'], 128);
       expect(oxygenIndex['printed_lesson_page'], 312);
+      expect(
+        verified.keys.toSet(),
+        Set<int>.from(List.generate(76, (i) => i + 1)),
+      );
+      for (final (position, id, label) in const [
+        (37, 'bayna_textbook_v3u14_037', 'خَلَصَ / يَخْلُصُ'),
+        (38, 'bayna_textbook_v3u14_038', 'خَلْقٌ'),
+        (43, 'bayna_textbook_v3u14_043', 'دُنْيَا'),
+        (48, 'editorial_verbs_home_20261025_043', 'سَكَبَ / يَسْكُبُ'),
+        (58, 'bayna_textbook_v3u14_058', 'قَرَّ / يَقَرُّ'),
+      ]) {
+        expect(verified[position], id);
+        final card = chapter.singleWhere((w) => w.id == id);
+        final ref = card.bookReferences.singleWhere(
+          (r) =>
+              r['book'] == 3 &&
+              r['chapter'] == 14 &&
+              r['printed_glossary_position'] == position,
+        );
+        expect(ref['printed_headword'], label);
+        expect(ref['pdf_lesson_page'], isNull);
+        expect(card.grammar.length, greaterThan(1));
+        expect(card.examples, hasLength(2));
+      }
       final originalIngredient = words.singleWhere(
         (w) => w.id == 'editorial_daily_food_20261025_005',
       );
