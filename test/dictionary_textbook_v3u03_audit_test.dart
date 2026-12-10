@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(42, (i) => i + 1)));
-    expect(unit.length, 72);
+    expect(byPosition.keys, unorderedEquals(List.generate(49, (i) => i + 1)));
+    expect(unit.length, 78);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_001', 1, 70, 'أَبَاحَ / يُبِيحُ'),
       ('ind_adjective_character_20261025_056', 2, 69, 'اجْتِمَاعِيٌّ'),
@@ -71,9 +71,18 @@ void main() {
       ('bayna_textbook_v3u03_040', 40, null, 'مِنْ قِبَلِ'),
       ('bayna_textbook_v3u03_041', 41, 69, 'مَوْتَى'),
       ('l3u08_019', 42, 69, 'مَوْقِفٌ'),
+      ('bayna_textbook_v3u03_043', 43, 69, 'مِيرَاثٌ'),
+      ('bayna_textbook_v3u03_041', 44, 69, 'مَيِّتٌ'),
+      ('l4draft03_028', 45, 68, 'نَشْرٌ'),
+      ('l2u12_030', 46, 68, 'وَاجَهَ / يُوَاجِهُ'),
+      ('bayna_textbook_v3u03_047', 47, 69, 'وَاقِعٌ'),
+      ('bayna_textbook_v3u03_048', 48, 69, 'وَزَارَاتٌ'),
+      ('bayna_textbook_v3u03_049', 49, 68, 'وَفْقَ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
-      final ref = card.bookReferences.singleWhere(index3);
+      final ref = card.bookReferences.singleWhere(
+        (r) => index3(r) && r['printed_glossary_position'] == pos,
+      );
       expect(ref, equals(byPosition[pos]));
       expect(ref['printed_glossary_page'], 173);
       expect(ref['pdf_glossary_page'], 200);
@@ -89,6 +98,13 @@ void main() {
       governance.bookReferences.singleWhere(index3)['printed_headword'],
       'قَوَامَةٌ',
     );
-    expect(unit.where((word) => word.bookReferences.any(index3)).length, 42);
+    final death = unit.singleWhere((w) => w.id == 'bayna_textbook_v3u03_041');
+    final deathRefs = death.bookReferences.where(index3).toList();
+    expect(
+      deathRefs.map((r) => r['printed_glossary_position']),
+      unorderedEquals([41, 44]),
+    );
+    expect(deathRefs.map((r) => r['index']), unorderedEquals([71, 79]));
+    expect(unit.where((word) => word.bookReferences.any(index3)).length, 48);
   });
 }

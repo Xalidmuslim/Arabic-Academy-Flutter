@@ -1155,18 +1155,30 @@
       "arabic": "نَشْرٌ",
       "meaning_ar": "جَعْلُ كَلَامٍ أَوْ بَرْنَامَجٍ مُتَاحًا لِلنَّاسِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «نَشَرَ يَنْشُرُ»، وَجَذْرُهُ «ن ش ر»."
       ],
       "collocations": [
-        "نَشْرُ التَّطْبِيقِ"
+        "نَشْرُ التَّطْبِيقِ",
+        "نَشْرُ الْمَعْرِفَةِ",
+        "نَشْرُ الدَّعْوَةِ",
+        "نَشْرُ الثَّوْبِ"
       ],
       "examples_ar": [
         "تَمَّ نَشْرُ الْبَرْنَامَجِ بَعْدَ اخْتِبَارِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "بَثٌّ: فِي إِشَاعَةِ الْمَعْلُومَاتِ.",
+        "بَسْطٌ: فِيمَا كَانَ مَطْوِيًّا."
+      ],
+      "antonyms": [
+        "طَيٌّ: فِي مُقَابَلَةِ نَشْرِ الْمَطْوِيِّ.",
+        "كَتْمٌ: فِي مُقَابَلَةِ إِشَاعَةِ الْخَبَرِ."
+      ],
+      "additional_meanings_ar": [
+        "إِشَاعَةُ مَعْلُومَاتٍ أَوْ أَفْكَارٍ بَيْنَ النَّاسِ.",
+        "بَسْطُ شَيْءٍ مَطْوِيٍّ."
+      ],
+      "usage_note_ar": "«نَشْرُ» فَاعِلٌ لِـ«تَمَّ» وَهُوَ مُضَافٌ، وَ«الْبَرْنَامَجِ» مُضَافٌ إِلَيْهِ. وَنَشْرُ الْمَعْرِفَةِ إِيصَالُهَا إِلَى النَّاسِ، وَقَدْ يَكُونُ ذَلِكَ مِنْ غَيْرِ طِبَاعَةٍ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1188,9 +1200,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 74,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "نَشْرٌ",
+          "attribution_note": "Print 42 has نشر الدعوة; distinguish dissemination from publishing and physical spreading.",
+          "printed_lesson_page": 42,
+          "pdf_lesson_page": 68
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر"
+      ]
     },
     {
       "id": "l4draft03_029",

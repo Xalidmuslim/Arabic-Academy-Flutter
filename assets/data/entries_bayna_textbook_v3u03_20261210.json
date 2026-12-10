@@ -1188,12 +1188,286 @@
           "attribution_note": "Plural in دَفْنُ الْمَوْتَى, linked to the singular article; retain the separate printed index position.",
           "printed_lesson_page": 43,
           "pdf_lesson_page": 69
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 79,
+          "printed_glossary_position": 44,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مَيِّتٌ",
+          "attribution_note": "The singular الميت and plural الموتى are separately indexed and occur on print 43. One article retains two source references.",
+          "printed_lesson_page": 43,
+          "pdf_lesson_page": 69
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موت"
+      ],
+      "source_group": "print_textbook_index_independent_article"
+    },
+    {
+      "id": "bayna_textbook_v3u03_043",
+      "arabic": "مِيرَاثٌ",
+      "meaning_ar": "مَا يَتْرُكُهُ الْمَيِّتُ مِمَّا يَنْتَقِلُ إِلَى وَرَثَتِهِ.",
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ مِنْ «و ر ث» عَلَى «مِفْعَالٍ»؛ قُلِبَتِ الْوَاوُ يَاءً لِسُكُونِهَا بَعْدَ الْكَسْرِ. وَمِنْ جَمْعِهِ «مَوَارِيثُ»."
+      ],
+      "examples_ar": [
+        "تَحَدَّثَتِ الْأُسْرَةُ عَنْ تَوْزِيعِ الْمِيرَاثِ."
+      ],
+      "usage_note_ar": "«الْأُسْرَةُ» فَاعِلٌ، وَ«تَوْزِيعِ» مَجْرُورٌ بِـ«عَنْ» وَهُوَ مُضَافٌ. وَقَدْ يُسْتَعْمَلُ الْمِيرَاثُ مَجَازًا فِيمَا تَتَلَقَّاهُ الْأَجْيَالُ مِنْ ثَقَافَةٍ.",
+      "collocations": [
+        "تَوْزِيعُ الْمِيرَاثِ",
+        "مِيرَاثٌ ثَقَافِيٌّ"
+      ],
+      "synonyms": [
+        "تَرِكَةٌ: فِيمَا يُخَلِّفُهُ الْمَيِّتُ، وَهِيَ أَعَمُّ فِي بَعْضِ السِّيَاقَاتِ.",
+        "تُرَاثٌ: فِي السِّيَاقِ الثَّقَافِيِّ."
+      ],
+      "antonyms": [],
+      "additional_meanings_ar": [
+        "مَجَازًا: مَا تَتَلَقَّاهُ الْأَجْيَالُ مِمَّنْ سَبَقُوهَا."
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ],
+      "book_reference": {
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "book": 3,
+        "part": 1,
+        "chapter": 3,
+        "index": 73,
+        "printed_glossary_position": 43,
+        "printed_glossary_page": 173,
+        "pdf_glossary_page": 200,
+        "printed_headword": "مِيرَاثٌ",
+        "attribution_note": "Print 43 has تَوْزِيعُ الْمِيرَاثِ, inherited property, not merely cultural inheritance.",
+        "printed_lesson_page": 43,
+        "pdf_lesson_page": 69
+      },
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 73,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مِيرَاثٌ",
+          "attribution_note": "Print 43 has تَوْزِيعُ الْمِيرَاثِ, inherited property, not merely cultural inheritance.",
+          "printed_lesson_page": 43,
+          "pdf_lesson_page": 69
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ورث"
+      ],
+      "source_group": "print_textbook_index_independent_article"
+    },
+    {
+      "id": "bayna_textbook_v3u03_047",
+      "arabic": "وَاقِعٌ",
+      "meaning_ar": "حَاصِلٌ أَوْ مَوْجُودٌ بِالْفِعْلِ، لَا فِي الْخَيَالِ فَقَطْ.",
+      "grammar": [
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «وَقَعَ يَقَعُ»، وَجَذْرُهُ «و ق ع». الْمُؤَنَّثُ «وَاقِعَةٌ»، وَيُسْتَعْمَلُ «الْوَاقِعُ» اسْمًا لِمَا هُوَ حَاصِلٌ."
+      ],
+      "examples_ar": [
+        "فِي الْوَاقِعِ لَمْ يَتَغَيَّرِ الْمَوْقِفُ."
+      ],
+      "usage_note_ar": "«الْوَاقِعِ» مَجْرُورٌ بِـ«فِي»، وَ«يَتَغَيَّرْ» مَجْزُومٌ بِـ«لَمْ» وَحُرِّكَ آخِرُهُ بِالْكَسْرِ لِلْوَصْلِ. وَ«فِي الْوَاقِعِ» تَدُلُّ عَلَى مَا يَجْرِي فِعْلًا، لَا عَلَى مَا يُتَوَقَّعُ.",
+      "collocations": [
+        "فِي الْوَاقِعِ",
+        "وَاقِعٌ مَلْمُوسٌ"
+      ],
+      "synonyms": [
+        "حَاصِلٌ: فِي وَصْفِ مَا وَقَعَ.",
+        "الْحَقِيقَةُ: فِي نَحْوِ «فِي الْوَاقِعِ»."
+      ],
+      "antonyms": [
+        "مُتَخَيَّلٌ: فِي مُقَابَلَةِ الْحَاصِلِ فِعْلًا."
+      ],
+      "additional_meanings_ar": [
+        "«الْوَاقِعُ»: مَا هُوَ كَائِنٌ فِعْلًا مِنَ الْأَحْوَالِ."
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ],
+      "book_reference": {
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "book": 3,
+        "part": 1,
+        "chapter": 3,
+        "index": 76,
+        "printed_glossary_position": 47,
+        "printed_glossary_page": 173,
+        "pdf_glossary_page": 200,
+        "printed_headword": "وَاقِعٌ",
+        "attribution_note": "Print 43 uses والواقع أن in the sense of the actual state of affairs.",
+        "printed_lesson_page": 43,
+        "pdf_lesson_page": 69
+      },
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 76,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "وَاقِعٌ",
+          "attribution_note": "Print 43 uses والواقع أن in the sense of the actual state of affairs.",
+          "printed_lesson_page": 43,
+          "pdf_lesson_page": 69
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع"
+      ],
+      "source_group": "print_textbook_index_independent_article"
+    },
+    {
+      "id": "bayna_textbook_v3u03_048",
+      "arabic": "وِزَارَةٌ",
+      "meaning_ar": "جِهَةٌ حُكُومِيَّةٌ تُشْرِفُ عَلَى مَجَالٍ مِنْ شُؤُونِ الدَّوْلَةِ.",
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «و ز ر» عَلَى «فِعَالَةٍ»، وَجَمْعُهُ «وِزَارَاتٌ». وَجَاءَ بِالْفَتْحِ «وَزَارَةٌ» أَيْضًا، وَالْكَسْرُ أَعْلَى عِنْدَ «الْوَسِيطِ» فِي مَعْنَى الْجِهَةِ."
+      ],
+      "examples_ar": [
+        "أَعْلَنَتْ وِزَارَةُ التَّعْلِيمِ مَوْعِدَ الدِّرَاسَةِ."
+      ],
+      "usage_note_ar": "«وِزَارَةُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«مَوْعِدَ» مَفْعُولٌ بِهِ. الْوَزِيرُ شَخْصٌ، وَالْوِزَارَةُ جِهَةٌ أَوْ مَنْصِبٌ بِحَسَبِ السِّيَاقِ.",
+      "collocations": [
+        "وِزَارَةُ التَّعْلِيمِ",
+        "وِزَارَاتُ الدَّوْلَةِ"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "additional_meanings_ar": [
+        "مَنْصِبُ الْوَزِيرِ."
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ],
+      "book_reference": {
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "book": 3,
+        "part": 1,
+        "chapter": 3,
+        "index": 77,
+        "printed_glossary_position": 48,
+        "printed_glossary_page": 173,
+        "pdf_glossary_page": 200,
+        "printed_headword": "وَزَارَاتٌ",
+        "attribution_note": "Both the index and print 43 use fatha on waw. Al-Wasit admits it for executive departments, and prefers kasra. Preserve the printed vowel.",
+        "printed_lesson_page": 43,
+        "pdf_lesson_page": 69
+      },
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 77,
+          "printed_glossary_position": 48,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "وَزَارَاتٌ",
+          "attribution_note": "Both the index and print 43 use fatha on waw. Al-Wasit admits it for executive departments, and prefers kasra. Preserve the printed vowel.",
+          "printed_lesson_page": 43,
+          "pdf_lesson_page": 69
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزر",
+        "https://islamicbook.ws/adab/la/lsan-alarb-032.html"
+      ],
+      "source_group": "print_textbook_index_independent_article"
+    },
+    {
+      "id": "bayna_textbook_v3u03_049",
+      "arabic": "وَفْقَ",
+      "meaning_ar": "بِمَا يُوَافِقُ شَيْئًا أَوْ يُطَابِقُهُ.",
+      "grammar": [
+        "اِسْمٌ عَلَى «فَعْلٍ» مِنْ «و ف ق»، يَرِدُ مَنْصُوبًا وَمُضَافًا فِي نَحْوِ «وَفْقَ النِّظَامِ». وَيَرِدُ «وَفْقًا لِـ» مِنْ غَيْرِ إِضَافَةٍ."
+      ],
+      "examples_ar": [
+        "عَمِلَ الْفَرِيقُ وَفْقَ الْخُطَّةِ."
+      ],
+      "usage_note_ar": "«الْفَرِيقُ» فَاعِلٌ، وَ«وَفْقَ» مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الْخُطَّةِ» مُضَافٌ إِلَيْهِ. وَ«وَفْقَ» غَيْرُ «وَفَّقَ» بِالشَّدَّةِ، فَالثَّانِي فِعْلٌ.",
+      "collocations": [
+        "وَفْقَ الْخُطَّةِ",
+        "وَفْقًا لِلنِّظَامِ"
+      ],
+      "synonyms": [
+        "بِمُقْتَضَى: فِي سِيَاقِ النِّظَامِ أَوِ الْقَاعِدَةِ."
+      ],
+      "antonyms": [
+        "خِلَافًا لِـ: فِي سِيَاقِ عَدَمِ الْمُطَابَقَةِ."
+      ],
+      "additional_meanings_ar": [],
+      "example_evidence": [
+        "independently_written_example"
+      ],
+      "book_reference": {
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "book": 3,
+        "part": 1,
+        "chapter": 3,
+        "index": 78,
+        "printed_glossary_position": 49,
+        "printed_glossary_page": 173,
+        "pdf_glossary_page": 200,
+        "printed_headword": "وَفْقَ",
+        "attribution_note": "Print 42 has وليس وفق الشريعة; print 43 also uses وفقًا للقانون. Both express conformity, not sequence.",
+        "printed_lesson_page": 42,
+        "pdf_lesson_page": 68
+      },
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 78,
+          "printed_glossary_position": 49,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "وَفْقَ",
+          "attribution_note": "Print 42 has وليس وفق الشريعة; print 43 also uses وفقًا للقانون. Both express conformity, not sequence.",
+          "printed_lesson_page": 42,
+          "pdf_lesson_page": 68
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق"
       ],
       "source_group": "print_textbook_index_independent_article"
     }
