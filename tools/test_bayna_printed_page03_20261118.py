@@ -86,7 +86,14 @@ class PrintedPageThreeTest(unittest.TestCase):
                 v = e["visual_verification"]
                 self.assertEqual((p["pdf_page"], p["printed_page"], p["scan_sha256"]), (7, 3, SHA))
                 self.assertEqual(v["examples_status"], "independently_authored_pending_separate_i3rab_review")
-                self.assertEqual(e["book_references"], [])
+                if e["id"] == "bayna_print03_restored_20261118_001":
+                    ref, = e["book_references"]
+                    self.assertEqual(tuple(ref[k] for k in (
+                        "source_type", "book", "part", "chapter", "printed_glossary_position",
+                        "printed_glossary_page", "pdf_glossary_page", "printed_lesson_page", "pdf_lesson_page",
+                    )), ("print_textbook_index_position", 3, 2, 13, 2, 385, 201, 293, 109))
+                else:
+                    self.assertEqual(e["book_references"], [])
                 self.assertGreaterEqual(len(e["grammar"]), 2)
                 self.assertGreaterEqual(len(e["examples_ar"]), 2)
                 self.assertGreaterEqual(len(e["collocations"]), 1)

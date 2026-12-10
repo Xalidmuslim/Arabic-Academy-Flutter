@@ -1256,9 +1256,27 @@
         "تَعِبَ: فِي الْبَدَنِ.",
         "قَلِقَ: فِي النَّفْسِ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 33,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "اِرْتَاحَ / يَرْتَاحُ",
+          "attribution_note": "Print 292 ارْتَاحَ قَلْبُ الْأَبِ, emotional relief.",
+          "printed_lesson_page": 292,
+          "pdf_lesson_page": 108
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2,

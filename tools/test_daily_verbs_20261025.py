@@ -579,7 +579,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://ablibrary.net/book_content/b/3500/145?lang=ar",
                 ])
             elif e["id"] == "editorial_verbs_learning_20261025_033":
-                ref, = e["book_references"]
+                ref, added = e["book_references"]
+                self.assertEqual((added["book"], added["part"], added["chapter"], textbook_position(added),
+                                  added["printed_lesson_page"], added["pdf_lesson_page"]),
+                                 (3, 2, 13, 4, 292, 108))
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 7, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
                                  ("أَرْشَدَ / يُرْشِدُ", 3, 174, 201))
@@ -589,6 +592,8 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
                 ])
             elif e["id"] == "editorial_verbs_social_20261025_051":
                 ref, = e["book_references"]
