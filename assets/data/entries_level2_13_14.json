@@ -1161,18 +1161,22 @@
       "arabic": "مُنَظَّمَةٌ",
       "meaning_ar": "جِهَةٌ تَجْمَعُ أُنَاسًا أَوْ دُوَلًا لِعَمَلٍ مُشْتَرَكٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُنَظَّمَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ، عَلَى «مُفَعَّلَةٍ» مِنْ «ن ظ م»، وَأَصْلُهُ اسْمُ مَفْعُولٍ مِنْ «نَظَّمَ». الْجَمْعُ «مُنَظَّمَاتٌ»."
       ],
       "collocations": [
-        "مُنَظَّمَةٌ إِنْسَانِيَّةٌ"
+        "مُنَظَّمَةٌ إِنْسَانِيَّةٌ",
+        "مُنَظَّمَةٌ بِيئِيَّةٌ",
+        "مُنَظَّمَةٌ دَوْلِيَّةٌ"
       ],
       "examples_ar": [
         "تُسَاعِدُ الْمُنَظَّمَةُ الْمُحْتَاجِينَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "هَيْئَةٌ: فِي مَعْنَى الْجِهَةِ الَّتِي تَعْمَلُ لِهَدَفٍ مُشْتَرَكٍ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "قَدْ يَكُونُ اللَّفْظُ اِسْمًا لِهَيْئَةٍ، أَوْ صِفَةً لِشَيْءٍ مُرَتَّبٍ مِثْلَ «خُطَّةٍ مُنَظَّمَةٍ». وَفِي الْمِثَالِ «الْمُنَظَّمَةُ» فَاعِلٌ، وَ«الْمُحْتَاجِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1193,10 +1197,32 @@
           "index": 22,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 81,
+          "printed_glossary_position": 48,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مُنَظَّمَة",
+          "attribution_note": "An organization for protecting the environment is attested at print 385, not a feminine adjective meaning organized.",
+          "printed_lesson_page": 385,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظم"
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ]
     },
     {
       "id": "l2u13_023",

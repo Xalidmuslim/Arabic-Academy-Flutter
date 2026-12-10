@@ -599,21 +599,22 @@
       "arabic": "نَادِرٌ",
       "meaning_ar": "مَا يَحْدُثُ أَوْ يُوجَدُ قَلِيلًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ نَادِرَةٌ"
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «ن د ر»؛ الْمُؤَنَّثُ الصِّفَةُ «نَادِرَةٌ»."
       ],
       "collocations": [
-        "مَثَلٌ نَادِرٌ"
+        "مَثَلٌ نَادِرٌ",
+        "حَيَوَانَاتٌ نَادِرَةٌ"
       ],
       "examples_ar": [
         "هَذَا الْمَثَلُ نَادِرُ الِاسْتِعْمَالِ."
       ],
       "synonyms": [
-        "قَلِيلٌ"
+        "قَلِيلُ الْوُجُودِ"
       ],
       "antonyms": [
-        "شَائِعٌ"
+        "شَائِعٌ: فِيمَا كَثُرَ وُجُودُهُ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «حَيَوَانَاتٍ نَادِرَةٍ» اللَّفْظُ نَعْتٌ لِجَمْعِ غَيْرِ الْعَاقِلِ، وَلَا يُرَادُ بِهِ اسْمُ الْحِكَايَةِ الطَّرِيفَةِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -635,10 +636,32 @@
           "index": 15,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 84,
+          "printed_glossary_position": 51,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "نَادِرَة",
+          "attribution_note": "Print 385 uses the feminine adjective, not the separate homographic noun نَادِرَةٌ (anecdote).",
+          "printed_lesson_page": 385,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندر"
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ]
     },
     {
       "id": "l3u11_016",

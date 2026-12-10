@@ -10855,17 +10855,19 @@
       "arabic": "مَاءٌ",
       "meaning_ar": "سَائِلٌ شَفَّافٌ نَشْرَبُهُ وَنَسْتَعْمِلُهُ لِلتَّنْظِيفِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «م و ه»؛ مِنْ جُمُوعِهِ «مِيَاهٌ» وَ«أَمْوَاهٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "كَأْسُ مَاءٍ"
+        "كَأْسُ مَاءٍ",
+        "مِيَاهٌ عَذْبَةٌ",
+        "مِيَاهُ الشُّرْبِ"
       ],
       "examples_ar": [
         "أَشْرَبُ الْمَاءَ كُلَّ يَوْمٍ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "يَرِدُ «مَاءٌ» لِلْمَادَّةِ نَفْسِهَا، وَ«مِيَاهٌ» فِي سِيَاقِ الْأَنْوَاعِ وَالْمَصَادِرِ وَالْمَوَارِدِ. وَفِي الْمِثَالِ «الْمَاءَ» مَفْعُولٌ بِهِ، وَ«كُلَّ» ظَرْفٌ مُضَافٌ إِلَى «يَوْمٍ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10891,13 +10893,35 @@
           "printed_lesson_page": 112,
           "pdf_lesson_page": 134,
           "attribution_note": "The passenger asks for water in response to a question about a drink."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 83,
+          "printed_glossary_position": 50,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مِيَاه",
+          "attribution_note": "Print 389 confirms the plural مِيَاه in discussion of water availability; same lemma as existing مَاء.",
+          "printed_lesson_page": 389,
+          "pdf_lesson_page": 183
         }
       ],
       "source_group": "book1_chapter5_secondary",
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موه",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الماء"
+      ],
+      "example_evidence": [
+        "independently_written_example"
       ]
     },
     {
