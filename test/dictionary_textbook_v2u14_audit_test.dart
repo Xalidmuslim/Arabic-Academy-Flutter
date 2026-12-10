@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(38, (i) => i + 1)));
-    expect(unit.length, 72);
+    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
+    expect(unit.length, 77);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_023', 1, 157, 'أَثارَ / يُثِيرُ'),
       ('bayna_scan_v1_114', 2, 144, 'أَخافَ / يُخِيفُ'),
@@ -67,6 +67,14 @@ void main() {
       ('l2u12_017', 36, 157, 'طاقات'),
       ('l2u01_022', 37, 144, 'عَدْوَى'),
       ('bayna_textbook_v2u14_038', 38, 149, 'عُصْبَةُ الْأُمَمِ'),
+      ('bayna_textbook_v2u14_039', 39, 153, 'عِقاب'),
+      ('l2u14_017', 40, 149, 'عُقُوبات'),
+      ('bayna_textbook_v2u14_041', 41, 157, 'عَمَلِيَّة'),
+      ('editorial_daily_food_20261025_066', 42, 157, 'غِذاء'),
+      ('bayna_textbook_v2u14_043', 43, 144, 'قَبَضَ / يَقْبِضُ'),
+      ('l2u03_024', 44, 149, 'قَرارات'),
+      ('l2u14_014', 45, null, 'قَضِيَّة'),
+      ('l2u14_005', 46, 154, 'قَوانِين'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -79,7 +87,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index14)).length, 38);
+    expect(unit.where((word) => word.bookReferences.any(index14)).length, 46);
     final safety = unit.singleWhere((w) => w.id == 'l2u14_002');
     expect(safety.bookReferences.any(index14), isFalse);
     final stable = unit.singleWhere((w) => w.id == 'l3u06_020');
