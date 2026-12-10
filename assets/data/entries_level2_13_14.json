@@ -7,7 +7,7 @@
       "arabic": "خَرِيطَةٌ",
       "meaning_ar": "رَسْمٌ يُوَضِّحُ مَوَاقِعَ الْبِلَادِ وَالْمُدُنِ وَالْبِحَارِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خَرَائِطُ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ»، مِنْ مَادَّةِ «خ ر ط». جَمْعُهُ «خَرَائِطُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
         "خَرِيطَةُ الْعَالَمِ"
@@ -18,7 +18,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "تُظْهِرُ الْخَرِيطَةُ مَوَاقِعَ الْأَمَاكِنِ وَعَلَاقَتَهَا الْمَكَانِيَّةَ. فِي «نَظَرْتُ إِلَى خَرِيطَةِ الْعَالَمِ» «خَرِيطَةِ» مَجْرُورَةٌ بِـ«إِلَى» وَهِيَ مُضَافَةٌ، وَ«الْعَالَمِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -39,10 +39,29 @@
           "index": 1,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 14,
+          "index": 62,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "خَرِيطَة",
+          "attribution_note": "Print 363 confirms the geographical map, not the metaphorical use; retain prior topic attribution separately.",
+          "printed_lesson_page": 363,
+          "pdf_lesson_page": 157
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرط"
+      ]
     },
     {
       "id": "l2u13_002",
@@ -1737,7 +1756,7 @@
       "arabic": "خَوْفٌ",
       "meaning_ar": "شُعُورٌ بِالْقَلَقِ مِنْ خَطَرٍ أَوْ ضَرَرٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، مِنْ «خ و ف». الْفِعْلُ «خَافَ يَخَافُ»."
       ],
       "collocations": [
         "شُعُورُ الْخَوْفِ"
@@ -1745,34 +1764,55 @@
       "examples_ar": [
         "شَعَرَ الطِّفْلُ بِالْخَوْفِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "خَشْيَةٌ: فِي تَوَقُّعِ مَكْرُوهٍ.",
+        "فَزَعٌ: فِي مَعْنَى الْخَوْفِ الشَّدِيدِ."
+      ],
+      "antonyms": [
+        "أَمْنٌ: فِي مُقَابَلَةِ الشُّعُورِ بِالْخَوْفِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "مَا بَعْدَ «مِنْ» قَدْ يَكُونُ سَبَبَ الْخَوْفِ، نَحْوَ «خَوْفٌ مِنَ الْخَطَرِ». وَقَدْ يَكُونُ الْخَطَرُ مَوْجُودًا دُونَ أَنْ يَشْعُرَ الْإِنْسَانُ بِالْخَوْفِ.",
       "book_reference": {
-        "source_type": "curated_topic_candidate_unverified",
-        "source_url": "https://arabvocab.com/book/2",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "book": 2,
         "part": 2,
         "chapter": 14,
         "index": 3,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        "printed_glossary_position": 28,
+        "printed_glossary_page": 435,
+        "pdf_glossary_page": 229,
+        "printed_headword": "خَوْف",
+        "attribution_note": "Print 350 confirms the noun in the accusative of cause, with a preposition introducing what is feared.",
+        "printed_lesson_page": 350,
+        "pdf_lesson_page": 144
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
           "book": 2,
           "part": 2,
           "chapter": 14,
           "index": 3,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "خَوْف",
+          "attribution_note": "Print 350 confirms the noun in the accusative of cause, with a preposition introducing what is feared.",
+          "printed_lesson_page": 350,
+          "pdf_lesson_page": 144
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خوف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
+        "https://arabvocab.com/book/2"
+      ]
     },
     {
       "id": "l2u14_004",
@@ -1975,7 +2015,7 @@
       "arabic": "شُرْطَةٌ",
       "meaning_ar": "جِهَةٌ تَحْمِي النَّاسَ وَتُسَاعِدُ عَلَى تَطْبِيقِ الْقَوَانِينِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُؤَنَّثٌ دَالٌّ عَلَى جِهَةٍ، مِنْ «ش ر ط». وَيُقَالُ لِلْمُنْتَسِبِ إِلَيْهَا «شُرْطِيٌّ»، وَلِلْمُؤَنَّثِ «شُرْطِيَّةٌ»."
       ],
       "collocations": [
         "مَرْكَزُ الشُّرْطَةِ"
@@ -1986,31 +2026,46 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الشُّرْطَةُ» اسْمٌ لِلْجِهَةِ، وَ«الشُّرْطِيُّ» اسْمٌ لِلْفَرْدِ. وَالضَّمَّةُ عَلَى الشِّينِ؛ أَمَّا «الشَّرْطُ» بِفَتْحِهَا فَكَلِمَةٌ أُخْرَى.",
       "book_reference": {
-        "source_type": "curated_topic_candidate_unverified",
-        "source_url": "https://arabvocab.com/book/2",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "book": 2,
         "part": 2,
         "chapter": 14,
         "index": 8,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        "printed_glossary_position": 32,
+        "printed_glossary_page": 435,
+        "pdf_glossary_page": 229,
+        "printed_headword": "شُرْطَة",
+        "attribution_note": "Print 350 confirms the institution, not an individual officer or the unrelated term شَرْط.",
+        "printed_lesson_page": 350,
+        "pdf_lesson_page": 144
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
           "book": 2,
           "part": 2,
           "chapter": 14,
           "index": 8,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "شُرْطَة",
+          "attribution_note": "Print 350 confirms the institution, not an individual officer or the unrelated term شَرْط.",
+          "printed_lesson_page": 350,
+          "pdf_lesson_page": 144
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرط",
+        "https://arabvocab.com/book/2"
+      ]
     },
     {
       "id": "l2u14_009",
