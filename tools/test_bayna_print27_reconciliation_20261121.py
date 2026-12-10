@@ -47,6 +47,12 @@ class PrintedPage27CorpusReconciliation(unittest.TestCase):
                                              "assets/data/entries_bayna_textbook_v2u01_20261209.json")])
                     self.assertEqual(h["existing_corpus_matches"], [])
                     actual = []
+                if h["headword"] == "أَكْلَةٌ":
+                    # Added later from the textbook, not attributed to the old lexicon scan.
+                    self.assertEqual(actual, [("bayna_textbook_v2u10_006",
+                                               "assets/data/entries_bayna_textbook_v2u10_20261210.json")])
+                    self.assertEqual(h["existing_corpus_matches"], [])
+                    actual = []
                 self.assertEqual(
                     {item["id"] for item in h["existing_corpus_matches"]},
                     {id for id,_ in actual}

@@ -26,14 +26,22 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(5, (i) => i + 1)));
-    expect(unit.length, 33);
+    expect(byPosition.keys, unorderedEquals(List.generate(13, (i) => i + 1)));
+    expect(unit.length, 40);
     for (final (id, pos, pdf, headword) in [
       ('l4draft03_024', 1, 53, 'أَداء'),
       ('bayna_scan_v1_170', 2, 57, 'إِذَنْ'),
       ('l2u10_024', 3, 53, 'أَزالَ / يُزِيلُ'),
       ('bayna_print46_20261207_004', 4, 48, 'اِسْتَعْمَلَ / يَسْتَعْمِلُ'),
       ('l2u10_023', 5, 48, 'اِغْتَسَلَ / يَغْتَسِلُ'),
+      ('bayna_textbook_v2u10_006', 6, 57, 'أَكَلات'),
+      ('bayna_textbook_v2u10_007', 7, 57, 'أَكْواب'),
+      ('bayna_print31_20261206_009', 8, 61, 'أَمْوال'),
+      ('l2u03_041', 9, 61, 'أَنْفَقَ / يُنْفِقُ'),
+      ('bayna_print62_20261207_007', 10, 61, 'اِهْتِمام'),
+      ('bayna_print36_20261206_016', 11, 53, 'أَوْساخ'),
+      ('l2u10_018', 12, 53, 'بِيئَة'),
+      ('bayna_textbook_v2u10_013', 13, 57, 'تَسَمُّم'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(index10);
@@ -56,6 +64,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 5);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 13);
   });
 }
