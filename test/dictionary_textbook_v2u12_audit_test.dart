@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(18, (i) => i + 1)));
-    expect(unit.length, 49);
+    expect(byPosition.keys, unorderedEquals(List.generate(29, (i) => i + 1)));
+    expect(unit.length, 59);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_061', 1, 109, 'أَجْنَبِيَّة'),
       ('editorial_verbs_social_20261025_034', 2, 96, 'اِحْتَرَمَ / يَحْتَرِمُ'),
@@ -47,6 +47,17 @@ void main() {
       ('l2u05_005', 16, 105, 'تَجْرِبَة'),
       ('bayna_textbook_v2u12_017', 17, 109, 'تَدْرِيس'),
       ('l3u03_018', 18, 109, 'تُراث'),
+      ('bayna_textbook_v2u12_019', 19, null, 'تَمَّ / يَتِمُّ'),
+      ('bayna_textbook_v2u12_020', 20, 109, 'تَمْزِيق'),
+      ('l3u01_030', 21, 109, 'تَناقُض'),
+      ('l2u13_013', 22, 101, 'ثَرْوَة'),
+      ('bayna_textbook_v2u12_023', 23, 101, 'جادّ'),
+      ('l2u14_009', 24, 109, 'جَرِيمَة'),
+      ('bayna_textbook_v2u12_025', 25, 101, 'جَيْش'),
+      ('editorial_verbs_learning_20261025_026', 26, 96, 'حاوَرَ / يُحاوِرُ'),
+      ('l3u01_025', 27, 96, 'حِكْمَة'),
+      ('l1u2_014', 28, 96, 'الْخال'),
+      ('l2u12_014', 29, 109, 'سُلُوك'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -56,11 +67,11 @@ void main() {
       expect(ref['printed_glossary_page'], 434);
       expect(ref['pdf_glossary_page'], 228);
       expect(ref['pdf_lesson_page'], pdf);
-      expect(ref['printed_lesson_page'], pdf + 206);
+      expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
     final verb = words.singleWhere((w) => w.id == 'bayna_scan_20261114_001');
     expect(verb.bookReferences.any(index12), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 18);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 29);
   });
 }

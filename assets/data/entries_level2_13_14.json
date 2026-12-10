@@ -538,18 +538,27 @@
       "arabic": "ثَرْوَةٌ",
       "meaning_ar": "مَالٌ أَوْ مَوَارِدُ كَثِيرَةٌ لَهَا قِيمَةٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ثَرَوَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ث ر و»، عَلَى وَزْنِ «فَعْلَةٍ». جَمْعُهُ «ثَرَوَاتٌ»."
       ],
       "collocations": [
-        "الثَّرْوَةُ الطَّبِيعِيَّةُ"
+        "الثَّرْوَةُ الطَّبِيعِيَّةُ",
+        "ثَرْوَةٌ بَشَرِيَّةٌ",
+        "ثَرْوَةٌ طَبِيعِيَّةٌ"
       ],
       "examples_ar": [
         "تَمْتَلِكُ الْبِلَادُ ثَرَوَاتٍ طَبِيعِيَّةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "غِنًى: فِي مَعْنَى كَثْرَةِ الْمَالِ.",
+        "رَصِيدٌ قَيِّمٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "فَقْرٌ: فِي مُقَابَلَةِ الْغِنَى، لَا فِي وَصْفِ كُلِّ ثَرْوَةٍ."
+      ],
+      "additional_meanings_ar": [
+        "شَيْءٌ نَفِيسٌ كَثِيرُ النَّفْعِ غَيْرُ الْمَالِ، كَالْمَعَارِفِ وَطَاقَاتِ النَّاسِ."
+      ],
+      "usage_note_ar": "«الثَّرْوَةُ» قَدْ تَكُونُ مَالًا أَوْ مَوَارِدَ طَبِيعِيَّةً، وَقَدْ تَدُلُّ مَجَازًا عَلَى مَا يَمْلِكُهُ الْمُجْتَمَعُ مِنْ طَاقَاتٍ بَشَرِيَّةٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -570,10 +579,29 @@
           "index": 13,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 53,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "ثَرْوَة",
+          "attribution_note": "Print 307 calls youth a treasure of the community; retain the monetary and resource senses.",
+          "printed_lesson_page": 307,
+          "pdf_lesson_page": 101
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثرو"
+      ]
     },
     {
       "id": "l2u13_014",
@@ -1865,18 +1893,21 @@
       "arabic": "جَرِيمَةٌ",
       "meaning_ar": "عَمَلٌ يَمْنَعُهُ الْقَانُونُ وَيُعَاقِبُ عَلَيْهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَرَائِمُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ج ر م»، وَجَمْعُ التَّكْسِيرِ «جَرَائِمُ»، وَهُوَ عَلَى «فَعَائِلَ»."
       ],
       "collocations": [
-        "مَكَافَحَةُ الْجَرِيمَةِ"
+        "مَكَافَحَةُ الْجَرِيمَةِ",
+        "اِنْتِشَارُ الْجَرِيمَةِ"
       ],
       "examples_ar": [
         "تَعْمَلُ الشُّرْطَةُ عَلَى مَنْعِ الْجَرَائِمِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جُنْحَةٌ: تَقْرُبُ مِنْهَا فِي اللُّغَةِ الْعَامَّةِ، وَقَدْ تَخْتَصُّ بِصِنْفٍ فِي الْقَانُونِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "لَا تُسْتَعْمَلُ «الْجُنْحَةُ» بَدَلَ «الْجَرِيمَةِ» فِي كُلِّ نَصٍّ قَانُونِيٍّ؛ فَقَدْ يَخْتَلِفُ تَصْنِيفُ الْأَفْعَالِ وَتَسْمِيَتُهَا. وَقَدْ يَدُلُّ الْمُفْرَدُ «الْجَرِيمَةُ» عَلَى الْجِنْسِ كَمَا فِي «اِنْتِشَارُ الْجَرِيمَةِ».",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1897,10 +1928,29 @@
           "index": 9,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 55,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "جَرِيمَة",
+          "attribution_note": "Print 315 uses the generic crime sense, not a specific offense; retain the existing entry and source.",
+          "printed_lesson_page": 315,
+          "pdf_lesson_page": 109
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرم"
+      ]
     },
     {
       "id": "l2u14_010",
