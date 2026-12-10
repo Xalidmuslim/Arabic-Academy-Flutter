@@ -58,6 +58,13 @@ class RestoredPageOneTest(unittest.TestCase):
                                       ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                      ("آبار", 1, 435, 229, 381, 175))
+                elif r["id"] in {"bayna_print01_restored_20261118_003", "bayna_print01_restored_20261118_011"}:
+                    ref, = r["book_references"]
+                    expected = 1 if r["id"].endswith("_003") else 3
+                    self.assertEqual(tuple(ref[k] for k in (
+                        "book", "part", "chapter", "source_type",
+                        "printed_glossary_position", "pdf_glossary_page", "pdf_lesson_page",
+                    )), (4, 1, 2, "print_textbook_index_position", expected, 218, 43))
                 else:
                     if r["id"] == "bayna_print01_restored_20261118_009":
                         ref, = r["book_references"]
