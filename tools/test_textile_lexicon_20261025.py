@@ -50,6 +50,12 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
                                  (2, 2, 16, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]), (56 if e["id"].endswith("_088") else 57, 403, 197))
+            elif e["id"] in {"editorial_textiles_20261025_067", "editorial_textiles_20261025_078"}:
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 5, "print_textbook_index_position"))
+                pos, pdf, head = (27, 115, "مَدَّ / يَمُدُّ") if e["id"].endswith("_067") else (30, 114, "مَزَّقَ / يُمَزِّقُ")
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"], ref["printed_headword"]), (pos, pdf, head))
             else:
                 self.assertEqual(e["book_references"], [])
             if e["id"] == "editorial_textiles_20261025_021":
@@ -66,6 +72,13 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/كمش", e["sources"])
             elif e["id"] in {"editorial_textiles_20261025_088", "editorial_textiles_20261025_101"}:
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("نسج" if e["id"].endswith("_088") else "نظف"), e["sources"])
+            elif e["id"] in {"editorial_textiles_20261025_067", "editorial_textiles_20261025_078"}:
+                root, pdf = ("مدد", 115) if e["id"].endswith("_067") else ("مزق", 114)
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    f"https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page={pdf}",
+                    f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}",
+                ])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)
