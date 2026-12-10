@@ -546,6 +546,17 @@ class VerbLexiconTests(unittest.TestCase):
                     f"https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page={pdf}",
                     f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_018":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 6, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("حَلَمَ / يَحْلُمُ", 25, 174, 201))
+                self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (None, None))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلم",
+                    "https://ablibrary.net/book_content/b/3500/145?lang=ar",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

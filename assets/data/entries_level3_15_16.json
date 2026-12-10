@@ -2325,18 +2325,27 @@
       "arabic": "حُزْنٌ",
       "meaning_ar": "شُعُورٌ بِالْأَلَمِ النَّفْسِيِّ عِنْدَ فُقْدِ شَيْءٍ مَحْبُوبٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ح ز ن»، لِـ«حَزِنَ يَحْزَنُ»."
       ],
       "collocations": [
-        "الْحُزْنُ الشَّدِيدُ"
+        "الْحُزْنُ الشَّدِيدُ",
+        "حُزْنٌ مِنَ الْخَيْبَةِ"
       ],
       "examples_ar": [
         "وَصَفَ الْكَاتِبُ حُزْنَهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "أَسًى: فِي مَعْنَى الْأَلَمِ النَّفْسِيِّ.",
+        "غَمٌّ: فِي سِيَاقِ الضِّيقِ النَّفْسِيِّ."
+      ],
+      "antonyms": [
+        "فَرَحٌ",
+        "سُرُورٌ"
+      ],
+      "additional_meanings_ar": [
+        "أَلَمٌ نَفْسِيٌّ يَنْشَأُ عَنِ الْخَيْبَةِ أَوْ عَنِ الْقَلَقِ عَلَى أَمْرٍ."
+      ],
+      "usage_note_ar": "الْحُزْنُ قَدْ يَنْشَأُ عَنِ الْفَقْدِ أَوْ عَنِ الْخَيْبَةِ، وَ«الْأَسَى عَلَى مَا فَاتَ» يُشِيرُ إِلَى سَبَبٍ مَاضٍ. وَفِي الْمِثَالِ «الْكَاتِبُ» فَاعِلٌ وَ«حُزْنَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى الضَّمِيرِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2357,10 +2366,29 @@
           "index": 19,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 55,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "حُزْنٌ",
+          "attribution_note": "Print 109 has إِلَى حُزْنٍ, sorrow from disappointment as well as loss.",
+          "printed_lesson_page": 109,
+          "pdf_lesson_page": 135
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن"
+      ]
     },
     {
       "id": "l3u16_020",

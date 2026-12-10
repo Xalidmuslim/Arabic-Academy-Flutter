@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(19, (i) => i + 1)));
-    expect(unit.length, 50);
+    expect(byPosition.keys, unorderedEquals(List.generate(29, (i) => i + 1)));
+    expect(unit.length, 60);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print01_restored_20261118_009', 1, 135, 'أَبْحَاثٌ'),
       ('bayna_scan_v1_029', 2, 135, 'إِثْرَاءٌ'),
@@ -48,6 +48,16 @@ void main() {
       ('bayna_textbook_v3u06_017', 17, 135, 'تَعْيِينٌ'),
       ('l4independent_20261025_b_013', 18, null, 'تَفَادَى / يَتَفَادَى'),
       ('bayna_textbook_v3u06_019', 19, 135, 'تَنْظِيمٌ'),
+      ('bayna_textbook_v3u06_020', 20, null, 'تَوَانَى / يَتَوَانَى'),
+      ('bayna_textbook_v3u06_021', 21, 135, 'حَاجَاتٌ'),
+      ('ind_noun_community_20261026_106', 22, 135, 'حُرِّيَّةٌ'),
+      ('ind_adjective_character_20261025_021', 23, 134, 'حَرِيصٌ'),
+      ('l3u16_019', 24, 135, 'حُزْنٌ'),
+      ('editorial_verbs_home_20261025_018', 25, null, 'حَلَمَ / يَحْلُمُ'),
+      ('bayna_textbook_v3u06_026', 26, null, 'حَمْلَةٌ'),
+      ('editorial_emotional_20261025_003', 27, 134, 'حَيْرَةٌ'),
+      ('l4draft01_021', 28, 134, 'دِقَّةٌ'),
+      ('bayna_textbook_v3u06_029', 29, 135, 'سَاهَمَ / يُسَاهِمُ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -60,6 +70,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index6)).length, 19);
+    expect(unit.where((word) => word.bookReferences.any(index6)).length, 29);
   });
 }

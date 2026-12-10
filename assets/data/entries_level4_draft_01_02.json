@@ -879,18 +879,26 @@
       "arabic": "دِقَّةٌ",
       "meaning_ar": "الْقُرْبُ مِنَ الصَّوَابِ وَتَجَنُّبُ الْأَخْطَاءِ وَالزِّيَادَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «د ق ق»."
       ],
       "collocations": [
-        "دِقَّةُ الْقِيَاسِ"
+        "دِقَّةُ الْقِيَاسِ",
+        "دِقَّةُ الْفَحْصِ",
+        "دِقَّةُ الْوَصْفِ"
       ],
       "examples_ar": [
         "تَحْتَاجُ التَّجْرِبَةُ إِلَى الدِّقَّةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "ضَبْطٌ: فِي سِيَاقِ الْقِيَاسِ.",
+        "عِنَايَةٌ بِالتَّفَاصِيلِ: فِي سِيَاقِ الْفَحْصِ."
+      ],
+      "antonyms": [
+        "عَدَمُ الدِّقَّةِ",
+        "تَقْرِيبٌ: مُقَابِلٌ سِيَاقِيٌّ لِلضَّبْطِ فِي الْقِيَاسِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «بِكُلِّ دِقَّةٍ» تَدُلُّ الدِّقَّةُ عَلَى عِنَايَةِ الْفَاحِصِ بِالتَّفَاصِيلِ، أَمَّا دِقَّةُ الْقِيَاسِ فَتَتَعَلَّقُ بِمُقَارَبَةِ النَّتِيجَةِ لِلْمِقْدَارِ الْمَقْصُودِ. وَفِي الْمِثَالِ «التَّجْرِبَةُ» فَاعِلٌ وَ«الدِّقَّةِ» مَجْرُورَةٌ بِـ«إِلَى».",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -912,9 +920,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 59,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "دِقَّةٌ",
+          "attribution_note": "Print 108 has بِكُلِّ دِقَّةٍ for careful examination.",
+          "printed_lesson_page": 108,
+          "pdf_lesson_page": 134
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دقق"
+      ]
     },
     {
       "id": "l4draft01_022",
