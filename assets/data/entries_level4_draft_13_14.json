@@ -353,20 +353,28 @@
     {
       "id": "l4u13_009",
       "arabic": "مُتَحَدِّثٌ",
-      "meaning_ar": "شَخْصٌ يَتَكَلَّمُ بِاسْمِ جِهَةٍ أَوْ يُقَدِّمُ كَلَامًا لِلْجُمْهُورِ.",
+      "meaning_ar": "مَنْ يَتَكَلَّمُ، أَوْ مَنْ يُلْقِي كَلَامًا فِي مَجْلِسٍ أَوْ لِجُمْهُورٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُتَحَدِّثُونَ"
+        "اِسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَحَدَّثَ يَتَحَدَّثُ»، وَجَذْرُهُ «ح د ث». الْمُؤَنَّثُ «مُتَحَدِّثَةٌ»، وَالْجَمْعُ «مُتَحَدِّثُونَ» وَ«مُتَحَدِّثَاتٌ»."
       ],
       "collocations": [
-        "مُتَحَدِّثٌ رَسْمِيٌّ"
+        "مُتَحَدِّثٌ رَسْمِيٌّ",
+        "الْمُتَحَدِّثُ بِاسْمِ الْجَامِعَةِ"
       ],
       "examples_ar": [
-        "أَجَابَ الْمُتَحَدِّثُ عَنِ الْأَسْئِلَةِ."
+        "أَجَابَ الْمُتَحَدِّثُ عَنِ الْأَسْئِلَةِ.",
+        "أَجَابَتِ الْمُتَحَدِّثَةُ عَنْ سُؤَالِ الْجُمْهُورِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُتَكَلِّمٌ: فِي إِلْقَاءِ الْكَلَامِ."
+      ],
+      "antonyms": [
+        "مُسْتَمِعٌ: مُقَابِلٌ سِيَاقِيٌّ بِحَسَبِ الدَّوْرِ فِي الْحِوَارِ."
+      ],
+      "additional_meanings_ar": [
+        "مَنْ يَتَكَلَّمُ بِاسْمِ جِهَةٍ، إِذَا قُيِّدَ اللَّفْظُ بِنَحْوِ «مُتَحَدِّثٌ رَسْمِيٌّ»."
+      ],
+      "usage_note_ar": "لَا يَلْزَمُ أَنْ يَكُونَ «الْمُتَحَدِّثُ» نَاطِقًا بِاسْمِ مُؤَسَّسَةٍ. وَتَدُلُّ «بِاسْمِ» فِي «الْمُتَحَدِّثِ بِاسْمِ الْجَامِعَةِ» عَلَى الْجِهَةِ الَّتِي يُمَثِّلُهَا.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -387,10 +395,29 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent Arabic-Arabic definitions; not official student-book vocabulary or verified unit title."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 84,
+          "printed_glossary_position": 53,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مُتَحَدِّث",
+          "attribution_note": "Print 241 uses الْمُتَحَدِّثَاتُ for women speaking at the seminar; it does not require spokesperson status.",
+          "printed_lesson_page": 241,
+          "pdf_lesson_page": 35
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=35",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدث"
+      ]
     },
     {
       "id": "l4u13_010",

@@ -302,6 +302,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                                             "printed_lesson_page", "pdf_lesson_page")),
                                      (2, 2, 9, "print_textbook_index_position", 42, 228, 237, 31))
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجل", entry["sources"])
+                elif entry["id"] == "ind_noun_community_20261026_037":
+                    ref, = entry["book_references"]
+                    self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                            "printed_glossary_position", "pdf_glossary_page",
+                                                            "printed_lesson_page", "pdf_lesson_page")),
+                                     (2, 2, 9, "print_textbook_index_position", 48, 228, 245, 39))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقر", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
