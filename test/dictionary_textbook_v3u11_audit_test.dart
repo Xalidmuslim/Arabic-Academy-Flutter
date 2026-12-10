@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(15, (i) => i + 1)));
-    expect(unit.length, 45);
+    expect(byPosition.keys, unorderedEquals(List.generate(24, (i) => i + 1)));
+    expect(unit.length, 54);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_018', 1, 63, 'أَبْيَاتٌ'),
       ('bayna_print09_13_restored_20261119_010', 2, 63, 'أَرْطَبَ'),
@@ -49,6 +49,15 @@ void main() {
       ('bayna_textbook_v3u11_013', 13, 63, 'جَنَى / يَجْنِي'),
       ('bayna_textbook_v3u11_014', 14, 63, 'حَقْنٌ'),
       ('l2u07_014', 15, 63, 'خَبَرٌ'),
+      ('bayna_textbook_v3u11_016', 16, 63, 'خَطِيبٌ'),
+      ('bayna_textbook_v3u11_017', 17, 62, 'خُلْفٌ'),
+      ('bayna_textbook_v3u11_018', 18, 63, 'خَيْبَةٌ'),
+      ('bayna_textbook_v3u11_019', 19, 63, 'دِمَاءٌ'),
+      ('bayna_textbook_v3u11_020', 20, 63, 'دِيَةٌ'),
+      ('bayna_textbook_v3u11_021', 21, 62, 'رَاجِعٌ'),
+      ('editorial_verbs_learning_20261025_037', 22, 62, 'رَاقَبَ / يُرَاقِبُ'),
+      ('bayna_textbook_v3u11_023', 23, 63, 'رُطَبٌ'),
+      ('bayna_textbook_v3u11_024', 24, null, 'رَقَبَةٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -61,6 +70,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index11)).length, 15);
+    expect(unit.where((word) => word.bookReferences.any(index11)).length, 24);
   });
 }

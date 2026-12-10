@@ -695,6 +695,16 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملأ",
                 ])
+            elif e["id"] == "editorial_verbs_learning_20261025_037":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (3, 2, 11, 22, 246, 62))
+                self.assertEqual(ref["printed_headword"], "رَاقَبَ / يُرَاقِبُ")
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقب",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
