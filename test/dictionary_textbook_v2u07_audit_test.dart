@@ -24,9 +24,9 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index7);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(13, (i) => i + 1)),
+      unorderedEquals(List.generate(22, (i) => i + 1)),
     );
-    expect(unit.length, 50);
+    expect(unit.length, 57);
     for (final (id, pos, pdf, headword) in [
       ('l2u09_011', 1, 187, 'اِتِّصَال'),
       ('l2u09_027', 2, 179, 'أَثَّرَ / يُؤَثِّرُ'),
@@ -41,6 +41,15 @@ void main() {
       ('bayna_print46_20261207_002', 11, 187, 'اِسْتِعْمَار'),
       ('l1u5_027', 12, 180, 'أَضَافَ / يُضِيفُ'),
       ('editorial_verbs_social_20261025_077', 13, 179, 'أَقْرَضَ / يُقْرِضُ'),
+      ('l2u05_035', 14, 174, 'اِلْتَحَقَ / يَلْتَحِقُ'),
+      ('l3u11_021', 15, 179, 'أَلْفَاظ'),
+      ('l2u07_028', 16, 179, 'بَلَاغَة'),
+      ('bayna_textbook_v2u07_017', 17, 187, 'تَامّ'),
+      ('bayna_textbook_v2u07_018', 18, 174, 'تَدْرِيبَات صَوْتِيَّة'),
+      ('l2u07_022', 19, 174, 'تَرْجَمَة'),
+      ('demo32', 20, 174, 'تَعَلَّمَ / يَتَعَلَّمُ'),
+      ('l3u01_022', 21, 179, 'تَفْسِير'),
+      ('l1u7_025', 22, 179, 'جَاءَ / يَجِيءُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(index7);

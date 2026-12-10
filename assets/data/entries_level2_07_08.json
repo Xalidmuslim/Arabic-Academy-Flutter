@@ -914,18 +914,28 @@
       "arabic": "تَرْجَمَةٌ",
       "meaning_ar": "نَقْلُ مَعْنَى الْكَلَامِ مِنْ لُغَةٍ إِلَى لُغَةٍ أُخْرَى.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَرْجَمَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَلَةٍ» مِنْ «تَرْجَمَ يُتَرْجِمُ»، وَحُرُوفُهُ الْأَصْلِيَّةُ «ت ر ج م». وَالْجَمْعُ «تَرْجَمَاتٌ» لِلنُّسَخِ أَوْ لِمَا يُكْتَبُ فِي سِيَرِ الْأَشْخَاصِ.",
+        "تُذْكَرُ اللُّغَةُ الَّتِي يُنْقَلُ عَنْهَا الْكَلَامُ بَعْدَ «مِنْ»، وَاللُّغَةُ الَّتِي يُنْقَلُ إِلَيْهَا بَعْدَ «إِلَى»."
       ],
       "collocations": [
-        "التَّرْجَمَةُ الْمَكْتُوبَةُ"
+        "التَّرْجَمَةُ الْمَكْتُوبَةُ",
+        "تَرْجَمَةٌ فَوْرِيَّةٌ",
+        "تَرْجَمَةُ الشَّخْصِ"
       ],
       "examples_ar": [
-        "أَقْرَأُ الْعَرَبِيَّةَ دُونَ تَرْجَمَةٍ."
+        "أَقْرَأُ الْعَرَبِيَّةَ دُونَ تَرْجَمَةٍ.",
+        "قَرَأْتُ تَرْجَمَةً عَرَبِيَّةً لِلْقِصَّةِ.",
+        "كَتَبَ الْمُؤَلِّفُ تَرْجَمَةَ الشَّاعِرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَقْلٌ: فِي نَقْلِ الْمَعْنَى بَيْنَ لُغَتَيْنِ.",
+        "سِيرَةٌ: فِي مَعْنَى أَخْبَارِ حَيَاةِ الشَّخْصِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«تَرْجَمَةُ الْكِتَابِ» نَقْلُهُ إِلَى لُغَةٍ أُخْرَى. وَ«تَرْجَمَةُ الْكَاتِبِ» قَدْ تَدُلُّ عَلَى سِيرَتِهِ إِذَا كَانَ الْمَقَامُ مَقَامَ الْحَدِيثِ عَنْ حَيَاتِهِ.",
+      "additional_meanings_ar": [
+        "بَيَانُ سِيرَةِ شَخْصٍ وَذِكْرُ أَخْبَارِ حَيَاتِهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -947,9 +957,29 @@
           "index": 22,
           "official_end_glossary_checked": false,
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 56,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "تَرْجَمَة",
+          "attribution_note": "Print 146 uses التَّرْجَمَةَ as a way to study language; translation between languages is distinct from a written account of a person.",
+          "printed_lesson_page": 146,
+          "pdf_lesson_page": 174
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=174",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترجم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سير"
+      ]
     },
     {
       "id": "l2u07_023",
@@ -1178,20 +1208,28 @@
     {
       "id": "l2u07_028",
       "arabic": "بَلَاغَةٌ",
-      "meaning_ar": "اسْتِعْمَالُ الْكَلَامِ الْمُنَاسِبِ لِلْمَقَامِ بِصُورَةٍ جَمِيلَةٍ.",
+      "meaning_ar": "جَوْدَةُ الْكَلَامِ مَعَ مُلَاءَمَتِهِ لِلْمَقَامِ الَّذِي يُقَالُ فِيهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «بَلُغَ يَبْلُغُ»، وَالْجَذْرُ «ب ل غ». وَيُسْتَعْمَلُ مُفْرَدًا فِي مَعْنَى الصِّفَةِ وَاسْمِ الْعِلْمِ."
       ],
       "collocations": [
-        "عِلْمُ الْبَلَاغَةِ"
+        "عِلْمُ الْبَلَاغَةِ",
+        "بَلَاغَةُ الْخَطِيبِ"
       ],
       "examples_ar": [
-        "يَدْرُسُ الطَّالِبُ الْبَلَاغَةَ."
+        "يَدْرُسُ الطَّالِبُ الْبَلَاغَةَ.",
+        "أَعْجَبَتْنَا بَلَاغَةُ الْخَطِيبِ فِي ذٰلِكَ الْمَقَامِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "حُسْنُ الْبَيَانِ: فِي وَصْفِ الْكَلَامِ، لَا اسْمًا لِلْعِلْمِ."
+      ],
+      "antonyms": [
+        "رَكَاكَةٌ: تَقَابُلٌ سِيَاقِيٌّ مَعَ جَوْدَةِ التَّعْبِيرِ."
+      ],
+      "usage_note_ar": "فَصَاحَةُ الْعِبَارَةِ تَتَّصِلُ بِوُضُوحِهَا وَسَلَامَتِهَا، وَالْبَلَاغَةُ تَلْحَظُ أَيْضًا مَدَى مُلَاءَمَةِ الْعِبَارَةِ لِلْمَقَامِ. وَ«الْبَلَاغَةُ» فِي تَعْدَادِ الْعُلُومِ اسْمُ عِلْمٍ.",
+      "additional_meanings_ar": [
+        "عِلْمٌ يَبْحَثُ فِي طَرَائِقِ التَّعْبِيرِ الْمُلَائِمِ وَبَيَانِ الْمَعْنَى وَتَحْسِينِ الْكَلَامِ، وَمِنْ فُرُوعِهِ الْمَعَانِي وَالْبَيَانُ وَالْبَدِيعُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1213,9 +1251,30 @@
           "index": 28,
           "official_end_glossary_checked": false,
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 53,
+          "printed_glossary_position": 16,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "بَلَاغَة",
+          "attribution_note": "Print 151 lists الْبَلَاغَةِ as a discipline alongside grammar and morphology; the sense of eloquence remains distinct.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلغ",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-383/البديع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=180"
+      ]
     },
     {
       "id": "l2u07_029",

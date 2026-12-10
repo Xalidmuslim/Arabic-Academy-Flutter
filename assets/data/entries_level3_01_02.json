@@ -909,20 +909,27 @@
     {
       "id": "l3u01_022",
       "arabic": "تَفْسِيرٌ",
-      "meaning_ar": "شَرْحُ مَعْنَى كَلَامٍ، وَخَاصَّةً بَيَانُ مَعَانِي الْقُرْآنِ.",
+      "meaning_ar": "بَيَانُ مَعْنَى كَلَامٍ أَوْ إِيضَاحُ سَبَبِ أَمْرٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَفَاسِيرُ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «فَسَّرَ يُفَسِّرُ»، وَالْجَذْرُ «ف س ر». جَمْعُهُ «تَفَاسِيرُ» فِيمَا يُعَدُّ، كَالْكُتُبِ وَوُجُوهِ الشَّرْحِ."
       ],
       "collocations": [
-        "كِتَابُ التَّفْسِيرِ"
+        "كِتَابُ التَّفْسِيرِ",
+        "عِلْمُ التَّفْسِيرِ",
+        "تَفْسِيرُ ظَاهِرَةٍ"
       ],
       "examples_ar": [
-        "قَرَأْتُ تَفْسِيرَ الْآيَةِ."
+        "قَرَأْتُ تَفْسِيرَ الْآيَةِ.",
+        "قَدَّمَ الْبَاحِثُ تَفْسِيرًا لِهٰذِهِ الظَّاهِرَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "شَرْحٌ وَبَيَانٌ: فِي إِيضَاحِ الْمَعْنَى."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "التَّرْجَمَةُ تَنْقُلُ الْمَعْنَى بَيْنَ لُغَتَيْنِ، وَالتَّفْسِيرُ يُبَيِّنُ الْمَعْنَى، وَلَوْ فِي اللُّغَةِ نَفْسِهَا. وَفِي بَابِ الْعُلُومِ الْإِسْلَامِيَّةِ «عِلْمُ التَّفْسِيرِ» مُخْتَصٌّ بِالْقُرْآنِ.",
+      "additional_meanings_ar": [
+        "عِلْمٌ يُبْحَثُ فِيهِ عَنْ مَعَانِي آيَاتِ الْقُرْآنِ الْكَرِيمِ وَبَيَانِهَا."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -943,10 +950,30 @@
           "index": 22,
           "official_end_glossary_checked": false,
           "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 58,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "تَفْسِير",
+          "attribution_note": "Print 151 عِلْمِ التَّفْسِيرِ names Quranic exegesis. General explanation remains a distinct sense.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرح"
+      ]
     },
     {
       "id": "l3u01_023",

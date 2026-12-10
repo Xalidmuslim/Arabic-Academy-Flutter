@@ -1484,21 +1484,53 @@
       "id": "demo32",
       "arabic": "تَعَلَّمَ",
       "meaning_ar": "حَصَلَ عَلَى مَعْرِفَةٍ أَوْ مَهَارَةٍ جَدِيدَةٍ.",
-      "antonyms": [],
+      "antonyms": [
+        "بَقِيَ جَاهِلًا بِهِ: تَقَابُلٌ سِيَاقِيٌّ فِي النَّتِيجَةِ."
+      ],
       "synonyms": [
-        "دَرَسَ"
+        "اِكْتَسَبَ مَعْرِفَةً: فِي حُصُولِ الْعِلْمِ.",
+        "دَرَسَ: يَقْرُبُ مِنْهُ فِي سِيَاقِ الدِّرَاسَةِ، وَلَا يَدُلُّ وَحْدَهُ عَلَى حُصُولِ الْمَعْرِفَةِ."
       ],
       "collocations": [
-        "تَعَلَّمَ الْعَرَبِيَّةَ"
+        "تَعَلَّمَ الْعَرَبِيَّةَ",
+        "تَعَلَّمَ النُّطْقَ",
+        "تَعَلَّمَ مِنْ مُعَلِّمِهِ"
       ],
       "examples_ar": [
-        "أَتَعَلَّمُ الْعَرَبِيَّةَ."
+        "أَتَعَلَّمُ الْعَرَبِيَّةَ.",
+        "تَعَلَّمَتْ لَيْلَى نُطْقَ الْأَصْوَاتِ بِالتَّدْرِيبِ."
       ],
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَعَلَّمُ؛ الْأَمْرُ تَعَلَّمْ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّاءِ وَالتَّضْعِيفِ، مِنْ «ع ل م» عَلَى «تَفَعَّلَ». مُضَارِعُهُ «يَتَعَلَّمُ»، وَمَصْدَرُهُ «تَعَلُّمٌ»، وَأَمْرُهُ «تَعَلَّمْ»، وَاسْمُ الْفَاعِلِ «مُتَعَلِّمٌ»، وَاسْمُ الْمَفْعُولِ «مُتَعَلَّمٌ».",
+        "يَتَعَدَّى إِلَى مَا يَتَعَلَّمُهُ، نَحْوَ «تَعَلَّمَ الْعَرَبِيَّةَ»، وَتُذْكَرُ الْجِهَةُ الَّتِي أَخَذَ عَنْهَا الْعِلْمَ بَعْدَ «مِنْ»، كَـ«تَعَلَّمَ مِنَ الْمُعَلِّمِ»."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": []
+      "usage_note_ar": "«تَعَلَّمَ الطَّالِبُ اللُّغَةَ» يَذْكُرُ الْآخِذَ لِلْعِلْمِ. أَمَّا «عَلَّمَ الْمُدَرِّسُ الطَّالِبَ اللُّغَةَ» فَيَذْكُرُ مَنْ يُكْسِبُ غَيْرَهُ الْمَعْرِفَةَ. فَلَيْسَتِ الصِّيغَتَانِ ضِدَّيْنِ.",
+      "additional_meanings_ar": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 57,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "تَعَلَّمَ / يَتَعَلَّمُ",
+          "attribution_note": "Print 146 has تَعَلَّمْتُ الْحَدِيثَ and forms of the present verb. The source distinguishes learning to speak from studying written material.",
+          "printed_lesson_page": 146,
+          "pdf_lesson_page": 174
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=174",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=175"
+      ]
     },
     {
       "id": "demo_new0",
@@ -14669,13 +14701,32 @@
           "pdf_lesson_page": 186,
           "printed_headword": "جَاءَ / يَجِيءُ",
           "attribution_note": "The teacher has arrived; the illustration repeats past جاء. The index supplies both forms."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 59,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "جَاءَ / يَجِيءُ",
+          "attribution_note": "Print 151 ثُمَّ جَاءَ الْإِسْلَامُ uses advent, and جَاءَ بِأَسَالِيبَ uses bringing. The old level-one reference and all senses are preserved.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
       "sources": [
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/جاء"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/جاء",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جيء",
+        "https://almustashar.ksaa.gov.sa/bank/8197"
       ]
     },
     {
@@ -39116,7 +39167,10 @@
       "usage_note_ar": "«يُوسُفُ» فَاعِلٌ، وَ«كُلِّيَّةِ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ إِلَى «الطِّبِّ». وَ«الْتِحَاقُ» اسْمُ «كَانَ» وَ«الطَّالِبِ» مُضَافٌ إِلَيْهِ، وَ«صَعْبًا» خَبَرُهَا. وَ«دَرَجَاتِهِ» اسْمُ «أَنَّ» مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ، وَ«مُنْخَفِضَةٌ» خَبَرٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَالْقَبُولُ يَسْبِقُ الِالْتِحَاقَ عَادَةً؛ فَلَا يَلْزَمُ مِنْ كُلِّ قَبُولٍ انْضِمَامٌ فِعْلِيٌّ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «أَخِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«الطِّبِّ» مُضَافٌ إِلَيْهِ.",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحق",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=174",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=183"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -39139,6 +39193,21 @@
           "index": 35,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 51,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "اِلْتَحَقَ / يَلْتَحِقُ",
+          "attribution_note": "Print 146 has اِلْتَحَقْتُ بِالْمَعْهَدِ; print 155 سَأَلْتَحِقُ بِجَامِعَةِ. The institute is governed by ب, and the earlier print-dictionary evidence remains.",
+          "printed_lesson_page": 146,
+          "pdf_lesson_page": 174
         }
       ],
       "source_provenance": {

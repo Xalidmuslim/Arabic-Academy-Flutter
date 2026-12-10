@@ -867,17 +867,23 @@
       "arabic": "لَفْظٌ",
       "meaning_ar": "كَلِمَةٌ أَوْ صَوْتٌ يَنْطِقُ بِهِ الْإِنْسَانُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَلْفَاظٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ل ف ظ». جَمْعُ التَّكْسِيرِ «أَلْفَاظٌ» عَلَى «أَفْعَالٍ». وَيَرِدُ «لَفْظٌ» أَيْضًا مَصْدَرًا لِـ«لَفَظَ»."
       ],
       "collocations": [
-        "لَفْظُ الْمَثَلِ"
+        "لَفْظُ الْمَثَلِ",
+        "أَلْفَاظُ اللُّغَةِ",
+        "لَفْظُ الْكَلِمَةِ"
       ],
       "examples_ar": [
-        "يَخْتَلِفُ اللَّفْظُ وَيَبْقَى الْمَعْنَى."
+        "يَخْتَلِفُ اللَّفْظُ وَيَبْقَى الْمَعْنَى.",
+        "شَرَحَ الْمُعَلِّمُ أَلْفَاظًا جَدِيدَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كَلِمَةٌ: إِذَا دَلَّ اللَّفْظُ عَلَى كَلِمَةٍ مُفْرَدَةٍ.",
+        "نُطْقٌ: فِي مَعْنَى إِخْرَاجِ الصَّوْتِ بِالْكَلَامِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "اللَّفْظُ مَا يُنْطَقُ بِهِ، وَالْمَعْنَى مَا يُفْهَمُ مِنْهُ؛ فَهُمَا مُتَمَايِزَانِ، لَا ضِدَّانِ. وَ«لَفْظُ الْكَلِمَةِ» قَدْ يَعْنِي طَرِيقَةَ نُطْقِهَا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -899,10 +905,29 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 52,
+          "printed_glossary_position": 15,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "أَلْفَاظ",
+          "attribution_note": "Plural as in print 151 كَثِيرًا مِنَ الْأَلْفَاظِ and أَلْفَاظِ اللُّغَةِ, not a separate singular root.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفظ"
+      ]
     },
     {
       "id": "l3u11_022",
