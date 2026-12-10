@@ -1708,42 +1708,67 @@
       "arabic": "نَاشِئٌ",
       "meaning_ar": "شَخْصٌ صَغِيرٌ فِي السِّنِّ يَنْتَقِلُ مِنَ الطُّفُولَةِ إِلَى الشَّبَابِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَاشِئُونَ"
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «نَشَأَ يَنْشَأُ»، وَجَذْرُهُ «ن ش أ». الْمُؤَنَّثُ «نَاشِئَةٌ»، وَمِنَ الْجَمْعِ «نَاشِئُونَ» وَ«نَاشِئَاتٌ»."
       ],
       "collocations": [
-        "نَاشِئٌ مُجْتَهِدٌ"
+        "نَاشِئٌ مُجْتَهِدٌ",
+        "شَابٌّ نَاشِئٌ",
+        "مَشْرُوعٌ نَاشِئٌ",
+        "نَاشِئٌ عَنْ"
       ],
       "examples_ar": [
         "يَتَعَلَّمُ النَّاشِئُ أُمُورًا جَدِيدَةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "حَدِيثُ النَّشْأَةِ: فِي وَصْفِ الْمَشْرُوعِ وَنَحْوِهِ.",
+        "نَاتِجٌ عَنْ: فِي بَيَانِ السَّبَبِ."
+      ],
+      "antonyms": [
+        "رَاسِخٌ: مُقَابِلٌ سِيَاقِيٌّ لِلنَّاشِئِ فِي وَصْفِ الْمُؤَسَّسَاتِ، لَا فِي وَصْفِ الْعُمْرِ."
+      ],
+      "usage_note_ar": "«النَّاشِئُ» فَاعِلٌ، وَ«أُمُورًا» مَفْعُولٌ بِهِ، وَ«جَدِيدَةً» نَعْتٌ مَنْصُوبٌ. وَالرَّبْطُ بِـ«عَنْ» يَدُلُّ عَلَى مَنْشَأِ الشَّيْءِ، لَا عَلَى سِنِّهِ.",
+      "additional_meanings_ar": [
+        "مَا بَدَأَ يَظْهَرُ أَوْ يَتَكَوَّنُ، نَحْوَ «مَشْرُوعٌ نَاشِئٌ». وَيُقَالُ «نَاشِئٌ عَنْ كَذَا» أَيْ نَاتِجٌ عَنْهُ."
+      ],
       "book_reference": {
-        "source_type": "topic_headings_cross_checked_lexemes_unverified",
-        "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "book": 3,
         "part": 1,
         "chapter": 2,
         "index": 1,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        "printed_glossary_position": 34,
+        "printed_glossary_page": 173,
+        "pdf_glossary_page": 200,
+        "printed_headword": "نَاشِئٌ",
+        "attribution_note": "Confirmed in the unit title and first paragraph; retain stable display index 1.",
+        "printed_lesson_page": 22,
+        "pdf_lesson_page": 48
       },
       "book_references": [
         {
-          "source_type": "topic_headings_cross_checked_lexemes_unverified",
-          "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
           "book": 3,
           "part": 1,
           "chapter": 2,
           "index": 1,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "نَاشِئٌ",
+          "attribution_note": "Confirmed in the unit title and first paragraph; retain stable display index 1.",
+          "printed_lesson_page": 22,
+          "pdf_lesson_page": 48
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=48",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشأ",
+        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
+      ]
     },
     {
       "id": "l3u02_002",
@@ -2163,42 +2188,62 @@
       "arabic": "وَاجِبٌ",
       "meaning_ar": "عَمَلٌ مَطْلُوبٌ مِنَ الطَّالِبِ أَوْ غَيْرِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَاجِبَاتٌ"
+        "«وَاجِبٌ» عَلَى «فَاعِلٍ» مِنْ «وَجَبَ يَجِبُ»، وَجَذْرُهُ «و ج ب». جَمْعُهُ «وَاجِبَاتٌ» فِي مَعْنَى الْمَهَامِّ وَالْفُرُوضِ."
       ],
       "collocations": [
-        "الْوَاجِبُ الْمَنْزِلِيُّ"
+        "الْوَاجِبُ الْمَنْزِلِيُّ",
+        "الْوَاجِبَاتُ الْيَوْمِيَّةُ",
+        "أَدَّى وَاجِبَاتِهِ"
       ],
       "examples_ar": [
         "أَنْجَزْتُ الْوَاجِبَ قَبْلَ النَّوْمِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَهَامُّ مَطْلُوبَةٌ: فِي سِيَاقِ مَا يُكَلَّفُ بِهِ الطَّالِبُ.",
+        "فُرُوضٌ: فِيمَا يَجِبُ أَدَاؤُهُ، لَا فِي كُلِّ تَمْرِينٍ مَدْرَسِيٍّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْوَاجِبَ» مَفْعُولٌ بِهِ، وَ«قَبْلَ» ظَرْفٌ مَنْصُوبٌ. وَ«وَاجِبٌ مَدْرَسِيٌّ» مُهِمَّةٌ يُكَلَّفُ بِهَا الطَّالِبُ، وَ«عَمَلٌ وَاجِبٌ» وَصْفٌ بِاللُّزُومِ.",
       "additional_meanings_ar": [],
       "book_reference": {
-        "source_type": "topic_headings_cross_checked_lexemes_unverified",
-        "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "book": 3,
         "part": 1,
         "chapter": 2,
         "index": 10,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        "printed_glossary_position": 37,
+        "printed_glossary_page": 173,
+        "pdf_glossary_page": 200,
+        "printed_headword": "وَاجِبَات",
+        "attribution_note": "Print 23 uses وَاجِبَاتِهِ; print 26 asks for the plural. Keep display index 10 and existing merged ID l2u03_022.",
+        "printed_lesson_page": 23,
+        "pdf_lesson_page": 49
       },
       "book_references": [
         {
-          "source_type": "topic_headings_cross_checked_lexemes_unverified",
-          "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
           "book": 3,
           "part": 1,
           "chapter": 2,
           "index": 10,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "وَاجِبَات",
+          "attribution_note": "Print 23 uses وَاجِبَاتِهِ; print 26 asks for the plural. Keep display index 10 and existing merged ID l2u03_022.",
+          "printed_lesson_page": 23,
+          "pdf_lesson_page": 49
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=49",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجب",
+        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
+      ]
     },
     {
       "id": "l3u02_011",
