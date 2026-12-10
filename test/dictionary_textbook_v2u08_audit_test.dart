@@ -24,10 +24,10 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index8);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(42, (i) => i + 1)),
+      unorderedEquals(List.generate(50, (i) => i + 1)),
     );
-    expect(unit.length, 68);
-    expect(unit.where((word) => word.bookReferences.any(index8)).length, 39);
+    expect(unit.length, 76);
+    expect(unit.where((word) => word.bookReferences.any(index8)).length, 47);
     final sira = unit.singleWhere(
       (word) => word.id == 'bayna_textbook_v2u08_025',
     );
@@ -103,6 +103,14 @@ void main() {
       ('l2u08_004', 40, 196, 'مُسَابَقَة'),
       ('bayna_textbook_v2u08_041', 41, 201, 'مَشْهور'),
       ('bayna_textbook_v2u08_042', 42, 205, 'مَظْهَر'),
+      ('l2u05_008', 43, 196, 'مَعْلومات'),
+      ('bayna_textbook_v2u08_044', 44, 201, 'مُكافَأَة'),
+      ('l2u05_025', 45, 209, 'مُلَخَّص'),
+      ('l2u02_025', 46, 196, 'مُنافَسَة'),
+      ('bayna_textbook_v2u08_047', 47, 201, 'مَنَحَ / يَمْنَحُ'),
+      ('bayna_textbook_v2u08_048', 48, 209, 'مَوْلود'),
+      ('bayna_textbook_v2u08_049', 49, 209, 'نالَ / يَنالُ'),
+      ('bayna_textbook_v2u08_050', 50, 201, 'هَيْئَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
