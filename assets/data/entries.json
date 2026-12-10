@@ -28287,20 +28287,25 @@
       "arabic": "قَاسَ",
       "meaning_ar": "عَرَفَ مِقْدَارَ شَيْءٍ بِآلَةٍ أَوْ طَرِيقَةٍ مُحَدَّدَةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مِنْ «ق ي س»: قَاسَ، يَقِيسُ، قِيَاسٌ، قِسْ. اِسْمُ الْفَاعِلِ «قَائِسٌ»، وَالْمَفْعُولُ «مَقِيسٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ أَجْوَفُ يَائِيٌّ مِنْ «ق ي س»: قَاسَ، يَقِيسُ، قِيَاسٌ، قِسْ. اِسْمُ الْفَاعِلِ «قَائِسٌ»، وَاسْمُ الْمَفْعُولِ «مَقِيسٌ». الْمُضَارِعُ الْمَبْنِيُّ لِلْمَجْهُولِ «يُقَاسُ»."
       ],
       "collocations": [
-        "قَاسَ الضَّغْطَ"
+        "قَاسَ الضَّغْطَ",
+        "يُقَاسُ التَّقَدُّمُ"
       ],
       "examples_ar": [
-        "قَاسَ الطَّبِيبُ الضَّغْطَ."
+        "قَاسَ الطَّبِيبُ الضَّغْطَ.",
+        "يُقَاسُ تَقَدُّمُ الطُّلَّابِ بِمُقَارَنَةِ نَتَائِجِهِمْ."
       ],
       "synonyms": [
-        "حَدَّدَ الْمِقْدَارَ: فِي سِيَاقِ الْقِيَاسِ."
+        "حَدَّدَ الْمِقْدَارَ: فِي سِيَاقِ الْقِيَاسِ.",
+        "قَدَّرَ: فِيمَا يُعْرَفُ دَرَجَتُهُ بِمِعْيَارٍ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«قَاسَ الضَّغْطَ» أَيْ حَدَّدَ قِيمَتَهُ، لَا أَنَّهُ زَادَهُ أَوْ خَفَّضَهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَاسَ الضَّغْطَ» أَيْ حَدَّدَ قِيمَتَهُ، لَا أَنَّهُ زَادَهُ أَوْ خَفَّضَهُ. وَفِي «يُقَاسُ تَقَدُّمُ الطُّلَّابِ» جَاءَ «تَقَدُّمُ» نَائِبَ فَاعِلٍ.",
+      "additional_meanings_ar": [
+        "قَدَّرَ مَدَى تَحَقُّقِ شَيْءٍ بِالِاعْتِمَادِ عَلَى مِعْيَارٍ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -28327,6 +28332,21 @@
           "pdf_lesson_page": 190,
           "printed_headword": "قَاسَ / يَقِيسُ",
           "attribution_note": "Measurement in the dialogue; the present form labels the pressure examination."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 10,
+          "index": 66,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "قاسَ / يَقِيسُ",
+          "attribution_note": "Print 267 يُقَاسُ تَقَدُّمُ الدُّوَلِ ... بِالنَّظَافَةِ: figurative benchmark, not only physical measurement. Preserve older health sense.",
+          "printed_lesson_page": 267,
+          "pdf_lesson_page": 61
         }
       ],
       "sources": [
@@ -28334,7 +28354,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيس",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61"
       ]
     },
     {
@@ -40302,24 +40324,33 @@
       "arabic": "عَامِلٌ",
       "meaning_ar": "شَخْصٌ يُؤَدِّي عَمَلًا مُقَابِلَ أَجْرٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عُمَّالٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «عَمِلَ يَعْمَلُ» عَلَى «فَاعِلٍ» مِنْ «ع م ل». الْمُؤَنَّثُ «عَامِلَةٌ» وَمِنْ جُمُوعِهِ «عُمَّالٌ» عَلَى «فُعَّالٍ»."
       ],
       "collocations": [
-        "عَامِلُ الْمَصْنَعِ"
+        "عَامِلُ الْمَصْنَعِ",
+        "عُمَّالُ الْمَطْعَمِ",
+        "عُمَّالُ النَّظَافَةِ"
       ],
       "examples_ar": [
-        "يَعْمَلُ الْعُمَّالُ فِي الْمَصْنَعِ."
+        "يَعْمَلُ الْعُمَّالُ فِي الْمَصْنَعِ.",
+        "رَتَّبَ عُمَّالُ الْمَطْعَمِ الْمَوَائِدَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "مُشْتَغِلٌ: فِي السِّيَاقِ الْعَامِّ لِمَنْ يَقُومُ بِعَمَلٍ."
+      ],
+      "antonyms": [
+        "عَاطِلٌ عَنِ الْعَمَلِ: فِي سِيَاقِ التَّوْظِيفِ، لَا فِي سَائِرِ الْمَعَانِي."
+      ],
       "additional_meanings_ar": [
         "مَنْ يَقُومُ بِعَمَلٍ، وَلَا يَشْتَرِطُ هَذَا الْمَعْنَى ذِكْرَ أُجْرَةٍ."
       ],
-      "usage_note_ar": "«الْعَامِلُ الَّذِي يَعْمَلُ كَثِيرًا» شَخْصٌ، وَ«عَامِلُ النَّجَاحِ» قَدْ يَدُلُّ عَلَى سَبَبٍ غَيْرِ شَخْصِيٍّ.",
+      "usage_note_ar": "«الْعَامِلُ الَّذِي يَعْمَلُ كَثِيرًا» شَخْصٌ، وَ«عَامِلُ النَّجَاحِ» قَدْ يَدُلُّ عَلَى سَبَبٍ غَيْرِ شَخْصِيٍّ. وَ«عُمَّالُ الْمَطْعَمِ» فِي الْمِثَالِ تَرْكِيبٌ إِضَافِيٌّ، وَ«عُمَّالُ» فَاعِلٌ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=57",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=57"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -40356,6 +40387,21 @@
           "printed_headword": "عَامِل",
           "attribution_note": "The text contrasts one who works and one who studies; not a causal factor.",
           "printed_lesson_page": 29,
+          "pdf_lesson_page": 57
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 10,
+          "index": 64,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عُمَّال",
+          "attribution_note": "Print 263 عُمَّالُ الْمَطْعَمِ, also print 267 عُمَّالَ النَّظَافَةِ. Existing singular ID and both older chapter refs retained.",
+          "printed_lesson_page": 263,
           "pdf_lesson_page": 57
         }
       ]

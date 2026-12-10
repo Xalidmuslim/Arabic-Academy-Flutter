@@ -176,17 +176,23 @@
       "arabic": "عِبَادَةٌ",
       "meaning_ar": "مَا يَفْعَلُهُ الْإِنْسَانُ مِنْ قَوْلٍ أَوْ عَمَلٍ تَقَرُّبًا إِلَى اللَّهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عِبَادَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرُ «عَبَدَ يَعْبُدُ» مِنْ «ع ب د»، عَلَى «فِعَالَةٍ». يُجْمَعُ عِنْدَ تَعَدُّدِ الْأَنْوَاعِ عَلَى «عِبَادَاتٍ»."
       ],
       "collocations": [
-        "عِبَادَةُ اللَّهِ"
+        "عِبَادَةُ اللَّهِ",
+        "أَدَاءُ الْعِبَادَاتِ"
       ],
       "examples_ar": [
-        "الصَّلَاةُ مِنَ الْعِبَادَاتِ."
+        "الصَّلَاةُ مِنَ الْعِبَادَاتِ.",
+        "شَرَحَ الْمُعَلِّمُ أَحْكَامَ عِبَادَاتٍ مُخْتَلِفَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "طَاعَةٌ: تُقَارِبُهَا فِيمَا كَانَ مِنَ الْقُرُبَاتِ، وَهِيَ أَعَمُّ فِي غَيْرِ هَذَا السِّيَاقِ."
+      ],
+      "antonyms": [
+        "مَعْصِيَةٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا قُوبِلَتْ طَاعَةُ اللَّهِ بِمُخَالَفَةِ أَمْرِهِ."
+      ],
+      "usage_note_ar": "«عِبَادَاتٌ» جَمْعُ «عِبَادَةٍ»، وَ«عِبَادٌ» جَمْعُ «عَبْدٍ». وَفِي «أَحْكَامَ عِبَادَاتٍ» جَاءَتْ «عِبَادَاتٍ» مُضَافًا إِلَيْهِ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -209,9 +215,29 @@
           "index": 4,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 10,
+          "index": 62,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عِبادات",
+          "attribution_note": "Print 259 لِأَدَاءِ عِبَادَاتٍ أُخْرَى. Keep earlier theme 11 and link the plural to its existing singular.",
+          "printed_lesson_page": 259,
+          "pdf_lesson_page": 53
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوع"
+      ]
     },
     {
       "id": "l2u11_005",

@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(28, (i) => i + 1)));
-    expect(unit.length, 55);
+    expect(byPosition.keys, unorderedEquals(List.generate(38, (i) => i + 1)));
+    expect(unit.length, 62);
     for (final (id, pos, pdf, headword) in [
       ('l4draft03_024', 1, 53, 'أَداء'),
       ('bayna_scan_v1_170', 2, 57, 'إِذَنْ'),
@@ -57,6 +57,16 @@ void main() {
       ('ind_adjective_context_20261025_032', 26, 61, 'خاصَّة'),
       ('l2u09_005', 27, 61, 'دَوْلَة'),
       ('bayna_textbook_v2u10_028', 28, null, 'ذُباب'),
+      ('bayna_textbook_v2u10_029', 29, 57, 'رُبَّما'),
+      ('bayna_textbook_v2u10_030', 30, 57, 'صِحِّيّ'),
+      ('l2u10_001', 31, 53, 'طَهارَة'),
+      ('l2u11_004', 32, 53, 'عِبادات'),
+      ('l2u10_015', 33, 48, 'عِطْر'),
+      ('l2u06_002', 34, 57, 'عُمَّال'),
+      ('bayna_textbook_v2u10_035', 35, 53, 'غُسْل'),
+      ('l1u15_034', 36, 61, 'قاسَ / يَقِيسُ'),
+      ('l2u10_003', 37, 61, 'قَذارَة'),
+      ('editorial_verbs_learning_20261025_036', 38, 57, 'لاحَظَ / يُلاحِظُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -81,6 +91,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 28);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 38);
   });
 }
