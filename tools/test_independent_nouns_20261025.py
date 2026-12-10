@@ -381,6 +381,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                   entry["sources"])
                     self.assertIn("وَحْدَةٌ", entry["meaning_ar"])
                     self.assertTrue(entry["additional_meanings_ar"])
+                elif entry["id"] == "ind_noun_transport_20261026_079":
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                     (2, 2, 16, "print_textbook_index_position"))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                     (31, 229, 403, 197))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/شحن",
+                                  entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

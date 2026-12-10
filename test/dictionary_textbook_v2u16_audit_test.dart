@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(25, (i) => i + 1)));
-    expect(unit.length, 62);
+    expect(byPosition.keys, unorderedEquals(List.generate(33, (i) => i + 1)));
+    expect(unit.length, 70);
     for (final (id, pos, pdf, headword) in [
       ('bayna_textbook_v2u16_001', 1, 192, 'أَجْهِزَة كَهْرَبَائِيَّة'),
       ('bayna_scan_v1_066', 2, 193, 'أَجْهِزَة'),
@@ -59,6 +59,14 @@ void main() {
       ('bayna_textbook_v2u16_023', 23, null, 'جَدَّدَ / يُجَدِّدُ'),
       ('l2u05_032', 24, 192, 'جَرَّبَ / يُجَرِّبُ'),
       ('editorial_culinary_20261026_058', 25, 192, 'خَلَّاط'),
+      ('bayna_textbook_v2u16_026', 26, 201, 'دُوَل صِناعِيَّة'),
+      ('bayna_textbook_v2u16_027', 27, 201, 'دُوَل مُنْتِجَة'),
+      ('bayna_textbook_v2u16_028', 28, 201, 'ذَنْب'),
+      ('bayna_textbook_v2u16_029', 29, 197, 'الذَّهَبُ الْأَسْوَدُ'),
+      ('bayna_textbook_v2u16_030', 30, 197, 'سَجَّاد'),
+      ('ind_noun_transport_20261026_079', 31, 197, 'شَاحِنَات'),
+      ('bayna_textbook_v2u16_032', 32, null, 'الشَّرْقُ الْأَوْسَطُ'),
+      ('l2u09_025', 33, 204, 'صَدَّرَ / يُصَدِّرُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -71,7 +79,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index16)).length, 25);
+    expect(unit.where((word) => word.bookReferences.any(index16)).length, 33);
     final board = unit.singleWhere((w) => w.id == 'l1u7_002');
     expect(board.bookReferences.singleWhere(index16)['index'], 29);
     final consumption = unit.singleWhere((w) => w.id == 'l2u16_039');
