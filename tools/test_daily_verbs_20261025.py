@@ -301,6 +301,23 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=130",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=142",
                 ])
+            elif e["id"] in {"editorial_verbs_home_20261025_062", "editorial_verbs_social_20261025_052"}:
+                ref, = e["book_references"]
+                position, pdf, headword, root = (
+                    (30, 161, "دَفَعَ / يَدْفَعُ", "دفع")
+                    if e["id"].endswith("_062")
+                    else (33, 157, "رَجَا / يَرْجُو", "رجو")
+                )
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "index",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "printed_lesson_page", "pdf_lesson_page", "printed_headword")),
+                    (2, 1, 6, 40 + position, position, 229, pdf - 28, pdf, headword),
+                )
+                self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229", e["sources"])
+                self.assertIn(f"https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page={pdf}", e["sources"])
+                self.assertIn(f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

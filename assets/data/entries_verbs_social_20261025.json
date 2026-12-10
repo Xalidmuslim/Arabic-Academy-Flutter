@@ -1421,22 +1421,54 @@
     {
       "id": "editorial_verbs_social_20261025_052",
       "arabic": "رَجَا",
-      "meaning_ar": "تَوَقَّعَ الْخَيْرَ وَطَلَبَ حُصُولَ أَمْرٍ مَرْغُوبٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَمِلَ حُصُولَ شَيْءٍ يَرْغَبُ فِيهِ.",
+      "additional_meanings_ar": [
+        "طَلَبَ مِنْ شَخْصٍ أَنْ يَفْعَلَ شَيْئًا أَوْ يَمْنَحَهُ إِيَّاهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَرْجُو"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «ر ج و» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَرْجُو»، وَمِنْ مَصَادِرِهِ «رَجَاءٌ» وَ«رَجْوٌ» وَ«رُجُوٌّ»، وَالْأَمْرُ «اُرْجُ».",
+        "اسْمُ الْفَاعِلِ «رَاجٍ»، وَاسْمُ الْمَفْعُولِ «مَرْجُوٌّ». يَتَعَدَّى إِلَى اسْمٍ، نَحْوَ «رَجَا النَّجَاحَ»، وَإِلَى مَصْدَرٍ مُؤَوَّلٍ بِـ«أَنْ» وَالْفِعْلِ، نَحْوَ «أَرْجُو أَنْ تَعُودَ»."
       ],
       "collocations": [
-        "رَجَا الْعَوْنَ"
+        "رَجَا الْعَوْنَ",
+        "رَجَا النَّجَاحَ",
+        "رَجَا مِنْهُ الْمُسَاعَدَةَ"
       ],
       "examples_ar": [
-        "رَجَا الطَّالِبُ نَجَاحَ مَشْرُوعِهِ."
+        "رَجَا الطَّالِبُ نَجَاحَ مَشْرُوعِهِ.",
+        "أَرْجُو أَنْ تَصِلَ إِلَى الْمَنْزِلِ سَالِمًا.",
+        "رَجَوْتُ مِنْ صَدِيقِي أَنْ يُسَاعِدَنِي."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَعَ الْأَمَلِ وَطَلَبِ الْخَيْرِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "أَلِفُ «رَجَا» أَصْلُهَا وَاوٌ؛ تَظْهَرُ فِي «يَرْجُو» وَ«رَجَوْتُ». وَ«أَرْجُو» بِضَمِّ الْجِيمِ لِلرَّجَاءِ، أَمَّا «أُرْجِئُ» فَبِهَمْزَةٍ فِي آخِرِهِ وَمَعْنَاهُ أُؤَخِّرُ.",
+      "synonyms": [
+        "أَمِلَ: فِي تَوَقُّعِ مَا يُرْغَبُ فِيهِ.",
+        "اِلْتَمَسَ: فِي طَلَبِ شَيْءٍ مِنْ شَخْصٍ."
+      ],
+      "antonyms": [
+        "يَئِسَ مِنْ: فِي مُقَابَلَةِ الْأَمَلِ فِي حُصُولِ الشَّيْءِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 73,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "رَجَا / يَرْجُو",
+          "attribution_note": "Print 129 twice uses first person أَرْجُو with أَنْ and a following verb; the index supplies the complete third-person pair.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 157
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجو"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },
