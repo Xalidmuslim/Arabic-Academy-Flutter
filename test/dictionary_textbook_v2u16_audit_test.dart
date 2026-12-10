@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(41, (i) => i + 1)));
-    expect(unit.length, 77);
+    expect(byPosition.keys, unorderedEquals(List.generate(50, (i) => i + 1)));
+    expect(unit.length, 85);
     for (final (id, pos, pdf, headword) in [
       ('bayna_textbook_v2u16_001', 1, 192, 'أَجْهِزَة كَهْرَبَائِيَّة'),
       ('bayna_scan_v1_066', 2, 193, 'أَجْهِزَة'),
@@ -75,6 +75,15 @@ void main() {
       ('bayna_textbook_v2u05_050', 39, 192, 'عَجَب (لَا عَجَبَ)'),
       ('bayna_textbook_v2u16_040', 40, 192, 'غَسَّالَة'),
       ('editorial_daily_society_20261025_050', 41, 192, 'فَاتُورَة'),
+      ('bayna_textbook_v2u16_042', 42, 205, 'فَحْم حَجَرِيّ'),
+      ('editorial_verbs_nature_20261025_008', 43, 201, 'قَفَزَ / يَقْفِزُ'),
+      ('l2u16_002', 44, 192, 'كَهْرَبَاء'),
+      ('ind_adjective_cognition_20261025_083', 45, 197, 'مَحْدُود'),
+      ('ind_noun_transport_20261026_078', 46, 201, 'مَحَطَّات وُقُود'),
+      ('bayna_textbook_v2u16_047', 47, 192, 'مِذْيَاع'),
+      ('bayna_textbook_v2u16_048', 48, 192, 'مُسْتَجِيب'),
+      ('bayna_textbook_v2u16_049', 49, 197, 'مُسْتَحْضَرَاتُ تَجْمِيل'),
+      ('bayna_textbook_v2u16_050', 50, 205, 'مُشْمِسَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -87,7 +96,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index16)).length, 41);
+    expect(unit.where((word) => word.bookReferences.any(index16)).length, 50);
     final energy = unit.singleWhere((w) => w.id == 'l2u12_017');
     expect(energy.bookReferences.singleWhere(index16)['index'], 1);
     final board = unit.singleWhere((w) => w.id == 'l1u7_002');

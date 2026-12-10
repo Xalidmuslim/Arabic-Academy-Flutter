@@ -200,6 +200,12 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["source_provenance"]["printed_page"], 59)
                 root = "نهي" if e["id"] == "editorial_verbs_social_20261025_104" else "حرف"
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
+            elif e["id"] == "editorial_verbs_nature_20261025_008":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 16))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]), (43, 407, 201))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/قفز", e["sources"])
+                self.assertIn("السِّعْرُ", e["additional_meanings_ar"][0])
             elif e["id"] == "editorial_verbs_nature_20261025_056":
                 self.assertEqual(e["source_provenance"]["printed_page"], 59)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفض", e["sources"])

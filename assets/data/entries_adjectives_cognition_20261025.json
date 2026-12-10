@@ -1862,22 +1862,49 @@
     {
       "id": "ind_adjective_cognition_20261025_083",
       "arabic": "مَحْدُودٌ",
-      "meaning_ar": "لَهُ حَدٌّ مَعْلُومٌ وَلَيْسَ كَثِيرًا أَوْ غَيْرَ مُتَنَاهٍ.",
+      "meaning_ar": "لَهُ حَدٌّ لَا يَتَجَاوَزُهُ؛ وَقَدْ يُرَادُ بِهِ الْقَلِيلُ بِحَسَبِ السِّيَاقِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَحْدُودَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اِسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «حَدَّ يَحُدُّ»، وَجَذْرُهُ «ح د د». الْمُؤَنَّثُ «مَحْدُودَةٌ». وَجَمْعُ الْمُذَكَّرِ لِلْعَاقِلِ «مَحْدُودُونَ»، وَجَمْعُ الْمُؤَنَّثِ «مَحْدُودَاتٌ»."
       ],
       "collocations": [
-        "عَدَدٌ مَحْدُودٌ"
+        "عَدَدٌ مَحْدُودٌ",
+        "مَوَارِدُ مَحْدُودَةٌ"
       ],
       "examples_ar": [
         "لَدَى الْفَرِيقِ وَقْتٌ مَحْدُودٌ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْكَمِّيَّاتِ وَالصَّلَاحِيَّاتِ وَالْمَوَارِدِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "«وَقْتٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مَحْدُودٌ» نَعْتٌ مَرْفُوعٌ. وَقَوْلُنَا «مَوْرِدٌ مَحْدُودٌ» لَا يَقْتَضِي أَنْ يَكُونَ قَلِيلًا الْآنَ؛ بَلْ يَدُلُّ عَلَى أَنَّهُ لَيْسَ بِلَا حَدٍّ.",
+      "synonyms": [
+        "مُتَنَاهٍ: فِيمَا لَهُ نِهَايَةٌ.",
+        "قَلِيلٌ: حِينَ يُرَادُ قِلَّةُ الْعَدَدِ أَوِ الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "غَيْرُ مَحْدُودٍ",
+        "غَيْرُ مُتَنَاهٍ: فِيمَا لَا نِهَايَةَ لَهُ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 80,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَحْدُود",
+          "attribution_note": "Print 403 describes oil as a finite resource rather than a necessarily small amount.",
+          "printed_lesson_page": 403,
+          "pdf_lesson_page": 197
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=197",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدد"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 3
     },
