@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
-    expect(unit.length, 66);
+    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
+    expect(unit.length, 75);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_061', 1, 109, 'أَجْنَبِيَّة'),
       ('editorial_verbs_social_20261025_034', 2, 96, 'اِحْتَرَمَ / يَحْتَرِمُ'),
@@ -66,6 +66,15 @@ void main() {
       ('bayna_textbook_v2u12_035', 35, 101, 'عَطاء'),
       ('bayna_textbook_v2u12_036', 36, 101, 'غَزْوَة'),
       ('l2u06_015', 37, 101, 'قاضٍ (الْقاضي)'),
+      ('bayna_textbook_v2u12_038', 38, 109, 'قَلَّدَ / يُقَلِّدُ'),
+      ('bayna_textbook_v2u12_039', 39, 101, 'قِيادَة'),
+      ('bayna_textbook_v2u12_040', 40, 109, 'كَلَّفَ / يُكَلِّفُ'),
+      ('bayna_textbook_v2u12_041', 41, 109, 'لَعَلَّ'),
+      ('bayna_textbook_v2u12_042', 42, 109, 'مُحارَبَة'),
+      ('bayna_textbook_v2u12_043', 43, 109, 'مَحَلِّيَّة'),
+      ('l3u02_003', 44, null, 'مُراهِق'),
+      ('l4draft02_026', 45, null, 'مُشارَكَة'),
+      ('editorial_daily_society_20261025_055', 46, 96, 'مُعامَلَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -80,6 +89,6 @@ void main() {
     }
     final verb = words.singleWhere((w) => w.id == 'bayna_scan_20261114_001');
     expect(verb.bookReferences.any(index12), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 37);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 46);
   });
 }

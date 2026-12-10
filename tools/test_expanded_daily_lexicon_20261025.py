@@ -127,6 +127,13 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     self.assertNotIn("pdf_lesson_page", ref)
                 else:
                     self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (241, 35))
+            elif entry["id"] == "editorial_daily_society_20261025_055":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 12))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_glossary_page"],
+                                  ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                  ref["pdf_lesson_page"]), (46, 434, 228, 302, 96))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -225,6 +232,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertIn(ref["source_url"], entry["sources"])
                 root = "نفذ" if entry["id"].endswith("_025") else "ندو"
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, entry["sources"])
+            elif entry["id"] == "editorial_daily_society_20261025_055":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
