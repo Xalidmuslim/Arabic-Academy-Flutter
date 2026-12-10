@@ -1911,7 +1911,8 @@
       ],
       "collocations": [
         "احْتِرَامُ الْقَانُونِ",
-        "تَطْبِيقُ الْقَوَانِينِ"
+        "تَطْبِيقُ الْقَوَانِينِ",
+        "الْقَانُونُ الْمَدَنِيُّ"
       ],
       "examples_ar": [
         "يَحْتَرِمُ الْمُوَاطِنُ الْقَانُونَ."
@@ -1950,6 +1951,21 @@
           "attribution_note": "Print 360 explicitly pairs the singular and plural. The singular card remains.",
           "printed_lesson_page": 360,
           "pdf_lesson_page": 154
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 60,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "قَانُونٌ",
+          "attribution_note": "Print 43 uses الْقَانُونِ الْمَدَنِيِّ. Preserve previously verified level 2 plural reference.",
+          "printed_lesson_page": 43,
+          "pdf_lesson_page": 69
         }
       ],
       "source_group": "level2_topic_curated_unverified",
@@ -1957,7 +1973,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قنن",
-        "https://arabvocab.com/book/2"
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69"
       ]
     },
     {
@@ -2400,18 +2418,24 @@
       "arabic": "قَضِيَّةٌ",
       "meaning_ar": "أَمْرٌ يُعْرَضُ عَلَى الْمَحْكَمَةِ لِلْفَصْلِ فِيهِ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مِنْ «ق ض ي»، وَجَمْعُهُ «قَضَايَا»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق ض ي»، وَجَمْعُ تَكْسِيرِهِ «قَضَايَا». وَالْحَرَكَاتُ مُقَدَّرَةٌ عَلَى الْأَلِفِ فِي «قَضَايَا»."
       ],
       "collocations": [
-        "قَضِيَّةٌ قَانُونِيَّةٌ"
+        "قَضِيَّةٌ قَانُونِيَّةٌ",
+        "قَضَايَا الْأَحْوَالِ الشَّخْصِيَّةِ"
       ],
       "examples_ar": [
         "نَظَرَ الْقَاضِي فِي الْقَضِيَّةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَعْوَى: فِي سِيَاقِ الْمَحْكَمَةِ.",
+        "مَسْأَلَةٌ: فِي الْأُمُورِ الْمَطْرُوحَةِ لِلنِّقَاشِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "قَدْ تَكُونُ «الْقَضِيَّةُ» مَسْأَلَةً يَتَدَاوَلُهَا النَّاسُ، أَوْ دَعْوَى تُعْرَضُ عَلَى الْقَضَاءِ. وَ«قَضَايَا» جَمْعُهَا، لَا جَمْعُ «قَاضٍ».",
+      "additional_meanings_ar": [
+        "مَسْأَلَةٌ تَشْغَلُ النَّاسَ أَوْ تُطْرَحُ لِلْمُنَاقَشَةِ."
+      ],
+      "usage_note_ar": "«الْقَاضِي» فَاعِلٌ وَ«الْقَضِيَّةِ» مَجْرُورَةٌ بِـ«فِي». وَ«قَضَايَا» جَمْعُ «قَضِيَّةٍ»، لَا جَمْعُ «قَاضٍ». وَتُطْلَقُ الْقَضِيَّةُ عَلَى مَسْأَلَةٍ لِلنِّقَاشِ وَإِنْ لَمْ تُعْرَضْ عَلَى قَاضٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
@@ -2438,13 +2462,30 @@
           "pdf_glossary_page": 229,
           "printed_headword": "قَضِيَّة",
           "attribution_note": "The noun is exact in the printed index. No precise lesson page has yet been confirmed."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 62,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "قَضَايَا",
+          "attribution_note": "Print 42 uses بِقَضَايَا الْأَحْوَالِ الشَّخْصِيَّةِ; retain legal case and distinguish broader subject.",
+          "printed_lesson_page": 42,
+          "pdf_lesson_page": 68
         }
       ],
       "source_group": "level2_topic_curated_unverified",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قضي",
-        "https://arabvocab.com/book/2"
+        "https://arabvocab.com/book/2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68"
       ]
     },
     {
