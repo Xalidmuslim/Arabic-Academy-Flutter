@@ -271,6 +271,27 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمل",
                 ])
+            elif entry["id"] == "ind_adjective_material_20261025_040":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 5, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("مُلَوَّنٌ", 37, 174, 201))
+                self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (None, None))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لون",
+                ])
+            elif entry["id"] == "ind_adjective_cognition_20261025_001":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 5, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("وَاضِحٌ", 41, 174, 201))
+                self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (89, 115))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضح",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

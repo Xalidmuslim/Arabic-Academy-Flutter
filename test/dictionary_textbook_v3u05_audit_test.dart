@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(34, (i) => i + 1)));
-    expect(unit.length, 65);
+    expect(byPosition.keys, unorderedEquals(List.generate(42, (i) => i + 1)));
+    expect(unit.length, 73);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_019', 1, 115, 'أَبْطَالٌ'),
       ('bayna_scan_v1_116', 2, null, 'أَخْبَرَ / يُخْبِرُ'),
@@ -63,6 +63,14 @@ void main() {
       ('l2u05_009', 32, 114, 'مَعْرِفَةٌ'),
       ('bayna_textbook_v3u05_033', 33, 115, 'مُغَامِرٌ'),
       ('bayna_textbook_v3u05_034', 34, 114, 'مَفَاتِيحُ'),
+      ('ind_noun_education_20261025_046', 35, null, 'مَفَاهِيمُ'),
+      ('bayna_textbook_v3u05_036', 36, null, 'مُلَاءَمَةٌ'),
+      ('ind_adjective_material_20261025_040', 37, null, 'مُلَوَّنٌ'),
+      ('l4draft06_004', 38, 114, 'نَصٌّ'),
+      ('semantic_polysemy_20261025_025', 39, 114, 'نَظَرٌ'),
+      ('bayna_textbook_v3u05_040', 40, 115, 'هَزْلِيَّةٌ'),
+      ('ind_adjective_cognition_20261025_001', 41, 115, 'وَاضِحٌ'),
+      ('bayna_textbook_v3u05_042', 42, 115, 'وَاقِعِيَّةٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -75,6 +83,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index5)).length, 34);
+    expect(unit.where((word) => word.bookReferences.any(index5)).length, 42);
   });
 }
