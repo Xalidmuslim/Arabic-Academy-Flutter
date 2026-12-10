@@ -4,25 +4,31 @@
       "id": "bayna_textbook_v1u15_011",
       "arabic": "الْبَاقِي",
       "meaning_ar": "مَا لَمْ يَنْقَضِ أَوْ لَمْ يُؤْخَذْ مِنْ وَقْتٍ أَوْ كَمِّيَّةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الدَّائِمُ الَّذِي يَسْتَمِرُّ وَلَا يَزُولُ."
+      ],
       "grammar": [
         "اِسْمُ فَاعِلٍ مُعَرَّفٌ بِـ«الْ» مِنْ «بَقِيَ يَبْقَى» مِنَ «ب ق ي». وَهُوَ اسْمٌ مَنْقُوصٌ؛ فِي التَّنْكِيرِ «بَاقٍ» رَفْعًا وَجَرًّا، وَ«بَاقِيًا» نَصْبًا."
       ],
       "synonyms": [
-        "الْمُتَبَقِّي"
+        "الْمُتَبَقِّي: فِيمَا لَمْ يُؤْخَذْ مِنْ كَمِّيَّةٍ أَوْ لَمْ يَنْقَضِ مِنْ وَقْتٍ.",
+        "الدَّائِمُ: فِي مَعْنَى الِاسْتِمْرَارِ وَعَدَمِ الزَّوَالِ."
       ],
       "antonyms": [
-        "الْمُنْقَضِي: فِي الْوَقْتِ."
+        "الْمُنْقَضِي: فِي سِيَاقِ الْوَقْتِ.",
+        "الزَّائِلُ: فِي مُقَابِلِ الدَّوَامِ."
       ],
       "collocations": [
         "الْوَقْتُ الْبَاقِي",
-        "الْبَاقِي مِنَ الْمَبْلَغِ"
+        "الْبَاقِي مِنَ الْمَبْلَغِ",
+        "الْأَثَرُ الْبَاقِي"
       ],
       "examples_ar": [
         "الْبَاقِي نِصْفُ سَاعَةٍ.",
-        "وَضَعْتُ الْبَاقِيَ مِنَ الْمَبْلَغِ فِي حَقِيبَتِي."
+        "وَضَعْتُ الْبَاقِيَ مِنَ الْمَبْلَغِ فِي حَقِيبَتِي.",
+        "رَأَيْنَا الْأَثَرَ الْبَاقِيَ مِنَ الْبِنَاءِ الْقَدِيمِ."
       ],
-      "usage_note_ar": "تَثْبُتُ الْيَاءُ مَعَ «الْ» فِي «الْبَاقِي»، وَتُحْذَفُ حِينَ نَقُولُ «وَقْتٌ بَاقٍ».",
+      "usage_note_ar": "تَثْبُتُ الْيَاءُ مَعَ «أَلْ» فِي «الْبَاقِي»، وَتُحْذَفُ حِينَ نَقُولُ «وَقْتٌ بَاقٍ». وَفِي «الْأَثَرَ الْبَاقِيَ» «الْبَاقِيَ» نَعْتٌ مَنْصُوبٌ بِفَتْحَةٍ ظَاهِرَةٍ عَلَى الْيَاءِ. وَالدَّوَامُ غَيْرُ مَعْنَى الْبَقِيَّةِ مِنْ مَبْلَغٍ أَوْ وَقْتٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -53,16 +59,36 @@
           "pdf_lesson_page": 186,
           "printed_headword": "الْبَاقِي",
           "attribution_note": "Remaining half an hour in the dialogue, not a separate divine name."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 44,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "الْباقِي",
+          "attribution_note": "Print 285 الدِّينُ الْبَاقِي: enduring, not the remainder after a deduction. Preserve the earlier sense and source.",
+          "printed_lesson_page": 285,
+          "pdf_lesson_page": 79
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=186",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=79",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دوم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فني"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
         "printed_textbook_dialogue_example",
+        "independently_written_example",
         "independently_written_example"
       ]
     },
