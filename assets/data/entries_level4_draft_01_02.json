@@ -1628,18 +1628,28 @@
       "arabic": "مَسْأَلَةٌ",
       "meaning_ar": "سُؤَالٌ أَوْ مَوْضُوعٌ يَحْتَاجُ إِلَى فَهْمٍ أَوْ حَلٍّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَسَائِلُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «س أ ل»، وَجَمْعُهُ «مَسَائِلُ» فِي مَعْنَى الْقَضَايَا.",
+        "وَيَجِيءُ مَصْدَرًا لِـ«سَأَلَ يَسْأَلُ» عِنْدَ طَلَبِ الصَّدَقَةِ مِنَ النَّاسِ."
       ],
       "collocations": [
-        "مَسْأَلَةٌ بَحْثِيَّةٌ"
+        "مَسْأَلَةٌ بَحْثِيَّةٌ",
+        "مَسْأَلَةٌ حِسَابِيَّةٌ",
+        "مَسْأَلَةُ النَّاسِ"
       ],
       "examples_ar": [
-        "خَصَّصَ الْبَاحِثُ فَصْلًا لِلْمَسْأَلَةِ."
+        "خَصَّصَ الْبَاحِثُ فَصْلًا لِلْمَسْأَلَةِ.",
+        "حَلَّتِ الطَّالِبَةُ مَسْأَلَةً حِسَابِيَّةً.",
+        "أَغْنَاهُ عَمَلُهُ عَنْ مَسْأَلَةِ النَّاسِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَضِيَّةٌ: فِي مَوْضُوعٍ يُبْحَثُ.",
+        "تَسَوُّلٌ: فِي طَلَبِ الصَّدَقَةِ، لَا فِي كُلِّ سُؤَالٍ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "طَلَبُ الْعَطَاءِ مِنَ النَّاسِ، وَهُوَ الْمَعْنَى الْمُرَادُ فِي عُنْوَانِ الدَّرْسِ."
+      ],
+      "usage_note_ar": "«حَلَّ مَسْأَلَةً» غَيْرُ «عَمَلٌ خَيْرٌ مِنْ مَسْأَلَةٍ». فَالْأُولَى قَضِيَّةٌ تُحَلُّ، وَالثَّانِيَةُ طَلَبُ الْعَطَاءِ فِي سِيَاقِ الدَّرْسِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1661,9 +1671,29 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 97,
+          "printed_glossary_position": 57,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَسْأَلَة",
+          "attribution_note": "Print 133 title عَمَلٌ خَيْرٌ مِنْ مَسْأَلَةٍ uses asking others for material help, not a question posed for an answer.",
+          "printed_lesson_page": 133,
+          "pdf_lesson_page": 161
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سأل",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معنى-الفعل-سأل"
+      ]
     },
     {
       "id": "l4draft01_039",

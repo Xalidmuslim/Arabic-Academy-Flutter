@@ -784,17 +784,23 @@
       "arabic": "مُدَّةٌ",
       "meaning_ar": "مِقْدَارٌ مِنَ الزَّمَنِ يَسْتَمِرُّ فِيهِ أَمْرٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدَدٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «م د د». جَمْعُ التَّكْسِيرِ «مُدَدٌ».",
+        "يُذْكَرُ قَدْرُهَا فِي الْإِضَافَةِ، نَحْوَ «مُدَّةُ شَهْرٍ»، وَتَرِدُ مَنْصُوبَةً عَلَى الظَّرْفِيَّةِ فِي «أَقَمْتُ مُدَّةً طَوِيلَةً»."
       ],
       "collocations": [
-        "مُدَّةُ النَّوْمِ"
+        "مُدَّةُ النَّوْمِ",
+        "مُدَّةُ الدِّرَاسَةِ",
+        "اِنْتِهَاءُ الْمُدَّةِ"
       ],
       "examples_ar": [
-        "اخْتَلَفَتْ مُدَّةُ النَّوْمِ بَيْنَ الْأَشْخَاصِ."
+        "اخْتَلَفَتْ مُدَّةُ النَّوْمِ بَيْنَ الْأَشْخَاصِ.",
+        "اِسْتَمَرَّ التَّدْرِيبُ مُدَّةَ أُسْبُوعَيْنِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فَتْرَةٌ زَمَنِيَّةٌ: فِي قَدْرٍ مِنَ الزَّمَنِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مُدَّةٌ» قَدْرٌ مِنَ الزَّمَنِ؛ أَمَّا «مَدَّةٌ» بِفَتْحِ الْمِيمِ فَتُسْتَعْمَلُ لِإِشَارَةِ الْمَدِّ فِي الْكِتَابَةِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -816,10 +822,29 @@
           "index": 18,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed unit name but unverified candidate lexical list, original Arabic explanation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 95,
+          "printed_glossary_position": 55,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مُدَّةٌ",
+          "attribution_note": "The index prints nominative tanwin. Print 133 uses هٰذِهِ الْمُدَّةِ for the period of fifteen days.",
+          "printed_lesson_page": 133,
+          "pdf_lesson_page": 161
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد"
+      ]
     },
     {
       "id": "l3u07_019",
