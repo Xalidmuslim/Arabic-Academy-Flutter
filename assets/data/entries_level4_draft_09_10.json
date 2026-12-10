@@ -1120,10 +1120,12 @@
       "arabic": "مِيزَانِيَّةٌ",
       "meaning_ar": "خُطَّةٌ تُبَيِّنُ الْمَالَ الْمُتَوَقَّعَ دُخُولُهُ وَالْمَالَ الَّذِي سَيُنْفَقُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مِيزَانِيَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مَصُوغٌ مِنْ «مِيزَانٍ» مِنَ الْجَذْرِ «و ز ن». جَمْعُهُ «مِيزَانِيَّاتٌ»."
       ],
       "collocations": [
-        "مِيزَانِيَّةُ الْمَشْرُوعِ"
+        "مِيزَانِيَّةُ الْمَشْرُوعِ",
+        "مِيزَانِيَّةُ الْبَيْتِ",
+        "وَضْعُ الْمِيزَانِيَّةِ"
       ],
       "examples_ar": [
         "وَضَعَ الْمُدِيرُ مِيزَانِيَّةً لِلسَّنَةِ."
@@ -1131,7 +1133,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْمُدِيرُ» فَاعِلٌ، وَ«مِيزَانِيَّةً» مَفْعُولٌ بِهِ. وَالْمِيزَانِيَّةُ تَتَنَاوَلُ مَوَارِدَ الْمَالِ وَأَوْجُهَ إِنْفَاقِهِ، أَمَّا الْفَاتُورَةُ فَتُبَيِّنُ مَا يَجِبُ دَفْعُهُ نَظِيرَ سِلْعَةٍ أَوْ خِدْمَةٍ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1142,6 +1144,21 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 93,
+          "printed_glossary_position": 58,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مِيزَانِيَّة",
+          "attribution_note": "Print 398 means the household budget, not the electricity bill. Keep the existing level 4 reference unchanged.",
+          "printed_lesson_page": 398,
+          "pdf_lesson_page": 192
         }
       ],
       "book_reference": {
@@ -1155,7 +1172,11 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=192",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن"
+      ]
     },
     {
       "id": "l4u10_002",

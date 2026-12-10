@@ -38876,19 +38876,27 @@
       "arabic": "مَصْدَرٌ",
       "meaning_ar": "مَكَانٌ أَوْ شَيْءٌ نَحْصُلُ مِنْهُ عَلَى مَعْلُومَةٍ أَوْ مَادَّةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَصَادِرُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ص د ر». جَمْعُهُ «مَصَادِرُ» عَلَى «مَفَاعِلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "مَصْدَرُ الْمَعْلُومَاتِ"
+        "مَصْدَرُ الْمَعْلُومَاتِ",
+        "مَصَادِرُ الطَّاقَةِ",
+        "مَصْدَرٌ لِلضَّوْءِ"
       ],
       "examples_ar": [
         "يَجِبُ التَّأَكُّدُ مِنْ مَصْدَرِ الْخَبَرِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "فِي النَّحْوِ وَالصَّرْفِ: اِسْمٌ يَدُلُّ عَلَى الْحَدَثِ دُونَ زَمَنٍ، مِثْلُ «كِتَابَةٍ» مِنْ «كَتَبَ»."
+      ],
+      "usage_note_ar": "«التَّأَكُّدُ» فَاعِلٌ لِـ«يَجِبُ»، وَ«مَصْدَرِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَفِي «مِنْ مَصَادِرِ الطَّاقَةِ» جُرَّتْ «مَصَادِرِ» بِالْكَسْرَةِ لِلْإِضَافَةِ. وَمَصْدَرُ الطَّاقَةِ غَيْرُ الْمَصْدَرِ فِي عِلْمِ النَّحْوِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=205",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَصْدَرُ"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -38910,6 +38918,36 @@
           "index": 6,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 86,
+          "printed_glossary_position": 51,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَصَادِرُ",
+          "attribution_note": "Print 411 has plural مصادر in the question and prose. Position 52 is the same lemma in the singular; both references are retained on one stable ID.",
+          "printed_lesson_page": 411,
+          "pdf_lesson_page": 205
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 87,
+          "printed_glossary_position": 52,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَصْدَر",
+          "attribution_note": "The same lemma as print index position 51; the singular is attested twice on print 411, including المصدر الأساسي للطاقة.",
+          "printed_lesson_page": 411,
+          "pdf_lesson_page": 205
         }
       ]
     },

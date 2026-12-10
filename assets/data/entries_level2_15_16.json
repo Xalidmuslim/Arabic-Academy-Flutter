@@ -1775,10 +1775,12 @@
       "arabic": "وَقُودٌ",
       "meaning_ar": "مَادَّةٌ تُحْرَقُ لِلْحُصُولِ عَلَى الْحَرَارَةِ أَوِ الطَّاقَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فَعُولٍ» مِنْ «و ق د»، وَيُسْتَعْمَلُ هُنَا مِنْ غَيْرِ جَمْعٍ."
       ],
       "collocations": [
-        "وَقُودُ السَّيَّارَاتِ"
+        "وَقُودُ السَّيَّارَاتِ",
+        "وَقُودُ الْمَرْكَبَاتِ",
+        "مَحَطَّةُ وَقُودٍ"
       ],
       "examples_ar": [
         "تَحْتَاجُ الْحَافِلَةُ إِلَى الْوَقُودِ."
@@ -1786,31 +1788,47 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْحَافِلَةُ» فَاعِلٌ، وَ«الْوَقُودِ» مَجْرُورٌ بِـ«إِلَى». وَ«الْوَقُودُ» بِفَتْحِ الْوَاوِ هُوَ الْمَادَّةُ، وَ«الْوُقُودُ» بِضَمِّهَا مَصْدَرٌ بِمَعْنَى الِاتِّقَادِ. وَالْبَنْزِينُ نَوْعٌ مِنَ الْوَقُودِ، لَا مُرَادِفٌ لِكُلِّ وَقُودٍ.",
       "book_reference": {
-        "source_type": "curated_topic_candidate_unverified",
-        "source_url": "https://arabvocab.com/book/2",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "book": 2,
         "part": 2,
         "chapter": 16,
         "index": 4,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+        "printed_glossary_position": 61,
+        "printed_glossary_page": 435,
+        "pdf_glossary_page": 229,
+        "printed_headword": "وَقُود",
+        "attribution_note": "Print 403 and the separate index position 61 have fatha on waw for material fuel. Existing display index 4 retained.",
+        "printed_lesson_page": 403,
+        "pdf_lesson_page": 197
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
           "book": 2,
           "part": 2,
           "chapter": 16,
           "index": 4,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+          "printed_glossary_position": 61,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "وَقُود",
+          "attribution_note": "Print 403 and the separate index position 61 have fatha on waw for material fuel. Existing display index 4 retained.",
+          "printed_lesson_page": 403,
+          "pdf_lesson_page": 197
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=197",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/وقد",
+        "https://www.islamicbook.ws/adab/la/lsan-alarb-021.html",
+        "https://arabvocab.com/book/2"
+      ]
     },
     {
       "id": "l2u16_005",
@@ -3450,42 +3468,71 @@
       "arabic": "وَفَّرَ",
       "meaning_ar": "حَفِظَ جُزْءًا مِنْ مَالٍ أَوْ طَاقَةٍ وَلَمْ يُضَيِّعْهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُوَفِّرُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «و ف ر»: وَفَّرَ، يُوَفِّرُ، وَفِّرْ، تَوْفِيرٌ. اِسْمُ الْفَاعِلِ «مُوَفِّرٌ» وَاسْمُ الْمَفْعُولِ «مُوَفَّرٌ»."
       ],
       "collocations": [
-        "وَفَّرَ الْكَهْرَبَاءَ"
+        "وَفَّرَ الْكَهْرَبَاءَ",
+        "وَفَّرَ الْمَوَارِدَ",
+        "وَفَّرَ لَهُ فُرْصَةً"
       ],
       "examples_ar": [
-        "نُوَفِّرُ الطَّاقَةَ بِإِطْفَاءِ الْمَصَابِيحِ."
+        "نُوَفِّرُ الطَّاقَةَ بِإِطْفَاءِ الْمَصَابِيحِ.",
+        "تُوَفِّرُ الْمَكْتَبَةُ الْكُتُبَ لِلْقُرَّاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اِقْتَصَدَ فِي: حِينَ يُرَادُ تَقْلِيلُ اسْتِهْلَاكِ شَيْءٍ.",
+        "أَتَاحَ: حِينَ يُرَادُ تَهْيِئَةُ الشَّيْءِ لِمَنْ يَحْتَاجُ إِلَيْهِ."
+      ],
+      "antonyms": [
+        "بَذَّرَ: فِي مُقَابَلَةِ الِاقْتِصَادِ فِي الْمَوَارِدِ."
+      ],
+      "additional_meanings_ar": [
+        "أَتَاحَ شَيْئًا أَوْ هَيَّأَهُ لِمَنْ يَحْتَاجُ إِلَيْهِ."
+      ],
+      "usage_note_ar": "«الطَّاقَةَ» وَ«الْكُتُبَ» مَفْعُولَانِ بِهِ، كُلٌّ فِي جُمْلَتِهِ. وَاللَّامُ فِي «لِلْقُرَّاءِ» تَدُلُّ عَلَى مَنْ يُتَاحُ لَهُ الشَّيْءُ. وَالنَّفْطُ فِي الدَّرْسِ يُمِدُّ بِالطَّاقَةِ، وَلَا يُرَادُ أَنَّهُ يُقَلِّلُ اسْتِهْلَاكَهَا.",
       "book_reference": {
-        "source_type": "curated_topic_candidate_unverified",
-        "source_url": "https://arabvocab.com/book/2",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "book": 2,
         "part": 2,
         "chapter": 16,
         "index": 38,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+        "printed_glossary_position": 60,
+        "printed_glossary_page": 435,
+        "pdf_glossary_page": 229,
+        "printed_headword": "وَفَّرَ / يُوَفِّرُ",
+        "attribution_note": "Print 403 says oil supplies energy, not that it saves it. Keep the separate conservation sense and the existing display index 38.",
+        "printed_lesson_page": 403,
+        "pdf_lesson_page": 197
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
           "book": 2,
           "part": 2,
           "chapter": 16,
           "index": 38,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+          "printed_glossary_position": 60,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "وَفَّرَ / يُوَفِّرُ",
+          "attribution_note": "Print 403 says oil supplies energy, not that it saves it. Keep the separate conservation sense and the existing display index 38.",
+          "printed_lesson_page": 403,
+          "pdf_lesson_page": 197
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=197",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفر",
+        "https://arabvocab.com/book/2"
+      ],
+      "example_evidence": [
+        "independently_written_example",
+        "independently_written_example"
+      ]
     },
     {
       "id": "l2u16_039",

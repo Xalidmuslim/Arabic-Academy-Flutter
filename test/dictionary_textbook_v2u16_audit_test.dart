@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(50, (i) => i + 1)));
-    expect(unit.length, 85);
+    expect(byPosition.keys, unorderedEquals(List.generate(61, (i) => i + 1)));
+    expect(unit.length, 93);
     for (final (id, pos, pdf, headword) in [
       ('bayna_textbook_v2u16_001', 1, 192, 'أَجْهِزَة كَهْرَبَائِيَّة'),
       ('bayna_scan_v1_066', 2, 193, 'أَجْهِزَة'),
@@ -84,6 +84,17 @@ void main() {
       ('bayna_textbook_v2u16_048', 48, 192, 'مُسْتَجِيب'),
       ('bayna_textbook_v2u16_049', 49, 197, 'مُسْتَحْضَرَاتُ تَجْمِيل'),
       ('bayna_textbook_v2u16_050', 50, 205, 'مُشْمِسَة'),
+      ('l2u05_006', 51, 205, 'مَصَادِرُ'),
+      ('l2u05_006', 52, 205, 'مَصْدَر'),
+      ('bayna_textbook_v2u16_053', 53, 201, 'مَعْرُوض'),
+      ('l2u10_006', 54, 192, 'مِكْنَسَة'),
+      ('editorial_daily_society_20261025_041', 55, 197, 'مُنْتَجَات'),
+      ('editorial_textiles_20261025_088', 56, 197, 'مَنْسُوجَات'),
+      ('editorial_textiles_20261025_101', 57, 197, 'مُنَظِّفَات'),
+      ('l4u10_001', 58, 192, 'مِيزَانِيَّة'),
+      ('editorial_astronomy_20261025_005', 59, 205, 'نَجْم'),
+      ('l2u16_038', 60, 197, 'وَفَّرَ / يُوَفِّرُ'),
+      ('l2u16_004', 61, 197, 'وَقُود'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -96,7 +107,32 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index16)).length, 50);
+    expect(unit.where((word) => word.bookReferences.any(index16)).length, 60);
+    final source = unit.singleWhere((w) => w.id == 'l2u05_006');
+    expect(
+      source.bookReferences
+          .where(index16)
+          .map((r) => r['printed_glossary_position']),
+      unorderedEquals([51, 52]),
+    );
+    expect(
+      source.bookReferences.any((r) => r['book'] == 2 && r['chapter'] == 5),
+      isTrue,
+    );
+    expect(
+      unit
+          .singleWhere((w) => w.id == 'l2u16_038')
+          .bookReferences
+          .singleWhere(index16)['index'],
+      38,
+    );
+    expect(
+      unit
+          .singleWhere((w) => w.id == 'l2u16_004')
+          .bookReferences
+          .singleWhere(index16)['index'],
+      4,
+    );
     final energy = unit.singleWhere((w) => w.id == 'l2u12_017');
     expect(energy.bookReferences.singleWhere(index16)['index'], 1);
     final board = unit.singleWhere((w) => w.id == 'l1u7_002');
