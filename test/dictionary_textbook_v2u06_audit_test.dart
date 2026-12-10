@@ -23,7 +23,7 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(24, (i) => i + 1)),
+      unorderedEquals(List.generate(28, (i) => i + 1)),
     );
     for (final (id, pos, ix, pdf) in [
       ('bayna_scan_v1_011', 1, 41, 161),
@@ -50,6 +50,10 @@ void main() {
       ('l2u11_016', 22, 62, 157),
       ('bayna_textbook_v2u06_023', 23, 63, 148),
       ('l2u11_015', 24, 64, 157),
+      ('bayna_textbook_v2u06_025', 25, 65, 161),
+      ('bayna_textbook_v2u06_026', 26, 66, 153),
+      ('bayna_textbook_v2u06_027', 27, 67, 0),
+      ('l2u14_039', 28, 68, 154),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -61,7 +65,19 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
       expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
     }
-    expect(unit.length, 64);
+    expect(unit.length, 68);
+    expect(
+      refs.singleWhere(
+        (ref) => ref['printed_glossary_position'] == 25,
+      )['printed_headword'],
+      'حِلْس (فِرَاش)',
+    );
+    expect(
+      refs.singleWhere(
+        (ref) => ref['printed_glossary_position'] == 27,
+      )['printed_headword'],
+      'خَالَطَ / يُخَالِطُ',
+    );
     expect(unit.any((word) => word.arabic == 'أَصْلَحُ'), isFalse);
   });
 }
