@@ -1,0 +1,63 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+bool index14(Map<String, dynamic> ref) =>
+    ref['book'] == 2 &&
+    ref['part'] == 2 &&
+    ref['chapter'] == 14 &&
+    ref['source_type'] == 'print_textbook_index_position';
+
+void main() {
+  test('Level 2 unit 14 checks official index with witness and stable IDs', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .cast<String>()
+          .map((path) => File(path).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 2, 14);
+    final refs = unit.expand((word) => word.bookReferences).where(index14);
+    final byPosition = {
+      for (final ref in refs) ref['printed_glossary_position']: ref,
+    };
+    expect(byPosition.length, refs.length);
+    expect(byPosition.keys, unorderedEquals(List.generate(8, (i) => i + 1)));
+    expect(unit.length, 47);
+    for (final (id, pos, pdf, headword) in [
+      ('bayna_scan_v1_023', 1, 157, 'أَثارَ / يُثِيرُ'),
+      ('bayna_scan_v1_114', 2, null, 'أَخافَ / يُخِيفُ'),
+      ('bayna_print43_20261207_010', 3, 153, 'اِرْتَكَبَ / يَرْتَكِبُ'),
+      ('l3u06_020', 4, 157, 'اِسْتِقْرار'),
+      ('bayna_scan_v1_407', 5, null, 'أَطْلَقَ / يُطْلِقُ'),
+      ('bayna_print51_20261207_003', 6, null, 'اِطْمِئْنان'),
+      ('l2u14_001', 7, 149, 'أَمْن'),
+      ('bayna_print37_20261206_004', 8, 157, 'أَوْقَفَ / يُوقِفُ'),
+    ]) {
+      final word = unit.singleWhere((word) => word.id == id);
+      final ref = word.bookReferences.singleWhere(
+        (ref) => index14(ref) && ref['printed_glossary_position'] == pos,
+      );
+      expect(ref, equals(byPosition[pos]));
+      expect(ref['printed_glossary_page'], 435);
+      expect(ref['pdf_glossary_page'], 229);
+      expect(ref['pdf_lesson_page'], pdf);
+      expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
+      expect(ref['printed_headword'], headword);
+    }
+    expect(unit.where((word) => word.bookReferences.any(index14)).length, 8);
+    final safety = unit.singleWhere((w) => w.id == 'l2u14_002');
+    expect(safety.bookReferences.any(index14), isFalse);
+    final stable = unit.singleWhere((w) => w.id == 'l3u06_020');
+    expect(
+      stable.bookReferences.any(
+        (ref) => ref['book'] == 3 && ref['chapter'] == 6,
+      ),
+      isTrue,
+    );
+  });
+}
