@@ -110,8 +110,16 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/استقال", "https://khzanah.com/books/7517/text/ar/84"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 46)
             elif e["id"] == "editorial_verbs_social_20261025_005":
-                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"])
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=48",
+                ])
                 self.assertEqual(e["source_provenance"]["printed_page"], 47)
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 2, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]), (8, 22, 48))
             elif e["id"] in {"editorial_verbs_home_20261025_014", "editorial_verbs_learning_20261025_070"}:
                 self.assertTrue(e["sources"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 47)
