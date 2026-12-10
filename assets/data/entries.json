@@ -36785,19 +36785,31 @@
       "arabic": "نَقْلٌ",
       "meaning_ar": "تَحْرِيكُ شَخْصٍ أَوْ شَيْءٍ مِنْ مَكَانٍ إِلَى آخَرَ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» لِـ«نَقَلَ يَنْقُلُ»، وَجَذْرُهُ «ن ق ل». وَيُضَافُ إِلَى الشَّيْءِ الْمَنْقُولِ، مِثْلَ «نَقْلِ الْبَضَائِعِ». وَتُذْكَرُ نُقْطَةُ الْبَدْءِ بِـ«مِنْ» وَالْوِجْهَةُ بِـ«إِلَى»."
       ],
       "collocations": [
-        "وَسَائِلُ النَّقْلِ"
+        "وَسَائِلُ النَّقْلِ",
+        "نَقْلُ الْبَضَائِعِ"
       ],
       "examples_ar": [
-        "تَسْتَعْمِلُ الْمَدِينَةُ وَسَائِلَ نَقْلٍ مُتَنَوِّعَةً."
+        "تَسْتَعْمِلُ الْمَدِينَةُ وَسَائِلَ نَقْلٍ مُتَنَوِّعَةً.",
+        "تَوَلَّتِ الشَّرِكَةُ نَقْلَ الْبَضَائِعِ إِلَى الْمِينَاءِ.",
+        "تَأَكَّدَ الصُّحُفِيُّ مِنْ صِحَّةِ نَقْلِ الْخَبَرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "تَحْرِيكٌ: فِي تَغْيِيرِ الْمَكَانِ، وَهُوَ أَعَمُّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "رِوَايَةُ خَبَرٍ أَوْ إِيرَادُ نَصٍّ مِنْ مَصْدَرِهِ."
+      ],
+      "usage_note_ar": "النَّقْلُ يَدُلُّ عَلَى إِحْدَاثِ تَغْيِيرٍ فِي مَكَانِ شَيْءٍ، وَالِانْتِقَالُ يَدُلُّ عَلَى تَغَيُّرِ مَكَانِ الشَّخْصِ أَوِ الشَّيْءِ نَفْسِهِ. وَقَدْ يَرِدُ النَّقْلُ فِي رِوَايَةِ خَبَرٍ أَوْ نَصٍّ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرك"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -36819,6 +36831,21 @@
           "index": 26,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 96,
+          "printed_glossary_position": 65,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَقْل",
+          "attribution_note": "Print 237 uses وَسَائِلُ النَّقْلِ and نقل حاجاتهم. This is the verbal noun, distinct from نَقَلَ.",
+          "printed_lesson_page": 237,
+          "pdf_lesson_page": 31
         }
       ]
     },

@@ -117,6 +117,16 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 8, 47))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (13, 229, 177, 205))
+            elif entry["id"] in {"editorial_daily_travel_20261025_025", "editorial_daily_education_20261025_005"}:
+                ref, = entry["book_references"]
+                expected_position = 63 if entry["id"].endswith("_025") else 64
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"],
+                                  ref["printed_glossary_position"], ref["pdf_glossary_page"]),
+                                 (2, 2, 9, "print_textbook_index_position", expected_position, 228))
+                if expected_position == 63:
+                    self.assertNotIn("pdf_lesson_page", ref)
+                else:
+                    self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (241, 35))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -211,6 +221,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_travel_20261025_026":
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205", entry["sources"])
                 self.assertIn("https://up.4read.net/zahef/books/1653671647.pdf#page=145", entry["sources"])
+            elif entry["id"] in {"editorial_daily_travel_20261025_025", "editorial_daily_education_20261025_005"}:
+                self.assertIn(ref["source_url"], entry["sources"])
+                root = "نفذ" if entry["id"].endswith("_025") else "ندو"
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
