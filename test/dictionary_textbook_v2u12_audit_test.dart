@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(9, (i) => i + 1)));
-    expect(unit.length, 40);
+    expect(byPosition.keys, unorderedEquals(List.generate(18, (i) => i + 1)));
+    expect(unit.length, 49);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_061', 1, 109, 'أَجْنَبِيَّة'),
       ('editorial_verbs_social_20261025_034', 2, 96, 'اِحْتَرَمَ / يَحْتَرِمُ'),
@@ -38,6 +38,15 @@ void main() {
       ('bayna_textbook_v2u12_007', 7, 101, 'أَكْثَر'),
       ('bayna_print57_20261207_013', 8, 109, 'اِنْتِشار'),
       ('bayna_print33_20261206_016', 9, 101, 'أَنْصار'),
+      ('bayna_print35_20261206_007', 10, 101, 'أَهَمُّ'),
+      ('l2u10_027', 11, 101, 'أَهْمَلَ / يُهْمِلُ'),
+      ('bayna_print35_20261206_008', 12, 105, 'أَهَمِّيَّة'),
+      ('bayna_textbook_v2u12_013', 13, 109, 'بَثَّ / يَبُثُّ'),
+      ('bayna_textbook_v2u12_014', 14, 101, 'بَقِيَّة'),
+      ('bayna_textbook_v2u12_015', 15, 109, 'تَأْثِير'),
+      ('l2u05_005', 16, 105, 'تَجْرِبَة'),
+      ('bayna_textbook_v2u12_017', 17, 109, 'تَدْرِيس'),
+      ('l3u03_018', 18, 109, 'تُراث'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -52,6 +61,6 @@ void main() {
     }
     final verb = words.singleWhere((w) => w.id == 'bayna_scan_20261114_001');
     expect(verb.bookReferences.any(index12), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 9);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 18);
   });
 }
