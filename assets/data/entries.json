@@ -6517,12 +6517,30 @@
           "pdf_lesson_page": 80,
           "printed_headword": "سَنَة / سَنَوَات",
           "attribution_note": "Singular and plural are one official position. The dialogue uses the plural after ten; PDF 86 repeats it with other numerals."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 77,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "سَنَة",
+          "attribution_note": "The passage labels calendar years, not customary practice سُنَّة. Prior confirmed Level 1 index and examples unchanged.",
+          "printed_lesson_page": 77,
+          "pdf_lesson_page": 105
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=86"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=86",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سنه"
       ]
     },
     {
@@ -15164,17 +15182,19 @@
       "arabic": "صَيْدَلِيَّةٌ",
       "meaning_ar": "مَكَانٌ تُبَاعُ فِيهِ الْأَدْوِيَةُ وَيَعْمَلُ فِيهِ الصَّيْدَلِيُّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ صَيْدَلِيَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ لِلْمَكَانِ، مَصُوغٌ مِنَ «صَيْدَلِيٍّ». الْجَمْعُ «صَيْدَلِيَّاتٌ»، وَالنَّسَبُ إِلَى الْمِهْنَةِ «صَيْدَلِيٌّ»."
       ],
       "collocations": [
-        "صَيْدَلِيَّةٌ قَرِيبَةٌ"
+        "صَيْدَلِيَّةٌ قَرِيبَةٌ",
+        "صَيْدَلِيَّةٌ عِنْدَ الزَّاوِيَةِ"
       ],
       "examples_ar": [
-        "اِشْتَرَيْتُ الدَّوَاءَ مِنَ الصَّيْدَلِيَّةِ."
+        "اِشْتَرَيْتُ الدَّوَاءَ مِنَ الصَّيْدَلِيَّةِ.",
+        "تَقَعُ الصَّيْدَلِيَّةُ قُرْبَ الْمُسْتَشْفَى."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الصَّيْدَلِيُّ» هُوَ الشَّخْصُ، وَ«الصَّيْدَلِيَّةُ» اسْمُ الْمَكَانِ فِي هَذَا الدَّرْسِ. وَ«الصَّيْدَلَةُ» اسْمُ الْمِهْنَةِ أَوِ الْعِلْمِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
@@ -15195,9 +15215,28 @@
           "index": 6,
           "official_end_glossary_checked": false,
           "order_note": "curated education and work glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 79,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "صَيْدَلِيَّة",
+          "attribution_note": "Pharmacy marked in the directions and on the map, a place rather than pharmacist.",
+          "printed_lesson_page": 81,
+          "pdf_lesson_page": 109
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=109",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيدل"
+      ]
     },
     {
       "id": "l1u8_007",
@@ -35879,21 +35918,33 @@
     {
       "id": "l2u04_024",
       "arabic": "طَرِيقٌ",
-      "meaning_ar": "مَكَانٌ مُمَهَّدٌ يَسِيرُ عَلَيْهِ النَّاسُ أَوِ السَّيَّارَاتُ.",
+      "meaning_ar": "مَسْلَكٌ يَسِيرُ عَلَيْهِ النَّاسُ أَوِ الْمَرْكَبَاتُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ طُرُقٌ"
+        "اِسْمٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ط ر ق»، يُذَكَّرُ وَيُؤَنَّثُ، وَمِنْ جُمُوعِهِ «طُرُقٌ»."
       ],
       "collocations": [
-        "طَرِيقٌ رَئِيسِيٌّ"
+        "طَرِيقٌ رَئِيسِيٌّ",
+        "الطَّرِيقُ إِلَى الْجَامِعَةِ"
       ],
       "examples_ar": [
-        "هَذَا الطَّرِيقُ يُؤَدِّي إِلَى الْمَطَارِ."
+        "هَذَا الطَّرِيقُ يُؤَدِّي إِلَى الْمَطَارِ.",
+        "الْحِوَارُ طَرِيقٌ إِلَى التَّفَاهُمِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَبِيلٌ: فِي الْمَعْنَى الْمَكَانِيِّ وَالْمَجَازِيِّ.",
+        "مَسْلَكٌ: فِي الْمَعْنَى الْمَكَانِيِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "وَسِيلَةٌ إِلَى الْوُصُولِ إِلَى غَايَةٍ."
+      ],
+      "usage_note_ar": "«الطَّرِيقُ إِلَى الْجَامِعَةِ» مَا يُسْلَكُ لِلْوُصُولِ إِلَيْهَا. وَ«طَرِيقُ النَّجَاحِ» قَدْ يَدُلُّ عَلَى وَسِيلَةٍ، لَا عَلَى مَكَانٍ.",
+      "sources": [
+        "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=109",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرق"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -35907,14 +35958,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 4,
           "index": 24,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+          "attribution_note": "Title and directions use a road to the university; keep prior technical index 24.",
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "طَرِيق",
+          "printed_lesson_page": 81,
+          "pdf_lesson_page": 109
         }
       ]
     },
@@ -36499,19 +36555,30 @@
       "arabic": "سُكَّانٌ",
       "meaning_ar": "النَّاسُ الَّذِينَ يَعِيشُونَ فِي مَكَانٍ مُعَيَّنٍ.",
       "grammar": [
-        "اِسْمُ جَمْعٍ؛ الْمُفْرَدُ سَاكِنٌ"
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعَّالٍ» مِنْ «س ك ن». مُفْرَدُهُ «سَاكِنٌ»، وَمُؤَنَّثُ الْمُفْرَدِ «سَاكِنَةٌ»."
       ],
       "collocations": [
         "سُكَّانُ الْمَدِينَةِ"
       ],
       "examples_ar": [
-        "يَزْدَادُ عَدَدُ سُكَّانِ الْمَدِينَةِ."
+        "يَزْدَادُ عَدَدُ سُكَّانِ الْمَدِينَةِ.",
+        "يَعْمَلُ كَثِيرٌ مِنْ سُكَّانِ الْقَرْيَةِ فِي الزِّرَاعَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "مُقِيمُونَ: لِمَنْ يَسْكُنُونَ فِي الْمَكَانِ.",
+        "أَهْلُ الْمَكَانِ: عِنْدَ الدَّلَالَةِ عَلَى مَنْ يَسْكُنُونَهُ."
+      ],
+      "antonyms": [
+        "زُوَّارٌ: مُقَابِلٌ سِيَاقِيٌّ فِي التَّمْيِيزِ بَيْنَ الْمُقِيمِ وَمَنْ يَأْتِي لِلزِّيَارَةِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«سُكَّانُ الْمَدِينَةِ» هُمُ الَّذِينَ يَسْكُنُونَهَا. وَ«عَدَدُ السُّكَّانِ» هُوَ عَدَدُ هَؤُلَاءِ النَّاسِ، لَا عَدَدُ الْمَسَاكِنِ.",
+      "sources": [
+        "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سكن"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -36525,14 +36592,19 @@
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
           "book": 2,
           "part": 1,
           "chapter": 4,
           "index": 39,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+          "attribution_note": "The reading refers to city dwellers; keep the prior technical index 39.",
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "سُكَّان",
+          "printed_lesson_page": 77,
+          "pdf_lesson_page": 105
         }
       ]
     },
