@@ -1526,20 +1526,28 @@
     {
       "id": "l4u12_011",
       "arabic": "فَسَادٌ",
-      "meaning_ar": "اسْتِخْدَامُ السُّلْطَةِ أَوِ الْمَالِ بِطَرِيقَةٍ غَيْرِ مَشْرُوعَةٍ لِلْمَنْفَعَةِ.",
+      "meaning_ar": "خُرُوجُ الشَّيْءِ عَنِ الصَّلَاحِ وَاخْتِلَالُ حَالِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ، وَمَصْدَرُ «فَسَدَ» عَلَى «فَعَالٍ» مِنْ «ف س د»."
       ],
       "collocations": [
-        "مُكَافَحَةُ الْفَسَادِ"
+        "مُكَافَحَةُ الْفَسَادِ",
+        "فَسَادُ الْبِيئَةِ",
+        "فَسَادُ الطَّعَامِ"
       ],
       "examples_ar": [
         "تَضُرُّ أَعْمَالُ الْفَسَادِ بِالثِّقَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اخْتِلَالٌ: فِيمَا فَقَدَ صَلَاحَهُ أَوِ انْتِظَامَهُ."
+      ],
+      "antonyms": [
+        "صَلَاحٌ: فِي مُقَابَلَةِ اخْتِلَالِ حَالِ الشَّيْءِ."
+      ],
+      "additional_meanings_ar": [
+        "اسْتِخْدَامُ السُّلْطَةِ أَوِ الْمَالِ بِغَيْرِ حَقٍّ طَلَبًا لِمَنْفَعَةٍ."
+      ],
+      "usage_note_ar": "«فَسَادُ الطَّعَامِ» لَا يَدُلُّ عَلَى سُوءِ اسْتِعْمَالِ السُّلْطَةِ. وَفِي مِثَالِ الْفَسَادِ الْإِدَارِيِّ «أَعْمَالُ» فَاعِلٌ، وَ«الْفَسَادِ» مُضَافٌ إِلَيْهِ، وَ«الثِّقَةِ» مَجْرُورَةٌ بِالْبَاءِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -1560,10 +1568,33 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independently authored draft words and Arabic explanations. Not verified in actual level-four unit glossary."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 73,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "فَسَاد",
+          "attribution_note": "Print 385 uses environment-related deterioration. The existing narrower corruption sense was preserved separately.",
+          "printed_lesson_page": 385,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح"
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ]
     },
     {
       "id": "l4u12_012",

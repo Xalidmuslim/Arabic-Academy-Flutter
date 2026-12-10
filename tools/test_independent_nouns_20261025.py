@@ -370,6 +370,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertNotIn("pdf_lesson_page", ref)
                         self.assertIn("https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-217/aorta-in-arabic",
                                       entry["sources"])
+                elif entry["id"] == "ind_noun_community_20261026_020":
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                     (2, 2, 15, "print_textbook_index_position"))
+                    self.assertEqual((ref["printed_glossary_position"], ref["printed_glossary_page"],
+                                      ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                      ref["pdf_lesson_page"]), (43, 435, 229, 389, 183))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ",
+                                  entry["sources"])
+                    self.assertIn("وَحْدَةٌ", entry["meaning_ar"])
+                    self.assertTrue(entry["additional_meanings_ar"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
