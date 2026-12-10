@@ -1392,7 +1392,8 @@
       ],
       "collocations": [
         "أَوْصَى بِتَقْوَى اللَّهِ",
-        "أَوْصَى إِلَيْهِ بِأَمْرٍ"
+        "أَوْصَى إِلَيْهِ بِأَمْرٍ",
+        "أَوْصَاهُ بِجَارِهِ"
       ],
       "examples_ar": [
         "أَوْصَى الْأَبُ ابْنَهُ بِتَقْوَى اللَّهِ.",
@@ -1425,12 +1426,29 @@
           "index": 29,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 4,
+          "index": 40,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "أَوْصَى / يُوصِي",
+          "attribution_note": "Print 63 has يُوصِينِي بِالْجَارِ, counsel with a direct personal object and باء, not a bequest.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 89
         }
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصي",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya31.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya31.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
