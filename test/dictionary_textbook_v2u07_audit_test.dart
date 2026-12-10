@@ -1,0 +1,40 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+bool index7(Map<String, dynamic> ref) =>
+    ref['book'] == 2 &&
+    ref['part'] == 1 &&
+    ref['chapter'] == 7 &&
+    ref['source_type'] == 'print_textbook_index_position';
+
+void main() {
+  test('Level two Arabic language index preserves verified forms and IDs', () {
+    final m = jsonDecode(File('assets/data/corpus_manifest.json').readAsStringSync());
+    final words = decodeAndMergeCorpora((m['files'] as List)
+        .cast<String>().map((p) => File(p).readAsStringSync()).toList());
+    final unit = filterWordsByChapter(words, 2, 7);
+    final refs = unit.expand((word) => word.bookReferences).where(index7);
+    expect(refs.map((ref) => ref['printed_glossary_position']),
+        unorderedEquals(List.generate(5, (i) => i + 1)));
+    expect(unit.length, 42);
+    for (final (id, pos, pdf, headword) in [
+      ('l2u09_011', 1, 187, 'اِتِّصَال'),
+      ('l2u09_027', 2, 179, 'أَثَّرَ / يُؤَثِّرُ'),
+      ('bayna_scan_v1_127', 3, 179, 'أُخْرَى'),
+      ('bayna_scan_v1_142', 4, 183, 'أَخِير'),
+      ('l2u09_018', 5, 174, 'إِذَاعَة'),
+    ]) {
+      final word = unit.singleWhere((word) => word.id == id);
+      final ref = word.bookReferences.singleWhere(index7);
+      expect(ref['index'], 37 + pos);
+      expect(ref['printed_glossary_position'], pos);
+      expect(ref['printed_glossary_page'], 201);
+      expect(ref['pdf_glossary_page'], 229);
+      expect(ref['printed_lesson_page'], pdf - 28);
+      expect(ref['pdf_lesson_page'], pdf);
+      expect(ref['printed_headword'], headword);
+    }
+  });
+}

@@ -541,10 +541,27 @@
           "index": 11,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 38,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "اِتِّصَال",
+          "attribution_note": "Print 159 has فِي الِاتِّصَالِ بِأَهْلِ ذٰلِكَ الْبَلَدِ and وَسَائِلُ الِاتِّصَالِ. The earlier printed dictionary evidence and existing ID are retained.",
+          "printed_lesson_page": 159,
+          "pdf_lesson_page": 187
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=187"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -909,9 +926,29 @@
           "index": 18,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 42,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "إِذَاعَة",
+          "attribution_note": "Print 146 lists إِذَاعَةٌ among facilities of the institute; print 147 repeats the word. The lesson therefore uses the facility, not merely the act of broadcasting.",
+          "printed_lesson_page": 146,
+          "pdf_lesson_page": 174
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=174",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذيع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=175"
+      ]
     },
     {
       "id": "l2u09_019",
@@ -1322,9 +1359,28 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 39,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "أَثَّرَ / يُؤَثِّرُ",
+          "attribution_note": "Print 151 has أَثَّرَتِ اللُّغَةُ الْعَرَبِيَّةُ فِي لُغَاتِ الشُّعُوبِ. The full finite pair is in the index; the nearby noun أَثَرٌ remains a distinct entry.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أثر"
+      ]
     },
     {
       "id": "l2u09_028",
