@@ -23,7 +23,7 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(51, (i) => i + 1)),
+      unorderedEquals(List.generate(60, (i) => i + 1)),
     );
     for (final (id, pos, ix, pdf) in [
       ('bayna_print40_20261207_006', 1, 43, 135),
@@ -77,6 +77,15 @@ void main() {
       ('bayna_textbook_v2u05_049', 49, 90, 126),
       ('bayna_textbook_v2u05_050', 50, 91, 126),
       ('ind_noun_education_20261025_071', 51, 92, 139),
+      ('bayna_textbook_v2u05_052', 52, 93, 0),
+      ('level1_topic1_044', 53, 94, 139),
+      ('bayna_textbook_v2u05_054', 54, 95, 139),
+      ('bayna_textbook_v2u05_055', 55, 96, 0),
+      ('bayna_textbook_v2u05_056', 56, 97, 139),
+      ('bayna_textbook_v2u05_057', 57, 98, 0),
+      ('bayna_textbook_v2u05_058', 58, 99, 126),
+      ('editorial_verbs_learning_20261025_029', 59, 100, 126),
+      ('bayna_textbook_v2u05_060', 60, 101, 126),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -88,7 +97,12 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
       expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
     }
-    expect(unit.length, 92);
+    expect(unit.length, 101);
+    final listedAccusative = unit.singleWhere(
+      (word) => word.id == 'bayna_textbook_v2u05_055',
+    );
+    expect(listedAccusative.arabic, 'مُسْتَوِيًا');
+    expect(listedAccusative.bookReferences.single['pdf_lesson_page'], isNull);
     final optional = unit.singleWhere(
       (w) => w.id == 'ind_adjective_context_20261025_101',
     );

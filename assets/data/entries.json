@@ -3085,20 +3085,39 @@
       "id": "level1_topic1_044",
       "arabic": "مَرَّ",
       "meaning_ar": "انْتَقَلَ بِجَانِ مَكَانٍ ثُمَّ تَجَاوَزَهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "جَازَ: عِنْدَ الْعُبُورِ.",
+        "اِجْتَازَ: فِي تَجَاوُزِ طَوْرٍ أَوْ مَوْضِعٍ.",
+        "مَضَى: فِي انْقِضَاءِ الْوَقْتِ."
+      ],
+      "antonyms": [
+        "تَوَقَّفَ عِنْدَ: مُقَابِلٌ سِيَاقِيٌّ لِمُجَاوَزَةِ مَكَانٍ أَوْ مَرْحَلَةٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَمُرُّ؛ الْأَمْرُ مُرَّ"
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «م ر ر» عَلَى «فَعَلَ» قَبْلَ الْإِدْغَامِ. مُضَارِعُهُ «يَمُرُّ»، وَمَصْدَرُهُ «مُرُورٌ» وَ«مَرٌّ»، وَالْأَمْرُ «مُرَّ» أَوْ «اُمْرُرْ»، وَاسْمُ الْفَاعِلِ «مَارٌّ».",
+        "يَأْتِي لَازِمًا، وَيَتَعَلَّقُ بِهِ الْجَارُّ وَالْمَجْرُورُ فِي «مَرَّ بِالطَّرِيقِ» وَ«مَرَّ عَلَى الْبَيْتِ». وَيُفَكُّ الْإِدْغَامُ فِي «مَرَرْتُ»."
       ],
       "collocations": [
-        "مَرَّ بِالْمَدْرَسَةِ"
+        "مَرَّ بِالْمَدْرَسَةِ",
+        "مَرَّ بِمَرَاحِلَ",
+        "مَرَّ الْوَقْتُ"
       ],
       "examples_ar": [
-        "مَرَرْتُ بِالْمَكْتَبَةِ."
+        "مَرَرْتُ بِالْمَكْتَبَةِ.",
+        "مَرَّ الطَّالِبُ بِمَرَاحِلَ مُخْتَلِفَةٍ فِي تَعْلِيمِهِ.",
+        "مَرَّ وَقْتُ الِانْتِظَارِ سَرِيعًا."
       ],
-      "usage_note_ar": "يَأْتِي غَالِبًا مَعَ «بِـ».",
-      "additional_meanings_ar": [],
-      "sources": [],
+      "usage_note_ar": "«مَرَّ بِمَرْحَلَةٍ» يَدُلُّ عَلَى طَوْرٍ مِنْ تَجْرِبَةٍ، لَا عَلَى مَكَانٍ مَرَّ بِجَانِبِهِ. وَ«يَمُرُّ» بِضَمِّ الْمِيمِ لِلْمُرُورِ، لَا «يَمَرُّ» بِفَتْحِ الْمِيمِ لِصَيْرُورَةِ الشَّيْءِ مُرًّا.",
+      "additional_meanings_ar": [
+        "اِجْتَازَ طَوْرًا أَوْ عَاشَ تَجْرِبَةً: مَرَّ بِمَرْحَلَةٍ مِنَ الدِّرَاسَةِ.",
+        "مَضَى وَانْقَضَى؛ وَيُقَالُ ذٰلِكَ فِي الزَّمَنِ."
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=140"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -3107,7 +3126,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 44,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 44
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 5,
+          "index": 94,
+          "printed_glossary_position": 53,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَرَّ / يَمُرُّ",
+          "attribution_note": "The student passes through stages (يَمُرُّ بِهَا); preserve the prior sense of passing a physical place.",
+          "printed_lesson_page": 111,
+          "pdf_lesson_page": 139
+        }
+      ]
     },
     {
       "id": "level1_topic1_045",
