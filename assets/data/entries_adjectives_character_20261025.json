@@ -1344,7 +1344,9 @@
       ],
       "collocations": [
         "شَخْصٌ اجْتِمَاعِيٌّ",
-        "عَلَاقَةٌ اجْتِمَاعِيَّةٌ"
+        "عَلَاقَةٌ اجْتِمَاعِيَّةٌ",
+        "الْجَوُّ الِاجْتِمَاعِيُّ",
+        "مُشْكِلَاتٌ اجْتِمَاعِيَّةٌ"
       ],
       "examples_ar": [
         "إِبْرَاهِيمُ رَجُلٌ اجْتِمَاعِيٌّ، أَمَّا أَخُوهُ فَهُوَ رَجُلٌ انْطِوَائِيٌّ.",
@@ -1358,9 +1360,27 @@
       "antonyms": [
         "انْطِوَائِيٌّ: فِي وَصْفِ الطَّبْعِ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 35,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "اجْتِمَاعِيٌّ",
+          "attribution_note": "Print 43 has الْجَوِّ الِاجْتِمَاعِيِّ and الْمُشْكِلَاتُ الِاجْتِمَاعِيَّةُ; these relate to society, not personality.",
+          "printed_lesson_page": 43,
+          "pdf_lesson_page": 69
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتمع"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتمع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 2,
