@@ -1,0 +1,53 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+bool index10(Map<String, dynamic> ref) =>
+    ref['book'] == 3 &&
+    ref['part'] == 2 &&
+    ref['chapter'] == 10 &&
+    ref['source_type'] == 'print_textbook_index_position';
+
+void main() {
+  test('Level 3 unit 10 checks official index with witness and stable IDs', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .cast<String>()
+          .map((path) => File(path).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 3, 10);
+    final refs = unit.expand((word) => word.bookReferences).where(index10);
+    final byPosition = {
+      for (final ref in refs) ref['printed_glossary_position']: ref,
+    };
+    expect(byPosition.length, refs.length);
+    expect(byPosition.keys, unorderedEquals(List.generate(7, (i) => i + 1)));
+    expect(unit.length, 36);
+    for (final (id, pos, pdf, headword) in [
+      ('bayna_scan_v1_044', 1, null, 'أَجْبَرَ / يُجْبِرُ'),
+      ('l2u11_025', 2, 43, 'إِحْسَانٌ'),
+      ('bayna_scan_v1_104', 3, 42, 'أَحْمَالٌ'),
+      ('l3u07_011', 4, 43, 'إِرْهَاقٌ'),
+      ('l1u3_030', 5, 42, 'اِسْتَأْجَرَ / يَسْتَأْجِرُ'),
+      ('l2u01_010', 6, 43, 'إِصَابَةٌ'),
+      ('l3u10_026', 7, 42, 'أَطْعَمَ / يُطْعِمُ'),
+    ]) {
+      final card = unit.singleWhere((word) => word.id == id);
+      final ref = card.bookReferences.singleWhere(
+        (r) => index10(r) && r['printed_glossary_position'] == pos,
+      );
+      expect(ref, equals(byPosition[pos]));
+      expect(ref['printed_glossary_page'], 384);
+      expect(ref['pdf_glossary_page'], 200);
+      expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 184);
+      expect(ref['pdf_lesson_page'], pdf);
+      expect(ref['printed_headword'], headword);
+    }
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 7);
+  });
+}

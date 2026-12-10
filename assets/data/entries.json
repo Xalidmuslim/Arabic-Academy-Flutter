@@ -7064,7 +7064,8 @@
       ],
       "collocations": [
         "اسْتَأْجَرَ بَيْتًا",
-        "اسْتَأْجَرَ عَامِلًا"
+        "اسْتَأْجَرَ عَامِلًا",
+        "اِسْتَأْجَرَ قَارِبًا"
       ],
       "examples_ar": [
         "اسْتَأْجَرَ الْبَيْتَ سَنَةً كَامِلَةً.",
@@ -7094,11 +7095,28 @@
           "index": 30,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 35,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "اِسْتَأْجَرَ / يَسْتَأْجِرُ",
+          "attribution_note": "Print 226 اسْتَأْجَرَهُ لِلْحَمْلِ أَوِ الرُّكُوبِ. Earlier primary ID, examples, grammar and references preserved.",
+          "printed_lesson_page": 226,
+          "pdf_lesson_page": 42
         }
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أجر",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya26.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya26.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -30329,16 +30347,29 @@
         "تُجْمَعُ إِذَا أُرِيدَتِ الْحَالَاتُ الْمَعْدُودَةُ عَلَى «إِصَابَاتٌ»، وَالْمُثَنَّى «إِصَابَتَانِ» وَ«إِصَابَتَيْنِ»، وَلَا يُشْتَرَطُ الْجَمْعُ فِي مَعْنَى الْمَصْدَرِ الْمُطْلَقِ."
       ],
       "collocations": [
-        "إِصَابَةٌ خَفِيفَةٌ"
+        "إِصَابَةٌ خَفِيفَةٌ",
+        "إِصَابَةٌ فِي الْقَدَمِ",
+        "إِصَابَةُ الْمَقْصُودِ"
       ],
       "examples_ar": [
         "تَعَرَّضَ اللَّاعِبُ لِإِصَابَةٍ فِي قَدَمِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "نَقُولُ «إِصَابَةٌ فِي السَّاقِ» لِمَوْضِعِ الضَّرَرِ، وَ«الْإِصَابَةُ بِالْمَرَضِ» لِنُزُولِهِ بِالْمَرْءِ. وَفِي «أَصَابَهُ إِصَابَةً» جَاءَ الْمَصْدَرُ مَفْعُولًا مُطْلَقًا.",
-      "sources": [],
+      "synonyms": [
+        "بُلُوغُ الْمَقْصُودِ: فِي مَعْنَى عَدَمِ الْإِخْطَاءِ."
+      ],
+      "antonyms": [
+        "إِخْطَاءٌ: عِنْدَ عَدَمِ بُلُوغِ الْمَقْصُودِ.",
+        "سَلَامَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْإِصَابَةِ فِي الْجِسْمِ."
+      ],
+      "additional_meanings_ar": [
+        "بُلُوغُ الْمَقْصُودِ وَعَدَمُ إِخْطَائِهِ."
+      ],
+      "usage_note_ar": "«اللَّاعِبُ» فَاعِلٌ وَ«إِصَابَةٍ» مَجْرُورٌ بِاللَّامِ. وَ«إِصَابَةٌ فِي السَّاقِ» ضَرَرٌ فِي مَوْضِعٍ مُعَيَّنٍ، وَ«الْإِصَابَةُ بِالْمَرَضِ» نُزُولُهُ بِالْمَرْءِ، أَمَّا «إِصَابَةُ الْمَقْصُودِ» فَبُلُوغُهُ دُونَ إِخْطَاءٍ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أصاب"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -30360,6 +30391,21 @@
           "index": 10,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 36,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "إِصَابَةٌ",
+          "attribution_note": "Print 227 لِتَعْلِيمِ الْإِصَابَةِ means reaching the mark. Distinct from existing injury and illness uses; no procedure in the card.",
+          "printed_lesson_page": 227,
+          "pdf_lesson_page": 43
         }
       ]
     },
