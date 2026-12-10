@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(50, (i) => i + 1)));
-    expect(unit.length, 80);
+    expect(byPosition.keys, unorderedEquals(List.generate(61, (i) => i + 1)));
+    expect(unit.length, 91);
     for (final (id, pos, pdf, headword) in [
       ('l2u14_038', 1, 74, 'أَثْبَتَ / يُثْبِتُ'),
       ('bayna_scan_v1_120', 2, 79, 'آخِر'),
@@ -79,6 +79,17 @@ void main() {
       ('bayna_textbook_v2u11_048', 48, 83, 'عَمِيقَة'),
       ('editorial_verbs_learning_20261025_006', 49, 74, 'فَهِمَ / يَفْهَمُ'),
       ('bayna_textbook_v2u11_050', 50, 87, 'قِيامَة'),
+      ('l3u05_008', 51, 74, 'كُتّاب'),
+      ('l4draft08_014', 52, 74, 'مُؤَرِّخ'),
+      ('editorial_institution_20261025_b_007', 53, 74, 'مُحايِد'),
+      ('bayna_textbook_v2u11_054', 54, null, 'مُرْسَل'),
+      ('l3u03_015', 55, 79, 'مُساواة'),
+      ('bayna_textbook_v2u11_056', 56, 74, 'مُعادٍ'),
+      ('demo_new1', 57, 87, 'مِفْتاح'),
+      ('bayna_textbook_v2u11_058', 58, 87, 'مَناسِك'),
+      ('ind_adjective_context_20261025_044', 59, 83, 'مَوْجود'),
+      ('level1_topic1_045', 60, 79, 'نَسَخَ / يَنْسَخُ'),
+      ('l3u16_011', 61, 83, 'وَصْف'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -103,6 +114,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index11)).length, 47);
+    expect(unit.where((word) => word.bookReferences.any(index11)).length, 58);
   });
 }

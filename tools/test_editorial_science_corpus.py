@@ -29,6 +29,13 @@ class EditorialSupplementTests(unittest.TestCase):
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 57))
                     self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]), (15, 228, 55, 83))
+                elif e["id"] == "editorial_institution_20261025_b_007":
+                    ref, = e["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 11))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (53, 228, 280, 74))
+                    self.assertEqual(ref["printed_headword"], "مُحايِد")
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيد", e["sources"])
                 else:
                     self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["editorial_level_hint"], 4)
