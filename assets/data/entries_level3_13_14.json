@@ -1539,7 +1539,8 @@
       "collocations": [
         "بِئْرُ مَاءٍ",
         "حَفْرُ الْآبَارِ",
-        "بِئْرُ نَفْطٍ"
+        "بِئْرُ نَفْطٍ",
+        "مَاءُ الْبِئْرِ"
       ],
       "examples_ar": [
         "حَفَرَ الْمُزَارِعُ بِئْرًا فِي مَزْرَعَتِهِ.",
@@ -1571,13 +1572,30 @@
           "index": 5,
           "official_end_glossary_checked": false,
           "attribution_note": "Verifiable TOC topic; lexical selections and explanatory definitions authored independently"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 41,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "بِئْرٌ",
+          "attribution_note": "Print 226 shows بِئْرًا, well for water, including second definite occurrence. Keep existing unit 14 source.",
+          "printed_lesson_page": 226,
+          "pdf_lesson_page": 42
         }
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بأر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبب",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عين"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عين",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
