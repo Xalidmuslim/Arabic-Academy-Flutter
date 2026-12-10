@@ -18,6 +18,16 @@ void main() {
             .toList(),
       );
       final unit = filterWordsByChapter(all, 4, 1);
+      final officialPositions = [
+        for (final word in unit)
+          for (final ref in word.bookReferences)
+            if (ref['book'] == 4 &&
+                ref['part'] == 1 &&
+                ref['chapter'] == 1 &&
+                ref['source_type'] == 'print_textbook_index_position')
+              ref['printed_glossary_position'] as int,
+      ]..sort();
+      expect(officialPositions, List<int>.generate(64, (i) => i + 1));
       for (final (id, pos, word) in const [
         ('bayna_scan_v1_058', 1, 'إِجْمَاعٌ'),
         ('bayna_textbook_v4u01_002', 2, 'آدَمُ'),
@@ -76,6 +86,13 @@ void main() {
         ('bayna_textbook_v4u01_055', 55, 'مَالٌ'),
         ('bayna_textbook_v4u01_056', 56, 'مُتَصَاعِدٌ'),
         ('bayna_textbook_v4u01_057', 57, 'مُتَعَدٍّ'),
+        ('bayna_textbook_v4u01_058', 58, 'مُجَاوِرُونَ'),
+        ('l2u09_024', 59, 'مُجْتَمَعٌ'),
+        ('bayna_textbook_v4u01_060', 60, 'مُدَخِّنٌ'),
+        ('bayna_textbook_v4u01_061', 61, 'مُصِيبَةٌ'),
+        ('l3u05_031', 62, 'نَشَرَ'),
+        ('bayna_textbook_v4u01_063', 63, 'نَهْيٌ'),
+        ('l2u10_019', 64, 'وَبَاءٌ'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         expect(card.arabic, word);
