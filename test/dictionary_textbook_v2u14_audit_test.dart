@@ -26,15 +26,15 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(16, (i) => i + 1)));
-    expect(unit.length, 54);
+    expect(byPosition.keys, unorderedEquals(List.generate(25, (i) => i + 1)));
+    expect(unit.length, 61);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_023', 1, 157, 'أَثارَ / يُثِيرُ'),
-      ('bayna_scan_v1_114', 2, null, 'أَخافَ / يُخِيفُ'),
+      ('bayna_scan_v1_114', 2, 144, 'أَخافَ / يُخِيفُ'),
       ('bayna_print43_20261207_010', 3, 153, 'اِرْتَكَبَ / يَرْتَكِبُ'),
       ('l3u06_020', 4, 157, 'اِسْتِقْرار'),
       ('bayna_scan_v1_407', 5, null, 'أَطْلَقَ / يُطْلِقُ'),
-      ('bayna_print51_20261207_003', 6, null, 'اِطْمِئْنان'),
+      ('bayna_print51_20261207_003', 6, 144, 'اِطْمِئْنان'),
       ('l2u14_001', 7, 149, 'أَمْن'),
       ('bayna_print37_20261206_004', 8, 157, 'أَوْقَفَ / يُوقِفُ'),
       ('bayna_print38_20261206_008', 9, 153, 'أَيَّدَ / يُؤَيِّدُ'),
@@ -45,6 +45,15 @@ void main() {
       ('l2u14_021', 14, 149, 'تَحْقِيق'),
       ('l2u02_039', 15, 153, 'تَعاوَنَ / يَتَعاوَنُ'),
       ('bayna_textbook_v2u14_016', 16, 149, 'تَمَتَّعَ / يَتَمَتَّعُ'),
+      ('bayna_textbook_v2u14_017', 17, null, 'تَوَجَّهَ / يَتَوَجَّهُ'),
+      ('bayna_textbook_v2u14_018', 18, 157, 'تَوَفَّرَ / يَتَوَفَّرُ'),
+      ('l2u04_045', 19, 157, 'تَوَقَّفَ / يَتَوَقَّفُ'),
+      ('bayna_textbook_v2u14_020', 20, 144, 'جُناة'),
+      ('l1u5_036', 21, 153, 'جُوع'),
+      ('l2u14_013', 22, 144, 'حادِث'),
+      ('l2u09_006', 23, 153, 'حُدُود'),
+      ('l3u01_011', 24, 153, 'حِفْظ'),
+      ('l2u14_023', 25, 153, 'حِمايَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -57,7 +66,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index14)).length, 16);
+    expect(unit.where((word) => word.bookReferences.any(index14)).length, 25);
     final safety = unit.singleWhere((w) => w.id == 'l2u14_002');
     expect(safety.bookReferences.any(index14), isFalse);
     final stable = unit.singleWhere((w) => w.id == 'l3u06_020');

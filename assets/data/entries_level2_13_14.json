@@ -2207,7 +2207,7 @@
       "arabic": "حَادِثٌ",
       "meaning_ar": "أَمْرٌ يَقَعُ وَقَدْ يُسَبِّبُ ضَرَرًا أَوْ إِصَابَةً.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَوَادِثُ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ح د ث»، وَجَمْعُهُ فِي مَعْنَى الْوَاقِعَةِ «حَوَادِثُ»."
       ],
       "collocations": [
         "حَادِثُ مُرُورٍ"
@@ -2215,34 +2215,51 @@
       "examples_ar": [
         "وَقَعَ حَادِثٌ فِي الطَّرِيقِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَاقِعَةٌ: فِي مَعْنَى مَا حَدَثَ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«حَادِثٌ» اسْمٌ لِوَاقِعَةٍ، وَقَدْ يُرَادُ بِهِ مَا يُحْدِثُ ضَرَرًا. وَ«حَدِيثٌ» بِالْيَاءِ لَهُ مَعَانٍ أُخْرَى، مِنْهَا الْكَلَامُ أَوِ الشَّيْءُ الْجَدِيدُ.",
       "book_reference": {
-        "source_type": "curated_topic_candidate_unverified",
-        "source_url": "https://arabvocab.com/book/2",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "book": 2,
         "part": 2,
         "chapter": 14,
         "index": 13,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        "printed_glossary_position": 22,
+        "printed_glossary_page": 435,
+        "pdf_glossary_page": 229,
+        "printed_headword": "حادِث",
+        "attribution_note": "Print 350 confirms an event; no incident details are copied.",
+        "printed_lesson_page": 350,
+        "pdf_lesson_page": 144
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
           "book": 2,
           "part": 2,
           "chapter": 14,
           "index": 13,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حادِث",
+          "attribution_note": "Print 350 confirms an event; no incident details are copied.",
+          "printed_lesson_page": 350,
+          "pdf_lesson_page": 144
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدث",
+        "https://arabvocab.com/book/2"
+      ]
     },
     {
       "id": "l2u14_014",
@@ -2702,42 +2719,61 @@
       "arabic": "حِمَايَةٌ",
       "meaning_ar": "حِفْظُ شَخْصٍ أَوْ شَيْءٍ مِنَ الْخَطَرِ وَالضَّرَرِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِلْفِعْلِ «حَمَى يَحْمِي»، مِنْ «ح م ي»، عَلَى وَزْنِ «فِعَالَةٍ»."
       ],
       "collocations": [
-        "حِمَايَةُ الْأَطْفَالِ"
+        "حِمَايَةُ الْأَطْفَالِ",
+        "حِمَايَةُ الْمُجْتَمَعِ"
       ],
       "examples_ar": [
         "تَهْتَمُّ الدَّوْلَةُ بِحِمَايَةِ الْأَطْفَالِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "صَوْنٌ: فِي مَعْنَى الْحِفْظِ مِنَ الضَّرَرِ.",
+        "وِقَايَةٌ: عِنْدَ مَنْعِ الضَّرَرِ قَبْلَ وُقُوعِهِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«حِمَايَةُ الْمُجْتَمَعِ» تَدُلُّ عَلَى حِفْظِ أَفْرَادِهِ مِنَ الضَّرَرِ. وَيُذْكَرُ الضَّرَرُ بَعْدَ «مِنْ» فِي نَحْوِ «حِمَايَةُ الشَّجَرِ مِنَ التَّلَفِ».",
       "book_reference": {
-        "source_type": "curated_topic_candidate_unverified",
-        "source_url": "https://arabvocab.com/book/2",
+        "source_type": "print_textbook_index_position",
+        "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "book": 2,
         "part": 2,
         "chapter": 14,
         "index": 23,
-        "official_end_glossary_checked": false,
-        "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        "printed_glossary_position": 25,
+        "printed_glossary_page": 435,
+        "pdf_glossary_page": 229,
+        "printed_headword": "حِمايَة",
+        "attribution_note": "Print 359 confirms protecting society; exact indexed noun, with no copied legal details.",
+        "printed_lesson_page": 359,
+        "pdf_lesson_page": 153
       },
       "book_references": [
         {
-          "source_type": "curated_topic_candidate_unverified",
-          "source_url": "https://arabvocab.com/book/2",
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
           "book": 2,
           "part": 2,
           "chapter": 14,
           "index": 23,
-          "official_end_glossary_checked": false,
-          "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "حِمايَة",
+          "attribution_note": "Print 359 confirms protecting society; exact indexed noun, with no copied legal details.",
+          "printed_lesson_page": 359,
+          "pdf_lesson_page": 153
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=153",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمي",
+        "https://arabvocab.com/book/2"
+      ]
     },
     {
       "id": "l2u14_024",
