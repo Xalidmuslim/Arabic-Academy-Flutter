@@ -2880,21 +2880,51 @@
       "id": "editorial_verbs_social_20261025_083",
       "arabic": "كَسَبَ",
       "meaning_ar": "حَصَلَ عَلَى مَالٍ أَوْ مَنْفَعَةٍ بِعَمَلِهِ أَوْ سَعْيِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَمِلَ عَمَلًا فَتَرَتَّبَتْ عَلَيْهِ نَتِيجَتُهُ، خَيْرًا كَانَتْ أَوْ شَرًّا."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَكْسِبُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعِلُ» مِنْ «ك س ب». الْمُضَارِعُ «يَكْسِبُ»، وَالْمَصْدَرُ «كَسْبٌ»، وَالْأَمْرُ «اِكْسِبْ»، وَاسْمُ الْفَاعِلِ «كَاسِبٌ»، وَاسْمُ الْمَفْعُولِ «مَكْسُوبٌ». يَتَعَدَّى بِنَفْسِهِ."
       ],
       "collocations": [
-        "كَسَبَ رِزْقًا"
+        "كَسَبَ رِزْقًا",
+        "كَسَبَ الْأَجْرَ",
+        "كَسَبَ خِبْرَةً"
       ],
       "examples_ar": [
         "كَسَبَ الْعَامِلُ أَجْرَهُ مِنْ عَمَلِهِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِاكْتِسَابِ الْخِبْرَةِ وَالثِّقَةِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«أَجْرَهُ» مَفْعُولٌ بِهِ. وَ«كَسَبَ أَجْرًا» فِيهِ تَحْصِيلُ مَنْفَعَةٍ، أَمَّا «مَا كَسَبَ» فِي سِيَاقِ الْجَزَاءِ فَيَشْمَلُ مَا عَمِلَهُ مِنْ خَيْرٍ أَوْ شَرٍّ.",
+      "synonyms": [
+        "اِكْتَسَبَ: فِي تَحْصِيلِ الشَّيْءِ.",
+        "عَمِلَ: فِي سِيَاقِ الْمُحَاسَبَةِ عَلَى الْعَمَلِ."
+      ],
+      "antonyms": [
+        "خَسِرَ: فِي الْمَالِ.",
+        "فَقَدَ: فِي مُقَابَلَةِ التَّحْصِيلِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 84,
+          "printed_glossary_position": 54,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "كَسَبَ / يَكْسِبُ",
+          "attribution_note": "Print 292 بِمَا كَسَبَ رَهِينٌ.",
+          "printed_lesson_page": 292,
+          "pdf_lesson_page": 108
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },

@@ -747,6 +747,12 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  (3, 2, 13, 28, 292, 108))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/حكم", e["sources"])
+            elif e["id"] == "editorial_verbs_social_20261025_083":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (3, 2, 13, 54, 292, 108))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
