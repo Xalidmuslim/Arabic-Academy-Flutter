@@ -2137,18 +2137,27 @@
       "arabic": "تَوَتُّرٌ",
       "meaning_ar": "شُعُورٌ بِالضَّغْطِ النَّفْسِيِّ وَعَدَمِ الرَّاحَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«تَوَتَّرَ يَتَوَتَّرُ»، عَلَى «تَفَعُّلٍ» مِنْ «و ت ر»."
       ],
       "collocations": [
-        "التَّوَتُّرُ الْأُسَرِيُّ"
+        "التَّوَتُّرُ الْأُسَرِيُّ",
+        "تَوَتُّرٌ نَفْسِيٌّ"
       ],
       "examples_ar": [
         "خَفَّ التَّوَتُّرُ بَعْدَ الْحِوَارِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "ضِيقٌ وَقَلَقٌ: فِي بَعْضِ سِيَاقَاتِ التَّوَتُّرِ النَّفْسِيِّ.",
+        "شَدٌّ: فِي السِّيَاقِ الْمَادِّيِّ."
+      ],
+      "antonyms": [
+        "هُدُوءٌ: فِي الْحَالِ النَّفْسِيَّةِ.",
+        "ارْتِخَاءٌ: فِي مُقَابَلَةِ الشَّدِّ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ «التَّوَتُّرُ» فَاعِلٌ وَ«بَعْدَ» ظَرْفٌ. وَالتَّوَتُّرُ النَّفْسِيُّ لَيْسَ مُجَرَّدَ التَّعَبِ؛ فَقَدْ يَجْتَمِعَانِ، وَقَدْ يَكُونُ أَحَدُهُمَا دُونَ الْآخَرِ.",
+      "additional_meanings_ar": [
+        "شِدَّةُ الشَّدِّ فِي شَيْءٍ مَادِّيٍّ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2169,10 +2178,29 @@
           "index": 16,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 7,
+          "index": 40,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "تَوَتُّرٌ",
+          "attribution_note": "Print 128 has بِسَبَبِ التَّعَبِ وَالتَّوَتُّرِ, separately naming fatigue and tension.",
+          "printed_lesson_page": 128,
+          "pdf_lesson_page": 154
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وتر"
+      ]
     },
     {
       "id": "l3u12_017",

@@ -34,6 +34,12 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
                                  (2, 2, 16, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]), (59, 411, 205))
+            elif e["id"] == "editorial_astronomy_20261025_032":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 7, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("تَكْبِيرٌ", 16, 174, 201))
+                self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (None, None))
             else:
                 self.assertEqual(e["book_references"], [], e["arabic"])
             if e["id"] == "editorial_astronomy_20261025_062":
@@ -56,6 +62,12 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                 ])
             elif e["id"] == "editorial_astronomy_20261025_005":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + 'نجم', e["sources"])
+            elif e["id"] == "editorial_astronomy_20261025_032":
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبر",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكر",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             self.assertEqual(e["editorial_level_hint"], 4)

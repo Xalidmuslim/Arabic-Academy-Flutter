@@ -578,6 +578,28 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد",
                 ])
+            elif e["id"] == "editorial_verbs_social_20261025_051":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 7, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("تَمَنَّى / يَتَمَنَّى", 17, 174, 201))
+                self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (128, 154))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مني",
+                ])
+            elif e["id"] == "editorial_verbs_home_20261025_025":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 7, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("تَنَفَّسَ / يَتَنَفَّسُ", 18, 174, 201))
+                self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (201, 228))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=228",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفس",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
