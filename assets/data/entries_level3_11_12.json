@@ -1272,20 +1272,27 @@
     {
       "id": "l3u11_028",
       "arabic": "ضَرَبَ",
-      "meaning_ar": "اسْتَعْمَلَ مَثَلًا لِيُوَضِّحَ مَعْنًى، وَقَدْ يَدُلُّ عَلَى إِصَابَةِ شَيْءٍ.",
+      "meaning_ar": "أَصَابَ شَيْئًا بِضَرْبَةٍ، كَمَا يَفْعَلُ مَنْ يَطْرُقُ بَابًا بِيَدِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَضْرِبُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ض ر ب»، عَلَى «فَعَلَ يَفْعِلُ». الْمَصْدَرُ «ضَرْبٌ»، وَالْأَمْرُ «اِضْرِبْ»، وَاسْمُ الْفَاعِلِ «ضَارِبٌ»، وَاسْمُ الْمَفْعُولِ «مَضْرُوبٌ». يَتَعَدَّى بِنَفْسِهِ فِي مَعْنَى الْإِصَابَةِ، وَتَدُلُّ الْبَاءُ عَلَى الْآلَةِ."
       ],
       "collocations": [
-        "ضَرَبَ مَثَلًا"
+        "ضَرَبَ مَثَلًا",
+        "ضَرَبَ الْبَابَ بِيَدِهِ"
       ],
       "examples_ar": [
-        "ضَرَبَ الْمُعَلِّمُ مَثَلًا لِلطُّلَّابِ."
+        "ضَرَبَ الْمُعَلِّمُ مَثَلًا لِلطُّلَّابِ.",
+        "ضَرَبَ الزَّائِرُ الْبَابَ بِيَدِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "طَرَقَ: فِي ضَرْبِ الْبَابِ.",
+        "ذَكَرَ مَثَلًا: فِي ضَرْبِ الْأَمْثَالِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "فِي «ضَرَبَ مَثَلًا» لَا يُرَادُ الضَّرْبُ بِالْيَدِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْبَابَ» فِي «ضَرَبَ الزَّائِرُ الْبَابَ» وَ«مَثَلًا» فِي «ضَرَبَ الْمُعَلِّمُ مَثَلًا» كُلٌّ مِنْهُمَا مَفْعُولٌ بِهِ فِي جُمْلَتِهِ. وَضَرْبُ الْمَثَلِ بَيَانٌ بِالْمِثَالِ، لَا ضَرْبٌ بِالْيَدِ.",
+      "additional_meanings_ar": [
+        "ذَكَرَ مَثَلًا لِيُوَضِّحَ مَعْنًى."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1306,10 +1313,33 @@
           "index": 28,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 61,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "ضَرَبَ / يَضْرِبُ",
+          "attribution_note": "Print 226 تُضْرَبُ ضَرْبًا. Preserve the figurative example from chapter 11.",
+          "printed_lesson_page": 226,
+          "pdf_lesson_page": 42
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرب"
+      ],
+      "example_evidence": [
+        "independently_written_example",
+        "independently_written_example"
+      ]
     },
     {
       "id": "l3u11_029",

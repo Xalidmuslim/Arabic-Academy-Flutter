@@ -1589,20 +1589,26 @@
     {
       "id": "l4u10_011",
       "arabic": "ضَمَانٌ",
-      "meaning_ar": "تَعَهُّدٌ بِتَحَمُّلِ مَسْؤُولِيَّةٍ أَوْ بِإِصْلَاحِ شَيْءٍ.",
+      "meaning_ar": "اِلْتِزَامُ أَدَاءِ مَالٍ أَوْ تَعْوِيضٍ إِذَا ثَبَتَتِ الْمَسْؤُولِيَّةُ عَنْهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ض م ن»، لِـ«ضَمِنَ يَضْمَنُ». وَيُضَافُ إِلَى الشَّيْءِ الْمَضْمُونِ، نَحْوَ «ضَمَانُ الثَّمَنِ»."
       ],
       "collocations": [
-        "ضَمَانُ الْمُنْتَجِ"
+        "ضَمَانُ الْمُنْتَجِ",
+        "ضَمَانُ الثَّمَنِ"
       ],
       "examples_ar": [
         "يَشْمَلُ الْجِهَازُ ضَمَانًا لِسَنَةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كَفَالَةٌ: فِي مَعْنَى التَّعَهُّدِ بِالْأَدَاءِ.",
+        "تَعَهُّدٌ: فِي مَعْنَى ضَمَانِ السِّلْعَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "تَعَهُّدٌ بِتَحَمُّلِ مَسْؤُولِيَّةٍ أَوْ بِإِصْلَاحِ شَيْءٍ، كَضَمَانِ السِّلْعَةِ فِي مُدَّةٍ مُحَدَّدَةٍ."
+      ],
+      "usage_note_ar": "«الْجِهَازُ» فِي الْمِثَالِ فَاعِلٌ، وَ«ضَمَانًا» مَفْعُولٌ بِهِ، وَ«لِسَنَةٍ» تُبَيِّنُ مُدَّةَ الضَّمَانِ. وَضَمَانُ الثَّمَنِ غَيْرُ التَّعَهُّدِ بِإِصْلَاحِ السِّلْعَةِ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1613,6 +1619,21 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 62,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "ضَمَانٌ",
+          "attribution_note": "Print 226 بِضَمَانِ ثَمَنِهِ: liability/compensation. Product warranty preserved as an independent sense.",
+          "printed_lesson_page": 226,
+          "pdf_lesson_page": 42
         }
       ],
       "book_reference": {
@@ -1626,7 +1647,15 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمن",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الضَّمَانُ?exact_search=true"
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ]
     },
     {
       "id": "l4u10_012",
