@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(16, (i) => i + 1)));
-    expect(unit.length, 45);
+    expect(byPosition.keys, unorderedEquals(List.generate(24, (i) => i + 1)));
+    expect(unit.length, 53);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_080', 1, 23, 'أَحْرَارٌ'),
       ('bayna_scan_v1_096', 2, null, 'أَحَقُّ'),
@@ -45,6 +45,14 @@ void main() {
       ('bayna_textbook_v3u09_014', 14, 23, 'تَأْنِيبٌ'),
       ('l3u16_030', 15, 23, 'تَذَكَّرَ / يَتَذَكَّرُ'),
       ('editorial_verbs_nature_20261025_016', 16, 23, 'الْتَفَتَ'),
+      ('bayna_textbook_v3u09_017', 17, 22, 'تَكَالِيفُ'),
+      ('l2u08_013', 18, 23, 'تَكْرِيمٌ'),
+      ('bayna_textbook_v3u09_019', 19, 23, 'تَكْنِيَةٌ'),
+      ('l4draft06_021', 20, 23, 'تَنْفِيذٌ'),
+      ('bayna_textbook_v3u09_021', 21, null, 'جَاوَرَ / يُجَاوِرُ'),
+      ('bayna_textbook_v3u09_022', 22, 22, 'حَدٌّ'),
+      ('bayna_textbook_v3u09_023', 23, 23, 'حَزِينٌ'),
+      ('bayna_textbook_v3u09_024', 24, 23, 'خَشْيَةٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -57,6 +65,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index9)).length, 16);
+    expect(unit.where((word) => word.bookReferences.any(index9)).length, 24);
   });
 }

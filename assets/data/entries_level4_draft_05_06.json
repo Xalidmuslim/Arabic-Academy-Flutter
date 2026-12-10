@@ -2451,18 +2451,25 @@
       "arabic": "تَنْفِيذٌ",
       "meaning_ar": "تَحْوِيلُ الْقَرَارِ أَوِ الْحُكْمِ إِلَى عَمَلٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ن ف ذ»، لِـ«نَفَّذَ يُنَفِّذُ»."
       ],
       "collocations": [
-        "تَنْفِيذُ الْحُكْمِ"
+        "تَنْفِيذُ الْحُكْمِ",
+        "تَنْفِيذُ حُكْمٍ",
+        "تَنْفِيذُ قَرَارٍ"
       ],
       "examples_ar": [
         "بَدَأَ تَنْفِيذُ الْقَرَارِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَطْبِيقٌ: فِي تَنْفِيذِ الْقَرَارِ.",
+        "إِنْفَاذٌ: فِي وَضْعِ الْحُكْمِ مَوْضِعَ الْعَمَلِ."
+      ],
+      "antonyms": [
+        "تَعْطِيلٌ: فِي مُقَابَلَةِ وَضْعِ الْقَرَارِ مَوْضِعَ الْعَمَلِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«تَنْفِيذُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الْقَرَارِ». وَالتَّنْفِيذُ إِجْرَاءُ مَا تَقَرَّرَ، وَلَا يُخْلَطُ بِـ«نَفَادٍ» بِالدَّالِ مِنْ «نَفِدَ» بِمَعْنَى اِنْتَهَى.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2484,9 +2491,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 9,
+          "index": 49,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "تَنْفِيذٌ",
+          "attribution_note": "Print 207 has تَنْفِيذُ الْقِصَاصِ, putting a judgment into effect. Prior topic retained.",
+          "printed_lesson_page": 207,
+          "pdf_lesson_page": 23
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفذ"
+      ]
     },
     {
       "id": "l4draft06_022",
