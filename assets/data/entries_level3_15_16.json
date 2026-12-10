@@ -485,12 +485,30 @@
           "index": 10,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 2,
+          "index": 47,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "الاجْتِهَادِ",
+          "attribution_note": "Print 25: مَعَ الْجِدِّ وَالاجْتِهَادِ; generic diligence, not specifically legal reasoning. Preserve hamzat al-wasl spelling.",
+          "printed_lesson_page": 25,
+          "pdf_lesson_page": 43
         }
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اجتهد",
-        "https://www.ghazali.org/books/mustasfa/mustasfa4.pdf#page=4"
+        "https://www.ghazali.org/books/mustasfa/mustasfa4.pdf#page=4",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهد"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",

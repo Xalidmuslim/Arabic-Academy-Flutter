@@ -20,6 +20,13 @@ void main() {
         ('bayna_print01_restored_20261118_003', 1, 'إِبَاحَة'),
         ('bayna_print39_20261207_003', 2, 'ابْتَغَى'),
         ('bayna_print01_restored_20261118_011', 3, 'الْأَبْدَانُ'),
+        ('bayna_textbook_v4u02_004', 4, 'أَبْكَار'),
+        ('bayna_scan_v1_014', 5, 'الْإِبِلِ'),
+        ('bayna_textbook_v4u02_006', 6, 'أَتْرَاب'),
+        ('bayna_scan_v1_040', 7, 'أَجَازَ / تُجِيزُ'),
+        ('l3u15_010', 8, 'الاجْتِهَادِ'),
+        ('bayna_textbook_v4u02_009', 9, 'الْآخَرِينَ'),
+        ('bayna_scan_v1_139', 10, 'الْأُخُوَّةِ'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         final ref = card.bookReferences.singleWhere(
