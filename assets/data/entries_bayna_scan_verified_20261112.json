@@ -13429,14 +13429,29 @@
         "هَذَا الْمَنْظَرُ أَرْوَعُ مِنْ ذَاكَ.",
         "السَّفَرُ بَحْرًا أَرْوَعُ مِنَ السَّفَرِ جَوًّا."
       ],
-      "usage_note_ar": "لَا يُخْلَطُ بَيْنَ «أَرْوَعُ مِنْ» فِي التَّفْضِيلِ وَ«أَرْوَعُ» الْوَصْفِ الْقَدِيمِ لِلْمُعْجِبِ بِهَيْئَتِهِ، فَذَلِكَ مُؤَنَّثُهُ «رَوْعَاءُ». وَ«أَرْوَعُ» فِي التَّفْضِيلِ لَا يَعْنِي «أَشَدُّ إِخَافَةً».",
-      "book_references": [],
+      "usage_note_ar": "لَا يُخْلَطُ بَيْنَ «أَرْوَعُ مِنْ» فِي التَّفْضِيلِ وَ«أَرْوَعُ» الْوَصْفِ الْقَدِيمِ لِلْمُعْجِبِ بِهَيْئَتِهِ، فَذَلِكَ مُؤَنَّثُهُ «رَوْعَاءُ». وَ«أَرْوَعُ» فِي التَّفْضِيلِ لَا يَعْنِي «أَشَدُّ إِخَافَةً». وَفِي الْأَوَّلِ «أَرْوَعُ» خَبَرٌ مَرْفُوعٌ، وَ«مِنْ ذَاكَ» جَارٌّ وَمَجْرُورٌ، وَفِي الثَّانِي «بَحْرًا» وَ«جَوًّا» مَنْصُوبَانِ عَلَى الظَّرْفِيَّةِ. وَ«مَا أَرْوَعَ» لِلتَّعَجُّبِ، فَـ«أَرْوَعَ» فِعْلٌ فِيهَا.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 16,
+          "index": 89,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَرْوَعُ",
+          "attribution_note": "Index elative. The lesson has the exclamative verb مَا أَرْوَعَ, not an exact witness."
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روع",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبح",
-        "https://najafdesertlibrary.com/book/شرح-ابن-عقيل/v/2/p/178"
+        "https://najafdesertlibrary.com/book/شرح-ابن-عقيل/v/2/p/178",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -13454,7 +13469,11 @@
         "examples_status": "independently_authored_pending_separate_i3rab_review",
         "checked_on": "2026-11-14",
         "evidence_scope": "lexeme_headword_and_visible_harakat_only_no_pedagogical_paragraph_certification"
-      }
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_scan_v1_227",
