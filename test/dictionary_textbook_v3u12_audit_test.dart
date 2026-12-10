@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(28, (i) => i + 1)));
-    expect(unit.length, 61);
+    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
+    expect(unit.length, 70);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print02_restored_20261118_005', 1, 82, 'إِبْقَاءٌ'),
       ('editorial_daily_society_20261025_064', 2, 83, 'اِتِّفَاقٌ'),
@@ -57,6 +57,15 @@ void main() {
       ('editorial_time_20261026_085', 26, 82, 'دَوَامٌ'),
       ('editorial_verbs_learning_20261025_024', 27, 83, 'رَدَّ / يَرُدُّ'),
       ('bayna_textbook_v3u12_028', 28, 82, 'سَارَعَ / يُسَارِعُ'),
+      ('l2u14_002', 29, 82, 'سَلَامَةٌ'),
+      ('bayna_textbook_v3u12_030', 30, 82, 'سَوِيَّةٌ'),
+      ('bayna_textbook_v3u12_031', 31, 82, 'شِجَارٌ'),
+      ('bayna_textbook_v3u12_032', 32, 82, 'صَرَاحَةٌ'),
+      ('bayna_textbook_v3u12_033', 33, 83, 'صَفَاءٌ'),
+      ('bayna_textbook_v3u12_034', 34, 83, 'صَمَتَ / يَصْمُتُ'),
+      ('editorial_verbs_social_20261025_054', 35, null, 'ظَنَّ / يَظُنُّ'),
+      ('editorial_verbs_social_20261025_015', 36, 83, 'عَاتَبَ / يُعَاتِبُ'),
+      ('bayna_textbook_v3u12_037', 37, null, 'عَقَدَ / يَعْقِدُ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -69,6 +78,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 28);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 37);
   });
 }

@@ -715,12 +715,19 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (3, 2, 11, pos, 246, 62))
                 self.assertEqual(ref["printed_headword"], headword)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
-            elif e["id"] == "editorial_verbs_learning_20261025_024":
+            elif e["id"] in {"editorial_verbs_learning_20261025_024",
+                              "editorial_verbs_social_20261025_054", "editorial_verbs_social_20261025_015"}:
+                pos, headword, root, pdf = {
+                    "editorial_verbs_learning_20261025_024": (27, "رَدَّ / يَرُدُّ", "ردد", 83),
+                    "editorial_verbs_social_20261025_054": (35, "ظَنَّ / يَظُنُّ", "ظنن", None),
+                    "editorial_verbs_social_20261025_015": (36, "عَاتَبَ / يُعَاتِبُ", "عتب", 83),
+                }[e["id"]]
                 ref, = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
-                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (3, 2, 12, 27, 267, 83))
-                self.assertEqual(ref["printed_headword"], "رَدَّ / يَرُدُّ")
-                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ردد", e["sources"])
+                                  ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")),
+                                 (3, 2, 12, pos, 184 + pdf if pdf else None, pdf))
+                self.assertEqual(ref["printed_headword"], headword)
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

@@ -1775,20 +1775,27 @@
     {
       "id": "l2u14_002",
       "arabic": "سَلَامَةٌ",
-      "meaning_ar": "الْبُعْدُ عَنِ الْخَطَرِ وَالضَّرَرِ.",
+      "meaning_ar": "الْخُلُوُّ مِنَ الضَّرَرِ أَوِ الْعَيْبِ أَوِ الْمَرَضِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ»، مِنْ «س ل م»، لِـ«سَلِمَ يَسْلَمُ». وَيَرِدُ مُضَافًا، أَوْ مَعَ «مِنْ» لِبَيَانِ مَا يَسْلَمُ مِنْهُ الْمَرْءُ."
       ],
       "collocations": [
-        "قَوَاعِدُ السَّلَامَةِ"
+        "قَوَاعِدُ السَّلَامَةِ",
+        "سَلَامَةُ الطِّفْلِ",
+        "السَّلَامَةُ مِنَ الْأَذَى"
       ],
       "examples_ar": [
         "نَلْتَزِمُ بِقَوَاعِدِ السَّلَامَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "عَافِيَةٌ: فِي الصِّحَّةِ.",
+        "خُلُوٌّ مِنَ الْعَيْبِ: فِي وَصْفِ شَيْءٍ."
+      ],
+      "antonyms": [
+        "تَعَرُّضٌ لِلْأَذَى: فِي سِيَاقِ الْوِقَايَةِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «نَلْتَزِمُ بِقَوَاعِدِ السَّلَامَةِ» «قَوَاعِدِ» مَجْرُورَةٌ بِالْبَاءِ، وَهِيَ مُضَافَةٌ إِلَى «السَّلَامَةِ». وَسَلَامَةُ الطِّفْلِ قَدْ تَكُونُ جَسَدِيَّةً أَوْ نَفْسِيَّةً، وَلَا تَقْتَصِرُ عَلَى عَدَمِ وُقُوعِ حَادِثٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1809,10 +1816,29 @@
           "index": 2,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 12,
+          "index": 62,
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "سَلَامَةٌ",
+          "attribution_note": "Print 266 سَلَامَتُهَا and سَلَامَةُ نَفْسِيَّاتِ الْأَطْفَالِ.",
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 82
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلم"
+      ]
     },
     {
       "id": "l2u14_003",
