@@ -12306,24 +12306,25 @@
       "arabic": "مَرِيضٌ",
       "meaning_ar": "وَصْفٌ لِمَنْ أَصَابَهُ مَرَضٌ.",
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ مِنْ «مَرِضَ يَمْرَضُ مَرَضًا»، جَذْرُهَا «م ر ض» وَوَزْنُهَا «فَعِيلٌ». الْمُؤَنَّثُ «مَرِيضَةٌ»، وَمِنْ جُمُوعِهَا «مَرْضَى» وَ«مِرَاضٌ» وَ«مَرَاضَى»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «م ر ض». الْمُؤَنَّثُ «مَرِيضَةٌ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «مَرْضَى» عَلَى «فَعْلَى». تُمْنَعُ «مَرْضَى» مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَقْصُورَةِ."
       ],
       "collocations": [
-        "رَجُلٌ مَرِيضٌ"
+        "رَجُلٌ مَرِيضٌ",
+        "رِعَايَةُ الْمَرْضَى"
       ],
       "examples_ar": [
         "الطِّفْلُ مَرِيضٌ الْيَوْمَ.",
         "زَارَ الطَّبِيبُ الْمَرْضَى.",
-        "عُدْتُ صَدِيقَتِي الْمَرِيضَةَ."
+        "عُدْتُ صَدِيقَتِي الْمَرِيضَةَ.",
+        "أَصْبَحَ الْمَرْضَى فِي حَالٍ أَفْضَلَ."
       ],
       "synonyms": [
-        "عَلِيلٌ: فِي وَصْفِ مَنْ بِهِ مَرَضٌ."
+        "عَلِيلٌ: فِي الدَّلَالَةِ عَلَى مَنْ أَصَابَتْهُ عِلَّةٌ."
       ],
       "antonyms": [
-        "صَحِيحٌ: فِي الصِّحَّةِ وَسَلَامَةِ الْبَدَنِ.",
-        "سَلِيمٌ: بِمَعْنَى غَيْرِ الْمُصَابِ بِمَرَضٍ."
+        "صَحِيحٌ: فِي سَلَامَةِ الْجِسْمِ مِنَ الْمَرَضِ."
       ],
-      "usage_note_ar": "«الطِّفْلُ مَرِيضٌ» خَبَرٌ عَنْ حَالِ الطِّفْلِ. وَ«الْمَرْضَى» جَمْعُ تَكْسِيرٍ بِأَلِفٍ مَقْصُورَةٍ، فَلَا تَظْهَرُ عَلَيْهَا الْحَرَكَةُ فِي «زَارَ الطَّبِيبُ الْمَرْضَى».",
+      "usage_note_ar": "«مَرْضَى» جَمْعُ «مَرِيضٍ». وَفِي «أَصْبَحَ الْمَرْضَى فِي حَالٍ أَفْضَلَ» «الْمَرْضَى» اسْمُ «أَصْبَحَ» مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
@@ -12351,13 +12352,32 @@
           "pdf_lesson_page": 162,
           "printed_headword": "مَرِيضٌ",
           "attribution_note": "The speaker asks whether the other person is ill, not whether he is lazy."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 90,
+          "printed_glossary_position": 59,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مَرْضى",
+          "attribution_note": "Print 245 مُعْظَمُهُمْ مَرْضَى has the plural of the existing singular مَرِيضٌ. Distinct from the noun مَرَضٌ indexed one position earlier.",
+          "printed_lesson_page": 245,
+          "pdf_lesson_page": 39
         }
       ],
       "sources": [
         "https://www.isalkini.com/6846/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المريض"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المريض",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح"
       ]
     },
     {
@@ -29603,19 +29623,31 @@
       "arabic": "مَرَضٌ",
       "meaning_ar": "تَغَيُّرٌ غَيْرُ طَبِيعِيٍّ يُؤَثِّرُ فِي صِحَّةِ الْإِنْسَانِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَمْرَاضٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «م ر ض»، وَيُسْتَعْمَلُ مَصْدَرًا لِـ«مَرِضَ يَمْرَضُ». وَجَمْعُهُ «أَمْرَاضٌ» عَلَى «أَفْعَالٍ»."
       ],
       "collocations": [
-        "مَرَضٌ مُعْدٍ"
+        "مَرَضٌ مُعْدٍ",
+        "مَرَضٌ مُزْمِنٌ"
       ],
       "examples_ar": [
-        "قَدْ يَحْتَاجُ الْمَرَضُ إِلَى عِلَاجٍ."
+        "قَدْ يَحْتَاجُ الْمَرَضُ إِلَى عِلَاجٍ.",
+        "تَعَافَى مِنْ مَرَضٍ طَوِيلٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "دَاءٌ: لِمَا يُصِيبُ الْجِسْمَ أَوِ النَّفْسَ مِنْ عِلَّةٍ."
+      ],
+      "antonyms": [
+        "صِحَّةٌ: فِي مُقَابَلَةِ الِاخْتِلَالِ.",
+        "عَافِيَةٌ: فِي مُقَابَلَةِ الْمَرَضِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«مَرَضٌ» اِسْمٌ مُنَوَّنٌ، وَ«مَرِضَ» فِعْلٌ مَاضٍ مَبْنِيٌّ. وَ«مَرِيضٌ» مَنْ أَصَابَهُ الْمَرَضُ، وَلَيْسَ اسْمًا لِلْحَالِ نَفْسِهَا.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -29637,6 +29669,21 @@
           "index": 6,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 89,
+          "printed_glossary_position": 58,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مَرَض",
+          "attribution_note": "Print 245 الْمَرَضُ alongside poverty and ignorance. It belongs to the noun card, not the past verb مَرِضَ.",
+          "printed_lesson_page": 245,
+          "pdf_lesson_page": 39
         }
       ]
     },
@@ -40485,19 +40532,26 @@
       "arabic": "مُزَارِعٌ",
       "meaning_ar": "شَخْصٌ يَعْمَلُ فِي الزِّرَاعَةِ وَرِعَايَةِ الْمَحَاصِيلِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُزَارِعُونَ"
+        "اِسْمُ فَاعِلٍ عَلَى «مُفَاعِلٍ» مِنْ «زَارَعَ يُزَارِعُ»، وَجَذْرُهُ «ز ر ع». الْمُؤَنَّثُ «مُزَارِعَةٌ»، وَالْجَمْعُ «مُزَارِعُونَ» وَ«مُزَارِعَاتٌ»."
       ],
       "collocations": [
         "مُزَارِعُ الْخُضْرَوَاتِ"
       ],
       "examples_ar": [
-        "حَصَدَ الْمُزَارِعُ مَحْصُولَهُ."
+        "حَصَدَ الْمُزَارِعُ مَحْصُولَهُ.",
+        "يَسْقِي الْمُزَارِعُ الْمَحَاصِيلَ فِي الصَّبَاحِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فَلَّاحٌ: فِي مَنْ يَعْمَلُ فِي فِلَاحَةِ الْأَرْضِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«مُزَارِعٌ» شَخْصٌ، وَ«مَزَارِعُ» جَمْعُ مَزْرَعَةٍ. تَتَّفِقُ الْحُرُوفُ فِي الصُّورَتَيْنِ بِغَيْرِ شَكْلٍ، وَيَتَغَيَّرُ الْمَعْنَى بِالضَّبْطِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلح"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -40519,6 +40573,19 @@
           "index": 9,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 92,
+          "printed_glossary_position": 61,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مُزارِع",
+          "attribution_note": "The index marks damma on mīm and kasra on rāʾ; it means a farmer. Print 245 الْمَزَارِعُ and print 246 مَزْرَعَة refer to farms; not assigned as occurrences of the farmer."
         }
       ]
     },

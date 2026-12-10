@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(55, (i) => i + 1)));
-    expect(unit.length, 82);
+    expect(byPosition.keys, unorderedEquals(List.generate(62, (i) => i + 1)));
+    expect(unit.length, 89);
 
     for (final (id, pos, pdf, headword) in [
       ('l2u03_038', 1, 35, 'اِتَّفَقَ / يَتَّفِقُ'),
@@ -90,6 +90,13 @@ void main() {
       ('l4u13_009', 53, 35, 'مُتَحَدِّث'),
       ('ind_adjective_material_20261025_096', 54, 27, 'مُتَّصِلَة'),
       ('l2u16_015', 55, 31, 'مُحَرِّك'),
+      ('bayna_textbook_v2u09_056', 56, 31, 'مَراكِبُ شِراعِيَّة'),
+      ('bayna_textbook_v2u09_057', 57, 0, 'مَرَاكِزُ الْبَحْث'),
+      ('l2u01_006', 58, 39, 'مَرَض'),
+      ('l1u6_007', 59, 39, 'مَرْضى'),
+      ('ind_noun_transport_20261026_003', 60, 31, 'مَرْكَبات'),
+      ('l2u06_009', 61, 0, 'مُزارِع'),
+      ('bayna_textbook_v2u09_062', 62, 39, 'مَلَكَ / يَمْلِكُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
