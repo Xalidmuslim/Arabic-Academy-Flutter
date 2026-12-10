@@ -1627,7 +1627,8 @@
         "صِفَةٌ؛ الْمُؤَنَّثُ مُمْكِنَةٌ"
       ],
       "collocations": [
-        "حَلٌّ مُمْكِنٌ"
+        "حَلٌّ مُمْكِنٌ",
+        "هَذَا مُمْكِنٌ"
       ],
       "examples_ar": [
         "وَجَدَ الْفَرِيقُ حَلًّا مُمْكِنًا."
@@ -1635,8 +1636,28 @@
       "usage_note_ar": "يَخْتَلِفُ عَنِ الْمُحَقَّقِ الَّذِي ثَبَتَ وُقُوعُهُ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 71,
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مُمْكِن",
+          "attribution_note": "Print 337 states possibility, not certainty or permission. Preserve the existing verified adjective.",
+          "printed_lesson_page": 337,
+          "pdf_lesson_page": 131
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=131",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 3
     },

@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
-    expect(unit.length, 64);
+    expect(byPosition.keys, unorderedEquals(List.generate(48, (i) => i + 1)));
+    expect(unit.length, 73);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print39_20261207_001', 1, 131, 'اِبْتِعاد'),
       ('l2u13_026', 2, 131, 'اِتَّحَدَ / يَتَّحِدُ'),
@@ -66,6 +66,17 @@ void main() {
       ('bayna_textbook_v2u13_035', 35, 127, 'مَزايا'),
       ('l2u13_005', 36, 122, 'مِساحَة'),
       ('bayna_textbook_v2u13_037', 37, 135, 'مَطّاط'),
+      ('bayna_textbook_v2u13_038', 38, 127, 'مَعْدِنِيَّة'),
+      ('bayna_textbook_v2u13_039', 39, 135, 'مُقَدَّسَة'),
+      ('l2u04_007', 40, 127, 'مَمَرّات'),
+      ('ind_adjective_cognition_20261025_073', 41, 131, 'مُمْكِن'),
+      ('bayna_textbook_v2u13_042', 42, 131, 'مُنازَعات'),
+      ('l2u13_004', 43, 127, 'مَناطِق'),
+      ('bayna_textbook_v2u13_044', 44, 131, 'مَهْمُوم'),
+      ('bayna_textbook_v2u13_045', 45, 135, 'نَصارَى'),
+      ('l2u13_014', 46, 135, 'نِفْط'),
+      ('bayna_textbook_v2u13_047', 47, 135, 'وَسَط'),
+      ('bayna_textbook_v2u13_048', 48, 122, 'يا لَها'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -85,6 +96,6 @@ void main() {
       (w) => w.id == 'editorial_verbs_learning_20261025_052',
     );
     expect(verb.bookReferences.any(index13), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index13)).length, 37);
+    expect(unit.where((word) => word.bookReferences.any(index13)).length, 48);
   });
 }

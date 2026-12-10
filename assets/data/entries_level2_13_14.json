@@ -137,18 +137,21 @@
       "arabic": "مِنْطَقَةٌ",
       "meaning_ar": "جُزْءٌ مُحَدَّدٌ مِنْ بَلَدٍ أَوْ مَكَانٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَنَاطِقُ"
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «مَنَاطِقُ» عَلَى «مَفَاعِلَ»؛ وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ فِي النَّكِرَةِ غَيْرِ الْمُضَافَةِ."
       ],
       "collocations": [
-        "مِنْطَقَةٌ جُغْرَافِيَّةٌ"
+        "مِنْطَقَةٌ جُغْرَافِيَّةٌ",
+        "مَنَاطِقُ الْبَلَدِ"
       ],
       "examples_ar": [
         "تَقَعُ الْمَدِينَةُ فِي مِنْطَقَةٍ جَبَلِيَّةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَاحِيَةٌ: فِي مَعْنَى جُزْءٍ مِنْ مَكَانٍ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "تَقُولُ «مَرَرْتُ بِمَنَاطِقَ بَعِيدَةٍ» بِفَتْحِ الْقَافِ، وَ«مَرَرْتُ بِالْمَنَاطِقِ الْبَعِيدَةِ» بِكَسْرِهَا، لِدُخُولِ «أَلْ».",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -169,10 +172,29 @@
           "index": 4,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 73,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَناطِق",
+          "attribution_note": "Print 333 witnesses the geographic plural. Link existing singular; do not confuse it with مُنْطِق or speech vocabulary.",
+          "printed_lesson_page": 333,
+          "pdf_lesson_page": 127
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نطق"
+      ]
     },
     {
       "id": "l2u13_005",
@@ -648,10 +670,11 @@
       "arabic": "نَفْطٌ",
       "meaning_ar": "سَائِلٌ طَبِيعِيٌّ يُسْتَخْرَجُ مِنْ بَاطِنِ الْأَرْضِ وَيُسْتَعْمَلُ لِلطَّاقَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ مِنْ «ن ف ط». وَيَرِدُ «نِفْطٌ» بِالْكَسْرِ وَ«نَفْطٌ» بِالْفَتْحِ."
       ],
       "collocations": [
-        "إِنْتَاجُ النَّفْطِ"
+        "إِنْتَاجُ النَّفْطِ",
+        "نِفْطٌ خَامٌّ"
       ],
       "examples_ar": [
         "يُسْتَخْرَجُ النَّفْطُ مِنَ الْأَرْضِ."
@@ -659,7 +682,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "ضُبِطَتِ النُّونُ بِالْكَسْرِ فِي فِهْرِسِ الْكِتَابِ. وَيَرِدُ الْفَتْحُ أَيْضًا فِي الْمَعْجَمِ، وَلَا يَجْعَلُهُمَا ذَلِكَ مَادَّتَيْنِ مُخْتَلِفَتَيْنِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -680,10 +703,29 @@
           "index": 14,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 76,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "نِفْط",
+          "attribution_note": "Print 341 and index have initial kasra. The academy records both vowels; keep one stable card.",
+          "printed_lesson_page": 341,
+          "pdf_lesson_page": 135
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفط"
+      ]
     },
     {
       "id": "l2u13_015",

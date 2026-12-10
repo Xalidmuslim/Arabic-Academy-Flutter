@@ -36305,19 +36305,26 @@
       "arabic": "مَمَرٌّ",
       "meaning_ar": "طَرِيقٌ ضَيِّقٌ يُسْتَعْمَلُ لِلْمُرُورِ بَيْنَ مَكَانَيْنِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَمَرَّاتٌ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ مِنْ «مَرَّ يَمُرُّ»، مِنْ «م ر ر» عَلَى «مَفْعَلٍ» قَبْلَ الْإِدْغَامِ. وَجَمْعُهُ «مَمَرَّاتٌ»."
       ],
       "collocations": [
-        "مَمَرُّ الْمُشَاةِ"
+        "مَمَرُّ الْمُشَاةِ",
+        "مَمَرَّاتٌ مَائِيَّةٌ"
       ],
       "examples_ar": [
         "عَبَرَ النَّاسُ مَمَرَّ الْمُشَاةِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَسْلَكٌ مَائِيٌّ يَصْلُحُ لِمُرُورِ السُّفُنِ."
+      ],
+      "usage_note_ar": "«مَمَرٌّ» اِسْمٌ لِمَكَانِ الْمُرُورِ، وَهُوَ غَيْرُ «مُرُورٍ» الَّذِي يَدُلُّ عَلَى الْفِعْلِ نَفْسِهِ. وَ«الْمَمَرُّ الْمَائِيُّ» غَيْرُ مَمَرِّ الْبِنَاءِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -36339,6 +36346,21 @@
           "index": 7,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 70,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مَمَرّات",
+          "attribution_note": "Print 333 uses the plural for navigable waterways, not a building corridor. Existing singular and its sources retained.",
+          "printed_lesson_page": 333,
+          "pdf_lesson_page": 127
         }
       ]
     },
