@@ -500,6 +500,18 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بستان",
                     ])
+                elif entry["id"] == "ind_noun_health_20261025_076":
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                     (3, 2, 10, "print_textbook_index_position"))
+                    self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                      ref["pdf_glossary_page"], ref["pdf_lesson_page"]), ("كَبِدٌ", 41, 200, 42))
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبد",
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكَبِدُ?exact_search=true",
+                    ])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
-    expect(unit.length, 65);
+    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
+    expect(unit.length, 73);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_044', 1, null, 'أَجْبَرَ / يُجْبِرُ'),
       ('l2u11_025', 2, 43, 'إِحْسَانٌ'),
@@ -66,6 +66,15 @@ void main() {
       ('bayna_textbook_v3u10_035', 35, 42, 'طَبَائِعُ'),
       ('bayna_textbook_v3u10_036', 36, 43, 'عَاجِزٌ'),
       ('bayna_textbook_v3u10_037', 37, null, 'عَبَثٌ'),
+      ('bayna_textbook_v3u10_038', 38, 43, 'عُصْفُورٌ'),
+      ('l3u10_020', 39, 42, 'عَطَشٌ'),
+      ('l2u11_032', 40, 42, 'غَفَرَ / يَغْفِرُ'),
+      ('ind_noun_health_20261025_076', 41, 42, 'كَبِدٌ'),
+      ('bayna_textbook_v3u10_042', 42, 43, 'لَعَنَ / يَلْعَنُ'),
+      ('bayna_textbook_v3u10_043', 43, 42, 'لَهَثَ / يَلْهَثُ'),
+      ('bayna_textbook_v3u10_044', 44, 42, 'مَالِكٌ'),
+      ('l2u10_021', 45, 43, 'مَسَحَ / يَمْسَحُ'),
+      ('editorial_verbs_nature_20261025_002', 46, 42, 'مَشَى / يَمْشِي'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -78,6 +87,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 37);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 46);
   });
 }

@@ -2876,20 +2876,27 @@
     {
       "id": "l2u10_021",
       "arabic": "مَسَحَ",
-      "meaning_ar": "مَرَّرَ يَدَهُ أَوْ أَدَاةً عَلَى سَطْحٍ لِتَنْظِيفِهِ.",
+      "meaning_ar": "أَمَرَّ يَدَهُ أَوْ أَدَاةً عَلَى سَطْحٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَمْسَحُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «م س ح»، عَلَى «فَعَلَ يَفْعَلُ». الْمَصْدَرُ «مَسْحٌ»، وَالْأَمْرُ «اِمْسَحْ»، وَاسْمُ الْفَاعِلِ «مَاسِحٌ»، وَاسْمُ الْمَفْعُولِ «مَمْسُوحٌ». يَتَعَدَّى بِنَفْسِهِ، وَيَرِدُ مَعَ «عَلَى» فِي نَحْوِ «مَسَحَ بِيَدِهِ عَلَى الرَّأْسِ»."
       ],
       "collocations": [
-        "مَسَحَ الطَّاوِلَةَ"
+        "مَسَحَ الطَّاوِلَةَ",
+        "مَسَحَ السَّطْحَ",
+        "مَسَحَ بِيَدِهِ عَلَى الرَّأْسِ"
       ],
       "examples_ar": [
         "مَسَحَتْ أُمِّي الطَّاوِلَةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَمَرَّ يَدَهُ: فِي مَعْنَى الْمُرُورِ عَلَى السَّطْحِ.",
+        "نَظَّفَ: فِي مَسْحِ الْوَسَخِ فَقَطْ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أُمِّي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى مَا قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«الطَّاوِلَةَ» مَفْعُولٌ بِهِ. وَمَسْحُ الرَّأْسِ بِالْيَدِ قَدْ يَكُونُ لِلتَّلَطُّفِ، لَا لِلتَّنْظِيفِ.",
+      "additional_meanings_ar": [
+        "أَزَالَ الْبَلَلَ أَوِ الْوَسَخَ عَنْ سَطْحٍ بِإِمْرَارِ الْيَدِ أَوْ أَدَاةٍ عَلَيْهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2911,9 +2918,28 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 72,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مَسَحَ / يَمْسَحُ",
+          "attribution_note": "Print 227 فَمَسَحَ ذِفْرَاهُ, passing or stroking the hand, not necessarily cleaning. Keep former household sense.",
+          "printed_lesson_page": 227,
+          "pdf_lesson_page": 43
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسح"
+      ]
     },
     {
       "id": "l2u10_022",
