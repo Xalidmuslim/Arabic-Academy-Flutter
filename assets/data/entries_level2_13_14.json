@@ -2311,18 +2311,23 @@
       "arabic": "دَلِيلٌ",
       "meaning_ar": "شَيْءٌ يُسْتَعْمَلُ لِإِثْبَاتِ صِحَّةِ أَمْرٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَدِلَّةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «د ل ل»، وَمِنْ جُمُوعِهِ «أَدِلَّةٌ». وَيَرِدُ مَعَ «عَلَى» لِذِكْرِ الْمَدْلُولِ عَلَيْهِ."
       ],
       "collocations": [
-        "دَلِيلٌ وَاضِحٌ"
+        "دَلِيلٌ وَاضِحٌ",
+        "دَلِيلٌ عَلَى صِحَّةِ الْقَوْلِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْمُحَامِي دَلِيلًا."
+        "قَدَّمَ الْمُحَامِي دَلِيلًا.",
+        "عَرَضَ الْبَاحِثُ دَلِيلًا عَلَى صِحَّةِ النَّتِيجَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بُرْهَانٌ: فِيمَا يُثْبِتُ صِحَّةَ الْقَوْلِ.",
+        "قَرِينَةٌ: فِيمَا يُسْتَدَلُّ بِهِ وَلَا يَبْلُغُ دَائِمًا قُوَّةَ الْبُرْهَانِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«دَلِيلٌ عَلَى صِحَّةِ الْقَوْلِ» مَا يُثْبِتُهُ أَوْ يُرَجِّحُهُ، وَ«دَلِيلُ السَّائِحِ» قَدْ يَكُونُ مُرْشِدًا أَوْ كِتَابًا. وَ«دَلِيلًا» فِي الْمِثَالِ مَفْعُولٌ بِهِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2343,10 +2348,30 @@
           "index": 19,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 63,
+          "printed_glossary_position": 27,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "دَلِيل",
+          "attribution_note": "Print 280 وَهَذَا دَلِيلٌ عَلَى أَنَّهُ رَسُولٌ. A proof or indicator in context; not a guidebook.",
+          "printed_lesson_page": 280,
+          "pdf_lesson_page": 74
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=74",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دلل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برهن"
+      ]
     },
     {
       "id": "l2u14_020",

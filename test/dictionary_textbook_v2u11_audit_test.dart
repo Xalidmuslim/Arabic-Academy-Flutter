@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(19, (i) => i + 1)));
-    expect(unit.length, 54);
+    expect(byPosition.keys, unorderedEquals(List.generate(29, (i) => i + 1)));
+    expect(unit.length, 61);
     for (final (id, pos, pdf, headword) in [
       ('l2u14_038', 1, 74, 'أَثْبَتَ / يُثْبِتُ'),
       ('bayna_scan_v1_120', 2, 79, 'آخِر'),
@@ -48,6 +48,16 @@ void main() {
       ('l2u10_018', 17, 79, 'بِيئات'),
       ('l2u08_030', 18, null, 'تَسَلَّمَ / يَتَسَلَّمُ'),
       ('bayna_textbook_v2u11_019', 19, 79, 'تَكَفَّلَ / يَتَكَفَّلُ'),
+      ('l2u11_003', 20, 79, 'تَوْحِيد'),
+      ('bayna_textbook_v2u11_021', 21, 83, 'جَنِين'),
+      ('bayna_textbook_v2u11_022', 22, 87, 'حاسَبَ / يُحاسِبُ'),
+      ('bayna_textbook_v2u11_023', 23, 74, 'حَقائِق'),
+      ('bayna_textbook_v2u11_023', 24, 74, 'حَقِيقَة'),
+      ('l1u13_022', 25, 87, 'دُخول'),
+      ('l2u03_011', 26, 80, 'دَعْوَة'),
+      ('l2u14_019', 27, 74, 'دَلِيل'),
+      ('editorial_verbs_social_20261025_003', 28, 74, 'رَحَّبَ / يُرَحِّبُ'),
+      ('l2u11_009', 29, 79, 'رُسُل'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -72,6 +82,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index11)).length, 19);
+    expect(unit.where((word) => word.bookReferences.any(index11)).length, 28);
   });
 }
