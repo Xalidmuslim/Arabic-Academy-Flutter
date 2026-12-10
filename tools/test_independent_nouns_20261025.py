@@ -190,6 +190,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]), (38, 228, 55, 83))
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/طفل", entry["sources"])
+                elif entry["id"] == "ind_noun_transport_20261026_027":
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 4, 66))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (17, 228, 109))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -50,6 +50,12 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (33, 163))
                 self.assertIn(ref["source_url"], entry["sources"])
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس", entry["sources"])
+            elif entry["id"] == "editorial_agriculture_20261026_070":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 4, 70))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (21, 228, 105))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
