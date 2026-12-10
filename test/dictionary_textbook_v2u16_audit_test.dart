@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(9, (i) => i + 1)));
-    expect(unit.length, 48);
+    expect(byPosition.keys, unorderedEquals(List.generate(18, (i) => i + 1)));
+    expect(unit.length, 55);
     for (final (id, pos, pdf, headword) in [
       ('bayna_textbook_v2u16_001', 1, 192, 'أَجْهِزَة كَهْرَبَائِيَّة'),
       ('bayna_scan_v1_066', 2, 193, 'أَجْهِزَة'),
@@ -38,6 +38,20 @@ void main() {
       ('bayna_print46_20261207_009', 7, 205, 'اِسْتِغْلَال'),
       ('bayna_print46_20261207_010', 8, 205, 'اِسْتَفَادَ / يَسْتَفِيدُ'),
       ('l2u16_039', 9, 192, 'اِسْتَهْلَكَ'),
+      ('editorial_daily_society_20261025_042', 10, 201, 'أَسْعَار'),
+      ('bayna_scan_v1_284', 11, 197, 'أَسْمِدَة'),
+      ('l2u16_017', 12, 192, 'إِضَاءَة'),
+      ('l1u7_002', 13, 205, 'أَلْوَاح'),
+      (
+        'editorial_verbs_nature_20261025_056',
+        14,
+        192,
+        'اِنْخَفَضَ / يَنْخَفِضُ',
+      ),
+      ('bayna_textbook_v2u16_015', 15, 197, 'بَرْمِيل'),
+      ('bayna_textbook_v2u16_016', 16, 197, 'بِلَاسْتِيك'),
+      ('bayna_textbook_v2u16_017', 17, 192, 'تَبْذِير'),
+      ('editorial_daily_food_20261025_020', 18, 206, 'تَبْرِيد'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -50,7 +64,9 @@ void main() {
       expect(ref['printed_lesson_page'], pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index16)).length, 9);
+    expect(unit.where((word) => word.bookReferences.any(index16)).length, 18);
+    final board = unit.singleWhere((w) => w.id == 'l1u7_002');
+    expect(board.bookReferences.singleWhere(index16)['index'], 29);
     final consumption = unit.singleWhere((w) => w.id == 'l2u16_039');
     expect(consumption.bookReferences.singleWhere(index16)['index'], 39);
     expect(

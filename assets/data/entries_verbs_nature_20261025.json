@@ -1647,7 +1647,9 @@
       ],
       "collocations": [
         "اِنْخَفَضَتِ الْأَسْعَارُ",
-        "اِنْخَفَضَ مُسْتَوَى النَّهْرِ"
+        "اِنْخَفَضَ مُسْتَوَى النَّهْرِ",
+        "انْخَفَضَ الِاسْتِهْلَاكُ",
+        "انْخَفَضَتِ الْفَاتُورَةُ"
       ],
       "examples_ar": [
         "اِنْخَفَضَتْ أَسْعَارُ النَّفْطِ.",
@@ -1664,11 +1666,29 @@
         "اِرْتَفَعَ: فِي الْمِقْدَارِ وَالْمُسْتَوَى.",
         "زَادَ: فِي الْمِقْدَارِ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 51,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "اِنْخَفَضَ / يَنْخَفِضُ",
+          "attribution_note": "Print 398 has اِنْخَفَضَ with consumption and اِنْخَفَضَتْ with a bill. Existing intransitive behavior retained.",
+          "printed_lesson_page": 398,
+          "pdf_lesson_page": 192
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفض",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقص",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=192"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2,
