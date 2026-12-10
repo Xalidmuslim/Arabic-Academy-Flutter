@@ -50,6 +50,14 @@ class RestoredPageOneTest(unittest.TestCase):
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 43))
                     self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]), (1, 228, 63, 91))
+                elif r["id"] == "bayna_print01_restored_20261118_005":
+                    ref, = r["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 15))
+                    self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                      ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                     ("آبار", 1, 435, 229, 381, 175))
                 else:
                     self.assertEqual(r["book_references"], [])
                 self.assertGreaterEqual(len(r["examples_ar"]),2)
