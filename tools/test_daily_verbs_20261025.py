@@ -332,6 +332,20 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (23, 229, 168, 196))
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=197", e["sources"])
+            elif e["id"] == "editorial_verbs_nature_20261025_059":
+                ref, = e["book_references"]
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "printed_lesson_page", "pdf_lesson_page")),
+                    (2, 2, 9, "print_textbook_index_position", 16, 228, 237, 31),
+                )
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ألف",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

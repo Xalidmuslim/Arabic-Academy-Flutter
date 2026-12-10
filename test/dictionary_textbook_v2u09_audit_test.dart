@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(11, (i) => i + 1)));
-    expect(unit.length, 42);
+    expect(byPosition.keys, unorderedEquals(List.generate(20, (i) => i + 1)));
+    expect(unit.length, 51);
 
     for (final (id, pos, pdf, headword) in [
       ('l2u03_038', 1, 35, 'اِتَّفَقَ / يَتَّفِقُ'),
@@ -41,6 +41,20 @@ void main() {
       ('bayna_textbook_v2u09_009', 9, 39, 'أَقَلّ (مَا أَقَلَّ)'),
       ('l2u04_044', 10, 39, 'اِنْطَلَقَ / يَنْطَلِقُ'),
       ('bayna_textbook_v2u09_011', 11, 26, 'بَرِيد إِلِكْتُرُونِيّ'),
+      ('bayna_textbook_v2u09_012', 12, 31, 'بَطِيئَة'),
+      ('bayna_textbook_v2u09_013', 13, 26, 'بَعَثَ / يَبْعَثُ'),
+      ('l2u04_043', 14, 39, 'تَجَوَّلَ / يَتَجَوَّلُ'),
+      ('bayna_textbook_v2u09_015', 15, 39, 'تَقَاتَلَ / يَتَقَاتَلُ'),
+      (
+        'editorial_verbs_nature_20261025_059',
+        16,
+        31,
+        'تَكَوَّنَ / يَتَكَوَّنُ',
+      ),
+      ('l4draft04_018', 17, 35, 'تَنْمِيَة'),
+      ('l1u6_002', 18, 39, 'جَانِب'),
+      ('bayna_textbook_v2u09_019', 19, 31, 'جَعَلَ / يَجْعَلُ'),
+      ('l3u10_013', 20, 31, 'جَمَلٌ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(index9);
