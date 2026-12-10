@@ -273,6 +273,19 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertNotIn("pdf_lesson_page", ref)
                 self.assertNotIn("printed_lesson_page", ref)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سير", e["sources"])
+            elif e["id"] == "editorial_verbs_social_20261025_050":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 5, 76))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (35, 229, 126))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=126",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رغب",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=129",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=130",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=142",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

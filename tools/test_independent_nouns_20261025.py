@@ -207,6 +207,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضن",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=140",
                     ])
+                elif entry["id"] in {"ind_noun_education_20261025_002", "ind_noun_education_20261025_072"}:
+                    nursery = entry["id"].endswith("_002")
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 5, 77 if nursery else 75))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (36 if nursery else 34, 229, 139))
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("روض" if nursery else "دكتوراه"),
+                    ])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

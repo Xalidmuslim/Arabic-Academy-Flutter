@@ -2396,18 +2396,27 @@
       "arabic": "عَادَةٌ",
       "meaning_ar": "عَمَلٌ يَفْعَلُهُ الْإِنْسَانُ مُرَارًا حَتَّى يَأْلَفَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَادَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ع و د»، وَجَمْعُهُ «عَادَاتٌ». وَتُسْتَعْمَلُ صِيغَةُ «عَادَةً» مَنْصُوبَةً لِبَيَانِ مَا يَقَعُ فِي الْغَالِبِ."
       ],
       "collocations": [
-        "عَادَةٌ حَسَنَةٌ"
+        "عَادَةٌ حَسَنَةٌ",
+        "عَادَةٌ يَوْمِيَّةٌ",
+        "يَحْدُثُ عَادَةً"
       ],
       "examples_ar": [
-        "الْقِرَاءَةُ عَادَةٌ نَافِعَةٌ."
+        "الْقِرَاءَةُ عَادَةٌ نَافِعَةٌ.",
+        "يَبْدَأُ الدَّرْسُ عَادَةً فِي السَّاعَةِ الثَّامِنَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "فِي الْغَالِبِ: لِـ«عَادَةً» عِنْدَ بَيَانِ مَا يَقَعُ كَثِيرًا."
+      ],
+      "antonyms": [
+        "نَادِرًا: مُقَابِلٌ سِيَاقِيٌّ لِكَثْرَةِ الْوُقُوعِ."
+      ],
+      "usage_note_ar": "«الْقِرَاءَةُ عَادَةٌ حَسَنَةٌ» فِيهِ اسْمٌ مَرْفُوعٌ، وَ«يَقْرَأُ عَادَةً» فِيهِ لَفْظٌ مَنْصُوبٌ يَدُلُّ عَلَى مَا يَفْعَلُهُ فِي الْغَالِبِ.",
+      "additional_meanings_ar": [
+        "يُقَالُ «عَادَةً» بِمَعْنَى «فِي الْغَالِبِ» عِنْدَ وَصْفِ مَا يَتَكَرَّرُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2429,9 +2438,28 @@
           "index": 13,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 5,
+          "index": 80,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "عَادَة",
+          "attribution_note": "The lesson actually uses عَادَةً meaning usually; preserve the noun and explain the adverbial use separately.",
+          "printed_lesson_page": 111,
+          "pdf_lesson_page": 139
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود"
+      ]
     },
     {
       "id": "l2u12_014",
