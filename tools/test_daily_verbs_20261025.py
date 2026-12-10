@@ -318,6 +318,13 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229", e["sources"])
                 self.assertIn(f"https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page={pdf}", e["sources"])
                 self.assertIn(f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}", e["sources"])
+            elif e["id"] == "editorial_verbs_social_20261025_077":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 7, 50))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (13, 229, 151, 179))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرض", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

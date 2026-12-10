@@ -11,20 +11,36 @@ bool index7(Map<String, dynamic> ref) =>
 
 void main() {
   test('Level two Arabic language index preserves verified forms and IDs', () {
-    final m = jsonDecode(File('assets/data/corpus_manifest.json').readAsStringSync());
-    final words = decodeAndMergeCorpora((m['files'] as List)
-        .cast<String>().map((p) => File(p).readAsStringSync()).toList());
+    final m = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (m['files'] as List)
+          .cast<String>()
+          .map((p) => File(p).readAsStringSync())
+          .toList(),
+    );
     final unit = filterWordsByChapter(words, 2, 7);
     final refs = unit.expand((word) => word.bookReferences).where(index7);
-    expect(refs.map((ref) => ref['printed_glossary_position']),
-        unorderedEquals(List.generate(5, (i) => i + 1)));
-    expect(unit.length, 42);
+    expect(
+      refs.map((ref) => ref['printed_glossary_position']),
+      unorderedEquals(List.generate(13, (i) => i + 1)),
+    );
+    expect(unit.length, 50);
     for (final (id, pos, pdf, headword) in [
       ('l2u09_011', 1, 187, 'اِتِّصَال'),
       ('l2u09_027', 2, 179, 'أَثَّرَ / يُؤَثِّرُ'),
       ('bayna_scan_v1_127', 3, 179, 'أُخْرَى'),
       ('bayna_scan_v1_142', 4, 183, 'أَخِير'),
       ('l2u09_018', 5, 174, 'إِذَاعَة'),
+      ('bayna_scan_v1_189', 6, 183, 'أُرْدِيَّة (الْأُرْدِيَّة)'),
+      ('bayna_print44_20261207_002', 7, 187, 'اِزْدَهَرَ / يَزْدَهِرُ'),
+      ('bayna_scan_v1_240', 8, 187, 'أَسَاس'),
+      ('bayna_scan_v1_244', 9, 179, 'أَسَالِيب'),
+      ('bayna_textbook_v2u07_010', 10, 179, 'إِسْبَانِيَّة'),
+      ('bayna_print46_20261207_002', 11, 187, 'اِسْتِعْمَار'),
+      ('l1u5_027', 12, 180, 'أَضَافَ / يُضِيفُ'),
+      ('editorial_verbs_social_20261025_077', 13, 179, 'أَقْرَضَ / يُقْرِضُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(index7);
