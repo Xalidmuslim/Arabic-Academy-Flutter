@@ -2200,10 +2200,12 @@
       "arabic": "ضَرِيبَةٌ",
       "meaning_ar": "مَالٌ تَفْرِضُهُ الدَّوْلَةُ وَتَجْمَعُهُ لِتَمْوِيلِ خَدَمَاتِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ضَرَائِبُ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ض ر ب» عَلَى «فَعِيلَةٍ». جَمْعُهُ «ضَرَائِبُ» عَلَى «فَعَائِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
-        "ضَرِيبَةُ الْمَبِيعَاتِ"
+        "ضَرِيبَةُ الْمَبِيعَاتِ",
+        "فَرَضَ ضَرَائِبَ",
+        "ضَرَائِبُ الْوَقُودِ"
       ],
       "examples_ar": [
         "دَفَعَتِ الشَّرِكَةُ الضَّرِيبَةَ."
@@ -2211,7 +2213,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الشَّرِكَةُ» فَاعِلٌ، وَ«الضَّرِيبَةَ» مَفْعُولٌ بِهِ. وَيُقَالُ «بِضَرَائِبَ» بِالْفَتْحَةِ، وَ«بِالضَّرَائِبِ» بِالْكَسْرَةِ لِدُخُولِ «أَلْ».",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -2222,6 +2224,21 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 72,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "ضَرَائِب",
+          "attribution_note": "Print 407 uses public levies, the plural of ضريبة. Existing level 4 reference remains unverified.",
+          "printed_lesson_page": 407,
+          "pdf_lesson_page": 201
         }
       ],
       "book_reference": {
@@ -2235,7 +2252,11 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=201",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرب"
+      ]
     }
   ]
 }

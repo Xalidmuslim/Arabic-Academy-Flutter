@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(33, (i) => i + 1)));
-    expect(unit.length, 70);
+    expect(byPosition.keys, unorderedEquals(List.generate(41, (i) => i + 1)));
+    expect(unit.length, 77);
     for (final (id, pos, pdf, headword) in [
       ('bayna_textbook_v2u16_001', 1, 192, 'أَجْهِزَة كَهْرَبَائِيَّة'),
       ('bayna_scan_v1_066', 2, 193, 'أَجْهِزَة'),
@@ -67,6 +67,14 @@ void main() {
       ('ind_noun_transport_20261026_079', 31, 197, 'شَاحِنَات'),
       ('bayna_textbook_v2u16_032', 32, null, 'الشَّرْقُ الْأَوْسَطُ'),
       ('l2u09_025', 33, 204, 'صَدَّرَ / يُصَدِّرُ'),
+      ('bayna_textbook_v2u16_034', 34, null, 'ضَاعَفَ / يُضَاعِفُ'),
+      ('l4u10_025', 35, 201, 'ضَرَائِب'),
+      ('ind_noun_environment_20261026_131', 36, 205, 'طَاقَة شَمْسِيَّة'),
+      ('l2u12_017', 37, 197, 'طَاقَة'),
+      ('l1u3_042', 38, 193, 'طَبَخَ / يَطْبُخُ'),
+      ('bayna_textbook_v2u05_050', 39, 192, 'عَجَب (لَا عَجَبَ)'),
+      ('bayna_textbook_v2u16_040', 40, 192, 'غَسَّالَة'),
+      ('editorial_daily_society_20261025_050', 41, 192, 'فَاتُورَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -79,7 +87,9 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index16)).length, 33);
+    expect(unit.where((word) => word.bookReferences.any(index16)).length, 41);
+    final energy = unit.singleWhere((w) => w.id == 'l2u12_017');
+    expect(energy.bookReferences.singleWhere(index16)['index'], 1);
     final board = unit.singleWhere((w) => w.id == 'l1u7_002');
     expect(board.bookReferences.singleWhere(index16)['index'], 29);
     final consumption = unit.singleWhere((w) => w.id == 'l2u16_039');

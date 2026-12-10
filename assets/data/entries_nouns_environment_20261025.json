@@ -2891,22 +2891,45 @@
     {
       "id": "ind_noun_environment_20261026_131",
       "arabic": "طَاقَةٌ شَمْسِيَّةٌ",
-      "meaning_ar": "طَاقَةٌ تُسْتَمَدُّ مِنْ ضَوْءِ الشَّمْسِ وَتُحَوَّلُ إِلَى كَهْرَبَاءَ أَوْ حَرَارَةٍ.",
+      "meaning_ar": "طَاقَةٌ تَحْمِلُهَا أَشِعَّةُ الشَّمْسِ، وَيُمْكِنُ الِانْتِفَاعُ بِهَا فِي التَّدْفِئَةِ أَوْ تَوْلِيدِ الْكَهْرَبَاءِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "تَرْكِيبٌ وَصْفِيٌّ؛ «طَاقَةٌ» اِسْمٌ مُؤَنَّثٌ مِنْ «ط و ق»، وَ«شَمْسِيَّةٌ» نَعْتٌ مُؤَنَّثٌ مَنْسُوبٌ إِلَى الشَّمْسِ."
       ],
       "collocations": [
-        "أَلْوَاحُ الطَّاقَةِ الشَّمْسِيَّةِ"
+        "أَلْوَاحُ الطَّاقَةِ الشَّمْسِيَّةِ",
+        "الطَّاقَةُ الشَّمْسِيَّةُ",
+        "اسْتِغْلَالُ الطَّاقَةِ الشَّمْسِيَّةِ"
       ],
       "examples_ar": [
         "ثَبَّتَ الْعَامِلُ أَلْوَاحًا لِلطَّاقَةِ الشَّمْسِيَّةِ."
       ],
-      "usage_note_ar": "مَصْدَرٌ مِنْ مَصَادِرِ الطَّاقَةِ الْمُتَجَدِّدَةِ.",
+      "usage_note_ar": "هِيَ مِنْ مَصَادِرِ الطَّاقَةِ الْمُتَجَدِّدَةِ. وَفِي الْمِثَالِ «أَلْوَاحًا» مَفْعُولٌ بِهِ، وَ«الشَّمْسِيَّةِ» نَعْتٌ مَجْرُورٌ لِـ«الطَّاقَةِ».",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 16,
+          "index": 73,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "طَاقَة شَمْسِيَّة",
+          "attribution_note": "Print 411 uses the phrase as the lesson title; the source is sunlight, not necessarily electricity after conversion.",
+          "printed_lesson_page": 411,
+          "pdf_lesson_page": 205
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=205",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },
