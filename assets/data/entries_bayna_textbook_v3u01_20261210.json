@@ -728,12 +728,29 @@
           "attribution_note": "Print 3 refers to people’s beliefs in a religious context. The heading records the printed broken plural.",
           "printed_lesson_page": 3,
           "pdf_lesson_page": 29
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 77,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "عَقِيدَةٌ",
+          "attribution_note": "Print 292 الْعَقِيدَةُ الصَّحِيحَةُ الْخَالِصَةُ مِنَ الشِّرْكِ.",
+          "printed_lesson_page": 292,
+          "pdf_lesson_page": 108
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
