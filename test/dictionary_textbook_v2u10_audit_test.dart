@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(38, (i) => i + 1)));
-    expect(unit.length, 62);
+    expect(byPosition.keys, unorderedEquals(List.generate(47, (i) => i + 1)));
+    expect(unit.length, 71);
     for (final (id, pos, pdf, headword) in [
       ('l4draft03_024', 1, 53, 'أَداء'),
       ('bayna_scan_v1_170', 2, 57, 'إِذَنْ'),
@@ -67,6 +67,15 @@ void main() {
       ('l1u15_034', 36, 61, 'قاسَ / يَقِيسُ'),
       ('l2u10_003', 37, 61, 'قَذارَة'),
       ('editorial_verbs_learning_20261025_036', 38, 57, 'لاحَظَ / يُلاحِظُ'),
+      ('bayna_textbook_v2u10_039', 39, 57, 'لَذِيذ'),
+      ('bayna_textbook_v2u10_040', 40, 48, 'ما أَطْيَبَ'),
+      ('bayna_textbook_v2u10_041', 41, 61, 'مُتَحَضِّرَة'),
+      ('bayna_textbook_v2u10_042', 42, 61, 'مُتَخَلِّفَة'),
+      ('bayna_textbook_v2u10_043', 43, 53, 'مَرَّات'),
+      ('l2u03_018', 44, 61, 'مَسْؤُولِيَّة'),
+      ('ind_adjective_context_20261025_018', 45, 53, 'مُسْتَمِرَّة'),
+      ('bayna_textbook_v2u10_046', 46, 53, 'مَسْكَن'),
+      ('bayna_textbook_v2u10_047', 47, 48, 'مَلْبَس'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -91,6 +100,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index10)).length, 38);
+    expect(unit.where((word) => word.bookReferences.any(index10)).length, 47);
   });
 }

@@ -132,6 +132,13 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 self.assertNotIn("pdf_lesson_page", bare)
                 self.assertEqual(definite["pdf_lesson_page"], 196)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمم", entry["sources"])
+            elif entry["id"] == "ind_adjective_context_20261025_018":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 10))
+                self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (45, 228, 259, 53))
+                self.assertEqual(ref["printed_headword"], "مُسْتَمِرَّة")
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرر", entry["sources"])
             elif entry["id"] == "ind_adjective_context_20261025_032":
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 10))
