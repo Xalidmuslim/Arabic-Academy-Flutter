@@ -196,6 +196,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 4, 66))
                     self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (17, 228, 109))
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور", entry["sources"])
+                elif entry["id"] == "ind_noun_education_20261025_001":
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 5, 71))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (30, 229, 139))
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضن",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=140",
+                    ])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
