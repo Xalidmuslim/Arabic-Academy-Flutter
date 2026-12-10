@@ -30,6 +30,12 @@ void main() {
         ('editorial_verbs_home_20261025_073', 9, 'أَظْهَرَ'),
         ('bayna_scan_v1_534', 10, 'أَفْوَاهٌ'),
         ('bayna_scan_v1_544', 11, 'أَقْدَمَ'),
+        ('bayna_textbook_v4u01_012', 12, 'أَمْرِيكَا'),
+        ('bayna_print57_20261207_006', 13, 'اِنْتِحَارٌ'),
+        ('bayna_print33_20261206_003', 14, 'أَنْذَرَ'),
+        ('bayna_textbook_v4u01_015', 15, 'أَنْفُسُكُمْ'),
+        ('bayna_print34_20261206_012', 16, 'أَنْوَاعٌ'),
+        ('bayna_print35_20261206_019', 17, 'أَوْبِئَةٌ'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         expect(card.arabic, word);
@@ -43,6 +49,8 @@ void main() {
         expect(ref['pdf_glossary_page'], 218);
         expect(ref['printed_lesson_page'], 3);
         expect(ref['pdf_lesson_page'], 21);
+        if (pos == 15) expect(ref['printed_headword'], 'أَنْفُسَكُمْ');
+        if (pos == 16) expect(ref['printed_headword'], 'أَنْوَاعِ');
       }
     },
   );
