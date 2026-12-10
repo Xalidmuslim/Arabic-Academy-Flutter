@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(18, (i) => i + 1)));
-    expect(unit.length, 55);
+    expect(byPosition.keys, unorderedEquals(List.generate(25, (i) => i + 1)));
+    expect(unit.length, 62);
     for (final (id, pos, pdf, headword) in [
       ('bayna_textbook_v2u16_001', 1, 192, 'أَجْهِزَة كَهْرَبَائِيَّة'),
       ('bayna_scan_v1_066', 2, 193, 'أَجْهِزَة'),
@@ -52,6 +52,13 @@ void main() {
       ('bayna_textbook_v2u16_016', 16, 197, 'بِلَاسْتِيك'),
       ('bayna_textbook_v2u16_017', 17, 192, 'تَبْذِير'),
       ('editorial_daily_food_20261025_020', 18, 206, 'تَبْرِيد'),
+      ('bayna_textbook_v2u16_019', 19, 197, 'تَجْمِيل'),
+      ('bayna_textbook_v2u16_020', 20, 205, 'تَدْفِئَة'),
+      ('editorial_daily_food_20261025_019', 21, 205, 'تَسْخِين'),
+      ('bayna_textbook_v2u16_022', 22, 205, 'تَوْلِيد'),
+      ('bayna_textbook_v2u16_023', 23, null, 'جَدَّدَ / يُجَدِّدُ'),
+      ('l2u05_032', 24, 192, 'جَرَّبَ / يُجَرِّبُ'),
+      ('editorial_culinary_20261026_058', 25, 192, 'خَلَّاط'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -61,10 +68,10 @@ void main() {
       expect(ref['printed_glossary_page'], 435);
       expect(ref['pdf_glossary_page'], 229);
       expect(ref['pdf_lesson_page'], pdf);
-      expect(ref['printed_lesson_page'], pdf + 206);
+      expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index16)).length, 18);
+    expect(unit.where((word) => word.bookReferences.any(index16)).length, 25);
     final board = unit.singleWhere((w) => w.id == 'l1u7_002');
     expect(board.bookReferences.singleWhere(index16)['index'], 29);
     final consumption = unit.singleWhere((w) => w.id == 'l2u16_039');

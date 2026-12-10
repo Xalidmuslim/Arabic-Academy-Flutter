@@ -142,11 +142,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                   ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  ("غِذاء", 42, 435, 229, 363, 157))
-            elif entry["id"] in {"editorial_daily_society_20261025_042", "editorial_daily_food_20261025_020"}:
+            elif entry["id"] in {"editorial_daily_society_20261025_042", "editorial_daily_food_20261025_020", "editorial_daily_food_20261025_019"}:
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
                                  (2, 2, 16, "print_textbook_index_position"))
-                pos, pdf = (10, 201) if entry["id"].endswith("_042") else (18, 206)
+                pos, pdf = {"042": (10, 201), "020": (18, 206), "019": (21, 205)}[entry["id"][-3:]]
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  (pos, 229, pdf + 206, pdf))
@@ -260,9 +260,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غذي",
                 ])
-            elif entry["id"] in {"editorial_daily_society_20261025_042", "editorial_daily_food_20261025_020"}:
+            elif entry["id"] in {"editorial_daily_society_20261025_042", "editorial_daily_food_20261025_020", "editorial_daily_food_20261025_019"}:
                 self.assertIn(ref["source_url"], entry["sources"])
-                root = "سعر" if entry["id"].endswith("_042") else "برد"
+                root = {"042": "سعر", "020": "برد", "019": "سخن"}[entry["id"][-3:]]
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root,
                               entry["sources"])
             else:

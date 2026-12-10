@@ -71,6 +71,13 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 if root:
                     sources.append("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root)
                 self.assertEqual(entry["sources"], sources)
+            elif entry["id"] == "editorial_culinary_20261026_058":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 16))
+                self.assertEqual((textbook_position(ref), ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (25, 398, 192))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلط",
+                              entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
