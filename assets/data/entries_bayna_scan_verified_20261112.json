@@ -1540,12 +1540,30 @@
         "تُسَاهِمُ الْمُطَالَعَةُ فِي إِثْرَاءِ الْمَعْرِفَةِ."
       ],
       "usage_note_ar": "يَدُلُّ «إِثْرَاءُ النِّقَاشِ» عَلَى زِيَادَةِ فَائِدَتِهِ، وَلَا يَلْزَمُ مِنْ كَثْرَةِ الْكَلَامِ أَنْ يَكُونَ النِّقَاشُ أَغْنَى.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 33,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "إِثْرَاءٌ",
+          "attribution_note": "Print 109 has إِثْرَاءِ الدُّوَلِ الْغَنِيَّةِ. Financial and broader enrichment senses are already distinct.",
+          "printed_lesson_page": 109,
+          "pdf_lesson_page": 135
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثرو",
         "https://www.arabdict.com/ar/عربي-عربي/أثرى",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -2186,12 +2204,30 @@
         "تَعَلَّمَ الْأَجَانِبُ اللُّغَةَ الْعَرَبِيَّةَ."
       ],
       "usage_note_ar": "قَدْ يَكُونُ الشَّخْصُ غَرِيبًا فِي مَدِينَةٍ مِنْ بَلَدِهِ وَلَيْسَ أَجْنَبِيًّا فِيهَا. وَ«أَجَانِبُ» فِي سِيَاقِ الْقَرَابَةِ لَا يَعْنِي بِالضَّرُورَةِ اخْتِلَافَ الْجِنْسِيَّةِ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 34,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَجَانِبُ",
+          "attribution_note": "Print 108 uses مِنَ الْأَجَانِبِ of foreigners, not a kinship term.",
+          "printed_lesson_page": 108,
+          "pdf_lesson_page": 134
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وطن",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -12832,7 +12868,8 @@
       "arabic": "أَرْقَامٌ",
       "meaning_ar": "رُمُوزٌ تُكْتَبُ بِهَا الْأَعْدَادُ؛ فَالرَّمْزَانِ «٢» وَ«٥» رَقْمَانِ يُمْكِنُ أَنْ يُكْتَبَ بِهِمَا الْعَدَدُ «٢٥».",
       "additional_meanings_ar": [
-        "عَلَامَاتٌ عَدَدِيَّةٌ تُخَصَّصُ لِلتَّمْيِيزِ أَوِ التَّرْتِيبِ، كَأَرْقَامِ الصَّفَحَاتِ وَالْهَوَاتِفِ."
+        "عَلَامَاتٌ عَدَدِيَّةٌ تُخَصَّصُ لِلتَّمْيِيزِ أَوِ التَّرْتِيبِ، كَأَرْقَامِ الصَّفَحَاتِ وَالْهَوَاتِفِ.",
+        "بَيَانَاتٌ عَدَدِيَّةٌ تُعَبِّرُ عَنْ نَتَائِجِ إِحْصَاءٍ أَوْ قِيَاسٍ."
       ],
       "grammar": [
         "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ»، مُفْرَدُهُ «رَقْمٌ»، وَهُوَ مُذَكَّرٌ مِنْ «ر ق م».",
@@ -12849,13 +12886,31 @@
         "تَحَقَّقَ الْمُحَرِّرُ مِنْ أَرْقَامِ الصَّفَحَاتِ."
       ],
       "usage_note_ar": "«الْعَدَدُ» مِقْدَارٌ أَوْ قِيمَةٌ، وَ«الرَّقْمُ» فِي الْحِسَابِ رَمْزٌ لِكِتَابَتِهِ. وَقَدْ يُطْلَقُ «الرَّقْمُ» عَلَى السِّلْسِلَةِ كُلِّهَا فِي «رَقْمِ الْهَاتِفِ». وَالْحُرُوفُ لَيْسَتْ ضِدًّا لِلْأَرْقَامِ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 36,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَرْقَامٌ",
+          "attribution_note": "Print 109 calls the statistical figures الأَرْقَام. Add that sense separately from digits and labels.",
+          "printed_lesson_page": 109,
+          "pdf_lesson_page": 135
+        }
+      ],
       "sources": [
         "https://aljam3.com/ar/39951/73248/15",
         "https://arabily.app/bayna-yadayk-1/unit-3/",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/%D8%B1%D9%82%D9%85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقم",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {

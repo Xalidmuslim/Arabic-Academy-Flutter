@@ -920,12 +920,29 @@
           "index": 17,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 40,
+          "printed_glossary_position": 9,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "اِقْتِصَادٌ",
+          "attribution_note": "Print 113, exercise 6 item 8, has بِنَاءِ اقْتِصَادِ الدُّوَلِ, national economy. Preserve thrift sense separately.",
+          "printed_lesson_page": 113,
+          "pdf_lesson_page": 139
         }
       ],
       "source_group": "level2_topic_curated_unverified",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصد",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/economic%2Bsystem"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/economic%2Bsystem",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=139"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",

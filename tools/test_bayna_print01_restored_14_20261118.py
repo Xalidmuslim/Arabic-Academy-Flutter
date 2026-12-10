@@ -59,7 +59,16 @@ class RestoredPageOneTest(unittest.TestCase):
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                      ("آبار", 1, 435, 229, 381, 175))
                 else:
-                    self.assertEqual(r["book_references"], [])
+                    if r["id"] == "bayna_print01_restored_20261118_009":
+                        ref, = r["book_references"]
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                         (3, 1, 6, "print_textbook_index_position"))
+                        self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                          ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                         ("أَبْحَاثٌ", 1, 174, 201, 109, 135))
+                    else:
+                        self.assertEqual(r["book_references"], [])
                 self.assertGreaterEqual(len(r["examples_ar"]),2)
                 self.assertGreaterEqual(len(r["grammar"]),2)
                 for s in [r["arabic"],r["meaning_ar"],r["usage_note_ar"],*r["additional_meanings_ar"],*r["grammar"],*r["collocations"],*r["synonyms"],*r["antonyms"],*r["examples_ar"]]:
