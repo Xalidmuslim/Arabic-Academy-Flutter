@@ -1732,18 +1732,22 @@
       "arabic": "شُعُورٌ",
       "meaning_ar": "مَا يُحِسُّ بِهِ الْإِنْسَانُ مِنْ فَرَحٍ أَوْ حُزْنٍ أَوْ غَيْرِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَشَاعِرُ"
+        "مَصْدَرٌ مُذَكَّرٌ لِلْفِعْلِ «شَعَرَ يَشْعُرُ»، عَلَى «فُعُولٍ» مِنْ «ش ع ر»."
       ],
       "collocations": [
-        "شُعُورٌ جَمِيلٌ"
+        "شُعُورٌ جَمِيلٌ",
+        "شُعُورٌ طَبِيعِيٌّ",
+        "شُعُورٌ بِالْقَلَقِ"
       ],
       "examples_ar": [
         "وَصَفَ وَلِيدٌ شُعُورَهُ فِي الدَّفْتَرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "إِحْسَاسٌ: فِي الْمَعْنَى النَّفْسِيِّ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُقَالُ «شُعُورٌ بِالْقَلَقِ» بِالْبَاءِ، وَ«شُعُورٌ بِأَنَّ شَيْئًا سَيَحْدُثُ» عِنْدَ ذِكْرِ جُمْلَةٍ. وَيُمَيِّزُ السِّيَاقُ بَيْنَ «شُعُورٍ» بِمَعْنَى الْإِحْسَاسِ وَصُورَةِ «شُعُورٍ» الَّتِي تَأْتِي جَمْعًا لِـ«شَعْرٍ».",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1764,10 +1768,29 @@
           "index": 8,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 62,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "شُعُور",
+          "attribution_note": "Print 302 describes a normal feeling of worry, not awareness of a fact as such.",
+          "printed_lesson_page": 302,
+          "pdf_lesson_page": 96
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شعر"
+      ]
     },
     {
       "id": "l3u16_009",

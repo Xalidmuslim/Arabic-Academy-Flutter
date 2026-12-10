@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(29, (i) => i + 1)));
-    expect(unit.length, 59);
+    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
+    expect(unit.length, 66);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_061', 1, 109, 'أَجْنَبِيَّة'),
       ('editorial_verbs_social_20261025_034', 2, 96, 'اِحْتَرَمَ / يَحْتَرِمُ'),
@@ -58,6 +58,14 @@ void main() {
       ('l3u01_025', 27, 96, 'حِكْمَة'),
       ('l1u2_014', 28, 96, 'الْخال'),
       ('l2u12_014', 29, 109, 'سُلُوك'),
+      ('l2u12_002', 30, 101, 'شابّ'),
+      ('l3u16_008', 31, 96, 'شُعُور'),
+      ('bayna_textbook_v2u12_032', 32, 101, 'شُيُوخ'),
+      ('bayna_textbook_v2u12_033', 33, 96, 'ضَرَّ / يَضُرُّ'),
+      ('bayna_textbook_v2u12_034', 34, 109, 'عالٍ (الْعالي)'),
+      ('bayna_textbook_v2u12_035', 35, 101, 'عَطاء'),
+      ('bayna_textbook_v2u12_036', 36, 101, 'غَزْوَة'),
+      ('l2u06_015', 37, 101, 'قاضٍ (الْقاضي)'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -72,6 +80,6 @@ void main() {
     }
     final verb = words.singleWhere((w) => w.id == 'bayna_scan_20261114_001');
     expect(verb.bookReferences.any(index12), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 29);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 37);
   });
 }

@@ -41217,10 +41217,11 @@
       "arabic": "قَاضٍ",
       "meaning_ar": "شَخْصٌ يَفْصِلُ فِي النِّزَاعَاتِ وَيُصْدِرُ الْأَحْكَامَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قُضَاةٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «قَضَى يَقْضِي»، عَلَى «فَاعِلٍ» بَعْدَ الْإِعْلَالِ، مِنْ «ق ض ي». وَهُوَ مَنْقُوصٌ، وَجَمْعُهُ «قُضَاةٌ»، وَالْمُؤَنَّثُ «قَاضِيَةٌ»."
       ],
       "collocations": [
-        "قَاضٍ عَادِلٌ"
+        "قَاضٍ عَادِلٌ",
+        "قَاضِي الْمَحْكَمَةِ"
       ],
       "examples_ar": [
         "أَصْدَرَ الْقَاضِي حُكْمًا."
@@ -41228,8 +41229,12 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "تُحْذَفُ الْيَاءُ فِي «هَذَا قَاضٍ» وَ«مَرَرْتُ بِقَاضٍ»، وَتَثْبُتُ فِي «رَأَيْتُ قَاضِيًا» وَ«جَاءَ الْقَاضِي» وَ«قَاضِي الْمَحْكَمَةِ».",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قضي"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -41251,6 +41256,21 @@
           "index": 15,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 68,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "قاضٍ (الْقاضي)",
+          "attribution_note": "Print 307 has the indefinite accusative قَاضِيًا. Both indefinite and definite nominative spellings are one index position; keep existing judicial meaning and ID.",
+          "printed_lesson_page": 307,
+          "pdf_lesson_page": 101
         }
       ]
     },
