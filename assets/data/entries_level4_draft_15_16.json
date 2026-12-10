@@ -1856,18 +1856,25 @@
       "arabic": "مُشْتَرَكٌ",
       "meaning_ar": "مَا يَنْتَمِي إِلَى طَرَفَيْنِ أَوْ أَكْثَرَ أَوْ يَتَّفِقُونَ عَلَيْهِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُشْتَرَكَةٌ"
+        "صِفَةٌ عَلَى «مُفْتَعَلٍ» مِنْ «اِشْتَرَكَ»، وَالْجَذْرُ «ش ر ك». الْمُؤَنَّثُ «مُشْتَرَكَةٌ». وَ«مُشْتَرِكٌ» بِكَسْرِ الرَّاءِ اِسْمُ الْفَاعِلِ."
       ],
       "collocations": [
-        "هَدَفٌ مُشْتَرَكٌ"
+        "هَدَفٌ مُشْتَرَكٌ",
+        "لُغَةٌ مُشْتَرَكَةٌ"
       ],
       "examples_ar": [
-        "وَجَدَ الطَّرَفَانِ هَدَفًا مُشْتَرَكًا."
+        "وَجَدَ الطَّرَفَانِ هَدَفًا مُشْتَرَكًا.",
+        "بَحَثَ الْفَرِيقَانِ عَنْ هَدَفٍ مُشْتَرَكٍ.",
+        "تُسَهِّلُ اللُّغَةُ الْمُشْتَرَكَةُ التَّفَاهُمَ بَيْنَ الْمَجْمُوعَاتِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "جَامِعٌ: فِيمَا يَجْمَعُ أَطْرَافًا، مِثْلَ «لُغَةٌ جَامِعَةٌ»."
+      ],
+      "antonyms": [
+        "خَاصٌّ بِطَرَفٍ وَاحِدٍ: فِي مُقَابَلَةِ مَا يَشْتَرِكُ فِيهِ عِدَّةُ أَطْرَافٍ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «مَشْرُوعٌ مُشْتَرَكٌ» وَصْفٌ لِلْمَشْرُوعِ بِفَتْحِ الرَّاءِ، وَفِي «طَالِبٌ مُشْتَرِكٌ فِي الْمَشْرُوعِ» نَصِفُ مَنْ يُشَارِكُ بِكَسْرِهَا.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -1888,10 +1895,29 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Fourth-level learner dictionary independent provisional thematic set; official textbook chapters not checked."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 84,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مُشْتَرَك",
+          "attribution_note": "Print 151 لُغَةٌ مُشْتَرَكَةٌ. Preserve feminine textual usage and distinguish from active مُشْتَرِك.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك"
+      ]
     },
     {
       "id": "l4u16_020",

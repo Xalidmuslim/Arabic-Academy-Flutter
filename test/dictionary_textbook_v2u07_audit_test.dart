@@ -24,9 +24,14 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index7);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(41, (i) => i + 1)),
+      unorderedEquals(List.generate(53, (i) => i + 1)),
     );
-    expect(unit.length, 74);
+    expect(unit.length, 82);
+    expect(unit.where((word) => word.bookReferences.any(index7)).length, 52);
+    expect(
+      unit.where((word) => word.id == 'bayna_textbook_v2u07_043').length,
+      1,
+    );
     for (final (id, pos, pdf, headword) in [
       ('l2u09_011', 1, 187, 'اِتِّصَال'),
       ('l2u09_027', 2, 179, 'أَثَّرَ / يُؤَثِّرُ'),
@@ -69,15 +74,29 @@ void main() {
       ('bayna_textbook_v2u07_039', 39, 179, 'فَصِيحَة'),
       ('bayna_textbook_v2u07_040', 40, 179, 'فِقْه'),
       ('bayna_textbook_v2u07_041', 41, 183, 'فِي أَمَانِ اللَّهِ'),
+      ('bayna_textbook_v2u07_043', 42, 179, 'قَبَائِلُ'),
+      ('bayna_textbook_v2u07_043', 43, 0, 'قَبيلَة'),
+      ('bayna_textbook_v2u07_044', 44, 187, 'قَوِيَ / يَقْوَى'),
+      ('bayna_textbook_v2u07_045', 45, 183, 'كُلِّيَّة الشّريعَة'),
+      ('l2u07_002', 46, 187, 'لَهْجَة'),
+      ('l4u16_019', 47, 179, 'مُشْتَرَك'),
+      ('l2u07_019', 48, 179, 'مَعانٍ'),
+      ('bayna_textbook_v2u07_049', 49, 187, 'مِلْيُون'),
+      ('bayna_textbook_v2u07_050', 50, 183, 'نِداء'),
+      ('bayna_textbook_v2u07_051', 51, 179, 'نَشَأَ / يَنْشَأُ'),
+      ('l2u07_031', 52, 0, 'نطَق / يَنْطِقُ'),
+      ('bayna_textbook_v2u07_053', 53, 187, 'هَجَرَ / يَهْجُرُ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
-      final ref = word.bookReferences.singleWhere(index7);
+      final ref = word.bookReferences.singleWhere(
+        (r) => index7(r) && r['printed_glossary_position'] == pos,
+      );
       expect(ref['index'], 37 + pos);
       expect(ref['printed_glossary_position'], pos);
       expect(ref['printed_glossary_page'], 201);
       expect(ref['pdf_glossary_page'], 229);
-      expect(ref['printed_lesson_page'], pdf - 28);
-      expect(ref['pdf_lesson_page'], pdf);
+      expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
+      expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
       expect(ref['printed_headword'], headword);
     }
   });
