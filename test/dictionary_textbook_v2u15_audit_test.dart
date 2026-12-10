@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(33, (i) => i + 1)));
-    expect(unit.length, 66);
+    expect(byPosition.keys, unorderedEquals(List.generate(38, (i) => i + 1)));
+    expect(unit.length, 70);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print01_restored_20261118_005', 1, 175, 'آبار'),
       ('bayna_scan_v1_081', 2, 175, 'إِحْراق'),
@@ -62,6 +62,11 @@ void main() {
       ('bayna_textbook_v2u15_031', 31, 170, 'سَرَطان'),
       ('bayna_textbook_v2u15_032', 32, 175, 'سَمْع'),
       ('ind_noun_health_20261025_058', 33, null, 'شِرْيان'),
+      ('l4u15_012', 34, 175, 'الصَّرْفُ الصِّحِّيُّ'),
+      ('l4u15_012', 35, null, 'صَرْفٌ صِحِّيٌّ'),
+      ('ind_adjective_context_20261025_092', 36, 170, 'صِناعِيَّة'),
+      ('l3u14_022', 37, 175, 'عَذْب'),
+      ('semantic_polysemy_20261025_001', 38, 175, 'عُيُون'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -74,7 +79,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index15)).length, 33);
+    expect(unit.where((word) => word.bookReferences.any(index15)).length, 37);
     final consumption = unit.singleWhere((w) => w.id == 'l2u16_024');
     expect(
       consumption.bookReferences.any(

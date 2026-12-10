@@ -63,6 +63,11 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=131",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن",
                 ])
+            elif entry["id"] == "ind_adjective_context_20261025_092":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 15))
+                self.assertEqual((textbook_position(ref), ref["printed_lesson_page"], ref["pdf_lesson_page"]), (36, 376, 170))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنع", entry["sources"])
             elif entry["id"] == "ind_adjective_context_20261025_121":
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 13))

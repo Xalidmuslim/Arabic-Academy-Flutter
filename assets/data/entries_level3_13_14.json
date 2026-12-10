@@ -2248,20 +2248,27 @@
     {
       "id": "l3u14_022",
       "arabic": "عَذْبٌ",
-      "meaning_ar": "مَاءٌ غَيْرُ مَالِحٍ وَمُنَاسِبٌ لِلشُّرْبِ إِذَا كَانَ نَقِيًّا.",
+      "meaning_ar": "وَصْفٌ لِمَاءٍ قَلِيلِ الْمُلُوحَةِ، فَلَا يَغْلِبُ عَلَيْهِ طَعْمُ الْمِلْحِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ عَذْبَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى وَزْنِ «فَعْلٍ» مِنَ «ع ذ ب»، وَالْمُؤَنَّثُ «عَذْبَةٌ»."
       ],
       "collocations": [
-        "مَاءٌ عَذْبٌ"
+        "مَاءٌ عَذْبٌ",
+        "صَوْتٌ عَذْبٌ"
       ],
       "examples_ar": [
         "الْبِئْرُ فِيهَا مَاءٌ عَذْبٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "سَائِغٌ: فِيمَا يَطِيبُ ذَوْقُهُ مِنَ الْمَاءِ، لَا فِي الدَّلَالَةِ عَلَى قِلَّةِ الْمُلُوحَةِ وَحْدَهَا."
+      ],
+      "antonyms": [
+        "مِلْحٌ: فِي وَصْفِ الْمَاءِ."
+      ],
+      "usage_note_ar": "لَا يَلْزَمُ مِنْ عُذُوبَةِ الْمَاءِ أَنْ يَكُونَ نَقِيًّا. وَفِي الْمِثَالِ «عَذْبٌ» نَعْتٌ مَرْفُوعٌ لِـ«مَاءٌ»، وَشِبْهُ الْجُمْلَةِ «فِيهَا» خَبَرٌ مُقَدَّمٌ لَهُ.",
+      "additional_meanings_ar": [
+        "حَسَنُ الْوَقْعِ فِي السَّمْعِ؛ يُقَالُ فِي الْكَلَامِ وَالصَّوْتِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2282,10 +2289,33 @@
           "index": 22,
           "official_end_glossary_checked": false,
           "attribution_note": "Verifiable TOC topic; lexical selections and explanatory definitions authored independently"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 70,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "عَذْب",
+          "attribution_note": "Print 381 distinguishes the adjectives النَّقِيّ and الْعَذْب. Here drinkability is not implied by low salinity.",
+          "printed_lesson_page": 381,
+          "pdf_lesson_page": 175
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عذب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملح"
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ]
     },
     {
       "id": "l3u14_023",

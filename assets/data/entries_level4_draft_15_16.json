@@ -471,12 +471,15 @@
     {
       "id": "l4u15_012",
       "arabic": "صَرْفٌ صِحِّيٌّ",
-      "meaning_ar": "شَبَكَةٌ تَجْمَعُ الْمِيَاهَ الْمُسْتَعْمَلَةَ وَتَنْقُلُهَا لِلْمُعَالَجَةِ.",
+      "meaning_ar": "التَّعَامُلُ مَعَ الْمِيَاهِ الْمُسْتَعْمَلَةِ بِطَرِيقَةٍ تَحْفَظُ صِحَّةَ النَّاسِ وَتَحْمِي الْبِيئَةَ مِنَ التَّلَوُّثِ.",
       "grammar": [
-        "تَرْكِيبٌ اِسْمِيٌّ"
+        "تَرْكِيبٌ وَصْفِيٌّ: «صَرْفٌ» مَصْدَرُ «صَرَفَ» عَلَى وَزْنِ «فَعْلٍ» مِنْ «ص ر ف»، وَ«صِحِّيٌّ» نَعْتٌ مَنْسُوبٌ إِلَى «صِحَّةٍ» مِنْ «ص ح ح».",
+        "يَتْبَعُ النَّعْتُ الْمَنْعُوتَ فِي الْإِعْرَابِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ: «صَرْفٌ صِحِّيٌّ» وَ«الصَّرْفُ الصِّحِّيُّ»."
       ],
       "collocations": [
-        "شَبَكَةُ الصَّرْفِ الصِّحِّيِّ"
+        "شَبَكَةُ الصَّرْفِ الصِّحِّيِّ",
+        "خَدَمَاتُ الصَّرْفِ الصِّحِّيِّ",
+        "مِيَاهُ الصَّرْفِ الصِّحِّيِّ"
       ],
       "examples_ar": [
         "تُطَوِّرُ الْمَدِينَةُ شَبَكَةَ الصَّرْفِ الصِّحِّيِّ."
@@ -484,7 +487,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الصَّرْفُ الصِّحِّيُّ» اسْمُ الْخِدْمَةِ، وَ«شَبَكَةُ الصَّرْفِ الصِّحِّيِّ» اسْمُ الشَّبَكَةِ الْمُسْتَعْمَلَةِ فِيهَا. وَفِي الْمِثَالِ «شَبَكَةَ» مَفْعُولٌ بِهِ، وَ«الصَّرْفِ» مُضَافٌ إِلَيْهِ، وَ«الصِّحِّيِّ» نَعْتٌ مَجْرُورٌ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -505,10 +508,46 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Fourth-level learner dictionary independent provisional thematic set; official textbook chapters not checked."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 67,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "الصَّرْفُ الصِّحِّيُّ",
+          "attribution_note": "The definite form appears in the index and in the construct phrase مِيَاهُ الصَّرْفِ الصِّحِّيِّ in print 381. Citation endings are editorial.",
+          "printed_lesson_page": 381,
+          "pdf_lesson_page": 175
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 68,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "صَرْفٌ صِحِّيٌّ",
+          "attribution_note": "The indefinite phrase crosses two lines of the index; citation diacritics supplied editorially. It is the same expression as position 34, with no separate lesson witness confirmed."
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/صرف",
+        "https://www.who.int/ar/teams/environment-climate-change-and-health/water-sanitation-and-health/sanitation-safety"
+      ],
+      "example_evidence": [
+        "independently_written_example"
+      ]
     },
     {
       "id": "l4u15_013",
