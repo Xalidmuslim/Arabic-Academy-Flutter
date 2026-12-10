@@ -3401,3 +3401,21 @@
 Сверены [بأر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/بأر), [حرق](https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرق), [خطر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطر), [أرض](https://www.arabicacademy.gov.eg/ar/search_engine/roots/أرض), [أزم](https://www.arabicacademy.gov.eg/ar/search_engine/roots/أزم), [هلك](https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك), [سرف](https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرف), [شجر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/شجر), [عمل](https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل) и [لهب](https://www.arabicacademy.gov.eg/ar/search_engine/roots/لهب). Смысловые отношения ограничены отдельными значениями: умеренность противопоставлена избыточности, а не использованию ресурса вообще. Для колодцев, деревьев и земли в географическом смысле нет строгих антонимов. Существующие примеры и прежние ссылки не удалены; их общий редакторский статус не повышался.
 
 **10/52 позиций** на 10 прежних карточках, фильтр 46 (36 дополнительных). Корпус 8 862. Далее №11 أَلْقَى / يُلْقِي.
+
+### Тема 15: позиции №11–19
+
+| № | Запись указателя | ID | Урок (печ. / PDF) | Объём проверки |
+|---|---|---|---|---|
+| 11 | أَلْقَى / يُلْقِي | `editorial_verbs_home_20261025_077` | 385 / 179 | Положить броском, выбросить; другие значения сохранены. |
+| 12 | اِنْقَرَضَ / يَنْقَرِضُ | `bayna_print61_20261207_004` | 385 / 179 | Исчезнуть как вид, не единичная гибель. |
+| 13 | أَنْهار | `bayna_print34_20261206_009` | 381 / 175 | Точное множественное, прежняя словарная атрибуция сохранена. |
+| 14 | إِيقاف | `bayna_print38_20261206_012` | 385 / 179 | Прекращение процесса, в отличие от его самопроизвольной остановки. |
+| 15 | بِحار | `l1u10_019` | 381 / 175 | Множественное بَحْر, прежний ID. |
+| 16 | بَيان | `l3u01_014` | 389 / 183 | Разъяснение, не официальное заявление. |
+| 17 | تُرْبَة | `l2u15_003` | 381 / 175 | Почва, не весь участок земли. |
+| 18 | تَصَحُّر | `l2u15_024` | 385 / 179 | Процесс ухудшения качества земель, не сама пустыня. |
+| 19 | جَوْلَة | `bayna_textbook_v2u15_019` | 385 / 179 | Новая карточка: обход, экскурсия; раунд выделен как другой смысл. |
+
+Сверены [لقي](https://www.arabicacademy.gov.eg/ar/search_engine/roots/لقي), [قرض](https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرض), [نهر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهر), [وقف](https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقف), [بحر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحر), [بين](https://www.arabicacademy.gov.eg/ar/search_engine/roots/بين), [ترب](https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترب), [صحر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحر) и [جول](https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول). Для экскурсии и раунда строгого лексического антонима нет; «этап» относится только ко второму смыслу. Вычитаны самостоятельные примеры, управление, падежи и согласование. Старые подтверждённые атрибуции не удалены.
+
+**19/52 позиций** на 19 карточках (1 новая, 18 прежних); фильтр 53 (34 дополнительные), весь корпус 8 863. Далее №20 حُرُوب.

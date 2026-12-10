@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(10, (i) => i + 1)));
-    expect(unit.length, 46);
+    expect(byPosition.keys, unorderedEquals(List.generate(19, (i) => i + 1)));
+    expect(unit.length, 53);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print01_restored_20261118_005', 1, 175, 'آبار'),
       ('bayna_scan_v1_081', 2, 175, 'إِحْراق'),
@@ -39,6 +39,15 @@ void main() {
       ('bayna_scan_v1_314', 8, 183, 'أَشْجار'),
       ('bayna_scan_v1_462', 9, 183, 'أَعْمال'),
       ('l1u15_019', 10, 176, 'اِلْتِهاب'),
+      ('editorial_verbs_home_20261025_077', 11, 179, 'أَلْقَى / يُلْقِي'),
+      ('bayna_print61_20261207_004', 12, 179, 'اِنْقَرَضَ / يَنْقَرِضُ'),
+      ('bayna_print34_20261206_009', 13, 175, 'أَنْهار'),
+      ('bayna_print38_20261206_012', 14, 179, 'إِيقاف'),
+      ('l1u10_019', 15, 175, 'بِحار'),
+      ('l3u01_014', 16, 183, 'بَيان'),
+      ('l2u15_003', 17, 175, 'تُرْبَة'),
+      ('l2u15_024', 18, 179, 'تَصَحُّر'),
+      ('bayna_textbook_v2u15_019', 19, 179, 'جَوْلَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -51,7 +60,7 @@ void main() {
       expect(ref['printed_lesson_page'], pdf + 206);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index15)).length, 10);
+    expect(unit.where((word) => word.bookReferences.any(index15)).length, 19);
     final consumption = unit.singleWhere((w) => w.id == 'l2u16_024');
     expect(
       consumption.bookReferences.any(
@@ -60,7 +69,7 @@ void main() {
       isTrue,
     );
     expect(
-      unit.singleWhere((w) => w.id == 'l2u15_003').bookReferences.any(index15),
+      unit.singleWhere((w) => w.id == 'l2u15_004').bookReferences.any(index15),
       isFalse,
     );
   });
