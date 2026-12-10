@@ -180,17 +180,22 @@
       "arabic": "هِجْرَةٌ",
       "meaning_ar": "انْتِقَالُ الْإِنْسَانِ مِنْ مَكَانٍ إِلَى مَكَانٍ آخَرَ لِلْإِقَامَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ هِجْرَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فِعْلَةٍ» مِنْ «ه ج ر». وَهُوَ مِنْ مَصَادِرِ «هَاجَرَ»، وَجَمْعُهُ «هِجْرَاتٌ»."
       ],
       "collocations": [
-        "الْهِجْرَةُ إِلَى الْخَارِجِ"
+        "الْهِجْرَةُ إِلَى الْخَارِجِ",
+        "الْهِجْرَةُ مِنَ الرِّيفِ إِلَى الْمَدِينَةِ"
       ],
       "examples_ar": [
         "تَتَغَيَّرُ حَيَاةُ النَّاسِ بَعْدَ الْهِجْرَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اِنْتِقَالٌ لِلْإِقَامَةِ: فِي تَغْيِيرِ مَكَانِ السَّكَنِ."
+      ],
+      "antonyms": [
+        "بَقَاءٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ عَدَمِ مُغَادَرَةِ الْمَوْطِنِ."
+      ],
+      "usage_note_ar": "قَدْ تَكُونُ الْهِجْرَةُ دَاخِلَ الدَّوْلَةِ الْوَاحِدَةِ، وَلَا تَسْتَلْزِمُ عُبُورَ حُدُودِهَا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -212,10 +217,29 @@
           "index": 5,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 102,
+          "printed_glossary_position": 56,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "هِجْرَة",
+          "attribution_note": "The phrase الْهِجْرَةُ مِنَ الرِّيفِ إِلَى الْمَدِينَةِ is internal migration; prior links retained.",
+          "printed_lesson_page": 77,
+          "pdf_lesson_page": 105
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هجر"
+      ]
     },
     {
       "id": "l3u03_006",
@@ -1398,19 +1422,24 @@
     {
       "id": "l3u03_032",
       "arabic": "هَاجَرَ",
-      "meaning_ar": "انْتَقَلَ مِنْ بَلَدٍ إِلَى آخَرَ لِسَكَنٍ أَوْ عَمَلٍ.",
+      "meaning_ar": "اِنْتَقَلَ مِنْ مَكَانٍ إِلَى مَكَانٍ آخَرَ لِيُقِيمَ فِيهِ أَوْ يَعْمَلَ فِيهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُهَاجِرُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى وَزْنِ «فَاعَلَ» مِنْ «ه ج ر». الْمُضَارِعُ «يُهَاجِرُ»، وَالْمَصْدَرُ «هِجْرَةٌ» وَ«مُهَاجَرَةٌ»، وَالْأَمْرُ «هَاجِرْ»، وَاسْمُ الْفَاعِلِ «مُهَاجِرٌ»."
       ],
       "collocations": [
         "هَاجَرَ إِلَى بَلَدٍ آخَرَ"
       ],
       "examples_ar": [
-        "هَاجَرَ الرَّجُلُ لِطَلَبِ الْعَمَلِ."
+        "هَاجَرَ الرَّجُلُ لِطَلَبِ الْعَمَلِ.",
+        "هَاجَرَتْ أُسْرَةٌ مِنَ الرِّيفِ إِلَى الْمَدِينَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اِنْتَقَلَ لِلْإِقَامَةِ"
+      ],
+      "antonyms": [
+        "بَقِيَ فِي مَوْطِنِهِ: مُقَابِلٌ سِيَاقِيٌّ فِي مَعْنَى مُغَادَرَةِ الْمَوْطِنِ."
+      ],
+      "usage_note_ar": "تَدُلُّ «مِنْ» عَلَى مَكَانِ الِانْطِلَاقِ، وَ«إِلَى» عَلَى الْوِجْهَةِ. وَتَقَعُ الْهِجْرَةُ دَاخِلَ الْبَلَدِ الْوَاحِدِ أَوْ بَيْنَ بَلَدَيْنِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1432,10 +1461,30 @@
           "index": 32,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 101,
+          "printed_glossary_position": 55,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "هَاجَرَ / يُهَاجِرُ",
+          "attribution_note": "Rural inhabitants move to cities; pilgrimage or short visit is not meant. PDF113 also uses هَاجَرَ.",
+          "printed_lesson_page": 77,
+          "pdf_lesson_page": 105
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هجر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113"
+      ]
     },
     {
       "id": "l3u03_033",

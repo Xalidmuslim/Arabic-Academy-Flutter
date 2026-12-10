@@ -259,18 +259,24 @@
       "arabic": "نَحْوٌ",
       "meaning_ar": "عِلْمٌ يَدْرُسُ تَرْكِيبَ الْجُمْلَةِ وَوَظَائِفَ الْكَلِمَاتِ فِيهَا.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «ن ح و». وَيَرِدُ مُضَافًا فِي مَعْنَى التَّقْرِيبِ، نَحْوُ «نَحْوُ مِئَةِ شَخْصٍ»."
       ],
       "collocations": [
-        "قَوَاعِدُ النَّحْوِ"
+        "قَوَاعِدُ النَّحْوِ",
+        "نَحْوُ مِئَةِ شَخْصٍ"
       ],
       "examples_ar": [
-        "تَعَلَّمْتُ قَاعِدَةً فِي النَّحْوِ."
+        "تَعَلَّمْتُ قَاعِدَةً فِي النَّحْوِ.",
+        "حَضَرَ نَحْوُ مِئَةِ شَخْصٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَرِيبٌ مِنْ: فِي سِيَاقِ التَّقْرِيبِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عِلْمُ النَّحْوِ» اسْمٌ لِعِلْمٍ. وَ«نَحْوُ مِئَةِ شَخْصٍ» تَقْرِيبٌ لِلْعَدَدِ. وَ«ذَهَبَ نَحْوَ الْبَابِ» فِيهِ الدَّلَالَةُ عَلَى الْجِهَةِ.",
+      "additional_meanings_ar": [
+        "مِقْدَارٌ قَرِيبٌ مِنْ عَدَدٍ مَذْكُورٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -292,9 +298,28 @@
           "index": 7,
           "official_end_glossary_checked": false,
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+          "book": 2,
+          "part": 1,
+          "chapter": 4,
+          "index": 99,
+          "printed_glossary_position": 53,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَحْو",
+          "attribution_note": "This index specifically glosses نَحْو as قَرِيبٌ مِنْ; passage approximates percentages. Preserve the existing grammar sense.",
+          "printed_lesson_page": 77,
+          "pdf_lesson_page": 105
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحو"
+      ]
     },
     {
       "id": "l2u07_008",
