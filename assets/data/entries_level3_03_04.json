@@ -2210,18 +2210,28 @@
       "arabic": "ضَبْطٌ",
       "meaning_ar": "حِفْظُ الشَّيْءِ بِدِقَّةٍ وَالْقُدْرَةُ عَلَى نَقْلِهِ صَحِيحًا.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «ضَبَطَ يَضْبِطُ» عَلَى «فَعْلٍ» مِنْ «ض ب ط». وَ«النَّفْسِ» مُضَافٌ إِلَيْهِ."
       ],
       "collocations": [
-        "ضَبْطُ الرَّاوِي"
+        "ضَبْطُ الرَّاوِي",
+        "ضَبْطُ النَّفْسِ",
+        "ضَبْطُ النَّفْسِ عِنْدَ الْغَضَبِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ نَقْلُ الْحَدِيثِ إِلَى الضَّبْطِ."
+        "يَحْتَاجُ نَقْلُ الْحَدِيثِ إِلَى الضَّبْطِ.",
+        "يُعِينُ ضَبْطُ النَّفْسِ عَلَى حُسْنِ التَّصَرُّفِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "التَّحَكُّمُ فِي النَّفْسِ: فِي مَعْنَى كَفِّ الِانْدِفَاعِ.",
+        "الْإِتْقَانُ: فِي وَصْفِ دِقَّةِ حِفْظِ الشَّيْءِ وَنَقْلِهِ."
+      ],
+      "antonyms": [
+        "الِانْفِلَاتُ: مُقَابِلٌ سِيَاقِيٌّ لِضَبْطِ النَّفْسِ، لَا لِضَبْطِ الرَّاوِي."
+      ],
+      "usage_note_ar": "«نَقْلُ» فَاعِلٌ وَ«الْحَدِيثِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «ضَبْطُ» فَاعِلٌ، وَ«حُسْنِ» مَجْرُورٌ بِـ«عَلَى». لَا يُخْلَطُ ضَبْطُ النَّفْسِ بِضَبْطِ الرَّاوِي.",
+      "additional_meanings_ar": [
+        "ضَبْطُ النَّفْسِ: كَفُّهَا عَنِ الِانْدِفَاعِ وَالتَّحَكُّمُ فِي التَّصَرُّفِ، خُصُوصًا عِنْدَ الْغَضَبِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2242,10 +2252,33 @@
           "index": 13,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 2,
+          "index": 58,
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "ضَبْطُ (النَّفْسِ)",
+          "attribution_note": "The lesson has ضبط النفس عند الغضب. Retain the distinct term used of transmitters.",
+          "printed_lesson_page": 23,
+          "pdf_lesson_page": 49
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=49",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط"
+      ],
+      "example_evidence": [
+        "independently_written_example",
+        "independently_written_example"
+      ]
     },
     {
       "id": "l3u04_014",
