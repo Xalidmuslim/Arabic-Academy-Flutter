@@ -36428,19 +36428,29 @@
       "arabic": "رِسَالَةٌ",
       "meaning_ar": "كَلَامٌ مَكْتُوبٌ يُرْسِلُهُ شَخْصٌ إِلَى شَخْصٍ آخَرَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رَسَائِلُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ر س ل». وَمِنْ جُمُوعِهِ «رَسَائِلُ» عَلَى «فَعَائِلَ». وَ«رَسَائِلُ» مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "رِسَالَةٌ قَصِيرَةٌ"
+        "رِسَالَةٌ قَصِيرَةٌ",
+        "رِسَالَةٌ إِلِكْتُرُونِيَّةٌ",
+        "رَسَائِلُ مُرْسَلَةٌ"
       ],
       "examples_ar": [
-        "كَتَبْتُ رِسَالَةً إِلَى صَدِيقِي."
+        "كَتَبْتُ رِسَالَةً إِلَى صَدِيقِي.",
+        "أَجَبْتُ عَنْ ثَلَاثِ رَسَائِلَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَكْتُوبٌ: فِي الرِّسَالَةِ الْمَكْتُوبَةِ، وَلَا يُرَادُ كُلُّ مَكْتُوبٍ.",
+        "خِطَابٌ: إِذَا كَانَ الْمَقْصُودُ رِسَالَةً مَكْتُوبَةً مُوَجَّهَةً إِلَى مُخَاطَبٍ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "يُقَالُ «عَنْ رَسَائِلَ» بِفَتْحَةِ الْجَرِّ، وَ«عَنِ الرَّسَائِلِ» بِالْكَسْرَةِ مَعَ «أَلْ». وَالرِّسَالَةُ هِيَ الْمَضْمُونُ الْمُرْسَلُ، لَا خِدْمَةُ الْبَرِيدِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسل"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -36462,6 +36472,36 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 60,
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "رَسائِل",
+          "attribution_note": "Print 232 أَرَى رَسَائِلَ عَلَى شَاشَةِ الْحَاسُوبِ. The broken plural and next singular position use the same stable card.",
+          "printed_lesson_page": 232,
+          "pdf_lesson_page": 26
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 61,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "رِسالَة",
+          "attribution_note": "Print 232 هَذِهِ رِسَالَةٌ مِنْ صَدِيقِي. Singular explicitly listed next to the plural; both references are retained on one card.",
+          "printed_lesson_page": 232,
+          "pdf_lesson_page": 26
         }
       ]
     },

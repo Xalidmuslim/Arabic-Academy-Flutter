@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(26, (i) => i + 1)));
-    expect(unit.length, 57);
+    expect(byPosition.keys, unorderedEquals(List.generate(33, (i) => i + 1)));
+    expect(unit.length, 63);
 
     for (final (id, pos, pdf, headword) in [
       ('l2u03_038', 1, 35, 'اِتَّفَقَ / يَتَّفِقُ'),
@@ -61,9 +61,18 @@ void main() {
       ('bayna_textbook_v2u09_024', 24, 31, 'حِمار'),
       ('bayna_textbook_v2u09_025', 25, 31, 'حَمامٌ زاجِل'),
       ('l1u7_010', 26, 26, 'حَواسيب'),
+      ('l3u10_002', 27, 31, 'حَيَوانات'),
+      ('bayna_textbook_v2u09_028', 28, 39, 'رَخاء'),
+      ('l2u04_021', 29, 26, 'رَسائِل'),
+      ('l2u04_021', 30, 26, 'رِسالَة'),
+      ('editorial_verbs_learning_20261025_030', 31, 35, 'رَفَضَ / يَرْفُضُ'),
+      ('bayna_textbook_v2u09_032', 32, 35, 'ساخِن'),
+      ('ind_noun_transport_20261026_090', 33, 31, 'سُفُن'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
-      final ref = word.bookReferences.singleWhere(index9);
+      final ref = word.bookReferences.singleWhere(
+        (r) => index9(r) && r["printed_glossary_position"] == pos,
+      );
       expect(ref, equals(byPosition[pos]));
       expect(ref['printed_glossary_page'], 434);
       expect(ref['pdf_glossary_page'], 228);

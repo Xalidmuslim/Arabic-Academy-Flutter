@@ -346,6 +346,20 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ألف",
                 ])
+            elif e["id"] == "editorial_verbs_learning_20261025_030":
+                ref, = e["book_references"]
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "printed_lesson_page", "pdf_lesson_page")),
+                    (2, 2, 9, "print_textbook_index_position", 31, 228, 241, 35),
+                )
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=35",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفض",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
