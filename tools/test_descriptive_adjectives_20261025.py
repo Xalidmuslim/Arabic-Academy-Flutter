@@ -182,6 +182,17 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (59, 228, 289, 83))
                 self.assertEqual(ref["printed_headword"], "مَوْجود")
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجد", entry["sources"])
+            elif entry["id"] == "ind_adjective_context_20261025_093":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 13))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_glossary_page"],
+                                  ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                  ref["pdf_lesson_page"]), (20, 435, 229, 333, 127))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

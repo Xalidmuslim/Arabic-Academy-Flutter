@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(16, (i) => i + 1)));
-    expect(unit.length, 45);
+    expect(byPosition.keys, unorderedEquals(List.generate(26, (i) => i + 1)));
+    expect(unit.length, 55);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print39_20261207_001', 1, 131, 'اِبْتِعاد'),
       ('l2u13_026', 2, 131, 'اِتَّحَدَ / يَتَّحِدُ'),
@@ -45,6 +45,16 @@ void main() {
       ('l2u05_029', 14, 122, 'حَلَّ / يَحُلُّ'),
       ('l3u12_025', 15, 123, 'حَلّ'),
       ('bayna_textbook_v2u13_016', 16, 127, 'حَيَوانِيَّة'),
+      ('ind_noun_environment_20261026_041', 17, 127, 'خَلِيج'),
+      ('bayna_textbook_v2u13_018', 18, 131, 'داخِلِيَّة'),
+      ('bayna_textbook_v2u13_019', 19, 127, 'رَبّ'),
+      ('ind_adjective_context_20261025_093', 20, 127, 'زِراعِيَّة'),
+      ('level1_topic1_025', 21, 122, 'سُؤال'),
+      ('bayna_textbook_v2u13_022', 22, null, 'سَيِّئات'),
+      ('bayna_textbook_v2u13_023', 23, 127, 'شَمِلَ / يَشْمَلُ'),
+      ('bayna_textbook_v2u13_024', 24, null, 'صَهْيُونِيَّة'),
+      ('bayna_textbook_v2u13_025', 25, 127, 'طائِعَة'),
+      ('bayna_textbook_v2u13_026', 26, 136, 'عَظِيم'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -61,6 +71,6 @@ void main() {
       (w) => w.id == 'editorial_verbs_learning_20261025_052',
     );
     expect(verb.bookReferences.any(index13), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index13)).length, 16);
+    expect(unit.where((word) => word.bookReferences.any(index13)).length, 26);
   });
 }

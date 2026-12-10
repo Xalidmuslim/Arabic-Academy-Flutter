@@ -2431,23 +2431,28 @@
       "arabic": "سُؤَالٌ",
       "meaning_ar": "كَلَامٌ نَطْلُبُ بِهِ مَعْلُومَةً.",
       "synonyms": [
-        "اسْتِفْهَامٌ"
+        "اِسْتِفْسَارٌ: عِنْدَ طَلَبِ الْبَيَانِ."
       ],
       "antonyms": [
         "جَوَابٌ"
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسْئِلَةٌ"
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرٌ لِلْفِعْلِ «سَأَلَ»، مِنْ «س أ ل» عَلَى «فُعَالٍ». وَجَمْعُهُ فِي مَعْنَى مَا يُطْلَبُ جَوَابُهُ «أَسْئِلَةٌ»."
       ],
       "collocations": [
-        "سُؤَالٌ سَهْلٌ"
+        "سُؤَالٌ سَهْلٌ",
+        "سُؤَالُ الْمُسَابَقَةِ"
       ],
       "examples_ar": [
         "سَأَلَ الطَّالِبُ سُؤَالًا."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «أَسْئِلَةٌ» رُسِمَتِ الْهَمْزَةُ عَلَى نَبْرَةٍ، أَمَّا فِي «سُؤَالٌ» فَعَلَى وَاوٍ. وَالْجَوَابُ مَا يُقَابِلُ السُّؤَالَ فِي الْحِوَارِ، وَلَيْسَ ضِدَّهُ الْمَعْجَمِيَّ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=122",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سأل"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2456,7 +2461,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 25,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 25
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 51,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "سُؤال",
+          "attribution_note": "Print 328 means a question in a quiz. Not asking for a gift or any other request. Existing primary ID is retained.",
+          "printed_lesson_page": 328,
+          "pdf_lesson_page": 122
+        }
+      ]
     },
     {
       "id": "level1_topic1_026",
