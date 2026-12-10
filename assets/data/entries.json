@@ -13957,13 +13957,31 @@
           "pdf_lesson_page": 186,
           "printed_headword": "اِخْتِبَارَاتٌ",
           "attribution_note": "Asked when the school tests begin. The index position is the plural, linked to the existing singular."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 8,
+          "index": 36,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "اِخْتِبَارات",
+          "attribution_note": "Print 177 فِي الِاخْتِبَارَاتِ refers to school assessments. Use the existing headword in singular, preserving all prior sources.",
+          "printed_lesson_page": 177,
+          "pdf_lesson_page": 205
         }
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر",
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=207"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
