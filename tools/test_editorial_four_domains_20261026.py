@@ -80,6 +80,15 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                                  (25, 398, 192))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلط",
                               entry["sources"])
+            elif entry["id"] == "editorial_culinary_20261026_007":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (3, 2, 10, 74))
+                self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"]), (47, 200))
+                self.assertNotIn("pdf_lesson_page", ref)
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

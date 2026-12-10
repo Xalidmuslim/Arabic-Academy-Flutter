@@ -137,22 +137,43 @@
     {
       "id": "editorial_culinary_20261026_007",
       "arabic": "مِقْدَارٌ",
-      "meaning_ar": "كَمِّيَّةٌ مُحَدَّدَةٌ مِنْ مَادَّةٍ تُسْتَعْمَلُ فِي وَصْفَةٍ.",
+      "meaning_ar": "كَمِّيَّةٌ أَوْ قَدْرٌ مُحَدَّدٌ مِنْ شَيْءٍ، يُعْرَفُ بِالْقِيَاسِ أَوِ الْعَدَدِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَقَادِيرُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ق د ر»، وَجَمْعُهُ «مَقَادِيرُ» عَلَى «مَفَاعِيلُ»، فَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
-        "مِقْدَارُ الْمِلْحِ"
+        "مِقْدَارُ الْمِلْحِ",
+        "مِقْدَارُ الْمَاءِ"
       ],
       "examples_ar": [
         "حَسَبَ الطَّاهِي مَقَادِيرَ الْوَصْفَةِ."
       ],
-      "usage_note_ar": "يُقَاسُ بِالْوَزْنِ أَوِ الْحَجْمِ أَوِ الْعَدَدِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الطَّاهِي» فِي الْمِثَالِ فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«مَقَادِيرَ» مَفْعُولٌ بِهِ مُضَافٌ. وَالْمِقْدَارُ قَدْ يُعْرَفُ بِالْوَزْنِ أَوِ الْحَجْمِ أَوِ الْعَدَدِ، وَهُوَ غَيْرُ الْقَدَرِ بِفَتْحِ الدَّالِ فِي مَعْنَى الْقَضَاءِ.",
+      "synonyms": [
+        "قَدْرٌ: فِي مَعْنَى الْكَمِّيَّةِ.",
+        "كَمِّيَّةٌ: فِي مِقْدَارِ الْمَادَّةِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 10,
+          "index": 74,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مِقْدَارٌ",
+          "attribution_note": "Index confirmed; independent meaning. No exact attestation in the core reading pp.226–227 established."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
       "editorial_level_hint": 2
     },
