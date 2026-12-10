@@ -38531,19 +38531,32 @@
       "arabic": "بَنَى",
       "meaning_ar": "أَقَامَ بَيْتًا أَوْ مَبْنًى بِجَمْعِ مَوَادِّ الْبِنَاءِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَبْنِي"
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ مِنْ «ب ن ي»: بَنَى، يَبْنِي، ابْنِ، بِنَاءٌ. اِسْمُ الْفَاعِلِ «بَانٍ»، وَاسْمُ الْمَفْعُولِ «مَبْنِيٌّ». وَالْمَاضِي لِلْمَجْهُولِ «بُنِيَ»."
       ],
       "collocations": [
-        "بَنَى الْجِسْرَ"
+        "بَنَى الْجِسْرَ",
+        "بَنَى جِسْرًا",
+        "بَنَى رَأْيَهُ عَلَى دَلِيلٍ"
       ],
       "examples_ar": [
         "بَنَتِ الْبَلَدِيَّةُ جِسْرًا جَدِيدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "شَيَّدَ: فِي إِقَامَةِ الْمَبَانِي.",
+        "أَسَّسَ عَلَى: فِي مَعْنَى إِقَامَةِ الشَّيْءِ عَلَى أَسَاسٍ."
+      ],
+      "antonyms": [
+        "هَدَمَ: فِي مُقَابَلَةِ إِقَامَةِ الْمَبْنَى."
+      ],
+      "additional_meanings_ar": [
+        "أَقَامَ رَأْيًا أَوْ نِظَامًا عَلَى أَسَاسٍ يَعْتَمِدُ عَلَيْهِ."
+      ],
+      "usage_note_ar": "«الْبَلَدِيَّةُ» فَاعِلٌ وَ«جِسْرًا» مَفْعُولٌ بِهِ وَ«جَدِيدًا» نَعْتٌ. وَفِي «بُنِيَ النِّظَامُ عَلَى قَاعِدَةٍ» يَدُلُّ مَا بَعْدَ «عَلَى» عَلَى الْأَسَاسِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -38565,6 +38578,21 @@
           "index": 46,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 4,
+          "index": 43,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "بَنَى / يَبْنِي",
+          "attribution_note": "Print 63 has the passive بُنِيَ with a figurative foundation; keep the construction sense.",
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 89
         }
       ]
     },

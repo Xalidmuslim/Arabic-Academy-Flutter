@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(8, (i) => i + 1)));
-    expect(unit.length, 40);
+    expect(byPosition.keys, unorderedEquals(List.generate(17, (i) => i + 1)));
+    expect(unit.length, 48);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_009', 1, 88, 'أَبَى / يَأْبَى'),
       ('l3u04_022', 2, 88, 'اتِّبَاعٌ'),
@@ -37,6 +37,15 @@ void main() {
       ('bayna_scan_v1_519', 6, 88, 'أَفْعَالٌ'),
       ('bayna_scan_v1_568', 7, 88, 'أَقْوَالٌ'),
       ('l3u15_029', 8, 89, 'أَوْصَى / يُوصِي'),
+      ('l3u13_003', 9, 89, 'الْبِرُّ'),
+      ('bayna_textbook_v3u04_010', 10, 89, 'بَعْثٌ'),
+      ('l2u04_046', 11, 89, 'بَنَى / يَبْنِي'),
+      ('l3u04_030', 12, 88, 'تَثَبُّتٌ'),
+      ('l4independent_20261025_b_010', 13, 89, 'تَحَرَّى / يَتَحَرَّى'),
+      ('l4draft03_033', 14, 88, 'تَدْقِيقٌ'),
+      ('editorial_daily_education_20261025_036', 15, 88, 'تَدْوِينٌ'),
+      ('l4draft06_001', 16, 88, 'تَشْرِيعٌ'),
+      ('bayna_textbook_v3u04_017', 17, 89, 'الْجَرْحُ وَالتَّعْدِيلُ (عِلْمٌ)'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -49,6 +58,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index4)).length, 8);
+    expect(unit.where((word) => word.bookReferences.any(index4)).length, 17);
   });
 }

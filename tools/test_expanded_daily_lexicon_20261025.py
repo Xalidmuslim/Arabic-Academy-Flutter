@@ -160,6 +160,14 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
                                  (3, 1, 2, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]), (15, 23, 49))
+            elif entry["id"] == "editorial_daily_education_20261025_036":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 4, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("تَدْوِينٌ", 15, 173, 200, 62, 88))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -280,6 +288,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + 'نتج', entry["sources"])
             elif entry["id"] == "editorial_daily_education_20261025_011":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرن", entry["sources"])
+            elif entry["id"] == "editorial_daily_education_20261025_036":
+                self.assertIn(ref["source_url"], entry["sources"])
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/دون", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
