@@ -355,7 +355,7 @@
       ],
       "synonyms": [
         "غُرْبَةٌ: فِي الْبُعْدِ عَنِ الْوَطَنِ.",
-        "نُزُوحٌ عَنِ الْوَطَنِ: فِي سِيَاقِ الِانْتِقَالِ مِنْهُ."
+        "نُزُوحٌ عَنِ الْوَطَنِ: قَرِيبٌ عِنْدَ الْحَدِيثِ عَنِ الِانْتِقَالِ مِنْهُ، لَا فِي كُلِّ سِيَاقٍ."
       ],
       "antonyms": [
         "الْعَوْدَةُ إِلَى الْوَطَنِ: مُقَابَلَةٌ سِيَاقِيَّةٌ.",
@@ -363,16 +363,35 @@
       ],
       "collocations": [
         "سَنَوَاتُ الِاغْتِرَابِ",
-        "الِاغْتِرَابُ عَنِ الْوَطَنِ"
+        "الِاغْتِرَابُ عَنِ الْوَطَنِ",
+        "الِاغْتِرَابُ لِلْعَمَلِ"
       ],
       "examples_ar": [
         "طَالَ اغْتِرَابُ الْمُعَلِّمِ عَنْ وَطَنِهِ.",
         "عَادَ إِلَى وَطَنِهِ بَعْدَ سَنَوَاتٍ مِنَ الِاغْتِرَابِ."
       ],
       "usage_note_ar": "فِي الْأَوَّلِ «اغْتِرَابُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الْمُعَلِّمِ». وَفِي الثَّانِي «بَعْدَ» ظَرْفٌ مَنْصُوبٌ، وَ«سَنَوَاتٍ» مُضَافٌ إِلَيْهِ. وَيَدُلُّ الِاغْتِرَابُ فِي هَذَا الْمَعْنَى عَلَى الْبُعْدِ عَنِ الْوَطَنِ، فَلَا يُسَمَّى كُلُّ سَفَرٍ قَصِيرٍ اغْتِرَابًا.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 50,
+          "printed_glossary_position": 10,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "اِغْتِرَاب",
+          "attribution_note": "Noun in the lesson title الاغتراب للعمل; not a second counting of the separate verb.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 157
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157"
       ],
       "source_group": "original_printed_bayna_page52_editorial",
       "source_provenance": {
@@ -410,23 +429,43 @@
         "لَازِمٌ، وَمَفَارَقَةُ الْوَطَنِ تُذْكَرُ بِـ«عَنْ»."
       ],
       "synonyms": [
-        "تَغَرَّبَ.",
-        "نَزَحَ عَنْ وَطَنِهِ."
+        "تَغَرَّبَ: فِي مُفَارَقَةِ الْوَطَنِ وَالْإِقَامَةِ خَارِجَهُ.",
+        "نَزَحَ عَنْ وَطَنِهِ: قَرِيبٌ فِي سِيَاقِ الِانْتِقَالِ مِنْهُ، وَلَا يَلْزَمُ أَنْ يَكُونَ الِاغْتِرَابُ قَسْرِيًّا."
       ],
       "antonyms": [
         "عَادَ إِلَى وَطَنِهِ: مُقَابَلَةٌ سِيَاقِيَّةٌ."
       ],
       "collocations": [
         "اغْتَرَبَ عَنْ وَطَنِهِ",
-        "اغْتَرَبَ لِطَلَبِ الرِّزْقِ"
+        "اغْتَرَبَ لِطَلَبِ الرِّزْقِ",
+        "اغْتَرَبَ لِلْعَمَلِ"
       ],
       "examples_ar": [
-        "اِغْتَرَبَ سَعِيدٌ لِطَلَبِ الرِّزْقِ."
+        "اِغْتَرَبَ سَعِيدٌ لِطَلَبِ الرِّزْقِ.",
+        "يَغْتَرِبُ بَعْضُ النَّاسِ لِلْعَمَلِ فِي بَلَدٍ آخَرَ."
       ],
       "usage_note_ar": "«سَعِيدٌ» فَاعِلٌ، وَاللَّامُ لِلتَّعْلِيلِ، وَ«طَلَبِ» مَجْرُورٌ بِهَا وَمُضَافٌ إِلَى «الرِّزْقِ». وَالْفِعْلُ هُنَا أَخَصُّ مِنْ «سَافَرَ»؛ فَلَيْسَ كُلُّ سَفَرٍ اغْتِرَابًا.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 51,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "اِغْتَرَبَ / يَغْتَرِبُ",
+          "attribution_note": "The speaker plans to live abroad for work; a planned stay, not necessarily forced migration.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 157
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157"
       ],
       "source_group": "original_printed_bayna_page52_editorial",
       "source_provenance": {
@@ -450,7 +489,8 @@
         "editorial_case_ending_not_printed": false
       },
       "example_evidence": [
-        "printed_source_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

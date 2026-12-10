@@ -2196,13 +2196,15 @@
       "collocations": [
         "أَمْسَكَ الْحَبْلَ",
         "أَمْسَكَ بِالْخَشَبَةِ",
-        "أَمْسَكَ عَنِ الطَّعَامِ"
+        "أَمْسَكَ عَنِ الطَّعَامِ",
+        "أَمْسَكَ الشَّيْئَيْنِ"
       ],
       "examples_ar": [
         "أَمْسَكَ الْغَرِيقُ بِالْخَشَبَةِ.",
         "أَمْسَكَ الصَّائِمُ عَنِ الطَّعَامِ وَالشَّرَابِ.",
         "أَمْسَكَ الْوَلَدُ كِتَابَهُ بِيَدٍ وَاحِدَةٍ.",
-        "أَمْسَكَ اللَّهُ الْغَيْثَ."
+        "أَمْسَكَ اللَّهُ الْغَيْثَ.",
+        "قَدَّمْتُ إِلَيْهِ الْكِتَابَيْنِ فَأَمْسَكَهُمَا."
       ],
       "usage_note_ar": "تَغْيِيرُ حَرْفِ الْجَرِّ يُغَيِّرُ الْمَعْنَى: «أَمْسَكَ بِالْحَبْلِ» تَعَلَّقَ بِهِ، وَ«أَمْسَكَ عَنِ الْكَلَامِ» كَفَّ عَنْهُ. وَالْبَاءُ فِي «أَمْسَكَ كِتَابَهُ بِيَدِهِ» لِلْآلَةِ هُنَا؛ فَالْكِتَابُ هُوَ الْمَفْعُولُ بِهِ.",
       "synonyms": [
@@ -2214,10 +2216,28 @@
         "أَطْلَقَ: فِي مُقَابَلَةِ الْحَبْسِ أَوِ الْقَبْضِ عَلَى شَيْءٍ يُطْلَقُ.",
         "بَاشَرَ الْفِعْلَ: مُقَابَلَةٌ سِيَاقِيَّةٌ لِلْكَفِّ عَنْهُ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 53,
+          "printed_glossary_position": 13,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "أَمْسَكَ / يُمْسِكُ",
+          "attribution_note": "The narrative uses فَأَمْسَكَهُمَا, with a direct dual-object pronoun; distinguishes holding from ceasing to do something.",
+          "printed_lesson_page": 133,
+          "pdf_lesson_page": 161
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أطلق"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أطلق",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2,
@@ -2243,6 +2263,7 @@
       "example_evidence": [
         "printed_source_example",
         "printed_source_example",
+        "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
       ]

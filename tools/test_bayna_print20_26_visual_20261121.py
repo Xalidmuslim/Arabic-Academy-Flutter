@@ -276,6 +276,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 2.5 gives an attested age phrase for أَعْمَار on PDF 139.
         expected["zero_collocations"] -= 1
+        # Textbook 2.6 verifies the conduct sense of أَفْسَدَ on PDF 153.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 

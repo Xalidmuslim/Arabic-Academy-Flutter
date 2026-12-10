@@ -24078,7 +24078,8 @@
         "حَضَرِيٌّ: مُقَابِلٌ عِنْدَ الْحَدِيثِ عَنْ مَكَانِ الْعَيْشِ، لَا فِي كُلِّ اسْتِعْمَالٍ لِصِفَةِ النِّسْبَةِ."
       ],
       "collocations": [
-        "رَجُلٌ أَعْرَابِيٌّ"
+        "رَجُلٌ أَعْرَابِيٌّ",
+        "رَجُلٌ مِنَ الْأَعْرَابِ"
       ],
       "examples_ar": [
         "وَصَلَ أَعْرَابِيٌّ إِلَى الْمَدِينَةِ.",
@@ -24086,13 +24087,31 @@
         "هَذَا تَقْلِيدٌ أَعْرَابِيٌّ مَعْرُوفٌ فِي الْبَادِيَةِ."
       ],
       "usage_note_ar": "قَدْ يَرِدُ «أَعْرَابِيٌّ» اسْمًا لِشَخْصٍ أَوْ صِفَةً لِمَا يَتَّصِلُ بِالْأَعْرَابِ. وَلَا تَخْلِطْ بَيْنَهُ وَبَيْنَ «عَرَبِيٍّ» الَّذِي تَعُمُّ نِسْبَتُهُ الْعَرَبَ، أَوْ «أَعْجَمِيٍّ» الَّذِي لَهُ مَعْنًى آخَرُ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 49,
+          "printed_glossary_position": 9,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "أَعْرَابِيّ",
+          "attribution_note": "In the narrative a Bedouin man; not a synonym for any Arab and no character description is inferred.",
+          "printed_lesson_page": 133,
+          "pdf_lesson_page": 161
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرب",
         "https://www.islamweb.net/ar/library/content/122/5376/عرب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدو",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -27965,20 +27984,41 @@
       "antonyms": [
         "أَصْلَحَ: فِي سِيَاقِ إِعَادَةِ الصَّلَاحِ وَفِي مُقَابَلَةِ الْإِفْسَادِ فِي الْأَرْضِ."
       ],
-      "collocations": [],
+      "collocations": [
+        "أَفْسَدَ السُّلُوكَ",
+        "أَفْسَدَ الطَّعَامَ"
+      ],
       "examples_ar": [
         "وَضَعَ كَثِيرًا مِنَ الْمِلْحِ فِي الْإِنَاءِ، فَأَفْسَدَ الطَّعَامَ.",
         "وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا.",
         "أَفْسَدَتِ الرُّطُوبَةُ الْكِتَابَ."
       ],
       "usage_note_ar": "«فَسَدَ الطَّعَامُ» فِعْلٌ لَازِمٌ، وَ«أَفْسَدَ الْمِلْحُ الطَّعَامَ» فِعْلٌ مُتَعَدٍّ. وَفِي «وَلَا تُفْسِدُوا» حُذِفَتِ النُّونُ لِجَزْمِ الْمُضَارِعِ بِـ«لَا» النَّاهِيَةِ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 52,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "أَفْسَدَ / يُفْسِدُ",
+          "attribution_note": "Direct object الأولاد in one position voiced in the reading; not the verb فَسَدَ and not a statement of endorsement.",
+          "printed_lesson_page": 125,
+          "pdf_lesson_page": 153
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسد",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تلف",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya56.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya56.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=153"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
