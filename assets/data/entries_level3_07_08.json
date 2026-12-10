@@ -2567,17 +2567,23 @@
       "arabic": "ذَكَاءٌ",
       "meaning_ar": "قُدْرَةُ الْعَقْلِ عَلَى الْفَهْمِ وَحَلِّ الْمُشْكِلَاتِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ذ ك و»، يُقَالُ «ذَكَا يَذْكُو ذَكَاءً». وَمِنْ صِفَاتِهِ «ذَكِيٌّ»."
       ],
       "collocations": [
-        "سُرْعَةُ الذَّكَاءِ"
+        "سُرْعَةُ الذَّكَاءِ",
+        "مُرُونَةُ الذَّكَاءِ",
+        "حِدَّةُ الذَّكَاءِ"
       ],
       "examples_ar": [
         "أَظْهَرَ الطِّفْلُ ذَكَاءً فِي جَوَابِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "فِطْنَةٌ: فِي سُرْعَةِ الْفَهْمِ وَالتَّنَبُّهِ."
+      ],
+      "antonyms": [
+        "بَلَادَةٌ: فِي مُقَابَلَةِ حِدَّةِ الْفَهْمِ."
+      ],
+      "usage_note_ar": "الذَّكَاءُ قُدْرَةٌ عَلَى الْفَهْمِ وَالِاسْتِدْلَالِ، وَالْمَعْرِفَةُ مَا يَعْلَمُهُ الشَّخْصُ؛ فَلَيْسَا مُتَرَادِفَيْنِ. وَفِي الْمِثَالِ «الطِّفْلُ» فَاعِلٌ وَ«ذَكَاءً» مَفْعُولٌ بِهِ. وَفِي «مُرُونَةُ الذَّكَاءِ» الْكَلِمَةُ مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2599,10 +2605,29 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed unit name but unverified candidate lexical list, original Arabic explanation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 50,
+          "printed_glossary_position": 18,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "ذَكَاءٌ",
+          "attribution_note": "Print 89 has لِمُرُونَةِ ذَكَائِهِ, referring to cognitive ability.",
+          "printed_lesson_page": 89,
+          "pdf_lesson_page": 115
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكو"
+      ]
     },
     {
       "id": "l3u08_025",
@@ -2733,20 +2758,30 @@
     {
       "id": "l3u08_028",
       "arabic": "ضَحِكَ",
-      "meaning_ar": "أَصْدَرَ صَوْتًا يُظْهِرُ الْفَرَحَ أَوِ الْمَرَحَ.",
+      "meaning_ar": "أَبْدَى سُرُورًا أَوْ مَرَحًا بِانْفِرَاجِ الشَّفَتَيْنِ، وَكَثِيرًا مَا يَصْحَبُ ذَلِكَ صَوْتٌ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَضْحَكُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ عَلَى «فَعِلَ يَفْعَلُ» مِنْ «ض ح ك». الْمَاضِي «ضَحِكَ»، وَالْمُضَارِعُ «يَضْحَكُ»، وَالْمَصْدَرُ «ضَحِكٌ» أَوْ «ضَحْكٌ»، وَالْأَمْرُ «اضْحَكْ»، وَاسْمُ الْفَاعِلِ «ضَاحِكٌ»."
       ],
       "collocations": [
-        "ضَحِكَ مِنَ الطُّرْفَةِ"
+        "ضَحِكَ مِنَ الطُّرْفَةِ",
+        "ضَحِكَ مِنْ طُرْفَةٍ"
       ],
       "examples_ar": [
         "ضَحِكَ النَّاسُ مِنَ الْقِصَّةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "قَهْقَهَ: إِذَا عَلَا صَوْتُ الضَّحِكِ.",
+        "سَخِرَ مِنْ: فِي سِيَاقِ الِاسْتِهْزَاءِ.",
+        "خَدَعَ: فِي اسْتِعْمَالِ «ضَحِكَ عَلَيْهِ»."
+      ],
+      "antonyms": [
+        "بَكَى: فِي سِيَاقِ تَقَابُلِ التَّعْبِيرِ عَنِ الْفَرَحِ وَالْحُزْنِ."
+      ],
+      "usage_note_ar": "«النَّاسُ» فَاعِلٌ وَ«مِنَ الْقِصَّةِ» يَدُلُّ عَلَى سَبَبِ الضَّحِكِ. وَ«ضَحِكَ مِنْ طُرْفَةٍ» يَدُلُّ عَلَى سَبَبِ الضَّحِكِ، وَ«ضَحِكَ مِنْ شَخْصٍ» قَدْ يَدُلُّ عَلَى السُّخْرِيَةِ. وَالتَّبَسُّمُ لَا يَقْتَضِي صَوْتًا.",
+      "additional_meanings_ar": [
+        "سَخِرَ مِنْ شَخْصٍ فِي نَحْوِ «ضَحِكَ مِنْهُ».",
+        "خَدَعَهُ فِي اسْتِعْمَالِ «ضَحِكَ عَلَيْهِ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2767,10 +2802,26 @@
           "index": 28,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed unit name but unverified candidate lexical list, original Arabic explanation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 54,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "ضَحِكَ / يَضْحَكُ",
+          "attribution_note": "Print 89 has the verbal noun الضَّحِكَ, not the exact verb. Do not assign lesson evidence from the noun."
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضحك"
+      ]
     },
     {
       "id": "l3u08_029",
