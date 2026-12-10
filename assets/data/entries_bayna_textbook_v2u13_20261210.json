@@ -260,7 +260,8 @@
         "اِسْتَثْنَى: فِي سِيَاقِ الشُّمُولِ وَالِاسْتِثْنَاءِ."
       ],
       "collocations": [
-        "شَمِلَ الْفُصُولَ كُلَّهَا"
+        "شَمِلَ الْفُصُولَ كُلَّهَا",
+        "شَمِلَ الْمَوْضُوعَ"
       ],
       "examples_ar": [
         "شَمِلَ التَّقْرِيرُ جَمِيعَ الْفُصُولِ."
@@ -300,13 +301,30 @@
           "attribution_note": "Print 333 uses the verb for what a broad area encompassed; print 334 adds an object suffix. The glossary records the kasra of the medial radical in the past.",
           "printed_lesson_page": 333,
           "pdf_lesson_page": 127
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 1,
+          "index": 50,
+          "printed_glossary_position": 18,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "شَمِلَ",
+          "attribution_note": "Print 3 uses this verb for what the text comprises. Keep the separately verified reference at level 2.",
+          "printed_lesson_page": 3,
+          "pdf_lesson_page": 29
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمل",
-        "https://lisan.digital/ar/kok/شمل/sozluk/kamus"
+        "https://lisan.digital/ar/kok/شمل/sozluk/kamus",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

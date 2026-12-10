@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(15, (i) => i + 1)));
-    expect(unit.length, 48);
+    expect(byPosition.keys, unorderedEquals(List.generate(24, (i) => i + 1)));
+    expect(unit.length, 56);
     for (final (id, pos, pdf, headword) in [
       ('l2u14_038', 1, null, 'أَثْبَتَ / يُثْبِتُ'),
       ('bayna_textbook_v3u01_002', 2, null, 'الْأَحْرُفُ السَّبْعَةُ'),
@@ -44,6 +44,15 @@ void main() {
       ('l3u01_025', 13, 28, 'حِكْمَةٌ'),
       ('bayna_textbook_v3u01_014', 14, 28, 'دَلَّ / يَدُلُّ'),
       ('ind_adjective_context_20261025_002', 15, 29, 'سَابِقٌ'),
+      ('bayna_textbook_v3u01_016', 16, null, 'سَلِمَ / يَسْلَمُ'),
+      ('l3u01_008', 17, 29, 'سُوَرٌ'),
+      ('bayna_textbook_v2u13_023', 18, 29, 'شَمِلَ'),
+      ('bayna_textbook_v3u01_019', 19, 29, 'صَحَابَةٌ'),
+      ('l3u11_003', 20, 28, 'عِبْرَةٌ'),
+      ('bayna_textbook_v3u01_021', 21, 28, 'عَصَا'),
+      ('bayna_textbook_v3u01_022', 22, 29, 'عَقَائِدُ'),
+      ('bayna_textbook_v3u01_023', 23, 29, 'فِتْنَةٌ'),
+      ('l2u11_027', 24, 29, 'فَرَائِضُ'),
     ]) {
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(index1);
@@ -54,7 +63,9 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf - 26);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index1)).length, 15);
+    expect(unit.where((word) => word.bookReferences.any(index1)).length, 24);
+    final sura = unit.singleWhere((w) => w.id == 'l3u01_008');
+    expect(sura.bookReferences.singleWhere(index1)['index'], 8);
     final wisdom = unit.singleWhere((w) => w.id == 'l3u01_025');
     expect(wisdom.bookReferences.singleWhere(index1)['index'], 25);
     expect(
