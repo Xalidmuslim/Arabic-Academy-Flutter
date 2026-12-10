@@ -408,7 +408,8 @@
         "الْمُثَنَّى «أُمَّتَانِ» وَ«أُمَّتَيْنِ»، وَجَمْعُ التَّكْسِيرِ «أُمَمٌ»."
       ],
       "collocations": [
-        "الْأُمَّةُ الْإِسْلَامِيَّةُ"
+        "الْأُمَّةُ الْإِسْلَامِيَّةُ",
+        "أُمَمٌ كَثِيرَةٌ"
       ],
       "examples_ar": [
         "الْأُمَّةُ الْعَرَبِيَّةُ جُزْءٌ مِنَ الْأُمَّةِ الْإِسْلَامِيَّةِ.",
@@ -446,9 +447,25 @@
           "index": 8,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 47,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "أُمَّة",
+          "attribution_note": "Visible in print index. Exact lesson context not established; keep the prior social and temporal senses independently."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمم"
+      ]
     },
     {
       "id": "l2u09_009",
@@ -2514,7 +2531,8 @@
       ],
       "collocations": [
         "حِمَايَةُ الْبِيئَةِ",
-        "بِيئَةُ الْعَمَلِ"
+        "بِيئَةُ الْعَمَلِ",
+        "بِيئَاتٌ مُتَنَوِّعَةٌ"
       ],
       "examples_ar": [
         "نُسَاعِدُ عَلَى حِمَايَةِ الْبِيئَةِ.",
@@ -2562,13 +2580,29 @@
           "attribution_note": "Print 259 الْبِيئَةِ الَّتِي يَعِيشُ فِيهَا gives the surroundings in which one lives. Print 267 reuses it as a title.",
           "printed_lesson_page": 259,
           "pdf_lesson_page": 53
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 53,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "بِيئات",
+          "attribution_note": "Print 285 وَبِيئَاتِهِمْ means surroundings of people. Keep earlier theme 10 singular and its source.",
+          "printed_lesson_page": 285,
+          "pdf_lesson_page": 79
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بوأ",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=79"
       ]
     },
     {
