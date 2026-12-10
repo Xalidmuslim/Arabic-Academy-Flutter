@@ -184,6 +184,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                   ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  ("تَقْلِيبٌ", 12, 174, 201, 88, 114))
+            elif entry["id"] == "editorial_daily_society_20261025_064":
+                ref, = entry["book_references"]
+                self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                        "printed_glossary_position", "pdf_glossary_page",
+                                                        "printed_lesson_page", "pdf_lesson_page")),
+                                 (3, 2, 12, "print_textbook_index_position", 2, 200, 267, 83))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -204,7 +210,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_society_20261025_064":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 40)
                 self.assertEqual(entry["source_provenance"]["cross_reference"], "اتَّفَقَ")
-                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق"])
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
+                ])
             elif entry["id"] == "editorial_daily_society_20261025_075":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/محرك-البحث/احترم", entry["sources"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 41)

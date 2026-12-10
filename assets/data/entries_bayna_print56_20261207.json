@@ -954,20 +954,20 @@
     {
       "id": "bayna_print56_20261207_018",
       "arabic": "اِمْتِنَاعٌ",
-      "meaning_ar": "تَعَذُّرُ حُصُولِ شَيْءٍ.",
+      "meaning_ar": "كَفُّ الْمَرْءِ عَنْ فِعْلِ شَيْءٍ أَوْ رَفْضُهُ فِعْلَهُ.",
       "additional_meanings_ar": [
-        "الْكَفُّ عَنْ فِعْلِ شَيْءٍ أَوْ رَفْضُ فِعْلِهِ."
+        "تَعَذُّرُ حُصُولِ شَيْءٍ."
       ],
       "grammar": [
         "مَصْدَرٌ مُذَكَّرٌ لِـ«اِمْتَنَعَ»، مِنْ «م ن ع»، عَلَى وَزْنِ «اِفْتِعَالٍ»."
       ],
       "synonyms": [
-        "تَعَذُّرٌ: لِلْمَعْنَى الْأَوَّلِ.",
-        "كَفٌّ: فِي الْمَعْنَى الثَّانِي."
+        "إِحْجَامٌ: فِي تَرْكِ الْفِعْلِ.",
+        "تَعَذُّرٌ: فِي عَدَمِ إِمْكَانِ الْحُصُولِ."
       ],
       "antonyms": [
-        "إِمْكَانٌ: فِي مُقَابَلَةِ التَّعَذُّرِ.",
-        "إِقْدَامٌ عَلَى الْفِعْلِ: فِي مُقَابَلَةِ الْكَفِّ عَنْهُ."
+        "إِقْدَامٌ: فِي مُقَابَلَةِ الْإِحْجَامِ.",
+        "إِمْكَانٌ: فِي مُقَابَلَةِ التَّعَذُّرِ."
       ],
       "collocations": [
         "اِمْتِنَاعُ الْعُبُورِ",
@@ -976,12 +976,30 @@
       "examples_ar": [
         "قَرَّرَ الِامْتِنَاعَ عَنِ التَّدْخِينِ."
       ],
-      "usage_note_ar": "فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى «اِمْتَنَعَ». وَفِي الْمِثَالِ التَّحْرِيرِيِّ «الِامْتِنَاعَ» مَفْعُولٌ بِهِ لِـ«قَرَّرَ»، وَ«عَنِ التَّدْخِينِ» مُتَعَلِّقٌ بِالْمَصْدَرِ. وَ«الِامْتِنَاعُ عَنِ الشَّيْءِ» تَرْكٌ، أَمَّا «امْتِنَاعُ الشَّيْءِ» فَقَدْ يَكُونُ تَعَذُّرًا.",
-      "book_references": [],
+      "usage_note_ar": "«قَرَّرَ» فَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَ«الِامْتِنَاعَ» مَفْعُولٌ بِهِ، وَ«عَنِ التَّدْخِينِ» تُبَيِّنُ الْفِعْلَ الْمَتْرُوكَ. وَ«اِمْتِنَاعُ الشَّخْصِ عَنِ الْفِعْلِ» غَيْرُ «اِمْتِنَاعِ حُصُولِ الْأَمْرِ» إِذَا تَعَذَّرَ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 12,
+          "index": 43,
+          "printed_glossary_position": 10,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "اِمْتِنَاعٌ",
+          "attribution_note": "Print 266 اِمْتِنَاعُهُمَا عَنِ الْمُنَاقَشَةِ: deliberate abstention. Preserve separately impossibility from prior scan.",
+          "printed_lesson_page": 266,
+          "pdf_lesson_page": 82
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/منع",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفف",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82"
       ],
       "source_group": "original_printed_bayna_page56_editorial",
       "source_provenance": {

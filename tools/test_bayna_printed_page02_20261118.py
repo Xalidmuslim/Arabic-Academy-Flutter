@@ -74,6 +74,13 @@ class PrintedPageTwoRestoration(unittest.TestCase):
                                      (3, 1, 2, "print_textbook_index_position"))
                     self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                      (1, 23, 49))
+                elif e["id"] == "bayna_print02_restored_20261118_005":
+                    ref, = e["book_references"]
+                    self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                            "printed_glossary_position", "pdf_glossary_page",
+                                                            "printed_lesson_page", "pdf_lesson_page")),
+                                     (3, 2, 12, "print_textbook_index_position", 1, 200, 266, 82))
+                    self.assertEqual(ref["printed_headword"], "إِبْقَاءٌ")
                 else:
                     self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["visual_verification"]["examples_status"],
