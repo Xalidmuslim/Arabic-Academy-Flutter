@@ -522,18 +522,25 @@
       "arabic": "كَسَلٌ",
       "meaning_ar": "قِلَّةُ الرَّغْبَةِ فِي الْعَمَلِ مَعَ الْقُدْرَةِ عَلَيْهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ك س ل»: كَسِلَ يَكْسَلُ. الصِّفَةُ «كَسْلَانُ» وَمُؤَنَّثُهَا «كَسْلَى»."
       ],
       "collocations": [
-        "التَّخَلُّصُ مِنَ الْكَسَلِ"
+        "التَّخَلُّصُ مِنَ الْكَسَلِ",
+        "تَرْكُ الْكَسَلِ",
+        "كَسَلٌ عَنِ الْعَمَلِ"
       ],
       "examples_ar": [
         "يَنْصَحُ الْأَبُ ابْنَهُ بِتَرْكِ الْكَسَلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَثَاقُلٌ: عِنْدَ الْإِحْجَامِ عَنِ الْعَمَلِ."
+      ],
+      "antonyms": [
+        "نَشَاطٌ",
+        "هِمَّةٌ: إِذَا أُرِيدَتِ الرَّغْبَةُ فِي الْعَمَلِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الْمِثَالِ «الْأَبُ» فَاعِلٌ، وَ«ابْنَهُ» مَفْعُولٌ بِهِ، وَ«تَرْكِ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ إِلَى «الْكَسَلِ». وَيُفَرَّقُ بَيْنَ قِلَّةِ الرَّغْبَةِ فِي الْعَمَلِ وَبَيْنَ التَّعَبِ الَّذِي يَحُولُ دُونَهُ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -554,10 +561,29 @@
           "index": 11,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 7,
+          "index": 59,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "كَسَلٌ",
+          "attribution_note": "Print 129 has مِنْ كَسَلِ أَبْنَائِهِمْ. Kept existing meaning, independently authored example and unit 15 association.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 155
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسل"
+      ]
     },
     {
       "id": "l3u15_012",

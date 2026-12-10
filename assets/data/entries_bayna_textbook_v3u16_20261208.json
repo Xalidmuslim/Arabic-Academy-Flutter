@@ -1539,13 +1539,14 @@
       "collocations": [
         "مِقْدَارٌ كَافٍ",
         "مَسَافَةٌ كَافِيَةٌ",
-        "الْوَقْتُ الْكَافِي"
+        "الْوَقْتُ الْكَافِي",
+        "نَوْمٌ كَافٍ"
       ],
       "examples_ar": [
         "لَدَيْنَا وَقْتٌ كَافٍ لِإِنْهَاءِ الْعَمَلِ.",
         "تَرَكْنَا مَسَافَةً كَافِيَةً بَيْنَ الْمَقْعَدَيْنِ."
       ],
-      "usage_note_ar": "الْيَاءُ مَحْذُوفَةٌ فِي «كَافٍ» بِغَيْرِ «أَلْ» فِي حَالَتَيِ الرَّفْعِ وَالْجَرِّ، وَتَثْبُتُ فِي «الْكَافِي» وَ«كَافِيًا». لَا يَلْزَمُ مِنَ الْكِفَايَةِ أَنْ يَكُونَ الْقَدْرُ كَثِيرًا.",
+      "usage_note_ar": "تُحْذَفُ يَاءُ «كَافٍ» فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً غَيْرَ مُضَافَةٍ، وَتَثْبُتُ فِي «كَافِيًا» وَ«الْكَافِي». فِي «وَقْتٌ كَافٍ» وَ«مَسَافَةً كَافِيَةً» هُوَ نَعْتٌ يَتْبَعُ مَوْصُوفَهُ. وَلَا يَلْزَمُ مِنَ الْكِفَايَةِ أَنْ يَكُونَ الْقَدْرُ كَثِيرًا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1574,13 +1575,30 @@
           "printed_lesson_page": 353,
           "pdf_lesson_page": 169,
           "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 7,
+          "index": 58,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "كَافٍ",
+          "attribution_note": "Print 129 has النَّوْمِ الْكَافِي, adjective; print 201 also has the accusative كَافِيًا. Existing unit 16 reference retained.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 155
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفي",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/كَفَى"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/كَفَى",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

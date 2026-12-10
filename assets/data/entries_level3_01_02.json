@@ -2552,17 +2552,21 @@
       "arabic": "قَيْلُولَةٌ",
       "meaning_ar": "نَوْمٌ قَصِيرٌ أَوْ رَاحَةٌ فِي وَسَطِ النَّهَارِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ عَلَى «فَعْلُولَةٍ» مِنْ «ق ي ل»: قَالَ يَقِيلُ."
       ],
       "collocations": [
-        "قَيْلُولَةٌ قَصِيرَةٌ"
+        "قَيْلُولَةٌ قَصِيرَةٌ",
+        "قَيْلُولَةُ الظَّهِيرَةِ"
       ],
       "examples_ar": [
         "آخُذُ قَيْلُولَةً بَعْدَ الظُّهْرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَوْمُ الظَّهِيرَةِ: إِذَا حَصَلَ نَوْمٌ.",
+        "رَاحَةُ الظَّهِيرَةِ: إِذَا لَمْ يَحْصُلْ نَوْمٌ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «آخُذُ قَيْلُولَةً» فَاعِلُ «آخُذُ» ضَمِيرٌ مُسْتَتِرٌ، وَ«قَيْلُولَةً» مَفْعُولٌ بِهِ. وَتَدُلُّ «قَيْلُولَةٌ» عَلَى رَاحَةٍ وَقْتَ الظَّهِيرَةِ، فَلَا تُسْتَعْمَلُ لِكُلِّ نَوْمٍ قَصِيرٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2584,10 +2588,30 @@
           "index": 17,
           "official_end_glossary_checked": false,
           "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 7,
+          "index": 57,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "قَيْلُولَةٌ",
+          "attribution_note": "Print 128 gives a definition in parentheses, sleep at midday; the card retains the broader rest sense. Also seen on print 129.",
+          "printed_lesson_page": 128,
+          "pdf_lesson_page": 154
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيل",
+        "https://www.islamweb.net/ar/library/content/122/6978/%D9%82%D9%8A%D9%84"
+      ]
     },
     {
       "id": "l3u02_018",
