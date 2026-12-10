@@ -420,6 +420,19 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                      ("تَوْزِيعٌ", 19, 173, 200, 43, 69))
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزع", entry["sources"])
+                elif entry["id"] == "ind_noun_community_20261026_089":
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلد",
+                    ])
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                     (3, 1, 5, "print_textbook_index_position"))
+                    self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                      ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                     ("تَقْلِيدٌ", 13, 174, 201, 89, 115))
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

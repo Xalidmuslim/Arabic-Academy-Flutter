@@ -176,6 +176,14 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                   ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  ("حَلَاوَةٌ", 19, 173, 200, 63, 89))
+            elif entry["id"] == "editorial_daily_food_20261025_024":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 5, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("تَقْلِيبٌ", 12, 174, 201, 88, 114))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -304,6 +312,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلو",
+                ])
+            elif entry["id"] == "editorial_daily_food_20261025_024":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلب",
                 ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)

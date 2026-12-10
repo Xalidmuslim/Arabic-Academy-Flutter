@@ -728,18 +728,27 @@
       "arabic": "تَمْيِيزٌ",
       "meaning_ar": "مُعَامَلَةُ النَّاسِ بِصُوَرٍ غَيْرِ عَادِلَةٍ بِسَبَبِ صِفَةٍ لَدَيْهِمْ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«مَيَّزَ يُمَيِّزُ» عَلَى «تَفْعِيلٍ» مِنْ «م ي ز»."
       ],
       "collocations": [
-        "التَّمْيِيزُ بَيْنَ النَّاسِ"
+        "التَّمْيِيزُ بَيْنَ النَّاسِ",
+        "التَّمْيِيزُ بَيْنَ الْخَيَالِ وَالْوَاقِعِ"
       ],
       "examples_ar": [
         "يَرْفُضُ الْقَانُونُ أَشْكَالًا مِنَ التَّمْيِيزِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَفْرِيقٌ: فِي إِدْرَاكِ الْفَرْقِ.",
+        "تَفْرِقَةٌ غَيْرُ عَادِلَةٍ: فِي سِيَاقِ الْمُعَامَلَةِ."
+      ],
+      "antonyms": [
+        "خَلْطٌ: فِي مُقَابَلَةِ إِدْرَاكِ الْفَرْقِ.",
+        "مُسَاوَاةٌ فِي الْمُعَامَلَةِ: فِي مُقَابَلَةِ التَّفْرِقَةِ."
+      ],
+      "usage_note_ar": "«الْقَانُونُ» فَاعِلٌ، وَ«أَشْكَالًا» مَفْعُولٌ بِهِ. وَالتَّمْيِيزُ بَيْنَ الْخَيَالِ وَالْوَاقِعِ مَعْرِفَةُ الْفَرْقِ بَيْنَهُمَا، وَلَا يَحْمِلُ ذَمًّا كَالتَّمْيِيزِ فِي الْمُعَامَلَةِ.",
+      "additional_meanings_ar": [
+        "مَعْرِفَةُ الْفَرْقِ بَيْنَ شَيْئَيْنِ أَوْ تَفْرِيقُ أَحَدِهِمَا عَنِ الْآخَرِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -760,10 +769,29 @@
           "index": 14,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 46,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "تَمْيِيزٌ",
+          "attribution_note": "Print 89 has تَمْيِيزِ الْقِصَصِ, cognitive distinction. The previous sense is not replaced.",
+          "printed_lesson_page": 89,
+          "pdf_lesson_page": 115
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ميز"
+      ]
     },
     {
       "id": "l3u03_015",

@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(8, (i) => i + 1)));
-    expect(unit.length, 40);
+    expect(byPosition.keys, unorderedEquals(List.generate(17, (i) => i + 1)));
+    expect(unit.length, 49);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_019', 1, 115, 'أَبْطَالٌ'),
       ('bayna_scan_v1_116', 2, null, 'أَخْبَرَ / يُخْبِرُ'),
@@ -37,6 +37,15 @@ void main() {
       ('bayna_print54_20261207_015', 6, 114, 'اِكْتَسَبَ / يَكْتَسِبُ'),
       ('l2u05_017', 7, 115, 'اِنْتِبَاهٌ'),
       ('bayna_print57_20261207_011', 8, 114, 'اِنْتَزَعَ / يَنْتَزِعُ'),
+      ('bayna_textbook_v3u05_009', 9, null, 'تَحَوَّلَ / يَتَحَوَّلُ'),
+      ('bayna_textbook_v3u05_010', 10, 114, 'تَسْمِيَةٌ'),
+      ('bayna_textbook_v3u05_011', 11, 115, 'تَعْلِيقٌ'),
+      ('editorial_daily_food_20261025_024', 12, 114, 'تَقْلِيبٌ'),
+      ('ind_noun_community_20261026_089', 13, 115, 'تَقْلِيدٌ'),
+      ('l3u03_014', 14, 115, 'تَمْيِيزٌ'),
+      ('l4independent_20261025_b_028', 15, 115, 'تَنَافَى / يَتَنَافَى'),
+      ('bayna_textbook_v3u05_016', 16, null, 'جَذْبٌ'),
+      ('bayna_textbook_v3u05_017', 17, 114, 'حَصِيلَةٌ (لُغَوِيَّةٌ)'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -49,6 +58,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index5)).length, 8);
+    expect(unit.where((word) => word.bookReferences.any(index5)).length, 17);
   });
 }
