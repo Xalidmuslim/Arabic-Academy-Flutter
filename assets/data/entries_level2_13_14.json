@@ -1940,10 +1940,29 @@
           "index": 4,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 1,
+          "index": 71,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "خَطَرِ",
+          "attribution_note": "Print 3: عَلَى خَطَرِ التَّدْخِينِ; The list preserves the kasra of the construct in the lesson.",
+          "printed_lesson_page": 3,
+          "pdf_lesson_page": 21
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطر"
+      ]
     },
     {
       "id": "l2u14_005",
