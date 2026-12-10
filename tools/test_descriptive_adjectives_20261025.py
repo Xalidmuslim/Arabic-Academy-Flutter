@@ -326,6 +326,17 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب",
                 ])
+            elif entry["id"] in {"ind_adjective_character_20261025_013", "ind_adjective_cognition_20261025_063"}:
+                pos, printed, pdf, root = (46, 207, 23, "خلص") if entry["id"].endswith("_013") else (50, 206, 22, "نظر")
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (3, 2, 9, pos, printed, pdf))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                    f"https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page={pdf}",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root,
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
