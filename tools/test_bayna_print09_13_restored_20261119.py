@@ -62,6 +62,17 @@ class PrintedNineThirteenRestorations(unittest.TestCase):
                                                       "pdf_lesson_page")),
                         (1, 2, 14, "print_textbook_index_position", 3, 165),
                     )
+                elif x["id"] == "bayna_print09_13_restored_20261119_014":
+                    # The elative retains its lexicon evidence and a single verified
+                    # textbook reference. The homographic verb is not indexed here.
+                    refs = x["book_references"]
+                    self.assertEqual(len(refs), 1)
+                    self.assertEqual(
+                        tuple(refs[0][key] for key in ("book", "part", "chapter",
+                                                      "source_type", "printed_glossary_position",
+                                                      "printed_lesson_page", "pdf_lesson_page")),
+                        (2, 2, 9, "print_textbook_index_position", 5, 245, 39),
+                    )
                 else:
                     self.assertEqual(x["book_references"], [])
                 self.assertTrue(x["meaning_ar"])

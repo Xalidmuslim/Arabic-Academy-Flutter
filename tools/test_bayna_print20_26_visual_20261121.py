@@ -280,6 +280,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 2.8 adds collocations to the existing elative أَعْظَمُ.
         expected["zero_collocations"] -= 1
+        # Textbook 2.9 supplies a monetary-wealth collocation for أَغْنِيَاءُ.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 
