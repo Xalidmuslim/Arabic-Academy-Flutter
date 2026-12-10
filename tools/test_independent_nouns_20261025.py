@@ -340,6 +340,21 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلج",
                     ])
+                elif entry["id"] in {'ind_noun_commerce_20261026_049'}:
+                    expected = {'ind_noun_commerce_20261026_049': (27, 'عمل')}
+                    pos, root = expected[entry["id"]]
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 13))
+                    self.assertEqual((ref["printed_glossary_position"], ref["printed_glossary_page"],
+                                      ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                      ref["pdf_lesson_page"]), (pos, 435, 229, 341, 135))
+                    sources = [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
+                    ]
+                    if root:
+                        sources.append("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root)
+                    self.assertEqual(entry["sources"], sources)
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

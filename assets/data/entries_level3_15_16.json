@@ -849,18 +849,25 @@
       "arabic": "عَهْدٌ",
       "meaning_ar": "اتِّفَاقٌ أَوْ وَعْدٌ مُؤَكَّدٌ بَيْنَ طَرَفَيْنِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عُهُودٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ع ه د»، وَجَمْعُهُ «عُهُودٌ»."
       ],
       "collocations": [
-        "حِفْظُ الْعَهْدِ"
+        "حِفْظُ الْعَهْدِ",
+        "عَهْدُ الْقُوَّةِ",
+        "وَفَى بِعَهْدِهِ"
       ],
       "examples_ar": [
         "الْتَزَمَ الرَّجُلُ بِعَهْدِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مِيثَاقٌ: فِي مَعْنَى الِالْتِزَامِ.",
+        "عَصْرٌ: فِي مَعْنَى زَمَنٍ يُنْسَبُ إِلَى حُكْمٍ أَوْ حَالٍ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "زَمَنٌ يُنْسَبُ إِلَى شَخْصٍ أَوْ حُكْمٍ أَوْ حَالٍ مِنَ الْأَحْوَالِ."
+      ],
+      "usage_note_ar": "«عَهْدُ الْقُوَّةِ» زَمَنٌ، أَمَّا «وَفَى بِعَهْدِهِ» فَالْعَهْدُ فِيهِ وَعْدٌ أَوْ مِيثَاقٌ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -881,10 +888,29 @@
           "index": 19,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 58,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "عَهْد",
+          "attribution_note": "Print 337 means period or era. The existing covenant sense is retained separately.",
+          "printed_lesson_page": 337,
+          "pdf_lesson_page": 131
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=131",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عهد"
+      ]
     },
     {
       "id": "l3u15_020",

@@ -176,16 +176,16 @@
     },
     {
       "id": "l2u13_005",
-      "arabic": "مَسَاحَةٌ",
+      "arabic": "مِسَاحَةٌ",
       "meaning_ar": "مِقْدَارُ الْأَرْضِ أَوِ السَّطْحِ الَّذِي يَشْغَلُهُ شَيْءٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَسَاحَاتٌ"
+        "اِسْمٌ؛ الْجَمْعُ مِسَاحَاتٌ"
       ],
       "collocations": [
-        "مَسَاحَةُ الْبَلَدِ"
+        "مِسَاحَةُ الْبَلَدِ"
       ],
       "examples_ar": [
-        "مَسَاحَةُ الْجَزِيرَةِ كَبِيرَةٌ."
+        "مِسَاحَةُ الْجَزِيرَةِ كَبِيرَةٌ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -211,20 +211,41 @@
           "index": 5,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 66,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مِساحَة",
+          "attribution_note": "Print 328 and 341 use measured area. Initial kasra is explicit in the index and confirmed by classical and modern dictionaries. The erroneous fatḥa was corrected in the two existing source entries without changing either ID.",
+          "printed_lesson_page": 328,
+          "pdf_lesson_page": 122
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=122",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسح",
+        "https://www.islamarchive.cc/maagem/?search=مَسَاحة",
+        "https://mc.dlib.nyu.edu/files/books/auc_aco000915/auc_aco000915_lo.pdf#page=64"
+      ]
     },
     {
       "id": "l2u13_006",
       "arabic": "مُحِيطٌ",
       "meaning_ar": "مَاءٌ مَالِحٌ وَاسِعٌ جِدًّا يُحِيطُ بِالْقَارَّاتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُحِيطَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ اسْمِ الْفَاعِلِ «مُفْعِلٍ» مِنْ «أَحَاطَ يُحِيطُ»، مِنْ «ح و ط». وَجَمْعُهُ فِي الْجُغْرَافِيَا «مُحِيطَاتٌ»."
       ],
       "collocations": [
-        "الْمُحِيطُ الْهِنْدِيُّ"
+        "الْمُحِيطُ الْهِنْدِيُّ"
       ],
       "examples_ar": [
         "تُسَافِرُ السُّفُنُ فِي الْمُحِيطِ."
@@ -232,7 +253,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْمُحِيطُ» فِي الْجُغْرَافِيَا مَاءٌ مَالِحٌ وَاسِعٌ، وَ«مُحِيطُ الدَّائِرَةِ» فِي الْهَنْدَسَةِ طُولُ حَدِّهَا. وَلَا يُسْتَعْمَلُ اللَّفْظُ فِي الْمَعْنَيَيْنِ عَلَى السَّوَاءِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -253,10 +274,29 @@
           "index": 6,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 64,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مُحِيط",
+          "attribution_note": "Print 333 uses the geographic sense; retain existing ID and distinguish from a circumference or an enclosing adjective.",
+          "printed_lesson_page": 333,
+          "pdf_lesson_page": 127
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوط"
+      ]
     },
     {
       "id": "l2u13_007",

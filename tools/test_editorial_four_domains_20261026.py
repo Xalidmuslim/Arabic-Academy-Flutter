@@ -56,6 +56,21 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 4, 70))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (21, 228, 105))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي", entry["sources"])
+            elif entry["id"] in {'editorial_culinary_20261026_118', 'editorial_agriculture_20261026_110'}:
+                expected = {'editorial_culinary_20261026_118': (31, None), 'editorial_agriculture_20261026_110': (29, 'فول')}
+                pos, root = expected[entry["id"]]
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 13))
+                self.assertEqual((ref["printed_glossary_position"], ref["printed_glossary_page"],
+                                  ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                  ref["pdf_lesson_page"]), (pos, 435, 229, 341, 135))
+                sources = [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
+                ]
+                if root:
+                    sources.append("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root)
+                self.assertEqual(entry["sources"], sources)
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

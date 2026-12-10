@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(26, (i) => i + 1)));
-    expect(unit.length, 55);
+    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
+    expect(unit.length, 64);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print39_20261207_001', 1, 131, 'اِبْتِعاد'),
       ('l2u13_026', 2, 131, 'اِتَّحَدَ / يَتَّحِدُ'),
@@ -55,6 +55,17 @@ void main() {
       ('bayna_textbook_v2u13_024', 24, null, 'صَهْيُونِيَّة'),
       ('bayna_textbook_v2u13_025', 25, 127, 'طائِعَة'),
       ('bayna_textbook_v2u13_026', 26, 136, 'عَظِيم'),
+      ('ind_noun_commerce_20261026_049', 27, 135, 'عُمْلَة'),
+      ('l3u15_019', 28, 131, 'عَهْد'),
+      ('editorial_agriculture_20261026_110', 29, 135, 'فُول'),
+      ('l2u11_014', 30, 127, 'قِبْلَة'),
+      ('editorial_culinary_20261026_118', 31, 135, 'كاكاو'),
+      ('bayna_textbook_v2u13_032', 32, 127, 'كُرَة أَرْضِيَّة'),
+      ('bayna_textbook_v2u13_033', 33, 135, 'مَبانِي'),
+      ('l2u13_006', 34, 127, 'مُحِيط'),
+      ('bayna_textbook_v2u13_035', 35, 127, 'مَزايا'),
+      ('l2u13_005', 36, 122, 'مِساحَة'),
+      ('bayna_textbook_v2u13_037', 37, 135, 'مَطّاط'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -67,10 +78,13 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == null ? null : pdf + 206);
       expect(ref['printed_headword'], headword);
     }
+    final area = unit.singleWhere((w) => w.id == 'l2u13_005');
+    expect(area.arabic, 'مِسَاحَةٌ');
+    expect(words.where((w) => w.arabic == 'مَسَاحَةٌ'), isEmpty);
     final verb = words.singleWhere(
       (w) => w.id == 'editorial_verbs_learning_20261025_052',
     );
     expect(verb.bookReferences.any(index13), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index13)).length, 26);
+    expect(unit.where((word) => word.bookReferences.any(index13)).length, 37);
   });
 }

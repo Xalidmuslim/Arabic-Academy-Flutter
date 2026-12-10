@@ -2427,21 +2427,44 @@
       "id": "editorial_agriculture_20261026_110",
       "arabic": "فُولٌ",
       "meaning_ar": "نَبَاتٌ بُقُولِيٌّ تُؤْكَلُ بُذُورُهُ وَتُسْتَعْمَلُ غِذَاءً.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "«الْفُولُ السُّودَانِيُّ»: نَبَاتٌ بُقُولِيٌّ آخَرُ تَنْضَجُ ثِمَارُهُ تَحْتَ التُّرَابِ وَتُؤْكَلُ بُذُورُهُ."
+      ],
       "grammar": [
         "اِسْمٌ؛ الْجَمْعُ فُولَاتٌ"
       ],
       "collocations": [
-        "حُبُوبُ الْفُولِ"
+        "حُبُوبُ الْفُولِ",
+        "الْفُولُ السُّودَانِيُّ"
       ],
       "examples_ar": [
         "زَرَعَ الْفَلَّاحُ الْفُولَ فِي الْحَقْلِ."
       ],
-      "usage_note_ar": "تُسَاعِدُ بَعْضُ الْبُقُولِيَّاتِ عَلَى تَثْبِيتِ النِّيتْرُوجِينِ.",
+      "usage_note_ar": "لَا يُقْصَدُ بِـ«الْفُولِ السُّودَانِيِّ» الْفُولُ الْمَعْرُوفُ فِي مِثْلِ «الْفُولِ الْمُدَمَّسِ». فَهُمَا نَبَاتَانِ مِنَ الْبُقُولِيَّاتِ لَكِنَّهُمَا مُخْتَلِفَانِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 13,
+          "index": 59,
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "فُول",
+          "attribution_note": "Print 341 specifies الفول السوداني, which is not the broad bean sense. Link the compound while preserving and distinguishing the plain headword.",
+          "printed_lesson_page": 341,
+          "pdf_lesson_page": 135
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فول"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
       "editorial_level_hint": 3
     },
