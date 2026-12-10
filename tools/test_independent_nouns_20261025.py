@@ -355,6 +355,21 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     if root:
                         sources.append("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root)
                     self.assertEqual(entry["sources"], sources)
+                elif entry["id"] in {"ind_noun_health_20261025_056", "ind_noun_health_20261025_058"}:
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                     (2, 2, 15, "print_textbook_index_position"))
+                    is_lung = entry["id"].endswith("_056")
+                    self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                      ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                     ("رِئَة", 28, 435, 229) if is_lung else ("شِرْيان", 33, 435, 229))
+                    if is_lung:
+                        self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (381, 175))
+                        self.assertIn("https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرئة", entry["sources"])
+                    else:
+                        self.assertNotIn("pdf_lesson_page", ref)
+                        self.assertIn("https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-217/aorta-in-arabic",
+                                      entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

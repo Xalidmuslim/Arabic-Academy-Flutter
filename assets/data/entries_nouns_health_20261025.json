@@ -1310,7 +1310,8 @@
         "اِسْمٌ؛ الْجَمْعُ رِئَاتٌ"
       ],
       "collocations": [
-        "صِحَّةُ الرِّئَةِ"
+        "صِحَّةُ الرِّئَةِ",
+        "الرِّئَةُ الْيُمْنَى"
       ],
       "examples_ar": [
         "فَحَصَ الطَّبِيبُ الرِّئَتَيْنِ."
@@ -1318,8 +1319,28 @@
       "usage_note_ar": "لِلْإِنْسَانِ رِئَتَانِ فِي الْعَادَةِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 61,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "رِئَة",
+          "attribution_note": "Print 381 confirms the body organ. The lexical example does not give a medical claim about exposure.",
+          "printed_lesson_page": 381,
+          "pdf_lesson_page": 175
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرئة"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 2
     },
@@ -1354,7 +1375,8 @@
         "اِسْمٌ؛ الْجَمْعُ شَرَايِينُ"
       ],
       "collocations": [
-        "شِرْيَانٌ رَئِيسِيٌّ"
+        "شِرْيَانٌ رَئِيسِيٌّ",
+        "شِرْيَانٌ دَمَوِيٌّ"
       ],
       "examples_ar": [
         "شَرَحَ الطَّبِيبُ وَظِيفَةَ الشَّرَايِينِ."
@@ -1362,8 +1384,25 @@
       "usage_note_ar": "يَخْتَلِفُ عَنِ الْوَرِيدِ فِي اتِّجَاهِ جَرَيَانِ الدَّمِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 15,
+          "index": 66,
+          "printed_glossary_position": 33,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "شِرْيان",
+          "attribution_note": "Exact index reading confirmed, separate lesson page not verified. Preserve the existing anatomy article."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-217/aorta-in-arabic"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 2
     },
