@@ -286,6 +286,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 2.15 adds an activity collocation to أَعْمَالٌ.
         expected["zero_collocations"] -= 1
+        # Textbook 3.2 adds the attested greeting phrase to إِفْشَاءٌ.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 
