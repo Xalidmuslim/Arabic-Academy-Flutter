@@ -24,7 +24,14 @@ class EditorialBatchTests(unittest.TestCase):
                 self.assertGreaterEqual(len(entries), 30)
                 self.assertEqual(len({x["arabic"] for x in entries}), len(entries))
                 for item in entries:
-                    self.assertEqual(item["book_references"], [])
+                    if item["id"] == "editorial_emotional_20261025_013":
+                        ref, = item["book_references"]
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 11))
+                        self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]), (32, 228, 285, 79))
+                        self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/رهب", item["sources"])
+                    else:
+                        self.assertEqual(item["book_references"], [])
                     for key in ("meaning_ar", "usage_note_ar"):
                         self.assertGreaterEqual(len(item[key]), 18, item["arabic"])
                         self.assertTrue(AR.search(item[key]))

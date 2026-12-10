@@ -323,21 +323,52 @@
       "id": "editorial_emotional_20261025_013",
       "arabic": "رَهْبَةٌ",
       "meaning_ar": "خَوْفٌ تَصْحَبُهُ هَيْبَةٌ أَمَامَ شَيْءٍ عَظِيمٍ أَوْ مُهِمٍّ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "خَوْفٌ يَدْفَعُ إِلَى عَمَلٍ أَوْ يَصُدُّ عَنْهُ، دُونَ أَنْ تَلْزَمَهُ هَيْبَةٌ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «رَهِبَ يَرْهَبُ»، وَجَذْرُهُ «ر ه ب». يَرِدُ فِي «رَهْبَةٌ مِنْ» لِذِكْرِ مَا يُخْشَى."
       ],
       "collocations": [
-        "رَهْبَةُ الْمَوْقِفِ"
+        "رَهْبَةُ الْمَوْقِفِ",
+        "رَهْبَةٌ مِنَ الْعَاقِبَةِ"
       ],
       "examples_ar": [
-        "شَعَرَ بِالرَّهْبَةِ قَبْلَ الْخِطَابِ."
+        "شَعَرَ بِالرَّهْبَةِ قَبْلَ الْخِطَابِ.",
+        "اِمْتَنَعَ عَنِ الْمُخَالَفَةِ رَهْبَةً مِنَ الْعَاقِبَةِ."
       ],
-      "usage_note_ar": "قَدْ تَجْتَمِعُ الرَّهْبَةُ مَعَ الِاحْتِرَامِ لَا مَعَ الْخَطَرِ فَقَطْ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "قَدْ تَجْتَمِعُ الرَّهْبَةُ مَعَ التَّوْقِيرِ، وَلَا تَلْزَمُهَا الْهَيْبَةُ فِي كُلِّ سِيَاقٍ. وَ«رَهْبَةً» فِي الْمِثَالِ مَفْعُولٌ لِأَجْلِهِ.",
+      "synonyms": [
+        "خَوْفٌ: فِي سِيَاقِ خَشْيَةِ الْعَاقِبَةِ.",
+        "هَيْبَةٌ: فِي الْخَوْفِ الَّذِي يُصَاحِبُهُ تَوْقِيرٌ."
+      ],
+      "antonyms": [
+        "طُمَأْنِينَةٌ: فِي مُقَابِلِ الشُّعُورِ بِالْخَوْفِ.",
+        "رَغْبَةٌ: فِي السِّيَاقِ الَّذِي يُقَابِلُ بَيْنَ دَافِعِ الْمَيْلِ وَدَافِعِ الْخَوْفِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 68,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "رَهْبَة",
+          "attribution_note": "Print 285 رَغْبَةً لَا رَهْبَةً: motivation by fear, not necessarily accompanied by reverence.",
+          "printed_lesson_page": 285,
+          "pdf_lesson_page": 79
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=79",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رهب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رغب"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
       "editorial_level_hint": 4
     },

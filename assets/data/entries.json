@@ -3106,23 +3106,30 @@
       "arabic": "سَأَلَ",
       "meaning_ar": "طَلَبَ مَعْلُومَةً مِنْ شَخْصٍ آخَرَ.",
       "synonyms": [
-        "اِسْتَفْسَرَ"
+        "اِسْتَفْسَرَ: فِي طَلَبِ الْمَعْلُومَةِ، وَيَرِدُ مَعَ «عَنْ»."
       ],
       "antonyms": [
-        "أَجَابَ"
+        "أَجَابَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْحِوَارِ، لَا ضِدٌّ مُطْلَقٌ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَسْأَلُ؛ الْأَمْرُ اِسْأَلْ"
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مِنْ «س أ ل» عَلَى «فَعَلَ يَفْعَلُ». الْمُضَارِعُ «يَسْأَلُ»، وَالْمَصْدَرُ «سُؤَالٌ»، وَالْأَمْرُ «اِسْأَلْ»، وَاسْمُ الْفَاعِلِ «سَائِلٌ»، وَاسْمُ الْمَفْعُولِ «مَسْؤُولٌ». يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ وَإِلَى الْمَوْضُوعِ بِـ«عَنْ»."
       ],
       "collocations": [
-        "سَأَلَ سُؤَالًا"
+        "سَأَلَ سُؤَالًا",
+        "سَأَلَهُ عَنْ شَيْءٍ"
       ],
       "examples_ar": [
-        "سَأَلَتِ الطَّالِبَةُ مُدَرِّسَهَا."
+        "سَأَلَتِ الطَّالِبَةُ مُدَرِّسَهَا.",
+        "سَأَلَتِ الطَّالِبَةُ مُدَرِّسَهَا عَنِ الدَّرْسِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "نَقُولُ «سَأَلْتُ صَدِيقِي عَنِ الطَّرِيقِ»، فَـ«صَدِيقِي» مَفْعُولٌ بِهِ، وَالطَّرِيقُ مَوْضُوعُ السُّؤَالِ. وَالسُّؤَالُ غَيْرُ الْجَوَابِ، وَلَا يُنْفِي أَحَدُهُمَا وُقُوعَ الْآخَرِ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=74",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سأل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوب"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -3131,7 +3138,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 41,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 41
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 70,
+          "printed_glossary_position": 34,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "سَأَلَ / يَسْأَلُ",
+          "attribution_note": "Print 280 أَنْ أَسْأَلَكَ عَنِ الْإِسْلَامِ and print 297 يَسْأَلَ أَحْمَدَ عَنِ الْإِسْلَامِ. Keep prior beginner ID.",
+          "printed_lesson_page": 280,
+          "pdf_lesson_page": 74
+        }
+      ]
     },
     {
       "id": "level1_topic1_042",
@@ -24017,17 +24046,20 @@
       "arabic": "شَمْسٌ",
       "meaning_ar": "نَجْمٌ يُضِيءُ الْأَرْضَ وَيَمْنَحُهَا الْحَرَارَةَ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ» مِنْ «ش م س». جَمْعُهُ «شُمُوسٌ»."
       ],
       "collocations": [
-        "ضَوْءُ الشَّمْسِ"
+        "ضَوْءُ الشَّمْسِ",
+        "غُرُوبُ الشَّمْسِ",
+        "شُرُوقُ الشَّمْسِ"
       ],
       "examples_ar": [
-        "الشَّمْسُ مُشْرِقَةٌ."
+        "الشَّمْسُ مُشْرِقَةٌ.",
+        "عُدْنَا قَبْلَ غُرُوبِ الشَّمْسِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُقَالُ «الشَّمْسُ مُشْرِقَةٌ» بِصِفَةٍ مُؤَنَّثَةٍ. لَا تُعَدُّ «نَجْمٌ» مُرَادِفًا خَاصًّا، وَلَا «قَمَرٌ» ضِدًّا. وَ«غُرُوبِ الشَّمْسِ» إِضَافَةٌ بَعْدَ «قَبْلَ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -24048,9 +24080,28 @@
           "index": 28,
           "official_end_glossary_checked": false,
           "order_note": "curated hobby lexicon"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 73,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "شَمْس",
+          "attribution_note": "Print 293 مِنَ الْفَجْرِ إِلَى غُرُوبِ الشَّمْسِ, physical sense. Preserve older head.",
+          "printed_lesson_page": 293,
+          "pdf_lesson_page": 87
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=87",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس"
+      ]
     },
     {
       "id": "l1u12_029",

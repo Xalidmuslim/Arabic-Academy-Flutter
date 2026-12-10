@@ -387,6 +387,13 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (28, 228, 280, 74))
                 self.assertEqual(ref["printed_headword"], "رَحَّبَ / يُرَحِّبُ")
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحب", e["sources"])
+            elif e["id"] == "editorial_verbs_social_20261025_099":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 11))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (35, 228, 285, 79))
+                self.assertEqual(ref["printed_headword"], "سَبَقَ / يَسْبِقُ")
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبق", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

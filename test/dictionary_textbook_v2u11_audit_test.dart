@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(29, (i) => i + 1)));
-    expect(unit.length, 61);
+    expect(byPosition.keys, unorderedEquals(List.generate(39, (i) => i + 1)));
+    expect(unit.length, 69);
     for (final (id, pos, pdf, headword) in [
       ('l2u14_038', 1, 74, 'أَثْبَتَ / يُثْبِتُ'),
       ('bayna_scan_v1_120', 2, 79, 'آخِر'),
@@ -58,6 +58,16 @@ void main() {
       ('l2u14_019', 27, 74, 'دَلِيل'),
       ('editorial_verbs_social_20261025_003', 28, 74, 'رَحَّبَ / يُرَحِّبُ'),
       ('l2u11_009', 29, 79, 'رُسُل'),
+      ('bayna_textbook_v2u11_030', 30, 79, 'رَغْبَة'),
+      ('bayna_scan_v1_222', 31, 87, 'رُكْن'),
+      ('editorial_emotional_20261025_013', 32, 79, 'رَهْبَة'),
+      ('bayna_textbook_v2u11_033', 33, 74, 'زَمان'),
+      ('level1_topic1_041', 34, 74, 'سَأَلَ / يَسْأَلُ'),
+      ('editorial_verbs_social_20261025_099', 35, 79, 'سَبَقَ / يَسْبِقُ'),
+      ('l2u09_007', 36, 79, 'شُعُوب'),
+      ('l1u12_028', 37, 87, 'شَمْس'),
+      ('bayna_textbook_v2u11_038', 38, null, 'شَهادَتان'),
+      ('bayna_textbook_v2u11_038', 39, 87, 'الشَّهادَتانِ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -82,6 +92,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index11)).length, 28);
+    expect(unit.where((word) => word.bookReferences.any(index11)).length, 36);
   });
 }
