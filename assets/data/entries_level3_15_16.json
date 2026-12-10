@@ -2450,12 +2450,29 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 6,
+          "index": 42,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَمَلٌ",
+          "attribution_note": "Print 109 has لَدَيْهِ أَمَلٌ repeatedly, hope or expectation for a desired outcome.",
+          "printed_lesson_page": 109,
+          "pdf_lesson_page": 135
         }
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمل",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya3.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya3.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
