@@ -104,6 +104,15 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 self.assertEqual(textbook_position(ref), 55)
                 self.assertEqual((ref["pdf_glossary_page"], ref["printed_lesson_page"],
                                   ref["pdf_lesson_page"]), (228, 50, 78))
+            elif entry["id"] == "ind_adjective_context_20261025_101":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير",
+                ])
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 5, 46))
+                self.assertEqual(textbook_position(ref), 4)
+                self.assertNotIn("pdf_lesson_page", ref)
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

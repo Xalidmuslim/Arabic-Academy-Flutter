@@ -274,6 +274,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 2.4 adds the attested city-size construction of أَكْبَرُ on PDF 113.
         expected["zero_collocations"] -= 1
+        # Textbook 2.5 gives an attested age phrase for أَعْمَار on PDF 139.
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 

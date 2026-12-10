@@ -99,6 +99,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 1))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"]), (64, 228))
                 self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (7, 35))
+            elif entry["id"] == "editorial_daily_education_20261025_067":
+                ref, = entry["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 5, 50))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"]), (8, 229))
+                self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (98, 126))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -142,6 +148,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحق",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=126",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=127",
                 ])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 55)
             elif entry["id"] == "editorial_daily_education_20261025_048":
