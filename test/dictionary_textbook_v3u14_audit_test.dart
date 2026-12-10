@@ -44,17 +44,25 @@ void main() {
           isNotEmpty,
         );
       }
-      expect(
-        nextChapter
-            .expand((w) => w.bookReferences)
-            .where(
-              (r) =>
-                  r['book'] == 3 &&
-                  r['chapter'] == 15 &&
-                  const [21, 37, 44].contains(r['printed_glossary_position']),
-            ),
-        isEmpty,
-      );
+      final covered15 = [
+        for (final word in nextChapter)
+          for (final ref in word.bookReferences)
+            if (ref['book'] == 3 &&
+                ref['chapter'] == 15 &&
+                ref['source_type'] == 'print_textbook_index_position')
+              ref['printed_glossary_position'] as int,
+      ];
+      expect(covered15, unorderedEquals(List.generate(52, (i) => i + 1)));
+      for (final pos in const [15, 21, 37, 44]) {
+        final id = 'bayna_textbook_v3u15_${pos.toString().padLeft(3, '0')}';
+        final card = nextChapter.singleWhere((w) => w.id == id);
+        final ref = card.bookReferences.single;
+        expect(ref['printed_glossary_position'], pos);
+        expect(ref['pdf_glossary_page'], 201);
+        expect(ref['pdf_lesson_page'], isNull);
+        expect(card.examples, hasLength(2));
+        expect(card.grammar.length, greaterThan(1));
+      }
       for (final (id, pos, label) in const [
         ('l2u14_016', 1, 'حُكْمٌ'),
         ('bayna_textbook_v3u15_002', 2, 'حُلْوَةٌ'),
