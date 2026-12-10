@@ -566,6 +566,18 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلم",
                     "https://ablibrary.net/book_content/b/3500/145?lang=ar",
                 ])
+            elif e["id"] == "editorial_verbs_learning_20261025_033":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 7, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
+                                 ("أَرْشَدَ / يُرْشِدُ", 3, 174, 201))
+                self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (128, 154))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد", e["sources"])
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
