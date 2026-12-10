@@ -3419,3 +3419,20 @@
 Сверены [لقي](https://www.arabicacademy.gov.eg/ar/search_engine/roots/لقي), [قرض](https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرض), [نهر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهر), [وقف](https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقف), [بحر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحر), [بين](https://www.arabicacademy.gov.eg/ar/search_engine/roots/بين), [ترب](https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترب), [صحر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحر) и [جول](https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول). Для экскурсии и раунда строгого лексического антонима нет; «этап» относится только ко второму смыслу. Вычитаны самостоятельные примеры, управление, падежи и согласование. Старые подтверждённые атрибуции не удалены.
 
 **19/52 позиций** на 19 карточках (1 новая, 18 прежних); фильтр 53 (34 дополнительные), весь корпус 8 863. Далее №20 حُرُوب.
+
+### Тема 15: позиции №20–27
+
+| № | Запись указателя | ID | Урок (печ. / PDF) | Объём проверки |
+|---|---|---|---|---|
+| 20 | حُرُوب | `bayna_textbook_v2u09_023` | 389 / 183 | Множественное حَرْب; один ID с единственным. |
+| 21 | حَمَى / يَحْمِي | `l2u15_031` | 385 / 179 | Защищать; это глагол, не حُمَّى. |
+| 22 | حَوَّلَ | `bayna_textbook_v2u15_022` | 393 / 187 | На увеличении шадда на و; в упражнении приказ حَوِّلْ, не обстоятельство حَوْلَ. |
+| 23 | حَيَّرَ / يُحَيِّرُ | `bayna_textbook_v2u15_023` | 376 / 170 | Привести в замешательство, не حَارَ. |
+| 24 | خافَ / يَخافُ | `editorial_verbs_social_20261025_040` | 376 / 170 | Переживать за кого-либо с عَلَى, отдельно от страха перед чем-либо с مِنْ. |
+| 25 | خالِيَة | `ind_adjective_context_20261025_037` | 385 / 179 | Женская форма того же خَالٍ, управление مِنْ. |
+| 26 | دَفَنَ / يَدْفِنُ | `editorial_verbs_nature_20261025_087` | 376 / 170 | В уроке подтверждён страдательный залог. |
+| 27 | ذَكَرَ / يَذْكُرُ | `bayna_textbook_v2u15_027` | 376 / 170 | Упомянуть/сообщить; одна пара, хотя формы в разных строках. |
+
+Сверены [حرب](https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرب), [حمي](https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمي), [حول](https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول), [حير](https://www.arabicacademy.gov.eg/ar/search_engine/roots/حير), [خوف](https://www.arabicacademy.gov.eg/ar/search_engine/roots/خوف), [خلو](https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلو), [دفن](https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفن), [ذكر](https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكر). Забывание противопоставлено вспоминанию, а не упоминанию; изменение формы и перевод между отделами не имеют одного общего лексического антонима. Примеры независимые, вычитаны управление, переходность, изафа и падежи. Окружающие сведения учебника не переносились.
+
+**27/52 позиций** на 27 карточках (4 новые, 23 прежних); фильтр 60 (33 дополнительные), весь корпус 8 866. Далее №28 رِئَة.
