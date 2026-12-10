@@ -71,6 +71,13 @@ class NewDomainNounsTest(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 5, 84))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"]), (43, 229))
                 self.assertNotIn("pdf_lesson_page", ref)
+            elif entry["id"] == "editorial_sports_20261026_100":
+                ref, = entry["book_references"]
+                self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                        "printed_glossary_position", "pdf_glossary_page",
+                                                        "printed_lesson_page", "pdf_lesson_page")),
+                                 (2, 2, 9, "print_textbook_index_position", 43, 228, 237, 31))
+                self.assertEqual(ref["printed_headword"], "عَدّاء")
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_time_20261026_004":
@@ -94,6 +101,9 @@ class NewDomainNounsTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتر",
                 ])
+            elif entry["id"] == "editorial_sports_20261026_100":
+                self.assertIn(ref["source_url"], entry["sources"])
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدو", entry["sources"])
             else:
                 if entry["id"] == "editorial_time_20261026_073":
                     self.assertEqual(entry["source_provenance"]["printed_page"],60)

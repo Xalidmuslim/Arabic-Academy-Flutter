@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(37, (i) => i + 1)));
-    expect(unit.length, 66);
+    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
+    expect(unit.length, 74);
 
     for (final (id, pos, pdf, headword) in [
       ('l2u03_038', 1, 35, 'اِتَّفَقَ / يَتَّفِقُ'),
@@ -72,6 +72,15 @@ void main() {
       ('bayna_textbook_v2u09_035', 35, 26, 'الشَّبَكَة الدَّوْلِيَّة'),
       ('bayna_textbook_v2u09_035', 36, 0, 'شبكة دولية'),
       ('bayna_textbook_v2u09_037', 37, 39, 'صاحِب'),
+      ('l2u06_027', 38, 31, 'صَنَعَ / يَصْنَعُ'),
+      ('l2u07_004', 39, 31, 'صَوْت'),
+      ('l1u8_024', 40, 39, 'طارَ / يَطِيرُ'),
+      ('semantic_polysemy_20261025_027', 41, 31, 'ظُهور'),
+      ('ind_noun_transport_20261026_055', 42, 31, 'عَجَلات'),
+      ('editorial_sports_20261026_100', 43, 31, 'عَدّاء'),
+      ('bayna_textbook_v2u09_044', 44, 31, 'عَرَبات'),
+      ('l3u05_021', 45, 26, 'عَناوين'),
+      ('l2u09_002', 46, 35, 'عَوْلَمَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(

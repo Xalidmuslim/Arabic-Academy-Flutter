@@ -295,6 +295,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228", entry["sources"])
                     self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26", entry["sources"])
                     self.assertIn("https://library.ksaa.gov.sa/links/epubs/alttawor_book.pdf#page=332", entry["sources"])
+                elif entry["id"] == "ind_noun_transport_20261026_055":
+                    ref, = entry["book_references"]
+                    self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                            "printed_glossary_position", "pdf_glossary_page",
+                                                            "printed_lesson_page", "pdf_lesson_page")),
+                                     (2, 2, 9, "print_textbook_index_position", 42, 228, 237, 31))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجل", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

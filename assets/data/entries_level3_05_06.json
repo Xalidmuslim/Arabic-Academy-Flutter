@@ -905,18 +905,24 @@
       "arabic": "عُنْوَانٌ",
       "meaning_ar": "كَلِمَاتٌ قَلِيلَةٌ تُسَمِّي نَصًّا أَوْ كِتَابًا وَتُعَرِّفُ بِمَوْضُوعِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَنَاوِينُ"
+        "اِسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «عَنَاوِينُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "عُنْوَانُ الْقِصَّةِ"
+        "عُنْوَانُ الْقِصَّةِ",
+        "عُنْوَانُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ"
       ],
       "examples_ar": [
-        "قَرَأْتُ عُنْوَانَ الْقِصَّةِ أَوَّلًا."
+        "قَرَأْتُ عُنْوَانَ الْقِصَّةِ أَوَّلًا.",
+        "سَجَّلْتُ عُنْوَانَ الْمُرْسَلِ إِلَيْهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "اِسْمُ النَّصِّ: فِي عُنْوَانِ الْكِتَابِ أَوِ الْمَقَالِ، لَا فِي الْعُنْوَانِ الْبَرِيدِيِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عُنْوَانُ الْكِتَابِ» يُسَمِّي الْكِتَابَ، وَ«عُنْوَانُ الْبَرِيدِ» يُعَرِّفُ جِهَةَ الْمُرَاسَلَةِ. وَيُجَرُّ «عَنَاوِينَ» بِالْفَتْحَةِ بِلَا «أَلْ» وَلَا إِضَافَةٍ.",
+      "additional_meanings_ar": [
+        "بَيَانٌ يُعَيِّنُ مَوْضِعًا أَوْ جِهَةً لِلْمُرَاسَلَةِ، مِثْلَ عُنْوَانِ الْمَنْزِلِ أَوِ الْبَرِيدِ الْإِلِكْتُرُونِيِّ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -937,10 +943,29 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic confirmed in TOC, candidate original definitions, headwords not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 76,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَناوين",
+          "attribution_note": "Print 232 gives addresses for email users and online institutions, not titles. The title sense is retained and the address sense is added to the existing card.",
+          "printed_lesson_page": 232,
+          "pdf_lesson_page": 26
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنن"
+      ]
     },
     {
       "id": "l3u05_022",

@@ -16420,17 +16420,23 @@
       "arabic": "طَارَ",
       "meaning_ar": "تَحَرَّكَ فِي الْهَوَاءِ بِجَنَاحَيْنِ أَوْ بِوَسِيلَةِ طَيَرَانٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَطِيرُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «ط ي ر»، وَهُوَ أَجْوَفُ يَائِيٌّ. الْمَاضِي «طَارَ»، وَالْمُضَارِعُ «يَطِيرُ»، وَالْمَصْدَرُ «طَيَرَانٌ»، وَالْأَمْرُ «طِرْ»، وَاسْمُ الْفَاعِلِ «طَائِرٌ»."
       ],
       "collocations": [
-        "طَارَ فِي السَّمَاءِ"
+        "طَارَ فِي السَّمَاءِ",
+        "طَارَ فَوْقَ الْجِبَالِ"
       ],
       "examples_ar": [
-        "طَارَتِ الطَّائِرَةُ فَوْقَ الْبَحْرِ."
+        "طَارَتِ الطَّائِرَةُ فَوْقَ الْبَحْرِ.",
+        "طَارَتِ الطُّيُورُ فَوْقَ الْحَقْلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "حَلَّقَ: إِذَا ارْتَفَعَ فِي الْهَوَاءِ وَاسْتَمَرَّ فِيهِ."
+      ],
+      "antonyms": [
+        "هَبَطَ: مُقَابِلٌ سِيَاقِيٌّ لِارْتِفَاعِ الطَّائِرَةِ وَطَيَرَانِهَا."
+      ],
+      "usage_note_ar": "تُحْذَفُ عَيْنُ الْفِعْلِ فِي «طِرْ» وَ«طِرْتُ». وَيَرِدُ «طَارَ» مَعَ الطَّائِرِ وَالطَّائِرَةِ مَعًا؛ فَلَا يَخْتَصُّ بِالْحَيَوَانِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
@@ -16451,9 +16457,30 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "order_note": "curated education and work glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 71,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "طارَ / يَطِيرُ",
+          "attribution_note": "Print 245 نَطِيرُ الْآنَ has the airplane sense of the same hollow verb.",
+          "printed_lesson_page": 245,
+          "pdf_lesson_page": 39
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هبط"
+      ]
     },
     {
       "id": "l1u8_025",
@@ -41372,19 +41399,30 @@
       "arabic": "صَنَعَ",
       "meaning_ar": "أَنْتَجَ شَيْئًا مِنْ مَوَادَّ وَأَدَوَاتٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَصْنَعُ"
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مُجَرَّدٌ مُتَعَدٍّ مِنْ «ص ن ع»، عَلَى «فَعَلَ يَفْعَلُ». الْمُضَارِعُ «يَصْنَعُ»، وَالْمَصْدَرُ «صُنْعٌ» وَ«صِنَاعَةٌ»، وَالْأَمْرُ «اِصْنَعْ»، وَاسْمُ الْفَاعِلِ «صَانِعٌ»، وَاسْمُ الْمَفْعُولِ «مَصْنُوعٌ»."
       ],
       "collocations": [
-        "صَنَعَ الْأَثَاثَ"
+        "صَنَعَ الْأَثَاثَ",
+        "صَنَعَ شَيْئًا مِنَ الْخَشَبِ"
       ],
       "examples_ar": [
-        "صَنَعَ النَّجَّارُ كُرْسِيًّا."
+        "صَنَعَ النَّجَّارُ كُرْسِيًّا.",
+        "صَنَعَتِ الْوَرْشَةُ أَبْوَابًا مِنَ الْخَشَبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "أَنْتَجَ: فِي إِخْرَاجِ شَيْءٍ بِالْعَمَلِ."
+      ],
+      "antonyms": [
+        "أَتْلَفَ: مُقَابِلٌ سِيَاقِيٌّ لِإِنْشَاءِ الشَّيْءِ، لَا ضِدٌّ لِكُلِّ مَعَانِيهِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "يُنْصَبُ الشَّيْءُ الْمَصْنُوعُ مَفْعُولًا بِهِ، وَتُذْكَرُ مَادَّتُهُ بَعْدَ «مِنْ». وَفِي «صَنَعَ النَّجَّارُ كُرْسِيًّا» لَا يُرَادُ مُجَرَّدُ جَمْعِ الْمَوَادِّ، بَلْ تَحْوِيلُهَا إِلَى شَيْءٍ يُنْتَفَعُ بِهِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -41406,6 +41444,21 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 9,
+          "index": 69,
+          "printed_glossary_position": 38,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "صَنَعَ / يَصْنَعُ",
+          "attribution_note": "Print 237 صَنَعَ الْإِنْسَانُ ... مُرْكَبَاتٍ indicates making vehicles. Preserve other chapters.",
+          "printed_lesson_page": 237,
+          "pdf_lesson_page": 31
         }
       ]
     },
