@@ -263,18 +263,21 @@
       "arabic": "جَزِيرَةٌ",
       "meaning_ar": "أَرْضٌ يُحِيطُ بِهَا الْمَاءُ مِنْ جَمِيعِ الْجِهَاتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جُزُرٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ج ز ر»، وَمِنْ جُمُوعِهِ «جُزُرٌ» وَ«جَزَائِرُ»."
       ],
       "collocations": [
-        "جَزِيرَةٌ صَغِيرَةٌ"
+        "جَزِيرَةٌ صَغِيرَةٌ",
+        "جَزِيرَةُ الْعَرَبِ",
+        "جَزِيرَةٌ بَحْرِيَّةٌ"
       ],
       "examples_ar": [
-        "زُرْنَا جَزِيرَةً فِي الْبَحْرِ."
+        "زُرْنَا جَزِيرَةً فِي الْبَحْرِ.",
+        "أَقَمْنَا فِي جَزِيرَةٍ صَغِيرَةٍ."
       ],
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«جَزِيرَةٌ» أَرْضٌ يُحِيطُ بِهَا الْمَاءُ. وَ«جَزِيرَةُ الْعَرَبِ» اسْمٌ جُغْرَافِيٌّ مَعْرُوفٌ لِشِبْهِ جَزِيرَةِ الْعَرَبِ، وَلَا يُسْتَدَلُّ بِالِاسْمِ عَلَى إِحَاطَةِ الْمَاءِ بِهَا مِنْ كُلِّ جَانِبٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -295,10 +298,30 @@
           "index": 7,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 7,
+          "index": 62,
+          "printed_glossary_position": 25,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "جَزِيرَة",
+          "attribution_note": "Print 151 جَزِيرَةِ الْعَرَبِ is an established geographic name, not a literal island surrounded by water on all sides.",
+          "printed_lesson_page": 151,
+          "pdf_lesson_page": 179
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=180"
+      ]
     },
     {
       "id": "l2u13_008",
