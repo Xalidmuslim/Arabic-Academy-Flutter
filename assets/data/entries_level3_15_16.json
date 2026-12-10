@@ -1158,16 +1158,24 @@
       "arabic": "اعْتِدَالٌ",
       "meaning_ar": "الْوُقُوفُ بَيْنَ الْإِفْرَاطِ وَالتَّفْرِيطِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «اِفْتِعَالٍ» مِنْ «اِعْتَدَلَ يَعْتَدِلُ»، وَجَذْرُهُ «ع د ل». يُقَالُ «اعْتِدَالٌ فِي السُّلُوكِ» وَ«اعْتِدَالُ الْجَوِّ»."
       ],
       "collocations": [
-        "الِاعْتِدَالُ فِي الْإِنْفَاقِ"
+        "الِاعْتِدَالُ فِي الْإِنْفَاقِ",
+        "اِعْتِدَالٌ فِي الْمِشْيَةِ",
+        "اِعْتِدَالُ الْجَوِّ"
       ],
       "examples_ar": [
         "يَنْصَحُ الْأَبُ بِالِاعْتِدَالِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَوَسُّطٌ: فِي تَرْكِ الطَّرَفَيْنِ.",
+        "اِسْتِقَامَةٌ: فِي وَصْفِ الْقَامَةِ."
+      ],
+      "antonyms": [
+        "إِفْرَاطٌ وَتَفْرِيطٌ: طَرَفَانِ يُقَابِلَانِ التَّوَسُّطَ.",
+        "اِعْوِجَاجٌ: فِي مُقَابَلَةِ اسْتِقَامَةِ الْقَامَةِ."
+      ],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
       "book_reference": {
@@ -1190,10 +1198,29 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 39,
+          "printed_glossary_position": 9,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "اِعْتِدَالٌ",
+          "attribution_note": "Print 292 وَاعْتِدَالٍ فِي مِشْيَتِهِ.",
+          "printed_lesson_page": 292,
+          "pdf_lesson_page": 108
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"
+      ]
     },
     {
       "id": "l3u15_025",

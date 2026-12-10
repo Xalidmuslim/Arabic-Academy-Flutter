@@ -735,6 +735,12 @@ class VerbLexiconTests(unittest.TestCase):
                                  (3, 2, 12, pos, 184 + pdf if pdf else None, pdf))
                 self.assertEqual(ref["printed_headword"], headword)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
+            elif e["id"] == "editorial_verbs_social_20261025_090":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref)),
+                                 (3, 2, 13, 7))
+                self.assertNotIn("pdf_lesson_page", ref)
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/أسس", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

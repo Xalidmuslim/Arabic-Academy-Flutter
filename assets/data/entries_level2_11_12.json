@@ -98,11 +98,28 @@
           "index": 2,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 42,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "إِيمَانٌ",
+          "attribution_note": "Print 292 طَرِيقَ التَّطْبِيقِ الْعَمَلِيِّ لِلْإِيمَانِ.",
+          "printed_lesson_page": 292,
+          "pdf_lesson_page": 108
         }
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya106.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya106.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
