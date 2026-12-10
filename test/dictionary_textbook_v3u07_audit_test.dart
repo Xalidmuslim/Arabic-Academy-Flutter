@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(18, (i) => i + 1)));
-    expect(unit.length, 45);
+    expect(byPosition.keys, unorderedEquals(List.generate(27, (i) => i + 1)));
+    expect(unit.length, 54);
     for (final (id, pos, pdf, headword) in [
       ('l4draft05_016', 1, null, 'إِجْهَادٌ'),
       ('l3u07_006', 2, 154, 'أَحْلَامٌ'),
@@ -47,6 +47,15 @@ void main() {
       ('editorial_astronomy_20261025_032', 16, null, 'تَكْبِيرٌ'),
       ('editorial_verbs_social_20261025_051', 17, 154, 'تَمَنَّى / يَتَمَنَّى'),
       ('editorial_verbs_home_20261025_025', 18, 228, 'تَنَفَّسَ / يَتَنَفَّسُ'),
+      ('bayna_textbook_v3u07_019', 19, null, 'حَرَّمَ / يُحَرِّمُ'),
+      ('bayna_textbook_v3u07_020', 20, 154, 'حِرْمَانٌ'),
+      ('bayna_textbook_v3u07_021', 21, 154, 'سَبَّبَ / يُسَبِّبُ'),
+      ('editorial_astronomy_20261025_040', 22, 154, 'سُرْعَةٌ'),
+      ('bayna_textbook_v3u07_023', 23, 154, 'طَابَ / يَطِيبُ'),
+      ('ind_noun_environment_20261026_002', 24, 155, 'طَبِيعَةٌ'),
+      ('bayna_textbook_v3u07_025', 25, 155, 'عَائِلِيَّةٌ'),
+      ('bayna_textbook_v3u07_026', 26, 154, 'عَضَلَاتٌ'),
+      ('bayna_textbook_v3u07_027', 27, 155, 'فَاتِرٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -62,6 +71,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index7)).length, 18);
+    expect(unit.where((word) => word.bookReferences.any(index7)).length, 27);
   });
 }

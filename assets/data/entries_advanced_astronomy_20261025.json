@@ -967,21 +967,49 @@
       "id": "editorial_astronomy_20261025_040",
       "arabic": "سُرْعَةٌ",
       "meaning_ar": "مِقْدَارُ الْمَسَافَةِ الَّتِي يَقْطَعُهَا جِسْمٌ خِلَالَ وَقْتٍ مُحَدَّدٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُعَدَّلُ تَكَرُّرِ عَمَلٍ أَوْ حَدَثٍ فِي وَحْدَةٍ زَمَنِيَّةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «س ر ع» عَلَى «فُعْلَةٍ». وَتُجْمَعُ عَلَى «سُرْعَاتٍ» إِذَا أُرِيدَتْ مَقَادِيرُ مُخْتَلِفَةٌ."
       ],
       "collocations": [
-        "سُرْعَةُ الضَّوْءِ"
+        "سُرْعَةُ الضَّوْءِ",
+        "سُرْعَةُ الْحَرَكَةِ",
+        "سُرْعَةُ الدَّقَّاتِ"
       ],
       "examples_ar": [
         "تَبْلُغُ سُرْعَةُ الضَّوْءِ قِيمَةً كَبِيرَةً."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا فِي وَصْفِ الْإِنْجَازِ السَّرِيعِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "سُرْعَةُ السَّيْرِ تَتَعَلَّقُ بِالْمَسَافَةِ وَالزَّمَنِ، أَمَّا سُرْعَةُ تَكَرُّرِ الْأَحْدَاثِ فَتَتَعَلَّقُ بِعَدَدِهَا فِي مُدَّةٍ.",
+      "synonyms": [
+        "مُعَدَّلٌ: فِي تَكَرُّرِ الْحَدَثِ بِالنِّسْبَةِ إِلَى الزَّمَنِ."
+      ],
+      "antonyms": [
+        "بُطْءٌ: فِي وَصْفِ الْحَرَكَةِ أَوِ الْعَمَلِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 7,
+          "index": 49,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "سُرْعَةٌ",
+          "attribution_note": "Print 128 uses سُرْعَةُ دَقَّاتِ الْقَلْبِ, rate of repeated activity rather than only the speed of travel.",
+          "printed_lesson_page": 128,
+          "pdf_lesson_page": 154
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرع"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
       "editorial_level_hint": 4
     },

@@ -28,21 +28,48 @@
       "id": "ind_noun_environment_20261026_002",
       "arabic": "طَبِيعَةٌ",
       "meaning_ar": "الْعَالَمُ بِمَا فِيهِ مِنْ أَرْضٍ وَمَاءٍ وَهَوَاءٍ وَكَائِنَاتٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يَتَّصِفُ بِهِ الشَّيْءُ فِي أَصْلِ تَكْوِينِهِ أَوْ فِي خَصَائِصِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ط ب ع»، وَمِنْ جُمُوعِهِ «طَبَائِعُ»."
       ],
       "collocations": [
-        "جَمَالُ الطَّبِيعَةِ"
+        "جَمَالُ الطَّبِيعَةِ",
+        "طَبِيعَةُ الْجَسَدِ",
+        "طَبِيعَةُ الْعَمَلِ"
       ],
       "examples_ar": [
         "خَرَجَتِ الْأُسْرَةُ لِمُشَاهَدَةِ الطَّبِيعَةِ."
       ],
-      "usage_note_ar": "تَرِدُ أَيْضًا بِمَعْنَى صِفَةِ الشَّيْءِ الْأَصْلِيَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "طَبِيعَةُ الشَّيْءِ مَا يُمَيِّزُ تَكْوِينَهُ أَوْ خَصَائِصَهُ، أَمَّا «الطَّبِيعَةُ» فِي سِيَاقِ الْبِيئَةِ فَمَا يُشَاهَدُ مِنَ الظَّوَاهِرِ وَالْكَائِنَاتِ الطَّبِيعِيَّةِ.",
+      "synonyms": [
+        "سَجِيَّةٌ: فِي وَصْفِ طَبْعِ الْإِنْسَانِ.",
+        "خَصَائِصُ: فِي وَصْفِ طَبِيعَةِ الشَّيْءِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 7,
+          "index": 51,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "طَبِيعَةٌ",
+          "attribution_note": "Print 129 has طَبِيعَةِ الْجَسَدِ, inherent constitution, distinct from the natural environment.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 155
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبع"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },
