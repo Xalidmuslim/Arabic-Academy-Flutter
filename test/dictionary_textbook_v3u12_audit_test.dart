@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(19, (i) => i + 1)));
-    expect(unit.length, 52);
+    expect(byPosition.keys, unorderedEquals(List.generate(28, (i) => i + 1)));
+    expect(unit.length, 61);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print02_restored_20261118_005', 1, 82, 'إِبْقَاءٌ'),
       ('editorial_daily_society_20261025_064', 2, 83, 'اِتِّفَاقٌ'),
@@ -48,6 +48,15 @@ void main() {
       ('bayna_textbook_v3u12_017', 17, 82, 'تَصَرُّفَاتٌ'),
       ('bayna_textbook_v3u12_018', 18, 83, 'تَعْقِيدٌ'),
       ('editorial_procedures_20261025_009', 19, 83, 'تَعْوِيضٌ'),
+      ('bayna_textbook_v3u12_020', 20, 83, 'حَطَّمَ / يُحَطِّمُ'),
+      ('bayna_textbook_v3u12_021', 21, 83, 'حَقَدَ / يَحْقِدُ'),
+      ('l3u13_018', 22, 83, 'حَنَانٌ'),
+      ('l1u6_029', 23, 82, 'خَطَأٌ'),
+      ('bayna_textbook_v3u12_024', 24, 82, 'خَفْضٌ'),
+      ('bayna_textbook_v3u12_025', 25, 83, 'خَلْوَةٌ'),
+      ('editorial_time_20261026_085', 26, 82, 'دَوَامٌ'),
+      ('editorial_verbs_learning_20261025_024', 27, 83, 'رَدَّ / يَرُدُّ'),
+      ('bayna_textbook_v3u12_028', 28, 82, 'سَارَعَ / يُسَارِعُ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -60,6 +69,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 19);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 28);
   });
 }
