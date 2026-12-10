@@ -1215,10 +1215,12 @@
       "arabic": "مُقَارَنَةٌ",
       "meaning_ar": "دِرَاسَةُ شَيْئَيْنِ أَوْ أَكْثَرَ لِمَعْرِفَةِ أَوْجُهِ الشَّبَهِ وَالِاخْتِلَافِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«قَارَنَ يُقَارِنُ»، عَلَى وَزْنِ «مُفَاعَلَةٍ»، مِنْ «ق ر ن»."
       ],
       "collocations": [
-        "مُقَارَنَةُ النَّتَائِجِ"
+        "مُقَارَنَةُ النَّتَائِجِ",
+        "مُقَارَنَةٌ بَيْنَ شَيْئَيْنِ",
+        "مُقَارَنَةً بِغَيْرِهِ"
       ],
       "examples_ar": [
         "أَجْرَى الْبَاحِثُ مُقَارَنَةً بَيْنَ الْمَجْمُوعَتَيْنِ."
@@ -1226,7 +1228,7 @@
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُقَالُ «مُقَارَنَةٌ بَيْنَ شَيْئَيْنِ» لِدِرَاسَةِ أَوْجُهِ الشَّبَهِ وَالِاخْتِلَافِ، وَ«مُقَارَنَةً بِغَيْرِهِ» لِبَيَانِ مَا يُتَّخَذُ مِقْيَاسًا.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1248,9 +1250,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+          "book": 2,
+          "part": 2,
+          "chapter": 14,
+          "index": 85,
+          "printed_glossary_position": 55,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 229,
+          "printed_headword": "مُقارَنَة",
+          "attribution_note": "Print 350 has the comparative expression مُقَارَنَةً بِـ; prior level 4 reference remains.",
+          "printed_lesson_page": 350,
+          "pdf_lesson_page": 144
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرن"
+      ]
     },
     {
       "id": "l4draft01_030",
