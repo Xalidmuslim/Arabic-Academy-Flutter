@@ -202,6 +202,19 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
                 ])
+            elif entry["id"] == "ind_adjective_character_20261025_053":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (2, 2, 14, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("مُطْمَئِنّ", 53, 435, 229, 363, 157))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طمأن",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
