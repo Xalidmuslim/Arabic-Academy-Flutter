@@ -2082,18 +2082,31 @@
       "arabic": "غَرِيبٌ",
       "meaning_ar": "مَا لَمْ يَكُنْ مَعْرُوفًا أَوْ مَأْلُوفًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ غَرِيبَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «غ ر ب». الْمُؤَنَّثُ «غَرِيبَةٌ»، وَمِنْ جُمُوعِهَا لِلْعَاقِلِ «غُرَبَاءُ».",
+        "فِي «بِلَادٍ غَرِيبَةٍ» جَاءَ النَّعْتُ مُفْرَدًا مُؤَنَّثًا. وَتَأْتِي «عَنْ» لِذِكْرِ الْمَكَانِ أَوِ الْبِيئَةِ الَّتِي لَيْسَ الْمَوْصُوفُ مِنْهَا أَوْ لَيْسَ مَأْلُوفًا فِيهَا."
       ],
       "collocations": [
-        "أَمْرٌ غَرِيبٌ"
+        "أَمْرٌ غَرِيبٌ",
+        "تَقَالِيدُ غَرِيبَةٌ",
+        "غَرِيبٌ عَنِ الْبَلَدِ"
       ],
       "examples_ar": [
-        "حَكَى الرَّجُلُ حَدَثًا غَرِيبًا."
+        "حَكَى الرَّجُلُ حَدَثًا غَرِيبًا.",
+        "سَمِعَتِ الطِّفْلَةُ أَصْوَاتًا غَرِيبَةً فِي اللَّيْلِ.",
+        "كَانَ الْمُسَافِرُ غَرِيبًا عَنِ الْمَدِينَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "غَيْرُ مَأْلُوفٍ: فِي مَعْنَى عَدَمِ الِاعْتِيَادِ.",
+        "أَجْنَبِيٌّ: إِذَا كَانَ الْمَقْصُودُ مَنْ لَيْسَ مِنْ أَهْلِ الْبَلَدِ."
+      ],
+      "antonyms": [
+        "مَأْلُوفٌ: فِي مُقَابَلَةِ الْغَرَابَةِ.",
+        "مَحَلِّيٌّ: فِي سِيَاقِ الِانْتِمَاءِ إِلَى الْمَكَانِ."
+      ],
+      "usage_note_ar": "فِي «عَادَاتٌ غَرِيبَةٌ» الْمَقْصُودُ أَنَّهَا غَيْرُ مَأْلُوفَةٍ. وَفِي «رَجُلٌ غَرِيبٌ عَنِ الْبَلَدِ» الْمَقْصُودُ أَنَّهُ لَيْسَ مِنْ أَهْلِهِ، وَلَا يَلْزَمُ أَنْ يَكُونَ سُلُوكُهُ غَيْرَ مَأْلُوفٍ.",
+      "additional_meanings_ar": [
+        "غَرِيبٌ عَنْ مَكَانٍ أَوْ جَمَاعَةٍ: لَيْسَ مِنْ أَهْلِ ذٰلِكَ الْمَكَانِ أَوْ تِلْكَ الْجَمَاعَةِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2114,10 +2127,30 @@
           "index": 15,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed unit name but unverified candidate lexical list, original Arabic explanation"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 6,
+          "index": 86,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "غَرِيبَة",
+          "attribution_note": "Print 129 has بِلَادٍ غَرِيبَةٍ عَنْ ثَقَافَتِي. Print 123 shows a separate masculine use in مَعِي رَجُلٌ غَرِيبٌ.",
+          "printed_lesson_page": 129,
+          "pdf_lesson_page": 157
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=151"
+      ]
     },
     {
       "id": "l3u08_016",

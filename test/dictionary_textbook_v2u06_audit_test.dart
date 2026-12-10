@@ -23,7 +23,7 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(isIndex);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(40, (i) => i + 1)),
+      unorderedEquals(List.generate(50, (i) => i + 1)),
     );
     for (final (id, pos, ix, pdf) in [
       ('bayna_scan_v1_011', 1, 41, 161),
@@ -66,6 +66,16 @@ void main() {
       ('l1u3_022', 38, 78, 161),
       ('bayna_textbook_v2u06_039', 39, 79, 153),
       ('bayna_textbook_v2u06_040', 40, 80, 157),
+      ('bayna_textbook_v2u06_041', 41, 81, 153),
+      ('bayna_textbook_v2u06_042', 42, 82, 0),
+      ('bayna_textbook_v2u06_043', 43, 83, 148),
+      ('bayna_textbook_v2u06_044', 44, 84, 161),
+      ('bayna_textbook_v2u06_045', 45, 85, 157),
+      ('l3u08_015', 46, 86, 157),
+      ('l2u12_011', 47, 87, 148),
+      ('bayna_textbook_v2u06_048', 48, 88, 153),
+      ('bayna_textbook_v2u06_049', 49, 89, 161),
+      ('bayna_textbook_v2u06_050', 50, 90, 161),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -77,7 +87,30 @@ void main() {
       expect(ref['printed_lesson_page'], pdf == 0 ? isNull : pdf - 28);
       expect(ref['pdf_lesson_page'], pdf == 0 ? isNull : pdf);
     }
-    expect(unit.length, 78);
+    expect(unit.length, 88);
+    expect(
+      refs.singleWhere(
+        (ref) => ref['printed_glossary_position'] == 42,
+      )['printed_headword'],
+      'عَاطِلَةٌ',
+    );
+    expect(
+      refs.singleWhere(
+        (ref) => ref['printed_glossary_position'] == 42,
+      )['pdf_lesson_page'],
+      isNull,
+    );
+    expect(
+      unit.singleWhere((word) => word.id == 'bayna_textbook_v2u06_048').arabic,
+      'فِرْقَةٌ',
+    );
+    expect(
+      refs.singleWhere(
+        (ref) => ref['printed_glossary_position'] == 49,
+      )['printed_headword'],
+      'قَد\u064f\u0651وم', // NFC keeps the damma before the shadda.
+    );
+
     expect(
       refs.singleWhere(
         (ref) => ref['printed_glossary_position'] == 34,
