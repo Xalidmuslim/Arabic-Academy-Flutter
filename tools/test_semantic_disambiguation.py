@@ -87,6 +87,15 @@ class SemanticDisambiguationTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (38, 229, 381, 175))
                 self.assertEqual(ref["printed_headword"], "عُيُون")
                 self.assertIn("مَنْبَعُ مَاءٍ", e["additional_meanings_ar"][0])
+            elif e["id"] == "semantic_polysemy_20261025_061":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 3, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("سُلْطَةٌ", 24, 173, 200, 42, 68))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلط", e["sources"])
             else:
                 self.assertFalse(e["book_references"], e["arabic"])
             for item in [e["meaning_ar"], e["usage_note_ar"], *e["additional_meanings_ar"]]:

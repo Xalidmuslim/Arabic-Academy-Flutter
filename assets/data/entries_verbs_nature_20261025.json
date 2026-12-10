@@ -942,24 +942,53 @@
     {
       "id": "editorial_verbs_nature_20261025_030",
       "arabic": "ذَابَ",
-      "meaning_ar": "تَحَوَّلَتْ مَادَّةٌ صُلْبَةٌ إِلَى سَائِلٍ بِالْحَرَارَةِ أَوِ امْتَزَجَتْ بِمُذِيبٍ.",
+      "meaning_ar": "اِنْصَهَرَ الشَّيْءُ الْجَامِدُ فَصَارَ سَائِلًا.",
       "additional_meanings_ar": [
-        "امْتَزَجَتْ مَادَّةٌ صُلْبَةٌ بِسَائِلٍ حَتَّى لَمْ تَبْقَ مُتَمَيِّزَةً."
+        "امْتَزَجَتْ مَادَّةٌ بِسَائِلٍ حَتَّى لَمْ تَبْقَ مُتَمَيِّزَةً.",
+        "مَجَازًا: فَقَدَتْ جَمَاعَةٌ مَا يُمَيِّزُهَا حِينَ اخْتَلَطَتْ بِجَمَاعَةٍ أُخْرَى."
       ],
       "grammar": [
         "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَذُوبُ"
       ],
       "collocations": [
-        "ذَابَ الثَّلْجُ"
+        "ذَابَ الثَّلْجُ",
+        "ذَابَ السُّكَّرُ فِي الْمَاءِ",
+        "ذَابَتِ الْجَمَاعَةُ فِي الْمُجْتَمَعِ"
       ],
       "examples_ar": [
         "ذَابَ الثَّلْجُ بَعْدَ ارْتِفَاعِ الْحَرَارَةِ."
       ],
-      "usage_note_ar": "قَدْ يُقْصَدُ الِانْصِهَارُ أَوِ الذَّوَبَانُ فِي مَادَّةٍ أُخْرَى.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "«الثَّلْجُ» فَاعِلٌ وَ«ارْتِفَاعِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ». ذَوَبَانُ الثَّلْجِ غَيْرُ ذَوَبَانِ السُّكَّرِ فِي الْمَاءِ. وَفِي الْمَجَازِ قَدْ يَنْدَمِجُ النَّاسُ دُونَ أَنْ يَفْقِدُوا مَا يُمَيِّزُهُمْ.",
+      "synonyms": [
+        "اِنْصَهَرَ: فِي التَّحَوُّلِ إِلَى سَائِلٍ.",
+        "اِنْحَلَّ: فِي سِيَاقِ مُذِيبٍ تَذُوبُ فِيهِ مَادَّةٌ."
+      ],
+      "antonyms": [
+        "تَجَمَّدَ: فِي مُقَابَلَةِ الِانْصِهَارِ.",
+        "حَافَظَ عَلَى خُصُوصِيَّتِهِ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 3,
+          "index": 51,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "ذَابَ / يَذُوبُ",
+          "attribution_note": "Figurative dissolution into society on print 42 and exercise on print 46, not physical melting.",
+          "printed_lesson_page": 42,
+          "pdf_lesson_page": 68
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذوب"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },

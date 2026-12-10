@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(17, (i) => i + 1)));
-    expect(unit.length, 47);
+    expect(byPosition.keys, unorderedEquals(List.generate(26, (i) => i + 1)));
+    expect(unit.length, 56);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_001', 1, 70, 'أَبَاحَ / يُبِيحُ'),
       ('ind_adjective_character_20261025_056', 2, 69, 'اجْتِمَاعِيٌّ'),
@@ -46,6 +46,15 @@ void main() {
       ('bayna_textbook_v3u03_015', 15, 69, 'تَابُوتٌ'),
       ('l4independent_20261025_a_009', 16, 69, 'تَخْصِيصٌ'),
       ('l4draft02_010', 17, 69, 'تَعَدُّدُ (الزَّوْجَاتِ)'),
+      ('bayna_textbook_v3u03_018', 18, 69, 'تَكْفِينٌ'),
+      ('ind_noun_commerce_20261026_116', 19, 69, 'تَوْزِيعٌ'),
+      ('bayna_textbook_v3u03_020', 20, 69, 'حِجَابٌ'),
+      ('editorial_verbs_nature_20261025_030', 21, 68, 'ذَابَ / يَذُوبُ'),
+      ('l1u14_022', 22, null, 'ذَبَحَ / يَذْبَحُ'),
+      ('bayna_textbook_v3u03_023', 23, null, 'رَزَقَ / يَرْزُقُ'),
+      ('semantic_polysemy_20261025_061', 24, 68, 'سُلْطَةٌ'),
+      ('bayna_textbook_v3u03_025', 25, 68, 'صُعُوبَةٌ'),
+      ('bayna_textbook_v3u03_026', 26, 69, 'صُنْدُوقٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(index3);
@@ -56,6 +65,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index3)).length, 17);
+    expect(unit.where((word) => word.bookReferences.any(index3)).length, 26);
   });
 }

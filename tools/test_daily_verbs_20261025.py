@@ -498,6 +498,15 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كمل",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_030":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 3, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("ذَابَ / يَذُوبُ", 21, 173, 200, 42, 68))
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذوب", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
