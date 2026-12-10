@@ -55,9 +55,11 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
             for ref in entry["book_references"]:
                 textbook_position(ref)
             if entry["id"] == "ind_adjective_character_20261025_008":
-                ref, = entry["book_references"]
-                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (3, 1, 2))
-                self.assertEqual((textbook_position(ref), ref["printed_lesson_page"], ref["pdf_lesson_page"]), (24, 23, 49))
+                second, eighth = entry["book_references"]
+                self.assertEqual((second["book"], second["part"], second["chapter"]), (3, 1, 2))
+                self.assertEqual((textbook_position(second), second["printed_lesson_page"], second["pdf_lesson_page"]), (24, 23, 49))
+                self.assertEqual((eighth["book"], eighth["part"], eighth["chapter"]), (3, 1, 8))
+                self.assertEqual((textbook_position(eighth), eighth["printed_lesson_page"], eighth["pdf_lesson_page"]), (36, 149, 175))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدق", entry["sources"])
             elif entry["id"] == "ind_adjective_context_20261025_038":
                 ref, = entry["book_references"]

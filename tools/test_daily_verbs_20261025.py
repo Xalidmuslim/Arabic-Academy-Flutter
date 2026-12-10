@@ -640,6 +640,15 @@ class VerbLexiconTests(unittest.TestCase):
                     sources.append("https://ibnalarabi.com/books/qamus-muhit.php?id=3094")
                     self.assertIn("يَحْفِرُ", ' '.join(e["grammar"]))
                 self.assertEqual(e["sources"], sources)
+            elif e["id"] == "editorial_verbs_social_20261025_011":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (3, 1, 8, 34, 148, 174))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكر",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
