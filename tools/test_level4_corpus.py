@@ -1,6 +1,6 @@
 """Tests independently authored fourth-level candidate vocabulary without claiming book collation."""
 import unittest
-from validate_dictionary import load_corpus
+from validate_dictionary import TEXTBOOK_INDEX_SOURCE, load_corpus, textbook_position
 
 class FourthLevelDraftTests(unittest.TestCase):
     def test_all_sixteen_candidate_themes_have_definitions_and_examples(self):
@@ -12,6 +12,11 @@ class FourthLevelDraftTests(unittest.TestCase):
                 refs = [entry["book_reference"]] if entry.get("book_reference") else []
             for ref in refs:
                 if ref.get("book") != 4:
+                    continue
+                # Official index links are validated separately; do not reclassify
+                # them as editorial-draft references or count them in draft totals.
+                if ref.get("source_type") == TEXTBOOK_INDEX_SOURCE:
+                    textbook_position(ref)
                     continue
                 chapter = ref["chapter"]
                 positions.setdefault(chapter, []).append(ref["index"])

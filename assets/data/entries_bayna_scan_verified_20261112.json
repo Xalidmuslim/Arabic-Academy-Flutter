@@ -3214,15 +3214,33 @@
         "تَوَصَّلَ الْمُشَارِكُونَ إِلَى إِجْمَاعٍ.",
         "تَوَصَّلَ الْمُشَارِكُونَ إِلَى إِجْمَاعٍ بَعْدَ نِقَاشٍ طَوِيلٍ."
       ],
-      "usage_note_ar": "لَا يُسَمَّى رَأْيُ الْأَكْثَرِيَّةِ إِجْمَاعًا مَا دَامَ فِي الْجَمَاعَةِ مُخَالِفٌ. وَفِي التَّرْكِيبِ «إِجْمَاعُ فُلَانٍ عَلَى فِعْلٍ» قَدْ يُرَادُ عَزْمُهُ عَلَيْهِ لَا اتِّفَاقُ جَمَاعَةٍ.",
-      "book_references": [],
+      "usage_note_ar": "لَا يُسَمَّى رَأْيُ الْأَكْثَرِيَّةِ إِجْمَاعًا مَا دَامَ فِي الْجَمَاعَةِ مُخَالِفٌ. وَفِي التَّرْكِيبِ «إِجْمَاعُ فُلَانٍ عَلَى فِعْلٍ» قَدْ يُرَادُ عَزْمُهُ عَلَيْهِ لَا اتِّفَاقُ جَمَاعَةٍ. «الْمُشَارِكُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«إِجْمَاعٍ» مَجْرُورٌ بِـ«إِلَى» فِي الْمِثَالَيْنِ، وَ«طَوِيلٍ» نَعْتٌ مَجْرُورٌ لِـ«نِقَاشٍ».",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 1,
+          "index": 41,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "إِجْمَاع",
+          "attribution_note": "Print 3: بِإِجْمَاعِ الْأَطِبَّاءِ وَالْعُقَلَاءِ; agreement, not individual resolve.",
+          "printed_lesson_page": 3,
+          "pdf_lesson_page": 21
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عزم",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ردد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ردد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -3249,7 +3267,11 @@
         "grammar_crosscheck": "pending_independent_Arabic_sources_on_complex_forms",
         "book_reference_scope": "printed_headword_and_gloss_only_not_authored_sentence",
         "notes_scope": "contextual_Arabic_editorial_draft_not_certified"
-      }
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_scan_v1_059",

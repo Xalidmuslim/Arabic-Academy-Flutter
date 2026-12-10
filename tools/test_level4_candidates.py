@@ -2,7 +2,7 @@
 These editorial themes are NOT official book unit headings or verified glossaries.
 """
 import unittest
-from validate_dictionary import load_corpus
+from validate_dictionary import TEXTBOOK_INDEX_SOURCE, load_corpus, textbook_position
 
 class LevelFourCandidateTests(unittest.TestCase):
     def test_first_eight_editorial_batches_have_usable_arabic_entries(self):
@@ -12,6 +12,11 @@ class LevelFourCandidateTests(unittest.TestCase):
             for ref in refs:
                 if ref.get("book") != 4: continue
                 if ref["chapter"] not in range(1, 9): continue
+                # Official index links are validated separately; do not reclassify
+                # them as editorial-draft references or count them in draft totals.
+                if ref.get("source_type") == TEXTBOOK_INDEX_SOURCE:
+                    textbook_position(ref)
+                    continue
                 chapter = ref["chapter"]
                 groups.setdefault(chapter, []).append(ref["index"])
                 self.assertFalse(ref.get("official_end_glossary_checked", False))
