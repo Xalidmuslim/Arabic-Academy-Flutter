@@ -24,10 +24,29 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index8);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(24, (i) => i + 1)),
+      unorderedEquals(List.generate(34, (i) => i + 1)),
     );
-    expect(unit.length, 55);
-    expect(unit.where((word) => word.bookReferences.any(index8)).length, 23);
+    expect(unit.length, 62);
+    expect(unit.where((word) => word.bookReferences.any(index8)).length, 31);
+    final sira = unit.singleWhere(
+      (word) => word.id == 'bayna_textbook_v2u08_025',
+    );
+    expect(
+      sira.bookReferences
+          .where(index8)
+          .map((r) => r['printed_glossary_position']),
+      unorderedEquals([25, 26]),
+    );
+    final general = unit.singleWhere(
+      (word) => word.id == 'ind_adjective_context_20261025_033',
+    );
+    expect(
+      general.bookReferences
+          .where(index8)
+          .map((r) => r['printed_glossary_position']),
+      unorderedEquals([31, 32]),
+    );
+
     final prize = unit.singleWhere((word) => word.id == 'l2u08_001');
     expect(
       prize.bookReferences
@@ -61,6 +80,16 @@ void main() {
       ('bayna_textbook_v2u08_022', 22, 209, 'ذَهَبِيّة'),
       ('editorial_verbs_home_20261025_059', 23, 196, 'رَفَعَ / يَرْفَعُ'),
       ('level1_topic1_027', 24, 205, 'زُمَلاء'),
+      ('bayna_textbook_v2u08_025', 25, 196, 'السِّيرَةُ النَّبَوِيَّةُ'),
+      ('bayna_textbook_v2u08_025', 26, 0, 'سِيرَة نَبَوِيّة'),
+      ('l2u08_027', 27, 205, 'شَارَكَ / يُشَارِكُ'),
+      ('ind_noun_commerce_20261026_075', 28, 201, 'شُروط'),
+      ('bayna_textbook_v2u08_029', 29, 205, 'صِفات'),
+      ('bayna_textbook_v2u08_030', 30, 205, 'طالِب مِثاليّ'),
+      ('ind_adjective_context_20261025_033', 31, 0, 'عامّة'),
+      ('ind_adjective_context_20261025_033', 32, 196, 'العامّة'),
+      ('bayna_textbook_v2u08_033', 33, 196, 'عفَا اللَّه عَنْكَ'),
+      ('bayna_textbook_v2u08_034', 34, 196, 'عفْوٌ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(

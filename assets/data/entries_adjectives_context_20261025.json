@@ -737,16 +737,53 @@
         "صِفَةٌ؛ الْمُؤَنَّثُ عَامَّةٌ"
       ],
       "collocations": [
-        "مَكَانٌ عَامٌّ"
+        "مَكَانٌ عَامٌّ",
+        "مَعْلُومَاتٌ عَامَّةٌ"
       ],
       "examples_ar": [
-        "اِجْتَمَعَ النَّاسُ فِي مَكَانٍ عَامٍّ."
+        "اِجْتَمَعَ النَّاسُ فِي مَكَانٍ عَامٍّ.",
+        "أَجَابَ الطَّالِبُ عَنْ أَسْئِلَةٍ عَامَّةٍ."
       ],
       "usage_note_ar": "يَرِدُ لِلْحُكْمِ وَالْمَكَانِ وَالْمَصْلَحَةِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 8,
+          "index": 65,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "عامّة",
+          "attribution_note": "The index has an indefinite feminine form; the exact construction in print 168 is definite. Both positions belong to the same adjective article. Do not assign a false indefinite lesson occurrence."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 8,
+          "index": 66,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "العامّة",
+          "attribution_note": "Print 168 in الْمَعْلُومَاتِ الْعَامَّةِ, also print 172 and the match exercise at 178. It is the definite feminine adjective, not the standalone collective noun الْعَامَّةُ.",
+          "printed_lesson_page": 168,
+          "pdf_lesson_page": 196
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=196",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=206"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 2
     },

@@ -243,7 +243,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://cu.edu.eg/ar//Graduate_Programs",
                     ])
                 elif entry["id"] == "ind_noun_commerce_20261026_075":
-                    ref, = entry["book_references"]
+                    ref, awards = entry["book_references"]
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual(
                         tuple(ref[k] for k in ("book", "part", "chapter", "index",
@@ -252,10 +252,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         (2, 1, 6, 76, 36, 229, 125, 153),
                     )
                     self.assertEqual(ref["printed_headword"], "شَرْط")
+                    self.assertEqual(awards["source_type"], "print_textbook_index_position")
+                    self.assertEqual(tuple(awards[k] for k in ("book", "part", "chapter", "index",
+                                                               "printed_glossary_position", "pdf_glossary_page",
+                                                               "printed_lesson_page", "pdf_lesson_page")),
+                                     (2, 1, 8, 62, 28, 229, 173, 201))
                     self.assertEqual(entry["sources"], [
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=153",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرط",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=207",
                     ])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
