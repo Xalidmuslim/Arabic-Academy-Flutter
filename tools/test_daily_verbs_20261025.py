@@ -705,6 +705,16 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقب",
                 ])
+            elif e["id"] in {"editorial_verbs_social_20261025_071", "editorial_verbs_nature_20261025_010"}:
+                pos, headword, root = {
+                    "editorial_verbs_social_20261025_071": (27, "سَاوَمَ / يُسَاوِمُ", "سوم"),
+                    "editorial_verbs_nature_20261025_010": (33, "صَعِدَ / يَصْعَدُ", "صعد"),
+                }[e["id"]]
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (3, 2, 11, pos, 246, 62))
+                self.assertEqual(ref["printed_headword"], headword)
+                self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
