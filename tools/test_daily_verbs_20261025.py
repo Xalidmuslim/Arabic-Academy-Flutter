@@ -200,9 +200,14 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفت",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
                     "https://quran.com/11/81",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
                 ])
                 self.assertEqual(e["source_provenance"]["printed_page"], 55)
                 self.assertEqual(e["example_evidence"].count("printed_source_example"), 1)
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (3, 2, 9, 16, 207, 23))
             elif e["id"] == "editorial_verbs_nature_20261025_026":
                 self.assertEqual(e["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر",

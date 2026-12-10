@@ -15,7 +15,12 @@ class Print55LeftTest(unittest.TestCase):
         old = next(x for x in items("entries_verbs_nature_20261025.json")
                    if x["id"] == "editorial_verbs_nature_20261025_016")
         self.assertEqual(old["source_group"], "independent_daily_verbs_not_book_collated")
-        self.assertEqual(old["book_references"], [])
+        ref, = old["book_references"]
+        self.assertEqual(
+            (ref["book"], ref["part"], ref["chapter"], ref["source_type"], ref["printed_glossary_position"],
+             ref["printed_glossary_page"], ref["pdf_glossary_page"], ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+            (3, 2, 9, "print_textbook_index_position", 16, 384, 200, 207, 23),
+        )
         self.assertEqual(old["examples_ar"], [
             "﴿وَلَا يَلْتَفِتْ مِنْكُمْ أَحَدٌ﴾",
             "اِلْتَفَتَ الطِّفْلُ عِنْدَ سَمَاعِ اسْمِهِ.",

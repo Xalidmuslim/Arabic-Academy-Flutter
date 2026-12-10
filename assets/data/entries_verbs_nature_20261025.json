@@ -517,7 +517,8 @@
       ],
       "collocations": [
         "اِلْتَفَتَ إِلَى الْخَلْفِ",
-        "اِلْتَفَتَ إِلَى التَّفَاصِيلِ"
+        "اِلْتَفَتَ إِلَى التَّفَاصِيلِ",
+        "اِلْتَفَتَ إِلَى مُحَاوِرِهِ"
       ],
       "examples_ar": [
         "﴿وَلَا يَلْتَفِتْ مِنْكُمْ أَحَدٌ﴾",
@@ -531,11 +532,29 @@
       "antonyms": [
         "أَعْرَضَ عَنْهُ: فِي مُقَابَلَةِ «الْتَفَتَ إِلَيْهِ» فِي الِاهْتِمَامِ، لَا فِي مُطْلَقِ حَرَكَةِ الرَّأْسِ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 9,
+          "index": 45,
+          "printed_glossary_position": 16,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "الْتَفَتَ",
+          "attribution_note": "Print 207 has فَالْتَفَتَ عُمَرُ إِلَى عَلِيٍّ. Initial waṣla written bare in index; exact existing lemma with initial editorial kasra retained.",
+          "printed_lesson_page": 207,
+          "pdf_lesson_page": 23
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفت",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
-        "https://quran.com/11/81"
+        "https://quran.com/11/81",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2,

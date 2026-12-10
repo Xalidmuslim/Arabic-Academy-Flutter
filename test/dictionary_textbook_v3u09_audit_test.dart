@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(8, (i) => i + 1)));
-    expect(unit.length, 37);
+    expect(byPosition.keys, unorderedEquals(List.generate(16, (i) => i + 1)));
+    expect(unit.length, 45);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_080', 1, 23, 'أَحْرَارٌ'),
       ('bayna_scan_v1_096', 2, null, 'أَحَقُّ'),
@@ -37,6 +37,14 @@ void main() {
       ('bayna_print45_20261207_009', 6, 23, 'اِسْتَعْبَدَ / يَسْتَعْبِدُ'),
       ('bayna_scan_v1_330', 7, 23, 'أَشْفَقَ / يُشْفِقُ'),
       ('bayna_scan_v1_445', 8, null, 'أَعَزُّ'),
+      ('bayna_print53_20261207_009', 9, null, 'اِقْتَدَى / يَقْتَدِي'),
+      ('bayna_print53_20261207_013', 10, null, 'اِقْتَصَّ / يَقْتَصُّ'),
+      ('bayna_scan_v1_554', 11, 22, 'أَقْطَارٌ'),
+      ('bayna_print32_20261206_009', 12, 23, 'أَنَّبَ / يُؤَنِّبُ'),
+      ('bayna_textbook_v3u09_013', 13, 23, 'بِحَضْرَةِ'),
+      ('bayna_textbook_v3u09_014', 14, 23, 'تَأْنِيبٌ'),
+      ('l3u16_030', 15, 23, 'تَذَكَّرَ / يَتَذَكَّرُ'),
+      ('editorial_verbs_nature_20261025_016', 16, 23, 'الْتَفَتَ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -49,6 +57,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index9)).length, 8);
+    expect(unit.where((word) => word.bookReferences.any(index9)).length, 16);
   });
 }
