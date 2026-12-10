@@ -51,13 +51,15 @@
       "arabic": "عَدْلٌ",
       "meaning_ar": "إِعْطَاءُ كُلِّ شَخْصٍ حَقَّهُ وَعَدَمُ ظُلْمِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «عَدَلَ يَعْدِلُ»، وَجَذْرُهُ «ع د ل»."
       ],
       "collocations": [
-        "الْعَدْلُ بَيْنَ النَّاسِ"
+        "الْعَدْلُ بَيْنَ النَّاسِ",
+        "الْحُكْمُ بِالْعَدْلِ"
       ],
       "examples_ar": [
-        "يَحْكُمُ الْقَاضِي بِالْعَدْلِ."
+        "يَحْكُمُ الْقَاضِي بِالْعَدْلِ.",
+        "دَعَا الْمُعَلِّمُ إِلَى الْعَدْلِ بَيْنَ النَّاسِ."
       ],
       "synonyms": [
         "إِنْصَافٌ"
@@ -65,7 +67,7 @@
       "antonyms": [
         "ظُلْمٌ"
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْعَدْلُ» لَيْسَ مُطَابِقًا لِـ«الْمُسَاوَاةِ» فِي كُلِّ سِيَاقٍ؛ فَهُوَ إِعْطَاءُ كُلِّ ذِي حَقٍّ حَقَّهُ. وَ«الْعَدْلِ» فِي الْمِثَالِ مَجْرُورٌ بِـ«إِلَى».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -87,10 +89,30 @@
           "index": 2,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic title verified; original learner-focused definitions; lexemes require official glossary check"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 81,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَدْل",
+          "attribution_note": "Print 289 الْعَدْلِ and print 290 matching to avoiding injustice. Preserve existing meaning and established antonym.",
+          "printed_lesson_page": 289,
+          "pdf_lesson_page": 83
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم"
+      ]
     },
     {
       "id": "l3u09_003",

@@ -322,6 +322,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]), (55, 228, 267, 61))
                     self.assertEqual(ref["printed_headword"], "نَوْعانِ")
+                elif entry["id"] == "ind_noun_education_20261025_089":
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 11))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (47, 228, 293, 87))
+                    self.assertEqual(ref["printed_headword"], "عَمُود")
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمد", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

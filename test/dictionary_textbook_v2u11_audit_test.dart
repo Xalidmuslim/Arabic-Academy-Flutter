@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(39, (i) => i + 1)));
-    expect(unit.length, 69);
+    expect(byPosition.keys, unorderedEquals(List.generate(50, (i) => i + 1)));
+    expect(unit.length, 80);
     for (final (id, pos, pdf, headword) in [
       ('l2u14_038', 1, 74, 'أَثْبَتَ / يُثْبِتُ'),
       ('bayna_scan_v1_120', 2, 79, 'آخِر'),
@@ -68,6 +68,17 @@ void main() {
       ('l1u12_028', 37, 87, 'شَمْس'),
       ('bayna_textbook_v2u11_038', 38, null, 'شَهادَتان'),
       ('bayna_textbook_v2u11_038', 39, 87, 'الشَّهادَتانِ'),
+      ('bayna_textbook_v2u11_040', 40, 87, 'شَهْوَة'),
+      ('ind_adjective_context_20261025_050', 41, 79, 'صالِحٌ'),
+      ('bayna_textbook_v2u11_042', 42, 74, 'ضايق'),
+      ('l2u14_030', 43, 79, 'ظُلْم'),
+      ('bayna_textbook_v2u11_044', 44, 87, 'عَبْد'),
+      ('l3u09_002', 45, 83, 'عَدْل'),
+      ('bayna_textbook_v2u11_046', 46, 83, 'عَدِيدَة'),
+      ('ind_noun_education_20261025_089', 47, 87, 'عَمُود'),
+      ('bayna_textbook_v2u11_048', 48, 83, 'عَمِيقَة'),
+      ('editorial_verbs_learning_20261025_006', 49, 74, 'فَهِمَ / يَفْهَمُ'),
+      ('bayna_textbook_v2u11_050', 50, 87, 'قِيامَة'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -92,6 +103,6 @@ void main() {
       ),
       isTrue,
     );
-    expect(unit.where((word) => word.bookReferences.any(index11)).length, 36);
+    expect(unit.where((word) => word.bookReferences.any(index11)).length, 47);
   });
 }

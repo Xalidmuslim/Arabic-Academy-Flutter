@@ -2798,18 +2798,24 @@
       "arabic": "ظُلْمٌ",
       "meaning_ar": "أَخْذُ حَقِّ الْآخَرِ أَوْ مُعَامَلَتُهُ بِغَيْرِ حَقٍّ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ظَلَمَ يَظْلِمُ»، وَجَذْرُهُ «ظ ل م»."
       ],
       "collocations": [
-        "رَفْعُ الظُّلْمِ"
+        "رَفْعُ الظُّلْمِ",
+        "رَفْعُ الظُّلْمِ عَنِ النَّاسِ"
       ],
       "examples_ar": [
-        "يَنْبَغِي الِابْتِعَادُ عَنِ الظُّلْمِ."
+        "يَنْبَغِي الِابْتِعَادُ عَنِ الظُّلْمِ.",
+        "سَعَى الْقَاضِي إِلَى رَفْعِ الظُّلْمِ عَنِ الْمَظْلُومِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "جَوْرٌ: فِي التَّعَدِّي وَمُجَاوَزَةِ الْحَقِّ."
+      ],
+      "antonyms": [
+        "عَدْلٌ: فِي إِعْطَاءِ كُلِّ ذِي حَقٍّ حَقَّهُ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«ظُلْمٌ» يَدُلُّ هُنَا عَلَى مُجَاوَزَةِ الْحَقِّ. وَ«ظُلْمَةٌ» غِيَابُ الضَّوْءِ، فَهِيَ كَلِمَةٌ أُخْرَى. وَ«الظُّلْمِ» فِي «رَفْعِ الظُّلْمِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2830,10 +2836,30 @@
           "index": 30,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 79,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "ظُلْم",
+          "attribution_note": "Print 285 رَفْعِ الظُّلْمِ عَنِ الْأَفْرَادِ وَالْمُجْتَمَعَاتِ; injustice, not darkness.",
+          "printed_lesson_page": 285,
+          "pdf_lesson_page": 79
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=79",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"
+      ]
     },
     {
       "id": "l2u14_031",

@@ -2221,21 +2221,50 @@
       "id": "ind_noun_education_20261025_089",
       "arabic": "عَمُودٌ",
       "meaning_ar": "جُزْءٌ رَأْسِيٌّ مِنْ جَدْوَلٍ يُجْمَعُ فِيهِ نَوْعٌ مِنَ الْبَيَانَاتِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "دِعَامَةٌ قَائِمَةٌ تُسْنِدُ بِنَاءً أَوْ جُزْءًا مِنْهُ.",
+        "مَا يَقُومُ عَلَيْهِ أَمْرٌ أَوْ يَعْتَمِدُ عَلَيْهِ، عَلَى سَبِيلِ الْمَجَازِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْمِدَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعُولٍ» مِنْ «ع م د»، وَمِنْ جُمُوعِهِ «أَعْمِدَةٌ» وَ«عُمُدٌ»."
       ],
       "collocations": [
-        "عَمُودُ الْأَسْمَاءِ"
+        "عَمُودُ الْأَسْمَاءِ",
+        "عَمُودُ الْجَدْوَلِ",
+        "عَمُودُ الدِّينِ"
       ],
       "examples_ar": [
-        "أَضَافَ الْبَاحِثُ عَمُودًا لِلنَّتَائِجِ."
+        "أَضَافَ الْبَاحِثُ عَمُودًا لِلنَّتَائِجِ.",
+        "حَمَلَ الْعَمُودُ جُزْءًا مِنَ السَّقْفِ."
       ],
-      "usage_note_ar": "لَهُ مَعْنًى آخَرُ فِي الْبِنَاءِ وَالْهَنْدَسَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«عَمُودُ الْجَدْوَلِ» جُزْءٌ رَأْسِيٌّ، وَ«عَمُودُ الدِّينِ» تَشْبِيهٌ بِمَا يُسْنِدُ الْبِنَاءَ. وَ«صَفٌّ» مُقَابِلٌ فِي تَنْظِيمِ الْجَدْوَلِ وَلَيْسَ ضِدًّا عَامًّا.",
+      "synonyms": [
+        "دِعَامَةٌ: فِي الْبِنَاءِ وَفِيمَا يَقُومُ عَلَيْهِ أَمْرٌ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 11,
+          "index": 83,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "عَمُود",
+          "attribution_note": "Print 293 عَمُودُ الدِّينِ metaphor “support”. Preserve table-column meaning and separate physical support.",
+          "printed_lesson_page": 293,
+          "pdf_lesson_page": 87
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=87",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },
