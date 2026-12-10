@@ -24,10 +24,10 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index8);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(34, (i) => i + 1)),
+      unorderedEquals(List.generate(42, (i) => i + 1)),
     );
-    expect(unit.length, 62);
-    expect(unit.where((word) => word.bookReferences.any(index8)).length, 31);
+    expect(unit.length, 68);
+    expect(unit.where((word) => word.bookReferences.any(index8)).length, 39);
     final sira = unit.singleWhere(
       (word) => word.id == 'bayna_textbook_v2u08_025',
     );
@@ -55,6 +55,11 @@ void main() {
       unorderedEquals([14, 18]),
     );
 
+    final value = unit.singleWhere((word) => word.id == 'l2u12_015');
+    expect(
+      value.additionalMeanings.any((meaning) => meaning.contains('مِنْ مَالٍ')),
+      isTrue,
+    );
     for (final (id, pos, pdf, headword) in [
       ('bayna_print40_20261207_012', 1, 205, 'اِجْتَمَعَ / يَجْتَمِعُ'),
       ('l1u7_011', 2, 205, 'اِخْتِبَارات'),
@@ -90,6 +95,14 @@ void main() {
       ('ind_adjective_context_20261025_033', 32, 196, 'العامّة'),
       ('bayna_textbook_v2u08_033', 33, 196, 'عفَا اللَّه عَنْكَ'),
       ('bayna_textbook_v2u08_034', 34, 196, 'عفْوٌ'),
+      ('l2u12_015', 35, 201, 'قِيمَة'),
+      ('l2u08_008', 36, 201, 'لِجان'),
+      ('bayna_textbook_v2u08_037', 37, 201, 'مُبْدِع'),
+      ('bayna_textbook_v2u08_038', 38, 205, 'مَبْلَغ'),
+      ('bayna_textbook_v2u08_039', 39, 205, 'مَحْبوب'),
+      ('l2u08_004', 40, 196, 'مُسَابَقَة'),
+      ('bayna_textbook_v2u08_041', 41, 201, 'مَشْهور'),
+      ('bayna_textbook_v2u08_042', 42, 205, 'مَظْهَر'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(

@@ -264,6 +264,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=207",
                     ])
+                elif entry["id"] == "ind_noun_commerce_20261026_036":
+                    ref, = entry["book_references"]
+                    self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 8, 69))
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (35, 229, 173, 201))
+                    self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=202", entry["sources"])
                 else:
                     self.assertEqual(entry["sources"],[],lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
