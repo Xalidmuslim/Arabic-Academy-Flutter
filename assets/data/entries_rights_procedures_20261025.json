@@ -215,22 +215,48 @@
     {
       "id": "editorial_procedures_20261025_009",
       "arabic": "تَعْوِيضٌ",
-      "meaning_ar": "مَالٌ أَوْ مَنْفَعَةٌ تُقَدَّمُ لِجَبْرِ ضَرَرٍ أَوْ خَسَارَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَبْرُ خَسَارَةٍ أَوْ ضَرَرٍ بِمَا يَسُدُّ بَعْضَ النَّقْصِ أَوْ كُلَّهُ.",
+      "additional_meanings_ar": [
+        "مَالٌ أَوْ مَنْفَعَةٌ تُقَدَّمُ لِجَبْرِ ضَرَرٍ أَوْ خَسَارَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَعْوِيضَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «عَوَّضَ يُعَوِّضُ»، وَجَذْرُهُ «ع و ض». وَيَرِدُ مَعَ «عَنْ» لِبَيَانِ مَا يُجْبَرُ، وَمَعَ الْبَاءِ لِمَا يُقَدَّمُ بَدَلًا عَنْهُ."
       ],
       "collocations": [
-        "تَعْوِيضٌ عَنِ الضَّرَرِ"
+        "تَعْوِيضٌ عَنِ الضَّرَرِ",
+        "تَعْوِيضٌ مَالِيٌّ"
       ],
       "examples_ar": [
         "حَصَلَ الْمُتَضَرِّرُ عَلَى تَعْوِيضٍ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ التَّعْوِيضُ مَالِيًّا أَوْ بِصُورَةٍ أُخْرَى.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمُتَضَرِّرُ» فَاعِلٌ، وَ«تَعْوِيضٍ» اسْمٌ مَجْرُورٌ بِـ«عَلَى». وَ«حَصَلَ عَلَى تَعْوِيضٍ» يَدُلُّ عَلَى مَا أُعْطِيَهُ، وَ«تَصَرَّفَ تَعْوِيضًا عَنِ الضَّرَرِ» يَدُلُّ عَلَى غَرَضِ الْفِعْلِ.",
+      "synonyms": [
+        "جَبْرٌ: فِي تَعْوِيضِ الضَّرَرِ.",
+        "عِوَضٌ: فِيمَا يُقَدَّمُ بَدَلَ الْمَفْقُودِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+          "book": 3,
+          "part": 2,
+          "chapter": 12,
+          "index": 52,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 384,
+          "pdf_glossary_page": 200,
+          "printed_headword": "تَعْوِيضٌ",
+          "attribution_note": "Print 267 تَعْوِيضًا عَمَّا لَاقَتْ: making up for harm with affection, not necessarily payment.",
+          "printed_lesson_page": 267,
+          "pdf_lesson_page": 83
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عوض"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
       "editorial_level_hint": 4
     },

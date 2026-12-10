@@ -42,12 +42,25 @@ class EditorialBatchTests(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حير",
                         ])
                     elif item["id"] == "editorial_emotional_20261025_001":
-                        ref, = item["book_references"]
+                        ref, theme12 = item["book_references"]
+                        self.assertEqual((theme12["book"], theme12["part"], theme12["chapter"], theme12["source_type"]),
+                                         (3, 2, 12, "print_textbook_index_position"))
+                        self.assertEqual((theme12["printed_headword"], theme12["printed_glossary_position"],
+                                          theme12["printed_lesson_page"], theme12["pdf_lesson_page"]),
+                                         ("اِنْفِعَالٌ", 12, 267, 83))
                         self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 7, "print_textbook_index_position"))
                         self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
                                          ("اِنْفِعَالٌ", 9, 174, 201))
                         self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (129, 155))
                         self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/فعل", item["sources"])
+                    elif item["id"] == "editorial_procedures_20261025_009":
+                        ref, = item["book_references"]
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                         (3, 2, 12, "print_textbook_index_position"))
+                        self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                         ("تَعْوِيضٌ", 19, 267, 83))
+                        self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عوض", item["sources"])
                     else:
                         self.assertEqual(item["book_references"], [])
                     for key in ("meaning_ar", "usage_note_ar"):
