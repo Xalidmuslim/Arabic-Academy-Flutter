@@ -607,6 +607,17 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=228",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفس",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_021":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (3, 1, 8, 13, 174, 201, 149, 175))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكي",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

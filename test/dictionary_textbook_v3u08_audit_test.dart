@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(9, (i) => i + 1)));
-    expect(unit.length, 41);
+    expect(byPosition.keys, unorderedEquals(List.generate(18, (i) => i + 1)));
+    expect(unit.length, 50);
     for (final (id, pos, pdf, headword) in [
       ('l3u04_033', 1, 174, 'اِتَّبَعَ / يَتَّبِعُ'),
       ('bayna_scan_v1_148', 2, 174, 'أَدَامَ / يُدِيمُ'),
@@ -43,6 +43,15 @@ void main() {
       ('bayna_textbook_v3u08_007', 7, null, 'أَلَّا'),
       ('bayna_print30_20261206_007', 8, 174, 'أَمَرَ / يَأْمُرُ'),
       ('bayna_print31_20261206_013', 9, 174, 'أَمِيرٌ'),
+      ('bayna_print33_20261206_014', 10, 174, 'أَنْشَدَ / يُنْشِدُ'),
+      ('bayna_print62_20261207_006', 11, null, 'اِهْتَدَى / يَهْتَدِي'),
+      ('bayna_textbook_v3u08_012', 12, null, 'بَرَدَ'),
+      ('editorial_verbs_home_20261025_021', 13, 175, 'بَكَى / يَبْكِي'),
+      ('bayna_textbook_v3u08_014', 14, 175, 'تَفَاهَةٌ'),
+      ('bayna_textbook_v3u08_015', 15, 174, 'تَمَالَكَ / يَتَمَالَكُ'),
+      ('bayna_textbook_v3u08_016', 16, null, 'ثَنَى'),
+      ('bayna_textbook_v3u08_017', 17, null, 'جَارِيَةٌ'),
+      ('bayna_textbook_v3u08_018', 18, 175, 'جَمَاعَةٌ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -58,6 +67,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index8)).length, 9);
+    expect(unit.where((word) => word.bookReferences.any(index8)).length, 18);
   });
 }
