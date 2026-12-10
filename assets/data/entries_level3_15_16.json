@@ -2925,18 +2925,27 @@
       "arabic": "سَجَّلَ",
       "meaning_ar": "كَتَبَ أَمْرًا أَوْ حَفِظَهُ فِي سِجِلٍّ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُسَجِّلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ يُفَعِّلُ»، مِنْ «س ج ل». الْمُضَارِعُ «يُسَجِّلُ»، وَالْمَصْدَرُ «تَسْجِيلٌ»، وَالْأَمْرُ «سَجِّلْ»، وَاسْمُ الْفَاعِلِ «مُسَجِّلٌ»، وَاسْمُ الْمَفْعُولِ «مُسَجَّلٌ». يَتَعَدَّى بِنَفْسِهِ."
       ],
       "collocations": [
-        "سَجَّلَ الْمُلَاحَظَاتِ"
+        "سَجَّلَ الْمُلَاحَظَاتِ",
+        "سَجَّلَ الْخَبَرَ",
+        "سَجَّلَ الصَّوْتَ"
       ],
       "examples_ar": [
         "سَجَّلَ الطَّالِبُ مَا سَمِعَهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "دَوَّنَ: فِي الْكِتَابَةِ.",
+        "وَثَّقَ: فِي إِثْبَاتِ خَبَرٍ."
+      ],
+      "antonyms": [
+        "مَحَا: فِي سِيَاقِ السِّجِلِّ بَعْدَ التَّدْوِينِ."
+      ],
+      "additional_meanings_ar": [
+        "حَفِظَ صَوْتًا أَوْ صُورَةً بِوَسِيلَةٍ تُتِيحُ اسْتِعَادَتَهُمَا."
+      ],
+      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ. وَقَدْ يَكُونُ التَّسْجِيلُ بِالْقَلَمِ أَوْ بِجِهَازٍ يَحْفَظُ الصَّوْتَ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2957,10 +2966,29 @@
           "index": 29,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+          "book": 3,
+          "part": 2,
+          "chapter": 13,
+          "index": 67,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 385,
+          "pdf_glossary_page": 201,
+          "printed_headword": "سَجَّلَ / يُسَجِّلُ",
+          "attribution_note": "Print 293 سَجَّلَ الْقُرْآنُ الْكَرِيمُ لِإِسْمَاعِيلَ.",
+          "printed_lesson_page": 293,
+          "pdf_lesson_page": 109
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=109",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سجل"
+      ]
     },
     {
       "id": "l3u16_030",
