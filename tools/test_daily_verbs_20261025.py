@@ -716,11 +716,13 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(ref["printed_headword"], headword)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, e["sources"])
             elif e["id"] in {"editorial_verbs_learning_20261025_024",
-                              "editorial_verbs_social_20261025_054", "editorial_verbs_social_20261025_015"}:
+                              "editorial_verbs_social_20261025_054", "editorial_verbs_social_20261025_015",
+                              "editorial_verbs_nature_20261025_075"}:
                 pos, headword, root, pdf = {
                     "editorial_verbs_learning_20261025_024": (27, "رَدَّ / يَرُدُّ", "ردد", 83),
                     "editorial_verbs_social_20261025_054": (35, "ظَنَّ / يَظُنُّ", "ظنن", None),
                     "editorial_verbs_social_20261025_015": (36, "عَاتَبَ / يُعَاتِبُ", "عتب", 83),
+                    "editorial_verbs_nature_20261025_075": (40, "غَمَرَ / يَغْمُرُ", "غمر", 83),
                 }[e["id"]]
                 ref, = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
