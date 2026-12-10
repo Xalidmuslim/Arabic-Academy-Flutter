@@ -972,7 +972,8 @@
       "arabic": "أَبْطَالٌ",
       "meaning_ar": "جَمْعُ بَطَلٍ، وَهُوَ الشُّجَاعُ الَّذِي يَثْبُتُ فِي الْمَوَاقِفِ الصَّعْبَةِ.",
       "additional_meanings_ar": [
-        "فَائِزُونَ بِبُطُولَاتٍ فِي الْمُسَابَقَاتِ."
+        "فَائِزُونَ بِبُطُولَاتٍ فِي الْمُسَابَقَاتِ.",
+        "شَخْصِيَّاتٌ رَئِيسِيَّةٌ فِي قِصَّةٍ أَوْ عَمَلٍ فَنِّيٍّ."
       ],
       "grammar": [
         "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «أَفْعَالٍ»؛ مُفْرَدُهُ «بَطَلٌ» وَجَذْرُهُ «ب ط ل».",
@@ -980,7 +981,8 @@
       ],
       "synonyms": [
         "شُجْعَانٌ: فِي مَعْنَى الْبَسَالَةِ.",
-        "فَائِزُونَ بِالْبُطُولَةِ: فِي سِيَاقِ الْمُسَابَقَاتِ."
+        "فَائِزُونَ بِالْبُطُولَةِ: فِي سِيَاقِ الْمُسَابَقَاتِ.",
+        "شَخْصِيَّاتٌ رَئِيسِيَّةٌ: فِي سِيَاقِ السَّرْدِ."
       ],
       "antonyms": [
         "جُبَنَاءُ: فِي مُقَابِلِ الشَّجَاعَةِ، لَا فِي سِيَاقِ الْبُطُولَاتِ."
@@ -991,13 +993,32 @@
         "أَظْهَرَ الْأَبْطَالُ شَجَاعَةً فِي الْمَوْقِفِ.",
         "صَعِدَ أَبْطَالُ الْمُسَابَقَةِ إِلَى مِنَصَّةِ التَّتْوِيجِ."
       ],
-      "usage_note_ar": "«أَبْطَالٌ» جَمْعُ «بَطَلٍ»، وَلَيْسَ جَمْعَ «بَاطِلٍ». وَفِي سِيَاقِ الرِّيَاضَةِ لَا يُسَمَّى كُلُّ مَنْ فَازَ بِمُبَارَاةٍ بَطَلًا لِلْمُسَابَقَةِ.",
-      "book_references": [],
+      "usage_note_ar": "«أَبْطَالٌ» جَمْعُ «بَطَلٍ»، وَلَيْسَ جَمْعَ «بَاطِلٍ». فِي «أَسْمَاءَ أَبْطَالٍ كَثِيرِينَ» كَلِمَةُ «أَبْطَالٍ» مُضَافٌ إِلَيْهِ، وَ«كَثِيرِينَ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَبَطَلُ الْقِصَّةِ شَخْصِيَّةٌ رَئِيسِيَّةٌ فِيهَا، وَلَا يَلْزَمُ أَنْ يَكُونَ شُجَاعًا. وَفِي الرِّيَاضَةِ لَا يُسَمَّى كُلُّ مَنْ فَازَ بِمُبَارَاةٍ بَطَلًا لِلْمُسَابَقَةِ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 33,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَبْطَالٌ",
+          "attribution_note": "Print 89 has بِالْأَبْطَالِ in a passage about children reading stories. Preserve meanings of courage and winning a championship.",
+          "printed_lesson_page": 89,
+          "pdf_lesson_page": 115
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبن",
-        "https://www.arabdict.com/ar/عربي-عربي/بطل"
+        "https://www.arabdict.com/ar/عربي-عربي/بطل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بطل"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -6801,6 +6822,19 @@
           "attribution_note": "Print 302: present with first person object suffix and a complement introduced by ب; distinction from asking is retained.",
           "printed_lesson_page": 302,
           "pdf_lesson_page": 96
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 34,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَخْبَرَ / يُخْبِرُ",
+          "attribution_note": "Print 88 has related noun أَخْبَار, not the exact verb; print 89 خَبَرَهَا, a different verb. Keep the lesson reference open."
         }
       ],
       "sources": [
@@ -6810,7 +6844,8 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -9305,14 +9340,32 @@
         "سَاعَدَهُ خُرُوجُهُ مُبَكِّرًا عَلَى إِدْرَاكِ الْحَافِلَةِ."
       ],
       "usage_note_ar": "«إِدْرَاكُ الْمَعْنَى» ذِهْنِيٌّ، وَ«إِدْرَاكُ الْحَافِلَةِ» لُحُوقٌ بِهَا. فَلَا يُفَسَّرُ الْمَصْدَرُ بِـ«الْفَهْمِ» فِي جَمِيعِ اسْتِعْمَالَاتِهِ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 35,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "إِدْرَاكٌ",
+          "attribution_note": "Print 88 has إِدْرَاكِ الْحُرُوفِ; print 89 extends use to understanding the connection between the text and image.",
+          "printed_lesson_page": 88,
+          "pdf_lesson_page": 114
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درك",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أدرك",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلغ",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوت"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوت",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -18648,12 +18701,30 @@
         "تَنَوَّعَتْ أَشْكَالُ التَّعْبِيرِ فِي الْأَدَبِ."
       ],
       "usage_note_ar": "«أَشْكَالٌ» جَمْعُ «شَكْلٍ»، أَمَّا «إِشْكَالٌ» بِكَسْرِ الْهَمْزَةِ فَيَدُلُّ عَلَى الِالْتِبَاسِ وَيُجْمَعُ عَلَى «إِشْكَالَاتٍ» فِي هَذَا الْمَعْنَى. وَ«شَكْلُ الْحُرُوفِ» وَضْعُ الْحَرَكَاتِ عَلَيْهَا أَوْ تَحْتَهَا.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 36,
+          "printed_glossary_position": 4,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَشْكَالٌ",
+          "attribution_note": "Print 89 uses أَشْكَالِ الْحُرُوفِ, referring to visual forms rather than vocalization.",
+          "printed_lesson_page": 89,
+          "pdf_lesson_page": 115
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هيأ",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمن",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -24237,14 +24308,32 @@
         "كَمَثَلِ غَيْثٍ أَعْجَبَ الْكُفَّارَ نَبَاتُهُ."
       ],
       "usage_note_ar": "«أُعْجِبْتُ بِالْكِتَابِ» تُسَاوِي فِي هَذَا السِّيَاقِ «أَعْجَبَنِي الْكِتَابُ». أَمَّا «عَجِبْتُ مِنْهُ» فَقَدْ يَدُلُّ عَلَى الدَّهْشَةِ مِنْ غَيْرِ اسْتِحْسَانٍ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «نَبَاتُهُ» فَاعِلٌ وَ«الْكُفَّارَ» مَفْعُولٌ بِهِ، وَالْمُرَادُ هُنَا الزُّرَّاعُ.",
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+          "book": 3,
+          "part": 1,
+          "chapter": 5,
+          "index": 37,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 174,
+          "pdf_glossary_page": 201,
+          "printed_headword": "أَعْجَبَ / يُعْجِبُ",
+          "attribution_note": "Print 89 uses يُعْجَبُونَ بِالْأَبْطَالِ, the passive of the index verb. Preserve the independent passive pedagogical card too.",
+          "printed_lesson_page": 89,
+          "pdf_lesson_page": 115
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روق",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفر",
-        "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya20.html"
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura57-aya20.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=115"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
