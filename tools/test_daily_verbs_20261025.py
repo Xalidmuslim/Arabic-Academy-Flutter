@@ -516,6 +516,19 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  ("أَتْقَنَ / يُتْقِنُ", 3, 173, 200, 63, 89))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/تقن", e["sources"])
+            elif e["id"] == "editorial_verbs_social_20261025_049":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (3, 1, 4, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("كَرِهَ / يَكْرَهُ", 37, 173, 200, 63, 89))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كره",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

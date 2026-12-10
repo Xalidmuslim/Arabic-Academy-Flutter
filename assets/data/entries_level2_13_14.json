@@ -2983,18 +2983,27 @@
       "arabic": "مُخَالَفَةٌ",
       "meaning_ar": "عَمَلٌ يَكُونُ ضِدَّ قَانُونٍ أَوْ نِظَامٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُخَالَفَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «خَالَفَ يُخَالِفُ» عَلَى «مُفَاعَلَةٍ»، مِنْ «خ ل ف». وَالْجَمْعُ «مُخَالَفَاتٌ» فِيمَا يُعَدُّ مِنْهَا."
       ],
       "collocations": [
-        "مُخَالَفَةُ الْمُرُورِ"
+        "مُخَالَفَةُ الْمُرُورِ",
+        "مُخَالَفَةُ التَّعْلِيمَاتِ"
       ],
       "examples_ar": [
         "سَجَّلَ الشُّرْطِيُّ مُخَالَفَةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "انْتِهَاكٌ: فِي سِيَاقِ الْقَانُونِ.",
+        "عَدَمُ الِامْتِثَالِ: فِي مُخَالَفَةِ الْأَمْرِ."
+      ],
+      "antonyms": [
+        "امْتِثَالٌ: فِي سِيَاقِ الْأَمْرِ.",
+        "مُوَافَقَةٌ: فِي مُقَابَلَةِ الِاخْتِلَافِ."
+      ],
+      "additional_meanings_ar": [
+        "عَدَمُ الْمُوَافَقَةِ أَوِ الْعَمَلُ عَلَى خِلَافِ أَمْرٍ أَوْ نَهْيٍ."
+      ],
+      "usage_note_ar": "«الشُّرْطِيُّ» فَاعِلٌ وَ«مُخَالَفَةً» مَفْعُولٌ بِهِ. وَالْمُخَالَفَةُ هِيَ الْفِعْلُ الَّذِي يُخَالِفُ الْقَاعِدَةَ، أَمَّا الْغَرَامَةُ فَقَدْ تَكُونُ جَزَاءً عَلَيْهِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3015,10 +3024,29 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+          "book": 3,
+          "part": 1,
+          "chapter": 4,
+          "index": 70,
+          "printed_glossary_position": 40,
+          "printed_glossary_page": 173,
+          "pdf_glossary_page": 200,
+          "printed_headword": "مُخَالَفَةٌ",
+          "attribution_note": "Print 62 uses مُخَالَفَتُهَا, acting contrary to a rule, not an administrative fine.",
+          "printed_lesson_page": 62,
+          "pdf_lesson_page": 88
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=88",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف"
+      ]
     },
     {
       "id": "l2u14_025",
