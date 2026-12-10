@@ -2439,21 +2439,28 @@
       "arabic": "زَمِيلٌ",
       "meaning_ar": "شَخْصٌ يَدْرُسُ أَوْ يَعْمَلُ مَعَكَ فِي الْمَكَانِ نَفْسِهِ.",
       "synonyms": [
-        "رَفِيقٌ"
+        "رَفِيقٌ: إِذَا اشْتَرَكَا فِي صُحْبَةٍ كَالدِّرَاسَةِ، وَلَا يُشْتَرَطُ أَنْ يَكُونَا صَدِيقَيْنِ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ زُمَلَاءُ؛ الْمُؤَنَّثُ زَمِيلَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ز م ل»، وَمُؤَنَّثُهُ «زَمِيلَةٌ». جَمْعُهُ «زُمَلَاءُ» عَلَى «فُعَلَاءَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ، وَجَمْعُ الْمُؤَنَّثِ «زَمِيلَاتٌ»."
       ],
       "collocations": [
-        "زَمِيلُ الدِّرَاسَةِ"
+        "زَمِيلُ الدِّرَاسَةِ",
+        "زُمَلَاءُ الدِّرَاسَةِ"
       ],
       "examples_ar": [
-        "زَمِيلِي يَجْلِسُ بِجَانِبِي."
+        "زَمِيلِي يَجْلِسُ بِجَانِبِي.",
+        "تَعَاوَنَتْ سَلْمَى مَعَ زُمَلَائِهَا فِي الْمَشْرُوعِ."
       ],
-      "usage_note_ar": "لَيْسَ كُلُّ زَمِيلٍ صَدِيقًا.",
+      "usage_note_ar": "لَيْسَ كُلُّ زَمِيلٍ صَدِيقًا؛ فَالزَّمَالَةُ تَدُلُّ عَلَى الْمُشَارَكَةِ فِي عَمَلٍ أَوْ دِرَاسَةٍ. وَفِي «مَعَ زُمَلَائِهِ» جُرَّ الْجَمْعُ بِالْكَسْرَةِ لِأَنَّهُ مُضَافٌ.",
       "additional_meanings_ar": [],
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زمل",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=206"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2462,7 +2469,29 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 27,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 27
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 8,
+          "index": 58,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "زُمَلاء",
+          "attribution_note": "Print 177 uses لَدَى زُمَلَائِهِ وَمُدَرِّسِيهِ and print 178 prompts the singular to plural conversion. Keep the existing first-level ID.",
+          "printed_lesson_page": 177,
+          "pdf_lesson_page": 205
+        }
+      ]
     },
     {
       "id": "level1_topic1_028",
@@ -5831,19 +5860,26 @@
       "id": "l1u3_011",
       "arabic": "خِدْمَةٌ",
       "meaning_ar": "عَمَلٌ يَقُومُ بِهِ شَخْصٌ لِيُسَاعِدَ غَيْرَهُ أَوْ يَقْضِيَ حَاجَتَهُ.",
-      "synonyms": [],
+      "synonyms": [
+        "مُسَاعَدَةٌ: إِذَا كَانَ الْمَقْصُودُ إِعَانَةَ شَخْصٍ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خِدْمَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «خَدَمَ يَخْدُمُ»، وَالْجَذْرُ «خ د م». وَيُجْمَعُ عَلَى «خِدْمَاتٍ» إِذَا أُرِيدَتْ أَعْمَالٌ أَوْ مَنَافِعُ مُعَيَّنَةٌ."
       ],
       "collocations": [
-        "أَيُّ خِدْمَةٍ؟"
+        "أَيُّ خِدْمَةٍ؟",
+        "خِدْمَةُ الْعِلْمِ",
+        "تَقْدِيمُ خِدْمَاتٍ"
       ],
       "examples_ar": [
-        "قَالَ الْبَائِعُ: أَيُّ خِدْمَةٍ؟"
+        "قَالَ الْبَائِعُ: أَيُّ خِدْمَةٍ؟",
+        "يَعْمَلُ الْبَاحِثُونَ فِي خِدْمَةِ الْعِلْمِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "لَا تَخْتَصُّ «خِدْمَةٌ» بِعَمَلٍ مَأْجُورٍ؛ فَخِدْمَةُ الْعِلْمِ تَعْنِي الْعَمَلَ لِنَفْعِهِ. وَ«خِدْمَاتُ الْمَرْكَزِ» أَعْمَالٌ مُعَيَّنَةٌ يُقَدِّمُهَا لِلنَّاسِ.",
+      "additional_meanings_ar": [
+        "الْعَمَلُ لِنَفْعِ قَضِيَّةٍ أَوْ مَجَالٍ كَالْعِلْمِ وَالتَّعْلِيمِ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -5863,9 +5899,29 @@
           "index": 11,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+          "book": 2,
+          "part": 1,
+          "chapter": 8,
+          "index": 53,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 229,
+          "printed_headword": "خِدْمَة",
+          "attribution_note": "Print 173 خِدْمَةُ الْعُلُومِ وَالْآدَابِ; print 181 خِدْمَةُ الْإِسْلَامِ. These are service to a cause or field, not a paid transaction necessarily.",
+          "printed_lesson_page": 173,
+          "pdf_lesson_page": 201
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خدم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=209"
+      ]
     },
     {
       "id": "l1u3_012",

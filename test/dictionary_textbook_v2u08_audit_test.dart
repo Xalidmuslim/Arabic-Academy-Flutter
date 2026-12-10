@@ -24,10 +24,18 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index8);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(15, (i) => i + 1)),
+      unorderedEquals(List.generate(24, (i) => i + 1)),
     );
-    expect(unit.length, 47);
-    expect(unit.where((word) => word.bookReferences.any(index8)).length, 15);
+    expect(unit.length, 55);
+    expect(unit.where((word) => word.bookReferences.any(index8)).length, 23);
+    final prize = unit.singleWhere((word) => word.id == 'l2u08_001');
+    expect(
+      prize.bookReferences
+          .where(index8)
+          .map((r) => r['printed_glossary_position']),
+      unorderedEquals([14, 18]),
+    );
+
     for (final (id, pos, pdf, headword) in [
       ('bayna_print40_20261207_012', 1, 205, 'اِجْتَمَعَ / يَجْتَمِعُ'),
       ('l1u7_011', 2, 205, 'اِخْتِبَارات'),
@@ -44,6 +52,15 @@ void main() {
       ('editorial_daily_travel_20261025_026', 13, 205, 'بِطاقَة'),
       ('l2u08_001', 14, 196, 'جائِزَة'),
       ('l1u12_021', 15, 205, 'جَمَعَ / يَجْمَعُ'),
+      ('bayna_textbook_v2u08_016', 16, 201, 'جَوَائِزُ تَشْجِيعِيَّة'),
+      ('bayna_textbook_v2u08_017', 17, 201, 'جَوَائِزُ تَقْدِيرِيَّة'),
+      ('l2u08_001', 18, 196, 'جَوَائِز'),
+      ('l1u3_011', 19, 201, 'خِدْمَة'),
+      ('bayna_textbook_v2u08_020', 20, 201, 'دِرْع'),
+      ('l2u11_012', 21, 196, 'دُعاء'),
+      ('bayna_textbook_v2u08_022', 22, 209, 'ذَهَبِيّة'),
+      ('editorial_verbs_home_20261025_059', 23, 196, 'رَفَعَ / يَرْفَعُ'),
+      ('level1_topic1_027', 24, 205, 'زُمَلاء'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
