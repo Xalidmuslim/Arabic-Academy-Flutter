@@ -24,9 +24,9 @@ void main() {
     final refs = unit.expand((word) => word.bookReferences).where(index7);
     expect(
       refs.map((ref) => ref['printed_glossary_position']),
-      unorderedEquals(List.generate(33, (i) => i + 1)),
+      unorderedEquals(List.generate(41, (i) => i + 1)),
     );
-    expect(unit.length, 67);
+    expect(unit.length, 74);
     for (final (id, pos, pdf, headword) in [
       ('l2u09_011', 1, 187, 'اِتِّصَال'),
       ('l2u09_027', 2, 179, 'أَثَّرَ / يُؤَثِّرُ'),
@@ -61,6 +61,14 @@ void main() {
       ('ind_adjective_cognition_20261025_031', 31, 187, 'رَسْمِيَّة'),
       ('bayna_textbook_v2u07_032', 32, 179, 'سَوَاحِلِيَّة'),
       ('l2u02_031', 33, 187, 'شَجَّعَ / يُشَجِّعُ'),
+      ('l2u07_008', 34, 179, 'صَرْف'),
+      ('bayna_textbook_v2u07_035', 35, 187, 'الْعَصْرُ الْعَبَّاسِيّ'),
+      ('l1u6_023', 36, 187, 'عُصُور'),
+      ('bayna_textbook_v1u5_029', 37, 183, 'عفوا'),
+      ('bayna_textbook_v2u07_038', 38, 179, 'فَارِسِيَّة'),
+      ('bayna_textbook_v2u07_039', 39, 179, 'فَصِيحَة'),
+      ('bayna_textbook_v2u07_040', 40, 179, 'فِقْه'),
+      ('bayna_textbook_v2u07_041', 41, 183, 'فِي أَمَانِ اللَّهِ'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(index7);
