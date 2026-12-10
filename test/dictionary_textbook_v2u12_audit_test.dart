@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(46, (i) => i + 1)));
-    expect(unit.length, 75);
+    expect(byPosition.keys, unorderedEquals(List.generate(53, (i) => i + 1)));
+    expect(unit.length, 81);
     for (final (id, pos, pdf, headword) in [
       ('bayna_scan_v1_061', 1, 109, 'أَجْنَبِيَّة'),
       ('editorial_verbs_social_20261025_034', 2, 96, 'اِحْتَرَمَ / يَحْتَرِمُ'),
@@ -75,6 +75,13 @@ void main() {
       ('l3u02_003', 44, null, 'مُراهِق'),
       ('l4draft02_026', 45, null, 'مُشارَكَة'),
       ('editorial_daily_society_20261025_055', 46, 96, 'مُعامَلَة'),
+      ('l3u03_004', 47, 101, 'مُهاجِر'),
+      ('l3u04_011', 48, 105, 'مَوْضُوع'),
+      ('l2u05_040', 49, 96, 'نَسِيَ / يَنْسَى'),
+      ('l3u11_025', 50, 105, 'نَصائِح'),
+      ('bayna_textbook_v2u12_051', 51, 96, 'نَفَعَ / يَنْفَعُ'),
+      ('l2u12_030', 52, 109, 'واجَهَ / يُواجِهُ'),
+      ('bayna_textbook_v2u12_053', 53, 101, 'وَلَّى / يُوَلِّي'),
     ]) {
       final word = unit.singleWhere((word) => word.id == id);
       final ref = word.bookReferences.singleWhere(
@@ -89,6 +96,6 @@ void main() {
     }
     final verb = words.singleWhere((w) => w.id == 'bayna_scan_20261114_001');
     expect(verb.bookReferences.any(index12), isFalse);
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 46);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 53);
   });
 }

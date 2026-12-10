@@ -995,17 +995,20 @@
       "arabic": "مَوْضُوعٌ",
       "meaning_ar": "أَمْرٌ يَتَحَدَّثُ عَنْهُ النَّصُّ أَوْ يَبْحَثُ فِيهِ النَّاسُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاضِيعُ"
+        "اِسْمٌ عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «وَضَعَ»، مِنْ «و ض ع». وَمِنْ جَمْعِهِ فِي مَعْنَى مَا يُتَحَدَّثُ عَنْهُ «مَوَاضِيعُ» وَ«مَوْضُوعَاتٌ»."
       ],
       "collocations": [
-        "مَوْضُوعُ الْقِرَاءَةِ"
+        "مَوْضُوعُ الْقِرَاءَةِ",
+        "مَوْضُوعُ النِّقَاشِ"
       ],
       "examples_ar": [
         "مَوْضُوعُ الْقِصَّةِ عَنِ الصَّدَاقَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَسْأَلَةٌ: فِيمَا يُبْحَثُ فِيهِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مَوْضُوعُ النِّقَاشِ» هُوَ مَا يَدُورُ عَلَيْهِ النِّقَاشُ. وَ«حَدِيثٌ مَوْضُوعٌ» سِيَاقٌ آخَرُ يَدُلُّ فِيهِ اللَّفْظُ عَلَى الِاخْتِلَاقِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1027,10 +1030,29 @@
           "index": 22,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic confirmed in TOC, candidate original definitions, headwords not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 79,
+          "printed_glossary_position": 48,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "مَوْضُوع",
+          "attribution_note": "Print 311: matter under discussion. Raw linkage attaches to the discussion sense and resolves to merged ID l3u04_011 with both pre-existing meanings intact.",
+          "printed_lesson_page": 311,
+          "pdf_lesson_page": 105
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=105",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
+      ]
     },
     {
       "id": "l3u05_023",

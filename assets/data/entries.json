@@ -40373,19 +40373,28 @@
       "arabic": "نَسِيَ",
       "meaning_ar": "لَمْ يَتَذَكَّرْ شَيْئًا كَانَ يَعْرِفُهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْسَى"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ، مَاضِيهِ «نَسِيَ»، وَمُضَارِعُهُ «يَنْسَى»، وَمَصْدَرُهُ «نِسْيَانٌ»، وَأَمْرُهُ «اِنْسَ»، وَاسْمُ الْفَاعِلِ «نَاسٍ»، وَاسْمُ الْمَفْعُولِ «مَنْسِيٌّ». وَيَتَعَدَّى بِنَفْسِهِ."
       ],
       "collocations": [
-        "نَسِيَ الْمَوْعِدَ"
+        "نَسِيَ الْمَوْعِدَ",
+        "لَا تَنْسَ مَوْعِدَكَ"
       ],
       "examples_ar": [
         "نَسِيتُ مَعْنَى الْكَلِمَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "ذَهَلَ عَنْهُ: عِنْدَ الْغَفْلَةِ عَنِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "تَذَكَّرَ: فِي مَعْنَى اسْتِحْضَارِ مَا غَابَ عَنِ الذِّهْنِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«لَا تَنْسَ» مُضَارِعٌ مَجْزُومٌ بِحَذْفِ الْأَلِفِ الْمَقْصُورَةِ بَعْدَ «لَا» النَّاهِيَةِ. وَأَمْرُهُ «اِنْسَ»؛ وَفِي «لَا تَنْسَ مَوْعِدَكَ» «مَوْعِدَكَ» مَفْعُولٌ بِهِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسو"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -40407,6 +40416,21 @@
           "index": 40,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+          "book": 2,
+          "part": 2,
+          "chapter": 12,
+          "index": 80,
+          "printed_glossary_position": 49,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 228,
+          "printed_headword": "نَسِيَ / يَنْسَى",
+          "attribution_note": "Print 302 uses the prohibitive لا تَنْسَ; print 303 also supplies past form in the exercise word bank. No change to existing level-2 references.",
+          "printed_lesson_page": 302,
+          "pdf_lesson_page": 96
         }
       ]
     },
