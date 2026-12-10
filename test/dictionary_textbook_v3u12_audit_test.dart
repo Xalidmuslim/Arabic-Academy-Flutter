@@ -26,8 +26,8 @@ void main() {
       for (final ref in refs) ref['printed_glossary_position']: ref,
     };
     expect(byPosition.length, refs.length);
-    expect(byPosition.keys, unorderedEquals(List.generate(56, (i) => i + 1)));
-    expect(unit.length, 89);
+    expect(byPosition.keys, unorderedEquals(List.generate(63, (i) => i + 1)));
+    expect(unit.length, 96);
     for (final (id, pos, pdf, headword) in [
       ('bayna_print02_restored_20261118_005', 1, 82, 'إِبْقَاءٌ'),
       ('editorial_daily_society_20261025_064', 2, 83, 'اِتِّفَاقٌ'),
@@ -85,6 +85,13 @@ void main() {
       ('bayna_textbook_v3u12_054', 54, 83, 'مَوْضِعٌ'),
       ('l4draft01_022', 55, 82, 'مَوْضُوعِيَّةٌ'),
       ('bayna_textbook_v3u12_056', 56, 83, 'مَيَّالٌ'),
+      ('bayna_textbook_v3u12_057', 57, 82, 'نَاجِحٌ'),
+      ('bayna_textbook_v3u12_058', 58, 82, 'نَفْسِيَّاتٌ'),
+      ('bayna_textbook_v3u12_059', 59, 83, 'نَهْجٌ'),
+      ('l1u11_022', 60, 82, 'هَدَأَ / يَهْدَأُ'),
+      ('bayna_textbook_v3u12_061', 61, 83, 'وَبَّخَ / يُوَبِّخُ'),
+      ('l2u04_048', 62, 83, 'وَجَّهَ / يُوَجِّهُ'),
+      ('bayna_textbook_v3u12_063', 63, null, 'وَفَّقَ / يُوَفِّقُ'),
     ]) {
       final card = unit.singleWhere((word) => word.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -97,6 +104,6 @@ void main() {
       expect(ref['pdf_lesson_page'], pdf);
       expect(ref['printed_headword'], headword);
     }
-    expect(unit.where((word) => word.bookReferences.any(index12)).length, 56);
+    expect(unit.where((word) => word.bookReferences.any(index12)).length, 63);
   });
 }
