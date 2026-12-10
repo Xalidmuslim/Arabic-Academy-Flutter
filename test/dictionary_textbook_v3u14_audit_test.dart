@@ -174,6 +174,7 @@ void main() {
         6: 'bayna_scan_v1_414',
         7: 'bayna_scan_v1_475',
         8: 'bayna_scan_v1_482',
+        9: 'l2u15_014',
         10: 'ind_noun_health_20261025_075',
         11: 'bayna_print32_20261206_011',
         12: 'bayna_print33_20261206_009',
@@ -286,6 +287,18 @@ void main() {
           hasLength(id == 'ind_noun_health_20261025_139' ? 3 : 2),
         );
       }
+      final oxygen = chapter.singleWhere((w) => w.id == 'l2u15_014');
+      expect(oxygen.arabic, 'أُكْسِجِينٌ');
+      expect(oxygen.isInChapter(2, 15), isTrue);
+      final oxygenIndex = oxygen.bookReferences.singleWhere(
+        (ref) =>
+            ref['printed_glossary_position'] == 9 &&
+            ref['book'] == 3 &&
+            ref['chapter'] == 14,
+      );
+      expect(oxygenIndex['printed_headword'], 'أُكْسُجِين');
+      expect(oxygenIndex['pdf_lesson_page'], 128);
+      expect(oxygenIndex['printed_lesson_page'], 312);
       final originalIngredient = words.singleWhere(
         (w) => w.id == 'editorial_daily_food_20261025_005',
       );
