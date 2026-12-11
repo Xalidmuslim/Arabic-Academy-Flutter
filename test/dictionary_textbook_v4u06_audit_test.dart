@@ -4,7 +4,7 @@ import 'package:bayna_dictionary/core/dictionary_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Fourth-level unit 6 links the exact first sixteen positions', () {
+  test('Fourth-level unit 6 links the exact first twenty-two positions', () {
     final manifest = jsonDecode(
       File('assets/data/corpus_manifest.json').readAsStringSync(),
     );
@@ -31,6 +31,12 @@ void main() {
       'l2u06_023',
       'bayna_textbook_v4u06_015',
       'l1u3_039',
+      'editorial_time_20261026_093',
+      'l1u10_005',
+      'bayna_textbook_v2u13_019',
+      'l3u15_020',
+      'bayna_textbook_v4u06_021',
+      'bayna_textbook_v1u15_031',
     ];
     final exact = <String>[
       'الارْتِباطُ',
@@ -49,6 +55,12 @@ void main() {
       'خِبْرَة',
       'خَبَزَ / يَخْبِزُ',
       'خَدَمَ / يَخدِمَ',
+      'خُطّة',
+      'دَرَجاتٍ',
+      'رَبٌّ',
+      'رِزْقٌ',
+      'سُخْرِيّاً',
+      'سَليم',
     ];
     for (var i = 0; i < expected.length; i++) {
       final card = unit.singleWhere((w) => w.id == expected[i]);
@@ -78,8 +90,8 @@ void main() {
         );
     expect(
       refs.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(16, (i) => i + 1)),
+      unorderedEquals(List.generate(22, (i) => i + 1)),
     );
-    expect(unit.length, 49);
+    expect(unit.length, 55);
   });
 }

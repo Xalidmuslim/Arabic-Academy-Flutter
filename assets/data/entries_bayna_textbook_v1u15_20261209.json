@@ -766,26 +766,32 @@
       "id": "bayna_textbook_v1u15_031",
       "arabic": "سَلِيمٌ",
       "meaning_ar": "صَحِيحٌ أَوْ خَالٍ مِنْ مَرَضٍ أَوْ عَيْبٍ فِي السِّيَاقِ الْمَقْصُودِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صَائِبٌ أَوْ خَالٍ مِنْ خَلَلٍ فِي التَّقْدِيرِ، نَحْوَ «قَرَارٍ سَلِيمٍ»."
+      ],
       "grammar": [
         "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «س ل م». الْمُؤَنَّثُ «سَلِيمَةٌ»، وَجَمْعُ الْمُذَكَّرِ السَّالِمُ «سَلِيمُونَ» لِلْعَاقِلِ."
       ],
       "synonyms": [
         "صَحِيحٌ: فِي الصِّحَّةِ.",
-        "مُعَافًى: فِي وَصْفِ الْإِنْسَانِ مِنْ جِهَةِ الصِّحَّةِ."
+        "مُعَافًى: فِي وَصْفِ الْإِنْسَانِ مِنْ جِهَةِ الصِّحَّةِ.",
+        "صَائِبٌ: فِي الرَّأْيِ وَالْقَرَارِ."
       ],
       "antonyms": [
-        "مَرِيضٌ: فِي مُقَابَلَةِ السَّلَامَةِ بِالْمَرَضِ."
+        "مَرِيضٌ: فِي مُقَابَلَةِ السَّلَامَةِ بِالْمَرَضِ.",
+        "خَاطِئٌ: فِي الرَّأْيِ وَالْقَرَارِ لَا فِي صِحَّةِ الْبَدَنِ."
       ],
       "collocations": [
         "قَلْبٌ سَلِيمٌ",
-        "جِسْمٌ سَلِيمٌ"
+        "جِسْمٌ سَلِيمٌ",
+        "قَرَارٌ سَلِيمٌ"
       ],
       "examples_ar": [
         "قَالَ الطَّبِيبُ: الْقَلْبُ سَلِيمٌ.",
-        "عَادَ الْمُسَافِرُ سَلِيمًا."
+        "عَادَ الْمُسَافِرُ سَلِيمًا.",
+        "وَصَلَتِ اللَّجْنَةُ إِلَى قَرَارٍ سَلِيمٍ."
       ],
-      "usage_note_ar": "«قَلْبٌ سَلِيمٌ» فِي سِيَاقِ الْفَحْصِ وَصْفٌ لِعُضْوِ الْجِسْمِ. وَقَدْ يُرَادُ بِالتَّرْكِيبِ نَفْسِهِ مَعْنًى مَعْنَوِيٌّ فِي سِيَاقٍ آخَرَ.",
+      "usage_note_ar": "«قَلْبٌ سَلِيمٌ» فِي سِيَاقِ الْفَحْصِ وَصْفٌ لِعُضْوِ الْجِسْمِ. وَقَدْ يُرَادُ بِالتَّرْكِيبِ نَفْسِهِ مَعْنًى مَعْنَوِيٌّ فِي سِيَاقٍ آخَرَ. «سَلِيمٌ» خَبَرٌ مَرْفُوعٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«سَلِيمًا» حَالٌ مَنْصُوبَةٌ فِي الثَّانِي، وَ«سَلِيمٍ» نَعْتٌ مَجْرُورٌ لِـ«قَرَارٍ» فِي الثَّالِثِ. وَسَلَامَةُ الْقَرَارِ تَعْنِي صَوَابَهُ، لَا الْعَافِيَةَ الْبَدَنِيَّةَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -816,13 +822,30 @@
           "pdf_lesson_page": 190,
           "printed_headword": "سَلِيم",
           "attribution_note": "A healthy heart in the examination dialogue, adjective not a personal name."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 6,
+          "index": 55,
+          "printed_glossary_position": 22,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "سَليم",
+          "attribution_note": "Print 125: لِكَيْ يَصِلَ الشَّابُّ إِلَى قَرَارٍ سَلِيمٍ. Sound judgment, distinct from the healthy heart on the original level-one card.",
+          "printed_lesson_page": 125,
+          "pdf_lesson_page": 143
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلم",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

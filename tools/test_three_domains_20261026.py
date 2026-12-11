@@ -99,6 +99,12 @@ class NewDomainNounsTest(unittest.TestCase):
                                                         "printed_lesson_page", "pdf_lesson_page")),
                                  (3, 2, 12, "print_textbook_index_position", 43, 200, 267, 83))
                 self.assertEqual(ref["printed_headword"], "لَحْظَةٌ")
+            elif entry["id"] == "editorial_time_20261026_093":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"]),
+                                 (4, 1, 6, 17))
+                self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (201, 219, 125, 143))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_time_20261026_004":
@@ -142,6 +148,12 @@ class NewDomainNounsTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحظ",
+                ])
+            elif entry["id"] == "editorial_time_20261026_093":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط",
                 ])
             else:
                 if entry["id"] == "editorial_time_20261026_073":
