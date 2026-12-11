@@ -1,0 +1,48 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 14 keeps the original cards and printed order', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 14);
+    final expected = [
+      ('bayna_textbook_v4u14_001', 'اتقى / يتّقي'),
+      ('bayna_textbook_v4u14_002', 'أَذَاقَ'),
+      ('bayna_print43_20261207_005', 'ارْتَبَطَ / يَرْتَبِطُ'),
+      ('bayna_textbook_v4u14_004', 'ارْتَضَى / يَرْتَضي'),
+      ('bayna_print45_20261207_002', 'اسْتَخْلَفَ / يَسْتَخْلِفُ'),
+      ('bayna_print51_20261207_006', 'الاعْتِداءُ'),
+    ];
+    bool verified(Map<String, dynamic> ref) =>
+        ref['source_type'] == 'print_textbook_index_position' &&
+        ref['book'] == 4 &&
+        ref['part'] == 2 &&
+        ref['chapter'] == 14;
+    final refs = unit.expand((word) => word.bookReferences).where(verified);
+    expect(
+      refs.map((r) => r['printed_glossary_position']),
+      unorderedEquals(List.generate(expected.length, (i) => i + 1)),
+    );
+    for (var i = 0; i < expected.length; i++) {
+      final (id, heading) = expected[i];
+      final word = unit.singleWhere((word) => word.id == id);
+      final ref = word.bookReferences.singleWhere(verified);
+      expect(ref['printed_headword'], heading);
+      expect(ref['index'], i + 26);
+      expect(ref['printed_glossary_position'], i + 1);
+      expect(ref['printed_glossary_page'], 435);
+      expect(ref['pdf_glossary_page'], 219);
+      expect(ref['printed_lesson_page'], 355);
+      expect(ref['pdf_lesson_page'], 139);
+    }
+  });
+}
