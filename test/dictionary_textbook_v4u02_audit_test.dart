@@ -16,6 +16,20 @@ void main() {
             .toList(),
       );
       final unit = filterWordsByChapter(all, 4, 2);
+      final auditedPositions =
+          unit
+              .expand((word) => word.bookReferences)
+              .where(
+                (ref) =>
+                    ref['source_type'] == 'print_textbook_index_position' &&
+                    ref['book'] == 4 &&
+                    ref['part'] == 1 &&
+                    ref['chapter'] == 2,
+              )
+              .map((ref) => ref['printed_glossary_position'] as int)
+              .toList()
+            ..sort();
+      expect(auditedPositions, List<int>.generate(67, (i) => i + 1));
       for (final (id, pos, exact) in const [
         ('bayna_print01_restored_20261118_003', 1, 'إِبَاحَة'),
         ('bayna_print39_20261207_003', 2, 'ابْتَغَى'),
@@ -74,6 +88,16 @@ void main() {
         ('l3u04_028', 55, 'مُبَاحِ'),
         ('bayna_textbook_v4u02_056', 56, 'مُدَاعَبَة'),
         ('l3u08_008', 57, 'مَرَح'),
+        ('l3u08_004', 58, 'مُزَاح'),
+        ('l3u08_030', 59, 'مزح / يَمْزَحُ'),
+        ('bayna_textbook_v4u02_060', 60, 'مَزِيدٍ'),
+        ('bayna_textbook_v4u02_061', 61, 'مَشْرُوعَةِ'),
+        ('l2u07_019', 62, 'مَعْنَى'),
+        ('bayna_textbook_v4u02_063', 63, 'ملّ / يَمَلُّ'),
+        ('bayna_textbook_v4u02_064', 64, 'مُنْتَشِرَة'),
+        ('bayna_textbook_v4u02_065', 65, 'نُوقُ'),
+        ('bayna_textbook_v4u02_066', 66, 'وَرَاء'),
+        ('bayna_textbook_v4u02_067', 67, 'وَيْلٌ'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         final ref = card.bookReferences.singleWhere(
@@ -86,8 +110,8 @@ void main() {
         expect(ref['printed_headword'], exact);
         expect(ref['printed_glossary_page'], 200);
         expect(ref['pdf_glossary_page'], 218);
-        expect(ref['printed_lesson_page'], 25);
-        expect(ref['pdf_lesson_page'], 43);
+        expect(ref['printed_lesson_page'], pos == 61 ? null : 25);
+        expect(ref['pdf_lesson_page'], pos == 61 ? null : 43);
       }
     },
   );
