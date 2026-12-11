@@ -20849,12 +20849,14 @@
     {
       "id": "l1u10_029",
       "arabic": "بَقِيَ",
-      "meaning_ar": "اِسْتَمَرَّ فِي مَكَانٍ أَوْ حَالٍ وَلَمْ يَرْحَلْ.",
+      "meaning_ar": "اِسْتَمَرَّ فِي مَكَانٍ وَلَمْ يُغَادِرْهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ب ق ي»: بَقِيَ، يَبْقَى، بَقَاءٌ، اِبْقَ؛ وَاسْمُ الْفَاعِلِ «بَاقٍ»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ نَاقِصٌ يَائِيٌّ مِنْ «ب ق ي»، عَلَى «فَعِلَ يَفْعَلُ»: «بَقِيَ، يَبْقَى، بَقَاءٌ، اِبْقَ». اِسْمُ الْفَاعِلِ «بَاقٍ».",
+        "يُذْكَرُ الْمَكَانُ بَعْدَهُ بِـ«فِي»، وَتَأْتِي بَعْدَهُ حَالٌ مَنْصُوبَةٌ تُبَيِّنُ الصِّفَةَ الَّتِي تَسْتَمِرُّ."
       ],
       "collocations": [
-        "بَقِيَ فِي الْبَيْتِ"
+        "بَقِيَ فِي الْبَيْتِ",
+        "بَقِيَ عَلَى حَالِهِ"
       ],
       "examples_ar": [
         "سَنَبْقَى فِي الْبَيْتِ لَيْلَةً.",
@@ -20868,8 +20870,10 @@
         "رَحَلَ: فِي مُقَابِلِ الْبَقَاءِ فِي الْمَكَانِ.",
         "زَالَ: فِي مُقَابِلِ اسْتِمْرَارِ الْحَالِ."
       ],
-      "usage_note_ar": "«بَقِيَ فِي الْبَيْتِ» لِلْمُكْثِ. وَفِي «بَقِيَ الْبَابُ مَفْتُوحًا» دَلَّ الْفِعْلُ عَلَى اسْتِمْرَارِ حَالِ الْبَابِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «سَنَبْقَى فِي الْبَيْتِ لَيْلَةً»، «لَيْلَةً» ظَرْفُ زَمَانٍ مَنْصُوبٌ؛ وَفِي «بَقِيَ الْبَابُ مَفْتُوحًا»، «الْبَابُ» فَاعِلٌ مَرْفُوعٌ وَ«مَفْتُوحًا» حَالٌ مَنْصُوبَةٌ تُبَيِّنُ صِفَتَهُ الْمُسْتَمِرَّةَ. «نَاقِصٌ يَائِيٌّ» وَصْفٌ صَرْفِيٌّ؛ فَالْحَرْفُ الْأَخِيرُ مِنَ الْجَذْرِ يَاءٌ.",
+      "additional_meanings_ar": [
+        "اِسْتَمَرَّ عَلَى حَالٍ أَوْ صِفَةٍ وَلَمْ يَزُلْ عَنْهَا."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20896,6 +20900,21 @@
           "pdf_lesson_page": 50,
           "printed_headword": "بَقِيَ / يَبْقَى",
           "attribution_note": "The husband decides that they will remain at home for the night; PDF 51 labels remaining in a place."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 4,
+          "index": 50,
+          "printed_glossary_position": 14,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "بَقِيَ",
+          "attribution_note": "Print 69: وَقَدْ بَقِيَ قِبْلَةً لِلْمُسْلِمِينَ; continuity in a role, different from merely remaining at home. Earlier book 1 reference retained.",
+          "printed_lesson_page": 69,
+          "pdf_lesson_page": 87
         }
       ],
       "sources": [
@@ -20903,7 +20922,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقي",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=51"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=51",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87"
       ]
     },
     {
@@ -29716,17 +29737,19 @@
       "arabic": "جَبَلٌ",
       "meaning_ar": "أَرْضٌ مُرْتَفِعَةٌ كَثِيرًا عَمَّا حَوْلَهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جِبَالٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ج ب ل». الْمُفْرَدُ «جَبَلٌ»، وَالْمُثَنَّى «جَبَلَانِ»، وَالْجَمْعُ «جِبَالٌ»، وَيُجْمَعُ أَيْضًا عَلَى «أَجْبُلٍ» وَ«أَجْبَالٍ»."
       ],
       "collocations": [
-        "جَبَلٌ عَالٍ"
+        "جَبَلٌ عَالٍ",
+        "قِمَّةُ الْجَبَلِ"
       ],
       "examples_ar": [
-        "تَسَلَّقْنَا الْجَبَلَ."
+        "تَسَلَّقْنَا الْجَبَلَ.",
+        "تَغَطَّتْ قِمَّةُ الْجَبَلِ بِالثَّلْجِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْجَبَلَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَ«قِمَّةُ» فَاعِلٌ مَرْفُوعٌ وَ«الْجَبَلِ» مُضَافٌ إِلَيْهِ فِي الثَّانِي. الْجَبَلُ يَتَجَاوَزُ التَّلَّ فِي الِارْتِفَاعِ؛ فَلَا يُجْعَلُ «التَّلُّ» مُرَادِفًا تَامًّا لَهُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
@@ -29747,9 +29770,28 @@
           "index": 7,
           "official_end_glossary_checked": false,
           "order_note": "curated holiday and summer vacation glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 4,
+          "index": 53,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "جَبَلُ",
+          "attribution_note": "Print 69: جَبَلُ أُحُدٍ; a mountain, not a hill or a figurative sense. Academy confirms the usual جِبَالٌ and also أَجْبُلٌ and أَجْبَالٌ.",
+          "printed_lesson_page": 69,
+          "pdf_lesson_page": 87
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل"
+      ]
     },
     {
       "id": "l1u16_008",

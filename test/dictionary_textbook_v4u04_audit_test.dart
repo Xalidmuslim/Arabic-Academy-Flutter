@@ -25,6 +25,13 @@ void main() {
       ('bayna_print52_20261207_009', 8, 'اغْتَصَبَ'),
       ('bayna_scan_v1_551', 9, 'أَقْسَمَ'),
       ('bayna_print32_20261206_006', 10, 'أنارَ / يُنِيرَ'),
+      ('bayna_textbook_v4u04_011', 11, 'بَدّد / يُبَدِّدُ'),
+      ('bayna_textbook_v4u04_012', 12, 'الْبَصِيرُ'),
+      ('bayna_textbook_v4u04_013', 13, 'بِقاعِ'),
+      ('l1u10_029', 14, 'بَقِيَ'),
+      ('bayna_textbook_v4u04_015', 15, 'البَقيعُ'),
+      ('bayna_textbook_v4u04_016', 16, 'تَقَلُّبَ'),
+      ('l1u16_007', 17, 'جَبَلُ'),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -38,8 +45,8 @@ void main() {
       expect(ref['printed_headword'], exact);
       expect(ref['printed_glossary_page'], 200);
       expect(ref['pdf_glossary_page'], 218);
-      expect(ref['printed_lesson_page'], 69);
-      expect(ref['pdf_lesson_page'], 87);
+      expect(ref['printed_lesson_page'], pos == 15 ? null : 69);
+      expect(ref['pdf_lesson_page'], pos == 15 ? null : 87);
       expect(ref['index'], 36 + pos);
     }
     expect(unit.any((w) => w.id == 'bayna_scan_v1_076'), isFalse);
@@ -56,6 +63,6 @@ void main() {
             .map((r) => r['printed_glossary_position'] as int)
             .toList()
           ..sort();
-    expect(positions, [for (var pos = 1; pos <= 10; pos++) pos]);
+    expect(positions, [for (var pos = 1; pos <= 17; pos++) pos]);
   });
 }
