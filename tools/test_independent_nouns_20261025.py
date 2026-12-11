@@ -67,7 +67,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبس"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 53)
             else:
-                if entry["id"] == "ind_noun_commerce_20261026_076":
+                if entry["id"] == "ind_noun_commerce_20261026_024":
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (4, 2, 13))
+                    self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"]), (8, 219))
+                    self.assertNotIn("pdf_lesson_page", ref)
+                    self.assertEqual(entry["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علن",
+                    ])
+                elif entry["id"] == "ind_noun_commerce_20261026_076":
                     self.assertEqual(entry["sources"], [
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل",

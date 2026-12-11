@@ -512,9 +512,11 @@
       "id": "ind_noun_commerce_20261026_024",
       "arabic": "إِعْلَانٌ",
       "meaning_ar": "رِسَالَةٌ تُقَدَّمُ لِلْجُمْهُورِ لِلتَّعْرِيفِ بِسِلْعَةٍ أَوْ خَبَرٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِظْهَارُ خَبَرٍ وَإِبْلَاغُهُ النَّاسَ عَلَنًا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ إِعْلَانَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «إِفْعَالٍ» مِنْ «أَعْلَنَ يُعْلِنُ»، وَجَذْرُهُ «ع ل ن». وَالْجَمْعُ «إِعْلَانَاتٌ» عِنْدَ الْحَدِيثِ عَنِ الرَّسَائِلِ وَالْبَلَاغَاتِ."
       ],
       "collocations": [
         "إِعْلَانٌ تِجَارِيٌّ"
@@ -522,11 +524,33 @@
       "examples_ar": [
         "نَشَرَ الْمَتْجَرُ إِعْلَانًا جَدِيدًا."
       ],
-      "usage_note_ar": "يَرِدُ لِلدِّعَايَةِ وَلِلْإِخْبَارِ الْعَامِّ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "يَرِدُ لِلدِّعَايَةِ وَلِلْإِخْبَارِ الْعَامِّ. «إِعْلَانٌ» قَدْ يَدُلُّ عَلَى فِعْلِ الْإِظْهَارِ، وَقَدْ يَدُلُّ عَلَى الرِّسَالَةِ نَفْسِهَا. وَفِي مِثَالِ الْبِطَاقَةِ «الْمَتْجَرُ» فَاعِلٌ، وَ«إِعْلَانًا» مَفْعُولٌ بِهِ، وَ«جَدِيدًا» نَعْتٌ لَهُ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِالرِّسَالَةِ التِّجَارِيَّةِ.",
+      "synonyms": [
+        "بَلَاغٌ: فِي الرِّسَالَةِ الْعَامَّةِ.",
+        "إِبْلَاغٌ عَلَنِيٌّ: فِي نَشْرِ الْخَبَرِ."
+      ],
+      "antonyms": [
+        "كِتْمَانٌ: فِي مُقَابَلَةِ إِظْهَارِ الْخَبَرِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 13,
+          "index": 33,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "إعْلانِ",
+          "attribution_note": "Confirmed exact noun in print 435 end-list; no exact lesson-page witness confirmed in the reading and exercises (print 333–335). This does not select the commercial or general sense."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علن"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },
