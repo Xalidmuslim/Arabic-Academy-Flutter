@@ -51,6 +51,17 @@ void main() {
         ('bayna_textbook_v4u02_032', 32, 'حَسَنَةٌ'),
         ('l2u03_021', 33, 'حَقّ'),
         ('bayna_textbook_v4u02_034', 34, 'دَاعَبَ / يُدَاعِبُ'),
+        ('bayna_textbook_v4u02_035', 35, 'رِضْوَانُ'),
+        ('bayna_textbook_v4u02_036', 36, 'رُوحِيَّة'),
+        ('l3u04_031', 37, 'رُوِيَ'),
+        ('bayna_textbook_v4u02_038', 38, 'سَأَم'),
+        ('l3u08_010', 39, 'سُخْرِيَة'),
+        ('bayna_textbook_v4u02_040', 40, 'طَرَائِف'),
+        ('bayna_textbook_v4u02_041', 41, 'عَابِث'),
+        ('bayna_textbook_v4u02_042', 42, 'عَجُوز'),
+        ('bayna_textbook_v4u02_043', 43, 'عُرُب'),
+        ('bayna_textbook_v4u02_044', 44, 'عَسَى'),
+        ('bayna_textbook_v4u02_045', 45, 'عَنَاصِرُ'),
       ]) {
         final card = unit.singleWhere((w) => w.id == id);
         final ref = card.bookReferences.singleWhere(
