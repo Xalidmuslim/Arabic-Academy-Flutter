@@ -7241,12 +7241,27 @@
           "printed_lesson_page": 60,
           "pdf_lesson_page": 82,
           "attribution_note": "Printed headword and contextual sense collated. Existing dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 38,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "أراد / تُرِيدُ",
+          "attribution_note": "Printed index witness only; no lesson page claimed. تُرِيدُ can be feminine third person or masculine second person without context."
         }
       ],
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رود"
       ]
     },
     {
@@ -12737,6 +12752,21 @@
           "pdf_lesson_page": 158,
           "attribution_note": "The speaker says he cannot wake early because he works at night. The index supplies both verb forms.",
           "printed_headword": "اِسْتَطَاعَ / يَسْتَطِيعُ"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 41,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "اسْتَطَاعَ / يَسْتَطِيعُ",
+          "attribution_note": "Print 47: فَإِنِ اسْتَطَاعَ أَنْ يَنْظُرَ. Past after conditional إن; stem and stable ID retained.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ],
       "sources": [
@@ -12744,7 +12774,9 @@
         "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya112.html",
         "https://www.isalkini.com/6846/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",

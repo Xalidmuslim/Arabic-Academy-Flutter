@@ -111,7 +111,14 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"])
                 self.assertEqual(e["source_provenance"]["printed_page"], 45)
             elif e["id"] == "editorial_verbs_social_20261025_064":
-                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/استغنى"])
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/استغنى",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+                ])
+                ref, = (r for r in e["book_references"]
+                        if (r.get("book"), r.get("part"), r.get("chapter")) == (4, 1, 3))
+                self.assertEqual((textbook_position(ref), ref["pdf_lesson_page"]), (7, 65))
                 self.assertEqual(e["source_provenance"]["printed_page"], 46)
             elif e["id"] == "editorial_verbs_social_20261025_106":
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/استقال", "https://khzanah.com/books/7517/text/ar/84"])

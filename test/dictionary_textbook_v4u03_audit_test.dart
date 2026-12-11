@@ -1,0 +1,43 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 3 separates printed index and reading witnesses', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 3);
+    for (final (id, pos, exact, witness) in const [
+      ('bayna_print40_20261207_003', 1, 'اتخذ / يَتَّخِذُ', true),
+      ('bayna_scan_v1_076', 2, 'أَحَدُ', true),
+      ('l1u3_032', 3, 'أراد / تُرِيدُ', false),
+      ('bayna_scan_v1_216', 4, 'أَزْوَاج', true),
+      ('l4independent_20261025_b_052', 5, 'استشار / يَسْتَشِيرَ', false),
+      ('l1u6_012', 6, 'اسْتَطَاعَ / يَسْتَطِيعُ', true),
+      ('editorial_verbs_social_20261025_064', 7, 'استغنى / يَسْتَغْنِي', true),
+      ('editorial_verbs_social_20261025_038', 8, 'اطمأن / يَطْمَئِنُّ', true),
+    ]) {
+      final card = unit.singleWhere((w) => w.id == id);
+      final ref = card.bookReferences.singleWhere(
+        (ref) =>
+            ref['source_type'] == 'print_textbook_index_position' &&
+            ref['book'] == 4 &&
+            ref['part'] == 1 &&
+            ref['chapter'] == 3 &&
+            ref['printed_glossary_position'] == pos,
+      );
+      expect(ref['printed_headword'], exact);
+      expect(ref['printed_glossary_page'], 200);
+      expect(ref['pdf_glossary_page'], 218);
+      expect(ref['printed_lesson_page'], witness ? 47 : null);
+      expect(ref['pdf_lesson_page'], witness ? 65 : null);
+    }
+  });
+}
