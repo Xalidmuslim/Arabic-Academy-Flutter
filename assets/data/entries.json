@@ -34438,7 +34438,10 @@
       "usage_note_ar": "",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زوج"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -34475,6 +34478,21 @@
           "printed_lesson_page": 115,
           "pdf_lesson_page": 137,
           "attribution_note": "Illustrated label identifies the husband. The separate level 2 link remains unchanged."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 64,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "زَوْج",
+          "attribution_note": "Print 47: اخْتِيَارُ الزَّوْجِ أَوِ الزَّوْجَةِ and تَعَامِلُ زَوْجَهَا. Here husband, not a pair of items.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
@@ -36135,7 +36153,11 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زوج"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -36157,6 +36179,21 @@
           "index": 33,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 65,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "زَوَّج / يُزَوِّجُ",
+          "attribution_note": "Print 47: فَزَوِّجُوهُ is the plural imperative of the causative verb. Printed index pair wraps into next row; not Form V تَزَوَّجَ.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
