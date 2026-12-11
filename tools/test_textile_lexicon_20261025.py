@@ -71,6 +71,13 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                                           "pdf_lesson_page", "printed_headword")),
                     (4, 2, 9, "print_textbook_index_position", 60, 218, 21, "نَمَط"),
                 )
+            elif e["id"] in {"editorial_textiles_20261025_001", "editorial_textiles_20261025_004"}:
+                ref, = e["book_references"]
+                pos = 27 if e["id"].endswith("_001") else 28
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (4, 2, 13, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (pos, 219, 333, 117))
             else:
                 self.assertEqual(e["book_references"], [])
             if e["id"] == "editorial_textiles_20261025_021":
@@ -105,6 +112,20 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نمط",
                 ])
+            elif e["id"] in {"editorial_textiles_20261025_001", "editorial_textiles_20261025_004"}:
+                sources = [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
+                ]
+                if e["id"].endswith("_001"):
+                    sources.append("https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/القطن")
+                else:
+                    sources.extend([
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكتان",
+                        "https://www.islamweb.net/ar/library/content/122/7019/كتن",
+                        "https://khzanah.com/books/18108?pageIndex=268",
+                    ])
+                self.assertEqual(e["sources"], sources)
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)

@@ -55,6 +55,13 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                                   ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  ("اكْتَشَفَ", 10, 435, 219, 333, 117))
+            elif e["id"] == "editorial_astronomy_20261025_043":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (4, 2, 13, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["pdf_glossary_page"], ref["printed_lesson_page"],
+                                  ref["pdf_lesson_page"]), ("كَوْن", 30, 219, 333, 117))
             else:
                 self.assertEqual(e["book_references"], [], e["arabic"])
             if e["id"] == "editorial_astronomy_20261025_062":
@@ -88,6 +95,12 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرع",
+                ])
+            elif e["id"] == "editorial_astronomy_20261025_043":
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكون",
                 ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
