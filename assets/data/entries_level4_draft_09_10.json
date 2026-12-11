@@ -1436,15 +1436,18 @@
       "arabic": "خَصْمٌ",
       "meaning_ar": "نَقْصٌ مِنَ السِّعْرِ أَوْ مَبْلَغٌ يُطْرَحُ مِنَ الْقِيمَةِ.",
       "grammar": [
-        "اِسْمٌ عَلَى «فَعْلٍ» مِنْ «خ ص م». وَإِذَا دَلَّ عَلَى الطَّرَفِ فِي النِّزَاعِ جُمِعَ عَلَى «خُصُومٍ»، وَإِذَا دَلَّ عَلَى الْحَطِّ مِنَ الثَّمَنِ فَهُوَ مَصْدَرٌ."
+        "اِسْمٌ عَلَى «فَعْلٍ» مِنْ «خ ص م». وَإِذَا دَلَّ عَلَى الطَّرَفِ فِي النِّزَاعِ جُمِعَ عَلَى «خُصُومٍ»، وَإِذَا دَلَّ عَلَى الْحَطِّ مِنَ الثَّمَنِ فَهُوَ مَصْدَرٌ.",
+        "يُقَالُ فِي التَّثْنِيَةِ «خَصْمَانِ»، وَجَمْعُ التَّكْسِيرِ «خُصُومٌ» عَلَى «فُعُولٍ». وَيَرِدُ «خَصْمٌ» لِلْمُذَكَّرِ وَالْمُؤَنَّثِ فِي مَعْنَى الْمُنَازِعِ."
       ],
       "collocations": [
         "خَصْمٌ مِنَ السِّعْرِ",
         "خَصْمٌ فِي النِّزَاعِ",
-        "خَصْمٌ مِنَ الثَّمَنِ"
+        "خَصْمٌ مِنَ الثَّمَنِ",
+        "خُصُومٌ فِي الْمُنَاظَرَةِ"
       ],
       "examples_ar": [
-        "حَصَلَ الْمُشْتَرِي عَلَى خَصْمٍ."
+        "حَصَلَ الْمُشْتَرِي عَلَى خَصْمٍ.",
+        "جَلَسَ الْخُصُومُ أَمَامَ الْقَاضِي."
       ],
       "synonyms": [
         "مُنَازِعٌ: فِي النِّزَاعِ.",
@@ -1457,7 +1460,7 @@
       "additional_meanings_ar": [
         "طَرَفٌ يُنَازِعُ طَرَفًا آخَرَ أَوْ يُقَابِلُهُ فِي خُصُومَةٍ."
       ],
-      "usage_note_ar": "«الْمُشْتَرِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«خَصْمٍ» مَجْرُورٌ بِـ«عَلَى». وَ«خَصْمٌ مِنَ الثَّمَنِ» غَيْرُ «خَصْمٍ فِي النِّزَاعِ»، وَالْجَمْعُ «خُصُومٌ» لِلْأَشْخَاصِ فِي هَذَا السِّيَاقِ.",
+      "usage_note_ar": "«الْمُشْتَرِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«خَصْمٍ» مَجْرُورٌ بِـ«عَلَى». وَ«خَصْمٌ مِنَ الثَّمَنِ» غَيْرُ «خَصْمٍ فِي النِّزَاعِ»، وَالْجَمْعُ «خُصُومٌ» لِلْأَشْخَاصِ فِي هَذَا السِّيَاقِ. «الْخُصُومُ» فَاعِلٌ مَرْفُوعٌ فِي مِثَالِ الْقَاضِي. وَفِي الدَّرْسِ «خُصُومِ» مَجْرُورٌ بَعْدَ «مَعَ» بِالْإِضَافَةِ، وَبَعْدَ «عَلَى» بِحَرْفِ الْجَرِّ، وَهُوَ مُضَافٌ فِي الْمَوْضِعَيْنِ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1483,6 +1486,21 @@
           "attribution_note": "Print 207 uses خَصْمِكَ of a party to a dispute, not a financial discount. The earlier merged ID and commercial sense remain.",
           "printed_lesson_page": 207,
           "pdf_lesson_page": 23
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 8,
+          "index": 61,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "خُصوم",
+          "attribution_note": "Print 169: مَعَ خُصُومِ الْإِسْلَامِ and عَلَى خُصُومِ الْإِسْلَامِ, referring to opponents rather than commercial discounts. Prior unit references and meanings kept.",
+          "printed_lesson_page": 169,
+          "pdf_lesson_page": 187
         }
       ],
       "book_reference": {
@@ -1499,7 +1517,9 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187"
       ]
     },
     {
