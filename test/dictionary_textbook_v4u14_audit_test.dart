@@ -21,6 +21,12 @@ void main() {
       ('bayna_textbook_v4u14_004', 'ارْتَضَى / يَرْتَضي'),
       ('bayna_print45_20261207_002', 'اسْتَخْلَفَ / يَسْتَخْلِفُ'),
       ('bayna_print51_20261207_006', 'الاعْتِداءُ'),
+      ('bayna_textbook_v4u14_007', 'الأَلْبابِ'),
+      ('bayna_scan_20261114_011', 'أَلْهَمَ'),
+      ('ind_adjective_context_20261025_040', 'آمِنٌ'),
+      ('l2u13_025', 'انْتَمى / يَنْتَمي'),
+      ('bayna_print37_20261206_009', 'أُوْلَئِكَ'),
+      ('bayna_textbook_v4u14_012', 'أُوْلِي'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
