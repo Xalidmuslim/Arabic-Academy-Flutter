@@ -294,6 +294,14 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         iftaa = next(x for x in selected if x["id"] == "bayna_scan_v1_501")
         self.assertIn("دَارُ الْإِفْتَاءِ", iftaa["collocations"])
         expected["zero_collocations"] -= 1
+        # Level 4 unit 11 links two formerly empty collocation fields to the lesson.
+        for wid, phrase in (
+            ("bayna_scan_v1_458", "أَعْلَى الظَّهْرِ"),
+            ("bayna_scan_v1_571", "أَكَبَّ عَلَيْهِ يُقَبِّلُهُ"),
+        ):
+            row = next(x for x in selected if x["id"] == wid)
+            self.assertIn(phrase, row["collocations"])
+        expected["zero_collocations"] -= 2
         self.assertEqual(measured, expected)
 
 

@@ -1,0 +1,63 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 11 retains stable cards and its source', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 11);
+    final expected = [
+      ('l1u11_025', 'ازْدَحَمَ / يَزْدَحِم'),
+      ('bayna_scan_v1_273', 'الأُسْقُفِ'),
+      ('l3u09_016', 'أَصْلِ'),
+      ('bayna_scan_v1_458', 'أَعْلَى'),
+      ('l1u13_015', 'أَقَام'),
+      ('bayna_scan_v1_571', 'أَكَبّ'),
+      ('bayna_print30_20261206_010', 'أَمْسَى'),
+      ('bayna_print37_20261206_003', 'أوقد / يوقِدُ'),
+    ];
+    final exact = unit
+        .expand((word) => word.bookReferences)
+        .where(
+          (r) =>
+              r['source_type'] == 'print_textbook_index_position' &&
+              r['book'] == 4 &&
+              r['part'] == 2 &&
+              r['chapter'] == 11,
+        );
+    expect(
+      exact.map((r) => r['printed_glossary_position']),
+      unorderedEquals(List.generate(expected.length, (i) => i + 1)),
+    );
+    final ceilings = words.singleWhere((w) => w.id == 'bayna_scan_v1_274');
+    expect(
+      ceilings.bookReferences.any(
+        (r) => r['book'] == 4 && r['chapter'] == 11,
+      ),
+      isFalse,
+    );
+    for (var i = 0; i < expected.length; i++) {
+      final item = expected[i];
+      final (id, headline) = item;
+      final word = unit.singleWhere((w) => w.id == id);
+      final ref = word.bookReferences.singleWhere(
+        (r) => r['book'] == 4 && r['part'] == 2 && r['chapter'] == 11,
+      );
+      expect(ref['printed_headword'], headline);
+      expect(ref['index'], 26 + i);
+      expect(ref['printed_glossary_position'], i + 1);
+      expect(ref['printed_glossary_page'], 434);
+      expect(ref['pdf_glossary_page'], 218);
+      expect(ref['printed_lesson_page'], 279);
+      expect(ref['pdf_lesson_page'], 63);
+    }
+  });
+}
