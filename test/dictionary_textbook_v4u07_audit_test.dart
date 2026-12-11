@@ -4,7 +4,7 @@ import 'package:bayna_dictionary/core/dictionary_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Fourth-level unit 7 links the first ten original positions', () {
+  test('Fourth-level unit 7 links the first twenty original positions', () {
     final manifest = jsonDecode(
       File('assets/data/corpus_manifest.json').readAsStringSync(),
     );
@@ -25,6 +25,16 @@ void main() {
       'bayna_print35_20261206_026',
       'bayna_textbook_v4u07_009',
       'l4independent_20261025_a_041',
+      'bayna_textbook_v4u07_011',
+      'l2u08_016',
+      'bayna_textbook_v4u07_013',
+      'l3u01_002',
+      'bayna_textbook_v4u07_015',
+      'bayna_textbook_v4u07_016',
+      'bayna_textbook_v4u07_017',
+      'bayna_textbook_v2u03_041',
+      'bayna_textbook_v4u07_019',
+      'bayna_textbook_v4u07_020',
     ];
     final exact = <String>[
       'أَثَرِ',
@@ -37,6 +47,16 @@ void main() {
       'أوجَدَ',
       'بذل / يَبْذُلْ',
       'تَحريفٍ',
+      'تعبُّد',
+      'جُهودٌ',
+      'حَبّبَ / يُحَبِّبُ',
+      'خالِدَة',
+      'راغِبَة',
+      'سَماوِيّ',
+      'صَدَرَ / يَصْدُرُ',
+      'عادَ / يَعودُ',
+      'فاقَ / يَفوقُ',
+      'فَتْح',
     ];
     for (var i = 0; i < expected.length; i++) {
       final card = unit.singleWhere((w) => w.id == expected[i]);
@@ -52,8 +72,11 @@ void main() {
       expect(ref['index'], 36 + i);
       expect(ref['printed_glossary_page'], 201);
       expect(ref['pdf_glossary_page'], 219);
-      expect(ref['printed_lesson_page'], i == 6 || i == 9 ? null : 147);
-      expect(ref['pdf_lesson_page'], i == 6 || i == 9 ? null : 165);
+      expect(
+        ref['printed_lesson_page'],
+        i == 6 || i == 9 || i == 10 ? null : 147,
+      );
+      expect(ref['pdf_lesson_page'], i == 6 || i == 9 || i == 10 ? null : 165);
     }
     final refs = unit
         .expand((w) => w.bookReferences)
@@ -66,8 +89,8 @@ void main() {
         );
     expect(
       refs.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(10, (i) => i + 1)),
+      unorderedEquals(List.generate(20, (i) => i + 1)),
     );
-    expect(unit.length, 45);
+    expect(unit.length, 55);
   });
 }
