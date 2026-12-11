@@ -17,9 +17,9 @@ void main() {
     for (final (id, pos, exact, witness) in const [
       ('bayna_print40_20261207_003', 1, 'اتخذ / يَتَّخِذُ', true),
       ('bayna_scan_v1_076', 2, 'أَحَدُ', true),
-      ('l1u3_032', 3, 'أراد / تُرِيدُ', false),
+      ('l1u3_032', 3, 'أراد / تُرِيدُ', true),
       ('bayna_scan_v1_216', 4, 'أَزْوَاج', true),
-      ('l4independent_20261025_b_052', 5, 'استشار / يَسْتَشِيرَ', false),
+      ('l4independent_20261025_b_052', 5, 'استشار / يَسْتَشِيرَ', true),
       ('l1u6_012', 6, 'اسْتَطَاعَ / يَسْتَطِيعُ', true),
       ('editorial_verbs_social_20261025_064', 7, 'استغنى / يَسْتَغْنِي', true),
       ('editorial_verbs_social_20261025_038', 8, 'اطمأن / يَطْمَئِنُّ', true),
@@ -28,6 +28,13 @@ void main() {
       ('bayna_textbook_v4u03_011', 11, 'أَمِنَ / يَأْمَنُ', true),
       ('bayna_print57_20261207_003', 12, 'انبغى / يَنْبَغِي', true),
       ('bayna_textbook_v4u03_013', 13, 'تَرِبَ / يَتْرَبُ', true),
+      ('bayna_textbook_v4u03_014', 14, 'تَفَكَّر / يَتَفَكَّرُ', true),
+      ('bayna_textbook_v4u03_015', 15, 'جَلّ / يَجِلُّ', true),
+      ('bayna_textbook_v4u03_016', 16, 'جَلَال', true),
+      ('bayna_textbook_v4u03_017', 17, 'حَافِظَاتُ', true),
+      ('bayna_textbook_v4u03_018', 18, 'حَتَّى', true),
+      ('l2u05_039', 20, 'حَفِظ / يَحْفَظُ', true),
+      ('l2u03_005', 21, 'خَاطِبِ', true),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -41,8 +48,26 @@ void main() {
       expect(ref['printed_headword'], exact);
       expect(ref['printed_glossary_page'], 200);
       expect(ref['pdf_glossary_page'], 218);
-      expect(ref['printed_lesson_page'], witness ? 47 : null);
-      expect(ref['pdf_lesson_page'], witness ? 65 : null);
+      final pdf = {3: 77, 5: 83, 18: 78}[pos] ?? 65;
+      expect(ref['printed_lesson_page'], witness ? pdf - 18 : null);
+      expect(ref['pdf_lesson_page'], witness ? pdf : null);
     }
+    final positions =
+        unit
+            .expand((word) => word.bookReferences)
+            .where(
+              (ref) =>
+                  ref['source_type'] == 'print_textbook_index_position' &&
+                  ref['book'] == 4 &&
+                  ref['part'] == 1 &&
+                  ref['chapter'] == 3,
+            )
+            .map((ref) => ref['printed_glossary_position'] as int)
+            .toList()
+          ..sort();
+    expect(positions, [
+      for (var pos = 1; pos <= 21; pos++)
+        if (pos != 19) pos,
+    ]);
   });
 }

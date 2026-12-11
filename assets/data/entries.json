@@ -7253,7 +7253,9 @@
           "printed_glossary_page": 200,
           "pdf_glossary_page": 218,
           "printed_headword": "أراد / تُرِيدُ",
-          "attribution_note": "Printed index witness only; no lesson page claimed. تُرِيدُ can be feminine third person or masculine second person without context."
+          "attribution_note": "Print 59, lesson 20 extended reading: إِنِّي أُرِيدُ أَنْ أَسْمَعَ رَأْيَكَ. First-person present in the text, not the actual index person form تُرِيدُ.",
+          "printed_lesson_page": 59,
+          "pdf_lesson_page": 77
         }
       ],
       "sources": [
@@ -7261,7 +7263,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رود"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رود",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=77"
       ]
     },
     {
@@ -34593,7 +34596,11 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "usage_note_ar": "",
-      "sources": [],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطب"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -34615,6 +34622,21 @@
           "index": 5,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 55,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "خَاطِبِ",
+          "attribution_note": "Print 47: لِلْخَاطِبِ in the marriage context; noun of agent, not the imperative of خَاطَبَ.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
@@ -41377,7 +41399,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=174",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسي",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=175"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=175",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -41415,6 +41439,21 @@
           "attribution_note": "Print 146 اِحْفَظِي جُزْءًا and print 147 أَنْ تَحْفَظَ جُزْءًا mean memorization, not guarding an object.",
           "printed_lesson_page": 146,
           "pdf_lesson_page": 174
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 54,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "حَفِظ / يَحْفَظُ",
+          "attribution_note": "Print 47: حَفِظَ in Qur’an 4:34, preservation (existing secondary sense), not memorization. See al-Tabari 4:34 for contextual commentary.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
