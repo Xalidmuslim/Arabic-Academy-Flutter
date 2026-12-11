@@ -290,6 +290,10 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Level 4 unit 7 added context collocations for both established plural cards.
         expected["zero_collocations"] -= 2
+        # Unit 8 adds an independently reviewed collocation for this card.
+        iftaa = next(x for x in selected if x["id"] == "bayna_scan_v1_501")
+        self.assertIn("دَارُ الْإِفْتَاءِ", iftaa["collocations"])
+        expected["zero_collocations"] -= 1
         self.assertEqual(measured, expected)
 
 
