@@ -2044,11 +2044,31 @@
       "examples_ar": [
         "صَنَّفَ الطَّالِبُ الْأَسْمَاءَ وَالْأَفْعَالَ."
       ],
-      "usage_note_ar": "يَحْتَاجُ التَّصْنِيفُ إِلَى مِعْيَارٍ مُعَيَّنٍ.",
+      "usage_note_ar": "يَحْتَاجُ التَّصْنِيفُ إِلَى مِعْيَارٍ مُعَيَّنٍ. «صَنِّفْهُمْ» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَ«هُمْ» مَفْعُولٌ بِهِ، وَ«أَصْنَافًا» مَنْصُوبَةٌ تَدُلُّ عَلَى نَتِيجَةِ التَّصْنِيفِ. وَ«صِنْفٌ» اسْمٌ لِلنَّوْعِ، لَا صِيغَةُ أَمْرٍ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 12,
+          "index": 62,
+          "printed_glossary_position": 37,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "صَنِّف",
+          "attribution_note": "Print 301: ثُمَّ صَنِّفْهُمْ أَصْنَافًا. Index imperative matched to existing past lemma, not the noun صِنْف.",
+          "printed_lesson_page": 301,
+          "pdf_lesson_page": 85
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنف"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },

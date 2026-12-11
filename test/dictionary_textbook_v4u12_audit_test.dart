@@ -51,6 +51,11 @@ void main() {
       ('bayna_textbook_v4u12_034', 'شَرَف'),
       ('bayna_textbook_v4u12_035', 'صادَقَ / يُصادِقُ'),
       ('bayna_textbook_v4u12_036', 'صَعُبَ / يَصْعُبُ'),
+      ('editorial_verbs_learning_20261025_066', 'صَنِّف'),
+      ('bayna_textbook_v4u12_038', 'طَبْعِ'),
+      ('bayna_textbook_v4u12_039', 'طبقات'),
+      ('bayna_textbook_v4u12_040', 'طَرائِق'),
+      ('bayna_textbook_v4u12_041', 'ظَريفٌ'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&

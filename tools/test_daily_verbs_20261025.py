@@ -846,6 +846,20 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سقط",
                 ])
                 self.assertIn("مُقَارَبَةِ السُّقُوطِ", e["usage_note_ar"])
+            elif e["id"] == "editorial_verbs_learning_20261025_066":
+                ref, = e["book_references"]
+                self.assertEqual(ref["source_type"], "print_textbook_index_position")
+                self.assertEqual(
+                    (ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"]),
+                    (4, 2, 12, 37),
+                )
+                self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"]), (434, 218))
+                self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (301, 85))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنف",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
