@@ -1415,7 +1415,7 @@
       "arabic": "خُلَاصَةٌ",
       "meaning_ar": "عَرْضٌ قَصِيرٌ يَجْمَعُ أَهَمَّ نَتَائِجِ كَلَامٍ أَوْ دِرَاسَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خُلَاصَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعَالَةٍ» مِنْ «خ ل ص». الْمُثَنَّى «خُلَاصَتَانِ» وَ«خُلَاصَتَيْنِ»، وَالْجَمْعُ «خُلَاصَاتٌ»."
       ],
       "collocations": [
         "خُلَاصَةُ الْبَحْثِ"
@@ -1423,10 +1423,17 @@
       "examples_ar": [
         "كَتَبَتِ الطَّالِبَةُ خُلَاصَةً وَاضِحَةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُلَخَّصٌ: فِي إِيجَازِ الْكَلَامِ.",
+        "مُسْتَخْلَصٌ: فِي دَلَالَةِ الْمَادَّةِ."
+      ],
+      "antonyms": [
+        "تَفْصِيلٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْخُلَاصَةِ فِي عَرْضِ الْكَلَامِ."
+      ],
+      "additional_meanings_ar": [
+        "مَا اسْتُخْلِصَ مِنْ شَيْءٍ، كَخُلَاصَةِ النَّبَاتِ."
+      ],
+      "usage_note_ar": "«الْخُلَاصَةُ» فِي الدَّرْسِ مُبْتَدَأٌ، وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنَّ الْأَصْحَابَ خَمْسَةٌ» خَبَرُهُ. وَفِي مِثَالِ الْبِطَاقَةِ «خُلَاصَةً» مَفْعُولٌ بِهِ، وَ«وَاضِحَةً» نَعْتٌ. لَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لِخُلَاصَةِ النَّبَاتِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1448,9 +1455,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 12,
+          "index": 48,
+          "printed_glossary_position": 23,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "خُلاصَةٌ",
+          "attribution_note": "Print 301: وَالْخُلَاصَةُ أَنَّ الْأَصْحَابَ خَمْسَةٌ. Summation heading within continuous prose, not chemical extract.",
+          "printed_lesson_page": 301,
+          "pdf_lesson_page": 85
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلص"
+      ]
     },
     {
       "id": "l4draft01_033",
