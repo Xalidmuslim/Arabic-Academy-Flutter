@@ -129,6 +129,15 @@ class SemanticDisambiguationTests(unittest.TestCase):
                                   ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  ("رِئاسَةِ", 19, 201, 219, 101, 119))
+            elif e["id"] == "semantic_polysemy_20261025_053":
+                ref, = e["book_references"]
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                           "printed_headword", "printed_glossary_position",
+                                           "printed_glossary_page", "pdf_glossary_page",
+                                           "printed_lesson_page", "pdf_lesson_page")),
+                    (4, 2, 9, "print_textbook_index_position", "حِساب", 20, 434, 218, 237, 21),
+                )
             else:
                 self.assertFalse(e["book_references"], e["arabic"])
             for item in [e["meaning_ar"], e["usage_note_ar"], *e["additional_meanings_ar"]]:

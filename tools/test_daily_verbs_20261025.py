@@ -298,11 +298,17 @@ class VerbLexiconTests(unittest.TestCase):
                 )
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228", e["sources"])
             elif e["id"] == "editorial_verbs_home_20261025_064":
-                ref, = e["book_references"]
+                ref, v4 = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 2))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_lesson_page"]), (21, 65))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل", e["sources"])
+                self.assertEqual(
+                    tuple(v4[k] for k in ("book", "part", "chapter", "source_type",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page", "printed_headword")),
+                    (4, 2, 9, "print_textbook_index_position", 21, 218, 21, "حَمَلَ / يَحْمِلُ"),
+                )
             elif e["id"] == "editorial_verbs_learning_20261025_029":
                 ref, = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")

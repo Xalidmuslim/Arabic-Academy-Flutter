@@ -633,7 +633,7 @@
       "arabic": "تَقَدُّمٌ",
       "meaning_ar": "انْتِقَالٌ إِلَى حَالٍ أَفْضَلَ أَوْ أَعْلَى.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ تَقَدَّمَ يَتَقَدَّمُ؛ الْجَذْرُ ق د م، وَالْوَزْنُ تَفَعُّلٌ."
       ],
       "collocations": [
         "التَّقَدُّمُ الْعِلْمِيُّ"
@@ -641,9 +641,13 @@
       "examples_ar": [
         "سَاعَدَ الْعِلْمُ عَلَى التَّقَدُّمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَطَوُّرٌ نَحْوَ الْأَفْضَلِ: فِي تَحَسُّنِ الْحَالِ."
+      ],
+      "antonyms": [
+        "تَرَاجُعٌ: فِي تَدَهْوُرِ الْحَالِ بَعْدَ تَحَسُّنٍ."
+      ],
+      "usage_note_ar": "فِي الدَّرْسِ «تَقَدُّمًا» مَفْعُولٌ بِهِ لِـ«تُمَثِّلُ»، وَالْمَعْنَى تَحَسُّنُ الْقُدُرَاتِ لَا التَّقَدُّمُ فِي الْمَكَانِ. التَّطَوُّرُ أَعَمُّ مِنَ التَّقَدُّمِ؛ فَقَدْ يَكُونُ نَحْوَ الْأَسْوَإِ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -666,9 +670,28 @@
           "index": 10,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 9,
+          "index": 40,
+          "printed_glossary_position": 15,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "تَقَدُّم",
+          "attribution_note": "Print 237: تُمَثِّلُ تَقَدُّمًا فِي بَعْضِ الْقُدُرَاتِ; progress, not the verb or physical advance.",
+          "printed_lesson_page": 237,
+          "pdf_lesson_page": 21
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"
+      ]
     },
     {
       "id": "l2u09_011",

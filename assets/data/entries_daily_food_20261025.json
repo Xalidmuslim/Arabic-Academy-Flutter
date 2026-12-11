@@ -1484,21 +1484,49 @@
       "id": "editorial_daily_food_20261025_059",
       "arabic": "تَخْزِينٌ",
       "meaning_ar": "حِفْظُ مَوَادَّ أَوْ أَشْيَاءَ فِي مَكَانٍ مُخَصَّصٍ لِاسْتِعْمَالِهَا لَاحِقًا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حِفْظُ الْمَعْلُومَاتِ فِي ذَاكِرَةٍ أَوْ عَلَى وَسِيطٍ رَقْمِيٍّ لِلْعَوْدَةِ إِلَيْهَا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ خَزَّنَ يُخَزِّنُ؛ الْجَذْرُ خ ز ن، وَالْوَزْنُ تَفْعِيلٌ."
       ],
       "collocations": [
-        "تَخْزِينُ الْحُبُوبِ"
+        "تَخْزِينُ الْحُبُوبِ",
+        "تَخْزِينُ الْمَعْلُومَاتِ"
       ],
       "examples_ar": [
-        "اِخْتَارَ مَكَانًا جَافًّا لِتَخْزِينِ الدَّقِيقِ."
+        "اِخْتَارَ مَكَانًا جَافًّا لِتَخْزِينِ الدَّقِيقِ.",
+        "يَسْهُلُ تَخْزِينُ الصُّوَرِ عَلَى الْقُرْصِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ شُرُوطُهُ بِحَسَبِ حَسَاسِيَّةِ الْمَادَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "تَخْتَلِفُ شُرُوطُهُ بِحَسَبِ حَسَاسِيَّةِ الْمَادَّةِ. فِي الدَّرْسِ «تَخْزِينِهَا» مَعْطُوفٌ عَلَى «نَقْلِ» وَالضَّمِيرُ لِلْمَعْلُومَاتِ. وَفِي مِثَالِ الْقُرْصِ «تَخْزِينُ» فَاعِلٌ مَرْفُوعٌ وَ«الصُّوَرِ» مُضَافٌ إِلَيْهِ. وَالِاسْتِرْجَاعُ عَمَلِيَّةٌ تَلِيهِ، لَا ضِدٌّ لَهُ.",
+      "synonyms": [
+        "الْخَزْنُ: فِي حِفْظِ الشَّيْءِ.",
+        "الْحِفْظُ الرَّقْمِيُّ: فِي تَخْزِينِ الْبَيَانَاتِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 9,
+          "index": 38,
+          "printed_glossary_position": 13,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "تخَزينِ",
+          "attribution_note": "Print 237: نَقْلِ الْمَعْلُومَاتِ وَتَخْزِينِهَا; storage of information rather than physical supplies.",
+          "printed_lesson_page": 237,
+          "pdf_lesson_page": 21
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خزن",
+        "https://forzagreen.github.io/arabterm/at_information_tech/"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
       "editorial_level_hint": 2
     },

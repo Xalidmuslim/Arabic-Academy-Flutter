@@ -1615,22 +1615,45 @@
       "arabic": "حِسَابٌ",
       "meaning_ar": "عَمَلِيَّةُ الْجَمْعِ وَالطَّرْحِ وَغَيْرِهِمَا مِنْ عَمَلِيَّاتِ الْأَعْدَادِ.",
       "additional_meanings_ar": [
-        "سِجِلٌّ خَاصٌّ لِلشَّخْصِ فِي مَوْقِعٍ أَوْ مَصْرِفٍ."
+        "سِجِلٌّ خَاصٌّ لِلشَّخْصِ فِي مَوْقِعٍ أَوْ مَصْرِفٍ.",
+        "فِي «عَلَى حِسَابِ فُلَانٍ»: بِمَا يُلْحِقُ الضَّرَرَ بِهِ أَوْ يُنْقِصُ حَظَّهُ."
       ],
       "grammar": [
         "اِسْمٌ؛ الْجَمْعُ حِسَابَاتٌ"
       ],
       "collocations": [
-        "حِسَابُ الْمُسْتَخْدِمِ"
+        "حِسَابُ الْمُسْتَخْدِمِ",
+        "عَلَى حِسَابِ الْمُسْتَهْلِكِ"
       ],
       "examples_ar": [
-        "يَحْمِي الْمُسْتَخْدِمُ حِسَابَهُ بِكَلِمَةِ مُرُورٍ."
+        "يَحْمِي الْمُسْتَخْدِمُ حِسَابَهُ بِكَلِمَةِ مُرُورٍ.",
+        "زَادَ الرِّبْحُ عَلَى حِسَابِ جَوْدَةِ الْمُنْتَجِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "حِسَابُ الْأَرْقَامِ عَمَلِيَّةٌ رِيَاضِيَّةٌ، وَحِسَابُ الْمُسْتَخْدِمِ سِجِلٌّ رَقْمِيٌّ.",
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "حِسَابُ الْأَرْقَامِ عَمَلِيَّةٌ رِيَاضِيَّةٌ، وَحِسَابُ الْمُسْتَخْدِمِ سِجِلٌّ رَقْمِيٌّ. فِي الدَّرْسِ «حِسَابِ» مَجْرُورٌ بِـ«عَلَى»، وَ«مُسْتَهْلِكِي» مُضَافٌ إِلَيْهِ، وَحُذِفَتْ نُونُهُ لِلْإِضَافَةِ. وَفِي مِثَالِ الْمُنْتَجِ «جَوْدَةِ» مُضَافٌ إِلَيْهِ بَعْدَ «حِسَابِ»، وَهُوَ مُضَافٌ إِلَى «الْمُنْتَجِ».",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 9,
+          "index": 45,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "حِساب",
+          "attribution_note": "Print 237: عَلَى حِسَابِ مُسْتَهْلِكِي هَذِهِ الْأَدْوِيَةِ وَمُنْتِجِيهَا; at their expense, not computing or a bank account.",
+          "printed_lesson_page": 237,
+          "pdf_lesson_page": 21
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب"
+      ],
       "editorial_level_hint": 4,
       "source_group": "independent_arabic_polysemy_unverified"
     },
