@@ -1,6 +1,6 @@
 import unittest
 
-from validate_dictionary import validate_unit_indices
+from validate_dictionary import textbook_position, validate_unit_indices
 
 
 class DocumentedGlossaryGapTest(unittest.TestCase):
@@ -33,3 +33,16 @@ class DocumentedGlossaryGapTest(unittest.TestCase):
             with self.subTest(book=b, chapter=c, positions=positions):
                 with self.assertRaises(AssertionError):
                     validate_unit_indices(b, c, indices, positions)
+
+    def test_unit_ten_counts_both_vowel_distinct_forms_in_last_row(self):
+        ref = {
+            "source_type": "print_textbook_index_position",
+            "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+            "attribution_note": "Test of positional bounds only.",
+            "book": 4, "part": 2, "chapter": 10,
+            "printed_glossary_page": 434, "pdf_glossary_page": 218,
+            "printed_glossary_position": 45, "printed_headword": "وِقَايَةٌ", "index": 70,
+        }
+        self.assertEqual(textbook_position(ref), 45)
+        with self.assertRaises(AssertionError):
+            textbook_position(dict(ref, printed_glossary_position=46, index=71))
