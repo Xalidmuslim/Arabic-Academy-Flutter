@@ -20,6 +20,11 @@ void main() {
       ('bayna_print09_13_restored_20261119_004', 'الأَراكِ'),
       ('bayna_scan_v1_184', 'أَرْجُلَ'),
       ('bayna_scan_v1_232', 'إزالَةُ'),
+      ('bayna_print44_20261207_011', 'الاسْتِحدادُ'),
+      ('bayna_textbook_v4u10_007', 'اطَّهَّرَ'),
+      ('bayna_scan_v1_413', 'الأَظافِرِ'),
+      ('l2u03_028', 'الالتِزامِ'),
+      ('bayna_textbook_v4u10_010', 'إِماطَةُ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
@@ -32,7 +37,14 @@ void main() {
         );
     expect(
       exact.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(5, (i) => i + 1)),
+      unorderedEquals(List.generate(10, (i) => i + 1)),
+    );
+    final comparative = words.singleWhere((w) => w.id == 'bayna_scan_v1_410');
+    expect(
+      comparative.bookReferences.any(
+        (r) => r['book'] == 4 && r['chapter'] == 10,
+      ),
+      isFalse,
     );
     for (var i = 0; i < expected.length; i++) {
       final (id, headline) = expected[i];
