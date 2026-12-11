@@ -160,21 +160,50 @@
       "id": "editorial_architecture_20261026_008",
       "arabic": "رِوَاقٌ",
       "meaning_ar": "مَمَرٌّ مَسْقُوفٌ تَحُفُّ بِهِ أَعْمِدَةٌ أَوْ غُرَفٌ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "فِي تَارِيخِ الْأَزْهَرِ: مَوْضِعٌ يُخَصَّصُ لِإِقَامَةِ طَلَبَةِ بَلَدٍ أَوْ نَاحِيَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَرْوِقَةٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ر و ق» عَلَى «فِعَالٍ» بِالْكَسْرِ، وَعَلَى «فُعَالٍ» بِالضَّمِّ. وَالْجَمْعُ «أَرْوِقَةٌ»."
       ],
       "collocations": [
-        "رِوَاقُ الْمَدْرَسَةِ"
+        "رِوَاقُ الْمَدْرَسَةِ",
+        "رُوَاقُ الطَّلَبَةِ"
       ],
       "examples_ar": [
-        "مَشَى الطُّلَّابُ فِي الرِّوَاقِ."
+        "مَشَى الطُّلَّابُ فِي الرِّوَاقِ.",
+        "أَقَامَ الطَّلَبَةُ فِي رُوَاقٍ مِنْ أَرْوِقَةِ الْأَزْهَرِ."
       ],
-      "usage_note_ar": "يَتَغَيَّرُ شَكْلُهُ بَيْنَ الْمَبَانِي التَّقْلِيدِيَّةِ وَالْحَدِيثَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الرِّوَاقِ» فِي الْمِثَالِ الْأَوَّلِ وَ«رُوَاقٍ» فِي الثَّانِي مَجْرُورَانِ بِـ«فِي». ذَكَرَ «تَاجُ الْعَرُوسِ» الْكَسْرَ وَالضَّمَّ، وَجَاءَ الضَّمُّ فِي الدَّرْسِ. وَرُوَاقُ الْأَزْهَرِ فِي النَّصِّ مَوْضِعُ سَكَنٍ، لَا مَمَرٌّ فَحَسْبُ.",
+      "synonyms": [
+        "مَمَرٌّ مَسْقُوفٌ: لِلْمَعْنَى الْمِعْمَارِيِّ الْمَذْكُورِ.",
+        "سَكَنٌ لِلطَّلَبَةِ: شَرْحٌ سِيَاقِيٌّ لِرُوَاقِ الْأَزْهَرِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 57,
+          "printed_glossary_position": 23,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "رُواقٌ",
+          "attribution_note": "Print 101 uses رُوَاقٌ of quarters for students of different regions at al-Azhar. Exact printed spelling and existing vocalized headword are stored separately.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روق",
+        "https://ziydia.com/book/503/page/6266/13",
+        "https://azhar.eg/alazhar/تاريخ-الجامع-الازهر"
+      ],
       "source_group": "independently_written_arabic_architecture_lexicon",
       "editorial_level_hint": 3
     },

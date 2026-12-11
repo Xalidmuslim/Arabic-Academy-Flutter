@@ -89,6 +89,19 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
                 ])
+            elif entry["id"] == "editorial_architecture_20261026_008":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"],
+                                  ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (4, 1, 5, 23, 219, 119))
+                self.assertEqual(ref["printed_headword"], "رُواقٌ")
+                self.assertEqual(word, "رِوَاقٌ")
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روق",
+                    "https://ziydia.com/book/503/page/6266/13",
+                    "https://azhar.eg/alazhar/تاريخ-الجامع-الازهر",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

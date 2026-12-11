@@ -268,7 +268,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَرَخَ?exact_search=true",
                 ])
             elif e["id"] == "editorial_verbs_social_20261025_029":
-                ref, = e["book_references"]
+                ref, v4 = e["book_references"]
+                self.assertEqual(tuple(v4[k] for k in ("book", "part", "chapter", "printed_glossary_position",
+                                                         "pdf_glossary_page", "pdf_lesson_page")),
+                                 (4, 1, 5, 24, 219, 119))
                 self.assertEqual(
                     tuple(ref[k] for k in ("book", "part", "chapter", "index",
                                           "printed_glossary_position", "pdf_glossary_page",
@@ -280,6 +283,9 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ساعد",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد",
                 ])
             elif e["id"] in {"editorial_verbs_learning_20261025_034", "editorial_verbs_learning_20261025_085"}:
                 ref, = e["book_references"]
