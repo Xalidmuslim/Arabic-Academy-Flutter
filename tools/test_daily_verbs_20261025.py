@@ -774,6 +774,17 @@ class VerbLexiconTests(unittest.TestCase):
                                  (4, 1, 2, 16, 25, 43))
                 self.assertEqual(ref["printed_headword"], "أعان / يُعِينَ")
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/عون", e["sources"])
+            elif e["id"] == "editorial_verbs_learning_20261025_074":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (4, 1, 4, 30, 69, 87))
+                self.assertEqual(ref["printed_headword"], "عَدّ / يَعُدّ")
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
