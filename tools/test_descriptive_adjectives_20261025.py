@@ -444,6 +444,22 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://sina.birzeit.edu/qabas/lemma/202005046",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
                 ])
+            elif entry["id"] in {"ind_adjective_cognition_20261025_037", "ind_adjective_context_20261025_119"}:
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (4, 2, 13))
+                optical = entry["id"].endswith("_037")
+                self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (35 if optical else 36, 219, 333, 117))
+                expected_sources = [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
+                ]
+                if optical:
+                    expected_sources.extend(["https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرؤية",
+                                             "https://khzanah.com/books/9579?pageIndex=492"])
+                else:
+                    expected_sources.append("https://www.arabicacademy.gov.eg/ar/محرك-البحث/اسْتَعْمَلَ?exact_search=true")
+                self.assertEqual(entry["sources"], expected_sources)
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

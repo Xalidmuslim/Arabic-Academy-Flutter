@@ -46,6 +46,11 @@ void main() {
       ('bayna_textbook_v4u13_029', 'كَشْف'),
       ('editorial_astronomy_20261025_043', 'كَوْن'),
       ('bayna_textbook_v4u13_031', 'كيمِياء'),
+      ('bayna_textbook_v4u13_032', 'لَفَتَ / يَلْفِتُ'),
+      ('bayna_textbook_v4u13_033', 'مُتَمَدِّن'),
+      ('bayna_textbook_v4u13_034', 'مُجَرَّدَة'),
+      ('ind_adjective_cognition_20261025_037', 'مَرْئِيّات'),
+      ('ind_adjective_context_20261025_119', 'مُسْتَعْمَل'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&

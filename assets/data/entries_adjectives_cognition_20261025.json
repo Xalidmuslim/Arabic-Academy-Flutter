@@ -911,9 +911,12 @@
       "id": "ind_adjective_cognition_20261025_037",
       "arabic": "مَرْئِيٌّ",
       "meaning_ar": "يُمْكِنُ إِدْرَاكُهُ بِالْبَصَرِ أَوْ مُشَاهَدَتُهُ عَلَى شَاشَةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الْمَرْئِيَّاتُ فِي سِيَاقِ عِلْمِ الضَّوْءِ: مَا تَقَعُ عَلَيْهِ الرُّؤْيَةُ وَيُدْرَكُ بِالْبَصَرِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَرْئِيَّةٌ"
+        "صِفَةٌ؛ الْمُؤَنَّثُ مَرْئِيَّةٌ",
+        "«مَرْئِيٌّ» اسْمُ مَفْعُولٍ عَلَى أَصْلِ «مَفْعُولٍ» مِنْ «رَأَى»، وَالْجَذْرُ «ر أ ي». ظَهَرَتْ هَمْزَةُ الْجَذْرِ فِي «مَرْئِيٌّ» وَأُدْغِمَتِ الْيَاءَانِ. وَ«مَرْئِيَّاتٌ» جَمْعُ الْمُؤَنَّثِ وَيَرِدُ اسْمًا لِلْأَشْيَاءِ."
       ],
       "collocations": [
         "مَشْهَدٌ مَرْئِيٌّ"
@@ -921,11 +924,36 @@
       "examples_ar": [
         "سَجَّلَ الْفَرِيقُ مَقْطَعًا مَرْئِيًّا."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِحَاسَّةِ الْبَصَرِ وَالصُّوَرِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "يَتَعَلَّقُ بِحَاسَّةِ الْبَصَرِ وَالصُّوَرِ. فِي «عِلْمِ الضَّوْءِ وَالْمَرْئِيَّاتِ» يُرَادُ مَا يَقَعُ عَلَيْهِ الْبَصَرُ، لَا الْمَقَاطِعُ الْمُصَوَّرَةُ فِي مِثَالِ الْبِطَاقَةِ. وَ«الْمَرْئِيَّاتِ» مَعْطُوفَةٌ عَلَى «الضَّوْءِ» فَهِيَ مَجْرُورَةٌ. وَ«مَرْئِيًّا» فِي الْمِثَالِ نَعْتٌ مَنْصُوبٌ لِـ«مَقْطَعًا».",
+      "synonyms": [
+        "مُبْصَرٌ: إِذَا أُرِيدَ مَا تَقَعُ عَلَيْهِ الرُّؤْيَةُ."
+      ],
+      "antonyms": [
+        "خَفِيٌّ: مُقَابِلٌ سِيَاقِيٌّ لِمَا يَظْهَرُ لِلْبَصَرِ، لَا ضِدٌّ لِلْمَقْطَعِ الْمُصَوَّرِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 13,
+          "index": 60,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "مَرْئِيّات",
+          "attribution_note": "Print 333: عِلْمِ الضَّوْءِ وَالْمَرْئِيَّاتِ. Plural noun usage associated with optics, not multimedia here.",
+          "printed_lesson_page": 333,
+          "pdf_lesson_page": 117
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرؤية",
+        "https://khzanah.com/books/9579?pageIndex=492"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 3
     },
