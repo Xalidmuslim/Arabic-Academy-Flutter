@@ -20,12 +20,21 @@ void main() {
       ('bayna_scan_v1_125', 'آخِرَة'),
       ('bayna_scan_v1_209', 'أزعج / يُزْعِجُ'),
       ('bayna_print48_20261207_002', 'الاسْتِمْتَاعِ'),
+      ('bayna_print48_20261207_006', 'اسْتَمْسِكْ / يَسْتَمْسِكُ'),
+      ('bayna_textbook_v4u12_007', 'أسعد / يُسْعِدُ'),
+      ('bayna_print54_20261207_002', 'اقْتَصَرَ'),
+      ('ind_adjective_character_20261025_010', 'أَمينٌ'),
+      ('bayna_textbook_v4u12_010', 'أهْلَكَ / يُهْلِكُ'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
         ref['book'] == 4 &&
         ref['part'] == 2 &&
         ref['chapter'] == 12;
+    final comparative = words.singleWhere(
+      (word) => word.id == 'bayna_textbook_v2u08_004',
+    );
+    expect(comparative.bookReferences.any(verified), isFalse);
     final refs = unit.expand((word) => word.bookReferences).where(verified);
     expect(
       refs.map((r) => r['printed_glossary_position']),
