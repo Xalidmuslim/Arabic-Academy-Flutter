@@ -61,6 +61,12 @@ void main() {
       ('bayna_textbook_v3u03_039', 45, 'مَقْبَرَةُ'),
       ('bayna_textbook_v4u04_046', 46, 'مَقَرّ'),
       ('bayna_textbook_v2u07_049', 47, 'ملايين'),
+      ('l2u11_010', 48, 'نبيٌ'),
+      ('semantic_polysemy_20261025_035', 49, 'نُور'),
+      ('l3u01_013', 50, 'هُدى'),
+      ('bayna_textbook_v4u04_051', 51, 'هفا / يَهفو'),
+      ('editorial_earth_20261025_b_019', 52, 'وَادٍ'),
+      ('bayna_textbook_v4u04_053', 53, 'يَهود'),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -75,7 +81,7 @@ void main() {
       expect(ref['printed_glossary_page'], 200);
       expect(ref['pdf_glossary_page'], 218);
       final pdf = switch (pos) {
-        15 || 27 || 33 || 45 => null,
+        15 || 27 || 33 || 45 || 52 => null,
         18 => 99,
         20 => 93,
         _ => 87,
@@ -98,6 +104,6 @@ void main() {
             .map((r) => r['printed_glossary_position'] as int)
             .toList()
           ..sort();
-    expect(positions, [for (var pos = 1; pos <= 47; pos++) if (pos != 41) pos]);
+    expect(positions, [for (var pos = 1; pos <= 53; pos++) if (pos != 41) pos]);
   });
 }

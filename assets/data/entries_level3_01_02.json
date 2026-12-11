@@ -586,17 +586,22 @@
       "arabic": "هُدًى",
       "meaning_ar": "مَا يُرْشِدُ الْإِنْسَانَ إِلَى الطَّرِيقِ الصَّحِيحِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مَقْصُورٌ عَلَى «فُعَلٍ» مِنْ «ه د ي»: «هَدَى يَهْدِي هُدًى وَهِدَايَةً». وَعَلَامَاتُ الْإِعْرَابِ مُقَدَّرَةٌ عَلَى أَلِفِهِ."
       ],
       "collocations": [
-        "هُدَى الْقُرْآنِ"
+        "هُدَى الْقُرْآنِ",
+        "الْهُدَى وَالضَّلَالُ"
       ],
       "examples_ar": [
         "فِي الْقُرْآنِ هُدًى لِلنَّاسِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "هِدَايَةٌ، رَشَادٌ: فِي الدَّلَالَةِ عَلَى الطَّرِيقِ الصَّحِيحِ."
+      ],
+      "antonyms": [
+        "ضَلَالٌ: فِي مُقَابَلَةِ الِاهْتِدَاءِ."
+      ],
+      "usage_note_ar": "«هُدًى» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ فِي «فِي الْقُرْآنِ هُدًى لِلنَّاسِ». التَّنْوِينُ الْمَكْتُوبُ عَلَى صُورَةِ الْفَتْحَتَيْنِ لَا يَدُلُّ عَلَى النَّصْبِ فِي الِاسْمِ الْمَقْصُورِ. وَ«هَدَى» بِفَتْحِ الْهَاءِ فِعْلٌ مَاضٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -618,10 +623,30 @@
           "index": 13,
           "official_end_glossary_checked": false,
           "attribution_note": "Verified chapter title, original illustrative lexemes and definitions; headwords not official-glossary checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 4,
+          "index": 86,
+          "printed_glossary_position": 50,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "هُدى",
+          "attribution_note": "Print 69: وَهُدًى لِلْعَالَمِينَ (3:96). The glossary gives ḍamma on hāʾ, with no printed tanwīn. Distinct from the past verb هَدَى.",
+          "printed_lesson_page": 69,
+          "pdf_lesson_page": 87
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya96.html"
+      ]
     },
     {
       "id": "l3u01_014",

@@ -1128,19 +1128,50 @@
         "مَعْرِفَةٌ أَوْ هِدَايَةٌ تُزِيلُ الْجَهْلَ مَجَازًا."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْوَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ن و ر». الْمُثَنَّى «نُورَانِ» وَ«نُورَيْنِ»، وَجَمْعُ التَّكْسِيرِ «أَنْوَارٌ»."
       ],
       "collocations": [
-        "نُورُ الْعِلْمِ"
+        "نُورُ الْعِلْمِ",
+        "نُورُ الْقَمَرِ",
+        "نُورُ الْإِيمَانِ"
       ],
       "examples_ar": [
-        "وَصَفَ الْكَاتِبُ الْعِلْمَ بِالنُّورِ."
+        "وَصَفَ الْكَاتِبُ الْعِلْمَ بِالنُّورِ.",
+        "دَخَلَ نُورُ الشَّمْسِ مِنَ النَّافِذَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "النُّورُ الْحِسِّيُّ يُبْصَرُ بِالْعَيْنِ، وَنُورُ الْعِلْمِ تَعْبِيرٌ مَجَازِيٌّ.",
-      "book_references": [],
-      "sources": [],
+      "synonyms": [
+        "ضَوْءٌ: فِي الِاسْتِعْمَالِ الْحِسِّيِّ.",
+        "هِدَايَةٌ: فِي نَحْوِ «نُورِ الْإِيمَانِ»، عَلَى وَجْهِ التَّقْرِيبِ."
+      ],
+      "antonyms": [
+        "ظُلْمَةٌ: فِي الْمَعْنَى الْحِسِّيِّ.",
+        "ضَلَالٌ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُرَادُ بِالنُّورِ الْهُدَى."
+      ],
+      "usage_note_ar": "«بِالنُّورِ» جَارٌّ وَمَجْرُورٌ فِي الْمِثَالِ الْمَجَازِيِّ. «نُورُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ إِلَى «الشَّمْسِ» فِي الْمِثَالِ الْحِسِّيِّ. وَتُعَيِّنُ الْإِضَافَةُ الْمَعْنَى: «نُورُ الشَّمْسِ» يُبْصَرُ، وَ«نُورُ الْعِلْمِ» تَشْبِيهٌ مَجَازِيٌّ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 4,
+          "index": 85,
+          "printed_glossary_position": 49,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "نُور",
+          "attribution_note": "Print 69: نُورُ الْحَقِّ and بِنُورِ الْإِيمَانِ, figurative. Keep the existing literal sense and stable ID.",
+          "printed_lesson_page": 69,
+          "pdf_lesson_page": 87
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نور",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/النور",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya16.html"
+      ],
       "editorial_level_hint": 4,
       "source_group": "independent_arabic_polysemy_unverified"
     },
