@@ -212,6 +212,14 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                           "pdf_lesson_page", "printed_headword")),
                     (4, 2, 9, "print_textbook_index_position", 45, 218, 21, "مُتَقَدِّم"),
                 )
+            elif entry["id"] == "editorial_daily_society_20261025_035":
+                ref, = entry["book_references"]
+                self.assertEqual(
+                    tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page", "printed_headword")),
+                    (4, 2, 9, "print_textbook_index_position", 52, 218, 21, "مُسْتَهْلِك"),
+                )
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -369,6 +377,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم",
+                ])
+            elif entry["id"] == "editorial_daily_society_20261025_035":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
                 ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
