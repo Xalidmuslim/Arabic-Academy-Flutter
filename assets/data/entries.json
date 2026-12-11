@@ -31540,7 +31540,7 @@
       "arabic": "وِقَايَةٌ",
       "meaning_ar": "حِمَايَةُ الْإِنْسَانِ مِنَ الْمَرَضِ أَوِ الْخَطَرِ قَبْلَ وُقُوعِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «وَقَى يَقِي» عَلَى «فِعَالَةٍ» مِنْ «و ق ي». يُسْتَعْمَلُ مَعَ «مِنْ» لِذِكْرِ مَا يُتَّقَى."
       ],
       "collocations": [
         "الْوِقَايَةُ مِنَ الْمَرَضِ"
@@ -31548,11 +31548,17 @@
       "examples_ar": [
         "غَسْلُ الْيَدَيْنِ وَسِيلَةٌ مِنْ وَسَائِلِ الْوِقَايَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حِمَايَةٌ: فِي مَعْنَى صَوْنِ الْإِنْسَانِ مِنَ الضَّرَرِ، وَهِيَ أَعَمُّ مِنَ الْوِقَايَةِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "الْوِقَايَةُ تَسْبِقُ وُقُوعَ الضَّرَرِ، وَالْعِلَاجُ يَتَنَاوَلُ مَا وَقَعَ؛ فَلَيْسَا ضِدَّيْنِ لَفْظِيَّيْنِ. فِي «وَفِيهَا وِقَايَةٌ» «وِقَايَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ. وَفِي مِثَالِ الْبِطَاقَةِ «غَسْلُ» مُبْتَدَأٌ، وَ«وَسِيلَةٌ» خَبَرُهُ، وَ«الْوِقَايَةِ» مُضَافٌ إِلَيْهِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقي"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -31574,6 +31580,21 @@
           "index": 21,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 10,
+          "index": 70,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "وِقايَةٌ",
+          "attribution_note": "Print 259: وَفِيهَا وِقَايَةٌ مِنْ بَعْضِ الْأَمْرَاضِ. Existing health sense and earlier reference preserved.",
+          "printed_lesson_page": 259,
+          "pdf_lesson_page": 43
         }
       ]
     },
