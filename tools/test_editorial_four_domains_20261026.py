@@ -102,6 +102,16 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://ziydia.com/book/503/page/6266/13",
                     "https://azhar.eg/alazhar/تاريخ-الجامع-الازهر",
                 ])
+            elif entry["id"] == "editorial_culinary_20261026_030":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (4, 1, 6))
+                self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"], ref["pdf_lesson_page"]),
+                                 (13, 219, 143))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبز",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
