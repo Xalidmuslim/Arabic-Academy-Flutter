@@ -3214,18 +3214,28 @@
       "arabic": "وَصَفَ",
       "meaning_ar": "ذَكَرَ صِفَاتِ شَيْءٍ أَوْ شَخْصٍ بِكَلَامٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَصِفُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِثَالٌ وَاوِيٌّ مِنْ «و ص ف». الْمَاضِي «وَصَفَ» عَلَى «فَعَلَ»، وَالْمُضَارِعُ «يَصِفُ»، وَالْأَمْرُ «صِفْ»؛ تُحْذَفُ الْوَاوُ فِي الْمُضَارِعِ وَالْأَمْرِ. الْمَصْدَرُ «وَصْفٌ» وَ«صِفَةٌ». اسْمُ الْفَاعِلِ «وَاصِفٌ»، وَاسْمُ الْمَفْعُولِ «مَوْصُوفٌ». يَتَعَدَّى إِلَى الْمَوْصُوفِ بِنَفْسِهِ، وَيَأْتِي مَعَ «لِـ» لِمَنِ اسْتَمَعَ إِلَى الْوَصْفِ، وَ«بِـ» لِلصِّفَةِ."
       ],
       "collocations": [
-        "وَصَفَ الْمَكَانَ"
+        "وَصَفَ الْمَكَانَ",
+        "وَصَفَهُ بِالصِّدْقِ"
       ],
       "examples_ar": [
         "وَصَفَ وَلِيدٌ مَنْظَرَ الْحَدِيقَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "نَعَتَ: فِي ذِكْرِ الصِّفَاتِ.",
+        "حَدَّدَ: فِيمَا يَصِفُهُ الطَّبِيبُ مِنْ دَوَاءٍ.",
+        "أَظْهَرَ: فِي وَصْفِ الثَّوْبِ هَيْئَةَ الْجِسْمِ."
+      ],
+      "antonyms": [
+        "سَتَرَ: مُقَابِلٌ سِيَاقِيٌّ لِإِظْهَارِ الثَّوْبِ هَيْئَةَ الْجِسْمِ."
+      ],
+      "additional_meanings_ar": [
+        "«وَصَفَ الطَّبِيبُ الدَّوَاءَ»: حَدَّدَهُ لِلْمَرِيضِ.",
+        "«وَصَفَ الثَّوْبُ الْجِسْمَ»: أَبْدَى هَيْئَتَهُ."
+      ],
+      "usage_note_ar": "«وُصِفَتْ» فِي الدَّرْسِ مَبْنِيَّةٌ لِلْمَجْهُولِ وَنَائِبُ الْفَاعِلِ ضَمِيرٌ يَعُودُ عَلَى الْبَلْدَةِ. وَفِي «وَصَفَهُ لِي صَاحِبِي» الْهَاءُ مَفْعُولٌ بِهِ وَ«صَاحِبِي» فَاعِلٌ. وَفِي الْمِثَالِ «وَلِيدٌ» فَاعِلٌ، وَ«مَنْظَرَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْحَدِيقَةِ» مُضَافٌ إِلَيْهِ. لَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لِذِكْرِ الصِّفَاتِ أَوْ تَعْيِينِ الدَّوَاءِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3246,10 +3256,29 @@
           "index": 32,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 11,
+          "index": 71,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "وَصَفَ / يَصِفُ",
+          "attribution_note": "Print 279 has both الْبَلْدَةُ الَّتِي وُصِفَتْ لِي and كَمَا وَصَفَهُ لِي صَاحِبِي. This is description, not medical prescription in the lesson.",
+          "printed_lesson_page": 279,
+          "pdf_lesson_page": 63
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصف"
+      ]
     }
   ]
 }

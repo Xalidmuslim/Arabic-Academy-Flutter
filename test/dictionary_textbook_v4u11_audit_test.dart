@@ -56,6 +56,11 @@ void main() {
       ('bayna_textbook_v4u11_039', 'مَجوسِيّ'),
       ('l4draft08_023', 'معالمِ'),
       ('l2u11_019', 'نارِ'),
+      ('bayna_textbook_v4u11_042', 'نُبُوّة'),
+      ('bayna_textbook_v4u11_043', 'نَخْل'),
+      ('bayna_textbook_v4u11_044', 'نَخْلَة'),
+      ('bayna_textbook_v4u11_045', 'نَذَرَ / يَنْذُرُ'),
+      ('l3u16_032', 'وَصَفَ / يَصِفُ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
@@ -77,6 +82,11 @@ void main() {
       ),
       isFalse,
     );
+    final sifting = words.singleWhere(
+      (word) => word.id == 'editorial_culinary_20261026_035',
+    );
+    expect(sifting.bookReferences.any((r) => r['book'] == 4 && r['chapter'] == 11), isFalse);
+    expect(unit.any((word) => word.id == 'editorial_culinary_20261026_035'), isFalse);
     for (var i = 0; i < expected.length; i++) {
       final item = expected[i];
       final (id, headline) = item;
