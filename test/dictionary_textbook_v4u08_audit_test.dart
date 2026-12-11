@@ -1,0 +1,63 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 8 preserves the first five original positions', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 8);
+    final expected = <String>[
+      'bayna_scan_v1_099',
+      'bayna_scan_v1_144',
+      'editorial_daily_society_20261025_025',
+      'ind_noun_community_20261026_128',
+      'bayna_scan_v1_230',
+    ];
+    final exact = ['أحكام', 'الآدابِ', 'إدارة', 'الإرْشادِ', 'أزاحَ'];
+    for (var i = 0; i < expected.length; i++) {
+      final card = unit.singleWhere((w) => w.id == expected[i]);
+      final ref = card.bookReferences.singleWhere(
+        (r) =>
+            r['source_type'] == 'print_textbook_index_position' &&
+            r['book'] == 4 &&
+            r['part'] == 1 &&
+            r['chapter'] == 8,
+      );
+      expect(ref['printed_headword'], exact[i]);
+      expect(ref['printed_glossary_position'], i + 1);
+      expect(ref['index'], 36 + i);
+      expect(ref['printed_glossary_page'], 201);
+      expect(ref['pdf_glossary_page'], 219);
+      expect(ref['printed_lesson_page'], 169);
+      expect(ref['pdf_lesson_page'], 187);
+    }
+    final refs = unit
+        .expand((w) => w.bookReferences)
+        .where(
+          (r) =>
+              r['source_type'] == 'print_textbook_index_position' &&
+              r['book'] == 4 &&
+              r['part'] == 1 &&
+              r['chapter'] == 8,
+        );
+    expect(
+      refs.map((r) => r['printed_glossary_position']),
+      unorderedEquals(List.generate(5, (i) => i + 1)),
+    );
+    expect(
+      unit
+          .singleWhere((w) => w.id == 'bayna_scan_v1_144')
+          .bookReferences
+          .any((r) => r['book'] == 3 && r['chapter'] == 2),
+      isTrue,
+    );
+  });
+}

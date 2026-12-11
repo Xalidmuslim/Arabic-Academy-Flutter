@@ -534,6 +534,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمم",
                         ])
+                    elif entry["id"] == "ind_noun_community_20261026_128":
+                        ref, = entry["book_references"]
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                         (4, 1, 8, 4, 169, 187))
+                        self.assertEqual(entry["sources"], [
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -190,6 +190,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                                         "printed_glossary_position", "pdf_glossary_page",
                                                         "printed_lesson_page", "pdf_lesson_page")),
                                  (3, 2, 12, "print_textbook_index_position", 2, 200, 267, 83))
+            elif entry["id"] == "editorial_daily_society_20261025_025":
+                ref, = entry["book_references"]
+                self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                    "printed_headword", "printed_glossary_position", "pdf_glossary_page", "pdf_lesson_page")),
+                    (4, 1, 8, "print_textbook_index_position", "إدارة", 3, 219, 187))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -328,6 +333,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلب",
+                ])
+            elif entry["id"] == "editorial_daily_society_20261025_025":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور",
                 ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
