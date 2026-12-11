@@ -479,7 +479,7 @@
       "arabic": "حِفْظٌ",
       "meaning_ar": "إِبْقَاءُ الْكَلَامِ فِي الذَّاكِرَةِ لِيَسْتَطِيعَ الْإِنْسَانُ إِعَادَتَهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ» مِنْ «ح ف ظ»: حَفِظَ يَحْفَظُ حِفْظًا. يُضَافُ إِلَى مَا يُحْفَظُ، كَـ«حِفْظِ الْقُرْآنِ»، وَهُوَ هُنَا اِسْمٌ لَا فِعْلٌ."
       ],
       "collocations": [
         "حِفْظُ الْقُرْآنِ",
@@ -487,11 +487,18 @@
         "حِفْظُ الْأَمَانَةِ"
       ],
       "examples_ar": [
-        "يُوَاظِبُ الطَّالِبُ عَلَى الْحِفْظِ."
+        "يُوَاظِبُ الطَّالِبُ عَلَى الْحِفْظِ.",
+        "دُرِّسَ الْقُرْآنُ وَخُصِّصَ وَقْتٌ لِحِفْظِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«حِفْظُ الشِّعْرِ» إِبْقَاؤُهُ فِي الذَّاكِرَةِ، وَ«حِفْظُ الْأَمَانَةِ» صَوْنُهَا مِنَ الضَّيَاعِ. وَيُقَابِلُ النِّسْيَانُ الْحِفْظَ فِي الْمَعْنَى الْأَوَّلِ، لَا فِي جَمِيعِ اسْتِعْمَالَاتِهِ.",
+      "synonyms": [
+        "اِسْتِظْهَارٌ: فِي مَعْنَى حِفْظِ النُّصُوصِ.",
+        "صَوْنٌ: فِي مَعْنَى حِمَايَةِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "نِسْيَانٌ: مُقَابِلٌ سِيَاقِيٌّ فِي الْحِفْظِ عَنْ ظَهْرِ قَلْبٍ.",
+        "إِضَاعَةٌ: فِي مُقَابَلَةِ صَوْنِ الْأَمَانَةِ."
+      ],
+      "usage_note_ar": "«الْحِفْظِ» مَجْرُورٌ بِـ«عَلَى» فِي الْمِثَالِ الْأَوَّلِ. وَفِي الثَّانِي «حِفْظِ» مَجْرُورٌ بِاللَّامِ وَالضَّمِيرُ مُضَافٌ إِلَيْهِ. «حِفْظُ الشِّعْرِ» إِبْقَاؤُهُ فِي الذَّاكِرَةِ، وَ«حِفْظُ الْأَمَانَةِ» صَوْنُهَا مِنَ الضَّيَاعِ.",
       "additional_meanings_ar": [
         "صَوْنُ الشَّيْءِ مِنَ الضَّيَاعِ أَوِ التَّلَفِ، أَوِ الْمُحَافَظَةُ عَلَى حَالٍ مَطْلُوبَةٍ."
       ],
@@ -530,13 +537,30 @@
           "attribution_note": "Print 359 confirms maintaining or safeguarding security; previous memory sense is retained.",
           "printed_lesson_page": 359,
           "pdf_lesson_page": 153
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 49,
+          "printed_glossary_position": 15,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "حِفْظِ",
+          "attribution_note": "Print 101: الْقُرْآنِ الْكَرِيمِ وَتَفْسِيرِهِ وَحِفْظِهِ, memorizing, not the verb حَفِظَ. Its safeguarding sense and previous links remain.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=153",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119"
       ]
     },
     {

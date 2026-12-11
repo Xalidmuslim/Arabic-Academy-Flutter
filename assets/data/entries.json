@@ -5630,22 +5630,30 @@
     {
       "id": "l1u2_032",
       "arabic": "جَامِعٌ",
-      "meaning_ar": "مَسْجِدٌ كَبِيرٌ تُقَامُ فِيهِ صَلَاةُ الْجُمُعَةِ.",
+      "meaning_ar": "مَسْجِدٌ تُقَامُ فِيهِ صَلَاةُ الْجُمُعَةِ.",
       "synonyms": [
-        "مَسْجِدٌ"
+        "مَسْجِدُ الْجُمُعَةِ: تَقْرِيبٌ لِمَعْنَى الْبِنَاءِ.",
+        "ضَامٌّ: فِي مَعْنَى اشْتِمَالِ شَيْءٍ عَلَى غَيْرِهِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "مُفَرِّقٌ: فِي مَعْنَى الْجَمْعِ فَقَطْ، لَا فِي مَعْنَى الْمَسْجِدِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَوَامِعُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ج م ع». جَمْعُهُ فِي مَعْنَى الْمَسْجِدِ «جَوَامِعُ»، وَالْمُثَنَّى «جَامِعَانِ» وَ«جَامِعَيْنِ». وَفِي مَعْنَى الْوَصْفِ هُوَ اِسْمُ فَاعِلٍ مِنْ «جَمَعَ»، وَمُؤَنَّثُهُ «جَامِعَةٌ»."
       ],
       "collocations": [
-        "الْجَامِعُ الْكَبِيرُ"
+        "الْجَامِعُ الْكَبِيرُ",
+        "الْجَامِعُ الْأَزْهَرُ",
+        "كِتَابٌ جَامِعٌ لِمَسَائِلَ"
       ],
       "examples_ar": [
-        "صَلَّيْنَا الْجُمُعَةَ فِي الْجَامِعِ."
+        "صَلَّيْنَا الْجُمُعَةَ فِي الْجَامِعِ.",
+        "هَذَا كِتَابٌ جَامِعٌ لِقَوَاعِدِ النَّحْوِ."
       ],
-      "usage_note_ar": "لِلْكَلِمَةِ مَعَانٍ أُخْرَى بِحَسَبِ السِّيَاقِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْجَامِعِ» فِي الْأَوَّلِ مَجْرُورٌ بِـ«فِي». وَ«جَامِعٌ» فِي الثَّانِي نَعْتٌ مَرْفُوعٌ لِـ«كِتَابٌ». وَكُلُّ جَامِعٍ مَسْجِدٌ فِي الِاسْتِعْمَالِ الْمَقْصُودِ، وَلَيْسَ كُلُّ مَسْجِدٍ جَامِعًا.",
+      "additional_meanings_ar": [
+        "وَصْفٌ لِمَنْ يَجْمَعُ شَيْئًا أَوْ لِمَا يَضُمُّ أَشْيَاءَ مُتَفَرِّقَةً."
+      ],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
         "source_type": "independent_secondary_vocabulary_glossary",
@@ -5663,9 +5671,29 @@
           "chapter": 2,
           "index": 32,
           "official_end_glossary_checked": false
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 46,
+          "printed_glossary_position": 12,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "جامِعُ",
+          "attribution_note": "Print 101: الْجَامِعُ الْأَزْهَرُ is the head noun before its qualifier, not jāmiʿ in the sense of a thing that gathers.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://azhar.eg/alazhar/تاريخ-الجامع-الازهر"
+      ]
     },
     {
       "id": "l1u2_034",
@@ -42502,19 +42530,28 @@
       "arabic": "تَاجِرٌ",
       "meaning_ar": "شَخْصٌ يَشْتَرِي السِّلَعَ وَيَبِيعُهَا لِلرِّبْحِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تُجَّارٌ"
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «ت ج ر»: تَجَرَ يَتْجُرُ تِجَارَةً. الْمُؤَنَّثُ «تَاجِرَةٌ»، وَالْمُثَنَّى «تَاجِرَانِ» وَ«تَاجِرَيْنِ»، وَالْجَمْعُ «تُجَّارٌ» وَ«تَاجِرُونَ»."
       ],
       "collocations": [
         "تَاجِرُ الْمَلَابِسِ"
       ],
       "examples_ar": [
-        "يَبِيعُ التَّاجِرُ السِّلَعَ فِي السُّوقِ."
+        "يَبِيعُ التَّاجِرُ السِّلَعَ فِي السُّوقِ.",
+        "جَلَسَ ابْنُ التَّاجِرِ بِجَانِبِ زَمِيلِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "بَائِعٌ: فِيمَنْ يُمَارِسُ التِّجَارَةَ بِالْبَيْعِ، وَلَا يُطْلَقُ «تَاجِرٌ» عَلَى كُلِّ بَائِعٍ."
+      ],
+      "antonyms": [
+        "مُشْتَرٍ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُذْكَرُ التَّاجِرُ بِوَصْفِهِ بَائِعًا، وَلَيْسَ ضِدًّا لِاسْمِ الْمِهْنَةِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«التَّاجِرُ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«السِّلَعَ» مَفْعُولٌ بِهِ. وَفِي الثَّانِي «ابْنُ» فَاعِلٌ مَرْفُوعٌ وَ«التَّاجِرِ» مُضَافٌ إِلَيْهِ. لَيْسَ كُلُّ مَنْ بَاعَ شَيْئًا مَرَّةً تَاجِرًا؛ فَالتِّجَارَةُ مِهْنَةُ التَّاجِرِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تجر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -42536,6 +42573,21 @@
           "index": 10,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 45,
+          "printed_glossary_position": 11,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "التّاجِرِ",
+          "attribution_note": "Print 101: ابْنُ التَّاجِرِ; the word is genitive as second term of the construct.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ]
     },
