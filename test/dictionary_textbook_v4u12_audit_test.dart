@@ -42,6 +42,11 @@ void main() {
       ('bayna_textbook_v4u12_025', 'خَمْرِ'),
       ('bayna_textbook_v4u12_026', 'رِضا'),
       ('bayna_textbook_v4u12_027', 'زِينَةً'),
+      ('bayna_textbook_v4u12_028', 'ساءَ'),
+      ('bayna_textbook_v4u12_029', 'سَرّ / يَسُرُّ'),
+      ('editorial_home_20261025_012', 'سُلّم'),
+      ('bayna_textbook_v4u12_031', 'سلّى / يُسَلّي'),
+      ('bayna_textbook_v4u12_032', 'سَمْت'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
@@ -56,6 +61,10 @@ void main() {
       (word) => word.id == 'bayna_textbook_v2u05_032',
     );
     expect(temporal.bookReferences.any(verified), isFalse);
+    final azimuth = words.singleWhere(
+      (word) => word.id == 'editorial_astronomy_20261026_138',
+    );
+    expect(azimuth.bookReferences.any(verified), isFalse);
     final refs = unit.expand((word) => word.bookReferences).where(verified);
     expect(
       refs.map((r) => r['printed_glossary_position']),
