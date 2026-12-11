@@ -1129,20 +1129,30 @@
     {
       "id": "l2u11_019",
       "arabic": "نَارٌ",
-      "meaning_ar": "مَا يَخْرُجُ مِنَ الِاشْتِعَالِ مِنْ حَرَارَةٍ وَلَهَبٍ، وَقَدْ تُطْلَقُ عَلَى عَذَابِ الْآخِرَةِ.",
+      "meaning_ar": "لَهَبٌ وَحَرَارَةٌ يَنْتُجَانِ عَنِ اشْتِعَالِ مَادَّةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نِيرَانٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ مَادَّةِ «ن و ر». الْمُثَنَّى «نَارَانِ» وَ«نَارَيْنِ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «نِيرَانٌ» وَ«أَنْوُرٌ»."
       ],
       "collocations": [
-        "حَرَارَةُ النَّارِ"
+        "حَرَارَةُ النَّارِ",
+        "أَوْقَدَ النَّارَ",
+        "خَمَدَتِ النَّارُ"
       ],
       "examples_ar": [
-        "نَسْأَلُ اللَّهَ الْوِقَايَةَ مِنَ النَّارِ."
+        "نَسْأَلُ اللَّهَ الْوِقَايَةَ مِنَ النَّارِ.",
+        "خَمَدَتِ النَّارُ بَعْدَ أَنْ نَفِدَ الْوَقُودُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "لَهَبٌ: فِي سِيَاقِ الِاشْتِعَالِ، وَهُوَ أَخَصُّ.",
+        "جَهَنَّمُ: عِنْدَ إِرَادَةِ دَارِ الْعَذَابِ."
+      ],
+      "antonyms": [
+        "الْجَنَّةُ: مُقَابِلٌ سِيَاقِيٌّ لِـ«النَّارِ» عِنْدَ الْحَدِيثِ عَنْ دَارِ الْآخِرَةِ."
+      ],
+      "usage_note_ar": "«النَّارِ» فِي الدَّرْسِ مُضَافٌ إِلَيْهِ فِي «قَاطِنَ النَّارِ»، وَ«الَّتِي» نَعْتٌ لَهَا. وَفِي الْمِثَالِ الْأَوَّلِ «النَّارِ» مَجْرُورَةٌ بِـ«مِنْ»، وَفِي الثَّانِي «النَّارُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْوَقُودُ» فَاعِلُ «نَفِدَ». وَ«الْمَاءُ» قَدْ يُطْفِئُهَا، وَلَكِنَّهُ لَيْسَ ضِدًّا لَفْظِيًّا لَهَا.",
+      "additional_meanings_ar": [
+        "«النَّارُ» فِي سِيَاقِ الْآخِرَةِ: جَهَنَّمُ، دَارُ الْعَذَابِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1164,9 +1174,28 @@
           "index": 19,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 11,
+          "index": 66,
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "نارِ",
+          "attribution_note": "Print 279: قَاطِنَ … النَّارِ الَّتِي نُوقِدُهَا. Physical fire in the lesson; distinguish the established use for the hereafter.",
+          "printed_lesson_page": 279,
+          "pdf_lesson_page": 63
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/النار?exact_search=true"
+      ]
     },
     {
       "id": "l2u11_020",

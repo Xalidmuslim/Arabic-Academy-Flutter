@@ -51,6 +51,11 @@ void main() {
       ('bayna_textbook_v4u11_034', 'قبّل / يُقَبِّلُ'),
       ('l1u13_014', 'قَدِمَ / يَقْدُمُ'),
       ('l1u11_009', 'قُرَى'),
+      ('bayna_textbook_v4u11_037', 'كاهِلِ'),
+      ('bayna_textbook_v4u11_038', 'كَنيسَة'),
+      ('bayna_textbook_v4u11_039', 'مَجوسِيّ'),
+      ('l4draft08_023', 'معالمِ'),
+      ('l2u11_019', 'نارِ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
@@ -84,8 +89,8 @@ void main() {
       expect(ref['printed_glossary_position'], i + 1);
       expect(ref['printed_glossary_page'], 434);
       expect(ref['pdf_glossary_page'], 218);
-      expect(ref['printed_lesson_page'], 279);
-      expect(ref['pdf_lesson_page'], 63);
+      expect(ref['printed_lesson_page'], id == 'l4draft08_023' ? isNull : 279);
+      expect(ref['pdf_lesson_page'], id == 'l4draft08_023' ? isNull : 63);
     }
   });
 }
