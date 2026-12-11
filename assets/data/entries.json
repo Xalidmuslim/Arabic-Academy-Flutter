@@ -5934,19 +5934,28 @@
       "id": "l1u3_009",
       "arabic": "فَضْلٌ",
       "meaning_ar": "خَيْرٌ وَإِحْسَانٌ يُقَدِّمُهُ شَخْصٌ إِلَى غَيْرِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "إِحْسَانٌ: فِي مَعْنَى الْخَيْرِ الْمُقَدَّمِ إِلَى الْغَيْرِ.",
+        "مَزِيَّةٌ: فِي مَعْنَى مَا بِهِ يَفُوقُ أَحَدُ الشَّيْئَيْنِ الْآخَرَ."
+      ],
+      "antonyms": [
+        "إِسَاءَةٌ: فِي مُقَابَلَةِ الْإِحْسَانِ لَا الْمَزِيَّةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَفْضَالٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ض ل». يُقَالُ «فَضْلُ فُلَانٍ عَلَى غَيْرِهِ» لِلْمُفَاضَلَةِ، وَ«لِفُلَانٍ فَضْلٌ عَلَيَّ» فِي سِيَاقِ الْإِحْسَانِ."
       ],
       "collocations": [
-        "مِنْ فَضْلِكَ"
+        "مِنْ فَضْلِكَ",
+        "فَضْلُ شَيْءٍ عَلَى غَيْرِهِ"
       ],
       "examples_ar": [
-        "أُرِيدُ غُرْفَةً، مِنْ فَضْلِكَ."
+        "أُرِيدُ غُرْفَةً، مِنْ فَضْلِكَ.",
+        "بَيَّنَ الْمُعَلِّمُ فَضْلَ هَذِهِ الطَّرِيقَةِ عَلَى غَيْرِهَا."
       ],
-      "usage_note_ar": "فِي عِبَارَةِ «مِنْ فَضْلِكَ» نَطْلُبُ الشَّيْءَ بِأَدَبٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «مِنْ فَضْلِكَ» نَطْلُبُ الشَّيْءَ بِأَدَبٍ، وَ«فَضْلِ» مَجْرُورٌ بِـ«مِنْ». وَفِي مِثَالِ الْمُعَلِّمِ «فَضْلَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«الطَّرِيقَةِ» بَدَلٌ مَجْرُورٌ مِنْ «هَذِهِ». تَعْيِينُ الْمَعْنَى لَا يَعْتَمِدُ عَلَى «عَلَى» وَحْدَهَا.",
+      "additional_meanings_ar": [
+        "مَزِيَّةٌ يَفُوقُ بِهَا شَخْصٌ أَوْ شَيْءٌ غَيْرَهُ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -5966,9 +5975,28 @@
           "index": 9,
           "official_end_glossary_checked": false,
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 80,
+          "printed_glossary_position": 46,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "فَضْلٌ",
+          "attribution_note": "Print 47: فَضْلِهِ عَلَى سَائِرِ الْمَخْلُوقَاتِ, relative distinction, not a favor granted to somebody.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فضل"
+      ]
     },
     {
       "id": "l1u3_010",
@@ -9022,17 +9050,23 @@
       "arabic": "فَعَلَ",
       "meaning_ar": "قَامَ بِعَمَلٍ أَوْ أَنْجَزَ شَيْئًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَفْعَلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، جَذْرُهُ «ف ع ل»، وَوَزْنُ الْمَاضِي «فَعَلَ». الْمُضَارِعُ «يَفْعَلُ»، وَالْأَمْرُ «اِفْعَلْ»، وَالْمَصْدَرُ «فَعْلٌ»، وَاسْمُ الْفَاعِلِ «فَاعِلٌ»، وَاسْمُ الْمَفْعُولِ «مَفْعُولٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَقَدْ يُحْذَفُ إِذَا دَلَّ عَلَيْهِ السِّيَاقُ."
       ],
       "collocations": [
         "فَعَلَ خَيْرًا"
       ],
       "examples_ar": [
-        "مَاذَا تَفْعَلُ بَعْدَ الصَّلَاةِ؟"
+        "مَاذَا تَفْعَلُ بَعْدَ الصَّلَاةِ؟",
+        "فَعَلَ الْمُتَطَوِّعُ خَيْرًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "عَمِلَ: فِي مَعْنَى الْقِيَامِ بِعَمَلٍ.",
+        "قَامَ بِـ: فِي سِيَاقِ ذِكْرِ الْعَمَلِ."
+      ],
+      "antonyms": [
+        "تَرَكَ: فِي مُقَابَلَةِ الْقِيَامِ بِالْفِعْلِ الْمَذْكُورِ."
+      ],
+      "usage_note_ar": "«تَفْعَلُ» فِي السُّؤَالِ مُضَارِعٌ مَرْفُوعٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الصَّلَاةِ» مُضَافٌ إِلَيْهِ. وَ«خَيْرًا» فِي الْمِثَالِ الثَّانِي مَفْعُولٌ بِهِ. «فَعَلَ» فِعْلٌ، أَمَّا «فَعْلٌ» فَمَصْدَرٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -9060,13 +9094,31 @@
           "pdf_lesson_page": 104,
           "attribution_note": "The interlocutor asks what the other does after the prayer.",
           "printed_headword": "فَعَلَ / يَفْعَلُ"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 81,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "فَعَل / يَفْعَل",
+          "attribution_note": "Print 47: إِنْ لَا تَفْعَلُوا and فَلْيَفْعَلْ, inflected occurrences of the same verb; final indicative damma is not printed in index.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ],
       "source_group": "book1_chapter4_secondary",
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فعل"
       ]
     },
     {
