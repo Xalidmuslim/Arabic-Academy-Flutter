@@ -1,0 +1,65 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 7 links the first six original positions', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 7);
+    final expected = <String>[
+      'l4draft08_005',
+      'bayna_scan_v1_093',
+      'bayna_scan_v1_193',
+      'bayna_print49_20261207_005',
+      'bayna_scan_v1_524',
+      'bayna_scan_v1_569',
+    ];
+    final exact = <String>[
+      'أَثَرِ',
+      'أَحْصى / يُحْصَى',
+      'إرسالِ',
+      'اسْتَهوَى',
+      'أفكارُ',
+      'أقوام',
+    ];
+    for (var i = 0; i < expected.length; i++) {
+      final card = unit.singleWhere((w) => w.id == expected[i]);
+      final ref = card.bookReferences.singleWhere(
+        (r) =>
+            r['source_type'] == 'print_textbook_index_position' &&
+            r['book'] == 4 &&
+            r['part'] == 1 &&
+            r['chapter'] == 7,
+      );
+      expect(ref['printed_headword'], exact[i]);
+      expect(ref['printed_glossary_position'], i + 1);
+      expect(ref['index'], 36 + i);
+      expect(ref['printed_glossary_page'], 201);
+      expect(ref['pdf_glossary_page'], 219);
+      expect(ref['printed_lesson_page'], 147);
+      expect(ref['pdf_lesson_page'], 165);
+    }
+    final refs = unit
+        .expand((w) => w.bookReferences)
+        .where(
+          (r) =>
+              r['source_type'] == 'print_textbook_index_position' &&
+              r['book'] == 4 &&
+              r['part'] == 1 &&
+              r['chapter'] == 7,
+        );
+    expect(
+      refs.map((r) => r['printed_glossary_position']),
+      unorderedEquals(List.generate(6, (i) => i + 1)),
+    );
+    expect(unit.length, 41);
+  });
+}

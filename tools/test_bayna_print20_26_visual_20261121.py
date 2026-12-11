@@ -288,6 +288,8 @@ class PrintedPagesTwentyThroughTwentySix(unittest.TestCase):
         expected["zero_collocations"] -= 1
         # Textbook 3.2 adds the attested greeting phrase to إِفْشَاءٌ.
         expected["zero_collocations"] -= 1
+        # Level 4 unit 7 added context collocations for both established plural cards.
+        expected["zero_collocations"] -= 2
         self.assertEqual(measured, expected)
 
 

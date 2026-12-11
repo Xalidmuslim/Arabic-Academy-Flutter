@@ -5569,7 +5569,8 @@
       "grammar": [
         "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مَزِيدٌ بِالْهَمْزَةِ، جَذْرُهُ «ح ص و»؛ فَهُوَ نَاقِصٌ، وَأَصْلُ بِنَائِهِ «أَفْعَلَ».",
         "الْمَاضِي: أَحْصَى؛ الْمُضَارِعُ: يُحْصِي؛ الْمَصْدَرُ: إِحْصَاءٌ؛ الْأَمْرُ: أَحْصِ؛ اسْمُ الْفَاعِلِ: مُحْصٍ؛ اسْمُ الْمَفْعُولِ: مُحْصًى.",
-        "يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَتُحْذَفُ يَاءُ الْمُضَارِعِ فِي الْجَزْمِ: «لَمْ يُحْصِ»."
+        "يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَتُحْذَفُ يَاءُ الْمُضَارِعِ فِي الْجَزْمِ: «لَمْ يُحْصِ».",
+        "يُبْنَى الْمُضَارِعُ لِلْمَجْهُولِ عَلَى «يُحْصَى». وَ«لَا» النَّافِيَةُ فِي «لَا يُحْصَى» لَا تَجْزِمُ."
       ],
       "synonyms": [
         "عَدَّ، وَحَصَرَ: فِي مَعْنَى ضَبْطِ الْعَدَدِ.",
@@ -5580,19 +5581,39 @@
         "نَسِيَ: فِي مُقَابِلِ الْحِفْظِ، لَا فِي الْعَدِّ."
       ],
       "collocations": [
-        "أَحْصَى الْأَسْمَاءَ"
+        "أَحْصَى الْأَسْمَاءَ",
+        "عَدَدٌ لَا يُحْصَى"
       ],
       "examples_ar": [
         "أَحْصَى الْمُوَظَّفُ الْكُتُبَ فِي الْمَكْتَبَةِ.",
-        "أَحْصَى الْمُوَظَّفُ أَسْمَاءَ الْمُشَارِكِينَ."
+        "أَحْصَى الْمُوَظَّفُ أَسْمَاءَ الْمُشَارِكِينَ.",
+        "تَوَافَدَ عَدَدٌ لَا يُحْصَى مِنَ الزُّوَّارِ."
       ],
-      "usage_note_ar": "«أَحْصَى الْكُتُبَ» عَدَّهَا، وَ«أَحْصَى الْكِتَابَ» قَدْ يَعْنِي حَفِظَ مَا فِيهِ. وَ«مُحْصٍ» اسْمُ الْفَاعِلِ نَكِرَةً مَرْفُوعَةً أَوْ مَجْرُورَةً، وَ«الْمُحْصِي» بِـ«أَلْ».",
-      "book_references": [],
+      "usage_note_ar": "«أَحْصَى الْكُتُبَ» عَدَّهَا، وَ«أَحْصَى الْكِتَابَ» قَدْ يَعْنِي حَفِظَ مَا فِيهِ. وَ«مُحْصٍ» اسْمُ الْفَاعِلِ نَكِرَةً مَرْفُوعَةً أَوْ مَجْرُورَةً، وَ«الْمُحْصِي» بِـ«أَلْ». فِي الْأَوَّلِ «الْكُتُبَ» مَفْعُولٌ بِهِ، وَفِي الثَّانِي «أَسْمَاءَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي الثَّالِثِ «عَدَدٌ» فَاعِلٌ، وَجُمْلَةُ «لَا يُحْصَى» نَعْتٌ لَهُ، وَنَائِبُ فَاعِلِ «يُحْصَى» ضَمِيرٌ مُسْتَتِرٌ يَعُودُ عَلَى «عَدَدٍ».",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 7,
+          "index": 37,
+          "printed_glossary_position": 2,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "أَحْصى / يُحْصَى",
+          "attribution_note": "Print 147: فِي ظُهُورِ عَدَدٍ لَا يُحْصَى مِنَ الْعُلَمَاءِ. The passive imperfect is printed in both the glossary and the witness. The active form يُحْصِي and the older source evidence are retained.",
+          "printed_lesson_page": 147,
+          "pdf_lesson_page": 165
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصو",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -11900,15 +11921,33 @@
         "اِسْتِقْبَالٌ: مُقَابِلٌ لِلْإِرْسَالِ فِي نَقْلِ الْإِشَارَةِ."
       ],
       "collocations": [
-        "الْإِرْسَالُ الْإِذَاعِيُّ"
+        "الْإِرْسَالُ الْإِذَاعِيُّ",
+        "إِرْسَالُ الْمُدَرِّسِينَ"
       ],
       "examples_ar": [
         "تَمَّ إِرْسَالُ الرِّسَالَةِ صَبَاحًا.",
         "فَرِحَ الطِّفْلُ بِإِرْسَالِ الطَّائِرِ مِنْ يَدِهِ.",
-        "كَانَ الْإِرْسَالُ الْإِذَاعِيُّ غَيْرَ وَاضِحٍ لَيْلَةَ أَمْسِ."
+        "كَانَ الْإِرْسَالُ الْإِذَاعِيُّ غَيْرَ وَاضِحٍ لَيْلَةَ أَمْسِ.",
+        "طَالَبَتِ الْقَرْيَةُ بِإِرْسَالِ مُدَرِّسِينَ إِلَى مَدْرَسَتِهَا."
       ],
-      "usage_note_ar": "يَدُلُّ «إِرْسَالٌ» عَلَى الْحَدَثِ، وَ«رِسَالَةٌ» عَلَى مَا يُرْسَلُ فِي هَذَا السِّيَاقِ. وَقَدْ يُرْسِلُ الْمُرْسِلُ الرِّسَالَةَ وَلَا تَصِلُ إِلَى الْمُتَلَقِّي.",
-      "book_references": [],
+      "usage_note_ar": "يَدُلُّ «إِرْسَالٌ» عَلَى الْحَدَثِ، وَ«رِسَالَةٌ» عَلَى مَا يُرْسَلُ فِي هَذَا السِّيَاقِ. وَقَدْ يُرْسِلُ الْمُرْسِلُ الرِّسَالَةَ وَلَا تَصِلُ إِلَى الْمُتَلَقِّي. فِي الْأَوَّلِ «إِرْسَالُ» فَاعِلٌ، وَفِي الثَّانِي «إِرْسَالِ» مَجْرُورٌ بِالْبَاءِ، وَفِي الثَّالِثِ «الْإِرْسَالُ» اسْمُ «كَانَ». وَفِي الرَّابِعِ «إِرْسَالِ» مَجْرُورٌ بِالْبَاءِ، وَ«مُدَرِّسِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ، وَهُمْ مَنْ يَقَعُ عَلَيْهِمُ الْإِرْسَالُ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 7,
+          "index": 38,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "إرسالِ",
+          "attribution_note": "Print 147: مُطَالَبَةً بِإِرْسَالِ الْمُدَرِّسِينَ الْعَرَبِ. The construct noun denotes sending people, not a radio transmission.",
+          "printed_lesson_page": 147,
+          "pdf_lesson_page": 165
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسل",
@@ -11917,7 +11956,9 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلق",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بثث"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بثث",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -30424,18 +30465,40 @@
         "تَصَوُّرَاتٌ: فِيمَا يَتَشَكَّلُ فِي الذِّهْنِ. وَآرَاءٌ: عِنْدَ اعْتِقَادِ أَمْرٍ أَوْ إِبْدَاءِ مَوْقِفٍ. وَمُقْتَرَحَاتٌ: حِينَ تُطْرَحُ الْأَفْكَارُ لِلْعَمَلِ."
       ],
       "antonyms": [],
-      "collocations": [],
+      "collocations": [
+        "أَفْكَارُ الْكَاتِبِ",
+        "تَرْجَمَةُ الْأَفْكَارِ"
+      ],
       "examples_ar": [
         "تَبَادَلَ الْمُشَارِكُونَ أَفْكَارًا جَدِيدَةً.",
-        "كَتَبَ الطَّالِبُ أَفْكَارَهُ فِي دَفْتَرٍ."
+        "كَتَبَ الطَّالِبُ أَفْكَارَهُ فِي دَفْتَرٍ.",
+        "نُقِلَتْ أَفْكَارُ الْبَاحِثِ إِلَى لُغَةٍ أُخْرَى."
       ],
-      "usage_note_ar": "تُحَدِّدُ الصِّفَةُ أَوِ الْإِضَافَةُ الْمَقْصُودَ: «أَفْكَارٌ جَدِيدَةٌ» تَصَوُّرَاتٌ جَدِيدَةٌ، وَ«أَفْكَارُ الْكَاتِبِ» مَا يَعْرِضُهُ مِنْ آرَاءٍ وَتَصَوُّرَاتٍ. وَلَا تَكُونُ كُلُّ فِكْرَةٍ رَأْيًا أَوْ مُقْتَرَحًا.",
-      "book_references": [],
+      "usage_note_ar": "تُحَدِّدُ الصِّفَةُ أَوِ الْإِضَافَةُ الْمَقْصُودَ: «أَفْكَارٌ جَدِيدَةٌ» تَصَوُّرَاتٌ جَدِيدَةٌ، وَ«أَفْكَارُ الْكَاتِبِ» مَا يَعْرِضُهُ مِنْ آرَاءٍ وَتَصَوُّرَاتٍ. وَلَا تَكُونُ كُلُّ فِكْرَةٍ رَأْيًا أَوْ مُقْتَرَحًا. «أَفْكَارًا» مَفْعُولٌ بِهِ وَ«جَدِيدَةً» نَعْتٌ فِي الْأَوَّلِ. وَ«أَفْكَارَ» مَفْعُولٌ بِهِ مُضَافٌ فِي الثَّانِي. وَ«أَفْكَارُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ مُضَافٌ فِي الثَّالِثِ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 7,
+          "index": 40,
+          "printed_glossary_position": 5,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "أفكارُ",
+          "attribution_note": "Print 147: وَإِنْ تُرْجِمَتْ أَفْكَارُهُ وَمَعَانِيهِ. The plural is a passive subject and denotes ideas, not merely proposals.",
+          "printed_lesson_page": 147,
+          "pdf_lesson_page": 165
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فكر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صور",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -32706,18 +32769,39 @@
         "جَمَاعَاتٌ: فِي الْمَعْنَى الْعَامِّ. وَ«شُعُوبٌ» أَوْ «أُمَمٌ» قَرِيبَةٌ فِي السِّيَاقِ التَّارِيخِيِّ، وَلَا تُسَاوِي كُلَّ اسْتِعْمَالٍ."
       ],
       "antonyms": [],
-      "collocations": [],
+      "collocations": [
+        "أَقْوَامٌ مُخْتَلِفَةٌ"
+      ],
       "examples_ar": [
         "عَاشَتْ أَقْوَامٌ كَثِيرَةٌ فِي هَذِهِ الْمِنْطَقَةِ.",
-        "تَعَارَفَتْ أَقْوَامٌ مُخْتَلِفَةٌ فِي تِلْكَ الْمَدِينَةِ."
+        "تَعَارَفَتْ أَقْوَامٌ مُخْتَلِفَةٌ فِي تِلْكَ الْمَدِينَةِ.",
+        "جَذَبَ التَّعْلِيمُ أَقْوَامًا مِنْ بِلَادٍ مُتَعَدِّدَةٍ."
       ],
-      "usage_note_ar": "«قَوْمٌ» يَدُلُّ عَلَى جَمَاعَةٍ، لَا عَلَى شَخْصٍ وَاحِدٍ. وَ«أَقْوَامٌ» تَدُلُّ عَلَى تَعَدُّدِ تِلْكَ الْجَمَاعَاتِ، فَلَا تُسَاوِي «أَفْرَادًا».",
-      "book_references": [],
+      "usage_note_ar": "«قَوْمٌ» يَدُلُّ عَلَى جَمَاعَةٍ، لَا عَلَى شَخْصٍ وَاحِدٍ. وَ«أَقْوَامٌ» تَدُلُّ عَلَى تَعَدُّدِ تِلْكَ الْجَمَاعَاتِ، فَلَا تُسَاوِي «أَفْرَادًا». «أَقْوَامٌ» فَاعِلٌ مَرْفُوعٌ فِي أَوَّلِ مِثَالَيْنِ، وَهُوَ فِي الثَّالِثِ مَفْعُولٌ بِهِ مَنْصُوبٌ: «أَقْوَامًا». وَصِفَةُ الْجَمْعِ فِي «أَقْوَامٌ مُخْتَلِفَةٌ» تَنْظُرُ إِلَى الْجَمَاعَاتِ، لَا إِلَى كُلِّ فَرْدٍ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 7,
+          "index": 41,
+          "printed_glossary_position": 6,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "أقوام",
+          "attribution_note": "Print 147: لَقَدْ شَدَّ الْإِسْلَامُ أَقْوَامًا غَيْرَ عَرَبٍ إِلَى اللُّغَةِ الْعَرَبِيَّةِ; also اسْتَهْوَى الْإِسْلَامُ أَقْوَامًا. Multiple groups, not isolated individuals.",
+          "printed_lesson_page": 147,
+          "pdf_lesson_page": 165
+        }
+      ],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شعب",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمم",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
