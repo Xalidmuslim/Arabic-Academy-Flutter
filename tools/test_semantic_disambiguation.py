@@ -121,6 +121,14 @@ class SemanticDisambiguationTests(unittest.TestCase):
                                  ("نُور", 49, 200, 218, 69, 87))
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
                               e["sources"])
+            elif e["id"] == "semantic_polysemy_20261025_065":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                                 (4, 1, 5, "print_textbook_index_position"))
+                self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                                  ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 ("رِئاسَةِ", 19, 201, 219, 101, 119))
             else:
                 self.assertFalse(e["book_references"], e["arabic"])
             for item in [e["meaning_ar"], e["usage_note_ar"], *e["additional_meanings_ar"]]:

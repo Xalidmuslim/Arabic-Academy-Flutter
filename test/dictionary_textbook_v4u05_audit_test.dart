@@ -4,7 +4,7 @@ import 'package:bayna_dictionary/core/dictionary_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Fourth-level unit 5 links the first sixteen original positions', () {
+  test('Fourth-level unit 5 links the first twenty-two original positions', () {
     final manifest = jsonDecode(
       File('assets/data/corpus_manifest.json').readAsStringSync(),
     );
@@ -31,6 +31,12 @@ void main() {
       ('bayna_textbook_v4u05_014', 14, 'حاضِرِ', true),
       ('l3u01_011', 15, 'حِفْظِ', true),
       ('l4independent_20261025_b_008', 16, 'خُصِّصَ', true),
+      ('bayna_textbook_v4u05_017', 17, 'خِيْرَة', true),
+      ('bayna_textbook_v4u05_018', 18, 'داخِلِيّ', true),
+      ('semantic_polysemy_20261025_065', 19, 'رِئاسَةِ', true),
+      ('bayna_textbook_v4u05_020', 20, 'رُؤَساءُ', true),
+      ('l2u06_022', 21, 'رِبْحِ', true),
+      ('bayna_textbook_v4u05_022', 22, 'رَواتِب', true),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
