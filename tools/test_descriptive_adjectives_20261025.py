@@ -403,6 +403,16 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفض",
                 ])
+            elif entry["id"] == "ind_adjective_character_20261025_086":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (4, 2, 12))
+                self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (48, 218, 301, 85))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
