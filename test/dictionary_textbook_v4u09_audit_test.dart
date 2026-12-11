@@ -5,7 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'Fourth-level unit 9 preserves the first twenty-six original positions',
+    'Fourth-level unit 9 preserves the first thirty-one original positions',
     () {
       final manifest = jsonDecode(
         File('assets/data/corpus_manifest.json').readAsStringSync(),
@@ -43,6 +43,11 @@ void main() {
         'bayna_textbook_v4u09_024',
         'bayna_textbook_v3u02_023',
         'bayna_textbook_v4u09_026',
+        'editorial_verbs_nature_20261025_001',
+        'bayna_textbook_v4u09_028',
+        'bayna_textbook_v4u09_029',
+        'bayna_textbook_v4u09_030',
+        'bayna_textbook_v4u09_031',
       ];
       final exact = [
         'آتِيَةٌ',
@@ -71,6 +76,11 @@ void main() {
         'رافِض',
         'رَحِمَ / يَرْحَمُ',
         'سائِدُ',
+        'سار / يَسيرُ',
+        'سَلْبِيّ',
+        'سِلَعَ',
+        'سِياسِيّ',
+        'صِراع',
       ];
       for (var i = 0; i < expected.length; i++) {
         final card = unit.singleWhere((w) => w.id == expected[i]);
@@ -86,8 +96,9 @@ void main() {
         expect(ref['index'], 26 + i);
         expect(ref['printed_glossary_page'], 434);
         expect(ref['pdf_glossary_page'], 218);
-        expect(ref['printed_lesson_page'], 237);
-        expect(ref['pdf_lesson_page'], 21);
+        final listeningTranscript = i + 1 == 27;
+        expect(ref['printed_lesson_page'], listeningTranscript ? 452 : 237);
+        expect(ref['pdf_lesson_page'], listeningTranscript ? 236 : 21);
       }
       final refs = unit
           .expand((w) => w.bookReferences)
@@ -100,7 +111,7 @@ void main() {
           );
       expect(
         refs.map((r) => r['printed_glossary_position']),
-        unorderedEquals(List.generate(26, (i) => i + 1)),
+        unorderedEquals(List.generate(31, (i) => i + 1)),
       );
     },
   );

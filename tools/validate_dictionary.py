@@ -220,7 +220,8 @@ def textbook_position(ref: dict) -> int:
     if key == (4, 1, 8) and ref.get("pdf_lesson_page") is not None:
         assert ref["pdf_lesson_page"] == 187 and ref["printed_lesson_page"] == 169, ref
     if key == (4, 2, 9) and ref.get("pdf_lesson_page") is not None:
-        assert ref["pdf_lesson_page"] == 21 and ref["printed_lesson_page"] == 237, ref
+        witness = 236 if ref["printed_glossary_position"] == 27 else 21
+        assert ref["pdf_lesson_page"] == witness and ref["printed_lesson_page"] == witness + 216, ref
     pos = ref["printed_glossary_position"]
     assert type(pos) is int and 1 <= pos <= count, ref
     return pos

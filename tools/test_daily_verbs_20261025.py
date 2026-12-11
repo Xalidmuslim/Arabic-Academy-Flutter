@@ -332,13 +332,21 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (55, 228, 33, 61))
                 self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=68", e["sources"])
             elif e["id"] == "editorial_verbs_nature_20261025_001":
-                ref, = e["book_references"]
+                ref, v4 = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 4, 76))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"]), (28, 228))
                 self.assertNotIn("pdf_lesson_page", ref)
                 self.assertNotIn("printed_lesson_page", ref)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سير", e["sources"])
+                self.assertEqual(
+                    tuple(v4[k] for k in ("book", "part", "chapter", "source_type",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "printed_headword")),
+                    (4, 2, 9, "print_textbook_index_position", 27, 218, "سار / يَسيرُ"),
+                )
+                self.assertEqual((v4["printed_lesson_page"], v4["pdf_lesson_page"]), (452, 236))
+                self.assertIn("https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=236", e["sources"])
             elif e["id"] == "editorial_verbs_social_20261025_050":
                 ref, = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")
