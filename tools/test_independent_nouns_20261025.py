@@ -544,6 +544,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشد",
                         ])
+                    elif entry["id"] == "ind_noun_technology_20261026_054":
+                        ref, = entry["book_references"]
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                         (4, 1, 8, 14, 169, 187))
+                        self.assertEqual(entry["sources"], [
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+                            "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البرنامج+|+البرنامج",
+                        ])
                     elif entry["id"] == "ind_noun_transport_20261026_046":
                         ref, = entry["book_references"]
                         self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
