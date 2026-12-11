@@ -69,6 +69,12 @@ void main() {
       ('bayna_textbook_v4u03_053', 53, 'كِلا', true),
       ('level1_topic1_026', 54, 'مِثال', true),
       ('l2u03_006', 55, 'مَخْطوبَةِ', true),
+      ('bayna_textbook_v4u03_056', 56, 'مَخْلوقات', true),
+      ('bayna_textbook_v4u03_057', 57, 'مَرْءُ', true),
+      ('bayna_textbook_v4u03_058', 58, 'مَقْصودَة', true),
+      ('bayna_textbook_v2u06_060', 59, 'مَنَعَ / يَمْنَعُ', true),
+      ('l4draft06_029', 60, 'مُوافَقَة', true),
+      ('l2u03_013', 61, 'مَوَدَّة', true),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -100,7 +106,7 @@ void main() {
             .toList()
           ..sort();
     expect(positions, [
-      for (var pos = 1; pos <= 55; pos++)
+      for (var pos = 1; pos <= 61; pos++)
         if (pos != 19) pos,
     ]);
   });

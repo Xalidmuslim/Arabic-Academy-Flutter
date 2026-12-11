@@ -35175,7 +35175,7 @@
       "arabic": "مَوَدَّةٌ",
       "meaning_ar": "مَحَبَّةٌ ظَاهِرَةٌ فِي الْمُعَامَلَةِ وَالِاهْتِمَامِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ، وَهُوَ مِنْ مَصَادِرِ «وَدَّ» مِنَ الْجَذْرِ الْمُضَعَّفِ «و د د». أَصْلُ وَزْنِهِ «مَفْعَلَةٌ» قَبْلَ الْإِدْغَامِ."
       ],
       "collocations": [
         "الْمَوَدَّةُ وَالرَّحْمَةُ"
@@ -35183,11 +35183,21 @@
       "examples_ar": [
         "تَزِيدُ الْمَوَدَّةُ بِالْكَلَامِ الطَّيِّبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "مَحَبَّةٌ: فِي مَعْنَى مَيْلِ الْقَلْبِ إِلَى الْغَيْرِ.",
+        "وُدٌّ: مَصْدَرٌ آخَرُ مِنَ الْجَذْرِ نَفْسِهِ فِي هَذَا الْمَعْنَى."
+      ],
+      "antonyms": [
+        "بُغْضٌ: فِي مُقَابَلَةِ الْمَحَبَّةِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«الْمَوَدَّةُ» فَاعِلٌ مَرْفُوعٌ فِي الْمِثَالِ. وَ«التَّمَنِّي» قَدْ يُفْهَمُ مِنَ الْفِعْلِ «وَدَّ» إِذَا قِيلَ «وَدَّ لَوْ»، وَلَا يُجْعَلُ هَذَا مَعْنَى «الْمَوَدَّةِ» بَيْنَ النَّاسِ.",
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ودد",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura30-aya21.html"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -35209,6 +35219,21 @@
           "index": 13,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 95,
+          "printed_glossary_position": 61,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "مَوَدَّة",
+          "attribution_note": "Print 47: مَوَدَّةً وَرَحْمَةً (30:21); affection, not a mere wish.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
