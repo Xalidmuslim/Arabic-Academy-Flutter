@@ -708,7 +708,7 @@
       "arabic": "عَالٍ",
       "meaning_ar": "مُرْتَفِعٌ فِي الْمَكَانِ أَوِ الدَّرَجَةِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «عَلَا يَعْلُو»، وَأَصْلُ وَزْنِهِ «فَاعِلٌ»، مِنْ «ع ل و». الْمُؤَنَّثُ «عَالِيَةٌ». وَهُوَ اسْمٌ مَنْقُوصٌ."
+        "اِسْمُ فَاعِلٍ مِنْ «عَلَا يَعْلُو»، وَأَصْلُ وَزْنِهِ «فَاعِلٌ»، مِنْ «ع ل و». الْمُؤَنَّثُ «عَالِيَةٌ»، وَمُثَنَّاهُ «عَالِيَتَانِ» وَ«عَالِيَتَيْنِ»، وَجَمْعُهُ السَّالِمُ «عَالِيَاتٌ». وَالْمُذَكَّرُ اسْمٌ مَنْقُوصٌ."
       ],
       "synonyms": [
         "مُرْتَفِعٌ: فِي الْمَكَانِ أَوِ الْمُسْتَوَى."
@@ -718,19 +718,22 @@
       ],
       "collocations": [
         "سَقْفٌ عَالٍ",
-        "التَّعْلِيمُ الْعَالِي"
+        "التَّعْلِيمُ الْعَالِي",
+        "الدِّرَاسَةُ الْعَالِيَةُ"
       ],
       "examples_ar": [
         "رَأَيْنَا سُورًا عَالِيًا.",
-        "يَعْمَلُ فِي قِطَاعِ التَّعْلِيمِ الْعَالِي."
+        "يَعْمَلُ فِي قِطَاعِ التَّعْلِيمِ الْعَالِي.",
+        "أَتَمَّ الطَّالِبُ دِرَاسَتَهُ الْعَالِيَةَ."
       ],
-      "usage_note_ar": "تُحْذَفُ يَاءُ «عَالٍ» فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً غَيْرَ مُضَافٍ، وَتَثْبُتُ فِي النَّصْبِ وَمَعَ «أَلْ». وَفِي الْمِثَالِ الثَّانِي «الْعَالِي» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ.",
+      "usage_note_ar": "«عَالِيًا» فِي الْأَوَّلِ نَعْتٌ مَنْصُوبٌ لِـ«سُورًا». وَفِي الثَّانِي «الْعَالِي» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ. وَفِي الثَّالِثِ «الْعَالِيَةَ» نَعْتٌ مَنْصُوبٌ لِـ«دِرَاسَتَهُ». تُحْذَفُ يَاءُ الْمُذَكَّرِ «عَالٍ» فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً غَيْرَ مُضَافٍ، وَتَثْبُتُ فِي الْمُؤَنَّثِ.",
       "additional_meanings_ar": [
         "«التَّعْلِيمُ الْعَالِي»: التَّعْلِيمُ الَّذِي يَلِي الْمَرْحَلَةَ الثَّانَوِيَّةَ، كَالتَّعْلِيمِ الْجَامِعِيِّ."
       ],
       "example_evidence": [
         "independently_written_example",
-        "independently_written_example"
+        "independently_written_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -762,12 +765,29 @@
           "attribution_note": "Print 315: the definite form describes higher education. The unmarked nominal endings of the parenthesis are printed within the same glossary position.",
           "printed_lesson_page": 315,
           "pdf_lesson_page": 109
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 66,
+          "printed_glossary_position": 32,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "عالِيَة",
+          "attribution_note": "Print 101: الدِّرَاسَةَ الثَّانَوِيَّةَ وَالْعَالِيَةَ. The feminine adjective refers to higher education, matched to the established masculine/feminine entry.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علو",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
