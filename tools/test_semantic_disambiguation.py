@@ -43,11 +43,15 @@ class SemanticDisambiguationTests(unittest.TestCase):
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (46, 228, 29, 57))
             elif e["id"] == "semantic_polysemy_20261025_026":
-                ref, = e["book_references"]
+                ref, v4 = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 2, 93))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (58, 228, 24, 52))
+                self.assertEqual(tuple(v4[k] for k in ("book", "part", "chapter", "source_type",
+                                                       "printed_glossary_position", "pdf_glossary_page",
+                                                       "printed_lesson_page", "pdf_lesson_page")),
+                                 (4, 1, 3, "print_textbook_index_position", 63, 218, 47, 65))
             elif e["id"] == "semantic_polysemy_20261025_060":
                 ref, = e["book_references"]
                 self.assertEqual(ref["source_type"], "print_textbook_index_position")

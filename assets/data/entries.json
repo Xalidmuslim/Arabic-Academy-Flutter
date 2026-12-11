@@ -2807,7 +2807,9 @@
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65"
       ],
       "book_reference": {
         "book": 1,
@@ -2839,6 +2841,21 @@
           "pdf_lesson_page": 186,
           "printed_headword": "نَظَرَ / يَنْظُرُ",
           "attribution_note": "The first dialogue says to look at the board and the next illustration labels the present. The chapter 1 link stays."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 96,
+          "printed_glossary_position": 62,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "نَظَرَ / يَنْظُرَ",
+          "attribution_note": "Print 47: أَنْ يَنْظُرَ إِلَى; the index preserves the subjunctive ending, not the indicative يَنْظُرُ.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
@@ -3007,29 +3024,38 @@
       "arabic": "وَضَعَ",
       "meaning_ar": "جَعَلَ الشَّيْءَ فِي مَكَانٍ مُعَيَّنٍ.",
       "synonyms": [
-        "جَعَلَ"
+        "جَعَلَ",
+        "سَنَّ: فِي مَعْنَى وَضْعِ قَانُونٍ أَوْ قَاعِدَةٍ."
       ],
       "antonyms": [
-        "رَفَعَ"
+        "رَفَعَ",
+        "أَلْغَى: فِي مُقَابَلَةِ وَضْعِ قَاعِدَةٍ أَوْ قَانُونٍ وَالْعَمَلِ بِهِمَا."
       ],
       "grammar": [
         "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، مِثَالٌ وَاوِيٌّ؛ جَذْرُهُ «و ض ع». الْمَاضِي «وَضَعَ»، وَالْمُضَارِعُ «يَضَعُ»، وَالْمَصْدَرُ «وَضْعٌ»، وَالْأَمْرُ «ضَعْ». اِسْمُ الْفَاعِلِ «وَاضِعٌ»، وَاسْمُ الْمَفْعُولِ «مَوْضُوعٌ».",
         "يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَيُذْكَرُ مَكَانُهُ بَعْدَ «فِي» أَوْ «عَلَى» أَوْ بِتَرْكِيبٍ مَكَانِيٍّ مِثْلِ «بِجَانِبِ»."
       ],
       "collocations": [
-        "وَضَعَ الْكِتَابَ"
+        "وَضَعَ الْكِتَابَ",
+        "وَضَعَ قَاعِدَةً"
       ],
       "examples_ar": [
         "وَضَعَ الْكِتَابَ عَلَى الطَّاوِلَةِ.",
         "وَضَعْتُ الْقَلَمَ فِي الْحَقِيبَةِ.",
-        "ضَعِ الْهَاتِفَ بِجَانِبِ الْكِتَابِ."
+        "ضَعِ الْهَاتِفَ بِجَانِبِ الْكِتَابِ.",
+        "وَضَعَتِ الْمَدْرَسَةُ قَوَاعِدَ بَسِيطَةً."
       ],
       "usage_note_ar": "تُحْذَفُ الْوَاوُ فِي «يَضَعُ» وَ«ضَعْ». وَفِي «ضَعِ الْهَاتِفَ» كُسِرَ آخِرُ الْأَمْرِ عِنْدَ الْوَصْلِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَ«رَفَعَ» ضِدُّهُ عِنْدَ إِنْزَالِ الشَّيْءِ، لَا فِي كُلِّ مَعَانِيهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَقَرَّ قَاعِدَةً أَوْ أَنْشَأَ نِظَامًا لِيُعْمَلَ بِهِ."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/وضع"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/وضع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
       ],
       "book_reference": {
         "book": 1,
@@ -3060,6 +3086,21 @@
           "pdf_lesson_page": 158,
           "printed_headword": "وَضَعَ / يَضَعُ",
           "attribution_note": "The speaker uses the imperative ضَعْ with the alarm clock. The index gives past and present; the earlier chapter reference stays."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 102,
+          "printed_glossary_position": 68,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "وَضَعَ / يَضَعٌ",
+          "attribution_note": "Print 47: وَضَعَ الْإِسْلَامُ قَوَاعِدَ. The glossary prints a doubled damma on final ʿayn; retained as source, corrected in the lexical form يَضَعُ (verbs do not take tanwin).",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ]
     },
