@@ -834,6 +834,18 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق",
                     "https://sunnah.com/bukhari:887",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_084":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (4, 2, 11, 26, 279, 63))
+                self.assertEqual(ref["printed_headword"], "سَقَطَ / يسقُطُ")
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سقط",
+                ])
+                self.assertIn("مُقَارَبَةِ السُّقُوطِ", e["usage_note_ar"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

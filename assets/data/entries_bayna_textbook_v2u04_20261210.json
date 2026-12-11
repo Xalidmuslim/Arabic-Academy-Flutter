@@ -566,7 +566,8 @@
       ],
       "synonyms": [
         "غَادَرَ: بِحَسَبِ الْمَكَانِ الَّذِي تَرَكَهُ.",
-        "اِنْتَقَلَ: إِذَا كَانَ الْمَقْصُودُ الِانْتِقَالَ إِلَى مَكَانٍ آخَرَ."
+        "اِنْتَقَلَ: إِذَا كَانَ الْمَقْصُودُ الِانْتِقَالَ إِلَى مَكَانٍ آخَرَ.",
+        "سَافَرَ: إِذَا كَانَ الرَّحِيلُ سَفَرًا، كَمَا فِي الدَّرْسِ."
       ],
       "antonyms": [
         "بَقِيَ: فِي مُقَابَلَةِ تَرْكِ الْمَكَانِ.",
@@ -580,7 +581,7 @@
         "رَحَلَتِ الْأُسْرَةُ مِنَ الْقَرْيَةِ إِلَى الْمَدِينَةِ.",
         "رَحَلَ الْمُسَافِرُ عَنِ الْمَدِينَةِ عِنْدَ الْفَجْرِ."
       ],
-      "usage_note_ar": "«رَحَلَ عَنِ الْقَرْيَةِ» يَدُلُّ عَلَى الْمُغَادَرَةِ. وَلَا يَلْزَمُ مِنَ الرَّحِيلِ أَنْ يَكُونَ فِرَاقًا دَائِمًا فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "«رَحَلَ عَنِ الْقَرْيَةِ» يَدُلُّ عَلَى الْمُغَادَرَةِ. وَلَا يَلْزَمُ مِنَ الرَّحِيلِ أَنْ يَكُونَ فِرَاقًا دَائِمًا فِي كُلِّ سِيَاقٍ. شَرَحَ الدَّرْسُ «رَحَلْتُ» بِـ«سَافَرْتُ» فِي سِيَاقِ السَّفَرِ. وَالتَّاءُ فِي «رَحَلْتُ إِلَيْهِ» فَاعِلٌ، وَ«إِلَيْهِ» لِلْوِجْهَةِ. وَفِي مِثَالِ الْأُسْرَةِ كُسِرَتْ تَاءُ التَّأْنِيثِ السَّاكِنَةُ فِي الْوَصْلِ، وَ«الْأُسْرَةُ» فَاعِلٌ. وَفِي الْمِثَالِ الثَّانِي «الْمُسَافِرُ» فَاعِلٌ مَرْفُوعٌ وَ«عِنْدَ» ظَرْفٌ مَنْصُوبٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -611,13 +612,30 @@
           "attribution_note": "The driver-independent family dialogue proposes نَرْحَلُ إِلَى هُنَاكَ; PDF 101 also supplies the verb.",
           "printed_lesson_page": 72,
           "pdf_lesson_page": 100
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 11,
+          "index": 46,
+          "printed_glossary_position": 21,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "رَحَلَ / يَرْحَلُ",
+          "attribution_note": "Print 279: فَرَحَلْتُ (سَافَرْتُ) إِلَيْهِ. This adds a witness for the attested departure sense without replacing the existing level 2 link.",
+          "printed_lesson_page": 279,
+          "pdf_lesson_page": 63
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=100",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=101"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=101",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

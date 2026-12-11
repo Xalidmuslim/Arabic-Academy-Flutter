@@ -35,6 +35,12 @@ void main() {
       ('bayna_textbook_v4u11_018', 'خاتَمَ'),
       ('bayna_textbook_v4u11_019', 'خاطب / يُخاطِبُ'),
       ('bayna_textbook_v4u11_020', 'رَجَفَ / يَرْجُفُ'),
+      ('bayna_textbook_v2u04_020', 'رَحَلَ / يَرْحَلُ'),
+      ('bayna_textbook_v4u11_022', 'رِداء'),
+      ('bayna_textbook_v4u11_023', 'رَعْشَةٌ'),
+      ('bayna_textbook_v4u11_024', 'رَكْبٌ'),
+      ('bayna_textbook_v4u11_025', 'زَعَمَ / يَزْعُم'),
+      ('editorial_verbs_home_20261025_084', 'سَقَطَ / يسقُطُ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
