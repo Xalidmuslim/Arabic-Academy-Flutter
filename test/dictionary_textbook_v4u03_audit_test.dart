@@ -23,6 +23,11 @@ void main() {
       ('l1u6_012', 6, 'اسْتَطَاعَ / يَسْتَطِيعُ', true),
       ('editorial_verbs_social_20261025_064', 7, 'استغنى / يَسْتَغْنِي', true),
       ('editorial_verbs_social_20261025_038', 8, 'اطمأن / يَطْمَئِنُّ', true),
+      ('bayna_textbook_v4u03_009', 9, 'اظْفَرْ', true),
+      ('bayna_scan_v1_492', 10, 'أَغْنَى / يُغْنِي', true),
+      ('bayna_textbook_v4u03_011', 11, 'أَمِنَ / يَأْمَنُ', true),
+      ('bayna_print57_20261207_003', 12, 'انبغى / يَنْبَغِي', true),
+      ('bayna_textbook_v4u03_013', 13, 'تَرِبَ / يَتْرَبُ', true),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
