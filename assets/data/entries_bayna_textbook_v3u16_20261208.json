@@ -1450,13 +1450,30 @@
           "printed_lesson_page": 353,
           "pdf_lesson_page": 169,
           "attribution_note": "Printed headword and contextual sense collated. Definitions and examples independently authored."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 2,
+          "index": 56,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "أَقْدَارِ",
+          "attribution_note": "Print 25: مِنْ أَقْدَارِهِمْ. Social standing (plural of قَدْر), not divine decrees (قَدَر) nor pots (قِدْر). The retained card explicitly covers this sense and plural.",
+          "printed_lesson_page": 25,
+          "pdf_lesson_page": 43
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/القَدْر"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/القَدْر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

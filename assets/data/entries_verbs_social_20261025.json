@@ -831,8 +831,28 @@
       "usage_note_ar": "يَتَعَدَّى بِعَلَى لِبَيَانِ الْعَمَلِ الَّذِي يُسَاعِدُ فِيهِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 2,
+          "index": 55,
+          "printed_glossary_position": 16,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "أعان / يُعِينَ",
+          "attribution_note": "Print 25: وَلِيُعِينَ عَلَى الْحَيَاةِ; purpose with لِـ, subjunctive. The existing merged headword and its verified dictionary form يُعِينُ remain.",
+          "printed_lesson_page": 25,
+          "pdf_lesson_page": 43
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عون"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },
