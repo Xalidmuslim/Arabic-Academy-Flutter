@@ -1021,7 +1021,7 @@
       "arabic": "مَقْبَرَةٌ",
       "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِدَفْنِ الْمَوْتَى.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق ب ر» عَلَى «مَفْعَلَةٍ»، وَجَمْعُهُ «مَقَابِرُ» عَلَى «مَفَاعِلَ». يُجَرُّ الْجَمْعُ بِالْفَتْحَةِ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق ب ر» عَلَى «مَفْعَلَةٍ»، وَوَرَدَ «مَقْبُرَةٌ» بِضَمِّ الْبَاءِ. وَالْمُثَنَّى «مَقْبَرَتَانِ» وَ«مَقْبَرَتَيْنِ». جَمْعُ التَّكْسِيرِ «مَقَابِرُ»، وَيُجَرُّ بِالْفَتْحَةِ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ."
       ],
       "examples_ar": [
         "تَقَعُ الْمَقْبَرَةُ خَارِجَ الْمَدِينَةِ."
@@ -1032,10 +1032,13 @@
         "مَقَابِرُ قَدِيمَةٌ"
       ],
       "synonyms": [
-        "مَدْفَنٌ: قَرِيبٌ عِنْدَمَا يُرَادُ بِهِ مَكَانُ الدَّفْنِ عُمُومًا."
+        "مَدْفَنٌ: قَرِيبٌ عِنْدَمَا يُرَادُ بِهِ مَكَانُ الدَّفْنِ عُمُومًا.",
+        "قَبْرٌ: فِي الِاسْتِعْمَالِ الَّذِي يَدُلُّ عَلَى مَدْفَنٍ وَاحِدٍ، لَا عَلَى مَجْمَعِ الْقُبُورِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "وَقَدْ يُرَادُ بِهَا الْقَبْرُ الْوَاحِدُ فِي بَعْضِ الِاسْتِعْمَالِ الْمُعْجَمِيِّ."
+      ],
       "example_evidence": [
         "independently_written_example"
       ],
@@ -1069,12 +1072,27 @@
           "attribution_note": "Print 43 uses plural مَقَابِرُ; preserve the distinction between a grave and a burial ground.",
           "printed_lesson_page": 43,
           "pdf_lesson_page": 69
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 4,
+          "index": 81,
+          "printed_glossary_position": 45,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "مَقْبَرَةُ",
+          "attribution_note": "Exact singular in the print 200 glossary. No verified unit 4 lesson witness, including scanned listening transcripts. Prior level 3 attestation of the plural remains."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبر",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://sunna.alifta.gov.sa/BookToc/ViewServicePage?bookId=79&mainId=781098"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

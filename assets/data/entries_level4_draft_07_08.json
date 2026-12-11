@@ -2530,18 +2530,29 @@
       "arabic": "مَعْلَمٌ",
       "meaning_ar": "مَكَانٌ أَوْ بِنَاءٌ مَشْهُورٌ يَدُلُّ عَلَى تَارِيخٍ أَوْ ثَقَافَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَالِمُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ع ل م». الْمُثَنَّى «مَعْلَمَانِ» وَ«مَعْلَمَيْنِ»، وَالْجَمْعُ «مَعَالِمُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِلَّا مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
       ],
       "collocations": [
-        "مَعْلَمٌ تَارِيخِيٌّ"
+        "مَعْلَمٌ تَارِيخِيٌّ",
+        "مَعَالِمُ الْمَدِينَةِ",
+        "مَعَالِمُ الْخُطَّةِ"
       ],
       "examples_ar": [
-        "تَشْتَهِرُ الْمَدِينَةُ بِمَعَالِمِهَا."
+        "تَشْتَهِرُ الْمَدِينَةُ بِمَعَالِمِهَا.",
+        "اِسْتَدْلَلْنَا بِمَعْلَمٍ قَرِيبٍ عَلَى الطَّرِيقِ.",
+        "بَيَّنَ الْمُدِيرُ مَعَالِمَ الْخُطَّةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَثَرٌ: لِلْمَعْلَمِ التَّارِيخِيِّ إِذَا كَانَ مِمَّا بَقِيَ مِنْ عَهْدٍ سَابِقٍ.",
+        "عَلَامَةٌ: لِمَا يُسْتَدَلُّ بِهِ فِي الطَّرِيقِ.",
+        "سِمَةٌ بَارِزَةٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "عَلَامَةٌ يُسْتَدَلُّ بِهَا عَلَى الطَّرِيقِ أَوْ يُعْرَفُ بِهَا الْمَوْضِعُ.",
+        "فِي نَحْوِ «مَعَالِمِ الْخُطَّةِ»: خُطُوطُهَا الرَّئِيسَةُ وَسِمَاتُهَا الْبَارِزَةُ."
+      ],
+      "usage_note_ar": "«مَعَالِمِهَا» مَجْرُورَةٌ بِالْكَسْرَةِ مَعَ الْإِضَافَةِ إِلَى الضَّمِيرِ. «مَعْلَمٍ» مَجْرُورٌ بِالْبَاءِ، وَ«مَعَالِمَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ الثَّالِثِ. «مُعَلِّمٌ» اِسْمُ فَاعِلٍ مِنْ «عَلَّمَ»، فَلَا يُخْلَطُ بِـ«مَعْلَمٍ».",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2563,9 +2574,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Level-four independent teaching dictionary draft; not checked against publisher's printed unit vocabulary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 4,
+          "index": 79,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "مَعالمِ",
+          "attribution_note": "Print 69: أَهَمُّ مَعَالِمِ هَذِهِ الْمُدُنِ. Exact plural of the existing مَعْلَم, not the teacher مُعَلِّم. Historic draft references are preserved, not reclassified.",
+          "printed_lesson_page": 69,
+          "pdf_lesson_page": 87
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
+      ]
     },
     {
       "id": "l4draft08_024",

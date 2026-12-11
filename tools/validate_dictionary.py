@@ -75,6 +75,18 @@ TEXTBOOK_INDEX_PAGES = {
 }
 
 
+def validate_unit_indices(book: int, chapter: int, values, glossary_positions) -> None:
+    """Preserve positional references across a documented unresolved headword."""
+    expected = set(range(1, max(values) + 1)) if values else set()
+    # Level 4 part 1, unit 4 position 41: the print alone does not distinguish
+    # the month from the adjective. Keep its slot open; see TEXTBOOK_INDEX_AUDIT.
+    if (book, chapter) == (4, 4) and 77 not in values and 41 not in glossary_positions:
+        if any(pos > 41 and 36 + pos in values for pos in glossary_positions):
+            expected.discard(77)
+    assert set(values) == expected, (
+        f"Non-contiguous indices in book {book} chapter {chapter}")
+
+
 def textbook_position(ref: dict) -> int:
     """Check positional evidence, not the lexicographic accuracy of an entry."""
     assert ref["source_type"] == TEXTBOOK_INDEX_SOURCE, ref
@@ -315,8 +327,7 @@ def validate() -> dict:
                 textbook_positions[key].add(pos)
 
     for (book, chapter), values in sorted(positions.items()):
-        assert sorted(values) == list(range(1, len(values) + 1)), (
-            f"Non-contiguous indices in book {book} chapter {chapter}")
+        validate_unit_indices(book, chapter, values, textbook_positions[book, chapter])
     assert {(1, c) for c in range(1, 17)}.issubset(set(positions)), (
         "Not all 16 level-one unit lists are represented")
     return {
