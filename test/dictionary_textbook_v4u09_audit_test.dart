@@ -4,7 +4,7 @@ import 'package:bayna_dictionary/core/dictionary_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Fourth-level unit 9 preserves the first five original positions', () {
+  test('Fourth-level unit 9 preserves the first eleven original positions', () {
     final manifest = jsonDecode(
       File('assets/data/corpus_manifest.json').readAsStringSync(),
     );
@@ -20,8 +20,14 @@ void main() {
       'bayna_scan_v1_161',
       'bayna_scan_v1_333',
       'bayna_scan_v1_395',
+      'ind_adjective_context_20261025_057',
+      'bayna_scan_v1_553',
+      'l2u11_034',
+      'l2u08_007',
+      'bayna_print34_20261206_007',
+      'bayna_print36_20261206_018',
     ];
-    final exact = ['آتِيَةٌ','أثار / يُثيرُ','الأَديانِ','أشمَلَ','أطْرافِ'];
+    final exact = ['آتِيَةٌ','أثار / يُثيرُ','الأَديانِ','أشمَلَ','أطْرافِ','اقتِصادِيّ','أقْصى','آمَنَ','الإنجاز','أنْماطَ','أوسَعَ'];
     for (var i = 0; i < expected.length; i++) {
       final card = unit.singleWhere((w) => w.id == expected[i]);
       final ref = card.bookReferences.singleWhere(
@@ -50,7 +56,7 @@ void main() {
         );
     expect(
       refs.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(5, (i) => i + 1)),
+      unorderedEquals(List.generate(11, (i) => i + 1)),
     );
   });
 }
