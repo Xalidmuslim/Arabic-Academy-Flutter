@@ -313,7 +313,8 @@
       "arabic": "آتٍ",
       "meaning_ar": "مَنْ سَيَأْتِي أَوْ يَحْضُرُ.",
       "additional_meanings_ar": [
-        "مُقْبِلٌ فِي الزَّمَانِ، أَوْ حَادِثٌ سَيَقَعُ."
+        "مُقْبِلٌ فِي الزَّمَانِ، أَوْ حَادِثٌ سَيَقَعُ.",
+        "وَارِدٌ مِنْ جِهَةٍ مُعَيَّنَةٍ."
       ],
       "grammar": [
         "اِسْمُ فَاعِلٍ مَنْقُوصٌ مِنْ «أَتَى»، وَأَصْلُ وَزْنِهِ «فَاعِلٌ»، وَجَذْرُهُ «أ ـ ت ـ ي»، وَالْمُؤَنَّثُ «آتِيَةٌ».",
@@ -332,15 +333,34 @@
       ],
       "examples_ar": [
         "الضَّيْفُ آتٍ غَدًا.",
-        "هَذَا يَوْمٌ آتٍ."
+        "هَذَا يَوْمٌ آتٍ.",
+        "هَذِهِ رِسَالَةٌ آتِيَةٌ مِنْ مَكْتَبِ الْمُدِيرِ."
       ],
-      "usage_note_ar": "«آتٍ» مِنْ «أَتَى» بِمَعْنَى جَاءَ، وَ«مُؤْتٍ» مِنْ «آتَى» بِمَعْنَى أَعْطَى. وَلَا تَكُونُ الْيَاءُ مَحْذُوفَةً مِنَ «الْآتِي» الْمُعَرَّفِ بِأَلْ.",
-      "book_references": [],
+      "usage_note_ar": "«آتٍ» مِنْ «أَتَى» بِمَعْنَى جَاءَ، وَ«مُؤْتٍ» مِنْ «آتَى» بِمَعْنَى أَعْطَى. وَلَا تَكُونُ الْيَاءُ مَحْذُوفَةً مِنَ «الْآتِي» الْمُعَرَّفِ بِأَلْ. فِي الدَّرْسِ «آتِيَةٌ» خَبَرٌ مَرْفُوعٌ لِـ«الْعَوْلَمَةُ»، وَ«مِنْ» تُبَيِّنُ الْمَصْدَرَ الَّذِي تَأْتِي مِنْهُ، لَا زَمَنَ وُصُولِهَا. وَفِي مِثَالِ الرِّسَالَةِ «آتِيَةٌ» نَعْتٌ مَرْفُوعٌ لِـ«رِسَالَةٌ» وَ«مَكْتَبِ» مَجْرُورٌ بِـ«مِنْ».",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 9,
+          "index": 26,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "آتِيَةٌ",
+          "attribution_note": "Print 237: الْعَوْلَمَةُ آتِيَةٌ مِنْ مَرَاكِزَ, feminine participle denoting origin. The prior printed headword and cross-references remain.",
+          "printed_lesson_page": 237,
+          "pdf_lesson_page": 21
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أتي",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مضي",
-        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/المعرب_والمبني"
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/المعرب_والمبني",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21"
       ],
       "source_group": "original_printed_bayna_page02_restored_editorial",
       "source_provenance": {
