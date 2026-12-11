@@ -60,7 +60,13 @@ class PrintedPageFourteenCollation(unittest.TestCase):
         verb=self.restored[0]
         self.assertEqual(verb["id"],VERB_ID)
         self.assertEqual(verb["arabic"],"أَشْبَهَ")
-        self.assertEqual(verb["book_references"],[])
+        ref, = verb["book_references"]
+        self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
+                         (4, 1, 5, "print_textbook_index_position"))
+        self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
+                          ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                         ("أَشْبَهَ / يُشْبِهُ", 5, 201, 219, 101, 119))
         self.assertEqual((verb["source_provenance"]["pdf_page"],verb["source_provenance"]["printed_page"]),(18,14))
         self.assertEqual(verb["visual_verification"]["scan_sha256"],SHA)
         self.assertEqual(verb["visual_verification"]["examples_status"],"independently_authored_pending_separate_i3rab_review")

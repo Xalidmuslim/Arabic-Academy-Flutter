@@ -1,0 +1,51 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 5 links the first ten original positions', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 5);
+    for (final (id, pos, exact, witness) in const [
+      ('bayna_print40_20261207_005', 1, 'اتَّسَعَ', true),
+      ('bayna_print42_20261207_003', 2, 'احْتَوى / تَحْتَوي', true),
+      ('bayna_scan_v1_227', 3, 'أَرْوِقَةِ', true),
+      ('bayna_textbook_v4u05_004', 4, 'الأَزْهَرُ', true),
+      ('bayna_print14_restored_20261119_001', 5, 'أَشْبَهَ / يُشْبِهُ', true),
+      ('bayna_scan_v1_516', 6, 'أَفْضَلُ', false),
+      ('bayna_textbook_v4u05_007', 7, 'آلاف', true),
+      ('l2u03_027', 8, 'الانْفِصالِ', true),
+      ('bayna_textbook_v3u10_011', 9, 'الأَوقافِ', true),
+      ('bayna_print38_20261206_005', 10, 'الأَيتامِ', true),
+    ]) {
+      final card = unit.singleWhere((w) => w.id == id);
+      final ref = card.bookReferences.singleWhere(
+        (ref) =>
+            ref['source_type'] == 'print_textbook_index_position' &&
+            ref['book'] == 4 &&
+            ref['part'] == 1 &&
+            ref['chapter'] == 5 &&
+            ref['printed_glossary_position'] == pos,
+      );
+      expect(ref['printed_headword'], exact);
+      expect(ref['index'], 34 + pos);
+      expect(ref['printed_glossary_page'], 201);
+      expect(ref['pdf_glossary_page'], 219);
+      expect(ref['printed_lesson_page'], witness ? 101 : null);
+      expect(ref['pdf_lesson_page'], witness ? 119 : null);
+    }
+    expect(
+      unit.any((w) => w.id == 'bayna_scan_v1_312'),
+      isFalse,
+      reason: 'The comparative أَشْبَهُ is not the verbal pair',
+    );
+  });
+}

@@ -72,12 +72,14 @@
         "جَمْعُ تَكْسِيرٍ عَلَى «أَفْعَالٍ» لِـ«وَقْفٍ»، مِنْ «و ق ف». وَهَذَا جَمْعُ الِاسْمِ بِمَعْنَى الْمَالِ الْمَوْقُوفِ."
       ],
       "examples_ar": [
-        "خُصِّصَتْ أَوْقَافٌ لِلْمَكْتَبَةِ."
+        "خُصِّصَتْ أَوْقَافٌ لِلْمَكْتَبَةِ.",
+        "اِنْتَفَعَ الطُّلَّابُ بِرِبْحِ الْأَوْقَافِ."
       ],
-      "usage_note_ar": "«أَوْقَافٌ» نَائِبُ فَاعِلٍ، وَ«لِلْمَكْتَبَةِ» يَدُلُّ عَلَى جِهَةِ الِانْتِفَاعِ. وَ«أَوْقَافٌ» غَيْرُ «أَوْقَاتٍ» جَمْعِ «وَقْتٍ».",
+      "usage_note_ar": "«أَوْقَافٌ» نَائِبُ فَاعِلٍ فِي الْمِثَالِ الْأَوَّلِ، وَ«لِلْمَكْتَبَةِ» يَدُلُّ عَلَى جِهَةِ الِانْتِفَاعِ. وَفِي الثَّانِي «رِبْحِ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ إِلَى «الْأَوْقَافِ». وَ«أَوْقَافٌ» غَيْرُ «أَوْقَاتٍ» جَمْعِ «وَقْتٍ».",
       "collocations": [
         "أَوْقَافٌ لِلْمَكْتَبَةِ",
-        "مَنَافِعُ الْأَوْقَافِ"
+        "مَنَافِعُ الْأَوْقَافِ",
+        "رِبْحُ الْأَوْقَافِ"
       ],
       "synonyms": [
         "أَمْلَاكٌ مَوْقُوفَةٌ"
@@ -85,7 +87,8 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -117,12 +120,29 @@
           "attribution_note": "Print 227 أَوْقَافًا and الْأَوْقَافِ, charitable endowments; lexical description, not legal guidance.",
           "printed_lesson_page": 227,
           "pdf_lesson_page": 43
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 43,
+          "printed_glossary_position": 9,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "الأَوقافِ",
+          "attribution_note": "Print 101: رِبْحِ الْأَوْقَافِ, revenues of endowments. Old level 3 attestation preserved.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقف",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119"
       ],
       "source_group": "print_textbook_index_independent_article"
     },

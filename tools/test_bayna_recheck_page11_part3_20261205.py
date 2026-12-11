@@ -24,5 +24,11 @@ class RecheckPageElevenPartThree(unittest.TestCase):
                 raw = original[f'bayna_scan_v1_{n:03}']
                 self.assertEqual(raw['arabic'], word)
                 self.assertIn(marker, ' '.join(raw[field]))
-                self.assertEqual(raw['examples_ar'], [r['ar'] for r in overlay[word]['examples']])
+                expected_examples = [r['ar'] for r in overlay[word]['examples']]
+                if word == "أَرْوِقَةٌ":
+                    expected_examples += ["سَكَنَ بَعْضُ الطُّلَّابِ فِي أَرْوِقَةِ الْأَزْهَرِ."]
+                    ref, = raw['book_references']
+                    self.assertEqual((ref['pdf_glossary_page'], ref['printed_glossary_position'],
+                                      ref['pdf_lesson_page']), (219, 3, 119))
+                self.assertEqual(raw['examples_ar'], expected_examples)
                 self.assertRegex(ledger, rf'{word}\t[^\n]*\t11/15\tyes\tchecked_2026-12-05\n')

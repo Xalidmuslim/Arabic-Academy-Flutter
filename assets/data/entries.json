@@ -36102,10 +36102,12 @@
       ],
       "collocations": [
         "اِنْفِصَالُ عُضْوٍ عَنِ الْمَجْمُوعَةِ",
-        "اِنْفِصَالُ الزَّوْجَيْنِ"
+        "اِنْفِصَالُ الزَّوْجَيْنِ",
+        "اِنْفِصَالٌ عَنْ حَلْقَةِ الدِّرَاسَةِ"
       ],
       "examples_ar": [
-        "تَحَدَّثَا عَنِ الِانْفِصَالِ."
+        "تَحَدَّثَا عَنِ الِانْفِصَالِ.",
+        "قَرَّرَ الطَّالِبُ الِانْفِصَالَ عَنْ حَلْقَتِهِ."
       ],
       "synonyms": [
         "اِفْتِرَاقٌ: فِي الْمُفَارَقَةِ وَالْعِلَاقَةِ."
@@ -36117,12 +36119,14 @@
       "additional_meanings_ar": [
         "اِنْقِطَاعُ عِلَاقَةِ الزَّوْجَيْنِ أَوْ تَرْكُهُمَا الْعَيْشَ مَعًا."
       ],
-      "usage_note_ar": "أَلِفُ الِاثْنَيْنِ فِي «تَحَدَّثَا» فَاعِلٌ، وَ«الِانْفِصَالِ» مَجْرُورٌ بِـ«عَنْ». لَفْظُ الِانْفِصَالِ عَامٌّ، فَلَا يَدُلُّ بِنَفْسِهِ عَلَى وَقُوعِ الطَّلَاقِ. مِثَالُ الْمَصْدَرِ فِي الْمَعْجَمِ جَاءَ تَحْتَ الْفِعْلِ «اِنْفَصَلَ».",
+      "usage_note_ar": "أَلِفُ الِاثْنَيْنِ فِي «تَحَدَّثَا» فَاعِلٌ، وَ«الِانْفِصَالِ» مَجْرُورٌ بِـ«عَنْ» فِي الْمِثَالِ الْأَوَّلِ. وَفِي الثَّانِي «الِانْفِصَالَ» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«عَنْ حَلْقَتِهِ» جَارٌّ وَمَجْرُورٌ يَتَعَلَّقَانِ بِالْمَصْدَرِ. اللَّفْظُ عَامٌّ، فَلَا يَدُلُّ بِنَفْسِهِ عَلَى وُقُوعِ الطَّلَاقِ.",
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -36145,6 +36149,21 @@
           "index": 27,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 42,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "الانْفِصالِ",
+          "attribution_note": "Print 101: بِالِانْفِصَالِ عَنْ حَلْقَتِهِ, leaving a study circle; not the marital sense alone.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ],
       "source_provenance": {
@@ -36168,6 +36187,7 @@
         "editorial_case_ending_not_printed": true
       },
       "example_evidence": [
+        "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
       ]
     },

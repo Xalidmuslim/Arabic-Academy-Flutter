@@ -53,6 +53,18 @@ class PrintedPage27CorpusReconciliation(unittest.TestCase):
                                                "assets/data/entries_bayna_textbook_v2u10_20261210.json")])
                     self.assertEqual(h["existing_corpus_matches"], [])
                     actual = []
+                if h["headword"] == "آلَافٌ":
+                    # Later textbook entry; the historic dictionary reconciliation is a snapshot.
+                    path = "assets/data/entries_bayna_textbook_v4u05_20261211.json"
+                    self.assertEqual(actual, [("bayna_textbook_v4u05_007", path)])
+                    entry = next(e for e in json.loads((ROOT/path).read_text())["entries"]
+                                 if e["id"] == "bayna_textbook_v4u05_007")
+                    ref, = entry["book_references"]
+                    self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                      ref["pdf_lesson_page"]), (7, 219, 119))
+                    self.assertNotIn("source_provenance", entry)
+                    self.assertEqual(h["existing_corpus_matches"], [])
+                    actual = []
                 if h["headword"] == "أَكْثَرُ":
                     # The textbook homograph is a separate, independently sourced elative.
                     path = "assets/data/entries_bayna_textbook_v2u12_20261210.json"
