@@ -46,6 +46,11 @@ void main() {
       ('bayna_textbook_v4u04_029', 29, 'عَبْر'),
       ('editorial_verbs_learning_20261025_074', 30, 'عَدّ / يَعُدّ'),
       ('l2u11_027', 31, 'فَريضَة'),
+      ('bayna_textbook_v4u04_032', 32, 'قُباء'),
+      ('bayna_textbook_v4u04_033', 33, 'قَبْرُ'),
+      ('bayna_textbook_v4u04_034', 34, 'القُدْسُ'),
+      ('demo19', 35, 'قَديمَةُ'),
+      ('bayna_textbook_v4u04_036', 36, 'قَسَّمَ / يقسِّمُ'),
     ]) {
       final card = unit.singleWhere((w) => w.id == id);
       final ref = card.bookReferences.singleWhere(
@@ -60,7 +65,7 @@ void main() {
       expect(ref['printed_glossary_page'], 200);
       expect(ref['pdf_glossary_page'], 218);
       final pdf = switch (pos) {
-        15 || 27 => null,
+        15 || 27 || 33 => null,
         18 => 99,
         20 => 93,
         _ => 87,
@@ -83,6 +88,6 @@ void main() {
             .map((r) => r['printed_glossary_position'] as int)
             .toList()
           ..sort();
-    expect(positions, [for (var pos = 1; pos <= 31; pos++) pos]);
+    expect(positions, [for (var pos = 1; pos <= 36; pos++) pos]);
   });
 }
