@@ -27,8 +27,21 @@ class PracticalCraftCorpusTests(unittest.TestCase):
             self.assertTrue(item["grammar"], item["arabic"])
             self.assertTrue(item["collocations"], item["arabic"])
             self.assertTrue(item["examples_ar"], item["arabic"])
-            self.assertEqual(item["book_references"], [], item["arabic"])
-            if item["id"] == "editorial_crafts_20261025_060":
+            if item["id"] == "editorial_crafts_20261025_046":
+                ref, = item["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"],
+                                  ref["printed_glossary_position"], ref["pdf_glossary_page"],
+                                  ref["pdf_lesson_page"], ref["source_type"]),
+                                 (4, 1, 8, 20, 219, 187, "print_textbook_index_position"))
+            else:
+                self.assertEqual(item["book_references"], [], item["arabic"])
+            if item["id"] == "editorial_crafts_20261025_046":
+                self.assertEqual(item["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حذر",
+                ])
+            elif item["id"] == "editorial_crafts_20261025_060":
                 self.assertEqual(item["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لصق",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
