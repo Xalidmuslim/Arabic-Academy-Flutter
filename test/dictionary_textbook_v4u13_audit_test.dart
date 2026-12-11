@@ -29,6 +29,12 @@ void main() {
       ('bayna_print33_20261206_020', 'أَنْظارَ'),
       ('bayna_textbook_v4u13_013', 'بُروز'),
       ('ind_adjective_cognition_20261025_062', 'التَّجْرِيبِيَّةِ'),
+      ('bayna_textbook_v4u13_015', 'تَسْخيرِ'),
+      ('bayna_textbook_v4u13_016', 'تَعَرُّف'),
+      ('bayna_textbook_v4u13_017', 'جَبْرِ'),
+      ('bayna_textbook_v4u13_018', 'خِرَق'),
+      ('bayna_textbook_v4u13_019', 'خِلافَة'),
+      ('l1u10_006', 'صِفْرِ'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
@@ -49,7 +55,9 @@ void main() {
       expect(ref['printed_glossary_position'], i + 1);
       expect(ref['printed_glossary_page'], 435);
       expect(ref['pdf_glossary_page'], 219);
-      final indexedOnly = id == 'ind_noun_commerce_20261026_024';
+      final indexedOnly =
+          id == 'ind_noun_commerce_20261026_024' ||
+          id == 'bayna_textbook_v4u13_019';
       expect(ref['printed_lesson_page'], indexedOnly ? isNull : 333);
       expect(ref['pdf_lesson_page'], indexedOnly ? isNull : 117);
     }
