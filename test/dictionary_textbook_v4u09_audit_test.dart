@@ -5,7 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'Fourth-level unit 9 preserves the first thirty-one original positions',
+    'Fourth-level unit 9 preserves the first thirty-four original positions',
     () {
       final manifest = jsonDecode(
         File('assets/data/corpus_manifest.json').readAsStringSync(),
@@ -48,6 +48,9 @@ void main() {
         'bayna_textbook_v4u09_029',
         'bayna_textbook_v4u09_030',
         'bayna_textbook_v4u09_031',
+        'bayna_textbook_v4u09_032',
+        'bayna_textbook_v4u09_033',
+        'bayna_textbook_v4u09_034',
       ];
       final exact = [
         'آتِيَةٌ',
@@ -81,6 +84,9 @@ void main() {
         'سِلَعَ',
         'سِياسِيّ',
         'صِراع',
+        'ضُعَفاء',
+        'عادى / يُعَادي',
+        'عَلاقات',
       ];
       for (var i = 0; i < expected.length; i++) {
         final card = unit.singleWhere((w) => w.id == expected[i]);
@@ -111,7 +117,7 @@ void main() {
           );
       expect(
         refs.map((r) => r['printed_glossary_position']),
-        unorderedEquals(List.generate(31, (i) => i + 1)),
+        unorderedEquals(List.generate(34, (i) => i + 1)),
       );
     },
   );
