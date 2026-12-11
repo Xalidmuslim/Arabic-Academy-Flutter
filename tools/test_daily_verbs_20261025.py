@@ -565,7 +565,7 @@ class VerbLexiconTests(unittest.TestCase):
                                  ("أَتْقَنَ / يُتْقِنُ", 3, 173, 200, 63, 89))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/تقن", e["sources"])
             elif e["id"] == "editorial_verbs_social_20261025_049":
-                ref, = e["book_references"]
+                ref, v4 = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
                                  (3, 1, 4, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"],
@@ -576,7 +576,15 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كره",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                 ])
+                self.assertEqual(
+                    tuple(v4[k] for k in ("book", "part", "chapter", "source_type",
+                                          "printed_glossary_position", "pdf_glossary_page",
+                                          "pdf_lesson_page", "printed_headword")),
+                    (4, 2, 9, "print_textbook_index_position", 42, 218, 21, "كَرِهَ / يَكْرَهُ"),
+                )
             elif e["id"] in {"editorial_verbs_learning_20261025_067", "editorial_verbs_home_20261025_065"}:
                 ref, = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),
