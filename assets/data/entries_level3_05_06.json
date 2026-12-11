@@ -326,7 +326,8 @@
       ],
       "collocations": [
         "كَاتِبُ الْقِصَّةِ",
-        "كُتَّابُ الْقِصَصِ"
+        "كُتَّابُ الْقِصَصِ",
+        "كَاتِبٌ بَلِيغٌ"
       ],
       "examples_ar": [
         "الْكَاتِبُ مَشْهُورٌ بِقِصَصِهِ.",
@@ -336,7 +337,7 @@
         "مُؤَلِّفٌ: فِيمَنْ يُنْشِئُ كِتَابًا أَوْ نَصًّا، لَا فِي كُلِّ مَنْ يَكْتُبُ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«كُتَّابٌ» جَمْعُ «كَاتِبٍ»، وَ«كُتُبٌ» جَمْعُ «كِتَابٍ». وَ«مُخْتَلِفِينَ» فِي الْمِثَالِ نَعْتٌ مَجْرُورٌ بِالْيَاءِ.",
+      "usage_note_ar": "«كُتَّابٌ» جَمْعُ «كَاتِبٍ»، وَ«كُتُبٌ» جَمْعُ «كِتَابٍ». وَ«مُخْتَلِفِينَ» فِي الْمِثَالِ نَعْتٌ مَجْرُورٌ بِالْيَاءِ. «الْكَاتِبُ» مُبْتَدَأٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«كُتَّابٍ» مَجْرُورٌ بِاللَّامِ فِي الثَّانِي. وَفِي الدَّرْسِ «كَاتِبٌ» مَعْطُوفٌ مَرْفُوعٌ، وَ«بَلِيغٌ» نَعْتُهُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -373,13 +374,30 @@
           "attribution_note": "Print 280 كُتَّاب and الْكُتَّاب; plural of writer, not كِتَابٌ and not the school sense.",
           "printed_lesson_page": 280,
           "pdf_lesson_page": 74
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 8,
+          "index": 70,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "كاتِبٌ",
+          "attribution_note": "Print 169: وَكَاتِبٌ بَلِيغٌ, meaning an author. Earlier unit evidence for the plural كُتَّاب remains separate.",
+          "printed_lesson_page": 169,
+          "pdf_lesson_page": 187
         }
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=74",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187"
       ]
     },
     {
@@ -1726,17 +1744,24 @@
       "arabic": "مُتَخَصِّصٌ",
       "meaning_ar": "شَخْصٌ تَعَلَّمَ مَجَالًا مُعَيَّنًا وَيَعْمَلُ فِيهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُتَخَصِّصُونَ"
+        "اسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَخَصَّصَ»، وَجَذْرُهُ «خ ص ص». الْمُؤَنَّثُ «مُتَخَصِّصَةٌ»، وَالْجَمْعُ «مُتَخَصِّصُونَ» فِي الرَّفْعِ وَ«مُتَخَصِّصِينَ» فِي النَّصْبِ وَالْجَرِّ، وَ«مُتَخَصِّصَاتٌ» لِلْمُؤَنَّثِ."
       ],
       "collocations": [
-        "طَبِيبٌ مُتَخَصِّصٌ"
+        "طَبِيبٌ مُتَخَصِّصٌ",
+        "مُتَخَصِّصٌ فِي اللُّغَةِ"
       ],
       "examples_ar": [
-        "سَافَرَ الْمُتَخَصِّصُ لِإِكْمَالِ بَحْثِهِ."
+        "سَافَرَ الْمُتَخَصِّصُ لِإِكْمَالِ بَحْثِهِ.",
+        "سَأَلْتُ مُتَخَصِّصَةً فِي التَّارِيخِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُخْتَصٌّ: فِيمَنْ عُنِيَ بِمَجَالٍ وَاحِدٍ.",
+        "خَبِيرٌ: قَرِيبٌ إِذَا ثَبَتَتْ خِبْرَتُهُ فِي مَجَالِهِ."
+      ],
+      "antonyms": [
+        "غَيْرُ مُتَخَصِّصٍ: مُقَابِلٌ وَصْفِيٌّ، وَلَا يَلْزَمُ مِنْهُ الْجَهْلُ بِالْمَجَالِ."
+      ],
+      "usage_note_ar": "«الْمُتَخَصِّصُ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«مُتَخَصِّصَةً» مَفْعُولٌ بِهِ فِي الثَّانِي. وَ«الْمُتَخَصِّصِينَ» فِي الدَّرْسِ مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَيُقَالُ «تَخَصَّصَ فِي مَجَالٍ» لِبَيَانِ الِاخْتِصَاصِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1758,10 +1783,29 @@
           "index": 5,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic confirmed in TOC, candidate original definitions, headwords not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 8,
+          "index": 74,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "مُتَخَصِّصينَ",
+          "attribution_note": "Print 169: عَلَى أَيْدِي كِبَارِ الْمُتَخَصِّصِينَ, sound masculine plural in the genitive, linked to the existing singular.",
+          "printed_lesson_page": 169,
+          "pdf_lesson_page": 187
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص"
+      ]
     },
     {
       "id": "l3u06_006",
