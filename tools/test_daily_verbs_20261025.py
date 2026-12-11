@@ -823,6 +823,17 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_085":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (4, 2, 10, 26, 259, 43))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق",
+                    "https://sunnah.com/bukhari:887",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
