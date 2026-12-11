@@ -110,8 +110,8 @@ void main() {
         expect(ref['printed_headword'], exact);
         expect(ref['printed_glossary_page'], 200);
         expect(ref['pdf_glossary_page'], 218);
-        expect(ref['printed_lesson_page'], pos == 61 ? null : 25);
-        expect(ref['pdf_lesson_page'], pos == 61 ? null : 43);
+        expect(ref['printed_lesson_page'], pos == 61 ? 26 : 25);
+        expect(ref['pdf_lesson_page'], pos == 61 ? 44 : 43);
       }
     },
   );
