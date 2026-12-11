@@ -1534,17 +1534,37 @@
       ],
       "collocations": [
         "إِيجَادُ نَتِيجَةٍ",
-        "أَوْجِدْ حَاصِلَ الضَّرْبِ"
+        "أَوْجِدْ حَاصِلَ الضَّرْبِ",
+        "أَوْجَدَ ارْتِبَاطًا"
       ],
       "examples_ar": [
         "أَوْجَدَ اللَّهُ الْخَلْقَ مِنْ عَدَمٍ.",
-        "أَوْجِدْ حَاصِلَ ضَرْبِ ٢ × ٣."
+        "أَوْجِدْ حَاصِلَ ضَرْبِ ٢ × ٣.",
+        "أَوْجَدَ التَّعَاوُنُ صِلَةً بَيْنَ الْمَدْرَسَتَيْنِ."
       ],
-      "usage_note_ar": "«اللَّهُ» فَاعِلٌ وَ«الْخَلْقَ» مَفْعُولٌ بِهِ. وَ«أَوْجِدْ» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَ«حَاصِلَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. لَا تَخْلِطْ بَيْنَ «وَجَدَ» بِمَعْنَى عَثَرَ عَلَى شَيْءٍ، وَ«أَوْجَدَ» بِمَعْنَى أَنْشَأَهُ.",
-      "book_references": [],
+      "usage_note_ar": "«اللَّهُ» فَاعِلٌ وَ«الْخَلْقَ» مَفْعُولٌ بِهِ. وَ«أَوْجِدْ» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَ«حَاصِلَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. لَا تَخْلِطْ بَيْنَ «وَجَدَ» بِمَعْنَى عَثَرَ عَلَى شَيْءٍ، وَ«أَوْجَدَ» بِمَعْنَى أَنْشَأَهُ. «التَّعَاوُنُ» فَاعِلٌ فِي الثَّالِثِ، وَ«صِلَةً» مَفْعُولٌ بِهِ. وَ«بَيْنَ» ظَرْفٌ مُضَافٌ إِلَى «الْمَدْرَسَتَيْنِ»، الْمَجْرُورِ بِالْيَاءِ لِأَنَّهُ مُثَنًّى.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 7,
+          "index": 43,
+          "printed_glossary_position": 8,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "أوجَدَ",
+          "attribution_note": "Print 147: هَكَذَا أَوْجَدَ الْإِسْلَامُ ارْتِبَاطًا بَيْنَهُ وَبَيْنَ اللُّغَةِ الْعَرَبِيَّةِ. In this context caused a connection to exist, not merely found it.",
+          "printed_lesson_page": 147,
+          "pdf_lesson_page": 165
+        }
+      ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجد",
-        "https://elearnningcontent.blob.core.windows.net/elearnningcontent/content/2025/Primary/Primary5/Term2/Streem/Math_ARABIC_Prim5_TR2_H_W6.pdf#page=2"
+        "https://elearnningcontent.blob.core.windows.net/elearnningcontent/content/2025/Primary/Primary5/Term2/Streem/Math_ARABIC_Prim5_TR2_H_W6.pdf#page=2",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
       ],
       "source_group": "original_printed_bayna_page35_editorial",
       "source_provenance": {
@@ -1568,7 +1588,8 @@
       },
       "example_evidence": [
         "printed_source_example",
-        "printed_source_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
