@@ -88,7 +88,18 @@ class PrintedPageTwoRestoration(unittest.TestCase):
                         "pdf_lesson_page", "printed_headword")),
                         (4, 2, 9, "print_textbook_index_position", 1, 218, 21, "آتِيَةٌ"))
                 else:
-                    self.assertEqual(e["book_references"], [])
+                    u10 = {"bayna_print02_restored_20261118_002": (1, "الإِبطِ")}
+                    if e["id"] in u10:
+                        ref, = e["book_references"]
+                        pos, head = u10[e["id"]]
+                        self.assertEqual(
+                            tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                   "printed_glossary_position", "printed_headword",
+                                                   "pdf_glossary_page", "pdf_lesson_page")),
+                            (4, 2, 10, "print_textbook_index_position", pos, head, 218, 43),
+                        )
+                    else:
+                        self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["visual_verification"]["examples_status"],
                                  "independently_authored_pending_separate_i3rab_review")
                 self.assertGreaterEqual(len(e["grammar"]), 2)

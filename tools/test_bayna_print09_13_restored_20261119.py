@@ -95,7 +95,18 @@ class PrintedNineThirteenRestorations(unittest.TestCase):
                                      (4, 1, 1, "print_textbook_index_position", 5, 218, 3, 21))
                     self.assertEqual(ref["printed_headword"], "الْأُسَرُ")
                 else:
-                    self.assertEqual(x["book_references"], [])
+                    u10 = {"bayna_print09_13_restored_20261119_003": (2, "الأَذَى"), "bayna_print09_13_restored_20261119_004": (3, "الأَراكِ")}
+                    if x["id"] in u10:
+                        ref, = x["book_references"]
+                        pos, head = u10[x["id"]]
+                        self.assertEqual(
+                            tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                   "printed_glossary_position", "printed_headword",
+                                                   "pdf_glossary_page", "pdf_lesson_page")),
+                            (4, 2, 10, "print_textbook_index_position", pos, head, 218, 43),
+                        )
+                    else:
+                        self.assertEqual(x["book_references"], [])
                 self.assertTrue(x["meaning_ar"])
                 self.assertGreaterEqual(len(x["grammar"]), 2)
                 self.assertGreaterEqual(len(x["examples_ar"]), 2)
