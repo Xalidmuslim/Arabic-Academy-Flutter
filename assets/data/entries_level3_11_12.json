@@ -933,10 +933,29 @@
           "index": 20,
           "official_end_glossary_checked": false,
           "attribution_note": "TOC topic verified; Arabic meanings original, not exact printed vocabulary index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 2,
+          "index": 87,
+          "printed_glossary_position": 48,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "قَوْل",
+          "attribution_note": "Print 25: بِالْقَوْلِ الصَّادِقِ and قَوْلَ اللَّهِ. Noun of speech; preserve ID.",
+          "printed_lesson_page": 25,
+          "pdf_lesson_page": 43
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"
+      ]
     },
     {
       "id": "l3u11_021",
