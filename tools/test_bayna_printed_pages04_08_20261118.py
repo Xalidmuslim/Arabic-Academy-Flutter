@@ -99,7 +99,14 @@ class FivePrintedPagesBatch(unittest.TestCase):
                 self.assertIn(nfc(e["arabic"]), {nfc(w) for w in MISSING[pdf]})
                 self.assertEqual(e["source_provenance"]["scan_sha256"], SHA)
                 self.assertEqual(e["source_provenance"]["printed_page"], pdf-4)
-                self.assertEqual(e["book_references"], [])
+                if e["id"] == "bayna_print04_08_restored_20261118_004":
+                    ref, = e["book_references"]
+                    self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                            "printed_glossary_position", "pdf_glossary_page",
+                                                            "printed_lesson_page", "pdf_lesson_page")),
+                                     (4, 1, 4, "print_textbook_index_position", 3, 218, 69, 87))
+                else:
+                    self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["visual_verification"]["examples_status"],
                                  "independently_authored_pending_separate_i3rab_review")
                 self.assertGreaterEqual(len(e["grammar"]),2)
