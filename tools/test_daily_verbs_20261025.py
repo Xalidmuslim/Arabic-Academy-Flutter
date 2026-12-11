@@ -813,6 +813,16 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_025":
+                ref, = e["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (4, 2, 10, 13, 259, 43))
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

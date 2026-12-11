@@ -25,6 +25,12 @@ void main() {
       ('bayna_scan_v1_413', 'الأَظافِرِ'),
       ('l2u03_028', 'الالتِزامِ'),
       ('bayna_textbook_v4u10_010', 'إِماطَةُ'),
+      null,
+      ('bayna_textbook_v4u10_012', 'تَخَلّصُ'),
+      ('editorial_verbs_nature_20261025_025', 'تَفَرّقَ / يَتَفَرّقُ'),
+      ('editorial_agriculture_20261026_094', 'تَقليمُ'),
+      ('bayna_textbook_v4u10_015', 'جُنُب'),
+      ('bayna_textbook_v4u10_016', 'حَياءُ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
@@ -37,7 +43,7 @@ void main() {
         );
     expect(
       exact.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(10, (i) => i + 1)),
+      unorderedEquals(List.generate(16, (i) => i + 1)..remove(11)),
     );
     final comparative = words.singleWhere((w) => w.id == 'bayna_scan_v1_410');
     expect(
@@ -47,7 +53,9 @@ void main() {
       isFalse,
     );
     for (var i = 0; i < expected.length; i++) {
-      final (id, headline) = expected[i];
+      final item = expected[i];
+      if (item == null) continue;
+      final (id, headline) = item;
       final word = unit.singleWhere((w) => w.id == id);
       final ref = word.bookReferences.singleWhere(
         (r) => r['book'] == 4 && r['part'] == 2 && r['chapter'] == 10,

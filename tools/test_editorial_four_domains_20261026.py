@@ -112,6 +112,17 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبز",
                 ])
+            elif entry["id"] == "editorial_agriculture_20261026_094":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                 (4, 2, 10, 14, 259, 43))
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلم",
+                    "https://sunnah.com/bukhari:5889",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

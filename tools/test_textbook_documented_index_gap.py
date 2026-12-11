@@ -20,3 +20,16 @@ class DocumentedGlossaryGapTest(unittest.TestCase):
     def test_contiguous_indices_pass_before_and_after_gap_is_resolved(self):
         validate_unit_indices(4, 4, set(range(1, 77)), set(range(1, 41)))
         validate_unit_indices(4, 4, set(range(1, 84)), set(range(1, 48)))
+
+    def test_unit_ten_unresolved_position_does_not_shift_numbering(self):
+        actual = set(range(1, 42)) - {36}
+        validate_unit_indices(4, 10, actual, set(range(1, 17)) - {11})
+        for b, c, indices, positions in (
+            (4, 9, actual, {12}),
+            (4, 10, actual - {35}, {12}),
+            (4, 10, actual, {11, 12}),
+            (4, 10, actual, {1, 10}),
+        ):
+            with self.subTest(book=b, chapter=c, positions=positions):
+                with self.assertRaises(AssertionError):
+                    validate_unit_indices(b, c, indices, positions)

@@ -874,21 +874,50 @@
       "id": "editorial_verbs_nature_20261025_025",
       "arabic": "تَفَرَّقَ",
       "meaning_ar": "اِبْتَعَدَتْ أَجْزَاءُ جَمَاعَةٍ بَعْضُهَا عَنْ بَعْضٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَبَاعَدَتْ خُصَلُ الشَّعْرِ فَلَمْ تَجْتَمِعْ عَلَى هَيْئَةٍ وَاحِدَةٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَفَرَّقُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ف ر ق» عَلَى وَزْنِ «تَفَعَّلَ»: الْمَاضِي تَفَرَّقَ، وَالْمُضَارِعُ يَتَفَرَّقُ، وَالْمَصْدَرُ تَفَرُّقٌ، وَالْأَمْرُ تَفَرَّقْ، وَاسْمُ الْفَاعِلِ مُتَفَرِّقٌ. يُقَالُ: تَفَرَّقُوا فِي الْأَمَاكِنِ، وَتَفَرَّقُوا عَنْ مَجْلِسِهِمْ."
       ],
       "collocations": [
-        "تَفَرَّقَ الْجَمْعُ"
+        "تَفَرَّقَ الْجَمْعُ",
+        "تَفَرَّقَ شَعْرُهُ"
       ],
       "examples_ar": [
         "تَفَرَّقَ الطُّلَّابُ بَعْدَ انْتِهَاءِ الدَّرْسِ."
       ],
-      "usage_note_ar": "يُقَابِلُهُ التَّجَمُّعُ فِي كَثِيرٍ مِنَ السِّيَاقَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "يُقَابِلُهُ التَّجَمُّعُ فِي كَثِيرٍ مِنَ السِّيَاقَاتِ. التَّفَرُّقُ يَحْدُثُ لِلْفَاعِلِ نَفْسِهِ؛ أَمَّا «فَرَّقَ» فَيَتَعَدَّى إِلَى مَفْعُولٍ بِهِ. وَفِي مِثَالِ الْبِطَاقَةِ «الطُّلَّابُ» فَاعِلٌ، وَ«بَعْدَ» ظَرْفٌ مَنْصُوبٌ وَهُوَ مُضَافٌ. وَفِي شَاهِدِ الدَّرْسِ «شَعْرُهُ» فَاعِلٌ مَرْفُوعٌ.",
+      "synonyms": [
+        "اِفْتَرَقَ: فِي ذَهَابِ أَفْرَادِ الْجَمْعِ فِي جِهَاتٍ مُخْتَلِفَةٍ.",
+        "تَبَعْثَرَ: تَقْرِيبٌ لِمَعْنَى تَنَاثُرِ خُصَلِ الشَّعْرِ فِي السِّيَاقِ."
+      ],
+      "antonyms": [
+        "اِجْتَمَعَ: فِي الْجَمَاعَةِ.",
+        "اِنْضَمَّتِ الْخُصَلُ بَعْضُهَا إِلَى بَعْضٍ: مُقَابِلٌ سِيَاقِيٌّ لِتَفَرُّقِهَا."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 10,
+          "index": 38,
+          "printed_glossary_position": 13,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "تَفَرّقَ / يَتَفَرّقُ",
+          "attribution_note": "Print 259: قَدْ تَفَرَّقَ شَعْرُهُ. The index lists both past and present in a single position. The original sense for a group of people stays in the same card.",
+          "printed_lesson_page": 259,
+          "pdf_lesson_page": 43
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },

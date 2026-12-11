@@ -89,6 +89,11 @@ def validate_unit_indices(book: int, chapter: int, values, glossary_positions) -
     if (book, chapter) == (4, 4) and 77 not in values and 41 not in glossary_positions:
         if any(pos > 41 and 36 + pos in values for pos in glossary_positions):
             expected.discard(77)
+    # Level 4 part 2, unit 10 position 11: the gloss (عضو) conflicts
+    # with the numeral used in the lesson. Retain the gap at index 36.
+    if (book, chapter) == (4, 10) and 36 not in values and 11 not in glossary_positions:
+        if any(pos > 11 and 25 + pos in values for pos in glossary_positions):
+            expected.discard(36)
     assert set(values) == expected, (
         f"Non-contiguous indices in book {book} chapter {chapter}")
 
