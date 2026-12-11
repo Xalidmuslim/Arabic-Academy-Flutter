@@ -31,6 +31,11 @@ void main() {
       ('editorial_agriculture_20261026_094', 'تَقليمُ'),
       ('bayna_textbook_v4u10_015', 'جُنُب'),
       ('bayna_textbook_v4u10_016', 'حَياءُ'),
+      ('bayna_textbook_v4u10_017', 'خِتانُ'),
+      ('bayna_textbook_v4u10_018', 'ذَوقِ'),
+      ('bayna_textbook_v4u10_019', 'رَوائِحِ'),
+      ('bayna_textbook_v4u10_020', 'زَوائِدِ'),
+      ('bayna_textbook_v4u10_021', 'سُنَنِ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
@@ -43,7 +48,7 @@ void main() {
         );
     expect(
       exact.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(16, (i) => i + 1)..remove(11)),
+      unorderedEquals(List.generate(21, (i) => i + 1)..remove(11)),
     );
     final comparative = words.singleWhere((w) => w.id == 'bayna_scan_v1_410');
     expect(
