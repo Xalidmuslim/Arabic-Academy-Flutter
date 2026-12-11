@@ -1804,18 +1804,27 @@
       "arabic": "ذِكْرَى",
       "meaning_ar": "صُورَةٌ أَوْ حَدَثٌ بَقِيَ فِي الذَّاكِرَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ذِكْرَيَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ عَلَى «فِعْلَى» مِنْ «ذ ك ر». مُثَنَّاهُ «ذِكْرَيَانِ»، وَالْجَمْعُ «ذِكْرَيَاتٌ». فِي الْمُفْرَدِ تُقَدَّرُ الْحَرَكَاتُ عَلَى الْأَلِفِ."
       ],
       "collocations": [
-        "ذِكْرَى جَمِيلَةٌ"
+        "ذِكْرَى جَمِيلَةٌ",
+        "ذِكْرَيَاتُ الطُّفُولَةِ",
+        "ذِكْرَى الِافْتِتَاحِ"
       ],
       "examples_ar": [
-        "حَفِظْتُ ذِكْرَيَاتِ الرِّحْلَةِ."
+        "حَفِظْتُ ذِكْرَيَاتِ الرِّحْلَةِ.",
+        "اِحْتَفَلَتِ الْمَدْرَسَةُ بِذِكْرَى افْتِتَاحِهَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَا يَبْقَى فِي الذَّاكِرَةِ: تَقْرِيبٌ لِمَعْنَى الذِّكْرَى الشَّخْصِيَّةِ."
+      ],
+      "antonyms": [
+        "نِسْيَانٌ: مُقَابِلٌ سِيَاقِيٌّ لِبَقَاءِ الْحَدَثِ فِي الذَّاكِرَةِ."
+      ],
+      "additional_meanings_ar": [
+        "مُنَاسَبَةُ تَذَكُّرِ حَدَثٍ سَابِقٍ، خُصُوصًا عِنْدَ عَوْدَةِ تَارِيخِهِ."
+      ],
+      "usage_note_ar": "«ذِكْرَيَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ فِي مِثَالِ الرِّحْلَةِ، وَهُوَ مُضَافٌ. وَ«ذِكْرَى» مَجْرُورَةٌ بِالْبَاءِ فِي مِثَالِ الْمَدْرَسَةِ بِكَسْرَةٍ مُقَدَّرَةٍ. وَقَدْ تُسَمَّى الْمُذَكِّرَاتُ «ذِكْرَيَاتٍ» إِذَا جَمَعَ صَاحِبُهَا مَا يَذْكُرُهُ مِنْ حَيَاتِهِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1836,10 +1845,29 @@
           "index": 5,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 8,
+          "index": 64,
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "ذِكرياتُ",
+          "attribution_note": "Print 169: ذِكْرَيَاتُ عَلِيٍّ الطَّنْطَاوِيِّ, a book title. The plural points to recollections recorded by the author. Prior unit source remains separate.",
+          "printed_lesson_page": 169,
+          "pdf_lesson_page": 187
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكر"
+      ]
     },
     {
       "id": "l3u16_006",

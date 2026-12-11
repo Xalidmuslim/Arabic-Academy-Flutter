@@ -4,7 +4,7 @@ import 'package:bayna_dictionary/core/dictionary_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Fourth-level unit 8 preserves the first twenty-eight original positions', () {
+  test('Fourth-level unit 8 preserves the first thirty-three original positions', () {
     final manifest = jsonDecode(
       File('assets/data/corpus_manifest.json').readAsStringSync(),
     );
@@ -43,6 +43,11 @@ void main() {
       'l4u10_008',
       'l3u16_007',
       'bayna_textbook_v4u08_028',
+      'l3u16_005',
+      'l2u06_017',
+      'bayna_textbook_v4u08_031',
+      'bayna_textbook_v4u08_032',
+      'bayna_textbook_v4u08_033',
     ];
     final exact = [
       'أحكام',
@@ -73,6 +78,11 @@ void main() {
       'خُصوم',
       'خَواطِرُ',
       'دَحَضَ / يَدْحَضُ',
+      'ذِكرياتُ',
+      'رَئيس',
+      'صَلْب',
+      'فتاوى',
+      'فَقيهٌ',
     ];
     for (var i = 0; i < expected.length; i++) {
       final card = unit.singleWhere((w) => w.id == expected[i]);
@@ -102,7 +112,7 @@ void main() {
         );
     expect(
       refs.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(28, (i) => i + 1)),
+      unorderedEquals(List.generate(33, (i) => i + 1)),
     );
     expect(
       unit
