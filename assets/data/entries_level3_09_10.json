@@ -640,9 +640,9 @@
     {
       "id": "l3u09_014",
       "arabic": "مِيزَانٌ",
-      "meaning_ar": "أَدَاةٌ لِقِيَاسِ الْوَزْنِ، وَيُسْتَعْمَلُ مَجَازًا لِلْعَدْلِ.",
+      "meaning_ar": "أَدَاةٌ يُقَاسُ بِهَا الْوَزْنُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَازِينُ"
+        "اِسْمُ آلَةٍ مُذَكَّرٌ مِنْ «وَزَنَ»، وَجَذْرُهُ «و ز ن». أَصْلُهُ «مِوْزَانٌ» عَلَى «مِفْعَالٍ»، فَقُلِبَتِ الْوَاوُ يَاءً لِسُكُونِهَا بَعْدَ الْكَسْرَةِ. الْمُثَنَّى «مِيزَانَانِ» وَ«مِيزَانَيْنِ»، وَالْجَمْعُ «مَوَازِينُ»."
       ],
       "collocations": [
         "مِيزَانُ الْعَدْلِ"
@@ -650,10 +650,16 @@
       "examples_ar": [
         "وَضَعَ التَّاجِرُ السِّلْعَةَ عَلَى الْمِيزَانِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مِعْيَارٌ: فِي الْمَعْنَى الْمَجَازِيِّ فِي الدَّرْسِ.",
+        "قِسْطَاسٌ: فِي اسْتِعْمَالِ الْمِيزَانِ لِلْوَزْنِ بِالْعَدْلِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِيزَانًا» فِي الدَّرْسِ مَنْصُوبٌ فِي مَوْضِعِ الْمَفْعُولِ الثَّانِي، وَالْمَعْنَى مِعْيَارُ اخْتِيَارِ الصُّحْبَةِ. وَفِي الْمِثَالِ «الْمِيزَانِ» مَجْرُورٌ بِـ«عَلَى»، وَالْمُرَادُ آلَةُ الْوَزْنِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ هَذِهِ الْآلَةِ أَوِ الْمِعْيَارِ.",
+      "additional_meanings_ar": [
+        "مِعْيَارٌ يُحْكَمُ بِهِ عَلَى الْأَشْيَاءِ، عَلَى سَبِيلِ الْمَجَازِ.",
+        "الْعَدْلُ، فِي بَعْضِ اسْتِعْمَالَاتِ اللَّفْظِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -674,10 +680,29 @@
           "index": 14,
           "official_end_glossary_checked": false,
           "attribution_note": "Topic title verified; original learner-focused definitions; lexemes require official glossary check"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 12,
+          "index": 81,
+          "printed_glossary_position": 56,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "ميزان",
+          "attribution_note": "Print 301: وَرِضَا اللَّهِ مِيزَانًا. A standard for judgment; preserve distinct physical scale and balance senses.",
+          "printed_lesson_page": 301,
+          "pdf_lesson_page": 85
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن"
+      ]
     },
     {
       "id": "l3u09_015",

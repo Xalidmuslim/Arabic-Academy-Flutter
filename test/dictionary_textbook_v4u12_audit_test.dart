@@ -67,6 +67,12 @@ void main() {
       ('bayna_textbook_v4u12_050', 'مُزْعِجٌ'),
       ('bayna_textbook_v4u12_051', 'مُضْطَرّ'),
       ('bayna_textbook_v4u12_052', 'مُعينٌ'),
+      ('l2u01_019', 'مِقياس'),
+      ('bayna_textbook_v4u12_054', 'مُمْتِعٌ'),
+      ('bayna_textbook_v4u12_055', 'مَنْصِب'),
+      ('l3u09_014', 'ميزان'),
+      ('bayna_textbook_v4u12_057', 'نَفْعُ'),
+      ('semantic_polysemy_20261025_040', 'وَرَقة'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
