@@ -1263,7 +1263,7 @@
       "arabic": "غُرْبَةٌ",
       "meaning_ar": "الْعَيْشُ بَعِيدًا عَنِ الْوَطَنِ وَالْأَهْلِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «غ ر ب»، يَدُلُّ عَلَى حَالٍ، وَيُسْتَعْمَلُ غَالِبًا مُفْرَدًا فِي هَذَا الْمَعْنَى. وَيُقَالُ لِلشَّخْصِ «غَرِيبٌ»، وَلِلْجَمَاعَةِ «غُرَبَاءُ»."
       ],
       "collocations": [
         "شُعُورُ الْغُرْبَةِ"
@@ -1271,9 +1271,13 @@
       "examples_ar": [
         "تَزِيدُ الْغُرْبَةُ حَنِينَهُ إِلَى الْوَطَنِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "اِغْتِرَابٌ: فِي مَعْنَى الْبُعْدِ عَنِ الْوَطَنِ."
+      ],
+      "antonyms": [
+        "الْإِقَامَةُ فِي الْوَطَنِ: مُقَابِلٌ سِيَاقِيٌّ لِلْبُعْدِ عَنْهُ."
+      ],
+      "usage_note_ar": "قُرِنَتِ الْغُرْبَةُ بِالْحَاجَةِ فِي الدَّرْسِ، وَلَيْسَتْ مَعْنَاهَا؛ فَقَدْ يَكُونُ الْغَرِيبُ غَنِيًّا. «غُرْبَةٍ» مَعْطُوفَةٌ عَلَى «حَاجَةٍ» وَمَجْرُورَةٌ مِثْلَهَا. وَفِي الْمِثَالِ «الْغُرْبَةُ» فَاعِلٌ وَ«حَنِينَهُ» مَفْعُولٌ بِهِ. وَلَا يُعَدُّ «غُرَبَاءُ» جَمْعًا لِـ«غُرْبَةٍ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1295,10 +1299,29 @@
           "index": 25,
           "official_end_glossary_checked": false,
           "attribution_note": "Confirmed chapter title; independently drafted lexical examples; not checked against official lexical index"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 11,
+          "index": 56,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "غُرْبَةٍ",
+          "attribution_note": "Print 279: إِنَّكُمْ أَهْلُ حَاجَةٍ وَغُرْبَةٍ. Displacement from one’s home, not poverty itself.",
+          "printed_lesson_page": 279,
+          "pdf_lesson_page": 63
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب"
+      ]
     },
     {
       "id": "l3u03_026",

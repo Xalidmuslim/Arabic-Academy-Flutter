@@ -66,7 +66,12 @@ class SemanticDisambiguationTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (53, 229, 125, 153))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول", e["sources"])
             elif e["id"] == "semantic_polysemy_20261025_027":
-                ref, = e["book_references"]
+                ref, v4 = e["book_references"]
+                self.assertEqual(tuple(v4[k] for k in ("book", "part", "chapter", "source_type",
+                                                       "printed_glossary_position", "pdf_glossary_page",
+                                                       "printed_lesson_page", "pdf_lesson_page")),
+                                 (4, 2, 11, "print_textbook_index_position", 29, 218, 279, 63))
+                self.assertEqual(v4["printed_headword"], "ظَهْر")
                 self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
                                                         "printed_glossary_position", "pdf_glossary_page",
                                                         "printed_lesson_page", "pdf_lesson_page")),

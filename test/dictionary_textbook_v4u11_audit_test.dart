@@ -41,6 +41,11 @@ void main() {
       ('bayna_textbook_v4u11_024', 'رَكْبٌ'),
       ('bayna_textbook_v4u11_025', 'زَعَمَ / يَزْعُم'),
       ('editorial_verbs_home_20261025_084', 'سَقَطَ / يسقُطُ'),
+      ('bayna_textbook_v4u11_027', 'سَيِّد'),
+      ('l2u11_017', 'صَدَقة'),
+      ('semantic_polysemy_20261025_027', 'ظَهْر'),
+      ('bayna_textbook_v4u11_030', 'عابِد'),
+      ('l3u03_025', 'غُرْبَةٍ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
