@@ -443,14 +443,20 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                      ("تَقْلِيدٌ", 13, 174, 201, 89, 115))
                 elif entry["id"] == "ind_noun_education_20261025_046":
-                    ref, = entry["book_references"]
+                    ref, u14 = entry["book_references"]
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]), (3, 1, 5, "print_textbook_index_position"))
                     self.assertEqual((ref["printed_headword"], ref["printed_glossary_position"], ref["printed_glossary_page"], ref["pdf_glossary_page"]),
                                      ("مَفَاهِيمُ", 35, 174, 201))
                     self.assertEqual((ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")), (None, None))
+                    self.assertEqual((u14["book"], u14["part"], u14["chapter"], textbook_position(u14),
+                                      u14["printed_lesson_page"], u14["pdf_lesson_page"]),
+                                     (4, 2, 14, 30, 355, 139))
                     self.assertEqual(entry["sources"], [
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهم",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/فهم",
                     ])
                 elif entry["id"] == "ind_noun_community_20261026_106":
                     ref, = entry["book_references"]

@@ -40,6 +40,16 @@ void main() {
       ('bayna_textbook_v4u14_023', 'فُجُور'),
       ('bayna_textbook_v4u14_024', 'فَرْد'),
       ('l1u4_007', 'لِباسَ'),
+      ('bayna_textbook_v4u14_026', 'مُتَعَمِّد'),
+      ('bayna_textbook_v4u14_027', 'مُخِلٍّ'),
+      ('ind_adjective_context_20261025_073', 'مُسْتَقِرّة'),
+      ('bayna_textbook_v4u14_029', 'مكّن / يُمَكِّنُ'),
+      ('ind_noun_education_20261025_046', 'مفهوم'),
+      ('bayna_textbook_v4u14_031', 'مَنّ'),
+      ('bayna_textbook_v4u14_032', 'مُهْتَدي'),
+      ('bayna_textbook_v4u14_033', 'نَزْعَة'),
+      ('bayna_textbook_v4u14_034', 'هُداة'),
+      ('bayna_textbook_v4u14_035', 'وَداع'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
