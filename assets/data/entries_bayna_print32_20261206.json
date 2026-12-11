@@ -399,15 +399,34 @@
       "examples_ar": [
         "﴿يَوْمَ نَدْعُو كُلَّ أُنَاسٍ بِإِمَامِهِمْ﴾",
         "﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ﴾",
-        "حَضَرَ أُنَاسٌ كَثِيرُونَ إِلَى الْمَكْتَبَةِ."
+        "حَضَرَ أُنَاسٌ كَثِيرُونَ إِلَى الْمَكْتَبَةِ.",
+        "عَاشَرَ الْمُسَافِرُ أُنَاسًا مِنْ بِلَادٍ مُخْتَلِفَةٍ."
       ],
-      "usage_note_ar": "«أُنَاسٌ» بِضَمِّ الْهَمْزَةِ جَمَاعَةٌ مِنَ الْبَشَرِ، وَلَا تَدُلُّ عَلَى فَرْدٍ وَاحِدٍ. وَيَرِدُ «النَّاسُ» فِي الْعُمُومِ، أَمَّا «أُنَاسٌ» فَقَدْ يُرَادُ بِهَا جَمَاعَةٌ فِي سِيَاقٍ مُعَيَّنٍ.",
-      "book_references": [],
+      "usage_note_ar": "«أُنَاسٌ» بِضَمِّ الْهَمْزَةِ جَمَاعَةٌ مِنَ الْبَشَرِ، وَلَا تَدُلُّ عَلَى فَرْدٍ وَاحِدٍ. وَيَرِدُ «النَّاسُ» فِي الْعُمُومِ، أَمَّا «أُنَاسٌ» فَقَدْ يُرَادُ بِهَا جَمَاعَةٌ فِي سِيَاقٍ مُعَيَّنٍ. «أُنَاسًا» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي مِثَالِ «عَاشَرَ»، وَإِنْ جَاءَ قَبْلَهُ مَصْدَرٌ عَامِلٌ، نَحْوَ «مُعَاشَرَتِهِ أُنَاسًا»، عَمِلَ الْمَصْدَرُ فِيهِ النَّصْبَ.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 6,
+          "index": 37,
+          "printed_glossary_position": 4,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "أُناس",
+          "attribution_note": "Print 125: أَوْ مُعَاشَرَتِهِ أُنَاسًا لَمْ يُعَاشِرْهُمْ مِنْ قَبْلُ. Collectivity with initial ḍamma, accusative as governed by the preceding verbal noun in this passage.",
+          "printed_lesson_page": 125,
+          "pdf_lesson_page": 143
+        }
+      ],
       "sources": [
         "https://islamweb.net/ar/library/content/122/241/أنس",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أنس",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya71.html",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura114-aya1.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura114-aya1.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143"
       ],
       "source_group": "original_printed_bayna_page32_editorial",
       "source_provenance": {
@@ -432,6 +451,7 @@
       "example_evidence": [
         "printed_source_example",
         "printed_source_example",
+        "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
       ]
     },

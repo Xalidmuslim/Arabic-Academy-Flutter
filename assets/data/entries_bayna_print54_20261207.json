@@ -751,15 +751,35 @@
       ],
       "collocations": [
         "اكْتِسَابُ الْمَعْرِفَةِ",
-        "اكْتِسَابُ مَهَارَةٍ"
+        "اكْتِسَابُ مَهَارَةٍ",
+        "اكْتِسَابُ الْخِبْرَةِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ اكْتِسَابُ الْمَهَارَةِ إِلَى التَّدَرُّبِ."
+        "يَحْتَاجُ اكْتِسَابُ الْمَهَارَةِ إِلَى التَّدَرُّبِ.",
+        "يَسْعَى الْمُتَدَرِّبُ إِلَى اكْتِسَابِ خِبْرَةٍ عَمَلِيَّةٍ."
       ],
-      "usage_note_ar": "«اكْتِسَابُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الْمَهَارَةِ»، وَ«التَّدَرُّبِ» مَجْرُورٌ بِـ«إِلَى». وَالِاكْتِسَابُ أَعَمُّ مِنَ الشِّرَاءِ فِي هَذَا الْبَابِ؛ فَالْمَهَارَةُ تُكْتَسَبُ بِالتَّدَرُّبِ، لَا بِالشِّرَاءِ.",
-      "book_references": [],
+      "usage_note_ar": "«اكْتِسَابُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الْمَهَارَةِ»، وَ«التَّدَرُّبِ» مَجْرُورٌ بِـ«إِلَى». وَالِاكْتِسَابُ أَعَمُّ مِنَ الشِّرَاءِ فِي هَذَا الْبَابِ؛ فَالْمَهَارَةُ تُكْتَسَبُ بِالتَّدَرُّبِ، لَا بِالشِّرَاءِ. «اكْتِسَابِ» مَجْرُورٌ بِـ«إِلَى» فِي الْمِثَالِ الثَّانِي، وَ«خِبْرَةٍ» مُضَافٌ إِلَيْهِ، وَ«عَمَلِيَّةٍ» نَعْتُهَا.",
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 6,
+          "index": 36,
+          "printed_glossary_position": 3,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "اكْتِسابِ",
+          "attribution_note": "Print 125: وَإِلَى اكْتِسَابِ الْخِبْرَةِ فِيهَا. A verbal noun in the genitive after the preposition, not the past verb.",
+          "printed_lesson_page": 125,
+          "pdf_lesson_page": 143
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143"
       ],
       "source_group": "original_printed_bayna_page54_editorial",
       "source_provenance": {
@@ -783,6 +803,7 @@
         "editorial_case_ending_not_printed": true
       },
       "example_evidence": [
+        "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
       ]
     },

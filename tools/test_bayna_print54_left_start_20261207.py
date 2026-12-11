@@ -19,5 +19,6 @@ class LeftStart54Test(unittest.TestCase):
         self.assertEqual(rows[0]["examples_ar"][1],N("﴿تَقْشَعِرُّ مِنْهُ جُلُودُ الَّذِينَ يَخْشَوْنَ رَبَّهُمْ﴾"))
         self.assertEqual(rows[1]["source_provenance"]["cross_reference"],"اكْتَأَبَ")
         self.assertEqual(rows[5]["source_provenance"]["cross_reference"],"اكْتَسَبَ")
-        self.assertEqual(rows[5]["example_evidence"],["editorial_example_i3rab_reviewed"])
+        self.assertEqual(rows[5]["example_evidence"],["editorial_example_i3rab_reviewed"] * 2)
+        self.assertIn("خِبْرَةٍ", rows[5]["examples_ar"][1])
         self.assertEqual(rows[-1]["examples_ar"][-1],"﴿لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ﴾")

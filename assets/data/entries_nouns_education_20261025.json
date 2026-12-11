@@ -2481,13 +2481,15 @@
       ],
       "collocations": [
         "ارْتِبَاطٌ بَيْنَ مُتَغَيِّرَيْنِ",
-        "ارْتِبَاطٌ بِمَوْعِدٍ"
+        "ارْتِبَاطٌ بِمَوْعِدٍ",
+        "الِارْتِبَاطُ بِمِهْنَةٍ"
       ],
       "examples_ar": [
         "وَجَدَ الْبَاحِثُ ارْتِبَاطًا بَيْنَ الْمُتَغَيِّرَيْنِ.",
-        "مَنَعَنِي ارْتِبَاطٌ سَابِقٌ مِنْ حُضُورِ اللِّقَاءِ."
+        "مَنَعَنِي ارْتِبَاطٌ سَابِقٌ مِنْ حُضُورِ اللِّقَاءِ.",
+        "يَقْوَى الِارْتِبَاطُ بِالْمِهْنَةِ بِطُولِ الْمُمَارَسَةِ."
       ],
-      "usage_note_ar": "«ارْتِبَاطًا» مَفْعُولٌ بِهِ، وَ«الْمُتَغَيِّرَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«ارْتِبَاطٌ» فَاعِلٌ فِي الثَّانِي وَ«سَابِقٌ» نَعْتٌ لَهُ. وَفِي الْإِحْصَاءِ يُقَابِلُ الِارْتِبَاطَ «انْعِدَامُ الِارْتِبَاطِ»، وَلَا يُجْعَلُ مَجَرَّدُ الِارْتِبَاطِ دَلِيلًا عَلَى أَنَّ أَحَدَ الْمُتَغَيِّرَيْنِ سَبَبٌ لِلْآخَرِ.",
+      "usage_note_ar": "«ارْتِبَاطًا» مَفْعُولٌ بِهِ، وَ«الْمُتَغَيِّرَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«ارْتِبَاطٌ» فَاعِلٌ فِي الثَّانِي وَ«سَابِقٌ» نَعْتٌ لَهُ. وَفِي الْإِحْصَاءِ يُقَابِلُ الِارْتِبَاطَ «انْعِدَامُ الِارْتِبَاطِ»، وَلَا يُجْعَلُ مَجَرَّدُ الِارْتِبَاطِ دَلِيلًا عَلَى أَنَّ أَحَدَ الْمُتَغَيِّرَيْنِ سَبَبٌ لِلْآخَرِ. «الِارْتِبَاطُ» فَاعِلٌ مَرْفُوعٌ فِي الْمِثَالِ الثَّالِثِ، وَ«بِالْمِهْنَةِ» مُتَعَلِّقٌ بِالْمَصْدَرِ. وَقَدْ يَدُلُّ الِارْتِبَاطُ بِالْمِهْنَةِ عَلَى صِلَةٍ تَدُومُ، لَا عَلَى مَوْعِدٍ مُحَدَّدٍ.",
       "synonyms": [
         "صِلَةٌ وَعَلَاقَةٌ: فِي التَّرَابُطِ.",
         "الْتِزَامٌ: فِي الْمَوَاعِيدِ وَالْأَعْمَالِ."
@@ -2496,9 +2498,27 @@
         "انْفِصَالٌ: فِي سِيَاقِ الصِّلَةِ.",
         "تَحَلُّلٌ مِنَ الِالْتِزَامِ: فِي سِيَاقِ الْوَاجِبِ، مُقَابِلٌ وَصْفِيٌّ."
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 6,
+          "index": 34,
+          "printed_glossary_position": 1,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "الارْتِباطُ",
+          "attribution_note": "Print 125: الِارْتِبَاطُ بِمِهْنَةٍ مُعَيَّنَةٍ. The family-to-profession connection is the general relationship sense, not a calendar engagement or statistical measure.",
+          "printed_lesson_page": 125,
+          "pdf_lesson_page": 143
+        }
+      ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربط"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربط",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3,
@@ -2523,6 +2543,7 @@
         "editorial_case_ending_not_printed": true
       },
       "example_evidence": [
+        "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
       ]
