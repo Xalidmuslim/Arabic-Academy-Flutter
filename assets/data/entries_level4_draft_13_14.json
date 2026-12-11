@@ -574,18 +574,24 @@
       "arabic": "مُنَاظَرَةٌ",
       "meaning_ar": "حِوَارٌ مُنَظَّمٌ يَعْرِضُ فِيهِ طَرَفَانِ حُجَجَهُمَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُنَاظَرَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «نَاظَرَ» وَجَذْرُهُ «ن ظ ر». وَيُسْتَعْمَلُ اسْمًا لِلْحِوَارِ الْمُنَظَّمِ؛ مُثَنَّاهُ «مُنَاظَرَتَانِ» وَجَمْعُهُ «مُنَاظَرَاتٌ»."
       ],
       "collocations": [
-        "مُنَاظَرَةٌ عِلْمِيَّةٌ"
+        "مُنَاظَرَةٌ عِلْمِيَّةٌ",
+        "عَقَدَ مُنَاظَرَةً",
+        "مُنَاظَرَةٌ بَيْنَ بَاحِثَيْنِ"
       ],
       "examples_ar": [
-        "شَاهَدْتُ مُنَاظَرَةً عَنْ التَّعْلِيمِ."
+        "شَاهَدْتُ مُنَاظَرَةً عَنْ التَّعْلِيمِ.",
+        "عَقَدَ النَّادِي مُنَاظَرَاتٍ بَيْنَ الطُّلَّابِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُجَادَلَةٌ: فِي تَبَادُلِ الْحُجَجِ.",
+        "حِوَارٌ مُنَظَّمٌ: فِي صُورَةِ اللِّقَاءِ، لَا كُلُّ حِوَارٍ مُنَاظَرَةً."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مُنَاظَرَةً» فِي الْمِثَالِ الْأَوَّلِ مَفْعُولٌ بِهِ بِالْفَتْحَةِ، وَ«مُنَاظَرَاتٍ» فِي الثَّانِي وَفِي الدَّرْسِ مَفْعُولٌ بِهِ بِالْكَسْرَةِ. تُرَكِّزُ الْمُنَاظَرَةُ عَلَى عَرْضِ الْحُجَجِ، وَلَا تَعْنِي خُصُومَةً شَخْصِيَّةً.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -606,10 +612,29 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent Arabic-Arabic definitions; not official student-book vocabulary or verified unit title."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 8,
+          "index": 82,
+          "printed_glossary_position": 47,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "مُناظَرات",
+          "attribution_note": "Print 169: عَقَدَ مُنَاظَرَاتٍ عَدِيدَةً مَعَ خُصُومِ الْإِسْلَامِ. Prior singular ID and source remain.",
+          "printed_lesson_page": 169,
+          "pdf_lesson_page": 187
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر"
+      ]
     },
     {
       "id": "l4u13_014",
