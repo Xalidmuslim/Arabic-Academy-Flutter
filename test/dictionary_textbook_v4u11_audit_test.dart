@@ -23,6 +23,12 @@ void main() {
       ('bayna_scan_v1_571', 'أَكَبّ'),
       ('bayna_print30_20261206_010', 'أَمْسَى'),
       ('bayna_print37_20261206_003', 'أوقد / يوقِدُ'),
+      ('bayna_print38_20261206_013', 'أَيْقَنَ'),
+      ('l2u05_004', 'الباحِثُ'),
+      ('bayna_textbook_v4u11_011', 'بسط / يَبْسُطُ'),
+      ('bayna_textbook_v4u11_012', 'البَلْدَةُ'),
+      ('bayna_textbook_v4u11_013', 'تَحَدَّثَ / يَتَحَدَّثُ'),
+      ('bayna_textbook_v4u11_014', 'تَقَاصَف / يَتَقَاصَفُ'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
