@@ -46,6 +46,11 @@ void main() {
       ('semantic_polysemy_20261025_027', 'ظَهْر'),
       ('bayna_textbook_v4u11_030', 'عابِد'),
       ('l3u03_025', 'غُرْبَةٍ'),
+      ('bayna_textbook_v4u11_032', 'قاتَلَ / يُقاتِلُ'),
+      ('bayna_textbook_v4u11_033', 'قاطِن'),
+      ('bayna_textbook_v4u11_034', 'قبّل / يُقَبِّلُ'),
+      ('l1u13_014', 'قَدِمَ / يَقْدُمُ'),
+      ('l1u11_009', 'قُرَى'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)

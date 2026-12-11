@@ -22148,7 +22148,7 @@
       "arabic": "قَرْيَةٌ",
       "meaning_ar": "مَكَانٌ سَكَنِيٌّ صَغِيرٌ أَقَلُّ سُكَّانًا مِنَ الْمَدِينَةِ غَالِبًا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ. مِنْ جُمُوعِهِ «قُرًى»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ». الْمُثَنَّى «قَرْيَتَانِ» وَ«قَرْيَتَيْنِ»، وَجَمْعُ التَّكْسِيرِ «قُرًى». يَرِدُ فِي الْمَعَاجِمِ فِي مَادَّةِ «ق ر و»."
       ],
       "collocations": [
         "قَرْيَةٌ هَادِئَةٌ"
@@ -22157,8 +22157,10 @@
         "أَعِيشُ فِي قَرْيَةٍ جَمِيلَةٍ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "يُسْتَعْمَلُ لَفْظُ «الْقَرْيَةِ» هُنَا لِتَجَمُّعٍ سَكَنِيٍّ أَصْغَرَ مِنَ الْمَدِينَةِ عَادَةً. وَ«الرِّيفُ» قَدْ يَشْمَلُ قُرًى وَحُقُولًا، فَهُوَ أَوْسَعُ مِنَ الْقَرْيَةِ.",
+      "antonyms": [
+        "مَدِينَةٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا قُوبِلَ التَّجَمُّعُ الرِّيفِيُّ الصَّغِيرُ بِالتَّجَمُّعِ الْحَضَرِيِّ الْأَكْبَرِ."
+      ],
+      "usage_note_ar": "يُسْتَعْمَلُ لَفْظُ «الْقَرْيَةِ» هُنَا لِتَجَمُّعٍ سَكَنِيٍّ أَصْغَرَ مِنَ الْمَدِينَةِ عَادَةً. وَ«الرِّيفُ» قَدْ يَشْمَلُ قُرًى وَحُقُولًا، فَهُوَ أَوْسَعُ مِنَ الْقَرْيَةِ. «الْقُرَى» فِي «وَادِي الْقُرَى» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ الْمَقْصُورَةِ. وَفِي الْمِثَالِ «قَرْيَةٍ» مَجْرُورَةٌ بِـ«فِي»، وَ«جَمِيلَةٍ» نَعْتٌ مَجْرُورٌ. وَلَا يُسَاوِي لَفْظُ «بَلْدَةٍ» أَوْ «تَجَمُّعٍ سَكَنِيٍّ» لَفْظَ «قَرْيَةٍ» فِي دَلَالَتِهِ عَلَى التَّجَمُّعِ الرِّيفِيِّ الصَّغِيرِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -22186,6 +22188,21 @@
           "pdf_lesson_page": 82,
           "printed_headword": "قَرْيَة",
           "attribution_note": "The village where Badr lives, contrasted with a city in this exchange."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 11,
+          "index": 61,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "قُرَى",
+          "attribution_note": "Print 279: وَادِي الْقُرَى. Broken plural of the older headword قَرْيَةٌ; the existing ID and original unit reference remain.",
+          "printed_lesson_page": 279,
+          "pdf_lesson_page": 63
         }
       ],
       "sources": [
@@ -22193,7 +22210,10 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قري",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرو"
       ]
     },
     {
@@ -25742,19 +25762,25 @@
     {
       "id": "l1u13_014",
       "arabic": "قَدِمَ",
-      "meaning_ar": "جَاءَ مِنْ مَكَانٍ بَعِيدٍ إِلَى مَكَانٍ آخَرَ.",
+      "meaning_ar": "أَتَى إِلَى مَكَانٍ بَعْدَ سَفَرٍ أَوْ انْتِقَالٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَقْدَمُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ق د م» عَلَى «فَعِلَ يَفْعَلُ». الْمَاضِي «قَدِمَ»، وَالْمُضَارِعُ «يَقْدَمُ»، وَالْأَمْرُ «اِقْدَمْ»، وَالْمَصْدَرُ «قُدُومٌ»، وَاسْمُ الْفَاعِلِ «قَادِمٌ». وَيَرِدُ مَعَ «مِنْ» لِمَبْدَإِ السَّفَرِ وَ«إِلَى» لِغَايَتِهِ، وَيَنْتَصِبُ اسْمُ الْمَكَانِ بَعْدَهُ فِي «قَدِمْتُ الْمَدِينَةَ»."
       ],
       "collocations": [
-        "قَدِمَ مِنَ السَّفَرِ"
+        "قَدِمَ مِنَ السَّفَرِ",
+        "قَدِمَ إِلَى الْمَدِينَةِ"
       ],
       "examples_ar": [
         "قَدِمَ صَدِيقِي مِنْ مَالِيزِيَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "وَصَلَ: فِي مَعْنَى بُلُوغِ الْمَكَانِ.",
+        "آبَ: إِذَا أُرِيدَ الرُّجُوعُ مِنَ السَّفَرِ."
+      ],
+      "antonyms": [
+        "غَادَرَ: مُقَابِلٌ سِيَاقِيٌّ لِلْقُدُومِ إِلَى الْمَكَانِ."
+      ],
+      "usage_note_ar": "مُضَارِعُ «قَدِمَ» بِمَعْنَى أَتَى «يَقْدَمُ» بِفَتْحِ الدَّالِ. أَمَّا «قَدَمَ يَقْدُمُ» فَمِنْ مَعَانِيهِ سَبَقَ وَتَقَدَّمَ؛ وَ«قَدُمَ» بِضَمِّ الدَّالِ يَدُلُّ عَلَى الْقِدَمِ. وَفِي مِثَالِ الْبِطَاقَةِ «صَدِيقِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«مَالِيزِيَا» اسْمٌ مَجْرُورٌ بِـ«مِنْ» بِفَتْحَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter13_secondary",
       "book_reference": {
@@ -25775,9 +25801,29 @@
           "index": 14,
           "official_end_glossary_checked": false,
           "order_note": "curated travel vocabulary selection"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+          "book": 4,
+          "part": 2,
+          "chapter": 11,
+          "index": 60,
+          "printed_glossary_position": 35,
+          "printed_glossary_page": 434,
+          "pdf_glossary_page": 218,
+          "printed_headword": "قَدِمَ / يَقْدُمُ",
+          "attribution_note": "Print 434 has damma on dāl in the present. Lesson 71 uses قَدِمْتُ الْمَدِينَةَ. Preserve the printed present separately; Wasit and Lisan confirm يَقْدَمُ for arriving.",
+          "printed_lesson_page": 279,
+          "pdf_lesson_page": 63
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم",
+        "https://ablibrary.net/book_content/b/3500/471?lang=ar"
+      ]
     },
     {
       "id": "l1u13_015",
