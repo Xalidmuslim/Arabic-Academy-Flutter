@@ -819,10 +819,29 @@
           "index": 16,
           "official_end_glossary_checked": false,
           "attribution_note": "Chapter title confirmed in source TOC; lexical examples authored independently; print vocabulary not collated"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 60,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "خُلُق",
+          "attribution_note": "Print 47: عَلَى خُلُقٍ وَدِينٍ and ذَاتَ خُلُقٍ حَسَنٍ. Character/moral quality, not creation.",
+          "printed_lesson_page": 47,
+          "pdf_lesson_page": 65
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلق"
+      ]
     },
     {
       "id": "l3u15_017",
