@@ -38,6 +38,10 @@ void main() {
       ('bayna_textbook_v4u12_021', 'خامِدِ'),
       ('bayna_textbook_v4u12_022', 'خانَ / يَخونُ'),
       ('l4draft01_032', 'خُلاصَةٌ'),
+      ('bayna_textbook_v4u12_024', 'خِلالَ (صِفات)'),
+      ('bayna_textbook_v4u12_025', 'خَمْرِ'),
+      ('bayna_textbook_v4u12_026', 'رِضا'),
+      ('bayna_textbook_v4u12_027', 'زِينَةً'),
     ];
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
@@ -48,6 +52,10 @@ void main() {
       (word) => word.id == 'bayna_textbook_v2u08_004',
     );
     expect(comparative.bookReferences.any(verified), isFalse);
+    final temporal = words.singleWhere(
+      (word) => word.id == 'bayna_textbook_v2u05_032',
+    );
+    expect(temporal.bookReferences.any(verified), isFalse);
     final refs = unit.expand((word) => word.bookReferences).where(verified);
     expect(
       refs.map((r) => r['printed_glossary_position']),
