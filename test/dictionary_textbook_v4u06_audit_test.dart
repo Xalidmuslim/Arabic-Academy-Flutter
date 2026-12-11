@@ -4,7 +4,7 @@ import 'package:bayna_dictionary/core/dictionary_data.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('Fourth-level unit 6 links the exact first twenty-seven positions', () {
+  test('Fourth-level unit 6 links all thirty-eight original positions', () {
     final manifest = jsonDecode(
       File('assets/data/corpus_manifest.json').readAsStringSync(),
     );
@@ -42,6 +42,17 @@ void main() {
       'bayna_textbook_v4u06_025',
       'bayna_textbook_v4u06_026',
       'bayna_textbook_v4u06_027',
+      'bayna_textbook_v4u06_028',
+      'ind_adjective_character_20261025_092',
+      'l2u12_006',
+      'bayna_textbook_v4u06_031',
+      'l4draft02_004',
+      'bayna_textbook_v4u06_033',
+      'bayna_textbook_v4u06_034',
+      'l1u8_008',
+      'bayna_textbook_v4u06_036',
+      'bayna_textbook_v4u06_037',
+      'bayna_textbook_v4u06_038',
     ];
     final exact = <String>[
       'الارْتِباطُ',
@@ -71,6 +82,17 @@ void main() {
       'صَواب',
       'غَلَبَ / يَغْلِبُ',
       'مُتَفاوِتٌ',
+      'مُرْتَبِط',
+      'مَرِنٌ',
+      'مُسْتَقْبَلَ',
+      'مُسَخّرٌ',
+      'مَصالِح',
+      'مُعاشَرَة',
+      'مَعِيشَة',
+      'مِهَن',
+      'ميزات',
+      'مُيَسّرٌ',
+      'مُيول',
     ];
     for (var i = 0; i < expected.length; i++) {
       final card = unit.singleWhere((w) => w.id == expected[i]);
@@ -100,8 +122,8 @@ void main() {
         );
     expect(
       refs.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(27, (i) => i + 1)),
+      unorderedEquals(List.generate(38, (i) => i + 1)),
     );
-    expect(unit.length, 60);
+    expect(unit.length, 71);
   });
 }
