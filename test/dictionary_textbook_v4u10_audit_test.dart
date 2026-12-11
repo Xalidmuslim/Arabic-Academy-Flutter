@@ -41,6 +41,11 @@ void main() {
       ('bayna_textbook_v4u10_024', 'شُعْبَةٌ'),
       ('bayna_textbook_v4u10_025', 'شَعْث'),
       ('editorial_verbs_nature_20261025_085', 'شَقّ / يَشُقّ'),
+      ('bayna_textbook_v4u10_027', 'غالِبًا'),
+      ('bayna_textbook_v4u10_028', 'فَضَلاتُ'),
+      ('bayna_textbook_v4u10_029', 'قَصّ'),
+      ('bayna_textbook_v4u10_030', 'قُمامَة'),
+      ('bayna_textbook_v4u10_031', 'كَريهَة'),
     ];
     final exact = unit
         .expand((word) => word.bookReferences)
@@ -53,7 +58,7 @@ void main() {
         );
     expect(
       exact.map((r) => r['printed_glossary_position']),
-      unorderedEquals(List.generate(26, (i) => i + 1)..remove(11)),
+      unorderedEquals(List.generate(31, (i) => i + 1)..remove(11)),
     );
     final hair = unit.singleWhere((w) => w.id == 'bayna_textbook_v4u10_025');
     expect(hair.arabic, 'شَعِثٌ');
