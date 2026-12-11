@@ -1166,13 +1166,15 @@
       "collocations": [
         "كُلُّ شَخْصٍ",
         "كُلُّ النَّاسِ",
-        "كُلُّ الْكِتَابِ"
+        "كُلُّ الْكِتَابِ",
+        "كُلُّ مَدْرَسَةٍ"
       ],
       "examples_ar": [
         "قَرَأَ كُلُّ طَالِبٍ صَفْحَةً.",
-        "قَرَأْتُ الْكِتَابَ كُلَّهُ."
+        "قَرَأْتُ الْكِتَابَ كُلَّهُ.",
+        "لِكُلِّ مَدْرَسَةٍ مَكْتَبَةٌ."
       ],
-      "usage_note_ar": "«كُلُّ شَخْصٍ» تَشْمَلُ الْأَفْرَادَ وَاحِدًا وَاحِدًا؛ وَ«كُلُّ الْكِتَابِ» يَشْمَلُ أَجْزَاءَ كِتَابٍ وَاحِدٍ. لَا تُخْلَطُ «كُلُّ» بِفِعْلِ الْأَمْرِ «كُلْ» مِنْ «أَكَلَ».",
+      "usage_note_ar": "«كُلُّ» فِي الْأَوَّلِ فَاعِلٌ مَرْفُوعٌ، وَ«طَالِبٍ» مُضَافٌ إِلَيْهِ. وَ«كُلَّهُ» فِي الثَّانِي تَوْكِيدٌ مَعْنَوِيٌّ مَنْصُوبٌ. وَفِي الثَّالِثِ «كُلِّ» مَجْرُورَةٌ بِاللَّامِ وَ«مَدْرَسَةٍ» مُضَافٌ إِلَيْهِ. لَا تُخْلَطُ «كُلُّ» بِفِعْلِ الْأَمْرِ «كُلْ» مِنْ «أَكَلَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1233,6 +1235,21 @@
           "attribution_note": "In كُلُّ وَاحِدٍ the noun exhausts the set person by person; retain both earlier glossary slots on the same ID.",
           "printed_lesson_page": 14,
           "pdf_lesson_page": 42
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+          "book": 4,
+          "part": 1,
+          "chapter": 5,
+          "index": 73,
+          "printed_glossary_position": 39,
+          "printed_glossary_page": 201,
+          "pdf_glossary_page": 219,
+          "printed_headword": "كُلٌّ",
+          "attribution_note": "Print 101 uses كُلُّ مَدْرَسَةٍ, طُلَّابُ كُلِّ بَلَدٍ and لِكُلِّ مَذْهَبٍ; these are distributive uses. Prior refs and existing ID retained.",
+          "printed_lesson_page": 101,
+          "pdf_lesson_page": 119
         }
       ],
       "sources": [
@@ -1243,7 +1260,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=230",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=42",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=38"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=38",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
