@@ -14,7 +14,7 @@ void main() {
           .toList(),
     );
     final unit = filterWordsByChapter(words, 4, 15);
-    expect(unit.length, 32);
+    expect(unit.length, 39);
     final expected = [
       ('bayna_scan_v1_214', 'الأَزْمِنَة'),
       ('bayna_print44_20261207_014', 'الاسْتِخْدَام'),
@@ -23,9 +23,17 @@ void main() {
       ('bayna_textbook_v4u15_005', 'تَعَرَّضَ / تَتَعَرَّضُ'),
       ('bayna_textbook_v4u15_006', 'تَفْجِير'),
       ('bayna_textbook_v4u15_007', 'تُلْحِقُ'),
+      ('bayna_textbook_v4u15_008', 'ثَوْرَة'),
+      ('bayna_textbook_v4u15_009', 'جَوْفِيَّة'),
+      ('bayna_textbook_v4u15_010', 'حَالَ / يَحُولُ'),
+      ('bayna_textbook_v4u15_011', 'حَشَرِيّ'),
+      ('bayna_textbook_v4u15_012', 'حَيِيَ / نَحْيَا'),
+      ('bayna_textbook_v4u15_013', 'خَتَمَ / نَخْتِمُ'),
+      ('l3u14_026', 'رِيّ'),
     ];
     expect(unit.any((word) => word.id == 'l4u15_001'), isTrue);
     expect(unit.any((word) => word.id == 'editorial_verbs_social_20261025_100'), isFalse);
+    expect(unit.singleWhere((word) => word.id == 'l3u14_026').arabic, 'رَيٌّ');
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
         ref['book'] == 4 &&
