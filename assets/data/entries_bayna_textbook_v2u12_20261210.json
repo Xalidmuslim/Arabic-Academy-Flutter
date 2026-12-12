@@ -433,27 +433,38 @@
     {
       "id": "bayna_textbook_v2u12_019",
       "arabic": "تَمَّ",
-      "meaning_ar": "بَلَغَ الشَّيْءُ تَمَامَهُ وَلَمْ يَبْقَ مِنْهُ مَا يَنْبَغِي إِكْمَالُهُ.",
+      "meaning_ar": "كَمُلَ الشَّيْءُ وَبَلَغَ نِهَايَتَهُ بَعْدَ أَنْ كَانَ نَاقِصًا أَوْ جَارِيًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ت م م»، وَهُوَ مُضَعَّفٌ. الْمُضَارِعُ «يَتِمُّ»، وَالْمَصْدَرُ «تَمَامٌ»، وَاسْمُ الْفَاعِلِ «تَامٌّ». وَتَنْفَكُّ الشَّدَّةُ فِي «تَمَمْتُ». وَمِنْ صِيَغِ أَمْرِهِ «تِمَّ»."
+        "فِعْلٌ لَازِمٌ مِنْ «ت م م» عَلَى «فَعَلَ»، وَهُوَ مُضَعَّفٌ: تَمَّ، يَتِمُّ، تَمَامٌ، تِمَّ. وَاسْمُ الْفَاعِلِ «تَامٌّ». وَنَقُولُ بِفَكِّ الْإِدْغَامِ مَعَ تَاءِ الْفَاعِلِ: «تَمَمْتُ»."
       ],
       "synonyms": [
+        "كَمُلَ وَاكْتَمَلَ: فِي بُلُوغِ النِّهَايَةِ.",
+        "حَصَلَ: فِي تَحَقُّقِ الْأَمْرِ.",
         "اِكْتَمَلَ وَكَمُلَ."
       ],
       "antonyms": [
+        "نَقَصَ: فِي مُقَابَلَةِ التَّمَامِ.",
+        "تَعَذَّرَ: مُقَابِلٌ سِيَاقِيٌّ لِتَحَقُّقِ الْأَمْرِ.",
         "نَقَصَ: فِي مُقَابِلِ الْكَمَالِ."
       ],
       "collocations": [
         "تَمَّ الْعَمَلُ",
+        "تَمَّ اكْتِشَافُ الْعِلَاجِ",
         "تَمَّ عَقْدُ الِاجْتِمَاعِ"
       ],
       "examples_ar": [
+        "تَمَّ الْكِتَابُ بِحَمْدِ اللَّهِ.",
+        "تَمَّ اكْتِشَافُ عِلَاجٍ مُفِيدٍ لِمَرَضِ الْقَلْبِ.",
         "تَمَّ الْعَمَلُ قَبْلَ الْمَوْعِدِ."
       ],
-      "usage_note_ar": "«الْعَمَلُ» فَاعِلٌ فِي «تَمَّ الْعَمَلُ»، وَهُوَ مَفْعُولٌ بِهِ فِي «أَتَمَّ الْعَامِلُ الْعَمَلَ». فَـ«تَمَّ» فِي هَذَا الْمَعْنَى لَازِمٌ، وَ«أَتَمَّ» مُتَعَدٍّ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكِتَابُ» فَاعِلٌ مَرْفُوعٌ. وَفِي الثَّانِي «اكْتِشَافُ» فَاعِلٌ وَ«عِلَاجٍ» مُضَافٌ إِلَيْهِ وَ«مُفِيدٍ» نَعْتٌ. وَفِي مِثَالِ الْمَوْعِدِ «قَبْلَ» ظَرْفٌ. وَ«تَمَّ الْعَمَلُ» لَازِمٌ، أَمَّا «أَتَمَّ الشَّخْصُ الْعَمَلَ» فَمُتَعَدٍّ.",
+      "additional_meanings_ar": [
+        "حَدَثَ الْأَمْرُ وَتَحَقَّقَ، كَقَوْلِنَا: تَمَّ اكْتِشَافُ شَيْءٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -488,7 +499,26 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تمم",
         "https://www.islamweb.net/ar/library/content/122/905/?idfrom=&idto=&start="
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 93,
+        "printed_page": 89,
+        "printed_headword": "تَمَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 93,
+        "printed_page": 89,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_020",

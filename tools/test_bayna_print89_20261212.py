@@ -54,3 +54,20 @@ class Printed89Test(unittest.TestCase):
         self.assertEqual(that["source_provenance"]["quran_reference"], "2:253")
         self.assertEqual(that["examples_ar"][1], N("تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَى بَعْضٍ"))
         self.assertTrue(receive["book_references"] and that["book_references"])
+
+    def test_left_ending_keeps_signature_illustrations_and_nominal_distinctions(self):
+        f = "entries_bayna_print89_20261212.json"
+        pupil, long, dirty, pollution, similar = [
+            get(f, f"bayna_print89_20261212_{i:03d}") for i in [15, 16, 17, 18, 20]
+        ]
+        complete = get("entries_bayna_textbook_v2u12_20261210.json", "bayna_textbook_v2u12_019")
+        for r in [pupil, long, dirty, pollution, similar, complete]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (89, 93))
+        self.assertEqual(pupil["source_provenance"]["printed_illustration"], "pupil_writing_on_board")
+        self.assertIn(N("مِنْ كُلِّ مَصْدَرٍ"), long["examples_ar"][0])
+        self.assertEqual(dirty["source_provenance"]["printed_illustration"], "smoke_from_fire")
+        self.assertEqual(dirty["example_evidence"], ["printed_source_example"] * 2)
+        self.assertEqual(pollution["source_provenance"]["cross_reference"], N("لَوَّثَ"))
+        self.assertEqual(pollution["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertTrue(complete["book_references"])
+        self.assertIn(N("قَارَبَ الْمَرِيضُ الشِّفَاءَ"), similar["additional_meanings_ar"][0])
