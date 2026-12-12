@@ -393,7 +393,7 @@
     {
       "id": "bayna_textbook_v2u05_021",
       "arabic": "تَلَامِيذُ",
-      "meaning_ar": "طُلَّابٌ يَتَلَقَّوْنَ التَّعْلِيمَ فِي الْمَدْرَسَةِ أَوْ عِنْدَ مُعَلِّمٍ.",
+      "meaning_ar": "طُلَّابٌ يَتَلَقَّوْنَ التَّعْلِيمَ فِي مَدْرَسَةٍ أَوْ عِنْدَ مُعَلِّمٍ.",
       "additional_meanings_ar": [],
       "grammar": [
         "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فَعَالِيلَ» لِـ«تِلْمِيذٍ». وَالْمُؤَنَّثُ «تِلْمِيذَةٌ»، وَجَمْعُهَا «تِلْمِيذَاتٌ».",
@@ -411,7 +411,7 @@
         "شَرَحَ الْمُعَلِّمُ الدَّرْسَ لِتَلَامِيذَ جُدُدٍ.",
         "وَزَّعَ الْمُعَلِّمُ الْكُتُبَ عَلَى تَلَامِيذِ الْمَدْرَسَةِ."
       ],
-      "usage_note_ar": "نَقُولُ «لِتَلَامِيذَ جُدُدٍ» بِالْفَتْحَةِ فِي «تَلَامِيذَ»؛ وَعِنْدَ الْإِضَافَةِ نَقُولُ «لِتَلَامِيذِ الْمَدْرَسَةِ» بِالْكَسْرَةِ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تِلْمِيذٌ». فِي «لِتَلَامِيذَ جُدُدٍ» جُرَّ «تَلَامِيذَ» بِالْفَتْحَةِ وَنَعْتُهُ «جُدُدٍ» بِالْكَسْرَةِ. وَفِي «عَلَى تَلَامِيذِ الْمَدْرَسَةِ» جُرَّ «تَلَامِيذِ» بِالْكَسْرَةِ لِأَنَّهُ مُضَافٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -449,7 +449,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تلمذ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 93,
+        "printed_page": 89,
+        "printed_headword": "تَلَامِيذُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تِلْمِيذٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 93,
+        "printed_page": 89,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u05_022",

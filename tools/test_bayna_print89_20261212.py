@@ -13,3 +13,16 @@ class Printed89Test(unittest.TestCase):
         self.assertIn(N("الِاطْمِئْنَانِ"), fade["examples_ar"][1])
         self.assertEqual(adjacent["source_provenance"]["printed_illustration"], "adjacent_and_separate_houses")
         self.assertTrue(adjacent["book_references"])
+
+    def test_right_avoid_meet_pupils_and_matted_keep_their_evidence(self):
+        f = "entries_bayna_print89_20261212.json"
+        avoid, meet, mat = [get(f, f"bayna_print89_20261212_{i:03d}") for i in [4, 5, 7]]
+        pupils = get("entries_bayna_textbook_v2u05_20261210.json", "bayna_textbook_v2u05_021")
+        for r in [avoid, meet, mat, pupils]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (89, 93))
+        self.assertIn(N("مَوَاطِنَ السُّوءِ"), avoid["examples_ar"][1])
+        self.assertTrue(meet["examples_ar"][0].endswith(N("بَعْدَ غِيَابِ عِشْرِينَ سَنَةً.")))
+        self.assertEqual(pupils["source_provenance"]["cross_reference"], N("تِلْمِيذٌ"))
+        self.assertEqual(pupils["example_evidence"], ["editorial_example_i3rab_reviewed"] * 2)
+        self.assertTrue(pupils["book_references"])
+        self.assertEqual(mat["example_evidence"], ["printed_source_example"] * 2)
