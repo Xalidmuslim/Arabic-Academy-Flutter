@@ -379,24 +379,63 @@
     {
       "id": "ind_noun_health_20261025_018",
       "arabic": "جُرْعَةٌ",
-      "meaning_ar": "مِقْدَارٌ مُحَدَّدٌ مِنْ دَوَاءٍ يُؤْخَذُ فِي مَرَّةٍ وَاحِدَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَسْوَةٌ أَوْ قَدْرٌ قَلِيلٌ مِمَّا يُشْرَبُ فِي مَرَّةٍ.",
+      "additional_meanings_ar": [
+        "مِقْدَارٌ مُحَدَّدٌ مِنَ الدَّوَاءِ يُؤْخَذُ فِي مَرَّةٍ وَاحِدَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جُرَعَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ج ر ع»، وَمِنْ جَمْعِهِ «جُرَعٌ» وَ«جُرْعَاتٌ»."
       ],
       "collocations": [
-        "جُرْعَةٌ يَوْمِيَّةٌ"
+        "جُرْعَةٌ مِنَ الْمَاءِ",
+        "جُرْعَةُ الدَّوَاءِ",
+        "جُرْعَةٌ يَوْمِيَّةٌ"
       ],
       "examples_ar": [
-        "وَضَّحَ الصَّيْدَلِيُّ جُرْعَةَ الدَّوَاءِ."
+        "أَمَرَنِي الطَّبِيبُ أَنْ آخُذَ جُرْعَةً مِنَ الدَّوَاءِ كُلَّ يَوْمٍ.",
+        "حَدَّدَ الطَّبِيبُ جُرْعَةَ الدَّوَاءِ.",
+        "وَضَّحَ الصَّيْدَلِيُّ جُرْعَةَ الدَّوَاءِ."
       ],
-      "usage_note_ar": "تَحْدِيدُ الْجُرْعَةِ يُرْجَعُ فِيهِ إِلَى الْمُخْتَصِّ.",
-      "synonyms": [],
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلُ «أَمَرَ» وَ«آخُذَ» مَنْصُوبٌ بِـ«أَنْ». وَ«جُرْعَةً» مَفْعُولٌ بِهِ وَ«كُلَّ» ظَرْفُ زَمَانٍ مُضَافٌ. وَ«جُرْعَةَ» مَفْعُولٌ بِهِ فِي الْمِثَالَيْنِ الْآخَرَيْنِ. لَا يَعْنِي الْمَعْنَى الطِّبِّيُّ أَنَّ كُلَّ جُرْعَةٍ تَكُونُ سَائِلَةً.",
+      "synonyms": [
+        "حَسْوَةٌ: فِي الشُّرْبِ.",
+        "مِقْدَارٌ مِنَ الدَّوَاءِ: شَرْحٌ لِلِاسْتِعْمَالِ الطِّبِّيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرع"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جُرْعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "جُرَعٌ",
+          "جُرْعَاتٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_019",
@@ -606,24 +645,66 @@
     {
       "id": "ind_noun_health_20261025_028",
       "arabic": "جُرْحٌ",
-      "meaning_ar": "تَلَفٌ فِي الْجِلْدِ أَوِ الْأَنْسِجَةِ يُحْدِثُ فَتْحَةً أَوْ قَطْعًا.",
+      "meaning_ar": "شَقٌّ فِي الْبَدَنِ أَوْ إِصَابَةٌ تُمْزِّقُ شَيْئًا مِنْ أَنْسِجَتِهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جُرُوحٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ج ر ح». الْمُثَنَّى «جُرْحَانِ»، وَالْجَمْعُ «جُرُوحٌ» وَ«جِرَاحٌ»."
       ],
       "collocations": [
+        "جُرْحٌ فِي الْيَدِ",
+        "جُرُوحٌ بَعْدَ حَادِثٍ",
         "جُرْحٌ صَغِيرٌ"
       ],
       "examples_ar": [
-        "نَظَّفَ الْمُمَرِّضُ الْجُرْحَ بِحَذَرٍ."
+        "أَصَابَتْهُ جُرُوحٌ بَعْدَ الْحَادِثِ.",
+        "وَالْجُرُوحُ قِصَاصٌ",
+        "نَظَّفَ الْمُمَرِّضُ الْجُرْحَ بِحَذَرٍ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ الْكَدْمَةِ الَّتِي لَا تَفْتَحُ الْجِلْدَ.",
-      "synonyms": [],
+      "usage_note_ar": "«جُرُوحٌ» فَاعِلٌ مُؤَخَّرٌ وَالْهَاءُ فِي «أَصَابَتْهُ» مَفْعُولٌ بِهِ. وَفِي الْقِرَاءَةِ الْمَطْبُوعَةِ «الْجُرُوحُ» مَرْفُوعَةٌ، وَ«قِصَاصٌ» خَبَرٌ عَلَى وَجْهِ الِاسْتِئْنَافِ، وَوَرَدَ النَّصْبُ فِي قِرَاءَةٍ أُخْرَى. وَ«الْجُرْحَ» مَفْعُولُ «نَظَّفَ». لَا يُخْلَطُ «جُرْحٌ» بِـ«جَرْحٍ» فِي اصْطِلَاحِ الْحَدِيثِ.",
+      "synonyms": [
+        "جِرَاحَةٌ: فِي مَعْنَى الْإِصَابَةِ.",
+        "إِصَابَةٌ: لَفْظٌ أَعَمُّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرح",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya45.html",
+        "https://khzanah.com/books/5530/text/ar/13",
+        "https://khzanah.com/books/12/text/ar/7"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جُرْحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:45",
+        "printed_plurals": [
+          "جُرُوحٌ",
+          "جِرَاحٌ"
+        ],
+        "printed_quran_reading": "nominative"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_029",
@@ -2232,24 +2313,54 @@
     {
       "id": "ind_noun_health_20261025_090",
       "arabic": "جُرْثُومَةٌ",
-      "meaning_ar": "كَائِنٌ دَقِيقٌ يُطْلَقُ عَلَيْهِ هَذَا الِاسْمُ خَاصَّةً فِي سِيَاقِ الْعَدْوَى.",
+      "meaning_ar": "كَائِنٌ دَقِيقٌ لَا يُرَى بِالْعَيْنِ الْمُجَرَّدَةِ؛ يُسْتَعْمَلُ اللَّفْظُ خَاصَّةً فِي سِيَاقِ الْعَدْوَى.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَرَاثِيمُ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلُولَةٍ» مِنَ الْمَادَّةِ الرُّبَاعِيَّةِ «ج ر ث م». الْجَمْعُ «جَرَاثِيمُ»."
       ],
       "collocations": [
+        "جَرَاثِيمُ دَقِيقَةٌ",
         "اِنْتِقَالُ الْجَرَاثِيمِ"
       ],
       "examples_ar": [
-        "تَحَدَّثَ الْمُعَلِّمُ عَنْ نَظَافَةِ الْيَدَيْنِ وَالْجَرَاثِيمِ."
+        "تَحَدَّثَ الْمُعَلِّمُ عَنْ نَظَافَةِ الْيَدَيْنِ وَالْجَرَاثِيمِ.",
+        "تَنْتَقِلُ بَعْضُ الْجَرَاثِيمِ عَبْرَ الْيَدَيْنِ."
       ],
-      "usage_note_ar": "تَسْمِيَةٌ عَامَّةٌ لَيْسَتْ تَصْنِيفًا عِلْمِيًّا وَاحِدًا.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ وَ«نَظَافَةِ» مَجْرُورَةٌ بِـ«عَنْ»، وَ«الْجَرَاثِيمِ» مَعْطُوفَةٌ عَلَيْهَا. وَ«بَعْضُ» فَاعِلٌ مُضَافٌ إِلَى «الْجَرَاثِيمِ»، وَ«عَبْرَ» ظَرْفٌ مُضَافٌ. قَدْ يُرَادُ بِهَا فِي السِّيَاقِ بَكْتِيرْيَا، وَلَيْسَتْ كُلُّ الْكَائِنَاتِ الدَّقِيقَةِ بَكْتِيرْيَا.",
+      "synonyms": [
+        "مِكْرُوبٌ: فِي الِاسْتِعْمَالِ الطِّبِّيِّ الْعَامِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرثم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جُرْثُومَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_plural": "جَرَاثِيمُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_091",
@@ -2342,24 +2453,62 @@
     {
       "id": "ind_noun_health_20261025_095",
       "arabic": "جِرَاحَةٌ",
-      "meaning_ar": "عِلَاجٌ يَعْتَمِدُ عَلَى فَتْحِ الْأَنْسِجَةِ أَوْ إِصْلَاحِهَا بِأَدَوَاتٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُرْحٌ أَوْ شَقٌّ فِي الْجِسْمِ.",
+      "additional_meanings_ar": [
+        "فَرْعٌ مِنَ الطِّبِّ يَهْتَمُّ بِالْمُعَالَجَةِ بِالْعَمَلِيَّاتِ، وَيُقَالُ أَيْضًا لِعَمَلِ الْجَرَّاحِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جِرَاحَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ج ر ح». وَ«جِرَاحَاتٌ» جَمْعٌ فِي الْإِصَابَاتِ، وَيُسْتَعْمَلُ الْجَمْعُ أَيْضًا لِعَمَلِيَّاتٍ مُتَعَدِّدَةٍ."
       ],
       "collocations": [
+        "جِرَاحَاتٌ كَثِيرَةٌ",
+        "عَمَلِيَّةٌ جِرَاحِيَّةٌ",
         "جِرَاحَةٌ دَقِيقَةٌ"
       ],
       "examples_ar": [
-        "شَرَحَ الْجَرَّاحُ خُطُوَاتِ الْجِرَاحَةِ."
+        "فِي غَزْوَةِ أُحُدٍ أُصِيبَ الْمُسْلِمُونَ وَعَلَى رَأْسِهِمُ الرَّسُولُ ﷺ بِجِرَاحَاتٍ كَثِيرَةٍ.",
+        "شَرَحَ الْجَرَّاحُ خُطُوَاتِ الْجِرَاحَةِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنْ الْمُعَالَجَةِ بِالْأَدْوِيَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمُسْلِمُونَ» نَائِبُ فَاعِلٍ مَرْفُوعٌ بِالْوَاوِ. وَ«الرَّسُولُ» مُبْتَدَأٌ مُؤَخَّرٌ بَعْدَ «عَلَى رَأْسِهِمْ». وَ«بِجِرَاحَاتٍ كَثِيرَةٍ» جَارٌّ وَمَجْرُورٌ مَعَ نَعْتِهِ. وَ«خُطُوَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ. الْإِصَابَةُ غَيْرُ التَّخَصُّصِ الَّذِي يُعَالِجُهَا.",
+      "synonyms": [
+        "جُرْحٌ: فِي مَعْنَى الْإِصَابَةِ.",
+        "طِبُّ الْجِرَاحَةِ: فِي اسْمِ التَّخَصُّصِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرح",
+        "https://sunnah.com/bukhari:4075"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جِرَاحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_positions": [
+          "right-1",
+          "right-2"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_096",

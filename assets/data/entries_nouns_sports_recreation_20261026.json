@@ -2202,24 +2202,60 @@
     {
       "id": "editorial_sports_20261026_098",
       "arabic": "جَرْيٌ",
-      "meaning_ar": "حَرَكَةُ الْإِنْسَانِ بِسُرْعَةٍ عَلَى قَدَمَيْهِ أَسْرَعَ مِنَ الْمَشْيِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَرَكَةٌ سَرِيعَةٌ بِالْقَدَمَيْنِ، أَسْرَعُ مِنَ الْمَشْيِ.",
+      "additional_meanings_ar": [
+        "حَرَكَةُ الشَّيْءِ فِي مَسَارٍ، وَمِنْ ذَلِكَ سَيَلَانُ الْمَاءِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «ج ر ي»: جَرَى يَجْرِي جَرْيًا."
       ],
       "collocations": [
-        "مُمَارَسَةُ الْجَرْيِ"
+        "مُمَارَسَةُ الْجَرْيِ",
+        "جَرْيُ الْمَاءِ"
       ],
       "examples_ar": [
-        "يَجْرِي الطَّالِبُ فِي الْحَدِيقَةِ صَبَاحًا."
+        "أُمَارِسُ الْجَرْيَ فِي الصَّبَاحِ.",
+        "يَجْرِي الطَّالِبُ فِي الْحَدِيقَةِ صَبَاحًا."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلصِّحَّةِ وَسِبَاقَاتِ الْعَدْوِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْجَرْيَ» مَفْعُولٌ بِهِ لِـ«أُمَارِسُ»، وَ«الطَّالِبُ» فَاعِلٌ وَ«صَبَاحًا» ظَرْفُ زَمَانٍ. الْمِثَالُ الثَّانِي لِلْفِعْلِ الَّذِي يَدُلُّ الْمَصْدَرُ عَلَى حَدَثِهِ، لَا لِلْمَصْدَرِ نَفْسِهِ. «جَرْيٌ» بِسُكُونِ الرَّاءِ خِلَافُ «جَرِيٍّ» بِتَشْدِيدِ الْيَاءِ.",
+      "synonyms": [
+        "رَكْضٌ: فِي الْحَرَكَةِ بِالْقَدَمَيْنِ.",
+        "سَيَلَانٌ: فِي الْمَاءِ."
+      ],
+      "antonyms": [
+        "وُقُوفٌ: فِي مُقَابَلَةِ الْحَرَكَةِ.",
+        "رُكُودٌ: فِي مُقَابَلَةِ سَيَلَانِ الْمَاءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري"
+      ],
       "source_group": "independently_written_arabic_sports_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جَرْيٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَرَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_sports_20261026_099",

@@ -712,6 +712,18 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_education_20261025_088":
                         self.assertEqual(entry["source_provenance"]["printed_page"], 102)
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدول"])
+                    elif entry["id"] == "ind_noun_health_20261025_018":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 103)
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرع'])
+                    elif entry["id"] == "ind_noun_health_20261025_028":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 103)
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرح', 'https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya45.html', 'https://khzanah.com/books/5530/text/ar/13', 'https://khzanah.com/books/12/text/ar/7'])
+                    elif entry["id"] == "ind_noun_health_20261025_090":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 103)
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرثم'])
+                    elif entry["id"] == "ind_noun_health_20261025_095":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 103)
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرح', 'https://sunnah.com/bukhari:4075'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

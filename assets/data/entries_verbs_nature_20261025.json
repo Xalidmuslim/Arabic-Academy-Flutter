@@ -138,26 +138,65 @@
     {
       "id": "editorial_verbs_nature_20261025_004",
       "arabic": "جَرَى",
-      "meaning_ar": "تَحَرَّكَ بِسُرْعَةٍ أَوِ انْسَابَ مِنْ مَكَانٍ إِلَى آخَرَ.",
+      "meaning_ar": "أَسْرَعَ فِي السَّيْرِ عَلَى قَدَمَيْهِ.",
       "additional_meanings_ar": [
-        "اِنْسَابَ الْمَاءُ أَوْ سَائِلٌ آخَرُ فِي مَجْرًى مِنْ مَكَانٍ إِلَى آخَرَ."
+        "سَارَ أَوْ تَحَرَّكَ فِي مَسَارِهِ، وَيُقَالُ مِنْ ذَلِكَ «جَرَى الْمَاءُ» إِذَا سَالَ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَجْرِي"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ نَاقِصٌ يَائِيٌّ مِنْ «ج ر ي»: جَرَى، وَالْمُضَارِعُ «يَجْرِي»، جَرْيٌ وَجَرَيَانٌ، اِجْرِ. اسْمُ الْفَاعِلِ «جَارٍ»."
       ],
       "collocations": [
-        "جَرَى فِي الطَّرِيقِ"
+        "جَرَى الْوَلَدُ",
+        "جَرَى الْمَاءُ",
+        "جَرَى فِي الطَّرِيقِ"
       ],
       "examples_ar": [
+        "جَرَى اللِّصُّ حَتَّى لَا يَلْحَقَ بِهِ الشُّرْطِيُّ.",
+        "وَالشَّمْسُ تَجْرِي لِمُسْتَقَرٍّ لَهَا",
         "جَرَى الْوَلَدُ فِي الْحَدِيقَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِجَرَيَانِ الْمَاءِ وَوُقُوعِ الْأَحْدَاثِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اللِّصُّ» وَ«الْوَلَدُ» فَاعِلَانِ فِي مِثَالَيْهِمَا. وَ«يَلْحَقَ» مَنْصُوبٌ بِـ«أَنْ» مُضْمَرَةً بَعْدَ «حَتَّى»، وَ«الشُّرْطِيُّ» فَاعِلُهُ. وَ«الشَّمْسُ» مُبْتَدَأٌ وَجُمْلَةُ «تَجْرِي» خَبَرٌ. وَتُحْذَفُ الْيَاءُ فِي الْأَمْرِ «اِجْرِ» وَفِي «لَمْ يَجْرِ».",
+      "synonyms": [
+        "رَكَضَ: فِي سُرْعَةِ الْمَشْيِ عَلَى الْقَدَمَيْنِ.",
+        "سَارَ: فِي الْحَرَكَةِ.",
+        "سَالَ: فِي الْمَاءِ."
+      ],
+      "antonyms": [
+        "وَقَفَ: فِي مُقَابَلَةِ السَّيْرِ.",
+        "رَكَدَ: فِي مُقَابَلَةِ جَرَيَانِ الْمَاءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura36-aya38.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جَرَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "36:38"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_005",
@@ -2734,21 +2773,27 @@
     {
       "id": "editorial_verbs_nature_20261025_076",
       "arabic": "جَرَفَ",
-      "meaning_ar": "حَمَلَتِ الْمِيَاهُ أَوِ الرِّيحُ مَوَادَّ مِنْ مَكَانِهَا بِقُوَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "كَسَحَ الشَّيْءَ وَحَمَلَهُ مِنْ مَوْضِعِهِ بِقُوَّةٍ.",
+      "additional_meanings_ar": [
+        "قَشَرَ وَسَوَّى سَطْحَ أَرْضٍ بِإِزَالَةِ مَا فَوْقَهَا."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ج ر ف»، الْمَاضِي «جَرَفَ»، وَالْمُضَارِعُ «يَجْرُفُ» بِضَمِّ الرَّاءِ، وَالْأَمْرُ «اجْرُفْ». وَمَصْدَرُهُ «جَرْفٌ»، وَاسْمُ فَاعِلِهِ «جَارِفٌ»، وَاسْمُ مَفْعُولِهِ «مَجْرُوفٌ».",
-        "يَتَعَدَّى إِلَى الشَّيْءِ الْمَجْرُوفِ بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ج ر ف»: جَرَفَ، وَالْمُضَارِعُ «يَجْرِفُ»، جَرْفٌ، اِجْرِفْ. اسْمُ الْفَاعِلِ «جَارِفٌ»، وَاسْمُ الْمَفْعُولِ «مَجْرُوفٌ». وَضَبْطُ الْمُضَارِعِ فِي هَذِهِ الطَّبْعَةِ بِكَسْرِ الرَّاءِ، وَوَرَدَ «يَجْرُفُ» بِضَمِّهَا فِي مَعَاجِمَ أُخْرَى."
       ],
       "collocations": [
-        "جَرَفَ السَّيْلُ التُّرَابَ"
+        "جَرَفَ السَّيْلُ التُّرْبَةَ",
+        "جَرَفَ الْأَرْضَ",
+        "جَرَفَ السَّيْلُ التُّرَابَ"
       ],
       "examples_ar": [
-        "جَرَفَ السَّيْلُ بَعْضَ الْحِجَارَةِ."
+        "جَرَفَ السَّيْلُ الْأَشْجَارَ وَالتُّرْبَةَ لِمَسَافَاتٍ بَعِيدَةٍ.",
+        "جَرَفَ الْمُزَارِعُ الْأَرْضَ لِلزِّرَاعَةِ.",
+        "جَرَفَ السَّيْلُ بَعْضَ الْحِجَارَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي وَصْفِ آثَارِ السُّيُولِ وَالرِّيَاحِ. فِي «تَجْرُفُ الصُّخُورَ» «الصُّخُورَ» مَفْعُولٌ بِهِ، وَالْفَاعِلُ ضَمِيرٌ يَعُودُ عَلَى «الْمِيَاهُ». وَالْجَرْفُ أَخْصُّ مِنَ النَّقْلِ لِمَا فِيهِ مِنَ الْإِزَالَةِ وَالْقُوَّةِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِالْفِعْلِ.",
+      "usage_note_ar": "«السَّيْلُ» وَ«الْمُزَارِعُ» فَاعِلَانِ فِي جُمَلِهِمَا. وَ«الْأَشْجَارَ» مَفْعُولٌ بِهِ وَ«التُّرْبَةَ» مَعْطُوفَةٌ عَلَيْهِ، وَ«بَعِيدَةٍ» نَعْتٌ مَجْرُورٌ. وَ«الْأَرْضَ» وَ«بَعْضَ» مَفْعُولَانِ بِهِ فِي جُمْلَتَيْهِمَا. الْجَرْفُ غَيْرُ حَرْثِ الْأَرْضِ؛ فَقَدْ يُرَادُ بِهِ تَسْوِيَةُ سَطْحِهَا.",
       "synonyms": [
-        "اِكْتَسَحَ: فِي حَمْلِ الْمَاءِ الْأَشْيَاءَ بِقُوَّةٍ."
+        "كَسَحَ: فِي السَّيْلِ.",
+        "سَوَّى وَسَطَّحَ: فِي سِيَاقِ الْأَرْضِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -2775,7 +2820,31 @@
         "https://islamweb.net/ar/library/content/122/1267/جرف"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "printed_headword": "جَرَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 103,
+        "pdf_page": 107,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_077",

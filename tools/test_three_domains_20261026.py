@@ -192,6 +192,9 @@ class NewDomainNounsTest(unittest.TestCase):
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
                         "https://quran.ksu.edu.sa/tafseer/tabary/sura21-aya52.html",
                     ])
+                elif entry["id"] == "editorial_sports_20261026_098":
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 103)
+                    self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري'])
                 else:
                     self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar",

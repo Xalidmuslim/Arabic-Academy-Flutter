@@ -963,6 +963,15 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya1.html",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya109.html",
                 ])
+            elif e["id"] == "editorial_verbs_learning_20261025_075":
+                self.assertEqual(e["source_provenance"]["printed_page"], 103)
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرب"])
+            elif e["id"] == "editorial_verbs_nature_20261025_004":
+                self.assertEqual(e["source_provenance"]["printed_page"], 103)
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura36-aya38.html",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
