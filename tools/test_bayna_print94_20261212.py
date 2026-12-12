@@ -59,3 +59,15 @@ class Printed94Test(unittest.TestCase):
         self.assertNotIn("printed_source_example", distribute["example_evidence"])
         self.assertEqual(mediate["example_evidence"], ["printed_source_example"] * 3)
         self.assertIn(N("لِيَعْفُوَ عَنْهُ"), ask["examples_ar"][0])
+
+    def test_left_middle_keeps_stable_ablution_entry_and_the_different_roots(self):
+        f = "entries_bayna_print94_20261212.json"
+        preface, cement, ill = [get(f, f"bayna_print94_20261212_{i:03d}") for i in (16,17,18)]
+        ablution = get("entries.json", "l1u2_034")
+        for r in (ablution, preface, cement, ill):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (94, 98))
+        self.assertEqual(ablution["book_references"][0]["printed_glossary_position"], 12)
+        self.assertIn(N("الْوَضُوءُ"), ablution["usage_note_ar"])
+        self.assertIn(N("تَعْرِفْ"), preface["examples_ar"][0])
+        self.assertIn(N("بَعْضِهِمْ"), cement["examples_ar"][0])
+        self.assertEqual(ill["examples_ar"], [N("تَوَعَّكَ السَّائِقُ بَعْدَ الْحَادِثِ.")])
