@@ -956,6 +956,13 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_learning_20261025_044":
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (93, 97))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هجو"])
+            elif e["id"] == "editorial_verbs_learning_20261025_027":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (99, 103))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدل",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya1.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya109.html",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

@@ -327,24 +327,57 @@
     {
       "id": "ind_noun_community_20261026_015",
       "arabic": "جَارٌ",
-      "meaning_ar": "شَخْصٌ يَسْكُنُ فِي مَنْزِلٍ قَرِيبٍ مِنْ مَنْزِلِ شَخْصٍ آخَرَ.",
+      "meaning_ar": "مَنْ يَسْكُنُ بِجِوَارِكَ أَوْ بِالْقُرْبِ مِنْكَ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جِيرَانٌ"
+        "اسْمٌ مُذَكَّرٌ مِنْ «ج و ر»، مُؤَنَّثُهُ «جَارَةٌ» وَمُثَنَّاهُ «جَارَانِ». وَالْجَمْعُ الْمَطْبُوعُ «جِيرَانٌ»."
       ],
       "collocations": [
-        "حَقُّ الْجَارِ"
+        "جَارٌ قَرِيبٌ",
+        "جِيرَانُ الْحَيِّ",
+        "حَقُّ الْجَارِ"
       ],
       "examples_ar": [
+        "وَالْجَارِ ذِي الْقُرْبَى وَالْجَارِ الْجُنُبِ",
         "سَاعَدَ الْجَارُ أُسْرَتَهُ الْقَرِيبَةَ."
       ],
-      "usage_note_ar": "تَتَعَلَّقُ بِهِ آدَابُ الْجِوَارِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْجَارِ» فِي الْآيَةِ مَعْطُوفٌ مَجْرُورٌ، وَ«ذِي» نَعْتٌ مَجْرُورٌ بِالْيَاءِ، وَ«الْقُرْبَى» مُضَافٌ إِلَيْهِ، وَ«الْجُنُبِ» نَعْتٌ مَجْرُورٌ لِلْجَارِ الثَّانِي. وَ«الْجَارُ» فَاعِلٌ فِي الْمِثَالِ التَّعْلِيمِيِّ. وَهَذَا اسْمٌ لِلسَّاكِنِ قُرْبَكَ، لَا «جَارَ عَلَيْهِ» بِمَعْنَى ظَلَمَهُ.",
+      "synonyms": [
+        "مُجَاوِرٌ: فِي الْقُرْبِ فِي السُّكْنَى."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya36.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "printed_headword": "جَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:36",
+        "printed_plural": "جِيرَانٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_016",

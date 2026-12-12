@@ -311,25 +311,32 @@
     {
       "id": "bayna_textbook_v2u10_016",
       "arabic": "جَابَ",
-      "meaning_ar": "قَطَعَ مَكَانًا أَوْ طَافَ فِي نَوَاحِيهِ.",
+      "meaning_ar": "سَارَ فِي الْبِلَادِ أَوْ فِي نَوَاحِيهَا يَتَنَقَّلُ مِنْ مَكَانٍ إِلَى آخَرَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مُتَعَدٍّ، جَذْرُهُ «ج و ب»، وَهُوَ أَجْوَفُ وَاوِيٌّ. الْمُضَارِعُ «يَجُوبُ»، وَالْمَصْدَرُ «جَوْبٌ»، وَالْأَمْرُ «جُبْ»، وَاسْمُ الْفَاعِلِ «جَائِبٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ج و ب»، أَجْوَفُ وَاوِيٌّ: جَابَ، يَجُوبُ، جَوْبٌ، جُبْ. اِسْمُ الْفَاعِلِ «جَائِبٌ». يُقَالُ «جَابَ الْبِلَادَ» وَ«جَابَ الصَّخْرَ»."
       ],
       "synonyms": [
-        "قَطَعَ: فِي اجْتِيَازِ الْمَكَانِ.",
-        "طَافَ فِي: فِي التَّنَقُّلِ فِي نَوَاحِيهِ."
+        "طَافَ بِـ: فِي التَّنَقُّلِ.",
+        "قَطَعَ وَنَحَتَ: فِي شَقِّ الصَّخْرِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "مَكَثَ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّنَقُّلِ."
+      ],
       "collocations": [
-        "جَابَ الشَّوَارِعَ",
-        "جَابَ الْبِلَادَ"
+        "جَابَ الْبِلَادَ",
+        "يَجُوبُ الشَّوَارِعَ",
+        "جَابَ الشَّوَارِعَ"
       ],
       "examples_ar": [
+        "جَابَ ابْنُ بَطُّوطَةَ كُلَّ بُلْدَانِ الْمَشْرِقِ.",
+        "وَثَمُودَ الَّذِينَ جَابُوا الصَّخْرَ بِالْوَادِ",
         "جَابَ الْمُسَافِرُ الْبِلَادَ فِي رِحْلَتِهِ.",
         "يَجُوبُ الْعَامِلُ شَوَارِعَ الْحَيِّ."
       ],
-      "usage_note_ar": "«جَابَ الشَّارِعَ» بِغَيْرِ هَمْزَةٍ يَعْنِي قَطَعَهُ أَوْ مَرَّ فِيهِ. أَمَّا «أَجَابَ عَنِ السُّؤَالِ» فَمَعْنَاهُ رَدَّ عَلَيْهِ. وَ«شَوَارِعَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«ابْنُ» فَاعِلٌ مُضَافٌ، وَ«كُلَّ» مَفْعُولٌ بِهِ. وَ«الصَّخْرَ» مَفْعُولُ «جَابُوا»، وَ«بِالْوَادِ» جَارٌّ وَمَجْرُورٌ. وَ«الْبِلَادَ» وَ«شَوَارِعَ» مَفْعُولَانِ بِهِ فِي مِثَالَيْهِمَا. «جَابَ» بِغَيْرِ هَمْزٍ لِلتَّنَقُّلِ أَوِ الشَّقِّ، وَ«جَاءَ» بِالْهَمْزِ لِلْمَجِيءِ.",
+      "additional_meanings_ar": [
+        "قَطَعَ الشَّيْءَ أَوْ شَقَّهُ، وَمِنْهُ نَحْتُ الصَّخْرِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -363,12 +370,40 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura89-aya9.html",
+        "https://islam.museum/ar/work/rihla-ibn-battuta/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "printed_headword": "جَابَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "89:9"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u10_017",

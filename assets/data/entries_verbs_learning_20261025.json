@@ -723,24 +723,66 @@
     {
       "id": "editorial_verbs_learning_20261025_027",
       "arabic": "جَادَلَ",
-      "meaning_ar": "حَاوَلَ إِثْبَاتَ رَأْيِهِ بِالْحُجَجِ أَمَامَ مَنْ يُخَالِفُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَاقَشَ غَيْرَهُ وَتَبَادَلَ مَعَهُ الْحُجَجَ، وَقَدْ يَشْتَدُّ ذَلِكَ حَتَّى يَصِيرَ خِصَامًا.",
+      "additional_meanings_ar": [
+        "جَادَلَ عَنْهُ: دَافَعَ عَنْهُ بِالْقَوْلِ وَالْحُجَّةِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُجَادِلُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَاعَلَ» مِنْ «ج د ل»: الْمَاضِي جَادَلَ، وَالْمُضَارِعُ يُجَادِلُ، مُجَادَلَةٌ وَجِدَالٌ، جَادِلْ. اِسْمُ الْفَاعِلِ «مُجَادِلٌ». يَرِدُ مَعَ «فِي» لِلْمَوْضُوعِ وَ«عَنْ» لِمَنْ يُدَافَعُ عَنْهُ."
       ],
       "collocations": [
+        "جَادَلَهُ فِي الْمَسْأَلَةِ",
+        "جَادَلَ عَنْهُ",
         "جَادَلَ فِي الْمَسْأَلَةِ"
       ],
       "examples_ar": [
-        "جَادَلَ الطَّالِبُ صَدِيقَهُ فِي الْفِكْرَةِ."
+        "قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْتَكِي إِلَى اللَّهِ",
+        "هَا أَنْتُمْ هَؤُلَاءِ جَادَلْتُمْ عَنْهُمْ فِي الْحَيَاةِ الدُّنْيَا فَمَنْ يُجَادِلُ اللَّهَ عَنْهُمْ يَوْمَ الْقِيَامَةِ",
+        "جَادَلَ الطَّالِبُ صَدِيقَهُ فِي الْفِكْرَةِ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ الْجِدَالُ بِنَّاءً أَوْ غَيْرَ مُجْدٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«اللَّهُ» فَاعِلُ «سَمِعَ»، وَ«قَوْلَ» مَفْعُولٌ بِهِ، وَالْكَافُ فِي «تُجَادِلُكَ» مَفْعُولٌ بِهِ. وَفِي «فَمَنْ يُجَادِلُ اللَّهَ» «مَنْ» اسْمُ اسْتِفْهَامٍ وَ«اللَّهَ» مَفْعُولٌ بِهِ، وَ«يَوْمَ» ظَرْفٌ. وَ«صَدِيقَهُ» مَفْعُولٌ بِهِ فِي الْمِثَالِ التَّعْلِيمِيِّ. لَيْسَتْ كُلُّ مُجَادَلَةٍ خِصَامًا.",
+      "synonyms": [
+        "نَاقَشَ: فِي تَبَادُلِ الْحُجَجِ.",
+        "خَاصَمَ: فِي الْجِدَالِ الشَّدِيدِ.",
+        "دَافَعَ عَنْ: فِي الْمَعْنَى الثَّانِي."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura58-aya1.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya109.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "printed_headword": "جَادَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "58:1",
+          "4:109"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_028",

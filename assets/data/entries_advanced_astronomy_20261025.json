@@ -238,26 +238,60 @@
     {
       "id": "editorial_astronomy_20261025_009",
       "arabic": "جَاذِبِيَّةٌ",
-      "meaning_ar": "قُوَّةٌ تُؤَثِّرُ بِهَا الْأَجْسَامُ ذَاتُ الْكُتْلَةِ فِي بَعْضِهَا فَتَتَجَاذَبُ.",
+      "meaning_ar": "قُوَّةُ التَّجَاذُبِ بَيْنَ الْأَجْسَامِ ذَاتِ الْكُتْلَةِ، وَمِنْهَا جَذْبُ الْأَرْضِ لِلْأَجْسَامِ نَحْوَهَا.",
       "additional_meanings_ar": [
-        "صِفَةٌ تَجْعَلُ الشَّخْصَ أَوِ الشَّيْءَ مَحْبُوبًا وَمُلْفِتًا."
+        "مَجَازًا: مَا فِي الشَّخْصِ أَوِ الشَّيْءِ مِمَّا يَجْذِبُ اهْتِمَامَ الْآخَرِينَ وَيُحَبِّبُهُ إِلَيْهِمْ."
       ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُؤَنَّثٌ مِنْ «ج ذ ب»، عَلَى صُورَةِ الْمَصْدَرِ الصِّنَاعِيِّ «جَاذِبٌ» مَعَ «يَّةٍ»."
       ],
       "collocations": [
-        "جَاذِبِيَّةُ الْأَرْضِ"
+        "جَاذِبِيَّةُ الْأَرْضِ",
+        "جَاذِبِيَّةُ الشَّخْصِيَّةِ"
       ],
       "examples_ar": [
-        "تَحْفَظُ الْجَاذِبِيَّةُ مَدَارَ الْقَمَرِ."
+        "بَعْضُ النَّاسِ لَهُ جَاذِبِيَّةٌ؛ تُحَبِّبُهُ لِلْآخَرِينَ.",
+        "لِلْأَرْضِ جَاذِبِيَّةٌ تَجْذِبُ بِهَا الْأَجْسَامَ إِلَيْهَا.",
+        "تَحْفَظُ الْجَاذِبِيَّةُ مَدَارَ الْقَمَرِ."
       ],
-      "usage_note_ar": "تَأْتِي مَجَازًا بِمَعْنَى الْقُدْرَةِ عَلَى جَذْبِ انْتِبَاهِ الْآخَرِينَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«بَعْضُ» مُبْتَدَأٌ، وَجُمْلَةُ «لَهُ جَاذِبِيَّةٌ» خَبَرٌ. وَفِي شَاهِدِ الْأَرْضِ «لِلْأَرْضِ» خَبَرٌ مُقَدَّمٌ وَ«جَاذِبِيَّةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«الْأَجْسَامَ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْقَمَرِ «الْجَاذِبِيَّةُ» فَاعِلٌ وَ«مَدَارَ» مَفْعُولٌ بِهِ.",
+      "synonyms": [
+        "قُوَّةُ الْجَذْبِ: فِي السِّيَاقِ الْفِيزْيَائِيِّ.",
+        "سِحْرٌ أَوْ جَاذِبِيَّةُ الشَّخْصِيَّةِ: فِي وَصْفِ الْأَثَرِ الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "نُفُورٌ: مُقَابِلٌ سِيَاقِيٌّ لِجَذْبِ النَّاسِ، لَا لِلْجَاذِبِيَّةِ الْفِيزْيَائِيَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جذب"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "printed_headword": "جَاذِبِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_astronomy_20261025_010",

@@ -428,29 +428,34 @@
     {
       "id": "bayna_textbook_v3u08_017",
       "arabic": "جَارِيَةٌ",
-      "meaning_ar": "فَتَاةٌ حَدِيثَةُ السِّنِّ.",
+      "meaning_ar": "فَتَاةٌ، وَيُسْتَعْمَلُ اللَّفْظُ فِي نُصُوصِ الرِّقِّ الْقَدِيمَةِ بِمَعْنَى «أَمَةٍ».",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ج ر ي»، وَمِنْ جُمُوعِهِ «جَوَارٍ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ج ر ي». وَجَمْعُهُ «جَوَارٍ» نَكِرَةً وَ«الْجَوَارِي» مَعَ «أَلْ». وَفِي وَصْفِ الشَّيْءِ السَّائِلِ «جَارِيَةٌ» مُؤَنَّثُ اسْمِ الْفَاعِلِ «جَارٍ»."
       ],
       "examples_ar": [
+        "إِنَّا لَمَّا طَغَى الْمَاءُ حَمَلْنَاكُمْ فِي الْجَارِيَةِ",
         "ذَكَرَ الْكَاتِبُ جَارِيَةً فِي قِصَّتِهِ."
       ],
-      "usage_note_ar": "«الْكَاتِبُ» فَاعِلٌ، وَ«جَارِيَةً» مَفْعُولٌ بِهِ. وَيُفْهَمُ مِنَ السِّيَاقِ هَلِ الْمُرَادُ فَتَاةٌ أَمْ أَمَةٌ فِي الْمَصَادِرِ التَّارِيخِيَّةِ، وَلَا تَدُلُّ «خَادِمَةٌ» وَحْدَهَا عَلَى الرِّقِّ.",
+      "usage_note_ar": "«الْمَاءُ» فَاعِلُ «طَغَى»، وَ«الْجَارِيَةِ» مَجْرُورَةٌ بِـ«فِي»، وَالْمُرَادُ فِي الْآيَةِ السَّفِينَةُ. وَ«جَارِيَةً» فِي مِثَالِ الْكَاتِبِ مَفْعُولٌ بِهِ. وَلَا يُحْمَلُ اسْمُ الْفَتَاةِ أَوِ السَّفِينَةِ عَلَى مَعْنَى الرِّقِّ مِنْ غَيْرِ دَلِيلٍ مِنَ السِّيَاقِ.",
       "collocations": [
+        "سَفِينَةٌ جَارِيَةٌ",
+        "الْجَوَارِي فِي الْبَحْرِ",
         "جَارِيَةٌ حَدِيثَةُ السِّنِّ"
       ],
       "synonyms": [
-        "فَتَاةٌ: فِي مَعْنَى حَدَاثَةِ السِّنِّ.",
-        "أَمَةٌ: فِي السِّيَاقِ التَّارِيخِيِّ لِلرِّقِّ."
+        "أَمَةٌ: فِي سِيَاقِ الرِّقِّ التَّارِيخِيِّ.",
+        "فَتَاةٌ: فِي الِاسْتِعْمَالِ الْعَامِّ.",
+        "سَفِينَةٌ: فِي الدَّلَالَةِ عَلَى الْمَرْكَبِ."
       ],
       "antonyms": [
-        "حُرَّةٌ: فِي تَقَابُلِ الرِّقِّ وَالْحُرِّيَّةِ فَقَطْ."
+        "حُرَّةٌ: فِي مُقَابَلَةِ الْأَمَةِ فِي ذَلِكَ السِّيَاقِ فَقَطْ."
       ],
       "additional_meanings_ar": [
-        "أَمَةٌ، فِي بَعْضِ النُّصُوصِ التَّارِيخِيَّةِ."
+        "سَفِينَةٌ تَجْرِي فِي الْمَاءِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -481,11 +486,36 @@
         }
       ],
       "sources": [
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura69-aya11.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجارية"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "printed_headword": "جَارِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "69:11",
+        "printed_plural_variants": [
+          "جَوَارٍ",
+          "الْجَوَارِي"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 99,
+        "pdf_page": 103,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_018",
