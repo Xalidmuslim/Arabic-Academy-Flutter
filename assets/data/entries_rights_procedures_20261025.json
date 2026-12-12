@@ -215,22 +215,25 @@
     {
       "id": "editorial_procedures_20261025_009",
       "arabic": "تَعْوِيضٌ",
-      "meaning_ar": "جَبْرُ خَسَارَةٍ أَوْ ضَرَرٍ بِمَا يَسُدُّ بَعْضَ النَّقْصِ أَوْ كُلَّهُ.",
+      "meaning_ar": "إِعْطَاءُ شَخْصٍ بَدَلًا عَمَّا فَاتَهُ أَوْ عَنْ ضَرَرٍ أَصَابَهُ.",
       "additional_meanings_ar": [
+        "مَا يُعْطَى بَدَلًا عَنِ الْخَسَارَةِ.",
         "مَالٌ أَوْ مَنْفَعَةٌ تُقَدَّمُ لِجَبْرِ ضَرَرٍ أَوْ خَسَارَةٍ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «عَوَّضَ يُعَوِّضُ»، وَجَذْرُهُ «ع و ض». وَيَرِدُ مَعَ «عَنْ» لِبَيَانِ مَا يُجْبَرُ، وَمَعَ الْبَاءِ لِمَا يُقَدَّمُ بَدَلًا عَنْهُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ع و ض»: عَوَّضَ يُعَوِّضُ تَعْوِيضًا. وَيُجْمَعُ عَلَى «تَعْوِيضَاتٍ» لِلْأَبْدَالِ الْمُخْتَلِفَةِ. «عَنْ» لِمَا فَاتَ، وَالْبَاءُ لِلْبَدَلِ."
       ],
       "collocations": [
         "تَعْوِيضٌ عَنِ الضَّرَرِ",
         "تَعْوِيضٌ مَالِيٌّ"
       ],
       "examples_ar": [
-        "حَصَلَ الْمُتَضَرِّرُ عَلَى تَعْوِيضٍ."
+        "حَصَلَ الْمُتَضَرِّرُ عَلَى تَعْوِيضٍ."
       ],
-      "usage_note_ar": "«الْمُتَضَرِّرُ» فَاعِلٌ، وَ«تَعْوِيضٍ» اسْمٌ مَجْرُورٌ بِـ«عَلَى». وَ«حَصَلَ عَلَى تَعْوِيضٍ» يَدُلُّ عَلَى مَا أُعْطِيَهُ، وَ«تَصَرَّفَ تَعْوِيضًا عَنِ الضَّرَرِ» يَدُلُّ عَلَى غَرَضِ الْفِعْلِ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «عَوَّضَ». «الْمُتَضَرِّرُ» فَاعِلٌ وَ«تَعْوِيضٍ» مَجْرُورٌ بِـ«عَلَى». الْخَسَارَةُ سَبَبُ التَّعْوِيضِ وَلَيْسَتْ ضِدَّهُ.",
       "synonyms": [
+        "جَبْرُ الضَّرَرِ: فِي تَعْوِيضِ الْمُتَضَرِّرِ.",
+        "بَدَلٌ: حِينَ يُرَادُ مَا يُعْطَى.",
         "جَبْرٌ: فِي تَعْوِيضِ الضَّرَرِ.",
         "عِوَضٌ: فِيمَا يُقَدَّمُ بَدَلَ الْمَفْقُودِ."
       ],
@@ -258,7 +261,30 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عوض"
       ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 88,
+        "printed_page": 84,
+        "printed_headword": "تَعْوِيضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "عَوَّضَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 88,
+        "printed_page": 84,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_procedures_20261025_010",

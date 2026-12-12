@@ -71,3 +71,15 @@ class Printed84Test(unittest.TestCase):
         self.assertEqual(learned["examples_ar"][0], N("تَعَلَّمْتُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْمَدْرَسَةِ."))
         self.assertEqual(learned["examples_ar"][1], N("تَعَلُّمُ اللُّغَةِ الْعَرَبِيَّةِ جُزْءٌ مِنَ الدِّينِ."))
         self.assertTrue(learned["book_references"])
+
+    def test_left_middle_keeps_two_appointment_forms_and_the_habit_examples(self):
+        rows = json.loads((D / "entries_bayna_print84_20261212.json").read_text())["entries"]
+        habit, appoint = rows[6:8]
+        self.assertEqual(N(habit["arabic"]), N("تَعَوَّدَ"))
+        self.assertEqual(habit["examples_ar"][1], N("تَعَوَّدَ الصَّغِيرُ الْأَكْلَ بِالْيَمِينِ."))
+        self.assertEqual(N(appoint["arabic"]), N("تَعَيَّنَ"))
+        self.assertEqual(appoint["examples_ar"][1], N("تَعَيَّنَ أَخِي مُوَظَّفًا فِي الْحُكُومَةِ."))
+        base = json.loads((D / "entries_bayna_textbook_v3u06_20261210.json").read_text())["entries"]
+        appointment = next(r for r in base if r["id"] == "bayna_textbook_v3u06_017")
+        self.assertEqual(appointment["source_provenance"]["cross_reference"], N("عَيَّنَ"))
+        self.assertTrue(appointment["book_references"])
