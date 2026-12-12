@@ -102,23 +102,25 @@
     {
       "id": "bayna_textbook_v4u07_011",
       "arabic": "تَعَبُّدٌ",
-      "meaning_ar": "اشْتِغَالُ الْمَرْءِ بِالْعِبَادَةِ وَالتَّقَرُّبِ إِلَى اللَّهِ.",
+      "meaning_ar": "اِشْتِغَالُ الْمَرْءِ بِالْعِبَادَةِ وَالتَّقَرُّبِ إِلَى اللَّهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» لِـ«تَعَبَّدَ يَتَعَبَّدُ»، مِنْ «ع ب د». وَالنِّسْبَةُ إِلَيْهِ «تَعَبُّدِيٌّ» وَمُؤَنَّثُهَا «تَعَبُّدِيَّةٌ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «ع ب د»: تَعَبَّدَ يَتَعَبَّدُ تَعَبُّدًا. وَالنِّسْبَةُ إِلَيْهِ «تَعَبُّدِيٌّ»."
       ],
       "synonyms": [
-        "تَنَسُّكٌ: فِي سِيَاقِ الْمُوَاظَبَةِ عَلَى الْعِبَادَةِ."
+        "تَنَسُّكٌ: فِي سِيَاقِ الْمُوَاظَبَةِ عَلَى الْعِبَادَةِ.",
+        "تَفَرُّغٌ لِلْعِبَادَةِ: إِذَا خَصَّصَ الْمَرْءُ لَهَا وَقْتَهُ."
       ],
       "antonyms": [],
       "collocations": [
         "التَّعَبُّدُ لِلَّهِ",
+        "وَقْتٌ لِلتَّعَبُّدِ",
         "عَمَلٌ تَعَبُّدِيٌّ"
       ],
       "examples_ar": [
         "خَصَّصَ وَقْتًا لِلتَّعَبُّدِ.",
         "يَصِفُ الْبَاحِثُ هَذَا الْعَمَلَ بِأَنَّهُ عَمَلٌ تَعَبُّدِيٌّ."
       ],
-      "usage_note_ar": "«التَّعَبُّدِ» مَجْرُورٌ بِاللَّامِ فِي الْأَوَّلِ. وَ«تَعَبُّدِيٌّ» نَعْتٌ مَرْفُوعٌ لِـ«عَمَلٌ» فِي الثَّانِي. لَا تُخْلَطُ صِيغَةُ الْمَصْدَرِ «تَعَبُّدٌ» بِصِيغَةِ النِّسْبَةِ «تَعَبُّدِيٌّ».",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تَعَبَّدَ». فِي الْمِثَالِ «وَقْتًا» مَفْعُولٌ بِهِ، وَ«التَّعَبُّدِ» مَجْرُورٌ بِاللَّامِ. وَفِي مِثَالِ الْبَاحِثِ «الْعَمَلَ» بَدَلٌ مِنْ «هَذَا» أَوْ عَطْفُ بَيَانٍ، وَ«عَمَلٌ» خَبَرُ «أَنَّ»، وَ«تَعَبُّدِيٌّ» نَعْتٌ لَهُ. الصِّفَةُ «تَعَبُّدِيٌّ» لَيْسَتْ مَصْدَرًا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -155,9 +157,29 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَعَبُّدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَعَبَّدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u07_013",

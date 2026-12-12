@@ -2687,24 +2687,61 @@
     {
       "id": "editorial_verbs_home_20261025_083",
       "arabic": "تَعَثَّرَ",
-      "meaning_ar": "اِصْطَدَمَتْ قَدَمُهُ بِشَيْءٍ أَثْنَاءَ الْمَشْيِ فَاخْتَلَّ تَوَازُنُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اِصْطَدَمَتْ قَدَمُهُ بِشَيْءٍ فَاخْتَلَّ تَوَازُنُهُ، وَقَدْ يَسْقُطُ.",
+      "additional_meanings_ar": [
+        "وَاجَهَتِ الْعَمَلَ أَوِ الْمَشْرُوعَ عَوَائِقُ أَخَّرَتْهُ أَوْ أَوْقَفَتْهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَعَثَّرُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ع ث ر» عَلَى «تَفَعَّلَ»: الْمَاضِي «تَعَثَّرَ»، وَالْمُضَارِعُ «يَتَعَثَّرُ»، وَالْمَصْدَرُ «تَعَثُّرٌ»، وَالْأَمْرُ «تَعَثَّرْ». وَاسْمُ الْفَاعِلِ «مُتَعَثِّرٌ». الْبَاءُ لِمَا تَعَثَّرَ بِهِ، وَاللَّامُ قَدْ تَدُلُّ عَلَى السَّبَبِ الْمَجَازِيِّ."
       ],
       "collocations": [
-        "تَعَثَّرَ بِحَجَرٍ"
+        "تَعَثَّرَ بِحَجَرٍ",
+        "تَعَثَّرَ الْمَشْرُوعُ"
       ],
       "examples_ar": [
-        "تَعَثَّرَ الْوَلَدُ بِحَجَرٍ فِي الطَّرِيقِ."
+        "تَعَثَّرَ الشَّيْخُ وَسَقَطَ عَلَى الْأَرْضِ.",
+        "كَانَ الْمَشْرُوعُ نَاجِحًا، لَكِنَّهُ تَعَثَّرَ لِأَسْبَابٍ مَالِيَّةٍ.",
+        "تَعَثَّرَ الْوَلَدُ بِحَجَرٍ فِي الطَّرِيقِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَجَازًا لِتَوَقُّفِ الْعَمَلِ أَوْ تَأَخُّرِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الشَّيْخُ» فَاعِلٌ، وَ«الْأَرْضِ» مَجْرُورَةٌ بِـ«عَلَى». وَفِي الشَّاهِدِ الثَّانِي «الْمَشْرُوعُ» اسْمُ «كَانَ»، وَ«نَاجِحًا» خَبَرُهَا. وَ«مَالِيَّةٍ» نَعْتٌ مَجْرُورٌ، وَ«أَسْبَابٍ» هُنَا مَصْرُوفٌ. وَفِي مِثَالِ الْوَلَدِ «حَجَرٍ» مَجْرُورٌ بِالْبَاءِ. لَا يَلْزَمُ مِنَ التَّعَثُّرِ سُقُوطٌ أَوْ فَشَلٌ نِهَائِيٌّ.",
+      "synonyms": [
+        "عَثَرَ: فِي الْمَشْيِ.",
+        "تَعَطَّلَ أَوْ فَشِلَ: بِحَسَبِ دَرَجَةِ التَّعَثُّرِ فِي الْمَشْرُوعِ."
+      ],
+      "antonyms": [
+        "ثَبَتَتْ خُطَاهُ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمَشْيِ.",
+        "فَلَحَ أَوْ نَجَحَ: إِذَا كَانَ التَّعَثُّرُ بِمَعْنَى الْإِخْفَاقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عثر"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَعَثَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_084",

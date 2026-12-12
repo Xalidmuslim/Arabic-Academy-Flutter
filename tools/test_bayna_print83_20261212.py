@@ -69,3 +69,15 @@ class Printed83Test(unittest.TestCase):
                 noun = row(file, entry_id)
                 self.assertEqual(noun["source_provenance"]["cross_reference"], N(cross_ref))
                 self.assertEqual(noun["example_evidence"], ["editorial_example_i3rab_reviewed"])
+
+    def test_left_middle_distinguishes_printed_paraphrase_and_reused_quran_phrase(self):
+        rows = json.loads((D / "entries_bayna_print83_20261212.json").read_text())["entries"]
+        worship = rows[4]
+        self.assertEqual(N(worship["arabic"]), N("تَعَبَّدَ"))
+        self.assertEqual(worship["examples_ar"][0], N("كَانَ الرَّسُولُ ﷺ يَتَعَبَّدُ فِي غَارِ حِرَاءَ عَلَى الْحَنِيفِيَّةِ."))
+        self.assertEqual(worship["source_provenance"]["hadith_examples_status"], "printed_paraphrase_distinguished_from_bukhari_3")
+        base = json.loads((D / "entries_level2_07_08.json").read_text())["entries"]
+        expression = next(r for r in base if r["id"] == "l2u07_018")
+        self.assertEqual(expression["source_provenance"]["quran_excerpt_shared_verses"], ["3:185", "21:35", "29:57"])
+        self.assertEqual(expression["examples_ar"][0], N("الْأَعْمَالُ بِالنِّيَّاتِ."))
+        self.assertEqual(expression["examples_ar"][1], N("﴿كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ﴾"))
