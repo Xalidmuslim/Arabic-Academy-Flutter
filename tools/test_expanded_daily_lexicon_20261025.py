@@ -220,6 +220,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                                           "pdf_lesson_page", "printed_headword")),
                     (4, 2, 9, "print_textbook_index_position", 52, 218, 21, "مُسْتَهْلِك"),
                 )
+            elif entry["id"] == "editorial_daily_travel_20261025_020":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"]), (4, 2, 16, 16))
+                self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (435, 219, 399, 183))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_daily_food_20261025_005":
@@ -383,6 +388,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
+                ])
+            elif entry["id"] == "editorial_daily_travel_20261025_020":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول",
                 ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)

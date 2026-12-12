@@ -2439,7 +2439,8 @@
       "meaning_ar": "حَمَلَتِ الْمِيَاهُ أَوِ الرِّيحُ مَوَادَّ مِنْ مَكَانِهَا بِقُوَّةٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَجْرِفُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ج ر ف»، الْمَاضِي «جَرَفَ»، وَالْمُضَارِعُ «يَجْرُفُ» بِضَمِّ الرَّاءِ، وَالْأَمْرُ «اجْرُفْ». وَمَصْدَرُهُ «جَرْفٌ»، وَاسْمُ فَاعِلِهِ «جَارِفٌ»، وَاسْمُ مَفْعُولِهِ «مَجْرُوفٌ».",
+        "يَتَعَدَّى إِلَى الشَّيْءِ الْمَجْرُوفِ بِنَفْسِهِ."
       ],
       "collocations": [
         "جَرَفَ السَّيْلُ التُّرَابَ"
@@ -2447,11 +2448,34 @@
       "examples_ar": [
         "جَرَفَ السَّيْلُ بَعْضَ الْحِجَارَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي وَصْفِ آثَارِ السُّيُولِ وَالرِّيَاحِ.",
-      "synonyms": [],
+      "usage_note_ar": "يُسْتَعْمَلُ فِي وَصْفِ آثَارِ السُّيُولِ وَالرِّيَاحِ. فِي «تَجْرُفُ الصُّخُورَ» «الصُّخُورَ» مَفْعُولٌ بِهِ، وَالْفَاعِلُ ضَمِيرٌ يَعُودُ عَلَى «الْمِيَاهُ». وَالْجَرْفُ أَخْصُّ مِنَ النَّقْلِ لِمَا فِيهِ مِنَ الْإِزَالَةِ وَالْقُوَّةِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِالْفِعْلِ.",
+      "synonyms": [
+        "اِكْتَسَحَ: فِي حَمْلِ الْمَاءِ الْأَشْيَاءَ بِقُوَّةٍ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 45,
+          "printed_glossary_position": 20,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "جَرَفَ / يَجْرُفُ",
+          "attribution_note": "Print 399: الْمِيَاهُ الْجَارِيَةُ تَجْرُفُ الصُّخُورَ. The textbook, Wasit and Lisan agree on ḍamma; the old card had kasra without a source.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرف",
+        "https://islamweb.net/ar/library/content/122/1267/جرف"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
       "editorial_level_hint": 2
     },
