@@ -629,6 +629,18 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شلل",
                         ])
+                    elif entry["id"] in {"ind_noun_environment_20261026_070", "ind_noun_transport_20261026_116"}:
+                        ref, = entry["book_references"]
+                        rock = entry["id"] == "ind_noun_environment_20261026_070"
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                         (4, 2, 16, 37 if rock else 39, 399, 183))
+                        self.assertEqual(entry["sources"], [
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("صخر" if rock else "قطر"),
+                            *(["https://arabiclexicon.hawramani.com/صَخَرَ/?book=9"] if rock else []),
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -23153,7 +23153,7 @@
       "arabic": "لَوَّثَ",
       "meaning_ar": "جَعَلَ الْهَوَاءَ أَوِ الْمَاءَ غَيْرَ نَقِيٍّ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُلَوِّثُ"
+        "فِعْلٌ مُتَعَدٍّ مِنْ «ل و ث»؛ «لَوَّثَ يُلَوِّثُ تَلْوِيثًا»، وَالْأَمْرُ «لَوِّثْ»، وَاسْمُ الْفَاعِلِ «مُلَوِّثٌ»، وَاسْمُ الْمَفْعُولِ «مُلَوَّثٌ»."
       ],
       "collocations": [
         "لَوَّثَ الْهَوَاءَ"
@@ -23161,10 +23161,17 @@
       "examples_ar": [
         "تُلَوِّثُ بَعْضُ الْمَصَانِعِ الْهَوَاءَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "وَسَّخَ: فِي مَعْنَى إِصَابَةِ الشَّيْءِ بِالْوَسَخِ."
+      ],
+      "antonyms": [
+        "نَقَّى: فِي إِزَالَةِ مَا يُلَوِّثُ الْمَاءَ وَنَحْوَهُ.",
+        "نَظَّفَ: فِي إِزَالَةِ الْوَسَخِ."
+      ],
+      "usage_note_ar": "«لَا» فِي الدَّرْسِ نَافِيَةٌ لَا تَجْزِمُ؛ لِذَلِكَ «يُلَوِّثُ» مَرْفُوعٌ وَ«الْبِيئَةَ» مَفْعُولٌ بِهِ. «لَوَّثَ الْمَاءَ» مُتَعَدٍّ، وَ«تَلَوَّثَ الْمَاءُ» لَازِمٌ.",
+      "additional_meanings_ar": [
+        "جَعَلَ شَيْئًا غَيْرَ نَظِيفٍ بِمَا عَلِقَ بِهِ مِنْ وَسَخٍ."
+      ],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -23184,9 +23191,28 @@
           "index": 24,
           "official_end_glossary_checked": false,
           "order_note": "curated location and people glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 66,
+          "printed_glossary_position": 41,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "لَوَّثَ / يُلَوِّثُ",
+          "attribution_note": "Print 399: لَا يُلَوِّثُ الْبِيئَةَ; preserve existing environment ID and provenance.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوث"
+      ]
     },
     {
       "id": "l1u11_025",

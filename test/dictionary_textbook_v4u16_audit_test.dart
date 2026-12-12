@@ -14,7 +14,7 @@ void main() {
           .toList(),
     );
     final unit = filterWordsByChapter(words, 4, 16);
-    expect(unit.length, 61);
+    expect(unit.length, 75);
     final expected = [
       ('bayna_scan_v1_004', 'أَبْحَرَ / تُبْحِرُ'),
       ('bayna_print41_20261207_009', 'الاحْتِكَاك'),
@@ -52,8 +52,25 @@ void main() {
       ('bayna_textbook_v4u16_034', 'شِرَاعِيّ'),
       ('bayna_textbook_v4u16_035', 'شَكْل'),
       ('ind_noun_environment_20261026_055', 'شَلَّالَات'),
+      ('ind_noun_environment_20261026_070', 'صُخُور'),
+      ('bayna_textbook_v4u16_038', 'طَوَاحِين'),
+      ('ind_noun_transport_20261026_116', 'قَاطِرَات'),
+      ('bayna_textbook_v4u16_040', 'كَمِّيَّات'),
+      ('l1u11_024', 'لَوَّثَ / يُلَوِّثُ'),
+      ('bayna_textbook_v4u16_042', 'مُتَسَاقِطَة'),
+      ('ind_adjective_context_20261025_045', 'مُتَوَفِّرَة'),
+      ('bayna_textbook_v2u08_042', 'مَظَاهِر'),
+      ('bayna_textbook_v4u16_045', 'مَعَامِل'),
+      ('ind_adjective_cognition_20261025_077', 'مَقْبُولَة'),
+      ('bayna_textbook_v4u16_047', 'مَنَازِل'),
+      ('bayna_textbook_v4u16_048', 'مِيكَانِيكِيَّة'),
+      ('bayna_textbook_v4u16_049', 'نَفَّاثَة'),
+      ('bayna_textbook_v4u16_050', 'نَوَاعِير'),
     ];
+    expect(expected, hasLength(50));
     expect(unit.any((word) => word.id == 'l4u16_025'), isTrue);
+    expect(unit.any((word) => word.id == 'editorial_computing_20261025_b_012'), isFalse);
+    expect(unit.any((word) => word.id == 'ind_noun_transport_20261026_048'), isFalse);
     bool verified(Map<String, dynamic> ref) =>
         ref['source_type'] == 'print_textbook_index_position' &&
         ref['book'] == 4 &&

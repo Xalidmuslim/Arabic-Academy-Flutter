@@ -1255,7 +1255,7 @@
       "meaning_ar": "يُمْكِنُ الْحُصُولُ عَلَيْهِ فِي الْوَقْتِ الْحَاضِرِ لِوُجُودِ كَمِّيَّةٍ مِنْهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتَوَفِّرَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَوَفَّرَ يَتَوَفَّرُ تَوَفُّرًا»، وَالْجَذْرُ «و ف ر»، وَالْمُؤَنَّثُ «مُتَوَفِّرَةٌ»."
       ],
       "collocations": [
         "مُنْتَجٌ مُتَوَفِّرٌ"
@@ -1263,11 +1263,34 @@
       "examples_ar": [
         "كَانَ الْمَقَاسُ الْمَطْلُوبُ مُتَوَفِّرًا فِي الْمَتْجَرِ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ فِي الْمَتَاجِرِ وَالْمَوَارِدِ وَالْخِدْمَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "تُسْتَعْمَلُ فِي الْمَتَاجِرِ وَالْمَوَارِدِ وَالْخِدْمَاتِ. فِي «أَنَّهَا مُتَوَفِّرَةٌ» الْوَصْفُ خَبَرٌ مَرْفُوعٌ. لَيْسَ كُلُّ مُتَوَفِّرٍ وَافِرًا؛ وَفِي الدَّرْسِ أُفِيدَتِ الْكَثْرَةُ بِقَوْلِهِ «بِكَمِّيَّاتٍ كَبِيرَةٍ». «غَيْرُ مُتَاحٍ» مُقَابِلٌ فِي سِيَاقِ الْحُصُولِ عَلَى الشَّيْءِ.",
+      "synonyms": [
+        "مُتَاحٌ: فِيمَا يُمْكِنُ الْحُصُولُ عَلَيْهِ.",
+        "وَافِرٌ: فِيمَا يُوصَفُ بِكَثْرَةِ الْمِقْدَارِ فَقَطْ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 68,
+          "printed_glossary_position": 43,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "مُتَوَفِّرَة",
+          "attribution_note": "Print 399: مُتَوَفِّرَةٌ بِكَمِّيَّاتٍ كَبِيرَةٍ; wind energy is available in abundance.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفر"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 2
     },
