@@ -1,0 +1,52 @@
+import 'dart:convert';
+import 'dart:io';
+import 'package:bayna_dictionary/core/dictionary_data.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  test('Fourth-level unit 16 keeps the original cards and printed order', () {
+    final manifest = jsonDecode(
+      File('assets/data/corpus_manifest.json').readAsStringSync(),
+    );
+    final words = decodeAndMergeCorpora(
+      (manifest['files'] as List)
+          .map((path) => File(path as String).readAsStringSync())
+          .toList(),
+    );
+    final unit = filterWordsByChapter(words, 4, 16);
+    expect(unit.length, 33);
+    final expected = [
+      ('bayna_scan_v1_004', 'أَبْحَرَ / تُبْحِرُ'),
+      ('bayna_print41_20261207_009', 'الاحْتِكَاك'),
+      ('l2u16_040', 'اخْتَرَعَ / يَخْتَرِعُ'),
+      ('bayna_print48_20261207_005', 'اسْتِمْرَار'),
+      ('bayna_scan_v1_277', 'الأَسْلَاك'),
+      ('ind_noun_health_20261025_123', 'أَشِعَّة'),
+      ('l2u16_014', 'الآلَات'),
+      ('bayna_print56_20261207_011', 'امْتَصَّ / تَمْتَصُّ'),
+    ];
+    expect(unit.any((word) => word.id == 'l4u16_025'), isTrue);
+    bool verified(Map<String, dynamic> ref) =>
+        ref['source_type'] == 'print_textbook_index_position' &&
+        ref['book'] == 4 &&
+        ref['part'] == 2 &&
+        ref['chapter'] == 16;
+    final refs = unit.expand((word) => word.bookReferences).where(verified);
+    expect(
+      refs.map((r) => r['printed_glossary_position']),
+      unorderedEquals(List.generate(expected.length, (i) => i + 1)),
+    );
+    for (var i = 0; i < expected.length; i++) {
+      final (id, heading) = expected[i];
+      final word = unit.singleWhere((word) => word.id == id);
+      final ref = word.bookReferences.singleWhere(verified);
+      expect(ref['printed_headword'], heading);
+      expect(ref['index'], i + 26);
+      expect(ref['printed_glossary_position'], i + 1);
+      expect(ref['printed_glossary_page'], 435);
+      expect(ref['pdf_glossary_page'], 219);
+      expect(ref['printed_lesson_page'], 399);
+      expect(ref['pdf_lesson_page'], 183);
+    }
+  });
+}

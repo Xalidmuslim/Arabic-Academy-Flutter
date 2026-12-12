@@ -601,6 +601,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيد",
                         ])
+                    elif entry["id"] == "ind_noun_health_20261025_123":
+                        ref, = entry["book_references"]
+                        self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
+                                          ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                         (4, 2, 16, 6, 399, 183))
+                        self.assertEqual(entry["sources"], [
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                            "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شعع",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
