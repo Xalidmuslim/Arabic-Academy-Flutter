@@ -3450,11 +3450,13 @@
     {
       "id": "l2u14_031",
       "arabic": "بَرَاءَةٌ",
-      "meaning_ar": "نَقَاءُ النَّفْسِ وَسَلَامَتُهَا مِنَ الْخُبْثِ.",
+      "meaning_ar": "خُلُوُّ الشَّخْصِ مِنَ التُّهْمَةِ أَوْ عَدَمُ ثُبُوتِهَا عَلَيْهِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ب ر أ». وَتُسْتَعْمَلُ مَعَ «مِنْ» فِي الْخُلُوِّ مِنْ تَبِعَةٍ أَوْ تُهْمَةٍ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ب ر أ» لِـ«بَرِئَ». لَا يُحْتَاجُ إِلَى جَمْعِهِ فِي مَعْنَى الْبَرَاءَةِ مِنَ التُّهْمَةِ."
       ],
       "collocations": [
+        "حُكْمٌ بِالْبَرَاءَةِ",
+        "بَرَاءَةُ الطِّفْلِ",
         "إِثْبَاتُ الْبَرَاءَةِ",
         "بَرَاءَةُ الطُّفُولَةِ",
         "بَرَاءَةٌ مِنَ التُّهْمَةِ"
@@ -3464,17 +3466,21 @@
         "أَعْجَبَتْنِي بَرَاءَةُ الطِّفْلِ."
       ],
       "synonyms": [
+        "نَقَاءٌ: لِلنَّفْسِ.",
+        "انْتِفَاءُ التُّهْمَةِ: فِي السِّيَاقِ الْقَضَائِيِّ.",
         "نَقَاءٌ: فِي الْبَرَاءَةِ النَّفْسِيَّةِ.",
         "عَدَمُ ثُبُوتِ التُّهْمَةِ: فِي سِيَاقِ الْقَضَاءِ."
       ],
       "antonyms": [
+        "إِدَانَةٌ: فِي الْقَضَاءِ.",
         "خُبْثٌ: فِي مُقَابَلَةِ النَّقَاءِ.",
         "إِدَانَةٌ: فِي مُقَابَلَةِ حُكْمِ الْبَرَاءَةِ."
       ],
       "additional_meanings_ar": [
+        "نَقَاءُ النَّفْسِ وَسَلَامَتُهَا مِنَ الْخُبْثِ.",
         "خُلُوُّ الشَّخْصِ مِنَ التُّهْمَةِ أَوْ عَدَمُ ثُبُوتِ جُرْمِهِ."
       ],
-      "usage_note_ar": "فِي «أَعْلَنَتِ الْمَحْكَمَةُ بَرَاءَتَهُ» «بَرَاءَتَهُ» مَفْعُولٌ بِهِ، وَفِي «أَعْجَبَتْنِي بَرَاءَةُ الطِّفْلِ» «بَرَاءَةُ» فَاعِلٌ. وَالسِّيَاقُ يُمَيِّزُ نَقَاءَ الطُّفُولَةِ مِنْ حُكْمِ الْمَحْكَمَةِ.",
+      "usage_note_ar": "«الْمَحْكَمَةُ» فَاعِلٌ وَ«بَرَاءَتَهُ» مَفْعُولٌ بِهِ. وَفِي «أَعْجَبَتْنِي بَرَاءَةُ الطِّفْلِ» «بَرَاءَةُ» فَاعِلٌ مُؤَخَّرٌ وَالْيَاءُ مَفْعُولٌ بِهِ. الْإِحَالَةُ الْمَطْبُوعَةُ إِلَى الْفِعْلِ «بَرِئَ». وَ«بَرَاءَةُ اخْتِرَاعٍ» تَرْكِيبٌ إِضَافِيٌّ لَهُ مَعْنًى خَاصٌّ، لَا يَدُلُّ عَلَى حُكْمٍ بِعَدَمِ ثُبُوتِ تُهْمَةٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3514,14 +3520,35 @@
       ],
       "source_group": "level2_topic_curated_unverified",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برأ",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البَرَاءَةُ?exact_search=true",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برأ"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "printed_headword": "بَرَاءَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "بَرِئَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u14_032",

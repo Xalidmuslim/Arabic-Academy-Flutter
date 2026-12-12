@@ -58,3 +58,17 @@ class PrintedPage67Test(unittest.TestCase):
                 self.assertEqual(e["examples_ar"][1], N("الْبِرُّ حُسْنُ الْخُلُقِ."))
             if key == "l1u10_018":
                 self.assertTrue(e["examples_ar"][0].endswith("إِذَا هُمْ يُشْرِكُونَ."))
+
+    def test_left_five_record_the_printed_damma_without_teaching_it_as_norm(self):
+        new = json.loads((D / "entries_bayna_print67_20261212.json").read_text())["entries"][5:8]
+        self.assertEqual([x["arabic"] for x in new], ["بَرِئَ", "بِرَازٌ", "بُرْتُقَالٌ"])
+        self.assertEqual(new[1]["source_provenance"]["printed_headword"], "بُرَاز")
+        self.assertIn("بِكَسْرِهَا", new[1]["source_provenance"]["print_editorial_form_note"])
+        self.assertEqual(new[0]["example_evidence"], ["printed_source_example"] * 2)
+        for file, key, h in (
+            ("entries_level2_13_14.json", "l2u14_031", "بَرِئَ"),
+            ("entries_bayna_textbook_v2u02_20261209.json","bayna_textbook_v2u02_016","بَرْنَامَج"),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(e["source_provenance"]["cross_reference"], h)
+            self.assertTrue(all(x != "printed_source_example" for x in e["example_evidence"]))
