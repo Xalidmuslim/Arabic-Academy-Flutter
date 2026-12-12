@@ -3018,25 +3018,26 @@
     {
       "id": "l2u08_016",
       "arabic": "جُهْدٌ",
-      "meaning_ar": "طَاقَةٌ يَبْذُلُهَا الْإِنْسَانُ فِي عَمَلٍ.",
+      "meaning_ar": "طَاقَةٌ يَبْذُلُهَا الْإِنْسَانُ فِي عَمَلٍ، وَيُرَادُ بِهَا أَيْضًا مُنْتَهَى مَا يَقْدِرُ عَلَيْهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ج ه د»، وَجَمْعُ تَكْسِيرِهِ «جُهُودٌ» عَلَى «فُعُولٍ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ج ه د»، وَجَمْعُهُ «جُهُودٌ». وَجَاءَ «جَهْدٌ» بِالْفَتْحِ لِلْمَشَقَّةِ، وَقَدْ يَشْتَرِكُ الضَّبْطَانِ فِي بَعْضِ اسْتِعْمَالَاتِ الْوُسْعِ."
       ],
       "collocations": [
         "بَذْلُ الْجُهْدِ",
+        "جُهُودُ الْمُعَلِّمِينَ",
         "جُهُودٌ مَبْذُولَةٌ"
       ],
       "examples_ar": [
+        "بَذَلْتُ جُهْدِي لِإِتْمَامِ الْعَمَلِ.",
         "بَذَلَ الْفَرِيقُ جُهْدًا كَبِيرًا.",
         "أَثْمَرَتْ جُهُودُ الْمُعَلِّمِينَ."
       ],
       "synonyms": [
-        "مَسَاعٍ: فِي سِيَاقِ الْجُهُودِ الْمَبْذُولَةِ لِغَايَةٍ."
+        "وُسْعٌ: فِي غَايَةِ مَا يُسْتَطَاعُ.",
+        "طَاقَةٌ: فِي الْقُدْرَةِ الْمَبْذُولَةِ."
       ],
-      "antonyms": [
-        "تَقْصِيرٌ: مُقَابِلٌ سِيَاقِيٌّ لِبَذْلِ الْجُهْدِ."
-      ],
-      "usage_note_ar": "«جُهْدًا» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَ«كَبِيرًا» نَعْتُهُ. وَ«جُهُودُ» فَاعِلٌ مَرْفُوعٌ فِي الثَّانِي وَ«الْمُعَلِّمِينَ» مُضَافٌ إِلَيْهِ. الثَّمَرَةُ نَتِيجَةُ الْجُهْدِ وَلَيْسَتْ هِيَ الْجُهْدَ.",
+      "antonyms": [],
+      "usage_note_ar": "«جُهْدِي» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ لِاتِّصَالِهِ بِيَاءِ الْمُتَكَلِّمِ، وَ«جُهْدًا» مَفْعُولٌ بِهِ وَ«كَبِيرًا» نَعْتٌ فِي مِثَالِ الْفَرِيقِ. «جُهُودُ» فَاعِلٌ فِي مِثَالِ الْمُعَلِّمِينَ. ضَبَطَ الْمَطْبُوعُ هَذَا الرَّأْسَ بِالضَّمِّ لِمَعْنَى الْوُسْعِ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -3092,11 +3093,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهد",
+        "https://ablibrary.net/book_content/b/3491/133?lang=ar",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "printed_headword": "جُهْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

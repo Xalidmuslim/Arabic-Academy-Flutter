@@ -199,7 +199,7 @@
       "arabic": "جَنِينٌ",
       "meaning_ar": "مَا يَنْمُو فِي رَحِمِ أُمِّهِ قَبْلَ الْوِلَادَةِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ج ن ن»، وَجَمْعُهُ «أَجِنَّةٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ج ن ن»، وَجَمْعُهُ «أَجِنَّةٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -208,10 +208,12 @@
         "مَرَاحِلُ نُمُوِّ الْجَنِينِ"
       ],
       "examples_ar": [
+        "هُوَ أَعْلَمُ بِكُمْ إِذْ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَإِذْ أَنْتُمْ أَجِنَّةٌ فِي بُطُونِ أُمَّهَاتِكُمْ",
+        "قَرَأَتِ الطَّالِبَةُ عَنْ نُمُوِّ الْجَنِينِ.",
         "تَنَاوَلَ الدَّرْسُ مَرَاحِلَ نُمُوِّ الْجَنِينِ.",
         "يَنْمُو الْجَنِينُ فِي رَحِمِ أُمِّهِ."
       ],
-      "usage_note_ar": "«جَنِينٌ» يَدُلُّ هُنَا عَلَى مَا قَبْلَ الْوِلَادَةِ. وَ«مَوْلُودٌ» لِمَا بَعْدَهَا، فَلَيْسَ مُرَادِفًا وَلَا ضِدًّا. وَفِي «مَرَاحِلَ نُمُوِّ الْجَنِينِ» إِضَافَتَانِ، وَ«مَرَاحِلَ» مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«أَجِنَّةٌ» خَبَرُ «أَنْتُمْ» فِي الْآيَةِ. «الْجَنِينِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الْقِرَاءَةِ وَمِثَالِ الدَّرْسِ، وَ«الْجَنِينُ» فَاعِلٌ فِي مِثَالِ النُّمُوِّ. لَا يُسَمَّى الطِّفْلُ بَعْدَ وِلَادَتِهِ جَنِينًا فِي هَذَا الْمَعْنَى.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -246,11 +248,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنن",
+        "https://quran.com/53/32",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=83",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنن"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=83"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "printed_headword": "جَنِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "53:32"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u11_022",

@@ -185,7 +185,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 2, 11))
                     self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"]), (14, 297))
-                    self.assertEqual([url.rsplit("#page=", 1)[-1] for url in entry["sources"]], ["259", "81", "80", "86"])
+                    self.assertEqual(entry["sources"][0], "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوز")
+                    self.assertEqual([url.rsplit("#page=", 1)[-1] for url in entry["sources"][1:]], ["259", "81", "80", "86"])
+                    self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (108, 112))
                 elif entry["id"] == "ind_noun_environment_20261026_064":
                     ref, = entry["book_references"]
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")

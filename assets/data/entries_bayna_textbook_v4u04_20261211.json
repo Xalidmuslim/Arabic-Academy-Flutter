@@ -400,26 +400,26 @@
         "مُجَاوَرَةٌ: قُرْبٌ فِي الْمَكَانِ أَوْ عِلَاقَةٌ بَيْنَ الْجِيرَانِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ج و ر». وَهُوَ مَصْدَرٌ لِـ«جَاوَرَ» فِي مَعْنَى الْمُجَاوَرَةِ.",
-        "يُضَافُ إِلَى مَنْ يَمْنَحُ الْأَمَانَ فِي «فِي جِوَارِ فُلَانٍ»، وَإِلَى الْمَكَانِ الْقَرِيبِ فِي «بِجِوَارِ الْمَدْرَسَةِ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ج و ر»، يُسْتَعْمَلُ اسْمًا لِلْأَمَانِ وَمَصْدَرًا فِي الْمُجَاوَرَةِ."
       ],
       "synonyms": [
-        "أَمَانٌ: فِيمَا يَمْنَحُهُ الْمُجِيرُ.",
-        "مُجَاوَرَةٌ: فِي مَعْنَى الْقُرْبِ فِي الْمَكَانِ."
+        "أَمَانٌ: فِي مَعْنَى الْعَهْدِ.",
+        "مُجَاوَرَةٌ: فِي مَعْنَى الْقُرْبِ."
       ],
       "antonyms": [
-        "بُعْدٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْقُرْبِ فِي الْمَكَانِ، لَا لِلْأَمَانِ."
+        "بُعْدٌ: مُقَابِلٌ لِلْقُرْبِ الْمَكَانِيِّ فَقَطْ."
       ],
       "collocations": [
         "دَخَلَ فِي جِوَارِهِ",
-        "حُسْنُ الْجِوَارِ",
-        "بِجِوَارِ الْمَدْرَسَةِ"
+        "بِجِوَارِ الْمَدْرَسَةِ",
+        "حُسْنُ الْجِوَارِ"
       ],
       "examples_ar": [
+        "يَسْكُنُ الطَّالِبُ بِجِوَارِ الْمَكْتَبَةِ.",
         "دَخَلَ الْمُسَافِرُ فِي جِوَارِ رَجُلٍ يَحْمِيهِ.",
         "تَقَعُ الْمَكْتَبَةُ بِجِوَارِ الْمَدْرَسَةِ."
       ],
-      "usage_note_ar": "«جِوَارِ» مَجْرُورٌ بِـ«فِي» فِي الْأَوَّلِ وَبِالْبَاءِ فِي الثَّانِي، وَهُوَ مُضَافٌ فِي كِلَيْهِمَا. يُفْهَمُ الْأَمَانُ مِنْ «دَخَلَ فِي جِوَارِ رَجُلٍ»، وَيُفْهَمُ الْقُرْبُ مِنْ «بِجِوَارِ الْمَدْرَسَةِ». وَلَا تَخْلِطْ «جِوَارًا» بِـ«جَوْرٍ» بِمَعْنَى الظُّلْمِ.",
+      "usage_note_ar": "«جِوَارِ» مَجْرُورٌ بِالْبَاءِ فِي مِثَالَيِ الْمَكَانِ، وَبِـ«فِي» فِي مِثَالِ الْعَهْدِ. «فِي جِوَارِ فُلَانٍ» قَدْ يَدُلُّ عَلَى الْحِمَايَةِ، أَمَّا «بِجِوَارِ الْمَكْتَبَةِ» فَلِلْقُرْبِ الْمَكَانِيِّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -453,15 +453,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=99",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=99"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "printed_headword": "جِوَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_019",

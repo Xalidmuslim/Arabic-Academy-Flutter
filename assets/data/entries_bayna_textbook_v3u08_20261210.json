@@ -608,28 +608,33 @@
       "arabic": "جَوَادٌ",
       "meaning_ar": "فَرَسٌ جَيِّدٌ سَرِيعُ الْعَدْوِ.",
       "grammar": [
-        "اِسْمٌ عَلَى «فَعَالٍ» مِنْ «ج و د». مِنْ جُمُوعِهِ «جِيَادٌ» لِلْخَيْلِ وَ«أَجْوَادٌ» لِأَهْلِ الْجُودِ."
+        "اسْمٌ أَوْ وَصْفٌ عَلَى «فَعَالٍ» مِنْ «ج و د». وَمِنْ جَمْعِهِ «جِيَادٌ» فِي الْخَيْلِ، وَ«أَجْوَادٌ» فِي الْكُرَمَاءِ."
       ],
       "examples_ar": [
+        "لِكُلِّ جَوَادٍ كَبْوَةٌ.",
+        "خَالِدٌ جَوَادٌ كَأَبِيهِ.",
         "رَكِبَ الْفَارِسُ جَوَادًا."
       ],
-      "usage_note_ar": "«الْفَارِسُ» فَاعِلٌ، وَ«جَوَادًا» مَفْعُولٌ بِهِ. وَيَدُلُّ «جَوَادٌ» عَلَى الْفَرَسِ فِي سِيَاقِ الرُّكُوبِ، وَعَلَى الْكَرِيمِ فِي سِيَاقِ الْعَطَاءِ.",
+      "usage_note_ar": "«جَوَادٌ» خَبَرٌ فِي جُمْلَةِ الْكَرَمِ، وَ«جَوَادًا» مَفْعُولٌ بِهِ فِي مِثَالِ الرُّكُوبِ. وَفِي الْمَثَلِ «لِكُلِّ جَوَادٍ كَبْوَةٌ» تَشْبِيهُ تَعَثُّرِ الْمُجِيدِ بِعَثْرَةِ الْفَرَسِ. مَعْنَى الْكَرَمِ غَيْرُ مَعْنَى الْفَرَسِ.",
       "collocations": [
+        "حِصَانٌ جَوَادٌ",
         "جَوَادٌ سَرِيعٌ",
         "رَجُلٌ جَوَادٌ"
       ],
       "synonyms": [
-        "فَرَسٌ جَيِّدٌ: فِي مَعْنَى الْخَيْلِ.",
-        "كَرِيمٌ: فِي مَعْنَى الْعَطَاءِ."
+        "فَرَسٌ أَصِيلٌ: فِي سِيَاقِ الْخَيْلِ.",
+        "كَرِيمٌ: فِي صِفَةِ الْبَذْلِ."
       ],
       "antonyms": [
-        "بَخِيلٌ: فِي مَعْنَى الْعَطَاءِ."
+        "بَخِيلٌ: فِي مُقَابَلَةِ الْكَرَمِ، لَا فِي مَعْنَى الْفَرَسِ."
       ],
       "additional_meanings_ar": [
         "كَرِيمٌ كَثِيرُ الْعَطَاءِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -664,11 +669,31 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جود",
+        "https://sunnah.com/bukhari/1/6",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جود"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "printed_headword": "جَوَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_021",

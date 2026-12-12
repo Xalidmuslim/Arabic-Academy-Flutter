@@ -422,24 +422,28 @@
       "arabic": "جِهَادٌ",
       "meaning_ar": "بَذْلُ الْوُسْعِ فِي مُدَافَعَةِ مَا يُعَارِضُ الْمَرْءَ أَوْ فِي تَحْقِيقِ غَايَةٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «جَاهَدَ يُجَاهِدُ»، وَجَذْرُهُ «ج ه د». وَمِنْ مَصَادِرِ الْفِعْلِ أَيْضًا «مُجَاهَدَةٌ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» لِـ«جَاهَدَ يُجَاهِدُ» مِنْ «ج ه د»، وَمِنْ مَصَادِرِهِ «مُجَاهَدَةٌ»."
       ],
       "examples_ar": [
+        "وَجَاهِدُوا فِي اللَّهِ حَقَّ جِهَادِهِ",
+        "قَرَأَ الطَّالِبُ عَنْ مَعَانِي لَفْظِ الْجِهَادِ.",
         "ذَكَرَ الْمُعَلِّمُ جِهَادَ النَّفْسِ فِي دَرْسِ الْأَخْلَاقِ."
       ],
-      "usage_note_ar": "«جِهَادَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«النَّفْسِ» مُضَافٌ إِلَيْهِ. وَجِهَادُ النَّفْسِ مَحْمُولٌ عَلَى مُقَاوَمَةِ أَهْوَائِهَا، وَهُوَ غَيْرُ الْمَعْنَى الَّذِي يَرِدُ فِي كُتُبِ الْفِقْهِ فِي سِيَاقِ الْقِتَالِ.",
+      "usage_note_ar": "«حَقَّ» فِي الشَّاهِدِ نَائِبٌ عَنِ الْمَفْعُولِ الْمُطْلَقِ، وَ«جِهَادِهِ» مُضَافٌ إِلَيْهِ. وَ«جِهَادَ» فِي مِثَالِ الدَّرْسِ مَفْعُولٌ بِهِ. يُفَسَّرُ الْمَعْنَى فِي ضَوْءِ السِّيَاقِ وَلَا يُحْمَلُ كُلُّ اسْتِعْمَالٍ عَلَى مَعْنًى وَاحِدٍ.",
       "collocations": [
         "جِهَادُ النَّفْسِ"
       ],
       "synonyms": [
-        "مُجَاهَدَةٌ: فِيمَا يُبْذَلُ مِنْ جُهْدٍ فِي الْمُدَافَعَةِ."
+        "مُجَاهَدَةٌ: فِي مَعْنَى بَذْلِ الْوُسْعِ وَالْمُدَافَعَةِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
         "فِي بَعْضِ السِّيَاقَاتِ الدِّينِيَّةِ وَالتَّارِيخِيَّةِ: الْقِتَالُ فِي سَبِيلِ اللَّهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -474,11 +478,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهد",
+        "https://quran.com/22/78",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الجهاد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "printed_headword": "جِهَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "22:78"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u01_014",

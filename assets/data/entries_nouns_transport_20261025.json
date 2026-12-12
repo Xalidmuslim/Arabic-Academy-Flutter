@@ -2654,18 +2654,21 @@
     {
       "id": "ind_noun_transport_20261026_109",
       "arabic": "جَوَازُ سَفَرٍ",
-      "meaning_ar": "وَثِيقَةٌ رَسْمِيَّةٌ تُثْبِتُ هُوِيَّةَ الشَّخْصِ فِي السَّفَرِ الدَّوْلِيِّ.",
+      "meaning_ar": "وَثِيقَةٌ رَسْمِيَّةٌ تُثْبِتُ هُوِيَّةَ حَامِلِهَا فِي السَّفَرِ خَارِجَ بَلَدِهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "تَرْكِيبٌ إِضَافِيٌّ مِنْ «جَوَازٌ» وَ«سَفَرٌ»، وَجَمْعُهُ «جَوَازَاتُ سَفَرٍ». وَيُقَالُ مَعَ التَّعْرِيفِ «جَوَازُ السَّفَرِ»."
+        "تَرْكِيبٌ إِضَافِيٌّ: «جَوَازٌ» عَلَى «فَعَالٍ» مِنْ «ج و ز» مُضَافٌ، وَ«السَّفَرُ» فِي هَذَا التَّرْكِيبِ مُضَافٌ إِلَيْهِ مَجْرُورٌ. الْجَمْعُ «جَوَازَاتُ السَّفَرِ»."
       ],
       "collocations": [
-        "صَلَاحِيَّةُ جَوَازِ السَّفَرِ"
+        "تَجْدِيدُ جَوَازِ السَّفَرِ",
+        "جَوَازَاتُ السَّفَرِ",
+        "صَلَاحِيَّةُ جَوَازِ السَّفَرِ"
       ],
       "examples_ar": [
-        "تَأَكَّدَ الْمُسَافِرُ مِنْ جَوَازِهِ."
+        "جَدَّدَ الْمُسَافِرُ جَوَازَ السَّفَرِ.",
+        "تَأَكَّدَ الْمُسَافِرُ مِنْ جَوَازِهِ."
       ],
-      "usage_note_ar": "«جَوَازُ السَّفَرِ» لِلْهُوِيَّةِ فِي السَّفَرِ، أَمَّا «تَأْشِيرَةُ الدُّخُولِ» فَهِيَ إِذْنٌ بِدُخُولِ بَلَدٍ؛ فَهُمَا لَيْسَا شَيْئًا وَاحِدًا.",
+      "usage_note_ar": "«جَوَازَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. «السَّفَرِ» مُضَافٌ إِلَيْهِ. يُقَالُ «جَوَازُ سَفَرٍ» عِنْدَ التَّنْكِيرِ. الْجَوَازُ وَثِيقَةُ هُوِيَّةٍ، وَالتَّأْشِيرَةُ إِذْنٌ مُنْفَصِلٌ عَنْهَا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -2686,13 +2689,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوز",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=80",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=86"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "printed_headword": "جَوَازُ السَّفَرِ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "corpus_headword_variant": "جَوَازُ سَفَرٍ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 108,
+        "pdf_page": 112,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_transport_20261026_110",
