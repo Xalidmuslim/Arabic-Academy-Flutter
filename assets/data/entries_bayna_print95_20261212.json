@@ -1,0 +1,449 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print95_20261212_001",
+      "arabic": "تَوَفَّى",
+      "meaning_ar": "تَوَفَّى اللَّهُ فُلَانًا: قَبَضَ رُوحَهُ حِينَ مَوْتِهِ.",
+      "additional_meanings_ar": [
+        "تَوَفَّى حَقَّهُ: أَخَذَهُ كَامِلًا.",
+        "تَوَفَّى الْمُدَّةَ: أَتَمَّهَا.",
+        "تَوَفَّى عَدَدَ الْقَوْمِ: أَحْصَاهُمْ جَمِيعًا."
+      ],
+      "grammar": [
+        "فِعْلٌ مُتَعَدٍّ مِنْ «و ف ي» عَلَى «تَفَعَّلَ»، وَهُوَ مُعْتَلُّ الْفَاءِ وَاللَّامِ: تَوَفَّى، يَتَوَفَّى، تَوَفٍّ. وَالْمَبْنِيُّ لِلْمَجْهُولِ «تُوُفِّيَ» فِي الْمَاضِي وَ«يُتَوَفَّى» فِي الْمُضَارِعِ."
+      ],
+      "synonyms": [
+        "أَمَاتَ: فِي مَعْنَى قَبْضِ الرُّوحِ.",
+        "اِسْتَوْفَى: فِي أَخْذِ الْحَقِّ كَامِلًا.",
+        "اِسْتَكْمَلَ: فِي إِتْمَامِ الْمُدَّةِ.",
+        "أَحْصَى: فِي إِحَاطَةِ الْعَدِّ بِالْقَوْمِ كُلِّهِمْ."
+      ],
+      "antonyms": [
+        "أَحْيَا: فِي مُقَابَلَةِ الْإِمَاتَةِ."
+      ],
+      "collocations": [
+        "تَوَفَّى اللَّهُ الْأَنْفُسَ",
+        "تُوُفِّيَ فُلَانٌ",
+        "تَوَفَّى حَقَّهُ"
+      ],
+      "examples_ar": [
+        "اللَّهُ يَتَوَفَّى الْأَنْفُسَ حِينَ مَوْتِهَا",
+        "تُوُفِّيَ الرَّجُلُ فِي بَيْتِهِ.",
+        "تَوَفَّى صَاحِبُ الْحَقِّ مَالَهُ."
+      ],
+      "usage_note_ar": "فِي الشَّاهِدِ «اللَّهُ» مُبْتَدَأٌ، وَجُمْلَةُ «يَتَوَفَّى» خَبَرٌ، وَ«الْأَنْفُسَ» مَفْعُولٌ بِهِ، وَ«حِينَ» ظَرْفُ زَمَانٍ مُضَافٌ. «الرَّجُلُ» نَائِبُ فَاعِلٍ بَعْدَ «تُوُفِّيَ»، وَ«صَاحِبُ» فَاعِلٌ وَ«مَالَهُ» مَفْعُولٌ بِهِ. وَ«مَاتَ فُلَانٌ» قَرِيبٌ مِنْ «تُوُفِّيَ فُلَانٌ»، وَلَيْسَ مُرَادِفًا لِلْفِعْلِ الْمُتَعَدِّي «تَوَفَّى».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوَفَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "39:42"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفي",
+        "https://quran.com/az-zumar/42"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_006",
+      "arabic": "تَوَكَّأَ",
+      "meaning_ar": "جَعَلَ لِجِسْمِهِ سَنَدًا؛ فَاعْتَمَدَ عَلَى شَيْءٍ وَاسْتَنَدَ إِلَيْهِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ لَازِمٌ مِنْ «و ك أ» عَلَى «تَفَعَّلَ»، مَهْمُوزُ اللَّامِ: تَوَكَّأَ، يَتَوَكَّأُ، تَوَكُّؤٌ، تَوَكَّأْ. وَاسْمُ الْفَاعِلِ «مُتَوَكِّئٌ». يَتَعَدَّى إِلَى السَّنَدِ بِـ«عَلَى»."
+      ],
+      "synonyms": [
+        "اِتَّكَأَ عَلَى: فِي الِاعْتِمَادِ عَلَى سَنَدٍ.",
+        "اِسْتَنَدَ إِلَى: فِي الِاسْتِنَادِ الْحِسِّيِّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "تَوَكَّأَ عَلَى عَصَاهُ",
+        "تَوَكَّأَ عَلَى الْجِدَارِ"
+      ],
+      "examples_ar": [
+        "تَوَكَّأَ عَلَى عَصَاهُ.",
+        "قَالَ هِيَ عَصَايَ أَتَوَكَّأُ عَلَيْهَا وَأَهُشُّ بِهَا عَلَى غَنَمِي وَلِيَ فِيهَا مَآرِبُ أُخْرَى"
+      ],
+      "usage_note_ar": "«عَصَاهُ» مَجْرُورَةٌ بِـ«عَلَى» بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. وَفِي الْآيَةِ «عَصَايَ» خَبَرُ «هِيَ»، وَ«أَتَوَكَّأُ» وَ«أَهُشُّ» فِعْلَانِ فَاعِلُ كُلٍّ مِنْهُمَا ضَمِيرٌ مُسْتَتِرٌ. وَ«مَآرِبُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«أُخْرَى» نَعْتٌ لَهُ. تُكْتَبُ هَمْزَةُ «تَوَكَّأَ» عَلَى الْأَلِفِ وَهَمْزَةُ «تَوَكُّؤٌ» عَلَى الْوَاوِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوَكَّأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:18"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وكأ",
+        "https://quran.com/ta-ha/18",
+        "https://sina.birzeit.edu/qabas/lemma/2020971200"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_007",
+      "arabic": "تَوَكَّلَ",
+      "meaning_ar": "تَوَكَّلَ عَلَى اللَّهِ: اعْتَمَدَ عَلَيْهِ وَوَثِقَ بِهِ وَفَوَّضَ إِلَيْهِ أَمْرَهُ.",
+      "additional_meanings_ar": [
+        "تَوَكَّلَ بِالْأَمْرِ: ضَمِنَ الْقِيَامَ بِهِ.",
+        "تَوَكَّلَ عَنِ الشَّخْصِ: قَبِلَ أَنْ يَكُونَ وَكِيلًا عَنْهُ."
+      ],
+      "grammar": [
+        "فِعْلٌ مِنْ «و ك ل» عَلَى «تَفَعَّلَ»: تَوَكَّلَ، يَتَوَكَّلُ، تَوَكُّلٌ، تَوَكَّلْ. وَاسْمُ الْفَاعِلِ «مُتَوَكِّلٌ». يَرِدُ مَعَ «عَلَى» لِلِاعْتِمَادِ، وَ«بِـ» لِلضَّمَانِ، وَ«عَنْ» لِمَنْ يَنُوبُ عَنْهُ."
+      ],
+      "synonyms": [
+        "اِعْتَمَدَ عَلَى: فِي مَعْنَى الثِّقَةِ وَالِاعْتِمَادِ.",
+        "تَكَفَّلَ بِـ: فِي مَعْنَى ضَمَانِ الْقِيَامِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "تَوَكَّلَ عَلَى اللَّهِ",
+        "تَوَكَّلَ بِالْأَمْرِ"
+      ],
+      "examples_ar": [
+        "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+        "وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ"
+      ],
+      "usage_note_ar": "«مَنْ» اسْمُ شَرْطٍ، وَ«يَتَوَكَّلْ» فِعْلُ الشَّرْطِ مَجْزُومٌ، وَ«فَهُوَ حَسْبُهُ» جَوَابُهُ. وَالْفِعْلُ بَعْدَ لَامِ الْأَمْرِ فِي «فَلْيَتَوَكَّلِ» مَجْزُومٌ، وَحُرِّكَتِ اللَّامُ الْأَخِيرَةُ بِالْكَسْرِ لِالْتِقَاءِ السَّاكِنَيْنِ، وَ«الْمُؤْمِنُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَ«تَوَكَّلَ» غَيْرُ «وَكَّلَ»؛ فَالْأَوَّلُ قَدْ يَدُلُّ عَلَى قَبُولِ الْوَكَالَةِ، وَالثَّانِي عَلَى إِعْطَائِهَا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوَكَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "65:3",
+          "3:122"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وكل",
+        "https://quran.com/at-talaq/3",
+        "https://quran.com/ali-imran/122",
+        "https://www.islamarchive.cc/maagem/?search=وكل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_009",
+      "arabic": "تَوْكِيلٌ",
+      "meaning_ar": "تَفْوِيضُ شَخْصٍ لِيَقُومَ بِعَمَلٍ نِيَابَةً عَنْ صَاحِبِهِ.",
+      "additional_meanings_ar": [
+        "وَثِيقَةٌ يُثْبَتُ فِيهَا إِذْنُ الْمُوَكِّلِ لِمَنْ يَنُوبُ عَنْهُ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ك ل»: وَكَّلَ يُوَكِّلُ تَوْكِيلًا. وَيُجْمَعُ عَلَى «تَوْكِيلَاتٍ» فِي مَعْنَى الْوَثَائِقِ. وَيُقَالُ: وَكَّلَهُ فِي الْأَمْرِ أَوْ بِهِ."
+      ],
+      "synonyms": [
+        "تَفْوِيضٌ: فِي إِعْطَاءِ الْإِذْنِ بِالنِّيَابَةِ.",
+        "وَثِيقَةُ وَكَالَةٍ: لِلْمَكْتُوبِ الَّذِي يُثْبِتُ التَّفْوِيضَ."
+      ],
+      "antonyms": [
+        "عَزْلُ الْوَكِيلِ: مُقَابِلٌ سِيَاقِيٌّ لِإِنْشَاءِ الْوَكَالَةِ."
+      ],
+      "collocations": [
+        "تَوْكِيلٌ خَاصٌّ",
+        "تَوْكِيلُ مُحَامٍ",
+        "إِلْغَاءُ التَّوْكِيلِ"
+      ],
+      "examples_ar": [
+        "أَعْطَى صَاحِبَهُ تَوْكِيلًا لِتَسَلُّمِ حَقِّهِ."
+      ],
+      "usage_note_ar": "«صَاحِبَهُ» مَفْعُولٌ بِهِ أَوَّلُ وَ«تَوْكِيلًا» ثَانٍ. وَ«تَسَلُّمِ» مَجْرُورٌ بِلَامِ التَّعْلِيلِ وَمُضَافٌ إِلَى «حَقِّهِ». التَّوْكِيلُ يَصْدُرُ مِنَ «الْمُوَكِّلِ»، وَالَّذِي يَنُوبُ عَنْهُ هُوَ «الْوَكِيلُ». وَلَا يَتَطَابَقُ «تَسَلُّمُ الْحَقِّ» مَعَ «تَسْلِيمِهِ»؛ فَالتَّسَلُّمُ أَخْذٌ وَالتَّسْلِيمُ إِعْطَاءٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوْكِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وكل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_010",
+      "arabic": "تَوَلَّدَ",
+      "meaning_ar": "نَشَأَ وَحَدَثَ نَتِيجَةً لِسَبَبٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ لَازِمٌ مِنْ «و ل د» عَلَى «تَفَعَّلَ»: تَوَلَّدَ، يَتَوَلَّدُ، تَوَلُّدٌ، تَوَلَّدْ. وَاسْمُ الْفَاعِلِ «مُتَوَلِّدٌ». وَيُذْكَرُ السَّبَبُ بَعْدَ «عَنْ» أَوْ «مِنْ»."
+      ],
+      "synonyms": [
+        "نَشَأَ عَنْ: فِي مَعْنَى الْحُدُوثِ بِسَبَبِ شَيْءٍ.",
+        "نَتَجَ مِنْ: فِي بَيَانِ الْعِلَّةِ وَالنَّتِيجَةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "تَوَلَّدَ عَنْ سَبَبٍ",
+        "حَرَارَةٌ مُتَوَلِّدَةٌ مِنَ الِاحْتِكَاكِ"
+      ],
+      "examples_ar": [
+        "يَتَوَلَّدُ عَنِ الْحَرَارَةِ الشَّدِيدَةِ حَرَائِقُ فِي الْغَابَاتِ وَالْمُسْتَوْدَعَاتِ.",
+        "تَوَلَّدَ صَوْتٌ عَنِ احْتِكَاكِ الْقِطْعَتَيْنِ."
+      ],
+      "usage_note_ar": "«حَرَائِقُ» فَاعِلٌ مُؤَخَّرٌ مَرْفُوعٌ، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ. وَجَازَ تَذْكِيرُ الْفِعْلِ لِأَنَّ الْجَمْعَ لِغَيْرِ الْعَاقِلِ وَقَدْ فَصَلَ بَيْنَهُمَا الْجَارُّ وَالْمَجْرُورُ. وَ«صَوْتٌ» فَاعِلٌ، وَ«الْقِطْعَتَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَهُنَا الْمُرَادُ نُشُوءُ النَّتِيجَةِ، لَا وِلَادَةُ الْمَوْلُودِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوَلَّدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_012",
+      "arabic": "تَوْلِيَةٌ",
+      "meaning_ar": "إِسْنَادُ مَنْصِبٍ أَوْ مَسْؤُولِيَّةٍ إِلَى شَخْصٍ.",
+      "additional_meanings_ar": [
+        "إِدَارَةُ الْوَجْهِ فِي جِهَةٍ، نَحْوُ تَوْلِيَةِ الْوَجْهِ شَطْرَ الْقِبْلَةِ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «و ل ي»: وَلَّى يُوَلِّي تَوْلِيَةً، عَلَى «تَفْعِلَةٍ» لِاعْتِلَالِ اللَّامِ. يُقَالُ: وَلَّاهُ الْعَمَلَ، وَوَلَّى وَجْهَهُ نَحْوَ الْمَكَانِ."
+      ],
+      "synonyms": [
+        "تَعْيِينٌ: فِي إِسْنَادِ الْمَنْصِبِ.",
+        "تَوْجِيهٌ: فِي إِدَارَةِ الْوَجْهِ إِلَى جِهَةٍ."
+      ],
+      "antonyms": [
+        "عَزْلٌ: فِي مُقَابَلَةِ التَّعْيِينِ."
+      ],
+      "collocations": [
+        "تَوْلِيَةُ الْقَاضِي",
+        "تَوْلِيَةُ الْوَجْهِ نَحْوَ الْقِبْلَةِ"
+      ],
+      "examples_ar": [
+        "صَدَرَ قَرَارٌ بِتَوْلِيَةِ الْمُدِيرِ الْجَدِيدِ.",
+        "تَكُونُ تَوْلِيَةُ الْوَجْهِ نَحْوَ الْقِبْلَةِ فِي الصَّلَاةِ."
+      ],
+      "usage_note_ar": "«قَرَارٌ» فَاعِلٌ، وَ«تَوْلِيَةِ» مَجْرُورَةٌ بِالْبَاءِ، وَ«الْجَدِيدِ» نَعْتٌ مَجْرُورٌ. وَ«تَوْلِيَةُ» اسْمُ «تَكُونُ»، وَ«نَحْوَ» ظَرْفُ مَكَانٍ مُضَافٌ. «تَوْلِيَةُ» مَصْدَرُ «وَلَّى»، وَ«تَوَلٍّ» مَصْدَرُ «تَوَلَّى».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوْلِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "وَلَّى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولي",
+        "https://quran.com/al-baqarah/144"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_014",
+      "arabic": "تُونَةٌ",
+      "meaning_ar": "اسْمٌ لِأَسْمَاكٍ بَحْرِيَّةٍ يُؤْكَلُ لَحْمُهَا طَازَجًا أَوْ مُمَلَّحًا أَوْ مَحْفُوظًا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُؤَنَّثٌ فِي اللَّفْظِ. يُقَالُ «سَمَكُ التُّونَةِ» لِلْجِنْسِ، وَ«سَمَكَةُ تُونَةٍ» لِلْفَرْدِ. أَوْرَدَهُ «الْوَسِيطُ» فِي «تَاوَنَ»؛ وَلَا يُسْتَنْتَجُ مِنْ ذَلِكَ اشْتِقَاقُ اسْمِ السَّمَكِ مِنَ الْفِعْلِ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "سَمَكُ التُّونَةِ",
+        "تُونَةٌ مُعَلَّبَةٌ"
+      ],
+      "examples_ar": [
+        "اشْتَرَيْتُ سَمَكَةَ تُونَةٍ طَازَجَةً.",
+        "أَضَافَ الصَّبِيُّ التُّونَةَ إِلَى السَّلَطَةِ."
+      ],
+      "usage_note_ar": "«سَمَكَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«تُونَةٍ» مُضَافٌ إِلَيْهِ، وَ«طَازَجَةً» نَعْتٌ لِـ«سَمَكَةَ». وَ«التُّونَةَ» مَفْعُولُ «أَضَافَ». لَا يَدُلُّ الِاسْمُ وَحْدَهُ عَلَى نَوْعٍ عِلْمِيٍّ وَاحِدٍ، وَلَا عَلَى أَنَّ السَّمَكَ مُعَلَّبٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تُونَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تاون",
+        "https://www.sfda.gov.sa/sites/default/files/2025-08/Oman-Fish.pdf#page=9"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    },
+    {
+      "id": "bayna_print95_20261212_017",
+      "arabic": "تَيْسٌ",
+      "meaning_ar": "الذَّكَرُ الْبَالِغُ حَوْلًا مِنَ الْمَعْزِ أَوِ الظِّبَاءِ أَوِ الْوُعُولِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ مِنْ «ت ي س» عَلَى «فَعْلٍ». الْمُثَنَّى «تَيْسَانِ»، وَالْجَمْعُ الْمَطْبُوعُ «تُيُوسٌ». وَذَكَرَ «الْوَسِيطُ» أَيْضًا «أَتْيَاسٌ» وَ«أَتْيُسٌ» وَ«تِيَسَةٌ»."
+      ],
+      "synonyms": [
+        "ذَكَرُ الْمَعْزِ: تَفْسِيرٌ لِأَشْهَرِ الِاسْتِعْمَالَاتِ."
+      ],
+      "antonyms": [
+        "عَنْزٌ: مُقَابِلُهُ فِي الْجِنْسِ فِي الْمَعْزِ، وَلَا يُعَمَّمُ عَلَى كُلِّ الْوُعُولِ وَالظِّبَاءِ."
+      ],
+      "collocations": [
+        "قَرْنُ التَّيْسِ",
+        "تُيُوسُ الْمَعْزِ"
+      ],
+      "examples_ar": [
+        "رَأَيْتُ تَيْسًا فِي قَطِيعِ الْمَعْزِ."
+      ],
+      "usage_note_ar": "«تَيْسًا» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«قَطِيعِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ. «الْكَبْشُ» ذَكَرُ الضَّأْنِ، فَلَا يُسْتَعْمَلُ مُرَادِفًا لِـ«التَّيْسِ» فِي الْمَعْزِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَيْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_plural": "تُيُوسٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تيس",
+        "https://mail.ibnalarabi.com/books/qamus-muhit.php?id=4104"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page95_editorial"
+    }
+  ]
+}

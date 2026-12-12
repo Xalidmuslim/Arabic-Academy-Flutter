@@ -176,6 +176,9 @@ class NewDomainNounsTest(unittest.TestCase):
                 if entry["id"] == "editorial_time_20261026_073":
                     self.assertEqual(entry["source_provenance"]["printed_page"],60)
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط",entry["sources"])
+                elif entry["id"] == "editorial_time_20261026_024":
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 95)
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقت"])
                 elif entry["id"] == "editorial_time_20261026_042":
                     self.assertEqual(entry["source_provenance"]["printed_page"], 74)
                     self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/أجل"])

@@ -295,7 +295,8 @@ void main() {
           hasLength(
             id == 'bayna_textbook_v3u14_016' ||
                     id == 'bayna_textbook_v3u14_020' ||
-                    id == 'bayna_textbook_v3u14_024'
+                    id == 'bayna_textbook_v3u14_024' ||
+                    id == 'bayna_textbook_v3u14_026'
                 ? 4
                 : id == 'ind_noun_health_20261025_139' ||
                       id == 'bayna_textbook_v3u14_015' ||

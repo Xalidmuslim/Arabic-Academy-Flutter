@@ -675,6 +675,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://tafsir.app/lisan/بلغ",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya99.html",
                         ])
+                    elif entry["id"] == "ind_noun_community_20261026_066":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 95)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع",
+                            "https://www.habous.gov.ma/daouat-alhaq/item/7107",
+                        ])
                     elif entry["id"] == "ind_noun_commerce_20261026_030":
                         self.assertEqual(entry["source_provenance"]["printed_page"], 78)
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفض"])

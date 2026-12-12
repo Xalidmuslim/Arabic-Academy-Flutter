@@ -513,20 +513,33 @@
     {
       "id": "l4draft07_013",
       "arabic": "تَوْكِيدٌ",
-      "meaning_ar": "أُسْلُوبٌ يُسْتَعْمَلُ لِتَقْوِيَةِ الْمَعْنَى وَإِزَالَةِ الشَّكِّ.",
+      "meaning_ar": "تَثْبِيتُ الْخَبَرِ أَوْ تَقْوِيَةُ الْمَعْنَى وَإِزَالَةُ الشَّكِّ فِيهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ك د»: وَكَّدَ يُوَكِّدُ تَوْكِيدًا. وَ«تَأْكِيدٌ» مَصْدَرُ «أَكَّدَ»."
       ],
       "collocations": [
-        "أَدَوَاتُ التَّوْكِيدِ"
+        "تَوْكِيدُ الْخَبَرِ",
+        "تَوْكِيدٌ لَفْظِيٌّ",
+        "تَوْكِيدٌ مَعْنَوِيٌّ",
+        "أَدَوَاتُ التَّوْكِيدِ"
       ],
       "examples_ar": [
-        "يُفِيدُ التَّكْرَارُ التَّوْكِيدَ أَحْيَانًا."
+        "هَذَا الْخَبَرُ يَحْتَاجُ إِلَى تَوْكِيدٍ.",
+        "كَلَّا إِذَا دُكَّتِ الْأَرْضُ دَكًّا دَكًّا",
+        "يُفِيدُ التَّكْرَارُ التَّوْكِيدَ أَحْيَانًا.",
+        "حَضَرَ الْمُعَلِّمُ نَفْسُهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَأْكِيدٌ: فِي تَقْوِيَةِ الْمَعْنَى، وَيُسْتَعْمَلُ فِي اصْطِلَاحِ النُّحَاةِ أَيْضًا.",
+        "تَثْبِيتٌ: فِي إِثْبَاتِ الْخَبَرِ."
+      ],
+      "antonyms": [
+        "نَفْيٌ: فِي مُقَابَلَةِ الْإِقْرَارِ بِالْخَبَرِ فِي سِيَاقِهِ، وَلَا ضِدَّ نَحْوِيًّا لِلتَّوْكِيدِ."
+      ],
+      "additional_meanings_ar": [
+        "فِي النَّحْوِ: تَابِعٌ يُقَوِّي مَتْبُوعَهُ وَيُزِيلُ مَا قَدْ يَعْرِضُ فِيهِ مِنِ احْتِمَالٍ. وَمِنْهُ اللَّفْظِيُّ بِتَكْرَارِ اللَّفْظِ، وَالْمَعْنَوِيُّ بِأَلْفَاظٍ نَحْوِ «نَفْسٍ» وَ«عَيْنٍ»."
+      ],
+      "usage_note_ar": "«الْخَبَرُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا»، وَ«تَوْكِيدٍ» مَجْرُورٌ بِـ«إِلَى». وَ«الْأَرْضُ» نَائِبُ فَاعِلٍ. عَدَّ الْمُعْجَمُ «دَكًّا» الثَّانِيَةَ تَوْكِيدًا لَفْظِيًّا لِلْأُولَى، وَهُوَ قَوْلُ ابْنِ عُصْفُورٍ؛ وَذَكَرَ السَّمِينُ الْحَلَبِيُّ وَجْهَ الْحَالِ عَلَى مَعْنَى تَكْرَارِ الدَّكِّ. «التَّكْرَارُ» فَاعِلٌ وَ«التَّوْكِيدَ» مَفْعُولٌ بِهِ. وَ«نَفْسُهُ» تَوْكِيدٌ مَعْنَوِيٌّ مَرْفُوعٌ تَبَعًا لِـ«الْمُعَلِّمُ».",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -550,7 +563,39 @@
           "attribution_note": "Level-four independent teaching dictionary draft; not checked against publisher's printed unit vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وكد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أكد",
+        "https://quran.com/al-fajr/21",
+        "https://quranpedia.net/tafsir/al-fajr/21/book-162",
+        "https://bibliography.mk.iq/files/43215ef1a87ded56.pdf#page=494"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوْكِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "89:21"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft07_014",

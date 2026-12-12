@@ -504,23 +504,29 @@
       "arabic": "تَوْلِيدٌ",
       "meaning_ar": "إِنْتَاجُ شَيْءٍ أَوِ التَّسَبُّبُ فِي حُدُوثِهِ، كَإِنْتَاجِ الطَّاقَةِ الْكَهْرَبَائِيَّةِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ل د»: وَلَّدَ يُوَلِّدُ تَوْلِيدًا."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ل د»: وَلَّدَ يُوَلِّدُ تَوْلِيدًا. وَاسْمُ الْفَاعِلِ «مُوَلِّدٌ»، وَاسْمُ الْمَفْعُولِ «مُوَلَّدٌ»."
       ],
       "examples_ar": [
-        "دَرَسَ الطَّالِبُ مَوْضُوعَ تَوْلِيدِ الْكَهْرَبَاءِ."
+        "دَرَسَ الطَّالِبُ مَوْضُوعَ تَوْلِيدِ الْكَهْرَبَاءِ.",
+        "تَوَلَّتِ الطَّبِيبَةُ تَوْلِيدَ الْمَرْأَةِ."
       ],
-      "usage_note_ar": "«مَوْضُوعَ» مَفْعُولٌ بِهِ، وَ«تَوْلِيدِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْكَهْرَبَاءِ». وَ«التَّوْلِيدُ» غَيْرُ «الِاسْتِهْلَاكِ»؛ فَالْأَوَّلُ إِنْتَاجٌ وَالثَّانِي اسْتِعْمَالٌ.",
+      "usage_note_ar": "«مَوْضُوعَ» مَفْعُولٌ بِهِ، وَ«تَوْلِيدِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْكَهْرَبَاءِ». وَفِي مِثَالِ الطَّبِيبَةِ «الطَّبِيبَةُ» فَاعِلٌ وَ«تَوْلِيدَ» مَفْعُولٌ بِهِ. التَّوْلِيدُ إِنْتَاجٌ وَالِاسْتِهْلَاكُ اسْتِعْمَالٌ؛ فَهُمَا عَمَلِيَّتَانِ مُتَمَايِزَتَانِ، لَا ضِدَّانِ لَفْظِيَّانِ.",
       "collocations": [
         "تَوْلِيدُ الْكَهْرَبَاءِ",
+        "طِبُّ التَّوْلِيدِ",
         "مَحَطَّةُ تَوْلِيدٍ"
       ],
       "synonyms": [
-        "إِنْتَاجٌ: فِي مَعْنَى تَوْلِيدِ الطَّاقَةِ."
+        "إِنْتَاجٌ: فِي تَوْلِيدِ الطَّاقَةِ.",
+        "إِحْدَاثٌ: فِي التَّسَبُّبِ فِي نُشُوءِ شَيْءٍ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُسَاعَدَةُ الْمَرْأَةِ فِي وَضْعِ حَمْلِهَا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -555,12 +561,32 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=205",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/power%2Bstation%2B%3D%2Bgeneration%2Bstation"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوْلِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "وَلَّدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u16_023",

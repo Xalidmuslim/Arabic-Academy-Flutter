@@ -1609,24 +1609,63 @@
     {
       "id": "ind_noun_community_20261026_066",
       "arabic": "تَوْقِيعٌ",
-      "meaning_ar": "عَلَامَةٌ يَكْتُبُهَا الشَّخْصُ لِإِثْبَاتِ مُوَافَقَتِهِ أَوْ هُوِيَّتِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَلَامَةٌ يَكْتُبُهَا الشَّخْصُ عَلَى وَثِيقَةٍ لِيَدُلَّ عَلَى نِسْبَتِهَا إِلَيْهِ أَوْ مُوَافَقَتِهِ عَلَى مَا فِيهَا.",
+      "additional_meanings_ar": [
+        "إِمْضَاءُ الْوَثِيقَةِ بِكِتَابَةِ الِاسْمِ أَوْ وَضْعِ عَلَامَةٍ مُعَيَّنَةٍ.",
+        "إِقْرَارٌ خَطِّيٌّ يُعْطِيهِ صَاحِبُ الصَّلَاحِيَّةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَوْقِيعَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ق ع»: وَقَّعَ يُوَقِّعُ تَوْقِيعًا. وَيُسْتَعْمَلُ اسْمًا لِلْعَلَامَةِ نَفْسِهَا، وَجَمْعُهُ «تَوْقِيعَاتٌ»."
       ],
       "collocations": [
+        "تَوْقِيعُ الْعَقْدِ",
+        "تَوْقِيعٌ إِلِكْتُرُونِيٌّ",
         "تَوْقِيعُ الْمُرَاجِعِ"
       ],
       "examples_ar": [
-        "وَقَّعَ الْمُوَاطِنُ عَلَى الطَّلَبِ."
+        "حَصَلْتُ عَلَى تَوْقِيعٍ مِنَ الرَّئِيسِ يَأْذَنُ لِي بِإِجَازَةٍ.",
+        "ضَعْ تَوْقِيعَكَ عَلَى خِطَابِكَ.",
+        "وَقَّعَ الْمُوَاطِنُ عَلَى الطَّلَبِ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ يَدَوِيًّا أَوْ رَقْمِيًّا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«تَوْقِيعٍ» مَجْرُورٌ بِـ«عَلَى»، وَجُمْلَةُ «يَأْذَنُ لِي» فِي مَحَلِّ جَرٍّ صِفَةٌ لَهُ عَلَى إِسْنَادِ الْإِذْنِ إِلَى الْمَكْتُوبِ. وَ«ضَعْ» فِعْلُ أَمْرٍ وَ«تَوْقِيعَكَ» مَفْعُولٌ بِهِ. وَ«الْمُوَاطِنُ» فَاعِلٌ فِي الْمِثَالِ التَّعْلِيمِيِّ. وَقَدْ يَكُونُ التَّوْقِيعُ يَدَوِيًّا أَوْ إِلِكْتُرُونِيًّا؛ وَوُجُودُهُ لَا يَعْنِي دَائِمًا الْمُوَافَقَةَ عَلَى كُلِّ مَا فِي الْوَثِيقَةِ.",
+      "synonyms": [
+        "إِمْضَاءٌ: فِي كِتَابَةِ الْعَلَامَةِ أَوْ فِي الْعَلَامَةِ نَفْسِهَا.",
+        "مُوَافَقَةٌ خَطِّيَّةٌ: فِي الْإِقْرَارِ."
+      ],
+      "antonyms": [
+        "رَفْضٌ: يُقَابِلُ الْمُوَافَقَةَ، لَا الْعَلَامَةَ الْمَكْتُوبَةَ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع",
+        "https://www.habous.gov.ma/daouat-alhaq/item/7107"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "printed_headword": "تَوْقِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 95,
+        "pdf_page": 99,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_067",
