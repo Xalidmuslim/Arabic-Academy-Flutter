@@ -40,3 +40,17 @@ class Printed92Test(unittest.TestCase):
         self.assertIn(N("بِأَحْوَالِ الْجَوِّ"), forecast["examples_ar"][1])
         self.assertIn(N("بَعْدَ وَقْتٍ طَوِيلٍ"), alert["examples_ar"][1])
         self.assertEqual(alert["source_provenance"]["printed_examples_span"], "right_column_end_and_left_column_top_same_page")
+
+    def test_left_opening_tracks_that_same_verse_occurs_twice(self):
+        f = "entries_bayna_print92_20261212.json"
+        resign, descend = [get(f, f"bayna_print92_20261212_{i:03d}") for i in [13,14]]
+        walk = get("entries.json", "l2u02_032")
+        revelation = get("entries_level3_01_02.json", "l3u01_006")
+        for r in [resign, descend, walk, revelation]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (92, 96))
+        self.assertIn(N("عَنْ مَنْصِبِهِ"), resign["examples_ar"][0])
+        self.assertEqual(descend["source_provenance"]["quran_reference"], "97:4")
+        self.assertEqual(walk["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(revelation["source_provenance"]["quran_references"], ["56:80", "69:43"])
+        self.assertEqual(revelation["examples_ar"][1], N("تَنْزِيلٌ مِنْ رَبِّ الْعَالَمِينَ"))
+        self.assertTrue(walk["book_references"] and revelation["book_references"])
