@@ -16,3 +16,16 @@ class Printed90Test(unittest.TestCase):
         self.assertEqual(cohere["example_evidence"], ["printed_source_example"] * 2)
         manifest = json.loads(Path("assets/data/corpus_manifest.json").read_text())
         self.assertIn("assets/data/" + f, manifest["files"])
+
+    def test_right_middle_keeps_the_two_roles_of_exactly_distinct(self):
+        f = "entries_bayna_print90_20261212.json"
+        control = get("entries_bayna_textbook_v3u08_20261210.json", "bayna_textbook_v3u08_015")
+        exact, feign, sway = [get(f, f"bayna_print90_20261212_{i:03d}") for i in [6, 7, 8]]
+        for r in [control, exact, feign, sway]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (90, 94))
+        self.assertIn(N("فَلَمْ يَرُدَّ عَلَيْهِ"), control["examples_ar"][0])
+        self.assertTrue(control["book_references"])
+        self.assertEqual(exact["source_provenance"]["quran_reference"], "6:154")
+        self.assertIn(N("وَتَفْصِيلًا لِكُلِّ شَيْءٍ"), exact["examples_ar"][2])
+        self.assertEqual(feign["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(sway["source_provenance"]["printed_illustration"], "swaying_walker")

@@ -242,28 +242,35 @@
     {
       "id": "bayna_textbook_v3u08_015",
       "arabic": "تَمَالَكَ",
-      "meaning_ar": "ضَبَطَ نَفْسَهُ وَمَنَعَهَا مِنَ الِانْدِفَاعِ.",
+      "meaning_ar": "ضَبَطَ نَفْسَهُ وَتَحَكَّمَ فِي غَضَبِهِ أَوْ فِي انْفِعَالِهِ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ مِنْ «م ل ك» عَلَى «تَفَاعَلَ»: تَمَالَكَ، يَتَمَالَكُ، تَمَالُكٌ، تَمَالَكْ؛ وَاسْمُ الْفَاعِلِ «مُتَمَالِكٌ». وَيَتَعَدَّى إِلَى «نَفْسَهُ»، وَيَرِدُ فِي النَّفْيِ مَعَ «أَنْ» وَالْفِعْلِ."
+        "فِعْلٌ مِنْ «م ل ك» عَلَى «تَفَاعَلَ»: تَمَالَكَ، يَتَمَالَكُ، تَمَالُكٌ، تَمَالَكْ. وَاسْمُ الْفَاعِلِ «مُتَمَالِكٌ». وَيَتَعَدَّى إِلَى «نَفْسَهُ»، وَيَرِدُ قَبْلَ «أَنْ» فِي سِيَاقِ النَّفْيِ."
       ],
       "examples_ar": [
+        "تَمَالَكَ نَفْسَهُ عِنْدَمَا سَبَّهُ أَحَدُ الْأَشْخَاصِ، فَلَمْ يَرُدَّ عَلَيْهِ.",
         "لَمْ يَتَمَالَكْ أَنْ يَضْحَكَ."
       ],
-      "usage_note_ar": "«يَتَمَالَكْ» مَجْزُومٌ بِـ«لَمْ»، وَ«يَضْحَكَ» مَنْصُوبٌ بِـ«أَنْ». وَمَعْنَى «لَمْ يَتَمَالَكْ أَنْ يَضْحَكَ» أَنَّهُ لَمْ يَسْتَطِعْ مَنْعَ نَفْسِهِ مِنَ الضَّحِكِ.",
+      "usage_note_ar": "«نَفْسَهُ» مَفْعُولٌ بِهِ، وَ«أَحَدُ» فَاعِلُ «سَبَّ». وَ«يَرُدَّ» مَجْزُومٌ بِـ«لَمْ» وَحُرِّكَ آخِرُهُ بِالْفَتْحَةِ مَعَ الْإِدْغَامِ. وَفِي مِثَالِ الضَّحِكِ «يَتَمَالَكْ» مَجْزُومٌ وَ«يَضْحَكَ» مَنْصُوبٌ بِـ«أَنْ». وَلَيْسَ التَّمَالُكُ هُنَا مِلْكِيَّةً لِشَيْءٍ.",
       "collocations": [
         "تَمَالَكَ نَفْسَهُ",
         "لَمْ يَتَمَالَكْ أَنْ يَضْحَكَ"
       ],
       "synonyms": [
+        "ضَبَطَ نَفْسَهُ: فِي كَفِّ الِانْفِعَالِ.",
+        "تَمَاسَكَ: فِي الثَّبَاتِ عِنْدَ الشِّدَّةِ.",
         "تَمَاسَكَ",
         "ضَبَطَ نَفْسَهُ"
       ],
       "antonyms": [
+        "فَقَدَ السَّيْطَرَةَ عَلَى نَفْسِهِ: مُقَابِلٌ سِيَاقِيٌّ.",
         "فَقَدَ السَّيْطَرَةَ عَلَى نَفْسِهِ: فِي سِيَاقِ الِانْفِعَالِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اسْتَطَاعَ أَنْ يَمْنَعَ نَفْسَهُ مِنْ فِعْلِ شَيْءٍ، وَيَكْثُرُ ذَلِكَ فِي النَّفْيِ نَحْوَ «لَمْ يَتَمَالَكْ أَنْ يَضْحَكَ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -303,7 +310,26 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملك",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "printed_headword": "تَمَالَكَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_016",
