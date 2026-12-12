@@ -508,6 +508,10 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بخل",
                 ])
+            elif entry["id"] == "ind_adjective_cognition_20261025_093":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 68)
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/محرك-البحث/البسيط'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

@@ -63,3 +63,15 @@ class PrintedPage68Test(unittest.TestCase):
             e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
             self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
             self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+
+    def test_p68_peas_share_one_printed_gloss_and_biscuit_keeps_id(self):
+        new = json.loads((D / "entries_bayna_print68_20261212.json").read_text())["entries"][10:12]
+        self.assertEqual([x["arabic"] for x in new], [N("بِسِلَّةٌ"), "بَسْمَلَ"])
+        self.assertIn(N("بَازِلَّاء"), new[0]["source_provenance"]["printed_alternate_headwords"])
+        for file, key, printed, count in (
+            ("entries_editorial_culinary_20261026.json","editorial_culinary_20261026_116","بِسْكَويت",0),
+            ("entries_adjectives_cognition_20261025.json","ind_adjective_cognition_20261025_093","بَسِيطٌ",2),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(printed))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)

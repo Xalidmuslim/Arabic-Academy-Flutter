@@ -129,6 +129,10 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بذر",
                 ])
+            elif entry["id"] == "editorial_culinary_20261026_116":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 68)
+                self.assertEqual(entry["sources"], ['https://www.arabicterminology.com/content/بَسْكَويت-جمع', 'https://ar.etymodb.com/word/بسكويت'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
