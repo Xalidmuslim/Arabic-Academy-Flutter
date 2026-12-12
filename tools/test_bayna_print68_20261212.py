@@ -25,3 +25,15 @@ class PrintedPage68Test(unittest.TestCase):
                 self.assertIn("وَأَرْبَعِينَ", e["additional_meanings_ar"][0])
             if key == "bayna_textbook_v3u02_012":
                 self.assertTrue(e["examples_ar"][0].endswith(N("مِنَ السَّمَاءِ وَالْأَرْضِ.")))
+
+    def test_middle_uses_proof_noun_with_distinct_masdar_and_printed_references(self):
+        new = json.loads((D / "entries_bayna_print68_20261212.json").read_text())["entries"][2:5]
+        self.assertEqual([x["arabic"] for x in new], ["بَرْهَنَ", "بُرُودَةٌ", "بَرِيءٌ"])
+        self.assertIn("بَرْهَنَةً", new[0]["grammar"][0])
+        self.assertEqual(new[0]["examples_ar"][1], "قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ.")
+        self.assertEqual(new[1]["source_provenance"]["cross_reference"], "بَرَدَ")
+        self.assertEqual(new[2]["examples_ar"][0], N("أَنْتُمْ بَرِيئُونَ مِمَّا أَعْمَلُ وَأَنَا بَرِيءٌ مِمَّا تَعْمَلُونَ."))
+        e = next(e for e in json.loads((D / "entries_bayna_textbook_v4u13_20261212.json").read_text())["entries"]
+                 if e["id"] == "bayna_textbook_v4u13_013")
+        self.assertEqual(e["source_provenance"]["cross_reference"], "بَرَزَ")
+        self.assertTrue(e["book_references"])
