@@ -11778,19 +11778,25 @@
     {
       "id": "l1u5_014",
       "arabic": "تَمْرٌ",
-      "meaning_ar": "ثَمَرُ النَّخْلَةِ الَّذِي يُؤْكَلُ طَازَجًا أَوْ مُجَفَّفًا.",
+      "meaning_ar": "ثَمَرُ النَّخْلِ، وَيُسَمَّى تَمْرًا خُصُوصًا حِينَ يَكْتَمِلُ نُضْجُهُ وَيَجِفُّ بَعْدَ مَرْحَلَةِ الرُّطَبِ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ؛ الْمُفْرَدُ تَمْرَةٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ مِنْ «ت م ر» عَلَى «فَعْلٍ». الْوَاحِدَةُ «تَمْرَةٌ»، وَمُثَنَّاهَا «تَمْرَتَانِ». وَيُجْمَعُ التَّمْرُ عَلَى «تُمُورٍ»، وَالتَّمْرَةُ عَلَى «تَمَرَاتٍ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "ثَمَرُ النَّخْلِ: وَصْفٌ أَعَمُّ، لِأَنَّهُ يَشْمَلُ مَرَاحِلَ أُخْرَى."
+      ],
       "antonyms": [],
       "collocations": [
-        "تَمْرٌ طَيِّبٌ"
+        "تَمْرَةٌ وَاحِدَةٌ",
+        "شِقُّ تَمْرَةٍ",
+        "أَنْوَاعُ التُّمُورِ",
+        "تَمْرٌ طَيِّبٌ"
       ],
       "examples_ar": [
-        "أُفْطِرُ عَلَى التَّمْرِ وَالْمَاءِ."
+        "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+        "أُفْطِرُ عَلَى التَّمْرِ وَالْمَاءِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«النَّارَ» مَفْعُولٌ بِهِ. «شِقِّ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ، وَ«تَمْرَةٍ» مُضَافٌ إِلَيْهِ. وَشِقُّ التَّمْرَةِ نِصْفُهَا. وَيُقَالُ «تَمْرَةٌ» لِلْحَبَّةِ وَ«تَمْرٌ» لِلْجِنْسِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -11822,7 +11828,34 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=135"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تمر",
+        "https://sunnah.com/bukhari:1417"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "printed_headword": "تَمْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "البخاري 1417",
+        "printed_illustration": "bunches_of_dates"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

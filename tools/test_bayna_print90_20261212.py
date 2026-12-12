@@ -45,3 +45,15 @@ class Printed90Test(unittest.TestCase):
         self.assertEqual(form["source_provenance"]["quran_reference"], "19:17")
         self.assertIn(N("إِنْسَانٍ طَيِّبٍ خِدَاعًا لَهُ"), form["examples_ar"][0])
         self.assertEqual(form["example_evidence"], ["printed_source_example"] * 2)
+
+    def test_left_opening_tracks_the_two_expansion_senses_and_hadith_boundary(self):
+        f = "entries_bayna_print90_20261212.json"
+        play, expand, revolt = [get(f, f"bayna_print90_20261212_{i:03d}") for i in [12, 13, 15]]
+        date = get("entries.json", "l1u5_014")
+        for r in [play, expand, revolt, date]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (90, 94))
+        self.assertIn(N("لَيْلَةَ أَمْسِ"), play["examples_ar"][0])
+        self.assertEqual(expand["example_evidence"], ["printed_source_example"] * 2)
+        self.assertEqual(date["examples_ar"][0], N("اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ"))
+        self.assertTrue(date["book_references"])
+        self.assertEqual(revolt["example_evidence"], ["printed_source_example"] * 2)
