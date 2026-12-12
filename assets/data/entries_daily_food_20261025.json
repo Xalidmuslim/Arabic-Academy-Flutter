@@ -448,18 +448,23 @@
       "meaning_ar": "رَفْعُ دَرَجَةِ حَرَارَةِ شَيْءٍ بِاسْتِعْمَالِ مَصْدَرٍ لِلْحَرَارَةِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «س خ ن»: سَخَّنَ يُسَخِّنُ تَسْخِينًا."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «س خ ن»: سَخَّنَ يُسَخِّنُ تَسْخِينًا. يُضَافُ إِلَى مَا يُرْفَعُ حَرُّهُ، كَـ«تَسْخِينِ الْمَاءِ»."
       ],
       "collocations": [
+        "تَسْخِينُ الْمَاءِ",
+        "إِعَادَةُ تَسْخِينِ الطَّعَامِ",
         "تَسْخِينُ الطَّعَامِ",
         "تَسْخِينُ الْمِيَاهِ"
       ],
       "examples_ar": [
         "بَدَأَ تَسْخِينَ الْحَسَاءِ قَبْلَ الْعَشَاءِ."
       ],
-      "usage_note_ar": "«تَسْخِينَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ، وَ«الْحَسَاءِ» مُضَافٌ إِلَيْهِ. وَالتَّسْخِينُ رَفْعٌ لِدَرَجَةِ الْحَرَارَةِ، وَلَا يَلْزَمُ مِنْهُ الْغَلَيَانُ.",
-      "synonyms": [],
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «سَخَّنَ». وَفِي الْمِثَالِ «تَسْخِينَ» مَفْعُولٌ بِهِ، وَ«الْحَسَاءِ» مُضَافٌ إِلَيْهِ، وَ«قَبْلَ الْعَشَاءِ» ظَرْفٌ وَمُضَافٌ إِلَيْهِ. التَّسْخِينُ هُوَ رَفْعُ دَرَجَةِ حَرَارَةِ الشَّيْءِ، وَالسُّخُونَةُ حَالَتُهُ، وَالتَّدْفِئَةُ تُسْتَعْمَلُ خُصُوصًا فِي إِحْدَاثِ الدِّفْءِ.",
+      "synonyms": [
+        "إِسْخَانٌ: فِي جَعْلِ الشَّيْءِ سَاخِنًا."
+      ],
       "antonyms": [
+        "تَبْرِيدٌ: فِي مُقَابَلَةِ رَفْعِ دَرَجَةِ الْحَرَارَةِ.",
         "تَبْرِيدٌ"
       ],
       "book_references": [
@@ -486,7 +491,30 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسْخِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "سَخَّنَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_020",

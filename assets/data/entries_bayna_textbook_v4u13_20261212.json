@@ -100,28 +100,32 @@
     {
       "id": "bayna_textbook_v4u13_015",
       "arabic": "تَسْخِيرٌ",
-      "meaning_ar": "تَذْلِيلُ الشَّيْءِ وَجَعْلُهُ مُتَاحًا لِلِانْتِفَاعِ بِهِ.",
+      "meaning_ar": "تَذْلِيلُ الشَّيْءِ وَجَعْلُهُ مُتَاحًا لِلِانْتِفَاعِ بِهِ أَوْ تَوْجِيهُهُ لِغَرَضٍ.",
       "additional_meanings_ar": [
+        "إِلْزَامُ شَخْصٍ بِعَمَلٍ لَا يُرِيدُهُ، وَقَدْ يَكُونُ بِلَا أَجْرٍ.",
         "تَكْلِيفُ شَخْصٍ عَمَلًا بِلَا اخْتِيَارٍ مِنْهُ، فِي بَعْضِ السِّيَاقَاتِ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «سَخَّرَ يُسَخِّرُ»، وَجَذْرُهُ «س خ ر». يَرِدُ مُضَافًا إِلَى مَا سُخِّرَ، وَتَأْتِي اللَّامُ لِبَيَانِ الْغَرَضِ."
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «س خ ر»: سَخَّرَ يُسَخِّرُ تَسْخِيرًا. وَيُضَافُ إِلَى مَا يُسَخَّرُ، وَيَرِدُ مَعَ «لِـ» لِلْغَرَضِ أَوْ لِمَنِ الْمَنْفَعَةُ لَهُ."
       ],
       "synonyms": [
         "تَذْلِيلٌ: فِي تَيْسِيرِ الِانْتِفَاعِ.",
+        "تَوْظِيفٌ: فِي تَوْجِيهِ الْمَوَارِدِ لِغَرَضٍ.",
         "إِكْرَاهٌ: إِذَا كَانَ فِي الْعَمَلِ إِجْبَارٌ."
       ],
       "antonyms": [
         "تَحْرِيرٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا أُرِيدَ رَفْعُ الْإِكْرَاهِ."
       ],
       "collocations": [
+        "تَسْخِيرُ الْمَوَارِدِ لِلتَّعْلِيمِ",
+        "تَسْخِيرُ الْعَامِلِ بِلَا أَجْرٍ",
         "تَسْخِيرُ الْمَوَارِدِ",
         "تَسْخِيرُ الْمَعْرِفَةِ لِلتَّعْلِيمِ"
       ],
       "examples_ar": [
         "أَسْهَمَ الْمَشْرُوعُ فِي تَسْخِيرِ الْمَوَارِدِ لِلتَّعْلِيمِ."
       ],
-      "usage_note_ar": "«تَسْخِيرِ» فِي الدَّرْسِ مَجْرُورٌ بِاللَّامِ وَفِي الْمِثَالِ بِـ«فِي»، وَهُوَ مُضَافٌ فِي الْمَوْضِعَيْنِ. وَ«السُّخْرِيَّةُ مِنْ شَخْصٍ» اسْتِهْزَاءٌ، لَا تَسْخِيرٌ لَهُ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِتَيْسِيرِ الِانْتِفَاعِ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «سَخَّرَ». وَفِي الْمِثَالِ «تَسْخِيرِ» مَجْرُورٌ بِـ«فِي»، وَ«الْمَوَارِدِ» مُضَافٌ إِلَيْهِ، وَ«لِلتَّعْلِيمِ» يُبَيِّنُ الْغَرَضَ. «سَخَّرَ» بِالشَّدَّةِ غَيْرُ «سَخِرَ مِنْهُ» بِمَعْنَى هَزِئَ بِهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -157,12 +161,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سَخَرَ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سَخَرَ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سخر"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسْخِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "سَخَّرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u13_016",

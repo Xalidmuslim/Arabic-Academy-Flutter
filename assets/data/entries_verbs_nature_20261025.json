@@ -846,24 +846,64 @@
     {
       "id": "editorial_verbs_nature_20261025_022",
       "arabic": "تَسَرَّبَ",
-      "meaning_ar": "خَرَجَ سَائِلٌ أَوْ غَازٌ مِنْ فَتْحَةٍ صَغِيرَةٍ بِغَيْرِ قَصْدٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَالَ سَائِلٌ أَوْ نَفَذَ غَازٌ مِنْ فَتْحَةٍ أَوْ شَقٍّ بِغَيْرِ قَصْدٍ.",
+      "additional_meanings_ar": [
+        "انْتَقَلَ شَخْصٌ أَوْ شَيْءٌ خُفْيَةً دُونَ أَنْ يَشْعُرَ بِهِ أَحَدٌ.",
+        "ظَهَرَ خَبَرٌ أَوْ وَثِيقَةٌ خَارِجَ نِطَاقِهَا قَبْلَ نَشْرِهَا رَسْمِيًّا أَوْ مِنْ غَيْرِ إِذْنٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَسَرَّبُ"
+        "فِعْلٌ لَازِمٌ مِنْ «س ر ب» عَلَى «تَفَعَّلَ»: الْمَاضِي «تَسَرَّبَ»، وَالْمُضَارِعُ «يَتَسَرَّبُ»، وَالْمَصْدَرُ «تَسَرُّبٌ»، وَالْأَمْرُ «تَسَرَّبْ». اسْمُ الْفَاعِلِ «مُتَسَرِّبٌ». وَ«مِنْ» لِلْمَصْدَرِ، وَ«إِلَى» لِلْوِجْهَةِ."
       ],
       "collocations": [
-        "تَسَرَّبَ الْمَاءُ"
+        "تَسَرَّبَ الْمَاءُ مِنَ الْأُنْبُوبِ",
+        "تَسَرَّبَتْ أَوْرَاقُ الِاخْتِبَارِ",
+        "تَسَرَّبَ الْمَاءُ"
       ],
       "examples_ar": [
-        "تَسَرَّبَ الْمَاءُ مِنَ الْأُنْبُوبِ."
+        "تَسَرَّبَتْ مِيَاهُ الْأَمْطَارِ إِلَى دَاخِلِ الْبَيْتِ.",
+        "تَسَرَّبَتْ أَوْرَاقُ الِاخْتِبَارِ قَبْلَ انْعِقَادِ الِاخْتِبَارِ.",
+        "تَسَرَّبَ الْمَاءُ مِنَ الْأُنْبُوبِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِانْتِقَالِ خَبَرٍ سِرِّيٍّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مِيَاهُ» فَاعِلٌ مُضَافٌ، وَ«دَاخِلِ» مَجْرُورٌ بِـ«إِلَى». وَفِي الشَّاهِدِ الثَّانِي «أَوْرَاقُ» فَاعِلٌ، وَ«قَبْلَ» ظَرْفٌ مُضَافٌ إِلَى «انْعِقَادِ». وَفِي مِثَالِ الْمَاءِ «مِنَ الْأُنْبُوبِ» لِبَيَانِ مَبْدَإِ التَّسَرُّبِ. وَ«سَرَّبَ فُلَانٌ الْخَبَرَ» يَذْكُرُ مَنْ أَخْرَجَهُ؛ أَمَّا «تَسَرَّبَ الْخَبَرُ» فَالْخَبَرُ هُوَ الْفَاعِلُ.",
+      "synonyms": [
+        "نَفَذَ أَوِ انْسَرَبَ: فِي مَعْنَى السَّيَلَانِ مِنْ فَتْحَةٍ.",
+        "خَرَجَ خُفْيَةً: فِي إِفْلَاتِ شَخْصٍ دُونَ أَنْ يُرَى.",
+        "اِنْتَشَرَ مِنْ غَيْرِ إِذْنٍ: فِي خَبَرٍ لَمْ يُؤْذَنْ بِنَشْرِهِ."
+      ],
+      "antonyms": [
+        "اِنْحَبَسَ: فِي مُقَابَلَةِ نُفُوذِ السَّائِلِ.",
+        "بَقِيَ سِرًّا: مُقَابِلٌ سِيَاقِيٌّ لِتَسَرُّبِ الْخَبَرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرب"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسَرَّبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_023",

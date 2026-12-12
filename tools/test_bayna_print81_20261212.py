@@ -25,3 +25,22 @@ class Printed81Test(unittest.TestCase):
         self.assertTrue(row["book_references"])
         self.assertEqual(row["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
         self.assertIn("https://sunnah.com/abudawud:2050", row["sources"])
+
+    def test_right_ending_keeps_cross_references_and_both_printed_number_forms(self):
+        for file, entry_id, cross_ref in [
+            ("entries_bayna_textbook_v4u13_20261212.json", "bayna_textbook_v4u13_015", "سَخَّرَ"),
+            ("entries_daily_food_20261025.json", "editorial_daily_food_20261025_019", "سَخَّنَ"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                self.assertEqual(row["source_provenance"]["cross_reference"], N(cross_ref))
+                self.assertNotIn("printed_source_example", row["example_evidence"])
+        rows = json.loads((D / "entries_bayna_print81_20261212.json").read_text())["entries"]
+        nine = rows[4]
+        self.assertEqual(nine["arabic"], N("تِسْعٌ"))
+        self.assertEqual(nine["examples_ar"], list(map(N, [
+            "﴿وَلَقَدْ آتَيْنَا مُوسَى تِسْعَ آيَاتٍ﴾",
+            "﴿وَكَانَ فِي الْمَدِينَةِ تِسْعَةُ رَهْطٍ يُفْسِدُونَ فِي الْأَرْضِ﴾",
+        ])))
+        self.assertEqual(nine["synonyms"], [])
+        self.assertEqual(nine["antonyms"], [])
