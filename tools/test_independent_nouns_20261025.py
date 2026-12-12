@@ -237,6 +237,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         (2, 1, 6, 56, 16, 229, 120, 148),
                     )
                     self.assertEqual(entry["sources"], [
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بطل",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطل",

@@ -126,3 +126,18 @@ class PrintedPage68Test(unittest.TestCase):
                      if e["id"] == "editorial_daily_society_20261025_039")
         self.assertEqual(goods["arabic"],N("بِضَاعَةٌ"))
         self.assertIn(N("هَٰذِهِ بِضَاعَتُنَا رُدَّتْ إِلَيْنَا."),goods["examples_ar"])
+
+    def test_p69_left_closing_keeps_paired_names_and_only_attested_examples(self):
+        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"][11]
+        self.assertEqual(new["source_provenance"]["parallel_printed_headword"],N("بَطَاطِس"))
+        self.assertEqual(new["example_evidence"],["editorial_example_i3rab_reviewed"]*2)
+        for file,key,printed in (
+            ("entries_daily_travel_20261025.json","editorial_daily_travel_20261025_026","بِطَاقَة"),
+            ("entries_nouns_community_20261025.json","ind_noun_community_20261026_038","بِطَالَة"),
+            ("entries_level3_07_08.json","l3u07_026","بَطَّانِيَّة"),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(e["source_provenance"]["printed_headword"],N(printed))
+            self.assertEqual(e["source_provenance"]["printed_page"],69)
+            if key == "l3u07_026":
+                self.assertEqual(e["example_evidence"],["editorial_example_i3rab_reviewed"]*2)

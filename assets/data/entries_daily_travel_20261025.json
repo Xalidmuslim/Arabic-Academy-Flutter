@@ -613,22 +613,29 @@
     {
       "id": "editorial_daily_travel_20261025_026",
       "arabic": "بِطَاقَةٌ",
-      "meaning_ar": "قِطْعَةٌ وَرَقِيَّةٌ أَوْ بِلَاسْتِيكِيَّةٌ تَحْمِلُ بَيَانَاتٍ مُحَدَّدَةً.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قِطْعَةٌ صَغِيرَةٌ مِنْ وَرَقٍ مُقَوًّى أَوْ مَادَّةٍ أُخْرَى، تُسَجَّلُ عَلَيْهَا بَيَانَاتٌ أَوْ تُكْتَبُ فِيهَا دَعْوَةٌ أَوْ مُلَاحَظَةٌ.",
+      "additional_meanings_ar": [
+        "قَدْ تَكُونُ وَثِيقَةً لِإِثْبَاتِ الْهُوِيَّةِ أَوِ الْإِذْنِ بِالصُّعُودِ وَنَحْوِهِمَا."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَالْجَمْعُ «بِطَاقَاتٌ» وَ«بَطَائِقُ». فِي «بِطَاقَةُ الصُّعُودِ» تَرْكِيبٌ إِضَافِيٌّ، وَفِي «بِطَاقَةٌ وَرَقِيَّةٌ» وَصْفٌ."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ»، يَرِدُ فِي مَادَّةِ «ب ط ق» فِي لِسَانِ الْعَرَبِ. جَمْعُهُ «بِطَاقَاتٌ» وَ«بَطَائِقُ»."
       ],
       "collocations": [
+        "بِطَاقَةُ دَعْوَةٍ",
+        "بِطَاقَةُ الْهُوِيَّةِ",
         "بِطَاقَةُ الصُّعُودِ",
         "بِطَاقَةُ التَّرْشِيحِ",
         "بِطَاقَةُ التَّعْرِيفِ"
       ],
       "examples_ar": [
+        "بَعَثَ مُحَمَّدٌ إِلَى صَدِيقِهِ بِطَاقَةَ دَعْوَةٍ لِحُضُورِ حَفْلِ زَوَاجِهِ.",
         "أَبْرَزَ بِطَاقَةَ الصُّعُودِ عِنْدَ الْبَوَّابَةِ.",
         "كَتَبَ الْمُعَلِّمُ أَسْمَاءَ الطُّلَّابِ فِي بِطَاقَةٍ."
       ],
-      "usage_note_ar": "قَدْ تَكُونُ الْبِطَاقَةُ لِلتَّعْرِيفِ أَوِ الدَّفْعِ أَوِ الدُّخُولِ، وَقَدْ يُكْتَبُ فِيهَا اسْمٌ أَوْ بَيَانٌ. وَالْكَلِمَةُ الْمُضَافُ إِلَيْهَا تُحَدِّدُ اسْتِعْمَالَهَا.",
+      "usage_note_ar": "«بِطَاقَةُ دَعْوَةٍ» تَرْكِيبُ إِضَافَةٍ؛ فِي الْمِثَالِ «بِطَاقَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَ«دَعْوَةٍ» مُضَافٌ إِلَيْهِ. وَلَا يَصِحُّ تَسْمِيَةُ كُلِّ بِطَاقَةٍ تَذْكِرَةً؛ فَبِطَاقَةُ الْهُوِيَّةِ لَيْسَتْ تَذْكِرَةً.",
       "synonyms": [
+        "رُقْعَةٌ: فِي مَعْنَى الْوَرَقَةِ الصَّغِيرَةِ.",
+        "وَثِيقَةٌ: إِذَا كَانَتْ لِلْإِثْبَاتِ الرَّسْمِيِّ، وَهُوَ أَعَمُّ.",
         "رُقْعَةٌ: لِلْبِطَاقَةِ الصَّغِيرَةِ الْمَكْتُوبِ عَلَيْهَا بَيَانٌ، وَلَا تَشْمَلُ كُلَّ أَنْوَاعِ الْبِطَاقَاتِ."
       ],
       "antonyms": [],
@@ -650,13 +657,38 @@
         }
       ],
       "sources": [
+        "https://up.4read.net/zahef/books/1653671647.pdf#page=145",
+        "https://islamweb.net/ar/library/content/122/545/بطق",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=206",
-        "https://up.4read.net/zahef/books/1653671647.pdf#page=145"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=206"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بِطَاقَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_travel_20261025_027",
