@@ -491,21 +491,26 @@
     {
       "id": "editorial_daily_food_20261025_020",
       "arabic": "تَبْرِيدٌ",
-      "meaning_ar": "خَفْضُ دَرَجَةِ حَرَارَةِ شَيْءٍ بِفَقْدِهِ بَعْضَ حَرَارَتِهِ.",
+      "meaning_ar": "خَفْضُ دَرَجَةِ حَرَارَةِ شَيْءٍ أَوْ جَعْلُهُ بَارِدًا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ب ر د»: بَرَّدَ يُبَرِّدُ تَبْرِيدًا."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ب ر د»: بَرَّدَ يُبَرِّدُ تَبْرِيدًا. وَ«بَرَّدَ» مُتَعَدٍّ، وَ«بَرَدَ» قَدْ يَدُلُّ عَلَى صَيْرُورَةِ الشَّيْءِ بَارِدًا."
       ],
       "collocations": [
         "تَبْرِيدُ الطَّعَامِ",
+        "تَبْرِيدُ الْمَاءِ",
         "تَبْرِيدُ الْهَوَاءِ"
       ],
       "examples_ar": [
-        "وَضَعَ الْعَصِيرَ فِي الثَّلَّاجَةِ لِلتَّبْرِيدِ."
+        "يَسْتَغْرِقُ تَبْرِيدُ الْمَاءِ بَعْضَ الْوَقْتِ.",
+        "وَضَعَ الْعَصِيرَ فِي الثَّلَّاجَةِ لِلتَّبْرِيدِ."
       ],
-      "usage_note_ar": "«الْعَصِيرَ» مَفْعُولٌ بِهِ، وَ«التَّبْرِيدِ» مَجْرُورٌ بِلَامِ التَّعْلِيلِ. وَ«التَّبْرِيدُ» لَا يَلْزَمُ مِنْهُ «التَّجْمِيدُ».",
-      "synonyms": [],
+      "usage_note_ar": "«تَبْرِيدُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«بَعْضَ» مَفْعُولٌ بِهِ. وَالْمُعْجَمُ يُحِيلُ إِلَى الْفِعْلِ «بَرَّدَ»؛ وَلَا يَلْزَمُ مِنَ التَّبْرِيدِ أَنْ يَتَجَمَّدَ الشَّيْءُ.",
+      "synonyms": [
+        "خَفْضُ الْحَرَارَةِ: عِبَارَةٌ شَارِحَةٌ."
+      ],
       "antonyms": [
+        "تَسْخِينٌ: فِي مُقَابَلَةِ خَفْضِ دَرَجَةِ الْحَرَارَةِ.",
         "تَسْخِينٌ"
       ],
       "book_references": [
@@ -526,12 +531,37 @@
         }
       ],
       "sources": [
+        "https://almougem.com/search.php?mdatabase=lmougem&query=برد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=206",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "printed_headword": "تَبْرِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَرَّدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_021",
