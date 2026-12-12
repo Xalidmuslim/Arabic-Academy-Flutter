@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print85_20261212_004",
+      "arabic": "تَغْيِيرٌ",
+      "meaning_ar": "جَعْلُ شَيْءٍ عَلَى غَيْرِ حَالِهِ السَّابِقَةِ.",
+      "additional_meanings_ar": [
+        "إِحْلَالُ شَيْءٍ مَكَانَ شَيْءٍ آخَرَ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «غ ي ر»: غَيَّرَ يُغَيِّرُ تَغْيِيرًا. وَيُجْمَعُ عَلَى «تَغْيِيرَاتٍ» إِذَا قُصِدَتْ أَنْوَاعٌ أَوْ حَالَاتٌ مُتَعَدِّدَةٌ."
+      ],
+      "synonyms": [
+        "تَعْدِيلٌ: حِينَ يُغَيَّرُ بَعْضُ الشَّيْءِ.",
+        "اِسْتِبْدَالٌ: فِي إِحْلَالِ شَيْءٍ مَكَانَ آخَرَ."
+      ],
+      "antonyms": [
+        "إِبْقَاءٌ عَلَى الْحَالِ: فِي مُقَابَلَةِ إِحْدَاثِ تَبَدُّلٍ.",
+        "الْإِبْقَاءُ عَلَى الشَّيْءِ نَفْسِهِ: فِي مُقَابَلَةِ اسْتِبْدَالِهِ."
+      ],
+      "collocations": [
+        "تَغْيِيرُ الْمَوْعِدِ",
+        "تَغْيِيرُ الْمَلَابِسِ"
+      ],
+      "examples_ar": [
+        "سَبَّبَ الْمَطَرُ تَغْيِيرَ مَوْعِدِ الرِّحْلَةِ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «غَيَّرَ». «الْمَطَرُ» فَاعِلٌ وَ«تَغْيِيرَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. «التَّغْيِيرُ» مَصْدَرُ «غَيَّرَ»، وَ«التَّغَيُّرُ» مَصْدَرُ «تَغَيَّرَ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَغْيِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "غَيَّرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غير"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page85_editorial"
+    }
+  ]
+}

@@ -30106,24 +30106,32 @@
     {
       "id": "l1u15_024",
       "arabic": "تَغَيَّبَ",
-      "meaning_ar": "لَمْ يَحْضُرْ فِي الْوَقْتِ الْمُحَدَّدِ.",
+      "meaning_ar": "غَابَ عَنْ مَكَانٍ أَوْ عَمَلٍ كَانَ الْمُتَوَقَّعُ أَنْ يَحْضُرَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَغَيَّبُ"
+        "فِعْلٌ لَازِمٌ مِنْ «غ ي ب» عَلَى «تَفَعَّلَ»: تَغَيَّبَ، يَتَغَيَّبُ، تَغَيُّبٌ، تَغَيَّبْ. وَاسْمُ الْفَاعِلِ «مُتَغَيِّبٌ». يَأْتِي مَعَ «عَنْ» لِمَا لَمْ يَحْضُرْهُ الشَّخْصُ، أَوْ لِمَنْ خَفِيَ عَلَيْهِ أَمْرٌ."
       ],
       "collocations": [
-        "تَغَيَّبَ عَنِ الْعَمَلِ"
+        "تَغَيَّبَ عَنِ الدَّرْسِ",
+        "تَغَيَّبَ عَنِ الْعَمَلِ"
       ],
       "examples_ar": [
-        "تَغَيَّبَ الْمُوَظَّفُ بِسَبَبِ الْمَرَضِ."
+        "حَضَرَ كُلُّ الطُّلَّابِ، وَمَا تَغَيَّبَ مِنْهُمْ إِلَّا فَيْصَلٌ.",
+        "تَغَيَّبَ الْمُوَظَّفُ بِسَبَبِ الْمَرَضِ."
       ],
       "synonyms": [
+        "غَابَ: فِي عَدَمِ الْحُضُورِ.",
+        "خَفِيَ: فِي مَعْنَى عَدَمِ الْعِلْمِ بِالْأَمْرِ.",
         "غَابَ عَنْهُ: فِي مَعْنَى عَدَمِ الْحُضُورِ."
       ],
       "antonyms": [
+        "حَضَرَ وَشَهِدَ: فِي عَدَمِ الْحُضُورِ.",
+        "بَانَ: مُقَابِلٌ فِي سِيَاقِ خَفَاءِ الْأَمْرِ.",
         "حَضَرَ: فِي مُقَابَلَةِ الْغِيَابِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كُلُّ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الطُّلَّابِ»، وَ«فَيْصَلٌ» فَاعِلٌ مَرْفُوعٌ بَعْدَ «إِلَّا» فِي اسْتِثْنَاءٍ مُفَرَّغٍ. وَ«الْمُوَظَّفُ» فَاعِلٌ فِي الْمِثَالِ التَّعْلِيمِيِّ، وَ«بِسَبَبِ الْمَرَضِ» لِلتَّعْلِيلِ. تَغَيُّبُ الشَّخْصِ لَا يَقْتَضِي أَنْ يَكُونَ بِغَيْرِ عُذْرٍ.",
+      "additional_meanings_ar": [
+        "خَفِيَ الْأَمْرُ عَلَى شَخْصٍ، فَلَمْ يَعْلَمْهُ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -30158,6 +30166,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَغَيَّبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "see_also": "غَابَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

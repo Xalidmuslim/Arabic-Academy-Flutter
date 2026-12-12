@@ -1,0 +1,33 @@
+import json
+from pathlib import Path
+import unittest
+from unicodedata import normalize
+
+D = Path(__file__).resolve().parents[1] / "assets/data"
+
+def N(text):
+    return normalize("NFC", text)
+
+def get(file, ident):
+    return next(row for row in json.loads((D / file).read_text())["entries"] if row["id"] == ident)
+
+class Printed85Test(unittest.TestCase):
+    def test_new_page_is_registered_in_the_runtime_corpus(self):
+        manifest = json.loads((D / "corpus_manifest.json").read_text())
+        self.assertIn("assets/data/entries_bayna_print85_20261212.json", manifest["files"])
+
+    def test_right_opening_preserves_articles_and_citation_boundary(self):
+        spread = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_092")
+        absent = get("entries.json", "l1u15_024")
+        change = get("entries_bayna_textbook_v2u03_20261210.json", "bayna_textbook_v2u03_014")
+        noun = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_004")
+        for r in [spread, absent, change, noun]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (85, 89))
+        self.assertEqual(spread["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(absent["examples_ar"][0], N("حَضَرَ كُلُّ الطُّلَّابِ، وَمَا تَغَيَّبَ مِنْهُمْ إِلَّا فَيْصَلٌ."))
+        self.assertEqual(change["examples_ar"][2], N("وَأَنْهَارٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ"))
+        self.assertEqual(change["source_provenance"]["quran_reference"], "47:15")
+        self.assertEqual(noun["source_provenance"]["cross_reference"], N("غَيَّرَ"))
+        self.assertEqual(noun["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertTrue(absent["book_references"])
+        self.assertTrue(change["book_references"])
