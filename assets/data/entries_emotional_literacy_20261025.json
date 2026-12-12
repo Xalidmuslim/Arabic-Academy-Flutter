@@ -643,28 +643,64 @@
     {
       "id": "editorial_emotional_20261025_022",
       "arabic": "تَثْبِيطٌ",
-      "meaning_ar": "إِضْعَافُ رَغْبَةِ شَخْصٍ فِي الْعَمَلِ أَوْ جَعْلُهُ يَفْقِدُ الْحَمَاسَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِضْعَافُ هِمَّةِ شَخْصٍ أَوْ رَغْبَتِهِ فِي الْعَمَلِ.",
+      "additional_meanings_ar": [
+        "تَعْوِيقُ شَخْصٍ عَنِ الْمُضِيِّ فِي أَمْرٍ أَوْ إِبْطَاؤُهُ عَنْهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ مَصْدَرُ ثَبَّطَ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ث ب ط»: ثَبَّطَ يُثَبِّطُ تَثْبِيطًا. يُقَالُ «ثَبَّطَ هِمَّتَهُ» وَ«ثَبَّطَهُ عَنِ الْعَمَلِ»."
       ],
       "collocations": [
-        "تَثْبِيطُ الْهِمَّةِ"
+        "تَثْبِيطُ الْهِمَمِ",
+        "تَثْبِيطٌ عَنِ الْعَمَلِ",
+        "تَثْبِيطُ الْهِمَّةِ"
       ],
       "examples_ar": [
-        "أَدَّى النَّقْدُ الْجَارِحُ إِلَى تَثْبِيطِ هِمَّتِهِ."
+        "تَجَنَّبَ الْمُعَلِّمُ تَثْبِيطَ هِمَّةِ الطُّلَّابِ.",
+        "أَدَّى النَّقْدُ الْجَارِحُ إِلَى تَثْبِيطِ هِمَّتِهِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَعَ الْعَزِيمَةِ وَالْهِمَّةِ وَالْمُبَادَرَةِ.",
+      "usage_note_ar": "«تَثْبِيطَ» مَفْعُولٌ بِهِ، وَ«هِمَّةِ» مُضَافٌ إِلَيْهِ، وَهِيَ مُضَافَةٌ إِلَى «الطُّلَّابِ». آخِرُ الْكَلِمَةِ طَاءٌ، وَمَرْجِعُهَا فِي الْمُعْجَمِ «ثَبَّطَ».",
       "synonyms": [
+        "إِضْعَافُ الْهِمَّةِ: فِي نُقْصَانِ الرَّغْبَةِ.",
+        "تَعْوِيقٌ: فِي الْمَنْعِ أَوِ الْإِبْطَاءِ.",
         "إِحْبَاطٌ"
       ],
       "antonyms": [
+        "تَشْجِيعٌ: فِي مُقَابَلَةِ إِضْعَافِ الْهِمَّةِ.",
+        "تَيْسِيرٌ: مُقَابِلٌ سِيَاقِيٌّ فِي مُقَابَلَةِ التَّعْوِيقِ.",
         "تَحْفِيزٌ"
       ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ثَبِطَ",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=فثبطهم"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "printed_headword": "تَثْبِيطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "ثَبَّطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_emotional_20261025_023",

@@ -783,24 +783,60 @@
     {
       "id": "editorial_institution_20261025_b_035",
       "arabic": "تَتَبُّعٌ",
-      "meaning_ar": "مُرَاقَبَةُ مَرَاحِلِ تَقَدُّمِ شَيْءٍ أَوْ تَحَرُّكِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "السَّيْرُ خَلْفَ شَخْصٍ أَوْ شَيْءٍ وَمُرَاقَبَةُ تَحَرُّكِهِ.",
+      "additional_meanings_ar": [
+        "طَلَبُ تَفَاصِيلِ أَمْرٍ وَمُرَاقَبَةُ تَطَوُّرِهِ شَيْئًا بَعْدَ شَيْءٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «ت ب ع»: تَتَبَّعَ يَتَتَبَّعُ تَتَبُّعًا. يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ التَّتَبُّعُ."
       ],
       "collocations": [
-        "تَتَبُّعُ الْمُعَامَلَةِ"
+        "تَتَبُّعُ الْأَثَرِ",
+        "تَتَبُّعُ مَرَاحِلِ الْعَمَلِ",
+        "تَتَبُّعُ الْمُعَامَلَةِ"
       ],
       "examples_ar": [
-        "يُمْكِنُ تَتَبُّعُ الطَّلَبِ بِرَقْمِهِ."
+        "سَاعَدَ تَتَبُّعُ مَرَاحِلِ الْعَمَلِ عَلَى مَعْرِفَةِ مَوْضِعِ الْخَلَلِ.",
+        "يُمْكِنُ تَتَبُّعُ الطَّلَبِ بِرَقْمِهِ."
       ],
-      "usage_note_ar": "تَسْتَعْمِلُهُ الْجِهَاتُ لِلْطَّلَبَاتِ وَالْمَخْزُونِ وَالْحَرَكَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«تَتَبُّعُ» فَاعِلٌ مَرْفُوعٌ، وَ«مَرَاحِلِ» مُضَافٌ إِلَيْهِ. يُحِيلُ الْمُعْجَمُ إِلَى «تَتَبَّعَ». وَ«تَتَابُعٌ» مَصْدَرُ فِعْلٍ آخَرَ يَدُلُّ عَلَى التَّوَالِي.",
+      "synonyms": [
+        "تَعَقُّبٌ: عِنْدَ السَّيْرِ خَلْفَ شَخْصٍ.",
+        "تَقَصٍّ: فِي طَلَبِ التَّفَاصِيلِ."
+      ],
+      "antonyms": [
+        "إِهْمَالٌ: مُقَابِلٌ سِيَاقِيٌّ لِمُرَاقَبَةِ التَّفَاصِيلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تبع"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "printed_headword": "تَتَبُّعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَتَبَّعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_institution_20261025_b_036",

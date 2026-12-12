@@ -46,3 +46,15 @@ class Printed76Test(unittest.TestCase):
         self.assertEqual(d["arabic"],N("تَتَابَعَ"))
         self.assertEqual(e["arabic"],N("تَتَبَّعَ"))
         self.assertTrue(e["source_provenance"]["example_continues_in_left_column"])
+
+    def test_left_opening_tracks_four_cross_references_without_claiming_printed_examples(self):
+        for file,id,lemma in (
+            ("entries_advanced_institutions_20261025_b.json","editorial_institution_20261025_b_035","تَتَبَّعَ"),
+            ("entries_practical_crafts_20261025.json","editorial_crafts_20261025_033","ثَبَّتَ"),
+            ("entries_emotional_literacy_20261025.json","editorial_emotional_20261025_022","ثَبَّطَ"),
+            ("entries_level2_09_10.json","l2u09_019","تَجَرَ"),
+        ):
+            e=read(file,id)
+            self.assertEqual(e["source_provenance"]["cross_reference"],N(lemma))
+            self.assertTrue(e["examples_ar"])
+            self.assertEqual(set(e["example_evidence"]),{"editorial_example_i3rab_reviewed"})

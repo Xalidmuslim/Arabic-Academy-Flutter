@@ -63,6 +63,12 @@ class PracticalCraftCorpusTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلط",
                     "https://tafsir.app/lisan/بلط",
                 ])
+            elif item["id"] == "editorial_crafts_20261025_033":
+                self.assertEqual(item["source_provenance"]["printed_page"], 76)
+                self.assertEqual(item["source_provenance"]["pdf_page"], 80)
+                self.assertEqual(item["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثبت",
+                ])
             else:
                 self.assertEqual(item["sources"], [], item["arabic"])
             self.assertEqual(item["editorial_level_hint"], 4)
