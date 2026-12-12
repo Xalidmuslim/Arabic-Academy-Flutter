@@ -58,3 +58,15 @@ class Printed91Test(unittest.TestCase):
         self.assertEqual(amulet["examples_ar"][0], N("مَنْ عَلَّقَ تَمِيمَةً فَقَدْ أَشْرَكَ"))
         self.assertIn("17422", amulet["source_provenance"]["hadith_reference"])
         self.assertEqual(distin["source_provenance"]["cross_reference"], N("مَيَّزَ"))
+
+    def test_left_middle_tracks_the_exact_hadith_witness_and_leaves(self):
+        f = "entries_bayna_print91_20261212.json"
+        far, whisper = [get(f, f"bayna_print91_20261212_{i:03d}") for i in [18,20]]
+        scatter = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_023")
+        for r in [far, scatter, whisper]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (91, 95))
+        self.assertIn(N("تَنَاءَتِ الْقَرْيَةُ"), far["examples_ar"][0])
+        self.assertEqual(scatter["source_provenance"]["printed_illustration"], "dispersed_leaves")
+        self.assertEqual(scatter["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(whisper["examples_ar"][0], N("إِذَا كَانَ ثَلَاثَةٌ جَمِيعًا فَلَا يَتَنَاجَى اثْنَانِ دُونَ الثَّالِثِ"))
+        self.assertIn("6288", whisper["source_provenance"]["hadith_reference"])

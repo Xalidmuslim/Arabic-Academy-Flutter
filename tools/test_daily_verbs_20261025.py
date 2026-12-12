@@ -946,6 +946,9 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://islamweb.net/ar/library/content/122/7897/مطا",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura75-aya33.html",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_023":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (91, 95))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نثر"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
