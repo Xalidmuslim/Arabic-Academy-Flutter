@@ -2420,21 +2420,25 @@
     {
       "id": "level1_topic1_007",
       "arabic": "جِنْسِيَّةٌ",
-      "meaning_ar": "انْتِمَاءُ شَخْصٍ إِلَى دَوْلَةٍ مُعَيَّنَةٍ.",
+      "meaning_ar": "رَابِطَةٌ قَانُونِيَّةٌ تَنْسُبُ الشَّخْصَ إِلَى دَوْلَةٍ، فَلَا تَلْزَمُ مِنْهَا دَلَالَةٌ عَلَى مَكَانِ مَوْلِدِهِ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ بِصِيغَةِ الْمَصْدَرِ الصِّنَاعِيِّ مِنْ «جِنْسٍ»، وَجَمْعُهُ «جِنْسِيَّاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعْلِيَّةٍ» مِنْ «ج ن س»، وَجَمْعُهُ «جِنْسِيَّاتٌ»."
       ],
       "collocations": [
+        "حَمَلَ الْجِنْسِيَّةَ",
+        "حَصَلَ عَلَى الْجِنْسِيَّةِ",
         "الْجِنْسِيَّةُ الْمِصْرِيَّةُ"
       ],
       "examples_ar": [
+        "ذَكَرَتْ فَاطِمَةُ جِنْسِيَّتَهَا فِي النَّمُوذَجِ.",
         "مَا جِنْسِيَّتُكَ؟"
       ],
-      "usage_note_ar": "«جِنْسِيَّةُ الشَّخْصِ» انْتِمَاؤُهُ الْقَانُونِيُّ إِلَى دَوْلَةٍ. وَ«وَثِيقَةُ الْجِنْسِيَّةِ» تُثْبِتُ هَذَا الِانْتِمَاءَ، فَهِيَ لَيْسَتْ نَفْسَ الْجِنْسِيَّةِ. وَجَوَازُ السَّفَرِ وَثِيقَةٌ تُسْتَعْمَلُ فِي السَّفَرِ.",
+      "usage_note_ar": "«جِنْسِيَّتَهَا» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَفِي «مَا جِنْسِيَّتُكَ؟» جَاءَتْ «مَا» خَبَرًا مُقَدَّمًا وَ«جِنْسِيَّتُكَ» مُبْتَدَأً مُؤَخَّرًا. وَيُقَالُ «حَصَلَ عَلَى الْجِنْسِيَّةِ»، فَـ«عَلَى» حَرْفُ جَرٍّ. وَفِي مِثَالِ الِاسْتِمَارَةِ «جِنْسِيَّتَهُ» مَفْعُولٌ بِهِ.",
       "additional_meanings_ar": [],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنس",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=27",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -2482,6 +2486,29 @@
           "printed_headword": "جِنْسِيَّةٌ (وَثِيقَة)",
           "attribution_note": "Glossary parenthesis preserved as a gloss. Lesson asks whether he has Yemeni nationality and he gives his Yemeni passport as the answer. PDF 81 separately asks what his nationality is. Passport is position 14, not a synonym."
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جِنْسِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -6611,20 +6638,31 @@
     {
       "id": "l1u3_007",
       "arabic": "جَمِيلٌ",
-      "meaning_ar": "شَيْءٌ يُعْجِبُ النَّاسَ لِحُسْنِ شَكْلِهِ أَوْ صِفَاتِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "meaning_ar": "حَسَنُ الْمَنْظَرِ أَوِ الْهَيْئَةِ.",
+      "synonyms": [
+        "حَسَنٌ: لِلْمَنْظَرِ أَوِ الْخُلُقِ حَسَبَ السِّيَاقِ.",
+        "طَيِّبٌ: فِي وَصْفِ الْخُلُقِ أَوِ الْفِعْلِ."
+      ],
+      "antonyms": [
+        "قَبِيحٌ: فِي مُقَابَلَةِ حُسْنِ الْمَنْظَرِ أَوِ الْفِعْلِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ جَمِيلَةٌ؛ الْجَمْعُ جَمِيلُونَ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «جَمُلَ يَجْمُلُ جَمَالًا»، وَالْجَذْرُ «ج م ل». الْمُؤَنَّثُ «جَمِيلَةٌ»، وَمِنْ جَمْعِهِ «جِمَالٌ» وَ«جُمَلَاءُ»."
       ],
       "collocations": [
+        "مَنْظَرٌ جَمِيلٌ",
+        "صَبْرٌ جَمِيلٌ",
         "بَيْتٌ جَمِيلٌ"
       ],
       "examples_ar": [
+        "فَاصْبِرْ صَبْرًا جَمِيلًا",
+        "أَعْجَبَنِي خُلُقٌ جَمِيلٌ.",
         "هَذَا بَيْتٌ جَمِيلٌ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«جَمِيلًا» فِي الْآيَةِ نَعْتٌ لِـ«صَبْرًا» وَهُوَ مَفْعُولٌ مُطْلَقٌ. «جَمِيلٌ» فِي مِثَالَيِ الْبَيْتِ وَالْخُلُقِ نَعْتٌ مَرْفُوعٌ. لَيْسَ حُسْنُ الْخُلُقِ هُوَ حُسْنَ الصُّورَةِ.",
+      "additional_meanings_ar": [
+        "طَيِّبٌ مَحْمُودٌ فِي الْخُلُقِ أَوِ الْفِعْلِ، كَالصَّبْرِ مِنْ غَيْرِ جَزَعٍ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -6646,7 +6684,35 @@
           "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمل",
+        "https://quran.com/70/5"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جَمِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "70:5"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u3_008",
@@ -25605,24 +25671,28 @@
     {
       "id": "l1u12_007",
       "arabic": "جَنَاحٌ",
-      "meaning_ar": "جُزْءٌ مِنْ جِسْمِ الطَّائِرِ يَسْتَعْمِلُهُ لِلطَّيَرَانِ.",
+      "meaning_ar": "عُضْوٌ مِنْ جِسْمِ الطَّائِرِ يَسْتَعْمِلُهُ فِي الطَّيَرَانِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَالٍ»، مِنْ «ج ن ح»، وَجَمْعُهُ «أَجْنِحَةٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ج ن ح»، وَمُثَنَّاهُ «جَنَاحَانِ»، وَجَمْعُهُ «أَجْنِحَةٌ»."
       ],
       "collocations": [
-        "جَنَاحُ الطَّائِرِ"
+        "جَنَاحُ الطَّائِرِ",
+        "جَنَاحُ الْمَعْرِضِ"
       ],
       "examples_ar": [
+        "وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ",
+        "أَصْلَحَ الْفَنِّيُّ جَنَاحَ الطَّائِرَةِ.",
         "لِلطَّائِرِ جَنَاحَانِ.",
         "زُرْنَا جَنَاحَ الطَّوَابِعِ فِي الْمَعْرِضِ."
       ],
       "synonyms": [
-        "قِسْمٌ: فِي مَعْرِضٍ أَوْ مَبْنًى."
+        "قِسْمٌ: لِجَنَاحِ الْمَبْنَى أَوِ الْمَعْرِضِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "جَنَاحُ الطَّائِرِ عُضْوٌ، أَمَّا جَنَاحُ الْمَعْرِضِ فَقِسْمٌ مُخَصَّصٌ لِمَوْضُوعٍ أَوْ لِجِهَةٍ مُعَيَّنَةٍ.",
+      "usage_note_ar": "«بِجَنَاحَيْهِ» فِي الْآيَةِ مُثَنًّى مَجْرُورٌ بِالْيَاءِ، وَحُذِفَتْ نُونُهُ لِلْإِضَافَةِ. وَ«جَنَاحَانِ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِالْأَلِفِ. «جَنَاحَ» فِي مِثَالَيِ الطَّائِرَةِ وَالْمَعْرِضِ مَفْعُولٌ بِهِ.",
       "additional_meanings_ar": [
-        "قِسْمٌ مُخَصَّصٌ لِغَرَضٍ مُعَيَّنٍ فِي مَعْرِضٍ أَوْ مَبْنًى."
+        "سَطْحٌ فِي الطَّائِرَةِ يُسَاعِدُهَا عَلَى الطَّيَرَانِ.",
+        "قِسْمٌ مُخَصَّصٌ لِغَرَضٍ فِي مَبْنًى أَوْ مَعْرِضٍ."
       ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -25653,11 +25723,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنح",
+        "https://quran.com/6/38",
         "https://www.isalkini.com/6859/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنح",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جَنَاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:38"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -36458,21 +36555,30 @@
     {
       "id": "l2u02_024",
       "arabic": "جُمْهُورٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ تُشَاهِدُ حَدَثًا أَوْ تَسْتَمِعُ إِلَيْهِ.",
+      "meaning_ar": "عَامَّةُ النَّاسِ أَوْ مُعْظَمُهُمْ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَمَاهِيرُ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلُولٍ» مِنْ «ج م ه ر»، وَجَمْعُهُ «جَمَاهِيرُ» عَلَى «فَعَالِيلَ»."
       ],
       "collocations": [
+        "جُمْهُورُ الْعَرْضِ",
+        "الْجُمْهُورُ الْمُسْتَهْدَفُ",
         "جُمْهُورُ الْمُبَارَاةِ"
       ],
       "examples_ar": [
-        "صَفَّقَ الْجُمْهُورُ لِلَّاعِبِينَ."
+        "حَضَرَ جُمْهُورٌ كَبِيرٌ إِلَى الْمَعْرِضِ.",
+        "صَفَّقَ الْجُمْهُورُ لِلَّاعِبِينَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَامَّةُ النَّاسِ: فِي الْمَعْنَى الْأَوَّلِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ مَنْ يُشَاهِدُونَ عَرْضًا أَوْ يُوَجَّهُ إِلَيْهِمْ خِطَابٌ أَوْ إِعْلَانٌ."
+      ],
+      "usage_note_ar": "«جُمْهُورٌ» فَاعِلٌ وَ«كَبِيرٌ» نَعْتُهُ. فِي مِثَالِ الْإِعْلَانِ، «جُمْهُورَ» مَفْعُولٌ بِهِ؛ وَفِي مِثَالِ التَّصْفِيقِ «الْجُمْهُورُ» هُوَ الْفَاعِلُ. قَدْ يَكُونُ جُمْهُورُ الْإِعْلَانِ مُسْتَهْدَفًا وَلَا يَكُونُ حَاضِرًا فِي مَكَانٍ وَاحِدٍ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمهر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -36495,6 +36601,29 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جُمْهُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

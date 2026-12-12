@@ -503,9 +503,9 @@
     {
       "id": "bayna_textbook_v2u10_018",
       "arabic": "جَنَابَةٌ",
-      "meaning_ar": "حَالَةٌ تُسَمَّى فِي الْفِقْهِ حَدَثًا أَكْبَرَ، وَتَكُونُ بِسَبَبِ الْجِمَاعِ أَوْ خُرُوجِ الْمَنِيِّ.",
+      "meaning_ar": "حَالَةٌ مِنَ الْحَدَثِ الْأَكْبَرِ يُشْرَعُ لِرَفْعِهَا الْغُسْلُ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ج ن ب»، وَيُسْتَعْمَلُ مُفْرَدًا فِي الْغَالِبِ. وَيُقَالُ لِلْمَوْصُوفِ بِهَا «جُنُبٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ج ن ب»، وَهُوَ مَصْدَرٌ فِي الْأَصْلِ. وَيُوصَفُ صَاحِبُهَا بِـ«جُنُبٍ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -514,10 +514,11 @@
         "حَالُ الْجَنَابَةِ"
       ],
       "examples_ar": [
+        "فِي الْكِتَابِ بَابٌ عَنِ الْجَنَابَةِ.",
         "قَرَأَ الطَّالِبُ بَابَ الْغُسْلِ مِنَ الْجَنَابَةِ.",
         "ذَكَرَ الْمُعَلِّمُ مَعْنَى لَفْظِ الْجَنَابَةِ."
       ],
-      "usage_note_ar": "«جَنَابَةٌ» اسْمٌ لِلْحَالِ، أَمَّا «جُنُبٌ» فَوَصْفٌ لِمَنْ كَانَ فِيهَا. وَ«حَدَثٌ أَكْبَرُ» أَعَمُّ مِنَ الْجَنَابَةِ، فَلَا يُجْعَلُ مُرَادِفًا مُطْلَقًا لَهَا.",
+      "usage_note_ar": "«بَابٌ» مُبْتَدَأٌ مُؤَخَّرٌ. تُجَرُّ «الْجَنَابَةِ» بِـ«عَنْ» أَوْ «مِنْ»، وَتَجِيءُ مُضَافًا إِلَيْهِ فِي «مَعْنَى لَفْظِ الْجَنَابَةِ». الْحَدَثُ الْأَكْبَرُ أَعَمُّ مِنَ الْجَنَابَةِ فِي الِاصْطِلَاحِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -552,11 +553,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
+        "https://quran.com/5/6",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جَنَابَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u10_019",

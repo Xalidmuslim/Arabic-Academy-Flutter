@@ -325,22 +325,24 @@
     {
       "id": "bayna_textbook_v4u11_015",
       "arabic": "جَنَازَةٌ",
-      "meaning_ar": "الْمَيِّتُ وَهُوَ يُحْمَلُ إِلَى مَوْضِعِ دَفْنِهِ، وَقَدْ يُرَادُ بِهَا الْمَيِّتُ وَنَعْشُهُ مَعًا.",
+      "meaning_ar": "الْمَيِّتُ حِينَ يُحْمَلُ لِلدَّفْنِ، وَقَدْ يُرَادُ بِاللَّفْظِ النَّعْشُ وَعَلَيْهِ الْمَيِّتُ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ج ن ز» عَلَى «فَعَالَةٍ». الْمُثَنَّى «جَنَازَتَانِ» وَ«جَنَازَتَيْنِ»، وَالْجَمْعُ «جَنَائِزُ» عَلَى «فَعَائِلَ»."
+        "اسْمٌ مُؤَنَّثٌ مِنْ «ج ن ز»، يُضْبَطُ «جِنَازَةٌ» عَلَى «فِعَالَةٍ»، وَ«جَنَازَةٌ» عَلَى «فَعَالَةٍ». جَمْعُهُ «جَنَائِزُ»."
       ],
       "synonyms": [
-        "الْمَيِّتُ: إِذَا أُرِيدَ بِالْجَنَازَةِ الشَّخْصُ، لَا النَّعْشُ."
+        "الْمَيِّتُ: إِذَا أُرِيدَ الشَّخْصُ، لَا النَّعْشُ."
       ],
       "antonyms": [],
       "collocations": [
+        "صَلَاةُ الْجِنَازَةِ",
         "تَبِعَ جَنَازَةً",
         "صَلَاةُ الْجَنَازَةِ"
       ],
       "examples_ar": [
+        "شَهِدَ الْجِيرَانُ صَلَاةَ الْجِنَازَةِ.",
         "تَبِعَ الْجِيرَانُ جَنَازَةً إِلَى الْمَقْبَرَةِ."
       ],
-      "usage_note_ar": "ضَبَطَ الْكِتَابُ الْجِيمَ بِالْفَتْحِ. وَوَرَدَ الْكَسْرُ أَيْضًا، وَاخْتَلَفَ أَهْلُ اللُّغَةِ فِي تَخْصِيصِ كُلِّ ضَبْطٍ بِمَعْنًى. النَّعْشُ الْخَالِي لَا يَدُلُّ بِذَاتِهِ عَلَى الْمَيِّتِ. «جَنَازَةً» فِي الْمِثَالِ مَفْعُولٌ بِهِ، وَ«الْمَقْبَرَةِ» مَجْرُورَةٌ بِـ«إِلَى». وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذَا الِاسْمِ.",
+      "usage_note_ar": "جَاءَتِ الْجِيمُ مَكْسُورَةً فِي رَأْسِ الْمَادَّةِ الْمَطْبُوعَةِ، وَهِيَ مَفْتُوحَةٌ فِي لَفْظِ الدَّرْسِ الْمَحْفُوظِ هُنَا. وَرَدَ فِي الْمَعَاجِمِ التَّفْرِيقُ بَيْنَ الضَّبْطَيْنِ عَلَى أَكْثَرَ مِنْ وَجْهٍ. «صَلَاةَ» مَفْعُولٌ بِهِ وَهِيَ مُضَافَةٌ، وَ«جَنَازَةً» فِي مِثَالِ الِاتِّبَاعِ مَفْعُولٌ بِهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -375,6 +377,8 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنز",
+        "https://islamweb.net/ar/library/content/122/1475/جنز",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
         "https://www.almougem.com/search.php?mdatabase=lmougem&query=%D8%AC%D9%86%D8%A7%D8%B2%D8%A9",
@@ -382,8 +386,29 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جِنَازَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "textbook_headword_variant": "جَنَازَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u11_016",

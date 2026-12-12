@@ -1091,17 +1091,20 @@
     {
       "id": "l2u11_018",
       "arabic": "جَنَّةٌ",
-      "meaning_ar": "دَارُ النَّعِيمِ الَّتِي أَعَدَّهَا اللَّهُ لِلْمُؤْمِنِينَ فِي الْآخِرَةِ.",
+      "meaning_ar": "دَارُ النَّعِيمِ فِي الْآخِرَةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ج ن ن»، وَجَمْعُهُ «جَنَّاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ج ن ن»، وَجَمْعُهُ «جَنَّاتٌ» وَ«جِنَانٌ»."
       ],
       "collocations": [
+        "جَنَّاتُ النَّعِيمِ",
         "دُخُولُ الْجَنَّةِ",
         "جَنَّةُ الْآخِرَةِ",
         "جَنَّاتٌ مِنْ نَخِيلٍ"
       ],
       "examples_ar": [
-        "نَسْأَلُ اللَّهَ الْجَنَّةَ."
+        "وَلَوْلَا إِذْ دَخَلْتَ جَنَّتَكَ قُلْتَ مَا شَاءَ اللَّهُ",
+        "جَلَسْنَا فِي جَنَّةٍ كَثِيرَةِ الشَّجَرِ.",
+        "نَسْأَلُ اللَّهَ الْجَنَّةَ."
       ],
       "synonyms": [
         "بُسْتَانٌ: فِي مَعْنَى الْحَدِيقَةِ.",
@@ -1110,7 +1113,7 @@
       "antonyms": [
         "النَّارُ: فِي مُقَابَلَةِ جَنَّةِ الْآخِرَةِ فَقَطْ."
       ],
-      "usage_note_ar": "فِي «نَسْأَلُ اللَّهَ الْجَنَّةَ» «اللَّهَ» مَفْعُولٌ بِهِ أَوَّلُ، وَ«الْجَنَّةَ» مَفْعُولٌ بِهِ ثَانٍ. وَ«جَنَّةٌ» بِفَتْحِ الْجِيمِ غَيْرُ «جُنَّةٍ» بِضَمِّهَا الَّتِي تَدُلُّ عَلَى الْوِقَايَةِ.",
+      "usage_note_ar": "«جَنَّتَكَ» مَفْعُولٌ بِهِ فِي شَاهِدِ الْبُسْتَانِ، وَ«الْجَنَّةَ» مَفْعُولٌ ثَانٍ فِي مِثَالِ الدُّعَاءِ. وَ«كَثِيرَةِ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْجُلُوسِ. الْقَرِينَةُ هِيَ الَّتِي تُعَيِّنُ الْمَعْنَى.",
       "additional_meanings_ar": [
         "بُسْتَانٌ كَثِيرُ الشَّجَرِ."
       ],
@@ -1153,9 +1156,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنن",
+        "https://quran.com/18/39",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنن"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جَنَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:39"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -343,10 +343,10 @@
     {
       "id": "bayna_textbook_v1u12_009",
       "arabic": "جَمِيعٌ",
-      "meaning_ar": "لَفْظٌ يَدُلُّ عَلَى الشُّمُولِ وَيَعْنِي كُلَّ مَا يُذْكَرُ مَعَهُ.",
+      "meaning_ar": "كُلُّ أَفْرَادِ الْمَجْمُوعَةِ مِنْ غَيْرِ اسْتِثْنَاءٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ج م ع». يُضَافُ فِي «جَمِيعُ اللُّغَاتِ»، وَيَأْتِي حَالًا فِي «حَضَرُوا جَمِيعًا»."
+        "لَفْظٌ عَلَى «فَعِيلٍ» مِنْ «ج م ع». يَرِدُ مُضَافًا لِلشُّمُولِ، وَتَوْكِيدًا مَعْنَوِيًّا مَعَ ضَمِيرٍ، وَحَالًا مَنْصُوبَةً بِلَفْظِ «جَمِيعًا»."
       ],
       "synonyms": [
         "كُلٌّ: فِي الدَّلَالَةِ عَلَى الشُّمُولِ."
@@ -355,14 +355,17 @@
         "بَعْضٌ: فِي مُقَابَلَةِ الْجُزْءِ بِالْكُلِّ."
       ],
       "collocations": [
+        "جَمِيعُ الطُّلَّابِ",
         "جَمِيعُ اللُّغَاتِ",
         "فِي جَمِيعِ الْبِلَادِ"
       ],
       "examples_ar": [
+        "وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَا الْمُؤْمِنُونَ",
+        "أَدَّيْتُ الْوَاجِبَاتِ جَمِيعَهَا.",
         "وَصَلَتِ الرَّسَائِلُ إِلَى جَمِيعِ الطُّلَّابِ.",
         "حَضَرَ الطُّلَّابُ جَمِيعًا."
       ],
-      "usage_note_ar": "فِي «جَمِيعُ اللُّغَاتِ» يَشْمَلُ اللَّفْظُ كُلَّ لُغَةٍ، وَفِي «حَضَرُوا جَمِيعًا» يُبَيِّنُ أَنَّ الْحُضُورَ شَمِلَهُمْ كُلَّهُمْ.",
+      "usage_note_ar": "«الْوَاجِبَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ، وَ«جَمِيعَهَا» تَوْكِيدٌ مَنْصُوبٌ بِالْفَتْحَةِ. «جَمِيعًا» حَالٌ فِي الشَّاهِدِ وَمِثَالِ الْحُضُورِ. وَ«جَمِيعِ» فِي مِثَالِ الرَّسَائِلِ مَجْرُورَةٌ بِـ«إِلَى».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -396,12 +399,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://quran.com/24/31",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جَمِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:31"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u12_011",

@@ -157,14 +157,15 @@
     {
       "id": "bayna_textbook_v3u11_012",
       "arabic": "جُنُودٌ",
-      "meaning_ar": "أَفْرَادٌ فِي جَيْشٍ.",
+      "meaning_ar": "أَفْرَادٌ يَخْدِمُونَ فِي الْجَيْشِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» لِـ«جُنْدٍ» مِنْ «ج ن د». يُقَالُ «جُنْدٌ» لِلْجَمَاعَةِ وَ«جُنْدِيٌّ» لِلْفَرْدِ، وَهُوَ مُذَكَّرٌ، وَمُؤَنَّثُهُ «جُنْدِيَّةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ج ن د». وَيُرَدُّ فِي الْمَطْبُوعِ إِلَى «جُنْدِيٍّ»، وَالْوَسِيطُ يَذْكُرُهُ أَيْضًا فِي جَمْعِ «جُنْدٍ»."
       ],
       "examples_ar": [
+        "شَكَرَ السُّكَّانُ الْجُنُودَ عَلَى مُسَاعَدَتِهِمْ.",
         "عَادَ الْجُنُودُ إِلَى بُيُوتِهِمْ."
       ],
-      "usage_note_ar": "«الْجُنُودُ» فَاعِلٌ، وَ«بُيُوتِهِمْ» اسْمٌ مَجْرُورٌ وَهُوَ مُضَافٌ إِلَى الضَّمِيرِ. وَالْجُنُودُ أَفْرَادٌ، وَالْجَيْشُ اسْمٌ لِلْقُوَّةِ الْمُجْتَمِعَةِ.",
+      "usage_note_ar": "«الْجُنُودَ» مَفْعُولٌ بِهِ فِي مِثَالِ الشُّكْرِ، وَ«الْجُنُودُ» فَاعِلٌ فِي مِثَالِ الْعَوْدَةِ. وَضَمِيرُ الْجَمْعِ فِي «بُيُوتِهِمْ» لِلْجُنُودِ، لَا لِلْبُيُوتِ.",
       "collocations": [
         "جُنُودُ الْجَيْشِ",
         "عَوْدَةُ الْجُنُودِ"
@@ -175,7 +176,8 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -210,11 +212,31 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جند",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جند"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جُنُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جُنْدِيٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_013",

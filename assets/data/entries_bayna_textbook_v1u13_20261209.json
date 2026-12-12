@@ -338,10 +338,10 @@
     {
       "id": "bayna_textbook_v1u13_010",
       "arabic": "جَنُوبٌ",
-      "meaning_ar": "جِهَةٌ مِنَ الْجِهَاتِ الْأَرْبَعِ، تُقَابِلُ الشِّمَالَ.",
+      "meaning_ar": "إِحْدَى الْجِهَاتِ الْأَرْبَعِ، تُقَابِلُ الشِّمَالَ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمُ جِهَةٍ عَلَى وَزْنِ «فَعُولٍ»، مِنْ «ج ن ب». النِّسْبَةُ «جَنُوبِيٌّ». وَيُسْتَعْمَلُ ظَرْفًا فِي «جَنُوبَ الْمَدِينَةِ»."
+        "اسْمُ جِهَةٍ عَلَى «فَعُولٍ» مِنْ «ج ن ب». وَيَرِدُ ظَرْفَ مَكَانٍ مُضَافًا، وَيَجِيءُ «جَنُوبًا» لِبَيَانِ الِاتِّجَاهِ."
       ],
       "synonyms": [],
       "antonyms": [
@@ -349,13 +349,15 @@
       ],
       "collocations": [
         "جَنُوبُ الْبِلَادِ",
+        "نَحْوَ الْجَنُوبِ",
         "إِلَى الْجَنُوبِ"
       ],
       "examples_ar": [
+        "تُهَاجِرُ طُيُورٌ كَثِيرَةٌ جَنُوبًا فِي الشِّتَاءِ.",
         "يَقَعُ الْمَطَارُ جَنُوبَ الْمَدِينَةِ.",
         "سَافَرْنَا إِلَى جَنُوبِ الْبِلَادِ."
       ],
-      "usage_note_ar": "«جَنُوبَ الْمَدِينَةِ» يُحَدِّدُ الْمَوْقِعَ بِالْقِيَاسِ إِلَيْهَا. وَ«فِي جَنُوبِ الْمَدِينَةِ» قَدْ يَدُلُّ عَلَى جُزْءٍ مِنْهَا.",
+      "usage_note_ar": "«جَنُوبًا» ظَرْفُ مَكَانٍ مَنْصُوبٌ فِي مِثَالِ الْهِجْرَةِ. وَ«جَنُوبَ» فِي مِثَالِ الْمَطَارِ ظَرْفٌ مُضَافٌ، وَ«جَنُوبِ» فِي مِثَالِ السَّفَرِ اسْمٌ مَجْرُورٌ بِـ«إِلَى». لَا يُخْلَطُ «جَنُوبٌ» بِفَتْحِ الْجِيمِ بِـ«جُنُوبٍ» جَمْعِ «جَنْبٍ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -389,11 +391,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=139",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=139"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جَنُوبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u13_013",

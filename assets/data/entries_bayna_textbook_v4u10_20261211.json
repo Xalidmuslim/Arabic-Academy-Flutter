@@ -231,23 +231,25 @@
     {
       "id": "bayna_textbook_v4u10_015",
       "arabic": "جُنُبٌ",
-      "meaning_ar": "مَنْ كَانَتْ بِهِ جَنَابَةٌ.",
+      "meaning_ar": "مَنْ أَصَابَتْهُ الْجَنَابَةُ.",
       "grammar": [
-        "وَصْفٌ عَلَى وَزْنِ «فُعُلٍ» مِنْ «ج ن ب». يُسْتَعْمَلُ اللَّفْظُ نَفْسُهُ فِي الْمُذَكَّرِ وَالْمُؤَنَّثِ وَالْمُفْرَدِ وَالْمُثَنَّى وَالْجَمْعِ، وَقَدْ يُجْمَعُ عَلَى «أَجْنَابٍ»."
+        "وَصْفٌ عَلَى «فُعُلٍ» مِنْ «ج ن ب». يَسْتَوِي فِيهِ الْمُذَكَّرُ وَالْمُؤَنَّثُ وَالْمُفْرَدُ وَالْجَمْعُ فِي الِاسْتِعْمَالِ الْمَعْرُوفِ."
       ],
       "synonyms": [
         "ذُو جَنَابَةٍ: تَعْبِيرٌ مُفَسِّرٌ."
       ],
       "antonyms": [
-        "طَاهِرٌ مِنَ الْجَنَابَةِ: مُقَابِلٌ فِي هَذَا السِّيَاقِ، لَا فِي كُلِّ مَعَانِي الطَّهَارَةِ."
+        "طَاهِرٌ مِنَ الْجَنَابَةِ: مُقَابِلٌ مَقْيَّدٌ بِهَذَا السِّيَاقِ."
       ],
       "examples_ar": [
+        "وَإِنْ كُنْتُمْ جُنُبًا فَاطَّهَّرُوا",
+        "كَانَتِ الْمَرْأَةُ جُنُبًا.",
         "كَانَ الرَّجُلُ جُنُبًا."
       ],
       "collocations": [
         "كَانَ جُنُبًا"
       ],
-      "usage_note_ar": "الضَّمَّتَانِ فِي «جُنُبٌ» تُمَيِّزَانِهِ مِنْ «جَنْبٍ» بِفَتْحِ الْجِيمِ وَسُكُونِ النُّونِ. وَ«جُنُبًا» فِي الْمِثَالِ خَبَرُ «كَانَ» مَنْصُوبٌ، كَمَا فِي الشَّاهِدِ الَّذِي ذَكَرَهُ الدَّرْسُ.",
+      "usage_note_ar": "«جُنُبًا» خَبَرُ «كُنْتُمْ» فِي الْآيَةِ، وَخَبَرُ «كَانَ» فِي الْمِثَالَيْنِ. تُضَمُّ الْجِيمُ وَالنُّونُ فِي «جُنُبٍ»، بِخِلَافِ «جَنْبٍ» الَّذِي يَدُلُّ عَلَى الْجَانِبِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -282,6 +284,8 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
+        "https://quran.com/5/6",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجُنُبُ?exact_search=true",
@@ -289,8 +293,31 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "printed_headword": "جُنُبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَنَابَةٌ",
+        "quran_reference": "5:6"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 107,
+        "pdf_page": 111,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_016",
