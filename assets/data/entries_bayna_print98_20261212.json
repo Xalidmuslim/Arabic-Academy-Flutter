@@ -1,0 +1,627 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print98_20261212_001",
+      "arabic": "ثُمَّ",
+      "meaning_ar": "حَرْفُ عَطْفٍ يَدُلُّ عَلَى أَنَّ الثَّانِيَ جَاءَ بَعْدَ الْأَوَّلِ مَعَ تَرَاخٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "حَرْفٌ مَبْنِيٌّ عَلَى الْفَتْحِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. يَتْبَعُ الْمَعْطُوفُ مَا قَبْلَ الْحَرْفِ فِي الْإِعْرَابِ."
+      ],
+      "synonyms": [
+        "بَعْدَ ذَلِكَ: شَرْحٌ سِيَاقِيٌّ لِلتَّرْتِيبِ، لَا بَدِيلٌ نَحْوِيٌّ فِي كُلِّ مَوْضِعٍ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "جَاءَ أَحْمَدُ ثُمَّ خَالِدٌ"
+      ],
+      "examples_ar": [
+        "جَاءَ عَلِيٌّ فَعُمَرُ، ثُمَّ مُحَمَّدٌ.",
+        "وَصَلَ الْقِطَارُ ثُمَّ غَادَرَ."
+      ],
+      "usage_note_ar": "«عَلِيٌّ» فَاعِلٌ، وَ«عُمَرُ» وَ«مُحَمَّدٌ» مَعْطُوفَانِ مَرْفُوعَانِ؛ وَ«عُمَرُ» لَا يُنَوَّنُ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ. وَفِي مِثَالِ الْقِطَارِ عُطِفَتْ جُمْلَةُ «غَادَرَ» عَلَى جُمْلَةِ «وَصَلَ». الْفَاءُ تُفِيدُ التَّعْقِيبَ فِي الْأَصْلِ، وَ«ثُمَّ» تُفِيدُ التَّرَاخِيَ. وَلَا تُخْلَطُ بِـ«ثَمَّ» الْمَكَانِيَّةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثُمَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ثُمَّ?exact_search=true"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_002",
+      "arabic": "ثَمَّ",
+      "meaning_ar": "اسْمُ إِشَارَةٍ إِلَى مَكَانٍ بَعِيدٍ، بِمَعْنَى «هُنَاكَ».",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "ظَرْفُ مَكَانٍ مَبْنِيٌّ عَلَى الْفَتْحِ. وَتَلْحَقُهُ تَاءُ التَّأْنِيثِ اللَّفْظِيِّ فَيُقَالُ «ثَمَّةَ». وَيَرِدُ بَعْدَ «مِنْ» فِي «مِنْ ثَمَّ»."
+      ],
+      "synonyms": [
+        "هُنَاكَ: فِي الْإِشَارَةِ إِلَى الْمَكَانِ.",
+        "ثَمَّةَ: صُورَةٌ أُخْرَى لِلدَّلَالَةِ الْمَكَانِيَّةِ."
+      ],
+      "antonyms": [
+        "هُنَا: مُقَابِلٌ إِشَارِيٌّ لِلْمَكَانِ الْقَرِيبِ."
+      ],
+      "collocations": [
+        "مِنْ ثَمَّ",
+        "ثَمَّ مَكَانٌ",
+        "ثَمَّةَ سَبَبٌ"
+      ],
+      "examples_ar": [
+        "فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ",
+        "ثَمَّةَ كِتَابٌ عَلَى الطَّاوِلَةِ."
+      ],
+      "usage_note_ar": "«أَيْنَمَا» اسْمُ شَرْطٍ لِلْمَكَانِ. وَ«تُوَلُّوا» مَجْزُومٌ بِحَذْفِ النُّونِ، وَالْفَاءُ فِي «فَثَمَّ» تَرْبِطُ جَوَابَ الشَّرْطِ. «ثَمَّ» ظَرْفٌ فِي مَوْضِعِ الْخَبَرِ الْمُقَدَّمِ، وَ«وَجْهُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ. وَ«كِتَابٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي الْمِثَالِ الثَّانِي. «ثَمَّ» بِالْفَتْحِ، لَا «ثُمَّ» حَرْفَ الْعَطْفِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَمَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:115",
+        "printed_variant": "ثَمَّةَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/ثَمَّ?exact_search=true",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya115.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_004",
+      "arabic": "ثُمَالَةٌ",
+      "meaning_ar": "قَلِيلُ الشَّرَابِ أَوْ غَيْرِهِ مِمَّا يَبْقَى فِي آخِرِ الْإِنَاءِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعَالَةٍ» مِنْ «ث م ل». يُقَالُ «ثُمَالَةُ الْكَأْسِ» بِالْإِضَافَةِ."
+      ],
+      "synonyms": [
+        "بَقِيَّةُ الشَّرَابِ: إِذَا كَانَتْ فِي آخِرِ الْإِنَاءِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "ثُمَالَةُ الْكَأْسِ",
+        "ثُمَالَةُ الْإِنَاءِ"
+      ],
+      "examples_ar": [
+        "شَرِبَ مِنَ الْكَأْسِ حَتَّى الثُّمَالَةِ.",
+        "بَقِيَتْ فِي الْإِنَاءِ ثُمَالَةٌ."
+      ],
+      "usage_note_ar": "«الْكَأْسِ» مَجْرُورٌ بِـ«مِنْ»، وَ«الثُّمَالَةِ» مَجْرُورَةٌ بِـ«حَتَّى» الدَّالَّةِ عَلَى الْغَايَةِ. وَ«ثُمَالَةٌ» فَاعِلٌ مُؤَخَّرٌ فِي مِثَالِ الْإِنَاءِ. وَ«حَتَّى الثُّمَالَةِ» قَدْ تَدُلُّ فِي السِّيَاقِ عَلَى الِاسْتِيفَاءِ إِلَى آخِرِ قَطْرَةٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثُمَالَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_005",
+      "arabic": "ثَمَانٍ",
+      "meaning_ar": "عَدَدٌ أَصْلِيٌّ رَمْزُهُ «٨»، وَهَذِهِ صُورَتُهُ مَعَ الْمَعْدُودِ الْمُؤَنَّثِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "«ثَمَانٍ» لِعَدِّ الْمُؤَنَّثِ وَ«ثَمَانِيَةٌ» لِعَدِّ الْمُذَكَّرِ. وَ«ثَمَانٍ» مُعْرَبَةٌ إِعْرَابَ الْمَنْقُوصِ؛ تَثْبُتُ الْيَاءُ فِي الْإِضَافَةِ، نَحْوُ «ثَمَانِي سَاعَاتٍ». وَيَكُونُ الْمَعْدُودُ جَمْعًا مَجْرُورًا فِي الْأَصْلِ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "ثَمَانِي سَاعَاتٍ",
+        "ثَمَانِيَةُ أَقْلَامٍ"
+      ],
+      "examples_ar": [
+        "وَأَنْزَلَ لَكُمْ مِنَ الْأَنْعَامِ ثَمَانِيَةَ أَزْوَاجٍ",
+        "قَرَأْتُ ثَمَانِيَ صَفَحَاتٍ."
+      ],
+      "usage_note_ar": "«ثَمَانِيَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ إِلَى «أَزْوَاجٍ»؛ لِأَنَّ مُفْرَدَهُ «زَوْجٌ» مُذَكَّرٌ. وَ«ثَمَانِيَ» فِي الْمِثَالِ التَّعْلِيمِيِّ مَفْعُولٌ بِهِ وَ«صَفَحَاتٍ» مُضَافٌ إِلَيْهِ، وَمُفْرَدُهُ «صَفْحَةٌ» مُؤَنَّثٌ. وَ«ثَامِنٌ» صِيغَةُ التَّرْتِيبِ لَا الْعَدِّ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَمَانٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "39:6",
+        "printed_paired_form": "ثَمَانِيَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura39-aya6.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_008",
+      "arabic": "ثَمَّرَ",
+      "meaning_ar": "نَمَّى شَيْئًا حَتَّى يَزْدَادَ نَتَاجُهُ أَوْ نَفْعُهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «ث م ر»: ثَمَّرَ، يُثَمِّرُ، تَثْمِيرٌ، ثَمِّرْ. وَاسْمُ الْفَاعِلِ «مُثَمِّرٌ»، وَاسْمُ الْمَفْعُولِ «مُثَمَّرٌ»."
+      ],
+      "synonyms": [
+        "نَمَّى: فِي زِيَادَةِ الْمَالِ أَوِ النَّتَاجِ."
+      ],
+      "antonyms": [
+        "بَدَّدَ: فِي مُقَابَلَةِ تَنْمِيَةِ الْمَالِ فِي سِيَاقِهِ."
+      ],
+      "collocations": [
+        "ثَمَّرَ مَالَهُ",
+        "تَثْمِيرُ الْمَوَارِدِ"
+      ],
+      "examples_ar": [
+        "ثَمَّرَ الْمُزَارِعُ زِرَاعَتَهُ، وَالتَّاجِرُ بِضَاعَتَهُ، وَالرَّاعِي إِبِلَهُ."
+      ],
+      "usage_note_ar": "«الْمُزَارِعُ» فَاعِلٌ وَ«زِرَاعَتَهُ» مَفْعُولٌ بِهِ. وَيُفْهَمُ الْفِعْلُ نَفْسُهُ قَبْلَ «التَّاجِرُ» وَ«الرَّاعِي»؛ فَـ«بِضَاعَتَهُ» وَ«إِبِلَهُ» مَفْعُولَانِ بِهِ فِي جُمْلَتَيْهِمَا. يُقَالُ «ثَمَّرَ مَالَهُ» إِذَا نَمَّاهُ، وَ«أَثْمَرَتِ الشَّجَرَةُ» إِذَا أَخْرَجَتْ ثَمَرًا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَمَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمر"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_009",
+      "arabic": "ثَمَرَاتٌ",
+      "meaning_ar": "جَمْعُ «ثَمَرَةٍ»: مَا تُنْتِجُهُ الْأَشْجَارُ وَالنَّبَاتَاتُ مِنْ ثَمَرٍ.",
+      "additional_meanings_ar": [
+        "مَجَازًا: نَتَائِجُ الْعَمَلِ."
+      ],
+      "grammar": [
+        "جَمْعٌ بِالْأَلِفِ وَالتَّاءِ لِـ«ثَمَرَةٍ» مِنْ «ث م ر». وَمِنْ جَمْعِهَا أَيْضًا «ثِمَارٌ». يُنْصَبُ هَذَا الْجَمْعُ بِالْكَسْرَةِ."
+      ],
+      "synonyms": [
+        "ثِمَارٌ: جَمْعٌ آخَرُ لِلْمُفْرَدِ نَفْسِهِ.",
+        "نَتَائِجُ: فِي الْمَجَازِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "ثَمَرَاتُ الشَّجَرَةِ",
+        "ثَمَرَاتُ الْعَمَلِ"
+      ],
+      "examples_ar": [
+        "جَمَعَ الْفَلَّاحُ ثَمَرَاتٍ نَاضِجَةً مِنَ الْبُسْتَانِ."
+      ],
+      "usage_note_ar": "«الْفَلَّاحُ» فَاعِلٌ، وَ«ثَمَرَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَ«نَاضِجَةً» نَعْتٌ مَنْصُوبٌ بِالْفَتْحَةِ. وَالنَّعْتُ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَمَرَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ثَمَرَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمر"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_012",
+      "arabic": "ثَنَاءٌ",
+      "meaning_ar": "مَدْحٌ وَذِكْرُ الْمَحَاسِنِ بِكَلَامٍ حَسَنٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «ث ن ي»: أَثْنَى يُثْنِي ثَنَاءً. يُقَالُ: أَثْنَى عَلَى الشَّخْصِ، وَالثَّنَاءُ عَلَيْهِ."
+      ],
+      "synonyms": [
+        "مَدْحٌ: فِي ذِكْرِ الْمَحَاسِنِ."
+      ],
+      "antonyms": [
+        "ذَمٌّ: فِي مُقَابَلَةِ الْمَدْحِ."
+      ],
+      "collocations": [
+        "الثَّنَاءُ عَلَى الْمُحْسِنِ",
+        "ثَنَاءٌ حَسَنٌ"
+      ],
+      "examples_ar": [
+        "لَقِيَ الْعَمَلُ ثَنَاءً مِنَ الْمُعَلِّمِ."
+      ],
+      "usage_note_ar": "«الْعَمَلُ» فَاعِلٌ، وَ«ثَنَاءً» مَفْعُولٌ بِهِ، وَ«الْمُعَلِّمِ» مَجْرُورٌ بِـ«مِنْ». «ثَنَاءٌ» بِالْمَدِّ لِلْمَدْحِ، وَ«ثَنْيٌ» مَصْدَرُ «ثَنَى» بِمَعْنَى طَوَى.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَنَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَثْنَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_015",
+      "arabic": "ثَوْرٌ",
+      "meaning_ar": "الذَّكَرُ مِنَ الْبَقَرِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ث و ر». وَالْمُثَنَّى «ثَوْرَانِ»، وَالْجَمْعُ الْمَطْبُوعُ «ثِيرَانٌ»."
+      ],
+      "synonyms": [
+        "ذَكَرُ الْبَقَرِ: تَفْسِيرٌ لِلِاسْمِ."
+      ],
+      "antonyms": [
+        "بَقَرَةٌ: مُقَابِلُهُ مِنْ حَيْثُ الْجِنْسُ فِي هَذَا السِّيَاقِ."
+      ],
+      "collocations": [
+        "ثَوْرٌ وَبَقَرَةٌ",
+        "حَرْثُ الْأَرْضِ"
+      ],
+      "examples_ar": [
+        "يُسْتَخْدَمُ الثَّوْرُ فِي بَعْضِ الْبُلْدَانِ فِي حَرْثِ الْأَرْضِ لِلزِّرَاعَةِ.",
+        "فِي إِسْبَانِيَا مُصَارَعَةٌ تُسَمَّى مُصَارَعَةَ الثِّيرَانِ."
+      ],
+      "usage_note_ar": "«الثَّوْرُ» نَائِبُ فَاعِلٍ بَعْدَ «يُسْتَخْدَمُ»، وَ«الْأَرْضِ» مُضَافٌ إِلَيْهِ. وَ«مُصَارَعَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَجُمْلَةُ «تُسَمَّى» صِفَةٌ، وَ«مُصَارَعَةَ» مَفْعُولٌ ثَانٍ بَقِيَ عَلَى نَصْبِهِ مَعَ الْبِنَاءِ لِلْمَجْهُولِ. «الْبَقَرُ» اسْمٌ لِلْجِنْسِ أَعَمُّ مِنَ الذَّكَرِ وَحْدَهُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَوْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "ثِيرَانٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثور"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_017",
+      "arabic": "ثُومٌ",
+      "meaning_ar": "نَبَاتٌ قَوِيُّ الرَّائِحَةِ، تَتَجَمَّعُ فُصُوصُهُ فِي رَأْسٍ وَاحِدٍ، وَيُسْتَعْمَلُ فِي طَهْيِ الطَّعَامِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ث و م». يُقَالُ «رَأْسُ ثُومٍ» لِلْمَجْمُوعِ وَ«فَصُّ ثُومٍ» لِجُزْءٍ مِنْهُ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "رَأْسُ ثُومٍ",
+        "فَصُّ ثُومٍ"
+      ],
+      "examples_ar": [
+        "مَنْ أَكَلَ ثُومًا أَوْ بَصَلًا فَلْيَعْتَزِلْنَا وَلْيَعْتَزِلْ مَسْجِدَنَا وَلْيَقْعُدْ فِي بَيْتِهِ.",
+        "أَضَافَ الطَّبَّاخُ فَصَّ ثُومٍ إِلَى الطَّعَامِ."
+      ],
+      "usage_note_ar": "«مَنْ» اسْمُ شَرْطٍ، وَ«ثُومًا» مَفْعُولٌ بِهِ، وَ«بَصَلًا» مَعْطُوفٌ عَلَيْهِ. وَ«لْيَعْتَزِلْ» وَ«لْيَقْعُدْ» فِعْلَانِ مَجْزُومَانِ بِلَامِ الْأَمْرِ. وَ«فَصَّ» مَفْعُولٌ بِهِ وَ«ثُومٍ» مُضَافٌ إِلَيْهِ. وَلَا يُسَمَّى الرَّأْسُ كُلُّهُ فَصًّا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثُومٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_hadith_variant": "wa_before_second_liyaatazil_as_printed"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوم",
+        "https://dorar.net/h/DC3KmpVk",
+        "https://sunnah.com/bukhari:855",
+        "https://sunnah.com/muslim:564b"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_018",
+      "arabic": "ثِيَابٌ",
+      "meaning_ar": "جَمْعُ «ثَوْبٍ»: مَا يُلْبَسُ مِنْ قِطَعِ اللِّبَاسِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» لِـ«ثَوْبٍ» مِنْ «ث و ب»، وَمِنْ جَمْعِهِ «أَثْوَابٌ». وَيَرِدُ نَعْتُهُ مُفْرَدًا مُؤَنَّثًا."
+      ],
+      "synonyms": [
+        "مَلَابِسُ: فِي الدَّلَالَةِ عَلَى مَا يُلْبَسُ.",
+        "أَثْوَابٌ: جَمْعٌ آخَرُ لِلْمُفْرَدِ نَفْسِهِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "ثِيَابٌ جَدِيدَةٌ",
+        "غَسْلُ الثِّيَابِ"
+      ],
+      "examples_ar": [
+        "غَسَلَتِ الْأُسْرَةُ الثِّيَابَ الْمُتَّسِخَةَ."
+      ],
+      "usage_note_ar": "«الْأُسْرَةُ» فَاعِلٌ، وَ«الثِّيَابَ» مَفْعُولٌ بِهِ، وَ«الْمُتَّسِخَةَ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَيَدُلُّ «ثَوْبٌ» عَلَى وَاحِدٍ، وَ«ثِيَابٌ» عَلَى الْجَمْعِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثِيَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ثَوْبٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوب"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_019",
+      "arabic": "ثَيِّبٌ",
+      "meaning_ar": "وَصْفٌ لِمَرْأَةٍ لَيْسَتْ بِبِكْرٍ. وَيَذْكُرُ الْكِتَابُ الطَّلَاقَ وَوَفَاةَ الزَّوْجِ فِي هَذَا السِّيَاقِ، وَقَيَّدَ بَعْضُ اللُّغَوِيِّينَ ذَلِكَ بِالدُّخُولِ.",
+      "additional_meanings_ar": [
+        "وَصَفَ بَعْضُ أَهْلِ اللُّغَةِ بِهِ الرَّجُلَ وَالْمَرْأَةَ فِي بَعْضِ السِّيَاقَاتِ."
+      ],
+      "grammar": [
+        "صِفَةٌ تُسْتَعْمَلُ لِلْمَرْأَةِ بِلَا تَاءٍ: «امْرَأَةٌ ثَيِّبٌ»، وَجَمْعُ النِّسَاءِ «ثَيِّبَاتٌ». أَوْرَدَهَا «الْوَسِيطُ» فِي «ث و ب»، وَأَحَالَ إِلَيْهَا أَيْضًا مِنْ «ث ي ب»."
+      ],
+      "synonyms": [
+        "غَيْرُ بِكْرٍ: تَفْسِيرٌ فِي هَذَا السِّيَاقِ."
+      ],
+      "antonyms": [
+        "بِكْرٌ: فِي الْمُقَابَلَةِ اللُّغَوِيَّةِ."
+      ],
+      "collocations": [
+        "امْرَأَةٌ ثَيِّبٌ",
+        "ثَيِّبَاتٌ وَأَبْكَارٌ"
+      ],
+      "examples_ar": [
+        "وَصَفَ الْكَاتِبُ شَخْصِيَّتَهُ بِقَوْلِهِ: «امْرَأَةٌ ثَيِّبٌ»."
+      ],
+      "usage_note_ar": "فِي «امْرَأَةٌ ثَيِّبٌ» «ثَيِّبٌ» نَعْتٌ مَرْفُوعٌ. لَا يُرَادِفُ «ثَيِّبٌ» كَلِمَةَ «مُطَلَّقَةٍ» أَوْ «أَرْمَلَةٍ»؛ فَهَذَانِ لَفْظَانِ لِحَالِ الزَّوَاجِ، وَالِاسْتِعْمَالُ اللُّغَوِيُّ هُنَا أَخَصُّ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَيِّبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوب",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الثيب",
+        "https://www.islamarchive.cc/maagem?search=ثيب"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    },
+    {
+      "id": "bayna_print98_20261212_020",
+      "arabic": "ثِيرَانٌ",
+      "meaning_ar": "جَمْعُ «ثَوْرٍ»: ذُكُورُ الْبَقَرِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعْلَانٍ» لِـ«ثَوْرٍ» مِنْ «ث و ر»."
+      ],
+      "synonyms": [
+        "ذُكُورُ الْبَقَرِ: تَفْسِيرٌ لِلْجَمْعِ."
+      ],
+      "antonyms": [
+        "بَقَرَاتٌ: مُقَابِلٌ حَسَبَ الْجِنْسِ، لَا الْمُقَابَلَةُ بَيْنَ نَوْعَيْنِ مُخْتَلِفَيْنِ."
+      ],
+      "collocations": [
+        "قَطِيعٌ مِنَ الثِّيرَانِ",
+        "رَعْيُ الثِّيرَانِ"
+      ],
+      "examples_ar": [
+        "رَأَيْتُ ثِيرَانًا فِي الْمَرْعَى."
+      ],
+      "usage_note_ar": "«ثِيرَانًا» مَفْعُولٌ بِهِ، وَ«الْمَرْعَى» مَجْرُورٌ بِـ«فِي» بِكَسْرَةٍ مُقَدَّرَةٍ. لَا يُخْلَطُ «ثِيرَانٌ» بِـ«ثَوَرَانٍ» الَّذِي هُوَ مَصْدَرُ «ثَارَ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثِيرَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ثَوْرٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثور"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page98_editorial"
+    }
+  ]
+}

@@ -153,21 +153,23 @@
     {
       "id": "bayna_textbook_v1u9_014",
       "arabic": "ثَمَانُونَ",
-      "meaning_ar": "عَدَدٌ مِنْ أَلْفَاظِ الْعُقُودِ، يَسَاوِي ثَمَانِيَ عَشَرَاتٍ.",
+      "meaning_ar": "عَدَدٌ مِنْ أَلْفَاظِ الْعُقُودِ، يُسَاوِي ثَمَانِيَ عَشَرَاتٍ، وَرَمْزُهُ «٨٠».",
       "additional_meanings_ar": [],
       "grammar": [
-        "«ثَمَانُونَ» يُرْفَعُ بِالْوَاوِ، وَيُنْصَبُ وَيُجَرُّ بِالْيَاءِ فَيُقَالُ «ثَمَانِينَ». وَتَمْيِيزُهُ مُفْرَدٌ مَنْصُوبٌ."
+        "مُلْحَقٌ بِجَمْعِ الْمُذَكَّرِ السَّالِمِ فِي الْإِعْرَابِ؛ فَيُرْفَعُ بِالْوَاوِ «ثَمَانُونَ»، وَيُنْصَبُ وَيُجَرُّ بِالْيَاءِ «ثَمَانِينَ». التَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ، وَالْعَدَدُ وَاحِدٌ مَعَ الْمُذَكَّرِ وَالْمُؤَنَّثِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "ثَمَانُونَ دِينَارًا"
+        "ثَمَانُونَ دِينَارًا",
+        "ثَمَانُونَ سَاعَةً"
       ],
       "examples_ar": [
+        "فَاجْلِدُوهُمْ ثَمَانِينَ جَلْدَةً وَلَا تَقْبَلُوا لَهُمْ شَهَادَةً أَبَدًا",
         "ثَمَنُ السِّلْعَةِ ثَمَانُونَ دِينَارًا.",
         "اِشْتَرَيْتُ الْبِضَاعَةَ بِثَمَانِينَ دِينَارًا."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ الصِّيغَةُ نَفْسُهَا مَعَ الْمُذَكَّرِ وَالْمُؤَنَّثِ، وَلَا تَدُلُّ عَلَى مَرْتَبَةٍ إِلَّا بِتَرْكِيبٍ يُغَيِّرُ الْمَعْنَى.",
+      "usage_note_ar": "«ثَمَانِينَ» فِي الشَّاهِدِ نَائِبٌ عَنِ الْمَفْعُولِ الْمُطْلَقِ يَدُلُّ عَلَى عَدَدِهِ، وَ«جَلْدَةً» تَمْيِيزٌ. وَ«ثَمَانُونَ» خَبَرٌ مَرْفُوعٌ فِي مِثَالِ الثَّمَنِ، وَ«ثَمَانِينَ» فِي الْمِثَالِ الثَّالِثِ مَجْرُورٌ بِالْبَاءِ، وَ«دِينَارًا» تَمْيِيزٌ فِي الْمِثَالَيْنِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -201,12 +203,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya4.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
         "https://www.masaha.org/book/view/2505/page/487",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَمَانُونَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:4"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u9_016",

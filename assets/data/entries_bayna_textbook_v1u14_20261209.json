@@ -436,23 +436,24 @@
     {
       "id": "bayna_textbook_v1u14_011",
       "arabic": "ثَمَانِيَةَ عَشَرَ",
-      "meaning_ar": "عَدَدٌ أَصْلِيٌّ يُسَاوِي ١٨، وَهَذِهِ صُورَتُهُ مَعَ الْمَعْدُودِ الْمُذَكَّرِ.",
+      "meaning_ar": "عَدَدٌ أَصْلِيٌّ يَلِي سَبْعَةَ عَشَرَ وَيَسْبِقُ تِسْعَةَ عَشَرَ، وَرَمْزُهُ «١٨»، وَهَذِهِ صُورَتُهُ مَعَ الْمُذَكَّرِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "عَدَدٌ مُرَكَّبٌ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ؛ الْأَوَّلُ يُخَالِفُ الْمَعْدُودَ وَالثَّانِي يُوَافِقُهُ.",
-        "لِلْمُؤَنَّثِ «ثَمَانِيَ عَشْرَةَ» بِفَتْحِ الْيَاءِ، وَيَجُوزُ تَسْكِينُهَا. وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
+        "عَدَدٌ مُرَكَّبٌ مِنْ جُزْأَيْنِ؛ الْأَوَّلُ يُخَالِفُ جِنْسَ الْمَعْدُودِ وَالثَّانِي يُوَافِقُهُ. يُقَالُ «ثَمَانِيَةَ عَشَرَ قَلَمًا» وَ«ثَمَانِيَ عَشْرَةَ صَفْحَةً». وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "ثَمَانِيَةَ عَشَرَ قَلَمًا",
-        "ثَمَانِيَ عَشْرَةَ صَفْحَةً"
+        "ثَمَانِيَةَ عَشَرَ طَالِبًا",
+        "ثَمَانِيَ عَشْرَةَ صَفْحَةً",
+        "ثَمَانِيَةَ عَشَرَ قَلَمًا"
       ],
       "examples_ar": [
+        "جَاءَ ثَمَانِيَةَ عَشَرَ طَالِبًا مِنْ مَجْمُوعِ عِشْرِينَ طَالِبًا.",
         "فِي الصُّورَةِ ثَمَانِيَةَ عَشَرَ قَلَمًا.",
         "قَرَأْتُ ثَمَانِيَ عَشْرَةَ صَفْحَةً."
       ],
-      "usage_note_ar": "فِي «قَرَأْتُ ثَمَانِيَ عَشْرَةَ صَفْحَةً» ثَبَتَتِ الْيَاءُ وَسَقَطَتْ تَاءُ الْجُزْءِ الْأَوَّلِ؛ لِأَنَّ «صَفْحَةً» مُؤَنَّثَةٌ.",
+      "usage_note_ar": "«ثَمَانِيَةَ عَشَرَ» مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ فِي مَحَلِّ رَفْعٍ فَاعِلٌ فِي الشَّاهِدِ، وَمُبْتَدَأٌ مُؤَخَّرٌ فِي مِثَالِ الصُّورَةِ. وَ«عِشْرِينَ» مُضَافٌ إِلَيْهِ بِالْيَاءِ. وَفِي مِثَالِ الْقِرَاءَةِ الْعَدَدُ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«صَفْحَةً» تَمْيِيزٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -486,13 +487,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمن",
+        "https://books.rafed.net/view/1870/page/412",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=165",
-        "https://books.rafed.net/view/1870/page/412",
         "https://thahabi.org/so/book/1256/read/36",
         "https://najafdesertlibrary.com/book/النحو-العربي/v/3/p/337"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "printed_headword": "ثَمَانِيَةَ عَشَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 98,
+        "pdf_page": 102,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_012",
