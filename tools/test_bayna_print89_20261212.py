@@ -1,0 +1,15 @@
+from tools.test_bayna_print88_20261212 import get,N
+import unittest
+
+class Printed89Test(unittest.TestCase):
+    def test_recitation_disappearance_and_adjacency_preserve_printed_sources(self):
+        recital = get("entries_level3_01_02.json", "l3u01_033")
+        fade = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_019")
+        adjacent = get("entries_bayna_textbook_v3u14_20261207.json", "bayna_textbook_v3u14_024")
+        for r in [recital, fade, adjacent]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (89, 93))
+        self.assertEqual(recital["source_provenance"]["quran_references"], ["2:121", "91:1–2"])
+        self.assertEqual(recital["example_evidence"], ["printed_source_example"] * 4 + ["editorial_example_i3rab_reviewed"])
+        self.assertIn(N("الِاطْمِئْنَانِ"), fade["examples_ar"][1])
+        self.assertEqual(adjacent["source_provenance"]["printed_illustration"], "adjacent_and_separate_houses")
+        self.assertTrue(adjacent["book_references"])
