@@ -4395,20 +4395,27 @@
     {
       "id": "ch1_46",
       "arabic": "تَعَارَفَ",
-      "meaning_ar": "عَرَفَ كُلُّ وَاحِدٍ مِنْ شَخْصَيْنِ الْآخَرَ بَعْدَ اللِّقَاءِ.",
+      "meaning_ar": "عَرَفَ كُلُّ وَاحِدٍ مِنْ شَخْصَيْنِ أَوْ أَكْثَرَ غَيْرَهُ عِنْدَ لِقَاءٍ أَوْ تَوَاصُلٍ.",
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَعَارَفُ؛ الْأَمْرُ تَعَارَفْ"
+        "فِعْلٌ لَازِمٌ مِنْ «ع ر ف» عَلَى «تَفَاعَلَ»: تَعَارَفَ، يَتَعَارَفُ، تَعَارُفٌ، تَعَارَفْ. وَاسْمُ الْفَاعِلِ «مُتَعَارِفٌ». تَدُلُّ الصِّيغَةُ هُنَا عَلَى الْمُشَارَكَةِ."
       ],
       "collocations": [
-        "تَعَارَفَ الطُّلَّابُ"
+        "تَعَارَفَ الطُّلَّابُ",
+        "تَعَارَفَا فِي اللِّقَاءِ"
       ],
       "examples_ar": [
+        "أُقِيمَ حَفْلٌ تَعَارَفَ فِيهِ الطُّلَّابُ وَالْمُدَرِّسُونَ.",
+        "﴿كَأَنْ لَمْ يَلْبَثُوا إِلَّا سَاعَةً مِنَ النَّهَارِ يَتَعَارَفُونَ بَيْنَهُمْ﴾",
         "تَعَارَفَ الْأَصْدِقَاءُ فِي الْمَدْرَسَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَرَفَ بَعْضُهُمْ بَعْضًا: فِي الْمَعْرِفَةِ الْمُتَبَادَلَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أُقِيمَ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«حَفْلٌ» نَائِبُ فَاعِلٍ، وَجُمْلَةُ «تَعَارَفَ» نَعْتٌ لَهُ. «الطُّلَّابُ» فَاعِلٌ وَ«الْمُدَرِّسُونَ» مَعْطُوفٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي شَاهِدِ يُونُسَ «سَاعَةً» ظَرْفٌ، وَ«يَتَعَارَفُونَ» مَرْفُوعٌ بِثُبُوتِ النُّونِ. وَفِي مِثَالِ الْمَدْرَسَةِ «الْأَصْدِقَاءُ» فَاعِلٌ، وَ«الْمَدْرَسَةِ» مَجْرُورَةٌ. لَا يَدُلُّ «تَعَارَفَ» وَحْدَهُ عَلَى حُصُولِ الصَّدَاقَةِ.",
+      "additional_meanings_ar": [
+        "عَرَفَ بَعْضُهُمْ بَعْضًا، وَلَوْ سَبَقَتْ لَهُمْ مَعْرِفَةٌ."
+      ],
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 46,
@@ -4417,7 +4424,35 @@
         "book": 1,
         "chapter": 1,
         "index": 46
-      }
+      },
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَعَارَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura10-aya45.html"
+      ]
     },
     {
       "id": "ch1_59",
