@@ -3517,20 +3517,29 @@
     {
       "id": "l2u12_021",
       "arabic": "تَخْطِيطٌ",
-      "meaning_ar": "وَضْعُ خُطُوَاتٍ قَبْلَ الْعَمَلِ لِتَحْقِيقِ هَدَفٍ.",
+      "meaning_ar": "وَضْعُ خُطَّةٍ وَتَرْتِيبُ خُطُوَاتِ الْعَمَلِ قَبْلَ تَنْفِيذِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «خ ط ط»: خَطَّطَ يُخَطِّطُ تَخْطِيطًا. وَيُقَالُ «تَخْطِيطٌ لِلْمَشْرُوعِ» عِنْدَ الْإِعْدَادِ، وَ«تَخْطِيطُ الْأَرْضِ» عِنْدَ رَسْمِ خُطُوطِهَا."
       ],
       "collocations": [
-        "التَّخْطِيطُ لِلْمُسْتَقْبَلِ"
+        "التَّخْطِيطُ لِلْمَشْرُوعِ",
+        "تَخْطِيطُ الْمَدِينَةِ",
+        "التَّخْطِيطُ لِلْمُسْتَقْبَلِ"
       ],
       "examples_ar": [
-        "يُسَاعِدُ التَّخْطِيطُ عَلَى النَّجَاحِ."
+        "يُسَاعِدُ التَّخْطِيطُ عَلَى النَّجَاحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "إِعْدَادُ خُطَّةٍ: فِي تَرْتِيبِ الْعَمَلِ.",
+        "رَسْمٌ: فِي تَخْطِيطِ الشَّكْلِ أَوِ الْمَكَانِ."
+      ],
+      "antonyms": [
+        "اِرْتِجَالٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْإِعْدَادِ الْمُسْبَقِ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «خَطَّطَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «التَّخْطِيطُ» فَاعِلٌ مَرْفُوعٌ، وَ«عَلَى النَّجَاحِ» مُتَعَلِّقٌ بِـ«يُسَاعِدُ». وَالتَّنْفِيذُ قَدْ يَأْتِي بَعْدَ التَّخْطِيطِ، فَلَيْسَ ضِدَّهُ.",
+      "additional_meanings_ar": [
+        "رَسْمُ خُطُوطٍ أَوْ وَضْعُ رَسْمٍ يُبَيِّنُ تَرْتِيبَ أَجْزَاءِ شَيْءٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3554,7 +3563,32 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَخْطِيطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "خَطَّطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u12_022",

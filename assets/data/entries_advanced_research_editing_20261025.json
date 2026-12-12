@@ -226,25 +226,31 @@
     {
       "id": "l4independent_20261025_a_009",
       "arabic": "تَخْصِيصٌ",
-      "meaning_ar": "جَعْلُ حُكْمٍ أَوْ عَمَلٍ خَاصًّا بِجُزْءٍ مِنْ مَجْمُوعَةٍ.",
+      "meaning_ar": "جَعْلُ شَيْءٍ خَاصًّا بِغَرَضٍ أَوْ بِفِئَةٍ مُعَيَّنَةٍ.",
       "grammar": [
-        "اِسْمٌ",
-        "الْجَذْرُ: خ ـ ص ـ ص"
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «خ ص ص»: خَصَّصَ يُخَصِّصُ تَخْصِيصًا. يُضَافُ إِلَى مَا يُفْرَدُ؛ وَيُذْكَرُ الْغَرَضُ بِاللَّامِ أَوِ الْقَيْدُ بِالْبَاءِ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
+        "تَخْصِيصُ وَقْتٍ لِلْبَحْثِ",
+        "تَخْصِيصُ حُكْمٍ بِفِئَةٍ",
         "تَخْصِيصُ الْمَوْرِدِ",
         "تَخْصِيصُ وَقْتٍ لِلدِّرَاسَةِ",
         "تَخْصِيصُ حِصَصٍ لِلتَّعْلِيمِ"
       ],
       "examples_ar": [
-        "قَرَّرَ الْمُدِيرُ تَخْصِيصَ وَقْتٍ لِلْبَحْثِ."
+        "قَرَّرَ الْمُدِيرُ تَخْصِيصَ وَقْتٍ لِلْبَحْثِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "إِفْرَادٌ: فِي جَعْلِ شَيْءٍ لِغَرَضٍ.",
+        "قَصْرٌ: فِي تَضْيِيقِ نِطَاقِ حُكْمٍ."
+      ],
       "antonyms": [
         "تَعْمِيمٌ"
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "يُقَالُ «تَخْصِيصُ سَاعَةٍ لِلدِّرَاسَةِ» وَ«تَخْصِيصُ الْحُكْمِ بِحَالَةٍ».",
+      "additional_meanings_ar": [
+        "قَصْرُ حُكْمٍ عَامٍّ عَلَى بَعْضِ مَا يَتَنَاوَلُهُ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «خَصَّصَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «تَخْصِيصَ» مَفْعُولٌ بِهِ، وَ«وَقْتٍ» مُضَافٌ إِلَيْهِ. وَالتَّعْمِيمُ ضِدُّ التَّخْصِيصِ فِي نِطَاقِ الْحُكْمِ، لَا فِي كُلِّ سِيَاقٍ مِنْ سِيَاقَاتِ تَوْزِيعِ الْوَقْتِ وَالْمَوَارِدِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -268,6 +274,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَخْصِيصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "خَصَّصَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

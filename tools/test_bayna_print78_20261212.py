@@ -80,3 +80,16 @@ class Printed78Test(unittest.TestCase):
         self.assertEqual(d["source_provenance"]["cross_reference"], N("تَخَصَّصَ"))
         for r in (a, c, d):
             self.assertEqual(set(r["example_evidence"]), {"editorial_example_i3rab_reviewed"})
+
+    def test_left_middle_preserves_printed_conditional_and_allocation(self):
+        a = read("entries_verbs_learning_20261025.json", "editorial_verbs_learning_20261025_091")
+        b = read("entries_advanced_research_editing_20261025.json", "l4independent_20261025_a_009")
+        c = read("entries_bayna_print78_20261212.json", "bayna_print78_20261212_022")
+        d = read("entries_level2_11_12.json", "l2u12_021")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertIn(N("فِي طِبِّ الْأَطْفَالِ"), a["examples_ar"][0])
+        self.assertEqual(b["source_provenance"]["cross_reference"], N("خَصَّصَ"))
+        self.assertEqual(d["source_provenance"]["cross_reference"], N("خَطَّطَ"))
+        self.assertEqual(c["examples_ar"][1], N("﴿وَقَالُوا إِنْ نَتَّبِعِ الْهُدَى مَعَكَ نُتَخَطَّفْ مِنْ أَرْضِنَا﴾"))
+        self.assertIn(N("مَجْزُومٌ مَبْنِيٌّ لِلْمَجْهُولِ"), c["usage_note_ar"])
