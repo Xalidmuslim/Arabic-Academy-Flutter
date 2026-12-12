@@ -54,3 +54,17 @@ class Printed92Test(unittest.TestCase):
         self.assertEqual(revelation["source_provenance"]["quran_references"], ["56:80", "69:43"])
         self.assertEqual(revelation["examples_ar"][1], N("تَنْزِيلٌ مِنْ رَبِّ الْعَالَمِينَ"))
         self.assertTrue(walk["book_references"] and revelation["book_references"])
+
+    def test_left_middle_distinguishes_cross_references_from_printed_examples(self):
+        f = "entries_bayna_print92_20261212.json"
+        raise_child = get("entries_level3_13_14.json", "l3u13_007")
+        theorize, clean = [get(f, f"bayna_print92_20261212_{i:03d}") for i in [18,19]]
+        organize = get("entries_bayna_textbook_v3u06_20261210.json", "bayna_textbook_v3u06_019")
+        for r in [raise_child, theorize, clean, organize]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (92, 96))
+        self.assertEqual(raise_child["source_provenance"]["cross_reference"], N("نَشَّأَ"))
+        self.assertEqual(raise_child["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertIn(N("لَا يُمْكِنُ تَطْبِيقُهُ"), theorize["examples_ar"][0])
+        self.assertEqual(clean["source_provenance"]["cross_reference"], N("نَظَّفَ"))
+        self.assertEqual(organize["source_provenance"]["cross_reference"], N("نَظَّمَ"))
+        self.assertTrue(organize["book_references"])
