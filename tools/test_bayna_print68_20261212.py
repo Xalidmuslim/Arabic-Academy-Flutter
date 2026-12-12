@@ -86,3 +86,15 @@ class PrintedPage68Test(unittest.TestCase):
         self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["continued_on_printed_page"]), (68,69))
         self.assertEqual(e["example_evidence"].count("printed_source_example"), 2)
         self.assertEqual(e["examples_ar"][1], N("قَالَتْ لَهُمْ رُسُلُهُمْ إِنْ نَحْنُ إِلَّا بَشَرٌ مِثْلُكُمْ."))
+
+    def test_p69_opening_preserves_the_skin_id_and_separates_homographs(self):
+        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"]
+        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بُشْرَى","بَشَرِيَّةٌ","بَصَرٌ","بَصَرِيٌّ")])
+        self.assertEqual([x["source_provenance"]["printed_page"] for x in new], [69]*4)
+        self.assertEqual([x["example_evidence"][0] for x in new], ["printed_source_example","editorial_example_i3rab_reviewed","printed_source_example","editorial_example_i3rab_reviewed"])
+        self.assertTrue(new[0]["examples_ar"][0].endswith(N("لِكَلِمَاتِ اللَّهِ.")))
+        self.assertTrue(new[2]["examples_ar"][0].startswith(N("إِنَّ السَّمْعَ")))
+        skin = next(e for e in json.loads((D / "entries_editorial_health_anatomy_20261027.json").read_text())["entries"]
+                    if e["id"] == "editorial_health_anatomy_20261027_100")
+        self.assertEqual(skin["source_provenance"]["pdf_page"],73)
+        self.assertEqual(skin["examples_ar"][0],N("عَلِيٌّ ذُو بَشَرَةٍ دَاكِنَةٍ."))

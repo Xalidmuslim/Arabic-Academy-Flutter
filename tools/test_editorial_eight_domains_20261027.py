@@ -43,7 +43,11 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
             self.assertTrue(entry["collocations"], word)
             self.assertTrue(entry["examples_ar"], word)
             self.assertEqual(entry["book_references"], [], word)
-            self.assertEqual(entry["sources"], [], word)
+            if entry["id"] == "editorial_health_anatomy_20261027_100":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 69, word)
+                self.assertEqual(len(entry["sources"]), 2, word)
+            else:
+                self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
                 self.assertIsInstance(entry[field], list, (word, field))
             parts = [word, entry["meaning_ar"], entry["usage_note_ar"]]

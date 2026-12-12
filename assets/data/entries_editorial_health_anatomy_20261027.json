@@ -2183,24 +2183,56 @@
     {
       "id": "editorial_health_anatomy_20261027_100",
       "arabic": "بَشَرَةٌ",
-      "meaning_ar": "الطَّبَقَةُ الْخَارِجِيَّةُ مِنَ الْجِلْدِ الَّتِي تُشَكِّلُ حَاجِزًا وَاقِيًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "السَّطْحُ الظَّاهِرُ مِنَ الْجِلْدِ.",
+      "additional_meanings_ar": [
+        "فِي عِلْمِ التَّشْرِيحِ: الطَّبَقَةُ الْخَارِجِيَّةُ مِنَ الْجِلْدِ الَّتِي تُشَكِّلُ حَاجِزًا وَاقِيًا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ؛ مُؤَنَّثٌ عَلَى «فَعَلَةٍ»، مِنْ «ب ش ر». وَمِنَ الْجَمْعِ الْمَنْقُولِ «بَشَرٌ» وَ«أَبْشَارٌ»."
       ],
       "collocations": [
+        "لَوْنُ الْبَشَرَةِ",
         "خَلَايَا الْبَشَرَةِ"
       ],
       "examples_ar": [
-        "تَتَجَدَّدُ خَلَايَا الْبَشَرَةِ بِاسْتِمْرَارٍ."
+        "عَلِيٌّ ذُو بَشَرَةٍ دَاكِنَةٍ.",
+        "تَتَجَدَّدُ خَلَايَا الْبَشَرَةِ بِاسْتِمْرَارٍ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنِ الْأَدَمَةِ الْأَعْمَقِ.",
-      "synonyms": [],
+      "usage_note_ar": "الْجِلْدُ أَعَمُّ مِنَ الْبَشَرَةِ. وَفِي التَّشْرِيحِ تَخْتَلِفُ الْبَشَرَةُ عَنِ الْأَدَمَةِ الَّتِي تَقَعُ تَحْتَهَا؛ فَهُمَا طَبَقَتَانِ، لَا لَفْظَانِ مُتَضَادَّانِ.",
+      "synonyms": [
+        "ظَاهِرُ الْجِلْدِ: فِي الِاسْتِعْمَالِ الْعَامِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البَشَرَةُ?exact_search=true",
+        "https://najafdesertlibrary.com/book/لسان-العرب/v/4/p/60"
+      ],
       "source_group": "independently_written_arabic_health_anatomy_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بَشَرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_health_anatomy_20261027_101",
