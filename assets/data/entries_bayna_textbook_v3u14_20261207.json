@@ -1471,33 +1471,38 @@
     {
       "id": "bayna_textbook_v3u14_015",
       "arabic": "بَادَ",
-      "meaning_ar": "هَلَكَ وَزَالَ، أَوِ انْقَرَضَ فَلَمْ يَبْقَ مِنْهُ شَيْءٌ.",
+      "meaning_ar": "فَنِيَ وَزَالَ حَتَّى لَمْ يَبْقَ مِنْهُ شَيْءٌ، أَوْ هَلَكَ بَعْدَ أَنْ كَانَ مَوْجُودًا.",
       "additional_meanings_ar": [
         "بَادَتِ الشَّمْسُ: غَرَبَتْ؛ وَهُوَ اسْتِعْمَالٌ مَعْجَمِيٌّ أَقَلُّ شُيُوعًا مِنْ «غَرَبَتْ»."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ لَازِمٌ أَجْوَفُ يَائِيٌّ، جَذْرُهُ «ب ي د». الْمُضَارِعُ «يَبِيدُ»، وَالْمَصْدَرُ «بَيْدٌ» أَوْ «بَيَادٌ» أَوْ «بُيُودٌ» أَوْ «بَيْدُودَةٌ».",
-        "الْأَمْرُ «بِدْ»، وَاسْمُ الْفَاعِلِ «بَائِدٌ». فِي «بِدْ» وَ«لَمْ يَبِدْ» يُحْذَفُ حَرْفُ الْعِلَّةِ. وَالْفِعْلُ الْمُتَعَدِّي مِنْ هَذَا الْجَذْرِ «أَبَادَ»."
+        "فِعْلٌ لَازِمٌ أَجْوَفُ يَائِيٌّ مِنْ «ب ي د»، عَلَى «فَعَلَ يَفْعِلُ». يُقَالُ «بَادَ يَبِيدُ بَيْدًا»، وَالْأَمْرُ «بِدْ»، وَاسْمُ الْفَاعِلِ «بَائِدٌ»."
       ],
       "synonyms": [
+        "فَنِيَ",
+        "انْقَرَضَ: فِي زَوَالِ نَوْعٍ أَوْ جَمَاعَةٍ.",
         "هَلَكَ: فِي مَعْنَى الزَّوَالِ.",
         "اِنْقَرَضَ: فِي زَوَالِ نَوْعٍ أَوْ جَمَاعَةٍ بِتَمَامِهَا.",
         "غَرَبَ: فِي وَصْفِ الشَّمْسِ."
       ],
       "antonyms": [
         "بَقِيَ: فِي مُقَابَلَةِ الزَّوَالِ.",
+        "عَاشَ: فِي مُقَابَلَةِ الْهَلَاكِ.",
         "طَلَعَ: فِي مُقَابَلَةِ غُرُوبِ الشَّمْسِ."
       ],
       "collocations": [
+        "بَادَ نَوْعٌ",
+        "بَادَ الْقَوْمُ",
         "بَادَ قَوْمٌ",
         "بَادَتْ حَضَارَةٌ",
         "لَمْ يَبِدْ"
       ],
       "examples_ar": [
+        "قَالَ مَا أَظُنُّ أَنْ تَبِيدَ هَذِهِ أَبَدًا.",
         "بَادَتْ حَضَارَاتٌ قَدِيمَةٌ، وَبَقِيَتْ مِنْهَا آثَارٌ.",
         "يَبِيدُ النَّوْعُ حِينَ يَمُوتُ آخِرُ فَرْدٍ مِنْهُ."
       ],
-      "usage_note_ar": "«بَادَ النَّوْعُ» يَدُلُّ عَلَى زَوَالِهِ، وَ«أَبَادَ» يَذْكُرُ مَنْ تَسَبَّبَ فِي زَوَالِهِ. وَبَقَاءُ الْآثَارِ لَا يَعْنِي بَقَاءَ الْحَضَارَةِ نَفْسِهَا.",
+      "usage_note_ar": "«تَبِيدَ» مَنْصُوبَةٌ بِـ«أَنْ»، وَ«هَذِهِ» فَاعِلٌ فِي مَحَلِّ رَفْعٍ، وَ«أَبَدًا» ظَرْفُ زَمَانٍ. فِي «بَادَتْ حَضَارَاتٌ» اسْتُعْمِلَ الْفِعْلُ لِزَوَالِ الْحَضَارَةِ مَعَ إِمْكَانِ بَقَاءِ آثَارِهَا. وَفِي مِثَالِ النَّوْعِ «النَّوْعُ» فَاعِلٌ، وَ«حِينَ» ظَرْفٌ. «بَادَ» لَازِمٌ، وَ«أَبَادَ» مُتَعَدٍّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1529,11 +1534,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya35.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=129",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيد"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=129"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "printed_headword": "بَادَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v3u14_035",

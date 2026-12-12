@@ -201,20 +201,28 @@
     {
       "id": "demo3",
       "arabic": "بَابٌ",
-      "meaning_ar": "مَدْخَلٌ لَهُ شَيْءٌ يُفْتَحُ وَيُغْلَقُ.",
+      "meaning_ar": "مَدْخَلُ بَيْتٍ أَوْ مَكَانٍ آخَرَ، وَيُسَمَّى بِهِ أَيْضًا مَا يُفْتَحُ وَيُغْلَقُ عِنْدَ الْمَدْخَلِ.",
       "antonyms": [],
-      "synonyms": [],
+      "synonyms": [
+        "مَدْخَلٌ: فِي مَعْنَى مَوْضِعِ الدُّخُولِ.",
+        "قِسْمٌ: عِنْدَ تَقْسِيمِ الْكِتَابِ أَوِ الْعِلْمِ."
+      ],
       "collocations": [
-        "بَابُ الْبَيْتِ"
+        "بَابُ الْبَيْتِ",
+        "بَابٌ مِنَ الْكِتَابِ"
       ],
       "examples_ar": [
+        "يَا بَنِيَّ لَا تَدْخُلُوا مِنْ بَابٍ وَاحِدٍ وَادْخُلُوا مِنْ أَبْوَابٍ مُتَفَرِّقَةٍ.",
+        "قَرَأْنَا بَابًا عَنِ الْأَخْلَاقِ.",
         "فَتَحْتُ الْبَابَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَبْوَابٌ"
+        "اسْمٌ مُذَكَّرٌ مِنْ «ب و ب»؛ أَصْلُهُ «بَوَبٌ» عَلَى «فَعَلٍ». مِنْ جُمُوعِهِ «أَبْوَابٌ» عَلَى «أَفْعَالٍ»، وَ«بِيبَانٌ»."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الشَّاهِدِ «بَابٍ» وَ«أَبْوَابٍ» مَجْرُورَانِ بِـ«مِنْ»، وَ«وَاحِدٍ» وَ«مُتَفَرِّقَةٍ» نَعْتَانِ لَهُمَا. وَفِي الْمِثَالِ «فَتَحْتُ الْبَابَ» «الْبَابَ» مَفْعُولٌ بِهِ. أَمَّا «بَابًا» فِي مِثَالِ الْقِرَاءَةِ فَمَفْعُولٌ بِهِ بِمَعْنَى قِسْمٍ مِنْ كِتَابٍ. لَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ الْبَابِ فِي هَذِهِ الْمَعَانِي؛ وَ«مَخْرَجٌ» قَدْ يَكُونُ هُوَ نَفْسَ الْبَابِ.",
+      "additional_meanings_ar": [
+        "قِسْمٌ مِنْ كِتَابٍ أَوْ عِلْمٍ يَضُمُّ مَسَائِلَ مُتَقَارِبَةً."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -232,8 +240,34 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بوب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya67.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "printed_headword": "بَاب",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -18350,19 +18384,26 @@
     {
       "id": "l1u9_015",
       "arabic": "بَائِعٌ",
-      "meaning_ar": "شَخْصٌ يُقَدِّمُ الْبِضَاعَةَ لِلنَّاسِ مُقَابِلَ مَالٍ.",
+      "meaning_ar": "مَنْ يَبِيعُ شَيْئًا لِغَيْرِهِ لِيَأْخُذَ ثَمَنَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بَائِعُونَ"
+        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «بَاعَ يَبِيعُ بَيْعًا»، وَالْجَذْرُ «ب ي ع». الْمُؤَنَّثُ «بَائِعَةٌ»، وَمِنَ الْجَمْعِ «بَاعَةٌ» وَ«بَائِعُونَ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَاجِرٌ: فِيمَنْ يَتَّخِذُ بَيْعَ السِّلَعِ مِهْنَةً."
+      ],
+      "antonyms": [
+        "مُشْتَرٍ: الطَّرَفُ الْمُقَابِلُ فِي عَقْدِ الْبَيْعِ."
+      ],
       "collocations": [
+        "بَائِعُ الْمَلَابِسِ",
+        "بَاعَ الشَّيْءَ لِفُلَانٍ",
         "بَائِعُ الْكُتُبِ"
       ],
       "examples_ar": [
-        "سَأَلْتُ الْبَائِعَ عَنِ الثَّمَنِ."
+        "اشْتَرَيْتُ قَمِيصًا مِنَ الْبَائِعِ.",
+        "سَأَلْتُ الْبَائِعَ عَنِ الثَّمَنِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي شَاهِدِ الْمُعْجَمِ تَاءُ «اشْتَرَيْتُ» فَاعِلٌ، وَ«قَمِيصًا» مَفْعُولٌ بِهِ، وَ«الْبَائِعِ» مَجْرُورٌ بِـ«مِنْ». وَفِي «سَأَلْتُ الْبَائِعَ عَنِ الثَّمَنِ» نُصِبَ «الْبَائِعَ» بِـ«سَأَلَ»، وَ«الثَّمَنِ» مَجْرُورٌ بِـ«عَنْ». وَلَيْسَ كُلُّ بَائِعٍ تَاجِرًا؛ فَقَدْ يَبِيعُ الْإِنْسَانُ شَيْئًا مَرَّةً وَاحِدَةً.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -18400,8 +18441,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شري",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "printed_headword": "بَائِع",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -40301,31 +40367,36 @@
     {
       "id": "l2u05_004",
       "arabic": "بَاحِثٌ",
-      "meaning_ar": "شَخْصٌ يَجْمَعُ الْمَعْلُومَاتِ وَيَدْرُسُهَا لِيَصِلَ إِلَى نَتَائِجَ.",
+      "meaning_ar": "مَنْ يَتَتَبَّعُ مَسْأَلَةً وَيَدْرُسُهَا لِلْوُصُولِ إِلَى مَعْرِفَةٍ أَوْ نَتِيجَةٍ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «بَحَثَ يَبْحَثُ»، وَجَذْرُهُ «ب ح ث». مُؤَنَّثُهُ «بَاحِثَةٌ»، وَمُثَنَّاهُ «بَاحِثَانِ» وَ«بَاحِثَيْنِ»، وَالْجَمْعُ «بَاحِثُونَ» وَ«بَاحِثَاتٌ»."
+        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «بَحَثَ يَبْحَثُ بَحْثًا»، وَجَذْرُهُ «ب ح ث»، وَالْمُؤَنَّثُ «بَاحِثَةٌ»، وَالْجَمْعُ «بَاحِثُونَ» وَ«بَاحِثَاتٌ»."
       ],
       "collocations": [
-        "بَاحِثٌ عِلْمِيٌّ",
-        "بَاحِثٌ عَنِ الْحَقِيقَةِ"
+        "بَاحِثٌ فِي التَّارِيخِ",
+        "بَاحِثٌ عَنِ الْحَقِيقَةِ",
+        "بَاحِثٌ عِلْمِيٌّ"
       ],
       "examples_ar": [
+        "قَرَأْتُ مَا كَتَبَ سَعِيدٌ؛ فَهُوَ بَاحِثٌ جَيِّدٌ.",
         "يَعْمَلُ الْبَاحِثُ فِي الْمُخْتَبَرِ.",
         "كَانَ سَلْمَانُ بَاحِثًا عَنِ الْحَقِيقَةِ."
       ],
       "synonyms": [
         "دَارِسٌ: فِيمَنْ يَدْرُسُ مَسْأَلَةً.",
+        "مُفَتِّشٌ عَنْ: فِي سِيَاقِ الْبَحْثِ عَنْ شَيْءٍ مَفْقُودٍ.",
         "طَالِبٌ: فِيمَنْ يَطْلُبُ شَيْئًا أَوْ مَعْرِفَةً."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "مَنْ يُحَاوِلُ الْعُثُورَ عَلَى شَيْءٍ أَوِ الْوُصُولَ إِلَيْهِ.",
         "مَنْ يَطْلُبُ شَيْئًا أَوْ يَسْعَى إِلَى مَعْرِفَتِهِ، وَلَا يَلْزَمُ أَنْ يَكُونَ ذَلِكَ مِهْنَتَهُ."
       ],
-      "usage_note_ar": "لَا يَقْتَصِرُ «الْبَاحِثُ» عَلَى صَاحِبِ الْبَحْثِ الْعِلْمِيِّ؛ فَعُنْوَانُ الدَّرْسِ يَدُلُّ عَلَى طَلَبِ الْحَقِيقَةِ. وَفِي مِثَالِ الْبِطَاقَةِ «بَاحِثًا» خَبَرُ «كَانَ» مَنْصُوبٌ، وَ«عَنِ الْحَقِيقَةِ» مُتَعَلِّقٌ بِهِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِاسْمِ الْبَاحِثِ فِي هَذَيْنِ الْمَعْنَيَيْنِ.",
+      "usage_note_ar": "«بَاحِثٌ» خَبَرٌ مَرْفُوعٌ لِـ«هُوَ»، وَ«جَيِّدٌ» نَعْتُهُ، وَ«سَعِيدٌ» فَاعِلُ «كَتَبَ». وَفِي «يَعْمَلُ الْبَاحِثُ فِي الْمُخْتَبَرِ» «الْبَاحِثُ» فَاعِلٌ وَ«الْمُخْتَبَرِ» مَجْرُورٌ. وَفِي «كَانَ سَلْمَانُ بَاحِثًا عَنِ الْحَقِيقَةِ» «سَلْمَانُ» اسْمُ «كَانَ»، وَ«بَاحِثًا» خَبَرُهَا؛ «عَنْ» لِلْمَطْلُوبِ وَ«فِي» لِلْمَجَالِ نَحْوُ «بَاحِثٌ فِي التَّارِيخِ». لَا ضِدَّ لَفْظِيًّا وَاحِدًا لِلْمَعْنَيَيْنِ.",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحث",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتش",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحث"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -40364,6 +40435,30 @@
           "printed_lesson_page": 279,
           "pdf_lesson_page": 63
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "printed_headword": "بَاحِث",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 67,
+        "printed_page": 63,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
