@@ -70,3 +70,15 @@ class PrintedPage72Test(unittest.TestCase):
         self.assertIn(N("بِلًى"),d["grammar"][0])
         self.assertEqual(e["source_provenance"]["cross_reference"],N("بَلُغَ"))
         self.assertEqual(c["examples_ar"][0],N("أُرِيدُ كِيلًا مِنَ الْبُنِّ."))
+
+    def test_left_closing_keeps_grammatical_building_and_two_clause_senses_separate(self):
+        def read(f, i):
+            return next(e for e in json.loads((D / f).read_text())["entries"] if e["id"] == i)
+        b = read("entries_level4_draft_07_08.json","l4draft07_027")
+        n = read("entries_bayna_print72_20261212.json","bayna_print72_20261212_009")
+        d = read("entries_bayna_print72_20261212.json","bayna_print72_20261212_010")
+        self.assertIn(N("فِي النَّحْوِ"),b["meaning_ar"])
+        self.assertEqual(b["source_provenance"]["cross_reference"],N("بَنَى"))
+        self.assertIn(N("التَّشْيِيدِ"),b["source_provenance"]["print_sense"])
+        self.assertEqual(n["examples_ar"][0],N("بَلَى قَادِرِينَ عَلَى أَنْ نُسَوِّيَ بَنَانَهُ."))
+        self.assertEqual(d["examples_ar"][1],N("ارْفَعُوا الْبُنُودَ عَالِيَةً."))

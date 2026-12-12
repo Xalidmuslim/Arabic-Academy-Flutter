@@ -1101,24 +1101,31 @@
     {
       "id": "l4draft07_027",
       "arabic": "بِنَاءٌ",
-      "meaning_ar": "لُزُومُ آخِرِ الْكَلِمَةِ حَالَةً وَاحِدَةً مَعَ اخْتِلَافِ مَوْقِعِهَا.",
+      "meaning_ar": "فِي النَّحْوِ: لُزُومُ آخِرِ الْكَلِمَةِ حَالَةً وَاحِدَةً مَعَ اخْتِلَافِ مَوْقِعِهَا.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ مَمْدُودٌ عَلَى «فِعَالٍ» مِنْ «ب ن ي»: بَنَى يَبْنِي بِنَاءً. وَمِنْ مَصَادِرِ الْفِعْلِ «بَنْيٌ» وَ«بُنْيَانٌ»."
       ],
       "collocations": [
-        "الْبِنَاءُ وَالْإِعْرَابُ",
         "بِنَاءُ الْبَيْتِ",
+        "الْبِنَاءُ وَالْإِعْرَابُ",
         "بِنَاءُ الْمُجْتَمَعِ"
       ],
       "examples_ar": [
-        "تَبْقَى بَعْضُ الْكَلِمَاتِ مَبْنِيَّةً."
+        "بَدَأَ بِنَاءُ الْمَدْرَسَةِ فِي الصَّيْفِ.",
+        "تَبْقَى بَعْضُ الْكَلِمَاتِ مَبْنِيَّةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "تَشْيِيدٌ: فِي إِقَامَةِ الْمَبَانِي.",
+        "إِنْشَاءٌ: فِي مَعْنَى إِقَامَةِ شَيْءٍ وَتَكْوِينِهِ."
+      ],
+      "antonyms": [
+        "هَدْمٌ: فِي عَمَلِ إِقَامَةِ الْمَبْنَى.",
+        "إِعْرَابٌ: فِي الِاصْطِلَاحِ النَّحْوِيِّ."
+      ],
       "additional_meanings_ar": [
         "عَمَلِيَّةُ إِنْشَاءِ شَيْءٍ، كَبِنَاءِ بَيْتٍ، أَوْ إِقَامَةِ مَا يَقُومُ عَلَيْهِ شَيْءٌ، كَبِنَاءِ الْمُجْتَمَعِ."
       ],
-      "usage_note_ar": "«بِنَاءٌ» مَصْدَرُ «بَنَى يَبْنِي». فِي النَّحْوِ يُقَابِلُ «الْإِعْرَابَ»، وَفِي إِنْشَاءِ الْبَيْتِ يُقَابِلُ «الْهَدْمَ». وَلَا يَجْرِي هَذَا التَّضَادُّ فِي كُلِّ مَعَانِيهِ.",
+      "usage_note_ar": "«بِنَاءُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ. وَفِي النَّحْوِ لَا يَدُلُّ «الْبِنَاءُ» عَلَى التَّشْيِيدِ، بَلْ عَلَى ثَبَاتِ آخِرِ الْكَلِمَةِ. وَمَعْنَى التَّشْيِيدِ هُوَ الَّذِي تَدُلُّ عَلَيْهِ الْإِحَالَةُ فِي الْمَطْبُوعِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1158,9 +1165,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني",
+        "https://tafsir.app/lisan/بني",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بِنَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَنَى",
+        "print_sense": "مَصْدَرُ الْفِعْلِ بَنَى فِي مَعْنَى التَّشْيِيدِ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

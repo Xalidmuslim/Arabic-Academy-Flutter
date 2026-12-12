@@ -5067,22 +5067,29 @@
     {
       "id": "l1u2_017",
       "arabic": "بِنْتٌ",
-      "meaning_ar": "وَلَدٌ مُؤَنَّثٌ لِأَبٍ أَوْ أُمٍّ.",
+      "meaning_ar": "وَلَدٌ مُؤَنَّثٌ لِأَبٍ أَوْ أُمٍّ.",
       "synonyms": [
+        "اِبْنَةٌ: فِي النَّسَبِ.",
+        "فَتَاةٌ: فِي سِيَاقِ الدَّلَالَةِ عَلَى صِغَرِ السِّنِّ.",
         "اِبْنَةٌ"
       ],
-      "antonyms": [],
+      "antonyms": [
+        "ابْنٌ: مُقَابِلٌ مِنْ جِهَةِ الْجِنْسِ، لَا ضِدٌّ مُطْلَقٌ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بَنَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى صُورَةِ «فِعْلٍ». عَلَى تَحْلِيلِ ابْنِ سِيدَهْ التَّاءُ عِوَضٌ مِنَ الْوَاوِ الْأَصْلِيَّةِ. الْجَمْعُ «بَنَاتٌ»، وَفِي مُقَابَلِهَا مِنَ الذُّكُورِ «ابْنٌ»."
       ],
       "collocations": [
-        "بِنْتٌ صَغِيرَةٌ"
+        "بِنْتٌ صَغِيرَةٌ",
+        "بِنْتُ الْأَخِ"
       ],
       "examples_ar": [
         "هَذِهِ بِنْتِي."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«هَذِهِ» مُبْتَدَأٌ، وَ«بِنْتِي» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ. وَتَبْقَى التَّاءُ مَفْتُوحَةَ الرَّسْمِ فِي «بِنْتٌ»، بِخِلَافِ «اِبْنَةٌ».",
+      "additional_meanings_ar": [
+        "فَتَاةٌ فِي بَعْضِ السِّيَاقَاتِ، حِينَ لَا يُقْصَدُ تَعْيِينُ أَبٍ أَوْ أُمٍّ."
+      ],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
         "source_type": "independent_secondary_vocabulary_glossary",
@@ -5118,10 +5125,34 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني",
+        "https://ar.wikisource.org/wiki/لسان_العرب_:_بين-",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=132",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=133"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بِنْتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "ابْنَة"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -38654,21 +38685,29 @@
     {
       "id": "l2u04_011",
       "arabic": "بِنَايَةٌ",
-      "meaning_ar": "مَبْنًى يَتَكَوَّنُ مِنْ طَوَابِقَ وَغُرَفٍ.",
+      "meaning_ar": "مَبْنًى يُنْشَأُ لِلسَّكَنِ أَوِ الْعَمَلِ أَوْ غَيْرِهِمَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بِنَايَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ب ن ي»، وَجَمْعُهُ «بِنَايَاتٌ»."
       ],
       "collocations": [
-        "بِنَايَةٌ سَكَنِيَّةٌ"
+        "بِنَايَةٌ سَكَنِيَّةٌ",
+        "بِنَايَةٌ مُرْتَفِعَةٌ"
       ],
       "examples_ar": [
-        "تُوجَدُ فِي الْحَيِّ بِنَايَاتٌ جَدِيدَةٌ."
+        "سَعِيدٌ يَسْكُنُ فِي الْبِنَايَةِ الْأَخِيرَةِ فِي هَذَا الشَّارِعِ.",
+        "تُوجَدُ فِي الْحَيِّ بِنَايَاتٌ جَدِيدَةٌ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَبْنًى",
+        "عِمَارَةٌ: خُصُوصًا فِي الْمَبَانِي ذَاتِ الطَّوَابِقِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«الْأَخِيرَةِ» نَعْتٌ مَجْرُورٌ لِـ«الْبِنَايَةِ». وَيُسْتَعْمَلُ «الْبِنَاءُ» لِعَمَلِيَّةِ التَّشْيِيدِ، أَمَّا «الْبِنَايَةُ» فَتَدُلُّ هُنَا عَلَى الْمَبْنَى نَفْسِهِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني",
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=بَنِي"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -38691,6 +38730,29 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بِنَايَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
