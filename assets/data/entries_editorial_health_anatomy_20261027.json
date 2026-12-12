@@ -3997,24 +3997,61 @@
     {
       "id": "editorial_health_anatomy_20261027_181",
       "arabic": "تَحْصِينٌ",
-      "meaning_ar": "إِجْرَاءٌ يُقَصَدُ بِهِ إِكْسَابُ الْجِسْمِ حِمَايَةً مِنْ مَرَضٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَقْوِيَةُ حِمَايَةِ الشَّيْءِ وَجَعْلُهُ حَصِينًا.",
+      "additional_meanings_ar": [
+        "فِي الطِّبِّ: إِكْسَابُ الْجِسْمِ مَنَاعَةً مِنْ مَرَضٍ؛ وَمِنْ وَسَائِلِهِ التَّلْقِيحُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح ص ن»: حَصَّنَ يُحَصِّنُ تَحْصِينًا. يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ التَّحْصِينُ."
       ],
       "collocations": [
-        "بَرْنَامَجُ التَّحْصِينِ"
+        "تَحْصِينُ الْمَكَانِ",
+        "التَّحْصِينُ مِنَ الْمَرَضِ",
+        "بَرْنَامَجُ التَّحْصِينِ"
       ],
       "examples_ar": [
-        "تَلَقَّى الطِّفْلُ لِقَاحًا وَفْقَ جَدْوَلِهِ."
+        "حَسَّنَ تَحْصِينُ الْمَخْزَنِ قُدْرَتَهُ عَلَى مُقَاوَمَةِ السَّيْلِ.",
+        "تَلَقَّى الطِّفْلُ لِقَاحًا وَفْقَ جَدْوَلِهِ."
       ],
-      "usage_note_ar": "تُحَدَّدُ جَدَاوِلُهُ بِحَسَبِ الْبَلَدِ وَالْعُمْرِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَصَّنَ». وَفِي مِثَالِ الْمَخْزَنِ «تَحْصِينُ» فَاعِلٌ وَ«قُدْرَتَهُ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ الطِّبِّيِّ «لِقَاحًا» مَفْعُولٌ بِهِ، وَالْجُمْلَةُ تُمَثِّلُ وَسِيلَةً مِنْ وَسَائِلِ التَّحْصِينِ. فَلَا يُخْتَزَلُ مَعْنَى التَّحْصِينِ فِي التَّلْقِيحِ.",
+      "synonyms": [
+        "تَدْعِيمٌ: عِنْدَ تَقْوِيَةِ الْحِمَايَةِ.",
+        "تَمْنِيعٌ: فِي مَعْنَى إِكْسَابِ الْمَنَاعَةِ."
+      ],
+      "antonyms": [
+        "إِضْعَافُ الْحِمَايَةِ: مُقَابِلٌ سِيَاقِيٌّ لِتَقْوِيَتِهَا."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصن",
+        "https://www.who.int/ar/health-topics/vaccines-and-immunization"
+      ],
       "source_group": "independently_written_arabic_health_anatomy_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَحْصِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَصَّنَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_health_anatomy_20261027_182",
