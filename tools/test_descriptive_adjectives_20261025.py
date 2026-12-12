@@ -489,6 +489,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جفف",
+                    "https://sunnah.com/muslim:102",
                 ])
             elif entry["id"] in {"ind_adjective_cognition_20261025_077", "ind_adjective_context_20261025_045"}:
                 ref, = entry["book_references"]

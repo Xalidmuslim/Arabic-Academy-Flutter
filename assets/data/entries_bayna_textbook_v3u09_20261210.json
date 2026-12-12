@@ -302,28 +302,34 @@
     {
       "id": "bayna_textbook_v3u09_021",
       "arabic": "جَاوَرَ",
-      "meaning_ar": "كَانَ جَارًا لِشَخْصٍ أَوْ كَانَ قَرِيبًا مِنْ مَكَانٍ.",
+      "meaning_ar": "سَكَنَ بِجَانِبِ شَخْصٍ فَكَانَ جَارًا لَهُ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ مِنْ «ج و ر» عَلَى «فَاعَلَ». الْمُضَارِعُ «يُجَاوِرُ»، وَالْمَصْدَرُ «مُجَاوَرَةٌ»، وَالْأَمْرُ «جَاوِرْ»، وَاسْمُ الْفَاعِلِ «مُجَاوِرٌ». وَيَتَعَدَّى إِلَى الشَّخْصِ أَوِ الْمَكَانِ."
+        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «ج و ر»: جَاوَرَ، يُجَاوِرُ، مُجَاوَرَةٌ وَجِوَارٌ، جَاوِرْ. اسْمُ الْفَاعِلِ «مُجَاوِرٌ». يَتَعَدَّى بِنَفْسِهِ: جَاوَرَ فُلَانًا أَوْ مَكَانًا."
       ],
       "examples_ar": [
+        "جَاوَرَ مُحَمَّدٌ عَلِيًّا سِتَّ سَنَوَاتٍ، ثُمَّ انْتَقَلَ إِلَى مَسْكَنٍ جَدِيدٍ.",
         "يُجَاوِرُ الْمَنْزِلُ الْمَدْرَسَةَ."
       ],
-      "usage_note_ar": "«الْمَنْزِلُ» فَاعِلٌ، وَ«الْمَدْرَسَةَ» مَفْعُولٌ بِهِ. وَ«جَاوَرَ» بِالرَّاءِ يَدُلُّ عَلَى الْقُرْبِ، وَ«جَاوَزَ» بِالزَّايِ يَدُلُّ عَلَى الْعُبُورِ أَوِ التَّعَدِّي.",
+      "usage_note_ar": "«مُحَمَّدٌ» فَاعِلٌ، وَ«عَلِيًّا» مَفْعُولٌ بِهِ، وَ«سِتَّ» ظَرْفُ زَمَانٍ مُضَافٌ وَ«سَنَوَاتٍ» مُضَافٌ إِلَيْهِ. وَ«جَدِيدٍ» نَعْتٌ لِـ«مَسْكَنٍ». وَ«الْمَنْزِلُ» فَاعِلٌ وَ«الْمَدْرَسَةَ» مَفْعُولٌ بِهِ. لَا يُخْلَطُ «جَاوَرَ» بِـ«جَاوَزَ» أَيْ تَخَطَّى.",
       "collocations": [
+        "جَاوَرَ فُلَانًا",
+        "مَنْزِلٌ يُجَاوِرُ الْمَدْرَسَةَ",
         "جَاوَرَ بَيْتَهُ",
         "جَاوَرَ الْمَسْجِدَ"
       ],
       "synonyms": [
-        "حَاذَى: فِي سِيَاقِ تَقَارُبِ الْأَمَاكِنِ.",
-        "قَارَبَ: فِي دَلَالَةِ الْقُرْبِ."
+        "سَاكَنَ: فِي مُجَاوَرَةِ الشَّخْصِ.",
+        "حَاذَى: فِي وَصْفِ الْمَكَانِ."
       ],
       "antonyms": [
-        "بَعُدَ عَنْهُ"
+        "بَعُدَ عَنْ: فِي مُقَابَلَةِ الْقُرْبِ الْمَكَانِيِّ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "كَانَ بِمُحَاذَاةِ مَكَانٍ أَوْ مُلَاصِقًا لَهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -354,11 +360,30 @@
         }
       ],
       "sources": [
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوز"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "printed_headword": "جَاوَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_022",

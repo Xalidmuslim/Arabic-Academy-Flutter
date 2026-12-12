@@ -2047,24 +2047,32 @@
     {
       "id": "ind_adjective_material_20261025_087",
       "arabic": "جَافٌّ",
-      "meaning_ar": "قَلِيلُ الْمَاءِ أَوْ خَالٍ مِنَ الرُّطُوبَةِ الظَّاهِرَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَا قَلَّ مَاؤُهُ أَوْ زَالَتْ رُطُوبَتُهُ.",
+      "additional_meanings_ar": [
+        "مَجَازًا: خَشِنٌ فِي الْقَوْلِ أَوِ الْمُعَامَلَةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ جَافَّةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ «فَاعِلٍ» مِنَ الْجَذْرِ الْمُضَعَّفِ «ج ف ف»: جَفَّ يَجِفُّ جَفَافًا وَجُفُوفًا. الْمُؤَنَّثُ «جَافَّةٌ»."
       ],
       "collocations": [
+        "طَعَامٌ جَافٌّ",
+        "مُعَامَلَةٌ جَافَّةٌ",
         "سَطْحٌ جَافٌّ",
         "بَطَّارِيَّةٌ جَافَّةٌ"
       ],
       "examples_ar": [
-        "أَعَادَ الْعَامِلُ الْأَدَاةَ بَعْدَ أَنْ صَارَتْ جَافَّةً."
+        "وَضَعَ التَّاجِرُ الطَّعَامَ الْمُبْتَلَّ أَسْفَلَ، وَالطَّعَامَ الْجَافَّ فَوْقَهُ؛ فَلَامَهُ الرَّسُولُ ﷺ.",
+        "أَعَادَ الْعَامِلُ الْأَدَاةَ بَعْدَ أَنْ صَارَتْ جَافَّةً.",
+        "كَانَ أُسْلُوبُهُ جَافًّا فِي الْحِوَارِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَجَازًا لِلْكَلَامِ الْخَالِي مِنَ الْعَاطِفَةِ. «الْجَافَّةِ» فِي الدَّرْسِ نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِـ«الْبَطَّارِيَّاتِ». «بَطَّارِيَّةٌ جَافَّةٌ» تَسْمِيَةٌ اصْطِلَاحِيَّةٌ، وَلَا تَعْنِي أَنَّ مَا فِيهَا يَخْلُو مِنْ كُلِّ رُطُوبَةٍ.",
+      "usage_note_ar": "«التَّاجِرُ» فَاعِلٌ، وَ«الطَّعَامَ» مَفْعُولٌ بِهِ، وَ«الْمُبْتَلَّ» وَ«الْجَافَّ» نَعْتَانِ فِي مَوْضِعَيْهِمَا. وَ«جَافَّةً» خَبَرُ «صَارَ»، وَ«جَافًّا» خَبَرُ «كَانَ». الْمِثَالُ الْمَطْبُوعُ حِكَايَةٌ لِلْمَعْنَى لَا لَفْظُ الْحَدِيثِ. وَ«مُجَفَّفٌ» يَدُلُّ عَلَى أَنَّ التَّجْفِيفَ وَقَعَ عَلَيْهِ.",
       "synonyms": [
-        "يَابِسٌ: فِي مُقَابَلَةِ الرُّطُوبَةِ."
+        "يَابِسٌ: فِي ذَهَابِ الرُّطُوبَةِ.",
+        "خَشِنٌ: فِي الْمُعَامَلَةِ."
       ],
       "antonyms": [
-        "رَطْبٌ: فِي وَصْفِ الْمَادَّةِ."
+        "رَطْبٌ: فِي الْمَادَّةِ.",
+        "لَطِيفٌ: فِي الْمُعَامَلَةِ."
       ],
       "book_references": [
         {
@@ -2086,10 +2094,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جفف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جفف",
+        "https://sunnah.com/muslim:102"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "printed_headword": "جَافٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "paraphrase_reference": "Muslim 102"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_material_20261025_088",

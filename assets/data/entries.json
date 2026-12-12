@@ -335,19 +335,23 @@
     {
       "id": "demo5",
       "arabic": "جَامِعَةٌ",
-      "meaning_ar": "مَكَانٌ يَتَعَلَّمُ فِيهِ الطُّلَّابُ الْعُلُومَ الْعُلْيَا.",
+      "meaning_ar": "مُؤَسَّسَةٌ لِلتَّعْلِيمِ الْعَالِي تَضُمُّ كُلِّيَّاتٍ أَوْ مَعَاهِدَ، وَتُدَرِّسُ تَخَصُّصَاتٍ مُخْتَلِفَةً.",
       "antonyms": [],
       "synonyms": [],
       "collocations": [
+        "جَامِعَةٌ إِسْلَامِيَّةٌ",
+        "الدِّرَاسَةُ فِي الْجَامِعَةِ",
         "طَالِبُ الْجَامِعَةِ"
       ],
       "examples_ar": [
-        "أَدْرُسُ فِي الْجَامِعَةِ."
+        "فِي الْمَدِينَةِ الْمُنَوَّرَةِ جَامِعَةٌ إِسْلَامِيَّةٌ.",
+        "أَدْرُسُ فِي الْجَامِعَةِ.",
+        "تُشَجِّعُ الْجَامِعَةُ الْبَحْثَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَامِعَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ج م ع». الْمُثَنَّى «جَامِعَتَانِ»، وَالْجَمْعُ «جَامِعَاتٌ»."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«جَامِعَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«إِسْلَامِيَّةٌ» نَعْتٌ. وَفِي الْمِثَالَيْنِ الْآخَرَيْنِ «الْجَامِعَةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«الْجَامِعَةُ» فَاعِلٌ وَ«الْبَحْثَ» مَفْعُولٌ بِهِ. الْكُلِّيَّةُ جُزْءٌ مِنَ الْجَامِعَةِ فِي الْغَالِبِ، فَلَا تُسْتَعْمَلُ مَكَانَهَا.",
       "additional_meanings_ar": [],
       "book_references": [
         {
@@ -377,9 +381,34 @@
         "order_note": "custom ordering of nouns, verbs, particles and weekdays from secondary unit source"
       },
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "printed_headword": "جَامِعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -6041,27 +6070,33 @@
       "arabic": "جَامِعٌ",
       "meaning_ar": "مَسْجِدٌ تُقَامُ فِيهِ صَلَاةُ الْجُمُعَةِ.",
       "synonyms": [
-        "مَسْجِدُ الْجُمُعَةِ: تَقْرِيبٌ لِمَعْنَى الْبِنَاءِ.",
-        "ضَامٌّ: فِي مَعْنَى اشْتِمَالِ شَيْءٍ عَلَى غَيْرِهِ."
+        "الْمَسْجِدُ الْجَامِعُ: فِي اسْمِ الْمَكَانِ.",
+        "شَامِلٌ: فِي وَصْفِ الْكِتَابِ وَنَحْوِهِ."
       ],
       "antonyms": [
-        "مُفَرِّقٌ: فِي مَعْنَى الْجَمْعِ فَقَطْ، لَا فِي مَعْنَى الْمَسْجِدِ."
+        "جُزْئِيٌّ: مُقَابِلٌ سِيَاقِيٌّ لِـ«شَامِلٍ»."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ج م ع». جَمْعُهُ فِي مَعْنَى الْمَسْجِدِ «جَوَامِعُ»، وَالْمُثَنَّى «جَامِعَانِ» وَ«جَامِعَيْنِ». وَفِي مَعْنَى الْوَصْفِ هُوَ اِسْمُ فَاعِلٍ مِنْ «جَمَعَ»، وَمُؤَنَّثُهُ «جَامِعَةٌ»."
+        "اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «ج م ع»: جَمَعَ يَجْمَعُ جَمْعًا. وَاسْتُعْمِلَ اسْمًا لِلْمَسْجِدِ الْجَامِعِ، وَجَمْعُهُ بِهَذَا الْمَعْنَى «جَوَامِعُ». مُؤَنَّثُ الصِّفَةِ «جَامِعَةٌ»."
       ],
       "collocations": [
+        "الْمَسْجِدُ الْجَامِعُ",
+        "أَمْرٌ جَامِعٌ",
+        "كِتَابٌ جَامِعٌ",
         "الْجَامِعُ الْكَبِيرُ",
         "الْجَامِعُ الْأَزْهَرُ",
         "كِتَابٌ جَامِعٌ لِمَسَائِلَ"
       ],
       "examples_ar": [
+        "صَلَّيْتُ فِي الْجَامِعِ الْكَبِيرِ.",
+        "وَإِذَا كَانُوا مَعَهُ عَلَى أَمْرٍ جَامِعٍ لَمْ يَذْهَبُوا حَتَّى يَسْتَأْذِنُوهُ",
         "صَلَّيْنَا الْجُمُعَةَ فِي الْجَامِعِ.",
         "هَذَا كِتَابٌ جَامِعٌ لِقَوَاعِدِ النَّحْوِ."
       ],
-      "usage_note_ar": "«الْجَامِعِ» فِي الْأَوَّلِ مَجْرُورٌ بِـ«فِي». وَ«جَامِعٌ» فِي الثَّانِي نَعْتٌ مَرْفُوعٌ لِـ«كِتَابٌ». وَكُلُّ جَامِعٍ مَسْجِدٌ فِي الِاسْتِعْمَالِ الْمَقْصُودِ، وَلَيْسَ كُلُّ مَسْجِدٍ جَامِعًا.",
+      "usage_note_ar": "«الْجَامِعِ» مَجْرُورٌ بِـ«فِي»، وَ«الْكَبِيرِ» نَعْتٌ لَهُ. وَفِي الْآيَةِ «جَامِعٍ» نَعْتٌ لِـ«أَمْرٍ»، وَ«يَذْهَبُوا» مَجْزُومٌ بِـ«لَمْ» وَ«يَسْتَأْذِنُوهُ» مَنْصُوبٌ بِأَنْ مُضْمَرَةً بَعْدَ «حَتَّى»، وَعَلَامَتُهُمَا حَذْفُ النُّونِ. وَ«الْجُمُعَةَ» مَفْعُولٌ بِهِ، وَ«كِتَابٌ» خَبَرٌ وَ«جَامِعٌ» نَعْتٌ لَهُ.",
       "additional_meanings_ar": [
-        "وَصْفٌ لِمَنْ يَجْمَعُ شَيْئًا أَوْ لِمَا يَضُمُّ أَشْيَاءَ مُتَفَرِّقَةً."
+        "أَمْرٌ جَامِعٌ: شَأْنٌ يَجْمَعُ النَّاسَ عَلَيْهِ.",
+        "صِفَةٌ لِمَا يَجْمَعُ أَشْيَاءَ أَوْ يَشْمَلُهَا."
       ],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -6098,10 +6133,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya62.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
         "https://azhar.eg/alazhar/تاريخ-الجامع-الازهر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "printed_headword": "جَامِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:62",
+        "printed_plural": "جَوَامِعُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -13322,27 +13385,37 @@
     {
       "id": "l1u6_002",
       "arabic": "جَانِبٌ",
-      "meaning_ar": "نَاحِيَةُ الشَّيْءِ أَوِ الْمَكَانُ الْمُحَاذِي لَهُ.",
+      "meaning_ar": "نَاحِيَةُ الشَّيْءِ أَوْ جِهَةٌ مِنْ جِهَاتِهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ج ن ب». مُثَنَّاهُ «جَانِبَانِ» فِي الرَّفْعِ، وَجَمْعُهُ «جَوَانِبُ» عَلَى «فَوَاعِلَ». يَأْتِي مُضَافًا فِي «جَانِبُ الطَّرِيقِ»، وَمَعَ الْبَاءِ فِي «بِجَانِبِ الْبَابِ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ج ن ب». الْمُثَنَّى «جَانِبَانِ»، وَالْجَمْعُ «جَوَانِبُ» عَلَى «فَوَاعِلَ»."
       ],
       "collocations": [
+        "الْجَانِبُ الْأَيْمَنُ",
+        "بِجَانِبِ الْبَابِ",
+        "جَانِبٌ مِنَ الْمَسْأَلَةِ",
         "بِجَانِبِ السَّرِيرِ",
         "جَانِبُ الطَّرِيقِ",
         "جَانِبٌ مِنَ الْمَوْضُوعِ"
       ],
       "examples_ar": [
+        "حَاصَرَهُمُ الْعَدُوُّ مِنْ كُلِّ جَانِبٍ.",
+        "وَيُقْذَفُونَ مِنْ كُلِّ جَانِبٍ",
+        "أُصِيبَ الشَّهِيدُ فِي جَانِبِهِ الْأَيْمَنِ ثُمَّ جَانِبِهِ الْأَيْسَرِ.",
+        "ضَعِ الْقُرْآنَ بِجَانِبِكَ.",
+        "سَأُعْطِيكَ الْجَانِبَ الْأَكْبَرَ مِنَ الْجَائِزَةِ إِذَا أَتْقَنْتَ الْعَمَلَ.",
         "وَضَعْتُ الْمُنَبِّهَ بِجَانِبِي.",
         "دَرَسْنَا جَانِبًا مِنَ الْمَسْأَلَةِ."
       ],
       "synonyms": [
-        "نَاحِيَةٌ: فِي الْمَكَانِ.",
-        "وَجْهٌ: فِي نَاحِيَةٍ مِنَ الْمَوْضُوعِ."
+        "نَاحِيَةٌ وَجِهَةٌ: فِي الْمَكَانِ.",
+        "بِالْقُرْبِ مِنْ: فِي «بِجَانِبِ».",
+        "قِسْمٌ: فِي الْجُزْءِ مِنْ شَيْءٍ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«بِجَانِبِ الْبَابِ» يَدُلُّ عَلَى الْقُرْبِ. وَ«جَانِبًا مِنَ الْمَسْأَلَةِ» لَا يَدُلُّ عَلَى مَكَانٍ؛ فَـ«جَانِبًا» مَفْعُولٌ بِهِ، وَالْمَقْصُودُ وَجْهٌ وَاحِدٌ مِنْهَا.",
+      "usage_note_ar": "فِي «مِنْ كُلِّ جَانِبٍ» جَانِبٍ مُضَافٌ إِلَيْهِ، وَوَاوُ «يُقْذَفُونَ» نَائِبُ فَاعِلٍ. وَ«الْأَيْمَنِ» وَ«الْأَيْسَرِ» نَعْتَانِ، وَ«جَانِبِهِ» الثَّانِي مَعْطُوفٌ عَلَى الْأَوَّلِ. وَ«الْقُرْآنَ» مَفْعُولُ «ضَعْ»، وَ«جَانِبِ» مَجْرُورٌ بِالْبَاءِ فِي مِثَالَيِ الْقُرْبِ. وَ«الْجَانِبَ» ثَانِي مَفْعُولَيْ «أَعْطَى»، وَ«جَانِبًا» مَفْعُولُ «دَرَسْنَا».",
       "additional_meanings_ar": [
-        "وَجْهٌ مِنْ وُجُوهِ مَسْأَلَةٍ أَوْ مَوْضُوعٍ."
+        "فِي «بِجَانِبِ»: بِالْقُرْبِ مِنْ أَوْ بِمُحَاذَاةِ.",
+        "قِسْمٌ أَوْ قَدْرٌ مِنْ شَيْءٍ، وَمِنْهُ جَانِبٌ مِنَ الْمَسْأَلَةِ."
       ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
@@ -13381,10 +13454,42 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura37-aya8.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحو"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "printed_headword": "جَانِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:8",
+        "printed_example_crosses_column": true,
+        "printed_plural": "جَوَانِبُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 100,
+        "pdf_page": 104,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
