@@ -149,27 +149,36 @@
     {
       "id": "bayna_textbook_v3u08_014",
       "arabic": "تَفَاهَةٌ",
-      "meaning_ar": "قِلَّةُ قَدْرِ الشَّيْءِ أَوْ ضَآلَةُ أَهَمِّيَّتِهِ.",
+      "meaning_ar": "قِلَّةُ شَأْنِ الشَّيْءِ أَوْ ضَآلَةُ قِيمَتِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ت ف ه»، لِـ«تَفِهَ يَتْفَهُ»، وَصِفَتُهُ «تَافِهٌ»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ت ف ه»: تَفِهَ يَتْفَهُ تَفَاهَةً. وَالْوَصْفُ «تَافِهٌ»، وَالْجَمْعُ «تَفَاهَاتٌ» لِلْأُمُورِ التَّافِهَةِ."
       ],
       "examples_ar": [
+        "شَغَلَ الطَّالِبُ الْكَسْلَانُ نَفْسَهُ بِتَفَاهَاتِ الْأَعْمَالِ، وَتَرَكَ الْأَعْمَالَ الْمُهِمَّةَ.",
         "عَجِبْتُ مِنْ تَفَاهَةِ السَّبَبِ."
       ],
-      "usage_note_ar": "التَّاءُ فِي «عَجِبْتُ» فَاعِلٌ، وَ«تَفَاهَةِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ إِلَى «السَّبَبِ». وَصِغَرُ الشَّيْءِ لَا يَدُلُّ وَحْدَهُ عَلَى تَفَاهَتِهِ، فَقَدْ يَكُونُ صَغِيرًا عَظِيمَ الْأَثَرِ.",
+      "usage_note_ar": "«الْكَسْلَانُ» نَعْتٌ مَرْفُوعٌ، وَ«نَفْسَهُ» مَفْعُولٌ بِهِ، وَ«الْأَعْمَالِ» بَعْدَ «تَفَاهَاتِ» مُضَافٌ إِلَيْهِ، وَ«الْأَعْمَالَ الْمُهِمَّةَ» مَفْعُولُ «تَرَكَ» وَنَعْتُهُ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ تَتَعَلَّقُ «مِنْ» بِـ«عَجِبْتُ». «التَّفَاهَةُ» تُبَيِّنُ قِلَّةَ الْقِيمَةِ، وَلَا تَعْنِي مُجَرَّدَ الْبَسَاطَةِ.",
       "collocations": [
         "تَفَاهَةُ السَّبَبِ",
+        "تَفَاهَاتُ الْأَعْمَالِ",
         "تَفَاهَةُ الطَّلَبِ"
       ],
       "synonyms": [
+        "ضَآلَةُ الْقَدْرِ: فِي قِلَّةِ الشَّأْنِ.",
+        "سَفْسَافٌ: فِيمَا يَحْقُرُ مِنَ الْأَعْمَالِ.",
         "ضَآلَةُ الْقَدْرِ"
       ],
       "antonyms": [
+        "أَهَمِّيَّةٌ: فِي تَقْدِيرِ شَأْنِ الْأَمْرِ.",
+        "مُهِمَّاتُ الْأُمُورِ: مُقَابِلٌ سِيَاقِيٌّ لِتَفَاهَاتِهَا.",
         "عِظَمُ الشَّأْنِ: فِي تَقْيِيمِ الْأَهَمِّيَّةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَمْرٌ قَلِيلُ الشَّأْنِ أَوْ عَدِيمُ الْجَدْوَى، وَيَكْثُرُ جَمْعُهُ فِي هَذَا الْمَعْنَى."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -206,9 +215,29 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تفه"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تفه",
+        "https://www.islamweb.net/ar/library/content/122/869/تفه"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَفَاهَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_015",

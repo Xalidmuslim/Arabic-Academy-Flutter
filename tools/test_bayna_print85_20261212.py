@@ -43,3 +43,19 @@ class Printed85Test(unittest.TestCase):
         self.assertEqual(apples["antonyms"], [])
         self.assertEqual(avoid["examples_ar"][1], N("تَفَادَى الْعَدُوُّ دُخُولَ الْمَدِينَةِ خَوْفًا مِنَ الشَّعْبِ."))
         self.assertTrue(avoid["book_references"])
+
+    def test_right_ending_keeps_existing_ids_and_cross_column_example(self):
+        trivial = get("entries_bayna_textbook_v3u08_20261210.json", "bayna_textbook_v3u08_014")
+        noun = get("entries.json", "l2u03_015")
+        verb = get("entries.json", "l2u03_035")
+        differ = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_034")
+        for r in [trivial, noun, verb, differ]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 85)
+            self.assertTrue(r["book_references"])
+        self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَفَاهَمَ"))
+        self.assertEqual(differ["examples_ar"][:2], list(map(N, [
+            "يَتَفَاوَتُ الطُّلَّابُ فِي تَحْصِيلِهِمْ لِلْعِلْمِ.",
+            "مَا تَرَى فِي خَلْقِ الرَّحْمَنِ مِنْ تَفَاوُتٍ",
+        ])))
+        self.assertEqual(differ["source_provenance"]["quran_reference"], "67:3")
+        self.assertTrue(differ["source_provenance"]["examples_continue_in_left_column"])

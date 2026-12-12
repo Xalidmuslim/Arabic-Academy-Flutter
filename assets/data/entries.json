@@ -37140,21 +37140,34 @@
     {
       "id": "l2u03_015",
       "arabic": "تَفَاهُمٌ",
-      "meaning_ar": "قُدْرَةُ شَخْصَيْنِ عَلَى فَهْمِ بَعْضِهِمَا وَالِاتِّفَاقِ.",
+      "meaning_ar": "أَنْ يَفْهَمَ كُلُّ طَرَفٍ مَا يَقْصِدُهُ الطَّرَفُ الْآخَرُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَاعُلٍ» مِنْ «ف ه م»: تَفَاهَمَ يَتَفَاهَمُ تَفَاهُمًا. «بَيْنَ» تُبَيِّنُ الْأَطْرَافَ، وَ«عَلَى» قَدْ تُبَيِّنُ الْأَمْرَ الَّذِي تَوَصَّلُوا إِلَى فَهْمٍ مُشْتَرَكٍ فِيهِ."
       ],
       "collocations": [
-        "التَّفَاهُمُ بَيْنَ الزَّوْجَيْنِ"
+        "تَفَاهُمٌ بَيْنَ الزَّوْجَيْنِ",
+        "تَفَاهُمٌ عَلَى أَمْرٍ",
+        "التَّفَاهُمُ بَيْنَ الزَّوْجَيْنِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ الْبَيْتُ إِلَى التَّفَاهُمِ."
+        "تَقَوَّى التَّفَاهُمُ بَيْنَ الزَّمِيلَيْنِ بَعْدَ الْحِوَارِ.",
+        "يَحْتَاجُ الْبَيْتُ إِلَى التَّفَاهُمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "فَهْمٌ مُتَبَادَلٌ: فِي فَهْمِ كُلِّ طَرَفٍ لِلْآخَرِ.",
+        "تَوَافُقٌ: عِنْدَ الْوُصُولِ إِلَى رَأْيٍ مُشْتَرَكٍ، لَا فِي كُلِّ فَهْمٍ مُتَبَادَلٍ."
+      ],
+      "antonyms": [
+        "سُوءُ فَهْمٍ: حِينَ يُسَاءُ فَهْمُ الْمَقْصُودِ.",
+        "خِلَافٌ: مُقَابِلٌ فِي سِيَاقِ غِيَابِ التَّوَافُقِ."
+      ],
+      "additional_meanings_ar": [
+        "وُصُولُ طَرَفَيْنِ أَوْ أَكْثَرَ إِلَى فَهْمٍ مُشْتَرَكٍ لِأَمْرٍ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تَفَاهَمَ». «التَّفَاهُمُ» فَاعِلٌ، وَ«الزَّمِيلَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَفِي «يَحْتَاجُ الْبَيْتُ إِلَى التَّفَاهُمِ» الْمُرَادُ أَهْلُ الْبَيْتِ. التَّفَاهُمُ لَا يَقْتَضِي زَوَالَ كُلِّ اخْتِلَافٍ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهم"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -37177,6 +37190,30 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَفَاهُمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَفَاهَمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -38379,21 +38416,36 @@
     {
       "id": "l2u03_035",
       "arabic": "تَفَاهَمَ",
-      "meaning_ar": "فَهِمَ كُلُّ شَخْصٍ رَأْيَ الْآخَرِ وَتَعَامَلَ مَعَهُ.",
+      "meaning_ar": "تَحَاوَرَ مَعَ غَيْرِهِ فَأَفْهَمَ كُلٌّ مِنْهُمَا الْآخَرَ مَا يَقْصِدُهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَفَاهَمُ"
+        "فِعْلٌ عَلَى «تَفَاعَلَ» مِنْ «ف ه م»: تَفَاهَمَ، يَتَفَاهَمُ، تَفَاهُمٌ، تَفَاهَمْ. وَاسْمُ الْفَاعِلِ «مُتَفَاهِمٌ». تَدْخُلُ «مَعَ» عَلَى الطَّرَفِ الْآخَرِ، وَ«عَلَى» أَوْ «فِي» عَلَى الْأَمْرِ الْمُتَفَاهَمِ عَلَيْهِ أَوْ فِيهِ."
       ],
       "collocations": [
+        "تَفَاهَمَ مَعَ زَمِيلِهِ",
+        "تَفَاهَمَا عَلَى أَمْرٍ",
         "تَفَاهَمَ مَعَ زَوْجَتِهِ"
       ],
       "examples_ar": [
-        "تَفَاهَمَ الزَّوْجَانِ بِهُدُوءٍ."
+        "تَفَاهَمَ الصَّدِيقَانِ بَعْدَ طُولِ حِوَارٍ.",
+        "تَفَاهَمَ الزَّوْجَانِ بِهُدُوءٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "تَنَاقَشَ: لِجَانِبِ الْحِوَارِ، دُونَ ضَمَانِ حُصُولِ الْفَهْمِ.",
+        "تَوَافَقَ: إِذَا حَصَلَ فَهْمٌ مُشْتَرَكٌ وَوِفَاقٌ.",
+        "تَفَهَّمَ: فِي مَعْنَى الْفَهْمِ التَّدْرِيجِيِّ."
+      ],
+      "antonyms": [
+        "أَسَاءَ فَهْمَ غَيْرِهِ: فِي مُقَابَلَةِ فَهْمِ مَقْصُودِهِ.",
+        "اِخْتَلَفَ مَعَهُ: فِي مُقَابَلَةِ التَّوَافُقِ لَا فِي مُقَابَلَةِ الْفَهْمِ مُطْلَقًا."
+      ],
+      "additional_meanings_ar": [
+        "تَوَصَّلَ مَعَ غَيْرِهِ إِلَى فَهْمٍ مُشْتَرَكٍ لِأَمْرٍ.",
+        "فَهِمَ الشَّيْءَ تَدْرِيجِيًّا؛ وَهُوَ اسْتِعْمَالٌ مَعْجَمِيٌّ غَيْرُ مُقْتَصِرٍ عَلَى تَبَادُلِ الْفَهْمِ."
+      ],
+      "usage_note_ar": "«الصَّدِيقَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ، وَ«طُولِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «حِوَارٍ». وَفِي «تَفَاهَمَ الزَّوْجَانِ بِهُدُوءٍ» الْفَاعِلُ مُثَنًّى أَيْضًا وَالْبَاءُ تُبَيِّنُ الْكَيْفِيَّةَ. فَهْمُ رَأْيِ الْآخَرِ لَا يَسْتَلْزِمُ قَبُولَهُ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهم"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -38416,6 +38468,29 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَفَاهَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
