@@ -700,21 +700,33 @@
     {
       "id": "l3u01_014",
       "arabic": "بَيَانٌ",
-      "meaning_ar": "إِظْهَارُ الْمَعْنَى بِكَلَامٍ وَاضِحٍ.",
+      "meaning_ar": "وُضُوحُ اللَّفْظِ وَحُسْنُ الْإِفْصَاحِ عَنِ الْمَعْنَى.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ب ي ن». يُسْتَعْمَلُ مَصْدَرًا لِـ«بَانَ»، وَيُجْمَعُ عَلَى «بَيَانَاتٍ» فِي مَعْنَى الْإِعْلَانَاتِ."
       ],
       "collocations": [
+        "حُسْنُ الْبَيَانِ",
+        "عِلْمُ الْبَيَانِ",
+        "بَيَانٌ رَسْمِيٌّ",
         "وُضُوحُ الْبَيَانِ",
         "بَيَانُ الْأَخْطَارِ"
       ],
       "examples_ar": [
+        "إِنَّ مِنَ الْبَيَانِ لَسِحْرًا.",
         "يُسَاعِدُ الْبَيَانُ الْوَاضِحُ عَلَى الْفَهْمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«بَيَانُ أَمْرٍ» إِيضَاحُهُ، وَ«بَيَانٌ رَسْمِيٌّ» كَلَامٌ تُعْلِنُهُ جِهَةٌ. وَسِيَاقُ الْكَلَامِ يُبَيِّنُ الْمَعْنَى الْمَقْصُودَ.",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "إِفْصَاحٌ، إِيضَاحٌ: فِي إِظْهَارِ الْمَعْنَى.",
+        "إِعْلَانٌ: فِي مَعْنَى الْبَيَانِ الرَّسْمِيِّ."
+      ],
+      "antonyms": [
+        "غُمُوضٌ: فِي تَقَابُلِ الْوُضُوحِ وَالْإِبْهَامِ، لَا فِي اسْمِ الْعِلْمِ."
+      ],
+      "usage_note_ar": "فِي الشَّاهِدِ «مِنَ الْبَيَانِ» خَبَرُ «إِنَّ» مُقَدَّمٌ، وَ«سِحْرًا» اسْمُهَا مُؤَخَّرٌ دَخَلَتْ عَلَيْهِ اللَّامُ الْمُزَحْلَقَةُ. «عِلْمُ الْبَيَانِ» لَا يَشْمَلُ «عِلْمَ الْمَعَانِي» وَ«عِلْمَ الْبَدِيعِ»، وَالثَّلَاثَةُ مِنْ عُلُومِ الْبَلَاغَةِ.",
+      "additional_meanings_ar": [
+        "فَرْعٌ مِنْ عُلُومِ الْبَلَاغَةِ يُعْنَى بِإِيرَادِ الْمَعْنَى بِطُرُقٍ مُخْتَلِفَةٍ، كَالتَّشْبِيهِ وَالْمَجَازِ وَالْكِنَايَةِ.",
+        "إِعْلَانٌ أَوْ إِفَادَةٌ تُوَضِّحُ أَمْرًا، فِي نَحْوِ «بَيَانٌ رَسْمِيٌّ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -754,9 +766,34 @@
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-383/البيان",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بين",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?bookId=1&mainId=8948",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=183",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بين"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=183"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَيَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

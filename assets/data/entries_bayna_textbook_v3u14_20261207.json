@@ -223,28 +223,32 @@
     {
       "id": "bayna_textbook_v3u14_018",
       "arabic": "بَوْلٌ",
-      "meaning_ar": "سَائِلٌ تُكَوِّنُهُ الْكُلْيَتَانِ وَيَتَجَمَّعُ فِي الْمَثَانَةِ قَبْلَ خُرُوجِهِ مِنَ الْجِسْمِ.",
+      "meaning_ar": "السَّائِلُ الَّذِي يُخْرِجُهُ الْإِنْسَانُ أَوِ الْحَيَوَانُ عِنْدَ التَّبَوُّلِ.",
       "additional_meanings_ar": [
+        "وَيُسْتَعْمَلُ مَصْدَرًا لِإِخْرَاجِ ذَلِكَ السَّائِلِ.",
         "خُرُوجُ هَذَا السَّائِلِ مِنَ الْجِسْمِ؛ وَهُوَ الْمَعْنَى الْمَصْدَرِيُّ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، جَذْرُهُ «ب و ل». وَجَمْعُهُ فِي مَعْنَى السَّائِلِ «أَبْوَالٌ» عَلَى وَزْنِ «أَفْعَالٍ».",
-        "وَهُوَ أَيْضًا مَصْدَرُ «بَالَ يَبُولُ»، وَالْفِعْلُ أَجْوَفُ وَاوِيٌّ."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ب و ل»، وَهُوَ مَصْدَرُ «بَالَ يَبُولُ». اسْمُ الْفَاعِلِ «بَائِلٌ»."
       ],
       "synonyms": [
+        "تَبَوُّلٌ: إِذَا كَانَ الْمَقْصُودُ الْفِعْلَ، لَا السَّائِلَ.",
         "تَبَوُّلٌ: يُرَادِفُ الْمَعْنَى الْمَصْدَرِيَّ، لَا اسْمَ السَّائِلِ."
       ],
       "antonyms": [],
       "collocations": [
+        "عَيِّنَةٌ مِنَ الْبَوْلِ",
+        "بَوْلُ الطِّفْلِ",
         "عَيِّنَةُ بَوْلٍ",
         "تَحْلِيلُ الْبَوْلِ",
         "كَثْرَةُ الْبَوْلِ"
       ],
       "examples_ar": [
+        "الْبَوْلُ نَاقِضٌ لِلْوُضُوءِ.",
         "فَحَصَ الْمُخْتَصُّ عَيِّنَةً مِنَ الْبَوْلِ فِي الْمُخْتَبَرِ.",
         "كَثُرَ بَوْلُ الطِّفْلِ فِي ذَلِكَ الْيَوْمِ."
       ],
-      "usage_note_ar": "فِي «عَيِّنَةُ بَوْلٍ» يُرَادُ السَّائِلُ، وَفِي «كَثْرَةُ الْبَوْلِ» قَدْ يُرَادُ تَكَرُّرُ التَّبَوُّلِ أَوْ زِيَادَةُ كَمِّيَّةِ السَّائِلِ، بِحَسَبِ السِّيَاقِ.",
+      "usage_note_ar": "«الْبَوْلُ» مُبْتَدَأٌ مَرْفُوعٌ، وَ«نَاقِضٌ» خَبَرٌ مَرْفُوعٌ. فِي «عَيِّنَةٌ مِنَ الْبَوْلِ» الْمَقْصُودُ السَّائِلُ، وَفِي مِثْلِ «كَثُرَ بَوْلُهُ» يَحْتَمِلُ اللَّفْظُ الْفِعْلَ أَوِ الْمِقْدَارَ بِحَسَبِ السِّيَاقِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -276,11 +280,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بال",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=129",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بول"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَوْل",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v3u14_032",
