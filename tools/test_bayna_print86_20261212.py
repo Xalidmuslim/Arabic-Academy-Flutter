@@ -69,3 +69,19 @@ class Printed86Test(unittest.TestCase):
         self.assertEqual(drip["source_provenance"]["printed_illustration"], "falling_drops")
         self.assertEqual(cross["source_provenance"]["printed_illustration"], "intersecting_lines")
         self.assertEqual(retire["examples_ar"][0], N("يَتَقَاعَدُ الْمُوَظَّفُونَ عِنْدَ بُلُوغِ السِّتِّينَ."))
+
+    def test_left_ending_keeps_old_ids_and_exact_ayah_boundaries_and_declension(self):
+        slack = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_018")
+        craft = get("entries_bayna_textbook_v4u09_20261211.json", "bayna_textbook_v4u09_014")
+        accept = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_020")
+        advance = get("entries_verbs_learning_20261025.json", "editorial_verbs_learning_20261025_085")
+        estimate = get("entries_level2_07_08.json", "l2u08_012")
+        for r in [slack, craft, accept, advance, estimate]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 86)
+        self.assertEqual(accept["examples_ar"][2], N("رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ"))
+        self.assertEqual(advance["examples_ar"][1], N("لِمَنْ شَاءَ مِنْكُمْ أَنْ يَتَقَدَّمَ أَوْ يَتَأَخَّرَ"))
+        self.assertEqual(advance["examples_ar"][2], N("تَقَدَّمَ بِشَكْوَى إِلَى الْقَاضِي."))
+        self.assertEqual(estimate["source_provenance"]["cross_reference"], N("قَدَّرَ"))
+        self.assertNotIn("printed_source_example", estimate["example_evidence"])
+        for r in [craft, advance, estimate]:
+            self.assertTrue(r["book_references"])
