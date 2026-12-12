@@ -22,3 +22,16 @@ class Printed84Test(unittest.TestCase):
         self.assertEqual(identify["examples_ar"][1], N("تَعَرَّفْ إِلَى اللَّهِ فِي الرَّخَاءِ يَعْرِفْكَ فِي الشِّدَّةِ."))
         self.assertEqual(identify["source_provenance"]["hadith_examples_status"], "printed_excerpt_verified_against_al_nawawi_other_transmission")
         self.assertTrue(identify["book_references"])
+
+    def test_right_middle_preserves_the_declined_verb_and_two_distinct_difficulty_forms(self):
+        rows = json.loads((D / "entries_bayna_print84_20261212.json").read_text())["entries"]
+        strip, difficulty, difficult = rows[2:5]
+        self.assertEqual([N(r["arabic"]) for r in rows[2:5]], list(map(N, ["تَعَرَّى", "تَعَسُّرٌ", "تَعَسَّرَ"])))
+        self.assertEqual(strip["examples_ar"][1], N("تَعَرَّتِ الْأَشْجَارُ مِنْ أَوْرَاقِهَا وَالْأَرْضُ مِنْ تُرْبَتِهَا الْخِصْبَةِ."))
+        self.assertEqual(difficulty["source_provenance"]["cross_reference"], N("تَعَسَّرَ"))
+        self.assertEqual(difficulty["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(difficult["examples_ar"][0], N("كَانَتِ الْحَيَاةُ سَهْلَةً فِي الْمَاضِي، لَكِنَّهَا تَعَسَّرَتِ الْآنَ."))
+        base = json.loads((D / "entries_advanced_research_editing_20261025.json").read_text())["entries"]
+        definition = next(r for r in base if r["id"] == "l4independent_20261025_a_045")
+        self.assertTrue(definition["book_references"])
+        self.assertEqual(definition["source_provenance"]["cross_reference"], N("عَرَّفَ"))
