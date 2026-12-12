@@ -330,14 +330,14 @@
     {
       "id": "bayna_textbook_v2u16_019",
       "arabic": "تَجْمِيلٌ",
-      "meaning_ar": "جَعْلُ شَيْءٍ أَجْمَلَ أَوْ تَحْسِينُ مَظْهَرِهِ.",
+      "meaning_ar": "تَحْسِينُ مَظْهَرِ الشَّيْءِ وَجَعْلُهُ أَجْمَلَ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ج م ل»: جَمَّلَ يُجَمِّلُ تَجْمِيلًا."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ج م ل»: جَمَّلَ يُجَمِّلُ تَجْمِيلًا. يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ التَّجْمِيلُ."
       ],
       "examples_ar": [
         "اهْتَمَّ الْفَرِيقُ بِتَجْمِيلِ الْحَدِيقَةِ."
       ],
-      "usage_note_ar": "«تَجْمِيلِ» مَجْرُورٌ بِالْبَاءِ، وَ«الْحَدِيقَةِ» مُضَافٌ إِلَيْهِ. وَ«مُسْتَحْضَرَاتُ التَّجْمِيلِ» اسْمٌ لِلْمَوَادِّ، لَا لِلْعَمَلِ نَفْسِهِ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «جَمَّلَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «تَجْمِيلِ» مَجْرُورٌ بِالْبَاءِ، وَ«الْحَدِيقَةِ» مُضَافٌ إِلَيْهِ. وَ«التَّجْمِيلُ» عَمَلٌ يُقْصَدُ بِهِ تَحْسِينُ الْمَظْهَرِ، أَمَّا «الْجَمَالُ» فَصِفَةٌ.",
       "collocations": [
         "تَجْمِيلُ الْمَكَانِ",
         "مُسْتَحْضَرَاتُ التَّجْمِيلِ"
@@ -350,7 +350,7 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -391,7 +391,27 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زين",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شوه"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَجْمِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "جَمَّلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u16_020",

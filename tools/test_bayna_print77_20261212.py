@@ -23,3 +23,16 @@ class Printed77Test(unittest.TestCase):
         self.assertEqual(b["book_references"][0]["printed_glossary_page"], 435)
         self.assertEqual(b["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
         self.assertIn(N("لِيَصِلَ إِلَى الْمَدِينَةِ"), c["examples_ar"][0])
+
+    def test_right_middle_keeps_cross_reference_and_government(self):
+        a = read("entries_bayna_textbook_v2u16_20261210.json", "bayna_textbook_v2u16_019")
+        b = read("entries_level2_09_10.json", "l2u10_029")
+        c = read("entries.json", "l2u04_043")
+        d = read("entries_bayna_print77_20261212.json", "bayna_print77_20261212_008")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (77, 81))
+        self.assertEqual(a["source_provenance"]["cross_reference"], N("جَمَّلَ"))
+        self.assertEqual(set(a["example_evidence"]), {"editorial_example_i3rab_reviewed"})
+        self.assertEqual(b["examples_ar"][1], N("﴿وَيَتَجَنَّبُهَا الْأَشْقَى﴾"))
+        self.assertEqual(c["book_references"][-1]["printed_lesson_page"], 245)
+        self.assertIn(N("تَحَاشَ"), d["grammar"][0])

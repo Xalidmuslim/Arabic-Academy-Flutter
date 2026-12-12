@@ -3617,22 +3617,28 @@
     {
       "id": "l2u10_029",
       "arabic": "تَجَنَّبَ",
-      "meaning_ar": "بَقِيَ بَعِيدًا عَنْ شَيْءٍ لِمَنْعِ الضَّرَرِ.",
+      "meaning_ar": "تَرَكَ الشَّيْءَ وَابْتَعَدَ عَنْهُ قَصْدًا.",
       "grammar": [
         "فِعْلٌ مُتَعَدٍّ عَلَى «تَفَعَّلَ» مِنْ «ج ن ب»: تَجَنَّبَ، يَتَجَنَّبُ، تَجَنَّبْ، تَجَنُّبٌ. اِسْمُ الْفَاعِلِ «مُتَجَنِّبٌ»، وَاسْمُ الْمَفْعُولِ «مُتَجَنَّبٌ»."
       ],
       "collocations": [
-        "تَجَنَّبَ الْأَوْسَاخَ",
-        "تَجَنَّبَ الْخَطَأَ"
+        "تَجَنَّبَ الْخَطَأَ",
+        "تَجَنَّبَ الْجِدَالَ",
+        "تَجَنَّبَ الْأَوْسَاخَ"
       ],
       "examples_ar": [
-        "تَجَنَّبْ رَمْيَ النُّفَايَاتِ فِي الشَّارِعِ."
+        "أَوْصَانِي أَبِي أَنْ أَتَجَنَّبَ أَصْدِقَاءَ السُّوءِ.",
+        "﴿وَيَتَجَنَّبُهَا الْأَشْقَى﴾",
+        "تَجَنَّبْ رَمْيَ النُّفَايَاتِ فِي الشَّارِعِ."
       ],
       "synonyms": [
-        "اِجْتَنَبَ: فِي تَرْكِ الشَّيْءِ وَالِابْتِعَادِ عَنْهُ."
+        "اِجْتَنَبَ: فِي تَرْكِ الشَّيْءِ وَالِابْتِعَادِ عَنْهُ.",
+        "تَحَاشَى: فِي تَعَمُّدِ الِابْتِعَادِ."
       ],
-      "antonyms": [],
-      "usage_note_ar": "«رَمْيَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«النُّفَايَاتِ» مُضَافٌ إِلَيْهِ. وَيُقَالُ «تَجَنَّبَ الشَّيْءَ» بِلَا حَرْفِ جَرٍّ، وَ«اِبْتَعَدَ عَنِ الشَّيْءِ».",
+      "antonyms": [
+        "أَقْبَلَ عَلَيْهِ: مُقَابِلٌ سِيَاقِيٌّ إِذَا قُصِدَ بِهِ التَّوَجُّهُ إِلَيْهِ."
+      ],
+      "usage_note_ar": "«أَصْدِقَاءَ» مَفْعُولُ «أَتَجَنَّبَ» وَ«السُّوءِ» مُضَافٌ إِلَيْهِ. وَفِي الْآيَةِ «الْأَشْقَى» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَهَاءُ «يَتَجَنَّبُهَا» مَفْعُولٌ بِهِ. وَفِي «تَجَنَّبْ رَمْيَ النُّفَايَاتِ» «رَمْيَ» مَفْعُولٌ بِهِ أَيْضًا.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -3672,7 +3678,32 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura87-aya11.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَجَنَّبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
