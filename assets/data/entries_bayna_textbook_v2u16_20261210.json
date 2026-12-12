@@ -66,25 +66,30 @@
     {
       "id": "bayna_textbook_v2u16_015",
       "arabic": "بَرْمِيلٌ",
-      "meaning_ar": "وَحْدَةٌ يُقَاسُ بِهَا حَجْمُ النَّفْطِ.",
+      "meaning_ar": "وِعَاءٌ كَبِيرٌ مُسْتَدِيرٌ يُسْتَعْمَلُ لِحِفْظِ السَّوَائِلِ وَغَيْرِهَا.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مُعَرَّبٌ. يُضْبَطُ «بَرْمِيلٌ» أَوْ «بِرْمِيلٌ». جَمْعُهُ «بَرَامِيلُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "اسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «بَرَامِيلُ» وَهُوَ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ. وَوَرَدَ فَتْحُ الْبَاءِ وَكَسْرُهَا، وَالْكَسْرُ هُوَ الضَّبْطُ الْمَطْبُوعُ هُنَا."
       ],
       "examples_ar": [
+        "بَلَغَ سِعْرُ بَرْمِيلِ النَّفْطِ عِشْرِينَ دُولَارًا.",
         "قُدِّرَتْ كَمِّيَّةُ النَّفْطِ بِالْبَرَامِيلِ."
       ],
-      "usage_note_ar": "فِي الْمِثَالِ «كَمِّيَّةُ» نَائِبُ فَاعِلٍ، وَ«النَّفْطِ» مُضَافٌ إِلَيْهِ، وَ«الْبَرَامِيلِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِدُخُولِ «أَلْ». وَوَحْدَةُ الْقِيَاسِ غَيْرُ الْوِعَاءِ الْمَحْسُوسِ.",
+      "usage_note_ar": "«سِعْرُ» فَاعِلٌ وَ«بَرْمِيلِ» مُضَافٌ إِلَيْهِ، وَ«عِشْرِينَ» مَنْصُوبٌ بِالْيَاءِ، وَ«دُولَارًا» تَمْيِيزٌ. وَفِي «قُدِّرَتْ كَمِّيَّةُ النَّفْطِ» «كَمِّيَّةُ» نَائِبُ فَاعِلٍ. السِّعْرُ فِي الشَّاهِدِ الْمَطْبُوعِ مِثَالٌ لُغَوِيٌّ وَلَيْسَ سِعْرًا حَالِيًّا. وَذِكْرُ اثْنَيْ عَشَرَ جَالُونًا فِي الْكِتَابِ لَا يَصِفُ وَحْدَةَ بَرْمِيلِ النَّفْطِ الْمِعْيَارِيَّةَ، وَسَعَةُ الْوِعَاءِ تَخْتَلِفُ بِحَسَبِ نَوْعِهِ. «وِعَاءٌ» أَعَمُّ، وَلَا ضِدَّ خَاصًّا لِلْوِعَاءِ أَوْ لِوَحْدَةِ الْقِيَاسِ.",
       "collocations": [
+        "بَرْمِيلُ النَّفْطِ",
+        "بَرَامِيلُ التَّخْزِينِ",
         "بَرْمِيلُ نَفْطٍ",
         "بِرْمِيلٌ خَشَبِيٌّ"
       ],
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [
+        "وَحْدَةٌ لِقِيَاسِ الْحَجْمِ؛ وَبَرْمِيلُ النَّفْطِ فِي الِاسْتِعْمَالِ الْمِعْيَارِيِّ يُسَاوِي اثْنَيْنِ وَأَرْبَعِينَ جَالُونًا أَمْرِيكِيًّا.",
         "وِعَاءٌ كَبِيرٌ مُسْتَدِيرٌ يُسْتَعْمَلُ لِحِفْظِ السَّوَائِلِ وَغَيْرِهَا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -119,12 +124,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicterminology.com/content/بَرْميل-بِرْميل-مفرد",
+        "https://www.eia.gov/tools/glossary/?id=petroleum",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=197",
-        "https://www.arabicterminology.com/content/بَرْميل-بِرْميل-مفرد",
         "https://www.arabicterminology.com/content/بِرْميلٌ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 72,
+        "printed_page": 68,
+        "printed_headword": "بِرْمِيل",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_editorial_form_note": "الْفَتْحُ وَالْكَسْرُ مَرْوِيَّانِ. لَا يُعْتَمَدُ الْعَدَدُ الْمَطْبُوعُ لِلْوَحْدَةِ النَّفْطِيَّةِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 72,
+        "printed_page": 68,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_016",

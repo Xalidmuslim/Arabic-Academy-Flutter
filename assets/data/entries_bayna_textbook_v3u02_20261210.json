@@ -3,23 +3,31 @@
     {
       "id": "bayna_textbook_v3u02_012",
       "arabic": "بَرَكَةٌ",
-      "meaning_ar": "خَيْرٌ يَثْبُتُ فِي الشَّيْءِ أَوْ يَزْدَادُ نَفْعُهُ بِهِ.",
+      "meaning_ar": "ثُبُوتُ الْخَيْرِ أَوْ نَمَاؤُهُ وَزِيَادَةُ نَفْعِهِ فِي شَيْءٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ» مِنْ «ب ر ك». جَمْعُهُ «بَرَكَاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ» مِنْ «ب ر ك»، وَجَمْعُهُ «بَرَكَاتٌ». وَمِنْ مُشْتَقَّاتِ هَذَا الْمَعْنَى «بَارَكَ» وَ«مُبَارَكٌ»."
       ],
       "examples_ar": [
+        "وَلَوْ أَنَّ أَهْلَ الْقُرَى آمَنُوا وَاتَّقَوْا لَفَتَحْنَا عَلَيْهِمْ بَرَكَاتٍ مِنَ السَّمَاءِ وَالْأَرْضِ.",
         "يَرْجُو الْمُعَلِّمُ الْبَرَكَةَ فِي وَقْتِهِ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«الْبَرَكَةَ» مَفْعُولٌ بِهِ. وَ«بَرَكَةٌ» بِفَتْحِ الْبَاءِ وَالرَّاءِ غَيْرُ «بِرْكَةٍ» بِكَسْرِ الْبَاءِ وَسُكُونِ الرَّاءِ، وَهِيَ مَجْمَعُ مَاءٍ.",
+      "usage_note_ar": "«أَهْلَ» اسْمُ «أَنَّ» وَهُوَ مُضَافٌ، وَجُمْلَةُ «آمَنُوا» خَبَرُهَا. اللَّامُ فِي «لَفَتَحْنَا» لِجَوَابِ «لَوْ»، وَ«بَرَكَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَفِي مِثَالِ الْمُعَلِّمِ «الْبَرَكَةَ» مَفْعُولٌ بِهِ. «بَرَكَةٌ» بِفَتْحِ الْبَاءِ وَالرَّاءِ لَا «بِرْكَةٌ» الَّتِي يَجْتَمِعُ فِيهَا الْمَاءُ.",
       "collocations": [
+        "الْبَرَكَةُ فِي الرِّزْقِ",
+        "بَرَكَاتُ السَّمَاءِ وَالْأَرْضِ",
         "بَرَكَةُ الْوَقْتِ",
         "بَرَكَةُ الرِّزْقِ"
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "نَمَاءُ الْخَيْرِ: فِي مَعْنَى الزِّيَادَةِ."
+      ],
+      "antonyms": [
+        "مَحْقٌ: فِي سِيَاقِ زَوَالِ الْبَرَكَةِ."
+      ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -54,11 +62,32 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برك",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya96.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya276.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=49",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برك"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=49"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 72,
+        "printed_page": 68,
+        "printed_headword": "بَرَكَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 72,
+        "printed_page": 68,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u02_013",

@@ -565,6 +565,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                           ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                          (4, 1, 8, 14, 169, 187))
                         self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/البرنامج",
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
                             "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البرنامج+|+البرنامج",
