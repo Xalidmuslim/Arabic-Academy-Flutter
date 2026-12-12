@@ -25,3 +25,13 @@ class Printed75Test(unittest.TestCase):
         self.assertIn(N("تَاجِرَيْنِ"),d["examples_ar"][0])
         self.assertEqual(e["example_evidence"][:3],["printed_source_example"]*3)
         self.assertEqual(read("entries_nouns_time_planning_20261026.json","editorial_time_20261026_021")["arabic"],e["arabic"])
+
+    def test_right_tail_matches_the_print_and_carries_talin_across_columns(self):
+        a=read("entries_bayna_textbook_v1u6_20261209.json","bayna_textbook_v1u6_009")
+        b=read("entries_bayna_print75_20261212.json","bayna_print75_20261212_007")
+        c=read("entries_bayna_print75_20261212.json","bayna_print75_20261212_008")
+        self.assertIn(N("الْيَوْمَ التَّاسِعَ"),a["examples_ar"][0])
+        self.assertIn(N("ظَنَّهُ ذَا قِيمَةٍ"),b["examples_ar"][0])
+        self.assertEqual(c["arabic"],N("تَالٍ"))
+        self.assertEqual(c["example_evidence"],["printed_source_example"]*3)
+        self.assertIn(N("وَبِالتَّالِي"),c["examples_ar"][2])
