@@ -251,22 +251,26 @@
     {
       "id": "bayna_textbook_v1u13_008",
       "arabic": "تَذَاكِرُ",
-      "meaning_ar": "وَثَائِقُ تُثْبِتُ حَقَّ حَامِلِهَا فِي السَّفَرِ أَوِ الدُّخُولِ إِلَى مَكَانٍ.",
+      "meaning_ar": "بِطَاقَاتٌ تُتِيحُ لِحَامِلِيهَا السَّفَرَ أَوِ الدُّخُولَ إِلَى مَكَانٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «تَفَاعِلَ»، مُفْرَدُهُ «تَذْكِرَةٌ»، مِنْ «ذ ك ر». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «تَفَاعِلُ»؛ مُفْرَدُهُ «تَذْكِرَةٌ» وَهِيَ مُؤَنَّثَةٌ، وَالْجَذْرُ «ذ ك ر». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ لَا يُنَوَّنُ وَيُجَرُّ بِالْفَتْحَةِ إِلَّا مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بِطَاقَاتُ سَفَرٍ: فِي الرِّحْلَاتِ.",
+        "بِطَاقَاتُ دُخُولٍ: فِي دُخُولِ الْقَاعَاتِ وَنَحْوِهَا."
+      ],
       "antonyms": [],
       "collocations": [
         "تَذَاكِرُ السَّفَرِ",
+        "حَجْزُ التَّذَاكِرِ",
         "تَذَاكِرُ الدُّخُولِ"
       ],
       "examples_ar": [
         "اِشْتَرَيْنَا تَذَاكِرَ لِلرِّحْلَةِ.",
         "تَأَكَّدْتُ مِنَ التَّذَاكِرِ قَبْلَ السَّفَرِ."
       ],
-      "usage_note_ar": "تُلَاحَظُ الْفَتْحَةُ فِي «اِشْتَرَيْنَا تَذَاكِرَ»، وَالْكَسْرَةُ مَعَ «الْ» فِي «مِنَ التَّذَاكِرِ».",
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «تَذْكِرَةٌ». وَفِي الْمِثَالِ الْأَوَّلِ «تَذَاكِرَ» مَفْعُولٌ بِهِ، وَفِي الثَّانِي «التَّذَاكِرِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِدُخُولِ «أَلْ». وَلَا يُخْلَطُ بَيْنَ «تَذَاكِرُ» الْجَمْعِ، وَ«تَذَاكَرَ» الْفِعْلِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -305,7 +309,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=133"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "printed_headword": "تَذَاكِرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَذْكِرَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u13_010",

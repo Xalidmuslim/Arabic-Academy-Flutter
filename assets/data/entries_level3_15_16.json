@@ -3141,21 +3141,29 @@
     {
       "id": "l3u16_030",
       "arabic": "تَذَكَّرَ",
-      "meaning_ar": "عَادَتْ إِلَى ذِهْنِهِ مَعْلُومَةٌ كَانَ يَعْرِفُهَا.",
+      "meaning_ar": "اِسْتَحْضَرَ فِي ذِهْنِهِ أَمْرًا كَانَ يَعْرِفُهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَذَكَّرُ"
+        "فِعْلٌ مِنْ «ذ ك ر» عَلَى «تَفَعَّلَ»: تَذَكَّرَ، يَتَذَكَّرُ، تَذَكُّرٌ، تَذَكَّرْ. وَاسْمُ الْفَاعِلِ «مُتَذَكِّرٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، أَوْ يَأْتِي بَعْدَهُ مَصْدَرٌ مُؤَوَّلٌ مِنْ «أَنَّ» وَمَعْمُولَيْهَا."
       ],
       "collocations": [
         "تَذَكَّرَ الْمَوْعِدَ",
+        "تَذَكَّرَ مَا فَعَلَ",
         "تَذَكَّرَ أَمْرًا"
       ],
       "examples_ar": [
-        "تَذَكَّرَ وَلِيدٌ مَوْعِدَ اللِّقَاءِ."
+        "تَذَكَّرْتُ أَنِّي لَمْ أَعْمَلِ الْوَاجِبَ.",
+        "﴿يَوْمَ يَتَذَكَّرُ الْإِنْسَانُ مَا سَعَى﴾",
+        "تَذَكَّرَ وَلِيدٌ مَوْعِدَ اللِّقَاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "اِسْتَحْضَرَ: إِذَا كَانَ الِاسْتِحْضَارُ فِي الذِّهْنِ.",
+        "ذَكَرَ: إِذَا أُرِيدَ الِاسْتِحْضَارُ، لَا الذِّكْرُ بِاللِّسَانِ فَقَطْ."
+      ],
+      "antonyms": [
+        "نَسِيَ: فِي مُقَابَلَةِ اسْتِحْضَارِ مَا سَبَقَتْ مَعْرِفَتُهُ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الشَّاهِدِ الْأَوَّلِ الْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنِّي» وَمَا بَعْدَهَا مَفْعُولٌ بِهِ، وَ«أَعْمَلِ» مَجْزُومٌ بِالسُّكُونِ، وَحُرِّكَ بِالْكَسْرِ لِالْتِقَاءِ السَّاكِنَيْنِ. وَفِي الْآيَةِ «يَوْمَ» ظَرْفٌ، وَ«الْإِنْسَانُ» فَاعِلٌ، وَ«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ. وَفِي مِثَالِ وَلِيدٍ «مَوْعِدَ» مَفْعُولٌ بِهِ. وَ«ذَكَّرَ غَيْرَهُ» جَعَلَهُ يَتَذَكَّرُ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3197,7 +3205,32 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura79-aya35.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "printed_headword": "تَذَكَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

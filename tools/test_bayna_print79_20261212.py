@@ -66,3 +66,24 @@ class Printed79Test(unittest.TestCase):
                 if entry_id == "editorial_verbs_nature_20261025_021":
                     self.assertIn(N("اسْتُخْرِجَ النَّفْطُ"), row["examples_ar"][1])
                     self.assertIn(N("نَائِبُ فَاعِلٍ"), row["usage_note_ar"])
+
+    def test_left_column_has_separate_headwords_and_checked_citations(self):
+        self.assertEqual(
+            [x["arabic"] for x in self.rows[6:]],
+            list(map(N, ["تَدْفِيقٌ", "تَدَهْوَرَ", "تَدَيُّنٌ", "تَدَيَّنَ", "تَذَمَّرَ", "تُرَابٌ"])),
+        )
+        self.assertNotEqual(self.rows[8]["id"], self.rows[9]["id"])
+        self.assertEqual(self.rows[8]["source_provenance"]["cross_reference"], N("تَدَيَّنَ"))
+        self.assertIn(N("تِرْبَانٌ"), self.rows[-1]["grammar"][0])
+        self.assertIn("https://sunnah.com/abudawud:5116", self.rows[-1]["sources"])
+        self.assertIn(N("وَيَقُولُ الْكَافِرُ يَا لَيْتَنِي كُنْتُ تُرَابًا"), self.rows[-1]["examples_ar"][1])
+        for file, entry_id in [
+            ("entries_bayna_textbook_v1u13_20261209.json", "bayna_textbook_v1u13_008"),
+            ("entries_level3_15_16.json", "l3u16_030"),
+            ("entries.json", "l1u13_003"),
+            ("entries_bayna_textbook_v3u14_20261207.json", "bayna_textbook_v3u14_020"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                self.assertEqual(row["source_provenance"]["printed_page"], 79)
+                self.assertTrue(row["book_references"])
