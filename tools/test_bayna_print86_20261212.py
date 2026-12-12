@@ -43,3 +43,18 @@ class Printed86Test(unittest.TestCase):
         self.assertEqual(meet["examples_ar"][0], N("تَقَابَلَ الصَّدِيقَانِ بَعْدَ طُولِ فِرَاقٍ."))
         self.assertTrue(thought["book_references"])
         self.assertTrue(excel["book_references"])
+
+    def test_right_ending_keeps_all_five_headwords_and_the_exact_verse_boundaries(self):
+        fight = get("entries_bayna_textbook_v2u09_20261210.json", "bayna_textbook_v2u09_015")
+        age = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_010")
+        converge = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_011")
+        reports = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_012")
+        share = get("entries_verbs_social_20261025.json", "editorial_verbs_social_20261025_028")
+        for r in [fight, age, converge, reports, share]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 86)
+        self.assertEqual(fight["examples_ar"][1], N("وَإِنْ طَائِفَتَانِ مِنَ الْمُؤْمِنِينَ اقْتَتَلُوا فَأَصْلِحُوا بَيْنَهُمَا"))
+        self.assertEqual(share["examples_ar"][2], N("تَقَاسَمُوا بِاللَّهِ لَنُبَيِّتَنَّهُ وَأَهْلَهُ"))
+        self.assertEqual(share["source_provenance"]["quran_reference"], "27:49")
+        self.assertEqual(reports["source_provenance"]["cross_reference"], N("تَقْرِيرٌ"))
+        self.assertEqual(reports["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertTrue(fight["book_references"])
