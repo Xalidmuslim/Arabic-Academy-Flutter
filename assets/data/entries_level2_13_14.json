@@ -1261,20 +1261,25 @@
     {
       "id": "l2u13_023",
       "arabic": "عُضْوٌ",
-      "meaning_ar": "شَخْصٌ يَنْتَمِي إِلَى مَجْمُوعَةٍ أَوْ جُزْءٌ مِنَ الْجِسْمِ.",
+      "meaning_ar": "شَخْصٌ يَنْتَمِي إِلَى جَمَاعَةٍ مُنَظَّمَةٍ، كَفَرِيقٍ أَوْ مَجْلِسٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْضَاءٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ع ض و». جَمْعُهُ «أَعْضَاءٌ»، وَمُثَنَّاهُ «عُضْوَانِ» وَ«عُضْوَيْنِ»."
       ],
       "collocations": [
         "عُضْوُ الْمُنَظَّمَةِ"
       ],
       "examples_ar": [
-        "أَصْبَحَ صَدِيقِي عُضْوًا فِي الْفَرِيقِ."
+        "أَصْبَحَ صَدِيقِي عُضْوًا فِي الْفَرِيقِ.",
+        "الْقَلْبُ عُضْوٌ مِنْ أَعْضَاءِ الْجِسْمِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جُزْءٌ مِنَ الْجِسْمِ: فِي الْمَعْنَى الْبَدَنِيِّ، وَهُوَ تَفْسِيرٌ أَعَمُّ مِنَ اللَّفْظِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "جُزْءٌ مِنَ الْجِسْمِ، كَالْقَلْبِ أَوِ الْيَدِ."
+      ],
+      "usage_note_ar": "«عُضْوًا» خَبَرُ «أَصْبَحَ» فِي الْمِثَالِ الْأَوَّلِ، وَ«عُضْوٌ» خَبَرٌ لِـ«الْقَلْبُ» فِي الثَّانِي. وَفِي الدَّرْسِ «عُضْوٍ» مُضَافٌ إِلَيْهِ بَعْدَ «كُلِّ». لَا ضِدَّ لَفْظِيًّا لِلْعُضْوِ الْبَدَنِيِّ، وَ«غَيْرُ عُضْوٍ» نَفْيٌ لِلِانْتِمَاءِ، لَا ضِدٌّ مُعْجَمِيٌّ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1295,10 +1300,29 @@
           "index": 23,
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; candidate thematic membership only; official print glossary not checked"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 15,
+          "index": 43,
+          "printed_glossary_position": 18,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "عُضْو",
+          "attribution_note": "Print 377: وَإِلَى كُلِّ عُضْوٍ مِنْ أَعْضَائِهِ. Anatomical part, not membership; preserve both senses.",
+          "printed_lesson_page": 377,
+          "pdf_lesson_page": 161
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عضو"
+      ]
     },
     {
       "id": "l2u13_024",

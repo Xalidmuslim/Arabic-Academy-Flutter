@@ -105,6 +105,11 @@ class NewDomainNounsTest(unittest.TestCase):
                                  (4, 1, 6, 17))
                 self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (201, 219, 125, 143))
+            elif entry["id"] == "editorial_time_20261026_012":
+                ref, = entry["book_references"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"]), (4, 2, 15, 19))
+                self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                  ref["printed_lesson_page"], ref["pdf_lesson_page"]), (435, 219, 377, 161))
             else:
                 self.assertEqual(entry["book_references"], [], lemma)
             if entry["id"] == "editorial_time_20261026_004":
@@ -154,6 +159,12 @@ class NewDomainNounsTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط",
+                ])
+            elif entry["id"] == "editorial_time_20261026_012":
+                self.assertEqual(entry["sources"], [
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد",
                 ])
             else:
                 if entry["id"] == "editorial_time_20261026_073":

@@ -1883,22 +1883,51 @@
     {
       "id": "ind_adjective_material_20261025_084",
       "arabic": "طَرِيٌّ",
-      "meaning_ar": "لَيِّنٌ وَرَطْبٌ وَلَمْ يَيْبَسْ أَوْ يَفْقِدْ نَضَارَتَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَيِّنٌ لَمْ يَيْبَسْ أَوْ يَصِرْ قَاسِيًا.",
+      "additional_meanings_ar": [
+        "فِي وَصْفِ الطَّعَامِ: حَدِيثٌ، لَمْ يَفْقِدْ نَضَارَتَهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ طَرِيَّةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ»، مِنْ مَادَّةِ «الطَّرَاوَةِ». الْمُذَكَّرُ «طَرِيٌّ» وَالْمُؤَنَّثُ «طَرِيَّةٌ»."
       ],
       "collocations": [
         "خُبْزٌ طَرِيٌّ"
       ],
       "examples_ar": [
-        "اِشْتَرَى الْوَلَدُ خُبْزًا طَرِيًّا."
+        "اِشْتَرَى الْوَلَدُ خُبْزًا طَرِيًّا.",
+        "أَكَلَ الطِّفْلُ خُبْزًا طَرِيًّا."
       ],
-      "usage_note_ar": "يَرِدُ لِلْخُبْزِ وَالْفَوَاكِهِ وَالْمَوَادِّ اللَّيِّنَةِ.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "يَرِدُ لِلْخُبْزِ وَالْفَوَاكِهِ وَالْمَوَادِّ اللَّيِّنَةِ. فِي مِثَالِ الشِّرَاءِ وَمِثَالِ الْأَكْلِ «خُبْزًا» مَفْعُولٌ بِهِ وَ«طَرِيًّا» نَعْتٌ مَنْصُوبٌ. وَفِي الدَّرْسِ «طَرِيًّا» نَعْتٌ لِـ«لَحْمًا». اللُّيُونَةُ صِفَةُ الْمَلْمَسِ، وَالطَّزَاجَةُ صِفَةُ الْحَالِ وَقُرْبِ الْعَهْدِ.",
+      "synonyms": [
+        "لَيِّنٌ: فِي مَعْنَى عَدَمِ الصَّلَابَةِ.",
+        "طَازَجٌ: فِي وَصْفِ الطَّعَامِ الْحَدِيثِ."
+      ],
+      "antonyms": [
+        "يَابِسٌ: فِي مُقَابَلَةِ اللُّيُونَةِ وَالرُّطُوبَةِ.",
+        "بَائِتٌ: فِي سِيَاقِ الْخُبْزِ الْحَدِيثِ وَمَا بَقِيَ مِنْ يَوْمٍ سَابِقٍ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 15,
+          "index": 42,
+          "printed_glossary_position": 17,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "طَرِيّ",
+          "attribution_note": "Print 377: وَنَأْكُلُ مِنْهُ لَحْمًا طَرِيًّا. Fresh or tender food; retain the distinct soft-material usage.",
+          "printed_lesson_page": 377,
+          "pdf_lesson_page": 161
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرو"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 2
     },
