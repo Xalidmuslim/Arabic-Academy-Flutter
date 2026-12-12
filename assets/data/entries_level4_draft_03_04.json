@@ -891,20 +891,28 @@
     {
       "id": "l4draft03_022",
       "arabic": "تَحْدِيثٌ",
-      "meaning_ar": "إِضَافَةُ تَغْيِيرَاتٍ لِتَصْحِيحِ شَيْءٍ أَوْ تَحْسِينِهِ.",
+      "meaning_ar": "تَجْدِيدُ شَيْءٍ وَجَعْلُهُ مُوَافِقًا لِلطُّرُقِ أَوِ الْوَسَائِلِ الْحَدِيثَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح د ث»: حَدَّثَ يُحَدِّثُ تَحْدِيثًا. وَيُجْمَعُ عَلَى «تَحْدِيثَاتٍ» إِذَا أُرِيدَتْ مَرَّاتٌ أَوْ نُسَخٌ مُتَعَدِّدَةٌ."
       ],
       "collocations": [
+        "تَحْدِيثُ الْمَصَانِعِ",
         "تَحْدِيثُ الْبَرْنَامَجِ"
       ],
       "examples_ar": [
+        "تَعْمَلُ الدَّوْلَةُ عَلَى تَحْدِيثِ الْمَصَانِعِ.",
         "أَصْدَرَ الْفَرِيقُ تَحْدِيثًا جَدِيدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَجْدِيدٌ: فِي تَحْدِيثِ الْوَسَائِلِ وَالطُّرُقِ."
+      ],
+      "antonyms": [
+        "إِبْقَاءٌ عَلَى الْقَدِيمِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّجْدِيدِ."
+      ],
+      "additional_meanings_ar": [
+        "فِي التِّقْنِيَةِ: تَغْيِيرٌ يُدْخَلُ عَلَى بَرْنَامَجٍ لِتَصْحِيحِ خَلَلٍ أَوْ إِضَافَةِ مَزِيَّةٍ."
+      ],
+      "usage_note_ar": "«تَحْدِيثِ» مَجْرُورٌ بِـ«عَلَى»، وَ«الْمَصَانِعِ» مُضَافٌ إِلَيْهِ. وَ«تَحْدِيثًا» مَفْعُولٌ بِهِ فِي مِثَالِ الْفَرِيقِ. «حَدَّثَ الْمَصْنَعَ» جَعَلَهُ أَحْدَثَ، وَ«حَدَّثَهُ عَنْ أَمْرٍ» أَخْبَرَهُ بِهِ؛ وَالسِّيَاقُ يُمَيِّزُ الْمَعْنَيَيْنِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -928,7 +936,33 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدث",
+        "https://www.arabicterminology.com/?book=All&f%5B0%5D=field_bookname%3A%D9%85%D8%B9%D8%AC%D9%85+%D8%A7%D9%84%D9%84%D8%BA%D8%A9+%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B5%D8%B1%D8%A9&page=3&search=%D8%A5%D8%AD%D8%B3%D8%A7%D9%86"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْدِيثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft03_023",

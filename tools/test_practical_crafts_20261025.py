@@ -40,6 +40,8 @@ class PracticalCraftCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حذر",
+                    "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya28.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya30.html",
                 ])
             elif item["id"] == "editorial_crafts_20261025_060":
                 self.assertEqual(item["sources"], [

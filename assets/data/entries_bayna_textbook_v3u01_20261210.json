@@ -183,27 +183,34 @@
     {
       "id": "bayna_textbook_v3u01_008",
       "arabic": "تَحَدَّى",
-      "meaning_ar": "طَلَبَ مِنْ غَيْرِهِ أَنْ يُظْهِرَ قُدْرَتَهُ عَلَى عَمَلٍ أَوْ أَنْ يَأْتِيَ بِمِثْلِ عَمَلٍ.",
+      "meaning_ar": "طَلَبَ مِنْ غَيْرِهِ أَنْ يُبَارِيَهُ أَوْ أَنْ يُبْدِيَ قُدْرَتَهُ عَلَى عَمَلٍ.",
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ عَلَى «تَفَعَّلَ» مِنْ «ح د و». الْمَاضِي «تَحَدَّى»، وَالْمُضَارِعُ «يَتَحَدَّى»، وَالْأَمْرُ «تَحَدَّ»، وَالْمَصْدَرُ «تَحَدٍّ». اِسْمُ الْفَاعِلِ «مُتَحَدٍّ»."
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ عَلَى «تَفَعَّلَ» مِنْ «ح د و». الْمَاضِي «تَحَدَّى»، وَالْمُضَارِعُ «يَتَحَدَّى»، وَالْأَمْرُ «تَحَدَّ»، وَالْمَصْدَرُ «تَحَدٍّ». اسْمُ الْفَاعِلِ «مُتَحَدٍّ» وَاسْمُ الْمَفْعُولِ «مُتَحَدًّى»."
       ],
       "examples_ar": [
+        "تَحَدَّى اللَّهُ الْمُشْرِكِينَ بِأَنْ يَأْتُوا بِآيَةٍ مِثْلِ آيَاتِ الْقُرْآنِ الْكَرِيمِ.",
         "تَحَدَّى اللَّاعِبُ زَمِيلَهُ أَنْ يَحُلَّ اللُّغْزَ."
       ],
-      "usage_note_ar": "«اللَّاعِبُ» فَاعِلٌ، وَ«زَمِيلَهُ» مَفْعُولٌ بِهِ، وَ«يَحُلَّ» مَنْصُوبٌ بِـ«أَنْ». وَإِذَا كَانَ الْمَفْعُولُ عَقَبَةً، فَالْمَعْنَى مُوَاجَهَتُهَا، لَا دَعْوَتُهَا إِلَى الْمُنَافَسَةِ.",
+      "usage_note_ar": "«الْمُشْرِكِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ. وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنْ يَأْتُوا» مَجْرُورٌ بِالْبَاءِ، وَ«مِثْلِ» نَعْتٌ مَجْرُورٌ. وَهَذَا شَاهِدُ الْكِتَابِ وَلَيْسَ نَصَّ آيَةٍ. وَفِي مِثَالِ اللَّاعِبِ «زَمِيلَهُ» مَفْعُولٌ بِهِ، وَالَاسْتِعْمَالُ بِلَا بَاءٍ جَائِزٌ.",
       "collocations": [
         "تَحَدَّى خَصْمَهُ",
+        "تَحَدَّى الْعَقَبَةَ",
         "تَحَدَّى الصِّعَابَ"
       ],
       "synonyms": [
+        "دَعَاهُ إِلَى الْمُنَافَسَةِ: فِي طَلَبِ الْمُبَارَاةِ.",
         "وَاجَهَ: إِذَا كَانَ الْمَفْعُولُ عَقَبَةً."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "أَحْجَمَ عَنْهَا: مُقَابِلٌ سِيَاقِيٌّ لِمُوَاجَهَةِ الْعَقَبَةِ."
+      ],
       "additional_meanings_ar": [
+        "تَحَدَّى الْعَقَبَةَ: وَاجَهَهَا وَحَاوَلَ التَّغَلُّبَ عَلَيْهَا.",
         "وَاجَهَ عَقَبَةً وَسَعَى إِلَى تَجَاوُزِهَا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -242,7 +249,26 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=28",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحَدَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u01_009",

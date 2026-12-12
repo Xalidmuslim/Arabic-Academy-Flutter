@@ -49,3 +49,16 @@ class Printed77Test(unittest.TestCase):
         self.assertIn(N("مِنْ تَحْتُ"), c["grammar"][0])
         self.assertEqual(c["examples_ar"][1], N("﴿لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ الثَّرَى﴾"))
         self.assertEqual(c["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
+
+    def test_left_opening_distinguishes_modernizing_specifying_and_warning(self):
+        a = read("entries_bayna_textbook_v3u01_20261210.json", "bayna_textbook_v3u01_008")
+        b = read("entries_level4_draft_03_04.json", "l4draft03_022")
+        c = read("entries_bayna_print77_20261212.json", "bayna_print77_20261212_014")
+        d = read("entries_practical_crafts_20261025.json", "editorial_crafts_20261025_046")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (77, 81))
+        self.assertIn(N("تَحْدِيثِ الْمَصَانِعِ"), b["examples_ar"][0])
+        self.assertEqual(c["source_provenance"]["cross_reference"], N("حَدَّدَ"))
+        self.assertEqual(c["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(d["examples_ar"][2], N("﴿وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ﴾"))
+        self.assertEqual(d["book_references"][0]["printed_glossary_page"], 201)

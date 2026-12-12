@@ -1084,20 +1084,26 @@
     {
       "id": "editorial_crafts_20261025_046",
       "arabic": "تَحْذِيرٌ",
-      "meaning_ar": "إِخْبَارُ شَخْصٍ بِخَطَرٍ مُحْتَمَلٍ لِيَحْتَاطَ لَهُ وَيَتَجَنَّبَ الضَّرَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَنْبِيهٌ قَوِيٌّ إِلَى خَطَرٍ لِيَحْتَاطَ لَهُ الْمُخَاطَبُ.",
+      "additional_meanings_ar": [
+        "بَيَانٌ شَدِيدٌ يُفِيدُ التَّنْبِيهَ إِلَى مَحْذُورٍ أَوِ النَّهْيَ عَنْ فِعْلٍ."
+      ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح ذ ر»: «حَذَّرَ يُحَذِّرُ تَحْذِيرًا». يُقَالُ «حَذَّرَ فُلَانًا مِنَ الْخَطَرِ»، فَيَنْصِبُ الشَّخْصَ وَيَذْكُرُ الْخَطَرَ بَعْدَ «مِنْ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح ذ ر»: حَذَّرَ يُحَذِّرُ تَحْذِيرًا. جَمْعُهُ «تَحْذِيرَاتٌ». وَيُقَالُ «حَذَّرَهُ الشَّيْءَ» أَوْ «حَذَّرَهُ مِنَ الشَّيْءِ»."
       ],
       "collocations": [
+        "تَحْذِيرٌ مِنَ الْخَطَرِ",
         "لَافِتَةُ تَحْذِيرٍ",
         "التَّحْذِيرُ مِنْ خَطَرٍ"
       ],
       "examples_ar": [
+        "هُنَاكَ تَحْذِيرٌ بِالِابْتِعَادِ عَنْ أَمَاكِنِ الْخَطَرِ.",
+        "اقْرَأْ هَذَا التَّحْذِيرَ؛ فَالتَّدْخِينُ مَمْنُوعٌ.",
+        "﴿وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ﴾",
         "وَضَعَ الْمَسْؤُولُ تَحْذِيرًا عِنْدَ الْمَدْخَلِ.",
         "جَاءَ التَّحْذِيرُ مِنَ السَّيْلِ قَبْلَ وُصُولِهِ."
       ],
-      "usage_note_ar": "يَكُونُ شَفَهِيًّا أَوْ مَكْتُوبًا أَوْ بِعَلَامَةٍ. «تَحْذِيرًا» مَفْعُولٌ بِهِ فِي مِثَالِ الْمَدْخَلِ، وَ«التَّحْذِيرُ» فَاعِلٌ مَرْفُوعٌ فِي مِثَالِ السَّيْلِ. وَالتَّحْذِيرُ فِعْلُ مَنْ يُنَبِّهُ، أَمَّا الْحَذَرُ فَحَالُ مَنْ يَحْتَاطُ.",
+      "usage_note_ar": "«هُنَاكَ» خَبَرٌ مُقَدَّمٌ وَ«تَحْذِيرٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«هَذَا» فِي «اقْرَأْ هَذَا التَّحْذِيرَ» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ؛ وَ«التَّحْذِيرَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ كَافُ الْخِطَابِ وَ«نَفْسَهُ» مَفْعُولَانِ. وَالْبَاءُ فِي «بِالِابْتِعَادِ» تَذْكُرُ مَا يُطْلَبُ، وَ«مِنْ» فِي «مِنَ السَّيْلِ» تَذْكُرُ الْخَطَرَ.",
       "synonyms": [
         "تَنْبِيهٌ إِلَى خَطَرٍ: فِي سِيَاقِ الدَّعْوَةِ إِلَى الْحَذَرِ.",
         "إِنْذَارٌ: فِي التَّحْذِيرِ مِنْ أَمْرٍ يُخْشَى وُقُوعُهُ."
@@ -1125,10 +1131,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حذر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حذر",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya28.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya30.html"
       ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْذِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_crafts_20261025_047",
