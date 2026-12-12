@@ -92,3 +92,14 @@ class Printed77Test(unittest.TestCase):
         self.assertIn(N("الْجِدَارَ"), d["examples_ar"][0])
         self.assertEqual(d["examples_ar"][1], N("﴿يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِنْ يُوسُفَ وَأَخِيهِ﴾"))
         self.assertEqual(d["example_evidence"], ["printed_source_example"] * 2)
+
+    def test_left_tail_completes_printed_page_without_false_examples(self):
+        a = read("entries_level4_draft_03_04.json", "l4draft03_023")
+        b = read("entries_bayna_textbook_v4u06_20261211.json", "bayna_textbook_v4u06_008")
+        for r, verb in ((a, "حَسَّنَ"), (b, "حَصَّلَ")):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (77, 81))
+            self.assertEqual(r["source_provenance"]["cross_reference"], N(verb))
+            self.assertEqual(set(r["example_evidence"]), {"editorial_example_i3rab_reviewed"})
+        self.assertIn(N("تَحْسِينِ السُّرْعَةِ"), a["examples_ar"][0])
+        self.assertIn(N("تَحْصِيلَ الرُّسُومِ"), b["examples_ar"][1])
+        self.assertTrue(b["book_references"])

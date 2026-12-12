@@ -272,28 +272,30 @@
     {
       "id": "bayna_textbook_v4u06_008",
       "arabic": "تَحْصِيلٌ",
-      "meaning_ar": "حُصُولُ الْمَرْءِ عَلَى عِلْمٍ أَوْ مَهَارَةٍ بِالدَّرْسِ وَالسَّعْيِ.",
+      "meaning_ar": "الْحُصُولُ عَلَى شَيْءٍ بِالطَّلَبِ وَالسَّعْيِ، كَاكْتِسَابِ الْعِلْمِ بِالدِّرَاسَةِ.",
       "additional_meanings_ar": [
+        "فِي سِيَاقِ الْمَالِ: جَمْعُ مَا يَجِبُ دَفْعُهُ مِنْ رُسُومٍ أَوْ أَمْوَالٍ.",
         "أَخْذُ الْمَالِ الْمُسْتَحَقِّ أَوْ جَمْعُهُ، نَحْوَ تَحْصِيلِ الرُّسُومِ."
       ],
       "grammar": [
         "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» لِـ«حَصَّلَ يُحَصِّلُ»، مِنْ «ح ص ل». يُضَافُ إِلَى مَا يُحَصَّلُ، نَحْوَ «تَحْصِيلُ الْعِلْمِ»."
       ],
       "synonyms": [
-        "اكْتِسَابٌ: فِي الْعِلْمِ وَالْمَهَارَةِ.",
-        "جِبَايَةٌ: فِي سِيَاقِ الرُّسُومِ وَالضَّرَائِبِ."
+        "اِكْتِسَابٌ: فِي الْعِلْمِ وَالْمَهَارَةِ.",
+        "جِبَايَةٌ: فِي سِيَاقِ الرُّسُومِ وَالضَّرَائِبِ.",
+        "اكْتِسَابٌ: فِي الْعِلْمِ وَالْمَهَارَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "التَّحْصِيلُ الدِّرَاسِيُّ",
-        "تَحْصِيلُ الْعِلْمِ",
-        "تَحْصِيلُ الرُّسُومِ"
+        "تَحْصِيلُ الرُّسُومِ",
+        "تَحْصِيلُ الْعِلْمِ"
       ],
       "examples_ar": [
         "يَهْتَمُّ الطَّالِبُ بِالتَّحْصِيلِ الدِّرَاسِيِّ.",
         "تَوَلَّى الْمُوَظَّفُ تَحْصِيلَ الرُّسُومِ."
       ],
-      "usage_note_ar": "«التَّحْصِيلِ» مَجْرُورٌ بِالْبَاءِ فِي الْأَوَّلِ، وَ«الدِّرَاسِيِّ» نَعْتُهُ. وَ«تَحْصِيلَ» مَفْعُولٌ بِهِ فِي الثَّانِي، وَهُوَ مُضَافٌ إِلَى «الرُّسُومِ». يَدُلُّ «التَّحْصِيلُ» عَلَى الْحُصُولِ عَلَى شَيْءٍ، وَ«التَّدْرِيبُ» عَلَى الْمُمَارَسَةِ لِتَنْمِيَةِ مَهَارَةٍ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَصَّلَ». وَفِي مِثَالِ الطَّالِبِ «الدِّرَاسِيِّ» نَعْتٌ مَجْرُورٌ، وَفِي مِثَالِ الْمُوَظَّفِ «تَحْصِيلَ» مَفْعُولٌ بِهِ وَ«الرُّسُومِ» مُضَافٌ إِلَيْهِ. «حَصَلَ الشَّيْءُ» يَدُلُّ عَلَى وُقُوعِهِ، وَ«حَصَّلَهُ» يَدُلُّ عَلَى أَنَّهُ أَحْرَزَهُ أَوْ جَمَعَهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -333,9 +335,29 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْصِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَصَّلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u06_010",
