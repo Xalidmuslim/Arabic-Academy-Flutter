@@ -173,22 +173,25 @@
       "arabic": "بِقَاعٌ",
       "meaning_ar": "أَمَاكِنُ أَوْ قِطَعٌ مِنَ الْأَرْضِ، تَتَمَيَّزُ كُلُّ وَاحِدَةٍ مِنْهَا مِمَّا حَوْلَهَا.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» مِنَ الْجَذْرِ «ب ق ع». مُفْرَدُهُ «بُقْعَةٌ» أَوْ «بَقْعَةٌ» فِي مَعْنَى الْمَكَانِ، وَمِنْ جُمُوعِهِ «بُقَعٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» مِنْ «ب ق ع». الْمُفْرَدُ «بُقْعَةٌ» وَ«بَقْعَةٌ»، وَيُجْمَعُ أَيْضًا عَلَى «بُقَعٍ»."
       ],
       "synonyms": [
+        "أَمَاكِنُ، مَوَاضِعُ: إِذَا كَانَ الْمُرَادُ نَوَاحِيَ مِنَ الْأَرْضِ، وَهُمَا أَعَمُّ.",
         "أَمَاكِنُ: فِي الدَّلَالَةِ عَلَى الْمَوَاضِعِ، وَهُوَ أَعَمُّ مِنْ «بِقَاعٍ».",
         "مَوَاضِعُ: إِذَا أُرِيدَتْ أَمَاكِنُ مُعَيَّنَةٌ."
       ],
       "antonyms": [],
       "collocations": [
+        "بِقَاعٌ نَائِيَةٌ",
         "بِقَاعُ الْأَرْضِ",
         "شَتَّى الْبِقَاعِ"
       ],
       "examples_ar": [
+        "زَارَ الرَّحَّالَةُ بِقَاعًا نَائِيَةً.",
         "قَدِمَ الزُّوَّارُ مِنْ بِقَاعٍ مُخْتَلِفَةٍ.",
         "وَصَلَ الْخَبَرُ إِلَى بِقَاعِ الْأَرْضِ."
       ],
-      "usage_note_ar": "«بِقَاعٍ» مَجْرُورَةٌ بِـ«مِنْ» فِي الْأَوَّلِ، وَ«مُخْتَلِفَةٍ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«بِقَاعِ» مَجْرُورَةٌ بِـ«إِلَى» فِي الثَّانِي، وَسَقَطَ تَنْوِينُهَا لِلْإِضَافَةِ. وَيُقَالُ لِلْعَلَامَاتِ اللَّوْنِيَّةِ «بُقَعٌ»، لَا «بِقَاعٌ» فِي هَذَا الْمَعْنَى.",
+      "usage_note_ar": "«بِقَاعًا نَائِيَةً» فِيهِ نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعٍ غَيْرِ عَاقِلٍ. وَكَلِمَةُ «الْبِقَاعُ» قَدْ تَرِدُ اسْمًا لِمَكَانٍ مُعَيَّنٍ، وَلَا يُرَادُ ذَلِكَ فِي كُلِّ اسْتِعْمَالٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -223,15 +226,37 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البُقْعَةُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقع"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بِقَاع",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "بُقْعَة"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_015",

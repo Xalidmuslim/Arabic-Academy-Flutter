@@ -96,29 +96,38 @@
     {
       "id": "bayna_textbook_v3u12_015",
       "arabic": "بَقَاءٌ",
-      "meaning_ar": "اِسْتِمْرَارُ وُجُودِ الشَّيْءِ أَوْ دَوَامُ حَالِهِ.",
+      "meaning_ar": "اسْتِمْرَارُ وُجُودِ الشَّيْءِ أَوْ دَوَامُ حَالِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» بَعْدَ الْإِعْلَالِ مِنْ «بَقِيَ يَبْقَى»، وَجَذْرُهُ «ب ق ي». وَيُضَافُ إِلَى مَا يَسْتَمِرُّ."
+        "مَصْدَرٌ مُذَكَّرٌ مِنَ الْفِعْلِ النَّاقِصِ الْيَائِيِّ «بَقِيَ يَبْقَى» مِنْ «ب ق ي». وَزْنُهُ «فَعَالٌ» قَبْلَ إِعْلَالِ اللَّامِ، وَهَمْزَتُهُ مُنْقَلِبَةٌ عَنْ يَاءٍ بَعْدَ أَلِفٍ زَائِدَةٍ."
       ],
       "examples_ar": [
+        "يَدْعَمُ التَّرْمِيمُ بَقَاءَ الْأَثَرِ التَّارِيخِيِّ.",
         "بَقَاءُ الْمَوَدَّةِ أَمْرٌ مُهِمٌّ."
       ],
-      "usage_note_ar": "«بَقَاءُ» مُبْتَدَأٌ مُضَافٌ، وَ«أَمْرٌ» خَبَرٌ، وَ«مُهِمٌّ» نَعْتٌ. وَ«الْبَقَاءُ» حَالُ مَا يَسْتَمِرُّ، وَ«الْإِبْقَاءُ» جَعْلُهُ يَسْتَمِرُّ.",
+      "usage_note_ar": "«بَقَاءٌ» مَصْدَرُ الْفِعْلِ اللَّازِمِ «بَقِيَ»، وَ«إِبْقَاءٌ» مَصْدَرُ «أَبْقَى» الْمُتَعَدِّي. وَالْمِثَالُ تَعْلِيمِيٌّ؛ فَالطَّبْعُ يَذْكُرُ الْمَصْدَرَ وَيُحِيلُ إِلَى الْفِعْلِ.",
       "collocations": [
-        "بَقَاءُ الْمَوَدَّةِ",
-        "بَقَاءُ الْأَثَرِ"
+        "بَقَاءُ الْأَثَرِ",
+        "الْبَقَاءُ فِي الْبَيْتِ",
+        "بَقَاءُ الْمَوَدَّةِ"
       ],
       "synonyms": [
+        "دَوَامٌ، اسْتِمْرَارٌ: فِي مَعْنَى الْوُجُودِ.",
+        "مُكْثٌ: فِي الْمَكَانِ.",
         "دَوَامٌ",
         "اِسْتِمْرَارٌ"
       ],
       "antonyms": [
+        "فَنَاءٌ، زَوَالٌ: فِي مَعْنَى الْوُجُودِ.",
+        "مُغَادَرَةٌ: فِي الْمَكَانِ.",
         "زَوَالٌ",
         "اِنْقِطَاعٌ: فِي مُقَابَلَةِ الِاسْتِمْرَارِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اسْتِمْرَارُ الْمَكْثِ فِي مَكَانٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -153,11 +162,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بقي-أو-بقى",
+        "https://lisan.digital/ar/kok/بقي/sozluk/lisan",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بَقَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "بَقِيَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u12_016",
