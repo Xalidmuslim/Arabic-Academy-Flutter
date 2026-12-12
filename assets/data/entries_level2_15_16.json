@@ -2195,20 +2195,23 @@
     {
       "id": "l2u16_011",
       "arabic": "بَطَّارِيَّةٌ",
-      "meaning_ar": "جِهَازٌ يَخْزُنُ طَاقَةً وَيُعْطِيهَا لِلْأَجْهِزَةِ عِنْدَ الْحَاجَةِ.",
+      "meaning_ar": "جِهَازٌ يُمِدُّ دَارَةً بِالتَّيَّارِ الْكَهْرَبَائِيِّ، وَمِنْ أَنْوَاعِهِ مَا يَعْمَلُ بِتَفَاعُلَاتٍ كِيمِيَائِيَّةٍ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «بَطَّارِيَّاتٌ»، وَمُثَنَّاهُ «بَطَّارِيَّتَانِ» وَ«بَطَّارِيَّتَيْنِ»."
+        "اسْمٌ مُؤَنَّثٌ مُعَرَّبٌ. جَمْعُهُ «بَطَّارِيَّاتٌ»، وَهُوَ جَمْعُ مُؤَنَّثٍ سَالِمٌ. لَا يُفْتَرَضُ لَهُ جَذْرٌ ثُلَاثِيٌّ بِمُجَرَّدِ صُورَتِهِ."
       ],
       "collocations": [
-        "بَطَّارِيَّةُ الْهَاتِفِ"
+        "بَطَّارِيَّةُ السَّيَّارَةِ",
+        "بَطَّارِيَّةٌ قَابِلَةٌ لِلشَّحْنِ",
+        "بَطَّارِيَّةُ الْهَاتِفِ"
       ],
       "examples_ar": [
-        "شَحَنْتُ بَطَّارِيَّةَ الْهَاتِفِ."
+        "تَوَقَّفَ الْمِذْيَاعُ؛ لِأَنَّ بَطَّارِيَّتَهُ قَدْ نَفِدَتْ.",
+        "شَحَنْتُ بَطَّارِيَّةَ الْهَاتِفِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "فِي «الْبَطَّارِيَّاتِ الْجَافَّةِ» جُرَّ جَمْعُ الْمُؤَنَّثِ السَّالِمُ بِالْكَسْرَةِ، وَ«الْجَافَّةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«الْخَلِيَّةُ» تُسْتَعْمَلُ لِلْوَحْدَةِ الْكَهْرُوكِيمِيَائِيَّةِ، فَلَا تُسَاوِي «الْبَطَّارِيَّةَ» فِي كُلِّ سِيَاقٍ. وَلَا ضِدَّ لَفْظِيًّا لِاسْمِ الْبَطَّارِيَّةِ.",
+      "usage_note_ar": "لَا يُعَادُ شَحْنُ كُلِّ بَطَّارِيَّةٍ. وَقَوْلُنَا «نَفِدَتِ الْبَطَّارِيَّةُ» يُرَادُ بِهِ انْتِهَاءُ شَحْنِهَا، لَا زَوَالُ الْجِهَازِ نَفْسِهِ. وَ«الْخَلِيَّةُ» وَ«الْمُدَّخِرَةُ» لَيْسَتَا مُرَادِفَتَيْنِ مُطْلَقًا لِكُلِّ بَطَّارِيَّةٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2248,9 +2251,34 @@
       ],
       "source_group": "level2_topic_curated_unverified",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطارية",
+        "https://sina.birzeit.edu/qabas/lemma/2022012400",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البطارية"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بَطَّارِيَّة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -381,34 +381,38 @@
       "source_group": "original_printed_bayna_page69_editorial"
     },
     {
-      "id": "bayna_print69_20261212_008",
-      "arabic": "بَضَائِعُ",
-      "meaning_ar": "سِلَعٌ تُعْرَضُ لِلْبَيْعِ أَوْ تُنْقَلُ لِلتِّجَارَةِ.",
+      "id": "bayna_print69_20261212_009",
+      "arabic": "بَضْعَةٌ",
+      "meaning_ar": "قِطْعَةٌ مِنَ اللَّحْمِ، وَيُتَوَسَّعُ فِيهَا فَتَدُلُّ عَلَى جُزْءٍ مِنْ شَيْءٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» مِنْ «بِضَاعَةٍ»، وَالْجَذْرُ «ب ض ع». هُوَ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ، وَبِالْكَسْرَةِ مَعَ إِحْدَاهُمَا."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ب ض ع». مِنْ جَمْعِهِ «بَضْعٌ» وَ«بَضْعَاتٌ»."
       ],
       "synonyms": [
-        "سِلَعٌ: فِي سِيَاقِ الْبَيْعِ وَالشِّرَاءِ."
+        "قِطْعَةٌ",
+        "جُزْءٌ"
       ],
-      "antonyms": [],
+      "antonyms": [
+        "كُلٌّ: مُقَابِلٌ عِنْدَ الْمُقَابَلَةِ بَيْنَ الشَّيْءِ وَجُزْئِهِ."
+      ],
       "collocations": [
-        "شُحْنَةُ بَضَائِعَ",
-        "نَقْلُ الْبَضَائِعِ"
+        "بَضْعَةٌ مِنَ اللَّحْمِ"
       ],
       "examples_ar": [
-        "اشْتَرَى التَّاجِرُ بَضَائِعَ جَدِيدَةً."
+        "إِنَّ فَاطِمَةَ بَضْعَةٌ مِنِّي.",
+        "قَطَعَ الطَّبَّاخُ بَضْعَةً مِنَ اللَّحْمِ."
       ],
-      "usage_note_ar": "يُقَالُ «نَقَلْنَا بَضَائِعَ جَدِيدَةً» بِوَصْفِ الْجَمْعِ غَيْرِ الْعَاقِلِ بِالْمُفْرَدِ الْمُؤَنَّثِ. وَمُفْرَدُهُ «بِضَاعَةٌ»، بِكَسْرِ الْبَاءِ.",
+      "usage_note_ar": "هَذَا الشَّاهِدُ جُزْءٌ مِنْ حَدِيثٍ. وَفِي الشَّاهِدِ «فَاطِمَةَ» اسْمُ «إِنَّ» مَنْصُوبٌ وَ«بَضْعَةٌ» خَبَرُهَا مَرْفُوعٌ. لَا تَدُلُّ هَذِهِ الصِّيغَةُ بِالْفَتْحِ وَالتَّاءِ عَلَى الْعَدَدِ هُنَا.",
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 73,
         "printed_page": 69,
-        "printed_headword": "بَضَائِعُ",
+        "printed_headword": "بِضْع",
         "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
-        "evidence_scope": "standalone_headword_and_cross_reference",
-        "cross_reference": "بِضَاعَة"
+        "evidence_scope": "one_shared_printed_headword_with_sense_specific_witness",
+        "printed_sense_number": 1,
+        "printed_form_group": "بِضْع"
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -416,15 +420,177 @@
         "printed_page": 69,
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
         "checked_on": "2026-12-12",
-        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
-        "evidence_scope": "standalone_headword_and_cross_reference",
-        "editorial_case_ending_not_printed": false
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "one_shared_printed_headword_with_sense_specific_witness",
+        "editorial_case_ending_not_printed": true
       },
       "example_evidence": [
+        "printed_source_example",
         "editorial_example_i3rab_reviewed"
       ],
       "sources": [
-        "https://almougem.com/search.php?mdatabase=lmougem&query=بضاعة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بضع",
+        "https://ar.wikisource.org/wiki/لسان_العرب/بعثط-",
+        "https://sunnah.com/bukhari:3729"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page69_editorial"
+    },
+    {
+      "id": "bayna_print69_20261212_010",
+      "arabic": "بُضْعٌ",
+      "meaning_ar": "لَفْظٌ يُكْنَى بِهِ عَنِ الْجِمَاعِ.",
+      "additional_meanings_ar": [
+        "وَقَدْ يُطْلَقُ فِي لُغَةِ الْعَرَبِ عَلَى الْفَرْجِ، وَيُفَرِّقُ السِّيَاقُ بَيْنَ الْمَعْنَيَيْنِ."
+      ],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ب ض ع». فِي الشَّاهِدِ «بُضْعِ» اسْمٌ مَجْرُورٌ بِـ«فِي»، وَهُوَ مُضَافٌ."
+      ],
+      "synonyms": [
+        "جِمَاعٌ: فِي مَعْنَى الْمُبَاشَرَةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "فِي بُضْعِ أَحَدِكُمْ"
+      ],
+      "examples_ar": [
+        "وَفِي بُضْعِ أَحَدِكُمْ صَدَقَةٌ."
+      ],
+      "usage_note_ar": "يَتَعَيَّنُ مَعْنَى الْجِمَاعِ فِي الشَّاهِدِ بِقَرِينَةِ تَتِمَّةِ الْحَدِيثِ. وَهَذَا غَيْرُ «بِضْعٍ» بِكَسْرِ الْبَاءِ الدَّالِّ عَلَى الْعَدَدِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بِضْع",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "one_shared_printed_headword_with_sense_specific_witness",
+        "printed_sense_number": 2,
+        "printed_form_group": "بِضْع"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "one_shared_printed_headword_with_sense_specific_witness",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بضع",
+        "https://lib.rafed.net/view.php?b_id=2322&page=79&type=c_fbook",
+        "https://sunnah.com/muslim:1006"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page69_editorial"
+    },
+    {
+      "id": "bayna_print69_20261212_011",
+      "arabic": "بُطْءٌ",
+      "meaning_ar": "قِلَّةُ السُّرْعَةِ فِي حَرَكَةٍ أَوْ عَمَلٍ.",
+      "additional_meanings_ar": [
+        "وَقَدْ يَدُلُّ فِي السِّيَاقِ عَلَى التَّوَانِي أَوِ التَّأَخُّرِ."
+      ],
+      "grammar": [
+        "مَصْدَرُ «بَطُؤَ يَبْطُؤُ»، عَلَى «فُعْلٍ» مِنْ «ب ط أ». هُوَ اسْمٌ مُذَكَّرٌ، وَهَمْزَتُهُ مُتَطَرِّفَةٌ تَلِي سَاكِنًا. وَ«إِبْطَاءٌ» مَصْدَرُ «أَبْطَأَ»."
+      ],
+      "synonyms": [
+        "تَبَاطُؤٌ: يَقْرُبُ مِنْهُ عِنْدَ تَنَاقُصِ السُّرْعَةِ.",
+        "تَوَانٍ: فِي سِيَاقِ التَّقْصِيرِ.",
+        "تَأَخُّرٌ: فِي سِيَاقِ الْمَوْعِدِ."
+      ],
+      "antonyms": [
+        "سُرْعَةٌ: فِي الْحَرَكَةِ.",
+        "مُبَادَرَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّوَانِي."
+      ],
+      "collocations": [
+        "يَمْشِي بِبُطْءٍ",
+        "بُطْءُ الْحَرَكَةِ"
+      ],
+      "examples_ar": [
+        "أَصْبَحَ الشَّيْخُ يَمْشِي بِبُطْءٍ لِكِبَرِ سِنِّهِ.",
+        "مَنْ بَطَّأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ."
+      ],
+      "usage_note_ar": "لَا يَدُلُّ كُلُّ بُطْءٍ عَلَى تَقْصِيرٍ؛ فَقَدْ يَمْشِي الْمَرْءُ بِبُطْءٍ لِسَبَبٍ خَارِجٍ عَنْ إِرَادَتِهِ. وَفِي الْحَدِيثِ «عَمَلُهُ» فَاعِلُ «بَطَّأَ» وَ«نَسَبُهُ» فَاعِلُ «يُسْرِعْ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بُطْءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "cross_reference": "أَبْطَأَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://islamweb.net/ar/library/content/122/535/بطأ",
+        "https://sunnah.com/muslim:2699a"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page69_editorial"
+    },
+    {
+      "id": "bayna_print69_20261212_012",
+      "arabic": "بَطَارِقَةٌ",
+      "meaning_ar": "قَادَةٌ مِنَ الرُّومِ كَانُوا يُعْرَفُونَ بِهَذَا اللَّقَبِ قَدِيمًا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَالِلَةٍ»، وَمُفْرَدُهُ «بِطْرِيقٌ». لَفْظٌ مُعَرَّبٌ، وَمَادَّتُهُ الْمُعْجَمِيَّةُ «ب ط ر ق». مِنَ الْجُمُوعِ الْمَعْجَمِيَّةِ أَيْضًا «بَطَارِيقُ» وَ«بَطَارِقُ»."
+      ],
+      "synonyms": [
+        "قَادَةُ الرُّومِ: فِي هَذَا السِّيَاقِ التَّارِيخِيِّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "بَطَارِقَةُ الرُّومِ"
+      ],
+      "examples_ar": [
+        "جَمَعَ النَّجَاشِيُّ بَطَارِقَتَهُ لِيَسْتَشِيرَهُمْ فِي أَمْرِ الْمُسْلِمِينَ."
+      ],
+      "usage_note_ar": "يُفْهَمُ اللَّقَبُ مِنَ السِّيَاقِ؛ لِـ«بِطْرِيقٍ» مَعَانٍ أُخْرَى فِي الْمَعَاجِمِ، مِنْهَا لَقَبٌ كَنَسِيٌّ وَاسْمُ طَائِرٍ. لَا تُحَمِّلْ شَاهِدَ النَّجَاشِيِّ مَعْنَى الطَّائِرِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بَطَارِقَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البطريق"
       ],
       "book_references": [],
       "source_group": "original_printed_bayna_page69_editorial"

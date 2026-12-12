@@ -100,8 +100,8 @@ class PrintedPage68Test(unittest.TestCase):
         self.assertEqual(skin["examples_ar"][0],N("عَلِيٌّ ذُو بَشَرَةٍ دَاكِنَةٍ."))
 
     def test_p69_right_tail_preserves_links_and_records_printed_variant(self):
-        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"][4:8]
-        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بَصَقَ","بَصَمَ","بَصِيصٌ","بَضَائِعُ")])
+        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"][4:7]
+        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بَصَقَ","بَصَمَ","بَصِيصٌ")])
         self.assertEqual(new[1]["source_provenance"]["printed_inflection"],N("يَبْصُمُ"))
         self.assertIn(N("يَبْصِمُ"),new[1]["grammar"][0])
         onion = next(e for e in json.loads((D / "entries.json").read_text())["entries"] if e["id"] == "l1u9_025")
@@ -110,3 +110,19 @@ class PrintedPage68Test(unittest.TestCase):
         fingerprint = next(e for e in json.loads((D / "entries_level4_draft_09_10.json").read_text())["entries"] if e["id"] == "l4u09_009")
         self.assertEqual(fingerprint["source_provenance"]["printed_page"],69)
         self.assertIn(N("فَتَحَ الْهَاتِفَ بِبَصْمَتِهِ."),fingerprint["examples_ar"])
+
+    def test_p69_left_open_separates_three_readings_and_corrects_tijara_forms(self):
+        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"][7:11]
+        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بَضْعَةٌ","بُضْعٌ","بُطْءٌ","بَطَارِقَةٌ")])
+        self.assertEqual([x["source_provenance"].get("printed_sense_number") for x in new], [1,2,None,None])
+        num = next(e for e in json.loads((D / "entries_bayna_textbook_v3u02_20261210.json").read_text())["entries"]
+                   if e["id"] == "bayna_textbook_v3u02_013")
+        self.assertEqual(num["source_provenance"]["printed_sense_number"],3)
+        self.assertTrue(num["examples_ar"][0].endswith(N("بِضْعَ سِنِينَ.")))
+        plural = next(e for e in json.loads((D / "entries_nouns_transport_20261025.json").read_text())["entries"]
+                      if e["id"] == "ind_noun_transport_20261026_082")
+        self.assertEqual(plural["source_provenance"]["printed_page"],69)
+        goods = next(e for e in json.loads((D / "entries_daily_society_20261025.json").read_text())["entries"]
+                     if e["id"] == "editorial_daily_society_20261025_039")
+        self.assertEqual(goods["arabic"],N("بِضَاعَةٌ"))
+        self.assertIn(N("هَٰذِهِ بِضَاعَتُنَا رُدَّتْ إِلَيْنَا."),goods["examples_ar"])

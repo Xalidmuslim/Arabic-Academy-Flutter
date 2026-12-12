@@ -395,6 +395,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول",
                 ])
+            elif entry["id"] == "editorial_daily_society_20261025_039":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 69)
+                self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya65.html", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

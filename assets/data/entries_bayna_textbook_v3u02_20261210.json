@@ -94,23 +94,27 @@
       "arabic": "بِضْعٌ",
       "meaning_ar": "لَفْظٌ لِعَدَدٍ غَيْرِ مُعَيَّنٍ، وَهُوَ فِي الِاسْتِعْمَالِ الْمَشْهُورِ مِنْ ثَلَاثَةٍ إِلَى تِسْعَةٍ.",
       "grammar": [
-        "اِسْمُ عَدَدٍ عَلَى «فِعْلٍ» مِنْ «ب ض ع». يُقَالُ «بِضْعَةُ أَيَّامٍ» لِأَنَّ «يَوْمًا» مُذَكَّرٌ، وَ«بِضْعُ سَنَوَاتٍ» لِأَنَّ «سَنَةً» مُؤَنَّثَةٌ."
+        "اسْمُ عَدَدٍ عَلَى «فِعْلٍ» مِنْ «ب ض ع». يُقَالُ «بِضْعُ سِنِينَ» لِأَنَّ «سَنَةً» مُؤَنَّثَةٌ، وَ«بِضْعَةُ أَيَّامٍ» لِأَنَّ «يَوْمًا» مُذَكَّرٌ. يَجِيءُ الْمَعْدُودُ فِي هَذَا الِاسْتِعْمَالِ جَمْعًا مَجْرُورًا بِالْإِضَافَةِ."
       ],
       "examples_ar": [
+        "فَلَبِثَ فِي السِّجْنِ بِضْعَ سِنِينَ.",
         "بَقِيتُ فِي الْقَرْيَةِ بِضْعَ لَيَالٍ."
       ],
-      "usage_note_ar": "«بِضْعَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«لَيَالٍ» مُضَافٌ إِلَيْهِ. وَيَأْتِي الْمَعْدُودُ جَمْعًا مَجْرُورًا فِي هَذَا التَّرْكِيبِ.",
+      "usage_note_ar": "حَدُّ الْعَدَدِ فِي هَذَا الطَّبْعِ مِنْ ثَلَاثَةٍ إِلَى عَشَرَةٍ، وَالْوَسِيطُ يُحَدِّدُهُ مِنْ ثَلَاثَةٍ إِلَى تِسْعَةٍ. لَا تَخْلِطْ «بِضْعٌ» الدَّالَّةَ عَلَى الْعَدَدِ بِـ«بَضْعَةٍ» بِفَتْحِ الْبَاءِ لِلْقِطْعَةِ، وَلَا بِـ«بُضْعٍ» بِضَمِّهَا.",
       "collocations": [
-        "بِضْعُ سَنَوَاتٍ",
-        "بِضْعَةُ أَيَّامٍ"
+        "بِضْعَةُ أَيَّامٍ",
+        "بِضْعُ سِنِينَ",
+        "بِضْعُ سَنَوَاتٍ"
       ],
       "synonyms": [
+        "عِدَّةٌ: تَقْرِيبٌ فِي الدَّلَالَةِ عَلَى عَدَدٍ غَيْرِ مُعَيَّنٍ، دُونَ الْتِزَامِ الْحَدِّ نَفْسِهِ.",
         "عِدَّةٌ: تَقْرُبُ مِنْهُ فِي عَدَمِ تَعْيِينِ الْعَدَدِ، لَكِنَّهَا لَا تُقَيِّدُهُ بِالْمَدَى نَفْسِهِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -145,11 +149,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بضع",
+        "https://ablibrary.net/book_content/b/3496/15?lang=ar",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya42.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=48",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بضع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بِضْع",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "one_shared_printed_headword_with_sense_specific_witness",
+        "printed_sense_number": 3,
+        "printed_form_group": "بِضْع"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "one_shared_printed_headword_with_sense_specific_witness",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u02_016",

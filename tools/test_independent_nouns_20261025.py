@@ -664,6 +664,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدل",
                             "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البديل",
                         ])
+                    elif entry["id"] == "ind_noun_transport_20261026_082":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 69)
+                        self.assertEqual(entry["sources"], ["https://almougem.com/search.php?mdatabase=lmougem&query=بضاعة"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

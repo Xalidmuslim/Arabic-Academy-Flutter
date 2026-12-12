@@ -989,25 +989,61 @@
     },
     {
       "id": "editorial_daily_society_20261025_039",
-      "arabic": "بَضَاعَةٌ",
-      "meaning_ar": "سِلَعٌ مُعَدَّةٌ لِلْبَيْعِ أَوِ التِّبَادُلِ فِي السُّوقِ.",
-      "additional_meanings_ar": [],
+      "arabic": "بِضَاعَةٌ",
+      "meaning_ar": "مَا يُهَيَّأُ لِلْبَيْعِ أَوِ التِّجَارَةِ مِنَ السِّلَعِ.",
+      "additional_meanings_ar": [
+        "وَقَدْ يُرَادُ بِهَا مَا يُحْمَلُ مِنْ مَالٍ لِلشِّرَاءِ، كَمَا فِي الشَّاهِدِ الْقُرْآنِيِّ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ب ض ع»، وَجَمْعُهُ «بَضَائِعُ» عَلَى «فَعَائِلَ»."
       ],
       "collocations": [
+        "بِضَاعَةٌ مَعْرُوضَةٌ",
+        "نَقْلُ الْبَضَائِعِ",
         "بَضَاعَةٌ جَدِيدَةٌ"
       ],
       "examples_ar": [
-        "وَصَلَتْ بَضَاعَةٌ إِلَى الْمَتْجَرِ."
+        "تَحْمِلُ الْبَوَاخِرُ كَثِيرًا مِنَ الْبَضَائِعِ.",
+        "هَٰذِهِ بِضَاعَتُنَا رُدَّتْ إِلَيْنَا.",
+        "وَصَلَتْ بِضَاعَةٌ إِلَى الْمَتْجَرِ."
       ],
-      "usage_note_ar": "يَسْتَعْمِلُ التُّجَّارُ الْكَلِمَةَ فِي عَرْضِ مُنْتَجَاتِهِمْ.",
-      "synonyms": [],
+      "usage_note_ar": "تُكْسَرُ بَاءُ الْمُفْرَدِ فَيُقَالُ «بِضَاعَةٌ»، وَتُفْتَحُ بَاءُ الْجَمْعِ فَيُقَالُ «بَضَائِعُ». فِي الشَّاهِدِ الْقُرْآنِيِّ رُدَّ إِلَيْهِمْ مَا قَدَّمُوهُ ثَمَنًا لِلطَّعَامِ.",
+      "synonyms": [
+        "سِلْعَةٌ: فِي مَعْنَى مَا يُعْرَضُ لِلْبَيْعِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بضع",
+        "https://ablibrary.net/book_content/b/3496/15?lang=ar",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya65.html"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بِضَاعَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_040",
