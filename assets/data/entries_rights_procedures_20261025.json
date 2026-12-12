@@ -307,24 +307,57 @@
     {
       "id": "editorial_procedures_20261025_012",
       "arabic": "تَبْلِيغٌ",
-      "meaning_ar": "إِيصَالُ خَبَرٍ أَوْ قَرَارٍ إِلَى شَخْصٍ بِطَرِيقَةٍ مَعْلُومَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِيصَالُ خَبَرٍ أَوْ رِسَالَةٍ أَوْ قَرَارٍ إِلَى مَنْ يُرَادُ إِعْلَامُهُ بِهِ.",
+      "additional_meanings_ar": [
+        "فِي السِّيَاقِ الرَّسْمِيِّ: إِيصَالُ الْقَرَارِ أَوِ الْإِخْطَارِ بِالطَّرِيقَةِ الْمُعْتَمَدَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ مَصْدَرُ بَلَّغَ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ب ل غ»: بَلَّغَ يُبَلِّغُ تَبْلِيغًا. يُقَالُ «بَلَّغَهُ الرِّسَالَةَ» وَ«بَلَّغَهُ بِالْقَرَارِ»."
       ],
       "collocations": [
-        "تَبْلِيغُ الْقَرَارِ"
+        "تَبْلِيغُ الْقَرَارِ",
+        "تَبْلِيغُ الرِّسَالَةِ"
       ],
       "examples_ar": [
-        "تَمَّ تَبْلِيغُ الطَّرَفِ بِالْمَوْعِدِ."
+        "تَمَّ تَبْلِيغُ الطَّرَفِ بِالْمَوْعِدِ."
       ],
-      "usage_note_ar": "فِي السِّيَاقِ الرَّسْمِيِّ قَدْ تَكُونُ لِطَرِيقَةِ التَّبْلِيغِ شُرُوطٌ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«تَبْلِيغُ» فَاعِلُ «تَمَّ»، وَ«الطَّرَفِ» مُضَافٌ إِلَيْهِ. يُحِيلُ الْمُعْجَمُ إِلَى «بَلَّغَ» بِتَشْدِيدِ اللَّامِ. فَـ«بُلُوغٌ» مَصْدَرُ «بَلَغَ» فِي مَعْنَى الْوُصُولِ، وَ«تَبْلِيغٌ» فِي مَعْنَى الْإِيصَالِ.",
+      "synonyms": [
+        "إِبْلَاغٌ: فِي إِيصَالِ الْخَبَرِ.",
+        "إِخْطَارٌ: فِي سِيَاقِ الْإِعْلَامِ الرَّسْمِيِّ."
+      ],
+      "antonyms": [
+        "كَتْمٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا امْتَنَعَ الشَّخْصُ عَنْ نَقْلِ الْخَبَرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://almougem.com/search.php?mdatabase=lmougem&query=بلغ"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "printed_headword": "تَبْلِيغٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَلَّغَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_procedures_20261025_013",

@@ -8,9 +8,10 @@
         "فِعْلٌ لَازِمٌ مِنْ «ب و ل» عَلَى «تَفَعَّلَ»: تَبَوَّلَ، يَتَبَوَّلُ، تَبَوُّلٌ، تَبَوَّلْ. وَاسْمُ الْفَاعِلِ «مُتَبَوِّلٌ»."
       ],
       "examples_ar": [
+        "يَتَبَوَّلُ الْحَيَوَانُ وَاقِفًا، وَيَتَبَوَّلُ الْإِنْسَانُ جَالِسًا.",
         "تَبَوَّلَ الْحَيَوَانُ فِي مَكَانٍ بَعِيدٍ."
       ],
-      "usage_note_ar": "«الْحَيَوَانُ» فَاعِلٌ، وَ«مَكَانٍ» مَجْرُورٌ بِـ«فِي»، وَ«بَعِيدٍ» نَعْتٌ. وَ«التَّبَوُّلُ» حُدُوثُ الْفِعْلِ، أَمَّا «الْبَوْلُ» فَهُوَ اسْمُ السَّائِلِ فِي هَذَا السِّيَاقِ.",
+      "usage_note_ar": "«وَاقِفًا» وَ«جَالِسًا» حَالَانِ مَنْصُوبَتَانِ فِي الشَّاهِدِ الْمَطْبُوعِ؛ وَالْمِثَالُ لِبَيَانِ الِاسْتِعْمَالِ. وَفِي الْمِثَالِ الْآخَرِ «بَعِيدٍ» نَعْتٌ مَجْرُورٌ. وَالتَّبَوُّلُ فِعْلٌ، أَمَّا الْبَوْلُ فَاسْمُ السَّائِلِ فِي هَذَا السِّيَاقِ.",
       "collocations": [
         "عَمَلِيَّةُ التَّبَوُّلِ"
       ],
@@ -20,7 +21,8 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -54,7 +56,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بول"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "printed_headword": "تَبَوَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "related_headword": "بَالَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u07_013",

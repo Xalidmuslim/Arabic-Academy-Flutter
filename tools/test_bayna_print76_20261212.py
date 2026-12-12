@@ -33,3 +33,16 @@ class Printed76Test(unittest.TestCase):
         self.assertEqual(c["arabic"],N("تَبِعَةٌ"))
         self.assertEqual(d["arabic"],N("تَبْغٌ"))
         self.assertEqual(d["source_provenance"]["printed_headword"],N("تِبْغٌ"))
+
+    def test_right_tail_distinguishes_succession_and_following(self):
+        a=read("entries_rights_procedures_20261025.json","editorial_procedures_20261025_012")
+        b=read("entries_bayna_textbook_v3u07_20261210.json","bayna_textbook_v3u07_011")
+        c=read("entries_advanced_verbs_20261025.json","l4independent_20261025_b_036")
+        d=read("entries_bayna_print76_20261212.json","bayna_print76_20261212_012")
+        e=read("entries_bayna_print76_20261212.json","bayna_print76_20261212_013")
+        self.assertEqual(a["source_provenance"]["cross_reference"],N("بَلَّغَ"))
+        self.assertEqual(b["source_provenance"]["related_headword"],N("بَالَ"))
+        self.assertEqual(c["examples_ar"][1],N("﴿قَدْ تَبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ﴾"))
+        self.assertEqual(d["arabic"],N("تَتَابَعَ"))
+        self.assertEqual(e["arabic"],N("تَتَبَّعَ"))
+        self.assertTrue(e["source_provenance"]["example_continues_in_left_column"])
