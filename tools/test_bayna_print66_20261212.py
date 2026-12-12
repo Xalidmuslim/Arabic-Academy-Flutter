@@ -60,3 +60,13 @@ class PrintedPage66OpeningTest(unittest.TestCase):
             self.assertEqual(len(e["example_evidence"]), len(e["examples_ar"]))
         self.assertEqual(e["examples_ar"][1], U.normalize("NFC", "كُلُّ بِدْعَةٍ ضَلَالَةٌ."))
         self.assertEqual(e["book_references"][0]["printed_glossary_position"], 13)
+
+    def test_p66_compensation_and_change_keep_original_and_prior_senses(self):
+        v = json.loads((D / "entries_bayna_print66_20261212.json").read_text())["entries"][6]
+        self.assertEqual(v["arabic"], U.normalize("NFC", "بَدَّلَ"))
+        self.assertEqual(v["examples_ar"][1], U.normalize("NFC", "وَإِذَا شِئْنَا بَدَّلْنَا أَمْثَالَهُمْ تَبْدِيلًا."))
+        e = next(e for e in json.loads((D / "entries_nouns_education_20261025.json").read_text())["entries"]
+                 if e["id"] == "ind_noun_education_20261025_141")
+        self.assertIn("عِوَضٌ", e["meaning_ar"])
+        self.assertIn(U.normalize("NFC", "النَّحْوِ"), e["additional_meanings_ar"][0])
+        self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])

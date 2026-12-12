@@ -3498,24 +3498,57 @@
     {
       "id": "ind_noun_education_20261025_141",
       "arabic": "بَدَلٌ",
-      "meaning_ar": "تَابِعٌ نَحْوِيٌّ يُقْصَدُ بِالْحُكْمِ وَيَتْبَعُ مَا قَبْلَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عِوَضٌ عَنْ شَيْءٍ، أَوْ شَيْءٌ يَقُومُ مَقَامَ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "فِي النَّحْوِ: تَابِعٌ يُقْصَدُ بِالْحُكْمِ وَيَتْبَعُ مَا قَبْلَهُ فِي الْإِعْرَابِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَبْدَالٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ب د ل». وَمِنْ جُمُوعِهِ «أَبْدَالٌ» عَلَى «أَفْعَالٍ»."
       ],
       "collocations": [
-        "بَدَلُ الْكُلِّ"
+        "بَدَلٌ عَنِ الْمَفْقُودِ",
+        "بَدَلُ الْكُلِّ"
       ],
       "examples_ar": [
-        "اسْتَخْرَجَ الْمُدَرِّسُ الْبَدَلَ مِنَ النَّصِّ."
+        "هَلْ دَفَعْتَ بَدَلَ الْكِتَابِ الْمَفْقُودِ؟",
+        "اسْتَخْرَجَ الْمُدَرِّسُ الْبَدَلَ مِنَ النَّصِّ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى الْعِوَضِ عَنْ شَيْءٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«بَدَلَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«الْكِتَابِ» مُضَافٌ إِلَيْهِ، وَ«الْمَفْقُودِ» نَعْتٌ. وَفِي مِثَالِ الْمُدَرِّسِ «الْبَدَلَ» مَفْعُولٌ بِهِ أَيْضًا، لَكِنَّ الْمُرَادَ بِهِ الْمُصْطَلَحُ النَّحْوِيُّ. «الْمُبْدَلُ مِنْهُ» يَدُلُّ عَلَى مَا يَتْبَعُهُ الْبَدَلُ، فَلَيْسَ ضِدًّا لَهُ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِمَعْنَى الْعِوَضِ.",
+      "synonyms": [
+        "عِوَضٌ: فِيمَا يُبْذَلُ عَنْ شَيْءٍ.",
+        "بَدِيلٌ: فِيمَا يَحُلُّ مَحَلَّ غَيْرِهِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدل",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البدل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 70,
+        "printed_page": 66,
+        "printed_headword": "بَدَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 70,
+        "printed_page": 66,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_142",
