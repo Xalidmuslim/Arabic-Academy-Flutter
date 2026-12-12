@@ -88,7 +88,7 @@ class PrintedPage68Test(unittest.TestCase):
         self.assertEqual(e["examples_ar"][1], N("قَالَتْ لَهُمْ رُسُلُهُمْ إِنْ نَحْنُ إِلَّا بَشَرٌ مِثْلُكُمْ."))
 
     def test_p69_opening_preserves_the_skin_id_and_separates_homographs(self):
-        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"]
+        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"][:4]
         self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بُشْرَى","بَشَرِيَّةٌ","بَصَرٌ","بَصَرِيٌّ")])
         self.assertEqual([x["source_provenance"]["printed_page"] for x in new], [69]*4)
         self.assertEqual([x["example_evidence"][0] for x in new], ["printed_source_example","editorial_example_i3rab_reviewed","printed_source_example","editorial_example_i3rab_reviewed"])
@@ -98,3 +98,15 @@ class PrintedPage68Test(unittest.TestCase):
                     if e["id"] == "editorial_health_anatomy_20261027_100")
         self.assertEqual(skin["source_provenance"]["pdf_page"],73)
         self.assertEqual(skin["examples_ar"][0],N("عَلِيٌّ ذُو بَشَرَةٍ دَاكِنَةٍ."))
+
+    def test_p69_right_tail_preserves_links_and_records_printed_variant(self):
+        new = json.loads((D / "entries_bayna_print69_20261212.json").read_text())["entries"][4:8]
+        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بَصَقَ","بَصَمَ","بَصِيصٌ","بَضَائِعُ")])
+        self.assertEqual(new[1]["source_provenance"]["printed_inflection"],N("يَبْصُمُ"))
+        self.assertIn(N("يَبْصِمُ"),new[1]["grammar"][0])
+        onion = next(e for e in json.loads((D / "entries.json").read_text())["entries"] if e["id"] == "l1u9_025")
+        self.assertEqual(onion["example_evidence"].count("printed_source_example"),2)
+        self.assertTrue(onion["examples_ar"][1].endswith(N("وَبَصَلِهَا.")))
+        fingerprint = next(e for e in json.loads((D / "entries_level4_draft_09_10.json").read_text())["entries"] if e["id"] == "l4u09_009")
+        self.assertEqual(fingerprint["source_provenance"]["printed_page"],69)
+        self.assertIn(N("فَتَحَ الْهَاتِفَ بِبَصْمَتِهِ."),fingerprint["examples_ar"])

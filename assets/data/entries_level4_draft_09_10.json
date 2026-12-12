@@ -345,20 +345,29 @@
     {
       "id": "l4u09_009",
       "arabic": "بَصْمَةٌ",
-      "meaning_ar": "عَلَامَةٌ مُخْتَلِفَةٌ لِكُلِّ شَخْصٍ تُؤْخَذُ مِنْ إِصْبَعِهِ أَوْ غَيْرِهِ.",
+      "meaning_ar": "الْعَلَامَةُ الْمُمَيِّزَةُ الَّتِي تَتْرُكُهَا خُطُوطُ طَرَفِ الْإِصْبَعِ عِنْدَ انْطِبَاعِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بَصَمَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ب ص م»، وَجَمْعُهُ «بَصْمَاتٌ»."
       ],
       "collocations": [
-        "بَصْمَةُ الْإِصْبَعِ"
+        "بَصْمَةُ الْإِصْبَعِ",
+        "تَرَكَ بَصْمَتَهُ"
       ],
       "examples_ar": [
+        "كَتَبَ الرَّجُلُ تَعَهُّدًا جَدِيدًا وَوَضَعَ بَصْمَتَهُ عَلَيْهِ.",
         "فَتَحَ الْهَاتِفَ بِبَصْمَتِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "طَبْعَةُ الْإِصْبَعِ: فِي مَعْنَى أَثَرِ الْإِصْبَعِ.",
+        "أَثَرُ الْخَتْمِ: فِي مَعْنَى الْخَاتَمِ.",
+        "أَثَرٌ مُتَمَيِّزٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "أَثَرُ الْخَتْمِ بِالْخَاتَمِ فِي الِاسْتِعْمَالِ الْمَعْجَمِيِّ.",
+        "مَجَازًا: أَثَرٌ خَاصٌّ يُمَيِّزُ إِسْهَامَ صَاحِبِهِ."
+      ],
+      "usage_note_ar": "«الْبَصْمُ» فِعْلُ الْخَتْمِ بِالْإِصْبَعِ فِي هَذَا السِّيَاقِ، وَ«الْبَصْمَةُ» الْأَثَرُ النَّاتِجُ. وَمِثَالُ الْمَجَازِ: تَرَكَ الْمُعَلِّمُ بَصْمَتَهُ فِي مَدْرَسَتِهِ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -382,7 +391,33 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بصم",
+        "https://www.arabdict.com/ar/عربي-عربي/بصم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "printed_headword": "بَصْمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 73,
+        "printed_page": 69,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4u09_010",
