@@ -26,3 +26,16 @@ class Printed89Test(unittest.TestCase):
         self.assertEqual(pupils["example_evidence"], ["editorial_example_i3rab_reviewed"] * 2)
         self.assertTrue(pupils["book_references"])
         self.assertEqual(mat["example_evidence"], ["printed_source_example"] * 2)
+
+    def test_right_ending_does_not_count_the_definition_continuation_as_a_word(self):
+        f = "entries_bayna_print89_20261212.json"
+        stumble, stammer = [get(f, f"bayna_print89_20261212_{i:03d}") for i in [8, 9]]
+        tv = get("entries_level2_09_10.json", "l2u09_016")
+        for r in [stumble, stammer, tv]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (89, 93))
+        self.assertIn(N("عَنْ سَبَبِ وُجُودِهِ"), stumble["examples_ar"][0])
+        self.assertIn(N("فَتَلَعْثَمَ فِي جَوَابِهِ"), stammer["examples_ar"][0])
+        self.assertEqual(tv["source_provenance"]["printed_definition_continues_in"], "top_of_left_column_same_page")
+        self.assertEqual(tv["source_provenance"]["printed_illustration"], "television_set")
+        self.assertEqual(tv["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertTrue(tv["book_references"])
