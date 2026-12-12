@@ -39,3 +39,22 @@ class PrintedPage67Test(unittest.TestCase):
             self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
         self.assertEqual(e["source_provenance"]["cross_reference"], "بَذْر")
         self.assertEqual(e["book_references"][0]["printed_glossary_position"], 17)
+
+    def test_four_bar_forms_are_distinct_and_exact_examples_are_kept(self):
+        def read(name):
+            return json.loads((D / name).read_text())["entries"]
+        specs = [
+            ("entries_level3_13_14.json","l3u13_003","بِرٌّ",3),
+            ("entries.json","l1u10_018","بَرٌّ",1),
+            ("entries_bayna_textbook_v3u13_20261210.json","bayna_textbook_v3u13_013","بَرَّ",3),
+            ("entries_bayna_print67_20261212.json","bayna_print67_20261212_005","بُرٌّ",1),
+        ]
+        for file, key, title, count in specs:
+            e = next(e for e in read(file) if e["id"] == key)
+            self.assertEqual(N(e["arabic"]), N(title))
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+            if key == "l3u13_003":
+                self.assertEqual(e["examples_ar"][1], N("الْبِرُّ حُسْنُ الْخُلُقِ."))
+            if key == "l1u10_018":
+                self.assertTrue(e["examples_ar"][0].endswith("إِذَا هُمْ يُشْرِكُونَ."))
