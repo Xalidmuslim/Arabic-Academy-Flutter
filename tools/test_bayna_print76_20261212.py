@@ -76,3 +76,16 @@ class Printed76Test(unittest.TestCase):
         self.assertEqual(d["arabic"], e["arabic"])
         self.assertIn(N("وَنَتَجَاوَزُ عَنْ سَيِّئَاتِهِمْ"), d["examples_ar"][1])
         self.assertEqual(d["example_evidence"][:4], ["printed_source_example"] * 4)
+
+    def test_left_tail_preserves_trade_quote_and_experience_card(self):
+        new = "entries_bayna_print76_20261212.json"
+        a = read(new, "bayna_print76_20261212_022")
+        b = read(new, "bayna_print76_20261212_023")
+        c = read("entries.json", "l2u05_005")
+        for r in (a, b, c):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (76, 80))
+        self.assertIn(N("فِرْعَوْنُ عَلَى عِبَادِ اللَّهِ"), a["examples_ar"][0])
+        self.assertEqual(b["examples_ar"][2], N("﴿يَرْجُونَ تِجَارَةً لَنْ تَبُورَ﴾"))
+        self.assertIn(N("تَجَارِبُ"), c["grammar"][0])
+        self.assertEqual(c["example_evidence"][:2], ["printed_source_example"] * 2)
+        self.assertTrue(any(x.get("printed_glossary_page") == 434 for x in c["book_references"]))
