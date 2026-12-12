@@ -149,10 +149,10 @@
     {
       "id": "bayna_textbook_v1u16_009",
       "arabic": "جُمَادَى الْآخِرَةُ",
-      "meaning_ar": "الشَّهْرُ السَّادِسُ مِنَ السَّنَةِ الْهِجْرِيَّةِ.",
+      "meaning_ar": "الشَّهْرُ السَّادِسُ مِنَ السَّنَةِ الْهِجْرِيَّةِ، بَيْنَ جُمَادَى الْأُولَى وَرَجَبٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "عَلَمٌ مُؤَنَّثٌ. «جُمَادَى» عَلَى وَزْنِ «فُعَالَى» مِنْ «ج م د»، وَتُقَدَّرُ حَرَكَاتُ إِعْرَابِهِ عَلَى الْأَلِفِ الْمَقْصُورَةِ. وَيُقَالُ لِلشَّهْرَيْنِ مَعًا: جُمَادَيَانِ."
+        "عَلَمٌ مُؤَنَّثٌ لِشَهْرٍ. «جُمَادَى» عَلَى «فُعَالَى» مِنْ «ج م د»، مَقْصُورٌ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ. وَالصِّفَةُ مُؤَنَّثَةٌ، وَيُقَالُ لِلشَّهْرَيْنِ مَعًا «جُمَادَيَانِ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -164,7 +164,7 @@
         "يَحِلُّ رَجَبٌ بَعْدَ جُمَادَى الْآخِرَةِ.",
         "قَرَأْتُ الْجَدْوَلَ فِي جُمَادَى الْآخِرَةِ."
       ],
-      "usage_note_ar": "تَأْتِي بَعْدَ جُمَادَى الْأُولَى وَقَبْلَ رَجَبٍ.",
+      "usage_note_ar": "«رَجَبٌ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«الْآخِرَةِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الْجَدْوَلِ «جُمَادَى» مَجْرُورَةٌ بِـ«فِي»، وَالْحَرَكَةُ مُقَدَّرَةٌ عَلَى الْأَلِفِ. التَّسْمِيَةُ لِشَهْرٍ قَمَرِيٍّ، فَلَا تُلَازِمُ فَصْلًا مِنْ فُصُولِ السَّنَةِ الشَّمْسِيَّةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -198,19 +198,44 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمد",
+        "https://upload.wikimedia.org/wikisource/ar/c/c8/لسان_العرب04.pdf#page=103",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=219",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمد"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=219"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جُمَادَى الْآخِرَةُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "hijri_calendar_sequence": 6
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_010",
       "arabic": "جُمَادَى الْأُولَى",
-      "meaning_ar": "الشَّهْرُ الْخَامِسُ مِنَ السَّنَةِ الْهِجْرِيَّةِ.",
+      "meaning_ar": "الشَّهْرُ الْخَامِسُ مِنَ السَّنَةِ الْهِجْرِيَّةِ، بَيْنَ رَبِيعٍ الْآخِرِ وَجُمَادَى الْآخِرَةِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "عَلَمٌ مُؤَنَّثٌ. «جُمَادَى» عَلَى وَزْنِ «فُعَالَى» مِنْ «ج م د»، وَتُقَدَّرُ حَرَكَاتُ إِعْرَابِهِ عَلَى الْأَلِفِ الْمَقْصُورَةِ. وَيُقَالُ لِلشَّهْرَيْنِ مَعًا: جُمَادَيَانِ."
+        "عَلَمٌ مُؤَنَّثٌ لِشَهْرٍ. «جُمَادَى» عَلَى «فُعَالَى» مِنْ «ج م د»، مَقْصُورٌ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ. وَالصِّفَةُ مُؤَنَّثَةٌ، وَيُقَالُ لِلشَّهْرَيْنِ مَعًا «جُمَادَيَانِ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -222,7 +247,7 @@
         "تَحِلُّ جُمَادَى الْآخِرَةُ بَعْدَ جُمَادَى الْأُولَى.",
         "قَرَأْتُ الْجَدْوَلَ فِي جُمَادَى الْأُولَى."
       ],
-      "usage_note_ar": "تَأْتِي قَبْلَ جُمَادَى الْآخِرَةِ، فَلَا يُخْلَطُ بَيْنَ الشَّهْرَيْنِ.",
+      "usage_note_ar": "«جُمَادَى» الْأُولَى فِي الْجُمْلَةِ فَاعِلٌ وَ«الْآخِرَةُ» نَعْتُهُ؛ وَ«جُمَادَى» الثَّانِيَةُ مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ». وَفِي مِثَالِ الْجَدْوَلِ «جُمَادَى» مَجْرُورَةٌ بِـ«فِي»، وَالْحَرَكَةُ مُقَدَّرَةٌ عَلَى الْأَلِفِ. التَّسْمِيَةُ لِشَهْرٍ قَمَرِيٍّ، فَلَا تُلَازِمُ فَصْلًا مِنْ فُصُولِ السَّنَةِ الشَّمْسِيَّةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -256,11 +281,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمد",
+        "https://upload.wikimedia.org/wikisource/ar/c/c8/لسان_العرب04.pdf#page=103",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=219",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمد"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=219"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جُمَادَى الْأُولَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "hijri_calendar_sequence": 5
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_012",

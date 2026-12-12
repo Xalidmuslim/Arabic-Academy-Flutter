@@ -231,13 +231,13 @@
       "meaning_ar": "حُسْنٌ فِي الْمَنْظَرِ أَوِ الصِّفَاتِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَالٍ» مِنْ «ج م ل»، وَهُوَ مَصْدَرُ «جَمُلَ يَجْمُلُ». وَالصِّفَةُ «جَمِيلٌ»، وَمُؤَنَّثُهَا «جَمِيلَةٌ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ج م ل»: جَمُلَ يَجْمُلُ جَمَالًا، وَالصِّفَةُ «جَمِيلٌ»."
       ],
       "synonyms": [
-        "حُسْنٌ"
+        "حُسْنٌ: فِي الْمَنْظَرِ أَوِ الصِّفَةِ."
       ],
       "antonyms": [
-        "قُبْحٌ: فِيمَا يُقَابِلُ الْحُسْنَ فِي الْمَنْظَرِ أَوِ الصِّفَاتِ."
+        "قُبْحٌ: فِي مُقَابَلَةِ الْحُسْنِ."
       ],
       "collocations": [
         "جَمَالُ الْمَنْظَرِ",
@@ -247,7 +247,7 @@
         "أَعْجَبَنِي جَمَالُ الْحَدِيقَةِ.",
         "يَظْهَرُ جَمَالُ الْخُلُقِ فِي حُسْنِ الْمُعَامَلَةِ."
       ],
-      "usage_note_ar": "«جَمَالٌ» بِفَتْحِ الْجِيمِ يَدُلُّ عَلَى الْحُسْنِ، وَ«جِمَالٌ» بِكَسْرِهَا جَمْعُ «جَمَلٍ».",
+      "usage_note_ar": "«جَمَالُ» فَاعِلٌ فِي الْمِثَالَيْنِ، وَالْيَاءُ فِي «أَعْجَبَنِي» مَفْعُولٌ بِهِ. وَ«الْخُلُقِ» مُضَافٌ إِلَيْهِ، وَ«حُسْنِ» مَجْرُورٌ بِـ«فِي». «جَمَالٌ» بِالْفَتْحِ لِلْحُسْنِ، لَا «جِمَالٌ» بِالْكَسْرِ جَمْعَ «جَمَلٍ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -281,12 +281,37 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=78",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الجمال",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=85"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَمُلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u03_018",

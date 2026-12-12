@@ -203,24 +203,60 @@
     {
       "id": "editorial_daily_travel_20261025_010",
       "arabic": "جُمْرُكٌ",
-      "meaning_ar": "جِهَةٌ أَوْ نِظَامٌ يَفْحَصُ الْبَضَائِعَ عِنْدَ دُخُولِهَا وَخُرُوجِهَا مِنَ الْبِلَادِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَوْضِعٌ أَوْ جِهَةٌ تُعْنَى بِفَحْصِ الْبَضَائِعِ وَتَحْصِيلِ الرُّسُومِ عِنْدَ الْحُدُودِ.",
+      "additional_meanings_ar": [
+        "رَسْمٌ يُؤْخَذُ عَلَى الْبَضَائِعِ الْمُسْتَوْرَدَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ مُعَرَّبٌ، وَجَمْعُهُ «جَمَارِكُ»، وَالنَّسَبُ «جُمْرُكِيٌّ». وَيَرِدُ الْجَمْعُ فِي تَسْمِيَةِ الْجِهَةِ أَيْضًا."
       ],
       "collocations": [
+        "مَكْتَبُ الْجُمْرُكِ",
+        "الرُّسُومُ الْجُمْرُكِيَّةُ",
         "إِجْرَاءَاتُ الْجُمْرُكِ"
       ],
       "examples_ar": [
-        "مَرَّ الْمُسَافِرُ بِإِجْرَاءَاتِ الْجُمْرُكِ."
+        "مَرَّ الْمُسَافِرُ بِإِجْرَاءَاتِ الْجُمْرُكِ.",
+        "دَفَعَ التَّاجِرُ الرُّسُومَ الْجُمْرُكِيَّةَ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلرُّسُومِ الْمَفْرُوضَةِ عَلَى الْبَضَائِعِ.",
-      "synonyms": [],
+      "usage_note_ar": "«إِجْرَاءَاتِ» مَجْرُورَةٌ بِالْبَاءِ وَ«الْجُمْرُكِ» مُضَافٌ إِلَيْهِ. وَ«الرُّسُومَ» مَفْعُولٌ بِهِ وَ«الْجُمْرُكِيَّةَ» نَعْتٌ. يُعْرَفُ مِنَ السِّيَاقِ أَيُّرَادُ الرَّسْمُ أَمِ الْمَوْضِعُ أَمِ الْجِهَةُ.",
+      "synonyms": [
+        "رَسْمٌ جُمْرُكِيٌّ: فِي مَعْنَى الرَّسْمِ.",
+        "مَنْفَذٌ جُمْرُكِيٌّ: فِي مَعْنَى الْمَوْضِعِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمرك",
+        "https://gstc.gov.sa/ar/Help/FAQs/Pages/FAQ_016.aspx"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جُمْرُكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_plural": "جَمَارِكُ",
+        "print_sense_order_distinct_from_textbook_primary": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_travel_20261025_011",

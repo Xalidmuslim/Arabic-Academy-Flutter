@@ -652,21 +652,25 @@
       "meaning_ar": "فِي سِيَاقِ الصَّلَاةِ: أَدَاءُ صَلَاتَيْنِ فِي وَقْتِ إِحْدَاهُمَا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "«جَمْعًا» مَصْدَرٌ مَنْصُوبٌ مِنَ «جَمَعَ» عَلَى وَزْنِ «فَعْلٍ». فِي نَحْوِ «صَلَّى الصَّلَاتَيْنِ جَمْعًا» يُبَيِّنُ الْمَصْدَرُ هَيْئَةَ الصَّلَاةِ."
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «ج م ع»، وَهُوَ هُنَا فِي صُورَةِ النَّصْبِ «جَمْعًا». يُقَالُ: جَمَعَ بَيْنَ الصَّلَاتَيْنِ، أَوْ صَلَّاهُمَا جَمْعًا."
       ],
-      "synonyms": [],
-      "antonyms": [
-        "أَدَاءُ كُلِّ صَلَاةٍ فِي وَقْتِهَا: مُقَابَلَةٌ فِي هَذَا السِّيَاقِ."
+      "synonyms": [
+        "الْجَمْعُ بَيْنَ الصَّلَاتَيْنِ: شَرْحٌ لِلتَّرْكِيبِ."
       ],
+      "antonyms": [],
       "collocations": [
+        "جَمْعُ تَقْدِيمٍ",
+        "جَمْعُ تَأْخِيرٍ",
+        "صَلَّى جَمْعًا",
         "جَمَعَ بَيْنَ الصَّلَاتَيْنِ",
         "صَلَّى الصَّلَاتَيْنِ جَمْعًا"
       ],
       "examples_ar": [
+        "صَلَّى الْمُسْلِمُونَ الظُّهْرَ وَالْعَصْرَ جَمْعًا فِي وَقْتِ الظُّهْرِ فِي عَرَفَاتٍ، وَصَلَّوُا الْمَغْرِبَ وَالْعِشَاءَ فِي مُزْدَلِفَةَ جَمْعًا فِي وَقْتِ الْعِشَاءِ.",
         "ذَكَرَ الْمُعَلِّمُ مَعْنَى الصَّلَاةِ جَمْعًا.",
         "سَأَلَ الطَّالِبُ عَنِ الْفَرْقِ بَيْنَ «جَمْعًا» وَ«قَصْرًا»."
       ],
-      "usage_note_ar": "يُبَيِّنُ «الْجَمْعُ» وَقْتَ أَدَاءِ صَلَاتَيْنِ، أَمَّا «الْقَصْرُ» فَيَتَعَلَّقُ بِعَدَدِ الرَّكَعَاتِ. وَهَذَا الْمَعْنَى غَيْرُ «الْجَمْعِ» فِي النَّحْوِ.",
+      "usage_note_ar": "يَصِحُّ حَمْلُ «جَمْعًا» فِي الشَّاهِدِ عَلَى الْحَالِ، أَيْ «جَامِعِينَ». وَ«عَرَفَاتٍ» مَجْرُورَةٌ بِالْكَسْرَةِ، وَ«مُزْدَلِفَةَ» بِالْفَتْحَةِ لِأَنَّهَا عَلَمٌ مُؤَنَّثٌ. وَ«مَعْنَى» مَفْعُولٌ بِهِ، وَ«الْفَرْقِ» مَجْرُورٌ بِـ«عَنْ». الْجَمْعُ يَتَعَلَّقُ بِالْوَقْتِ، وَالْقَصْرُ بِعَدَدِ الرَّكَعَاتِ، فَلَا يُجْعَلُ أَحَدُهُمَا ضِدًّا لِلْآخَرِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -700,12 +704,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://sunnah.com/muslim:1218a",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
         "https://diwanalsunnah.com/ar/hadith/muslim/1155"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمْعًا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_type": "accusative_masdar_prayer_use_distinct_from_plural_category"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_015",

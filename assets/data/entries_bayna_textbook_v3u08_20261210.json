@@ -520,28 +520,30 @@
     {
       "id": "bayna_textbook_v3u08_018",
       "arabic": "جَمَاعَةٌ",
-      "meaning_ar": "عَدَدٌ مِنَ النَّاسِ يَجْمَعُهُمْ مَكَانٌ أَوْ عَمَلٌ أَوْ غَرَضٌ.",
+      "meaning_ar": "عَدَدٌ مِنَ النَّاسِ أَوِ الْحَيَوَانَاتِ أَوْ غَيْرِهَا يَجْمَعُهُمْ مَكَانٌ أَوْ أَمْرٌ مُشْتَرَكٌ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ يَدُلُّ عَلَى مَجْمُوعَةٍ، عَلَى «فَعَالَةٍ» مِنْ «ج م ع»، وَيُجْمَعُ عَلَى «جَمَاعَاتٍ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ج م ع». وَمُثَنَّاهُ «جَمَاعَتَانِ»، وَجَمْعُهُ «جَمَاعَاتٌ». أَمَّا وَاحِدُ الْجَمَاعَةِ مِنَ النَّاسِ فَيُقَالُ لَهُ «فَرْدٌ»."
       ],
       "examples_ar": [
+        "جَاءَ النَّاسُ جَمَاعَاتٍ وَأَفْرَادًا لِمَعْرِضِ الْكِتَابِ.",
         "وَقَفَتْ جَمَاعَةٌ مِنَ الطُّلَّابِ أَمَامَ الْمَدْرَسَةِ."
       ],
-      "usage_note_ar": "«جَمَاعَةٌ» فَاعِلٌ، وَجَاءَ الْفِعْلُ مُؤَنَّثًا لِمُوَافَقَةِ اللَّفْظِ. وَلَا يَدُلُّ اِجْتِمَاعُ النَّاسِ فِي مَكَانٍ عَلَى أَنَّ لَهُمْ تَنْظِيمًا أَوْ هَدَفًا مُشْتَرَكًا.",
+      "usage_note_ar": "«جَمَاعَاتٍ» حَالٌ مَنْصُوبَةٌ بِالْكَسْرَةِ لِأَنَّهَا جَمْعُ مُؤَنَّثٍ سَالِمٌ، وَ«أَفْرَادًا» مَعْطُوفَةٌ عَلَيْهَا. وَ«جَمَاعَةٌ» فَاعِلٌ فِي الْمِثَالِ الثَّانِي. لَيْسَتْ كُلُّ جَمَاعَةٍ «جَمْعِيَّةً» مُنَظَّمَةً.",
       "collocations": [
         "جَمَاعَةٌ مِنَ الطُّلَّابِ",
+        "جَمَاعَاتٌ وَأَفْرَادٌ",
         "صَلَاةُ الْجَمَاعَةِ"
       ],
       "synonyms": [
-        "مَجْمُوعَةٌ",
-        "فَرِيقٌ: إِذَا جَمَعَهُمْ عَمَلٌ."
+        "مَجْمُوعَةٌ وَطَائِفَةٌ: فِي الِاجْتِمَاعِ."
       ],
       "antonyms": [
-        "فَرْدٌ: مُقَابِلٌ فِي الْعَدَدِ، لَا فِي كُلِّ سِيَاقٍ."
+        "فَرْدٌ: مُقَابِلٌ عِنْدَ الْمُقَابَلَةِ بَيْنَ الْوَاحِدِ وَالْمَجْمُوعَةِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -576,11 +578,30 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمَاعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_020",

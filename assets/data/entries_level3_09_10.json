@@ -2364,23 +2364,24 @@
     {
       "id": "l3u10_013",
       "arabic": "جَمَلٌ",
-      "meaning_ar": "ذَكَرُ الْإِبِلِ، وَهُوَ حَيَوَانٌ لَهُ سَنَامٌ وَيَتَحَمَّلُ الْعَطَشَ.",
+      "meaning_ar": "ذَكَرُ الْإِبِلِ، وَهُوَ حَيَوَانٌ ذُو سَنَامٍ يَقْدِرُ عَلَى تَحَمُّلِ الْعَطَشِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ج م ل». الْأُنْثَى «نَاقَةٌ»، وَمِنْ جُمُوعِ «جَمَلٍ» «جِمَالٌ» وَ«أَجْمَالٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ج م ل». وَالْأُنْثَى «نَاقَةٌ». وَمِنْ جَمْعِهِ «جِمَالٌ» وَ«أَجْمَالٌ»."
       ],
       "collocations": [
-        "قَافِلَةُ الْجِمَالِ",
-        "سَنَامُ الْجَمَلِ"
+        "سَنَامُ الْجَمَلِ",
+        "سَفِينَةُ الصَّحْرَاءِ",
+        "قَافِلَةُ الْجِمَالِ"
       ],
       "examples_ar": [
         "يَسِيرُ الْجَمَلُ فِي الصَّحْرَاءِ.",
         "حَمَلَ الْجَمَلُ مَتَاعَ الرَّحَّالَةِ."
       ],
       "synonyms": [
-        "بَعِيرٌ: قَرِيبٌ إِذَا أُرِيدَ بِهِ ذَكَرُ الْإِبِلِ، وَقَدْ يُطْلَقُ عَلَى الْأُنْثَى أَيْضًا."
+        "بَعِيرٌ: قَرِيبٌ فِي الِاسْتِعْمَالِ، وَقَدْ يَشْمَلُ الذَّكَرَ وَالْأُنْثَى."
       ],
       "antonyms": [],
-      "usage_note_ar": "الْفَتْحَةُ عَلَى الْجِيمِ وَالْمِيمِ فِي «جَمَلٌ»؛ أَمَّا «جُمَلٌ» بِضَمِّ الْجِيمِ فَجَمْعُ «جُمْلَةٍ». وَ«نَاقَةٌ» تَدُلُّ عَلَى الْأُنْثَى، وَلَيْسَتْ ضِدًّا مَعْجَمِيًّا.",
+      "usage_note_ar": "«الْجَمَلُ» فَاعِلٌ فِي الْمِثَالَيْنِ، وَ«مَتَاعَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«سَفِينَةُ الصَّحْرَاءِ» تَسْمِيَةٌ مَجَازِيَّةٌ. «نَاقَةٌ» مُقَابِلٌ فِي الْجِنْسِ، لَا ضِدٌّ دَلَالِيٌّ لِاسْمِ الْحَيَوَانِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2421,10 +2422,34 @@
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمل",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوق",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_plural": "جِمَالٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

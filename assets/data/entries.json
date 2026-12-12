@@ -3092,21 +3092,38 @@
     {
       "id": "level1_topic1_029",
       "arabic": "جُمْلَةٌ",
-      "meaning_ar": "كَلِمَاتٌ مُرَتَّبَةٌ تُعْطِي مَعْنًى مُفِيدًا.",
-      "synonyms": [],
-      "antonyms": [],
+      "meaning_ar": "تَرْكِيبٌ يَشْتَمِلُ عَلَى مُسْنَدٍ وَمُسْنَدٍ إِلَيْهِ، نَحْوُ مُبْتَدَأٍ وَخَبَرٍ أَوْ فِعْلٍ وَفَاعِلٍ.",
+      "synonyms": [
+        "مَجْمُوعٌ: فِي مَعْنَى الشَّيْءِ كُلِّهِ.",
+        "كَلَامٌ: قَرِيبٌ فِي الْجُمْلَةِ الْمُفِيدَةِ الْمُسْتَقِلَّةِ فَقَطْ عِنْدَ مَنْ يُفَرِّقُ بَيْنَهُمَا."
+      ],
+      "antonyms": [
+        "تَفْصِيلٌ أَوْ تَفْرِيقٌ: مُقَابِلٌ سِيَاقِيٌّ لِأَخْذِ الشَّيْءِ جُمْلَةً، وَلَيْسَ ضِدًّا لِلْمُصْطَلَحِ النَّحْوِيِّ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جُمَلٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ج م ل»، وَجَمْعُهُ «جُمَلٌ». وَفِي النَّحْوِ تُقْسَمُ فِي الدَّرْسِ الْأَوَّلِيِّ إِلَى اسْمِيَّةٍ وَفِعْلِيَّةٍ."
       ],
       "collocations": [
+        "جُمْلَةٌ اسْمِيَّةٌ",
+        "جُمْلَةٌ فِعْلِيَّةٌ",
+        "جُمْلَةً وَاحِدَةً",
         "جُمْلَةٌ مُفِيدَةٌ"
       ],
       "examples_ar": [
-        "اُكْتُبْ جُمْلَةً بِهَذِهِ الْكَلِمَةِ."
+        "الْمُؤْمِنُ صَبُورٌ.",
+        "وَقَالَ الَّذِينَ كَفَرُوا لَوْلَا نُزِّلَ عَلَيْهِ الْقُرْآنُ جُمْلَةً وَاحِدَةً كَذَلِكَ لِنُثَبِّتَ بِهِ فُؤَادَكَ وَرَتَّلْنَاهُ تَرْتِيلًا",
+        "اُكْتُبْ جُمْلَةً بِهَذِهِ الْكَلِمَةِ.",
+        "اِشْتَرَى التَّاجِرُ الْبِضَاعَةَ جُمْلَةً."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
-      "sources": [],
+      "usage_note_ar": "«الْمُؤْمِنُ» مُبْتَدَأٌ وَ«صَبُورٌ» خَبَرٌ. وَ«جُمْلَةً» حَالٌ فِي الْآيَةِ وَ«وَاحِدَةً» نَعْتٌ. وَ«جُمْلَةً» مَفْعُولُ «اُكْتُبْ»، وَهِيَ حَالٌ فِي مِثَالِ الشِّرَاءِ. عِنْدَ ابْنِ هِشَامٍ قَدْ تَكُونُ الْجُمْلَةُ غَيْرَ مُسْتَقِلَّةٍ، كَجُمْلَةِ صِلَةِ الْمَوْصُولِ.",
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ شَيْءٍ تُؤْخَذُ كُلُّهَا أَوْ تَأْتِي دَفْعَةً وَاحِدَةً. وَمِنْهُ «بَيْعُ الْجُمْلَةِ»."
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya32.html",
+        "https://ablibrary.net/book_content/b/11479/38?lang=ar"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -3115,7 +3132,35 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 29,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جُمْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "25:32",
+        "printed_continuation_page": 107,
+        "pdf_continuation_page": 111
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "level1_topic1_030",
@@ -9298,19 +9343,22 @@
     {
       "id": "l1u3_052",
       "arabic": "الْجُمُعَةُ",
-      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ، يَأْتِي بَعْدَ الْخَمِيسِ وَقَبْلَ السَّبْتِ.",
+      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ يَقَعُ بَيْنَ الْخَمِيسِ وَالسَّبْتِ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ يَوْمٍ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعُلَةٍ» مِنْ «ج م ع». جَمْعُهُ «جُمَعٌ» وَمِنْ جَمْعِهِ «جُمُعَاتٌ». وَضَبْطُ الْمَطْبُوعِ «جُمُعَةٌ»، وَحَكَى «الْوَسِيطُ» «جُمْعَةٌ» وَ«جُمَعَةٌ» أَيْضًا."
       ],
       "collocations": [
-        "يَوْمُ الْجُمُعَةِ"
+        "يَوْمُ الْجُمُعَةِ",
+        "صَلَاةُ الْجُمُعَةِ"
       ],
       "examples_ar": [
-        "نُصَلِّي صَلَاةَ الْجُمُعَةِ فِي الْمَسْجِدِ."
+        "صَلَّى مُحَمَّدٌ صَلَاةَ الْجُمُعَةِ فِي الْمَسْجِدِ الْكَبِيرِ.",
+        "يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَى ذِكْرِ اللَّهِ",
+        "نُصَلِّي صَلَاةَ الْجُمُعَةِ فِي الْمَسْجِدِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«صَلَاةَ» مَفْعُولٌ مُطْلَقٌ مُبَيِّنٌ لِلنَّوْعِ فِي مِثَالَيِ الصَّلَاةِ، وَ«الْجُمُعَةِ» مُضَافٌ إِلَيْهِ. وَ«نُودِيَ» فِعْلٌ مَبْنِيٌّ لِلْمَجْهُولِ. وَ«يَوْمِ» مَجْرُورٌ بِـ«مِنْ» وَ«الْجُمُعَةِ» مُضَافٌ إِلَيْهِ فِي الْآيَةِ. اسْمُ الْيَوْمِ غَيْرُ «الْجَمْعَةِ» بِفَتْحِ الْجِيمِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -9341,9 +9389,37 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura62-aya24.html",
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جُمُعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "62:9",
+        "printed_plural": "جُمَعٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -25823,19 +25899,25 @@
     {
       "id": "l1u12_013",
       "arabic": "جَمْعِيَّةٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ يَتَعَاوَنُونَ لِهَدَفٍ مُشْتَرَكٍ.",
+      "meaning_ar": "جَمَاعَةٌ مُنَظَّمَةٌ تَجْتَمِعُ عَلَى هَدَفٍ مُشْتَرَكٍ وَتَعْمَلُ لِتَحْقِيقِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَمْعِيَّاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلِيَّةٍ» مِنْ «ج م ع»، وَالْجَمْعُ «جَمْعِيَّاتٌ» وَالْمُثَنَّى «جَمْعِيَّتَانِ»."
       ],
       "collocations": [
-        "جَمْعِيَّةٌ خَيْرِيَّةٌ"
+        "جَمْعِيَّةٌ خَيْرِيَّةٌ",
+        "أَعْضَاءُ الْجَمْعِيَّةِ"
       ],
       "examples_ar": [
-        "تُسَاعِدُ الْجَمْعِيَّةُ الْفُقَرَاءَ."
+        "نَظَّمَتِ الْجَمْعِيَّةُ حَمْلَةً لِلْمُسَاعَدَةِ.",
+        "أَسَّسُوا جَمْعِيَّةً لِمُسَاعَدَةِ الْأُسَرِ.",
+        "تُسَاعِدُ الْجَمْعِيَّةُ الْفُقَرَاءَ.",
+        "أَسَّسُوا جَمْعِيَّةً لِدَعْمِ التَّعْلِيمِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُنَظَّمَةٌ: قَرِيبَةٌ فِي التَّنْظِيمِ وَهِيَ أَعَمُّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْجَمْعِيَّةُ» فَاعِلٌ فِي مِثَالَيِ التَّنْظِيمِ وَالْمُسَاعَدَةِ، وَ«حَمْلَةً» وَ«الْفُقَرَاءَ» مَفْعُولَانِ فِيهِمَا. وَ«جَمْعِيَّةً» مَفْعُولُ «أَسَّسُوا»، وَاللَّامُ فِي مِثَالَيِ التَّأْسِيسِ لِبَيَانِ الْغَرَضِ. الْجَمَاعَةُ أَعَمُّ مِنَ الْجَمْعِيَّةِ؛ فَقَدْ يَجْتَمِعُ النَّاسُ مِنْ غَيْرِ تَنْظِيمٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -25858,7 +25940,36 @@
           "order_note": "curated hobby lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمْعِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_plural": "جَمْعِيَّاتٌ",
+        "editorial_examples_replace_source_examples": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u12_014",
@@ -26265,27 +26376,38 @@
     {
       "id": "l1u12_021",
       "arabic": "جَمَعَ",
-      "meaning_ar": "ضَمَّ أَشْيَاءَ مُتَفَرِّقَةً إِلَى مَكَانٍ وَاحِدٍ.",
+      "meaning_ar": "ضَمَّ أَشْيَاءَ مُتَفَرِّقَةً بَعْضَهَا إِلَى بَعْضٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ مِنْ «ج م ع»، عَلَى «فَعَلَ يَفْعَلُ»: «جَمَعَ يَجْمَعُ اِجْمَعْ». الْمَصْدَرُ «جَمْعٌ»، وَاسْمُ الْفَاعِلِ «جَامِعٌ»، وَاسْمُ الْمَفْعُولِ «مَجْمُوعٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ج م ع». الْمَاضِي «جَمَعَ»، وَالْمُضَارِعُ «يَجْمَعُ»، وَالْمَصْدَرُ «جَمْعٌ»، وَالْأَمْرُ «اِجْمَعْ». وَاسْمُ الْفَاعِلِ «جَامِعٌ»، وَالْمَفْعُولِ «مَجْمُوعٌ». يَتَعَدَّى إِلَى الْمَجْمُوعِ؛ وَقَدْ يُحْذَفُ الْمَفْعُولُ مَعَ «لِـ» إِذَا دَلَّ السِّيَاقُ عَلَيْهِ."
       ],
       "collocations": [
         "جَمَعَ الطَّوَابِعَ",
+        "جَمَعَ عَدَدَيْنِ",
         "جَمَعَ الْبِطَاقَاتِ",
         "جَمَعَ بَيْنَ شَيْئَيْنِ"
       ],
       "examples_ar": [
+        "هِوَايَةُ أَحْمَدَ جَمْعُ الطَّوَابِعِ وَالصُّحُفِ الْعَرَبِيَّةِ.",
+        "الَّذِي جَمَعَ مَالًا وَعَدَّدَهُ",
+        "الَّذِينَ قَالَ لَهُمُ النَّاسُ إِنَّ النَّاسَ قَدْ جَمَعُوا لَكُمْ فَاخْشَوْهُمْ",
         "أَجْمَعُ الطَّوَابِعَ الْقَدِيمَةَ.",
-        "جَمَعَ الْمُدِيرُ الْبِطَاقَاتِ مِنَ الْمُعَلِّمِينَ."
+        "جَمَعَ الْمُدِيرُ الْبِطَاقَاتِ مِنَ الْمُعَلِّمِينَ.",
+        "جَمَعَ الْعَامِلُ الْأَدَوَاتِ بَعْدَ الْعَمَلِ."
       ],
       "synonyms": [
-        "ضَمَّ: فِي ضَمِّ الْمُتَفَرِّقِ بَعْضِهِ إِلَى بَعْضٍ."
+        "ضَمَّ: فِي الْمُتَفَرِّقِ.",
+        "حَشَدَ: فِي جَمْعِ جَمَاعَةٍ.",
+        "أَضَافَ: فِي الْحِسَابِ."
       ],
       "antonyms": [
-        "فَرَّقَ: فِي مُقَابَلَةِ ضَمِّ الْمُتَفَرِّقِ."
+        "فَرَّقَ: فِي مُقَابَلَةِ الضَّمِّ.",
+        "طَرَحَ: فِي مُقَابَلَةِ الْجَمْعِ الْحِسَابِيِّ."
       ],
-      "usage_note_ar": "«جَمَعَ الْمُدِيرُ الْبِطَاقَاتِ» يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَفِي «جَمَعَ بَيْنَ الْعَمَلِ وَالدِّرَاسَةِ» يَدُلُّ «بَيْنَ» عَلَى مَا ضَمَّ بَعْضَهُ إِلَى بَعْضٍ. أَمَّا «اِجْتَمَعَ الْمُعَلِّمُونَ» فَفِعْلٌ لَازِمٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«هِوَايَةُ» مُبْتَدَأٌ وَ«أَحْمَدَ» مُضَافٌ إِلَيْهِ بِالْفَتْحَةِ، وَ«جَمْعُ» خَبَرٌ. وَ«مَالًا» مَفْعُولُ «جَمَعَ». وَوَاوُ «جَمَعُوا» فَاعِلٌ، وَ«لَكُمْ» جَارٌّ وَمَجْرُورٌ. الطَّوَابِعُ وَالْبِطَاقَاتُ وَالْأَدَوَاتُ مَفَاعِيلُ بِهَا فِي أَمْثِلَةِ الضَّمِّ. «جَمَعَ» مُتَعَدٍّ وَ«اجْتَمَعَ» لَازِمٌ فِي هَذَا الْمَعْنَى.",
+      "additional_meanings_ar": [
+        "فِي الْحِسَابِ: أَضَافَ عَدَدًا إِلَى عَدَدٍ لِيَعْرِفَ مَجْمُوعَهُمَا.",
+        "فِي نَحْوِ «جَمَعُوا لَكُمْ»: حَشَدُوا مَنْ يُوَاجِهُكُمْ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -26323,9 +26445,46 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura104-aya2.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya173.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=205"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "104:2",
+          "3:173"
+        ],
+        "printed_verb_forms": [
+          "يَجْمَعُ",
+          "جَمْعًا"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -28806,20 +28965,27 @@
     {
       "id": "l1u14_013",
       "arabic": "جَمْرَةٌ",
-      "meaning_ar": "مَوْضِعٌ مُخَصَّصٌ لِرَمْيِ الْجِمَارِ فِي الْحَجِّ.",
+      "meaning_ar": "مَوْضِعٌ مِنْ مَوَاضِعِ رَمْيِ الْجِمَارِ فِي الْحَجِّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَمَرَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ج م ر». وَمِنَ الْجَمْعِ «جَمَرَاتٌ»، وَ«جِمَارٌ»، وَ«جَمْرٌ» اسْمُ جِنْسٍ جَمْعِيٌّ فِي مَعْنَى النَّارِ."
       ],
       "collocations": [
+        "جَمْرَةُ الْعَقَبَةِ",
+        "جَمْرَةٌ مُتَّقِدَةٌ",
         "رَمْيُ الْجَمَرَاتِ"
       ],
       "examples_ar": [
-        "رَمَى الْحَاجُّ الْجَمَرَاتِ."
+        "رَمَى الْحَاجُّ الْجَمَرَاتِ.",
+        "بَقِيَتْ جَمْرَةٌ مُتَّقِدَةٌ بَعْدَ خُمُودِ اللَّهَبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قِطْعَةٌ مُتَّقِدَةٌ: تَقْرِيبٌ فِي مَعْنَى الْجَمْرِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْجَمَرَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ فِي الْمِثَالِ الْأَوَّلِ. وَ«جَمْرَةٌ» فَاعِلٌ وَ«مُتَّقِدَةٌ» نَعْتٌ فِي الثَّانِي. مِنْ أَسْمَاءِ الْمَوَاضِعِ «الْجَمْرَةُ الصُّغْرَى»، وَ«الْجَمْرَةُ الْوُسْطَى»، وَ«الْجَمْرَةُ الْكُبْرَى» وَهِيَ «جَمْرَةُ الْعَقَبَةِ». وَتُسَمَّى حَصَيَاتُ الرَّمْيِ «جِمَارًا» أَيْضًا.",
+      "additional_meanings_ar": [
+        "قِطْعَةٌ مُتَّقِدَةٌ مِنَ الْجَمْرِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -28841,7 +29007,39 @@
           "order_note": "curated pilgrimage vocabulary list"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمر",
+        "https://sunnah.com/muslim:1218a"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "printed_headword": "جَمْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_number_forms": [
+          "جَمَرَاتٌ",
+          "جَمْرٌ",
+          "جِمَارٌ"
+        ],
+        "print_sense_order_distinct_from_textbook_primary": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 106,
+        "pdf_page": 110,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u14_014",

@@ -978,6 +978,13 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جفف",
                     "https://www.islamweb.net/ar/library/content/122/1364/جفف",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_069":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (106, 110))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura104-aya2.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya173.html",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

@@ -421,6 +421,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://sina.birzeit.edu/qabas/lemma/202004171",
                     "https://www.arabicterminology.com/content/تهنئة-مفرد",
                 ])
+            elif entry["id"] == "editorial_daily_travel_20261025_010":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (106, 110))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمرك", "https://gstc.gov.sa/ar/Help/FAQs/Pages/FAQ_016.aspx"])
+            elif entry["id"] == "editorial_daily_society_20261025_023":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (106, 110))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
