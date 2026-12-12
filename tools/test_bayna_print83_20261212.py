@@ -37,3 +37,16 @@ class Printed83Test(unittest.TestCase):
         self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَعَارَفَ"))
         self.assertTrue(contrast["book_references"])
         self.assertEqual(verb["examples_ar"][1], N("﴿كَأَنْ لَمْ يَلْبَثُوا إِلَّا سَاعَةً مِنَ النَّهَارِ يَتَعَارَفُونَ بَيْنَهُمْ﴾"))
+
+    def test_right_ending_keeps_the_imperative_distinct_from_the_past(self):
+        rows = json.loads((D / "entries_bayna_print83_20261212.json").read_text())["entries"]
+        fight, come = rows[1:3]
+        self.assertEqual(N(fight["arabic"]), N("تَعَارَكَ"))
+        self.assertEqual(N(come["arabic"]), N("تَعَالَ"))
+        self.assertTrue(all(N(f) in come["grammar"][0] for f in ["تَعَالَيْ", "تَعَالَيَا", "تَعَالَوْا", "تَعَالَيْنَ"]))
+        self.assertEqual(come["examples_ar"][0], N("﴿قُلْ يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَى كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ﴾"))
+        base = json.loads((D / "entries_bayna_textbook_v3u16_20261208.json").read_text())["entries"]
+        elevated = next(r for r in base if r["id"] == "bayna_textbook_v3u16_020")
+        self.assertTrue(elevated["book_references"])
+        self.assertEqual(N(elevated["arabic"]), N("تَعَالَى"))
+        self.assertEqual(elevated["examples_ar"][1], N("﴿تَعَالَى اللَّهُ عَمَّا يُشْرِكُونَ﴾"))
