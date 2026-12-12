@@ -2047,27 +2047,32 @@
     {
       "id": "l3u16_009",
       "arabic": "تَفْكِيرٌ",
-      "meaning_ar": "اسْتِعْمَالُ الْعَقْلِ لِفَهْمِ أَمْرٍ أَوْ اتِّخَاذِ قَرَارٍ.",
+      "meaning_ar": "إِعْمَالُ الْعَقْلِ فِي أَمْرٍ لِفَهْمِهِ أَوْ لِلْوُصُولِ إِلَى رَأْيٍ فِيهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «فَكَّرَ يُفَكِّرُ»، وَجَذْرُهُ «ف ك ر». يُقَالُ «التَّفْكِيرُ فِي مَسْأَلَةٍ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ف ك ر»: فَكَّرَ يُفَكِّرُ تَفْكِيرًا. وَتَدْخُلُ «فِي» عَلَى مَوْضُوعِ التَّفْكِيرِ."
       ],
       "collocations": [
+        "التَّفْكِيرُ فِي الْأَمْرِ",
+        "طَرِيقَةُ التَّفْكِيرِ",
         "التَّفْكِيرُ الْعَمِيقُ",
         "تَفْكِيرٌ سَلِيمٌ",
         "التَّفْكِيرُ فِي الْعَوَاقِبِ"
       ],
       "examples_ar": [
-        "سَاعَدَتْهُ الْكِتَابَةُ عَلَى التَّفْكِيرِ."
+        "سَاعَدَتْهُ الْكِتَابَةُ عَلَى التَّفْكِيرِ."
       ],
       "synonyms": [
+        "إِعْمَالُ الْفِكْرِ: فِي بَيَانِ عَمَلِ الذِّهْنِ.",
+        "تَأَمُّلٌ: حِينَ يَطُولُ النَّظَرُ وَيَتَعَمَّقُ.",
         "إِعْمَالُ الْعَقْلِ",
         "تَرَوٍّ: حِينَ يَكُونُ التَّفْكِيرُ قَبْلَ الْقَرَارِ."
       ],
       "antonyms": [
+        "غَفْلَةٌ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُقْصَدُ إِهْمَالُ النَّظَرِ فِي الْأَمْرِ.",
         "تَسَرُّعٌ: فِي مُقَابَلَةِ التَّرَوِّي قَبْلَ الْقَرَارِ."
       ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "«الْكِتَابَةُ» فَاعِلٌ، وَالْهَاءُ مَفْعُولٌ بِهِ، وَ«التَّفْكِيرِ» مَجْرُورٌ بِـ«عَلَى». وَالتَّفْكِيرُ عَمَلُ الْعَقْلِ، وَالْفِكْرَةُ قَدْ تَكُونُ نَتِيجَتَهُ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «فَكَّرَ». «الْكِتَابَةُ» فَاعِلٌ، وَالْهَاءُ مَفْعُولٌ بِهِ، وَ«التَّفْكِيرِ» مَجْرُورٌ بِـ«عَلَى». التَّفْكِيرُ عَمَلُ الْعَقْلِ؛ أَمَّا «فِكْرَةٌ» فَقَدْ تَكُونُ وَاحِدَةً مِمَّا يَخْطُرُ لَهُ أَوْ يَتَوَصَّلُ إِلَيْهِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2110,6 +2115,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فكر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 90,
+        "printed_page": 86,
+        "printed_headword": "تَفْكِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "فَكَّرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 90,
+        "printed_page": 86,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

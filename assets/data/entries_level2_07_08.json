@@ -3300,20 +3300,34 @@
     {
       "id": "l2u08_023",
       "arabic": "تَفَوَّقَ",
-      "meaning_ar": "وَصَلَ إِلَى مُسْتَوًى أَعْلَى مِنْ غَيْرِهِ.",
+      "meaning_ar": "فَاقَ غَيْرَهُ فِي دَرَجَةٍ أَوْ عَمَلٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَفَوَّقُ"
+        "فِعْلٌ مِنْ «ف و ق» عَلَى «تَفَعَّلَ»: تَفَوَّقَ، يَتَفَوَّقُ، تَفَوُّقٌ، تَفَوَّقْ. وَاسْمُ الْفَاعِلِ «مُتَفَوِّقٌ». «عَلَى» لِلْمُقَارَنِ بِهِ، وَ«فِي» لِلْمَجَالِ، وَيَتَعَدَّى إِلَى مَفْعُولٍ مُبَاشِرٍ فِي مَعْنَى الشُّرْبِ وَالْعَمَلِ الْمُجَزَّأِ."
       ],
       "collocations": [
-        "تَفَوَّقَ فِي الدِّرَاسَةِ"
+        "تَفَوَّقَ فِي الدِّرَاسَةِ",
+        "تَفَوَّقَ عَلَى أَقْرَانِهِ"
       ],
       "examples_ar": [
-        "تَفَوَّقَ الطَّالِبُ فِي الْعَرَبِيَّةِ."
+        "تَفَوَّقَ أَحْمَدُ فِي اخْتِبَارِ الرِّيَاضِيَّاتِ.",
+        "تَفَوَّقَ الطَّالِبُ فِي الْعَرَبِيَّةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "فَاقَ وَسَبَقَ: فِي الْمُفَاضَلَةِ.",
+        "بَرَعَ: فِي إِحْسَانِ الْعَمَلِ.",
+        "تَعَالَى: فِي مَعْنَى التَّرَفُّعِ عَلَى غَيْرِهِ."
+      ],
+      "antonyms": [
+        "تَأَخَّرَ عَنْ غَيْرِهِ: فِي مُقَابَلَةِ السَّبْقِ.",
+        "تَوَاضَعَ: فِي مُقَابَلَةِ التَّرَفُّعِ."
+      ],
+      "usage_note_ar": "«أَحْمَدُ» فَاعِلٌ مَرْفُوعٌ بِلَا تَنْوِينٍ؛ لِلْعَلَمِيَّةِ وَوَزْنِ الْفِعْلِ. وَ«اخْتِبَارِ» مَجْرُورٌ بِـ«فِي» وَهُوَ مُضَافٌ إِلَى «الرِّيَاضِيَّاتِ». «فِي الْعَرَبِيَّةِ» فِي الْمِثَالِ التَّعْلِيمِيِّ تُحَدِّدُ الْمَجَالَ؛ فَالتَّفَوُّقُ فِي مَجَالٍ لَا يَعْنِي التَّفَوُّقَ فِي كُلِّ مَجَالٍ.",
+      "additional_meanings_ar": [
+        "بَرَعَ فِي عَمَلٍ أَوْ دِرَاسَةٍ.",
+        "تَرَفَّعَ عَلَى غَيْرِهِ؛ وَهُوَ مَعْنًى غَيْرُ الْبَرَاعَةِ.",
+        "شَرِبَ شَيْئًا فَشَيْئًا؛ وَهُوَ اسْتِعْمَالٌ مَعْجَمِيٌّ.",
+        "عَمِلَ الْأَمْرَ عَلَى أَجْزَاءٍ فِي أَوْقَاتٍ مُتَفَرِّقَةٍ؛ وَهُوَ اسْتِعْمَالٌ مَعْجَمِيٌّ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3337,7 +3351,32 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوق"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 90,
+        "printed_page": 86,
+        "printed_headword": "تَفَوَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 90,
+        "printed_page": 86,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u08_024",

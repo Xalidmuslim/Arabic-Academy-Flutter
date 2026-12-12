@@ -30,3 +30,16 @@ class Printed86Test(unittest.TestCase):
     def test_runtime_corpus_includes_page_86(self):
         manifest = json.loads((D / "corpus_manifest.json").read_text())
         self.assertIn("assets/data/entries_bayna_print86_20261212.json", manifest["files"])
+
+    def test_right_middle_does_not_confuse_thinking_understanding_and_excelling(self):
+        thought = get("entries_level3_15_16.json", "l3u16_009")
+        understand = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_006")
+        excel = get("entries_level2_07_08.json", "l2u08_023")
+        meet = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_008")
+        self.assertEqual(thought["source_provenance"]["cross_reference"], N("فَكَّرَ"))
+        self.assertEqual(thought["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(understand["examples_ar"][0], N("تَفَهَّمْتُ سَبَبَ سَفَرِهِ."))
+        self.assertEqual(excel["examples_ar"][0], N("تَفَوَّقَ أَحْمَدُ فِي اخْتِبَارِ الرِّيَاضِيَّاتِ."))
+        self.assertEqual(meet["examples_ar"][0], N("تَقَابَلَ الصَّدِيقَانِ بَعْدَ طُولِ فِرَاقٍ."))
+        self.assertTrue(thought["book_references"])
+        self.assertTrue(excel["book_references"])
