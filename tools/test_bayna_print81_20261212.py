@@ -44,3 +44,17 @@ class Printed81Test(unittest.TestCase):
         ])))
         self.assertEqual(nine["synonyms"], [])
         self.assertEqual(nine["antonyms"], [])
+
+    def test_left_opening_distinguishes_fixed_compound_and_declined_decade(self):
+        for file, entry_id, excerpt in [
+            ("entries_bayna_textbook_v1u14_20261209.json", "bayna_textbook_v1u14_007", "﴿عَلَيْهَا تِسْعَةَ عَشَرَ﴾"),
+            ("entries_bayna_textbook_v1u15_20261209.json", "bayna_textbook_v1u15_014", "﴿إِنَّ هَذَا أَخِي لَهُ تِسْعٌ وَتِسْعُونَ نَعْجَةً وَلِيَ نَعْجَةٌ وَاحِدَةٌ﴾"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                self.assertEqual(row["examples_ar"][0], N(excerpt))
+                self.assertEqual(row["example_evidence"], ["printed_source_example"] + ["editorial_example_i3rab_reviewed"] * 2)
+                self.assertTrue(row["book_references"])
+        rows = json.loads((D / "entries_bayna_print81_20261212.json").read_text())["entries"]
+        self.assertEqual([x["arabic"] for x in rows[5:7]], list(map(N, ["تَسَكَّعَ", "تَسَلَّلَ"])))
+        self.assertEqual(rows[6]["examples_ar"][0], N("﴿قَدْ يَعْلَمُ اللَّهُ الَّذِينَ يَتَسَلَّلُونَ مِنْكُمْ لِوَاذًا﴾"))

@@ -3592,27 +3592,38 @@
     {
       "id": "l2u08_030",
       "arabic": "تَسَلَّمَ",
-      "meaning_ar": "أَخَذَ شَيْئًا سَلَّمَهُ إِلَيْهِ شَخْصٌ آخَرُ.",
+      "meaning_ar": "أَخَذَ الشَّيْءَ وَقَبَضَهُ مِمَّنْ دَفَعَهُ إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ مَاضٍ مَزِيدٌ مِنْ «س ل م» عَلَى «تَفَعَّلَ». الْمُضَارِعُ «يَتَسَلَّمُ»، وَالْمَصْدَرُ «تَسَلُّمٌ»، وَالْأَمْرُ «تَسَلَّمْ»، وَاسْمُ الْفَاعِلِ «مُتَسَلِّمٌ»، وَاسْمُ الْمَفْعُولِ «مُتَسَلَّمٌ». يَتَعَدَّى إِلَى الشَّيْءِ بِنَفْسِهِ."
+        "فِعْلٌ مُتَعَدٍّ مِنْ «س ل م» عَلَى «تَفَعَّلَ»: تَسَلَّمَ، يَتَسَلَّمُ، تَسَلُّمٌ، تَسَلَّمْ. وَاسْمُ الْفَاعِلِ «مُتَسَلِّمٌ» وَاسْمُ الْمَفْعُولِ «مُتَسَلَّمٌ». وَ«مِنْ» لِذِكْرِ مَنْ سَلَّمَ الشَّيْءَ."
       ],
       "collocations": [
+        "تَسَلَّمَ الْأَوْرَاقَ",
+        "تَسَلَّمَ الرَّاتِبَ مِنَ الْمَصْرِفِ",
+        "تَسَلَّمَ مَهَامَّهُ",
         "تَسَلَّمَ الْجَائِزَةَ",
         "تَسَلَّمَ رِسَالَةً"
       ],
       "examples_ar": [
+        "تَسَلَّمْتُ الْأَوْرَاقَ مِنْ أَخِي.",
+        "تَسَلَّمْتُ الرَّاتِبَ مِنَ الْمَصْرِفِ.",
         "تَسَلَّمَ الطَّالِبُ الْجَائِزَةَ.",
         "تَسَلَّمَتْ هِنْدٌ الرِّسَالَةَ مِنَ الْمُوَظَّفَةِ."
       ],
       "synonyms": [
+        "قَبَضَ: فِي أَخْذِ الشَّيْءِ.",
+        "تَوَلَّى: فِي سِيَاقِ الْمَنْصِبِ.",
         "اِسْتَلَمَ: فِي مَعْنَى تَلَقِّي الشَّيْءِ.",
         "تَلَقَّى: إِذَا أُرِيدَ أَخْذُ مَا سُلِّمَ إِلَيْهِ."
       ],
       "antonyms": [
+        "سَلَّمَ: مُقَابِلٌ بِحَسَبِ دَوْرِ الطَّرَفِ فِي الْمُنَاوَلَةِ.",
+        "تَخَلَّى عَنِ الْمَنْصِبِ: مُقَابِلٌ سِيَاقِيٌّ لِتَوَلِّيهِ.",
         "سَلَّمَ إِلَى: عَكْسُ جِهَةِ النَّقْلِ، لَا ضِدٌّ مُطْلَقٌ."
       ],
-      "usage_note_ar": "فِي «تَسَلَّمَتْ هِنْدٌ الرِّسَالَةَ» «الرِّسَالَةَ» مَفْعُولٌ بِهِ. وَنَقُولُ «تَسَلَّمَهَا مِنَ الْمُوَظَّفَةِ»، أَمَّا الْمُوَظَّفَةُ فَهِيَ الَّتِي «سَلَّمَتْهَا إِلَيْهَا».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْأَوْرَاقَ» وَ«الرَّاتِبَ» مَفْعُولَانِ بِهِ فِي جُمْلَتَيْهِمَا. وَ«أَخِي» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ لاتِّصَالِهِ بِيَاءِ الْمُتَكَلِّمِ. وَفِي مِثَالَيِ الْجَائِزَةِ وَالرِّسَالَةِ «الْجَائِزَةَ» وَ«الرِّسَالَةَ» مَفْعُولَانِ بِهِ. «سَلَّمَ» لِلدَّافِعِ، وَ«تَسَلَّمَ» لِلْآخِذِ.",
+      "additional_meanings_ar": [
+        "تَوَلَّى مَنْصِبًا أَوْ مُهِمَّةً بَعْدَ أَنْ أُسْنِدَتْ إِلَيْهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3652,6 +3663,31 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسَلَّمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
