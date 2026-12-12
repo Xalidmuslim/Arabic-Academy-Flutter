@@ -59,3 +59,12 @@ class Printed93Test(unittest.TestCase):
         self.assertIn(N("الْمَدِينُ"), evade["examples_ar"][0])
         self.assertEqual(evade["example_evidence"], ["printed_source_example"] * 2)
         self.assertEqual(mock["examples_ar"], [N("لَمْ يَعْرِفِ الْجَوَابَ فَتَهَكَّمَ بِهِ أَصْحَابُهُ.")])
+
+    def test_left_3_and_4_preserve_the_printed_plural_and_existing_example(self):
+        glow = get("entries_bayna_print93_20261212.json", "bayna_print93_20261212_017")
+        congrat = get("entries_daily_society_20261025.json", "editorial_daily_society_20261025_014")
+        for r in (glow, congrat):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (93, 97))
+        self.assertEqual(congrat["source_provenance"]["printed_plural"], N("تَهَانِي"))
+        self.assertEqual(congrat["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+        self.assertIn(N("تَهَانٍ"), congrat["grammar"][0])

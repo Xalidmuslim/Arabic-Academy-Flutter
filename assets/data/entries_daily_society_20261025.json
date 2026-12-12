@@ -351,24 +351,61 @@
     {
       "id": "editorial_daily_society_20261025_014",
       "arabic": "تَهْنِئَةٌ",
-      "meaning_ar": "كَلَامٌ يُقَالُ لِمُشَارَكَةِ شَخْصٍ فَرَحَهُ بِحَدَثٍ سَعِيدٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَقْدِيمُ عِبَارَاتِ السُّرُورِ لِشَخْصٍ فِي مُنَاسَبَةٍ سَعِيدَةٍ.",
+      "additional_meanings_ar": [
+        "عِبَارَةٌ شَفَهِيَّةٌ أَوْ مَكْتُوبَةٌ تُقَدَّمُ فِي مُنَاسَبَةٍ سَعِيدَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «تَفْعِلَةٍ» مِنْ «ه ن أ»: هَنَّأَ يُهَنِّئُ تَهْنِئَةً. وَجَمْعُهَا عِنْدَ إِرَادَةِ الْعِبَارَاتِ لَا الْمَصْدَرِ الْمُجَرَّدِ: «تَهَانٍ» وَ«تَهْنِئَاتٌ» وَ«تَهَانِئُ». وَجَمْعُ الْمَطْبُوعِ «تَهَانِي» بِدُونِ هَمْزَةٍ."
       ],
       "collocations": [
-        "رِسَالَةُ تَهْنِئَةٍ"
+        "رِسَالَةُ تَهْنِئَةٍ",
+        "تَهْنِئَةٌ بِالنَّجَاحِ",
+        "تَقْدِيمُ التَّهَانِي"
       ],
       "examples_ar": [
+        "قَدَّمَ لِصَدِيقِهِ التَّهْنِئَةَ بِمُنَاسَبَةِ زَوَاجِهِ.",
         "أَرْسَلَتْ تَهْنِئَةً إِلَى صَدِيقَتِهَا."
       ],
-      "usage_note_ar": "تَكُونُ شَفَهِيَّةً أَوْ مَكْتُوبَةً.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«التَّهْنِئَةَ» مَفْعُولٌ بِهِ لِـ«قَدَّمَ»، وَ«زَوَاجِ» مُضَافٌ إِلَيْهِ بَعْدَ «مُنَاسَبَةِ». وَفِي مِثَالِ الرِّسَالَةِ «تَهْنِئَةً» مَفْعُولٌ بِهِ لِـ«أَرْسَلَتْ». وَفِي الْجَمْعِ غَيْرِ الْمَهْمُوزِ تَقُولُ: «تَهَانٍ» فِي الرَّفْعِ وَالْجَرِّ إِذَا نُكِّرَ، وَ«تَهَانِيَ» فِي النَّصْبِ، وَ«التَّهَانِي» مَعَ «أَلْ».",
+      "synonyms": [
+        "تَبْرِيكٌ: فِي مُشَارَكَةِ الْفَرَحِ بِمُنَاسَبَةٍ."
+      ],
+      "antonyms": [
+        "تَعْزِيَةٌ: مُقَابِلٌ سِيَاقِيٌّ مِنْ جِهَةِ الْمُنَاسَبَةِ، وَلَيْسَ ضِدًّا لُغَوِيًّا مُطْلَقًا."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هنأ",
+        "https://sina.birzeit.edu/qabas/lemma/202004171",
+        "https://www.arabicterminology.com/content/تهنئة-مفرد"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 97,
+        "printed_page": 93,
+        "printed_headword": "تَهْنِئَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "تَهَانِي"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 97,
+        "printed_page": 93,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_015",
