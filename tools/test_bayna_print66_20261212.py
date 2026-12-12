@@ -70,3 +70,15 @@ class PrintedPage66OpeningTest(unittest.TestCase):
         self.assertIn("عِوَضٌ", e["meaning_ar"])
         self.assertIn(U.normalize("NFC", "النَّحْوِ"), e["additional_meanings_ar"][0])
         self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+
+    def test_p66_final_five_preserve_verse_boundaries_and_form_distinctions(self):
+        new = json.loads((D / "entries_bayna_print66_20261212.json").read_text())["entries"][7:12]
+        self.assertEqual([x["arabic"] for x in new],
+                         [U.normalize("NFC", x) for x in ("بَدَنٌ", "بَدُنَ", "بَدَنَةٌ", "بَدْوٌ", "بَدَوِيٌّ")])
+        self.assertEqual([x["example_evidence"].count("printed_source_example") for x in new], [2, 1, 2, 1, 0])
+        for e, i, snippet in (
+            (new[0], 1, "فَالْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ آيَةً."),
+            (new[2], 1, "وَالْبُدْنَ جَعَلْنَاهَا لَكُمْ مِنْ شَعَائِرِ اللَّهِ."),
+            (new[3], 0, "وَجَاءَ بِكُمْ مِنَ الْبَدْوِ."),
+        ):
+            self.assertEqual(e["examples_ar"][i], U.normalize("NFC", snippet))
