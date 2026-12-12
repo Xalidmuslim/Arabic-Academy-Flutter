@@ -68,3 +68,18 @@ class Printed92Test(unittest.TestCase):
         self.assertEqual(clean["source_provenance"]["cross_reference"], N("نَظَّفَ"))
         self.assertEqual(organize["source_provenance"]["cross_reference"], N("نَظَّمَ"))
         self.assertTrue(organize["book_references"])
+
+    def test_left_closing_keeps_breathing_witnesses_and_actual_cross_references(self):
+        f = "entries_bayna_print92_20261212.json"
+        mar, explore = [get(f, f"bayna_print92_20261212_{i:03d}") for i in [21,24]]
+        breathe = get("entries_verbs_home_20261025.json", "editorial_verbs_home_20261025_025")
+        implement = get("entries_level4_draft_05_06.json", "l4draft06_021")
+        for r in [mar, breathe, implement, explore]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (92, 96))
+        self.assertEqual(mar["source_provenance"]["cross_reference"], N("نَغَّصَ"))
+        self.assertEqual(breathe["source_provenance"]["quran_reference"], "81:18")
+        self.assertEqual(breathe["examples_ar"][2], N("وَالصُّبْحِ إِذَا تَنَفَّسَ"))
+        self.assertEqual(breathe["source_provenance"]["printed_illustration"], "inhalation_and_exhalation_diagram")
+        self.assertEqual(implement["source_provenance"]["cross_reference"], N("نَفَّذَ"))
+        self.assertTrue(breathe["book_references"] and implement["book_references"])
+        self.assertEqual(explore["source_provenance"]["cross_reference"], N("نَقَّبَ"))

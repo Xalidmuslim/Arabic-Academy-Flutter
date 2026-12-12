@@ -652,6 +652,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=228",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفس",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura81-aya18.html",
                 ])
             elif e["id"] == "editorial_verbs_home_20261025_021":
                 ref, = e["book_references"]
