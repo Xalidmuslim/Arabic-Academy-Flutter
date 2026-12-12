@@ -972,6 +972,12 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura36-aya38.html",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_071":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (105, 109))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جفف",
+                    "https://www.islamweb.net/ar/library/content/122/1364/جفف",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

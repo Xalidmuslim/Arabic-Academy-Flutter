@@ -980,20 +980,34 @@
     {
       "id": "l4u11_023",
       "arabic": "جَفَافٌ",
-      "meaning_ar": "نَقْصٌ شَدِيدٌ فِي الْمَاءِ أَوِ الْمَطَرِ يُؤَثِّرُ فِي الْأَرْضِ.",
+      "meaning_ar": "نَقْصُ الْأَمْطَارِ مُدَّةً تَتَأَثَّرُ بِهَا الْمَزْرُوعَاتُ وَمَوَارِدُ الْمِيَاهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ج ف ف»: جَفَّ يَجِفُّ جَفَافًا. وَيَرِدُ «جُفُوفٌ» مَصْدَرًا آخَرَ."
       ],
       "collocations": [
+        "جَفَافُ الشَّفَتَيْنِ",
+        "مَوْسِمُ الْجَفَافِ",
         "مَوْجَةُ جَفَافٍ"
       ],
       "examples_ar": [
-        "تَضَرَّرَتِ الْحُقُولُ بِسَبَبِ الْجَفَافِ."
+        "شَكَا الطِّفْلُ مِنْ جَفَافِ الشَّفَتَيْنِ.",
+        "تَأَثَّرَتِ الْمَزْرَعَةُ بِالْجَفَافِ.",
+        "تَضَرَّرَتِ الْحُقُولُ بِسَبَبِ الْجَفَافِ.",
+        "تَتَضَرَّرُ الزُّرُوعُ مِنَ الْجَفَافِ.",
+        "تَضَرَّرَتِ الزُّرُوعُ بِسَبَبِ الْجَفَافِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "يُبْسٌ: فِي ذَهَابِ الرُّطُوبَةِ.",
+        "قَحْطٌ: سِيَاقِيًّا فِي قِلَّةِ الْمَطَرِ، لَا فِي جَفَافِ الشَّفَتَيْنِ."
+      ],
+      "antonyms": [
+        "رُطُوبَةٌ: فِي الْمَعْنَى الْحِسِّيِّ."
+      ],
+      "additional_meanings_ar": [
+        "نَقْصٌ فِي الْمَاءِ أَوِ الرُّطُوبَةِ فِي جُزْءٍ مِنَ الْجِسْمِ أَوْ غَيْرِهِ.",
+        "ذَهَابُ الرُّطُوبَةِ أَوِ الْمَاءِ مِنْ شَيْءٍ، أَوْ نَقْصُهُمَا فِيهِ."
+      ],
+      "usage_note_ar": "«جَفَافِ» فِي الْمِثَالِ الْأَوَّلِ مَجْرُورٌ بِـ«مِنْ» وَ«الشَّفَتَيْنِ» مُضَافٌ إِلَيْهِ بِالْيَاءِ. وَ«الْجَفَافِ» فِي سَائِرِ الْأَمْثِلَةِ مَجْرُورٌ بِحَرْفِ جَرٍّ أَوْ بِالْإِضَافَةِ إِلَى «سَبَبِ». لَا يَلْزَمُ مِنْ كُلِّ جَفَافٍ قَحْطٌ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -1017,7 +1031,36 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جفف"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "printed_headword": "جَفَافٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَفَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4u11_024",

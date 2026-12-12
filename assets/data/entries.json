@@ -8616,19 +8616,27 @@
     {
       "id": "l1u3_041",
       "arabic": "جَلَسَ",
-      "meaning_ar": "وَضَعَ جَسَدَهُ عَلَى كُرْسِيٍّ أَوْ مَقْعَدٍ وَتَوَقَّفَ عَنِ الْوُقُوفِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "meaning_ar": "قَعَدَ، وَاتَّخَذَ هَيْئَةَ الْجُلُوسِ.",
+      "synonyms": [
+        "قَعَدَ: فِي هَيْئَةِ الْجُلُوسِ."
+      ],
+      "antonyms": [
+        "قَامَ وَوَقَفَ: فِي مُقَابَلَةِ الْقُعُودِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَجْلِسُ؛ الْمَصْدَرُ جُلُوسٌ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ج ل س»: جَلَسَ يَجْلِسُ جُلُوسًا، وَالْأَمْرُ «اِجْلِسْ»، وَاسْمُ الْفَاعِلِ «جَالِسٌ». يُقَالُ «جَلَسَ فِي الْغُرْفَةِ» وَ«جَلَسَ عَلَى الْكُرْسِيِّ» وَ«جَلَسَ إِلَى صَاحِبِهِ»."
       ],
       "collocations": [
+        "جَلَسَ عَلَى كُرْسِيٍّ",
+        "جَلَسَ إِلَى صَدِيقِهِ",
         "جَلَسَ عَلَى الْأَرِيكَةِ"
       ],
       "examples_ar": [
+        "جَلَسْتُ أَمَامَ الْمُعَلِّمِ بِأَدَبٍ.",
+        "إِيَّاكُمْ وَالْجُلُوسَ عَلَى الطُّرُقَاتِ",
         "جَلَسْنَا فِي غُرْفَةِ الْجُلُوسِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«أَمَامَ» ظَرْفٌ وَ«الْمُعَلِّمِ» مُضَافٌ إِلَيْهِ. وَ«الْجُلُوسَ» مَنْصُوبٌ فِي أُسْلُوبِ التَّحْذِيرِ. وَ«غُرْفَةِ» مَجْرُورَةٌ بِـ«فِي». أَوَّلُ شَاهِدِ الْحَدِيثِ عَلَى لَفْظِ الْبُخَارِيِّ؛ وَأَمَّا بَقِيَّتُهُ فَاخْتُصِرَتْ فِي الْمَطْبُوعِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -8667,8 +8675,44 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس",
+        "https://sunnah.com/bukhari:2465",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=18193",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "printed_headword": "جَلَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": [
+          "البخاري 2465",
+          "مسلم 2121"
+        ],
+        "printed_hadith_status": "opening_shared_with_bukhari_printed_continuation_abbreviated_and_varies",
+        "printed_verb_forms": [
+          "يَجْلِسُ",
+          "جُلُوسًا"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -496,22 +496,26 @@
     {
       "id": "bayna_textbook_v4u12_016",
       "arabic": "جَلِيسٌ",
-      "meaning_ar": "مَنْ يُجَالِسُ غَيْرَهُ فِي مَجْلِسٍ.",
+      "meaning_ar": "مَنْ يُجَالِسُ شَخْصًا وَيُصَاحِبُهُ فِي الْمَجْلِسِ.",
       "grammar": [
-        "اِسْمٌ عَلَى «فَعِيلٍ» مِنْ «ج ل س». الْمُؤَنَّثُ «جَلِيسَةٌ»، وَالْمُثَنَّى «جَلِيسَانِ» وَ«جَلِيسَيْنِ»، وَالْجَمْعُ «جُلَسَاءُ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ج ل س»، بِمَعْنَى «مُجَالِسٍ». وَالْمُؤَنَّثُ «جَلِيسَةٌ»، وَالْجَمْعُ «جُلَسَاءُ»."
       ],
       "synonyms": [
-        "مُجَالِسٌ: فِيمَنْ يَجْلِسُ مَعَ غَيْرِهِ فِي مَجْلِسٍ."
+        "مُجَالِسٌ: فِي اشْتِرَاكِ الشَّخْصَيْنِ فِي مَجْلِسٍ.",
+        "صَاحِبٌ: فِي الْمَجْلِسِ خَاصَّةً؛ وَهُوَ فِي الْأَصْلِ أَعَمُّ."
       ],
       "antonyms": [],
       "collocations": [
+        "جَلِيسُ السُّوءِ",
+        "جَلِيسٌ صَالِحٌ",
         "الْجَلِيسُ الصَّالِحُ",
         "مُؤْنِسٌ لِجَلِيسِهِ"
       ],
       "examples_ar": [
+        "الْوَحْدَةُ خَيْرٌ مِنْ جَلِيسِ السُّوءِ.",
         "أَصْغَى الْجَلِيسُ إِلَى حَدِيثِ صَاحِبِهِ."
       ],
-      "usage_note_ar": "«جَلِيسٌ» يَدُلُّ عَلَى الْمُجَالَسَةِ، وَلَا يَلْزَمُ مِنْهَا دَوَامُ الصَّدَاقَةِ. «جَلِيسِهِ» فِي الدَّرْسِ مَجْرُورٌ بِاللَّامِ، وَ«الْجَلِيسُ» فِي الْمِثَالِ فَاعِلٌ وَ«حَدِيثِ» مَجْرُورٌ بِـ«إِلَى». لَا ضِدَّ لَفْظِيًّا ثَابِتًا لَهُ.",
+      "usage_note_ar": "«الْوَحْدَةُ» مُبْتَدَأٌ وَ«خَيْرٌ» خَبَرٌ، وَ«جَلِيسِ» مَجْرُورٌ بِـ«مِنْ». وَ«الْجَلِيسُ» فَاعِلٌ وَ«حَدِيثِ» مَجْرُورٌ بِـ«إِلَى». «جَالِسٌ» يَدُلُّ عَلَى هَيْئَةِ الشَّخْصِ، وَ«جَلِيسٌ» يَدُلُّ عَلَى صُحْبَتِهِ لِغَيْرِهِ فِي الْمَجْلِسِ. لَمْ يُنْسَبِ الشَّاهِدُ الْمَطْبُوعُ إِلَى قَائِلٍ فِي هَذَا الْمَوْضِعِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -546,14 +550,37 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس",
+        "https://islamweb.net/ar/library/content/122/1398/جلس",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجَلِيسُ?exact_search=true"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "printed_headword": "جَلِيسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "جُلَسَاءُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u12_017",

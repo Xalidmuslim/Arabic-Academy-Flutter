@@ -346,27 +346,32 @@
     {
       "id": "bayna_textbook_v4u03_015",
       "arabic": "جَلَّ",
-      "meaning_ar": "عَظُمَ قَدْرُهُ وَارْتَفَعَ شَأْنُهُ.",
+      "meaning_ar": "عَظُمَ شَأْنُهُ أَوْ قَدْرُهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مُضَعَّفٌ مِنْ «ج ل ل». الْمُضَارِعُ «يَجِلُّ» بِكَسْرِ الْجِيمِ، وَالْمَصْدَرُ «جَلَالٌ» وَ«جَلَالَةٌ»، وَمِنْ صِفَاتِهِ «جَلِيلٌ». وَيُفَكُّ الْإِدْغَامُ مَعَ تَاءِ الْفَاعِلِ فِي «جَلَلْتُ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ لَازِمٌ مِنْ «ج ل ل»: جَلَّ يَجِلُّ جَلَالًا وَجَلَالَةً فِي مَعْنَى عَظُمَ. مِنْ صِفَاتِهِ «جَلِيلٌ». وَيَرِدُ «جَلَّ عَنْ» فِي مَعْنَى تَنَزَّهَ."
       ],
       "synonyms": [
-        "عَظُمَ: فِي عِظَمِ الْقَدْرِ وَالشَّأْنِ.",
-        "تَعَالَى: فِي سِيَاقِ التَّعْظِيمِ، لَا فِي كُلِّ اسْتِعْمَالٍ."
+        "عَظُمَ: فِي الْقَدْرِ.",
+        "تَعَالَى وَتَنَزَّهَ: عَنِ النَّقْصِ."
       ],
       "antonyms": [
-        "صَغُرَ: فِي مُقَابَلَةِ عِظَمِ الْقَدْرِ."
+        "صَغُرَ: فِي مُقَابَلَةِ عِظَمِ الشَّأْنِ، لَا فِي صِيغَةِ التَّنْزِيهِ."
       ],
       "collocations": [
         "جَلَّ جَلَالُهُ",
+        "جَلَّ الشَّأْنُ",
         "جَلَّ شَأْنُهُ"
       ],
       "examples_ar": [
+        "إِذَا جَلَّتِ الْمَصَائِبُ فَالْجَأْ إِلَى اللَّهِ.",
+        "اللَّهُ جَلَّ جَلَالُهُ خَالِقُ كُلِّ شَيْءٍ لَا شَرِيكَ لَهُ.",
         "نَذْكُرُ اللَّهَ، جَلَّ جَلَالُهُ.",
         "جَلَّ شَأْنُ الْعِلْمِ فِي نُفُوسِ أَهْلِهِ."
       ],
-      "usage_note_ar": "«جَلَالُ» وَ«شَأْنُ» فَاعِلَانِ مَرْفُوعَانِ فِي مِثَالَيْهِمَا. وَ«جَلَّ جَلَالُهُ» جُمْلَةُ تَعْظِيمٍ تَرِدُ بَعْدَ ذِكْرِ اسْمِ اللَّهِ، فَلَا يُجْعَلُ الْأَمْرُ بَدَلًا مِنَ الْمَاضِي فِي هَذَا التَّرْكِيبِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمَصَائِبُ» فَاعِلٌ، وَ«فَالْجَأْ» جَوَابُ «إِذَا». وَ«جَلَالُهُ» فَاعِلُ «جَلَّ»، وَالْجُمْلَةُ اعْتِرَاضِيَّةٌ فِي الْمِثَالِ الثَّانِي. وَ«اللَّهَ» مَفْعُولُ «نَذْكُرُ»، وَ«شَأْنُ» فَاعِلٌ مُضَافٌ. لَا يُخْلَطُ «جَلَّ» بِـ«أَجَلَّهُ» أَيْ عَظَّمَهُ.",
+      "additional_meanings_ar": [
+        "تَنَزَّهَ عَنِ النَّقْصِ وَتَعَالَى عَنْهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -400,38 +405,64 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "printed_headword": "جَلَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_verb_forms": [
+          "يَجِلُّ",
+          "جَلَالًا",
+          "جَلَالَةً"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u03_016",
       "arabic": "جَلَالٌ",
-      "meaning_ar": "عَظَمَةُ الْقَدْرِ وَرِفْعَةُ الشَّأْنِ.",
+      "meaning_ar": "عِظَمُ الْقَدْرِ وَالْمَنْزِلَةِ، وَمَا يَبْعَثُ الْهَيْبَةَ وَالتَّوْقِيرَ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» لِـ«جَلَّ يَجِلُّ»، مِنْ «ج ل ل». وَيَرِدُ مُضَافًا فِي «جَلَالُهُ» وَ«ذُو الْجَلَالِ». لَا يُطْلَبُ لَهُ جَمْعٌ فِي هَذَا الْمَعْنَى الْمَصْدَرِيِّ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ج ل ل»: جَلَّ يَجِلُّ جَلَالًا."
       ],
       "synonyms": [
-        "عَظَمَةٌ: فِي رِفْعَةِ الْقَدْرِ، لَا فِي كِبَرِ الْحَجْمِ."
+        "عَظَمَةٌ وَجَلَالَةٌ: فِي رِفْعَةِ الْقَدْرِ.",
+        "هَيْبَةٌ: قَرِيبَةٌ فِي الْأَثَرِ وَلَيْسَتْ مُطَابِقَةً."
       ],
-      "antonyms": [
-        "ضَآلَةُ الشَّأْنِ: مُقَابَلَةٌ فِي قَدْرِ الشَّيْءِ، لَا فِي صِفَةِ اللَّهِ."
-      ],
+      "antonyms": [],
       "collocations": [
-        "ذُو الْجَلَالِ وَالْإِكْرَامِ",
-        "جَلَالُ الْمَوْقِفِ"
+        "جَلَالُ الْمَوْقِفِ",
+        "جَلَّ جَلَالُهُ",
+        "ذُو الْجَلَالِ وَالْإِكْرَامِ"
       ],
       "examples_ar": [
         "سَكَنَ الْحُضُورُ لِجَلَالِ الْمَوْقِفِ.",
         "يَظْهَرُ جَلَالُ الْمَعْنَى فِي هَذَا الدُّعَاءِ."
       ],
-      "usage_note_ar": "«جَلَالِ» مَجْرُورٌ بِاللَّامِ فِي الْأَوَّلِ وَ«الْمَوْقِفِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «جَلَالُ» فَاعِلٌ مَرْفُوعٌ وَ«الْمَعْنَى» مُضَافٌ إِلَيْهِ بِكَسْرَةٍ مُقَدَّرَةٍ. لَا تُغَيَّرُ فَتْحَةُ الْجِيمِ فِي الْمَصْدَرِ «جَلَالٌ».",
+      "usage_note_ar": "«الْحُضُورُ» فَاعِلٌ، وَ«جَلَالِ» مَجْرُورٌ بِاللَّامِ. وَ«جَلَالُ» فَاعِلُ «يَظْهَرُ»، وَ«الْمَعْنَى» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ. الْجَلَالُ بِالْفَتْحِ غَيْرُ «الْجِلَالِ» جَمْعِ «جُلٍّ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -466,16 +497,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura55-aya27.html"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "printed_headword": "جَلَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَلَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 105,
+        "pdf_page": 109,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u03_017",
