@@ -1435,20 +1435,30 @@
     {
       "id": "l2u09_023",
       "arabic": "تَطَوُّرٌ",
-      "meaning_ar": "تَغَيُّرٌ تَدْرِيجِيٌّ نَحْوَ حَالَةٍ أَكْثَرَ تَقَدُّمًا.",
+      "meaning_ar": "اِنْتِقَالُ شَيْءٍ أَوْ أَمْرٍ مِنْ طَوْرٍ إِلَى طَوْرٍ آخَرَ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «ط و ر»: تَطَوَّرَ يَتَطَوَّرُ تَطَوُّرًا. وَيُقَالُ «تَطَوُّرَاتٌ» لِلتَّغَيُّرَاتِ الْمُتَعَدِّدَةِ."
       ],
       "collocations": [
-        "التَّطَوُّرُ التِّقْنِيُّ"
+        "تَطَوُّرُ وَسَائِلِ النَّقْلِ",
+        "تَطَوُّرٌ سَرِيعٌ",
+        "التَّطَوُّرُ التِّقْنِيُّ"
       ],
       "examples_ar": [
-        "يَشْهَدُ الْعَالَمُ تَطَوُّرًا سَرِيعًا."
+        "يَشْهَدُ الْعَالَمُ تَطَوُّرًا سَرِيعًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَحَوُّلٌ: فِي الِانْتِقَالِ بَيْنَ الْمَرَاحِلِ.",
+        "تَقَدُّمٌ: فِي الْمَعْنَى الْإِيجَابِيِّ وَحْدَهُ."
+      ],
+      "antonyms": [
+        "ثَبَاتٌ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّغَيُّرِ.",
+        "تَرَاجُعٌ: فِي مُقَابَلَةِ التَّقَدُّمِ، لَا مُطْلَقِ التَّطَوُّرِ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تَطَوَّرَ». «الْعَالَمُ» فَاعِلٌ، وَ«تَطَوُّرًا» مَفْعُولٌ بِهِ، وَ«سَرِيعًا» نَعْتٌ. وَلَا يَلْزَمُ أَنْ يَكُونَ كُلُّ تَطَوُّرٍ تَحَسُّنًا.",
+      "additional_meanings_ar": [
+        "تَحَسُّنٌ تَدْرِيجِيٌّ حِينَ يُرَادُ بُلُوغُ حَالٍ أَفْضَلَ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1472,7 +1482,32 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طور"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَطَوُّرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَطَوَّرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u09_024",

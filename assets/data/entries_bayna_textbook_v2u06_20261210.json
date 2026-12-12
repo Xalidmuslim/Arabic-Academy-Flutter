@@ -221,29 +221,32 @@
     {
       "id": "bayna_textbook_v2u06_019",
       "arabic": "تَطَهَّرَ",
-      "meaning_ar": "تَنَظَّفَ وَأَزَالَ الْوَسَخَ عَنْ نَفْسِهِ.",
+      "meaning_ar": "أَزَالَ عَنْ نَفْسِهِ النَّجَاسَةَ أَوْ مَا يَمْنَعُ طَهَارَتَهُ.",
       "additional_meanings_ar": [
+        "تَنَظَّفَ وَأَزَالَ الْوَسَخَ عَنْ نَفْسِهِ.",
         "تَنَظَّفَ عَلَى وَجْهٍ تَتَحَقَّقُ بِهِ الطَّهَارَةُ الشَّرْعِيَّةُ."
       ],
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِالتَّاءِ وَتَضْعِيفِ الْعَيْنِ عَلَى «تَفَعَّلَ» مِنْ «ط ه ر». الْمُضَارِعُ «يَتَطَهَّرُ»، وَالْمَصْدَرُ «تَطَهُّرٌ»، وَالْأَمْرُ «تَطَهَّرْ»، وَاسْمُ الْفَاعِلِ «مُتَطَهِّرٌ».",
-        "يَجِيءُ لَازِمًا، وَتُذْكَرُ الْوَسِيلَةُ بِالْبَاءِ وَمَا يُتَطَهَّرُ مِنْهُ بِـ«مِنْ»."
+        "فِعْلٌ لَازِمٌ مِنْ «ط ه ر» عَلَى «تَفَعَّلَ»: تَطَهَّرَ، يَتَطَهَّرُ، تَطَهُّرٌ، تَطَهَّرْ. وَاسْمُ الْفَاعِلِ «مُتَطَهِّرٌ». «مِنْ» لِمَا يَتَطَهَّرُ مِنْهُ، وَالْبَاءُ لِلْوَسِيلَةِ. وَهُوَ مُطَاوِعُ «طَهَّرَ» فِي نَحْوِ «طَهَّرَهُ فَتَطَهَّرَ»."
       ],
       "synonyms": [
-        "تَنَظَّفَ: فِي إِزَالَةِ الْوَسَخِ."
+        "تَنَظَّفَ: فِي إِزَالَةِ الْوَسَخِ.",
+        "طَهُرَ: فِي حُصُولِ الطَّهَارَةِ."
       ],
       "antonyms": [
         "تَنَجَّسَ: فِي سِيَاقِ الطَّهَارَةِ وَالنَّجَاسَةِ، لَا فِي كُلِّ تَنَظُّفٍ."
       ],
       "collocations": [
         "تَطَهَّرَ بِالْمَاءِ",
+        "تَطَهَّرَ مِنَ الْجَنَابَةِ",
         "تَطَهَّرَ لِلصَّلَاةِ"
       ],
       "examples_ar": [
+        "اِغْتَسَلَ لِيَتَطَهَّرَ مِنَ الْجَنَابَةِ.",
         "تَطَهَّرَ الرَّجُلُ بِالْمَاءِ.",
         "تَطَهَّرَتِ الْمَرْأَةُ قَبْلَ الصَّلَاةِ."
       ],
-      "usage_note_ar": "«طَهَّرَ» يَتَعَدَّى إِلَى مَا يُرَادُ تَنْظِيفُهُ، وَ«تَطَهَّرَ» يُسْنَدُ إِلَى مَنْ صَارَ طَاهِرًا أَوْ أَزَالَ عَنْ نَفْسِهِ مَا يُنَافِي الطَّهَارَةَ. وَلَا يَذْكُرُ مِثَالُ الدَّرْسِ هُنَا نَوْعًا مُعَيَّنًا مِنَ الطَّهَارَةِ.",
+      "usage_note_ar": "اللَّامُ فِي «لِيَتَطَهَّرَ» لِلتَّعْلِيلِ، وَالْفِعْلُ مَنْصُوبٌ بِـ«أَنْ» مُضْمَرَةً بَعْدَهَا. وَفِي مِثَالِ الرَّجُلِ «الرَّجُلُ» فَاعِلٌ وَالْبَاءُ لِلْوَسِيلَةِ، وَفِي مِثَالِ الْمَرْأَةِ «قَبْلَ» ظَرْفٌ. وَيَدُلُّ «اِغْتَسَلَ» عَلَى الْغَسْلِ، أَمَّا «تَطَهَّرَ» فَيَدُلُّ عَلَى طَلَبِ الطَّهَارَةِ أَوْ حُصُولِهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -281,7 +284,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طهر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَطَهَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u06_020",

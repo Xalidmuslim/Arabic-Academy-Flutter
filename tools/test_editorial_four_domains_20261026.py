@@ -142,6 +142,9 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفو",
                     "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a8376aea-1bc3-49d4-9027-aed900b555af/1",
                 ])
+            elif entry["id"] == "editorial_culinary_20261026_140":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 83)
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طهر"])
             elif entry["id"] == "editorial_architecture_20261026_007":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 73)
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بهو"])

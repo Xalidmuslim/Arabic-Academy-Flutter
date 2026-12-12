@@ -3249,24 +3249,60 @@
     {
       "id": "editorial_culinary_20261026_140",
       "arabic": "تَطْهِيرٌ",
-      "meaning_ar": "خَفْضُ عَدَدِ الْمِيكْرُوبَاتِ عَلَى سَطْحٍ بِمَادَّةٍ مُنَاسِبَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَعْلُ الشَّيْءِ طَاهِرًا بِإِزَالَةِ مَا فِيهِ مِنْ نَجَاسَةٍ.",
+      "additional_meanings_ar": [
+        "فِي سِيَاقِ النَّظَافَةِ: خَفْضُ عَدَدِ الْمِيكْرُوبَاتِ عَلَى سَطْحٍ بِمَادَّةٍ مُنَاسِبَةٍ.",
+        "تَنْزِيهُ شَخْصٍ أَوْ شَيْءٍ عَنْ عَيْبٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ط ه ر»: طَهَّرَ يُطَهِّرُ تَطْهِيرًا. يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ التَّطْهِيرُ، وَيُذْكَرُ مَا يُزَالُ بَعْدَ «مِنْ»."
       ],
       "collocations": [
-        "تَطْهِيرُ السُّطُوحِ"
+        "تَطْهِيرُ السَّطْحِ",
+        "تَطْهِيرُ الثَّوْبِ مِنَ النَّجَاسَةِ",
+        "تَطْهِيرُ السُّطُوحِ"
       ],
       "examples_ar": [
-        "طَهَّرَ الْعَامِلُ الطَّاوِلَةَ بَعْدَ تَنْظِيفِهَا."
+        "طَهَّرَ الْعَامِلُ الطَّاوِلَةَ بَعْدَ تَنْظِيفِهَا."
       ],
-      "usage_note_ar": "لَا يَعْنِي دَائِمًا الْقَضَاءَ عَلَى جَمِيعِ الْكَائِنَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «طَهَّرَ». «الْعَامِلُ» فَاعِلٌ، وَ«الطَّاوِلَةَ» مَفْعُولٌ بِهِ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ. لَا يَلْزَمُ مِنَ التَّطْهِيرِ فِي سِيَاقِ السُّطُوحِ إِزَالَةُ كُلِّ الْكَائِنَاتِ الدَّقِيقَةِ؛ فَلَا يُسَاوَى دَائِمًا بِالتَّعْقِيمِ.",
+      "synonyms": [
+        "تَنْقِيَةٌ: فِي إِزَالَةِ الشَّوَائِبِ.",
+        "تَنْزِيهٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "تَنْجِيسٌ: فِي مُقَابَلَةِ إِزَالَةِ النَّجَاسَةِ.",
+        "تَلْوِيثٌ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُقْصَدُ السَّطْحُ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طهر"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَطْهِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "طَهَّرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_culinary_20261026_141",

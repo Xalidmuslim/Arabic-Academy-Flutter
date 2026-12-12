@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print83_20261212_005",
+      "arabic": "تَطَوَّعَ",
+      "meaning_ar": "أَقْدَمَ عَلَى عَمَلِ خَيْرٍ بِاخْتِيَارِهِ مِنْ غَيْرِ إِلْزَامٍ.",
+      "additional_meanings_ar": [
+        "فَعَلَ مِنَ الْعِبَادَةِ مَا لَيْسَ وَاجِبًا عَلَيْهِ."
+      ],
+      "grammar": [
+        "فِعْلٌ مِنْ «ط و ع» عَلَى «تَفَعَّلَ»: تَطَوَّعَ، يَتَطَوَّعُ، تَطَوُّعٌ، تَطَوَّعْ. وَاسْمُ الْفَاعِلِ «مُتَطَوِّعٌ». تُذْكَرُ اللَّامُ لِغَايَةِ التَّطَوُّعِ، وَالْبَاءُ لِمَا يَبْذُلُهُ."
+      ],
+      "synonyms": [
+        "بَادَرَ طَوْعًا: فِي الْعَمَلِ الِاخْتِيَارِيِّ.",
+        "تَنَفَّلَ: فِي الْعِبَادَةِ غَيْرِ الْوَاجِبَةِ."
+      ],
+      "antonyms": [
+        "أُكْرِهَ عَلَى الْعَمَلِ: مُقَابِلٌ سِيَاقِيٌّ لِاخْتِيَارِهِ."
+      ],
+      "collocations": [
+        "تَطَوَّعَ لِلْمُسَاعَدَةِ",
+        "تَطَوَّعَ بِوَقْتِهِ",
+        "تَطَوَّعَ بِصَلَاةٍ"
+      ],
+      "examples_ar": [
+        "مَنْ يَتَطَوَّعُ لِمُسَاعَدَةِ أُولَئِكَ الْمَنْكُوبِينَ؟",
+        "﴿وَمَنْ تَطَوَّعَ خَيْرًا فَإِنَّ اللَّهَ شَاكِرٌ عَلِيمٌ﴾"
+      ],
+      "usage_note_ar": "«مَنْ» اسْمُ اسْتِفْهَامٍ، وَاللَّامُ فِي «لِمُسَاعَدَةِ» لِلْغَايَةِ، وَ«أُولَئِكَ» فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ وَ«الْمَنْكُوبِينَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَفِي شَاهِدِ الْبَقَرَةِ «مَنْ» شَرْطِيَّةٌ وَالْفَاءُ رَابِطَةٌ لِجَوَابِ الشَّرْطِ. لَا يُخْلَطُ «تَطَوَّعَ» بِـ«طَوَّعَ» الَّذِي يَدُلُّ عَلَى جَعْلِ غَيْرِهِ طَيِّعًا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "printed_headword": "تَطَوَّعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 87,
+        "printed_page": 83,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya158.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page83_editorial"
+    }
+  ]
+}
