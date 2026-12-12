@@ -72,3 +72,15 @@ class PrintedPage67Test(unittest.TestCase):
             e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
             self.assertEqual(e["source_provenance"]["cross_reference"], h)
             self.assertTrue(all(x != "printed_source_example" for x in e["example_evidence"]))
+
+    def test_p67_cold_weather_and_causative_are_separate(self):
+        for file, key, title, count in (
+            ("entries_bayna_textbook_v1u10_20261209.json","bayna_textbook_v1u10_007","بَرْدٌ",1),
+            ("entries_bayna_textbook_v3u08_20261210.json","bayna_textbook_v3u08_012","بَرَدَ",1),
+            ("entries_bayna_print67_20261212.json","bayna_print67_20261212_009","بَرَّدَ",2),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(N(e["arabic"]), N(title))
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+        self.assertIn(N("سَخَّنَ"), e["antonyms"])

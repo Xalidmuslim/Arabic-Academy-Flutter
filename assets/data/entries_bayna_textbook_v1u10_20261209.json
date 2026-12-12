@@ -61,26 +61,29 @@
     {
       "id": "bayna_textbook_v1u10_007",
       "arabic": "بَرْدٌ",
-      "meaning_ar": "ضَعْفُ الْحَرَارَةِ، أَوْ مَا يُحَسُّ بِهِ مِنْ ذَلِكَ فِي الْجَوِّ وَنَحْوِهِ.",
+      "meaning_ar": "انْخِفَاضُ الْحَرَارَةِ، أَوْ مَا يَشْعُرُ بِهِ الْإِنْسَانُ عِنْدَ انْخِفَاضِهَا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ب ر د». وَيُسْتَعْمَلُ مَصْدَرًا لِـ«بَرَدَ» وَ«بَرُدَ» فِي مَعْنَى صَيْرُورَةِ الشَّيْءِ بَارِدًا."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ب ر د»، وَيُسْتَعْمَلُ مَصْدَرًا. لَا يُحْتَاجُ إِلَى جَمْعٍ فِي مَعْنَى الْبُرُودَةِ."
       ],
       "synonyms": [
         "بُرُودَةٌ"
       ],
       "antonyms": [
-        "حَرٌّ"
+        "حَرٌّ",
+        "سُخُونَةٌ: فِي وَصْفِ دَرَجَةِ الْحَرَارَةِ."
       ],
       "collocations": [
         "بَرْدُ الشِّتَاءِ",
+        "الشُّعُورُ بِالْبَرْدِ",
         "بَرْدٌ شَدِيدٌ"
       ],
       "examples_ar": [
+        "فِي الشِّتَاءِ نَشْعُرُ بِالْبَرْدِ، وَفِي الصَّيْفِ نَشْعُرُ بِالْحَرِّ.",
         "اشْتَدَّ الْبَرْدُ فِي اللَّيْلِ.",
         "اِرْتَدَيْتُ مِعْطَفًا يَقِينِي الْبَرْدَ."
       ],
-      "usage_note_ar": "«بَرْدٌ» بِسُكُونِ الرَّاءِ هُوَ ضِدُّ الْحَرِّ، وَ«بَرَدٌ» بِفَتْحِهَا حَبَّاتُ جَلِيدٍ تَهْطِلُ مِنَ السَّحَابِ.",
+      "usage_note_ar": "«الشِّتَاءِ» وَ«الصَّيْفِ» مَجْرُورَانِ بِـ«فِي»، وَ«الْبَرْدِ» وَ«الْحَرِّ» مَجْرُورَانِ بِالْبَاءِ. وَفِي «اشْتَدَّ الْبَرْدُ» «الْبَرْدُ» فَاعِلٌ، وَفِي «يَقِينِي الْبَرْدَ» «الْبَرْدَ» مَفْعُولٌ ثَانٍ. «بَرْدٌ» بِسُكُونِ الرَّاءِ لَا «بَرَدٌ» بِفَتْحِهَا، فَالثَّانِي حَبَّاتُ جَلِيدٍ تَنْزِلُ مِنَ السَّحَابِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -114,12 +117,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "printed_headword": "بَرْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u10_010",

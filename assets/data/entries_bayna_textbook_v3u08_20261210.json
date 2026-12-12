@@ -60,15 +60,17 @@
     {
       "id": "bayna_textbook_v3u08_012",
       "arabic": "بَرَدَ",
-      "meaning_ar": "خَفَّتْ سُخُونَةُ الشَّيْءِ بَعْدَ أَنْ كَانَ سَاخِنًا.",
+      "meaning_ar": "انْخَفَضَتْ دَرَجَةُ حَرَارَةِ الشَّيْءِ فَصَارَ أَبْرَدَ مِمَّا كَانَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ب ر د» عَلَى «فَعَلَ يَفْعُلُ»: بَرَدَ، يَبْرُدُ، بَرْدٌ وَبُرُودٌ، وَالْأَمْرُ «اُبْرُدْ»، وَالصِّفَةُ «بَارِدٌ». وَهُوَ لَازِمٌ إِذَا هَبَطَتْ حَرَارَةُ الشَّيْءِ، وَمُتَعَدٍّ إِذَا جَعَلَ الْفَاعِلُ الشَّيْءَ بَارِدًا، فَهُوَ مَبْرُودٌ."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ سَالِمٌ مِنْ «ب ر د» عَلَى «فَعَلَ يَفْعُلُ»: «بَرَدَ يَبْرُدُ»، وَالْمَصْدَرُ الْمَطْبُوعُ «بُرُودَةٌ»، وَوَرَدَ «بَرْدٌ» وَ«بُرُودٌ». وَالْأَمْرُ «ابْرُدْ»، وَالصِّفَةُ «بَارِدٌ»، وَاسْمُ الْمَفْعُولِ «مَبْرُودٌ» فِي الْمَعْنَى الْمُتَعَدِّي."
       ],
       "examples_ar": [
+        "بَرَدَ الْجَوُّ.",
         "بَرَدَ الطَّعَامُ بَعْدَ قَلِيلٍ."
       ],
-      "usage_note_ar": "«الطَّعَامُ» فَاعِلٌ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ. وَ«بَرَدَ» بِفَتْحِ الرَّاءِ، وَ«بَرُدَ» بِضَمِّهَا؛ وَيَشْتَرِكَانِ فِي صُورَةِ الْمُضَارِعِ «يَبْرُدُ»، فَلَا يَتَعَيَّنُ ضَبْطُ الْمَاضِي مِنَ الْمُضَارِعِ وَحْدَهُ.",
+      "usage_note_ar": "«الْجَوُّ» فَاعِلٌ مَرْفُوعٌ، وَفِي الْمِثَالِ الْمُضَافِ «الطَّعَامُ» فَاعِلٌ، وَ«بَعْدَ» ظَرْفٌ وَهُوَ مُضَافٌ. يَشْتَرِكُ «بَرَدَ» بِالْفَتْحِ وَ«بَرُدَ» بِالضَّمِّ فِي «يَبْرُدُ»، فَلَا يُعْرَفُ ضَبْطُ الْمَاضِي مِنَ الْمُضَارِعِ وَحْدَهُ. «بَرَّدَ» بِالتَّشْدِيدِ يَدُلُّ فِي الشَّاهِدِ الْمُجَاوِرِ عَلَى جَعْلِ غَيْرِهِ بَارِدًا.",
       "collocations": [
+        "بَرَدَ الْجَوُّ",
         "بَرَدَ الطَّعَامُ",
         "بَرَدَ الْمَاءَ"
       ],
@@ -77,14 +79,17 @@
         "أَبْرَدَ: فِي جَعْلِ الشَّيْءِ بَارِدًا."
       ],
       "antonyms": [
+        "احْتَرَّ: فِي الْجَوِّ.",
         "سَخُنَ: فِي الْمَعْنَى اللَّازِمِ.",
         "سَخَّنَ: فِي الْمَعْنَى الْمُتَعَدِّي."
       ],
       "additional_meanings_ar": [
+        "وَيَتَعَدَّى إِلَى الْمَفْعُولِ فَيَدُلُّ عَلَى جَعْلِ شَيْءٍ بَارِدًا.",
         "جَعَلَ شَيْئًا بَارِدًا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -115,11 +120,31 @@
         }
       ],
       "sources": [
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://islamweb.net/ar/library/content/122/426/%D8%A8%D8%B1%D8%AF"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "printed_headword": "بَرَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_example_scope": "illustrative_phrase_in_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_014",
