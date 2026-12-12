@@ -1376,9 +1376,9 @@
     {
       "id": "l3u01_026",
       "arabic": "تَارِيخٌ",
-      "meaning_ar": "دِرَاسَةُ مَا حَدَثَ فِي الْمَاضِي مِنْ أَحْدَاثٍ.",
+      "meaning_ar": "يَوْمٌ أَوْ وَقْتٌ مُعَيَّنٌ يُنْسَبُ إِلَيْهِ حَدَثٌ أَوْ مَوْعِدٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَوَارِيخُ"
+        "اسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «تَوَارِيخُ» عَلَى «فَوَاعِيلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ. وَ«التَّأْرِيخُ» مَصْدَرُ «أَرَّخَ يُؤَرِّخُ» مِنْ «أ ر خ»."
       ],
       "collocations": [
         "تَارِيخُ الْإِسْلَامِ",
@@ -1386,12 +1386,20 @@
         "التَّارِيخُ الْحَدِيثُ"
       ],
       "examples_ar": [
+        "يَنْبَغِي أَنْ تَكُونَ فِي الْمِيقَاتِ فِي التَّارِيخِ الْمُحَدَّدِ.",
+        "١٧ مِنْ رَمَضَانَ تَارِيخٌ مُهِمٌّ لَدَى الْمُسْلِمِينَ، فَفِيهِ وَقَعَتْ غَزْوَةُ بَدْرٍ.",
+        "تَارِيخُ الْإِسْلَامِ حَافِلٌ بِالْبُطُولَاتِ.",
         "دَرَسْنَا تَارِيخَ الْمَدِينَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَوْعِدٌ: مُقَارِبٌ عِنْدَ تَعْيِينِ وَقْتٍ لِلِقَاءٍ وَنَحْوِهِ، لَا لِكُلِّ تَارِيخٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«التَّارِيخُ» فِي «دِرَاسَةِ التَّارِيخِ» هُوَ مَعْرِفَةُ أَحْدَاثِ الْمَاضِي، وَفِي «تَارِيخِ الْمَوْعِدِ» هُوَ الْوَقْتُ الْمُعَيَّنُ لَهُ. وَلَا يُقَابِلُ «الْمُسْتَقْبَلُ» عِلْمَ التَّارِيخِ نَفْسَهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«تَكُونَ» مَنْصُوبٌ بِـ«أَنْ»، وَ«الْمُحَدَّدِ» نَعْتٌ مَجْرُورٌ. وَ«تَارِيخُ الْإِسْلَامِ» مُبْتَدَأٌ وَ«حَافِلٌ» خَبَرُهُ فِي الشَّاهِدِ. وَفِي «دَرَسْنَا تَارِيخَ الْمَدِينَةِ» «تَارِيخَ» مَفْعُولٌ بِهِ. وَ«الْمُسْتَقْبَلُ» لَيْسَ ضِدًّا لِلتَّارِيخِ بِمَعْنَى الْعِلْمِ.",
+      "additional_meanings_ar": [
+        "جُمْلَةُ الْأَحْوَالِ وَالْحَوَادِثِ الَّتِي مَرَّتْ بِفَرْدٍ أَوْ أُمَّةٍ أَوْ مُجْتَمَعٍ.",
+        "الْعِلْمُ الَّذِي يَدْرُسُ تِلْكَ الْحَوَادِثَ وَأَحْوَالَ الْمَاضِي."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1431,9 +1439,34 @@
       ],
       "source_group": "level3_topic_curated_unverified",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أرخ",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أرخ"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَارِيخٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -5,12 +5,14 @@
       "arabic": "تَابُوتٌ",
       "meaning_ar": "صُنْدُوقٌ يُوضَعُ فِيهِ جُثْمَانُ الْمَيِّتِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ، مُثَنَّاهُ «تَابُوتَانِ»، وَجَمْعُهُ «تَوَابِيتُ»، وَهُوَ جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِيلَ» فِي صُورَتِهِ."
+        "اسْمٌ مُذَكَّرٌ، مُثَنَّاهُ «تَابُوتَانِ»، وَجَمْعُهُ «تَوَابِيتُ»، وَهُوَ جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِيلَ» فِي صُورَتِهِ. وَفِي أَصْلِ الْمُفْرَدِ خِلَافٌ: وَزَنَهُ ابْنُ بَرِّيٍّ عَلَى «فَاعُولٍ» وَجَعَلَ التَّاءَ الْأَخِيرَةَ أَصْلِيَّةً، خِلَافًا لِلْجَوْهَرِيِّ."
       ],
       "examples_ar": [
+        "كَانَ الْمِصْرِيُّونَ يَصْنَعُونَ التَّوَابِيتَ مِنَ الْحِجَارَةِ، أَمَّا الْآنَ فَتُصْنَعُ مِنَ الْأَخْشَابِ.",
+        "﴿أَنِ اقْذِفِيهِ فِي التَّابُوتِ فَاقْذِفِيهِ فِي الْيَمِّ﴾",
         "يَضُمُّ الْمَتْحَفُ تَابُوتًا أَثَرِيًّا."
       ],
-      "usage_note_ar": "«الْمَتْحَفُ» فَاعِلٌ، وَ«تَابُوتًا» مَفْعُولٌ بِهِ، وَ«أَثَرِيًّا» نَعْتٌ مَنْصُوبٌ. وَفِي سِيَاقِ الدَّفْنِ التَّابُوتُ غَيْرُ الْكَفَنِ وَغَيْرُ الْقَبْرِ.",
+      "usage_note_ar": "«الْمِصْرِيُّونَ» اسْمُ «كَانَ». وَ«التَّوَابِيتَ» مَفْعُولٌ بِهِ فِي الشَّاهِدِ الْأَوَّلِ. وَفِي الْآيَةِ «اقْذِفِيهِ» أَمْرٌ مُسْنَدٌ إِلَى يَاءِ الْمُخَاطَبَةِ وَالْهَاءُ مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ الْمُحَرَّرِ «الْمَتْحَفُ» فَاعِلٌ وَ«أَثَرِيًّا» نَعْتٌ مَنْصُوبٌ. وَفِي سِيَاقِ الدَّفْنِ التَّابُوتُ غَيْرُ الْكَفَنِ وَالْقَبْرِ.",
       "collocations": [
         "تَابُوتٌ أَثَرِيٌّ",
         "تَابُوتٌ خَشَبِيٌّ"
@@ -20,10 +22,13 @@
       ],
       "antonyms": [],
       "additional_meanings_ar": [
-        "صُنْدُوقٌ يُحْفَظُ فِيهِ الْمَتَاعُ."
+        "صُنْدُوقٌ يُحْفَظُ فِيهِ الْمَتَاعُ.",
+        "فِي قِصَّةِ مُوسَى عَلَيْهِ السَّلَامُ: الصُّنْدُوقُ الَّذِي وُضِعَ فِيهِ وَهُوَ طِفْلٌ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -58,11 +63,33 @@
         }
       ],
       "sources": [
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=التابوت",
+        "https://ablibrary.net/book_content/b/3489/233?lang=ar",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura20-aya39.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تابوت"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَابُوتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u03_018",

@@ -3618,24 +3618,67 @@
     {
       "id": "editorial_verbs_social_20261025_101",
       "arabic": "تَابَعَ",
-      "meaning_ar": "وَاصَلَ الِاهْتِمَامَ بِعَمَلٍ أَوْ رَاقَبَ تَطَوُّرَ شَيْءٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَاصَلَ عَمَلًا وَاسْتَمَرَّ فِيهِ.",
+      "additional_meanings_ar": [
+        "وَافَقَ شَخْصًا وَاتَّبَعَهُ فِي رَأْيٍ أَوْ خُطَّةٍ.",
+        "تَقَصَّى أَمْرًا وَرَاقَبَ مَرَاحِلَهُ وَتَطَوُّرَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُتَابِعُ"
+        "فِعْلٌ مُتَعَدٍّ مِنْ «ت ب ع» عَلَى «فَاعَلَ»: الْمَاضِي «تَابَعَ»، وَالْمُضَارِعُ «يُتَابِعُ»، وَالْمَصْدَرُ «مُتَابَعَةٌ»، وَالْأَمْرُ «تَابِعْ»؛ وَاسْمُ الْفَاعِلِ «مُتَابِعٌ» وَاسْمُ الْمَفْعُولِ «مُتَابَعٌ». يُقَالُ «تَابَعَ فُلَانًا فِي رَأْيِهِ» لِلْمُوَافَقَةِ."
       ],
       "collocations": [
+        "تَابَعَ دِرَاسَتَهُ",
+        "تَابَعَ الْقَضِيَّةَ",
         "تَابَعَ الْعَمَلَ"
       ],
       "examples_ar": [
-        "تَابَعَ الْمُدِيرُ تَقَدُّمَ الْمَشْرُوعِ."
+        "تَابَعَ الطَّالِبُ دِرَاسَتَهُ فِي النَّحْوِ.",
+        "تَابَعَ الْأَعْضَاءُ الْمُدِيرَ فِي خُطَّتِهِ.",
+        "تَابَعَ الْمُحَامِي الْقَضِيَّةَ حَتَّى كَسَبَهَا.",
+        "تَابَعَ الْمُدِيرُ تَقَدُّمَ الْمَشْرُوعِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى الْأَمْرِ الَّذِي يُرَاقِبُهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«دِرَاسَتَهُ» مَفْعُولٌ بِهِ، وَ«الْمُدِيرَ» وَ«الْقَضِيَّةَ» مَفْعُولَانِ فِي الشَّاهِدَيْنِ التَّالِيَيْنِ كُلٌّ فِي جُمْلَتِهِ. وَ«كَسَبَهَا» فِعْلٌ مَاضٍ بَعْدَ «حَتَّى». فَصِيغَةُ الْفِعْلِ «تَابَعَ» لَيْسَتْ صِفَةَ «تَابِعٌ».",
+      "synonyms": [
+        "وَاصَلَ: فِي الِاسْتِمْرَارِ.",
+        "وَافَقَ، اتَّبَعَ: فِي الرَّأْيِ أَوِ الْخُطَّةِ.",
+        "تَتَبَّعَ، تَقَصَّى: فِي الْبَحْثِ عَنْ تَطَوُّرِ الْأَمْرِ."
+      ],
+      "antonyms": [
+        "تَوَقَّفَ عَنْ: فِي الِاسْتِمْرَارِ.",
+        "خَالَفَ: فِي الرَّأْيِ.",
+        "أَهْمَلَ: مُقَابِلٌ سِيَاقِيٌّ لِمُتَابَعَةِ الْأَمْرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تبع"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَابَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_102",
