@@ -59,3 +59,16 @@ class Printed85Test(unittest.TestCase):
         ])))
         self.assertEqual(differ["source_provenance"]["quran_reference"], "67:3")
         self.assertTrue(differ["source_provenance"]["examples_continue_in_left_column"])
+
+    def test_left_opening_preserves_the_four_headers_after_the_carryover(self):
+        negotiate = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_013")
+        blossom = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_014")
+        surge = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_091")
+        make_surge = get("entries_bayna_textbook_v4u15_20261212.json", "bayna_textbook_v4u15_006")
+        self.assertEqual(negotiate["examples_ar"][1], N("تَفَاوَضَ مَنْدُوبَا الشَّرِكَتَيْنِ، دُونَ أَنْ يَصِلَا إِلَى حَلٍّ."))
+        self.assertEqual(blossom["examples_ar"][0], N("فِي أَيِّ فَصْلٍ مِنْ فُصُولِ السَّنَةِ تَتَفَتَّحُ الْأَزْهَارُ؟"))
+        self.assertEqual(surge["examples_ar"][0], N("تَفَجَّرَ الْمَاءُ مِنْ بِئْرِ زَمْزَمَ."))
+        self.assertEqual(surge["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(make_surge["source_provenance"]["cross_reference"], N("فَجَّرَ"))
+        self.assertNotIn("printed_source_example", make_surge["example_evidence"])
+        self.assertTrue(make_surge["book_references"])

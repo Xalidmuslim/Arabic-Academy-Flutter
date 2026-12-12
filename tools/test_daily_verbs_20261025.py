@@ -918,10 +918,10 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["book_references"], [])
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (83, 87))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عثر"])
-            elif e["id"] == "editorial_verbs_nature_20261025_092":
+            elif e["id"] in {"editorial_verbs_nature_20261025_091", "editorial_verbs_nature_20261025_092"}:
                 self.assertEqual(e["book_references"], [])
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (85, 89))
-                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلغل"])
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("فجر" if e["id"].endswith("_091") else "غلغل")])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
