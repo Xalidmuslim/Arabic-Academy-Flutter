@@ -73,3 +73,25 @@ class Printed81Test(unittest.TestCase):
                 row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
                 self.assertEqual(row["source_provenance"]["cross_reference"], N(cross_ref))
                 self.assertNotIn("printed_source_example", row["example_evidence"])
+
+    def test_left_ending_keeps_citations_and_continuation_across_pages(self):
+        rows = json.loads((D / "entries_bayna_print81_20261212.json").read_text())["entries"]
+        flow, pessimism = rows[9:11]
+        self.assertEqual(flow["source_provenance"]["cross_reference"], N("سَيَّرَ"))
+        self.assertEqual(flow["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(pessimism["arabic"], N("تَشَاءَمَ"))
+        self.assertEqual(pessimism["examples_ar"], list(map(N, [
+            "كَانَ الْعَرَبُ الْأَقْدَمُونَ يَتَشَاءَمُونَ إِذَا رَأَوُا الْغُرَابَ.",
+            "لَا تَتَشَاءَمْ بَلْ تَفَاءَلْ.",
+        ])))
+        self.assertEqual(pessimism["source_provenance"]["examples_continue_on_printed_page"], 82)
+        self.assertEqual(pessimism["source_provenance"]["examples_continue_on_pdf_page"], 86)
+        self.assertEqual(pessimism["example_evidence"], ["printed_source_example"] * 2)
+        for file, entry_id in [
+            ("entries_bayna_textbook_v2u06_20261210.json", "bayna_textbook_v2u06_018"),
+            ("entries_level4_draft_05_06.json", "l4draft06_018"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                self.assertEqual(row["source_provenance"]["printed_page"], 81)
+                self.assertTrue(row["book_references"])
