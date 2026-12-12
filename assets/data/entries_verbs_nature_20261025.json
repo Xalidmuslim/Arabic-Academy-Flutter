@@ -1627,24 +1627,61 @@
     {
       "id": "editorial_verbs_nature_20261025_049",
       "arabic": "بَرَقَ",
-      "meaning_ar": "أَصْدَرَ لَمْعَةً سَرِيعَةً أَوْ ظَهَرَ ضَوْءٌ كَالْبَرْقِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَمَعَ الشَّيْءُ وَظَهَرَ لَهُ بَرِيقٌ.",
+      "additional_meanings_ar": [
+        "«بَرَقَتِ السَّمَاءُ»: ظَهَرَ فِيهَا الْبَرْقُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَبْرُقُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ سَالِمٌ مِنْ «ب ر ق» عَلَى «فَعَلَ يَفْعُلُ»: «بَرَقَ يَبْرُقُ بَرْقًا»، فَالْمُضَارِعُ «يَبْرُقُ»، وَمِنْ مَصَادِرِهِ «بَرِيقٌ». الْأَمْرُ «ابْرُقْ» وَاسْمُ الْفَاعِلِ «بَارِقٌ»، وَهُوَ لَازِمٌ فِي الشَّاهِدَيْنِ."
       ],
       "collocations": [
-        "بَرَقَ الضَّوْءُ"
+        "بَرَقَ السَّيْفُ",
+        "بَرَقَتِ السَّمَاءُ",
+        "بَرَقَ الضَّوْءُ"
       ],
       "examples_ar": [
-        "بَرَقَ ضَوْءٌ فِي السَّمَاءِ أَثْنَاءَ الْعَاصِفَةِ."
+        "بَرَقَ السَّيْفُ.",
+        "بَرَقَتِ السَّمَاءُ.",
+        "بَرَقَ ضَوْءٌ فِي السَّمَاءِ أَثْنَاءَ الْعَاصِفَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْبَرْقِ وَلِلْبَرِيقِ السَّرِيعِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«السَّيْفُ» فَاعِلٌ. وَفِي الشَّاهِدِ الثَّانِي «السَّمَاءُ» فَاعِلٌ، وَكُسِرَتِ التَّاءُ لِالْتِقَاءِ السَّاكِنَيْنِ. وَفِي الْمِثَالِ الْمُضَافِ «ضَوْءٌ» فَاعِلٌ وَ«أَثْنَاءَ» ظَرْفٌ مُضَافٌ. «بَرَقَ» بِالْفَتْحِ فِي اللَّمَعَانِ، وَلَا يُخْلَطُ بِـ«بَرِقَ» الَّذِي يَرِدُ فِي شُخُوصِ الْبَصَرِ مِنَ الْفَزَعِ.",
+      "synonyms": [
+        "لَمَعَ",
+        "تَلَأْلَأَ: فِي بَرِيقِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "خَبَا: مُقَابِلٌ سِيَاقِيٌّ لِلَمَعَانِ الضَّوْءِ، لَا ضِدٌّ خَاصٌّ بِحُدُوثِ الْبَرْقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://almougem.com/search.php?mdatabase=lmougem&query=برق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "printed_headword": "بَرَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_050",

@@ -231,24 +231,52 @@
     {
       "id": "editorial_earth_20261025_b_011",
       "arabic": "بُرْكَانٌ",
-      "meaning_ar": "فَتْحَةٌ فِي الْأَرْضِ تَخْرُجُ مِنْهَا صُخُورٌ مُنْصَهِرَةٌ وَغَازَاتٌ وَرَمَادٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فَتْحَةٌ فِي الْقِشْرَةِ الْأَرْضِيَّةِ تَخْرُجُ مِنْهَا مَوَادُّ مُنْصَهِرَةٌ وَغَازَاتٌ، وَقَدْ يَخْرُجُ مِنْهَا رَمَادٌ.",
+      "additional_meanings_ar": [
+        "وَيُطْلَقُ عَلَى الْجَبَلِ أَوِ التَّلِّ الَّذِي يَتَكَوَّنُ مِنْ تَرَاكُمِ مَوَادِّ الثَّوَرَانِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بَرَاكِينُ"
+        "اسْمٌ مُذَكَّرٌ، وَجَمْعُ تَكْسِيرِهِ «بَرَاكِينُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَنَّهُ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ. وَالنِّسْبَةُ «بُرْكَانِيٌّ»."
       ],
       "collocations": [
-        "ثَوَرَانُ الْبُرْكَانِ"
+        "ثَوَرَانُ الْبُرْكَانِ",
+        "فُوَّهَةُ الْبُرْكَانِ"
       ],
       "examples_ar": [
-        "خَرَجَ الرَّمَادُ مِنَ الْبُرْكَانِ."
+        "خَرَجَ الرَّمَادُ مِنَ الْبُرْكَانِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الرَّمَادُ» فَاعِلٌ وَ«الْبُرْكَانِ» مَجْرُورٌ بِـ«مِنْ». وَفِي تَعْرِيفِ الْكِتَابِ ذِكْرُ النَّارِ؛ أَمَّا فِي الْوَصْفِ الْعِلْمِيِّ فَتُسَمَّى الصُّخُورُ الْمُنْصَهِرَةُ الْخَارِجَةُ حُمَمًا. الْفُوَّهَةُ جُزْءٌ فِي وَصْفِ الْجَبَلِ، لَا مُرَادِفٌ تَامٌّ لِكُلِّ بُرْكَانٍ. وَلَا ضِدَّ لَفْظِيًّا لِاسْمِ الظَّاهِرَةِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/البركان",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/volcano"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "printed_headword": "بُرْكَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_earth_20261025_b_012",

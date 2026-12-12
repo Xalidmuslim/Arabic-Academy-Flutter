@@ -84,3 +84,17 @@ class PrintedPage67Test(unittest.TestCase):
             self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
             self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
         self.assertIn(N("سَخَّنَ"), e["antonyms"])
+
+    def test_p67_closing_keeps_four_headwords_and_the_printed_boundary(self):
+        for file, key, title, count in (
+            ("entries_bayna_print67_20261212.json","bayna_print67_20261212_010","بَرَزَ",1),
+            ("entries_verbs_nature_20261025.json","editorial_verbs_nature_20261025_049","بَرَقَ",2),
+            ("entries_bayna_print67_20261212.json","bayna_print67_20261212_011","بَرْقِيَّةٌ",1),
+            ("entries_advanced_ecology_20261025_b.json","editorial_earth_20261025_b_011","بُرْكَانٌ",0),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(N(e["arabic"]), N(title))
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+            if key == "bayna_print67_20261212_010":
+                self.assertEqual(e["examples_ar"][0], N("قُلْ لَوْ كُنْتُمْ فِي بُيُوتِكُمْ لَبَرَزَ الَّذِينَ كُتِبَ عَلَيْهِمُ الْقَتْلُ إِلَى مَضَاجِعِهِمْ."))

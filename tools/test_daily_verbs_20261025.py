@@ -882,6 +882,12 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرف",
                     "https://islamweb.net/ar/library/content/122/1267/جرف",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_049":
+                self.assertEqual(e["book_references"], [])
+                self.assertEqual(e["source_provenance"]["printed_page"], 67)
+                self.assertEqual(e["sources"], [
+                    "https://almougem.com/search.php?mdatabase=lmougem&query=برق",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
