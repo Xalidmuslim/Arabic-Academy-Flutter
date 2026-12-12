@@ -31,3 +31,16 @@ class PrintedPage72Test(unittest.TestCase):
         self.assertTrue(all(x == "editorial_example_i3rab_reviewed" for x in t["example_evidence"]))
         self.assertIn(N("فِي هَذَا الْأَمْرِ بَلَاغٌ."), r["examples_ar"])
         self.assertIn(N("مَا عَلَى الرَّسُولِ إِلَّا الْبَلَاغُ."), r["examples_ar"])
+
+    def test_right_column_ends_with_the_country_entry_and_pins_quote_boundaries(self):
+        def read(f, i):
+            return next(e for e in json.loads((D / f).read_text())["entries"] if e["id"] == i)
+        a = json.loads((D / "entries_bayna_print72_20261212.json").read_text())["entries"]
+        self.assertEqual([x["arabic"] for x in a[1:4]], [N(x) for x in ("بَلَايِينُ","بُلْبُلٌ","بَلَحٌ")])
+        self.assertEqual(a[1]["source_provenance"]["cross_reference"],N("بِلْيُون"))
+        r = read("entries_level2_07_08.json","l2u07_028")
+        b = read("entries.json","level1_topic1_006")
+        self.assertIn(N("الْمَعَانِي وَالْبَيَانُ وَالْبَدِيعُ"),r["additional_meanings_ar"][0])
+        self.assertEqual(b["example_evidence"][:2],["printed_source_example"]*2)
+        self.assertEqual(b["examples_ar"][0],N("رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا."))
+        self.assertEqual(b["examples_ar"][1],N("لَا يَغُرَّنَّكَ تَقَلُّبُ الَّذِينَ كَفَرُوا فِي الْبِلَادِ."))

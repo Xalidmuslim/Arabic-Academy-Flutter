@@ -2166,27 +2166,35 @@
     {
       "id": "level1_topic1_006",
       "arabic": "بَلَدٌ",
-      "meaning_ar": "مَكَانٌ يَعِيشُ فِيهِ النَّاسُ وَلَهُ اسْمٌ وَحُدُودٌ.",
+      "meaning_ar": "قُطْرٌ أَوْ وَطَنٌ، أَوْ مَكَانٌ مُحَدَّدٌ يَسْتَوْطِنُهُ النَّاسُ.",
       "synonyms": [
+        "قُطْرٌ: فِي مَعْنَى الْبِلَادِ الْمُحَدَّدَةِ.",
+        "وَطَنٌ: إِذَا كَانَ الْمَقْصُودُ مَوْطِنَ الْإِنْسَانِ.",
         "دَوْلَةٌ: إِذَا كَانَ الْمُرَادُ كِيَانًا سِيَاسِيًّا.",
         "وَطَنٌ: إِذَا نُسِبَ الْبَلَدُ إِلَى أَهْلِهِ عَلَى وَجْهِ الِانْتِمَاءِ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «ب ل د»، وَجَمْعُهُ «بِلَادٌ» وَ«بُلْدَانٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ب ل د»، جَمْعُ التَّكْسِيرِ «بِلَادٌ» وَ«بُلْدَانٌ». النِّسْبَةُ «بَلَدِيٌّ»."
       ],
       "collocations": [
+        "بَلَدُ الْمَنْشَإِ",
+        "بَلَدٌ آمِنٌ",
         "بَلَدٌ جَمِيلٌ"
       ],
       "examples_ar": [
+        "رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا.",
+        "لَا يَغُرَّنَّكَ تَقَلُّبُ الَّذِينَ كَفَرُوا فِي الْبِلَادِ.",
         "مِنْ أَيِّ بَلَدٍ أَنْتَ؟"
       ],
-      "usage_note_ar": "«الْعِرَاقُ بَلَدٌ» مِثَالٌ لِلْبَلَدِ بِمَعْنَى الدَّوْلَةِ. وَقَدْ يَدُلُّ «الْبَلَدُ» فِي سِيَاقٍ آخَرَ عَلَى مَدِينَةٍ. لَا يَلْزَمُ أَنْ يَكُونَ كُلُّ بَلَدٍ يَزُورُهُ الشَّخْصُ وَطَنًا لَهُ.",
+      "usage_note_ar": "«هَٰذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ أَوَّلُ، وَ«الْبَلَدَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«آمِنًا» مَفْعُولٌ بِهِ ثَانٍ. وَقَدْ يَكُونُ الْبَلَدُ مَدِينَةً فِي بَعْضِ السِّيَاقَاتِ، فَلَا يُحْصَرُ فِي مَعْنَى الدَّوْلَةِ.",
       "additional_meanings_ar": [],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura14-aya35.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya196.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=81"
       ],
       "book_reference": {
@@ -2219,6 +2227,30 @@
           "printed_headword": "بَلَدٌ",
           "attribution_note": "Iraq described as a country. The same word can denote a town elsewhere; here not Jeddah or city size. Prior unit 1 link preserved."
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بَلَد",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
