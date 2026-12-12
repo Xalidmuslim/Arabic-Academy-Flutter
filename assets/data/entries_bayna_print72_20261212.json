@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print72_20261212_001",
+      "arabic": "بَلَابِلُ",
+      "meaning_ar": "طُيُورٌ صَغِيرَةٌ مِنْ أَنْوَاعِ الْبُلْبُلِ تُعْرَفُ بِحُسْنِ تَغْرِيدِهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَالِلَ»؛ مُفْرَدُهُ «بُلْبُلٌ» مِنْ «ب ل ب ل». يَمْتَنِعُ مِنَ الصَّرْفِ لِأَنَّهُ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "تَغْرِيدُ الْبَلَابِلِ"
+      ],
+      "examples_ar": [
+        "سَمِعْتُ بَلَابِلَ تُغَرِّدُ فَوْقَ الشَّجَرَةِ."
+      ],
+      "usage_note_ar": "«بَلَابِلَ» مَفْعُولٌ بِهِ مَنْصُوبٌ مِنْ غَيْرِ تَنْوِينٍ، وَجُمْلَةُ «تُغَرِّدُ» صِفَةٌ لَهُ. وَلَا يُرَادُ بِهَا هُنَا «بَلَابِلُ الصَّدْرِ» أَيْ وَسَاوِسُهُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بَلَابِلُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بُلْبُل"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلبل",
+        "https://tafsir.app/lisan/بلل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page72_editorial"
+    }
+  ]
+}

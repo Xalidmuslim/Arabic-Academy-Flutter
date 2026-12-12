@@ -3,17 +3,22 @@
     {
       "id": "bayna_textbook_v2u05_013",
       "arabic": "بِلَادٌ",
-      "meaning_ar": "أَوْطَانٌ أَوْ مَنَاطِقُ يُقِيمُ فِيهَا النَّاسُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَمْعُ بَلَدٍ؛ أَيْ أَقَالِيمُ أَوْ أَمَاكِنُ مَعْرُوفَةٌ بِحُدُودِهَا أَوْ بِأَهْلِهَا.",
+      "additional_meanings_ar": [
+        "قَدْ يُرَادُ بِـ«الْبِلَادِ» بَلَدٌ وَاحِدٌ وَنَوَاحِيهِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فِعَالٍ» لِـ«بَلَدٍ»، وَجَذْرُهُ «ب ل د». وَمِنْ جُمُوعِ «بَلَدٍ» أَيْضًا «بُلْدَانٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» مِنْ «ب ل د»؛ الْمُفْرَدُ «بَلَدٌ»، وَمِنْ جُمُوعِهِ أَيْضًا «بُلْدَانٌ»."
       ],
       "synonyms": [
+        "بُلْدَانٌ: إِذَا أُرِيدَتْ بِلَادٌ مُخْتَلِفَةٌ.",
+        "أَوْطَانٌ: إِذَا أُرِيدَتْ مِنْ جِهَةِ انْتِمَاءِ أَهْلِهَا إِلَيْهَا.",
         "بُلْدَانٌ: فِي مَعْنَى الْبِلَادِ الْمُخْتَلِفَةِ.",
         "أَوْطَانٌ: إِذَا نُظِرَ إِلَيْهَا عَلَى أَنَّهَا مَوَاطِنُ أَهْلِهَا."
       ],
       "antonyms": [],
       "collocations": [
+        "شَرْقُ الْبِلَادِ",
         "بِلَادٌ عَرَبِيَّةٌ",
         "بِلَادُ الْمُسْلِمِينَ"
       ],
@@ -21,7 +26,7 @@
         "زَارَ الطَّالِبُ بِلَادًا عَرَبِيَّةً مُخْتَلِفَةً.",
         "تَقَعُ هَذِهِ الْمَدِينَةُ فِي شَرْقِ الْبِلَادِ."
       ],
-      "usage_note_ar": "«بِلَادٌ» جَمْعُ «بَلَدٍ»، وَلَكِنَّ «الْبِلَادَ» قَدْ تُسْتَعْمَلُ لِلْبَلَدِ الْوَاحِدِ كُلِّهِ، نَحْوُ «سُكَّانُ شَرْقِ الْبِلَادِ». وَلَا تَطَابُقَ دَائِمًا بَيْنَ «بَلَدٍ» وَ«دَوْلَةٍ».",
+      "usage_note_ar": "فِي «شَرْقُ الْبِلَادِ» قَدْ يَكُونُ الْكَلَامُ عَلَى بَلَدٍ وَاحِدٍ. وَفِي «بِلَادًا عَرَبِيَّةً مُخْتَلِفَةً» جَاءَ وَصْفُ جَمْعِ غَيْرِ الْعَاقِلِ بِالْمُفْرَدِ الْمُؤَنَّثِ، وَالصِّفَتَانِ مَنْصُوبَتَانِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -55,13 +60,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلد",
+        "https://tafsir.app/lisan/بلد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=132",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=135",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بِلَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَلَد"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u05_014",
