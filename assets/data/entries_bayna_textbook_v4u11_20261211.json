@@ -234,24 +234,31 @@
     {
       "id": "bayna_textbook_v4u11_014",
       "arabic": "تَقَاصَفَ",
-      "meaning_ar": "تَدَافَعَ النَّاسُ وَتَزَاحَمُوا؛ وَهَذَا هُوَ الْمَعْنَى الْمُرَادُ فِي الدَّرْسِ.",
+      "meaning_ar": "تَبَادَلَ طَرَفَانِ الْقَصْفَ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى «تَفَاعَلَ» مِنْ «ق ص ف»: تَقَاصَفَ، يَتَقَاصَفُ، تَقَاصُفٌ، تَقَاصَفْ؛ وَاسْمُ الْفَاعِلِ «مُتَقَاصِفٌ»."
+        "فِعْلٌ عَلَى «تَفَاعَلَ» مِنْ «ق ص ف»: تَقَاصَفَ، يَتَقَاصَفُ، تَقَاصُفٌ، تَقَاصَفْ. وَاسْمُ الْفَاعِلِ «مُتَقَاصِفٌ». يَرِدُ بِفَاعِلٍ مُثَنًّى أَوْ جَمْعٍ، وَتَدْخُلُ «عَلَى» عَلَى مَا يَتَزَاحَمُ النَّاسُ عَلَيْهِ."
       ],
       "synonyms": [
+        "تَبَادَلَ الْقَصْفَ: فِي مَعْنَى الْقَصْفِ الْمُتَبَادَلِ.",
         "تَزَاحَمَ وَتَدَافَعَ: فِي وَصْفِ اجْتِمَاعِ النَّاسِ وَمُدَافَعَةِ بَعْضِهِمْ بَعْضًا."
       ],
       "antonyms": [
+        "تَوَقَّفَ الْقَصْفُ: مُقَابِلٌ سِيَاقِيٌّ لِاسْتِمْرَارِهِ.",
         "تَفَرَّقَ: مُقَابِلٌ سِيَاقِيٌّ لِاجْتِمَاعِ النَّاسِ وَتَزَاحُمِهِمْ."
       ],
       "collocations": [
+        "تَقَاصَفَ الطَّرَفَانِ",
+        "تَقَاصَفَ النَّاسُ عَلَى الشَّيْءِ",
         "تَقَاصَفَ النَّاسُ عَلَيْهِ"
       ],
       "examples_ar": [
+        "تَقَاصَفَ الْجُنُودُ عَلَى جَانِبَيِ الْحُدُودِ بِالْقَنَابِلِ.",
         "تَقَاصَفَ النَّاسُ عِنْدَ الْبَابِ."
       ],
-      "usage_note_ar": "وَضَعَ الْكِتَابُ «يَزْدَحِمُونَ» بَيْنَ قَوْسَيْنِ شَرْحًا لِـ«يَتَقَاصَفُونَ». وَثُبُوتُ النُّونِ عَلَامَةُ الرَّفْعِ فِي الْفِعْلِ، وَالْوَاوُ فَاعِلٌ. وَفِي الْمِثَالِ «النَّاسُ» فَاعِلٌ وَ«عِنْدَ» ظَرْفٌ مَنْصُوبٌ مُضَافٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْجُنُودُ» فَاعِلٌ، وَ«جَانِبَيِ» مُثَنًّى مَجْرُورٌ بِالْيَاءِ وَحُذِفَتْ نُونُهُ لِلْإِضَافَةِ، وَ«الْحُدُودِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «النَّاسُ» فَاعِلٌ، وَ«عِنْدَ» ظَرْفٌ مُضَافٌ. السِّيَاقُ يُمَيِّزُ التَّزَاحُمَ مِنَ الْقَصْفِ.",
+      "additional_meanings_ar": [
+        "تَدَافَعَ النَّاسُ وَتَزَاحَمُوا عَلَى شَيْءٍ أَوْ عِنْدَهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -292,8 +299,28 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 90,
+        "printed_page": 86,
+        "printed_headword": "تَقَاصَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 90,
+        "printed_page": 86,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u11_015",

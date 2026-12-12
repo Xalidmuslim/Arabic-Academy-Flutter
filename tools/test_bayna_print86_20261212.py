@@ -58,3 +58,14 @@ class Printed86Test(unittest.TestCase):
         self.assertEqual(reports["source_provenance"]["cross_reference"], N("تَقْرِيرٌ"))
         self.assertEqual(reports["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertTrue(fight["book_references"])
+
+    def test_left_opening_distinguishes_the_textbook_sense_and_preserves_illustrations(self):
+        both = get("entries_bayna_textbook_v4u11_20261211.json", "bayna_textbook_v4u11_014")
+        drip = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_015")
+        cross = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_016")
+        retire = get("entries_bayna_print86_20261212.json", "bayna_print86_20261212_017")
+        self.assertIn(N("تَدَافَعَ النَّاسُ وَتَزَاحَمُوا عَلَى شَيْءٍ أَوْ عِنْدَهُ."), both["additional_meanings_ar"])
+        self.assertEqual(both["book_references"][0]["printed_lesson_page"], 279)
+        self.assertEqual(drip["source_provenance"]["printed_illustration"], "falling_drops")
+        self.assertEqual(cross["source_provenance"]["printed_illustration"], "intersecting_lines")
+        self.assertEqual(retire["examples_ar"][0], N("يَتَقَاعَدُ الْمُوَظَّفُونَ عِنْدَ بُلُوغِ السِّتِّينَ."))
