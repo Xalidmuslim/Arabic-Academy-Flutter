@@ -45,3 +45,16 @@ class Printed91Test(unittest.TestCase):
         self.assertEqual(wish["examples_ar"][0], N("أَمْ لِلْإِنْسَانِ مَا تَمَنَّى"))
         self.assertEqual(slow["source_provenance"]["printed_examples_span"], "right_column_end_and_left_column_top_same_page")
         self.assertIn(N("فَالطَّرِيقُ مُزْدَحِمٌ"), slow["examples_ar"][0])
+
+    def test_left_opening_preserves_the_hadith_witness_and_school_link(self):
+        f = "entries_bayna_print91_20261212.json"
+        intro = get("entries_bayna_textbook_v2u05_20261210.json", "bayna_textbook_v2u05_022")
+        distin = get("entries_level3_03_04.json", "l3u03_014")
+        distinct, amulet = [get(f, f"bayna_print91_20261212_{i:03d}") for i in [15,16]]
+        for r in [intro, distin, distinct, amulet]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (91, 95))
+        self.assertIn(N("مَرْحَلَةٌ تُسَمَّى الْمَرْحَلَةَ التَّمْهِيدِيَّةَ"), intro["examples_ar"][0])
+        self.assertTrue(intro["book_references"] and distin["book_references"])
+        self.assertEqual(amulet["examples_ar"][0], N("مَنْ عَلَّقَ تَمِيمَةً فَقَدْ أَشْرَكَ"))
+        self.assertIn("17422", amulet["source_provenance"]["hadith_reference"])
+        self.assertEqual(distin["source_provenance"]["cross_reference"], N("مَيَّزَ"))
