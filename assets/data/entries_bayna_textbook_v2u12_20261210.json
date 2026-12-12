@@ -349,25 +349,27 @@
     {
       "id": "bayna_textbook_v2u12_017",
       "arabic": "تَدْرِيسٌ",
-      "meaning_ar": "تَعْلِيمُ مَادَّةٍ أَوْ تَقْدِيمُ دُرُوسٍ فِيهَا لِمُتَعَلِّمِينَ.",
+      "meaning_ar": "تَعْلِيمُ مَادَّةٍ لِمُتَعَلِّمِينَ، بِتَقْدِيمِ الدُّرُوسِ وَشَرْحِهَا.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ لِـ«دَرَّسَ يُدَرِّسُ»، عَلَى وَزْنِ «تَفْعِيلٍ» مِنْ «د ر س»."
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«دَرَّسَ يُدَرِّسُ»، عَلَى وَزْنِ «تَفْعِيلٍ» مِنْ «د ر س». يُضَافُ إِلَى الْمَادَّةِ الَّتِي تُدَرَّسُ. وَالْمُعَلِّمُ «مُدَرِّسٌ»، وَالْمَادَّةُ «مُدَرَّسَةٌ»."
       ],
       "synonyms": [
         "تَعْلِيمٌ: أَعَمُّ مِنَ التَّدْرِيسِ، وَيَقْرُبُ مِنْهُ فِي سِيَاقِ الدُّرُوسِ."
       ],
       "antonyms": [],
       "collocations": [
+        "تَدْرِيسُ الرِّيَاضِيَّاتِ",
+        "طُرُقُ التَّدْرِيسِ",
         "تَدْرِيسُ الْعُلُومِ",
         "تَدْرِيسٌ عَنْ بُعْدٍ"
       ],
       "examples_ar": [
         "بَدَأَتْ مَرْيَمُ تَدْرِيسَ الرِّيَاضِيَّاتِ فِي الْمَدْرَسَةِ."
       ],
-      "usage_note_ar": "«تَدْرِيسَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ، وَ«الرِّيَاضِيَّاتِ» مُضَافٌ إِلَيْهِ. وَالتَّدْرِيسُ عَمَلُ الْمُدَرِّسِ، وَالدِّرَاسَةُ عَمَلُ مَنْ يَتَعَلَّمُ؛ فَلَيْسَا ضِدَّيْنِ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «دَرَّسَ». «مَرْيَمُ» فَاعِلٌ، وَ«تَدْرِيسَ» مَفْعُولٌ بِهِ، وَ«الرِّيَاضِيَّاتِ» مُضَافٌ إِلَيْهِ. وَ«التَّدْرِيسُ» هُنَا عَمَلُ الْمُعَلِّمِ، أَمَّا «الدِّرَاسَةُ» فَعَمَلُ مَنْ يُقْبِلُ عَلَى الْمَادَّةِ لِيَفْهَمَهَا؛ فَهُمَا مُتَكَامِلَانِ، لَا مُتَضَادَّانِ.",
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -406,7 +408,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "printed_headword": "تَدْرِيسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "دَرَّسَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_019",

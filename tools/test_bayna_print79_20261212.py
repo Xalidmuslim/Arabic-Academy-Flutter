@@ -45,3 +45,24 @@ class Printed79Test(unittest.TestCase):
         self.assertTrue(row["book_references"])
         self.assertEqual(row["source_provenance"]["printed_page"], 79)
         self.assertEqual(row["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"] * 2)
+
+    def test_right_column_ends_with_the_five_existing_ids(self):
+        for file, entry_id, cross_ref in [
+            ("entries_bayna_textbook_v4u08_20261211.json", "bayna_textbook_v4u08_021", None),
+            ("entries.json", "level1_topic1_020", "دَرَّبَ"),
+            ("entries_bayna_textbook_v2u12_20261210.json", "bayna_textbook_v2u12_017", "دَرَّسَ"),
+            ("entries_bayna_textbook_v2u16_20261210.json", "bayna_textbook_v2u16_020", "دَفَّأَ"),
+            ("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_021", None),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                src = row["source_provenance"]
+                self.assertEqual((src["printed_page"], src["pdf_page"]), (79, 83))
+                if cross_ref:
+                    self.assertEqual(src["cross_reference"], N(cross_ref))
+                    self.assertNotIn("printed_source_example", row["example_evidence"])
+                else:
+                    self.assertEqual(row["example_evidence"][0], "printed_source_example")
+                if entry_id == "editorial_verbs_nature_20261025_021":
+                    self.assertIn(N("اسْتُخْرِجَ النَّفْطُ"), row["examples_ar"][1])
+                    self.assertIn(N("نَائِبُ فَاعِلٍ"), row["usage_note_ar"])

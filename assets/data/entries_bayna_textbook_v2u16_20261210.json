@@ -418,23 +418,26 @@
       "arabic": "تَدْفِئَةٌ",
       "meaning_ar": "جَعْلُ الْمَكَانِ أَوِ الشَّيْءِ دَافِئًا، أَوِ الْإِبْقَاءُ عَلَى دِفْئِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِـ«دَفَّأَ يُدَفِّئُ» مِنْ «د ف أ»، عَلَى وَزْنِ «تَفْعِلَةٍ». كُتِبَتِ الْهَمْزَةُ عَلَى نَبْرَةٍ لِكَسْرِ مَا قَبْلَهَا."
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«دَفَّأَ يُدَفِّئُ» مِنْ «د ف أ»، عَلَى وَزْنِ «تَفْعِلَةٍ». وَيُضَافُ إِلَى الشَّيْءِ الَّذِي يُدَفَّأُ."
       ],
       "examples_ar": [
         "تَزْدَادُ الْحَاجَةُ إِلَى تَدْفِئَةِ الْبُيُوتِ فِي الشِّتَاءِ."
       ],
-      "usage_note_ar": "«الْحَاجَةُ» فَاعِلٌ، وَ«تَدْفِئَةِ» مَجْرُورَةٌ بِـ«إِلَى» وَهِيَ مُضَافَةٌ إِلَى «الْبُيُوتِ». وَ«التَّدْفِئَةُ» تَدُلُّ عَلَى بُلُوغِ الدِّفْءِ أَوْ حِفْظِهِ، وَ«التَّسْخِينُ» أَعَمُّ فِي رَفْعِ دَرَجَةِ الْحَرَارَةِ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «دَفَّأَ». وَكُتِبَتِ الْهَمْزَةُ عَلَى نَبْرَةٍ لِكَسْرِ مَا قَبْلَهَا. وَ«الْحَاجَةُ» فَاعِلٌ، وَ«تَدْفِئَةِ» مَجْرُورَةٌ بِـ«إِلَى»، وَ«الْبُيُوتِ» مُضَافٌ إِلَيْهِ. «التَّدْفِئَةُ» عَمَلٌ، وَ«الدِّفْءُ» حَالَةٌ تَنْتُجُ عَنْهُ.",
       "collocations": [
-        "تَدْفِئَةُ الْمَنْزِلِ",
-        "التَّدْفِئَةُ الْمَرْكَزِيَّةُ"
+        "التَّدْفِئَةُ الْمَرْكَزِيَّةُ",
+        "تَدْفِئَةُ الْبُيُوتِ",
+        "تَدْفِئَةُ الْمَنْزِلِ"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "تَسْخِينٌ: فِي رَفْعِ حَرَارَةِ الشَّيْءِ، وَهُوَ أَعَمُّ مِنَ التَّدْفِئَةِ."
+      ],
       "antonyms": [
         "تَبْرِيدٌ: فِي مُقَابَلَةِ رَفْعِ حَرَارَةِ الْمَكَانِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -474,7 +477,27 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفئ",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/التدفئة"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "printed_headword": "تَدْفِئَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "دَفَّأَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u16_022",

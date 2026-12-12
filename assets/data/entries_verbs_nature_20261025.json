@@ -785,24 +785,63 @@
     {
       "id": "editorial_verbs_nature_20261025_021",
       "arabic": "تَدَفَّقَ",
-      "meaning_ar": "جَرَى بِكَمِّيَّةٍ كَبِيرَةٍ أَوْ بِسُرْعَةٍ نَحْوَ مَكَانٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَالَ السَّائِلُ وَجَرَى بِقُوَّةٍ أَوْ سُرْعَةٍ.",
+      "additional_meanings_ar": [
+        "وَرَدَتِ الْأَشْيَاءُ أَوِ الْأَمْوَالُ بِكَثْرَةٍ وَتَتَابُعٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَدَفَّقُ"
+        "فِعْلٌ لَازِمٌ مِنْ «د ف ق» عَلَى «تَفَعَّلَ»: الْمَاضِي «تَدَفَّقَ»، وَالْمُضَارِعُ «يَتَدَفَّقُ»، وَالْمَصْدَرُ «تَدَفُّقٌ»، وَالْأَمْرُ «تَدَفَّقْ». وَاسْمُ الْفَاعِلِ «مُتَدَفِّقٌ». تُذْكَرُ جِهَةُ الْمَبْدَإِ بِـ«مِنْ»، وَالْوِجْهَةُ بِـ«إِلَى» أَوْ «عَلَى» بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
-        "تَدَفَّقَ الْمَاءُ"
+        "تَدَفَّقَ الْمَاءُ مِنَ النَّهْرِ",
+        "تَدَفَّقَتْ رُؤُوسُ الْأَمْوَالِ",
+        "تَدَفَّقَ الْمَاءُ"
       ],
       "examples_ar": [
-        "تَدَفَّقَ الْمَاءُ مِنَ النَّهْرِ بَعْدَ الْمَطَرِ."
+        "تَدَفَّقَ الْمَاءُ مِنَ النَّهْرِ بِسُرْعَةٍ.",
+        "تَدَفَّقَتِ الشَّرِكَاتُ وَرُؤُوسُ الْأَمْوَالِ عَلَى الْبَلَدِ بَعْدَ أَنْ اسْتُخْرِجَ النَّفْطُ مِنْ بَاطِنِ أَرْضِهِ.",
+        "تَدَفَّقَ الْمَاءُ مِنَ النَّهْرِ بَعْدَ الْمَطَرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلسَّوَائِلِ وَالزُّوَّارِ وَالْمَعْلُومَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمَاءُ» فَاعِلٌ وَ«مِنَ النَّهْرِ» لِذِكْرِ الْمَبْدَإِ. وَفِي الْمِثَالِ الثَّانِي «رُؤُوسُ» مَعْطُوفَةٌ عَلَى «الشَّرِكَاتُ»، وَ«النَّفْطُ» نَائِبُ فَاعِلٍ لِـ«اسْتُخْرِجَ». وَفِي الشَّاهِدِ الْمُحَرَّرِ «بَعْدَ» ظَرْفُ زَمَانٍ، وَ«الْمَطَرِ» مُضَافٌ إِلَيْهِ. وَالتَّدَفُّقُ فِي الْأَمْوَالِ اسْتِعْمَالٌ مَجَازِيٌّ.",
+      "synonyms": [
+        "تَصَبَّبَ: فِي سَيَلَانِ الْمَاءِ بِسُرْعَةٍ.",
+        "تَوَافَدَ: فِي وُرُودِ الشَّرِكَاتِ تِبَاعًا.",
+        "وَرَدَ بِكَثْرَةٍ: فِي مَعْنَى تَدَفُّقِ الْمَالِ."
+      ],
+      "antonyms": [
+        "رَكَدَ: فِي مُقَابَلَةِ جَرَيَانِ الْمَاءِ.",
+        "اِنْقَطَعَ الْوُرُودُ: مُقَابِلٌ سِيَاقِيٌّ لِتَوَالِيهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "printed_headword": "تَدَفَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 83,
+        "printed_page": 79,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_022",
