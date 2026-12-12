@@ -3,28 +3,35 @@
     {
       "id": "bayna_textbook_v3u12_013",
       "arabic": "بَدَا",
-      "meaning_ar": "ظَهَرَ لِلْعَيْنِ أَوْ بَانَ فِي نَظَرِ الْمُشَاهِدِ.",
+      "meaning_ar": "ظَهَرَ الشَّيْءُ وَبَانَ بَعْدَ خَفَاءٍ، أَوْ ظَهَرَ لِلنَّاظِرِ عَلَى صِفَةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «ب د و»، عَلَى «فَعَلَ يَفْعُلُ» فِي الْأَصْلِ. الْمَصْدَرُ «بُدُوٌّ»، وَالْأَمْرُ «اُبْدُ» مِنْ جِهَةِ الصَّرْفِ، وَاسْمُ الْفَاعِلِ «بَادٍ». وَيَرِدُ لَازِمًا، وَمَعَ اللَّامِ لِمَنْ ظَهَرَ لَهُ الْأَمْرُ."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ، مِنْ «ب د و»: «بَدَا يَبْدُو بُدُوًّا»، وَالْأَمْرُ «ابْدُ»، وَاسْمُ الْفَاعِلِ «بَادٍ». هُوَ لَازِمٌ فِي مَعْنَى الظُّهُورِ وَيَرِدُ مَعَ اللَّامِ فِي «بَدَا لَهُ»."
       ],
       "examples_ar": [
+        "بَدَا نُورُ الصَّبَاحِ فِي الْمَشْرِقِ.",
         "بَدَا الْبَيْتُ صَغِيرًا مِنْ بَعِيدٍ."
       ],
-      "usage_note_ar": "«الْبَيْتُ» فَاعِلٌ، وَ«صَغِيرًا» حَالٌ تُبَيِّنُ هَيْئَتَهُ فِي نَظَرِ مَنْ رَآهُ. وَ«بَدَا» بِغَيْرِ هَمْزَةٍ يَدُلُّ عَلَى الظُّهُورِ، وَ«بَدَأَ» بِالْهَمْزَةِ يَدُلُّ عَلَى الشُّرُوعِ.",
+      "usage_note_ar": "«نُورُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الصَّبَاحِ» مُضَافٌ إِلَيْهِ. وَفِي «بَدَا الْبَيْتُ صَغِيرًا» «صَغِيرًا» حَالٌ مِنَ الْبَيْتِ. «بَدَا» لَا يَعْنِي «بَدَأَ»، وَتَزُولُ وَاوُ الْمُضَارِعِ فِي الْجَزْمِ، نَحْوَ «لَمْ يَبْدُ».",
       "collocations": [
+        "بَدَا لِلنَّاظِرِ",
+        "بَدَا نُورُ الصَّبَاحِ",
         "بَدَا لِيَ الْأَمْرُ",
         "بَدَا الْبَيْتُ صَغِيرًا"
       ],
       "synonyms": [
         "ظَهَرَ",
-        "بَانَ"
+        "بَانَ",
+        "بَرَزَ: فِي الظُّهُورِ لِلْعَيْنِ."
       ],
       "antonyms": [
+        "اخْتَفَى",
+        "خَفِيَ",
         "خَفِيَ: فِي مُقَابَلَةِ الظُّهُورِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -59,12 +66,32 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدو",
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=بدا",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدو",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/بَدَا?exact_search=true"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 70,
+        "printed_page": 66,
+        "printed_headword": "بَدَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 70,
+        "printed_page": 66,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_015",

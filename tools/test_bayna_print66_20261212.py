@@ -23,3 +23,25 @@ class PrintedPage66OpeningTest(unittest.TestCase):
         self.assertEqual(source["source_provenance"]["cross_reference"], "بَخِلَ")
         self.assertEqual(verb["examples_ar"][1], U.normalize("NFC", "وَمَنْ يَبْخَلْ فَإِنَّمَا يَبْخَلُ عَنْ نَفْسِهِ."))
         self.assertIn("كَرِيمٌ", adj["antonyms"])
+
+    def test_p66_right_distinguishes_hamza_and_original_example_boundaries(self):
+        rows = {}
+        for file in ("entries.json", "entries_level3_15_16.json",
+                     "entries_bayna_print66_20261212.json", "entries_bayna_textbook_v3u12_20261210.json",
+                     "entries_bayna_textbook_v4u04_20261211.json"):
+            rows.update({r["id"]: r for r in json.loads((D / file).read_text())["entries"]})
+        ids = ("l1u7_023", "bayna_textbook_v3u12_013", "bayna_print66_20261212_004",
+               "l3u16_014", "bayna_textbook_v4u04_011")
+        for id, head, n in zip(ids, ("بَدَأَ", "بَدَا", "بَدَانَة", "بِدَايَة", "بَدَّدَ"),
+                               (2, 1, 1, 1, 1)):
+            with self.subTest(head=head):
+                e = rows[id]
+                self.assertEqual(e["source_provenance"]["printed_headword"], U.normalize("NFC", head))
+                self.assertEqual(e["source_provenance"]["pdf_page"], 70)
+                self.assertEqual(e["example_evidence"].count("printed_source_example"), n)
+                self.assertEqual(len(e["example_evidence"]), len(e["examples_ar"]))
+        self.assertEqual(rows[ids[0]]["examples_ar"][:2], [
+            U.normalize("NFC", "فَبَدَأَ بِأَوْعِيَتِهِمْ قَبْلَ وِعَاءِ أَخِيهِ."),
+            U.normalize("NFC", "قُلِ اللَّهُ يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ."),
+        ])
+        self.assertIn("نِهَايَةٌ", rows[ids[3]]["antonyms"])

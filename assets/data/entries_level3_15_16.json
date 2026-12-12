@@ -2307,20 +2307,28 @@
     {
       "id": "l3u16_014",
       "arabic": "بِدَايَةٌ",
-      "meaning_ar": "أَوَّلُ شَيْءٍ أَوْ عَمَلٍ.",
+      "meaning_ar": "أَوَّلُ الشَّيْءِ أَوْ أَوَّلُ فَتْرَةٍ مِنْهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بِدَايَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ يُسْتَعْمَلُ مَصْدَرًا لِـ«بَدَأَ»، وَيُسْتَعْمَلُ اسْمًا لِأَوَّلِ الشَّيْءِ. جَمْعُهُ «بِدَايَاتٌ»."
       ],
       "collocations": [
+        "بِدَايَةُ الشَّهْرِ",
+        "فِي بِدَايَةِ الْأَمْرِ",
         "بِدَايَةُ الْيَوْمِ"
       ],
       "examples_ar": [
+        "بِدَايَةُ الشَّهْرِ فِي الْيَوْمِ الْأَوَّلِ، وَنِهَايَتُهُ فِي الْيَوْمِ الثَّلَاثِينَ.",
         "كَتَبَ وَلِيدٌ عَنْ بِدَايَةِ يَوْمِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "بَدْءٌ",
+        "ابْتِدَاءٌ"
+      ],
+      "antonyms": [
+        "نِهَايَةٌ"
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«بِدَايَةُ» مُبْتَدَأٌ وَ«الشَّهْرِ» مُضَافٌ إِلَيْهِ، وَ«فِي الْيَوْمِ» شِبْهُ جُمْلَةٍ فِي مَوْضِعِ الْخَبَرِ، وَ«الثَّلَاثِينَ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَفِي «كَتَبَ وَلِيدٌ» «وَلِيدٌ» فَاعِلٌ وَ«بِدَايَةِ» مَجْرُورَةٌ بِـ«عَنْ». الشَّاهِدُ يُمَثِّلُ شَهْرًا مِنْ ثَلَاثِينَ يَوْمًا، لَا كُلَّ الشُّهُورِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2344,7 +2352,32 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicterminology.com/?book=All&search=بدأ"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 70,
+        "printed_page": 66,
+        "printed_headword": "بِدَايَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 70,
+        "printed_page": 66,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u16_015",
