@@ -28561,20 +28561,30 @@
     {
       "id": "l1u15_010",
       "arabic": "بَطْنٌ",
-      "meaning_ar": "جُزْءٌ مِنَ الْجِسْمِ تَحْتَ الصَّدْرِ وَفِيهِ الْمَعِدَةُ.",
+      "meaning_ar": "مَا بَيْنَ الصَّدْرِ وَالْحَوْضِ مِنَ الْبَدَنِ، وَهُوَ مُقَابِلُ الظَّهْرِ، وَفِيهِ الْمَعِدَةُ وَغَيْرُهَا مِنَ الْأَحْشَاءِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «ب ط ن»؛ جَمْعُهُ «بُطُونٌ»."
+        "اسْمٌ مُذَكَّرٌ فِي الِاسْتِعْمَالِ الْمَشْهُورِ، عَلَى «فَعْلٍ» مِنْ «ب ط ن»، وَجَمْعُهُ «بُطُونٌ». وَالتَّصْغِيرُ «بُطَيْنٌ»."
       ],
       "collocations": [
-        "أَلَمُ الْبَطْنِ"
+        "أَلَمُ الْبَطْنِ",
+        "بَطْنُ الْوَادِي"
       ],
       "examples_ar": [
+        "يَشْكُو الْمَرِيضُ أَلَمًا فِي بَطْنِهِ.",
+        "إِنِّي نَذَرْتُ لَكَ مَا فِي بَطْنِي مُحَرَّرًا.",
         "أَشْعُرُ بِأَلَمٍ فِي بَطْنِي."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«الْبَطْنُ» جُزْءٌ مِنَ الْجِسْمِ، وَ«الْمَعِدَةُ» عُضْوٌ فِيهِ؛ فَلَا يُسْتَعْمَلَانِ عَلَى أَنَّهُمَا مُتَرَادِفَانِ فِي كُلِّ سِيَاقٍ.",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "جَوْفٌ: فِي مَعْنَى دَاخِلِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "ظَهْرٌ: فِي الْبَدَنِ.",
+        "خَارِجٌ: فِي مَعْنَى دَاخِلِ الشَّيْءِ."
+      ],
+      "usage_note_ar": "الْمَعِدَةُ عُضْوٌ فِي الْبَطْنِ وَلَيْسَتْ مُرَادِفَةً لَهُ. وَالْمُرَادُ بِـ«مَا فِي بَطْنِي» فِي الشَّاهِدِ الْقُرْآنِيِّ الْجَنِينُ.",
+      "additional_meanings_ar": [
+        "دَاخِلُ الشَّيْءِ وَجَوْفُهُ فِي مِثْلِ «بَطْنِ الْوَادِي»."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -28612,10 +28622,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطن",
+        "https://ar.wikisource.org/wiki/لسان_العرب/برنك-",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya35.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطن",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=33"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "printed_headword": "بَطْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

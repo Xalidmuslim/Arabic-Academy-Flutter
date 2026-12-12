@@ -3,28 +3,37 @@
     {
       "id": "bayna_textbook_v3u04_010",
       "arabic": "بَعْثٌ",
-      "meaning_ar": "إِحْيَاءُ الْمَوْتَى فِي سِيَاقِ الْحَدِيثِ عَنِ الْآخِرَةِ.",
+      "meaning_ar": "إِحْيَاءُ اللَّهِ الْمَوْتَى وَإِخْرَاجُهُمْ مِنْ قُبُورِهِمْ يَوْمَ الْقِيَامَةِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ مِنْ «بَعَثَ يَبْعَثُ» عَلَى «فَعْلٍ»، وَجَذْرُهُ «ب ع ث»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ب ع ث». وَهُوَ مَصْدَرٌ فِي مَعْنَى النَّشْرِ، وَاسْمٌ لِلْجَمَاعَةِ الْمُرْسَلَةِ فِي الْمَعْنَى الثَّانِي، وَيُجْمَعُ فِيهِ عَلَى «بُعُوثٍ»."
       ],
       "examples_ar": [
+        "كَانَ الرَّسُولُ ﷺ يُرْسِلُ بُعُوثًا وَسَرَايَا لِبَعْضِ الْقَبَائِلِ.",
+        "لَقَدْ لَبِثْتُمْ فِي كِتَابِ اللَّهِ إِلَىٰ يَوْمِ الْبَعْثِ فَهَٰذَا يَوْمُ الْبَعْثِ وَلَٰكِنَّكُمْ كُنْتُمْ لَا تَعْلَمُونَ.",
         "يَرِدُ ذِكْرُ الْبَعْثِ فِي نُصُوصٍ دِينِيَّةٍ."
       ],
-      "usage_note_ar": "«ذِكْرُ» فَاعِلٌ وَ«الْبَعْثِ» مُضَافٌ إِلَيْهِ، وَ«دِينِيَّةٍ» نَعْتٌ مَجْرُورٌ. وَ«بَعْثُ رَسُولٍ» إِرْسَالُهُ، وَلَيْسَ هُوَ إِحْيَاءَ الْمَوْتَى.",
+      "usage_note_ar": "يَدُلُّ «يَوْمُ الْبَعْثِ» عَلَى يَوْمِ الْقِيَامَةِ، وَالْبَعْثُ نَفْسُهُ إِحْيَاءُ الْمَوْتَى. أَمَّا «بُعُوثٌ» فَجَمْعُ «بَعْثٍ» عِنْدَ إِرَادَةِ الْجَمَاعَةِ الْمُرْسَلَةِ.",
       "collocations": [
+        "يَوْمُ الْبَعْثِ",
+        "بُعُوثٌ وَسَرَايَا",
         "الْبَعْثُ بَعْدَ الْمَوْتِ",
         "بَعْثُ رَسُولٍ"
       ],
       "synonyms": [
+        "النَّشْرُ، إِحْيَاءُ الْمَوْتَى: فِي الْمَعْنَى الدِّينِيِّ.",
+        "سَرِيَّةٌ: فِي السِّيَاقِ التَّارِيخِيِّ الْقِتَالِيِّ، وَلَيْسَتْ مُرَادِفًا فِي سَائِرِ الِاسْتِعْمَالَاتِ.",
         "إِحْيَاءٌ: فِي سِيَاقِ الْمَوْتَى.",
         "إِرْسَالٌ: فِي سِيَاقِ الْمَبْعُوثِ إِلَى جِهَةٍ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "جَمَاعَةٌ تُرْسَلُ لِمُهِمَّةٍ. وَفِي الِاسْتِعْمَالِ التَّارِيخِيِّ قَدْ تُرَادُ بِهِ جَمَاعَةٌ تُرْسَلُ فِي مَهَمَّةٍ قِتَالِيَّةٍ.",
         "إِرْسَالُ شَخْصٍ إِلَى جِهَةٍ أَوْ بِمُهِمَّةٍ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -59,11 +68,34 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعث",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura30-aya56.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعث"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "printed_headword": "بَعْثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_in_printed_column": "left",
+        "continued_on_printed_page": 70,
+        "continued_on_pdf_page": 74
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u04_017",
