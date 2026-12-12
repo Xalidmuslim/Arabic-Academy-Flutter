@@ -81,3 +81,13 @@ class Printed83Test(unittest.TestCase):
         self.assertEqual(expression["source_provenance"]["quran_excerpt_shared_verses"], ["3:185", "21:35", "29:57"])
         self.assertEqual(expression["examples_ar"][0], N("الْأَعْمَالُ بِالنِّيَّاتِ."))
         self.assertEqual(expression["examples_ar"][1], N("﴿كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ﴾"))
+
+    def test_left_ending_keeps_the_printed_boundary_and_distinct_governments(self):
+        rows = json.loads((D / "entries_bayna_print83_20261212.json").read_text())["entries"]
+        multiply, impossible = rows[5:7]
+        self.assertEqual(N(multiply["arabic"]), N("تَعَدَّدَ"))
+        self.assertEqual(impossible["examples_ar"][0], N("يَتَعَذَّرُ عَلَيْنَا تَسَلُّقُ سِلْسِلَةِ الْجِبَالِ."))
+        base = json.loads((D / "entries_bayna_textbook_v3u13_20261210.json").read_text())["entries"]
+        exceed = next(r for r in base if r["id"] == "bayna_textbook_v3u13_019")
+        self.assertTrue(exceed["book_references"])
+        self.assertEqual(exceed["examples_ar"][2], N("﴿وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ﴾"))
