@@ -89,3 +89,21 @@ class Printed88Test(unittest.TestCase):
         self.assertEqual(cost["example_evidence"][:2], ["printed_source_example"] * 2)
         self.assertTrue(speak["book_references"])
         self.assertEqual(assume["examples_ar"][0], N("تَكَلَّفَ الرَّجُلُ نَفَقَاتِ الدَّعْوَةِ مَعَ أَنَّهُ فَقِيرٌ."))
+
+    def test_left_ending_keeps_cross_reference_and_the_printed_continuation(self):
+        kinya = get("entries_bayna_textbook_v3u09_20261210.json", "bayna_textbook_v3u09_019")
+        wires = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_025")
+        conjecture = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_026")
+        snow = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_027")
+        parts = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_059")
+        shine = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_043")
+        for r in [kinya, wires, conjecture, snow, parts, shine]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (88, 92))
+        self.assertEqual(kinya["source_provenance"]["cross_reference"], N("كَنَّى"))
+        self.assertTrue(kinya["book_references"])
+        self.assertTrue(all(x == "editorial_example_i3rab_reviewed" for x in kinya["example_evidence"]))
+        self.assertIn(N("فَالْغَيْبُ لَا يَعْلَمُهُ إِلَّا اللَّهُ"), conjecture["examples_ar"][0])
+        self.assertIn(N("مِنْ ثَلَاثِينَ جُزْءًا"), parts["examples_ar"][0])
+        self.assertEqual(shine["source_provenance"]["printed_examples_pages"][1], {"printed_page": 89, "pdf_page": 93})
+        self.assertEqual(shine["source_provenance"]["printed_illustration"], "pearl_in_shell")
+        self.assertIn(N("بِنَجَاحِ ابْنِهَا"), shine["examples_ar"][1])

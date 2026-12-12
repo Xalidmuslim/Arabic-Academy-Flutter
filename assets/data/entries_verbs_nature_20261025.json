@@ -1608,24 +1608,70 @@
     {
       "id": "editorial_verbs_nature_20261025_043",
       "arabic": "تَلَأْلَأَ",
-      "meaning_ar": "أَصْدَرَ لَمَعَانًا مُتَكَرِّرًا أَوْ ظَهَرَ بِضَوْءٍ بَرَّاقٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَمَعَ وَأَشْرَقَ ضَوْؤُهُ، كَمَا تَلْمَعُ النُّجُومُ وَاللَّآلِئُ.",
+      "additional_meanings_ar": [
+        "أَشْرَقَ وَجْهُهُ وَظَهَرَ عَلَيْهِ السُّرُورُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَلَأْلَأُ"
+        "فِعْلٌ لَازِمٌ مِنَ الرُّبَاعِيِّ «ل أ ل أ» عَلَى «تَفَعْلَلَ»: الْمَاضِي «تَلَأْلَأَ»، وَالْمُضَارِعُ «يَتَلَأْلَأُ»، وَالْمَصْدَرُ «تَلَأْلُؤٌ»، وَالْأَمْرُ «تَلَأْلَأْ». وَاسْمُ الْفَاعِلِ «مُتَلَأْلِئٌ». وَتُكْتَبُ هَمْزَةُ الْمَصْدَرِ عَلَى الْوَاوِ."
       ],
       "collocations": [
-        "تَلَأْلَأَتِ النُّجُومُ"
+        "تَلَأْلَأَتِ النُّجُومُ",
+        "تَلَأْلَأَ وَجْهُهُ"
       ],
       "examples_ar": [
-        "تَلَأْلَأَتِ النُّجُومُ فِي السَّمَاءِ."
+        "تَلَأْلَأَتِ النُّجُومُ فِي السَّمَاءِ.",
+        "تَلَأْلَأَ وَجْهُ الْأُمِّ عِنْدَمَا عَلِمَتْ بِنَجَاحِ ابْنِهَا."
       ],
-      "usage_note_ar": "يَرِدُ لِلْأَضْوَاءِ وَلِلْأَشْيَاءِ اللَّامِعَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«النُّجُومُ» فَاعِلٌ مَرْفُوعٌ وَكُسِرَتْ تَاءُ التَّأْنِيثِ فِي الْوَصْلِ. وَفِي الشَّاهِدِ الْمُتَابِعِ فِي الصَّفْحَةِ التَّالِيَةِ «وَجْهُ» فَاعِلٌ وَ«الْأُمِّ» مُضَافٌ إِلَيْهِ، وَالْبَاءُ فِي «بِنَجَاحِ» مُتَعَلِّقَةٌ بِـ«عَلِمَتْ». التَّلَأْلُؤُ فِي الْوَجْهِ يُرَادُ بِهِ ظُهُورُ الْفَرَحِ.",
+      "synonyms": [
+        "لَمَعَ وَبَرَقَ: فِي الضَّوْءِ.",
+        "أَشْرَقَ: فِي الْوَجْهِ."
+      ],
+      "antonyms": [
+        "خَبَا: فِي الضَّوْءِ.",
+        "عَبَسَ: مُقَابِلٌ سِيَاقِيٌّ لِإِشْرَاقِ الْوَجْهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لألأ"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "printed_headword": "تَلَأْلَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_illustration": "pearl_in_shell",
+        "printed_examples_pages": [
+          {
+            "printed_page": 88,
+            "pdf_page": 92
+          },
+          {
+            "printed_page": 89,
+            "pdf_page": 93
+          }
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_044",
@@ -2138,26 +2184,32 @@
     {
       "id": "editorial_verbs_nature_20261025_059",
       "arabic": "تَكَوَّنَ",
-      "meaning_ar": "وُجِدَ شَيْءٌ مِنْ أَجْزَاءٍ مُجْتَمِعَةٍ وَصَارَ لَهُ كِيَانٌ.",
+      "meaning_ar": "تَأَلَّفَ الشَّيْءُ مِنْ أَجْزَاءٍ تَجْمَعُهَا وَحْدَةٌ.",
       "additional_meanings_ar": [
         "نَشَأَ أَوْ ظَهَرَ، كَتَكَوُّنِ الضَّبَابِ."
       ],
       "grammar": [
-        "فِعْلٌ لَازِمٌ عَلَى «تَفَعَّلَ» مِنْ «ك و ن». الْمُضَارِعُ «يَتَكَوَّنُ»، وَالْمَصْدَرُ «تَكَوُّنٌ»، وَالْأَمْرُ «تَكَوَّنْ»، وَاسْمُ الْفَاعِلِ «مُتَكَوِّنٌ». تُذْكَرُ الْأَجْزَاءُ أَوِ الْمَادَّةُ بَعْدَ «مِنْ»."
+        "فِعْلٌ لَازِمٌ مِنْ «ك و ن» عَلَى «تَفَعَّلَ»: الْمَاضِي «تَكَوَّنَ»، وَالْمُضَارِعُ «يَتَكَوَّنُ»، وَالْمَصْدَرُ «تَكَوُّنٌ»، وَالْأَمْرُ «تَكَوَّنْ». وَاسْمُ الْفَاعِلِ «مُتَكَوِّنٌ». عَيْنُهُ وَاوٌ، وَتَدْخُلُ «مِنْ» عَلَى الْأَجْزَاءِ."
       ],
       "collocations": [
-        "تَكَوَّنَ الضَّبَابُ"
+        "تَكَوَّنَ مِنْ أَجْزَاءٍ",
+        "تَكَوَّنَ الضَّبَابُ"
       ],
       "examples_ar": [
+        "يَتَكَوَّنُ الْقُرْآنُ مِنْ ثَلَاثِينَ جُزْءًا.",
         "تَكَوَّنَ الضَّبَابُ فِي الصَّبَاحِ الْبَاكِرِ.",
         "يَتَكَوَّنُ الْجِهَازُ مِنْ ثَلَاثِ قِطَعٍ."
       ],
-      "usage_note_ar": "«تَكَوَّنَ الضَّبَابُ» يَصِفُ نُشُوءَهُ، وَ«يَتَكَوَّنُ الْجِهَازُ مِنْ ثَلَاثِ قِطَعٍ» يَصِفُ تَرْكِيبَهُ. وَالْعَدَدُ «ثَلَاثِ» بِلَا تَاءٍ؛ لِأَنَّ مُفْرَدَ الْمَعْدُودِ «قِطْعَةٌ».",
+      "usage_note_ar": "«ثَلَاثِينَ» مَجْرُورٌ بِالْيَاءِ وَ«جُزْءًا» تَمْيِيزٌ مَنْصُوبٌ. وَفِي مِثَالِ الْجِهَازِ «ثَلَاثِ» مَجْرُورٌ بِـ«مِنْ» وَ«قِطَعٍ» مُضَافٌ إِلَيْهِ. وَ«الضَّبَابُ» فَاعِلٌ فِي مِثَالِ النُّشُوءِ، لَا جُزْءٌ مِنْ شَيْءٍ.",
       "synonyms": [
+        "تَأَلَّفَ وَتَرَكَّبَ: فِي اجْتِمَاعِ الْأَجْزَاءِ.",
+        "نَشَأَ: فِي حُدُوثِ الشَّيْءِ.",
         "تَأَلَّفَ مِنْ: فِي بَيَانِ التَّرْكِيبِ.",
         "نَشَأَ: فِي مَعْنَى الظُّهُورِ."
       ],
       "antonyms": [
+        "تَفَكَّكَ: فِي الْأَجْزَاءِ بَعْدَ اجْتِمَاعِهَا.",
+        "تَلَاشَى: مُقَابِلٌ سِيَاقِيٌّ لِنُشُوءِ الضَّبَابِ.",
         "تَفَكَّكَ: فِي مُقَابَلَةِ اجْتِمَاعِ الْأَجْزَاءِ، لَا فِي كُلِّ سِيَاقٍ."
       ],
       "book_references": [
@@ -2184,7 +2236,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ألف"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "printed_headword": "تَكَوَّنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_060",
