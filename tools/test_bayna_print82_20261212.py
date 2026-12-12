@@ -67,3 +67,20 @@ class Printed82Test(unittest.TestCase):
         self.assertEqual(N(verb["arabic"]), N("تَصَرَّفَ"))
         self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَصَرَّفَ"))
         self.assertEqual(verb["examples_ar"][1], N("تَصَرَّفَتْ مِيَاهُ الْأَمْطَارِ بِبُطْءٍ."))
+
+    def test_left_middle_preserves_two_readings_and_both_printed_quran_excerpts(self):
+        rows = json.loads((D / "entries_bayna_print82_20261212.json").read_text())["entries"]
+        diminish, entreat = rows[7:9]
+        self.assertEqual(N(diminish["arabic"]), N("تَضَاءَلَ"))
+        self.assertIn(N("زَادَ"), diminish["antonyms"][0])
+        self.assertEqual(entreat["examples_ar"][1:], list(map(N, [
+            "﴿فَلَوْلَا إِذْ جَاءَهُمْ بَأْسُنَا تَضَرَّعُوا﴾",
+            "﴿ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً﴾",
+        ])))
+        base = json.loads((D / "entries.json").read_text())["entries"]
+        imagine = next(r for r in base if r["id"] == "l2u02_036")
+        imagery = next(r for r in base if r["id"] == "l2u02_021")
+        self.assertTrue(imagery["book_references"])
+        self.assertEqual(imagery["source_provenance"]["cross_reference"], N("صَوَّرَ"))
+        self.assertEqual(imagery["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(imagine["examples_ar"][0], N("طَلَبَتْ مِنِّي الشُّرْطَةُ تَصَوُّرَ الْحَادِثِ وَحِكَايَتَهُ لَهُمْ."))

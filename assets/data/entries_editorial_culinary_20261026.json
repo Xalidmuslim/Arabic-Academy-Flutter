@@ -466,24 +466,59 @@
     {
       "id": "editorial_culinary_20261026_021",
       "arabic": "تَصْفِيَةٌ",
-      "meaning_ar": "فَصْلُ سَائِلٍ عَنْ جُزَيْئَاتٍ أَوْ قِطَعٍ صُلْبَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَنْقِيَةُ سَائِلٍ أَوْ شَيْءٍ بِفَصْلِ مَا يَعْلَقُ بِهِ أَوْ يُخَالِطُهُ.",
+      "additional_meanings_ar": [
+        "إِنْهَاءُ أَعْمَالِ شَرِكَةٍ وَتَسْوِيَةُ حُقُوقِهَا وَالْتِزَامَاتِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «تَفْعِلَةٍ» مِنْ «ص ف و»: صَفَّى يُصَفِّي تَصْفِيَةً. يُقَالُ: صَفَّى الشَّيْءَ مِنَ الشَّوَائِبِ. وَيُضَافُ الْمَصْدَرُ إِلَى مَا يُصَفَّى."
       ],
       "collocations": [
+        "تَصْفِيَةُ الْمَاءِ",
+        "تَصْفِيَةُ الشَّرِكَةِ",
         "تَصْفِيَةُ الْمَعْكَرُونَةِ"
       ],
       "examples_ar": [
-        "صَفَّى الطَّاهِي الْمَاءَ مِنَ الْقِدْرِ."
+        "صَفَّى الطَّاهِي الْمَاءَ مِنَ الْقِدْرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ الْمِصْفَى أَوِ الْقِمَاشُ بِحَسَبِ الْمَادَّةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «صَفَّى». «الطَّاهِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«الْمَاءَ» مَفْعُولٌ بِهِ. وَ«مِنَ الْقِدْرِ» تُبَيِّنُ مَوْضِعَ خُرُوجِ الْمَاءِ. وَالتَّصْفِيَةُ أَعَمُّ مِنَ التَّرْشِيحِ.",
+      "synonyms": [
+        "تَنْقِيَةٌ: فِي إِزَالَةِ الشَّوَائِبِ.",
+        "تَرْشِيحٌ: إِذَا كَانَ فَصْلُهَا بِمُرَشِّحٍ."
+      ],
+      "antonyms": [
+        "تَكْدِيرٌ: مُقَابِلٌ عِنْدَ الْحَدِيثِ عَنْ صَفَاءِ السَّائِلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفو",
+        "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/a8376aea-1bc3-49d4-9027-aed900b555af/1"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "printed_headword": "تَصْفِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "صَفَّى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_culinary_20261026_022",
