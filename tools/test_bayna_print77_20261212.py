@@ -78,3 +78,17 @@ class Printed77Test(unittest.TestCase):
         self.assertIn(N("ح ر و"), c["grammar"][0])
         self.assertEqual(d["source_provenance"]["cross_reference"], N("حَرَّشَ"))
         self.assertEqual(d["example_evidence"], ["editorial_example_i3rab_reviewed"])
+
+    def test_left_lower_tracks_three_refs_and_two_senses_of_tahassasa(self):
+        a = read("entries_advanced_research_editing_20261025.json", "l4independent_20261025_a_041")
+        b = read("entries_bayna_textbook_v4u16_20261212.json", "bayna_textbook_v4u16_015")
+        c = read("entries_bayna_textbook_v4u01_20261210.json", "bayna_textbook_v4u01_022")
+        d = read("entries_bayna_print77_20261212.json", "bayna_print77_20261212_023")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (77, 81))
+        for r, verb in ((a, "حَرَّفَ"), (b, "حَرَّكَ"), (c, "حَرَّمَ")):
+            self.assertEqual(r["source_provenance"]["cross_reference"], N(verb))
+            self.assertEqual(set(r["example_evidence"]), {"editorial_example_i3rab_reviewed"})
+        self.assertIn(N("الْجِدَارَ"), d["examples_ar"][0])
+        self.assertEqual(d["examples_ar"][1], N("﴿يَا بَنِيَّ اذْهَبُوا فَتَحَسَّسُوا مِنْ يُوسُفَ وَأَخِيهِ﴾"))
+        self.assertEqual(d["example_evidence"], ["printed_source_example"] * 2)

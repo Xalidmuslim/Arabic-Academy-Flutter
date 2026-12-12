@@ -1062,26 +1062,28 @@
     {
       "id": "l4independent_20261025_a_041",
       "arabic": "تَحْرِيفٌ",
-      "meaning_ar": "تَغْيِيرُ الْكَلَامِ أَوِ الْمَعْنَى عَمَّا كَانَ عَلَيْهِ.",
+      "meaning_ar": "تَغْيِيرُ لَفْظٍ أَوْ مَعْنًى بِمَا يَصْرِفُهُ عَنْ وَجْهِهِ الْأَصْلِيِّ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» لِـ«حَرَّفَ يُحَرِّفُ»، مِنْ «ح ر ف». وَيَرِدُ مَعَ «عَنْ» لِمَا يُصْرَفُ عَنْ وَجْهِهِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» لِـ«حَرَّفَ يُحَرِّفُ»، مِنْ «ح ر ف». يُقَالُ «حَرَّفَ الْكَلَامَ عَنْ وَجْهِهِ»، فَـ«عَنْ» تَدُلُّ عَلَى مَا يُعْدَلُ عَنْهُ."
       ],
       "collocations": [
-        "تَحْرِيفُ النَّصِّ",
-        "تَحْرِيفُ الْمَعْنَى"
+        "تَحْرِيفُ الْعِبَارَةِ",
+        "تَحْرِيفُ الْمَعْنَى",
+        "تَحْرِيفُ النَّصِّ"
       ],
       "examples_ar": [
         "يَجِبُ نَقْلُ الِاقْتِبَاسِ دُونَ تَحْرِيفٍ.",
         "أَدَّى تَحْرِيفُ الْعِبَارَةِ إِلَى تَغْيِيرِ الْمَقْصُودِ."
       ],
       "synonyms": [
-        "تَغْيِيرٌ: إِذَا كَانَ فِيهِ صَرْفٌ عَنِ الْوَجْهِ الْأَصْلِيِّ."
+        "تَغْيِيرٌ: إِذَا كَانَ فِيهِ صَرْفٌ عَنِ الْوَجْهِ الْأَصْلِيِّ.",
+        "تَشْوِيهٌ: إِذَا فَسَدَ الْمَعْنَى بِالتَّغْيِيرِ."
       ],
       "antonyms": [
         "حِفْظُ النَّصِّ: مُقَابِلٌ سِيَاقِيٌّ فِي النَّقْلِ."
       ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "«تَحْرِيفٍ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بَعْدَ «دُونَ» فِي الْأَوَّلِ. وَ«تَحْرِيفُ» فَاعِلٌ مَرْفُوعٌ مُضَافٌ فِي الثَّانِي. لَيْسَ كُلُّ تَغْيِيرٍ تَحْرِيفًا؛ فَالتَّحْرِيفُ يَصْرِفُ اللَّفْظَ أَوِ الْمَعْنَى عَنْ وَجْهِهِ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَرَّفَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «نَقْلُ» فَاعِلٌ وَ«تَحْرِيفٍ» مُضَافٌ إِلَيْهِ بَعْدَ «دُونَ». وَفِي الْمِثَالِ الثَّانِي «تَحْرِيفُ» فَاعِلُ «أَدَّى». لَيْسَ كُلُّ تَعْدِيلٍ تَحْرِيفًا؛ فَالتَّحْرِيفُ يُبْعِدُ النَّصَّ أَوِ الْمَعْنَى عَنْ وَجْهِهِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1103,6 +1105,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرف",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْرِيفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَرَّفَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

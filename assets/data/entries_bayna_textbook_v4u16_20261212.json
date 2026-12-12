@@ -164,8 +164,9 @@
     {
       "id": "bayna_textbook_v4u16_015",
       "arabic": "تَحْرِيكٌ",
-      "meaning_ar": "جَعْلُ شَيْءٍ يَتَحَرَّكُ أَوْ يَتَغَيَّرُ مَوْضِعُهُ.",
+      "meaning_ar": "جَعْلُ الشَّيْءِ يَتَحَرَّكُ بَعْدَ سُكُونِهِ أَوْ إِزَاحَتُهُ عَنْ مَوْضِعِهِ.",
       "additional_meanings_ar": [
+        "فِي الْكِتَابَةِ: وَضْعُ حَرَكَةٍ عَلَى الْحَرْفِ.",
         "فِي الْكِتَابَةِ وَاللُّغَةِ: وَضْعُ حَرَكَةٍ عَلَى حَرْفٍ فِي النُّطْقِ أَوِ الْكِتَابَةِ."
       ],
       "grammar": [
@@ -179,6 +180,8 @@
         "تَسْكِينٌ: فِي وَصْفِ الْحَرْفِ، وَفِي الْمُقَابَلَةِ بَيْنَ جَعْلِ الشَّيْءِ مُتَحَرِّكًا وَجَعْلِهِ سَاكِنًا."
       ],
       "collocations": [
+        "تَحْرِيكُ الطَّاوِلَةِ",
+        "تَحْرِيكُ آخِرِ الْكَلِمَةِ",
         "تَحْرِيكُ الْأَشْيَاءِ",
         "تَحْرِيكُ الْحَرْفِ"
       ],
@@ -186,7 +189,7 @@
         "سَاعَدَ الطَّالِبُ فِي تَحْرِيكِ الطَّاوِلَةِ.",
         "شَرَحَ الْمُعَلِّمُ طَرِيقَةَ تَحْرِيكِ آخِرِ الْكَلِمَةِ."
       ],
-      "usage_note_ar": "«تَحْرِيكِ» مَجْرُورٌ بِـ«فِي» فِي الْأَوَّلِ، وَمُضَافٌ إِلَيْهِ فِي الثَّانِي، وَهُوَ مُضَافٌ فِي الْمِثَالَيْنِ. وَ«التَّحَرُّكُ» حُصُولُ الْحَرَكَةِ، أَمَّا «التَّحْرِيكُ» فَجَعْلُ الشَّيْءِ يَتَحَرَّكُ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَرَّكَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «تَحْرِيكِ» مَجْرُورٌ بِـ«فِي»، وَ«الطَّاوِلَةِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْمُعَلِّمِ «طَرِيقَةَ» مَفْعُولٌ بِهِ، وَ«تَحْرِيكِ» مُضَافٌ إِلَيْهِ. «تَحْرِيكٌ» إِحْدَاثُ الْحَرَكَةِ، وَ«تَحَرُّكٌ» حُصُولُهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -226,9 +229,29 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْرِيكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَرَّكَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u16_021",

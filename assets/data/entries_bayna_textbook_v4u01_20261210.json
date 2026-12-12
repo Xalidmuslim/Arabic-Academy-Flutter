@@ -516,10 +516,9 @@
     {
       "id": "bayna_textbook_v4u01_022",
       "arabic": "تَحْرِيمٌ",
-      "meaning_ar": "جَعْلُ شَيْءٍ حَرَامًا أَوِ الْحُكْمُ بِأَنَّهُ غَيْرُ جَائِزٍ شَرْعًا.",
+      "meaning_ar": "جَعْلُ الشَّيْءِ حَرَامًا أَوِ الْحُكْمُ بِحُرْمَتِهِ.",
       "grammar": [
-        "مَصْدَرُ «حَرَّمَ / يُحَرِّمُ / حَرِّمْ» عَلَى وَزْنِ «تَفْعِيلٍ» مِنَ الْجَذْرِ «ح ر م». وَ«حَرَّمَ» فِعْلٌ مُتَعَدٍّ.",
-        "اسْمُ الْفَاعِلِ «مُحَرِّمٌ» وَاسْمُ الْمَفْعُولِ «مُحَرَّمٌ». وَيُضَافُ الْمَصْدَرُ إِلَى الشَّيْءِ الَّذِي يَقَعُ عَلَيْهِ التَّحْرِيمُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنَ «ح ر م»: حَرَّمَ يُحَرِّمُ تَحْرِيمًا. وَ«حَرَّمَ» مُتَعَدٍّ، وَاسْمُ الْفَاعِلِ «مُحَرِّمٌ» وَاسْمُ الْمَفْعُولِ «مُحَرَّمٌ». وَيُضَافُ الْمَصْدَرُ إِلَى الشَّيْءِ الَّذِي يَقَعُ عَلَيْهِ التَّحْرِيمُ."
       ],
       "synonyms": [
         "مَنْعٌ شَرْعِيٌّ: فِي سِيَاقِ الْحُكْمِ الشَّرْعِيِّ."
@@ -530,13 +529,14 @@
       ],
       "collocations": [
         "تَحْرِيمُ الرِّبَا",
+        "تَحْرِيمُ السَّرِقَةِ",
         "حُكْمُ التَّحْرِيمِ"
       ],
       "examples_ar": [
         "بَيَّنَ الْفَقِيهُ سَبَبَ تَحْرِيمِ الرِّبَا.",
         "تَحْرِيمُ الشَّيْءِ خِلَافُ إِبَاحَتِهِ."
       ],
-      "usage_note_ar": "لَيْسَ كُلُّ مَنْعٍ إِدَارِيٍّ تَحْرِيمًا شَرْعِيًّا. فِي الْأَوَّلِ «سَبَبَ» مَفْعُولٌ بِهِ، وَ«تَحْرِيمِ» وَ«الرِّبَا» مُضَافٌ إِلَيْهِ فِي إِضَافَتَيْنِ مُتَتَالِيَتَيْنِ. وَفِي الثَّانِي «تَحْرِيمُ» مُبْتَدَأٌ وَ«خِلَافُ» خَبَرٌ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَرَّمَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «سَبَبَ» مَفْعُولٌ بِهِ، وَ«تَحْرِيمِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «تَحْرِيمُ» مُبْتَدَأٌ وَ«خِلَافُ» خَبَرٌ. وَلَا يُسَاوِي التَّحْرِيمُ الْكَرَاهَةَ فِي الِاصْطِلَاحِ الْفِقْهِيِّ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -577,9 +577,29 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْرِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَرَّمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u01_023",
