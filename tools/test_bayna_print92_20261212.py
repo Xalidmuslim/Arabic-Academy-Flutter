@@ -14,3 +14,16 @@ class Printed92Test(unittest.TestCase):
         self.assertEqual(compete["source_provenance"]["quran_reference"], "83:26")
         self.assertEqual(compete["examples_ar"][1], N("وَفِي ذَلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ"))
         self.assertIn("assets/data/" + f, json.loads(Path("assets/data/corpus_manifest.json").read_text())["files"])
+
+    def test_right_middle_distinguishes_the_two_contradiction_headings(self):
+        f = "entries_bayna_print92_20261212.json"
+        noun = get("entries_level3_01_02.json", "l3u01_030")
+        verb = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_029")
+        transmit, reach = [get(f, f"bayna_print92_20261212_{i:03d}") for i in [6,7]]
+        for r in [noun, verb, transmit, reach]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (92, 96))
+        self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَنَاقَضَ"))
+        self.assertTrue(noun["book_references"])
+        self.assertIn(N("مَعَ أَفْعَالِهِ"), verb["examples_ar"][0])
+        self.assertEqual(reach["source_provenance"]["quran_reference"], "5:79")
+        self.assertEqual(reach["examples_ar"][1], N("كَانُوا لَا يَتَنَاهَوْنَ عَنْ مُنْكَرٍ فَعَلُوهُ"))
