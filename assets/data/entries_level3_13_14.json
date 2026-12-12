@@ -1935,19 +1935,24 @@
     {
       "id": "l3u14_010",
       "arabic": "ثَلْجٌ",
-      "meaning_ar": "مَاءٌ مُتَجَمِّدٌ يَسْقُطُ مِنَ السَّحَابِ أَوْ يَتَكَوَّنُ مِنَ الْبَرْدِ.",
+      "meaning_ar": "مَاءٌ جَمَدَ مِنَ الْبَرْدِ. وَيُطْلَقُ عَلَى مَا يَسْقُطُ مِنَ السَّحَابِ فِي صُورَةِ بَلُّورَاتٍ بَيْضَاءَ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ث ل ج»، وَمِنْ جَمْعِهِ «ثُلُوجٌ». يُسْتَعْمَلُ لِلْمَادَّةِ، فَيُقَالُ «قَلِيلٌ مِنَ الثَّلْجِ» وَ«قِطْعَةُ ثَلْجٍ»."
       ],
       "collocations": [
-        "ذَوَبَانُ الثَّلْجِ"
+        "مُكَعَّبُ ثَلْجٍ",
+        "تَسَاقُطُ الثُّلُوجِ",
+        "ذَوَبَانُ الثَّلْجِ"
       ],
       "examples_ar": [
-        "يَذُوبُ الثَّلْجُ عِنْدَ ارْتِفَاعِ الْحَرَارَةِ."
+        "ضَعْ فِي الْمَاءِ قَلِيلًا مِنَ الثَّلْجِ لِيَبْرُدَ.",
+        "يَذُوبُ الثَّلْجُ عِنْدَ ارْتِفَاعِ الْحَرَارَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جَلِيدٌ: يُقَارِبُهُ فِي الْمَاءِ الْمُتَجَمِّدِ، لَا فِي كُلِّ سِيَاقِ تَسَاقُطِ الثَّلْجِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«ضَعْ» أَمْرٌ، وَ«قَلِيلًا» مَفْعُولٌ بِهِ، وَ«لِيَبْرُدَ» فِيهِ لَامُ التَّعْلِيلِ وَالْفِعْلُ مَنْصُوبٌ وَفَاعِلُهُ ضَمِيرٌ يَعُودُ عَلَى الْمَاءِ. وَ«الثَّلْجُ» فَاعِلُ «يَذُوبُ»، وَ«عِنْدَ» ظَرْفٌ مُضَافٌ إِلَى «ارْتِفَاعِ». وَالذَّوَبَانُ تَغَيُّرٌ فِي حَالَةِ الثَّلْجِ، وَلَيْسَ اسْمًا لِضِدِّ الثَّلْجِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1972,7 +1977,32 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثلج"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثَلْجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u14_011",

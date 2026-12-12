@@ -7027,19 +7027,24 @@
     {
       "id": "l1u3_019",
       "arabic": "ثَلَّاجَةٌ",
-      "meaning_ar": "جِهَازٌ يُبَرِّدُ الطَّعَامَ وَالشَّرَابَ وَيُحَافِظُ عَلَيْهِمَا.",
-      "synonyms": [],
+      "meaning_ar": "جِهَازٌ يُحَافِظُ عَلَى دَرَجَةِ حَرَارَةٍ مُنْخَفِضَةٍ لِتَبْرِيدِ الطَّعَامِ وَالشَّرَابِ وَحِفْظِهِمَا.",
+      "synonyms": [
+        "مُبَرِّدٌ: لِلْجِهَازِ فِي سِيَاقِ تَبْرِيدِ الْأَطْعِمَةِ، وَهُوَ أَعَمُّ مِنْ «ثَلَّاجَةٍ»."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ثَلَّاجَاتٌ"
+        "اسْمُ آلَةٍ مُؤَنَّثٌ عَلَى «فَعَّالَةٍ» مِنْ «ث ل ج». يُجْمَعُ عَلَى «ثَلَّاجَاتٍ». يُقَالُ: ثَلَّجَ الْمَاءَ أَيْ بَرَّدَهُ بِالثَّلْجِ."
       ],
       "collocations": [
-        "ثَلَّاجَةُ الْمَطْبَخِ"
+        "ثَلَّاجَةٌ كَهْرَبَائِيَّةٌ",
+        "رَفُّ الثَّلَّاجَةِ",
+        "ثَلَّاجَةُ الْمَطْبَخِ"
       ],
       "examples_ar": [
-        "وَضَعْتُ الْمَاءَ فِي الثَّلَّاجَةِ."
+        "وَضَعْتُ الدَّوَاءَ فِي الثَّلَّاجَةِ حَتَّى لَا يَفْسُدَ.",
+        "وَضَعْتُ الْمَاءَ فِي الثَّلَّاجَةِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الدَّوَاءَ» وَ«الْمَاءَ» مَفْعُولَانِ بِهِ فِي جُمْلَتَيْهِمَا، وَ«الثَّلَّاجَةِ» مَجْرُورَةٌ بِـ«فِي». وَ«يَفْسُدَ» مَنْصُوبٌ بِـ«أَنْ» الْمُضْمَرَةِ بَعْدَ «حَتَّى». الثَّلَّاجَةُ تُبَرِّدُ، وَالْمُجَمِّدُ يُجَمِّدُ؛ فَلَيْسَا مُتَرَادِفَيْنِ، وَلَا يَعْنِي مِثَالُ الدَّوَاءِ أَنَّ كُلَّ دَوَاءٍ يُحْفَظُ فِيهَا.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -7070,9 +7075,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثلج",
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثَلَّاجَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -8917,19 +8946,20 @@
     {
       "id": "l1u3_049",
       "arabic": "الثُّلَاثَاءُ",
-      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ، يَأْتِي بَعْدَ الِاثْنَيْنِ وَقَبْلَ الْأَرْبِعَاءِ.",
+      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ يَقَعُ بَعْدَ الِاثْنَيْنِ وَقَبْلَ الْأَرْبِعَاءِ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ يَوْمٍ"
+        "اسْمٌ مَمْدُودٌ لِيَوْمٍ مَعْلُومٍ، وَالشَّائِعُ مَعَ «أَلْ»: «الثُّلَاثَاءُ». يُقَالُ «الثُّلَاثَاءُ» وَ«يَوْمُ الثُّلَاثَاءِ». وَيَرِدُ فِي مَادَّةِ «ث ل ث»."
       ],
       "collocations": [
-        "يَوْمُ الثُّلَاثَاءِ"
+        "يَوْمُ الثُّلَاثَاءِ",
+        "صَبَاحُ الثُّلَاثَاءِ"
       ],
       "examples_ar": [
-        "نَذْهَبُ إِلَى السُّوقِ يَوْمَ الثُّلَاثَاءِ."
+        "نَذْهَبُ إِلَى السُّوقِ يَوْمَ الثُّلَاثَاءِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«يَوْمَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الثُّلَاثَاءِ» مُضَافٌ إِلَيْهِ. وَتَبْقَى ضَمَّةُ الثَّاءِ فِي الِاسْمِ وَلَا يُخْلَطُ بِـ«ثَلَاثَةٍ» لِلْعَدَدِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -8960,9 +8990,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثلث",
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثُلَاثَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_defined_form": "الثُّلَاثَاءُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -15200,20 +15254,29 @@
     {
       "id": "l1u7_007",
       "arabic": "ثَقَافَةٌ",
-      "meaning_ar": "مَعَارِفُ النَّاسِ وَعَادَاتُهُمْ وَأَفْكَارُهُمْ.",
+      "meaning_ar": "مَجْمُوعُ مَا يَكْتَسِبُهُ الْفَرْدُ أَوْ تَشْتَرِكُ فِيهِ جَمَاعَةٌ مِنَ الْمَعَارِفِ وَالْفُنُونِ وَطُرُقِ السُّلُوكِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ثَقَافَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ث ق ف»، وَالْجَمْعُ «ثَقَافَاتٌ». النِّسْبَةُ إِلَيْهِ «ثَقَافِيٌّ»، وَ«مُثَقَّفٌ» اسْمُ مَفْعُولٍ مِنْ «ثَقَّفَ»."
       ],
       "collocations": [
-        "الثَّقَافَةُ الْإِسْلَامِيَّةُ"
+        "الثَّقَافَةُ الْإِسْلَامِيَّةُ",
+        "ثَقَافَاتُ الشُّعُوبِ",
+        "تَبَادُلٌ ثَقَافِيٌّ"
       ],
       "examples_ar": [
-        "نَدْرُسُ الثَّقَافَةَ الْإِسْلَامِيَّةَ."
+        "الثَّقَافَةُ الْإِسْلَامِيَّةُ صَهَرَتْ فِي دَاخِلِهَا ثَقَافَاتِ الشُّعُوبِ الَّتِي اعْتَنَقَتِ الْإِسْلَامَ.",
+        "نَدْرُسُ الثَّقَافَةَ الْإِسْلَامِيَّةَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "سَعَةُ الِاطِّلَاعِ: فِي وَصْفِ الْفَرْدِ."
+      ],
+      "antonyms": [
+        "ضِيقُ الِاطِّلَاعِ: فِي مُقَابَلَةِ سَعَتِهِ عِنْدَ الْفَرْدِ."
+      ],
+      "usage_note_ar": "«الثَّقَافَةُ» مُبْتَدَأٌ، وَ«الْإِسْلَامِيَّةُ» نَعْتٌ، وَجُمْلَةُ «صَهَرَتْ» خَبَرٌ. وَ«ثَقَافَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ وَهُوَ مُضَافٌ إِلَى «الشُّعُوبِ». وَ«الثَّقَافَةَ» مَفْعُولُ «نَدْرُسُ». «صَهَرَتْ» هُنَا مَجَازٌ، وَالثَّقَافَةُ أَوْسَعُ مِنَ الْمَعْلُومَاتِ وَحْدَهَا.",
+      "additional_meanings_ar": [
+        "سَعَةُ اطِّلَاعِ الْفَرْدِ وَمَعْرِفَتِهِ بِمَجَالٍ أَوْ بِمَجَالَاتٍ مُتَعَدِّدَةٍ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -15235,7 +15298,32 @@
           "order_note": "curated independent glossary vocabulary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثقف"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثَقَافَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u7_009",

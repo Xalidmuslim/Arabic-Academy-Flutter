@@ -65,21 +65,24 @@
     {
       "id": "bayna_textbook_v1u9_013",
       "arabic": "ثَلَاثُونَ",
-      "meaning_ar": "عَدَدٌ مِنْ أَلْفَاظِ الْعُقُودِ، يَسَاوِي ثَلَاثَ عَشَرَاتٍ.",
+      "meaning_ar": "عَدَدٌ مِنْ أَلْفَاظِ الْعُقُودِ يُسَاوِي ثَلَاثَ عَشَرَاتٍ، وَرَمْزُهُ «٣٠».",
       "additional_meanings_ar": [],
       "grammar": [
-        "«ثَلَاثُونَ» يُرْفَعُ بِالْوَاوِ، وَيُنْصَبُ وَيُجَرُّ بِالْيَاءِ فَيُقَالُ «ثَلَاثِينَ». وَتَمْيِيزُهُ مُفْرَدٌ مَنْصُوبٌ."
+        "مُلْحَقٌ بِجَمْعِ الْمُذَكَّرِ السَّالِمِ فِي الْإِعْرَابِ، يُرْفَعُ بِالْوَاوِ «ثَلَاثُونَ»، وَيُنْصَبُ وَيُجَرُّ بِالْيَاءِ «ثَلَاثِينَ». وَيَسْتَوِي لَفْظُهُ مَعَ الْمُذَكَّرِ وَالْمُؤَنَّثِ. وَتَمْيِيزُهُ مُفْرَدٌ مَنْصُوبٌ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
+        "ثَلَاثُونَ يَوْمًا",
+        "ثَلَاثُونَ شَهْرًا",
         "ثَلَاثُونَ رِيَالًا"
       ],
       "examples_ar": [
+        "وَحَمْلُهُ وَفِصَالُهُ ثَلَاثُونَ شَهْرًا",
         "ثَمَنُ الْكِتَابِ ثَلَاثُونَ رِيَالًا.",
         "دَفَعْتُ ثَلَاثِينَ رِيَالًا."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ الصِّيغَةُ نَفْسُهَا مَعَ الْمُذَكَّرِ وَالْمُؤَنَّثِ، وَلَا تَدُلُّ عَلَى مَرْتَبَةٍ إِلَّا بِتَرْكِيبٍ يُغَيِّرُ الْمَعْنَى.",
+      "usage_note_ar": "«حَمْلُهُ» مُبْتَدَأٌ، وَ«فِصَالُهُ» مَعْطُوفٌ عَلَيْهِ، وَ«ثَلَاثُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ، وَ«شَهْرًا» تَمْيِيزٌ. وَ«ثَلَاثُونَ» خَبَرٌ أَيْضًا فِي مِثَالِ الثَّمَنِ، وَ«ثَلَاثِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ فِي مِثَالِ الدَّفْعِ، وَ«رِيَالًا» فِيهِمَا تَمْيِيزٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -113,12 +116,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثلث",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura46-aya15.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=24",
         "https://www.masaha.org/book/view/2505/page/487",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=25"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثَلَاثُونَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "46:15"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u9_014",

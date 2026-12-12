@@ -1873,24 +1873,63 @@
     {
       "id": "editorial_crafts_20261025_072",
       "arabic": "ثُقْبٌ",
-      "meaning_ar": "فَتْحَةٌ تُحْدَثُ فِي جِسْمٍ لِمُرُورِ شَيْءٍ أَوْ لِتَثْبِيتِ قِطْعَةٍ فِيهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فَتْحَةٌ نَافِذَةٌ فِي شَيْءٍ، كَفَتْحَةِ الْإِبْرَةِ الَّتِي يَمُرُّ مِنْهَا الْخَيْطُ.",
+      "additional_meanings_ar": [
+        "فِي الصِّنَاعَةِ قَدْ تَكُونُ الْفَتْحَةُ غَيْرَ نَافِذَةٍ إِلَى الْجِهَةِ الْأُخْرَى."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ثُقُوبٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ث ق ب». وَيُقَالُ أَيْضًا «ثَقْبٌ» بِفَتْحِ الثَّاءِ لِلْفَتْحَةِ، وَهُوَ مَصْدَرٌ أَيْضًا. وَمِنَ الْجُمُوعِ «ثُقُوبٌ» وَ«أَثْقُبٌ» وَ«أَثْقَابٌ»."
       ],
       "collocations": [
+        "ثُقْبُ الْإِبْرَةِ",
+        "ثُقْبٌ فِي الْجِدَارِ",
         "ثُقْبٌ صَغِيرٌ"
       ],
       "examples_ar": [
-        "أَحْدَثَ الْفَنِّيُّ ثُقْبًا فِي اللَّوْحِ."
+        "فِي الْإِبْرَةِ ثُقْبٌ يَدْخُلُ مِنْ خِلَالِهِ الْخَيْطُ.",
+        "أَحْدَثَ الْفَنِّيُّ ثُقْبًا فِي اللَّوْحِ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ نَافِذًا أَوْ غَيْرَ نَافِذٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«فِي الْإِبْرَةِ» خَبَرٌ مُقَدَّمٌ، وَ«ثُقْبٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَجُمْلَةُ «يَدْخُلُ» صِفَةٌ لَهُ. وَ«الْخَيْطُ» فَاعِلُ «يَدْخُلُ». وَ«ثُقْبًا» فِي الْمِثَالِ التَّعْلِيمِيِّ مَفْعُولٌ بِهِ. لَيْسَ كُلُّ شَقٍّ ثُقْبًا؛ فَقَدْ لَا يَنْفُذُ الشَّقُّ إِلَى الْجِهَةِ الْأُخْرَى.",
+      "synonyms": [
+        "خَرْقٌ: فِي الْفَتْحَةِ النَّافِذَةِ.",
+        "فَتْحَةٌ: أَعَمُّ مِنَ الثُّقْبِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثقب"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثُقْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "ثُقُوبٌ",
+          "أَثْقُبٌ",
+          "أَثْقَابٌ"
+        ],
+        "printed_example_crosses_column": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_crafts_20261025_073",

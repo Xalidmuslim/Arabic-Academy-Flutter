@@ -474,24 +474,61 @@
     {
       "id": "ind_adjective_material_20261025_020",
       "arabic": "ثَقِيلٌ",
-      "meaning_ar": "كَبِيرُ الْوَزْنِ بِحَيْثُ يَحْتَاجُ حَمْلُهُ إِلَى جُهْدٍ أَكْبَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "كَبِيرُ الْوَزْنِ، يَحْتَاجُ حَمْلُهُ أَوْ تَحْرِيكُهُ إِلَى جُهْدٍ.",
+      "additional_meanings_ar": [
+        "مَجَازًا: شَاقٌّ أَوْ بَطِيءٌ وَمُمِلٌّ، بِحَسَبِ الْمَوْصُوفِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ ثَقِيلَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ث ق ل»: ثَقُلَ يَثْقُلُ. الْمُؤَنَّثُ «ثَقِيلَةٌ»، وَمِنَ الْجَمْعِ «ثِقَالٌ» وَ«ثُقَلَاءُ»."
       ],
       "collocations": [
-        "صُنْدُوقٌ ثَقِيلٌ"
+        "صُنْدُوقٌ ثَقِيلٌ",
+        "عِبْءٌ ثَقِيلٌ"
       ],
       "examples_ar": [
-        "حَمَلَ الرَّجُلُ الصُّنْدُوقَ الثَّقِيلَ بِمُسَاعَدَةٍ."
+        "الْحَدِيدُ ثَقِيلٌ، أَمَّا الْقُطْنُ فَخَفِيفٌ.",
+        "حَمَلَ الرَّجُلُ الصُّنْدُوقَ الثَّقِيلَ بِمُسَاعَدَةٍ."
       ],
-      "usage_note_ar": "يَأْتِي مَجَازًا لِمَا يَصْعُبُ تَحَمُّلُهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْحَدِيدُ» وَ«الْقُطْنُ» مُبْتَدَآنِ، وَ«ثَقِيلٌ» وَ«خَفِيفٌ» خَبَرَاهُمَا. وَ«الثَّقِيلَ» نَعْتٌ مَنْصُوبٌ لِـ«الصُّنْدُوقَ» الْمَفْعُولِ بِهِ. يُفْهَمُ الْمَرَادُ مِنَ السِّيَاقِ؛ فَثِقَلُ الْوَاجِبِ لَا يُقَاسُ بِالْمِيزَانِ.",
+      "synonyms": [
+        "كَبِيرُ الْوَزْنِ: فِي الْحِسِّ.",
+        "شَاقٌّ: فِي الْعِبْءِ وَالْوَاجِبِ.",
+        "مُمِلٌّ: فِي بَعْضِ مَوَاضِعِ الْمَجَازِ."
+      ],
+      "antonyms": [
+        "خَفِيفٌ: فِي الْوَزْنِ.",
+        "هَيِّنٌ: فِي مُقَابَلَةِ الْعِبْءِ الشَّاقِّ.",
+        "مُمْتِعٌ: فِي مُقَابَلَةِ الْمُمِلِّ فِي سِيَاقِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثقل"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثَقِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_material_20261025_021",

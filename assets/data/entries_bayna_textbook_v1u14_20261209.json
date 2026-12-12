@@ -354,11 +354,10 @@
     {
       "id": "bayna_textbook_v1u14_010",
       "arabic": "ثَلَاثَةَ عَشَرَ",
-      "meaning_ar": "عَدَدٌ أَصْلِيٌّ يُسَاوِي ١٣، وَهَذِهِ صُورَتُهُ مَعَ الْمَعْدُودِ الْمُذَكَّرِ.",
+      "meaning_ar": "عَدَدٌ أَصْلِيٌّ رَمْزُهُ «١٣» يَقَعُ بَعْدَ اثْنَيْ عَشَرَ وَقَبْلَ أَرْبَعَةَ عَشَرَ، وَهَذِهِ صُورَتُهُ مَعَ الْمَعْدُودِ الْمُذَكَّرِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "عَدَدٌ مُرَكَّبٌ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. الْجُزْءُ الْأَوَّلُ يُخَالِفُ الْمَعْدُودَ، وَالثَّانِي يُوَافِقُهُ.",
-        "لِلْمُؤَنَّثِ «ثَلَاثَ عَشْرَةَ»، وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
+        "عَدَدٌ مُرَكَّبٌ مِنْ «ثَلَاثَةٍ» وَ«عَشَرَ»، مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. صَدْرُهُ يُخَالِفُ تَذْكِيرَ الْمَعْدُودِ وَتَأْنِيثَهُ، وَعَجُزُهُ يُوَافِقُهُ: «ثَلَاثَةَ عَشَرَ قَلَمًا» وَ«ثَلَاثَ عَشْرَةَ صُورَةً». وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -370,7 +369,7 @@
         "عَدَدْتُ ثَلَاثَةَ عَشَرَ قَلَمًا.",
         "عَلَّقَ الطَّالِبُ ثَلَاثَ عَشْرَةَ صُورَةً."
       ],
-      "usage_note_ar": "يَكُونُ الْمَعْدُودُ مُفْرَدًا: «ثَلَاثَةَ عَشَرَ قَلَمًا»، لَا «أَقْلَامٍ». أَمَّا «ثَالِثَ عَشَرَ» فَيَدُلُّ عَلَى الْمَرْتَبَةِ.",
+      "usage_note_ar": "الْعَدَدُ فِي الْمِثَالَيْنِ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«قَلَمًا» وَ«صُورَةً» تَمْيِيزَانِ مَنْصُوبَانِ. وَتَدُلُّ «ثَلَاثَةَ عَشَرَ» عَلَى الْعَدِّ، بِخِلَافِ «ثَالِثَ عَشَرَ» الدَّالِّ عَلَى التَّرْتِيبِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -404,11 +403,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثلث",
+        "https://books.rafed.net/view/1870/page/412",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=165",
-        "https://books.rafed.net/view/1870/page/412"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=165"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "printed_headword": "ثَلَاثَةَ عَشَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 97,
+        "pdf_page": 101,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_011",
