@@ -39,3 +39,18 @@ class Printed89Test(unittest.TestCase):
         self.assertEqual(tv["source_provenance"]["printed_illustration"], "television_set")
         self.assertEqual(tv["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertTrue(tv["book_references"])
+
+    def test_left_opening_keeps_the_two_distinct_receiving_verbs_and_the_quran_boundary(self):
+        f = "entries_bayna_print89_20261212.json"
+        snatch = get(f, "bayna_print89_20261212_011")
+        receive = get("entries_bayna_textbook_v4u08_20261211.json", "bayna_textbook_v4u08_023")
+        that = get("entries_bayna_textbook_v1u12_20261209.json", "bayna_textbook_v1u12_007")
+        delay = get(f, "bayna_print89_20261212_014")
+        for r in [snatch, receive, that, delay]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (89, 93))
+        self.assertEqual(snatch["example_evidence"], ["printed_source_example"] * 2)
+        self.assertEqual(receive["source_provenance"]["cross_reference"], N("لَقِيَ"))
+        self.assertEqual(receive["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"] * 3)
+        self.assertEqual(that["source_provenance"]["quran_reference"], "2:253")
+        self.assertEqual(that["examples_ar"][1], N("تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَى بَعْضٍ"))
+        self.assertTrue(receive["book_references"] and that["book_references"])
