@@ -37,3 +37,14 @@ class PrintedPage68Test(unittest.TestCase):
                  if e["id"] == "bayna_textbook_v4u13_013")
         self.assertEqual(e["source_provenance"]["cross_reference"], "بَرَزَ")
         self.assertTrue(e["book_references"])
+
+    def test_right_closing_restores_old_postal_measure_and_garden_cross_reference(self):
+        new = json.loads((D / "entries_bayna_print68_20261212.json").read_text())["entries"][5:7]
+        self.assertEqual([x["arabic"] for x in new], ["بَزَغَ", "بَسَاتِينُ"])
+        self.assertEqual(new[1]["source_provenance"]["cross_reference"], "بُسْتَان")
+        self.assertEqual(new[1]["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        e = next(e for e in json.loads((D / "entries.json").read_text())["entries"] if e["id"] == "l2u04_020")
+        self.assertEqual(e["source_provenance"]["pdf_page"], 72)
+        self.assertIn("مَسَافَةٌ", e["additional_meanings_ar"][0])
+        self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+        self.assertEqual(e["book_references"][0]["chapter"], 4)
