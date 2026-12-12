@@ -113,6 +113,13 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور",
                 ])
+            elif e["id"] == "editorial_astronomy_20261025_022":
+                self.assertEqual(e["book_references"], [])
+                self.assertEqual(e["source_provenance"]["printed_page"], 66)
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدر",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البدر",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             self.assertEqual(e["editorial_level_hint"], 4)

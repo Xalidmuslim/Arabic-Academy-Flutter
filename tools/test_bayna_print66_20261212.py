@@ -45,3 +45,18 @@ class PrintedPage66OpeningTest(unittest.TestCase):
             U.normalize("NFC", "قُلِ اللَّهُ يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ."),
         ])
         self.assertIn("نِهَايَةٌ", rows[ids[3]]["antonyms"])
+
+    def test_p66_left_opening_full_moon_verb_and_hadith(self):
+        new = json.loads((D / "entries_bayna_print66_20261212.json").read_text())["entries"][4:6]
+        self.assertEqual([x["arabic"] for x in new], ["بَدَرَ", "بِدَعٌ"])
+        self.assertEqual(new[1]["source_provenance"]["cross_reference"], "بِدْعَة")
+        for file, key, count in (
+            ("entries_advanced_astronomy_20261025.json", "editorial_astronomy_20261025_022", 1),
+            ("entries_bayna_textbook_v4u08_20261211.json", "bayna_textbook_v4u08_013", 2),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(e["source_provenance"]["pdf_page"], 70)
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+            self.assertEqual(len(e["example_evidence"]), len(e["examples_ar"]))
+        self.assertEqual(e["examples_ar"][1], U.normalize("NFC", "كُلُّ بِدْعَةٍ ضَلَالَةٌ."))
+        self.assertEqual(e["book_references"][0]["printed_glossary_position"], 13)
