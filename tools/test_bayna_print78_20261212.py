@@ -50,3 +50,18 @@ class Printed78Test(unittest.TestCase):
         self.assertEqual(c["example_evidence"], ["printed_source_example"])
         self.assertIn("https://sunnah.com/bukhari:3", c["sources"])
         self.assertIn(N("وَلَا تُنْسَبُ بِتَمَامِهَا إِلَى الْحَدِيثِ"), c["usage_note_ar"])
+
+    def test_right_tail_keeps_printed_greeting_forms_and_quote_limits(self):
+        a = read("entries_bayna_textbook_v3u05_20261210.json", "bayna_textbook_v3u05_009")
+        b = read("entries_daily_travel_20261025.json", "editorial_daily_travel_20261025_020")
+        c = read("entries.json", "level1_topic1_001")
+        for r in (a, b, c):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertIn(N("مِنَ الْمَدِينَةِ إِلَى الْقَرْيَةِ"), a["examples_ar"][0])
+        self.assertEqual(b["source_provenance"]["cross_reference"], N("حَوَّلَ"))
+        self.assertIn(N("تَحِيَّاتٌ» وَ«تَحَايَا"), c["grammar"][0])
+        self.assertEqual(c["examples_ar"][1], N("التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ."))
+        self.assertEqual(c["examples_ar"][3], N("﴿وَإِذَا حُيِّيتُمْ بِتَحِيَّةٍ فَحَيُّوا بِأَحْسَنَ مِنْهَا أَوْ رُدُّوهَا﴾"))
+        ov = next(e for e in json.loads((D / "reviewed_articles_v1.json").read_text())["entries"] if e["arabic"] == c["arabic"])
+        self.assertIn("https://sunnah.com/bukhari:831", ov["source_urls"])
+        self.assertEqual(ov["source_printed_page"], 78)
