@@ -218,10 +218,10 @@
     {
       "id": "bayna_textbook_v2u02_017",
       "arabic": "بُيُوتٌ",
-      "meaning_ar": "أَمَاكِنُ يَسْكُنُهَا النَّاسُ.",
+      "meaning_ar": "جَمْعُ «بَيْتٍ»؛ أَيْ أَمَاكِنُ يَسْكُنُهَا النَّاسُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعُولٍ» مِنْ «ب ي ت»، وَمُفْرَدُهُ «بَيْتٌ». وَيَجُوزُ وَصْفُهُ بِالْمُفْرَدِ الْمُؤَنَّثِ: «بُيُوتٌ قَدِيمَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ب ي ت». الْمُفْرَدُ «بَيْتٌ»."
       ],
       "synonyms": [
         "مَنَازِلُ",
@@ -230,13 +230,14 @@
       "antonyms": [],
       "collocations": [
         "بُيُوتُ الْقَرْيَةِ",
+        "بُيُوتٌ جَدِيدَةٌ",
         "بُيُوتٌ مُتَجَاوِرَةٌ"
       ],
       "examples_ar": [
         "بَنَى أَهْلُ الْقَرْيَةِ بُيُوتًا جَدِيدَةً.",
         "عَادَ النَّاسُ إِلَى بُيُوتِهِمْ."
       ],
-      "usage_note_ar": "«بُيُوتٌ» هُنَا لِلسَّكَنِ، وَالشَّائِعُ فِي جَمْعِ «بَيْتٍ» مِنَ الشِّعْرِ «أَبْيَاتٌ».",
+      "usage_note_ar": "«بُيُوتًا» مَفْعُولٌ بِهِ، وَ«جَدِيدَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَيُفَضَّلُ «أَبْيَاتٌ» فِي سِيَاقِ الشِّعْرِ لِرَفْعِ اللَّبْسِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -270,11 +271,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيت",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيت"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=65"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بُيُوت",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَيْت"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u02_023",

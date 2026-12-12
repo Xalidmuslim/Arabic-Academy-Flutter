@@ -70,21 +70,24 @@
       "meaning_ar": "نَقْلُ مِلْكِيَّةِ سِلْعَةٍ إِلَى غَيْرِ صَاحِبِهَا مُقَابِلَ ثَمَنٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "مَصْدَرُ «بَاعَ يَبِيعُ» عَلَى وَزْنِ «فَعْلٍ» مِنْ «ب ي ع». وَيُسْتَعْمَلُ اسْمًا لِلْمُعَامَلَةِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ب ي ع»: بَاعَ يَبِيعُ بَيْعًا. وَيُجْمَعُ عَلَى «بُيُوعٍ» إِذَا أُرِيدَتِ الْعُقُودُ أَوْ أَنْوَاعُهَا."
       ],
       "synonyms": [],
       "antonyms": [
         "شِرَاءٌ: فِي مُقَابَلَةِ دَوْرِ الْبَائِعِ بِدَوْرِ الْمُشْتَرِي فِي الِاسْتِعْمَالِ الْمُعَاصِرِ."
       ],
       "collocations": [
+        "بَيْعُ السِّلْعَةِ",
+        "عَقْدُ الْبَيْعِ",
         "بَيْعُ السِّلَعِ",
         "مَحَلٌّ لِبَيْعِ الْعَسَلِ"
       ],
       "examples_ar": [
+        "ذَٰلِكَ بِأَنَّهُمْ قَالُوا إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا.",
         "فَتَحَ التَّاجِرُ مَحَلًّا لِبَيْعِ الْكُتُبِ.",
         "تَحَدَّثَ الْبَائِعُ عَنْ بَيْعِ السَّيَّارَةِ."
       ],
-      "usage_note_ar": "«بَيْعٌ» مَصْدَرٌ. وَفِي «مَحَلٌّ لِبَيْعِ الْعَسَلِ» جُرَّ «بَيْعٌ» بِاللَّامِ وَ«الْعَسَلِ» بِالْإِضَافَةِ؛ وَلَا يُخْلَطُ «بَيْعٌ» بِـ«بَيْضٌ».",
+      "usage_note_ar": "فِي الشَّاهِدِ الْبَيْعُ الْأَوَّلُ مُبْتَدَأٌ مَرْفُوعٌ بَعْدَ «إِنَّمَا»، وَالثَّانِي مَفْعُولٌ بِهِ مَنْصُوبٌ. وَ«التِّجَارَةُ» أَعَمُّ مِنَ الْبَيْعِ؛ فَهِيَ تَشْمَلُ الْبَيْعَ وَالشِّرَاءَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -118,13 +121,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya275.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=33",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=38"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَيْع",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_017",

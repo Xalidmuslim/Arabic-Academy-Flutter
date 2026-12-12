@@ -46,3 +46,16 @@ class PrintedPage73Test(unittest.TestCase):
         self.assertEqual(e["examples_ar"][0],N("تَجِبُ الْمُحَافَظَةُ عَلَى الْبِيئَةِ."))
         self.assertEqual(h["examples_ar"][0],N("إِنَّ مِنَ الْبَيَانِ لَسِحْرًا."))
         self.assertEqual(u["example_evidence"][0],"printed_source_example")
+
+    def test_left_closing_separates_homographs_and_keeps_printed_variant_and_bounds(self):
+        def read(f,i):
+            return next(e for e in json.loads((D / f).read_text())["entries"] if e["id"] == i)
+        b = read("entries_adjectives_material_20261025.json","ind_adjective_material_20261025_062")
+        e = read("entries_bayna_print73_20261212.json","bayna_print73_20261212_005")
+        s = read("entries_bayna_textbook_v2u01_20261209.json","bayna_textbook_v2u01_016")
+        h = read("entries_bayna_textbook_v2u02_20261209.json","bayna_textbook_v2u02_017")
+        self.assertEqual(b["source_provenance"]["printed_headword"],N("بَيْضِيٌّ"))
+        self.assertEqual(b["source_provenance"]["printed_alternate_headword"],N("بَيْضَوِيٌّ"))
+        self.assertEqual(e["examples_ar"][0],N("أَكَلْتُ فِي وَجْبَةِ الْإِفْطَارِ بَيْضًا مَسْلُوقًا."))
+        self.assertTrue(s["examples_ar"][0].endswith(N("وَحَرَّمَ الرِّبَا.")))
+        self.assertEqual(h["source_provenance"]["cross_reference"],N("بَيْت"))

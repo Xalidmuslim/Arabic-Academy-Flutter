@@ -1421,24 +1421,56 @@
     {
       "id": "ind_adjective_material_20261025_062",
       "arabic": "بَيْضَوِيٌّ",
-      "meaning_ar": "لَهُ شَكْلٌ مُسْتَدِيرٌ مَمْدُودٌ يُشْبِهُ الْبَيْضَةَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صِفَةٌ تَدُلُّ عَلَى نِسْبَةِ الشَّيْءِ إِلَى الْبَيْضِ.",
+      "additional_meanings_ar": [
+        "لَهُ شَكْلٌ يُشْبِهُ شَكْلَ الْبَيْضَةِ، أَوْ هُوَ مُسْتَدِيرٌ مَمْدُودٌ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ بَيْضَوِيَّةٌ"
+        "صِفَةٌ لِلنِّسْبَةِ مِنْ «ب ي ض». جَاءَ فِي الْمَطْبُوعِ «بَيْضِيٌّ» وَ«بَيْضَوِيٌّ»، وَالْمُؤَنَّثُ «بَيْضِيَّةٌ» وَ«بَيْضَوِيَّةٌ»."
       ],
       "collocations": [
-        "شَكْلٌ بَيْضَوِيٌّ"
+        "شَكْلٌ بَيْضَوِيٌّ",
+        "مِرْآةٌ بَيْضَوِيَّةٌ"
       ],
       "examples_ar": [
-        "رَسَمَ الْمُصَمِّمُ مِرْآةً بَيْضَوِيَّةً."
+        "رَسَمَ الْمُصَمِّمُ مِرْآةً بَيْضَوِيَّةً."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي الْوَصْفِ الْهَنْدَسِيِّ وَالتَّصْمِيمِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مِرْآةً» مَفْعُولٌ بِهِ، وَ«بَيْضَوِيَّةً» نَعْتُهَا الْمَنْصُوبُ. يَدُلُّ اللَّفْظُ فِي هَذَا الْمِثَالِ عَلَى الشَّكْلِ، لَا عَلَى أَنَّ الشَّيْءَ مَصْنُوعٌ مِنَ الْبَيْضِ.",
+      "synonyms": [
+        "إِهْلِيلَجِيٌّ: قَرِيبٌ إِذَا كَانَ الْمَقْصُودُ شَكْلًا هَنْدَسِيًّا، وَلَيْسَ مُرَادِفًا لِلنِّسْبَةِ إِلَى الْبَيْضِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيض",
+        "https://sina.birzeit.edu/qabas/lemma/202004603",
+        "https://sina.birzeit.edu/qabas/lemma/202004604"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَيْضِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_alternate_headword": "بَيْضَوِيٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_material_20261025_063",

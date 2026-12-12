@@ -3,25 +3,27 @@
     {
       "id": "bayna_textbook_v1u11_009",
       "arabic": "بَيْضَاءُ",
-      "meaning_ar": "صِفَةٌ لِمَا لَوْنُهُ كَلَوْنِ الثَّلْجِ النَّقِيِّ، وَهِيَ مُؤَنَّثُ «أَبْيَضَ».",
+      "meaning_ar": "صِفَةٌ مُؤَنَّثَةٌ لِمَا لَوْنُهُ كَلَوْنِ الثَّلْجِ النَّقِيِّ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "صِفَةُ لَوْنٍ مُؤَنَّثَةٌ عَلَى وَزْنِ «فَعْلَاءَ»، مِنْ «ب ي ض». الْمُذَكَّرُ «أَبْيَضُ»، وَالْجَمْعُ «بِيضٌ».",
-        "مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ، فَتُجَرُّ بِالْفَتْحَةِ إِذَا كَانَتْ نَكِرَةً غَيْرَ مُضَافَةٍ."
+        "مُؤَنَّثُ «أَبْيَضَ»، عَلَى «فَعْلَاءَ» مِنْ «ب ي ض»، وَجَمْعُهُمَا «بِيضٌ». «بَيْضَاءُ» مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "ذَاتُ لَوْنٍ أَبْيَضَ: عِبَارَةٌ شَارِحَةٌ."
+      ],
       "antonyms": [
         "سَوْدَاءُ: فِي تَقَابُلِ اللَّوْنَيْنِ."
       ],
       "collocations": [
         "وَرَقَةٌ بَيْضَاءُ",
+        "رَايَةٌ بَيْضَاءُ",
         "سَيَّارَةٌ بَيْضَاءُ"
       ],
       "examples_ar": [
         "هَذِهِ وَرَقَةٌ بَيْضَاءُ.",
         "رَسَمْتُ عَلَى وَرَقَةٍ بَيْضَاءَ."
       ],
-      "usage_note_ar": "نَقُولُ «ثَوْبٌ أَبْيَضُ» لِلْمُذَكَّرِ وَ«سَيَّارَةٌ بَيْضَاءُ» لِلْمُؤَنَّثِ. وَنَقُولُ «عَلَى الْوَرَقَةِ الْبَيْضَاءِ» بِالْكَسْرَةِ مَعَ «الْ».",
+      "usage_note_ar": "فِي «هَذِهِ وَرَقَةٌ بَيْضَاءُ» النَّعْتُ مَرْفُوعٌ بِلَا تَنْوِينٍ. وَفِي «عَلَى وَرَقَةٍ بَيْضَاءَ» هُوَ مَجْرُورٌ بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -55,11 +57,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيض",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/البيضاء",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيض"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=85"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَيْضَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "أَبْيَض"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u11_011",
