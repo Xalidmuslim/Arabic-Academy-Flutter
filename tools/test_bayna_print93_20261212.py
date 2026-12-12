@@ -33,3 +33,17 @@ class Printed93Test(unittest.TestCase):
         self.assertEqual(verb["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
         self.assertEqual(gift["examples_ar"][-1], N("تَهَادَوْا تَحَابُّوا"))
         self.assertEqual(gift["source_provenance"]["hadith_reference"], "al_adab_al_mufrad_594")
+
+    def test_right_9_to_12_preserve_reading_distinctions_and_the_ayah(self):
+        f = "entries_bayna_print93_20261212.json"
+        tumble, rush = [get(f, f"bayna_print93_20261212_{i:03d}") for i in (9,10)]
+        pray = get("entries_bayna_textbook_v3u02_20261210.json", "bayna_textbook_v3u02_016")
+        spell = get("entries_verbs_learning_20261025.json", "editorial_verbs_learning_20261025_044")
+        for r in [tumble, rush, pray, spell]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (93, 97))
+        self.assertIn(N("الْفَرَاشُ"), tumble["examples_ar"][0])
+        self.assertIn(N("الْفِرَاشِ"), rush["collocations"][1])
+        self.assertEqual(pray["source_provenance"]["quran_reference"], "17:79")
+        self.assertEqual(pray["examples_ar"][1], N("وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَكَ عَسَى أَنْ يَبْعَثَكَ رَبُّكَ مَقَامًا مَحْمُودًا"))
+        self.assertEqual(pray["book_references"][0]["printed_glossary_position"], 16)
+        self.assertEqual(spell["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])

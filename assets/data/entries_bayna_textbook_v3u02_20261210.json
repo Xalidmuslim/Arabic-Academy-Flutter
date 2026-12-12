@@ -182,24 +182,30 @@
     {
       "id": "bayna_textbook_v3u02_016",
       "arabic": "تَهَجَّدَ",
-      "meaning_ar": "قَامَ لِلصَّلَاةِ فِي اللَّيْلِ، وَلَا سِيَّمَا بَعْدَ نَوْمٍ.",
+      "meaning_ar": "قَامَ لِصَلَاةِ النَّافِلَةِ فِي اللَّيْلِ، وَلَا سِيَّمَا بَعْدَ نَوْمٍ.",
       "grammar": [
-        "فِعْلٌ لَازِمٌ عَلَى وَزْنِ «تَفَعَّلَ» مِنْ «ه ج د»: تَهَجَّدَ، يَتَهَجَّدُ، تَهَجَّدْ، تَهَجُّدٌ. وَاسْمُ الْفَاعِلِ «مُتَهَجِّدٌ»."
+        "فِعْلٌ لَازِمٌ مِنْ «ه ج د» عَلَى «تَفَعَّلَ»: الْمَاضِي «تَهَجَّدَ»، وَالْمُضَارِعُ «يَتَهَجَّدُ»، وَالْمَصْدَرُ «تَهَجُّدٌ»، وَالْأَمْرُ «تَهَجَّدْ». وَاسْمُ الْفَاعِلِ «مُتَهَجِّدٌ»."
       ],
       "examples_ar": [
+        "يَتَهَجَّدُ وَالِدَايَ كُلَّ يَوْمٍ بَعْدَ مُنْتَصَفِ اللَّيْلِ إِلَى أَذَانِ الْفَجْرِ.",
+        "وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَكَ عَسَى أَنْ يَبْعَثَكَ رَبُّكَ مَقَامًا مَحْمُودًا",
         "تَهَجَّدَ الرَّجُلُ قَبْلَ الْفَجْرِ."
       ],
-      "usage_note_ar": "«الرَّجُلُ» فَاعِلٌ، وَ«قَبْلَ» ظَرْفُ زَمَانٍ وَهُوَ مُضَافٌ. وَيُسْتَعْمَلُ «قِيَامُ اللَّيْلِ» لِلصَّلَاةِ لَيْلًا، وَيَخُصُّ بَعْضُ أَهْلِ اللُّغَةِ «التَّهَجُّدَ» بِالصَّلَاةِ بَعْدَ نَوْمٍ.",
+      "usage_note_ar": "«وَالِدَايَ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ لِأَنَّهُ مُثَنًّى، وَحُذِفَتْ نُونُهُ لِلْإِضَافَةِ، وَ«كُلَّ» ظَرْفُ زَمَانٍ. وَفِي الْآيَةِ «فَتَهَجَّدْ» فِعْلُ أَمْرٍ وَ«مَحْمُودًا» نَعْتٌ لِـ«مَقَامًا». وَفِي مِثَالِ الْفَجْرِ «الرَّجُلُ» فَاعِلٌ وَ«قَبْلَ» ظَرْفٌ مُضَافٌ. قِيَامُ اللَّيْلِ أَعَمُّ عِنْدَ مَنْ يَخُصُّ التَّهَجُّدَ بِالصَّلَاةِ بَعْدَ نَوْمٍ.",
       "collocations": [
-        "تَهَجَّدَ فِي اللَّيْلِ"
+        "تَهَجَّدَ فِي اللَّيْلِ",
+        "التَّهَجُّدُ بَعْدَ نَوْمٍ"
       ],
       "synonyms": [
+        "قَامَ لِلصَّلَاةِ لَيْلًا: قَرِيبٌ فِي سِيَاقِ النَّافِلَةِ.",
         "قَامَ لِلصَّلَاةِ لَيْلًا: قَرِيبٌ فِي هَذَا السِّيَاقِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -231,9 +237,30 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هجد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هجد",
+        "https://quran.com/al-isra/79"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 97,
+        "printed_page": 93,
+        "printed_headword": "تَهَجَّدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:79"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 97,
+        "printed_page": 93,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u02_017",
