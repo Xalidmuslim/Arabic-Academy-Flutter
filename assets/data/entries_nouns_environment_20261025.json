@@ -1251,10 +1251,10 @@
     {
       "id": "ind_noun_environment_20261026_055",
       "arabic": "شَلَّالٌ",
-      "meaning_ar": "مَاءٌ يَسْقُطُ مِنْ مَوْضِعٍ عَالٍ إِلَى مَوْضِعٍ أَنْخَفَضَ مِنْهُ.",
+      "meaning_ar": "مَاءٌ يَسْقُطُ مِنْ مَوْضِعٍ عَالٍ إِلَى مَوْضِعٍ أَخْفَضَ مِنْهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ شَلَّالَاتٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَّالٍ»، وَجَمْعُهُ «شَلَّالَاتٌ»."
       ],
       "collocations": [
         "شَلَّالٌ عَالٍ"
@@ -1262,11 +1262,31 @@
       "examples_ar": [
         "شَاهَدَ السُّيَّاحُ شَلَّالًا بَيْنَ الصُّخُورِ."
       ],
-      "usage_note_ar": "يَتَكَوَّنُ عِنْدَ اخْتِلَافِ ارْتِفَاعِ الْمَجْرَى.",
+      "usage_note_ar": "يَتَكَوَّنُ عِنْدَ اخْتِلَافِ ارْتِفَاعِ الْمَجْرَى. «الشَّلَّالَاتِ» مَجْرُورَةٌ بِـ«فِي» فِي الدَّرْسِ، وَهِيَ جَمْعُ «شَلَّالٍ». لَا يُرَادُ كُلُّ مَجْرَى مَاءٍ، بَلِ الْمَاءُ السَّاقِطُ مِنْ عُلُوٍّ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِهِ.",
       "synonyms": [],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 61,
+          "printed_glossary_position": 36,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "شَلَّالَات",
+          "attribution_note": "Print 399: فِي الشَّلَّالَاتِ. Plural linked to the existing singular waterfall.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شلل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },

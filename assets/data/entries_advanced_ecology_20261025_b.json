@@ -576,7 +576,7 @@
         "إِغْلَاقُ مَمَرٍّ لِمَنْعِ الْمُرُورِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سُدُودٌ"
+        "اسْمٌ مُذَكَّرٌ مُضَعَّفُ الْآخِرِ مِنْ «س د د»، وَجَمْعُهُ «سُدُودٌ» عَلَى «فُعُولٍ»."
       ],
       "collocations": [
         "سَدٌّ مَائِيٌّ"
@@ -584,11 +584,33 @@
       "examples_ar": [
         "يُسَاعِدُ السَّدُّ عَلَى تَخْزِينِ الْمِيَاهِ."
       ],
-      "usage_note_ar": "سَدُّ النَّهْرِ بِنَاءٌ، وَسَدُّ الطَّرِيقِ مَنْعٌ لِلْمُرُورِ.",
-      "synonyms": [],
+      "usage_note_ar": "سَدُّ النَّهْرِ بِنَاءٌ، وَسَدُّ الطَّرِيقِ مَنْعٌ لِلْمُرُورِ. فِي «بِنَاءُ سُدُودٍ» اللَّفْظُ مُضَافٌ إِلَيْهِ، وَفِي «هَذِهِ السُّدُودُ تَحْتَاجُ» يَأْتِي اسْمُ الْإِشَارَةِ وَالْفِعْلُ لِلْمُؤَنَّثِ مَعَ جَمْعِ غَيْرِ الْعَاقِلِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ السَّدِّ.",
+      "synonyms": [
+        "حَاجِزٌ مَائِيٌّ: تَفْسِيرٌ وَصْفِيٌّ لِلسَّدِّ فِي مَجْرَى الْمَاءِ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 55,
+          "printed_glossary_position": 30,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "سُدُود",
+          "attribution_note": "Print 399: بِنَاءُ سُدُودٍ and هَذِهِ السُّدُودُ. Confirmed plural of existing noun.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدد"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
       "editorial_level_hint": 4
     },

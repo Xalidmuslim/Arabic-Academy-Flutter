@@ -45,6 +45,12 @@ class EditorialSupplementTests(unittest.TestCase):
                                      ("وَادٍ", 52, 200, 218))
                     self.assertNotIn("pdf_lesson_page", ref)
                     self.assertNotIn("printed_lesson_page", ref)
+                elif e["id"] == "editorial_earth_20261025_b_024":
+                    ref, = e["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["printed_glossary_position"]), (4, 2, 16, 30))
+                    self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"],
+                                      ref["printed_lesson_page"], ref["pdf_lesson_page"]), (435, 219, 399, 183))
+                    self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدد", e["sources"])
                 else:
                     self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["editorial_level_hint"], 4)

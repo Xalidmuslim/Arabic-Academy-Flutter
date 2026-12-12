@@ -972,10 +972,11 @@
       "examples_ar": [
         "صَعِدَ الْعَامِلُ إِلَى سَطْحِ الْمَبْنَى."
       ],
-      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ، وَ«سَطْحِ» مَجْرُورٌ بِـ«إِلَى» وَهُوَ مُضَافٌ. وَ«سَطْحُ الْمَاءِ» ظَاهِرُهُ، أَمَّا «سَقْفُ الْغُرْفَةِ» فَمَا يُغَطِّيهَا مِنْ أَعْلَى.",
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ، وَ«سَطْحِ» مَجْرُورٌ بِـ«إِلَى» وَهُوَ مُضَافٌ. وَ«سَطْحُ الْمَاءِ» ظَاهِرُهُ، أَمَّا «سَقْفُ الْغُرْفَةِ» فَمَا يُغَطِّيهَا مِنْ أَعْلَى. فِي «عَلَى سُطُوحِ الْمَنَازِلِ» «سُطُوحِ» مَجْرُورٌ بِـ«عَلَى» وَ«الْمَنَازِلِ» مُضَافٌ إِلَيْهِ. وَ«سُطُوحٌ» جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ»؛ لَا يُحْصَرُ «السَّطْحُ» فِي سَقْفِ الْبِنَاءِ.",
       "collocations": [
         "سَطْحُ الْمَبْنَى",
-        "سَطْحُ الْمَاءِ"
+        "سَطْحُ الْمَاءِ",
+        "سُطُوحُ الْمَنَازِلِ"
       ],
       "synonyms": [
         "ظَاهِرٌ: فِي سَطْحِ الْمَادَّةِ."
@@ -984,7 +985,8 @@
         "بَاطِنٌ: فِي مُقَابَلَةِ السَّطْحِ الظَّاهِرِ."
       ],
       "additional_meanings_ar": [
-        "ظَاهِرُ الشَّيْءِ الَّذِي يُلَامِسُ مَا حَوْلَهُ."
+        "ظَاهِرُ الشَّيْءِ الَّذِي يُلَامِسُ مَا حَوْلَهُ.",
+        "الْوَجْهُ الظَّاهِرُ مِنْ شَيْءٍ، كَسَطْحِ الْمَاءِ."
       ],
       "example_evidence": [
         "independently_written_example"
@@ -1019,12 +1021,29 @@
           "attribution_note": "Print 246 سَطْحِ الْقَصْرِ, roof. General surface kept distinct.",
           "printed_lesson_page": 246,
           "pdf_lesson_page": 62
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 56,
+          "printed_glossary_position": 31,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "سُطُوح",
+          "attribution_note": "Print 399: عَلَى سُطُوحِ الْمَنَازِلِ. Roof sense; retain existing level 3 attestation.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سطح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سطح",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183"
       ],
       "source_group": "print_textbook_index_independent_article"
     },
