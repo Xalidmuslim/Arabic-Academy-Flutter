@@ -25,9 +25,24 @@ class PrintedPage65OpeningTest(unittest.TestCase):
 
     def test_p65_two_ban_positions_and_explicit_examples(self):
         new = json.loads((D / "entries_bayna_print65_20261212.json").read_text())["entries"]
-        ban, price, oath = new[1:]
+        ban, price, oath = new[1:4]
         self.assertEqual([x["arabic"] for x in (ban, price, oath)], [N(w) for w in ("بَانَ", "بَاهِظٌ", "بَايَعَ")])
         self.assertEqual(ban["source_provenance"]["distinct_printed_glosses"],
                          [N("يَبِينُ بَيَانًا: ظَهَرَ وَوَضَحَ"), N("يَبِينُ بَوْنًا: بَعُدَ وَنَأَى")])
         self.assertEqual([x["example_evidence"].count("printed_source_example") for x in (ban, price, oath)], [2, 1, 2])
         self.assertEqual(oath["examples_ar"][-1], N("إِنَّ الَّذِينَ يُبَايِعُونَكَ إِنَّمَا يُبَايِعُونَ اللَّهَ."))
+
+    def test_p65_right_column_keeps_plural_and_broadcast_sources(self):
+        new = json.loads((D / "entries_bayna_print65_20261212.json").read_text())["entries"]
+        parrot, oil, epithet, seas = new[4:8]
+        self.assertEqual([x["arabic"] for x in (parrot, oil, epithet, seas)],
+                         [N(w) for w in ("بَبَّغَاءُ", "بِتْرُولٌ", "بَتُولٌ", "بِحَارٌ")])
+        self.assertEqual(seas["source_provenance"]["cross_reference"], "بَحْر")
+        self.assertEqual([x["example_evidence"].count("printed_source_example") for x in (parrot, oil, epithet, seas)],
+                         [0, 0, 1, 0])
+        v = next(x for x in json.loads((D / "entries_bayna_textbook_v2u12_20261210.json").read_text())["entries"]
+                 if x["id"] == "bayna_textbook_v2u12_013")
+        self.assertEqual(v["book_references"][0]["printed_lesson_page"], 315)
+        self.assertEqual(v["source_provenance"]["pdf_page"], 69)
+        self.assertEqual(v["example_evidence"].count("printed_source_example"), 3)
+        self.assertIn(N("وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً."), v["examples_ar"])
