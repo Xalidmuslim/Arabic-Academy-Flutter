@@ -27,3 +27,16 @@ class Printed92Test(unittest.TestCase):
         self.assertIn(N("مَعَ أَفْعَالِهِ"), verb["examples_ar"][0])
         self.assertEqual(reach["source_provenance"]["quran_reference"], "5:79")
         self.assertEqual(reach["examples_ar"][1], N("كَانُوا لَا يَتَنَاهَوْنَ عَنْ مُنْكَرٍ فَعَلُوهُ"))
+
+    def test_right_ending_keeps_illustration_and_cross_column_boundary(self):
+        f = "entries_bayna_print92_20261212.json"
+        clash, feign, forecast, alert = [get(f, f"bayna_print92_20261212_{i:03d}") for i in [8,10,11,12]]
+        receive = get("entries.json", "l1u4_020")
+        for r in [clash, feign, forecast, alert, receive]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (92, 96))
+        self.assertIn(N("الْمُتَقَاتِلُونَ يَتَنَاوَشُونَ"), clash["examples_ar"][0])
+        self.assertEqual(receive["source_provenance"]["printed_illustration"], "child_eating")
+        self.assertTrue(receive["book_references"])
+        self.assertIn(N("بِأَحْوَالِ الْجَوِّ"), forecast["examples_ar"][1])
+        self.assertIn(N("بَعْدَ وَقْتٍ طَوِيلٍ"), alert["examples_ar"][1])
+        self.assertEqual(alert["source_provenance"]["printed_examples_span"], "right_column_end_and_left_column_top_same_page")

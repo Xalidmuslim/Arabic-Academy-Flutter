@@ -10062,20 +10062,34 @@
     {
       "id": "l1u4_020",
       "arabic": "تَنَاوَلَ",
-      "meaning_ar": "أَخَذَ شَيْئًا وَاسْتَعْمَلَهُ أَوْ أَكَلَ طَعَامًا.",
+      "meaning_ar": "أَخَذَ الشَّيْءَ بِيَدِهِ أَوْ تَسَلَّمَهُ مِنْ غَيْرِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَنَاوَلُ"
+        "فِعْلٌ مُتَعَدٍّ مِنْ «ن و ل» عَلَى «تَفَاعَلَ»: تَنَاوَلَ، يَتَنَاوَلُ، تَنَاوُلٌ، تَنَاوَلْ. وَاسْمُ الْفَاعِلِ «مُتَنَاوِلٌ»، وَاسْمُ الْمَفْعُولِ «مُتَنَاوَلٌ». يُقَالُ: تَنَاوَلَهُ مِنْ فُلَانٍ."
       ],
       "collocations": [
-        "تَنَاوَلَ الْفُطُورَ"
+        "تَنَاوَلَ الْكِتَابَ",
+        "تَنَاوَلَ الْفُطُورَ",
+        "تَنَاوَلَ الْمَوْضُوعَ"
       ],
       "examples_ar": [
-        "أَتَنَاوَلُ الْفُطُورَ فِي السَّابِعَةِ."
+        "تَنَاوَلْتُ الْكِتَابَ مِنْ زَمِيلِي.",
+        "تَنَاوَلْتُ الطَّعَامَ، ثُمَّ تَنَاوَلْتُ بَعْدَهُ الدَّوَاءَ.",
+        "أَتَنَاوَلُ الْفُطُورَ فِي السَّابِعَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَخَذَ وَتَسَلَّمَ: فِي الشَّيْءِ.",
+        "أَكَلَ أَوْ شَرِبَ: بِحَسَبِ الْمَفْعُولِ.",
+        "بَحَثَ: فِي الْمَوْضُوعِ."
+      ],
+      "antonyms": [
+        "أَعْطَى: مُقَابِلٌ سِيَاقِيٌّ لِلتَّسَلُّمِ.",
+        "أَمْسَكَ عَنِ الطَّعَامِ: مُقَابِلٌ سِيَاقِيٌّ لِلْأَكْلِ."
+      ],
+      "usage_note_ar": "«الْكِتَابَ» وَ«الطَّعَامَ» وَ«الدَّوَاءَ» مَفَاعِيلُ بِهَا فِي الشَّوَاهِدِ. وَ«الْفُطُورَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ التَّعْلِيمِيِّ. وَ«نَاوَلَهُ الْكِتَابَ» أَعْطَاهُ إِيَّاهُ، وَ«تَنَاوَلَهُ» أَخَذَهُ.",
+      "additional_meanings_ar": [
+        "أَكَلَ الطَّعَامَ أَوْ شَرِبَ الشَّرَابَ أَوْ أَخَذَ الدَّوَاءَ.",
+        "تَطَرَّقَ إِلَى مَوْضُوعٍ وَبَحَثَهُ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -10097,7 +10111,34 @@
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نول"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 96,
+        "printed_page": 92,
+        "printed_headword": "تَنَاوَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_illustration": "child_eating"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 96,
+        "printed_page": 92,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u4_021",
