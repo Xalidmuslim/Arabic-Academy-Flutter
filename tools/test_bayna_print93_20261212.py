@@ -68,3 +68,14 @@ class Printed93Test(unittest.TestCase):
         self.assertEqual(congrat["source_provenance"]["printed_plural"], N("تَهَانِي"))
         self.assertEqual(congrat["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
         self.assertIn(N("تَهَانٍ"), congrat["grammar"][0])
+
+    def test_left_5_to_8_keep_hamza_and_the_separate_broken_plural(self):
+        f = "entries_bayna_print93_20261212.json"
+        ready, wary, twin, twins = [get(f, f"bayna_print93_20261212_{i:03d}") for i in (19,20,21,22)]
+        for r in (ready, wary, twin, twins):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (93, 97))
+        self.assertIn(N("تَهَيُّؤٌ"), ready["grammar"][0])
+        self.assertEqual(twin["source_provenance"]["printed_plural"], twins["arabic"])
+        self.assertEqual(twins["source_provenance"]["cross_reference"], twin["arabic"])
+        self.assertNotIn("printed_source_example", twins["example_evidence"])
+        self.assertIn(N("هَذَيْنِ التَّوْأَمَيْنِ"), twin["examples_ar"][0])
