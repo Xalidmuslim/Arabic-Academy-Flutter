@@ -20221,22 +20221,32 @@
       "arabic": "بَارِدٌ",
       "meaning_ar": "مَا كَانَتْ دَرَجَةُ حَرَارَتِهِ مُنْخَفِضَةً.",
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَاعِلٍ»، مِنْ «ب ر د». الْمُؤَنَّثُ «بَارِدَةٌ». وَيُقَالُ «أَشْيَاءُ بَارِدَةٌ» بِإِفْرَادِ الصِّفَةِ وَتَأْنِيثِهَا."
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «بَرَدَ يَبْرُدُ»، وَالْجَذْرُ «ب ر د»، وَالْمُؤَنَّثُ «بَارِدَةٌ»."
       ],
       "collocations": [
+        "جَوٌّ بَارِدٌ",
+        "غَنِيمَةٌ بَارِدَةٌ",
         "هَوَاءٌ بَارِدٌ"
       ],
       "examples_ar": [
+        "الْجَوُّ بَارِدٌ فِي الشِّتَاءِ، وَحَارٌّ فِي الصَّيْفِ.",
+        "الصَّوْمُ فِي الشِّتَاءِ الْغَنِيمَةُ الْبَارِدَةُ.",
         "أَشْرَبُ مَاءً بَارِدًا.",
         "كَانَ الْجَوُّ بَارِدًا أَمْسِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُنْخَفِضُ الْحَرَارَةِ: فِي الْحِسِّ.",
+        "سَهْلٌ: فِي مَعْنَى قِلَّةِ الْمَشَقَّةِ."
+      ],
       "antonyms": [
-        "حَارٌّ",
+        "حَارٌّ: فِي الْحَرَارَةِ.",
+        "شَاقٌّ: فِي مَعْنَى صُعُوبَةِ الْفِعْلِ.",
         "سَاخِنٌ: فِي وَصْفِ الطَّعَامِ أَوِ الشَّرَابِ وَنَحْوِهِمَا."
       ],
-      "usage_note_ar": "فِي وَصْفِ الْجَوِّ يُقَابِلُ «بَارِدٌ» كَلِمَةَ «حَارٌّ». وَ«دَافِئٌ» يَدُلُّ عَلَى دَرَجَةٍ مِنَ الْحَرَارَةِ لَا تَبْلُغُ شِدَّةَ الْحَرِّ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْجَوُّ» مُبْتَدَأٌ وَ«بَارِدٌ» خَبَرٌ. فِي «الصَّوْمُ فِي الشِّتَاءِ الْغَنِيمَةُ الْبَارِدَةُ» «الْبَارِدَةُ» نَعْتٌ لِـ«الْغَنِيمَةِ» فِي اللَّفْظِ، وَالْمَعْنَى مُتَعَلِّقٌ بِقِلَّةِ الْمَشَقَّةِ. «مَاءً» مَفْعُولٌ بِهِ وَ«بَارِدًا» نَعْتُهُ، وَ«بَارِدًا» فِي «كَانَ الْجَوُّ بَارِدًا أَمْسِ» خَبَرُ «كَانَ».",
+      "additional_meanings_ar": [
+        "سَهْلٌ يُنَالُ أَوْ يُؤَدَّى بِغَيْرِ مَشَقَّةٍ شَدِيدَةٍ، كَمَا فِي الْغَنِيمَةِ الْبَارِدَةِ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20266,12 +20276,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد",
+        "https://dorar.net/h/Uv9S4VVo/osoul",
+        "https://dorar.net/h/XKRSLJSN/osoul",
         "https://www.isalkini.com/6855/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=53",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=56"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 68,
+        "printed_page": 64,
+        "printed_headword": "بَارِد",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 68,
+        "printed_page": 64,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
