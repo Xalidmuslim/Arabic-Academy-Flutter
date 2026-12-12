@@ -32320,20 +32320,28 @@
     {
       "id": "l2u01_017",
       "arabic": "تَحْلِيلٌ",
-      "meaning_ar": "فَحْصٌ لِعَيِّنَةٍ مِنَ الدَّمِ أَوْ غَيْرِهِ لِمَعْرِفَةِ مَا فِيهَا.",
+      "meaning_ar": "فَحْصُ شَيْءٍ بِتَفْكِيكِهِ إِلَى أَجْزَائِهِ أَوْ بِدِرَاسَةِ عَنَاصِرِهِ لِفَهْمِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَحَالِيلُ"
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح ل ل»: حَلَّلَ يُحَلِّلُ تَحْلِيلًا. يُضَافُ إِلَى مَا يُحَلَّلُ. وَالْجَمْعُ «تَحَالِيلُ»، خُصُوصًا لِلْفُحُوصِ الطِّبِّيَّةِ."
       ],
       "collocations": [
-        "تَحْلِيلُ الدَّمِ"
+        "تَحْلِيلُ الدَّمِ",
+        "تَحْلِيلُ النَّصِّ"
       ],
       "examples_ar": [
-        "ظَهَرَتْ نَتِيجَةُ التَّحْلِيلِ."
+        "ظَهَرَتْ نَتِيجَةُ التَّحْلِيلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "فَحْصٌ: فِي مَعْنَى الِاخْتِبَارِ الطِّبِّيِّ.",
+        "تَفْكِيكٌ: إِذَا كَانَ الْمَقْصُودُ رَدَّ الشَّيْءِ إِلَى عَنَاصِرِهِ."
+      ],
+      "antonyms": [
+        "تَرْكِيبٌ: مُقَابِلٌ سِيَاقِيٌّ لِتَفْكِيكِ الشَّيْءِ إِلَى عَنَاصِرِهِ."
+      ],
+      "additional_meanings_ar": [
+        "فِي الطِّبِّ: فَحْصُ عَيِّنَةٍ مِنَ الدَّمِ أَوْ غَيْرِهِ لِمَعْرِفَةِ مَا فِيهَا."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَلَّلَ». وَ«نَتِيجَةُ» فَاعِلٌ وَ«التَّحْلِيلِ» مُضَافٌ إِلَيْهِ. وَيَرِدُ «التَّحْلِيلُ» أَيْضًا بِمَعْنَى الْإِبَاحَةِ فِي سِيَاقٍ آخَرَ؛ فَلَا يُخْلَطُ ذَلِكَ بِالتَّحْلِيلِ الطِّبِّيِّ أَوْ دِرَاسَةِ الْعَنَاصِرِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
@@ -32375,6 +32383,29 @@
           "pdf_lesson_page": 169,
           "attribution_note": "Printed position and existing contextual sense visually confirmed; prior content, provenance and ID retained."
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَحْلِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَلَّلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

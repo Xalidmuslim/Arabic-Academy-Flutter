@@ -36,3 +36,17 @@ class Printed78Test(unittest.TestCase):
         self.assertEqual(c["source_provenance"]["cross_reference"], d["arabic"])
         self.assertNotEqual(c["arabic"], d["arabic"])
         self.assertIn(N("عَنْ بُعْدٍ"), d["examples_ar"][1])
+
+    def test_right_lower_separates_cross_references_and_printed_paraphrase(self):
+        a = read("entries.json", "l2u01_017")
+        b = read("entries_bayna_textbook_v3u10_20261210.json", "bayna_textbook_v3u10_018")
+        c = read("entries_bayna_print78_20261212.json", "bayna_print78_20261212_012")
+        for r in (a, b, c):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertEqual(a["source_provenance"]["cross_reference"], N("حَلَّلَ"))
+        self.assertEqual(b["source_provenance"]["cross_reference"], N("حَمَّلَ"))
+        self.assertEqual(a["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(b["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(c["example_evidence"], ["printed_source_example"])
+        self.assertIn("https://sunnah.com/bukhari:3", c["sources"])
+        self.assertIn(N("وَلَا تُنْسَبُ بِتَمَامِهَا إِلَى الْحَدِيثِ"), c["usage_note_ar"])

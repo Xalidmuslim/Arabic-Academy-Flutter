@@ -487,27 +487,31 @@
     {
       "id": "bayna_textbook_v3u10_018",
       "arabic": "تَحْمِيلٌ",
-      "meaning_ar": "جَعْلُ شَخْصٍ أَوْ شَيْءٍ يَحْمِلُ حِمْلًا أَوْ يَتَحَمَّلُ تَكْلِيفًا.",
+      "meaning_ar": "وَضْعُ حِمْلٍ عَلَى شَخْصٍ أَوْ شَيْءٍ لِيَحْمِلَهُ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح م ل»، لِـ«حَمَّلَ يُحَمِّلُ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح م ل»: حَمَّلَ يُحَمِّلُ تَحْمِيلًا. يُقَالُ «حَمَّلَهُ الْمَتَاعَ» وَ«حَمَّلَ الْمَتَاعَ عَلَى السَّيَّارَةِ»."
       ],
       "examples_ar": [
         "بَدَأَ تَحْمِيلُ الْبَضَاعَةِ عَلَى السَّفِينَةِ."
       ],
-      "usage_note_ar": "«تَحْمِيلُ» فَاعِلٌ مُضَافٌ إِلَى «الْبَضَاعَةِ»، وَ«عَلَى السَّفِينَةِ» تُبَيِّنُ مَكَانَ الْحِمْلِ. وَ«تَحْمِيلٌ» جَعْلُ غَيْرِكَ يَحْمِلُ، وَ«حَمْلٌ» فِعْلُ مَنْ يَحْمِلُ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَمَّلَ». وَفِي الشَّاهِدِ الْمُحَرَّرِ «تَحْمِيلُ» فَاعِلٌ وَ«الْبَضَاعَةِ» مُضَافٌ إِلَيْهِ. «تَحْمِيلُ الْمَسْؤُولِيَّةِ» إِلْزَامٌ، لَا حَمْلٌ حِسِّيٌّ، وَيَخْتَلِفُ عَنِ الِاسْتِعْمَالِ الْحَاسُوبِيِّ.",
       "collocations": [
         "تَحْمِيلُ الْبَضَاعَةِ",
         "تَحْمِيلُ الْمَسْؤُولِيَّةِ"
       ],
       "synonyms": [
-        "شَحْنٌ: فِي وَضْعِ الْبَضَاعَةِ فِي وَسِيلَةِ نَقْلٍ."
+        "شَحْنٌ: فِي وَضْعِ الْبَضَاعَةِ فِي وَسِيلَةِ نَقْلٍ.",
+        "تَكْلِيفٌ: فِي إِلْزَامِ الْمَسْؤُولِيَّةِ."
       ],
       "antonyms": [
-        "تَفْرِيغٌ: فِي مُقَابَلَةِ تَحْمِيلِ الْبَضَاعَةِ."
+        "تَفْرِيغٌ: فِي مُقَابَلَةِ تَحْمِيلِ الْبَضَاعَةِ.",
+        "إِعْفَاءٌ: فِي مُقَابَلَةِ إِلْزَامِ الْمَسْؤُولِيَّةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِلْزَامُ شَخْصٍ أَنْ يَتَحَمَّلَ تَكْلِيفًا أَوْ مَسْؤُولِيَّةً."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -546,7 +550,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَحْمِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَمَّلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_019",
