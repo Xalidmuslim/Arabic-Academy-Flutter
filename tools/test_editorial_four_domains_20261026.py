@@ -133,6 +133,9 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 self.assertEqual(entry["book_references"], [])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 68)
                 self.assertEqual(entry["sources"], ['https://www.arabicterminology.com/content/بَسْكَويت-جمع', 'https://ar.etymodb.com/word/بسكويت'])
+            elif entry["id"] == "editorial_culinary_20261026_098":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 71)
+                self.assertIn("https://usul.ai/ar/t/dictionary-of-linguistic-correctness/199", entry["sources"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

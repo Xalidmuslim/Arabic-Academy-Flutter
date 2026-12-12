@@ -2693,20 +2693,29 @@
     {
       "id": "l2u10_016",
       "arabic": "بُقْعَةٌ",
-      "meaning_ar": "جُزْءٌ صَغِيرٌ عَلَى سَطْحٍ يَخْتَلِفُ لَوْنُهُ عَمَّا حَوْلَهُ.",
+      "meaning_ar": "مَوْضِعٌ مِنْ سَطْحٍ يَخْتَلِفُ لَوْنُهُ عَمَّا يُحِيطُ بِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بُقَعٌ"
+        "اسْمٌ مُؤَنَّثٌ مِنْ «ب ق ع». يُقَالُ «بُقْعَةٌ» عَلَى «فُعْلَةٍ»، وَ«بَقْعَةٌ» عَلَى «فَعْلَةٍ». جَمْعُ التَّكْسِيرِ «بُقَعٌ» وَ«بِقَاعٌ»."
       ],
       "collocations": [
-        "بُقْعَةٌ عَلَى الثَّوْبِ"
+        "بُقْعَةُ حِبْرٍ",
+        "بُقْعَةٌ مِنَ الْأَرْضِ",
+        "بُقْعَةٌ عَلَى الثَّوْبِ"
       ],
       "examples_ar": [
+        "فِي ثَوْبِهِ بُقْعَةٌ مِنَ الْحِبْرِ.",
+        "صَلِّ فِي أَيِّ بُقْعَةٍ طَاهِرَةٍ مِنَ الْأَرْضِ.",
         "أَزَلْتُ الْبُقْعَةَ مِنَ الْقَمِيصِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "لَطْخَةٌ: فِي أَثَرِ الْحِبْرِ وَنَحْوِهِ.",
+        "قِطْعَةُ أَرْضٍ: فِي مَعْنَى الْمَوْضِعِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الشَّاهِدِ «فِي ثَوْبِهِ» خَبَرٌ مُقَدَّمٌ وَ«بُقْعَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«بُقْعَةٌ مِنَ الْأَرْضِ» لَا يَلْزَمُ أَنْ تَكُونَ لَطْخَةَ لَوْنٍ.",
+      "additional_meanings_ar": [
+        "قِطْعَةٌ مِنَ الْأَرْضِ أَوْ مَوْضِعٌ مِنْهَا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2730,7 +2739,37 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البُقْعَةُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بقع"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بُقْعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_in_printed_column": "left",
+        "continued_on_printed_page": 71,
+        "continued_on_pdf_page": 75
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u10_017",
