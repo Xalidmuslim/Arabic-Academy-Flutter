@@ -2069,24 +2069,57 @@
     {
       "id": "editorial_daily_education_20261025_077",
       "arabic": "تَطْبِيقٌ",
-      "meaning_ar": "اِسْتِخْدَامُ قَاعِدَةٍ أَوْ مَعْلُومَةٍ فِي حَالَةٍ عَمَلِيَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اِسْتِعْمَالُ قَاعِدَةٍ أَوْ مَعْلُومَةٍ فِي حَالَةٍ عَمَلِيَّةٍ.",
+      "additional_meanings_ar": [
+        "إِنْفَاذُ نِظَامٍ أَوْ قَرَارٍ وَالْعَمَلُ بِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ط ب ق»: طَبَّقَ يُطَبِّقُ تَطْبِيقًا. يُضَافُ إِلَى مَا يُطَبَّقُ، وَ«عَلَى» تُبَيِّنُ مَا يَقَعُ عَلَيْهِ التَّطْبِيقُ."
       ],
       "collocations": [
-        "تَطْبِيقُ الْقَاعِدَةِ"
+        "تَطْبِيقُ الْقَاعِدَةِ",
+        "تَطْبِيقُ الْقَانُونِ"
       ],
       "examples_ar": [
-        "تَدَرَّبَ عَلَى تَطْبِيقِ الْقَاعِدَةِ فِي جُمَلٍ."
+        "تَدَرَّبَ عَلَى تَطْبِيقِ الْقَاعِدَةِ فِي جُمَلٍ."
       ],
-      "usage_note_ar": "يُطْلَقُ أَيْضًا عَلَى بَرْنَامَجٍ يُشَغَّلُ فِي جِهَازٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «طَبَّقَ». فِي الْمِثَالِ «تَطْبِيقِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ، وَ«الْقَاعِدَةِ» مُضَافٌ إِلَيْهِ. وَالتَّطْبِيقُ هُنَا النَّقْلُ إِلَى الْعَمَلِ، لَا بَرْنَامَجُ الْهَاتِفِ.",
+      "synonyms": [
+        "تَنْفِيذٌ: فِي الْقَرَارِ.",
+        "إِعْمَالٌ: فِي الْقَاعِدَةِ."
+      ],
+      "antonyms": [
+        "تَعْطِيلٌ: مُقَابِلٌ سِيَاقِيٌّ لِإِنْفَاذِ الْقَرَارِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "printed_headword": "تَطْبِيقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "طَبَّقَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     }
   ]
 }

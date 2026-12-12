@@ -84,3 +84,24 @@ class Printed82Test(unittest.TestCase):
         self.assertEqual(imagery["source_provenance"]["cross_reference"], N("صَوَّرَ"))
         self.assertEqual(imagery["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertEqual(imagine["examples_ar"][0], N("طَلَبَتْ مِنِّي الشُّرْطَةُ تَصَوُّرَ الْحَادِثِ وَحِكَايَتَهُ لَهُمْ."))
+
+    def test_left_ending_keeps_both_governments_and_printed_case_examples(self):
+        rows = json.loads((D / "entries_bayna_print82_20261212.json").read_text())["entries"]
+        agree, intrude = rows[9:11]
+        self.assertEqual(N(agree["arabic"]), N("تَطَابَقَ"))
+        self.assertEqual(intrude["examples_ar"][0], N("لَمْ نَدْعُ هَذَا الرَّجُلَ؛ وَلَكِنَّهُ تَطَفَّلَ وَدَخَلَ الْمَنْزِلَ."))
+        def row(file, entry_id):
+            return next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+        include = row("entries_bayna_textbook_v4u09_20261211.json", "bayna_textbook_v4u09_012")
+        apply = row("entries_daily_education_20261025.json", "editorial_daily_education_20261025_077")
+        look = row("entries_level2_11_12.json", "l2u12_031")
+        self.assertEqual(include["examples_ar"][:2], list(map(N, [
+            "يَتَضَمَّنُ الْكِتَابُ عِشْرِينَ فَصْلًا.",
+            "هَلْ يَتَضَمَّنُ الْحَفْلُ كَلِمَاتٍ وَجَوَائِزَ؟",
+        ])))
+        self.assertEqual(apply["source_provenance"]["cross_reference"], N("طَبَّقَ"))
+        self.assertEqual(look["examples_ar"][:2], list(map(N, [
+            "أَخَذَ الشُّرْطِيُّ يَتَطَلَّعُ فِي وُجُوهِ الْمُتَّهَمِينَ.",
+            "أَتَطَلَّعُ إِلَى رُؤْيَةِ صَدِيقِي فِي الْعُطْلَةِ.",
+        ])))
+        self.assertTrue(look["book_references"])
