@@ -512,6 +512,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                       ref["pdf_glossary_page"]), ("بُسْتَانٌ", 13, 384, 200))
                     self.assertNotIn("pdf_lesson_page", ref)
                     self.assertEqual(entry["sources"], [
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بستان-ما-معني",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بستان",
                     ])

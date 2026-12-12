@@ -48,3 +48,18 @@ class PrintedPage68Test(unittest.TestCase):
         self.assertIn("مَسَافَةٌ", e["additional_meanings_ar"][0])
         self.assertEqual(e["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
         self.assertEqual(e["book_references"][0]["chapter"], 4)
+
+    def test_left_opening_distinguishes_printed_reference_from_current_norm(self):
+        new = json.loads((D / "entries_bayna_print68_20261212.json").read_text())["entries"][7:10]
+        self.assertEqual([x["arabic"] for x in new], ["بِسَاطٌ","بَسَاطَةٌ","بُسُطٌ"])
+        self.assertEqual(new[0]["examples_ar"][1], N("وَاللَّهُ جَعَلَ لَكُمُ الْأَرْضَ بِسَاطًا."))
+        self.assertEqual(new[1]["source_provenance"]["cross_reference"], "بَسَطَ")
+        self.assertIn("بَسُطَ", new[1]["grammar"][0])
+        self.assertEqual(new[2]["source_provenance"]["cross_reference"], "بِسَاط")
+        for file, key, title, count in (
+            ("entries_nouns_environment_20261025.json","ind_noun_environment_20261026_112","بُسْتَان",1),
+            ("entries_bayna_textbook_v4u11_20261211.json","bayna_textbook_v4u11_011","بَسَطَ",2),
+        ):
+            e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)

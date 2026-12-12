@@ -2613,19 +2613,22 @@
     {
       "id": "ind_noun_environment_20261026_112",
       "arabic": "بُسْتَانٌ",
-      "meaning_ar": "أَرْضٌ مَزْرُوعَةٌ بِالْأَشْجَارِ وَالزُّهُورِ وَالنَّبَاتَاتِ.",
+      "meaning_ar": "أَرْضٌ تُغْرَسُ فِيهَا الْأَشْجَارُ، وَلَا سِيَّمَا أَشْجَارُ الثِّمَارِ وَالنَّخِيلُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مُعَرَّبٌ، وَجَمْعُهُ «بَسَاتِينُ»."
+        "اسْمٌ مُذَكَّرٌ، وَجَمْعُ تَكْسِيرِهِ «بَسَاتِينُ» عَلَى «فَعَالِيلَ»، مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ. وَالنِّسْبَةُ «بُسْتَانِيٌّ»."
       ],
       "collocations": [
+        "بُسْتَانُ نَخِيلٍ",
+        "بُسْتَانٌ مُثْمِرٌ",
         "بُسْتَانُ فَوَاكِهَ",
         "بُسْتَانُ فَاكِهَةٍ"
       ],
       "examples_ar": [
+        "فِي بُسْتَانِنَا أَشْجَارٌ كَثِيرَةٌ.",
         "مَشَتِ الْأُسْرَةُ فِي الْبُسْتَانِ."
       ],
-      "usage_note_ar": "يَدُلُّ «بُسْتَانٌ» عَلَى أَرْضٍ مَغْرُوسَةٍ، وَيَكْثُرُ اسْتِعْمَالُهُ فِي مَكَانِ زِرَاعَةِ شَجَرِ الْفَاكِهَةِ. وَجَمْعُهُ «بَسَاتِينُ» مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ.",
+      "usage_note_ar": "«فِي بُسْتَانِنَا» شِبْهُ جُمْلَةٍ فِي مَوْضِعِ الْخَبَرِ الْمُقَدَّمِ وَ«أَشْجَارٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«كَثِيرَةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَفِي «مَشَتِ الْأُسْرَةُ» «الْأُسْرَةُ» فَاعِلٌ وَ«الْبُسْتَانِ» مَجْرُورٌ بِـ«فِي». «حَقْلٌ» أَعَمُّ فِي أَرَاضِي الزِّرَاعَةِ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ الْبُسْتَانِ.",
       "synonyms": [
         "حَدِيقَةٌ: فِي مَعْنَى الْأَرْضِ الْمَغْرُوسَةِ."
       ],
@@ -2646,11 +2649,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بستان-ما-معني",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بستان"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 72,
+        "printed_page": 68,
+        "printed_headword": "بُسْتَان",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 72,
+        "printed_page": 68,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_113",
