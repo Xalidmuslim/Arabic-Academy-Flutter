@@ -1842,26 +1842,64 @@
     {
       "id": "editorial_textiles_20261025_071",
       "arabic": "تَمَزَّقَ",
-      "meaning_ar": "انْفَصَلَتْ أَجْزَاءُ الْقُمَاشِ أَوِ الْوَرَقِ بَعْضُهَا عَنْ بَعْضٍ.",
+      "meaning_ar": "تَشَقَّقَ الْقُمَاشُ أَوِ الْوَرَقُ أَوْ تَقَطَّعَ بَعْضُهُ عَنْ بَعْضٍ.",
       "additional_meanings_ar": [
-        "تَفَرَّقَتْ أَجْزَاءُ جَمَاعَةٍ أَوِ انْقَطَعَ تَمَاسُكُهَا."
+        "تَفَرَّقَ أَفْرَادُ جَمَاعَةٍ وَانْقَطَعَ تَمَاسُكُهَا.",
+        "تَفَرَّقَتْ أَجْزَاءُ جَمَاعَةٍ أَوِ انْقَطَعَ تَمَاسُكُهَا."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَمَزَّقُ"
+        "فِعْلٌ لَازِمٌ مِنْ «م ز ق» عَلَى «تَفَعَّلَ»: تَمَزَّقَ، يَتَمَزَّقُ، تَمَزُّقٌ، تَمَزَّقْ. وَاسْمُ الْفَاعِلِ «مُتَمَزِّقٌ». وَيُقَابِلُهُ فِي التَّعْدِيَةِ «مَزَّقَ الشَّيْءَ»."
       ],
       "collocations": [
-        "تَمَزَّقَ الْقَمِيصُ"
+        "تَمَزَّقَ الثَّوْبُ",
+        "تَمَزَّقَتِ الْجَمَاعَةُ",
+        "تَمَزَّقَ الْقَمِيصُ"
       ],
       "examples_ar": [
-        "تَمَزَّقَ الْقَمِيصُ عِنْدَ الْكُمِّ."
+        "تَمَزَّقَ الثَّوْبُ بَعْدَ أَنْ قَدُمَ.",
+        "تَمَزَّقَ الْقَوْمُ بَعْدَ طُولِ اجْتِمَاعٍ.",
+        "تَمَزَّقَ الْقَمِيصُ عِنْدَ الْكُمِّ."
       ],
-      "usage_note_ar": "يَرِدُ مَجَازًا لِتَفَرُّقِ جَمَاعَةٍ أَوِ انْهِيَارِ عِلَاقَةٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الثَّوْبُ» فَاعِلٌ، وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنْ قَدُمَ» مُضَافٌ إِلَيْهِ لِـ«بَعْدَ». وَ«اجْتِمَاعٍ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ الثَّانِي. وَ«الْكُمِّ» مَجْرُورٌ بِالْإِضَافَةِ فِي مِثَالِ الْقَمِيصِ. وَتَمَزُّقُ الْقَوْمِ مَجَازٌ عَنْ تَفَرُّقِهِمْ.",
+      "synonyms": [
+        "تَشَقَّقَ وَتَقَطَّعَ: فِي الْقُمَاشِ وَنَحْوِهِ.",
+        "تَفَرَّقَ: فِي الْجَمَاعَةِ."
+      ],
+      "antonyms": [
+        "بَقِيَ سَلِيمًا: مُقَابِلٌ سِيَاقِيٌّ لِتَمَزُّقِ الثَّوْبِ.",
+        "تَمَاسَكَ: فِي مُقَابَلَةِ تَفَرُّقِ الْجَمَاعَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزق"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "printed_headword": "تَمَزَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_illustration": "ripped_garment"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_072",

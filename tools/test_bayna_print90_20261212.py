@@ -57,3 +57,19 @@ class Printed90Test(unittest.TestCase):
         self.assertEqual(date["examples_ar"][0], N("اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ"))
         self.assertTrue(date["book_references"])
         self.assertEqual(revolt["example_evidence"], ["printed_source_example"] * 2)
+
+    def test_left_ending_keeps_profession_practice_and_tearing_witnesses(self):
+        f = "entries_bayna_print90_20261212.json"
+        train = get(f, "bayna_print90_20261212_016")
+        nursing = get("entries.json", "l1u8_017")
+        exercise = get("entries_daily_education_20261025.json", "editorial_daily_education_20261025_011")
+        other = get("entries_nouns_education_20261025.json", "ind_noun_education_20261025_015")
+        tear = get("entries_practical_textiles_20261025.json", "editorial_textiles_20261025_071")
+        for r in [train, nursing, exercise, tear]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (90, 94))
+        self.assertEqual(train["example_evidence"], ["printed_source_example"] * 2)
+        self.assertTrue(nursing["book_references"])
+        self.assertEqual(exercise["source_provenance"]["printed_illustration"], "players_practicing_on_field")
+        self.assertNotIn("source_provenance", other)
+        self.assertIn(N("بَعْدَ طُولِ اجْتِمَاعٍ"), tear["examples_ar"][1])
+        self.assertEqual(tear["source_provenance"]["printed_illustration"], "ripped_garment")

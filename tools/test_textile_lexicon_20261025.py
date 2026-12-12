@@ -139,6 +139,9 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/بَلَّى?exact_search=true",
                     "https://tafsir.app/lisan/بلو",
                 ])
+            elif e["id"] == "editorial_textiles_20261025_071":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (90, 94))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزق"])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)

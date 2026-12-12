@@ -17491,22 +17491,30 @@
     {
       "id": "l1u8_017",
       "arabic": "تَمْرِيضٌ",
-      "meaning_ar": "مِهْنَةٌ تُعْنَى بِرِعَايَةِ الْمَرْضَى وَمُتَابَعَةِ حَالَاتِهِمْ، وَمَجَالٌ دِرَاسِيٌّ يُعِدُّ لِهَذِهِ الْمِهْنَةِ.",
+      "meaning_ar": "مِهْنَةُ رِعَايَةِ الْمَرْضَى وَمُتَابَعَةِ حَالَاتِهِمْ وَالْمُشَارَكَةِ فِي عِلَاجِهِمْ.",
       "grammar": [
-        "مَصْدَرُ «مَرَّضَ يُمَرِّضُ» عَلَى وَزْنِ «تَفْعِيلٍ»، مِنَ الْجَذْرِ «م ر ض». يُسْتَعْمَلُ اسْمًا لِلْمِهْنَةِ أَوْ لِمَجَالِ دِرَاسَتِهَا."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «م ر ض»: مَرَّضَ يُمَرِّضُ تَمْرِيضًا؛ وَمُزَاوِلُ الْمِهْنَةِ مُمَرِّضٌ، وَالْمُؤَنَّثُ مُمَرِّضَةٌ."
       ],
       "collocations": [
-        "كُلِّيَّةُ التَّمْرِيضِ"
+        "مِهْنَةُ التَّمْرِيضِ",
+        "دِرَاسَةُ التَّمْرِيضِ",
+        "كُلِّيَّةُ التَّمْرِيضِ"
       ],
       "examples_ar": [
+        "مِهْنَةُ التَّمْرِيضِ مِهْنَةٌ إِنْسَانِيَّةٌ.",
         "يَدْرُسُ خَالِدٌ التَّمْرِيضَ فِي الْجَامِعَةِ.",
         "تَعْمَلُ سَلْمَى فِي التَّمْرِيضِ.",
         "تَضُمُّ الْكُلِّيَّةُ طُلَّابًا يَدْرُسُونَ التَّمْرِيضَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "رِعَايَةُ الْمَرْضَى: وَصْفٌ لِجَانِبٍ مِنَ الْمِهْنَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«التَّمْرِيضُ» اسْمُ الْمِهْنَةِ أَوْ مَجَالِ الدِّرَاسَةِ، وَ«مُمَرِّضٌ» اسْمُ مَنْ يُمَارِسُ هَذِهِ الْمِهْنَةَ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِهْنَةُ» الْأُولَى مُبْتَدَأٌ، وَالثَّانِيَةُ خَبَرٌ، وَ«إِنْسَانِيَّةٌ» نَعْتٌ. وَفِي مِثَالِ خَالِدٍ «التَّمْرِيضَ» مَفْعُولٌ بِهِ، وَفِي مِثَالِ سَلْمَى مَجْرُورٌ بِـ«فِي»، وَفِي مِثَالِ الْكُلِّيَّةِ جُمْلَةُ «يَدْرُسُونَ» نَعْتٌ لِـ«طُلَّابًا». وَلَيْسَ التَّمْرِيضُ اسْمًا لِلْمَرَضِ.",
+      "additional_meanings_ar": [
+        "مَجَالٌ دِرَاسِيٌّ يُعِدُّ لِهَذِهِ الْمِهْنَةِ.",
+        "الْقِيَامُ عَلَى رِعَايَةِ مَرِيضٍ وَتَعَهُّدِهِ."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -17541,6 +17549,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=214",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض",
         "https://uqu.edu.sa/App/Degrees/847/"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "printed_headword": "تَمْرِيضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
