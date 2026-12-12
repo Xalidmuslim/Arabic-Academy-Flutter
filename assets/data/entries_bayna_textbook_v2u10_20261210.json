@@ -127,22 +127,28 @@
     {
       "id": "bayna_textbook_v2u10_013",
       "arabic": "تَسَمُّمٌ",
-      "meaning_ar": "حَالَةٌ مَرَضِيَّةٌ تَنْشَأُ عَنْ تَأَثُّرِ الْجِسْمِ بِمَادَّةٍ سَامَّةٍ.",
+      "meaning_ar": "إِصَابَةُ كَائِنٍ حَيٍّ بِضَرَرٍ نَاتِجٍ عَنْ مَادَّةٍ سَامَّةٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» لِـ«تَسَمَّمَ يَتَسَمَّمُ»، وَجَذْرُهُ «س م م». وَيَرِدُ مُفْرَدًا فِي الْغَالِبِ."
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «س م م»: تَسَمَّمَ يَتَسَمَّمُ تَسَمُّمًا. وَيُقَالُ «تَسَمُّمَاتٌ» لِلْحَالَاتِ الْمُتَعَدِّدَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "إِصَابَةٌ بِالسُّمِّ: فِي الْكَائِنِ الْحَيِّ.",
+        "تَلَوُّثٌ بِمَادَّةٍ سَامَّةٍ: فِي الْمَاءِ أَوِ الطَّعَامِ."
+      ],
       "antonyms": [],
       "collocations": [
         "تَسَمُّمٌ غِذَائِيٌّ",
+        "حَالَةُ تَسَمُّمٍ",
         "أَعْرَاضُ التَّسَمُّمِ"
       ],
       "examples_ar": [
         "اِشْتَبَهَ الطَّبِيبُ فِي حَالَةِ تَسَمُّمٍ.",
         "نَاقَشَ الطُّلَّابُ مَعْنَى التَّسَمُّمِ الْغِذَائِيِّ."
       ],
-      "usage_note_ar": "«تَسَمُّمٌ» اسْمٌ لِحَالَةِ مَنْ تَأَثَّرَ بِالسُّمِّ. وَ«تَسْمِيمٌ» مَصْدَرٌ لِـ«سَمَّمَ»، يُسَمِّي إِحْدَاثَ تِلْكَ الْحَالَةِ أَوْ جَعْلَ الشَّيْءِ سَامًّا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «تَسَمَّمَ». وَفِي مِثَالِ الطَّبِيبِ «حَالَةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«تَسَمُّمٍ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الطُّلَّابِ «مَعْنَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«الْغِذَائِيِّ» نَعْتٌ مَجْرُورٌ. «تَسَمُّمٌ» حُصُولُ الْحَالَةِ، وَ«تَسْمِيمٌ» إِحْدَاثُهَا.",
+      "additional_meanings_ar": [
+        "وُصُولُ مَادَّةٍ سَامَّةٍ إِلَى شَيْءٍ، كَالطَّعَامِ أَوِ الْمَاءِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -180,7 +186,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=57",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسَمُّمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَسَمَّمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u10_014",

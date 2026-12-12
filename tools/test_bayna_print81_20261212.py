@@ -58,3 +58,18 @@ class Printed81Test(unittest.TestCase):
         rows = json.loads((D / "entries_bayna_print81_20261212.json").read_text())["entries"]
         self.assertEqual([x["arabic"] for x in rows[5:7]], list(map(N, ["تَسَكَّعَ", "تَسَلَّلَ"])))
         self.assertEqual(rows[6]["examples_ar"][0], N("﴿قَدْ يَعْلَمُ اللَّهُ الَّذِينَ يَتَسَلَّلُونَ مِنْكُمْ لِوَاذًا﴾"))
+
+    def test_left_middle_preserves_poisoning_noun_and_verb_as_distinct_entries(self):
+        rows = json.loads((D / "entries_bayna_print81_20261212.json").read_text())["entries"]
+        enjoy, affected = rows[7:9]
+        self.assertEqual((enjoy["arabic"], affected["arabic"]), (N("تَسَلَّى"), N("تَسَمَّمَ")))
+        self.assertIn(N("مَنْ شَرِبَ مِنْهُ"), affected["examples_ar"][0])
+        for file, entry_id, cross_ref in [
+            ("entries_rights_procedures_20261025.json", "editorial_procedures_20261025_014", "سَلَّمَ"),
+            ("entries_bayna_textbook_v2u10_20261210.json", "bayna_textbook_v2u10_013", "تَسَمَّمَ"),
+            ("entries_bayna_textbook_v3u05_20261210.json", "bayna_textbook_v3u05_010", "سَمَّى"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                self.assertEqual(row["source_provenance"]["cross_reference"], N(cross_ref))
+                self.assertNotIn("printed_source_example", row["example_evidence"])

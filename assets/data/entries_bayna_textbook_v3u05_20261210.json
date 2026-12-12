@@ -93,26 +93,32 @@
     {
       "id": "bayna_textbook_v3u05_010",
       "arabic": "تَسْمِيَةٌ",
-      "meaning_ar": "جَعْلُ اسْمٍ لِشَخْصٍ أَوْ شَيْءٍ، أَوْ ذِكْرُ الشَّيْءِ بِاسْمِهِ.",
+      "meaning_ar": "إِطْلَاقُ اسْمٍ عَلَى شَخْصٍ أَوْ شَيْءٍ، أَوْ ذِكْرُهُ بِاسْمِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِـ«سَمَّى يُسَمِّي» مِنْ «س م و»، عَلَى وَزْنِ «تَفْعِلَةٍ». وَجَمْعُ «تَسْمِيَةٍ» بِمَعْنَى لَفْظٍ يُطْلَقُ عَلَى شَيْءٍ «تَسْمِيَاتٌ»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «تَفْعِلَةٍ» مِنْ «س م و»: سَمَّى يُسَمِّي تَسْمِيَةً. وَيُقَالُ «تَسْمِيَاتٌ» عِنْدَ إِرَادَةِ الْأَسْمَاءِ أَوِ الْأَلْقَابِ الْمُتَعَدِّدَةِ."
       ],
       "examples_ar": [
         "تَعَلَّمَ الطِّفْلُ تَسْمِيَةَ الْأَشْيَاءِ فِي الصُّورَةِ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ وَ«تَسْمِيَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَقَدْ تَكُونُ التَّسْمِيَةُ اِخْتِيَارًا لِاسْمٍ جَدِيدٍ، أَوْ ذِكْرًا لِاسْمٍ مَعْرُوفٍ.",
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «سَمَّى». «الطِّفْلُ» فَاعِلٌ، وَ«تَسْمِيَةَ» مَفْعُولٌ بِهِ، وَ«الْأَشْيَاءِ» مُضَافٌ إِلَيْهِ. يَتَعَدَّى «سَمَّى» بِمَفْعُولَيْنِ أَوْ بِالْبَاءِ فِي ذِكْرِ الِاسْمِ: «سَمَّاهُ عَلِيًّا» وَ«سَمَّاهُ بِهَذَا الِاسْمِ».",
       "collocations": [
+        "تَسْمِيَةُ الْمَوْلُودِ",
         "تَسْمِيَةُ الْأَشْيَاءِ",
+        "تَسْمِيَةٌ شَائِعَةٌ",
         "تَسْمِيَةٌ جَدِيدَةٌ"
       ],
       "synonyms": [
+        "إِطْلَاقُ اسْمٍ: فِي مَعْنَى الْعَمَلِ.",
+        "اِسْمٌ أَوْ تَعْيِينٌ لَفْظِيٌّ: فِي مَعْنَى اللَّفْظِ الْمُسْتَعْمَلِ.",
         "إِطْلَاقُ اسْمٍ: عِنْدَ وَضْعِهِ.",
         "ذِكْرُ الِاسْمِ: عِنْدَ التَّعْرِيفِ بِالشَّيْءِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الِاسْمُ أَوِ اللَّفْظُ الَّذِي يُطْلَقُ عَلَى الشَّيْءِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -151,7 +157,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسْمِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "سَمَّى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u05_011",

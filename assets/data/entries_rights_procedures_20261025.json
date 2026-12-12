@@ -384,26 +384,63 @@
     {
       "id": "editorial_procedures_20261025_014",
       "arabic": "تَسْلِيمٌ",
-      "meaning_ar": "إِعْطَاءُ شَيْءٍ لِشَخْصٍ آخَرَ أَوْ وَضْعُهُ فِي عُهْدَتِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "دَفْعُ شَيْءٍ إِلَى شَخْصٍ لِيَقْبَضَهُ.",
+      "additional_meanings_ar": [
+        "إِلْقَاءُ السَّلَامِ عَلَى شَخْصٍ.",
+        "قَبُولُ أَمْرٍ وَالْإِذْعَانُ لَهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ مَصْدَرُ سَلَّمَ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» لِـ«سَلَّمَ يُسَلِّمُ»، مِنْ «س ل م». يُضَافُ إِلَى الشَّيْءِ الْمَدْفُوعِ، وَتُذْكَرُ غَايَةُ النَّقْلِ بـ«إِلَى»، وَمَنْ يُحَيَّا بِـ«عَلَى»، وَمَا يُقْبَلُ بِالْبَاءِ أَوِ اللَّامِ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
+        "تَسْلِيمُ الْمَشْرُوعِ",
+        "التَّسْلِيمُ عَلَى الْجِيرَانِ",
+        "التَّسْلِيمُ بِالْأَمْرِ",
         "تَسْلِيمُ الْوَثَائِقِ"
       ],
       "examples_ar": [
-        "حُدِّدَ مَوْعِدُ تَسْلِيمِ الْمَشْرُوعِ."
+        "حُدِّدَ مَوْعِدُ تَسْلِيمِ الْمَشْرُوعِ."
       ],
-      "usage_note_ar": "يُقَابِلُ الِاسْتِلَامَ عِنْدَ النَّظَرِ إِلَى طَرَفَيِ الْعَمَلِيَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "الْمُعْجَمُ يُحِيلُ إِلَى «سَلَّمَ». «حُدِّدَ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَوْعِدُ» نَائِبُ فَاعِلٍ، وَ«تَسْلِيمِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْمَشْرُوعِ». التَّسْلِيمُ فِي الْمُنَاوَلَةِ مِنْ جِهَةِ الدَّافِعِ، وَالتَّسَلُّمُ مِنْ جِهَةِ الْآخِذِ.",
+      "synonyms": [
+        "دَفْعٌ إِلَى الْمُسْتَلِمِ: فِي مَعْنَى الْمُنَاوَلَةِ.",
+        "تَحِيَّةٌ بِالسَّلَامِ: فِي إِلْقَاءِ السَّلَامِ.",
+        "إِذْعَانٌ: فِي قَبُولِ أَمْرٍ."
+      ],
       "antonyms": [
+        "حَجْزُ الشَّيْءِ: مُقَابِلٌ سِيَاقِيٌّ لِدَفْعِهِ.",
+        "رَفْضٌ: فِي مُقَابَلَةِ الْقَبُولِ.",
         "اِسْتِلَامٌ"
       ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلم"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "printed_headword": "تَسْلِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "سَلَّمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 85,
+        "printed_page": 81,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_procedures_20261025_015",
