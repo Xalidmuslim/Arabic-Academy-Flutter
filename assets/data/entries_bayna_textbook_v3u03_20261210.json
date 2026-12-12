@@ -96,22 +96,24 @@
       "arabic": "تَكْفِينٌ",
       "meaning_ar": "لَفُّ الْمَيِّتِ فِي كَفَنِهِ قَبْلَ دَفْنِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «كَفَّنَ يُكَفِّنُ»، وَجَذْرُهُ «ك ف ن»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ك ف ن»: كَفَّنَ يُكَفِّنُ تَكْفِينًا. وَيُضَافُ إِلَى «الْمَيِّتِ»، وَهُوَ مَنْ يُكَفَّنُ."
       ],
       "examples_ar": [
         "وَرَدَ لَفْظُ التَّكْفِينِ فِي دَرْسٍ عَنِ الدَّفْنِ."
       ],
-      "usage_note_ar": "«لَفْظُ» فَاعِلٌ وَ«التَّكْفِينِ» مُضَافٌ إِلَيْهِ. التَّكْفِينُ عَمَلٌ، وَالْكَفَنُ مَا يُلَفُّ فِيهِ الْمَيِّتُ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «كَفَّنَ». «لَفْظُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«التَّكْفِينِ» مُضَافٌ إِلَيْهِ. التَّكْفِينُ هُوَ الْفِعْلُ، وَالْكَفَنُ مَا يُلَفُّ فِيهِ الْمَيِّتُ.",
       "collocations": [
-        "تَكْفِينُ الْمَيِّتِ"
+        "تَكْفِينُ الْمَيِّتِ",
+        "كَفَنُ الْمَيِّتِ"
       ],
       "synonyms": [
+        "لَفُّ الْمَيِّتِ بِكَفَنِهِ: بَيَانٌ لِلْمَعْنَى.",
         "لَفُّ الْمَيِّتِ فِي كَفَنِهِ: تَعْبِيرٌ وَصْفِيٌّ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -150,7 +152,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "printed_headword": "تَكْفِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "كَفَّنَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u03_020",

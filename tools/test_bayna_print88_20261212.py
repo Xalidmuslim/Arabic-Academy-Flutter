@@ -61,3 +61,17 @@ class Printed88Test(unittest.TestCase):
         self.assertTrue(honor["book_references"])
         self.assertEqual(honor["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertEqual(earn["examples_ar"][1], N("كَانَ الشُّعَرَاءُ يَتَكَسَّبُونَ مِنَ الشِّعْرِ."))
+
+    def test_left_opening_keeps_the_illustration_two_pledge_examples_and_roots_apart(self):
+        break_apart = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_014")
+        uncover = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_015")
+        pledge = get("entries_bayna_textbook_v2u11_20261210.json", "bayna_textbook_v2u11_019")
+        shroud = get("entries_bayna_textbook_v3u03_20261210.json", "bayna_textbook_v3u03_018")
+        for r in [break_apart, uncover, pledge, shroud]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 88)
+        self.assertEqual(break_apart["source_provenance"]["printed_illustration"], "broken_glassware")
+        self.assertEqual(uncover["examples_ar"][0], N("لَمْ تَتَكَشَّفْ أَسْبَابُ اسْتِقَالَةِ الرَّئِيسِ بَعْدُ."))
+        self.assertEqual(pledge["example_evidence"][:2], ["printed_source_example"] * 2)
+        self.assertTrue(pledge["book_references"])
+        self.assertEqual(shroud["source_provenance"]["cross_reference"], N("كَفَّنَ"))
+        self.assertTrue(shroud["book_references"])
