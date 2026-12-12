@@ -31,3 +31,33 @@ class Printed88Test(unittest.TestCase):
     def test_runtime_corpus_includes_page_88(self):
         manifest = json.loads((D / "corpus_manifest.json").read_text())
         self.assertIn("assets/data/entries_bayna_print88_20261212.json", manifest["files"])
+
+    def test_right_middle_distinguishes_grouping_concealment_turbidity_and_piling(self):
+        group = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_005")
+        conceal = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_006")
+        turbid = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_007")
+        noun = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_008")
+        verb = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_009")
+        for r in [group, conceal, turbid, noun, verb]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 88)
+        self.assertIn(N("عَلَى أَخْبَارِ الْهَزِيمَةِ"), conceal["examples_ar"][0])
+        self.assertEqual(turbid["source_provenance"]["printed_illustration"], "clear_and_turbid_water")
+        self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَكَدَّسَ"))
+        self.assertEqual(noun["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(verb["examples_ar"][1], N("تَكَدَّسَ الْمَالُ فِي خَزَائِنِهِ."))
+        self.assertEqual(verb["example_evidence"], ["printed_source_example"] * 2)
+
+    def test_right_ending_keeps_repetition_courtesy_honor_and_earning_distinct(self):
+        repeat = get("entries_bayna_textbook_v2u10_20261210.json", "bayna_textbook_v2u10_014")
+        courtesy = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_011")
+        honor = get("entries_level2_07_08.json", "l2u08_013")
+        earn = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_013")
+        for r in [repeat, courtesy, honor, earn]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 88)
+        self.assertEqual(repeat["example_evidence"][:2], ["printed_source_example"] * 2)
+        self.assertTrue(repeat["book_references"])
+        self.assertEqual(courtesy["example_evidence"], ["printed_source_example"] * 3)
+        self.assertEqual(honor["source_provenance"]["cross_reference"], N("كَرَّمَ"))
+        self.assertTrue(honor["book_references"])
+        self.assertEqual(honor["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(earn["examples_ar"][1], N("كَانَ الشُّعَرَاءُ يَتَكَسَّبُونَ مِنَ الشِّعْرِ."))
