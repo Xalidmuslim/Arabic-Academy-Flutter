@@ -502,6 +502,12 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("قبل" if acceptable else "وفر"),
                 ])
+            elif entry["id"] == "ind_adjective_character_20261025_074":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 66)
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بخل",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
