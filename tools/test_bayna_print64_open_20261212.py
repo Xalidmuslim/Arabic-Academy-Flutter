@@ -35,3 +35,12 @@ class PrintedPage64OpeningTest(unittest.TestCase):
         self.assertEqual(bless["source_provenance"]["printed_page"], 64)
         self.assertIn(N("بُورِكَ لِأُمَّتِي فِي بُكُورِهَا."), bless["examples_ar"])
         self.assertEqual(bless["example_evidence"].count("printed_source_example"), 3)
+
+    def test_right_column_final_headings_and_cross_reference(self):
+        new = json.loads((D / "entries_bayna_print64_20261212.json").read_text())["entries"]
+        powder, peas, high = new[5:8]
+        self.assertEqual([x["arabic"] for x in (powder, peas, high)], [N(w) for w in ("بَارُودٌ", "الْبَازِلَّاءُ", "بَاسِقٌ")])
+        self.assertTrue(all(x["source_provenance"]["pdf_page"] == 68 for x in (powder, peas, high)))
+        self.assertEqual(peas["source_provenance"]["cross_reference"], N("بِسِلَّة"))
+        self.assertEqual(powder["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(high["example_evidence"].count("printed_source_example"), 2)
