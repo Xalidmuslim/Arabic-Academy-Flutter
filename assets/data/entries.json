@@ -9801,20 +9801,30 @@
     {
       "id": "l1u4_021",
       "arabic": "بَكَّرَ",
-      "meaning_ar": "فَعَلَ شَيْئًا فِي وَقْتٍ مُبَكِّرٍ.",
+      "meaning_ar": "جَاءَ أَوْ خَرَجَ فِي أَوَّلِ النَّهَارِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُبَكِّرُ"
+        "فِعْلٌ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ مِنْ «ب ك ر»: بَكَّرَ، يُبَكِّرُ، تَبْكِيرًا، بَكِّرْ؛ اسْمُ الْفَاعِلِ «مُبَكِّرٌ». وَجَاءَ فِي الْمَطْبُوعِ «بُكُورًا»، وَهُوَ مَصْدَرُ الثُّلَاثِيِّ «بَكَرَ» فِي لِسَانِ الْعَرَبِ."
       ],
       "collocations": [
-        "بَكَّرَ فِي الْخُرُوجِ"
+        "بَكَّرَ إِلَى الْعَمَلِ",
+        "بَكَّرَ فِي الْخُرُوجِ"
       ],
       "examples_ar": [
-        "بَكَّرَ أَبِي فِي الذَّهَابِ إِلَى الْعَمَلِ."
+        "الْعَامِلُ النَّشِيطُ يُبَكِّرُ فِي خُرُوجِهِ لِلْعَمَلِ.",
+        "بُورِكَ لِأُمَّتِي فِي بُكُورِهَا.",
+        "بَكَّرَ أَبِي فِي الذَّهَابِ إِلَى الْعَمَلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَبْكَرَ: فِي الْمَجِيءِ أَوِ الْخُرُوجِ مُبَكِّرًا.",
+        "بَادَرَ: فِي السَّبْقِ إِلَى الْعَمَلِ."
+      ],
+      "antonyms": [
+        "تَأَخَّرَ"
+      ],
+      "usage_note_ar": "لَا يَقْتَصِرُ عَلَى الصَّبَاحِ؛ فَيُقَالُ «بَكَّرَ بِالصَّلَاةِ» إِذَا صَلَّاهَا فِي أَوَّلِ وَقْتِهَا. وَفِي الْمِثَالِ «النَّشِيطُ» نَعْتٌ مَرْفُوعٌ، وَجُمْلَةُ «يُبَكِّرُ» هِيَ الْخَبَرُ.",
+      "additional_meanings_ar": [
+        "سَبَقَ غَيْرَهُ أَوْ بَادَرَ إِلَى عَمَلٍ فِي أَوَّلِ وَقْتِهِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -9836,7 +9846,36 @@
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://islamweb.net/ar/library/content/122/609/بكر",
+        "https://up.4read.net/zahef/books/1653671647.pdf#page=159",
+        "https://dorar.net/h/EtfteSgJ/osoul"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بَكَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_inflection": "يُبَكِّرُ بُكُورًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u4_022",
@@ -21496,29 +21535,39 @@
     {
       "id": "l1u10_029",
       "arabic": "بَقِيَ",
-      "meaning_ar": "اِسْتَمَرَّ فِي مَكَانٍ وَلَمْ يُغَادِرْهُ.",
+      "meaning_ar": "مَكَثَ فِي مَكَانٍ وَلَمْ يُغَادِرْهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ نَاقِصٌ يَائِيٌّ مِنْ «ب ق ي»، عَلَى «فَعِلَ يَفْعَلُ»: «بَقِيَ، يَبْقَى، بَقَاءٌ، اِبْقَ». اِسْمُ الْفَاعِلِ «بَاقٍ».",
-        "يُذْكَرُ الْمَكَانُ بَعْدَهُ بِـ«فِي»، وَتَأْتِي بَعْدَهُ حَالٌ مَنْصُوبَةٌ تُبَيِّنُ الصِّفَةَ الَّتِي تَسْتَمِرُّ."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ب ق ي»، عَلَى «فَعِلَ يَفْعَلُ»: بَقِيَ، يَبْقَى، بَقَاءً، اِبْقَ؛ وَاسْمُ الْفَاعِلِ «بَاقٍ». الْفِعْلُ لَازِمٌ."
       ],
       "collocations": [
         "بَقِيَ فِي الْبَيْتِ",
-        "بَقِيَ عَلَى حَالِهِ"
+        "بَقِيَ عَلَى حَالِهِ",
+        "بَقِيَ عَلَى قَيْدِ الْحَيَاةِ"
       ],
       "examples_ar": [
+        "بَقِيتُ فِي الْمَسْجِدِ سَاعَتَيْنِ.",
+        "وَيَبْقَى وَجْهُ رَبِّكَ ذُو الْجَلَالِ وَالْإِكْرَامِ.",
         "سَنَبْقَى فِي الْبَيْتِ لَيْلَةً.",
         "بَقِيَ الْبَابُ مَفْتُوحًا."
       ],
       "synonyms": [
+        "مَكَثَ، لَبِثَ: فِي مَعْنَى الْبَقَاءِ فِي مَكَانٍ.",
+        "عَاشَ: إِذَا كَانَ الْمَقْصُودُ الِاسْتِمْرَارَ فِي الْحَيَاةِ.",
+        "دَامَ: فِي اسْتِمْرَارِ الْوُجُودِ وَالْحَالِ.",
         "مَكَثَ: فِي الْمَكَانِ.",
         "دَامَ: فِي اسْتِمْرَارِ الْحَالِ."
       ],
       "antonyms": [
+        "غَادَرَ، رَحَلَ: فِي مَعْنَى الْمَكَانِ.",
+        "مَاتَ: فِي مُقَابَلَةِ الِاسْتِمْرَارِ فِي الْحَيَاةِ.",
+        "زَالَ، فَنِيَ: وَفْقَ مَعْنَى الدَّوَامِ.",
         "رَحَلَ: فِي مُقَابِلِ الْبَقَاءِ فِي الْمَكَانِ.",
         "زَالَ: فِي مُقَابِلِ اسْتِمْرَارِ الْحَالِ."
       ],
-      "usage_note_ar": "فِي «سَنَبْقَى فِي الْبَيْتِ لَيْلَةً»، «لَيْلَةً» ظَرْفُ زَمَانٍ مَنْصُوبٌ؛ وَفِي «بَقِيَ الْبَابُ مَفْتُوحًا»، «الْبَابُ» فَاعِلٌ مَرْفُوعٌ وَ«مَفْتُوحًا» حَالٌ مَنْصُوبَةٌ تُبَيِّنُ صِفَتَهُ الْمُسْتَمِرَّةَ. «نَاقِصٌ يَائِيٌّ» وَصْفٌ صَرْفِيٌّ؛ فَالْحَرْفُ الْأَخِيرُ مِنَ الْجَذْرِ يَاءٌ.",
+      "usage_note_ar": "«سَاعَتَيْنِ» ظَرْفُ زَمَانٍ مَنْصُوبٌ بِالْيَاءِ. وَفِي الشَّاهِدِ الثَّانِي «ذُو» نَعْتٌ مَرْفُوعٌ لِـ«وَجْهُ». وَالْفَرْقُ أَنَّ «بَقِيَ» لَازِمٌ وَ«أَبْقَى» قَدْ يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ.",
       "additional_meanings_ar": [
+        "اِسْتَمَرَّ حَيًّا.",
+        "دَامَ وُجُودُهُ أَوِ اسْتَمَرَّ عَلَى حَالِهِ.",
         "اِسْتَمَرَّ عَلَى حَالٍ أَوْ صِفَةٍ وَلَمْ يَزُلْ عَنْهَا."
       ],
       "source_group": "book1_chapter10_secondary",
@@ -21565,6 +21614,9 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بقي-أو-بقى",
+        "https://lisan.digital/ar/kok/بقي/sozluk/lisan",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura55-aya27.html",
         "https://www.isalkini.com/6855/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
@@ -21572,6 +21624,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=51",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بَقِيَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

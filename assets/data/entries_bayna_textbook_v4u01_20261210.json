@@ -266,10 +266,9 @@
     {
       "id": "bayna_textbook_v4u01_019",
       "arabic": "بَلْ",
-      "meaning_ar": "حَرْفُ إِضْرَابٍ؛ يُسْتَعْمَلُ لِلرُّجُوعِ عَنْ حُكْمٍ أَوْ لِلِانْتِقَالِ إِلَى كَلَامٍ آخَرَ.",
+      "meaning_ar": "حَرْفُ إِضْرَابٍ؛ يُسْتَعْمَلُ لِلرُّجُوعِ عَنْ حُكْمٍ أَوْ لِلِانْتِقَالِ مِنْ كَلَامٍ إِلَى غَيْرِهِ.",
       "grammar": [
-        "حَرْفٌ مَبْنِيٌّ عَلَى السُّكُونِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ، وَلَا جَذْرَ اشْتِقَاقِيًّا لَهُ.",
-        "إِذَا تَلَاهُ مُفْرَدٌ كَانَ حَرْفَ عَطْفٍ؛ وَبَعْدَ النَّفْيِ يَبْقَى النَّفْيُ لِمَا قَبْلَهُ وَيَثْبُتُ ضِدُّهُ لِمَا بَعْدَهُ. وَإِذَا تَلَتْهُ جُمْلَةٌ كَانَ حَرْفَ ابْتِدَاءٍ يُفِيدُ الْإِضْرَابَ."
+        "حَرْفٌ مَبْنِيٌّ عَلَى السُّكُونِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. إِذَا تَلَتْهُ جُمْلَةٌ فَهُوَ حَرْفُ ابْتِدَاءٍ وَإِضْرَابٍ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -278,11 +277,15 @@
         "بَلْ هُوَ"
       ],
       "examples_ar": [
+        "وَقَالُوا اتَّخَذَ الرَّحْمَٰنُ وَلَدًا سُبْحَانَهُ بَلْ عِبَادٌ مُكْرَمُونَ.",
+        "بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا.",
         "مَا قَرَأْتُ صَحِيفَةً بَلْ كِتَابًا.",
         "لَيْسَ هَذَا تَأَخُّرًا، بَلْ هُوَ تَأْجِيلٌ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ «بَلْ» عَنْ «بَلَّ» الَّذِي هُوَ فِعْلٌ. «كِتَابًا» فِي الْمِثَالِ الْأَوَّلِ مَعْطُوفٌ مَنْصُوبٌ. وَفِي الثَّانِي جُمْلَةٌ مُسْتَأْنَفَةٌ بَعْدَ «بَلْ»؛ «هُوَ» مُبْتَدَأٌ وَ«تَأْجِيلٌ» خَبَرٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الشَّاهِدِ الْأَوَّلِ أَبْطَلَتْ «بَلْ» مَا قَبْلَهَا، وَ«عِبَادٌ» خَبَرُ مُبْتَدَأٍ مَحْذُوفٍ تَقْدِيرُهُ «هُمْ». وَفِي الثَّانِي نَقَلَتِ الْكَلَامَ إِلَى مَعْنًى آخَرَ. وَلَا تَخْلِطْ بَيْنَ «بَلْ» وَ«بَلَى» الَّتِي يُجَابُ بِهَا عَنِ النَّفْيِ.",
+      "additional_meanings_ar": [
+        "حَرْفُ عَطْفٍ إِذَا تَلَاهُ مُفْرَدٌ وَتَحَقَّقَ شَرْطُ الْعَطْفِ. بَعْدَ النَّفْيِ يَبْقَى النَّفْيُ لِمَا قَبْلَهُ وَيَثْبُتُ نَقِيضُهُ لِمَا بَعْدَهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -316,15 +319,38 @@
         }
       ],
       "sources": [
+        "https://ablibrary.net/book_content/b/11478/114?lang=ar",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura21-aya26.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura87-aya16.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
-        "https://ablibrary.net/book_content/b/11478/114?lang=ar"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بَلْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u01_020",

@@ -682,26 +682,32 @@
     {
       "id": "editorial_verbs_home_20261025_021",
       "arabic": "بَكَى",
-      "meaning_ar": "سَالَتِ الدُّمُوعُ مِنْ عَيْنَيْهِ بِسَبَبِ الْحُزْنِ أَوِ الْفَرَحِ أَوِ الْأَلَمِ.",
+      "meaning_ar": "سَالَتْ دُمُوعُهُ لِحُزْنٍ أَوْ فَرَحٍ أَوْ أَلَمٍ.",
       "additional_meanings_ar": [
+        "ذَرَفَ الدُّمُوعَ عَلَى مَنْ فَقَدَهُ.",
         "رَثَى مَيِّتًا أَوْ نَدَبَهُ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ب ك ي»: الْمَاضِي «بَكَى»، وَالْمُضَارِعُ «يَبْكِي»، وَالْمَصْدَرُ «بُكَاءٌ» وَ«بُكًى»، وَالْأَمْرُ «اِبْكِ»، وَاسْمُ الْفَاعِلِ «بَاكٍ». يَلْزَمُ فِي مِثْلِ «بَكَى الطِّفْلُ»، وَيَرِدُ مَعَ «مِنْ» لِلسَّبَبِ وَ«عَلَى» لِلْمَبْكِيِّ عَلَيْهِ، وَيَتَعَدَّى بِنَفْسِهِ فِي مَعْنَى الرِّثَاءِ."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ب ك ي»: الْمَاضِي «بَكَى»، الْمُضَارِعُ «يَبْكِي»، الْمَصْدَرُ «بُكَاءٌ» وَ«بُكًى»، الْأَمْرُ «اِبْكِ»؛ اسْمُ الْفَاعِلِ «بَاكٍ». يَأْتِي لَازِمًا، وَيَتَعَدَّى فِي نَحْوِ «بَكَى الْمَيِّتَ» أَوْ «بَكَى عَلَى الْمَيِّتِ»."
       ],
       "collocations": [
         "بَكَى مِنَ الْفَرَحِ",
+        "بَكَى عَلَى الْمَيِّتِ",
         "بَكَى عِنْدَ الْوَدَاعِ"
       ],
       "examples_ar": [
-        "بَكَى الطِّفْلُ عِنْدَ الْوَدَاعِ."
+        "بَكَتِ الْأُمُّ طِفْلَهَا حِينَمَا مَاتَ.",
+        "فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا.",
+        "بَكَى الطِّفْلُ عِنْدَ الْوَدَاعِ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«عِنْدَ» ظَرْفٌ مُضَافٌ إِلَى «الْوَدَاعِ». وَالْبُكَاءُ لَا يَقْتَصِرُ عَلَى الْحُزْنِ، وَ«بَكَى» غَيْرُ «أَبْكَى» بِمَعْنَى جَعَلَ غَيْرَهُ يَبْكِي.",
+      "usage_note_ar": "«طِفْلَهَا» مَفْعُولٌ بِهِ فِي مَعْنَى الْبُكَاءِ عَلَى الْمَيِّتِ. وَكُسِرَتْ تَاءُ «بَكَتِ الْأُمُّ» لِالْتِقَاءِ السَّاكِنَيْنِ. وَحُذِفَتِ النُّونُ مِنَ الْفِعْلَيْنِ فِي الْآيَةِ لِجَزْمِهِمَا بِلَامِ الْأَمْرِ.",
       "synonyms": [
+        "ذَرَفَ الدُّمُوعَ: فِي مَعْنَى إِسَالَتِهَا.",
         "ذَرَفَ الدُّمُوعَ: فِي إِسَالَتِهَا.",
         "رَثَى: فِي الْبُكَاءِ عَلَى الْمَيِّتِ."
       ],
       "antonyms": [
+        "ضَحِكَ: فِي الْمُقَابَلَةِ الْوَارِدَةِ فِي الشَّاهِدِ.",
         "ضَحِكَ: مُقَابِلٌ سِيَاقِيٌّ لِلْبُكَاءِ، لَا لِمَعْنَى الرِّثَاءِ."
       ],
       "book_references": [
@@ -722,12 +728,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بكى",
+        "https://tafsir.app/lisan/بكي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya82.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكي"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بَكَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_022",

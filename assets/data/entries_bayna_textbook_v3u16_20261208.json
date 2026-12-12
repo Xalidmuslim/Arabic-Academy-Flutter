@@ -71,16 +71,17 @@
     {
       "id": "bayna_textbook_v3u16_017",
       "arabic": "بُكَاءٌ",
-      "meaning_ar": "ذَرْفُ الدُّمُوعِ؛ وَقَدْ يَصْحَبُهُ صَوْتٌ، وَيَكُونُ لِحُزْنٍ أَوْ فَرَحٍ أَوْ أَلَمٍ وَنَحْوِ ذَلِكَ.",
+      "meaning_ar": "ذَرْفُ الدُّمُوعِ؛ وَقَدْ يَصْحَبُهُ صَوْتٌ، وَيَكُونُ لِحُزْنٍ أَوْ فَرَحٍ أَوْ أَلَمٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فُعَالٍ» مِنَ الْجَذْرِ «ب ك ي». يُقَالُ: بَكَى يَبْكِي بُكَاءً، وَمِنْ مَصَادِرِهِ «بُكًى» أَيْضًا.",
-        "يُسْتَعْمَلُ مَصْدَرًا غَيْرَ مَعْدُودٍ فِي هَذَا الْمَعْنَى. تَدْخُلُ اللَّامُ عَلَى السَّبَبِ فِي «بُكَاءٌ لِلْفَرَحِ»."
+        "مَصْدَرٌ مُذَكَّرٌ مَمْدُودٌ عَلَى «فُعَالٍ» مِنْ «ب ك ي»: بَكَى يَبْكِي بُكَاءً. وَ«بُكًى» مَصْدَرٌ مَقْصُورٌ لِلْفِعْلِ نَفْسِهِ."
       ],
       "synonyms": [
+        "ذَرْفُ الدُّمُوعِ: إِذَا كَانَ الْمَقْصُودُ السَّيَلَانَ، لَا الصَّوْتَ.",
         "ذَرْفُ الدُّمُوعِ: قَرِيبٌ إِذَا كَانَ الْمَقْصُودُ سَيَلَانَ الدَّمْعِ، لَا صَوْتَ الْبُكَاءِ."
       ],
       "antonyms": [
+        "ضَحِكٌ: مُقَابِلٌ سِيَاقِيٌّ لَا يَمْنَعُ الْبُكَاءَ مِنَ الْفَرَحِ.",
         "ضَحِكٌ: يُقَابِلُهُ فِي سِيَاقِ الْفَرَحِ وَالْحُزْنِ، وَلَيْسَ نَقِيضًا لَهُ فِي كُلِّ سِيَاقٍ."
       ],
       "collocations": [
@@ -92,7 +93,7 @@
         "سَمِعَ الْأَبُ صَوْتَ الْبُكَاءِ فِي الْغُرْفَةِ.",
         "كَفَّ الطِّفْلُ عَنِ الْبُكَاءِ لَمَّا عَادَ إِلَيْهِ أَبُوهُ."
       ],
-      "usage_note_ar": "لَا يَلْزَمُ مِنَ الْبُكَاءِ الصِّيَاحُ، فَقَدْ يَسِيلُ الدَّمْعُ دُونَ صَوْتٍ. وَفِي مِثْلِ «أَصْوَاتِ الْبُكَاءِ» يُقْصَدُ مَا يُسْمَعُ مِنْهُ.",
+      "usage_note_ar": "يُقَالُ «بُكَاءُ الْفَرَحِ» كَمَا يُقَالُ «بُكَاءُ الْحُزْنِ». وَلَا تَخْلِطْ بَيْنَ «بُكَاءٍ» بِضَمِّ الْبَاءِ وَ«بَكَّاءٍ» بِفَتْحِهَا وَتَشْدِيدِ الْكَافِ؛ فَالثَّانِي صِفَةٌ لِمَنْ يُكْثِرُ مِنَ الْبُكَاءِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -124,13 +125,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بكى",
+        "https://tafsir.app/lisan/بكي",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=168",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكي",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/بَكَى?exact_search=true",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضحك"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "printed_headword": "بُكَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَكَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 75,
+        "printed_page": 71,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v3u16_018",

@@ -659,6 +659,9 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                  (3, 1, 8, 13, 174, 201, 149, 175))
                 self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بكى",
+                    "https://tafsir.app/lisan/بكي",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya82.html",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بكي",
