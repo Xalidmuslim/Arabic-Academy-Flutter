@@ -335,25 +335,26 @@
       "id": "bayna_textbook_v4u12_014",
       "arabic": "جِدَارٌ",
       "meaning_ar": "حَائِطٌ يُقَامُ فِي بِنَاءٍ لِيَحُدَّ مَكَانًا أَوْ يَفْصِلَ بَيْنَ مَكَانَيْنِ.",
-      "additional_meanings_ar": [
-        "مَا يُحِيطُ بِشَيْءٍ وَيَحُدُّهُ، كَـ«جِدَارِ الْخَلِيَّةِ»."
-      ],
+      "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ج د ر». الْمُثَنَّى «جِدَارَانِ» وَ«جِدَارَيْنِ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «جُدْرَانٌ» وَ«جُدُرٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ج د ر». الْمُثَنَّى «جِدَارَانِ»، وَمِنْ جَمْعِ التَّكْسِيرِ «جُدْرَانٌ» وَ«جُدُرٌ»."
       ],
       "synonyms": [
-        "حَائِطٌ: فِي الْبِنَاءِ."
+        "حَائِطٌ: فِي الْبِنَاءِ وَالْفَصْلِ."
       ],
       "antonyms": [],
       "collocations": [
         "جِدَارُ الْبَيْتِ",
+        "جِدَارُ الْغُرْفَةِ",
         "جُدْرَانُ الْغُرْفَةِ",
         "جِدَارُ الْخَلِيَّةِ"
       ],
       "examples_ar": [
+        "سَقَطَ جِدَارُ الْبَيْتِ مِنْ شِدَّةِ الزَّلْزَلَةِ.",
+        "وَأَمَّا الْجِدَارُ فَكَانَ لِغُلَامَيْنِ يَتِيمَيْنِ فِي الْمَدِينَةِ",
         "عَلَّقَتْ سَلْمَى اللَّوْحَةَ عَلَى جِدَارِ الْغُرْفَةِ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ «الْجِدَارَ» مَفْعُولٌ بِهِ لِـ«تُجَمِّلُ». وَفِي الْمِثَالِ «سَلْمَى» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«اللَّوْحَةَ» مَفْعُولٌ بِهِ، وَ«جِدَارِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ. وَلَا يَحِلُّ «حَائِطٌ» مَحَلَّهُ فِي كُلِّ مُصْطَلَحٍ عِلْمِيٍّ، وَلَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لَهُ.",
+      "usage_note_ar": "«جِدَارُ» فَاعِلُ «سَقَطَ» وَهُوَ مُضَافٌ. وَ«الْجِدَارُ» مُبْتَدَأٌ بَعْدَ «أَمَّا»، وَجُمْلَةُ «فَكَانَ» خَبَرُهُ، وَ«يَتِيمَيْنِ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَ«اللَّوْحَةَ» مَفْعُولٌ بِهِ وَ«جِدَارِ» مَجْرُورٌ بِـ«عَلَى». لَا يُخْلَطُ «جُدْرَانٌ» جَمْعُ التَّكْسِيرِ بِـ«جِدَارَانِ» الْمُثَنَّى.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -387,14 +388,42 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya82.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya14.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدر"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "printed_headword": "جِدَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:82",
+        "printed_plurals": [
+          "جُدْرَانٌ",
+          "جُدُرٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u12_015",

@@ -756,24 +756,34 @@
     {
       "id": "l3u11_017",
       "arabic": "جَدِيدٌ",
-      "meaning_ar": "مَا وُجِدَ أَوْ صُنِعَ حَدِيثًا.",
+      "meaning_ar": "مَا صُنِعَ أَوْ وُجِدَ أَوْ حَدَثَ قَرِيبًا، فَلَمْ يَمْضِ عَلَيْهِ زَمَنٌ طَوِيلٌ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ جَدِيدَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ج د د»، الْمُؤَنَّثُ «جَدِيدَةٌ»، وَجَمْعُ التَّكْسِيرِ «جُدُدٌ»."
       ],
       "collocations": [
+        "قَرَارٌ جَدِيدٌ",
+        "كِتَابٌ جَدِيدٌ",
         "تَعْبِيرٌ جَدِيدٌ"
       ],
       "examples_ar": [
-        "تَعَلَّمْتُ كَلِمَةً جَدِيدَةً."
+        "هُنَاكَ قَرَارٌ جَدِيدٌ بِإِعْطَاءِ مَزِيدٍ مِنَ الْمُسَاعَدَاتِ لِلْأَفْرَادِ.",
+        "وَصَلَتْ كُتُبٌ جَدِيدَةٌ إِلَى الْمَكْتَبَةِ.",
+        "تَعَلَّمْتُ كَلِمَةً جَدِيدَةً.",
+        "اشْتَرَيْتُ كِتَابًا جَدِيدًا.",
+        "جَاءَتْ إِلَى الصَّفِّ طَالِبَةٌ جَدِيدَةٌ."
       ],
       "synonyms": [
-        "حَدِيثٌ"
+        "حَدِيثٌ: فِي قُرْبِ الْعَهْدِ.",
+        "غَيْرُ مَأْلُوفٍ: إِذَا كَانَ الْمُرَادُ جِدَّتَهُ عَلَى شَخْصٍ بَعَيْنِهِ."
       ],
       "antonyms": [
-        "قَدِيمٌ"
+        "قَدِيمٌ: فِي مُقَابَلَةِ حَدَاثَةِ الْعَهْدِ.",
+        "مَأْلُوفٌ: مُقَابِلٌ سِيَاقِيٌّ لِغَيْرِ الْمُعْتَادِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«هُنَاكَ» ظَرْفٌ فِي مَوْضِعِ خَبَرٍ مُقَدَّمٍ، وَ«قَرَارٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«جَدِيدٌ» نَعْتٌ. وَ«كُتُبٌ» وَ«طَالِبَةٌ» فَاعِلَانِ، وَ«كَلِمَةً» وَ«كِتَابًا» مَفْعُولَانِ بِهِ، وَالصِّفَةُ تَتْبَعُ مَوْصُوفَهَا. وَ«جَدِيدَةٌ» مَعَ «كُتُبٌ» مُفْرَدَةٌ مُؤَنَّثَةٌ لِأَنَّ الْجَمْعَ لِغَيْرِ عَاقِلٍ.",
+      "additional_meanings_ar": [
+        "مَا لَمْ يَسْبِقْ إِلَى الْمَرْءِ عِلْمٌ بِهِ أَوْ عَهْدٌ بِهِ، نَحْوُ «كَلِمَةٌ جَدِيدَةٌ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -797,7 +807,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "printed_headword": "جَدِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "جُدُدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u11_018",

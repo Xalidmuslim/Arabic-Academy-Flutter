@@ -2438,20 +2438,31 @@
     {
       "id": "l3u02_009",
       "arabic": "جَدْوَلٌ",
-      "meaning_ar": "قَائِمَةٌ مُرَتَّبَةٌ تَضَعُ الْأَعْمَالَ فِي أَوْقَاتِهَا.",
+      "meaning_ar": "تَرْتِيبٌ لِمَعْلُومَاتٍ أَوْ مَوَاعِيدَ أَوْ أَعْمَالٍ، وَقَدْ يُرَتَّبُ فِي صُفُوفٍ وَأَعْمِدَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جَدَاوِلُ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلَلٍ» فِي التَّحْلِيلِ الرُّبَاعِيِّ الْمُعَاصِرِ، وَتُفْرَدُ لَهُ مَادَّةُ «ج د و ل» فِي «الْوَسِيطِ». الْمُثَنَّى «جَدْوَلَانِ»، وَجَمْعُ التَّكْسِيرِ «جَدَاوِلُ»."
       ],
       "collocations": [
-        "جَدْوَلُ الْأَعْمَالِ"
+        "الْجَدْوَلُ الدِّرَاسِيُّ",
+        "جَدْوَلُ الْأَعْمَالِ",
+        "جَدْوَلُ مَاءٍ"
       ],
       "examples_ar": [
-        "وَضَعْتُ جَدْوَلًا لِلدِّرَاسَةِ."
+        "يَتَضَمَّنُ الْجَدْوَلُ الدِّرَاسِيُّ أَسْمَاءَ الْمَوَادِّ الدِّرَاسِيَّةِ، وَالْحِصَصَ وَزَمَنَ الِاسْتِرَاحَةِ وَغَيْرَ ذَلِكَ.",
+        "اُنْظُرْ إِلَى الْجَدْوَلِ الدِّرَاسِيِّ.",
+        "وَضَعْتُ جَدْوَلًا لِلدِّرَاسَةِ.",
+        "وَضَعَ الْبَاحِثُ الْأَرْقَامَ فِي جَدْوَلٍ.",
+        "مَرَرْنَا بِجَدْوَلٍ مَائِيٍّ صَغِيرٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَائِمَةٌ مُرَتَّبَةٌ: فِي جَدْوَلِ الْمَوَاعِيدِ.",
+        "مَجْرًى مَائِيٌّ صَغِيرٌ: فِي الْمَاءِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْجَدْوَلُ» فَاعِلٌ وَ«الدِّرَاسِيُّ» نَعْتٌ. وَ«أَسْمَاءَ» مَفْعُولٌ بِهِ، وَ«الْحِصَصَ» وَ«زَمَنَ» وَ«غَيْرَ» مَعْطُوفَاتٌ عَلَيْهِ. وَ«جَدْوَلًا» مَفْعُولُ «وَضَعْتُ»، وَ«جَدْوَلٍ» مَجْرُورٌ بِحَرْفِ الْجَرِّ فِي مِثَالَيِ الْبَاحِثِ وَالْمَاءِ. لَا يَلْزَمُ أَنْ يَكُونَ كُلُّ جَدْوَلٍ دِرَاسِيٍّ مَطْبُوعًا عَلَى الْوَرَقِ.",
+      "additional_meanings_ar": [
+        "مَجْرًى مَائِيٌّ صَغِيرٌ، وَمِنْهُ مَا يَتَفَرَّعُ مِنْ نَهْرٍ لِسَقْيِ الزَّرْعِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2475,7 +2486,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدول"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "printed_headword": "جَدْوَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_entry_crosses_column": true,
+        "printed_plural": "جَدَاوِلُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u02_010",

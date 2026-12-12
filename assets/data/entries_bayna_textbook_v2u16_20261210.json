@@ -593,24 +593,37 @@
       "arabic": "جَدَّدَ",
       "meaning_ar": "جَعَلَ الشَّيْءَ جَدِيدًا مَرَّةً أُخْرَى، أَوْ أَعَادَ إِلَيْهِ نَشَاطَهُ أَوْ صَلَاحِيَّتَهُ.",
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «ج د د»، مَاضِيهِ «جَدَّدَ»، وَمُضَارِعُهُ «يُجَدِّدُ»، وَأَمْرُهُ «جَدِّدْ»، وَمَصْدَرُهُ «تَجْدِيدٌ».",
-        "اِسْمُ الْفَاعِلِ «مُجَدِّدٌ»، وَاسْمُ الْمَفْعُولِ «مُجَدَّدٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ عَلَى «فَعَّلَ» مِنْ «ج د د»: جَدَّدَ، يُجَدِّدُ، تَجْدِيدٌ، جَدِّدْ. اسْمُ الْفَاعِلِ «مُجَدِّدٌ» وَاسْمُ الْمَفْعُولِ «مُجَدَّدٌ». وَهُوَ مُتَعَدٍّ."
       ],
       "examples_ar": [
+        "جَدَّدْتُ أَثَاثَ بَيْتِي.",
+        "جَدَّدَتِ الدَّوْلَةُ الْمُعَاهَدَةَ مَعَ الْبَلَدِ الْآخَرِ.",
+        "جَدَّدْتُ عَقْدَ الْإِيجَارِ لِلْبَيْتِ سَنَةً كَامِلَةً.",
         "جَدَّدَ الْقَارِئُ اشْتِرَاكَهُ فِي الْمَكْتَبَةِ."
       ],
-      "usage_note_ar": "«الْقَارِئُ» فَاعِلٌ، وَ«اشْتِرَاكَهُ» مَفْعُولٌ بِهِ. وَ«جَدَّدَ» يَذْكُرُ مَنْ يُحْدِثُ التَّجْدِيدَ، أَمَّا «تَجَدَّدَ» فَيُسْنَدُ إِلَى الشَّيْءِ الَّذِي صَارَ جَدِيدًا أَوْ عَادَ حُدُوثُهُ.",
+      "usage_note_ar": "«أَثَاثَ» وَ«الْمُعَاهَدَةَ» وَ«عَقْدَ» وَ«اشْتِرَاكَهُ» مَفَاعِيلُ بِهَا فِي جُمَلِهَا. وَ«الدَّوْلَةُ» وَ«الْقَارِئُ» فَاعِلَانِ فِي مَوْضِعَيْهِمَا. وَ«سَنَةً» ظَرْفُ زَمَانٍ وَ«كَامِلَةً» نَعْتٌ. تَجْدِيدُ الْعَقْدِ لَا يَعْنِي تَغْيِيرَ كُلِّ بُنُودِهِ.",
       "collocations": [
+        "جَدَّدَ أَثَاثَ الْبَيْتِ",
+        "جَدَّدَ عَقْدَ الْإِيجَارِ",
         "جَدَّدَ الْعَهْدَ",
         "جَدَّدَ الِاشْتِرَاكَ"
       ],
       "synonyms": [
-        "مَدَّدَ: فِي تَجْدِيدِ الْمُدَّةِ، إِذَا كَانَ الْمَقْصُودُ زِيَادَتَهَا."
+        "أَعَادَ إِلَيْهِ جِدَّتَهُ: فِي الشَّيْءِ.",
+        "مَدَّدَ: فِي الْعُقُودِ وَالْمُدَدِ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "أَبْقَاهُ عَلَى حَالِهِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّجْدِيدِ.",
+        "تَرَكَهُ يَنْقَضِي: فِي مُدَّةِ الْعَقْدِ."
+      ],
+      "additional_meanings_ar": [
+        "مَدَّ أَجَلَ عَقْدٍ أَوْ مُعَاهَدَةٍ أَوْ اشْتِرَاكٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -641,10 +654,29 @@
         }
       ],
       "sources": [
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "printed_headword": "جَدَّدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 102,
+        "pdf_page": 106,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u16_026",
