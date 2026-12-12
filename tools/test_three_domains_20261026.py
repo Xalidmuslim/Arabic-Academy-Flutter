@@ -160,6 +160,12 @@ class NewDomainNounsTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط",
                 ])
+            elif entry["id"] == "editorial_sports_20261026_025":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 82)
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شجع",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثبط",
+                ])
             elif entry["id"] == "editorial_time_20261026_012":
                 self.assertEqual(entry["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",

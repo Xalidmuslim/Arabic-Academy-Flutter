@@ -1496,9 +1496,9 @@
     {
       "id": "l4draft06_001",
       "arabic": "تَشْرِيعٌ",
-      "meaning_ar": "وَضْعُ قَوَاعِدَ مُلْزِمَةٍ تُنَظِّمُ حَيَاةَ النَّاسِ.",
+      "meaning_ar": "سَنُّ قَوَاعِدَ مُلْزِمَةٍ تُنَظِّمُ حَيَاةَ النَّاسِ.",
       "grammar": [
-        "مَصْدَرٌ لِـ«شَرَّعَ يُشَرِّعُ» عَلَى «تَفْعِيلٍ» مِنْ «ش ر ع». وَيُجْمَعُ عَلَى «تَشْرِيعَاتٍ» إِذَا أُرِيدَ بِهِ الْأَحْكَامُ الْمَوْضُوعَةُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ش ر ع»: شَرَّعَ يُشَرِّعُ تَشْرِيعًا. وَيُجْمَعُ عَلَى «تَشْرِيعَاتٍ» إِذَا أُرِيدَتِ الْقَوَاعِدُ الْمَسْنُونَةُ."
       ],
       "collocations": [
         "التَّشْرِيعُ الْقَانُونِيُّ",
@@ -1509,7 +1509,8 @@
         "يُنَاقِشُ الْمَجْلِسُ تَشْرِيعًا جَدِيدًا."
       ],
       "synonyms": [
-        "سَنُّ الْقَوَاعِدِ: فِي وَضْعِهَا."
+        "سَنُّ الْقَوَاعِدِ: فِي وَضْعِهَا.",
+        "قَانُونٌ: حِينَ يُقْصَدُ نَصٌّ قَانُونِيٌّ وَاحِدٌ."
       ],
       "antonyms": [
         "إِلْغَاءٌ: مُقَابِلٌ سِيَاقِيٌّ لِسَنِّ حُكْمٍ قَائِمٍ."
@@ -1517,7 +1518,7 @@
       "additional_meanings_ar": [
         "مَجْمُوعُ الْأَحْكَامِ أَوْ حُكْمٌ مَوْضُوعٌ يُعْمَلُ بِهِ."
       ],
-      "usage_note_ar": "«الْمَجْلِسُ» فَاعِلٌ، وَ«تَشْرِيعًا» مَفْعُولٌ بِهِ، وَ«جَدِيدًا» نَعْتٌ. وَسَنُّ الْحُكْمِ غَيْرُ تَطْبِيقِهِ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «شَرَّعَ». وَفِي الْمِثَالِ «الْمَجْلِسُ» فَاعِلٌ، وَ«تَشْرِيعًا» مَفْعُولٌ بِهِ، وَ«جَدِيدًا» نَعْتٌ. وَلَا يُخْلَطُ «التَّشْرِيعُ» بِـ«الشُّرُوعِ فِي الْعَمَلِ»؛ فَهَذَا بَدْءٌ وَذَاكَ سَنٌّ أَوْ حُكْمٌ مَسْنُونٌ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1560,6 +1561,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=88",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرع"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "printed_headword": "تَشْرِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "شَرَّعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
