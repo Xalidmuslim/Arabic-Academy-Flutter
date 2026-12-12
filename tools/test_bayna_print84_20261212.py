@@ -83,3 +83,15 @@ class Printed84Test(unittest.TestCase):
         appointment = next(r for r in base if r["id"] == "bayna_textbook_v3u06_017")
         self.assertEqual(appointment["source_provenance"]["cross_reference"], N("عَيَّنَ"))
         self.assertTrue(appointment["book_references"])
+
+    def test_left_ending_keeps_all_six_positions_and_distinguishes_cross_references(self):
+        rows = json.loads((D / 'entries_bayna_print84_20261212.json').read_text())['entries']
+        self.assertEqual(list(map(lambda r: N(r['arabic']), rows[8:])), list(map(N, ['تَغَاضَى', 'تَغْرِيدٌ', 'تَغَطْرَسَ', 'تَغَلُّبٌ', 'تَغَلْغُلٌ'])))
+        for r, ref in zip(rows[9::2], ['غَرَّدَ', 'تَغَلَّبَ']):
+            self.assertEqual(r['source_provenance']['cross_reference'], N(ref))
+            self.assertNotIn('printed_source_example', r['example_evidence'])
+        self.assertEqual(rows[-1]['source_provenance']['cross_reference'], N('تَغَلْغَلَ'))
+        v = next(r for r in json.loads((D / 'entries_bayna_textbook_v4u02_20261211.json').read_text())['entries'] if r['id'] == 'bayna_textbook_v4u02_027')
+        self.assertEqual(v['example_evidence'][:2], ['printed_source_example'] * 2)
+        self.assertEqual(v['examples_ar'][0], N('تَغَلَّبَ الْفَرِيقُ الْأَبْيَضُ عَلَى الْفَرِيقِ الْأَحْمَرِ وَنَالَ الْكَأْسَ.'))
+        self.assertEqual(v['book_references'][0]['printed_glossary_position'], 27)
