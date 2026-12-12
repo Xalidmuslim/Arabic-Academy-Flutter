@@ -62,14 +62,19 @@
     {
       "id": "bayna_textbook_v1u16_008",
       "arabic": "جِبَالٌ",
-      "meaning_ar": "مُرْتَفَعَاتٌ طَبِيعِيَّةٌ مِنَ الْأَرْضِ تَعْلُو مَا حَوْلَهَا؛ الْوَاحِدُ جَبَلٌ.",
+      "meaning_ar": "مُرْتَفَعَاتٌ طَبِيعِيَّةٌ عَالِيَةٌ مِنْ سَطْحِ الْأَرْضِ؛ الْوَاحِدُ جَبَلٌ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فِعَالٍ» مِنْ «ج ب ل». الْمُفْرَدُ الْمُذَكَّرُ «جَبَلٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» لِـ«جَبَلٍ» مِنْ «ج ب ل». وَيَجُوزُ وَصْفُهُ بِصِفَةٍ مُؤَنَّثَةٍ مُفْرَدَةٍ، نَحْوُ «جِبَالٌ عَالِيَةٌ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "مُرْتَفَعَاتٌ: لَفْظٌ أَعَمُّ فِي وَصْفِ مَا ارْتَفَعَ مِنَ الْأَرْضِ."
+      ],
+      "antonyms": [
+        "سُهُولٌ: مُقَابِلٌ سِيَاقِيٌّ فِي وَصْفِ التَّضَارِيسِ."
+      ],
       "collocations": [
+        "جِبَالٌ عَالِيَةٌ",
         "جِبَالٌ شَاهِقَةٌ",
         "بَيْنَ الْجِبَالِ"
       ],
@@ -77,7 +82,7 @@
         "سَارَ الْفَرِيقُ بَيْنَ الْجِبَالِ.",
         "رَأَيْنَا جِبَالًا مِنْ نَافِذَةِ الْقِطَارِ."
       ],
-      "usage_note_ar": "«جِبَالٌ» جَمْعٌ، وَ«جَبَلٌ» مُفْرَدٌ. وَ«تِلَالٌ» لَا تُسَاوِي «جِبَالًا» فِي الدَّلَالَةِ، وَ«وِدْيَانٌ» لَيْسَتْ ضِدًّا لَهَا فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "«الْفَرِيقُ» فَاعِلٌ، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ وَ«الْجِبَالِ» مُضَافٌ إِلَيْهِ. وَ«جِبَالًا» مَفْعُولٌ بِهِ يَقْبَلُ التَّنْوِينَ، وَ«الْقِطَارِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -111,11 +116,35 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "printed_headword": "جِبَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَبَلٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_009",

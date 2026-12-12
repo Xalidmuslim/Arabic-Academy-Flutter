@@ -696,6 +696,19 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya36.html",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_059":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 101)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya21.html",
+                        ])
+                    elif entry["id"] == "ind_noun_environment_20261026_123":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 101)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جحر",
+                            "https://dorar.net/h/ncqNgTAH/osoul",
+                            "https://sunnah.com/bukhari:3456",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -1359,24 +1359,62 @@
     {
       "id": "ind_noun_environment_20261026_059",
       "arabic": "جَبَلٌ",
-      "meaning_ar": "مُرْتَفَعٌ طَبِيعِيٌّ كَبِيرٌ مِنَ الْأَرْضِ يَعْلُو مَا حَوْلَهُ.",
+      "meaning_ar": "مُرْتَفَعٌ طَبِيعِيٌّ كَبِيرٌ مِنْ سَطْحِ الْأَرْضِ يَعْلُو مَا حَوْلَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جِبَالٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ج ب ل». الْمُثَنَّى «جَبَلَانِ»، وَالْجَمْعُ «جِبَالٌ» عَلَى «فِعَالٍ»."
       ],
       "collocations": [
-        "قِمَّةُ الْجَبَلِ"
+        "قِمَّةُ الْجَبَلِ",
+        "سَفْحُ الْجَبَلِ"
       ],
       "examples_ar": [
-        "صَعِدَ الرَّجُلُ إِلَى الْجَبَلِ."
+        "لَوْ أَنْزَلْنَا هَذَا الْقُرْآنَ عَلَى جَبَلٍ لَرَأَيْتَهُ خَاشِعًا",
+        "صَعِدَ الرَّجُلُ إِلَى الْجَبَلِ.",
+        "تَسَلَّقْنَا الْجَبَلَ.",
+        "تَغَطَّتْ قِمَّةُ الْجَبَلِ بِالثَّلْجِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ التَّلِّ فِي الْحَجْمِ غَالِبًا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«جَبَلٍ» مَجْرُورٌ بِـ«عَلَى»، وَ«خَاشِعًا» حَالٌ، وَاللَّامُ رَابِطَةٌ لِجَوَابِ «لَوْ». وَفِي الْأَمْثِلَةِ الْأُخْرَى «الْجَبَلِ» مَجْرُورٌ بِـ«إِلَى»، وَ«الْجَبَلَ» مَفْعُولٌ بِهِ، وَ«قِمَّةُ» فَاعِلٌ مُضَافٌ إِلَى «الْجَبَلِ». لَا يُسَاوِي «تَلًّا» فِي مِقْدَارِ الِارْتِفَاعِ.",
+      "synonyms": [
+        "مُرْتَفَعٌ: لَفْظٌ أَعَمُّ مِنَ الْجَبَلِ."
+      ],
+      "antonyms": [
+        "سَهْلٌ: مُقَابِلٌ سِيَاقِيٌّ فِي صِفَةِ التَّضَارِيسِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya21.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "printed_headword": "جَبَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "59:21",
+        "printed_plural": "جِبَالٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_060",
@@ -2961,24 +2999,57 @@
     {
       "id": "ind_noun_environment_20261026_123",
       "arabic": "جُحْرٌ",
-      "meaning_ar": "حُفْرَةٌ يَصْنَعُهَا حَيَوَانٌ فِي الْأَرْضِ لِيَسْكُنَ فِيهَا.",
+      "meaning_ar": "حُفْرَةٌ فِي الْأَرْضِ يَحْفِرُهَا حَيَوَانٌ لِيَسْكُنَ فِيهَا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جُحُورٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ج ح ر»: جُحْرٌ، جُحْرَانِ، جُحُورٌ."
       ],
       "collocations": [
+        "جُحْرُ ضَبٍّ",
         "جُحْرُ الْأَرْنَبِ"
       ],
       "examples_ar": [
+        "حَتَّى لَوْ دَخَلُوا جُحْرَ ضَبٍّ لَدَخَلْتُمُوهُ.",
         "اخْتَبَأَ الْأَرْنَبُ فِي الْجُحْرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِمَسَاكِنِ بَعْضِ الْحَيَوَانَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "«جُحْرَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «ضَبٍّ». وَاللَّامُ رَابِطَةٌ لِجَوَابِ «لَوْ». هَذَا لَفْظُ الْمِثَالِ الْمَطْبُوعِ؛ وَجَاءَ فِي رِوَايَةِ الْبُخَارِيِّ «سَلَكُوا» وَ«لَسَلَكْتُمُوهُ»، وَجَاءَ لَفْظُ «دَخَلُوا» وَ«لَدَخَلْتُمُوهُ» فِي رِوَايَةٍ أُخْرَى. وَ«الْأَرْنَبُ» فَاعِلٌ وَ«الْجُحْرِ» مَجْرُورٌ بِـ«فِي».",
+      "synonyms": [
+        "حُفْرَةٌ: لَفْظٌ أَعَمُّ؛ الْجُحْرُ خَاصٌّ بِمَسْكَنِ حَيَوَانٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جحر",
+        "https://dorar.net/h/ncqNgTAH/osoul",
+        "https://sunnah.com/bukhari:3456"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "printed_headword": "جُحْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "جُحُورٌ",
+        "hadith_reference": "Ahmad 10641; compare Bukhari 3456"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_124",

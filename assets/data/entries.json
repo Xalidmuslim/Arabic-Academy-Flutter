@@ -31809,21 +31809,28 @@
     {
       "id": "l1u16_007",
       "arabic": "جَبَلٌ",
-      "meaning_ar": "أَرْضٌ مُرْتَفِعَةٌ كَثِيرًا عَمَّا حَوْلَهَا.",
+      "meaning_ar": "مُرْتَفَعٌ طَبِيعِيٌّ كَبِيرٌ مِنْ سَطْحِ الْأَرْضِ يَعْلُو مَا حَوْلَهُ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ج ب ل». الْمُفْرَدُ «جَبَلٌ»، وَالْمُثَنَّى «جَبَلَانِ»، وَالْجَمْعُ «جِبَالٌ»، وَيُجْمَعُ أَيْضًا عَلَى «أَجْبُلٍ» وَ«أَجْبَالٍ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ج ب ل». الْمُثَنَّى «جَبَلَانِ»، وَالْجَمْعُ «جِبَالٌ» عَلَى «فِعَالٍ»."
       ],
       "collocations": [
-        "جَبَلٌ عَالٍ",
-        "قِمَّةُ الْجَبَلِ"
+        "قِمَّةُ الْجَبَلِ",
+        "سَفْحُ الْجَبَلِ",
+        "جَبَلٌ عَالٍ"
       ],
       "examples_ar": [
+        "لَوْ أَنْزَلْنَا هَذَا الْقُرْآنَ عَلَى جَبَلٍ لَرَأَيْتَهُ خَاشِعًا",
+        "صَعِدَ الرَّجُلُ إِلَى الْجَبَلِ.",
         "تَسَلَّقْنَا الْجَبَلَ.",
         "تَغَطَّتْ قِمَّةُ الْجَبَلِ بِالثَّلْجِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«الْجَبَلَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَ«قِمَّةُ» فَاعِلٌ مَرْفُوعٌ وَ«الْجَبَلِ» مُضَافٌ إِلَيْهِ فِي الثَّانِي. الْجَبَلُ يَتَجَاوَزُ التَّلَّ فِي الِارْتِفَاعِ؛ فَلَا يُجْعَلُ «التَّلُّ» مُرَادِفًا تَامًّا لَهُ.",
+      "synonyms": [
+        "مُرْتَفَعٌ: لَفْظٌ أَعَمُّ مِنَ الْجَبَلِ."
+      ],
+      "antonyms": [
+        "سَهْلٌ: مُقَابِلٌ سِيَاقِيٌّ فِي صِفَةِ التَّضَارِيسِ."
+      ],
+      "usage_note_ar": "«جَبَلٍ» مَجْرُورٌ بِـ«عَلَى»، وَ«خَاشِعًا» حَالٌ، وَاللَّامُ رَابِطَةٌ لِجَوَابِ «لَوْ». وَفِي الْأَمْثِلَةِ الْأُخْرَى «الْجَبَلِ» مَجْرُورٌ بِـ«إِلَى»، وَ«الْجَبَلَ» مَفْعُولٌ بِهِ، وَ«قِمَّةُ» فَاعِلٌ مُضَافٌ إِلَى «الْجَبَلِ». لَا يُسَاوِي «تَلًّا» فِي مِقْدَارِ الِارْتِفَاعِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
@@ -31862,9 +31869,37 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya21.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جبل"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "printed_headword": "جَبَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "59:21",
+        "printed_plural": "جِبَالٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 101,
+        "pdf_page": 105,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
