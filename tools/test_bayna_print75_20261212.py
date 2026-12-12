@@ -61,3 +61,15 @@ class Printed75Test(unittest.TestCase):
         self.assertEqual(c["examples_ar"][0],N("﴿إِذْ تَبَرَّأَ الَّذِينَ اتُّبِعُوا مِنَ الَّذِينَ اتَّبَعُوا﴾"))
         self.assertEqual(d["source_provenance"]["cross_reference"],N("تَبَرَّجَ"))
         self.assertEqual(d["example_evidence"],["editorial_example_i3rab_reviewed"])
+
+    def test_left_tail_counts_donation_once_and_separates_its_masdar(self):
+        a=read("entries_bayna_print75_20261212.json","bayna_print75_20261212_016")
+        b=read("entries_bayna_print75_20261212.json","bayna_print75_20261212_017")
+        c=read("entries_bayna_print75_20261212.json","bayna_print75_20261212_018")
+        self.assertEqual(a["examples_ar"][1],N("﴿وَلَا تَبَرَّجْنَ تَبَرُّجَ الْجَاهِلِيَّةِ الْأُولَى﴾"))
+        self.assertEqual(b["example_evidence"],["editorial_example_i3rab_reviewed"])
+        self.assertEqual(c["source_provenance"]["printed_page"],75)
+        self.assertEqual(c["source_provenance"]["continued_example_pdf_page"],80)
+        self.assertTrue(c["examples_ar"][0].endswith(N("لِبِنَاءِ الْمَسْجِدِ.")))
+        m=read("entries_nouns_community_20261025.json","ind_noun_community_20261026_034")
+        self.assertNotEqual(N(m["arabic"]),c["arabic"])
