@@ -79,3 +79,14 @@ class Printed93Test(unittest.TestCase):
         self.assertEqual(twins["source_provenance"]["cross_reference"], twin["arabic"])
         self.assertNotIn("printed_source_example", twins["example_evidence"])
         self.assertIn(N("هَذَيْنِ التَّوْأَمَيْنِ"), twin["examples_ar"][0])
+
+    def test_left_9_to_12_distinguish_verb_and_masdar_and_limit_the_ayah(self):
+        f = "entries_bayna_print93_20261212.json"
+        succession, succeed, disappear, balance = [get(f, f"bayna_print93_20261212_{i:03d}") for i in (23,24,25,26)]
+        for r in (succession, succeed, disappear, balance):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (93, 97))
+        self.assertEqual(succession["source_provenance"]["cross_reference"], succeed["arabic"])
+        self.assertNotEqual(succession["arabic"], succeed["arabic"])
+        self.assertEqual(disappear["source_provenance"]["quran_reference"], "16:59")
+        self.assertEqual(disappear["examples_ar"][1], N("يَتَوَارَى مِنَ الْقَوْمِ مِنْ سُوءِ مَا بُشِّرَ بِهِ"))
+        self.assertIn(N("تَوَازُنٌ اقْتِصَادِيٌّ"), balance["examples_ar"][0])
