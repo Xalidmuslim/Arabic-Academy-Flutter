@@ -2926,20 +2926,32 @@
     {
       "id": "l3u02_021",
       "arabic": "تَرْكِيزٌ",
-      "meaning_ar": "تَوْجِيهُ الِانْتِبَاهِ إِلَى عَمَلٍ أَوْ فِكْرَةٍ.",
+      "meaning_ar": "تَوْجِيهُ الِانْتِبَاهِ إِلَى شَيْءٍ وَحَصْرُهُ فِيهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ر ك ز»: رَكَّزَ يُرَكِّزُ تَرْكِيزًا. «عَلَى» لِلْمَوْضُوعِ، وَ«فِي» فِي نَحْوِ «تَرْكِيزُ الْفِكْرِ فِي مَسْأَلَةٍ»."
       ],
       "collocations": [
-        "زِيَادَةُ التَّرْكِيزِ"
+        "تَرْكِيزُ الِانْتِبَاهِ",
+        "التَّرْكِيزُ عَلَى مَوْضُوعٍ",
+        "تَرْكِيزُ الْمَحْلُولِ",
+        "زِيَادَةُ التَّرْكِيزِ"
       ],
       "examples_ar": [
-        "أَحْتَاجُ إِلَى الْهُدُوءِ لِلتَّرْكِيزِ."
+        "أَحْتَاجُ إِلَى الْهُدُوءِ لِلتَّرْكِيزِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "حَصْرُ الِانْتِبَاهِ: فِي الْمَعْنَى الذِّهْنِيِّ.",
+        "تَكْثِيفٌ: فِي بَعْضِ سِيَاقَاتِ تَرْكِيزِ السَّوَائِلِ."
+      ],
+      "antonyms": [
+        "تَشَتُّتُ الِانْتِبَاهِ: فِي مُقَابَلَةِ حَصْرِهِ.",
+        "تَخْفِيفٌ: فِي مُقَابَلَةِ زِيَادَةِ تَرْكِيزِ الْمَحْلُولِ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «رَكَّزَ». وَفِي الْمِثَالِ «الْهُدُوءِ» مَجْرُورٌ بِـ«إِلَى»، وَ«لِلتَّرْكِيزِ» جَارٌّ وَمَجْرُورٌ لِبَيَانِ الْغَرَضِ. وَالتَّرْكِيزُ فِي الْكِيمِيَاءِ قَدْ يَدُلُّ عَلَى الْعَمَلِيَّةِ أَوْ عَلَى الْمِقْدَارِ الْمَقِيسِ، وَلَا يَخْتَلِطُ بِتَرْكِيزِ الِانْتِبَاهِ.",
+      "additional_meanings_ar": [
+        "زِيَادَةُ نِسْبَةِ الْمَادَّةِ الذَّائِبَةِ فِي الْمَحْلُولِ.",
+        "فِي الْكِيمِيَاءِ: مِقْدَارُ الْمَادَّةِ فِي وَحْدَةٍ مُعَيَّنَةٍ مِنَ الْمَحْلُولِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2963,7 +2975,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركز",
+        "https://sina.birzeit.edu/qabas/lemma/202001694"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "printed_headword": "تَرْكِيزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "رَكَّزَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u02_022",

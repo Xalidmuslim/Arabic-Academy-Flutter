@@ -70,3 +70,23 @@ class Printed80Test(unittest.TestCase):
                 self.assertTrue(row["book_references"])
                 self.assertEqual(row["source_provenance"]["cross_reference"], N(cross_ref))
                 self.assertNotIn("printed_source_example", row["example_evidence"])
+
+    def test_left_close_preserves_verse_boundary_and_cross_references(self):
+        rows = json.loads((D / "entries_bayna_print80_20261212.json").read_text())["entries"]
+        estate, skate = rows[6:8]
+        self.assertEqual((estate["arabic"], skate["arabic"]), (N("تَرِكَةٌ"), N("تَزَلَّجَ")))
+        self.assertIn(N("تِرْكَةٌ"), estate["grammar"][0])
+        self.assertIn(N("قَسَّمَ الْأَوْلَادُ"), estate["examples_ar"][0])
+        for file, entry_id, cross_ref in [
+            ("entries_level4_draft_01_02.json", "l4draft01_010", "رَكَّبَ"),
+            ("entries_level3_01_02.json", "l3u02_021", "رَكَّزَ"),
+            ("entries.json", "l2u02_001", "رَوَّحَ"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                row = next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+                self.assertEqual(row["source_provenance"]["cross_reference"], N(cross_ref))
+                self.assertNotIn("printed_source_example", row["example_evidence"])
+        row = next(r for r in json.loads((D / "entries.json").read_text())["entries"] if r["id"] == "l1u10_027")
+        self.assertTrue(row["book_references"])
+        self.assertEqual(row["example_evidence"], ["printed_source_example"] * 4 + ["editorial_example_i3rab_reviewed"])
+        self.assertTrue(row["examples_ar"][3].endswith(N("وَتَرَكُوكَ قَائِمًا﴾")))
