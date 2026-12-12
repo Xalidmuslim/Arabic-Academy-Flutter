@@ -75,3 +75,14 @@ class PrintedPage68Test(unittest.TestCase):
             e = next(e for e in json.loads((D / file).read_text())["entries"] if e["id"] == key)
             self.assertEqual(e["source_provenance"]["printed_headword"], N(printed))
             self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+
+    def test_p68_closing_keeps_verbal_refs_and_cross_page_bashar(self):
+        new = json.loads((D / "entries_bayna_print68_20261212.json").read_text())["entries"][12:15]
+        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بِشَارَةٌ","بَشَاشَةٌ","بَشَّرَ")])
+        self.assertEqual([x["source_provenance"].get("cross_reference") for x in new], [N("بَشَّرَ"),N("بَشَّ"),None])
+        self.assertEqual(new[2]["examples_ar"][1], N("يَا زَكَرِيَّا إِنَّا نُبَشِّرُكَ بِغُلَامٍ اسْمُهُ يَحْيَى."))
+        e = next(e for e in json.loads((D / "entries_bayna_textbook_v2u11_20261210.json").read_text())["entries"]
+                 if e["id"] == "bayna_textbook_v2u11_016")
+        self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["continued_on_printed_page"]), (68,69))
+        self.assertEqual(e["example_evidence"].count("printed_source_example"), 2)
+        self.assertEqual(e["examples_ar"][1], N("قَالَتْ لَهُمْ رُسُلُهُمْ إِنْ نَحْنُ إِلَّا بَشَرٌ مِثْلُكُمْ."))
