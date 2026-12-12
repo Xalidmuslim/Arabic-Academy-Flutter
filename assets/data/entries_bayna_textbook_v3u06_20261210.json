@@ -65,18 +65,22 @@
     {
       "id": "bayna_textbook_v3u06_016",
       "arabic": "تَفَاؤُلٌ",
-      "meaning_ar": "تَوَقُّعُ الْخَيْرِ أَوْ رَجَاءُ حُصُولِ نَتِيجَةٍ حَسَنَةٍ.",
+      "meaning_ar": "تَوَقُّعُ الْخَيْرِ وَالِاسْتِبْشَارُ بِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ لِـ«تَفَاءَلَ يَتَفَاءَلُ» عَلَى «تَفَاعُلٍ» مِنْ «ف ء ل»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَاعُلٍ» مِنْ «ف أ ل»: تَفَاءَلَ يَتَفَاءَلُ تَفَاؤُلًا. تُسْتَعْمَلُ الْبَاءُ مَعَ الْأَمْرِ الَّذِي يُرْجَى خَيْرُهُ."
       ],
       "examples_ar": [
+        "أَبْدَى الْفَرِيقُ تَفَاؤُلًا بِنَجَاحِ الْمَشْرُوعِ.",
         "تَحَدَّثَ الطَّالِبُ عَنْ مُسْتَقْبَلِهِ بِتَفَاؤُلٍ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«تَفَاؤُلٍ» مَجْرُورٌ بِالْبَاءِ. وَالتَّفَاؤُلُ تَوَقُّعٌ لِلْخَيْرِ، لَا حُكْمٌ بِوُقُوعِهِ. وَتُكْتَبُ هَمْزَتُهُ عَلَى وَاوٍ لِضَمِّهَا.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تَفَاءَلَ». «الْفَرِيقُ» فَاعِلٌ، وَ«تَفَاؤُلًا» مَفْعُولٌ بِهِ، وَالْبَاءُ حَرْفُ جَرٍّ فِي «بِنَجَاحِ». وَفِي الْمِثَالِ الْآخَرِ «بِتَفَاؤُلٍ» تَدُلُّ عَلَى كَيْفِيَّةِ التَّحَدُّثِ. «التَّفَاؤُلُ» تَوَقُّعُ الْخَيْرِ، وَلَيْسَ حُكْمًا بِأَنَّهُ سَيَقَعُ حَتْمًا.",
       "collocations": [
+        "تَفَاؤُلٌ بِالنَّجَاحِ",
+        "الدَّعْوَةُ إِلَى التَّفَاؤُلِ",
         "تَفَاؤُلٌ بِالْمُسْتَقْبَلِ"
       ],
       "synonyms": [
+        "اِسْتِبْشَارٌ: فِي تَوَقُّعِ الْخَيْرِ.",
         "تَوَقُّعُ الْخَيْرِ",
         "أَمَلٌ: فِي سِيَاقِ تَرَقُّبِ نَتِيجَةٍ حَسَنَةٍ."
       ],
@@ -85,7 +89,8 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -122,9 +127,31 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فأل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فأل",
+        "https://www.islamweb.net/ar/library/content/122/6076/فأل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَفَاؤُلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَفَاءَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u06_017",

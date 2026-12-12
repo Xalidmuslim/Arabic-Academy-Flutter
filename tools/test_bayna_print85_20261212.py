@@ -31,3 +31,15 @@ class Printed85Test(unittest.TestCase):
         self.assertEqual(noun["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertTrue(absent["book_references"])
         self.assertTrue(change["book_references"])
+
+    def test_right_middle_distinguishes_optimism_apple_and_avoidance(self):
+        hope = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_005")
+        optimism = get("entries_bayna_textbook_v3u06_20261210.json", "bayna_textbook_v3u06_016")
+        apples = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_007")
+        avoid = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_013")
+        self.assertEqual(hope["example_evidence"], ["printed_source_example"] * 3)
+        self.assertEqual(optimism["source_provenance"]["cross_reference"], N("تَفَاءَلَ"))
+        self.assertEqual(apples["source_provenance"]["printed_illustration"], "fruit_identifying_image")
+        self.assertEqual(apples["antonyms"], [])
+        self.assertEqual(avoid["examples_ar"][1], N("تَفَادَى الْعَدُوُّ دُخُولَ الْمَدِينَةِ خَوْفًا مِنَ الشَّعْبِ."))
+        self.assertTrue(avoid["book_references"])
