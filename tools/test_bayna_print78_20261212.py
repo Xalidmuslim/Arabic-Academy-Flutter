@@ -23,3 +23,16 @@ class Printed78Test(unittest.TestCase):
         self.assertEqual(d["source_provenance"]["cross_reference"], e["arabic"])
         self.assertNotEqual(d["id"], e["id"])
         self.assertIn(N("مِنَ التُّحَفِ"), e["examples_ar"][0])
+
+    def test_right_middle_keeps_causation_and_control_roles_separate(self):
+        a = read("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_035")
+        b = read("entries_level2_13_14.json", "l2u14_021")
+        c = read("entries_bayna_textbook_v3u07_20261210.json", "bayna_textbook_v3u07_013")
+        d = read("entries_bayna_print78_20261212.json", "bayna_print78_20261212_009")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertIn(N("مَا كُنْتُ أَخْشَاهُ"), a["examples_ar"][0])
+        self.assertEqual(b["source_provenance"]["cross_reference"], N("حَقَّقَ"))
+        self.assertEqual(c["source_provenance"]["cross_reference"], d["arabic"])
+        self.assertNotEqual(c["arabic"], d["arabic"])
+        self.assertIn(N("عَنْ بُعْدٍ"), d["examples_ar"][1])

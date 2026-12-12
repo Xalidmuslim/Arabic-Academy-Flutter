@@ -81,16 +81,17 @@
     {
       "id": "bayna_textbook_v3u07_013",
       "arabic": "تَحَكُّمٌ",
-      "meaning_ar": "قُدْرَةٌ عَلَى ضَبْطِ شَيْءٍ وَتَوْجِيهِهِ.",
+      "meaning_ar": "قُدْرَةٌ عَلَى ضَبْطِ شَيْءٍ وَتَوْجِيهِهِ أَوْ إِدَارَتِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «ح ك م»: تَحَكَّمَ يَتَحَكَّمُ تَحَكُّمًا. وَيَرِدُ مَعَ «فِي»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «ح ك م»: تَحَكَّمَ يَتَحَكَّمُ تَحَكُّمًا. وَيَرِدُ مَعَ «فِي» لِذِكْرِ مَا يُضْبَطُ."
       ],
       "examples_ar": [
         "تَعَلَّمَ اللَّاعِبُ التَّحَكُّمَ فِي حَرَكَتِهِ."
       ],
-      "usage_note_ar": "«اللَّاعِبُ» فَاعِلٌ، وَ«التَّحَكُّمَ» مَفْعُولٌ بِهِ. وَ«فِي حَرَكَتِهِ» تَدُلُّ عَلَى مَا يَضْبِطُهُ، لَا عَلَى سَبَبِ التَّحَكُّمِ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «تَحَكَّمَ». وَ«التَّحَكُّمَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ الْمُحَرَّرِ، وَ«فِي حَرَكَتِهِ» مُتَعَلِّقٌ بِالْمَصْدَرِ. الْمَصْدَرُ «تَحَكُّمٌ» بِضَمِّ الْكَافِ الْمُشَدَّدَةِ، وَالْفِعْلُ «تَحَكَّمَ» بِفَتْحِهَا.",
       "collocations": [
         "التَّحَكُّمُ فِي الْحَرَكَةِ",
+        "التَّحَكُّمُ عَنْ بُعْدٍ",
         "فَقْدُ التَّحَكُّمِ"
       ],
       "synonyms": [
@@ -102,7 +103,7 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -141,7 +142,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حكم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَحَكُّمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَحَكَّمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u07_019",

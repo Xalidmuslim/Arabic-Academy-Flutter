@@ -1102,16 +1102,18 @@
     {
       "id": "l4independent_20261025_b_035",
       "arabic": "تَحَقَّقَ",
-      "meaning_ar": "ثَبَتَتْ صِحَّتُهُ أَوْ صَارَ حَقِيقَةً بَعْدَ أَنْ كَانَ مُتَوَقَّعًا.",
+      "meaning_ar": "حَدَثَ فِعْلًا وَصَارَ وَاقِعًا بَعْدَ أَنْ كَانَ مُنْتَظَرًا أَوْ مُحْتَمَلًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ عَلَى «تَفَعَّلَ» مِنْ «ح ق ق». الْمُضَارِعُ «يَتَحَقَّقُ»، وَالْمَصْدَرُ «تَحَقُّقٌ»، وَالْأَمْرُ «تَحَقَّقْ»، وَاسْمُ الْفَاعِلِ «مُتَحَقِّقٌ».",
-        "يَرِدُ لَازِمًا فِي «تَحَقَّقَ الْهَدَفُ»، وَيُسْتَعْمَلُ مَعَ «مِنْ» فِي «تَحَقَّقَ مِنْ صِحَّةِ الْخَبَرِ»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ عَلَى «تَفَعَّلَ» مِنْ «ح ق ق»: تَحَقَّقَ، يَتَحَقَّقُ، تَحَقُّقٌ، تَحَقَّقْ. وَاسْمُ الْفَاعِلِ «مُتَحَقِّقٌ».",
+        "يَرِدُ لَازِمًا فِي الْوُقُوعِ، وَمَعَ «مِنْ» فِي التَّثَبُّتِ."
       ],
       "collocations": [
         "تَحَقَّقَ الْهَدَفُ",
+        "تَحَقَّقَ مِنْ صِحَّةِ الْخَبَرِ",
         "تَحَقَّقَ مِنَ الْخَبَرِ"
       ],
       "examples_ar": [
+        "تَحَقَّقَ مَا كُنْتُ أَخْشَاهُ؛ فَقَدْ طَلَّقَ الشَّابُّ زَوْجَتَهُ.",
         "تَحَقَّقَ الْهَدَفُ بَعْدَ جُهْدٍ.",
         "تَحَقَّقَ الطَّالِبُ مِنْ صِحَّةِ الْمَعْلُومَةِ."
       ],
@@ -1120,11 +1122,14 @@
         "وَقَعَ: فِيمَا صَارَ حَقِيقَةً.",
         "تَأَكَّدَ مِنْ: فِي فَحْصِ صِحَّةِ الشَّيْءِ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [
-        "تَأَكَّدَ مِنْ صِحَّةِ خَبَرٍ بِفَحْصِ أَدِلَّتِهِ وَمَصْدَرِهِ."
+      "antonyms": [
+        "لَمْ يَقَعْ: مُقَابِلٌ سِيَاقِيٌّ فِي الْحُدُوثِ.",
+        "تَسَرَّعَ فِي الْحُكْمِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّثَبُّتِ."
       ],
-      "usage_note_ar": "«حَقَّقَ هَدَفَهُ» يُسْنَدُ إِلَى مَنْ أَنْجَزَ الْهَدَفَ، وَ«تَحَقَّقَ هَدَفُهُ» يُسْنَدُ إِلَى الْهَدَفِ. وَ«تَحَقَّقَ مِنَ الْخَبَرِ» يَدُلُّ عَلَى التَّثَبُّتِ مِنْ صِحَّتِهِ.",
+      "additional_meanings_ar": [
+        "تَأَكَّدَ مِنْ صِحَّةِ خَبَرٍ بِفَحْصِ أَدِلَّتِهِ وَمَصْدَرِهِ."
+      ],
+      "usage_note_ar": "«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ رَفْعٍ فَاعِلُ «تَحَقَّقَ»، وَ«زَوْجَتَهُ» مَفْعُولٌ بِهِ لِـ«طَلَّقَ». وَفِي مِثَالِ الطَّالِبِ «مِنْ صِحَّةِ» مُتَعَلِّقٌ بِـ«تَحَقَّقَ». لَا يُسَاوِي «تَحَقَّقَ الْهَدَفُ» قَوْلَنَا «حَقَّقَ الشَّخْصُ الْهَدَفَ».",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1145,6 +1150,30 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقق"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَحَقَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
