@@ -5,17 +5,19 @@
       "arabic": "بَاطِنٌ",
       "meaning_ar": "دَاخِلُ الشَّيْءِ، فِي مُقَابَلَةِ مَا يَقَعُ عَلَى سَطْحِهِ أَوْ خَارِجَهُ.",
       "additional_meanings_ar": [
+        "مَا خَفِيَ مِنْ أَمْرٍ أَوْ لَمْ يَطَّلِعْ عَلَيْهِ النَّاسُ.",
+        "«الْبَاطِنُ» مِنْ أَسْمَاءِ اللَّهِ الْحُسْنَى، وَيَرِدُ مَعَ «الظَّاهِرِ» فِي سُورَةِ الْحَدِيدِ؛ لَا يُحْمَلُ عَلَى مَعْنَى دَاخِلِ الْأَجْسَامِ.",
         "مَا خَفِيَ مِنْ أَمْرٍ أَوْ مِنْ مَعْنًى."
       ],
       "grammar": [
-        "صِفَةٌ وَاسْمٌ عَلَى «فَاعِلٍ» مِنْ «ب ط ن»، مُقَابِلٌ لِـ«ظَاهِرٍ». الْمُؤَنَّثُ «بَاطِنَةٌ»، وَفِي جَمْعِهِ «بَوَاطِنُ»."
+        "صِفَةٌ وَاسْمٌ عَلَى «فَاعِلٍ» مِنْ «ب ط ن»، مُقَابِلٌ لِـ«ظَاهِرٍ» فِي وَصْفِ الْأَشْيَاءِ. الْمُؤَنَّثُ «بَاطِنَةٌ»، وَمِنْ جُمُوعِهِ «بَوَاطِنُ»."
       ],
       "synonyms": [
         "دَاخِلٌ: فِي وَصْفِ الْمَكَانِ.",
         "خَفِيٌّ: فِيمَا لَا يَظْهَرُ مِنَ الْأَمْرِ."
       ],
       "antonyms": [
-        "ظَاهِرٌ",
+        "ظَاهِرٌ: فِي وَصْفِ الْأَشْيَاءِ وَالْأُمُورِ، لَا عَلَى أَنَّهُ ضِدٌّ لِاسْمِ اللَّهِ.",
         "سَطْحٌ: فِي مُقَابَلَةِ دَاخِلِ الْأَرْضِ فَقَطْ."
       ],
       "collocations": [
@@ -23,10 +25,13 @@
         "ظَاهِرُ الْأَمْرِ وَبَاطِنُهُ"
       ],
       "examples_ar": [
+        "يَخْرُجُ الْمَاءُ مِنْ بَاطِنِ الْأَرْضِ.",
+        "هُوَ الْأَوَّلُ وَالْآخِرُ وَالظَّاهِرُ وَالْبَاطِنُ.",
+        "وَذَرُوا ظَاهِرَ الْإِثْمِ وَبَاطِنَهُ.",
         "تُوجَدُ طَبَقَاتٌ صَخْرِيَّةٌ فِي بَاطِنِ الْأَرْضِ.",
         "لَا نَعْرِفُ بَاطِنَ الْأَمْرِ."
       ],
-      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «بَاطِنِ» مَجْرُورٌ بِـ«فِي»، وَفِي الثَّانِي «بَاطِنَ» مَفْعُولٌ بِهِ. وَ«بَاطِنُ الْأَرْضِ» مَا كَانَ تَحْتَ سَطْحِهَا، وَلَا يُرَادُ بِهِ الْمَرْكَزُ وَحْدَهُ.",
+      "usage_note_ar": "«الْمَاءُ» فَاعِلٌ، وَ«بَاطِنِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. فِي «ظَاهِرَ الْإِثْمِ وَبَاطِنَهُ» الثَّانِي مَعْطُوفٌ عَلَى الْأَوَّلِ الْمَنْصُوبِ. «الْبَاطِنُ» فِي آيَةِ الْحَدِيدِ مَرْفُوعٌ وَهُوَ اسْمُ اللَّهِ فِي ذَلِكَ السِّيَاقِ؛ لَا يُخْلَطُ بِالْمَعْنَيَيْنِ الْآخَرَيْنِ. وَفِي الْمِثَالَيْنِ الْمُحَرَّرَيْنِ «طَبَقَاتٌ» فَاعِلٌ وَ«بَاطِنَ الْأَمْرِ» مَفْعُولٌ بِهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -60,15 +65,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura57-aya3.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya120.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بطن"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 68,
+        "printed_page": 64,
+        "printed_headword": "بَاطِن",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 68,
+        "printed_page": 64,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_013",

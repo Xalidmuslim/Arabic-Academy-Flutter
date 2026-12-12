@@ -44,3 +44,20 @@ class PrintedPage64OpeningTest(unittest.TestCase):
         self.assertEqual(peas["source_provenance"]["cross_reference"], N("بِسِلَّة"))
         self.assertEqual(powder["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertEqual(high["example_evidence"].count("printed_source_example"), 2)
+
+    def test_left_column_headwords_keep_textbook_sources(self):
+        scoped = [
+            ("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_056", "بَاشَرَ", 2),
+            ("entries_bayna_textbook_v4u02_20261211.json", "bayna_textbook_v4u02_022", "بَاطِل", 2),
+            ("entries_bayna_textbook_v4u16_20261212.json", "bayna_textbook_v4u16_011", "بَاطِن", 3),
+            ("entries.json", "l1u3_038", "بَاعَ", 1),
+        ]
+        for file, ident, head, count in scoped:
+            entries = json.loads((D / file).read_text())["entries"]
+            row = next(e for e in entries if e["id"] == ident)
+            self.assertEqual(row["source_provenance"]["printed_headword"], N(head))
+            self.assertEqual(row["source_provenance"]["pdf_page"], 68)
+            self.assertEqual(row["example_evidence"].count("printed_source_example"), count)
+            self.assertEqual(len(row["examples_ar"]), len(row["example_evidence"]))
+            if ident != "l4independent_20261025_b_056":
+                self.assertTrue(row["book_references"])
