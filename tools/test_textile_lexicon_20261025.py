@@ -130,7 +130,7 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertEqual(e["source_provenance"]["printed_page"], 64)
                 self.assertEqual(e["source_provenance"]["pdf_page"], 68)
                 self.assertEqual(e["sources"], [
-                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلي",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلو",
                     "https://lisan.digital/ar/kok/بول/sozluk/kitab_ayn",
                 ])
             else:

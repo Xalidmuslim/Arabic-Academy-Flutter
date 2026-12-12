@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print65_20261212_001",
+      "arabic": "بَامِيَةٌ",
+      "meaning_ar": "نَبَاتٌ زِرَاعِيٌّ تُؤْكَلُ ثِمَارُهُ الْقَرْنِيَّةُ بَعْدَ طَبْخِهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُؤَنَّثٌ يُطْلَقُ عَلَى النَّبَاتِ وَثِمَارِهِ فِي الِاسْتِعْمَالِ الْغِذَائِيِّ. وَعِنْدَ عَدِّ الثِّمَارِ يُقَالُ «قَرْنٌ مِنَ الْبَامِيَةِ» وَ«قُرُونُ الْبَامِيَةِ»."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "قُرُونُ الْبَامِيَةِ",
+        "طَبْخُ الْبَامِيَةِ"
+      ],
+      "examples_ar": [
+        "طَبَخَتْ مَرْيَمُ الْبَامِيَةَ مَعَ الطَّمَاطِمِ."
+      ],
+      "usage_note_ar": "«مَرْيَمُ» فَاعِلٌ وَ«الْبَامِيَةَ» مَفْعُولٌ بِهِ، وَ«الطَّمَاطِمِ» مُضَافٌ إِلَيْهِ بَعْدَ الظَّرْفِ «مَعَ». «الْخُضْرَوَاتُ» اسْمٌ أَعَمُّ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ النَّبَاتِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "printed_headword": "بَامِيَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البامية",
+        "https://mc.dlib.nyu.edu/files/books/aub_aco001853/aub_aco001853_lo.pdf#page=88"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page65_editorial"
+    }
+  ]
+}

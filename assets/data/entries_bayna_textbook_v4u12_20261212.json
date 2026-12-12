@@ -136,9 +136,9 @@
     {
       "id": "bayna_textbook_v4u12_012",
       "arabic": "بَالَى",
-      "meaning_ar": "اِكْتَرَثَ بِالْأَمْرِ وَاهْتَمَّ بِهِ.",
+      "meaning_ar": "اِهْتَمَّ بِأَمْرٍ وَأَعْطَاهُ اعْتِبَارًا.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» فِي مَادَّةِ «ب ل و»، وَهُوَ نَاقِصٌ. الْمَاضِي «بَالَى»، وَالْمُضَارِعُ «يُبَالِي»، وَالْأَمْرُ «بَالِ»، وَالْمَصْدَرُ «مُبَالَاةٌ»، وَاسْمُ الْفَاعِلِ «مُبَالٍ». يَتَعَدَّى إِلَى مَا يَهْتَمُّ بِهِ بِالْبَاءِ، وَيَرِدُ بَعْدَهُ الْمَصْدَرُ الْمُؤَوَّلُ."
+        "فِعْلٌ نَاقِصٌ عَلَى «فَاعَلَ» فِي مَادَّةِ «ب ل و»؛ «بَالَى يُبَالِي مُبَالَاةً»، وَالْأَمْرُ «بَالِ»، وَاسْمُ الْفَاعِلِ «مُبَالٍ». يَتَعَدَّى بِالْبَاءِ، وَوَرَدَ مُتَعَدِّيًا بِنَفْسِهِ."
       ],
       "synonyms": [
         "اِكْتَرَثَ بِـ",
@@ -149,13 +149,17 @@
         "أَهْمَلَ: إِذَا ظَهَرَ عَدَمُ الِاهْتِمَامِ فِي التَّصَرُّفِ."
       ],
       "collocations": [
+        "لَا يُبَالِي بِالتَّعَبِ",
+        "لَمْ يُبَالِ بِالْأَمْرِ",
         "لَا يُبَالِي بِالنَّقْدِ",
         "عَدَمُ الْمُبَالَاةِ"
       ],
       "examples_ar": [
+        "رَجُلٌ نَشِيطٌ لَا يُبَالِي بِالتَّعَبِ.",
+        "لَا أُبَالِي بِكَيْدِ أَعْدَائِي.",
         "لَمْ يُبَالِ سَعِيدٌ بِكَلَامِ الْحَاسِدِينَ."
       ],
-      "usage_note_ar": "«لَا يُبَالِي» مَرْفُوعٌ إِذَا كَانَتْ «لَا» نَافِيَةً، وَ«لَمْ يُبَالِ» مَجْزُومٌ بِحَذْفِ الْيَاءِ. وَفِي الْمِثَالِ «سَعِيدٌ» فَاعِلٌ وَ«كَلَامِ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ. وَفِي الدَّرْسِ «أَنْ يُعْطِيَهُ» مَصْدَرٌ مُؤَوَّلٌ يَدُلُّ عَلَى مَا لَا يَكْتَرِثُ بِهِ.",
+      "usage_note_ar": "لَا يُشْتَرَطُ النَّفْيُ، وَإِنْ كَثُرَ «لَا يُبَالِي» فِي الِاسْتِعْمَالِ. «لَا» النَّافِيَةُ لَا تَجْزِمُ؛ فَتَثْبُتُ الْيَاءُ فِي «لَا يُبَالِي» وَ«لَا أُبَالِي»، وَتُحْذَفُ فِي «لَمْ يُبَالِ» لِلْجَزْمِ. «نَشِيطٌ» نَعْتٌ مَرْفُوعٌ، وَ«بِكَيْدِ» جَارٌّ وَمَجْرُورٌ وَ«أَعْدَائِي» مُضَافٌ إِلَيْهِ. وَلَا يُخْلَطُ «بَالَى» بِـ«بَلِيَ الثَّوْبُ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -190,14 +194,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلو",
+        "https://ar.wikisource.org/wiki/لسان_العرب_:_برنك-",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلو"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "printed_headword": "بَالَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u12_013",
