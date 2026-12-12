@@ -21,3 +21,15 @@ class Printed76Test(unittest.TestCase):
         self.assertEqual(b["example_evidence"],["printed_source_example"]*2)
         self.assertEqual(c["source_provenance"]["cross_reference"],N("بَرَّدَ"))
         self.assertEqual(d["examples_ar"][0],N("﴿فَتَبَسَّمَ ضَاحِكًا مِنْ قَوْلِهَا﴾"))
+
+    def test_right_middle_preserves_distinct_homographs_and_the_printed_variant(self):
+        a=read("entries_bayna_textbook_v4u06_20261211.json","bayna_textbook_v4u06_007")
+        b=read("entries_bayna_print76_20261212.json","bayna_print76_20261212_006")
+        c=read("entries_bayna_print76_20261212.json","bayna_print76_20261212_007")
+        d=read("entries_bayna_textbook_v4u01_20261210.json","bayna_textbook_v4u01_021")
+        self.assertIn(N("تَبِعَ دِينَكُمْ"),a["examples_ar"][2])
+        self.assertIn(N("لَكُمْ تَبَعًا"),b["examples_ar"][0])
+        self.assertIn(N("الْكُوفَةِ"),b["usage_note_ar"])
+        self.assertEqual(c["arabic"],N("تَبِعَةٌ"))
+        self.assertEqual(d["arabic"],N("تَبْغٌ"))
+        self.assertEqual(d["source_provenance"]["printed_headword"],N("تِبْغٌ"))
