@@ -66,23 +66,26 @@
       "arabic": "تَامٌّ",
       "meaning_ar": "كَامِلٌ لَمْ يَبْقَ فِيهِ نَقْصٌ بِالنِّسْبَةِ إِلَى مَا يُرَادُ مِنْهُ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «تَمَّ يَتِمُّ»، وَجَذْرُهُ «ت م م». أُدْغِمَتِ الْمِيمَانِ فَصَارَ «تَامٌّ». الْمُؤَنَّثُ «تَامَّةٌ»، وَالْجَمْعُ «تَامُّونَ» وَ«تَامَّاتٌ» حَيْثُ يَصِحُّ الْجَمْعُ."
+        "اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «تَمَّ يَتِمُّ»، وَجَذْرُهُ «ت م م». أُدْغِمَتِ الْمِيمَانِ فَصَارَ «تَامٌّ». الْمُؤَنَّثُ «تَامَّةٌ»، وَالْجَمْعُ «تَامُّونَ» وَ«تَامَّاتٌ» حَيْثُ يَصِحُّ الْجَمْعُ."
       ],
       "synonyms": [
-        "كَامِلٌ: فِي اسْتِيفَاءِ مَا يَلْزَمُ."
+        "كَامِلٌ: فِي اسْتِيفَاءِ مَا يَلْزَمُ.",
+        "وَافٍ: فِيمَا يَفِي بِالْمَقْصُودِ."
       ],
       "antonyms": [
         "نَاقِصٌ: فِيمَا فَاتَهُ بَعْضُ مَا يَلْزَمُ."
       ],
       "collocations": [
+        "عِلْمٌ تَامٌّ",
         "وُضُوحٌ تَامٌّ",
         "مُوَافَقَةٌ تَامَّةٌ"
       ],
       "examples_ar": [
+        "كَانَ عَلَى عِلْمٍ تَامٍّ بِمَا حَدَثَ، لَكِنَّهُ لَمْ يُخْبِرْنَا.",
         "قَدَّمَ الْمُعَلِّمُ شَرْحًا تَامًّا لِلْمَسْأَلَةِ.",
         "وَصَلَتِ الْوَثِيقَةُ تَامَّةً لَا يَنْقُصُهَا شَيْءٌ."
       ],
-      "usage_note_ar": "تَبْقَى شَدَّةُ الْمِيمِ فِي «تَامٌّ» وَ«تَامَّةٌ». وَفِي «شَرْحٌ تَامٌّ» يُرَادُ أَنَّهُ اسْتَوْفَى مَا يَلْزَمُ؛ وَلَا يَلْزَمُ أَنْ يَكُونَ طَوِيلًا.",
+      "usage_note_ar": "فِي شَاهِدِ الْمُعْجَمِ «تَامٍّ» نَعْتٌ مَجْرُورٌ لِـ«عِلْمٍ»، وَ«يُخْبِرْنَا» مَجْزُومٌ بِـ«لَمْ». وَفِي الْأَمْثِلَةِ الْمُحَرَّرَةِ «تَامًّا» نَعْتٌ لِـ«شَرْحًا»، وَ«تَامَّةً» حَالٌ لِلْوَثِيقَةِ. وَبَقَاءُ شَدَّةِ الْمِيمِ لَازِمٌ فِي الصِّيغَتَيْنِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -117,12 +120,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تمم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=187",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تمم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقص"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَامٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u07_018",

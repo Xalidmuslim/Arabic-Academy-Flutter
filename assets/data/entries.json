@@ -3490,21 +3490,31 @@
     {
       "id": "level1_topic1_040",
       "arabic": "تَبَادَلَ",
-      "meaning_ar": "أَعْطَى كُلُّ وَاحِدٍ مِنْ شَخْصَيْنِ شَيْئًا لِلْآخَرِ.",
-      "synonyms": [],
+      "meaning_ar": "أَعْطَى كُلُّ طَرَفٍ شَيْئًا لِلطَّرَفِ الْآخَرِ وَأَخَذَ مِنْهُ شَيْئًا مُقَابِلَهُ.",
+      "synonyms": [
+        "بَادَلَ: فِي إِعْطَاءِ شَيْءٍ وَأَخْذِ غَيْرِهِ، مَعَ اخْتِلَافِ التَّرْكِيبِ.",
+        "تَشَاوَرَ: فِي تَبَادُلِ الرَّأْيِ."
+      ],
       "antonyms": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَتَبَادَلُ؛ الْأَمْرُ تَبَادَلْ"
+        "فِعْلٌ مِنْ «ب د ل» عَلَى «تَفَاعَلَ» لِلْمُشَارَكَةِ. الْمَاضِي «تَبَادَلَ»، وَالْمُضَارِعُ «يَتَبَادَلُ»، وَالْمَصْدَرُ «تَبَادُلٌ»، وَالْأَمْرُ «تَبَادَلْ»، وَاسْمُ الْفَاعِلِ «مُتَبَادِلٌ». يَتَعَدَّى إِلَى الشَّيْءِ الْمُتَبَادَلِ، وَيُذْكَرُ الطَّرَفُ الْآخَرُ مَعَ «مَعَ» إِذَا لَمْ يَدْخُلْ فِي الْفَاعِلِ."
       ],
       "collocations": [
-        "تَبَادَلَ التَّحِيَّةَ"
+        "تَبَادَلَ التَّحِيَّةَ",
+        "تَبَادَلَ الْهَدَايَا"
       ],
       "examples_ar": [
+        "تَبَادَلَ الْجَيْشَانِ الْأَسْرَى.",
+        "تَبَادُلُ الْهَدَايَا يُقَوِّي الرَّوَابِطَ وَالصِّلَاتِ.",
         "تَبَادَلَ الطَّالِبَانِ الْأَسْئِلَةَ."
       ],
-      "usage_note_ar": "يَحْدُثُ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ.",
-      "additional_meanings_ar": [],
-      "sources": [],
+      "usage_note_ar": "«الْجَيْشَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«الْأَسْرَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ. وَفِي «تَبَادُلُ الْهَدَايَا» «تَبَادُلُ» مَصْدَرٌ مُبْتَدَأٌ، لَا فِعْلٌ. وَلَا يَكُونُ الْعَطَاءُ مِنْ طَرَفٍ وَاحِدٍ تَبَادُلًا.",
+      "additional_meanings_ar": [
+        "تَبَادَلَ مَعَهُ الرَّأْيَ: تَشَاوَرَا وَأَطْلَعَ كُلٌّ مِنْهُمَا الْآخَرَ عَلَى رَأْيِهِ."
+      ],
+      "sources": [
+        "https://www.docdroid.net/file/download/refpsOD/maagm-allgh-alaarby-almaaasr-pdf.pdf#page=173"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -3513,7 +3523,31 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 40,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَبَادَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "level1_topic1_041",

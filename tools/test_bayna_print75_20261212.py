@@ -35,3 +35,18 @@ class Printed75Test(unittest.TestCase):
         self.assertEqual(c["arabic"],N("تَالٍ"))
         self.assertEqual(c["example_evidence"],["printed_source_example"]*3)
         self.assertIn(N("وَبِالتَّالِي"),c["examples_ar"][2])
+
+    def test_left_opening_keeps_the_quoted_verse_and_noun_example_scoped(self):
+        a=read("entries_adjectives_context_20261025.json","ind_adjective_context_20261025_051")
+        b=read("entries_bayna_textbook_v2u07_20261210.json","bayna_textbook_v2u07_017")
+        c=read("entries_bayna_print75_20261212.json","bayna_print75_20261212_011")
+        d=read("entries.json","level1_topic1_040")
+        for r in (a,b,c,d):
+            self.assertEqual((r["source_provenance"]["printed_page"],r["source_provenance"]["pdf_page"]),(75,79))
+        self.assertIn(N("لَا تَشْتَرِ"),a["examples_ar"][1])
+        self.assertIn(N("عِلْمٍ تَامٍّ"),b["examples_ar"][0])
+        self.assertIn(N("يَتِيهُ"),c["grammar"][0])
+        self.assertIn(N("يَتُوهُ"),c["grammar"][0])
+        self.assertEqual(c["examples_ar"][1],N("﴿يَتِيهُونَ فِي الْأَرْضِ فَلَا تَأْسَ عَلَى الْقَوْمِ الْفَاسِقِينَ﴾"))
+        self.assertTrue(d["examples_ar"][1].startswith(N("تَبَادُلُ الْهَدَايَا")))
+        self.assertEqual(d["source_chapter_order"],40)
