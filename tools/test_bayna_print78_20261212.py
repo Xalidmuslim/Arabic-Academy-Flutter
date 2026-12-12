@@ -93,3 +93,17 @@ class Printed78Test(unittest.TestCase):
         self.assertEqual(d["source_provenance"]["cross_reference"], N("خَطَّطَ"))
         self.assertEqual(c["examples_ar"][1], N("﴿وَقَالُوا إِنْ نَتَّبِعِ الْهُدَى مَعَكَ نُتَخَطَّفْ مِنْ أَرْضِنَا﴾"))
         self.assertIn(N("مَجْزُومٌ مَبْنِيٌّ لِلْمَجْهُولِ"), c["usage_note_ar"])
+
+    def test_left_lower_distinguishes_release_from_lag_and_printed_legacy_wording(self):
+        a = read("entries_nouns_commerce_20261025.json", "ind_noun_commerce_20261026_030")
+        b = read("entries_bayna_textbook_v4u10_20261211.json", "bayna_textbook_v4u10_012")
+        c = read("entries_level2_09_10.json", "l2u10_026")
+        d = read("entries_bayna_textbook_v4u02_20261211.json", "bayna_textbook_v4u02_024")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertEqual(a["source_provenance"]["cross_reference"], N("خَفَّضَ"))
+        self.assertEqual(b["source_provenance"]["cross_reference"], c["arabic"])
+        self.assertIn(N("مِنَ الْقَيْدِ"), c["examples_ar"][0])
+        self.assertIn(N("طَالِبَانِ"), d["examples_ar"][0])
+        self.assertIn(N("إِعَاقَةٌ ذِهْنِيَّةٌ"), d["usage_note_ar"])
+        self.assertEqual(d["example_evidence"][:3], ["printed_source_example"] * 3)

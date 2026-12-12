@@ -3411,20 +3411,32 @@
     {
       "id": "l2u10_026",
       "arabic": "تَخَلَّصَ",
-      "meaning_ar": "أَبْعَدَ عَنْ نَفْسِهِ شَيْئًا لَا يُرِيدُ بَقَاءَهُ.",
+      "meaning_ar": "أَفْلَتَ مِنْ قَيْدٍ أَوْ نَجَا مِمَّا كَانَ يَحْبِسُهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَخَلَّصُ"
+        "فِعْلٌ لَازِمٌ مِنْ «خ ل ص» عَلَى «تَفَعَّلَ»: تَخَلَّصَ، يَتَخَلَّصُ، تَخَلُّصٌ، تَخَلَّصْ. وَاسْمُ الْفَاعِلِ «مُتَخَلِّصٌ». يُذْكَرُ مَا يَتَخَلَّصُ مِنْهُ بَعْدَ «مِنْ»."
       ],
       "collocations": [
-        "تَخَلَّصَ مِنَ النُّفَايَاتِ"
+        "تَخَلَّصَ مِنَ الْقَيْدِ",
+        "تَخَلَّصَ مِنْ عَادَةٍ",
+        "تَخَلَّصَ مِنَ النُّفَايَاتِ"
       ],
       "examples_ar": [
-        "تَخَلَّصْنَا مِنَ الْأَشْيَاءِ التَّالِفَةِ."
+        "تَخَلَّصَ السَّجِينُ مِنَ الْقَيْدِ.",
+        "عَلَى الْمُسْلِمِ التَّخَلُّصُ مِنَ الْعَادَاتِ السَّيِّئَةِ.",
+        "تَخَلَّصْنَا مِنَ الْأَشْيَاءِ التَّالِفَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَفْلَتَ: فِي النَّجَاةِ مِنَ الْقَيْدِ.",
+        "تَرَكَ: فِي الْعَادَاتِ وَالْأَشْيَاءِ غَيْرِ الْمَرْغُوبِ فِيهَا."
+      ],
+      "antonyms": [
+        "بَقِيَ مُقَيَّدًا: مُقَابِلٌ سِيَاقِيٌّ لِلْإِفْلَاتِ.",
+        "تَمَسَّكَ بِهِ: مُقَابِلٌ سِيَاقِيٌّ لِتَرْكِ الشَّيْءِ."
+      ],
+      "usage_note_ar": "«السَّجِينُ» فَاعِلٌ وَ«مِنَ الْقَيْدِ» مُتَعَلِّقٌ بِالْفِعْلِ. وَفِي الشَّاهِدِ الثَّانِي «التَّخَلُّصُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«عَلَى الْمُسْلِمِ» خَبَرٌ مُقَدَّمٌ. وَفِي مِثَالِ «تَخَلَّصْنَا» الضَّمِيرُ «نَا» فَاعِلٌ.",
+      "additional_meanings_ar": [
+        "تَرَكَ شَيْئًا غَيْرَ مَرْغُوبٍ فِيهِ أَوْ أَزَالَهُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3448,7 +3460,33 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلص"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَخَلَّصَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u10_027",
