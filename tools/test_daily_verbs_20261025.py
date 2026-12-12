@@ -930,6 +930,9 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قسم",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya49.html",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_057":
+                self.assertEqual(e["source_provenance"]["printed_page"], 87)
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/تَقَلَّبَ?exact_search=true"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

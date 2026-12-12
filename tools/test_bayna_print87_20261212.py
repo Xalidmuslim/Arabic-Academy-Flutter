@@ -30,3 +30,15 @@ class Printed87Test(unittest.TestCase):
     def test_runtime_corpus_includes_page_87(self):
         manifest = json.loads((D / "corpus_manifest.json").read_text())
         self.assertIn("assets/data/entries_bayna_print87_20261212.json", manifest["files"])
+
+    def test_right_middle_distinguishes_the_quranic_form_from_the_dictionary_headword(self):
+        divide = get("entries_bayna_textbook_v4u09_20261211.json", "bayna_textbook_v4u09_016")
+        investigate = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_007")
+        break_apart = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_008")
+        turn = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_057")
+        self.assertEqual(divide["source_provenance"]["cross_reference"], N("قَسَّمَ"))
+        self.assertIn(N("تَقَصَّى جَمِيعَ جَوَانِبِ الْقَضِيَّةِ"), investigate["examples_ar"][0])
+        self.assertEqual(break_apart["source_provenance"]["quran_example_scope"], "related_form_ii_not_headword")
+        self.assertIn(N("وَتُقَطِّعُوا أَرْحَامَكُمْ"), break_apart["examples_ar"][1])
+        self.assertEqual(turn["examples_ar"][1], N("يَتَقَلَّبُ الْمَرِيضُ كَثِيرًا عَلَى فِرَاشِهِ."))
+        self.assertTrue(divide["book_references"])
