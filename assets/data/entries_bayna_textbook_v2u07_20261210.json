@@ -217,26 +217,27 @@
     {
       "id": "bayna_textbook_v2u07_024",
       "arabic": "جُزْءٌ",
-      "meaning_ar": "بَعْضُ الشَّيْءِ، أَوْ قِسْمٌ مِنْ أَقْسَامِهِ.",
+      "meaning_ar": "قِسْمٌ مِنْ شَيْءٍ أَوْ بَعْضُهُ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ج ز أ»، وَجَمْعُ التَّكْسِيرِ «أَجْزَاءٌ»، وَالْمُثَنَّى «جُزْآنِ» وَ«جُزْأَيْنِ».",
-        "يَرِدُ مُضَافًا، نَحْوَ «جُزْءُ الْكِتَابِ»، أَوْ مَتْبُوعًا بِـ«مِنْ»، نَحْوَ «جُزْءٌ مِنَ الْكِتَابِ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ج ز ء»، وَهُوَ مَهْمُوزُ اللَّامِ. الْمُثَنَّى «جُزْآنِ»، وَالْجَمْعُ «أَجْزَاءٌ»."
       ],
       "synonyms": [
-        "قِسْمٌ وَبَعْضٌ: فِيمَا لَيْسَ كُلَّ الشَّيْءِ."
+        "قِسْمٌ وَبَعْضٌ: فِي مُقَابَلَةِ مَا يَشْمَلُ الْجَمِيعَ."
       ],
       "antonyms": [
-        "كُلٌّ: فِي مُقَابَلَةِ الْبَعْضِ."
+        "كُلٌّ: مُقَابِلٌ فِي عِلَاقَةِ الْجُزْءِ بِالْكُلِّ."
       ],
       "collocations": [
-        "جُزْءٌ مِنَ النَّصِّ",
-        "أَجْزَاءُ الْكِتَابِ"
+        "جُزْءٌ مِنَ الْكِتَابِ",
+        "أَجْزَاءُ الْكِتَابِ",
+        "جُزْءٌ مِنَ النَّصِّ"
       ],
       "examples_ar": [
+        "لِكُلِّ بَابٍ مِنْهُمْ جُزْءٌ مَقْسُومٌ",
         "قَرَأْتُ جُزْءًا مِنَ الْكِتَابِ.",
         "يَتَأَلَّفُ الْكِتَابُ مِنْ ثَلَاثَةِ أَجْزَاءٍ."
       ],
-      "usage_note_ar": "تُكْتَبُ هَمْزَةُ «جُزْءٌ» عَلَى السَّطْرِ بَعْدَ الزَّايِ السَّاكِنَةِ؛ وَفِي النَّصْبِ «جُزْءًا». وَقَدْ يُرَادُ بِـ«جُزْءٍ مِنَ الْقُرْآنِ» قَدْرٌ مِنْهُ، أَوْ جُزْءٌ مُعَيَّنٌ إِذَا دَلَّ السِّيَاقُ عَلَى التَّقْسِيمِ الْمَعْرُوفِ.",
+      "usage_note_ar": "«لِكُلِّ بَابٍ» خَبَرٌ مُقَدَّمٌ، وَ«جُزْءٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«مَقْسُومٌ» نَعْتٌ. وَ«جُزْءًا» مَفْعُولٌ بِهِ، وَ«أَجْزَاءٍ» مُضَافٌ إِلَيْهِ. الْهَمْزَةُ فِي «جُزْءٍ» مُفْرَدَةٌ بَعْدَ الزَّايِ السَّاكِنَةِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -271,13 +272,41 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزأ",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya44.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=174",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزء",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=175"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "printed_headword": "جُزْءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "15:44",
+        "printed_plural": "أَجْزَاءٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u07_026",

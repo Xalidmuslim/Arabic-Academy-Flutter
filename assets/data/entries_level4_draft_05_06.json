@@ -1942,24 +1942,25 @@
       "arabic": "جَزَاءٌ",
       "meaning_ar": "مَا يُقَابَلُ بِهِ الْعَمَلُ مِنْ ثَوَابٍ أَوْ عِقَابٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» بَعْدَ الْإِعْلَالِ، مِنْ «جَزَى يَجْزِي»، وَجَذْرُهُ «ج ز ي». وَيُجْمَعُ عَلَى «جَزَاءَاتٍ» عِنْدَ تَعَدُّدِ الْأَنْوَاعِ أَوِ الْعُقُوبَاتِ."
+        "مَصْدَرٌ عَلَى «فَعَالٍ» مِنْ «ج ز ي»: جَزَى يَجْزِي جَزَاءً. أُبْدِلَتِ الْيَاءُ هَمْزَةً بَعْدَ الْأَلِفِ الزَّائِدَةِ. وَيَأْتِي اسْمًا لِمَا يُجَازَى بِهِ."
       ],
       "collocations": [
+        "جَزَاءُ الِاجْتِهَادِ",
+        "جَزَاءُ الْمُخَالَفَةِ",
         "الْجَزَاءُ الْقَانُونِيُّ",
-        "أَحْسَنُ الْجَزَاءِ",
-        "جَزَاءُ الْمُخَالَفَةِ"
+        "أَحْسَنُ الْجَزَاءِ"
       ],
       "examples_ar": [
         "حَدَّدَ النِّظَامُ جَزَاءَ الْمُخَالَفَةِ.",
         "نَالَ الْفَائِزُ جَزَاءَ اجْتِهَادِهِ."
       ],
       "synonyms": [
-        "ثَوَابٌ: فِي جَزَاءِ الْخَيْرِ.",
-        "عُقُوبَةٌ: فِي جَزَاءِ الْمُخَالَفَةِ."
+        "ثَوَابٌ وَمُكَافَأَةٌ: فِي الْخَيْرِ.",
+        "عِقَابٌ: فِي مُجَازَاةِ الْإِسَاءَةِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "«النِّظَامُ» وَ«الْفَائِزُ» فَاعِلَانِ فِي جُمْلَتَيْنِ، وَ«جَزَاءَ» مَفْعُولٌ بِهِ مُضَافٌ فِيهِمَا. وَالْجَزَاءُ لَا يَدُلُّ بِمُفْرَدِهِ عَلَى الْعُقُوبَةِ؛ فَقَدْ يَكُونُ ثَوَابًا.",
+      "usage_note_ar": "«النِّظَامُ» وَ«الْفَائِزُ» فَاعِلَانِ فِي جُمْلَتَيْهِمَا، وَ«جَزَاءَ» مَفْعُولٌ بِهِ مُضَافٌ فِي كِلْتَيْهِمَا. يَدُلُّ الْمُضَافُ إِلَيْهِ عَلَى نَوْعِ الْجَزَاءِ فِي هَذَيْنِ الْمِثَالَيْنِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1999,14 +2000,34 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزي",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزي"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "printed_headword": "جَزَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَزَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l4draft06_009",

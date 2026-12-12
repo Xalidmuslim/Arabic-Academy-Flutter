@@ -724,6 +724,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_health_20261025_095":
                         self.assertEqual(entry["source_provenance"]["printed_page"], 103)
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرح', 'https://sunnah.com/bukhari:4075'])
+                    elif entry["id"] == "ind_noun_environment_20261026_043":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 104)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزر",
+                            "https://www.ga.gov.au/scientific-topics/national-location-information/geography",
+                        ])
+                    elif entry["id"] == "ind_noun_transport_20261026_036":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 104)
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جسر"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

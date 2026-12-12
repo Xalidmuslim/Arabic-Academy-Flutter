@@ -183,29 +183,29 @@
     {
       "id": "bayna_textbook_v3u14_029",
       "arabic": "جِسْمٌ",
-      "meaning_ar": "الْجُزْءُ الْمَادِّيُّ مِنَ الْكَائِنِ الْحَيِّ بِجُمْلَةِ أَعْضَائِهِ وَأَجْزَائِهِ.",
+      "meaning_ar": "بَدَنُ الْإِنْسَانِ أَوِ الْحَيَوَانِ.",
       "additional_meanings_ar": [
-        "شَيْءٌ مَادِّيٌّ يَشْغَلُ حَيِّزًا، وَلَهُ طُولٌ وَعَرْضٌ وَعُمْقٌ."
+        "شَيْءٌ مَادِّيٌّ يَشْغَلُ حَيِّزًا، كَجِسْمٍ مَعْدِنِيٍّ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ»، وَجَذْرُهُ «ج س م». الْمُثَنَّى «جِسْمَانِ» وَ«جِسْمَيْنِ».",
-        "الْجَمْعُ «أَجْسَامٌ» عَلَى «أَفْعَالٍ»، وَ«جُسُومٌ» عَلَى «فُعُولٍ». النِّسْبَةُ «جِسْمِيٌّ»، وَالتَّصْغِيرُ «جُسَيْمٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ج س م». الْمُثَنَّى «جِسْمَانِ»، وَالْجَمْعُ «أَجْسَامٌ»."
       ],
       "synonyms": [
-        "بَدَنٌ: يُسْتَعْمَلُ فِي مَعْنَى جِسْمِ الْإِنْسَانِ، وَقَدْ يُرَادُ بِهِ مَا عَدَا الرَّأْسَ وَالْأَطْرَافَ.",
-        "جَسَدٌ: قَرِيبٌ فِي وَصْفِ جِسْمِ الْإِنْسَانِ."
+        "جَسَدٌ وَبَدَنٌ: فِي الْمَعْنَى الْحَيَوِيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "جِسْمُ الْإِنْسَانِ",
+        "جِسْمٌ مَعْدِنِيٌّ",
         "حَرَارَةُ الْجِسْمِ",
         "جِسْمٌ صُلْبٌ"
       ],
       "examples_ar": [
+        "حَافِظْ عَلَى نَظَافَةِ جِسْمِكَ.",
         "تَتَدَرَّبُ الرِّيَاضِيَّةُ لِتَقْوِيَةِ عَضَلَاتِ جِسْمِهَا.",
         "غَاصَ الْجِسْمُ الْمَعْدِنِيُّ فِي الْمَاءِ."
       ],
-      "usage_note_ar": "يُقَالُ «جِسْمٌ مَعْدِنِيٌّ» لِشَيْءٍ غَيْرِ حَيٍّ، وَلَا يُسْتَبْدَلُ فِيهِ «جِسْمٌ» بِـ«بَدَنٍ». وَ«الْعُضْوُ» جُزْءٌ مِنَ الْجِسْمِ، لَا الْجِسْمُ كُلُّهُ.",
+      "usage_note_ar": "«نَظَافَةِ» مَجْرُورَةٌ بِـ«عَلَى»، وَ«جِسْمِكَ» مُضَافٌ إِلَيْهِ. وَ«عَضَلَاتِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «جِسْمِهَا». وَ«الْجِسْمُ» فَاعِلٌ وَ«الْمَعْدِنِيُّ» نَعْتٌ. الْمَعْنَى الْمَادِّيُّ أَعَمُّ مِنْ بَدَنِ الْحَيَوَانِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -237,13 +237,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جسم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=128",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجسم",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البدن",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجسد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "printed_headword": "جِسْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "أَجْسَامٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v3u14_018",

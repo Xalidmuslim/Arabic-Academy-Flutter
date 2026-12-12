@@ -14061,24 +14061,29 @@
     {
       "id": "l1u6_014",
       "arabic": "جَزَى",
-      "meaning_ar": "أَعْطَى شَخْصًا جَزَاءً مُقَابِلَ عَمَلِهِ.",
+      "meaning_ar": "قَابَلَ الشَّخْصَ عَلَى عَمَلِهِ بِمَا يُنَاسِبُهُ مِنْ ثَوَابٍ أَوْ عِقَابٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ج ز ي». الْمُضَارِعُ «يَجْزِي»، وَالْمَصْدَرُ «جَزَاءٌ»، وَالْأَمْرُ «اِجْزِ»، وَاسْمُ الْفَاعِلِ «جَازٍ»، وَاسْمُ الْمَفْعُولِ «مَجْزِيٌّ». وَيَرِدُ «جَزَاهُ خَيْرًا» وَ«جَزَاهُ بِمَا فَعَلَ»."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ج ز ي»: جَزَى، يَجْزِي، جَزَاءٌ، اِجْزِ. وَاسْمُ الْفَاعِلِ «جَازٍ». يَتَعَدَّى إِلَى الْمَجْزِيِّ، وَيَأْتِي بَعْدَهُ الْجَزَاءُ مَنْصُوبًا أَوْ مَجْرُورًا بِالْبَاءِ."
       ],
       "collocations": [
         "جَزَاهُ خَيْرًا",
+        "جَزَاهُ جَزَاءَ سِنِمَّارٍ",
         "جَزَاهُ بِعَمَلِهِ"
       ],
       "examples_ar": [
-        "جَزَاكَ اللَّهُ خَيْرًا."
+        "جَزَاكَ اللَّهُ خَيْرًا.",
+        "وَجَزَاهُمْ بِمَا صَبَرُوا جَنَّةً وَحَرِيرًا",
+        "جَزَاهُ جَزَاءَ سِنِمَّارٍ."
       ],
       "synonyms": [
-        "كَافَأَهُ: فِي الْإِحْسَانِ.",
-        "عَاقَبَهُ: حِينَ يَكُونُ الْجَزَاءُ عَلَى إِسَاءَةٍ."
+        "كَافَأَ وَأَثَابَ: فِي الْخَيْرِ.",
+        "عَاقَبَ: فِي جَزَاءِ الْإِسَاءَةِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«اللَّهُ» فَاعِلٌ، وَالْكَافُ مَفْعُولٌ بِهِ أَوَّلُ، وَ«خَيْرًا» مَفْعُولٌ بِهِ ثَانٍ. وَالْجَزَاءُ قَدْ يَكُونُ خَيْرًا أَوْ شَرًّا بِحَسَبِ الْعَمَلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«اللَّهُ» فَاعِلٌ، وَالْكَافُ مَفْعُولٌ أَوَّلُ وَ«خَيْرًا» ثَانٍ. وَفِي الْآيَةِ «جَنَّةً» مَفْعُولٌ ثَانٍ وَ«حَرِيرًا» مَعْطُوفٌ عَلَيْهِ. وَ«جَزَاءَ» فِي الْمَثَلِ مَفْعُولٌ مُطْلَقٌ مُضَافٌ. يُضْرَبُ الْمَثَلُ لِمَنْ قَابَلَ الْإِحْسَانَ بِالْإِسَاءَةِ.",
+      "additional_meanings_ar": [
+        "أَثَابَ وَكَافَأَ عَلَى الْخَيْرِ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -14116,9 +14121,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura76-aya12.html",
+        "https://islamweb.net/ar/library/content/122/4031/سنمر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جزي"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "printed_headword": "جَزَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "76:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
       ]
     },
     {
@@ -40233,21 +40265,33 @@
     {
       "id": "l2u04_008",
       "arabic": "جِسْرٌ",
-      "meaning_ar": "بِنَاءٌ يَمْتَدُّ فَوْقَ نَهْرٍ أَوْ طَرِيقٍ لِيَمُرَّ النَّاسُ عَلَيْهِ.",
+      "meaning_ar": "بِنَاءٌ يُرْبَطُ بِهِ بَيْنَ طَرَفَيْ مَانِعٍ كَالنَّهْرِ، لِيَعْبُرَ عَلَيْهِ النَّاسُ أَوِ الْمَرْكَبَاتُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ جُسُورٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ج س ر». الْمُثَنَّى «جِسْرَانِ»، وَالْجَمْعُ «جُسُورٌ»."
       ],
       "collocations": [
+        "جِسْرٌ عَلَى النَّهْرِ",
+        "عُبُورُ الْجِسْرِ",
         "جِسْرٌ طَوِيلٌ"
       ],
       "examples_ar": [
+        "تَكْثُرُ الْجُسُورُ عَلَى نَهْرِ النِّيلِ فِي مِصْرَ وَالسُّودَانِ.",
+        "عَبَرْنَا الْجِسْرَ إِلَى الضِّفَّةِ الْأُخْرَى.",
+        "عَبَرَتِ الْحَافِلَةُ الْجِسْرَ.",
         "عَبَرَ الْقِطَارُ الْجِسْرَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَنْطَرَةٌ: فِي الْبِنَاءِ لِلْعُبُورِ.",
+        "صِلَةٌ: فِي التَّعْبِيرِ الْمَجَازِيِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَجَازًا: وَسِيلَةُ رَبْطٍ وَتَوَاصُلٍ بَيْنَ طَرَفَيْنِ."
+      ],
+      "usage_note_ar": "«الْجُسُورُ» فَاعِلٌ وَ«نَهْرِ» مَجْرُورٌ بِـ«عَلَى». وَ«مِصْرَ» مَجْرُورَةٌ بِالْفَتْحَةِ عَلَى وَجْهٍ جَائِزٍ فِي الْعَلَمِ الثُّلَاثِيِّ السَّاكِنِ الْوَسَطِ. وَ«الْجِسْرَ» مَفْعُولٌ بِهِ فِي أَمْثِلَةِ الْعُبُورِ. قَدْ يَعْلُو الْجِسْرُ طَرِيقًا أَوْ وَادِيًا، فَلَا يَخْتَصُّ بِالْمَاءِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جسر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -40270,6 +40314,32 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "printed_headword": "جِسْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "جُسُورٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 104,
+        "pdf_page": 108,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -301,11 +301,15 @@ void main() {
                 : id == 'ind_noun_health_20261025_139' ||
                       id == 'bayna_textbook_v3u14_015' ||
                       id == 'bayna_textbook_v3u14_018' ||
-                      id == 'bayna_textbook_v3u14_027'
+                      id == 'bayna_textbook_v3u14_027' ||
+                      id == 'bayna_textbook_v3u14_029'
                 ? 3
                 : 2,
           ),
         );
+        if (id == 'bayna_textbook_v3u14_029') {
+          expect(card.examples.first, 'حَافِظْ عَلَى نَظَافَةِ جِسْمِكَ.');
+        }
       }
       final oxygen = chapter.singleWhere((w) => w.id == 'l2u15_014');
       expect(oxygen.arabic, 'أُكْسِجِينٌ');
