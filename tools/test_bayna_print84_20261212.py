@@ -53,3 +53,21 @@ class Printed84Test(unittest.TestCase):
         ])))
         self.assertTrue(attach["source_provenance"]["examples_continue_in_left_column"])
         self.assertTrue(attach["book_references"])
+
+    def test_left_opening_does_not_count_the_previous_article_and_preserves_four_ids(self):
+        def row(file, entry_id):
+            return next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+        for file, entry_id, cross_ref in [
+            ("entries.json", "l2u05_013", "تَعَلَّمَ"),
+            ("entries_bayna_textbook_v3u05_20261210.json", "bayna_textbook_v3u05_011", "عَلَّقَ"),
+            ("entries.json", "l2u05_012", "عَلَّمَ"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                article = row(file, entry_id)
+                self.assertEqual(article["source_provenance"]["cross_reference"], N(cross_ref))
+                self.assertTrue(article["book_references"])
+                self.assertNotIn("printed_source_example", article["example_evidence"])
+        learned = row("entries.json", "demo32")
+        self.assertEqual(learned["examples_ar"][0], N("تَعَلَّمْتُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْمَدْرَسَةِ."))
+        self.assertEqual(learned["examples_ar"][1], N("تَعَلُّمُ اللُّغَةِ الْعَرَبِيَّةِ جُزْءٌ مِنَ الدِّينِ."))
+        self.assertTrue(learned["book_references"])
