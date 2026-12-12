@@ -2726,12 +2726,14 @@
     {
       "id": "ind_noun_commerce_20261026_116",
       "arabic": "تَوْزِيعٌ",
-      "meaning_ar": "نَقْلُ السِّلَعِ وَتَقْسِيمُهَا بَيْنَ الْجِهَاتِ الْمُسْتَفِيدَةِ.",
+      "meaning_ar": "تَفْرِيقُ شَيْءٍ بَيْنَ أَشْخَاصٍ أَوْ جِهَاتٍ وَإِعْطَاءُ كُلٍّ نَصِيبَهُ.",
       "additional_meanings_ar": [
+        "إِيصَالُ السِّلَعِ أَوِ الْمَطْبُوعَاتِ إِلَى مَوَاضِعِ بَيْعِهَا أَوْ إِلَى مَنْ يَسْتَفِيدُ مِنْهَا.",
+        "تَوْزِيعُ اللَّحْنِ: تَفْرِيقُ أَجْزَائِهِ عَلَى آلَاتٍ مُخْتَلِفَةٍ.",
         "تَقْسِيمُ شَيْءٍ وَإِعْطَاءُ كُلِّ شَخْصٍ أَوْ جِهَةٍ نَصِيبَهُ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ مِنْ «وَزَّعَ يُوَزِّعُ» عَلَى «تَفْعِيلٍ»، وَجَذْرُهُ «و ز ع»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ز ع»: وَزَّعَ يُوَزِّعُ تَوْزِيعًا. يُقَالُ: وَزَّعَ الشَّيْءَ عَلَى النَّاسِ، أَوْ وَزَّعَهُ بَيْنَهُمْ."
       ],
       "collocations": [
         "شَبَكَةُ التَّوْزِيعِ",
@@ -2739,13 +2741,15 @@
         "تَوْزِيعُ الْبَضَائِعِ"
       ],
       "examples_ar": [
-        "وَضَعَ الْمُدِيرُ خُطَّةَ التَّوْزِيعِ."
+        "وَضَعَ الْمُدِيرُ خُطَّةَ التَّوْزِيعِ."
       ],
-      "usage_note_ar": "«خُطَّةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«التَّوْزِيعِ» مُضَافٌ إِلَيْهِ. وَقَدْ يَدُلُّ تَوْزِيعُ السِّلَعِ عَلَى إِيصَالِهَا إِلَى مَوَاضِعِ بَيْعِهَا دُونَ اقْتِسَامِ مِلْكِيَّتِهَا.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «وَزَّعَ». «الْمُدِيرُ» فَاعِلٌ، وَ«خُطَّةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«التَّوْزِيعِ» مُضَافٌ إِلَيْهِ. وَقَدْ يَدُلُّ تَوْزِيعُ السِّلَعِ عَلَى إِيصَالِهَا إِلَى مَوَاضِعِ بَيْعِهَا دُونَ اقْتِسَامِ مِلْكِيَّتِهَا.",
       "synonyms": [
-        "تَقْسِيمٌ: فِيمَا يُفْرَزُ إِلَى أَنْصِبَةٍ."
+        "تَقْسِيمٌ: فِيمَا يُفْرَزُ إِلَى أَنْصِبَةٍ.",
+        "إِيصَالٌ: فِي تَوْزِيعِ الْبَرِيدِ وَنَحْوِهِ."
       ],
       "antonyms": [
+        "تَجْمِيعٌ: فِي مُقَابَلَةِ التَّفْرِيقِ بَيْنَ جِهَاتٍ.",
         "تَجْمِيعٌ: فِي مُقَابَلَةِ تَفْرِيقِ الشَّيْءِ بَيْنَ جِهَاتٍ."
       ],
       "book_references": [
@@ -2771,7 +2775,30 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزع"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 98,
+        "printed_page": 94,
+        "printed_headword": "تَوْزِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "وَزَّعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 98,
+        "printed_page": 94,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_commerce_20261026_117",

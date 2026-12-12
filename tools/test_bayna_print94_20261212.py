@@ -45,3 +45,17 @@ class Printed94Test(unittest.TestCase):
         self.assertEqual(len(unity["book_references"]), 2)
         self.assertEqual(intend["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
         self.assertIn(N("عَبْرَ الْغَابَةِ"), intend["examples_ar"][0])
+
+    def test_left_opening_limits_ayah_and_keeps_distribution_study_link(self):
+        f = "entries_bayna_print94_20261212.json"
+        torah, mediate, ask = [get(f, f"bayna_print94_20261212_{i:03d}") for i in (11,13,14)]
+        distribute = get("entries_nouns_commerce_20261025.json", "ind_noun_commerce_20261026_116")
+        for r in (torah, distribute, mediate, ask):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (94, 98))
+        self.assertEqual(torah["source_provenance"]["quran_reference"], "3:3")
+        self.assertTrue(torah["examples_ar"][0].endswith(N("وَأَنْزَلَ التَّوْرَاةَ وَالْإِنْجِيلَ")))
+        self.assertEqual(distribute["source_provenance"]["cross_reference"], N("وَزَّعَ"))
+        self.assertEqual(distribute["book_references"][0]["printed_glossary_position"], 19)
+        self.assertNotIn("printed_source_example", distribute["example_evidence"])
+        self.assertEqual(mediate["example_evidence"], ["printed_source_example"] * 3)
+        self.assertIn(N("لِيَعْفُوَ عَنْهُ"), ask["examples_ar"][0])
