@@ -1654,24 +1654,61 @@
     {
       "id": "editorial_daily_food_20261025_060",
       "arabic": "تَقْدِيمٌ",
-      "meaning_ar": "وَضْعُ الطَّعَامِ أَمَامَ الضَّيْفِ أَوْ تَهْيِئَتُهُ لِيَتَنَاوَلَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَعْلُ شَيْءٍ أَمَامَ غَيْرِهِ فِي الْمَكَانِ أَوِ الزَّمَانِ أَوِ التَّرْتِيبِ.",
+      "additional_meanings_ar": [
+        "عَرْضُ شَيْءٍ أَوْ دَفْعُهُ إِلَى مَنْ يُقَدَّمُ إِلَيْهِ، كَالطَّعَامِ أَوِ الطَّلَبِ.",
+        "تَعْرِيفُ الْجُمْهُورِ بِشَخْصٍ أَوْ مَوْضُوعٍ فِي أَوَّلِ لِقَاءٍ أَوْ بَرْنَامَجٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ق د م»: قَدَّمَ يُقَدِّمُ تَقْدِيمًا. «إِلَى» لِلْجِهَةِ، وَ«عَلَى» لِلْمُؤَخَّرِ عَنْهُ فِي التَّرْتِيبِ."
       ],
       "collocations": [
-        "تَقْدِيمُ الطَّعَامِ"
+        "تَقْدِيمُ الطَّعَامِ",
+        "تَقْدِيمُ الطَّلَبِ",
+        "تَقْدِيمُ الْمَوْعِدِ"
       ],
       "examples_ar": [
-        "اهْتَمَّ بِتَقْدِيمِ الطَّعَامِ بِشَكْلٍ مُرَتَّبٍ."
+        "اهْتَمَّ بِتَقْدِيمِ الطَّعَامِ بِشَكْلٍ مُرَتَّبٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِطَرْحِ طَلَبٍ أَوْ عَرْضِ فِكْرَةٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «قَدَّمَ». «تَقْدِيمِ» مَجْرُورٌ بِالْبَاءِ، وَ«الطَّعَامِ» مُضَافٌ إِلَيْهِ وَهُوَ الْمُقَدَّمُ. «تَقْدِيمُ الشَّيْءِ» غَيْرُ «تَقَدُّمِهِ»؛ فَالْأَوَّلُ إِحْدَاثُ الْفِعْلِ، وَالثَّانِي وُقُوعُهُ فِي الشَّيْءِ نَفْسِهِ.",
+      "synonyms": [
+        "تَعْجِيلٌ: حِينَ يُقَدَّمُ الْمَوْعِدُ.",
+        "عَرْضٌ: فِي تَقْدِيمِ طَلَبٍ أَوْ فِكْرَةٍ.",
+        "تَعْرِيفٌ: فِي تَقْدِيمِ الشَّخْصِ."
+      ],
+      "antonyms": [
+        "تَأْخِيرٌ: فِي مُقَابَلَةِ التَّقْدِيمِ الزَّمَنِيِّ أَوِ التَّرْتِيبِيِّ.",
+        "سَحْبٌ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُسْحَبُ الطَّلَبُ بَعْدَ تَقْدِيمِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "printed_headword": "تَقْدِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "قَدَّمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_061",

@@ -410,6 +410,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_education_20261025_077":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 82)
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق"])
+            elif entry["id"] == "editorial_daily_food_20261025_060":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 87)
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

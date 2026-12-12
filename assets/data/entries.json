@@ -29280,20 +29280,32 @@
     {
       "id": "l1u15_009",
       "arabic": "تَقْرِيرٌ",
-      "meaning_ar": "كَلَامٌ مَكْتُوبٌ يَصِفُ حَدَثًا أَوْ نَتِيجَةَ فَحْصٍ.",
+      "meaning_ar": "بَيَانٌ يُعْرَضُ فِيهِ وَصْفُ حَالٍ أَوْ مَوْضُوعٍ، أَوْ نَتَائِجُ فَحْصٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَقَارِيرُ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ق ر ر»: قَرَّرَ يُقَرِّرُ تَقْرِيرًا. وَيُجْمَعُ فِي مَعْنَى الْبَيَانِ الْمَكْتُوبِ عَلَى «تَقَارِيرَ»، وَهُوَ جَمْعُ تَكْسِيرٍ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
-        "تَقْرِيرٌ طِبِّيٌّ"
+        "تَقْرِيرٌ طِبِّيٌّ",
+        "تَقْرِيرٌ نِهَائِيٌّ"
       ],
       "examples_ar": [
-        "قَرَأَ الطَّبِيبُ التَّقْرِيرَ."
+        "كَتَبَ الطَّبِيبُ التَّقْرِيرَ الطِّبِّيَّ لِلْمَرِيضِ، وَكَتَبَ الْمُدِيرُ التَّقْرِيرَ النِّهَائِيَّ لِلشَّرِكَةِ.",
+        "قَرَأَ الطَّبِيبُ التَّقْرِيرَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "بَيَانٌ: فِي وَصْفِ الْحَالِ أَوْ عَرْضِ الْوَقَائِعِ.",
+        "إِثْبَاتٌ: فِي تَأْكِيدِ الْأَمْرِ.",
+        "إِقْرَارٌ: فِي سِيَاقِ قَبُولِ الْقَرَارِ."
+      ],
+      "antonyms": [
+        "نَفْيٌ: فِي مُقَابَلَةِ الْإِثْبَاتِ.",
+        "إِلْغَاءٌ: مُقَابِلٌ سِيَاقِيٌّ لِإِقْرَارِ أَمْرٍ."
+      ],
+      "usage_note_ar": "«الطَّبِيبُ» وَ«الْمُدِيرُ» فَاعِلَانِ فِي جُمْلَتَيْهِمَا، وَ«التَّقْرِيرَ» مَفْعُولٌ بِهِ فِي كُلْتَيْهِمَا. وَ«الطِّبِّيَّ» وَ«النِّهَائِيَّ» نَعْتَانِ مَنْصُوبَانِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الطَّبِيبُ» فَاعِلٌ وَ«التَّقْرِيرَ» مَفْعُولٌ بِهِ. التَّقْرِيرُ يُبَيِّنُ حَالًا أَوْ وَقَائِعَ، وَالْقَرَارُ مَا يَسْتَقِرُّ عَلَيْهِ الرَّأْيُ فِي أَمْرٍ.",
+      "additional_meanings_ar": [
+        "إِثْبَاتُ أَمْرٍ وَتَأْكِيدُهُ.",
+        "إِقْرَارُ أَمْرٍ بَعْدَ النَّظَرِ فِيهِ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -29315,7 +29327,32 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "printed_headword": "تَقْرِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u15_010",
