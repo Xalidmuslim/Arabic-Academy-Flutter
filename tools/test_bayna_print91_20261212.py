@@ -32,3 +32,16 @@ class Printed91Test(unittest.TestCase):
         self.assertEqual(stretch["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
         self.assertIn(N("مِنْ رَدِّ الْعَدُوِّ"), ability["examples_ar"][0])
         self.assertIn(N("لِيَنَالَ حَظْوَةً"), flatter["examples_ar"][0])
+
+    def test_right_ending_keeps_the_verse_and_cross_column_example(self):
+        f = "entries_bayna_print91_20261212.json"
+        own, fidget, slow = [get(f, f"bayna_print91_20261212_{i:03d}") for i in [10,11,13]]
+        wish = get("entries_verbs_social_20261025.json", "editorial_verbs_social_20261025_051")
+        for r in [own, fidget, wish, slow]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (91, 95))
+        self.assertIn(N("مِنْ أَرْضِهِمْ وَتَمَلَّكُوهَا"), own["examples_ar"][0])
+        self.assertIn(N("عَلَى فِرَاشِهِ مِنَ الْأَلَمِ"), fidget["examples_ar"][0])
+        self.assertEqual(wish["source_provenance"]["quran_reference"], "53:24")
+        self.assertEqual(wish["examples_ar"][0], N("أَمْ لِلْإِنْسَانِ مَا تَمَنَّى"))
+        self.assertEqual(slow["source_provenance"]["printed_examples_span"], "right_column_end_and_left_column_top_same_page")
+        self.assertIn(N("فَالطَّرِيقُ مُزْدَحِمٌ"), slow["examples_ar"][0])

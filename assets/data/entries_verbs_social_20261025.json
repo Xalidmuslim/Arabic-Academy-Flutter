@@ -1778,23 +1778,29 @@
     {
       "id": "editorial_verbs_social_20261025_051",
       "arabic": "تَمَنَّى",
-      "meaning_ar": "أَرَادَ حُدُوثَ شَيْءٍ فِي الْمُسْتَقْبَلِ وَلَمْ يَكُنْ مَضْمُونًا.",
+      "meaning_ar": "أَحَبَّ حُصُولَ شَيْءٍ وَتَطَلَّعَ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ مِنْ «م ن ي» عَلَى «تَفَعَّلَ». الْمَاضِي «تَمَنَّى»، وَالْمُضَارِعُ «يَتَمَنَّى»، وَالْمَصْدَرُ «تَمَنٍّ»، وَالْأَمْرُ «تَمَنَّ». وَاسْمُ الْفَاعِلِ «مُتَمَنٍّ»."
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ مِنْ «م ن ي» عَلَى «تَفَعَّلَ». الْمَاضِي «تَمَنَّى»، وَالْمُضَارِعُ «يَتَمَنَّى»، وَالْمَصْدَرُ «تَمَنٍّ»، وَالْأَمْرُ «تَمَنَّ». وَاسْمُ الْفَاعِلِ «مُتَمَنٍّ»، وَاسْمُ الْمَفْعُولِ «مُتَمَنًّى». يَتَعَدَّى إِلَى اسْمٍ أَوْ إِلَى مَصْدَرٍ مُؤَوَّلٍ بِـ«أَنْ»."
       ],
       "collocations": [
-        "تَمَنَّى النَّجَاحَ"
+        "تَمَنَّى النَّجَاحَ",
+        "تَمَنَّى أَنْ يَزُورَ صَدِيقَهُ"
       ],
       "examples_ar": [
-        "تَمَنَّى الطِّفْلُ أَنْ يَزُورَ الْبَحْرَ."
+        "أَمْ لِلْإِنْسَانِ مَا تَمَنَّى",
+        "تَمَنَّى الطِّفْلُ أَنْ يَزُورَ الْبَحْرَ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«أَنْ يَزُورَ» مَصْدَرٌ مُؤَوَّلٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ. وَيُقَالُ «تَمَنَّى النَّجَاحَ» بِمَفْعُولٍ مُبَاشِرٍ، وَ«تَمَنَّى أَنْ يَنْجَحَ» بِمَصْدَرٍ مُؤَوَّلٍ. وَالتَّمَنِّي لَا يَقْتَضِي الْعَمَلَ لِتَحْقِيقِ الْمَطْلُوبِ.",
+      "usage_note_ar": "فِي الْآيَةِ «لِلْإِنْسَانِ» خَبَرٌ مُقَدَّمٌ، وَ«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي مِثَالِ الطِّفْلِ الْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنْ يَزُورَ» مَفْعُولٌ بِهِ. وَالتَّمَنِّي يَتَعَلَّقُ بِمَا يُرْجَى وَبِمَا يَصْعُبُ حُصُولُهُ، فَلَا يُسَاوِي الرَّجَاءَ فِي كُلِّ سِيَاقٍ.",
       "synonyms": [
+        "رَغِبَ فِي حُصُولِهِ: فِي مَعْنَى التَّطَلُّعِ.",
+        "رَجَا: فِيمَا يُؤْمَلُ حُصُولُهُ.",
         "رَجَا: فِي مَا يُمْكِنُ حُصُولُهُ.",
         "وَدَّ: فِي مَعْنَى الرَّغْبَةِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "كَرِهَ حُصُولَهُ: مُقَابِلٌ سِيَاقِيٌّ لِرَغْبَتِهِ فِيهِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1815,10 +1821,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مني"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مني",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura53-aya24.html"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 95,
+        "printed_page": 91,
+        "printed_headword": "تَمَنَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "53:24"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 95,
+        "printed_page": 91,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_052",

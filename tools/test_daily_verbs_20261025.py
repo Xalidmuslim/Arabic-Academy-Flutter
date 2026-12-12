@@ -640,6 +640,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مني",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura53-aya24.html",
                 ])
             elif e["id"] == "editorial_verbs_home_20261025_025":
                 ref, = e["book_references"]
