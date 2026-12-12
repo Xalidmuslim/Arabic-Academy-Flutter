@@ -56,3 +56,17 @@ class PrintedPage72Test(unittest.TestCase):
         self.assertEqual(r["examples_ar"][0],N("فَإِذَا بَلَغْنَ أَجَلَهُنَّ."))
         self.assertEqual(d["source_provenance"]["cross_reference"],N("بَلَغَ"))
         self.assertTrue(all(x == "editorial_example_i3rab_reviewed" for x in d["example_evidence"]))
+
+    def test_middle_of_left_column_keeps_response_particle_and_old_verb_separate(self):
+        def read(f, i):
+            return next(e for e in json.loads((D / f).read_text())["entries"] if e["id"] == i)
+        y = read("entries_bayna_print72_20261212.json","bayna_print72_20261212_008")
+        d = read("entries_practical_textiles_20261025.json","editorial_textiles_20261025_070")
+        e = read("entries_bayna_textbook_v4u08_20261211.json","bayna_textbook_v4u08_016")
+        c = read("entries.json","l1u9_020")
+        self.assertEqual(y["arabic"],"بَلَى")
+        self.assertEqual(y["examples_ar"][0],N("أَلَسْتُ بِرَبِّكُمْ قَالُوا بَلَى."))
+        self.assertEqual(d["source_provenance"]["printed_inflection"],N("يَبْلَى بَلَاءً"))
+        self.assertIn(N("بِلًى"),d["grammar"][0])
+        self.assertEqual(e["source_provenance"]["cross_reference"],N("بَلُغَ"))
+        self.assertEqual(c["examples_ar"][0],N("أُرِيدُ كِيلًا مِنَ الْبُنِّ."))

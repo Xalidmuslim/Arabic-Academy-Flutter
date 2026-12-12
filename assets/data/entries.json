@@ -18877,20 +18877,24 @@
     {
       "id": "l1u9_020",
       "arabic": "بُنٌّ",
-      "meaning_ar": "حُبُوبُ نَبَاتٍ نَطْحَنُهَا لِنَصْنَعَ مِنْهَا الْقَهْوَةَ.",
+      "meaning_ar": "حَبُّ نَبَاتٍ يُحَمَّصُ وَيُطْحَنُ لِيُصْنَعَ مِنْهُ شَرَابُ الْقَهْوَةِ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى وَزْنِ «فُعْلٍ» مَعَ إِدْغَامِ النُّونَيْنِ، وَجَذْرُهُ «ب ن ن». وَلِلْعَدِّ نَقُولُ «حَبَّةُ بُنٍّ» وَ«حَبَّاتُ بُنٍّ»."
+        "اسْمُ جِنْسٍ جَمْعِيٌّ مُذَكَّرٌ، وَفِي آخِرِهِ نُونٌ مُشَدَّدَةٌ. تُعَدُّ الْوَاحِدَةُ بِقَوْلِنَا «حَبَّةُ بُنٍّ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "حُبُوبُ الْبُنِّ"
+        "حَبُّ الْبُنِّ",
+        "بُنٌّ مَطْحُونٌ",
+        "تَحْمِيصُ الْبُنِّ",
+        "حُبُوبُ الْبُنِّ"
       ],
       "examples_ar": [
+        "أُرِيدُ كِيلًا مِنَ الْبُنِّ.",
         "اِشْتَرَيْتُ بُنًّا لِلْقَهْوَةِ.",
         "طَحَنْتُ حَبَّاتِ الْبُنِّ."
       ],
-      "usage_note_ar": "«الْبُنُّ» اسْمُ الْحُبُوبِ أَوِ النَّبَاتِ، وَ«الْقَهْوَةُ» فِي هَذَا السِّيَاقِ اسْمُ الشَّرَابِ الَّذِي يُعَدُّ مِنْهَا.",
+      "usage_note_ar": "«كِيلًا» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَالْبُنُّ هُوَ الْحَبُّ أَوْ مَا طُحِنَ مِنْهُ، أَمَّا الْقَهْوَةُ فَهِيَ الشَّرَابُ فِي هَذَا السِّيَاقِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -18921,11 +18925,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بن",
         "https://www.isalkini.com/6853/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بنن",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بُنٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
