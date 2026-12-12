@@ -641,6 +641,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("صخر" if rock else "قطر"),
                             *(["https://arabiclexicon.hawramani.com/صَخَرَ/?book=9"] if rock else []),
                         ])
+                    elif entry["id"] == "ind_noun_transport_20261026_095":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 65)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحر",
+                            "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البحار",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

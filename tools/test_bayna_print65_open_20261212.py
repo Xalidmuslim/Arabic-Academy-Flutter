@@ -46,3 +46,26 @@ class PrintedPage65OpeningTest(unittest.TestCase):
         self.assertEqual(v["source_provenance"]["pdf_page"], 69)
         self.assertEqual(v["example_evidence"].count("printed_source_example"), 3)
         self.assertIn(N("وَبَثَّ مِنْهُمَا رِجَالًا كَثِيرًا وَنِسَاءً."), v["examples_ar"])
+
+    def test_p65_left_keeps_printed_senses_and_distinguishes_cross_references(self):
+        new = json.loads((D / "entries_bayna_print65_20261212.json").read_text())["entries"][8:]
+        self.assertEqual([N(x["arabic"]) for x in new],
+                         [N(x) for x in ("بَحْتٌ", "بُحُوثٌ", "بُحُورٌ", "بُحَيْرَاتٌ")])
+        self.assertEqual([x["source_provenance"].get("cross_reference") for x in new],
+                         [None, "بَحْث", "بَحْر", "بُحَيْرَة"])
+        rows = {}
+        for file in ("entries.json", "entries_level3_13_14.json", "entries_nouns_transport_20261025.json"):
+            value = json.loads((D / file).read_text())
+            rows.update({r["id"]: r for r in value["entries"]})
+        ids = ("ind_noun_transport_20261026_095", "l2u05_001", "l2u05_028",
+               "l1u10_019", "l3u14_007", "l3u14_011")
+        for key, count in zip(ids, (0, 2, 2, 2, 1, 1)):
+            with self.subTest(key=key):
+                row = rows[key]
+                self.assertEqual(row["source_provenance"]["pdf_page"], 69)
+                self.assertEqual(row["example_evidence"].count("printed_source_example"), count)
+                self.assertEqual(len(row["example_evidence"]), len(row["examples_ar"]))
+        self.assertIn(N("فَبَعَثَ اللَّهُ غُرَابًا يَبْحَثُ فِي الْأَرْضِ."), rows["l2u05_028"]["examples_ar"])
+        self.assertIn(N("أَمَّا السَّفِينَةُ فَكَانَتْ لِمَسَاكِينَ يَعْمَلُونَ فِي الْبَحْرِ."), rows["l1u10_019"]["examples_ar"])
+        self.assertIn(N("مَلَّاحٌ"), rows[ids[0]]["synonyms"])
+        self.assertIn(N("خَالِصٌ"), new[0]["synonyms"])

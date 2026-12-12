@@ -20626,20 +20626,23 @@
     {
       "id": "l1u10_019",
       "arabic": "بَحْرٌ",
-      "meaning_ar": "مَاءٌ مَالِحٌ كَثِيرٌ يَشْغَلُ مَسَاحَةً كَبِيرَةً مِنَ الْأَرْضِ.",
+      "meaning_ar": "مُسَطَّحٌ مَائِيٌّ وَاسِعٌ، وَيَكُونُ مَاؤُهُ مَالِحًا فِي الْمَعْنَى الْجُغْرَافِيِّ الشَّائِعِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ب ح ر». مِنْ جُمُوعِهِ «بِحَارٌ» وَ«أَبْحُرٌ» وَ«بُحُورٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، مِنْ «ب ح ر». جُمُوعُ التَّكْسِيرِ «بِحَارٌ» وَ«بُحُورٌ» وَ«أَبْحُرٌ»."
       ],
       "collocations": [
         "سَاحِلُ الْبَحْرِ",
+        "أَعَالِي الْبِحَارِ",
         "مِيَاهُ الْبِحَارِ"
       ],
       "examples_ar": [
-        "أُحِبُّ السِّبَاحَةَ فِي الْبَحْرِ."
+        "يَعِيشُ السَّمَكُ فِي الْبَحْرِ.",
+        "أَمَّا السَّفِينَةُ فَكَانَتْ لِمَسَاكِينَ يَعْمَلُونَ فِي الْبَحْرِ.",
+        "أُحِبُّ السِّبَاحَةَ فِي الْبَحْرِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْبَحْرُ» هُنَا مَاءٌ مَالِحٌ. أَمَّا فِي «بَحْرُ الطَّوِيلِ» فَالْبَحْرُ وَزْنٌ مِنْ أَوْزَانِ الشِّعْرِ، لَا مَكَانٌ.",
+      "usage_note_ar": "«السَّمَكُ» فَاعِلٌ، وَ«الْبَحْرِ» مَجْرُورٌ بِـ«فِي». وَفِي الْآيَةِ «السَّفِينَةُ» مُبْتَدَأٌ وَجُمْلَةُ «فَكَانَتْ» خَبَرُهُ، وَ«مَسَاكِينَ» مَجْرُورَةٌ بِالْفَتْحَةِ لِأَنَّهَا مَمْنُوعَةٌ مِنَ الصَّرْفِ، وَجُمْلَةُ «يَعْمَلُونَ» صِفَةٌ لَهَا. وَفِي «أُحِبُّ السِّبَاحَةَ» «السِّبَاحَةَ» مَفْعُولٌ بِهِ. الْمُحِيطُ لَيْسَ مُرَادِفًا تَامًّا، وَالْيَابِسَةُ تُقَابِلُ الْبَحْرَ جُغْرَافِيًّا. أَمَّا بَحْرُ الطَّوِيلِ فَوَزْنٌ شِعْرِيٌّ، وَلَيْسَ هُوَ مَعْنَى هَذِهِ الشَّوَاهِدِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -20693,12 +20696,37 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya79.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "printed_headword": "بَحْر",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -40293,34 +40321,40 @@
     {
       "id": "l2u05_001",
       "arabic": "بَحْثٌ",
-      "meaning_ar": "عَمَلٌ مُنَظَّمٌ لِجَمْعِ الْمَعْلُومَاتِ وَفَهْمِ مَوْضُوعٍ أَوْ مُشْكِلَةٍ.",
+      "meaning_ar": "دِرَاسَةٌ مُنَظَّمَةٌ لِمَوْضُوعٍ، وَيُطْلَقُ الِاسْمُ أَيْضًا عَلَى مَا يُكْتَبُ فِي تِلْكَ الدِّرَاسَةِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، مِنْ «ب ح ث»، وَهُوَ مَصْدَرُ «بَحَثَ يَبْحَثُ». وَجَمْعُ اسْمِ الْعَمَلِ الْعِلْمِيِّ «بُحُوثٌ» عَلَى «فُعُولٍ» وَ«أَبْحَاثٌ» عَلَى «أَفْعَالٍ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ب ح ث»، وَهُوَ مَصْدَرُ «بَحَثَ يَبْحَثُ». وَجَمْعُ اسْمِ الدِّرَاسَةِ «بُحُوثٌ» عَلَى «فُعُولٍ» وَ«أَبْحَاثٌ» عَلَى «أَفْعَالٍ»."
       ],
       "collocations": [
         "بَحْثٌ عِلْمِيٌّ",
+        "بَحْثٌ عَنْ مَفْقُودٍ",
         "إِدَارَاتُ الْبُحُوثِ الْعِلْمِيَّةِ",
         "الْبَحْثُ عَنْ شَيْءٍ مَفْقُودٍ"
       ],
       "examples_ar": [
+        "قَرَأْتُ بَحْثَكَ عَنِ الْعَرَبِيَّةِ فَأَعْجَبَنِي.",
+        "مَا زَالَ الْبَحْثُ عَنِ الطِّفْلِ الْمَفْقُودِ مُسْتَمِرًّا.",
         "كَتَبَ الطَّالِبُ بَحْثًا عَنْ التَّعْلِيمِ.",
         "اِسْتَمَرَّ الْبَحْثُ عَنِ الْمِفْتَاحِ إِلَى الْمَسَاءِ.",
         "نَاقَشَتِ اللَّجْنَةُ بُحُوثَ الطُّلَّابِ."
       ],
       "synonyms": [
+        "دِرَاسَةٌ: فِي تَنَاوُلِ الْمَوْضُوعِ أَوْ فِي النَّصِّ الْمَكْتُوبِ.",
+        "تَفْتِيشٌ: فِي طَلَبِ شَيْءٍ مُعَيَّنٍ.",
         "دِرَاسَةٌ: فِي الْعَمَلِ الْعِلْمِيِّ أَوْ نَصِّهِ الْمَكْتُوبِ.",
         "تَفْتِيشٌ: إِذَا كَانَ الْمُرَادُ طَلَبَ شَيْءٍ مَفْقُودٍ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "التَّفْتِيشُ عَنْ شَيْءٍ وَبَذْلُ الْجُهْدِ فِي طَلَبِهِ.",
         "طَلَبُ شَيْءٍ وَالتَّفْتِيشُ عَنْهُ.",
         "دِرَاسَةٌ مَكْتُوبَةٌ تَعْرِضُ مَوْضُوعًا وَنَتَائِجَ دِرَاسَتِهِ."
       ],
-      "usage_note_ar": "فِي مِثَالِ الطَّالِبِ «بَحْثًا» مَفْعُولٌ بِهِ، وَالْجَارُّ وَالْمَجْرُورُ «عَنِ التَّعْلِيمِ» يُبَيِّنَانِ مَوْضُوعَهُ. وَ«الْبَحْثُ» فَاعِلٌ فِي مِثَالِ الْمِفْتَاحِ، وَ«بُحُوثَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ فِي مِثَالِ اللَّجْنَةِ. يُقَالُ «بَحَثَ عَنْ شَيْءٍ» إِذَا طَلَبَهُ، وَ«بَحَثَ فِي قَضِيَّةٍ» إِذَا دَرَسَهَا.",
+      "usage_note_ar": "«بَحْثَكَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«الْبَحْثُ» فِي مِثَالِ الطِّفْلِ اسْمُ «زَالَ»، وَ«مُسْتَمِرًّا» خَبَرُهَا. وَفِي الْأَمْثِلَةِ الْمُضَافَةِ «بَحْثًا» وَ«بُحُوثَ» مَفْعُولَانِ بِهِ، وَ«الْبَحْثُ» بَعْدَ «اسْتَمَرَّ» فَاعِلٌ. الْقِرَاءَةُ هُنَا لِلنَّصِّ الْمَكْتُوبِ، لَا لِعَمَلِيَّةِ التَّفْتِيشِ. لَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لِهَذَيْنِ الْمَعْنَيَيْنِ.",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحث",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحث"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -40359,6 +40393,32 @@
           "printed_lesson_page": 169,
           "pdf_lesson_page": 187
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "printed_headword": "بَحْثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -41911,26 +41971,38 @@
     {
       "id": "l2u05_028",
       "arabic": "بَحَثَ",
-      "meaning_ar": "فَتَّشَ عَنْ مَعْلُومَةٍ أَوْ دَرَسَ مَوْضُوعًا بِدِقَّةٍ.",
+      "meaning_ar": "طَلَبَ شَيْئًا وَفَتَّشَ عَنْهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَبْحَثُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ سَالِمٌ مِنْ «ب ح ث»، عَلَى «فَعَلَ يَفْعَلُ»: «بَحَثَ يَبْحَثُ بَحْثًا»، وَالْأَمْرُ «ابْحَثْ». اسْمُ الْفَاعِلِ «بَاحِثٌ» وَاسْمُ الْمَفْعُولِ «مَبْحُوثٌ». يُقَالُ «بَحَثَ عَنِ الشَّيْءِ» وَ«بَحَثَ فِي الْمَسْأَلَةِ»، وَيَتَعَدَّى إِلَى الْأَرْضِ بِنَفْسِهِ أَوْ بِـ«فِي»."
       ],
       "collocations": [
+        "بَحَثَ عَنْ مَعْنًى",
+        "بَحَثَ فِي الْأَرْضِ",
         "بَحَثَ عَنْ مَعْلُومَةٍ",
         "بَحَثَ فِي الْمَسْأَلَةِ",
         "بَحَثَ عَنِ الْمَعْلُومَةِ"
       ],
       "examples_ar": [
+        "الطَّالِبُ يَبْحَثُ عَنْ مَعْنَى الْكَلِمَةِ فِي مُعْجَمِهِ.",
+        "فَبَعَثَ اللَّهُ غُرَابًا يَبْحَثُ فِي الْأَرْضِ.",
         "بَحَثْتُ عَنْ مَعْنَى الْكَلِمَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فَتَّشَ: فِي الطَّلَبِ.",
+        "حَفَرَ: فِي الْأَرْضِ.",
+        "دَرَسَ: فِي تَنَاوُلِ مَوْضُوعٍ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«بَحَثَ فِي الْمَسْأَلَةِ» أَيْ دَرَسَهَا، وَ«بَحَثَ عَنِ الْمَعْلُومَةِ» أَيْ طَلَبَهَا وَفَتَّشَ عَنْهَا. فَالْمَجْرُورُ بَعْدَ «فِي» مَوْضُوعُ الدِّرَاسَةِ، وَالْمَجْرُورُ بَعْدَ «عَنْ» هُوَ الْمَطْلُوبُ.",
+      "additional_meanings_ar": [
+        "حَفَرَ الْأَرْضَ أَوْ نَبَشَ فِيهَا.",
+        "دَرَسَ مَوْضُوعًا لِيَتَعَرَّفَ حَقِيقَتَهُ."
+      ],
+      "usage_note_ar": "«الطَّالِبُ» مُبْتَدَأٌ وَجُمْلَةُ «يَبْحَثُ» خَبَرُهُ؛ «مَعْنَى» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ. وَفِي الْآيَةِ «اللَّهُ» فَاعِلٌ وَ«غُرَابًا» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يَبْحَثُ» صِفَةٌ لِلْغُرَابِ. وَفِي «بَحَثْتُ» التَّاءُ فَاعِلٌ. «وَجَدَ» قَدْ يَكُونُ نَتِيجَةً لِلْبَحْثِ وَلَيْسَ ضِدًّا لَهُ؛ وَ«رَدَمَ» يُقَابِلُ «حَفَرَ» فِي سِيَاقٍ خَاصٍّ وَلَا يَشْمَلُ بَقِيَّةَ الْمَعَانِي.",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحث",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya31.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بحث"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -41969,6 +42041,30 @@
           "printed_lesson_page": 355,
           "pdf_lesson_page": 149
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "printed_headword": "بَحَثَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 69,
+        "printed_page": 65,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
