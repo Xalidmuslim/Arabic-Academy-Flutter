@@ -57,3 +57,15 @@ class Printed87Test(unittest.TestCase):
             self.assertNotIn("printed_source_example", r["example_evidence"])
         self.assertEqual(shrink["example_evidence"][:2], ["printed_source_example"] * 2)
         self.assertEqual(regress["examples_ar"][1], N("تَقَهْقَرَ اقْتِصَادُ الْبِلَادِ، بِسَبَبِ انْخِفَاضِ سِعْرِ الْعُمْلَةِ."))
+
+    def test_left_opening_distinguishes_piety_from_the_similarly_spelled_verbs(self):
+        piety = get("entries_level3_09_10.json", "l3u09_019")
+        godfearing = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_016")
+        vomit = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_017")
+        vomiting = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_018")
+        self.assertEqual(piety["examples_ar"][1], N("وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَى"))
+        self.assertTrue(piety["book_references"])
+        self.assertEqual(godfearing["examples_ar"][0], N("تِلْكَ الْجَنَّةُ الَّتِي نُورِثُ مِنْ عِبَادِنَا مَنْ كَانَ تَقِيًّا"))
+        self.assertEqual(vomit["source_provenance"]["see_also"], N("قَاءَ"))
+        self.assertEqual(vomiting["source_provenance"]["cross_reference"], N("تَقَيَّأَ"))
+        self.assertEqual(vomiting["example_evidence"], ["editorial_example_i3rab_reviewed"])
