@@ -261,21 +261,32 @@
       "arabic": "تَأْثِيرٌ",
       "meaning_ar": "إِحْدَاثُ أَثَرٍ فِي شَخْصٍ أَوْ شَيْءٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ لِلْفِعْلِ «أَثَّرَ يُؤَثِّرُ»، عَلَى زِنَةِ «تَفْعِيلٍ» مِنْ «أ ث ر». وَالْجَمْعُ «تَأْثِيرَاتٌ» لِلْأَنْوَاعِ أَوِ الْآثَارِ الْمُتَعَدِّدَةِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «أ ث ر»: أَثَّرَ يُؤَثِّرُ تَأْثِيرًا. الْفَاعِلُ «مُؤَثِّرٌ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "إِحْدَاثُ أَثَرٍ: عِبَارَةٌ شَارِحَةٌ.",
+        "نُفُوذٌ: فِي سِيَاقِ الْقُدْرَةِ عَلَى تَغْيِيرِ آرَاءِ النَّاسِ، لَا فِي كُلِّ سِيَاقٍ."
+      ],
       "antonyms": [],
       "collocations": [
+        "تَأْثِيرٌ قَوِيٌّ",
+        "تَأْثِيرُ اللُّغَةِ فِي غَيْرِهَا",
         "تَأْثِيرٌ فِي السُّلُوكِ",
         "تَأْثِيرُ الْبِيئَةِ"
       ],
       "examples_ar": [
+        "أَثَّرَتِ اللُّغَةُ الْعَرَبِيَّةُ تَأْثِيرًا كَبِيرًا فِي لُغَاتِ الشُّعُوبِ الْإِسْلَامِيَّةِ.",
+        "أَثَّرَ الْأَبُ فِي ابْنِهِ تَأْثِيرًا قَوِيًّا؛ فَنَشَأَ مِثْلَهُ تَمَامًا.",
         "كَانَ لِلْقِرَاءَةِ تَأْثِيرٌ فِي أُسْلُوبِهَا."
       ],
-      "usage_note_ar": "«التَّأْثِيرُ» هُوَ إِحْدَاثُ الْأَثَرِ، وَ«التَّأَثُّرُ» هُوَ حُصُولُهُ فِي الشَّخْصِ أَوِ الشَّيْءِ. وَفِي الْمِثَالِ «تَأْثِيرٌ» اسْمُ «كَانَ» مُؤَخَّرٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«تَأْثِيرًا» مَفْعُولٌ مُطْلَقٌ مَنْصُوبٌ، وَ«كَبِيرًا» وَ«قَوِيًّا» يَدُلَّانِ عَلَى دَرَجَتِهِ فِي الشَّاهِدَيْنِ. وَالْأَثَرُ مَا يَبْقَى، أَمَّا التَّأْثِيرُ فَأَصْلُهُ فِعْلُ إِحْدَاثِهِ.",
+      "additional_meanings_ar": [
+        "قَدْ يُرَادُ بِهِ نَتِيجَةُ ذَلِكَ الْأَثَرِ فِي الِاسْتِعْمَالِ الْعَامِّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -310,11 +321,30 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أثر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أثر"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "printed_headword": "تَأْثِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_017",
