@@ -36,3 +36,16 @@ class Printed77Test(unittest.TestCase):
         self.assertEqual(b["examples_ar"][1], N("﴿وَيَتَجَنَّبُهَا الْأَشْقَى﴾"))
         self.assertEqual(c["book_references"][-1]["printed_lesson_page"], 245)
         self.assertIn(N("تَحَاشَ"), d["grammar"][0])
+
+    def test_right_tail_distinguishes_three_headwords_and_preserves_quote(self):
+        new = "entries_bayna_print77_20261212.json"
+        a = read(new, "bayna_print77_20261212_009")
+        b = read(new, "bayna_print77_20261212_010")
+        c = read("entries.json", "l1u10_021")
+        for r in (a, b, c):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (77, 81))
+        self.assertIn(N("مَعَ"), a["grammar"][0])
+        self.assertIn(N("عَلَى"), b["grammar"][0])
+        self.assertIn(N("مِنْ تَحْتُ"), c["grammar"][0])
+        self.assertEqual(c["examples_ar"][1], N("﴿لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ وَمَا بَيْنَهُمَا وَمَا تَحْتَ الثَّرَى﴾"))
+        self.assertEqual(c["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
