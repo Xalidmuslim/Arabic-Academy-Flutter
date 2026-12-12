@@ -14,7 +14,7 @@ void main() {
           .toList(),
     );
     final unit = filterWordsByChapter(words, 4, 16);
-    expect(unit.length, 33);
+    expect(unit.length, 40);
     final expected = [
       ('bayna_scan_v1_004', 'أَبْحَرَ / تُبْحِرُ'),
       ('bayna_print41_20261207_009', 'الاحْتِكَاك'),
@@ -24,6 +24,13 @@ void main() {
       ('ind_noun_health_20261025_123', 'أَشِعَّة'),
       ('l2u16_014', 'الآلَات'),
       ('bayna_print56_20261207_011', 'امْتَصَّ / تَمْتَصُّ'),
+      ('bayna_print60_20261207_008', 'انْفِجَارِيَّة'),
+      ('bayna_print37_20261206_016', 'الآوِنَة'),
+      ('bayna_textbook_v4u16_011', 'بَاطِن'),
+      ('l3u14_011', 'بُخَار'),
+      ('bayna_textbook_v4u16_013', 'بُخَارِيَّة'),
+      ('l2u16_011', 'البَطَّارِيَّات'),
+      ('bayna_textbook_v4u16_015', 'تَحْرِيك'),
     ];
     expect(unit.any((word) => word.id == 'l4u16_025'), isTrue);
     bool verified(Map<String, dynamic> ref) =>
