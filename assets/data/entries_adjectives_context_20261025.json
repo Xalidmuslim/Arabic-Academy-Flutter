@@ -4061,24 +4061,61 @@
     {
       "id": "ind_adjective_context_20261025_154",
       "arabic": "ثَانَوِيٌّ",
-      "meaning_ar": "أَقَلُّ أَهَمِّيَّةً مِنَ الْأَمْرِ الرَّئِيسِيِّ أَوْ يَأْتِي بَعْدَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَقَلُّ أَهَمِّيَّةً مِنَ الْأَمْرِ الرَّئِيسِيِّ أَوْ تَابِعٌ لَهُ.",
+      "additional_meanings_ar": [
+        "التَّعْلِيمُ الثَّانَوِيُّ: مَرْحَلَةٌ مَدْرَسِيَّةٌ تَسْبِقُ التَّعْلِيمَ الْجَامِعِيَّ، وَتَخْتَلِفُ مُدَّتُهَا حَسَبَ النِّظَامِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ ثَانَوِيَّةٌ"
+        "صِفَةٌ مَنْسُوبَةٌ، الْمُذَكَّرُ «ثَانَوِيٌّ» وَالْمُؤَنَّثُ «ثَانَوِيَّةٌ». وَيَرِدُ لِلتَّرْتِيبِ فِي بَعْضِ التَّقْسِيمَاتِ، أَوْ لِلدَّرَجَةِ وَالْأَهَمِّيَّةِ."
       ],
       "collocations": [
-        "تَفْصِيلٌ ثَانَوِيٌّ"
+        "الْمَرْحَلَةُ الثَّانَوِيَّةُ",
+        "دَوْرٌ ثَانَوِيٌّ",
+        "تَفْصِيلٌ ثَانَوِيٌّ"
       ],
       "examples_ar": [
-        "أَجَّلَ الْفَرِيقُ الْمَسَائِلَ الثَّانَوِيَّةَ."
+        "دَرَسَ ثَلَاثَ سَنَوَاتٍ فِي الْمَرْحَلَةِ الثَّانَوِيَّةِ ثُمَّ الْتَحَقَ بِالْجَامِعَةِ.",
+        "أَدَّى مُحَمَّدٌ دَوْرًا ثَانَوِيًّا عَلَى الْمَسْرَحِ.",
+        "أَجَّلَ الْفَرِيقُ الْمَسَائِلَ الثَّانَوِيَّةَ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْمَرْحَلَةِ الثَّانَوِيَّةِ فِي التَّعْلِيمِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«ثَلَاثَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَ«سَنَوَاتٍ» مُضَافٌ إِلَيْهِ. وَ«الثَّانَوِيَّةِ» نَعْتٌ لِلْمَرْحَلَةِ، وَ«ثَانَوِيًّا» نَعْتٌ مَنْصُوبٌ لِـ«دَوْرًا». وَصِفَةُ «الْمَسَائِلَ» بِالْمُفْرَدِ الْمُؤَنَّثِ لِأَنَّ جَمْعَهَا لِغَيْرِ الْعَاقِلِ. لَا يَعْنِي وَصْفُ التَّعْلِيمِ بِـ«الثَّانَوِيِّ» أَنَّهُ قَلِيلُ الْأَهَمِّيَّةِ.",
+      "synonyms": [
+        "فَرْعِيٌّ: فِيمَا كَانَ تَابِعًا لِأَصْلٍ."
+      ],
+      "antonyms": [
+        "رَئِيسِيٌّ وَأَسَاسِيٌّ: فِي مُقَابَلَةِ قِلَّةِ الْأَهَمِّيَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 96,
+        "pdf_page": 100,
+        "printed_headword": "ثَانَوِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_feminine": "ثَانَوِيَّةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 96,
+        "pdf_page": 100,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_context_20261025_155",

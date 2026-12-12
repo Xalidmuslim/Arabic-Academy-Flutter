@@ -300,7 +300,8 @@ void main() {
                 ? 4
                 : id == 'ind_noun_health_20261025_139' ||
                       id == 'bayna_textbook_v3u14_015' ||
-                      id == 'bayna_textbook_v3u14_018'
+                      id == 'bayna_textbook_v3u14_018' ||
+                      id == 'bayna_textbook_v3u14_027'
                 ? 3
                 : 2,
           ),

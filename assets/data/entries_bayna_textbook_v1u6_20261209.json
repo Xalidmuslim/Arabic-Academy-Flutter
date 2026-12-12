@@ -358,24 +358,25 @@
     {
       "id": "bayna_textbook_v1u6_010",
       "arabic": "ثَامِنٌ",
-      "meaning_ar": "وَصْفٌ لِمَا يَأْتِي فِي الْمَرْتَبَةِ الثَّامِنَةِ؛ أَيْ قَبْلَ التَّاسِعِ وَبَعْدَ السَّابِعِ.",
+      "meaning_ar": "وَصْفٌ لِمَا يَأْتِي بَعْدَ السَّابِعِ وَقَبْلَ التَّاسِعِ فِي التَّرْتِيبِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "عَدَدٌ تَرْتِيبِيٌّ عَلَى وَزْنِ «فَاعِلٍ»، مِنَ الْجَذْرِ «ث م ن»، وَمُؤَنَّثُهُ «ثَامِنَةٌ».",
-        "إِذَا وَقَعَ نَعْتًا لِلِاسْمِ تَبِعَهُ فِي التَّذْكِيرِ وَالتَّأْنِيثِ، وَالتَّعْرِيفِ وَالتَّنْكِيرِ، وَالْإِعْرَابِ."
+        "عَدَدٌ تَرْتِيبِيٌّ عَلَى «فَاعِلٍ» مِنْ «ث م ن». مُؤَنَّثُهُ «ثَامِنَةٌ»، وَيُطَابِقُ مَوْصُوفَهُ إِذَا وَقَعَ نَعْتًا."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "الدَّرْسُ الثَّامِنُ",
-        "الصَّفْحَةُ الثَّامِنَةُ"
+        "الْفَصْلُ الثَّامِنُ",
+        "الصَّفْحَةُ الثَّامِنَةُ",
+        "الدَّرْسُ الثَّامِنُ"
       ],
       "examples_ar": [
+        "وَيَقُولُونَ سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ",
         "فَتَحْتُ الْكِتَابَ عَلَى الصَّفْحَةِ الثَّامِنَةِ.",
         "أَجَابَ الطَّالِبُ عَنِ السُّؤَالِ الثَّامِنِ.",
         "وَصَلَ الْعَدَّاءُ الثَّامِنُ."
       ],
-      "usage_note_ar": "«ثَامِنٌ» بِأَلِفٍ بَعْدَ الثَّاءِ لِلتَّرْتِيبِ، وَ«ثَمِينٌ» بِيَاءٍ بَعْدَ الْمِيمِ وَصْفٌ لِمَا ارْتَفَعَ ثَمَنُهُ.",
+      "usage_note_ar": "«سَبْعَةٌ» خَبَرٌ لِمُبْتَدَأٍ مَحْذُوفٍ تَقْدِيرُهُ «هُمْ». وَ«ثَامِنُهُمْ» مُبْتَدَأٌ وَ«كَلْبُهُمْ» خَبَرٌ. «الثَّامِنَةِ» وَ«الثَّامِنِ» نَعْتَانِ مَجْرُورَانِ فِي الْمِثَالَيْنِ، وَ«الثَّامِنُ» نَعْتٌ مَرْفُوعٌ لِـ«الْعَدَّاءِ». «ثَامِنٌ» لِلتَّرْتِيبِ، وَ«ثَمِينٌ» لِمَا غَلَا ثَمَنُهُ، وَ«ثُمُنٌ» جُزْءٌ وَاحِدٌ مِنْ ثَمَانِيَةِ أَجْزَاءٍ مُتَسَاوِيَةٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -424,13 +425,42 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثمن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya22.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=165",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/السابع",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ثمن",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=193"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 96,
+        "pdf_page": 100,
+        "printed_headword": "ثَامِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:22",
+        "printed_feminine": "ثَامِنَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 96,
+        "pdf_page": 100,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u6_011",

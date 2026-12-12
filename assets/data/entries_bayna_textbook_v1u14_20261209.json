@@ -267,11 +267,10 @@
     {
       "id": "bayna_textbook_v1u14_009",
       "arabic": "ثَانِيَ عَشَرَ",
-      "meaning_ar": "عَدَدٌ تَرْتِيبِيٌّ لِلْمُذَكَّرِ يَدُلُّ عَلَى الْمَرْتَبَةِ رَقْمَ ١٢.",
+      "meaning_ar": "عَدَدٌ تَرْتِيبِيٌّ لِلْمُذَكَّرِ يَقَعُ بَعْدَ الْحَادِيَ عَشَرَ وَقَبْلَ الثَّالِثَ عَشَرَ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "تَرْكِيبٌ عَدَدِيٌّ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. وَصَدْرُهُ «ثَانِيَ» عَلَى وَزْنِ «فَاعِلٍ» مِنَ «ث ن ي».",
-        "يُسْتَعْمَلُ نَعْتًا لِلْمُذَكَّرِ، وَلِلْمُؤَنَّثِ «ثَانِيَةَ عَشْرَةَ»."
+        "تَرْكِيبٌ عَدَدِيٌّ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ فِي الِاسْتِعْمَالِ الْمُرَكَّبِ. وَصَدْرُهُ «ثَانِيَ» عَلَى «فَاعِلٍ» مِنْ «ث ن ي»، وَعَجُزُهُ «عَشَرَ» مِنْ «ع ش ر». لِلْمُؤَنَّثِ «ثَانِيَةَ عَشْرَةَ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -280,10 +279,11 @@
         "الصَّفْحَةُ الثَّانِيَةَ عَشْرَةَ"
       ],
       "examples_ar": [
+        "يُقَالُ إِنَّ الرَّسُولَ ﷺ وُلِدَ فِي الْيَوْمِ الثَّانِيَ عَشَرَ مِنْ رَبِيعٍ الْأَوَّلِ.",
         "وَصَلَ الْمُسَافِرُ فِي الْيَوْمِ الثَّانِيَ عَشَرَ.",
         "قَرَأْتُ الصَّفْحَةَ الثَّانِيَةَ عَشْرَةَ."
       ],
-      "usage_note_ar": "«ثَانِيَ عَشَرَ» لِلتَّرْتِيبِ، وَ«اِثْنَا عَشَرَ» لِلْعَدِّ. فِي «فِي الْيَوْمِ الثَّانِيَ عَشَرَ» يَبْقَى الْعَدَدُ مَبْنِيًّا عَلَى الْفَتْحِ، وَمَحَلُّهُ الْجَرُّ لِأَنَّهُ نَعْتٌ.",
+      "usage_note_ar": "فِي شَاهِدِ الْكِتَابِ «الرَّسُولَ» اسْمُ «إِنَّ»، وَجُمْلَةُ «وُلِدَ» خَبَرُهَا. وَ«يُقَالُ» تَدُلُّ عَلَى أَنَّ تَارِيخَ الْمَوْلِدِ قَوْلٌ مَنْقُولٌ، لَا تَارِيخٌ مُجْمَعٌ عَلَيْهِ. «الثَّانِيَ عَشَرَ» فِي مِثَالَيِ الْيَوْمِ نَعْتٌ فِي مَحَلِّ جَرٍّ، وَ«الثَّانِيَةَ عَشْرَةَ» نَعْتٌ فِي مَحَلِّ نَصْبٍ. «اِثْنَا عَشَرَ» لِلْعَدِّ، لَا لِلتَّرْتِيبِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -317,11 +317,39 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني",
+        "https://books.rafed.net/view/2670/page/485",
+        "https://ar.wikisource.org/wiki/البداية_والنهاية/الجزء_الثاني/باب_مولد_رسول_الله_صلى_الله_عليه_وسلم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 96,
+        "pdf_page": 100,
+        "printed_headword": "ثَانِيَ عَشَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_feminine": "ثَانِيَةَ عَشْرَةَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 96,
+        "pdf_page": 100,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_010",
