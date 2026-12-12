@@ -250,20 +250,21 @@
       "examples_ar": [
         "تَجَنَّبَتِ الْأُسْرَةُ تَبْذِيرَ الْمَاءِ."
       ],
-      "usage_note_ar": "«تَبْذِيرَ» مَفْعُولٌ بِهِ، وَ«الْمَاءِ» مُضَافٌ إِلَيْهِ. وَ«الْإِسْرَافُ» أَعَمُّ، فَيَدُلُّ عَلَى مُجَاوَزَةِ الْحَدِّ، وَلَا يَخْتَصُّ بِالْمَالِ أَوِ الْمَوَارِدِ.",
+      "usage_note_ar": "«تَبْذِيرَ» مَفْعُولٌ بِهِ، وَ«الْمَاءِ» مُضَافٌ إِلَيْهِ. يُحِيلُ الْمُعْجَمُ إِلَى «بَذَّرَ» بِتَشْدِيدِ الذَّالِ، وَ«الْإِسْرَافُ» أَعَمُّ؛ فَهُوَ مُجَاوَزَةُ الْحَدِّ وَلَا يَخْتَصُّ بِالْمَالِ أَوِ الْمَوَارِدِ.",
       "collocations": [
         "تَبْذِيرُ الْمَالِ",
         "تَبْذِيرُ الطَّاقَةِ"
       ],
       "synonyms": [
-        "إِهْدَارٌ: فِي إِضَاعَةِ الْمَوَارِدِ."
+        "إِهْدَارٌ: فِي إِضَاعَةِ الْمَوَارِدِ.",
+        "إِسْرَافٌ: فِي النَّفَقَةِ وَنَحْوِهَا، وَهُوَ أَعَمُّ."
       ],
       "antonyms": [
         "تَرْشِيدٌ: فِي مُقَابَلَةِ تَبْذِيرِ الْمَوَارِدِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -304,7 +305,27 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرف",
         "https://quran.com/17/26"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَبْذِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَذَّرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u16_019",

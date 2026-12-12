@@ -50,3 +50,14 @@ class Printed75Test(unittest.TestCase):
         self.assertEqual(c["examples_ar"][1],N("﴿يَتِيهُونَ فِي الْأَرْضِ فَلَا تَأْسَ عَلَى الْقَوْمِ الْفَاسِقِينَ﴾"))
         self.assertTrue(d["examples_ar"][1].startswith(N("تَبَادُلُ الْهَدَايَا")))
         self.assertEqual(d["source_chapter_order"],40)
+
+    def test_left_middle_preserves_the_two_homographic_verb_readings_and_references(self):
+        a=read("entries_level3_13_14.json","l3u14_033")
+        b=read("entries_bayna_textbook_v2u16_20261210.json","bayna_textbook_v2u16_017")
+        c=read("entries_bayna_textbook_v3u13_20261210.json","bayna_textbook_v3u13_015")
+        d=read("entries_bayna_textbook_v4u08_20261211.json","bayna_textbook_v4u08_018")
+        self.assertIn(N("بِالْعُودِ وَالصَّنْدَلِ"),a["examples_ar"][1])
+        self.assertEqual(b["source_provenance"]["cross_reference"],N("بَذَّرَ"))
+        self.assertEqual(c["examples_ar"][0],N("﴿إِذْ تَبَرَّأَ الَّذِينَ اتُّبِعُوا مِنَ الَّذِينَ اتَّبَعُوا﴾"))
+        self.assertEqual(d["source_provenance"]["cross_reference"],N("تَبَرَّجَ"))
+        self.assertEqual(d["example_evidence"],["editorial_example_i3rab_reviewed"])

@@ -260,28 +260,35 @@
     {
       "id": "bayna_textbook_v3u13_015",
       "arabic": "تَبَرَّأَ",
-      "meaning_ar": "أَعْلَنَ أَنَّهُ بَرِيءٌ مِنْ فِعْلٍ أَوْ مِنْ صِلَةٍ بِشَخْصٍ أَوْ جِهَةٍ.",
+      "meaning_ar": "تَخَلَّى عَنْ صِلَتِهِ بِشَخْصٍ أَوْ أَمْرٍ وَنَفَى انْتِسَابَهُ إِلَيْهِ.",
       "grammar": [
         "فِعْلٌ مَهْمُوزُ اللَّامِ مَزِيدٌ بِالتَّاءِ وَالتَّضْعِيفِ عَلَى «تَفَعَّلَ يَتَفَعَّلُ»، مِنْ «ب ر أ». الْمُضَارِعُ «يَتَبَرَّأُ»، وَالْمَصْدَرُ «تَبَرُّؤٌ»، وَالْأَمْرُ «تَبَرَّأْ»، وَاسْمُ الْفَاعِلِ «مُتَبَرِّئٌ». يَأْتِي مَعَ «مِنْ» فِي هَذَا الْمَعْنَى."
       ],
       "examples_ar": [
+        "﴿إِذْ تَبَرَّأَ الَّذِينَ اتُّبِعُوا مِنَ الَّذِينَ اتَّبَعُوا﴾",
+        "تَبَرَّأَ الْمُتَّهَمُ مِمَّا نُسِبَ إِلَيْهِ.",
         "تَبَرَّأَ الرَّجُلُ مِنَ الْفِعْلِ الَّذِي نُسِبَ إِلَيْهِ."
       ],
-      "usage_note_ar": "«الرَّجُلُ» فَاعِلٌ، وَ«الْفِعْلِ» مَجْرُورٌ بِـ«مِنْ»، وَ«الَّذِي» نَعْتٌ فِي مَحَلِّ جَرٍّ. وَ«تَبَرَّأَ مِنْهُ» يَدُلُّ عَلَى إِظْهَارِ الْبَرَاءَةِ، أَمَّا «بَرِئَ مِنَ الْمَرَضِ» فَمَعْنَاهُ شُفِيَ.",
+      "usage_note_ar": "«اتُّبِعُوا» فِعْلٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«اتَّبَعُوا» فِعْلٌ مَبْنِيٌّ لِلْمَعْلُومِ. وَفِي «مِمَّا نُسِبَ إِلَيْهِ» «مَا» اسْمٌ مَوْصُولٌ، وَ«نُسِبَ» مَبْنِيٌّ لِلْمَجْهُولِ. وَ«بَرِئَ مِنَ الْمَرَضِ» مَعْنَاهُ شُفِيَ.",
       "collocations": [
         "تَبَرَّأَ مِنَ الْفِعْلِ",
         "تَبَرَّأَ مِنْ تَصَرُّفٍ"
       ],
       "synonyms": [
+        "تَخَلَّى عَنْهُ: فِي قَطْعِ الصِّلَةِ.",
         "أَعْلَنَ بَرَاءَتَهُ",
         "تَنَصَّلَ مِنْهُ: فِي سِيَاقِ نَفْيِ الصِّلَةِ، وَقَدْ يُفِيدُ الْمُرَاوَغَةَ."
       ],
       "antonyms": [
         "أَقَرَّ بِهِ: فِي مُقَابَلَةِ نَفْيِ الْمَسْؤُولِيَّةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَعْلَنَ أَنَّهُ بَرِيءٌ مِمَّا نُسِبَ إِلَيْهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -316,11 +323,31 @@
         }
       ],
       "sources": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya166.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برأ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَبَرَّأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u13_016",

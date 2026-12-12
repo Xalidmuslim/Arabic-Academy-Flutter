@@ -3018,20 +3018,30 @@
     {
       "id": "l3u14_033",
       "arabic": "تَبَخَّرَ",
-      "meaning_ar": "تَحَوَّلَ مِنْ سَائِلٍ إِلَى غَازٍ.",
+      "meaning_ar": "تَحَوَّلَ السَّائِلُ أَوْ بَعْضُهُ إِلَى بُخَارٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَبَخَّرُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ب خ ر» عَلَى «تَفَعَّلَ»: تَبَخَّرَ، يَتَبَخَّرُ، تَبَخُّرًا، تَبَخَّرْ؛ وَاسْمُ الْفَاعِلِ «مُتَبَخِّرٌ». وَيَرِدُ مَعَ الْبَاءِ لِلْمَادَّةِ الَّتِي يُتَطَيَّبُ بِدُخَانِهَا."
       ],
       "collocations": [
-        "تَبَخَّرَ الْمَاءُ"
+        "تَبَخَّرَ الْمَاءُ",
+        "تَبَخَّرَ بِالْعُودِ"
       ],
       "examples_ar": [
-        "تَبَخَّرَ بَعْضُ الْمَاءِ فِي الْحَرِّ."
+        "تَبَخَّرَ الْمَاءُ بِسَبَبِ الْحَرَارَةِ.",
+        "تَبَخَّرَ بِالْعُودِ وَالصَّنْدَلِ.",
+        "تَبَخَّرَ بَعْضُ الْمَاءِ فِي الْحَرِّ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَحَوَّلَ إِلَى بُخَارٍ: عِبَارَةٌ شَارِحَةٌ فِي التَّحَوُّلِ.",
+        "تَطَيَّبَ بِالْبَخُورِ: فِي مَعْنَى التَّعَطُّرِ بِدُخَانِهِ."
+      ],
+      "antonyms": [
+        "تَكَاثَفَ: فِي التَّحَوُّلِ الْعَكْسِيِّ لِلْبُخَارِ إِلَى سَائِلٍ."
+      ],
+      "usage_note_ar": "«الْمَاءُ» فَاعِلٌ وَ«الْحَرَارَةِ» مُضَافٌ إِلَيْهِ. وَ«الصَّنْدَلِ» مَعْطُوفٌ مَجْرُورٌ فِي الشَّاهِدِ الثَّانِي. وَفِي الْمِثَالِ الْمُحَرَّرِ «بَعْضُ» فَاعِلٌ. تَبَخُّرُ السَّائِلِ غَيْرُ التَّطَيُّبِ بِدُخَانِ الْبَخُورِ.",
+      "additional_meanings_ar": [
+        "تَبَخَّرَ الشَّخْصُ بِشَيْءٍ عَطِرٍ: تَطَيَّبَ بِدُخَانِهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3055,7 +3065,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.docdroid.net/file/download/refpsOD/maagm-allgh-alaarby-almaaasr-pdf.pdf#page=165",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=بخر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "printed_headword": "تَبَخَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 79,
+        "printed_page": 75,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u14_034",
