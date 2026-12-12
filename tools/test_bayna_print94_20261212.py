@@ -71,3 +71,14 @@ class Printed94Test(unittest.TestCase):
         self.assertIn(N("تَعْرِفْ"), preface["examples_ar"][0])
         self.assertIn(N("بَعْضِهِمْ"), cement["examples_ar"][0])
         self.assertEqual(ill["examples_ar"], [N("تَوَعَّكَ السَّائِقُ بَعْدَ الْحَادِثِ.")])
+
+    def test_left_closing_keeps_the_continued_examples_on_the_printed_headword(self):
+        deeper = get("entries_bayna_print94_20261212.json", "bayna_print94_20261212_019")
+        available = get("entries_bayna_textbook_v2u14_20261210.json", "bayna_textbook_v2u14_018")
+        for r in (deeper, available):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (94, 98))
+        self.assertEqual(available["source_provenance"]["printed_example_continuation_page"], 95)
+        self.assertEqual(available["source_provenance"]["pdf_example_continuation_page"], 99)
+        self.assertEqual(available["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"] * 2)
+        self.assertIn(N("لَدَيَّ بَعْضُ الْأَمْوَالِ"), available["examples_ar"][1])
+        self.assertEqual(available["book_references"][0]["printed_lesson_page"], 363)
