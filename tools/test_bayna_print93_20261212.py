@@ -47,3 +47,15 @@ class Printed93Test(unittest.TestCase):
         self.assertEqual(pray["examples_ar"][1], N("وَمِنَ اللَّيْلِ فَتَهَجَّدْ بِهِ نَافِلَةً لَكَ عَسَى أَنْ يَبْعَثَكَ رَبُّكَ مَقَامًا مَحْمُودًا"))
         self.assertEqual(pray["book_references"][0]["printed_glossary_position"], 16)
         self.assertEqual(spell["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+
+    def test_right_ending_and_left_opening_do_not_merge_noun_and_verb(self):
+        f = "entries_bayna_print93_20261212.json"
+        threat, evade, evasion, mock = [get(f, f"bayna_print93_20261212_{i:03d}") for i in (13,14,15,16)]
+        for r in [threat, evade, evasion, mock]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (93, 97))
+        self.assertEqual(threat["source_provenance"]["cross_reference"], N("هَدَّدَ"))
+        self.assertEqual(evasion["source_provenance"]["cross_reference"], evade["arabic"])
+        self.assertNotEqual(evasion["arabic"], evade["arabic"])
+        self.assertIn(N("الْمَدِينُ"), evade["examples_ar"][0])
+        self.assertEqual(evade["example_evidence"], ["printed_source_example"] * 2)
+        self.assertEqual(mock["examples_ar"], [N("لَمْ يَعْرِفِ الْجَوَابَ فَتَهَكَّمَ بِهِ أَصْحَابُهُ.")])
