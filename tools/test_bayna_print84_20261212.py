@@ -35,3 +35,21 @@ class Printed84Test(unittest.TestCase):
         definition = next(r for r in base if r["id"] == "l4independent_20261025_a_045")
         self.assertTrue(definition["book_references"])
         self.assertEqual(definition["source_provenance"]["cross_reference"], N("عَرَّفَ"))
+
+    def test_right_ending_keeps_three_examples_and_the_cross_column_continuation(self):
+        rows = json.loads((D / "entries_bayna_print84_20261212.json").read_text())["entries"]
+        self.assertEqual(N(rows[5]["arabic"]), N("تَعَسَّفَ"))
+        def row(file, entry_id):
+            return next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+        cease = row("entries_bayna_textbook_v4u06_20261211.json", "bayna_textbook_v4u06_011")
+        cause_difficulty = row("entries_bayna_textbook_v3u12_20261210.json", "bayna_textbook_v3u12_018")
+        attach = row("entries_bayna_textbook_v4u08_20261211.json", "bayna_textbook_v4u08_019")
+        self.assertEqual(cease["example_evidence"][:3], ["printed_source_example"] * 3)
+        self.assertEqual(cause_difficulty["source_provenance"]["cross_reference"], N("عَقَّدَ"))
+        self.assertEqual(attach["examples_ar"][:3], list(map(N, [
+            "تَعَلَّقَ بِحَبْلٍ حَتَّى لَا يَجْرِفَهُ السَّيْلُ.",
+            "تَعَلَّقَ الزَّوْجُ بِزَوْجَتِهِ.",
+            "نَاقَشَ الْمُدَرِّسُونَ كُلَّ مَا يَتَعَلَّقُ بِالِاخْتِبَارَاتِ.",
+        ])))
+        self.assertTrue(attach["source_provenance"]["examples_continue_in_left_column"])
+        self.assertTrue(attach["book_references"])

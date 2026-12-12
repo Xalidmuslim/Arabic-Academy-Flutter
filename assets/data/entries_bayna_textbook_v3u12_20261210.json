@@ -353,28 +353,34 @@
     {
       "id": "bayna_textbook_v3u12_018",
       "arabic": "تَعْقِيدٌ",
-      "meaning_ar": "جَعْلُ الْأَمْرِ أَصْعَبَ أَوْ أَقَلَّ وُضُوحًا مِمَّا كَانَ عَلَيْهِ.",
+      "meaning_ar": "جَعْلُ شَيْءٍ صَعْبَ الْفَهْمِ أَوْ صَعْبَ التَّنْفِيذِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «عَقَّدَ يُعَقِّدُ»، وَجَذْرُهُ «ع ق د»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ع ق د»: عَقَّدَ يُعَقِّدُ تَعْقِيدًا. يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ التَّعْقِيدُ."
       ],
       "examples_ar": [
         "تَجَنَّبَتِ اللَّجْنَةُ تَعْقِيدَ الْإِجْرَاءَاتِ."
       ],
-      "usage_note_ar": "«اللَّجْنَةُ» فَاعِلٌ، وَ«تَعْقِيدَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«التَّعْقِيدُ» عَمَلُ مَنْ يُصَعِّبُ الشَّيْءَ، وَ«التَّعَقُّدُ» حُصُولُ الصُّعُوبَةِ فِي الشَّيْءِ نَفْسِهِ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «عَقَّدَ». فِي الْمِثَالِ «اللَّجْنَةُ» فَاعِلٌ، وَ«تَعْقِيدَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْإِجْرَاءَاتِ». «التَّعْقِيدُ» إِحْدَاثُ الصُّعُوبَةِ، أَمَّا «التَّعَقُّدُ» فَيَدُلُّ عَلَى صَيْرُورَةِ الشَّيْءِ مُعَقَّدًا.",
       "collocations": [
-        "تَعْقِيدُ الْمُشْكِلَةِ",
-        "تَعْقِيدُ الْإِجْرَاءَاتِ"
+        "تَعْقِيدُ الْإِجْرَاءَاتِ",
+        "تَعْقِيدُ الْمَسْأَلَةِ",
+        "تَعْقِيدُ الْمُشْكِلَةِ"
       ],
       "synonyms": [
+        "تَصْعِيبٌ: فِي الْفَهْمِ أَوِ التَّنْفِيذِ.",
         "تَصْعِيبٌ: فِي جَعْلِ الشَّيْءِ صَعْبًا."
       ],
       "antonyms": [
+        "تَبْسِيطٌ وَتَسْهِيلٌ: فِي الْفَهْمِ أَوِ الْإِجْرَاءِ.",
+        "فَكُّ الْعُقَدِ: فِي الْمَعْنَى الْحِسِّيِّ.",
         "تَبْسِيطٌ",
         "تَيْسِيرٌ: فِي مُقَابَلَةِ التَّصْعِيبِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَعْلُ الشَّيْءِ مَشْدُودًا فِي عُقَدٍ فِي الِاسْتِعْمَالِ الْحِسِّيِّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -413,7 +419,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 88,
+        "printed_page": 84,
+        "printed_headword": "تَعْقِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "عَقَّدَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 88,
+        "printed_page": 84,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_020",
