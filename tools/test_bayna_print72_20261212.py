@@ -44,3 +44,15 @@ class PrintedPage72Test(unittest.TestCase):
         self.assertEqual(b["example_evidence"][:2],["printed_source_example"]*2)
         self.assertEqual(b["examples_ar"][0],N("رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا."))
         self.assertEqual(b["examples_ar"][1],N("لَا يَغُرَّنَّكَ تَقَلُّبُ الَّذِينَ كَفَرُوا فِي الْبِلَادِ."))
+
+    def test_left_opening_distinguishes_three_verbs_with_shared_letters(self):
+        def read(f, i):
+            return next(e for e in json.loads((D / f).read_text())["entries"] if e["id"] == i)
+        a = json.loads((D / "entries_bayna_print72_20261212.json").read_text())["entries"]
+        self.assertEqual([x["arabic"] for x in a[4:7]], [N(x) for x in ("بُلْدَانٌ","بَلُغَ","بَلَّغَ")])
+        r = read("entries_bayna_textbook_v2u05_20261210.json","bayna_textbook_v2u05_014")
+        d = read("entries_level2_11_12.json","l2u12_023")
+        self.assertEqual(r["source_provenance"]["printed_inflection"],N("يَبْلُغُ بُلُوغًا"))
+        self.assertEqual(r["examples_ar"][0],N("فَإِذَا بَلَغْنَ أَجَلَهُنَّ."))
+        self.assertEqual(d["source_provenance"]["cross_reference"],N("بَلَغَ"))
+        self.assertTrue(all(x == "editorial_example_i3rab_reviewed" for x in d["example_evidence"]))
