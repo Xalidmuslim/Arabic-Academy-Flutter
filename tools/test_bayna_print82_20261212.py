@@ -28,3 +28,18 @@ class Printed82Test(unittest.TestCase):
         base = json.loads((D / "entries_advanced_verbs_20261025.json").read_text())["entries"]
         branch = next(r for r in base if r["id"] == "l4independent_20261025_b_025")
         self.assertEqual(branch["examples_ar"][0], N("تَشَعَّبَتْ بِنَا الطُّرُقُ فَلَا نَدْرِي فِي أَيِّهَا نَسِيرُ."))
+
+    def test_right_middle_distinguishes_adjoining_nouns_and_verbs(self):
+        rows = json.loads((D / "entries_bayna_print82_20261212.json").read_text())["entries"]
+        operating, cramp, contract, desertify = rows[2:6]
+        self.assertEqual([x["arabic"] for x in rows[2:6]], list(map(N, ["تَشْغِيلٌ", "تَشَنُّجٌ", "تَشَنَّجَ", "تَصَحَّرَ"])))
+        self.assertEqual(operating["source_provenance"]["cross_reference"], N("شَغَّلَ"))
+        self.assertEqual(cramp["source_provenance"]["cross_reference"], N("تَشَنَّجَ"))
+        self.assertEqual(cramp["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(contract["examples_ar"][0], N("إِذَا فَقَدَ الْإِنْسَانُ الْمَاءَ مُدَّةً طَوِيلَةً تَحْدُثُ لَهُ تَشَنُّجَاتٌ."))
+        self.assertEqual(desertify["examples_ar"][1], N("أَصْبَحَ التَّصَحُّرُ ظَاهِرَةً مُتَكَرِّرَةً فِي شَمَالِ إِفْرِيقِيَا وَوَسَطِهَا."))
+        base = json.loads((D / "entries_level2_15_16.json").read_text())["entries"]
+        desertification = next(r for r in base if r["id"] == "l2u15_024")
+        self.assertEqual(desertification["source_provenance"]["cross_reference"], N("تَصَحَّرَ"))
+        self.assertEqual(desertification["book_references"][0]["printed_glossary_position"], 18)
+        self.assertIn("https://www.unccd.int/sites/default/files/2022-02/UNCCD_Convention_text_ARA.pdf#page=4", desertification["sources"])
