@@ -363,6 +363,7 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلب",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تَقَلَّبَ?exact_search=true",
                 ])
             elif entry["id"] == "editorial_daily_society_20261025_025":
                 self.assertEqual(entry["sources"], [

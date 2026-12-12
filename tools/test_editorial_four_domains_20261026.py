@@ -122,6 +122,7 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلم",
                     "https://sunnah.com/bukhari:5889",
+                    "https://almougem.com/search.php?mdatabase=lmougem&query=قلم",
                 ])
             elif entry["id"] == "editorial_agriculture_20261026_040":
                 self.assertEqual(entry["book_references"], [])

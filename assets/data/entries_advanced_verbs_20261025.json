@@ -1104,29 +1104,67 @@
     {
       "id": "l4independent_20261025_b_033",
       "arabic": "تَقَلَّصَ",
-      "meaning_ar": "صَغُرَ حَجْمُهُ أَوْ عَدَدُهُ أَوْ مَجَالُهُ، بَعْدَ أَنْ كَانَ أَكْبَرَ مِنْ ذَلِكَ.",
+      "meaning_ar": "صَارَ الشَّيْءُ أَصْغَرَ حَجْمًا أَوْ أَقَلَّ مِقْدَارًا مِمَّا كَانَ عَلَيْهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَقَلَّصُ",
-        "الْجَذْرُ: ق ـ ل ـ ص"
+        "فِعْلٌ لَازِمٌ مِنْ «ق ل ص» عَلَى «تَفَعَّلَ»: تَقَلَّصَ، يَتَقَلَّصُ، تَقَلُّصٌ، تَقَلَّصْ. وَاسْمُ الْفَاعِلِ «مُتَقَلِّصٌ». وَ«قَلَّصَ الشَّيْءَ» مُتَعَدٍّ."
       ],
       "collocations": [
-        "تَقَلَّصَ الْفَرْقُ"
+        "تَقَلَّصَ النُّفُوذُ",
+        "تَقَلَّصَتِ الْعَضَلَةُ",
+        "تَقَلَّصَ الْفَرْقُ"
       ],
       "examples_ar": [
-        "تَقَلَّصَ الْفَرْقُ بَيْنَ النَّتِيجَتَيْنِ."
+        "تَقَلَّصَ نُفُوذُ بَعْضِ الدُّوَلِ الْكُبْرَى.",
+        "تَقَلَّصَتْ قُوَّةُ الْحَاكِمِ، بَعْدَ تَمَرُّدِ الْجَيْشِ.",
+        "تَقَلَّصَ الْفَرْقُ بَيْنَ النَّتِيجَتَيْنِ."
       ],
       "synonyms": [
+        "نَقَصَ: فِي الْقَدْرِ.",
+        "ضَاقَ: فِي نِطَاقِ التَّأْثِيرِ.",
+        "انْقَبَضَ: فِي الْعَضَلَةِ وَنَحْوِهَا.",
         "اِنْكَمَشَ"
       ],
       "antonyms": [
-        "تَوَسَّعَ"
+        "زَادَ: فِي الْقَدْرِ.",
+        "اتَّسَعَ: فِي نِطَاقِ التَّأْثِيرِ.",
+        "انْبَسَطَ: فِي مُقَابَلَةِ الِانْقِبَاضِ.",
+        "تَوَسَّعَ"
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "يُقَالُ «تَقَلَّصَ الْحَجْمُ» وَ«تَقَلَّصَتِ الْفُرَصُ».",
+      "additional_meanings_ar": [
+        "ضَاقَ نِطَاقُ تَأْثِيرِ شَيْءٍ أَوْ نُفُوذِهِ.",
+        "انْقَبَضَ شَيْءٌ مِثْلُ الْعَضَلَةِ أَوِ الثَّوْبِ."
+      ],
+      "usage_note_ar": "«نُفُوذُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الْكُبْرَى» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ. وَفِي الشَّاهِدِ الثَّانِي «قُوَّةُ» فَاعِلٌ وَ«تَمَرُّدِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الْفَرْقُ» فَاعِلٌ وَ«النَّتِيجَتَيْنِ» مُضَافٌ إِلَيْهِ. التَّقَلُّصُ لَا يَقْتَضِي زَوَالَ الشَّيْءِ تَمَامًا.",
       "book_references": [],
       "editorial_level_hint": 4,
       "source_group": "independent_advanced_lexicon_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلص"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "printed_headword": "تَقَلَّصَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4independent_20261025_b_034",

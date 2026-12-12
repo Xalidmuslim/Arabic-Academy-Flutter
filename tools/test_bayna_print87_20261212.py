@@ -42,3 +42,18 @@ class Printed87Test(unittest.TestCase):
         self.assertIn(N("وَتُقَطِّعُوا أَرْحَامَكُمْ"), break_apart["examples_ar"][1])
         self.assertEqual(turn["examples_ar"][1], N("يَتَقَلَّبُ الْمَرِيضُ كَثِيرًا عَلَى فِرَاشِهِ."))
         self.assertTrue(divide["book_references"])
+
+    def test_right_ending_keeps_three_cross_references_and_two_printed_examples_each(self):
+        shrink = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_033")
+        stir = get("entries_daily_food_20261025.json", "editorial_daily_food_20261025_024")
+        imitate = get("entries_nouns_community_20261025.json", "ind_noun_community_20261026_089")
+        prune = get("entries_editorial_agriculture_20261026.json", "editorial_agriculture_20261026_094")
+        regress = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_014")
+        for r in [shrink, stir, imitate, prune, regress]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 87)
+        for r, ref in [(stir, "قَلَّبَ"), (imitate, "قَلَّدَ"), (prune, "قَلَّمَ")]:
+            self.assertTrue(r["book_references"])
+            self.assertEqual(r["source_provenance"]["cross_reference"], N(ref))
+            self.assertNotIn("printed_source_example", r["example_evidence"])
+        self.assertEqual(shrink["example_evidence"][:2], ["printed_source_example"] * 2)
+        self.assertEqual(regress["examples_ar"][1], N("تَقَهْقَرَ اقْتِصَادُ الْبِلَادِ، بِسَبَبِ انْخِفَاضِ سِعْرِ الْعُمْلَةِ."))
