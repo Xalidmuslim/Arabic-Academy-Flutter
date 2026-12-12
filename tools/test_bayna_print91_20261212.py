@@ -20,3 +20,15 @@ class Printed91Test(unittest.TestCase):
         self.assertEqual(feign["example_evidence"], ["printed_source_example"] * 2)
         self.assertEqual(walk["source_provenance"]["printed_illustration"], "two_people_walking_outdoors")
         self.assertIn("assets/data/" + f, json.loads(Path("assets/data/corpus_manifest.json").read_text())["files"])
+
+    def test_right_middle_records_quran_fragment_and_distinguishes_ability_from_mastery(self):
+        f = "entries_bayna_print91_20261212.json"
+        stretch = get("entries_verbs_home_20261025.json", "editorial_verbs_home_20261025_004")
+        reflect, ability, flatter = [get(f, f"bayna_print91_20261212_{i:03d}") for i in [7, 8, 9]]
+        for r in [stretch, reflect, ability, flatter]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (91, 95))
+        self.assertEqual(stretch["source_provenance"]["quran_reference"], "75:33")
+        self.assertEqual(stretch["examples_ar"][2], N("ثُمَّ ذَهَبَ إِلَى أَهْلِهِ يَتَمَطَّى"))
+        self.assertEqual(stretch["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
+        self.assertIn(N("مِنْ رَدِّ الْعَدُوِّ"), ability["examples_ar"][0])
+        self.assertIn(N("لِيَنَالَ حَظْوَةً"), flatter["examples_ar"][0])
