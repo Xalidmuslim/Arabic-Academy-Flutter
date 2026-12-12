@@ -1637,24 +1637,57 @@
     {
       "id": "ind_noun_education_20261025_063",
       "arabic": "بَدِيلٌ",
-      "meaning_ar": "شَيْءٌ يُمْكِنُ أَنْ يَحُلَّ مَحَلَّ شَيْءٍ آخَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَا يَحُلُّ مَحَلَّ شَيْءٍ آخَرَ أَوْ يُتَّخَذُ عِوَضًا عَنْهُ.",
+      "additional_meanings_ar": [
+        "شَخْصٌ يَقُومُ مَقَامَ غَيْرِهِ فِي عَمَلٍ أَوْ مُبَارَاةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بَدَائِلُ"
+        "اسْمٌ وَصِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ب د ل»، وَمُؤَنَّثُهُ «بَدِيلَةٌ». وَجَمْعُ اسْمِ الْخِيَارِ «بَدَائِلُ» عَلَى «فَعَائِلَ»."
       ],
       "collocations": [
+        "لَاعِبٌ بَدِيلٌ",
         "بَدِيلٌ مُنَاسِبٌ"
       ],
       "examples_ar": [
-        "اقْتَرَحَ الْمُدَرِّسُ بَدِيلًا لِلنَّشَاطِ."
+        "أَحْرَزَ اللَّاعِبُ الْبَدِيلُ هَدَفًا، نَالَ بِهِ الْفَرِيقُ الْكَأْسَ.",
+        "اقْتَرَحَ الْمُدَرِّسُ بَدِيلًا لِلنَّشَاطِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْخِيَارَاتِ وَالْحُلُولِ وَالْمَوَارِدِ.",
-      "synonyms": [],
+      "usage_note_ar": "«اللَّاعِبُ» فَاعِلٌ وَ«الْبَدِيلُ» نَعْتٌ، وَ«هَدَفًا» مَفْعُولٌ بِهِ، وَالْهَاءُ فِي «بِهِ» تَعُودُ عَلَى الْهَدَفِ. وَفِي مِثَالِ الْمُدَرِّسِ «بَدِيلًا» مَفْعُولٌ بِهِ وَ«لِلنَّشَاطِ» جَارٌّ وَمَجْرُورٌ. وَ«اللَّاعِبُ الْأَسَاسِيُّ» مُقَابِلٌ سِيَاقِيٌّ لِلَّاعِبِ الْبَدِيلِ، لَا ضِدٌّ لِكُلِّ بَدِيلٍ.",
+      "synonyms": [
+        "عِوَضٌ: لِمَا يُؤْخَذُ عَنْ شَيْءٍ.",
+        "نَائِبٌ: فِيمَنْ يَقُومُ مَقَامَ شَخْصٍ فِي عَمَلٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدل",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البديل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "printed_headword": "بَدِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 71,
+        "printed_page": 67,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_064",

@@ -655,6 +655,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدل",
                             "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البدل",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_063":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 67)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدل",
+                            "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البديل",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

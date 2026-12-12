@@ -1,0 +1,24 @@
+import json
+from pathlib import Path
+import unicodedata as U
+import unittest
+
+D = Path(__file__).resolve().parents[1] / "assets/data"
+N = lambda x: U.normalize("NFC", x)
+
+class PrintedPage67Test(unittest.TestCase):
+    def test_opening_keeps_distinct_uses_and_existing_ids(self):
+        def read(name):
+            return json.loads((D / name).read_text())["entries"]
+        new = read("entries_bayna_print67_20261212.json")[:3]
+        old = [
+            next(e for e in read("entries_bayna_textbook_v3u14_20261207.json") if e["id"] == "bayna_textbook_v3u14_016"),
+            next(e for e in read("entries_nouns_education_20261025.json") if e["id"] == "ind_noun_education_20261025_063"),
+        ]
+        for e, h, count in zip(old + new, ("بَدِيعٌ", "بَدِيلٌ", "بَدِينٌ", "بَذَاءَة", "بَذَخ"), (2,1,0,1,1)):
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(h))
+            self.assertEqual(e["source_provenance"]["pdf_page"], 71)
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+            self.assertEqual(len(e["examples_ar"]), len(e["example_evidence"]))
+        self.assertEqual(old[0]["examples_ar"][1], N("بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ."))
+        self.assertEqual(old[0]["book_references"][0]["printed_glossary_position"], 16)

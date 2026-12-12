@@ -293,10 +293,12 @@ void main() {
         expect(
           card.examples,
           hasLength(
-            id == 'ind_noun_health_20261025_139' ||
-                    id == 'bayna_textbook_v3u14_015'
-                ? 3
-                : 2,
+            id == 'bayna_textbook_v3u14_016'
+                ? 4
+                : id == 'ind_noun_health_20261025_139' ||
+                        id == 'bayna_textbook_v3u14_015'
+                    ? 3
+                    : 2,
           ),
         );
       }
