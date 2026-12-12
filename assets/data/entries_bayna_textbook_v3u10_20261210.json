@@ -151,22 +151,30 @@
       "arabic": "بَعِيرٌ",
       "meaning_ar": "وَاحِدٌ مِنَ الْإِبِلِ، ذَكَرًا كَانَ أَوْ أُنْثَى، وَيُقَالُ خُصُوصًا لِمَا صَلَحَ لِلرُّكُوبِ وَالْحَمْلِ.",
       "grammar": [
-        "اِسْمٌ عَلَى «فَعِيلٍ» مِنْ «ب ع ر»، وَمِنْ جُمُوعِهِ «أَبْعِرَةٌ» وَ«بُعْرَانٌ»."
+        "اسْمٌ عَلَى «فَعِيلٍ» مِنْ «ب ع ر». الْجَمْعُ «أَبْعِرَةٌ» وَ«بُعْرَانٌ» وَ«بِعْرَانٌ» وَ«بُعُرٌ». وَ«أَبَاعِرُ» جَمْعُ «أَبْعِرَةٍ» فِي الْوَسِيطِ، وَذَكَرَهُ الْمَعْجَمُ الْمَطْبُوعُ مَعَ صِيَغِ الْجَمْعِ."
       ],
       "examples_ar": [
+        "رَكِبْتُ الْبَعِيرَ إِلَى قَرْيَتِنَا.",
+        "وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيرٍ.",
         "سَارَ بَعِيرٌ فِي الطَّرِيقِ."
       ],
-      "usage_note_ar": "«بَعِيرٌ» فَاعِلٌ، وَ«الطَّرِيقِ» مَجْرُورٌ بِـ«فِي». وَ«بَعِيرٌ» قَدْ يَشْمَلُ الذَّكَرَ وَالْأُنْثَى، وَيُقَالُ «نَاقَةٌ» لِلْأُنْثَى عَلَى التَّعْيِينِ.",
+      "usage_note_ar": "«بَعِيرٌ» لَا يَخْتَصُّ بِالذَّكَرِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «حِمْلُ بَعِيرٍ» مَا يَحْمِلُهُ الْبَعِيرُ؛ «حِمْلُ» مُضَافٌ وَ«بَعِيرٍ» مُضَافٌ إِلَيْهِ.",
       "collocations": [
+        "رُكُوبُ الْبَعِيرِ",
+        "حِمْلُ بَعِيرٍ",
         "سَيْرُ الْبَعِيرِ"
       ],
       "synonyms": [
+        "جَمَلٌ: إِذَا أُرِيدَ الذَّكَرُ.",
+        "نَاقَةٌ: إِذَا أُرِيدَتِ الْأُنْثَى.",
         "جَمَلٌ: فِي سِيَاقِ ذَكَرِ الْإِبِلِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -201,11 +209,31 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya72.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعر"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "printed_headword": "بَعِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_015",

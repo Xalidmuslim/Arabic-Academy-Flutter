@@ -41,3 +41,14 @@ class PrintedPage70Test(unittest.TestCase):
             e=next(e for e in json.loads((D / f).read_text())["entries"] if e["id"]==i)
             self.assertEqual(e["source_provenance"]["printed_page"],70)
             self.assertTrue(e["examples_ar"][1].endswith(N(end)))
+
+    def test_left_closing_keeps_plural_and_original_ids_and_quote_boundaries(self):
+        new = json.loads((D / "entries_bayna_print70_20261212.json").read_text())["entries"][10:13]
+        self.assertEqual([x["arabic"] for x in new], [N(x) for x in ("بَعْلٌ","بُعُوثٌ","بَعُوضَةٌ")])
+        self.assertTrue(new[0]["examples_ar"][1].endswith(N("لِبُعُولَتِهِنَّ.")))
+        self.assertEqual(new[1]["source_provenance"]["cross_reference"],N("بَعْث"))
+        self.assertTrue(new[2]["examples_ar"][0].endswith(N("فَمَا فَوْقَهَا.")))
+        for f,i in (("entries.json","demo21"),("entries_bayna_textbook_v3u10_20261210.json","bayna_textbook_v3u10_014")):
+            e=next(e for e in json.loads((D / f).read_text())["entries"] if e["id"]==i)
+            self.assertEqual(e["source_provenance"]["pdf_page"],74)
+        self.assertIn(N("وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيرٍ."),e["examples_ar"])
