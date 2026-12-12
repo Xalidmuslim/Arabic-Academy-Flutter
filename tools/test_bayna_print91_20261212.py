@@ -70,3 +70,13 @@ class Printed91Test(unittest.TestCase):
         self.assertEqual(scatter["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
         self.assertEqual(whisper["examples_ar"][0], N("إِذَا كَانَ ثَلَاثَةٌ جَمِيعًا فَلَا يَتَنَاجَى اثْنَانِ دُونَ الثَّالِثِ"))
         self.assertIn("6288", whisper["source_provenance"]["hadith_reference"])
+
+    def test_left_closing_keeps_the_verse_boundary_and_the_three_distinct_verbs(self):
+        f = "entries_bayna_print91_20261212.json"
+        fight, dispute, yield_right = [get(f, f"bayna_print91_20261212_{i:03d}") for i in [21,22,23]]
+        for r in [fight, dispute, yield_right]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (91, 95))
+        self.assertIn(N("عَلَى أَرْضِ الْمَرْعَى"), fight["examples_ar"][0])
+        self.assertEqual(dispute["source_provenance"]["quran_reference"], "3:152")
+        self.assertEqual(dispute["examples_ar"][2], N("حَتَّى إِذَا فَشِلْتُمْ وَتَنَازَعْتُمْ فِي الْأَمْرِ"))
+        self.assertIn(N("عَنْ حُقُوقِهِ لِإِخْوَتِهِ الصِّغَارِ"), yield_right["examples_ar"][0])
