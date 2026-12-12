@@ -19,3 +19,18 @@ class Printed94Test(unittest.TestCase):
         self.assertTrue(repent["examples_ar"][0].endswith(N("تَوْبَةً نَصُوحًا")))
         self.assertEqual(tense["example_evidence"], ["printed_source_example"] * 2)
         self.assertIn("assets/data/" + f, json.loads(Path("assets/data/corpus_manifest.json").read_text())["files"])
+
+    def test_right_5_to_8_keep_cross_reference_ayah_and_old_ids(self):
+        tense = get("entries_level3_11_12.json", "l3u12_016")
+        ache = get("entries_bayna_print94_20261212.json", "bayna_print94_20261212_006")
+        turn = get("entries_bayna_textbook_v2u14_20261210.json", "bayna_textbook_v2u14_017")
+        instructions = get("entries_level2_11_12.json", "l2u12_024")
+        for r in (tense, ache, turn, instructions):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (94, 98))
+        self.assertEqual(tense["source_provenance"]["cross_reference"], N("تَوَتَّرَ"))
+        self.assertNotIn("printed_source_example", tense["example_evidence"])
+        self.assertEqual(len(tense["book_references"]), 2)
+        self.assertEqual(turn["source_provenance"]["quran_reference"], "28:22")
+        self.assertTrue(turn["examples_ar"][1].endswith(N("سَوَاءَ السَّبِيلِ")))
+        self.assertEqual(turn["book_references"][0]["printed_glossary_position"], 17)
+        self.assertEqual(instructions["source_provenance"]["printed_plural"], N("تَوْجِيهَاتٌ"))

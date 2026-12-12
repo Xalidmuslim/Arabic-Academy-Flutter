@@ -3816,20 +3816,32 @@
     {
       "id": "l2u12_024",
       "arabic": "تَوْجِيهٌ",
-      "meaning_ar": "إِرْشَادُ شَخْصٍ إِلَى الطَّرِيقِ أَوِ التَّصَرُّفِ الْأَفْضَلِ.",
+      "meaning_ar": "إِرْشَادٌ أَوْ تَنْبِيهٌ إِلَى مَا يَنْبَغِي فِعْلُهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «و ج ه»: وَجَّهَ يُوَجِّهُ تَوْجِيهًا. وَيُجْمَعُ عَلَى «تَوْجِيهَاتٍ» إِذَا دَلَّ عَلَى إِرْشَادَاتٍ مُتَعَدِّدَةٍ."
       ],
       "collocations": [
-        "تَوْجِيهُ الشَّبَابِ"
+        "تَوْجِيهُ الشَّبَابِ",
+        "قِرَاءَةُ التَّوْجِيهَاتِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْمُعَلِّمُ تَوْجِيهًا مُفِيدًا."
+        "قَبْلَ الْإِجَابَةِ عَنِ الْأَسْئِلَةِ؛ اقْرَأِ التَّوْجِيهَاتِ جَيِّدًا.",
+        "قَدَّمَ الْمُعَلِّمُ تَوْجِيهًا مُفِيدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "إِرْشَادٌ: فِي الدَّلَالَةِ عَلَى طَرِيقَةِ الْعَمَلِ.",
+        "نَصِيحَةٌ: فِيمَا يُقَدَّمُ لِلْمُتَلَقِّي مِنْ عِبَارَاتِ النُّصْحِ."
+      ],
+      "antonyms": [
+        "إِضْلَالٌ: فِي مُقَابَلَةِ الْإِرْشَادِ."
+      ],
+      "usage_note_ar": "«قَبْلَ» ظَرْفٌ مُضَافٌ إِلَى «الْإِجَابَةِ». وَ«اقْرَأِ» فِعْلُ أَمْرٍ، وَالْكَسْرَةُ فِي الْوَصْلِ، وَ«التَّوْجِيهَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَفِي مِثَالِ الْمُعَلِّمِ «الْمُعَلِّمُ» فَاعِلٌ وَ«تَوْجِيهًا» مَفْعُولٌ بِهِ وَ«مُفِيدًا» نَعْتُهُ. وَالْمَعْنَى الْبَلَاغِيُّ خَاصٌّ، لَا يَعْنِي تَقْدِيمَ النَّصَائِحِ.",
+      "additional_meanings_ar": [
+        "نَصِيحَةٌ أَوْ عِبَارَةٌ تُوَضِّحُ طَرِيقَةَ الْعَمَلِ.",
+        "جَعْلُ الشَّيْءِ مُتَّجِهًا إِلَى جِهَةٍ مُعَيَّنَةٍ.",
+        "فِي الْبَلَاغَةِ: إِيرَادُ كَلَامٍ يَحْتَمِلُ وَجْهَيْنِ مُخْتَلِفَيْنِ.",
+        "فِي الشِّعْرِ: اخْتِلَافُ حَرَكَةِ الْحَرْفِ الَّذِي قَبْلَ الرَّوِيِّ السَّاكِنِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3853,7 +3865,33 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 98,
+        "printed_page": 94,
+        "printed_headword": "تَوْجِيهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "تَوْجِيهَاتٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 98,
+        "printed_page": 94,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u12_025",
