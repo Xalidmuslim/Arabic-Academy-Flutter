@@ -352,16 +352,18 @@
     {
       "id": "bayna_textbook_v3u13_016",
       "arabic": "تَجَاوَبَ",
-      "meaning_ar": "أَجَابَ بَعْضُهُمْ بَعْضًا، أَوْ أَبْدَى شَخْصٌ اسْتِجَابَةً لِمَا يَصْدُرُ عَنْ غَيْرِهِ.",
+      "meaning_ar": "أَبْدَى اسْتِجَابَةً لِطَلَبٍ أَوْ لِمَا يَصْدُرُ عَنْ شَخْصٍ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِالتَّاءِ وَالْأَلِفِ عَلَى «تَفَاعَلَ يَتَفَاعَلُ»، مِنْ «ج و ب». الْمُضَارِعُ «يَتَجَاوَبُ»، وَالْمَصْدَرُ «تَجَاوُبٌ»، وَالْأَمْرُ «تَجَاوَبْ»، وَاسْمُ الْفَاعِلِ «مُتَجَاوِبٌ». يُقَالُ «تَجَاوَبَ الْفَرِيقَانِ» وَ«تَجَاوَبَ مَعَهُ»."
+        "فِعْلٌ لَازِمٌ مِنْ «ج و ب» عَلَى «تَفَاعَلَ»: تَجَاوَبَ، يَتَجَاوَبُ، تَجَاوُبٌ، تَجَاوَبْ. وَاسْمُ الْفَاعِلِ «مُتَجَاوِبٌ». يُسْتَعْمَلُ مَعَ «مَعَ» لِذِكْرِ مَنْ أَوْ مَا حَصَلَتِ الِاسْتِجَابَةُ لَهُ."
       ],
       "examples_ar": [
+        "شَرَحْتُ لِلْمُدِيرِ مُشْكِلَاتِي؛ فَوَقَفَ مَعِي وَتَجَاوَبَ مَعَ طَلَبِي.",
         "تَجَاوَبَ الطُّلَّابُ مَعَ مُعَلِّمِهِمْ."
       ],
-      "usage_note_ar": "«الطُّلَّابُ» فَاعِلٌ، وَ«مَعَ» ظَرْفٌ مُضَافٌ إِلَى «مُعَلِّمِهِمْ». وَفِي «تَجَاوَبَ الطَّرَفَانِ» يُفِيدُ الْفِعْلُ تَبَادُلَ الِاسْتِجَابَةِ، وَقَدْ يُذْكَرُ أَحَدُ الطَّرَفَيْنِ بَعْدَ «مَعَ».",
+      "usage_note_ar": "«مُشْكِلَاتِي» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ نِيَابَةً عَنِ الْفَتْحَةِ، وَ«طَلَبِي» مُضَافٌ إِلَيْهِ بَعْدَ «مَعَ». وَالِاسْتِجَابَةُ لِلطَّلَبِ لَا تَدُلُّ بِذَاتِهَا عَلَى أَنَّ الطَّلَبَ نُفِّذَ.",
       "collocations": [
         "تَجَاوَبَ مَعَ الطَّلَبِ",
+        "تَجَاوَبَ مَعَ السَّائِلِ",
         "تَجَاوَبَ الطَّرَفَانِ"
       ],
       "synonyms": [
@@ -371,9 +373,12 @@
       "antonyms": [
         "أَعْرَضَ: فِي مُقَابَلَةِ الِاسْتِجَابَةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَجَاوَبَ الْقَوْمُ: أَجَابَ بَعْضُهُمْ بَعْضًا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -404,10 +409,30 @@
         }
       ],
       "sources": [
+        "https://almougem.com/search.php?mdatabase=lmougem&query=جوب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "printed_headword": "تَجَاوَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 80,
+        "printed_page": 76,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u13_019",

@@ -58,3 +58,21 @@ class Printed76Test(unittest.TestCase):
             self.assertEqual(e["source_provenance"]["cross_reference"],N(lemma))
             self.assertTrue(e["examples_ar"])
             self.assertEqual(set(e["example_evidence"]),{"editorial_example_i3rab_reviewed"})
+
+    def test_left_middle_distinguishes_ignoring_responding_and_passing(self):
+        new = "entries_bayna_print76_20261212.json"
+        a = read(new, "bayna_print76_20261212_018")
+        b = read(new, "bayna_print76_20261212_019")
+        c = read("entries_bayna_textbook_v3u13_20261210.json", "bayna_textbook_v3u13_016")
+        d = read("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_014")
+        e = read("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_014")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (76, 80))
+        self.assertEqual(a["source_provenance"]["cross_reference"], b["arabic"])
+        self.assertEqual(a["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(b["example_evidence"], ["printed_source_example"] * 2)
+        self.assertIn(N("مَعَ طَلَبِي"), c["examples_ar"][0])
+        self.assertEqual(c["book_references"][0]["chapter"], 13)
+        self.assertEqual(d["arabic"], e["arabic"])
+        self.assertIn(N("وَنَتَجَاوَزُ عَنْ سَيِّئَاتِهِمْ"), d["examples_ar"][1])
+        self.assertEqual(d["example_evidence"][:4], ["printed_source_example"] * 4)
