@@ -74,14 +74,16 @@
       "arabic": "تَأَكَّدَ",
       "meaning_ar": "تَثَبَّتَ مِنْ صِحَّةِ شَيْءٍ أَوْ تَيَقَّنَهُ.",
       "additional_meanings_ar": [
-        "تَأَكَّدَ الْأَمْرُ: ثَبَتَتْ صِحَّتُهُ."
+        "تَأَكَّدَ الْأَمْرُ: ثَبَتَتْ صِحَّتُهُ.",
+        "تَأَكَّدَ لِفُلَانٍ أَمْرٌ: ظَهَرَتْ لَهُ صِحَّتُهُ."
       ],
       "grammar": [
         "فِعْلٌ مِنْ «أ ك د» عَلَى «تَفَعَّلَ». مُضَارِعُهُ «يَتَأَكَّدُ»، وَمَصْدَرُهُ «تَأَكُّدٌ»، وَأَمْرُهُ «تَأَكَّدْ»، وَاسْمُ فَاعِلِهِ «مُتَأَكِّدٌ». هُوَ مَهْمُوزُ الْفَاءِ.",
-        "يُقَالُ «تَأَكَّدَ مِنَ الْخَبَرِ»، وَيَأْتِي لَازِمًا فِي «تَأَكَّدَ الْخَبَرُ»."
+        "يُقَالُ «تَأَكَّدَ مِنَ الْخَبَرِ»، وَيَأْتِي لَازِمًا فِي «تَأَكَّدَ الْخَبَرُ». وَ«تَأَكَّدَ لِي الْخَبَرُ» لِثُبُوتِهِ عِنْدِي."
       ],
       "synonyms": [
         "تَثَبَّتَ مِنْ: فِي التَّحَقُّقِ.",
+        "تَيَقَّنَ: فِي حُصُولِ الْيَقِينِ لِلشَّخْصِ.",
         "ثَبَتَ: حِينَ يَكُونُ الْأَمْرُ هُوَ الْفَاعِلَ."
       ],
       "antonyms": [
@@ -89,13 +91,15 @@
       ],
       "collocations": [
         "تَأَكَّدَ مِنَ الْخَبَرِ",
+        "تَأَكَّدَ لِي صِدْقُ الْخَبَرِ",
         "تَأَكَّدَ الْمَوْعِدُ"
       ],
       "examples_ar": [
+        "تَأَكَّدَ لِي أَنَّ ابْنِي قَدْ نَجَحَ فِي الِاخْتِبَارِ، فَقَدْ رَأَيْتُ النَّتَائِجَ.",
         "أُرِيدُ أَنْ أَتَأَكَّدَ مِنْ صِحَّةِ الْخَبَرِ.",
         "تَأَكَّدَ مَوْعِدُ اللِّقَاءِ."
       ],
-      "usage_note_ar": "«أَتَأَكَّدَ» مُضَارِعٌ مَنْصُوبٌ بِـ«أَنْ»، وَ«صِحَّةِ» مَجْرُورَةٌ بِـ«مِنْ». وَ«مَوْعِدُ» فَاعِلٌ فِي الثَّانِي. لَا تَخْلِطْ بَيْنَ «مُتَأَكِّدٍ» وَ«مُؤَكَّدٍ»، فَالثَّانِي اسْمُ مَفْعُولٍ مِنْ «أَكَّدَ».",
+      "usage_note_ar": "فِي «تَأَكَّدَ لِي أَنَّ ابْنِي قَدْ نَجَحَ» الْمَصْدَرُ الْمُؤَوَّلُ فَاعِلٌ، وَ«النَّتَائِجَ» مَفْعُولٌ بِهِ. وَفِي «أُرِيدُ أَنْ أَتَأَكَّدَ» نَصَبَتْ «أَنْ» الْمُضَارِعَ، وَفِي «تَأَكَّدَ مَوْعِدُ اللِّقَاءِ» «مَوْعِدُ» فَاعِلٌ. وَ«مُؤَكَّدٌ» اسْمُ مَفْعُولٍ مِنْ «أَكَّدَ»، لَا مِنْ «تَأَكَّدَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -129,15 +133,37 @@
         }
       ],
       "sources": [
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=تأكد",
+        "https://www.docdroid.net/file/download/refpsOD/maagm-allgh-alaarby-almaaasr-pdf.pdf#page=105",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أكد"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "printed_headword": "تَأَكَّدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u06_007",

@@ -30,3 +30,13 @@ class Printed74RightTest(unittest.TestCase):
         self.assertEqual(row["source_provenance"]["printed_page"], 74)
         self.assertIn(N("الْعُبُورِ"), row["meaning_ar"])
         self.assertIn(N("الْبَاكِسْتَانِ"), row["examples_ar"][0])
+
+    def test_left_opening_distinguishes_the_verb_verbal_noun_and_lam_construction(self):
+        rows = read("entries_bayna_print74_20261212.json")["entries"][3:]
+        self.assertEqual([e["arabic"] for e in rows], list(map(N, ["تَأَفَّفَ", "تَأَلَّقَ", "تَأَلُّقٌ"])))
+        self.assertEqual(rows[1]["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(rows[2]["source_provenance"]["cross_reference"], N("تَأَلَّقَ"))
+        self.assertEqual(rows[2]["example_evidence"], ["editorial_example_i3rab_reviewed"] * 2)
+        row = next(e for e in read("entries_bayna_textbook_v4u06_20261211.json")["entries"] if e["id"] == "bayna_textbook_v4u06_006")
+        self.assertIn(N("تَأَكَّدَ لِي أَنَّ"), row["examples_ar"][0])
+        self.assertEqual(row["book_reference"]["printed_glossary_position"], 6)
