@@ -74,7 +74,7 @@
       "examples_ar": [
         "تَلَقَّى الْمُوَظَّفُ تَأْنِيبًا عَلَى التَّأَخُّرِ."
       ],
-      "usage_note_ar": "«الْمُوَظَّفُ» فَاعِلٌ، وَ«تَأْنِيبًا» مَفْعُولٌ بِهِ. وَالتَّأْنِيبُ أَشَدُّ مِنْ مُجَرَّدِ التَّنْبِيهِ؛ فَقَدْ يُنَبَّهُ الشَّخْصُ دُونَ أَنْ يُلَامَ.",
+      "usage_note_ar": "«الْمُوَظَّفُ» فَاعِلٌ، وَ«تَأْنِيبًا» مَفْعُولٌ بِهِ. وَالتَّأْنِيبُ أَشَدُّ مِنْ مُجَرَّدِ التَّنْبِيهِ؛ فَقَدْ يُنَبَّهُ الشَّخْصُ دُونَ أَنْ يُلَامَ. يُحِيلُ الْمُعْجَمُ مِنَ الْمَصْدَرِ إِلَى الْفِعْلِ «أَنَّبَ».",
       "collocations": [
         "تَأْنِيبُ النَّفْسِ",
         "تَأْنِيبٌ عَلَى التَّقْصِيرِ"
@@ -88,7 +88,7 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -123,11 +123,31 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أنب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أنب"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "printed_headword": "تَأْنِيبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "أَنَّبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_017",

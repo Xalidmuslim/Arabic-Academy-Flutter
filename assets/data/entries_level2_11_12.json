@@ -2021,20 +2021,32 @@
     {
       "id": "l2u11_033",
       "arabic": "تَابَ",
-      "meaning_ar": "رَجَعَ عَنِ الذَّنْبِ وَنَدِمَ عَلَيْهِ.",
+      "meaning_ar": "نَدِمَ عَلَى الذَّنْبِ، وَرَجَعَ عَنْهُ، وَعَزَمَ عَلَى أَلَّا يَعُودَ إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتُوبُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ أَجْوَفُ وَاوِيٌّ مِنْ «ت و ب» عَلَى «فَعَلَ»: تَابَ، يَتُوبُ، تَوْبًا وَتَوْبَةً وَمَتَابًا، تُبْ؛ وَاسْمُ الْفَاعِلِ «تَائِبٌ». يُقَالُ «تَابَ إِلَى اللَّهِ»، وَ«تَابَ عَنِ الذَّنْبِ»، وَ«تَابَ اللَّهُ عَلَيْهِ»."
       ],
       "collocations": [
-        "تَابَ إِلَى اللَّهِ"
+        "تَابَ إِلَى اللَّهِ",
+        "تَابَ عَنِ الذَّنْبِ",
+        "تَابَ اللَّهُ عَلَيْهِ"
       ],
       "examples_ar": [
-        "تَابَ الرَّجُلُ إِلَى اللَّهِ."
+        "تَابَ الْمُجْرِمُ عَمَّا كَانَ يَفْعَلُهُ.",
+        "تَابَ الْمُذْنِبُ إِلَى اللَّهِ.",
+        "﴿لَقَدْ تَابَ اللَّهُ عَلَى النَّبِيِّ وَالْمُهَاجِرِينَ وَالْأَنْصَارِ﴾",
+        "تَابَ الرَّجُلُ إِلَى اللَّهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَنَابَ إِلَى اللَّهِ: فِي رُجُوعِ الْعَبْدِ.",
+        "عَفَا عَنْهُ: فِي سِيَاقِ الْمَغْفِرَةِ، لَا فِي كُلِّ سِيَاقٍ."
+      ],
+      "antonyms": [
+        "أَصَرَّ عَلَى الذَّنْبِ: مُقَابِلٌ سِيَاقِيٌّ لِرُجُوعِ الْعَبْدِ."
+      ],
+      "usage_note_ar": "يَتَغَيَّرُ الْمَعْنَى وَالْفَاعِلُ بَيْنَ «تَابَ الْعَبْدُ إِلَى اللَّهِ» وَ«تَابَ اللَّهُ عَلَى الْعَبْدِ». وَ«الْمُهَاجِرِينَ» مَعْطُوفٌ مَجْرُورٌ بِالْيَاءِ، وَ«الْأَنْصَارِ» مَعْطُوفٌ مَجْرُورٌ بِالْكَسْرَةِ فِي الْقِطْعَةِ الْقُرْآنِيَّةِ.",
+      "additional_meanings_ar": [
+        "تَابَ اللَّهُ عَلَى عَبْدِهِ: وَفَّقَهُ لِلتَّوْبَةِ أَوْ قَبِلَ تَوْبَتَهُ وَغَفَرَ لَهُ، بِحَسَبِ السِّيَاقِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2058,7 +2070,35 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://sina.birzeit.edu/qabas/lemma/2020011200",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura9-aya117.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "printed_headword": "تَابَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 78,
+        "printed_page": 74,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u11_034",
