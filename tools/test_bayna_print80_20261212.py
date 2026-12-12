@@ -46,3 +46,27 @@ class Printed80Test(unittest.TestCase):
         self.assertIn(N("رَبَّى يُرَبِّي تَرْبِيَةً"), noun["grammar"][0])
         translation = next(r for r in json.loads((D / "entries_level2_07_08.json").read_text())["entries"] if r["id"] == "l2u07_032")
         self.assertEqual(translation["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"] * 3)
+
+    def test_left_opening_tracks_echo_and_four_separate_verb_examples(self):
+        rows = json.loads((D / "entries_bayna_print80_20261212.json").read_text())["entries"]
+        echo, follow, grow = rows[3:6]
+        self.assertEqual([r["arabic"] for r in (echo, follow, grow)], list(map(N, ["تَرْدَادٌ", "تَرَسَّمَ", "تَرَعْرَعَ"])))
+        self.assertIn(N("انْقِطَاعِ مَصْدَرِهِ"), echo["meaning_ar"])
+        self.assertIn(N("تَرَدُّدٍ"), echo["usage_note_ar"])
+        self.assertEqual(grow["source_provenance"]["historical_example_scope"], "printed_wording_verified_exact_age_not_independently_established")
+        rows = json.loads((D / "entries_verbs_social_20261025.json").read_text())["entries"]
+        verb = next(r for r in rows if r["id"] == "editorial_verbs_social_20261025_057")
+        self.assertEqual((verb["source_provenance"]["printed_page"], verb["source_provenance"]["pdf_page"]), (80, 84))
+        self.assertEqual(verb["example_evidence"], ["printed_source_example"] * 4 + ["editorial_example_i3rab_reviewed"])
+
+    def test_translation_and_leaving_preserve_their_textbook_links(self):
+        for file, entry_id, cross_ref in [
+            ("entries_level2_07_08.json", "l2u07_022", "تَرْجَمَ"),
+            ("entries_bayna_textbook_v1u15_20261209.json", "bayna_textbook_v1u15_013", "تَرَكَ"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                rows = json.loads((D / file).read_text())["entries"]
+                row = next(r for r in rows if r["id"] == entry_id)
+                self.assertTrue(row["book_references"])
+                self.assertEqual(row["source_provenance"]["cross_reference"], N(cross_ref))
+                self.assertNotIn("printed_source_example", row["example_evidence"])

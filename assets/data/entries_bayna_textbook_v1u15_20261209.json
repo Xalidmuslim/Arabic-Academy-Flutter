@@ -179,18 +179,27 @@
     {
       "id": "bayna_textbook_v1u15_013",
       "arabic": "تَرْكٌ",
-      "meaning_ar": "التَّوَقُّفُ عَنْ فِعْلِ شَيْءٍ أَوِ الِامْتِنَاعُ عَنْهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "الِابْتِعَادُ عَنْ شَيْءٍ، أَوِ الْكَفُّ عَنْ فِعْلٍ كَانَ الْمَرْءُ يَفْعَلُهُ.",
+      "additional_meanings_ar": [
+        "إِبْقَاءُ شَيْءٍ فِي مَوْضِعِهِ دُونَ أَخْذِهِ."
+      ],
       "grammar": [
-        "مَصْدَرُ «تَرَكَ يَتْرُكُ» مِنَ «ت ر ك»، وَزْنُهُ «فَعْلٌ». يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ التَّرْكُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ت ر ك»: تَرَكَ يَتْرُكُ تَرْكًا. يُضَافُ إِلَى مَا يُتْرَكُ، كَـ«تَرْكِ الْعَادَةِ»."
       ],
       "synonyms": [
+        "تَخَلٍّ عَنْ: فِي مَعْنَى الْإِعْرَاضِ.",
+        "كَفٌّ عَنْ: فِي الِامْتِنَاعِ عَنْ فِعْلٍ.",
+        "إِبْقَاءٌ: فِي مَعْنَى عَدَمِ أَخْذِ الشَّيْءِ.",
         "الِامْتِنَاعُ عَنْهُ: فِي مَعْنَى عَدَمِ فِعْلِهِ."
       ],
       "antonyms": [
+        "مُوَاظَبَةٌ: فِي مُقَابَلَةِ الْكَفِّ عَنْ فِعْلٍ مُعْتَادٍ.",
+        "أَخْذٌ: فِي مُقَابَلَةِ إِبْقَاءِ الشَّيْءِ فِي مَوْضِعِهِ.",
         "الِاسْتِمْرَارُ فِيهِ: إِذَا كَانَ الْفِعْلُ قَائِمًا ثُمَّ تَوَقَّفَ."
       ],
       "collocations": [
+        "تَرْكُ الْعَادَاتِ السَّيِّئَةِ",
+        "تَرْكُ الْمَتَاعِ فِي مَكَانِهِ",
         "تَرْكُ عَادَةٍ",
         "تَرْكُ التَّدْخِينِ"
       ],
@@ -198,7 +207,7 @@
         "قَرَّرَ الرَّجُلُ تَرْكَ عَادَةٍ قَدِيمَةٍ.",
         "تَحَدَّثَ الطَّالِبُ عَنْ تَرْكِ الْعَادَاتِ السَّيِّئَةِ."
       ],
-      "usage_note_ar": "فِي «طَلَبَ مِنِّي تَرْكَ السُّكَّرِيَّاتِ» «تَرْكَ» مَصْدَرٌ مُضَافٌ، وَلَيْسَ فِعْلًا مَاضِيًا. أَمَّا «تَرَكَ» بِفَتْحِ الرَّاءِ فَفِعْلٌ.",
+      "usage_note_ar": "الْمَطْبُوعُ يُحِيلُ إِلَى «تَرَكَ». وَفِي الْمِثَالِ الْأَوَّلِ «تَرْكَ» مَفْعُولٌ بِهِ، وَ«عَادَةٍ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الطَّالِبِ «تَرْكِ» مَجْرُورٌ بِـ«عَنْ»، وَ«السَّيِّئَةِ» نَعْتٌ لِـ«الْعَادَاتِ». «تَرْكٌ» مَصْدَرٌ، وَ«تَرِكَةٌ» اسْمٌ لِمَا خَلَّفَهُ الْمَيِّتُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -237,7 +246,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترك",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=194"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "printed_headword": "تَرْكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَرَكَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u15_014",
