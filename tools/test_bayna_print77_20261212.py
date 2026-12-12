@@ -62,3 +62,19 @@ class Printed77Test(unittest.TestCase):
         self.assertEqual(c["example_evidence"], ["editorial_example_i3rab_reviewed"])
         self.assertEqual(d["examples_ar"][2], N("﴿وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ﴾"))
         self.assertEqual(d["book_references"][0]["printed_glossary_page"], 201)
+
+    def test_left_middle_distinguishes_motion_and_the_two_search_patterns(self):
+        new = "entries_bayna_print77_20261212.json"
+        a = read(new, "bayna_print77_20261212_016")
+        b = read(new, "bayna_print77_20261212_017")
+        c = read("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_010")
+        d = read("entries_bayna_textbook_v3u10_20261210.json", "bayna_textbook_v3u10_017")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (77, 81))
+        self.assertIn(N("مِنَ الْخُرُوجِ"), a["examples_ar"][1])
+        self.assertIn(N("سَكَنَ"), b["antonyms"][0])
+        self.assertIn(N("عَنِ الْمُتَّهَمِ"), c["examples_ar"][0])
+        self.assertIn(N("تَتَحَرَّى الدِّقَّةَ"), c["examples_ar"][1])
+        self.assertIn(N("ح ر و"), c["grammar"][0])
+        self.assertEqual(d["source_provenance"]["cross_reference"], N("حَرَّشَ"))
+        self.assertEqual(d["example_evidence"], ["editorial_example_i3rab_reviewed"])

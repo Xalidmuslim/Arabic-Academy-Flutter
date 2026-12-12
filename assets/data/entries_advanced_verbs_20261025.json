@@ -327,28 +327,33 @@
     {
       "id": "l4independent_20261025_b_010",
       "arabic": "تَحَرَّى",
-      "meaning_ar": "بَحَثَ بِدِقَّةٍ عَنْ صِحَّةِ أَمْرٍ، بِالْبَحْثِ عَنْ أَدِلَّةٍ مُوَثُوقَةٍ.",
+      "meaning_ar": "بَحَثَ بِدِقَّةٍ عَنْ تَفَاصِيلِ أَمْرٍ لِيَتَحَقَّقَ مِنْ صِحَّةِ مَا يُقَالُ فِيهِ.",
       "grammar": [
-        "فِعْلٌ نَاقِصٌ عَلَى «تَفَعَّلَ» مِنْ «ح ر ي»: تَحَرَّى، يَتَحَرَّى، تَحَرَّ، تَحَرٍّ. اِسْمُ الْفَاعِلِ «مُتَحَرٍّ»، وَيَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ نَاقِصٌ عَلَى «تَفَعَّلَ»: تَحَرَّى، يَتَحَرَّى، تَحَرَّ، تَحَرٍّ. اِسْمُ الْفَاعِلِ «مُتَحَرٍّ» وَاسْمُ الْمَفْعُولِ «مُتَحَرًّى». يَتَعَدَّى بِنَفْسِهِ وَبِـ«عَنْ» فِي سِيَاقِ الْبَحْثِ. يُوَثِّقُهُ الْوَسِيطُ فِي مَادَّةِ «ح ر و»."
       ],
       "collocations": [
         "تَحَرَّى الدِّقَّةَ",
+        "تَحَرَّى عَنِ الْمُتَّهَمِ",
         "تَحَرَّى الصِّدْقَ",
         "تَحَرَّى الْخَبَرَ"
       ],
       "examples_ar": [
-        "تَحَرَّى الصَّحَفِيُّ صِحَّةَ الْخَبَرِ."
+        "تَتَحَرَّى الشُّرْطَةُ عَنِ الْمُتَّهَمِ بِالسَّرِقَةِ.",
+        "يَنْبَغِي أَنْ تَتَحَرَّى الدِّقَّةَ فِي كُلِّ كَلَامٍ تَنْقُلُهُ لَنَا.",
+        "تَحَرَّى الصَّحَفِيُّ صِحَّةَ الْخَبَرِ."
       ],
       "synonyms": [
-        "تَوَخَّى: فِي تَعَمُّدِ الشَّيْءِ وَقَصْدِهِ."
+        "تَوَخَّى: فِي تَعَمُّدِ الشَّيْءِ وَقَصْدِهِ.",
+        "تَقَصَّى: فِي الْبَحْثِ عَنِ التَّفَاصِيلِ."
       ],
       "antonyms": [
         "تَسَرَّعَ: مُقَابِلٌ سِيَاقِيٌّ فِي تَحَرِّي صِحَّةِ الْخَبَرِ."
       ],
       "additional_meanings_ar": [
+        "تَحَرَّى الدِّقَّةَ أَوِ الصَّوَابَ: قَصَدَهُمَا وَتَوَخَّاهُمَا.",
         "تَوَخَّى أَمْرًا وَقَصَدَهُ فِي فِعْلِهِ أَوْ قَوْلِهِ."
       ],
-      "usage_note_ar": "«الصَّحَفِيُّ» فَاعِلٌ، وَ«صِحَّةَ» مَفْعُولٌ بِهِ. وَ«تَحَرَّى الصِّدْقَ» قَصَدَهُ فِي قَوْلِهِ، وَلَا يَلْزَمُ أَنْ يَكُونَ خَبَرًا عَنْ غَيْرِهِ.",
+      "usage_note_ar": "«الشُّرْطَةُ» فَاعِلٌ وَ«الْمُتَّهَمِ» مَجْرُورٌ بِـ«عَنْ». وَفِي «أَنْ تَتَحَرَّى الدِّقَّةَ» الْفِعْلُ مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«الدِّقَّةَ» مَفْعُولٌ بِهِ. وَ«كَلَامٍ» مُضَافٌ إِلَيْهِ بَعْدَ «كُلِّ»، وَجُمْلَةُ «تَنْقُلُهُ لَنَا» صِفَةٌ لِـ«كَلَامٍ». وَفِي مِثَالِ الصَّحَفِيِّ «صِحَّةَ» مَفْعُولٌ بِهِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -371,7 +376,32 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حري"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حري",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرو"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحَرَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

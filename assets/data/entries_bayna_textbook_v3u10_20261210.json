@@ -407,15 +407,17 @@
     {
       "id": "bayna_textbook_v3u10_017",
       "arabic": "تَحْرِيشٌ",
-      "meaning_ar": "إِثَارَةُ الْخِلَافِ بَيْنَ طَرَفَيْنِ أَوْ تَحْرِيضُ أَحَدِهِمَا عَلَى الْآخَرِ.",
+      "meaning_ar": "إِثَارَةُ الْخِلَافِ بَيْنَ طَرَفَيْنِ أَوْ إِغْرَاءُ أَحَدِهِمَا بِالْآخَرِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح ر ش»، لِـ«حَرَّشَ يُحَرِّشُ». وَيَرِدُ مَعَ «بَيْنَ» لِتَعْيِينِ طَرَفَيِ الْخِلَافِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ح ر ش»: حَرَّشَ يُحَرِّشُ تَحْرِيشًا. وَيَرِدُ مَعَ «بَيْنَ» لِتَعْيِينِ طَرَفَيِ الْخِلَافِ."
       ],
       "examples_ar": [
         "رَفَضَ الْمُعَلِّمُ التَّحْرِيشَ بَيْنَ الطُّلَّابِ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«التَّحْرِيشَ» مَفْعُولٌ بِهِ. وَ«التَّحْرِيشُ بَيْنَ» يَدُلُّ عَلَى إِثَارَةِ التَّنَازُعِ، لَا عَلَى مُجَرَّدِ نَقْلِ الْكَلَامِ.",
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «حَرَّشَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «التَّحْرِيشَ» مَفْعُولٌ بِهِ، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ إِلَى «الطُّلَّابِ». التَّحْرِيشُ إِثَارَةٌ لِلْخِلَافِ، أَمَّا مُجَرَّدُ نَقْلِ كَلَامٍ فَلَا يُسَمَّى تَحْرِيشًا إِلَّا إِذَا كَانَ فِيهِ إِغْرَاءٌ أَوْ إِفْسَادٌ.",
       "collocations": [
+        "التَّحْرِيشُ بَيْنَ الْجِيرَانِ",
+        "رَفْضُ التَّحْرِيشِ",
         "التَّحْرِيشُ بَيْنَ الطَّرَفَيْنِ"
       ],
       "synonyms": [
@@ -426,7 +428,7 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -460,7 +462,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرش"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "printed_headword": "تَحْرِيشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "حَرَّشَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 81,
+        "printed_page": 77,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_018",
