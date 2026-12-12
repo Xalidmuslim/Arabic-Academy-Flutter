@@ -865,26 +865,56 @@
     {
       "id": "editorial_procedures_20261025_031",
       "arabic": "تَصَرُّفٌ",
-      "meaning_ar": "عَمَلٌ أَوْ سُلُوكٌ يَقُومُ بِهِ شَخْصٌ فِي مَوْقِفٍ.",
+      "meaning_ar": "عَمَلٌ أَوْ سُلُوكٌ يَصْدُرُ عَنْ شَخْصٍ فِي مَوْقِفٍ.",
       "additional_meanings_ar": [
-        "إِجْرَاءٌ يَقُومُ بِهِ صَاحِبُ حَقٍّ فِي مَالٍ أَوْ شَيْءٍ يَمْلِكُهُ."
+        "إِدَارَةُ الشَّخْصِ مَالَهُ أَوْ أَمْرًا يَقَعُ فِي نِطَاقِ سُلْطَتِهِ.",
+        "إِجْرَاءٌ يَقُومُ بِهِ صَاحِبُ حَقٍّ فِي مَالٍ أَوْ شَيْءٍ يَمْلِكُهُ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَصَرُّفَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «ص ر ف»: تَصَرَّفَ يَتَصَرَّفُ تَصَرُّفًا. وَالْجَمْعُ «تَصَرُّفَاتٌ» لِلْأَفْعَالِ الْمُتَعَدِّدَةِ. يُقَالُ: التَّصَرُّفُ فِي الْمَالِ."
       ],
       "collocations": [
-        "حُسْنُ التَّصَرُّفِ"
+        "حُسْنُ التَّصَرُّفِ",
+        "التَّصَرُّفُ فِي الْمَالِ"
       ],
       "examples_ar": [
-        "أَظْهَرَ حُسْنَ التَّصَرُّفِ فِي الْمَوْقِفِ."
+        "أَظْهَرَ حُسْنَ التَّصَرُّفِ فِي الْمَوْقِفِ."
       ],
-      "usage_note_ar": "فِي الْحُقُوقِ يُسْتَعْمَلُ لِلْقِيَامِ بِإِجْرَاءٍ يُؤَثِّرُ فِي شَيْءٍ.",
-      "synonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تَصَرَّفَ». وَفِي الْمِثَالِ فَاعِلُ «أَظْهَرَ» ضَمِيرٌ مُسْتَتِرٌ، وَ«حُسْنَ» مَفْعُولٌ بِهِ، وَ«التَّصَرُّفِ» مُضَافٌ إِلَيْهِ. وَلَا يَدُلُّ اللَّفْظُ وَحْدَهُ عَلَى حُسْنِ السُّلُوكِ أَوْ سُوئِهِ.",
+      "synonyms": [
+        "سُلُوكٌ: فِيمَا يَصْدُرُ عَنِ الشَّخْصِ.",
+        "تَدْبِيرٌ: فِي مَعْنَى إِدَارَةِ الشُّؤُونِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرف"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "printed_headword": "تَصَرُّفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَصَرَّفَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 86,
+        "printed_page": 82,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_procedures_20261025_032",

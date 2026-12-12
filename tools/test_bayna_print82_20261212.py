@@ -43,3 +43,27 @@ class Printed82Test(unittest.TestCase):
         self.assertEqual(desertification["source_provenance"]["cross_reference"], N("تَصَحَّرَ"))
         self.assertEqual(desertification["book_references"][0]["printed_glossary_position"], 18)
         self.assertIn("https://www.unccd.int/sites/default/files/2022-02/UNCCD_Convention_text_ARA.pdf#page=4", desertification["sources"])
+
+    def test_right_ending_and_left_opening_keep_quranic_senses_and_distinct_homographs(self):
+        rows = json.loads((D / "entries_bayna_print82_20261212.json").read_text())["entries"]
+        confront = rows[6]
+        self.assertEqual(confront["arabic"], N("تَصَدَّى"))
+        self.assertEqual(confront["examples_ar"][1], N("تَصَدَّى ابْنُ تَيْمِيَّةَ لِأَفْكَارِ أَهْلِ الْبِدَعِ."))
+        def row(file, entry_id):
+            return next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+        charity = row("entries_level2_11_12.json", "l2u11_030")
+        self.assertTrue(charity["book_references"])
+        self.assertEqual(charity["examples_ar"][1:4], list(map(N, [
+            "﴿فَأَوْفِ لَنَا الْكَيْلَ وَتَصَدَّقْ عَلَيْنَا إِنَّ اللَّهَ يَجْزِي الْمُتَصَدِّقِينَ﴾",
+            "﴿فَمَنْ تَصَدَّقَ بِهِ فَهُوَ كَفَّارَةٌ لَهُ﴾",
+            "﴿وَدِيَةٌ مُسَلَّمَةٌ إِلَى أَهْلِهِ إِلَّا أَنْ يَصَّدَّقُوا﴾",
+        ])))
+        self.assertTrue(charity["source_provenance"]["last_example_continues_in_left_column"])
+        typo = row("entries_advanced_research_editing_20261025.json", "l4independent_20261025_a_040")
+        self.assertEqual(typo["source_provenance"]["cross_reference"], N("صَحَّفَ"))
+        noun = row("entries_rights_procedures_20261025.json", "editorial_procedures_20261025_031")
+        verb = row("entries_bayna_textbook_v3u12_20261210.json", "bayna_textbook_v3u12_016")
+        self.assertEqual(N(noun["arabic"]), N("تَصَرُّفٌ"))
+        self.assertEqual(N(verb["arabic"]), N("تَصَرَّفَ"))
+        self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَصَرَّفَ"))
+        self.assertEqual(verb["examples_ar"][1], N("تَصَرَّفَتْ مِيَاهُ الْأَمْطَارِ بِبُطْءٍ."))
