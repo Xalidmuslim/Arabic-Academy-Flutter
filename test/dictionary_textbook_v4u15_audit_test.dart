@@ -14,7 +14,7 @@ void main() {
           .toList(),
     );
     final unit = filterWordsByChapter(words, 4, 15);
-    expect(unit.length, 47);
+    expect(unit.length, 57);
     final expected = [
       ('bayna_scan_v1_214', 'الأَزْمِنَة'),
       ('bayna_print44_20261207_014', 'الاسْتِخْدَام'),
@@ -38,6 +38,16 @@ void main() {
       ('bayna_textbook_v4u15_020', 'عِمَاد'),
       ('bayna_textbook_v4u15_021', 'غَايَة'),
       ('bayna_textbook_v4u15_022', 'فَادِحَة'),
+      ('bayna_textbook_v4u15_023', 'قُنْبُلَة'),
+      ('bayna_textbook_v4u15_024', 'لَفْظَة'),
+      ('editorial_verbs_home_20261025_079', 'لَمَسَ / يَلْمِسُ'),
+      ('ind_noun_environment_20261026_117', 'مُبِيد'),
+      ('bayna_textbook_v4u15_027', 'مُتَكَامِل'),
+      ('bayna_textbook_v4u15_028', 'مُقَوِّمَات'),
+      ('l4draft02_021', 'مَنْفَعَة'),
+      ('l4draft04_019', 'مَوَارِد'),
+      ('bayna_textbook_v4u15_031', 'مَوْزُون'),
+      ('bayna_textbook_v4u15_032', 'هَدَّدَ / يُهَدِّدُ'),
     ];
     expect(unit.any((word) => word.id == 'l4u15_001'), isTrue);
     expect(unit.any((word) => word.id == 'editorial_verbs_social_20261025_100'), isFalse);

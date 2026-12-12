@@ -2703,7 +2703,7 @@
       "meaning_ar": "مَادَّةٌ تُسْتَعْمَلُ لِلْحَدِّ مِنْ كَائِنَاتٍ تُضِرُّ بِالزَّرْعِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُبِيدَاتٌ"
+        "اسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَبَادَ يُبِيدُ»، وَجَذْرُهُ «ب ي د». وَيُسْتَعْمَلُ اسْمًا لِلْمَادَّةِ، وَجَمْعُهَا «مُبِيدَاتٌ»."
       ],
       "collocations": [
         "مُبِيدٌ زِرَاعِيٌّ"
@@ -2711,11 +2711,33 @@
       "examples_ar": [
         "قَرَأَ الْعَامِلُ تَعْلِيمَاتِ الْمُبِيدِ."
       ],
-      "usage_note_ar": "يَتَطَلَّبُ اسْتِعْمَالُهُ احْتِرَامَ تَعْلِيمَاتِ السَّلَامَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "يَتَطَلَّبُ اسْتِعْمَالُهُ احْتِرَامَ تَعْلِيمَاتِ السَّلَامَةِ. «الْمُبِيدِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ. وَ«الْمُبِيدَاتِ» فِي الدَّرْسِ مَعْطُوفَةٌ عَلَى «الْأَسْمِدَةِ»، وَ«الْحَشَرِيَّةِ» نَعْتٌ. وَلَا تُسَمَّى الْأَسْمِدَةُ أَضْدَادًا لِلْمُبِيدَاتِ؛ فَلِكُلٍّ وَظِيفَةٌ مُخْتَلِفَةٌ.",
+      "synonyms": [
+        "مَادَّةٌ لِمُكَافَحَةِ الْآفَاتِ: تَفْسِيرٌ فِي السِّيَاقِ الزِّرَاعِيِّ."
+      ],
       "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 15,
+          "index": 51,
+          "printed_glossary_position": 26,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "مُبِيد",
+          "attribution_note": "Print 377: وَالْمُبِيدَاتِ الْحَشَرِيَّةِ. Product name, not active or passive quality of affected organism.",
+          "printed_lesson_page": 377,
+          "pdf_lesson_page": 161
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيد"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 3
     },

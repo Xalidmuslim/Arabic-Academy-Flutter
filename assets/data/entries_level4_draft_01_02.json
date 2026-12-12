@@ -2903,7 +2903,7 @@
       "arabic": "مَنْفَعَةٌ",
       "meaning_ar": "شَيْءٌ يَجْلِبُ الْفَائِدَةَ لِشَخْصٍ أَوْ جَمَاعَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَنَافِعُ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «ن ف ع». جَمْعُهُ «مَنَافِعُ»، وَمُثَنَّاهُ «مَنْفَعَتَانِ» وَ«مَنْفَعَتَيْنِ»."
       ],
       "collocations": [
         "مَنْفَعَةٌ مُشْتَرَكَةٌ"
@@ -2911,10 +2911,15 @@
       "examples_ar": [
         "عَمِلَ الطَّرَفَانِ لِمَنْفَعَةٍ مُشْتَرَكَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "فَائِدَةٌ",
+        "نَفْعٌ"
+      ],
+      "antonyms": [
+        "مَضَرَّةٌ: فِي مُقَابَلَةِ النَّفْعِ بِالضَّرَرِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الدَّرْسِ «الْمَنْفَعَةِ» مَجْرُورَةٌ بِـ«فِي». وَفِي الْمِثَالِ جُرَّتْ «مَنْفَعَةٍ» بِاللَّامِ وَ«مُشْتَرَكَةٍ» نَعْتُهَا. قَدْ تَكُونُ الْمَنْفَعَةُ غَيْرَ مَالِيَّةٍ؛ فَلَا تُحْصَرُ فِي الرِّبْحِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2936,9 +2941,28 @@
           "official_end_glossary_checked": false,
           "chapter_title_not_verified": true,
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 15,
+          "index": 54,
+          "printed_glossary_position": 29,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "مَنْفَعَة",
+          "attribution_note": "Print 377: التَّوَازُنَ فِي الْمَنْفَعَةِ. Benefit, not simply personal profit.",
+          "printed_lesson_page": 377,
+          "pdf_lesson_page": 161
         }
       ],
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفع"
+      ]
     },
     {
       "id": "l4draft02_022",
