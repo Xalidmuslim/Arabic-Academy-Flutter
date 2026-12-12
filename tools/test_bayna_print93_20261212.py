@@ -90,3 +90,17 @@ class Printed93Test(unittest.TestCase):
         self.assertEqual(disappear["source_provenance"]["quran_reference"], "16:59")
         self.assertEqual(disappear["examples_ar"][1], N("يَتَوَارَى مِنَ الْقَوْمِ مِنْ سُوءِ مَا بُشِّرَ بِهِ"))
         self.assertIn(N("تَوَازُنٌ اقْتِصَادِيٌّ"), balance["examples_ar"][0])
+
+    def test_left_closing_keeps_prior_study_ids_and_does_not_replace_printed_hadith(self):
+        humility = get("entries_level3_09_10.json", "l3u09_020")
+        humble = get("entries_level3_09_10.json", "l3u09_030")
+        agree = get("entries_bayna_print93_20261212.json", "bayna_print93_20261212_029")
+        for r in (humility, humble, agree):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (93, 97))
+        self.assertEqual(humility["source_provenance"]["cross_reference"], humble["arabic"])
+        self.assertEqual(len(humility["book_references"]), 2)
+        self.assertNotEqual(humility["arabic"], humble["arabic"])
+        self.assertEqual(humble["examples_ar"][0], N("مَنْ تَوَاضَعَ لِلَّهِ رَفَعَهُ اللَّهُ"))
+        self.assertEqual(humble["source_provenance"]["hadith_parallel_reference"], "sahih_muslim_2588_parallel_wording")
+        self.assertEqual(humble["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(agree["arabic"], N("تَوَاطَأَ"))
