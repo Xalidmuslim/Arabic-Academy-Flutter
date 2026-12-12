@@ -85,3 +85,16 @@ class Printed85Test(unittest.TestCase):
         self.assertEqual(disperse["book_references"][0]["printed_lesson_page"], 259)
         self.assertEqual(negligence["source_provenance"]["cross_reference"], N("فَرَّطَ"))
         self.assertEqual(negligence["example_evidence"], ["editorial_example_i3rab_reviewed"])
+
+    def test_left_ending_keeps_three_editorial_only_cross_references_and_both_invitation_senses(self):
+        separate = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_021")
+        explain = get("entries_level3_01_02.json", "l3u01_022")
+        detail = get("entries_level3_15_16.json", "l3u16_012")
+        give = get("entries.json", "l1u3_035")
+        for r, ref in [(separate, "فَرَّقَ"), (explain, "فَسَّرَ"), (detail, "فَصَّلَ")]:
+            self.assertEqual(r["source_provenance"]["cross_reference"], N(ref))
+            self.assertNotIn("printed_source_example", r["example_evidence"])
+        self.assertEqual(give["examples_ar"][0], N("تَفَضَّلَ مُحَمَّدٌ عَلَى الْفُقَرَاءِ بِجُزْءٍ مِنْ مَالِهِ."))
+        self.assertIn(N("قَالَ الْمُؤَجِّرُ: تَفَضَّلْ، اُدْخُلْ."), give["examples_ar"])
+        for r in [explain, detail, give]:
+            self.assertTrue(r["book_references"])

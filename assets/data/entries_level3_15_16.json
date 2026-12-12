@@ -2223,20 +2223,32 @@
     {
       "id": "l3u16_012",
       "arabic": "تَفْصِيلٌ",
-      "meaning_ar": "مَعْلُومَةٌ صَغِيرَةٌ تُوَضِّحُ جُزْءًا مِنْ أَمْرٍ.",
+      "meaning_ar": "بَيَانُ أَجْزَاءِ الْأَمْرِ وَاحِدًا بَعْدَ آخَرَ مِنْ غَيْرِ اقْتِصَارٍ عَلَى جُمْلَتِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَفَاصِيلُ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «ف ص ل»: فَصَّلَ يُفَصِّلُ تَفْصِيلًا. وَالْجَمْعُ «تَفَاصِيلُ» فِي مَعْنَى الْجُزْئِيَّاتِ."
       ],
       "collocations": [
+        "تَفْصِيلُ الْمَسْأَلَةِ",
+        "تَفَاصِيلُ الْحَدَثِ",
+        "تَفْصِيلُ الثِّيَابِ",
         "تَفَاصِيلُ الْيَوْمِ"
       ],
       "examples_ar": [
         "ذَكَرَ الْكَاتِبُ تَفَاصِيلَ الْحَدَثِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "بَسْطٌ: فِي بَيَانِ أَجْزَاءِ الْمَسْأَلَةِ.",
+        "جُزْئِيَّةٌ: فِي الْمَعْلُومَةِ الْوَاحِدَةِ.",
+        "قَصُّ الْقُمَاشِ: فِي مَرْحَلَةِ تَفْصِيلِ الثِّيَابِ، وَلَيْسَ كُلُّ قَصٍّ تَفْصِيلًا."
+      ],
+      "antonyms": [
+        "إِجْمَالٌ: فِي مُقَابَلَةِ بَسْطِ الْجُزْئِيَّاتِ، لَا فِي سِيَاقِ الثِّيَابِ."
+      ],
+      "additional_meanings_ar": [
+        "مَعْلُومَةٌ تُوَضِّحُ جُزْءًا مِنْ أَمْرٍ.",
+        "قَطْعُ الْقُمَاشِ لِيُصْنَعَ مِنْهُ ثَوْبٌ عَلَى قَدْرٍ مُعَيَّنٍ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «فَصَّلَ». «تَفَاصِيلَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«الْحَدَثِ» مُضَافٌ إِلَيْهِ. التَّفْصِيلُ يُجَزِّئُ الْمَوْضُوعَ فِي الْبَيَانِ، أَمَّا التَّفْسِيرُ فَيُزِيلُ خَفَاءَ الْمَعْنَى، وَقَدْ يَجْتَمِعَانِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2260,7 +2272,32 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "printed_headword": "تَفْصِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "فَصَّلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 89,
+        "printed_page": 85,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u16_013",
