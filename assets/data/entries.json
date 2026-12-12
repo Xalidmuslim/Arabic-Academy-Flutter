@@ -41787,21 +41787,31 @@
     {
       "id": "l2u05_011",
       "arabic": "تَخَصُّصٌ",
-      "meaning_ar": "مَجَالٌ مِنَ الْعِلْمِ أَوِ الْعَمَلِ يَرْكُزُ عَلَيْهِ الشَّخْصُ.",
+      "meaning_ar": "قَصْرُ الدِّرَاسَةِ أَوِ الْعَمَلِ عَلَى مَجَالٍ مُحَدَّدٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَخَصُّصَاتٌ"
+        "اِسْمٌ؛ مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَعُّلٍ» مِنْ «خ ص ص»: تَخَصَّصَ يَتَخَصَّصُ تَخَصُّصًا. يُجْمَعُ عَلَى «تَخَصُّصَاتٍ» إِذَا أُرِيدَتِ الْمَجَالَاتُ الْمُتَعَدِّدَةُ."
       ],
       "collocations": [
-        "تَخَصُّصُ الطِّبِّ"
+        "التَّخَصُّصُ فِي الْهَنْدَسَةِ",
+        "مَجَالُ التَّخَصُّصِ",
+        "تَخَصُّصُ الطِّبِّ"
       ],
       "examples_ar": [
-        "اِخْتَارَتْ أُخْتِي تَخَصُّصَ الْهَنْدَسَةِ."
+        "اِخْتَارَتْ أُخْتِي تَخَصُّصَ الْهَنْدَسَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "مَجَالُ الدِّرَاسَةِ: إِذَا أُرِيدَ الْحَقْلُ الَّذِي اخْتَارَهُ الطَّالِبُ."
+      ],
+      "antonyms": [
+        "عَدَمُ التَّخَصُّصِ: مُقَابِلٌ سِيَاقِيٌّ إِذَا لَمْ يَقْصُرِ الشَّخْصُ عَمَلَهُ عَلَى مَجَالٍ بِعَيْنِهِ."
+      ],
+      "additional_meanings_ar": [
+        "الْمَجَالُ الَّذِي يَتَخَصَّصُ فِيهِ الشَّخْصُ، كَالْهَنْدَسَةِ."
+      ],
+      "usage_note_ar": "يُحِيلُ الْمُعْجَمُ إِلَى «تَخَصَّصَ». وَفِي الْمِثَالِ الْمُحَرَّرِ «أُخْتِي» فَاعِلٌ وَ«تَخَصُّصَ» مَفْعُولٌ بِهِ وَ«الْهَنْدَسَةِ» مُضَافٌ إِلَيْهِ. «تَخَصُّصٌ» مِنْ «تَخَصَّصَ»، وَ«تَخْصِيصٌ» مِنْ «خَصَّصَ» بِمَعْنَى إِفْرَادِ شَيْءٍ لِغَرَضٍ أَوْ فِئَةٍ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -41824,6 +41834,29 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَخَصُّصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَخَصَّصَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -43279,31 +43312,36 @@
     {
       "id": "l2u05_036",
       "arabic": "تَخَرَّجَ",
-      "meaning_ar": "أَكْمَلَ مَرْحَلَةً دِرَاسِيَّةً وَحَصَلَ عَلَى شَهَادَتِهَا.",
+      "meaning_ar": "أَتَمَّ دِرَاسَتَهُ بِنَجَاحٍ فِي مَعْهَدٍ أَوْ كُلِّيَّةٍ أَوْ نَحْوِهِمَا.",
       "grammar": [
-        "فِعْلٌ عَلَى «تَفَعَّلَ» مِنْ «خ ر ج». الْمُضَارِعُ «يَتَخَرَّجُ»، وَالْمَصْدَرُ «تَخَرُّجٌ»، وَالْأَمْرُ «تَخَرَّجْ»، وَاسْمُ الْفَاعِلِ «مُتَخَرِّجٌ».",
-        "يَأْتِي لَازِمًا، وَيُذْكَرُ مَكَانُ الدِّرَاسَةِ مَعَ «فِي» أَوْ «مِنْ» فِي هٰذَا الِاسْتِعْمَالِ."
+        "فِعْلٌ لَازِمٌ مِنْ «خ ر ج» عَلَى «تَفَعَّلَ»: تَخَرَّجَ، يَتَخَرَّجُ، تَخَرُّجٌ، تَخَرَّجْ. وَاسْمُ الْفَاعِلِ «مُتَخَرِّجٌ». وَيُقَالُ «تَخَرَّجَ فِي الْكُلِّيَّةِ» وَ«تَخَرَّجَ مِنْهَا»."
       ],
       "collocations": [
+        "تَخَرَّجَ فِي كُلِّيَّةِ الْعُلُومِ",
         "تَخَرَّجَ مِنَ الْجَامِعَةِ",
         "تَخَرَّجَ فِي كُلِّيَّةِ الْهَنْدَسَةِ"
       ],
       "examples_ar": [
+        "تَخَرَّجَ الطَّالِبُ فِي كُلِّيَّةِ الْعُلُومِ، ثُمَّ عَمِلَ فِي شَرِكَةٍ.",
+        "حَضَرْتُ حَفْلَ التَّخَرُّجِ فِي الْكُلِّيَّةِ أَمْسِ.",
         "تَخَرَّجَتْ أُخْتِي هَذَا الْعَامَ.",
         "تَخَرَّجَتْ هِنْدٌ فِي كُلِّيَّةِ الْهَنْدَسَةِ."
       ],
       "synonyms": [
+        "أَتَمَّ دِرَاسَتَهُ بِنَجَاحٍ.",
         "أَتَمَّ دِرَاسَتَهُ وَحَصَلَ عَلَى الشَّهَادَةِ: شَرْحٌ قَرِيبٌ فِي سِيَاقِ الدِّرَاسَةِ."
       ],
       "antonyms": [
+        "اِنْقَطَعَ عَنِ الدِّرَاسَةِ قَبْلَ إِتْمَامِهَا: مُقَابِلٌ سِيَاقِيٌّ.",
         "اِنْقَطَعَ عَنِ الدِّرَاسَةِ قَبْلَ إِتْمَامِهَا: مُقَابِلٌ سِيَاقِيٌّ، لَا ضِدٌّ لَفْظِيٌّ."
       ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "«خَرَجَ مِنَ الْجَامِعَةِ» قَدْ يَعْنِي مُغَادَرَةَ مَبْنَاهَا فَقَطْ، وَ«تَخَرَّجَ» يَعْنِي هُنَا أَنَّهُ أَتَمَّ الدِّرَاسَةَ وَحَصَلَ عَلَى شَهَادَتِهَا.",
+      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«الْعُلُومِ» مُضَافٌ إِلَيْهِ. وَفِي الشَّاهِدِ الثَّانِي «حَفْلَ» مَفْعُولٌ بِهِ، وَ«أَمْسِ» ظَرْفٌ مَبْنِيٌّ عَلَى الْكَسْرِ فِي مَحَلِّ نَصْبٍ فِي هَذَا الِاسْتِعْمَالِ. وَفِي مِثَالِ «تَخَرَّجَتْ أُخْتِي هَذَا الْعَامَ» «أُخْتِي» فَاعِلٌ وَ«هَذَا» فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ. وَ«فِي» هِيَ الْوَارِدَةُ فِي الشَّاهِدِ الْمَطْبُوعِ؛ وَقَبِلَ مَعْجَمُ الصَّوَابِ اللُّغَوِيِّ «مِنْ» أَيْضًا.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرج"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرج",
+        "https://islamport.com/l/mjm/5394/6378.htm"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -43342,6 +43380,31 @@
           "printed_lesson_page": 120,
           "pdf_lesson_page": 148
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "printed_headword": "تَخَرَّجَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 82,
+        "printed_page": 78,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

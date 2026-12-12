@@ -65,3 +65,18 @@ class Printed78Test(unittest.TestCase):
         ov = next(e for e in json.loads((D / "reviewed_articles_v1.json").read_text())["entries"] if e["arabic"] == c["arabic"])
         self.assertIn("https://sunnah.com/bukhari:831", ov["source_urls"])
         self.assertEqual(ov["source_printed_page"], 78)
+
+    def test_left_opening_links_the_two_verbal_nouns_and_keeps_fi(self):
+        a = read("entries_daily_education_20261025.json", "editorial_daily_education_20261025_069")
+        b = read("entries.json", "l2u05_036")
+        c = read("entries_daily_food_20261025.json", "editorial_daily_food_20261025_059")
+        d = read("entries.json", "l2u05_011")
+        for r in (a, b, c, d):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertEqual(a["source_provenance"]["cross_reference"], b["arabic"])
+        self.assertIn(N("فِي كُلِّيَّةِ الْعُلُومِ"), b["examples_ar"][0])
+        self.assertIn(N("أَمْسِ"), b["examples_ar"][1])
+        self.assertEqual(c["source_provenance"]["cross_reference"], N("خَزَّنَ"))
+        self.assertEqual(d["source_provenance"]["cross_reference"], N("تَخَصَّصَ"))
+        for r in (a, c, d):
+            self.assertEqual(set(r["example_evidence"]), {"editorial_example_i3rab_reviewed"})
