@@ -34,3 +34,14 @@ class Printed94Test(unittest.TestCase):
         self.assertTrue(turn["examples_ar"][1].endswith(N("سَوَاءَ السَّبِيلِ")))
         self.assertEqual(turn["book_references"][0]["printed_glossary_position"], 17)
         self.assertEqual(instructions["source_provenance"]["printed_plural"], N("تَوْجِيهَاتٌ"))
+
+    def test_right_closing_distinguishes_religious_and_generic_senses(self):
+        unity = get("entries_level2_11_12.json", "l2u11_003")
+        intend = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_031")
+        for r in (unity, intend):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (94, 98))
+        self.assertIn(N("أَسْمَائِهِ وَصِفَاتِهِ"), unity["meaning_ar"])
+        self.assertEqual(unity["source_provenance"]["cross_reference"], N("وَحَّدَ"))
+        self.assertEqual(len(unity["book_references"]), 2)
+        self.assertEqual(intend["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
+        self.assertIn(N("عَبْرَ الْغَابَةِ"), intend["examples_ar"][0])
