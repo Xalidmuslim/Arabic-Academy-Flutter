@@ -1160,24 +1160,55 @@
     {
       "id": "editorial_daily_food_20261025_047",
       "arabic": "بَهَارٌ",
-      "meaning_ar": "مَادَّةٌ نَبَاتِيَّةٌ مُجَفَّفَةٌ تُضَافُ إِلَى الطَّعَامِ لِإِعْطَائِهِ نَكْهَةً.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَابِلٌ يُضَافُ إِلَى الطَّعَامِ لِتَحْسِينِ طَعْمِهِ، مِثْلُ الْفُلْفُلِ وَالْكَمُّونِ.",
+      "additional_meanings_ar": [
+        "وَقَدْ يُرَادُ بِهِ خَلِيطٌ مِنَ التَّوَابِلِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى صُورَةِ «فَعَالٍ» فِي «بَهَارٍ». جَاءَ بِضَمِّ الْبَاءِ فِي الْمَطْبُوعِ، وَبِفَتْحِهَا فِي «الْوَسِيطِ» وَهُنَا. وَيُسْتَعْمَلُ «بَهَارَاتٌ» جَمْعًا."
       ],
       "collocations": [
-        "بَهَارُ الطَّعَامِ"
+        "خَلِيطُ الْبَهَارَاتِ",
+        "إِضَافَةُ الْبَهَارِ",
+        "بَهَارُ الطَّعَامِ"
       ],
       "examples_ar": [
-        "أَضَافَ الطَّبَّاخُ قَلِيلًا مِنَ الْبَهَارِ."
+        "أَضَافَ الطَّبَّاخُ قَلِيلًا مِنَ الْبَهَارِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ جَمْعُهُ بَهَارَاتٌ لِأَنْوَاعِ التَّوَابِلِ.",
-      "synonyms": [],
+      "usage_note_ar": "«قَلِيلًا» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَالْمَقْصُودُ بِالْبَهَارِ هُنَا مَا يُطَيِّبُ طَعْمَ الطَّعَامِ، لَا مَعْنَى النَّبَاتِ الَّذِي يَرِدُ بِاللَّفْظِ نَفْسِهِ فِي الْمَعَاجِمِ.",
+      "synonyms": [
+        "تَابِلٌ: لِلنَّوْعِ الْوَاحِدِ.",
+        "تَوَابِلُ: إِذَا أُرِيدَ الْجِنْسُ أَوِ الْخَلِيطُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البهار"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بُهَارٌ",
+        "text_status": "printed_headword_manually_verified_vowel_variant_requires_comparison",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_vowel_variant_open",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_048",

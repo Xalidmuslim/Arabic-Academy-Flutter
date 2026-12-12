@@ -136,6 +136,9 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             elif entry["id"] == "editorial_culinary_20261026_098":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 71)
                 self.assertIn("https://usul.ai/ar/t/dictionary-of-linguistic-correctness/199", entry["sources"])
+            elif entry["id"] == "editorial_architecture_20261026_007":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 73)
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بهو"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

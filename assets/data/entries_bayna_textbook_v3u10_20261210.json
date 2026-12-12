@@ -238,24 +238,25 @@
     {
       "id": "bayna_textbook_v3u10_015",
       "arabic": "بَهَائِمُ",
-      "meaning_ar": "حَيَوَانَاتٌ مِنَ الدَّوَابِّ. وَيَخُصُّهَا بَعْضُ الْمَعَاجِمِ بِذَوَاتِ الْأَرْبَعِ مِنْ غَيْرِ السِّبَاعِ.",
+      "meaning_ar": "جَمْعُ «بَهِيمَةٍ»؛ وَيُسْتَعْمَلُ فِي الدَّوَابِّ، وَلَا سِيَّمَا فِي الْحَيَوَانَاتِ ذَاتِ الْأَرْبَعِ غَيْرِ السِّبَاعِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» لِـ«بَهِيمَةٍ»، مِنْ «ب ه م»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» مِنْ «ب ه م»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ فَلَا يُنَوَّنُ."
       ],
       "examples_ar": [
         "شَاهَدْنَا بَهَائِمَ كَثِيرَةً فِي الْمَرْعَى."
       ],
-      "usage_note_ar": "«نَا» فَاعِلٌ، وَ«بَهَائِمَ» مَفْعُولٌ بِهِ بِلَا تَنْوِينٍ، وَ«كَثِيرَةً» نَعْتٌ. وَلَا تَتَطَابَقُ «بَهَائِمُ» وَ«حَيَوَانَاتٌ» فِي جَمِيعِ السِّيَاقَاتِ.",
+      "usage_note_ar": "«بَهَائِمَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِغَيْرِ تَنْوِينٍ، وَ«كَثِيرَةً» نَعْتُهُ. وَلَا تُسَاوِي «الْأَنْعَامَ» فِي كُلِّ سِيَاقٍ.",
       "collocations": [
         "بَهَائِمُ الْمَرْعَى"
       ],
       "synonyms": [
+        "دَوَابُّ: قَرِيبَةٌ فِي سِيَاقِ الْحَيَوَانَاتِ، وَهِيَ أَعَمُّ فِي بَعْضِ الِاسْتِعْمَالَاتِ.",
         "دَوَابُّ: فِي سِيَاقِ ذَوَاتِ الْأَرْبَعِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -290,33 +291,59 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بهم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بهم"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَهَائِم",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "بَهِيمَة"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_016",
       "arabic": "بَهِيمَةٌ",
-      "meaning_ar": "حَيَوَانٌ مِنَ الدَّوَابِّ، وَيُقَالُ خُصُوصًا لِذَاتِ الْأَرْبَعِ مِنْ غَيْرِ السِّبَاعِ.",
+      "meaning_ar": "دَابَّةٌ مِنَ الْحَيَوَانِ، وَيُطْلَقُ فِي «الْوَسِيطِ» عَلَى ذَوَاتِ الْأَرْبَعِ مَا عَدَا السِّبَاعَ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ب ه م»، وَجَمْعُهُ «بَهَائِمُ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ب ه م»، جَمْعُ التَّكْسِيرِ «بَهَائِمُ»."
       ],
       "examples_ar": [
+        "أُحِلَّتْ لَكُمْ بَهِيمَةُ الْأَنْعَامِ.",
         "رَأَيْنَا بَهِيمَةً فِي الْمَرْعَى."
       ],
-      "usage_note_ar": "«نَا» فَاعِلٌ، وَ«بَهِيمَةً» مَفْعُولٌ بِهِ، وَ«فِي الْمَرْعَى» لِلْمَكَانِ. وَتَأْنِيثُ اللَّفْظِ لَا يَدُلُّ وَحْدَهُ عَلَى جِنْسِ الْحَيَوَانِ الْمَقْصُودِ.",
+      "usage_note_ar": "«بَهِيمَةُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«الْأَنْعَامِ» مُضَافٌ إِلَيْهِ. وَالْإِضَافَةُ هُنَا تُخَصِّصُ نَوْعَ الْبَهِيمَةِ.",
       "collocations": [
+        "بَهِيمَةُ الْأَنْعَامِ",
         "بَهِيمَةٌ فِي الْمَرْعَى"
       ],
       "synonyms": [
+        "دَابَّةٌ: قَرِيبَةٌ فِي الِاسْتِعْمَالِ الْعَامِّ، وَقَدْ تَكُونُ أَعَمَّ.",
         "دَابَّةٌ: فِي سِيَاقِ ذَوَاتِ الْأَرْبَعِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "«بَهِيمَةُ الْأَنْعَامِ»: مِنَ الْإِبِلِ وَالْبَقَرِ وَالْغَنَمِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -351,11 +378,31 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بهم",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya1.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بهم"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بَهِيمَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_017",

@@ -21,3 +21,15 @@ class PrintedPage73Test(unittest.TestCase):
         p = read("entries_bayna_textbook_v3u13_20261210.json","bayna_textbook_v3u13_014")
         self.assertEqual(p["source_provenance"]["printed_page"],73)
         self.assertEqual(p["example_evidence"][0],"printed_source_example")
+
+    def test_right_closing_marks_the_spice_vowel_as_open_and_preserves_quote_bounds(self):
+        def read(f,i):
+            return next(e for e in json.loads((D / f).read_text())["entries"] if e["id"] == i)
+        b = read("entries_daily_food_20261025.json","editorial_daily_food_20261025_047")
+        z = read("entries_bayna_textbook_v3u10_20261210.json","bayna_textbook_v3u10_016")
+        h = read("entries_bayna_print73_20261212.json","bayna_print73_20261212_004")
+        self.assertEqual(b["arabic"],N("بَهَارٌ"))
+        self.assertEqual(b["source_provenance"]["printed_headword"],N("بُهَارٌ"))
+        self.assertTrue(b["visual_verification"]["status"].endswith("variant_open"))
+        self.assertEqual(z["examples_ar"][0],N("أُحِلَّتْ لَكُمْ بَهِيمَةُ الْأَنْعَامِ."))
+        self.assertEqual(h["example_evidence"],["editorial_example_i3rab_reviewed"])
