@@ -61,3 +61,20 @@ class PrintedPage64OpeningTest(unittest.TestCase):
             self.assertEqual(len(row["examples_ar"]), len(row["example_evidence"]))
             if ident != "l4independent_20261025_b_056":
                 self.assertTrue(row["book_references"])
+
+    def test_p64_last_six_keep_three_bal_homographs_and_exact_verse_boundaries(self):
+        new = json.loads((D / "entries_bayna_print64_20261212.json").read_text())["entries"]
+        v, exaggerate, reach = new[8:]
+        self.assertEqual([x["arabic"] for x in (v, exaggerate, reach)], ["بَالَ", "بَالَغَ", "بَالِغٌ"])
+        for x, count in zip((v, exaggerate, reach), (1, 2, 4)):
+            self.assertEqual(x["source_provenance"]["printed_page"], 64)
+            self.assertEqual(x["example_evidence"].count("printed_source_example"), count)
+        self.assertEqual(reach["examples_ar"][-2:], [N("إِنَّ اللَّهَ بَالِغُ أَمْرِهِ."), N("هَدْيًا بَالِغَ الْكَعْبَةِ.")])
+        for file, ident, h, count in (
+            ("entries_bayna_textbook_v1u15_20261209.json", "bayna_textbook_v1u15_011", "بَاقٍ", 1),
+            ("entries_practical_textiles_20261025.json", "editorial_textiles_20261025_090", "بَالٍ", 1),
+            ("entries_bayna_textbook_v2u14_20261210.json", "bayna_textbook_v2u14_010", "بَالٌ", 2),
+        ):
+            e = next(row for row in json.loads((D / file).read_text())["entries"] if row["id"] == ident)
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(h))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)

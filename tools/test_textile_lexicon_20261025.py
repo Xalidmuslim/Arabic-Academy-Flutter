@@ -126,6 +126,13 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                         "https://khzanah.com/books/18108?pageIndex=268",
                     ])
                 self.assertEqual(e["sources"], sources)
+            elif e["id"] == "editorial_textiles_20261025_090":
+                self.assertEqual(e["source_provenance"]["printed_page"], 64)
+                self.assertEqual(e["source_provenance"]["pdf_page"], 68)
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلي",
+                    "https://lisan.digital/ar/kok/بول/sozluk/kitab_ayn",
+                ])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)
