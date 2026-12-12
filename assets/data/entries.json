@@ -22133,24 +22133,32 @@
     {
       "id": "l1u10_030",
       "arabic": "تَكَلَّمَ",
-      "meaning_ar": "قَالَ كَلَامًا بِلِسَانِهِ.",
+      "meaning_ar": "نَطَقَ بِكَلَامٍ أَوْ تَحَدَّثَ إِلَى غَيْرِهِ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «تَفَعَّلَ» مِنْ «ك ل م»: تَكَلَّمَ، يَتَكَلَّمُ، تَكَلُّمٌ، تَكَلَّمْ؛ الْمُتَكَلِّمُ. يُقَالُ: تَكَلَّمَ مَعَ فُلَانٍ، وَعَنْ مَوْضُوعٍ، وَبِلُغَةٍ."
+        "فِعْلٌ لَازِمٌ مِنْ «ك ل م» عَلَى «تَفَعَّلَ»: تَكَلَّمَ، يَتَكَلَّمُ، تَكَلُّمٌ، تَكَلَّمْ. وَاسْمُ الْفَاعِلِ «مُتَكَلِّمٌ». وَيُقَالُ: تَكَلَّمَ مَعَ شَخْصٍ، وَعَنْ مَوْضُوعٍ، وَبِلُغَةٍ."
       ],
       "collocations": [
-        "تَكَلَّمَ بِالْعَرَبِيَّةِ"
+        "تَكَلَّمَ مَعَ صَدِيقِهِ",
+        "تَكَلَّمَ عَنِ الطَّقْسِ",
+        "تَكَلَّمَ بِالْعَرَبِيَّةِ"
       ],
       "examples_ar": [
-        "أَتَكَلَّمُ مَعَ صَدِيقِي."
+        "تَكَلَّمْتُ مَعَ الْمُدِيرِ عَنِ الْمَشْرُوعِ الْجَدِيدِ.",
+        "أَتَكَلَّمُ مَعَ صَدِيقِي."
       ],
       "synonyms": [
+        "تَحَدَّثَ: فِي الْحَدِيثِ.",
+        "نَطَقَ: فِي إِخْرَاجِ الْكَلَامِ.",
         "تَحَدَّثَ"
       ],
       "antonyms": [
+        "سَكَتَ: فِي مُقَابَلَةِ التَّكَلُّمِ.",
         "سَكَتَ: عِنْدَ انْقِطَاعِ الْكَلَامِ."
       ],
-      "usage_note_ar": "«تَكَلَّمَ مَعَ زَمِيلِهِ» لِلْمُحَادَثَةِ، وَ«تَكَلَّمَ عَنِ الطَّقْسِ» لِمَوْضُوعِهَا، وَ«تَكَلَّمَ مِنْ لَنْدَنَ» لِمَكَانِ الْمُتَكَلِّمِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمُدِيرِ» مُضَافٌ إِلَيْهِ بَعْدَ «مَعَ»، وَ«الْجَدِيدِ» نَعْتٌ مَجْرُورٌ. وَفِي «أَتَكَلَّمُ مَعَ صَدِيقِي» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ، وَ«صَدِيقِي» مُضَافٌ إِلَيْهِ. وَ«تَكَلَّمَ مِنْ لَنْدَنَ» لِمَكَانِ الْمُتَكَلِّمِ، أَمَّا «كَلَّمَ صَدِيقَهُ» فَيَتَعَدَّى إِلَى الشَّخْصِ مُبَاشَرَةً.",
+      "additional_meanings_ar": [
+        "أَبَانَ عَنْ رَأْيٍ أَوْ شَرَحَ مَوْضُوعًا بِالْكَلَامِ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -22186,6 +22194,29 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=53",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=273"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "printed_headword": "تَكَلَّمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

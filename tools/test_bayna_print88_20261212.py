@@ -75,3 +75,17 @@ class Printed88Test(unittest.TestCase):
         self.assertTrue(pledge["book_references"])
         self.assertEqual(shroud["source_provenance"]["cross_reference"], N("كَفَّنَ"))
         self.assertTrue(shroud["book_references"])
+
+    def test_left_cost_and_commission_are_separate_printed_positions(self):
+        cost = get("entries_level4_draft_03_04.json", "l4draft04_011")
+        assume = get("entries_practical_crafts_20261025.json", "editorial_crafts_20261025_066")
+        succeed = get("entries_bayna_print88_20261212.json", "bayna_print88_20261212_020")
+        speak = get("entries.json", "l1u10_030")
+        assignment = get("entries_nouns_time_planning_20261026.json", "editorial_time_20261026_112")
+        for r in [cost, assume, succeed, speak, assignment]:
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (88, 92))
+        self.assertEqual(assignment["source_provenance"]["printed_column_positions"], [9, 10])
+        self.assertEqual(assignment["example_evidence"], ["printed_source_example"] * 3 + ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(cost["example_evidence"][:2], ["printed_source_example"] * 2)
+        self.assertTrue(speak["book_references"])
+        self.assertEqual(assume["examples_ar"][0], N("تَكَلَّفَ الرَّجُلُ نَفَقَاتِ الدَّعْوَةِ مَعَ أَنَّهُ فَقِيرٌ."))

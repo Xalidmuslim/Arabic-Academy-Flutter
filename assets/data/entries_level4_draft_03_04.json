@@ -2126,20 +2126,29 @@
     {
       "id": "l4draft04_011",
       "arabic": "تَكْلِفَةٌ",
-      "meaning_ar": "مِقْدَارُ الْمَالِ اللَّازِمِ لِصُنْعِ شَيْءٍ أَوْ شِرَائِهِ.",
+      "meaning_ar": "مَا يُنْفَقُ مِنَ الْمَالِ لِصُنْعِ شَيْءٍ أَوْ شِرَائِهِ أَوْ لِلْقِيَامِ بِعَمَلٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَكَالِيفُ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ك ل ف» عَلَى «تَفْعِلَةٍ». جَمْعُ التَّكْسِيرِ «تَكَالِيفُ»، وَهُوَ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ مَا لَمْ يُضَفْ أَوْ يُعَرَّفْ بِـ«أَلْ»."
       ],
       "collocations": [
+        "تَكْلِفَةُ الْبِنَاءِ",
+        "تَكَالِيفُ الْمَعِيشَةِ",
         "تَكْلِفَةُ الْإِنْتَاجِ"
       ],
       "examples_ar": [
+        "بَلَغَتْ تَكْلِفَةُ الْبَيْتِ آلَافَ الرِّيَالَاتِ.",
+        "ارْتَفَعَتْ تَكَالِيفُ الْمَعِيشَةِ هَذِهِ الْأَيَّامَ.",
         "انْخَفَضَتْ تَكْلِفَةُ الْمَشْرُوعِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كُلْفَةٌ: فِيمَا يُنْفَقُ.",
+        "ثَمَنٌ: إِذَا كَانَ الْمَقْصُودُ مَا يُدْفَعُ لِلشِّرَاءِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "فِي بَعْضِ السِّيَاقَاتِ: قِيمَةُ الشَّيْءِ أَوْ ثَمَنُهُ."
+      ],
+      "usage_note_ar": "«آلَافَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَ«الرِّيَالَاتِ» مُضَافٌ إِلَيْهِ. وَ«تَكَالِيفُ» فَاعِلٌ فِي الشَّاهِدِ الثَّانِي، وَ«هَذِهِ» فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ وَ«الْأَيَّامَ» تَابِعٌ مَنْصُوبٌ. وَفِي مِثَالِ الْمَشْرُوعِ «تَكْلِفَةُ» فَاعِلٌ. وَقَدْ تَخْتَلِفُ تَكْلِفَةُ الصُّنْعِ عَنْ ثَمَنِ الْبَيْعِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2163,7 +2172,33 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلف"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "printed_headword": "تَكْلِفَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 92,
+        "printed_page": 88,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft04_012",
