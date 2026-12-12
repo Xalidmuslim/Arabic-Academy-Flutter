@@ -2130,24 +2130,66 @@
     {
       "id": "editorial_verbs_home_20261025_068",
       "arabic": "بَعْثَرَ",
-      "meaning_ar": "فَرَّقَ أَشْيَاءَ كَانَتْ مَجْمُوعَةً أَوْ مُرَتَّبَةً.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فَرَّقَ أَشْيَاءَ مَجْمُوعَةً، أَوْ قَلَبَ بَعْضَهَا عَلَى بَعْضٍ فَأَخَلَّ بِتَرْتِيبِهَا.",
+      "additional_meanings_ar": [
+        "إِذَا تَعَلَّقَ بِالْمَالِ: بَدَّدَهُ وَأَضَاعَهُ.",
+        "فِي شَاهِدِ الْقُرْآنِ: أَثَارَ مَا كَانَ مَخْبُوءًا وَأَخْرَجَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُبَعْثِرُ"
+        "فِعْلٌ رُبَاعِيٌّ مُجَرَّدٌ مُتَعَدٍّ مِنْ «ب ع ث ر» عَلَى «فَعْلَلَ»: الْمَاضِي بَعْثَرَ، الْمُضَارِعُ يُبَعْثِرُ، الْمَصْدَرُ بَعْثَرَةٌ، وَالْأَمْرُ بَعْثِرْ، فَهُوَ مُبَعْثِرٌ، وَالْمَفْعُولُ مُبَعْثَرٌ. وَمُطَاوِعُهُ «تَبَعْثَرَ»."
       ],
       "collocations": [
-        "بَعْثَرَ الْأَوْرَاقَ"
+        "بَعْثَرَ الْأَوْرَاقَ",
+        "بَعْثَرَ الْمَالَ"
       ],
       "examples_ar": [
-        "بَعْثَرَ الطِّفْلُ الْأَلْعَابَ فِي الْغُرْفَةِ."
+        "بَعْثَرَ الْوَلَدُ أَمْوَالَ أَبِيهِ.",
+        "أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ.",
+        "بَعْثَرَ الطِّفْلُ الْأَلْعَابَ فِي الْغُرْفَةِ."
       ],
-      "usage_note_ar": "يَسْتَعْمِلُهُ النَّاسُ لِتَفْرِيقِ الْأَشْيَاءِ دُونَ نِظَامٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «بُعْثِرَ مَا فِي الْقُبُورِ» الْفِعْلُ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَا» نَائِبُ فَاعِلٍ. وَلَا يَصِحُّ حَمْلُ هَذَا الشَّاهِدِ عَلَى تَبْدِيدِ الْمَالِ.",
+      "synonyms": [
+        "فَرَّقَ وَقَلَبَ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "بَدَّدَ: فِي الْمَالِ.",
+        "أَثَارَ وَاسْتَخْرَجَ: فِي الْمَعْنَى الْأَخِيرِ."
+      ],
+      "antonyms": [
+        "جَمَعَ وَرَتَّبَ: فِي سِيَاقِ الْمَتَاعِ.",
+        "حَفِظَ: فِي سِيَاقِ الْمَالِ.",
+        "وَارَى: مُقَابِلٌ سِيَاقِيٌّ لِإِخْرَاجِ مَا كَانَ مَخْبُوءًا."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعثر",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=بعثر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura100-aya9.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "printed_headword": "بَعْثَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_069",

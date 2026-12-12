@@ -888,6 +888,9 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["sources"], [
                     "https://almougem.com/search.php?mdatabase=lmougem&query=برق",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_068":
+                self.assertEqual(e["source_provenance"]["printed_page"], 70)
+                self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura100-aya9.html", e["sources"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

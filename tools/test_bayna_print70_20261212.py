@@ -27,3 +27,17 @@ class PrintedPage70Test(unittest.TestCase):
             self.assertTrue(e["book_references"])
         self.assertEqual(e["source_provenance"]["continued_in_printed_column"],"left")
         self.assertTrue(e["examples_ar"][0].endswith(N("لِبَعْضِ الْقَبَائِلِ.")))
+
+    def test_left_opening_distinguishes_adverb_and_verb_and_keeps_citations(self):
+        new = json.loads((D / "entries_bayna_print70_20261212.json").read_text())["entries"][9]
+        self.assertEqual(new["arabic"],N("بَعُدَ"))
+        self.assertEqual(new["examples_ar"][0],N("بَعُدَتْ عَلَيْهِمُ الشُّقَّةُ."))
+        for f,i,end in (
+            ("entries_bayna_textbook_v2u09_20261210.json","bayna_textbook_v2u09_013","مِنْ مَرْقَدِنَا."),
+            ("entries_verbs_home_20261025.json","editorial_verbs_home_20261025_068","مَا فِي الْقُبُورِ."),
+            ("entries.json","l1u11_027","بَعْدَ عُسْرٍ يُسْرًا."),
+            ("entries.json","l1u5_035","حُرِّمَ عَلَيْكُمْ."),
+        ):
+            e=next(e for e in json.loads((D / f).read_text())["entries"] if e["id"]==i)
+            self.assertEqual(e["source_provenance"]["printed_page"],70)
+            self.assertTrue(e["examples_ar"][1].endswith(N(end)))

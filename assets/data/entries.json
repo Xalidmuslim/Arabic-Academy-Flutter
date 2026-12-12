@@ -12478,19 +12478,27 @@
     {
       "id": "l1u5_035",
       "arabic": "بَعْضٌ",
-      "meaning_ar": "جُزْءٌ مِنْ شَيْءٍ وَلَيْسَ كُلَّهُ.",
+      "meaning_ar": "جُزْءٌ غَيْرُ مُعَيَّنٍ مِنْ شَيْءٍ، أَوْ عَدَدٌ غَيْرُ مُعَيَّنٍ مِنْ جَمَاعَةٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ عَلَى «فَعْلٍ» مِنْ «ب ع ض»، وَجَمْعُهُ «أَبْعَاضٌ». يُضَافُ غَالِبًا إِلَى مَا يُرَادُ جُزْءٌ مِنْهُ، فَيُقَالُ «بَعْضُ النَّاسِ». وَيُقْطَعُ عَنِ الْإِضَافَةِ إِذَا عُرِفَ الْمُرَادُ، نَحْوَ «بَعْضُهُمْ أَخَذَ، وَبَعْضٌ تَرَكَ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "جُزْءٌ: فِي الشَّيْءِ الْمُفْرَدِ.",
+        "قِطْعَةٌ: فِي شَيْءٍ يُقَطَّعُ."
+      ],
+      "antonyms": [
+        "كُلٌّ: فِي مُقَابَلَةِ الْجُزْءِ بِالْكُلِّ."
+      ],
       "collocations": [
-        "بَعْضُ الطَّعَامِ"
+        "بَعْضُ الطَّعَامِ",
+        "بَعْضُ الطُّلَّابِ"
       ],
       "examples_ar": [
+        "أَعْطِنِي بَعْضَ الطَّعَامِ.",
+        "وَلِأُحِلَّ لَكُمْ بَعْضَ الَّذِي حُرِّمَ عَلَيْكُمْ.",
         "أُرِيدُ بَعْضَ الْمَاءِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«بَعْضٌ» لَا يُعَيِّنُ كَمِّيَّةً؛ فَلَا يَعْنِي النِّصْفَ بِالضَّرُورَةِ. فِي الْمِثَالِ «بَعْضَ» مَفْعُولٌ بِهِ ثَانٍ، وَ«الطَّعَامِ» مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -12528,8 +12536,34 @@
       ],
       "source_group": "book1_chapter5_secondary",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بعض",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya50.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "printed_headword": "بَعْض",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -23667,19 +23701,28 @@
     {
       "id": "l1u11_027",
       "arabic": "بَعْدَ",
-      "meaning_ar": "كَلِمَةٌ تَدُلُّ عَلَى وَقْتٍ أَوْ مَكَانٍ يَأْتِي وَرَاءَ غَيْرِهِ.",
+      "meaning_ar": "ظَرْفٌ يَدُلُّ عَلَى مَا يَلِي غَيْرَهُ فِي الزَّمَانِ، أَوْ يَقَعُ وَرَاءَهُ فِي الْمَكَانِ.",
       "grammar": [
-        "ظَرْفُ زَمَانٍ أَوْ مَكَانٍ"
+        "اسْمٌ عَلَى «فَعْلٍ» مِنْ «ب ع د» يُسْتَعْمَلُ ظَرْفًا مُلَازِمًا لِلْإِضَافَةِ لَفْظًا أَوْ مَعْنًى. يُنْصَبُ نَحْوَ «بَعْدَ الظُّهْرِ»، وَيُجَرُّ نَحْوَ «مِنْ بَعْدِ الظُّهْرِ». وَيُبْنَى عَلَى الضَّمِّ إِذَا قُطِعَ عَنِ الْإِضَافَةِ وَنُوِيَ مَعْنَاهَا، نَحْوَ «مِنْ بَعْدُ»."
       ],
       "collocations": [
-        "بَعْدَ الصَّلَاةِ"
+        "بَعْدَ الظُّهْرِ",
+        "بَعْدَ ذَلِكَ",
+        "بَعْدَ الصَّلَاةِ"
       ],
       "examples_ar": [
-        "أَذْهَبُ إِلَى الْبَيْتِ بَعْدَ الدَّرْسِ."
+        "سَآتِيكَ بَعْدَ الظُّهْرِ.",
+        "سَيَجْعَلُ اللَّهُ بَعْدَ عُسْرٍ يُسْرًا.",
+        "أَذْهَبُ إِلَى الْبَيْتِ بَعْدَ الدَّرْسِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "عَقِبَ: فِي الزَّمَانِ إِذَا كَانَ التَّعَاقُبُ قَرِيبًا.",
+        "وَرَاءَ: فِي الْمَكَانِ بِحَسَبِ الِاتِّجَاهِ."
+      ],
+      "antonyms": [
+        "قَبْلَ"
+      ],
+      "usage_note_ar": "«بَعْدَ» بِسُكُونِ الْعَيْنِ ظَرْفٌ، وَ«بَعُدَ» بِضَمِّهَا فِعْلٌ. وَفِي الشَّاهِدِ «بَعْدَ» ظَرْفٌ مَنْصُوبٌ وَ«عُسْرٍ» مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -23717,8 +23760,34 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura65-aya7.html",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "printed_headword": "بَعْدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 74,
+        "printed_page": 70,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
