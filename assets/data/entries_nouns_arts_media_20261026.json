@@ -709,24 +709,62 @@
     {
       "id": "editorial_arts_20261026_033",
       "arabic": "تِمْثَالٌ",
-      "meaning_ar": "مُجَسَّمٌ يُمَثِّلُ إِنْسَانًا أَوْ حَيَوَانًا أَوْ شَكْلًا آخَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُجَسَّمٌ يُحَاكِي صُورَةَ إِنْسَانٍ أَوْ حَيَوَانٍ أَوْ شَكْلٍ آخَرَ، وَقَدْ يُنْحَتُ مِنْ حَجَرٍ أَوْ خَشَبٍ.",
+      "additional_meanings_ar": [
+        "قَدْ يُطْلَقُ عَلَى صُورَةٍ مُمَثَّلَةٍ فِي ثَوْبٍ وَنَحْوِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ تَمَاثِيلُ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «م ث ل» عَلَى «تِفْعَالٍ». الْمُثَنَّى «تِمْثَالَانِ»، وَالْجَمْعُ «تَمَاثِيلُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ مَا لَمْ يُضَفْ أَوْ يُعَرَّفْ بِـ«أَلْ»."
       ],
       "collocations": [
-        "تِمْثَالٌ حَجَرِيٌّ"
+        "تِمْثَالٌ مِنَ الْحَجَرِ",
+        "تِمْثَالٌ فِي الْمُتْحَفِ",
+        "تِمْثَالٌ حَجَرِيٌّ"
       ],
       "examples_ar": [
-        "شَاهَدَ الزَّائِرُ تِمْثَالًا فِي الْمُتْحَفِ."
+        "كَانَ بَعْضُ النَّاسِ يَعْبُدُونَ التَّمَاثِيلَ فِي الْجَاهِلِيَّةِ.",
+        "مَا هَذِهِ التَّمَاثِيلُ الَّتِي أَنْتُمْ لَهَا عَاكِفُونَ",
+        "شَاهَدَ الزَّائِرُ تِمْثَالًا فِي الْمُتْحَفِ."
       ],
-      "usage_note_ar": "يُصْنَعُ مِنْ مَوَادَّ مُخْتَلِفَةٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«بَعْضُ» اسْمُ «كَانَ» وَجُمْلَةُ «يَعْبُدُونَ» خَبَرُهَا، وَالْوَاوُ لِلْجَمْعِ عَلَى الْمَعْنَى. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «لَهَا» مُتَعَلِّقٌ بِـ«عَاكِفُونَ». وَ«تِمْثَالًا» فِي مِثَالِ الْمُتْحَفِ مَفْعُولٌ بِهِ. وَالتِّمْثَالُ لَا يَصِيرُ صَنَمًا لِمُجَرَّدِ كَوْنِهِ مُجَسَّمًا.",
+      "synonyms": [
+        "مُجَسَّمٌ: فِي الْمَنْحُوتِ.",
+        "صَنَمٌ: إِذَا عُبِدَ، لَا فِي كُلِّ تِمْثَالٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura21-aya52.html"
+      ],
       "source_group": "independently_written_arabic_arts_glossary",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "printed_headword": "تِمْثَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "21:52",
+        "printed_illustration": "statue"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 94,
+        "printed_page": 90,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_arts_20261026_034",
