@@ -668,6 +668,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_transport_20261026_082":
                         self.assertEqual(entry["source_provenance"]["printed_page"], 69)
                         self.assertEqual(entry["sources"], ["https://almougem.com/search.php?mdatabase=lmougem&query=بضاعة"])
+                    elif entry["id"] == "ind_noun_community_20261026_164":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 72)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلغ",
+                            "https://tafsir.app/lisan/بلغ",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya99.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

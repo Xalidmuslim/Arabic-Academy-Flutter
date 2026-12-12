@@ -3950,24 +3950,65 @@
     {
       "id": "ind_noun_community_20261026_164",
       "arabic": "بَلَاغٌ",
-      "meaning_ar": "إِخْبَارٌ رَسْمِيٌّ عَنْ حَادِثٍ أَوْ مُشْكِلَةٍ تُحْتَاجُ لِمُعَالَجَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَبْلِيغُ الرِّسَالَةِ أَوْ إِيصَالُ الْخَبَرِ.",
+      "additional_meanings_ar": [
+        "إِعْلَامٌ رَسْمِيٌّ أَوْ إِخْطَارٌ عَنْ أَمْرٍ مُعَيَّنٍ.",
+        "مَا يَكْفِي مِنْ شَيْءٍ وَيَسُدُّ الْحَاجَةَ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ بَلَاغَاتٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ب ل غ». يُسْتَعْمَلُ مَصْدَرًا فِي مَعْنَى التَّبْلِيغِ، وَيُجْمَعُ عَلَى «بَلَاغَاتٍ» فِي مَعْنَى الْإِخْطَارَاتِ."
       ],
       "collocations": [
+        "بَلَاغٌ رَسْمِيٌّ",
         "تَقْدِيمُ بَلَاغٍ"
       ],
       "examples_ar": [
-        "أَرْسَلَ السَّاكِنُ بَلَاغًا عَنْ عُطْلٍ."
+        "فِي هَذَا الْأَمْرِ بَلَاغٌ.",
+        "مَا عَلَى الرَّسُولِ إِلَّا الْبَلَاغُ.",
+        "أَرْسَلَ السَّاكِنُ بَلَاغًا عَنْ عُطْلٍ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْخِدْمَاتِ وَالْأَمْنِ وَالْقَانُونِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «بَلَاغٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَالْمَعْنَى الْكَفَايَةُ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ الْمَعْنَى تَبْلِيغُ الرِّسَالَةِ، لَا الْكَفَايَةُ وَلَا الْإِخْطَارُ الرَّسْمِيُّ.",
+      "synonyms": [
+        "تَبْلِيغٌ: فِي إِيصَالِ الرِّسَالَةِ.",
+        "إِخْطَارٌ: فِي الْإِعْلَامِ الرَّسْمِيِّ.",
+        "كَفَايَةٌ: فِيمَا يَسُدُّ الْحَاجَةَ."
+      ],
+      "antonyms": [
+        "كِتْمَانٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ الْكَلَامِ عَلَى تَبْلِيغِ الرِّسَالَةِ.",
+        "نَقْصٌ: فِي مُقَابَلَةِ الْكَفَايَةِ، لَا فِي مَعْنَى الْإِخْطَارِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلغ",
+        "https://tafsir.app/lisan/بلغ",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura5-aya99.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بَلَاغٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_165",

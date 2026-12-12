@@ -155,23 +155,29 @@
     {
       "id": "bayna_textbook_v2u16_016",
       "arabic": "بِلَاسْتِيكٌ",
-      "meaning_ar": "اِسْمٌ لِمَجْمُوعَةٍ مِنَ الْمَوَادِّ الَّتِي يُمْكِنُ تَشْكِيلُهَا وَصُنْعُ أَشْيَاءَ مُخْتَلِفَةٍ مِنْهَا.",
+      "meaning_ar": "مَادَّةٌ لَدْنَةٌ تُشَكَّلُ بِطُرُقٍ مُخْتَلِفَةٍ، وَتُصْنَعُ مِنْهَا الْأَنَابِيبُ وَالْأَوَانِي وَغَيْرُهَا.",
       "grammar": [
-        "اِسْمُ مَادَّةٍ مُعَرَّبٌ يُسْتَعْمَلُ مُذَكَّرًا. وَصِفَةُ النَّسَبِ «بِلَاسْتِيكِيٌّ»، وَالْمُؤَنَّثُ «بِلَاسْتِيكِيَّةٌ»."
+        "اسْمُ مَادَّةٍ مُذَكَّرٌ دَخِيلٌ؛ لَا يُقَاسُ عَلَى جَذْرٍ عَرَبِيٍّ ثُلَاثِيٍّ. النِّسْبَةُ «بِلَاسْتِيكِيٌّ» وَمُؤَنَّثُهَا «بِلَاسْتِيكِيَّةٌ»."
       ],
       "examples_ar": [
+        "هَذِهِ الْأَنَابِيبُ الْبِلَاسْتِيكِيَّةُ لَا تَصْدَأُ.",
         "هَذِهِ الْعُلْبَةُ مَصْنُوعَةٌ مِنَ الْبِلَاسْتِيكِ."
       ],
-      "usage_note_ar": "«مَصْنُوعَةٌ» خَبَرٌ مَرْفُوعٌ، وَ«الْبِلَاسْتِيكِ» مَجْرُورٌ بِـ«مِنْ». وَالْكَلِمَةُ اسْمٌ لِلْمَادَّةِ، أَمَّا «بِلَاسْتِيكِيَّةٌ» فَصِفَةٌ لِشَيْءٍ مَصْنُوعٍ مِنْهَا.",
+      "usage_note_ar": "«الْبِلَاسْتِيكِيَّةُ» نَعْتٌ مَرْفُوعٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. لَيْسَتْ كُلُّ أَنْوَاعِ الْمَادَّةِ لَيِّنَةً بَعْدَ التَّشْكِيلِ، فَمِنْهَا الصُّلْبُ وَمِنْهَا الْمَرِنُ.",
       "collocations": [
+        "أَوَانٍ بِلَاسْتِيكِيَّةٌ",
+        "أُنْبُوبٌ مِنَ الْبِلَاسْتِيكِ",
         "عُلْبَةٌ بِلَاسْتِيكِيَّةٌ",
         "مَوَادُّ بِلَاسْتِيكِيَّةٌ"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "لَدَائِنُ: لِمَوَادِّ هَذِهِ الْفِئَةِ بِصِيغَةِ الْجَمْعِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -206,11 +212,33 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلاستيك",
+        "https://sina.birzeit.edu/qabas/lemma/2022029300",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=197",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البلاستيك"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "printed_headword": "بلاسْتيك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_initial_vowel_marked": false
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 76,
+        "printed_page": 72,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_017",
