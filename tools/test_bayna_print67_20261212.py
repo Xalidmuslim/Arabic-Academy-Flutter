@@ -22,3 +22,20 @@ class PrintedPage67Test(unittest.TestCase):
             self.assertEqual(len(e["examples_ar"]), len(e["example_evidence"]))
         self.assertEqual(old[0]["examples_ar"][1], N("بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ."))
         self.assertEqual(old[0]["book_references"][0]["printed_glossary_position"], 16)
+
+    def test_seed_and_waste_stay_separate_and_plural_keeps_textbook_id(self):
+        def read(name):
+            return json.loads((D / name).read_text())["entries"]
+        waste = read("entries_bayna_print67_20261212.json")[3]
+        self.assertEqual(waste["arabic"], N("بَذَّرَ"))
+        self.assertEqual(waste["examples_ar"][0], N("وَلَا تُبَذِّرْ تَبْذِيرًا إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ."))
+        for file, key, title, count in (
+            ("entries_editorial_agriculture_20261026.json","editorial_agriculture_20261026_040","بَذْرٌ",1),
+            ("entries_bayna_textbook_v4u07_20261211.json","bayna_textbook_v4u07_009","بَذَلَ",1),
+            ("entries_bayna_textbook_v3u14_20261207.json","bayna_textbook_v3u14_017","بُذُور",0),
+        ):
+            e = next(e for e in read(file) if e["id"] == key)
+            self.assertEqual(e["source_provenance"]["printed_headword"], N(title))
+            self.assertEqual(e["example_evidence"].count("printed_source_example"), count)
+        self.assertEqual(e["source_provenance"]["cross_reference"], "بَذْر")
+        self.assertEqual(e["book_references"][0]["printed_glossary_position"], 17)

@@ -123,6 +123,12 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلم",
                     "https://sunnah.com/bukhari:5889",
                 ])
+            elif entry["id"] == "editorial_agriculture_20261026_040":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 67)
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بذر",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
