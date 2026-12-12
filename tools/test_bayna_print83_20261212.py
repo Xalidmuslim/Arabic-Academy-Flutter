@@ -50,3 +50,22 @@ class Printed83Test(unittest.TestCase):
         self.assertTrue(elevated["book_references"])
         self.assertEqual(N(elevated["arabic"]), N("تَعَالَى"))
         self.assertEqual(elevated["examples_ar"][1], N("﴿تَعَالَى اللَّهُ عَمَّا يُشْرِكُونَ﴾"))
+
+    def test_left_opening_distinguishes_nouns_verbs_and_two_cooperation_forms(self):
+        rows = json.loads((D / "entries_bayna_print83_20261212.json").read_text())["entries"]
+        tired = rows[3]
+        self.assertEqual(N(tired["arabic"]), N("تَعِبَ"))
+        self.assertEqual(tired["examples_ar"][1], N("وَقَعَ الرَّجُلُ مَرِيضًا بِسَبَبِ التَّعَبِ."))
+        def row(file, entry_id):
+            return next(r for r in json.loads((D / file).read_text())["entries"] if r["id"] == entry_id)
+        co_op = row("entries.json", "l2u02_039")
+        self.assertTrue(co_op["book_references"])
+        self.assertEqual(co_op["examples_ar"][0], N("﴿وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ﴾"))
+        for file, entry_id, cross_ref in [
+            ("entries.json", "l2u03_017", "تَعَاوَنَ"),
+            ("entries_level3_07_08.json", "l3u07_012", "تَعِبَ"),
+        ]:
+            with self.subTest(entry_id=entry_id):
+                noun = row(file, entry_id)
+                self.assertEqual(noun["source_provenance"]["cross_reference"], N(cross_ref))
+                self.assertEqual(noun["example_evidence"], ["editorial_example_i3rab_reviewed"])
