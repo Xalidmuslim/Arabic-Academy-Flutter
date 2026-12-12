@@ -171,25 +171,32 @@
     {
       "id": "bayna_textbook_v3u13_014",
       "arabic": "بُنُوَّةٌ",
-      "meaning_ar": "رَابِطَةُ الْقَرَابَةِ مِنْ جِهَةِ الْوَلَدِ إِلَى وَالِدَيْهِ.",
+      "meaning_ar": "صِلَةُ الْوَلَدِ بِأَبِيهِ أَوْ أُمِّهِ مِنْ جِهَةِ كَوْنِهِ ابْنًا أَوْ بِنْتًا لَهُمَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مَعَ إِدْغَامِ الْوَاوَيْنِ. وَهُوَ مِنْ أُسْرَةِ «ابْنٍ» وَ«بَنُونَ». وَيَسْتَعْمِلُهُ الْمُعْجَمُ لِلدَّلَالَةِ عَلَى الرَّابِطَةِ."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ مَادَّةِ «الِابْنِ»، وَالْوَاوُ مُشَدَّدَةٌ. إِذَا أُرِيدَتِ الصِّلَةُ فَهِيَ اسْمُ مَعْنًى."
       ],
       "examples_ar": [
+        "كَانَ إِبْرَاهِيمُ عَلَيْهِ السَّلَامُ مِثَالًا لِلْأُبُوَّةِ، وَكَانَ إِسْمَاعِيلُ مِثَالًا طَيِّبًا لِلْبُنُوَّةِ.",
         "تَقْتَضِي الْبُنُوَّةُ صِلَةً بَيْنَ الْوَلَدِ وَوَالِدَيْهِ."
       ],
-      "usage_note_ar": "«الْبُنُوَّةُ» فَاعِلٌ، وَ«صِلَةً» مَفْعُولٌ بِهِ، وَ«وَالِدَيْهِ» مَعْطُوفٌ عَلَى «الْوَلَدِ». وَالْبُنُوَّةُ مِنْ جِهَةِ الْوَلَدِ، وَالْأُبُوَّةُ مِنْ جِهَةِ الْأَبِ؛ فَهُمَا طَرَفَانِ فِي عِلَاقَةٍ لَا نَقِيضَانِ.",
+      "usage_note_ar": "«مِثَالًا» خَبَرُ «كَانَ» فِي الْجُمْلَتَيْنِ، وَ«طَيِّبًا» نَعْتٌ مَنْصُوبٌ. الْعَلَاقَةُ نَفْسُهَا تُسَمَّى «بُنُوَّةً» مِنْ جِهَةِ الْوَلَدِ وَ«أُبُوَّةً» أَوْ «أُمُومَةً» مِنْ جِهَةِ الْوَالِدِ.",
       "collocations": [
+        "صِلَةُ الْبُنُوَّةِ",
+        "الْأُبُوَّةُ وَالْبُنُوَّةُ",
         "رَابِطَةُ الْبُنُوَّةِ",
         "إِثْبَاتُ الْبُنُوَّةِ"
       ],
       "synonyms": [
+        "صِلَةُ الْوَلَدِ بِوَالِدَيْهِ: عِبَارَةٌ شَارِحَةٌ.",
         "رَابِطَةُ الْوَلَدِ بِوَالِدَيْهِ"
       ],
-      "antonyms": [],
+      "antonyms": [
+        "أُبُوَّةٌ، أُمُومَةٌ: مُقَابِلَانِ مِنْ جِهَةِ الْعَلَاقَةِ، لَا ضِدَّانِ يُبْطِلَانِ الْبُنُوَّةَ."
+      ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -224,11 +231,31 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البنوة",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بني",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البنوة"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "printed_headword": "بُنُوَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 77,
+        "printed_page": 73,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u13_015",
