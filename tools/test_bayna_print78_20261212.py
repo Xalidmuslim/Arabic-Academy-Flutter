@@ -107,3 +107,15 @@ class Printed78Test(unittest.TestCase):
         self.assertIn(N("طَالِبَانِ"), d["examples_ar"][0])
         self.assertIn(N("إِعَاقَةٌ ذِهْنِيَّةٌ"), d["usage_note_ar"])
         self.assertEqual(d["example_evidence"][:3], ["printed_source_example"] * 3)
+
+    def test_left_tail_continuation_does_not_create_new_page_79_headword(self):
+        new = "entries_bayna_print78_20261212.json"
+        a, b, c = (read(new, f"bayna_print78_20261212_{i:03d}") for i in range(28, 31))
+        for r in (a, b, c):
+            self.assertEqual((r["source_provenance"]["printed_page"], r["source_provenance"]["pdf_page"]), (78, 82))
+        self.assertEqual(a["source_provenance"]["cross_reference"], N("تَخَلَّفَ"))
+        self.assertIn(N("الصُّفُوفَ"), b["examples_ar"][0])
+        self.assertEqual(c["source_provenance"]["examples_continue_on_printed_page"], 79)
+        self.assertEqual(c["source_provenance"]["examples_continue_on_pdf_page"], 83)
+        self.assertEqual(c["examples_ar"][0], N("تَخَلَّى الْمَلِكُ عَنِ الْحُكْمِ لِأَخِيهِ."))
+        self.assertEqual(c["example_evidence"], ["printed_source_example"] * 2)
