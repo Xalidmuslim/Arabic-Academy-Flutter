@@ -72,3 +72,16 @@ class Printed85Test(unittest.TestCase):
         self.assertEqual(make_surge["source_provenance"]["cross_reference"], N("فَجَّرَ"))
         self.assertNotIn("printed_source_example", make_surge["example_evidence"])
         self.assertTrue(make_surge["book_references"])
+
+    def test_left_middle_preserves_the_full_ayah_and_the_textbook_sense(self):
+        observe = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_017")
+        devote = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_018")
+        disperse = get("entries_verbs_nature_20261025.json", "editorial_verbs_nature_20261025_025")
+        negligence = get("entries_bayna_print85_20261212.json", "bayna_print85_20261212_020")
+        self.assertEqual(observe["examples_ar"][0], N("لِمَاذَا تَتَفَرَّسُ فِي وَجْهِي؟"))
+        self.assertEqual(devote["example_evidence"], ["printed_source_example"] * 2)
+        self.assertEqual(disperse["examples_ar"][1], N("وَيَوْمَ تَقُومُ السَّاعَةُ يَوْمَئِذٍ يَتَفَرَّقُونَ"))
+        self.assertEqual(disperse["source_provenance"]["quran_reference"], "30:14")
+        self.assertEqual(disperse["book_references"][0]["printed_lesson_page"], 259)
+        self.assertEqual(negligence["source_provenance"]["cross_reference"], N("فَرَّطَ"))
+        self.assertEqual(negligence["example_evidence"], ["editorial_example_i3rab_reviewed"])

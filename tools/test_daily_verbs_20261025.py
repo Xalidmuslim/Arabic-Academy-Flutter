@@ -825,6 +825,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura30-aya14.html",
                 ])
             elif e["id"] == "editorial_verbs_nature_20261025_085":
                 ref, = e["book_references"]
