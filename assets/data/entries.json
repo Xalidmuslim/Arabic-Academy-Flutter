@@ -15645,20 +15645,29 @@
     {
       "id": "l1u7_018",
       "arabic": "تَرْبِيَةٌ",
-      "meaning_ar": "عَمَلِيَّةُ تَعْلِيمِ الْإِنْسَانِ وَتَنْشِئَتِهِ عَلَى سُلُوكٍ حَسَنٍ.",
+      "meaning_ar": "تَنْشِئَةُ الشَّخْصِ بِالتَّعْلِيمِ وَالتَّهْذِيبِ وَتَنْمِيَةِ قُوَاهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ؛ مَصْدَرٌ مُؤَنَّثٌ عَلَى «تَفْعِلَةٍ» مِنْ «ر ب و»: رَبَّى يُرَبِّي تَرْبِيَةً. وَمَصْدَرُ «تَرَبَّى» عَلَى وَزْنِهِ «تَرَبٍّ»."
       ],
       "collocations": [
-        "كُلِّيَّةُ التَّرْبِيَةِ"
+        "تَرْبِيَةُ الْأَطْفَالِ",
+        "تَرْبِيَةُ الدَّوَاجِنِ",
+        "كُلِّيَّةُ التَّرْبِيَةِ"
       ],
       "examples_ar": [
-        "تَدْرُسُ أُخْتِي فِي كُلِّيَّةِ التَّرْبِيَةِ."
+        "تَدْرُسُ أُخْتِي فِي كُلِّيَّةِ التَّرْبِيَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "تَنْشِئَةٌ: فِي رِعَايَةِ النَّاشِئِ.",
+        "تَهْذِيبٌ: فِي تَقْوِيمِ السُّلُوكِ.",
+        "رِعَايَةٌ: فِي تَرْبِيَةِ الْحَيَوَانِ وَتَعَهُّدِهِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «تَرَبَّى». وَمِنْ جِهَةِ الصِّيغَةِ «تَرْبِيَةٌ» مَصْدَرُ «رَبَّى»، وَ«تَرَبٍّ» مَصْدَرُ «تَرَبَّى». وَفِي الْمِثَالِ «أُخْتِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«كُلِّيَّةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«التَّرْبِيَةِ» مُضَافٌ إِلَيْهِ. وَالتَّعْلِيمُ جُزْءٌ مِنْ تَرْبِيَةِ الْإِنْسَانِ، لَا يُسَاوِيهَا فِي كُلِّ سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "رِعَايَةُ الْحَيَوَانَاتِ وَتَنْمِيَتُهَا.",
+        "مَجَالُ دِرَاسَةِ أُسُسِ تَعْلِيمِ الْإِنْسَانِ وَتَنْشِئَتِهِ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -15680,7 +15689,35 @@
           "order_note": "curated independent glossary vocabulary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربو",
+        "https://www.arabdict.com/ar/عربي-عربي/تربى",
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=تربى"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "printed_headword": "تَرْبِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَرَبَّى",
+        "printed_morphology_note": "printed_cross_reference_preserved_editorial_verbal_noun_distinguished"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u7_019",
@@ -38496,21 +38533,32 @@
     {
       "id": "l2u03_042",
       "arabic": "تَرَبَّى",
-      "meaning_ar": "نَشَأَ وَتَعَلَّمَ الْعَادَاتِ وَالْأَخْلَاقَ فِي أُسْرَةٍ أَوْ مَكَانٍ.",
+      "meaning_ar": "نَشَأَ وَتَرَعْرَعَ وَاكْتَسَبَ مَا يَتَعَلَّمُهُ فِي بِيئَتِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَرَبَّى"
+        "فِعْلٌ لَازِمٌ نَاقِصٌ عَلَى «تَفَعَّلَ» مِنْ «ر ب و»: تَرَبَّى، يَتَرَبَّى، تَرَبٍّ، تَرَبَّ. وَاسْمُ الْفَاعِلِ «مُتَرَبٍّ». وَيُقَالُ «تَرَبَّى فِي بَيْتٍ» وَ«تَرَبَّى عَلَى خُلُقٍ»."
       ],
       "collocations": [
-        "تَرَبَّى فِي أُسْرَةٍ"
+        "تَرَبَّى فِي بِيئَةٍ طَيِّبَةٍ",
+        "تَرَبَّى عَلَى الْأَدَبِ",
+        "تَرَبَّى فِي أُسْرَةٍ"
       ],
       "examples_ar": [
-        "تَرَبَّى الطِّفْلُ عَلَى الْأَدَبِ."
+        "تَرَبَّى الْوَلَدُ فِي بِيئَةٍ طَيِّبَةٍ.",
+        "اِهْتَمَّ الْإِسْلَامُ بِتَرْبِيَةِ الْأَطْفَالِ.",
+        "تَرَبَّى الطِّفْلُ عَلَى الْأَدَبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَشَأَ: فِي مَعْنَى النَّشْأَةِ فِي بِيئَةٍ.",
+        "تَرَعْرَعَ: فِي النُّمُوِّ وَالنَّشْأَةِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«الْوَلَدُ» فَاعِلٌ وَ«طَيِّبَةٍ» نَعْتٌ مَجْرُورٌ. وَفِي الشَّاهِدِ الثَّانِي «بِتَرْبِيَةِ» مُتَعَلِّقٌ بِـ«اهْتَمَّ»، وَ«الْأَطْفَالِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الطِّفْلِ «عَلَى الْأَدَبِ» مُتَعَلِّقٌ بِـ«تَرَبَّى». «تَرَبٍّ» مَصْدَرُ «تَرَبَّى»، وَ«تَرْبِيَةٌ» مَصْدَرُ «رَبَّى». وَقَدْ تَرِدُ «تَرْبِيَةً» فِي سِيَاقِ «تَرَبَّى» لِبَيَانِ نَوْعِ النَّشْأَةِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربو",
+        "https://www.arabdict.com/ar/عربي-عربي/تربى",
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=تربى"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -38533,6 +38581,31 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "printed_headword": "تَرَبَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_verbal_noun_as_given": "تَرْبِيَةً"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 84,
+        "printed_page": 80,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

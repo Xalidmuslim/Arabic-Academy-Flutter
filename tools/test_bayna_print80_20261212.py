@@ -29,3 +29,20 @@ class Printed80Test(unittest.TestCase):
                 if entry_id == "bayna_textbook_v4u03_013":
                     self.assertIn(N("ذَا مَتْرَبَةٍ"), row["examples_ar"][1])
                     self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura90-aya16.html", row["sources"])
+
+    def test_right_column_ends_with_the_verified_printed_and_editorial_distinctions(self):
+        rows = json.loads((D / "entries_bayna_print80_20261212.json").read_text())["entries"]
+        self.assertEqual([x["arabic"] for x in rows[:3]], list(map(N, ["تَرَبَّصَ", "تَرَتَّبَ", "تَرْتِيلٌ"])))
+        self.assertEqual(rows[0]["example_evidence"], ["printed_source_example"] * 3)
+        self.assertIn("https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya228.html", rows[0]["sources"])
+        self.assertIn(N("حِرْمَانُكَ"), rows[1]["examples_ar"][0])
+        self.assertEqual(rows[2]["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        base = json.loads((D / "entries.json").read_text())["entries"]
+        verb = next(row for row in base if row["id"] == "l2u03_042")
+        noun = next(row for row in base if row["id"] == "l1u7_018")
+        self.assertEqual(verb["source_provenance"]["printed_verbal_noun_as_given"], N("تَرْبِيَةً"))
+        self.assertIn(N("تَرَبٍّ"), verb["grammar"][0])
+        self.assertEqual(noun["source_provenance"]["cross_reference"], N("تَرَبَّى"))
+        self.assertIn(N("رَبَّى يُرَبِّي تَرْبِيَةً"), noun["grammar"][0])
+        translation = next(r for r in json.loads((D / "entries_level2_07_08.json").read_text())["entries"] if r["id"] == "l2u07_032")
+        self.assertEqual(translation["example_evidence"], ["printed_source_example"] * 2 + ["editorial_example_i3rab_reviewed"] * 3)
