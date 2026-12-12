@@ -69,3 +69,22 @@ class Printed87Test(unittest.TestCase):
         self.assertEqual(vomit["source_provenance"]["see_also"], N("قَاءَ"))
         self.assertEqual(vomiting["source_provenance"]["cross_reference"], N("تَقَيَّأَ"))
         self.assertEqual(vomiting["example_evidence"], ["editorial_example_i3rab_reviewed"])
+
+    def test_left_middle_and_ending_keep_distinct_senses_forms_and_textbook_ids(self):
+        reproduction = get("entries_nouns_environment_20261025.json", "ind_noun_environment_20261026_096")
+        increase = get("entries_advanced_verbs_20261025.json", "l4independent_20261025_b_022")
+        idle = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_021")
+        equal = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_022")
+        support = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_023")
+        solidarity = get("entries_level4_draft_01_02.json", "l4draft02_007")
+        eager = get("entries_bayna_print87_20261212.json", "bayna_print87_20261212_025")
+        for r in [reproduction, increase, idle, equal, support, solidarity, eager]:
+            self.assertEqual(r["source_provenance"]["printed_page"], 87)
+        self.assertEqual(reproduction["source_provenance"]["cross_reference"], N("تَكَاثَرَ"))
+        self.assertTrue(reproduction["book_references"])
+        self.assertEqual(increase["examples_ar"][2], N("أَلْهَاكُمُ التَّكَاثُرُ"))
+        self.assertEqual(increase["source_provenance"]["quran_example_scope"], "printed_example_uses_verbal_noun")
+        self.assertEqual(equal["examples_ar"][1], N("يَجِبُ أَنْ تَتَكَافَأَ الْفُرَصُ لِجَمِيعِ الْمُوَاطِنِينَ."))
+        self.assertEqual(support["example_evidence"], ["printed_source_example"] * 2)
+        self.assertEqual(solidarity["examples_ar"][0], N("الْمُجْتَمَعُ الْإِسْلَامِيُّ مَعْرُوفٌ بِالتَّكَافُلِ بَيْنَ أَبْنَائِهِ."))
+        self.assertTrue(solidarity["book_references"])

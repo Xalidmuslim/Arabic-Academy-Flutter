@@ -780,24 +780,70 @@
     {
       "id": "l4independent_20261025_b_022",
       "arabic": "تَكَاثَرَ",
-      "meaning_ar": "زَادَ عَدَدُهُ أَوْ تَكَرَّرَ وُجُودُهُ، فِي مَكَانٍ أَوْ خِلَالَ مُدَّةٍ مُعَيَّنَةٍ.",
+      "meaning_ar": "ازْدَادَ عَدَدُ الشَّيْءِ أَوْ تَكَرَّرَ حُدُوثُهُ حَتَّى صَارَ أَكْثَرَ مِمَّا كَانَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَتَكَاثَرُ"
+        "فِعْلٌ لَازِمٌ مِنْ «ك ث ر» عَلَى «تَفَاعَلَ»: تَكَاثَرَ، يَتَكَاثَرُ، تَكَاثُرٌ، تَكَاثَرْ. وَاسْمُ الْفَاعِلِ «مُتَكَاثِرٌ». وَفِي مَعْنَى الْمُبَاهَاةِ يُقَالُ «تَكَاثَرُوا بِالْأَمْوَالِ»."
       ],
       "collocations": [
+        "تَكَاثَرَ الْعَدَدُ",
+        "تَكَاثَرَتِ النَّبَاتَاتُ",
         "تَكَاثَرَتِ الْأَشْجَارُ"
       ],
       "examples_ar": [
-        "تَكَاثَرَتِ النَّبَاتَاتُ فِي الْحَدِيقَةِ."
+        "تَكَاثَرَ عَدَدُ الْمُصَابِينَ فِي حَوَادِثِ الْمُرُورِ.",
+        "تَتَكَاثَرُ هِجْرَةُ الطُّيُورِ فِي فَصْلِ الشِّتَاءِ.",
+        "أَلْهَاكُمُ التَّكَاثُرُ",
+        "تَكَاثَرَتِ النَّبَاتَاتُ فِي الْحَدِيقَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "ازْدَادَ: فِي الْعَدَدِ.",
+        "تَوَالَدَ: فِي الْأَحْيَاءِ.",
+        "تَفَاخَرَ بِالْكَثْرَةِ: فِي الْمُبَاهَاةِ."
+      ],
+      "antonyms": [
+        "تَنَاقَصَ: فِي الْعَدَدِ.",
+        "تَوَقَّفَ عَنِ التَّوَالُدِ: مُقَابِلٌ سِيَاقِيٌّ، لَا ضِدٌّ لُغَوِيٌّ عَامٌّ."
+      ],
+      "additional_meanings_ar": [
+        "تَوَالَدَتْ كَائِنَاتٌ حَيَّةٌ فَأَنْتَجَتْ أَفْرَادًا جُدُدًا.",
+        "تَبَاهَى النَّاسُ فِيمَا بَيْنَهُمْ بِكَثْرَةِ مَا عِنْدَهُمْ."
+      ],
+      "usage_note_ar": "«عَدَدُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الْمُصَابِينَ» مَجْرُورٌ بِالْيَاءِ. وَفِي الثَّانِي «هِجْرَةُ» فَاعِلٌ وَالْمَقْصُودُ كَثْرَةُ حُدُوثِهَا. وَفِي الْآيَةِ «التَّكَاثُرُ» فَاعِلُ «أَلْهَى» وَالْمُرَادُ الْمُبَاهَاةُ بِالْكَثْرَةِ. وَ«النَّبَاتَاتُ» فَاعِلٌ فِي الْمِثَالِ التَّعْلِيمِيِّ. لَا تُحْمَلُ الْآيَةُ عَلَى التَّوَالُدِ الطَّبِيعِيِّ.",
       "book_references": [],
       "editorial_level_hint": 4,
       "source_group": "independent_advanced_lexicon_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كثر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura102-aya1.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "printed_headword": "تَكَاثَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "102:1",
+        "quran_example_scope": "printed_example_uses_verbal_noun",
+        "printed_illustration": "birds_showing_numerical_increase"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4independent_20261025_b_023",

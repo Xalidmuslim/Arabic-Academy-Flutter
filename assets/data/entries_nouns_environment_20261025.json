@@ -2268,20 +2268,31 @@
     {
       "id": "ind_noun_environment_20261026_096",
       "arabic": "تَكَاثُرٌ",
-      "meaning_ar": "عَمَلِيَّةٌ تَنْتُجُ بِهَا الْكَائِنَاتُ أَفْرَادًا جُدُدًا مِنْ نَوْعِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "ازْدِيَادُ عَدَدِ الشَّيْءِ أَوْ نُمُوُّهُ.",
+      "additional_meanings_ar": [
+        "إِنْتَاجُ الْكَائِنَاتِ الْحَيَّةِ أَفْرَادًا جُدُدًا مِنْ نَوْعِهَا.",
+        "تَبَاهِي النَّاسِ بِالْكَثْرَةِ أَوْ تَنَافُسُهُمْ فِيهَا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفَاعُلٍ» مِنْ «ك ث ر»: تَكَاثَرَ يَتَكَاثَرُ تَكَاثُرًا. تَتَحَدَّدُ دَلَالَتُهُ بِمَا يُضَافُ إِلَيْهِ أَوْ بِسِيَاقِهِ."
       ],
       "collocations": [
-        "تَكَاثُرُ النَّبَاتَاتِ"
+        "تَكَاثُرُ النَّبَاتَاتِ",
+        "تَكَاثُرُ السُّكَّانِ"
       ],
       "examples_ar": [
-        "دَرَسَ الطَّالِبُ تَكَاثُرَ الْأَشْجَارِ."
+        "دَرَسَ الطَّالِبُ تَكَاثُرَ الْأَشْجَارِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ طُرُقُهُ بَيْنَ الْكَائِنَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «تَكَاثَرَ». «تَكَاثُرَ» مَفْعُولٌ بِهِ، وَ«الْأَشْجَارِ» مُضَافٌ إِلَيْهِ. التَّكَاثُرُ فِي الْأَحْيَاءِ قَدْ يَدُلُّ عَلَى كَيْفِيَّةِ إِنْتَاجِ أَفْرَادٍ جُدُدٍ لَا عَلَى مُجَرَّدِ حِسَابِ الزِّيَادَةِ.",
+      "synonyms": [
+        "زِيَادَةٌ: فِي مَعْنَى الْعَدَدِ.",
+        "تَوَالُدٌ: إِذَا كَانَ الْمُرَادُ إِنْتَاجَ أَفْرَادٍ جُدُدٍ.",
+        "تَفَاخُرٌ بِالْكَثْرَةِ: فِي مَعْنَى الْمُبَاهَاةِ."
+      ],
+      "antonyms": [
+        "نُقْصَانٌ: فِي الْعَدَدِ.",
+        "تَرْكُ الْمُبَاهَاةِ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّفَاخُرِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -2298,9 +2309,35 @@
           "attribution_note": "Headword and in-context sense verified visually against the second-edition textbook. Dictionary exposition is independently edited."
         }
       ],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كثر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura102-aya1.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "printed_headword": "تَكَاثُرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "تَكَاثَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 91,
+        "printed_page": 87,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_097",
