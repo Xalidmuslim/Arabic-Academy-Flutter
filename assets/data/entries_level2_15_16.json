@@ -2048,7 +2048,7 @@
       "arabic": "رِيَاحٌ",
       "meaning_ar": "جَمْعُ رِيحٍ؛ وَهِيَ حَرَكَاتُ كُتَلِ الْهَوَاءِ مِنْ مَنَاطِقَ إِلَى أُخْرَى بِسُرَعٍ وَاتِّجَاهَاتٍ مُخْتَلِفَةٍ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ؛ مُفْرَدُهُ رِيحٌ"
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» لِـ«رِيحٍ»، وَهِيَ مُؤَنَّثَةٌ وَمَادَّتُهَا «ر و ح». وَجَاءَ أَيْضًا «أَرْوَاحٌ» وَ«أَرْيَاحٌ» فِي جُمُوعِ «رِيحٍ»."
       ],
       "collocations": [
         "طَاقَةُ الرِّيَاحِ"
@@ -2056,10 +2056,14 @@
       "examples_ar": [
         "تَدُورُ التُّورْبِينَاتُ بِالرِّيَاحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "جَرَيَانُ الْهَوَاءِ: تَفْسِيرٌ فِي مَعْنَى الطَّقْسِ."
+      ],
+      "antonyms": [
+        "سُكُونُ الْهَوَاءِ: مُقَابِلٌ سِيَاقِيٌّ لِهُبُوبِ الرِّيَاحِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "رِيَاحٌ جَمْعُ رِيحٍ، وَتُسْتَعْمَلُ فِي وَصْفِ الطَّقْسِ وَالطَّاقَةِ وَالْمِلَاحَةِ.",
+      "usage_note_ar": "رِيَاحٌ جَمْعُ رِيحٍ، وَتُسْتَعْمَلُ فِي وَصْفِ الطَّقْسِ وَالطَّاقَةِ وَالْمِلَاحَةِ. فِي «قُوَّةُ الرِّيَاحِ» «الرِّيَاحِ» مُضَافٌ إِلَيْهِ، وَفِي الْمِثَالِ تَجُرُّهَا الْبَاءُ. وَالْجَمْعُ «رِيَاحٌ» غَيْرُ «رِيَاحٍ شَمْسِيَّةٍ» فِي دَلَالَتِهِ الْجَوِّيَّةِ، فَالثَّانِي مُصْطَلَحٌ فَلَكِيٌّ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2080,10 +2084,29 @@
           "index": 8,
           "official_end_glossary_checked": false,
           "attribution_note": "Original pedagogical Arabic definitions, candidate terms, not collated with official glossary"
+        },
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 53,
+          "printed_glossary_position": 28,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "رِيَاح",
+          "attribution_note": "Print 399: قُوَّةُ الرِّيَاحِ and other wind contexts. Broken plural of رِيحٌ.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ريح"
+      ]
     },
     {
       "id": "l2u16_009",

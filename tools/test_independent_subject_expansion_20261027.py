@@ -46,8 +46,18 @@ class IndependentSubjectExpansionTests(unittest.TestCase):
                 self.assertTrue(e["grammar"], word)
                 self.assertTrue(e["collocations"], word)
                 self.assertTrue(e["examples_ar"], word)
-                self.assertEqual(e["book_references"], [], word)
-                self.assertEqual(e["sources"], [], word)
+                if e["id"] == "editorial_energy_utilities_20261027_053":
+                    ref, = e["book_references"]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"],
+                                      ref["printed_glossary_position"], ref["pdf_lesson_page"]), (4, 2, 16, 25, 183))
+                    self.assertEqual(e["sources"], [
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+                        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+                        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الخلية",
+                    ])
+                else:
+                    self.assertEqual(e["book_references"], [], word)
+                    self.assertEqual(e["sources"], [], word)
                 texts = [word, e["meaning_ar"], e["usage_note_ar"]]
                 for field in ("collocations", "examples_ar", "grammar"):
                     texts.extend(e[field])

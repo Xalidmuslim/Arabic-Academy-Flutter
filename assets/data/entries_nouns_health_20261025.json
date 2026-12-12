@@ -651,21 +651,48 @@
       "id": "ind_noun_health_20261025_030",
       "arabic": "حَرْقٌ",
       "meaning_ar": "إِصَابَةٌ فِي الْجِلْدِ أَوِ الْأَنْسِجَةِ بِسَبَبِ حَرَارَةٍ أَوْ مَادَّةٍ ضَارَّةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِحْرَاقُ شَيْءٍ، وَفِي «حَرْقِ الْوَقُودِ» يُرَادُ الْفِعْلُ، لَا الْإِصَابَةُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حُرُوقٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «حَرَقَ»، وَجَذْرُهُ «ح ر ق». وَيُسْتَعْمَلُ اسْمًا لِلْإِصَابَةِ، وَجَمْعُهُ بِهَذَا الْمَعْنَى «حُرُوقٌ»."
       ],
       "collocations": [
-        "حَرْقٌ جِلْدِيٌّ"
+        "حَرْقٌ جِلْدِيٌّ",
+        "حَرْقُ الْوَقُودِ"
       ],
       "examples_ar": [
         "حَذَّرَ الْمُعَلِّمُ مِنْ خَطَرِ الْحُرُوقِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ دَرَجَاتُ الْحُرُوقِ حَسَبَ شِدَّتِهَا.",
-      "synonyms": [],
-      "antonyms": [],
-      "book_references": [],
-      "sources": [],
+      "usage_note_ar": "تَخْتَلِفُ دَرَجَاتُ الْحُرُوقِ حَسَبَ شِدَّتِهَا. فِي «مِنْ حَرْقِ الْوَقُودِ» «حَرْقِ» مَجْرُورٌ بِـ«مِنْ»، وَ«الْوَقُودِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الطِّبِّيِّ «الْحُرُوقِ» مُضَافٌ إِلَيْهِ بَعْدَ «خَطَرِ». جَمْعُ «حُرُوقٍ» يَدُلُّ هُنَا عَلَى إِصَابَاتٍ، لَا عَلَى عَمَلِيَّاتِ إِحْرَاقٍ.",
+      "synonyms": [
+        "إِحْرَاقٌ: فِي مَعْنَى الْعَمَلِيَّةِ."
+      ],
+      "antonyms": [
+        "إِطْفَاءٌ: مُقَابِلٌ سِيَاقِيٌّ فِي شَأْنِ النَّارِ، لَا ضِدٌّ لِاسْمِ الْإِصَابَةِ."
+      ],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+          "book": 4,
+          "part": 2,
+          "chapter": 16,
+          "index": 49,
+          "printed_glossary_position": 24,
+          "printed_glossary_page": 435,
+          "pdf_glossary_page": 219,
+          "printed_headword": "حَرْق",
+          "attribution_note": "Print 399: مِنْ حَرْقِ الْوَقُودِ. Act or process, not injury; preserve established injury sense.",
+          "printed_lesson_page": 399,
+          "pdf_lesson_page": 183
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرق"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
       "editorial_level_hint": 2
     },
