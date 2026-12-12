@@ -12,7 +12,7 @@ class PrintedPage64OpeningTest(unittest.TestCase):
         manifest = json.loads((D / "corpus_manifest.json").read_text())
         name = "entries_bayna_print64_20261212.json"
         self.assertIn("assets/data/" + name, manifest["files"])
-        a, b = json.loads((D / name).read_text())["entries"]
+        a, b = json.loads((D / name).read_text())["entries"][:2]
         c = next(e for e in json.loads((D / "entries.json").read_text())["entries"] if e["id"] == "l1u10_013")
         self.assertEqual([x["arabic"] for x in (a, b, c)], ["الْبَارِئُ", "الْبَارِحَةُ", "بَارِدٌ"])
         for x, h, count in zip((a, b, c), ("بَارِئ", "بَارِحَة", "بَارِد"), (1, 1, 2)):
@@ -24,3 +24,14 @@ class PrintedPage64OpeningTest(unittest.TestCase):
         self.assertEqual(a["antonyms"], [])
         self.assertEqual(a["examples_ar"], [N("هُوَ اللَّهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ.")])
         self.assertIn(N("الصَّوْمُ فِي الشِّتَاءِ الْغَنِيمَةُ الْبَارِدَةُ."), c["examples_ar"])
+
+    def test_homographs_remain_separate_and_blessing_retains_lessons(self):
+        new = json.loads((D / "entries_bayna_print64_20261212.json").read_text())["entries"]
+        v, adjective, skill = new[2:5]
+        self.assertEqual([x["arabic"] for x in (v, adjective, skill)], ["بَارَزَ", "بَارِزٌ", "بَارِعٌ"])
+        self.assertFalse(any(x == "printed_source_example" for x in v["example_evidence"]))
+        bless = next(e for e in json.loads((D / "entries.json").read_text())["entries"] if e["id"] == "l1u10_028")
+        self.assertTrue(bless["book_references"])
+        self.assertEqual(bless["source_provenance"]["printed_page"], 64)
+        self.assertIn(N("بُورِكَ لِأُمَّتِي فِي بُكُورِهَا."), bless["examples_ar"])
+        self.assertEqual(bless["example_evidence"].count("printed_source_example"), 3)
