@@ -523,15 +523,19 @@
     {
       "id": "bayna_textbook_v2u12_020",
       "arabic": "تَمْزِيقٌ",
-      "meaning_ar": "جَعْلُ الثَّوْبِ أَوِ الْوَرَقِ وَنَحْوِهِ قِطَعًا بِالشَّقِّ.",
+      "meaning_ar": "تَقْطِيعُ الشَّيْءِ أَوْ شَقُّهُ حَتَّى تَنْفَصِلَ أَجْزَاؤُهُ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ لِلْفِعْلِ «مَزَّقَ يُمَزِّقُ»، عَلَى وَزْنِ «تَفْعِيلٍ» مِنْ «م ز ق»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «تَفْعِيلٍ» مِنْ «م ز ق»: مَزَّقَ يُمَزِّقُ تَمْزِيقًا. وَيُضَافُ إِلَى الشَّيْءِ الْمُمَزَّقِ."
       ],
       "synonyms": [
+        "تَقْطِيعٌ: فِيمَا يَتَفَكَّكُ إِلَى قِطَعٍ.",
+        "تَفْرِيقٌ: فِي الْجَمَاعَةِ.",
         "تَقْطِيعٌ: فِي الْمَعْنَى الْحِسِّيِّ.",
         "تَفْرِيقٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
       ],
       "antonyms": [
+        "رَأْبٌ: فِي إِصْلَاحِ الشَّقِّ، وَهُوَ مُقَابِلٌ سِيَاقِيٌّ.",
+        "جَمْعٌ: فِي مُقَابَلَةِ تَفْرِيقِ الْجَمَاعَةِ.",
         "تَوْحِيدٌ: فِي مُقَابَلَةِ تَفْرِيقِ الْجَمَاعَةِ."
       ],
       "collocations": [
@@ -541,12 +545,13 @@
       "examples_ar": [
         "يُتْلِفُ تَمْزِيقُ الْوَرَقِ مَا كُتِبَ عَلَيْهِ."
       ],
-      "usage_note_ar": "«تَمْزِيقُ» فَاعِلٌ، وَ«الْوَرَقِ» مُضَافٌ إِلَيْهِ، وَ«مَا» مَفْعُولٌ بِهِ فِي الْمِثَالِ. وَالتَّمْزِيقُ لَا يَقْتَضِي اسْتِعْمَالَ آلَةٍ، بِخِلَافِ بَعْضِ صُوَرِ التَّقْطِيعِ.",
+      "usage_note_ar": "يُحِيلُ الْمَطْبُوعُ إِلَى «مَزَّقَ». «تَمْزِيقُ» فَاعِلٌ مَرْفُوعٌ وَ«الْوَرَقِ» مُضَافٌ إِلَيْهِ، وَ«مَا» مَفْعُولٌ بِهِ. التَّمْزِيقُ إِحْدَاثُ الْفِعْلِ، وَالتَّمَزُّقُ حُصُولُهُ فِي الشَّيْءِ.",
       "additional_meanings_ar": [
+        "تَفْرِيقُ جَمَاعَةٍ أَوْ إِضْعَافُ تَمَاسُكِهَا.",
         "تَفْرِيقُ جَمَاعَةٍ وَتَفْكِيكُ وَحْدَتِهَا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -585,7 +590,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزق"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 95,
+        "printed_page": 91,
+        "printed_headword": "تَمْزِيقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "cross_reference": "مَزَّقَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "pdf_page": 95,
+        "printed_page": 91,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-12",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_023",
