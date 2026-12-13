@@ -891,6 +891,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://quran.com/25/45",
                             "https://almougem.com/search.php?mdatabase=lmougem&query=%D8%AF%D9%84",
                         ])
+                    elif entry["id"] == "ind_noun_community_20261026_125":
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"]), (144, 148))
+                        self.assertEqual(provenance["continuation_printed_page"], 145)
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
