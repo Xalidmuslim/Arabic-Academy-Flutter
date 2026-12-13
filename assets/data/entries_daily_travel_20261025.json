@@ -1531,24 +1531,59 @@
     {
       "id": "editorial_daily_travel_20261025_054",
       "arabic": "خَيْمَةٌ",
-      "meaning_ar": "مَأْوًى مُؤَقَّتٌ مِنْ قُمَاشٍ أَوْ مَادَّةٍ خَفِيفَةٍ يُنْصَبُ فِي الْخَارِجِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَأْوًى مُؤَقَّتٌ مِنْ قُمَاشٍ أَوْ مَادَّةٍ خَفِيفَةٍ يُنْصَبُ فِي الْخَارِجِ.",
+      "additional_meanings_ar": [
+        "مَأْوًى يُنْصَبُ مِنَ الْقُمَاشِ أَوِ الصُّوفِ أَوِ الشَّعْرِ، وَيَرْتَكِزُ عَلَى أَعْمِدَةٍ أَوْ قُضْبَانٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خ ي م». الْمُثَنَّى «خَيْمَتَانِ» وَ«خَيْمَتَيْنِ»، وَالْجَمْعُ «خِيَامٌ» وَ«خَيْمَاتٌ»."
       ],
       "collocations": [
-        "خَيْمَةُ السَّفَرِ"
+        "خَيْمَةُ السَّفَرِ",
+        "نَصَبَ خَيْمَةً",
+        "خَيْمَةٌ مِنَ الْقُمَاشِ"
       ],
       "examples_ar": [
-        "نَصَبَ الْمُسَافِرُونَ خَيْمَةً فِي الْمُخَيَّمِ."
+        "اِسْتَظَلَّ الرَّحَّالَةُ بِخَيْمَةٍ مِنَ الْقُمَاشِ.",
+        "نَصَبَ الْمُسَافِرُونَ خَيْمَةً فِي الْمُخَيَّمِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَحْجَامُ الْخِيَامِ وَمَوَادُّهَا.",
-      "synonyms": [],
+      "usage_note_ar": "«بِخَيْمَةٍ» جَارٌّ وَمَجْرُورٌ وَ«مِنَ الْقُمَاشِ» لِبَيَانِ الْمَادَّةِ. وَ«الْخَيْمَةَ» وَ«خَيْمَةً» مَفْعُولٌ بِهِ فِي أَمْثِلَةِ الْأَخْذِ وَالنَّصْبِ. «مَأْوًى» أَعَمُّ مِنَ الْخَيْمَةِ؛ فَقَدْ يَكُونُ بِنَاءً ثَابِتًا.",
+      "synonyms": [
+        "مَأْوًى مَنْصُوبٌ: شَرْحٌ لِلْمَعْنَى، لَا مُرَادِفٌ مُطْلَقٌ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيم"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خَيْمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_travel_20261025_055",

@@ -1999,23 +1999,29 @@
       "arabic": "خَوْفٌ",
       "meaning_ar": "شُعُورٌ بِالْقَلَقِ مِنْ خَطَرٍ أَوْ ضَرَرٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، مِنْ «خ و ف». الْفِعْلُ «خَافَ يَخَافُ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «خ و ف». وَالْفِعْلُ «خَافَ يَخَافُ» أَجْوَفُ وَاوِيٌّ."
       ],
       "collocations": [
-        "شُعُورُ الْخَوْفِ"
+        "شُعُورُ الْخَوْفِ",
+        "خَوْفٌ مِنَ الْخَطَرِ",
+        "شَعَرَ بِالْخَوْفِ"
       ],
       "examples_ar": [
-        "شَعَرَ الطِّفْلُ بِالْخَوْفِ."
+        "شَعَرَ الْمُسَافِرُ بِخَوْفٍ حِينَ سَمِعَ الرَّعْدَ.",
+        "شَعَرَ الطِّفْلُ بِالْخَوْفِ."
       ],
       "synonyms": [
-        "خَشْيَةٌ: فِي تَوَقُّعِ مَكْرُوهٍ.",
-        "فَزَعٌ: فِي مَعْنَى الْخَوْفِ الشَّدِيدِ."
+        "خَشْيَةٌ: مُقَارِبٌ فِي التَّوَقُّعِ، وَلَيْسَ مُطَابِقًا فِي جَمِيعِ السِّيَاقَاتِ.",
+        "فَزَعٌ: فِي الْخَوْفِ الشَّدِيدِ أَوِ الْمُفَاجِئِ."
       ],
       "antonyms": [
-        "أَمْنٌ: فِي مُقَابَلَةِ الشُّعُورِ بِالْخَوْفِ."
+        "أَمْنٌ: فِي زَوَالِ مَا يُخَافُ.",
+        "طُمَأْنِينَةٌ: فِي مُقَابَلَةِ اضْطِرَابِ النَّفْسِ."
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "مَا بَعْدَ «مِنْ» قَدْ يَكُونُ سَبَبَ الْخَوْفِ، نَحْوَ «خَوْفٌ مِنَ الْخَطَرِ». وَقَدْ يَكُونُ الْخَطَرُ مَوْجُودًا دُونَ أَنْ يَشْعُرَ الْإِنْسَانُ بِالْخَوْفِ.",
+      "additional_meanings_ar": [
+        "شُعُورٌ يَحْدُثُ عِنْدَ تَوَقُّعِ خَطَرٍ أَوْ مَكْرُوهٍ؛ وَهُوَ مَصْدَرُ «خَافَ»."
+      ],
+      "usage_note_ar": "«بِخَوْفٍ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِـ«شَعَرَ»، وَكَذَلِكَ «بِالْخَوْفِ» فِي مِثَالِ الطِّفْلِ. لَا يَلْزَمُ مِنَ الْخَوْفِ الْجُبْنُ؛ فَقَدْ يَخَافُ الشُّجَاعُ وَيُقْدِمُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
@@ -2055,6 +2061,32 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خوف",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
         "https://arabvocab.com/book/2"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خَوْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَافَ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

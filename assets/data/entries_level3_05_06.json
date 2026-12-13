@@ -152,20 +152,31 @@
     {
       "id": "l3u05_004",
       "arabic": "خَيَالٌ",
-      "meaning_ar": "قُدْرَةُ الْعَقْلِ عَلَى تَصَوُّرِ أَشْيَاءَ غَيْرِ مَوْجُودَةٍ أَمَامَهُ.",
+      "meaning_ar": "قُدْرَةُ الْعَقْلِ عَلَى تَصَوُّرِ أَشْيَاءَ غَيْرِ مَوْجُودَةٍ أَمَامَهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «خ ي ل». الْمُثَنَّى «خَيَالَانِ» وَ«خَيَالَيْنِ»، وَمِنْ جُمُوعِهِ «خَيَالَاتٌ»."
       ],
       "collocations": [
-        "قُوَّةُ الْخَيَالِ"
+        "قُوَّةُ الْخَيَالِ",
+        "خَيَالٌ فِي الْمِرْآةِ"
       ],
       "examples_ar": [
-        "تُنَمِّي الْقِصَصُ خَيَالَ الطِّفْلِ."
+        "رَأَى خَيَالَ الشَّجَرَةِ فِي الْمَاءِ.",
+        "تُنَمِّي الْقِصَصُ خَيَالَ الطِّفْلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "طَيْفٌ: حِينَ تَتَمَثَّلُ صُورَةٌ لِلْمَرْءِ.",
+        "اِنْعِكَاسٌ: فِي صُورَةِ الْمِرْآةِ.",
+        "مُخَيِّلَةٌ: فِي مَعْنَى قُدْرَةِ التَّصَوُّرِ."
+      ],
+      "antonyms": [
+        "وَاقِعٌ: فِي مُقَابَلَةِ مَا لَا حَقِيقَةَ لَهُ."
+      ],
+      "usage_note_ar": "«خَيَالَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَالْإِضَافَةُ إِلَى «الشَّجَرَةِ» تُبَيِّنُ مَا اِنْعَكَسَ. وَفِي مِثَالِ الْقِصَصِ «خَيَالَ» مَفْعُولٌ بِهِ، وَالْمُرَادُ قُدْرَةُ التَّصَوُّرِ؛ وَهِيَ غَيْرُ الصُّورَةِ فِي الْمِرْآةِ.",
+      "additional_meanings_ar": [
+        "صُورَةٌ تَتَمَثَّلُ لِلْمَرْءِ أَوْ تَرْتَسِمُ لَهُ فِي الْمَاءِ أَوِ الْمِرْآةِ.",
+        "مَا يَتَصَوَّرُهُ الْمَرْءُ وَلَا حَقِيقَةَ لَهُ فِي الْوَاقِعِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -189,7 +200,35 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خَيَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u05_005",

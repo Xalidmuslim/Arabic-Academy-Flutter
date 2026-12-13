@@ -580,26 +580,29 @@
       "arabic": "خَيْبَةٌ",
       "meaning_ar": "عَدَمُ إِدْرَاكِ مَا يَرْجُوهُ الْمَرْءُ، وَمَا يَجِدُهُ مِنْ أَسَفٍ عِنْدَ ذَلِكَ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خ ي ب»، لِـ«خَابَ يَخِيبُ». وَيَجُوزُ «خَيْبَاتٌ» لِلْوَقَائِعِ الْمُتَعَدِّدَةِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خ ي ب»، مِنْ «خَابَ يَخِيبُ». وَيُجْمَعُ عَلَى «خَيْبَاتٍ» لِلدَّلَالَةِ عَلَى تَعَدُّدِ الْوَقَائِعِ."
       ],
       "examples_ar": [
+        "عَادَ بِخَيْبَةٍ بَعْدَ انْتِظَارٍ طَوِيلٍ.",
         "شَعَرَ الطَّالِبُ بِخَيْبَةِ الْأَمَلِ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«خَيْبَةِ» مَجْرُورَةٌ بِالْبَاءِ وَهِيَ مُضَافَةٌ إِلَى «الْأَمَلِ». وَالْإِخْفَاقُ يَدُلُّ عَلَى عَدَمِ النَّجَاحِ، وَخَيْبَةُ الْأَمَلِ تُبْرِزُ مَا كَانَ الْمَرْءُ يَرْجُوهُ.",
+      "usage_note_ar": "«بِخَيْبَةٍ» جَارٌّ وَمَجْرُورٌ، وَكَذَلِكَ «بِخَيْبَةِ الْأَمَلِ» فِي مِثَالِ الطَّالِبِ، وَ«الْأَمَلِ» مُضَافٌ إِلَيْهِ. تَدُلُّ «خَيْبَةُ الْأَمَلِ» عَلَى تَخَلُّفِ الْمَرْجُوِّ؛ وَالْحُزْنُ أَعَمُّ مِنْهَا.",
       "collocations": [
         "خَيْبَةُ الْأَمَلِ",
         "عَادَ بِخَيْبَةٍ"
       ],
       "synonyms": [
-        "إِخْفَاقٌ: فِي عَدَمِ إِدْرَاكِ الْمَقْصُودِ."
+        "إِخْفَاقٌ: فِي عَدَمِ نَيْلِ الْمَطْلُوبِ."
       ],
       "antonyms": [
-        "نَجَاحٌ: فِي مُقَابَلَةِ الْإِخْفَاقِ.",
         "تَحَقُّقُ الْأَمَلِ: فِي مُقَابَلَةِ خَيْبَتِهِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَدَمُ الظَّفَرِ بِالْمَطْلُوبِ أَوْ بِمَا يَرْجُوهُ الْمَرْءُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -638,7 +641,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خَيْبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَابَ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v3u11_019",

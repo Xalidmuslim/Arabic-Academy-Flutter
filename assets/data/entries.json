@@ -2342,30 +2342,35 @@
       "arabic": "خَيْرٌ",
       "meaning_ar": "مَا فِيهِ نَفْعٌ وَصَلَاحٌ.",
       "synonyms": [
-        "نَفْعٌ: فِيمَا يَعُودُ بِالْفَائِدَةِ.",
-        "صَلَاحٌ: فِيمَا يُقَابِلُ الْفَسَادَ."
+        "نَفْعٌ: فِيمَا يَجْلِبُ مَصْلَحَةً.",
+        "صَلَاحٌ: فِي ضِدِّ الْفَسَادِ."
       ],
       "antonyms": [
-        "شَرٌّ: فِي مُقَابَلَةِ الْخَيْرِ عُمُومًا.",
-        "ضَرَرٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا كَانَ الْمَقْصُودُ النَّفْعَ."
+        "شَرٌّ: فِي مُقَابَلَةِ الْخَيْرِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «خ ي ر»، يُسْتَعْمَلُ لِمَعْنًى عَامٍّ فِي «خَيْرٌ كَثِيرٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «خ ي ر». يُسْتَعْمَلُ اسْمًا لِضِدِّ الشَّرِّ، وَيَرِدُ بِاللَّفْظِ نَفْسِهِ اسْمَ تَفْضِيلٍ فِي سِيَاقٍ آخَرَ."
       ],
       "collocations": [
         "عَمَلُ الْخَيْرِ",
-        "خَيْرٌ كَثِيرٌ"
+        "خَيْرٌ كَثِيرٌ",
+        "فِعْلُ الْخَيْرِ",
+        "أَنَا بِخَيْرٍ"
       ],
       "examples_ar": [
+        "يَحْمِلُ الصِّدْقُ خَيْرًا لِلنَّاسِ.",
         "أَنَا بِخَيْرٍ، الْحَمْدُ لِلَّهِ.",
         "فِي مُسَاعَدَةِ الْجَارِ خَيْرٌ كَثِيرٌ."
       ],
-      "usage_note_ar": "«أَنَا بِخَيْرٍ» جَوَابٌ عَنِ الْحَالِ. وَفِي «فِيهِ خَيْرٌ كَثِيرٌ» يَدُلُّ الِاسْمُ عَلَى النَّفْعِ. أَمَّا فِي «هَذَا خَيْرٌ مِنْ ذَاكَ» فَالْكَلِمَةُ لِلتَّفْضِيلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«خَيْرًا» مَفْعُولٌ بِهِ. وَ«خَيْرٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي مِثَالِ مُسَاعَدَةِ الْجَارِ، وَ«بِخَيْرٍ» خَبَرٌ فِي التَّحِيَّةِ. «هُوَ بِخَيْرٍ» فِي السَّلَامَةِ، وَ«هُوَ خَيْرٌ مِنْهُ» فِي التَّفْضِيلِ؛ فَلَا يُخْلَطُ الْوَجْهَانِ.",
+      "additional_meanings_ar": [
+        "مَا فِيهِ نَفْعٌ أَوْ صَلَاحٌ أَوْ سَعَادَةٌ لِلْمَرْءِ أَوْ لِغَيْرِهِ."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير",
+        "https://quran.com/2/197"
       ],
       "book_reference": {
         "book": 1,
@@ -2397,6 +2402,34 @@
           "printed_lesson_page": 55,
           "pdf_lesson_page": 83
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خَيْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "2:197",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -20762,19 +20795,31 @@
       "arabic": "خِيَارٌ",
       "meaning_ar": "ثَمَرٌ أَخْضَرُ مُسْتَطِيلٌ فِي الْغَالِبِ، يُؤْكَلُ طَازَجًا أَوْ يُخَلَّلُ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى وَزْنِ «فِعَالٍ» فِي مَعْنَى الثَّمَرِ، وَوَاحِدَتُهُ «خِيَارَةٌ»."
+        "فِي الِانْتِقَاءِ «خِيَارٌ» عَلَى «فِعَالٍ» مِنْ «خ ي ر»، وَوَرَدَ «أَخْيَارٌ» فِي الْمَطْبُوعِ. وَ«خِيَارٌ» لِلثَّمَرِ اسْمُ جِنْسٍ جَمْعِيٌّ، وَوَاحِدَتُهُ «خِيَارَةٌ». وَمِنْ مَعَانِيهِ أَيْضًا الْبَدِيلُ الْمُتَاحُ، وَهُوَ غَيْرُ الْمَعْنَيَيْنِ الْمَطْبُوعَيْنِ هُنَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "صَفْوَةٌ: فِي مَعْنَى خِيَارِ النَّاسِ.",
+        "بَدِيلٌ: حِينَ يُرَادُ وَاحِدٌ مِمَّا يُمْكِنُ اخْتِيَارُهُ."
+      ],
+      "antonyms": [
+        "شِرَارٌ: مُقَابِلٌ سِيَاقِيٌّ لِخِيَارِ النَّاسِ."
+      ],
       "collocations": [
-        "خِيَارٌ طَازَجٌ"
+        "خِيَارٌ طَازَجٌ",
+        "خِيَارُ النَّاسِ",
+        "سَلَطَةُ الْخِيَارِ",
+        "خِيَارٌ مُتَاحٌ"
       ],
       "examples_ar": [
+        "عُرِفَ بِصُحْبَةِ خِيَارِ النَّاسِ.",
         "قَطَّعْتُ الْخِيَارَ لِلسَّلَطَةِ.",
         "وَضَعَتْ مَرْيَمُ خِيَارَةً فِي السَّلَّةِ."
       ],
-      "usage_note_ar": "فِي «طَبَقُ خِيَارٍ» الْمُرَادُ الثَّمَرُ، وَفِي «لَدَيْكَ خِيَارَانِ» قَدْ يُرَادُ بَدِيلَانِ. السِّيَاقُ يُمَيِّزُ الْمَعْنَيَيْنِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«خِيَارِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الصُّحْبَةِ. وَفِي مِثَالَيِ السَّلَطَةِ وَالسَّلَّةِ «الْخِيَارَ» وَ«خِيَارَةً» مَفْعُولَانِ بِهِ، وَفِي مِثَالِ «الْخِيَارَ الثَّالِثَ» يُرَادُ بَدِيلٌ؛ وَ«الثَّالِثَ» نَعْتٌ مَنْصُوبٌ. لَا يُسْتَدَلُّ بِتَطَابُقِ اللَّفْظِ عَلَى أَنَّ الثَّمَرَ مُشْتَقٌّ مِنْ فِعْلِ الِاخْتِيَارِ.",
+      "additional_meanings_ar": [
+        "مَنْ أَوْ مَا يُنْتَقَى لِصِفَةٍ حَسَنَةٍ فِيهِ، وَمِنْهُ «خِيَارُ النَّاسِ».",
+        "ثَمَرٌ أَخْضَرُ يُؤْكَلُ فِي السَّلَطَةِ وَغَيْرِهَا، وَوَاحِدَتُهُ «خِيَارَةٌ»."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20808,7 +20853,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27",
+        "https://quran.com/38/47",
+        "https://dorar.net/h/d86WEh52/osoul",
+        "https://dorar.net/h/AOvgDMXk/osoul"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خِيَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "38:47",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "printed_sense_scope_ar": "الْمُنْتَقَى لِصِفَةٍ حَسَنَةٍ وَالثَّمَرُ؛ لَا يُنْسَبُ مَعْنَى الْبَدِيلِ الْمُتَاحِ إِلَى هَذَا الْمَوْضِعِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -21845,20 +21922,27 @@
     {
       "id": "l1u10_007",
       "arabic": "خَيْمَةٌ",
-      "meaning_ar": "مَسْكَنٌ مِنْ قُمَاشٍ يُثَبَّتُ عَلَى الْأَرْضِ وَيَسْهُلُ نَقْلُهُ.",
+      "meaning_ar": "مَسْكَنٌ مِنْ قُمَاشٍ يُثَبَّتُ عَلَى الْأَرْضِ وَيَسْهُلُ نَقْلُهُ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعْلَةٍ»، مِنْ «خ ي م». الْجَمْعُ «خِيَامٌ» وَ«خَيْمَاتٌ» وَ«خِيَمٌ» وَ«خَيْمٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خ ي م». الْمُثَنَّى «خَيْمَتَانِ» وَ«خَيْمَتَيْنِ»، وَالْجَمْعُ «خِيَامٌ» وَ«خَيْمَاتٌ»."
       ],
       "collocations": [
-        "خَيْمَةُ الرِّحْلَةِ"
+        "خَيْمَةُ الرِّحْلَةِ",
+        "نَصَبَ خَيْمَةً",
+        "خَيْمَةٌ مِنَ الْقُمَاشِ"
       ],
       "examples_ar": [
-        "أَخَذْنَا الْخَيْمَةَ إِلَى الْبَرِّ."
+        "اِسْتَظَلَّ الرَّحَّالَةُ بِخَيْمَةٍ مِنَ الْقُمَاشِ.",
+        "أَخَذْنَا الْخَيْمَةَ إِلَى الْبَرِّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَأْوًى مَنْصُوبٌ: شَرْحٌ لِلْمَعْنَى، لَا مُرَادِفٌ مُطْلَقٌ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "يُقَالُ «نَصَبَ الْخَيْمَةَ» عِنْدَ تَثْبِيتِهَا، وَ«طَوَى الْخَيْمَةَ» عِنْدَ تَجْهِيزِهَا لِلنَّقْلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«بِخَيْمَةٍ» جَارٌّ وَمَجْرُورٌ وَ«مِنَ الْقُمَاشِ» لِبَيَانِ الْمَادَّةِ. وَ«الْخَيْمَةَ» وَ«خَيْمَةً» مَفْعُولٌ بِهِ فِي أَمْثِلَةِ الْأَخْذِ وَالنَّصْبِ. «مَأْوًى» أَعَمُّ مِنَ الْخَيْمَةِ؛ فَقَدْ يَكُونُ بِنَاءً ثَابِتًا.",
+      "additional_meanings_ar": [
+        "مَأْوًى يُنْصَبُ مِنَ الْقُمَاشِ أَوِ الصُّوفِ أَوِ الشَّعْرِ، وَيَرْتَكِزُ عَلَى أَعْمِدَةٍ أَوْ قُضْبَانٍ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -21893,6 +21977,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خَيْمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

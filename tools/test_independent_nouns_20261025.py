@@ -857,6 +857,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://up.4read.net/zahef/books/1653671647.pdf#page=586",
                             "https://wiki.dorar-aliraq.net/lisan-alarab/خلا",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_062":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (137, 141))
+                        self.assertEqual(entry["sources"], [
+                            'https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير',
+                            'https://quran.com/38/47',
+                            'https://dorar.net/h/d86WEh52/osoul',
+                            'https://dorar.net/h/AOvgDMXk/osoul',
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

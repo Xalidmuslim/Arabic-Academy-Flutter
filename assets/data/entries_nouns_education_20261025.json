@@ -1764,24 +1764,69 @@
     {
       "id": "ind_noun_education_20261025_062",
       "arabic": "خِيَارٌ",
-      "meaning_ar": "وَاحِدٌ مِنْ بَدَائِلَ مُتَعَدِّدَةٍ يُمْكِنُ اخْتِيَارُهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَاحِدٌ مِنْ بَدَائِلَ مُتَعَدِّدَةٍ يُمْكِنُ اخْتِيَارُهَا.",
+      "additional_meanings_ar": [
+        "مَنْ أَوْ مَا يُنْتَقَى لِصِفَةٍ حَسَنَةٍ فِيهِ، وَمِنْهُ «خِيَارُ النَّاسِ».",
+        "ثَمَرٌ أَخْضَرُ يُؤْكَلُ فِي السَّلَطَةِ وَغَيْرِهَا، وَوَاحِدَتُهُ «خِيَارَةٌ»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خِيَارَاتٌ"
+        "فِي الِانْتِقَاءِ «خِيَارٌ» عَلَى «فِعَالٍ» مِنْ «خ ي ر»، وَوَرَدَ «أَخْيَارٌ» فِي الْمَطْبُوعِ. وَ«خِيَارٌ» لِلثَّمَرِ اسْمُ جِنْسٍ جَمْعِيٌّ، وَوَاحِدَتُهُ «خِيَارَةٌ». وَمِنْ مَعَانِيهِ أَيْضًا الْبَدِيلُ الْمُتَاحُ، وَهُوَ غَيْرُ الْمَعْنَيَيْنِ الْمَطْبُوعَيْنِ هُنَا."
       ],
       "collocations": [
-        "خِيَارٌ صَحِيحٌ"
+        "خِيَارٌ صَحِيحٌ",
+        "خِيَارُ النَّاسِ",
+        "سَلَطَةُ الْخِيَارِ",
+        "خِيَارٌ مُتَاحٌ"
       ],
       "examples_ar": [
-        "اخْتَارَ الطَّالِبُ الْخِيَارَ الثَّالِثَ."
+        "عُرِفَ بِصُحْبَةِ خِيَارِ النَّاسِ.",
+        "اخْتَارَ الطَّالِبُ الْخِيَارَ الثَّالِثَ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي أَسْئِلَةِ الِاخْتِيَارِ الْمُتَعَدِّدِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«خِيَارِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الصُّحْبَةِ. وَفِي مِثَالَيِ السَّلَطَةِ وَالسَّلَّةِ «الْخِيَارَ» وَ«خِيَارَةً» مَفْعُولَانِ بِهِ، وَفِي مِثَالِ «الْخِيَارَ الثَّالِثَ» يُرَادُ بَدِيلٌ؛ وَ«الثَّالِثَ» نَعْتٌ مَنْصُوبٌ. لَا يُسْتَدَلُّ بِتَطَابُقِ اللَّفْظِ عَلَى أَنَّ الثَّمَرَ مُشْتَقٌّ مِنْ فِعْلِ الِاخْتِيَارِ.",
+      "synonyms": [
+        "صَفْوَةٌ: فِي مَعْنَى خِيَارِ النَّاسِ.",
+        "بَدِيلٌ: حِينَ يُرَادُ وَاحِدٌ مِمَّا يُمْكِنُ اخْتِيَارُهُ."
+      ],
+      "antonyms": [
+        "شِرَارٌ: مُقَابِلٌ سِيَاقِيٌّ لِخِيَارِ النَّاسِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خير",
+        "https://quran.com/38/47",
+        "https://dorar.net/h/d86WEh52/osoul",
+        "https://dorar.net/h/AOvgDMXk/osoul"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "printed_headword": "خِيَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "38:47",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "printed_sense_scope_ar": "الْمُنْتَقَى لِصِفَةٍ حَسَنَةٍ وَالثَّمَرُ؛ لَا يُنْسَبُ مَعْنَى الْبَدِيلِ الْمُتَاحِ إِلَى هَذَا الْمَوْضِعِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 137,
+        "pdf_page": 141,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_063",
