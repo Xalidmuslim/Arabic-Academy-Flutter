@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print141_20261213_006",
+      "arabic": "دِرْهَمٌ",
+      "meaning_ar": "وَحْدَةٌ نَقْدِيَّةٌ عُرِفَتْ بِهَا عُمْلَاتٌ قَدِيمَةٌ، وَمَا زَالَ الِاسْمُ يُسْتَعْمَلُ فِي بَعْضِ الْبِلَادِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ، مُثَنَّاهُ «دِرْهَمَانِ» وَ«دِرْهَمَيْنِ»، وَجَمْعُهُ «دَرَاهِمُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ. وَصِيغَةُ الْمُفْرَدِ عَلَى «فِعْلَلٍ» مِنْ حَيْثُ الْبِنْيَةُ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "دِرْهَمٌ فِضِّيٌّ",
+        "دَرَاهِمُ مَعْدُودَةٌ"
+      ],
+      "examples_ar": [
+        "حَمَلَ الْمُسَافِرُ دِرْهَمَيْنِ فِي حَقِيبَتِهِ."
+      ],
+      "usage_note_ar": "«دِرْهَمَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَ«دَرَاهِمَ» فِي الشَّاهِدِ مَجْرُورٌ بِالْفَتْحَةِ، وَهُوَ جَمْعُ «دِرْهَمٍ». وَتَخْتَلِفُ قِيمَةُ مَا يُسَمَّى دِرْهَمًا بِاخْتِلَافِ الْبِلَادِ وَالْعُصُورِ، فَلَا يَدُلُّ الِاسْمُ عَلَى قِيمَةٍ وَاحِدَةٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دِرْهَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "quran_reference": "12:20",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya20.html",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/درهم",
+        "https://centralbank.ae/en/our-operations/currency-and-coins"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page141_right_editorial"
+    }
+  ]
+}

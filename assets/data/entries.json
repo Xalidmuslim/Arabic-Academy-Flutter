@@ -538,18 +538,27 @@
       "arabic": "دَرْسٌ",
       "meaning_ar": "مَوْضُوعٌ يَشْرَحُهُ الْمُدَرِّسُ لِلطُّلَّابِ.",
       "antonyms": [],
-      "synonyms": [],
+      "synonyms": [
+        "حِصَّةٌ: فِي مَعْنَى الْوَقْتِ الْمُخَصَّصِ لِلتَّعْلِيمِ."
+      ],
       "collocations": [
-        "دَرْسٌ جَدِيدٌ"
+        "دَرْسٌ جَدِيدٌ",
+        "دَرْسُ النَّحْوِ",
+        "دُرُوسُ الْقِرَاءَةِ"
       ],
       "examples_ar": [
+        "دُرُوسُ النَّحْوِ فِي هَذَا الْكِتَابِ سَهْلَةٌ.",
+        "يَبْدَأُ الدَّرْسُ الْأَوَّلُ السَّاعَةَ السَّابِعَةَ صَبَاحًا.",
         "فَهِمْتُ الدَّرْسَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دُرُوسٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «د ر س». الْمُثَنَّى «دَرْسَانِ» وَ«دَرْسَيْنِ»، وَالْجَمْعُ «دُرُوسٌ». وَ«دَرْسٌ» أَيْضًا مَصْدَرُ «دَرَسَ»؛ وَالسِّيَاقُ يُمَيِّزُ الْمَصْدَرَ مِنَ الْمَوْضُوعِ أَوِ الْحِصَّةِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«دُرُوسُ» مُبْتَدَأٌ وَ«سَهْلَةٌ» خَبَرٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«الدَّرْسُ» فَاعِلٌ فِي مِثَالِ الْوَقْتِ، وَ«السَّاعَةَ» ظَرْفُ زَمَانٍ. وَ«الدَّرْسَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْفَهْمِ. يُقَالُ «فَهِمْتُ الدَّرْسَ» لِلْمَادَّةِ، وَ«بَدَأَ الدَّرْسُ» لِلْحِصَّةِ.",
+      "additional_meanings_ar": [
+        "قِسْمٌ مِنَ الْعِلْمِ يُدْرَسُ أَوْ يُدَرَّسُ فِي وَقْتٍ مُعَيَّنٍ.",
+        "حِصَّةٌ زَمَنِيَّةٌ مُخَصَّصَةٌ لِتَعْلِيمِ مَوْضُوعٍ."
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -558,7 +567,36 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 21,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَرْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
+      ]
     },
     {
       "id": "demo9",
@@ -19297,25 +19335,32 @@
     {
       "id": "l1u8_026",
       "arabic": "دَرَسَ",
-      "meaning_ar": "قَرَأَ وَتَعَلَّمَ لِيَفْهَمَ عِلْمًا أَوْ مَوْضُوعًا.",
+      "meaning_ar": "قَرَأَ وَتَعَلَّمَ لِيَفْهَمَ عِلْمًا أَوْ مَوْضُوعًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، جَذْرُهُ «د ر س»، وَوَزْنُ الْمَاضِي «فَعَلَ». الْمُضَارِعُ «يَدْرُسُ»، وَالْأَمْرُ «اُدْرُسْ»، وَمِنْ مَصَادِرِهِ «دَرْسٌ» وَ«دِرَاسَةٌ». اِسْمُ الْفَاعِلِ «دَارِسٌ»، وَاسْمُ الْمَفْعُولِ «مَدْرُوسٌ».",
-        "يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، نَحْوَ «دَرَسَ الطِّبَّ»، وَقَدْ يُذْكَرُ مَكَانُ الدِّرَاسَةِ بِـ«فِي»، نَحْوَ «يَدْرُسُ فِي الْجَامِعَةِ»."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعُلُ» مِنْ «د ر س». الْمُضَارِعُ «يَدْرُسُ»، وَالْأَمْرُ «اُدْرُسْ»، وَالْمَصْدَرُ «دَرْسٌ» وَ«دِرَاسَةٌ»، وَاسْمُ الْفَاعِلِ «دَارِسٌ»، وَاسْمُ الْمَفْعُولِ «مَدْرُوسٌ». يَتَعَدَّى إِلَى الْمَادَّةِ، وَقَدْ تُحْذَفُ إِذَا عُرِفَتْ."
       ],
       "collocations": [
-        "دَرَسَ الطِّبَّ"
+        "دَرَسَ الطِّبَّ",
+        "دَرَسَ مَادَّةً",
+        "دَرَسَ فِي الْجَامِعَةِ"
       ],
       "examples_ar": [
+        "دَرَسْتُ هَذَا الْكِتَابَ أَكْثَرَ مِنْ مَرَّةٍ.",
         "دَرَسَتْ سَلْمَى الطِّبَّ.",
         "يَدْرُسُ أَخِي فِي الْجَامِعَةِ.",
         "اُدْرُسْ هَذَا الدَّرْسَ قَبْلَ الِاخْتِبَارِ."
       ],
       "synonyms": [
-        "تَعَلَّمَ: فِي مَعْنَى اكْتِسَابِ الْمَعْرِفَةِ."
+        "تَعَلَّمَ: فِي اكْتِسَابِ الْمَعْرِفَةِ.",
+        "اِسْتَذْكَرَ: فِي تَكْرَارِ قِرَاءَةِ مَادَّةٍ لِفَهْمِهَا أَوْ حِفْظِهَا."
       ],
-      "antonyms": [],
-      "usage_note_ar": "مَنْ «دَرَسَ» مَادَّةً فَهُوَ مُتَعَلِّمٌ، وَمَنْ «دَرَّسَهَا» فَهُوَ مُعَلِّمٌ لَهَا. الشَّدَّةُ عَلَى الرَّاءِ تُفَرِّقُ بَيْنَ الْفِعْلَيْنِ.",
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "أَهْمَلَ دِرَاسَتَهُ: مُقَابِلٌ سِيَاقِيٌّ فِي تَرْكِ الِاشْتِغَالِ بِهَا."
+      ],
+      "usage_note_ar": "«هَذَا» فِي الْمِثَالِ الْمَطْبُوعِ فِي مَحَلِّ نَصْبٍ مَفْعُولًا بِهِ، وَ«الْكِتَابَ» تَابِعٌ لَهُ. وَالْهَاءُ فِي «يَدْرُسُونَهَا» تَعُودُ عَلَى الْكُتُبِ فِي الشَّاهِدِ. «دَرَسَ» فِعْلُ الدَّارِسِ، وَ«دَرَّسَ» فِعْلُ الْمُدَرِّسِ. «الطِّبَّ» وَ«هَذَا الدَّرْسَ» فِي مِثَالَيْهِمَا مَفْعُولَانِ بِهِ، وَ«أَخِي» فَاعِلٌ فِي مِثَالِ الْجَامِعَةِ.",
+      "additional_meanings_ar": [
+        "قَرَأَ مَادَّةً وَتَعَلَّمَهَا، أَوْ كَرَّرَ النَّظَرَ وَالِاسْتِمَاعَ لِفَهْمِهَا."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -19355,31 +19400,65 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=188",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura34-aya44.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَرَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "34:44",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
       "id": "l1u8_027",
       "arabic": "دَرَّسَ",
-      "meaning_ar": "شَرَحَ دُرُوسًا لِطُلَّابٍ وَسَاعَدَهُمْ عَلَى الْفَهْمِ.",
+      "meaning_ar": "شَرَحَ دُرُوسًا لِطُلَّابٍ وَسَاعَدَهُمْ عَلَى الْفَهْمِ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ عَلَى وَزْنِ «فَعَّلَ»، جَذْرُهُ «د ر س». الْمُضَارِعُ «يُدَرِّسُ»، وَالْمَصْدَرُ «تَدْرِيسٌ»، وَالْأَمْرُ «دَرِّسْ». اِسْمُ الْفَاعِلِ «مُدَرِّسٌ»، وَاسْمُ الْمَفْعُولِ «مُدَرَّسٌ».",
-        "يَتَعَدَّى إِلَى الْمَادَّةِ فِي «دَرَّسَ الرِّيَاضِيَّاتِ»، وَقَدْ يُذْكَرُ مَكَانُ التَّدْرِيسِ بِـ«فِي»."
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «د ر س». الْمُضَارِعُ «يُدَرِّسُ»، وَالْأَمْرُ «دَرِّسْ»، وَالْمَصْدَرُ «تَدْرِيسٌ»، وَاسْمُ الْفَاعِلِ «مُدَرِّسٌ»، وَاسْمُ الْمَفْعُولِ «مُدَرَّسٌ». وَيَرِدُ مَعَ اسْمِ الْمَادَّةِ أَوِ الْمُتَعَلِّمِينَ."
       ],
       "collocations": [
-        "دَرَّسَ الْعَرَبِيَّةَ"
+        "دَرَّسَ الْعَرَبِيَّةَ",
+        "دَرَّسَ اللُّغَةَ",
+        "دَرَّسَ فِي الْمَدْرَسَةِ"
       ],
       "examples_ar": [
+        "دَرَّسَ الْمُعَلِّمُ الطُّلَّابَ كَيْفَ يَقْرَؤُونَ.",
         "دَرَّسَتْ مَرْيَمُ اللُّغَةَ الْعَرَبِيَّةَ.",
         "يُدَرِّسُ خَالِدٌ فِي الْمَرْحَلَةِ الْمُتَوَسِّطَةِ.",
         "دَرَّسَتِ الْمُعَلِّمَةُ الْمَادَّةَ لِطُلَّابِهَا."
       ],
       "synonyms": [
-        "عَلَّمَ: فِي مَعْنَى نَقْلِ الْمَعْرِفَةِ إِلَى الْمُتَعَلِّمِينَ."
+        "عَلَّمَ: فِي نَقْلِ الْمَعْرِفَةِ إِلَى الْمُتَعَلِّمِينَ.",
+        "شَرَحَ: مُقَارِبٌ فِي بَيَانِ دَرْسٍ، وَلَا يَسْتَوْعِبُ كُلَّ التَّدْرِيسِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«دَرَسَ الطَّالِبُ» أَيْ تَعَلَّمَ، وَ«دَرَّسَ الْمُعَلِّمُ» أَيْ عَلَّمَ غَيْرَهُ. تَفْصِلُ الشَّدَّةُ عَلَى الرَّاءِ بَيْنَ الْفِعْلَيْنِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الطُّلَّابَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ الْمَطْبُوعِ، وَ«كَيْفَ يَقْرَؤُونَ» يُبَيِّنُ مَا تَعَلَّمُوهُ. وَ«اللُّغَةَ» وَ«الْمَادَّةَ» مَفْعُولَانِ بِهِ فِي مِثَالَيْهِمَا، وَ«الْمُتَوَسِّطَةِ» نَعْتٌ مَجْرُورٌ لِـ«الْمَرْحَلَةِ». الشَّدَّةُ عَلَى الرَّاءِ تُفَرِّقُ بَيْنَ دِرَاسَةِ الطَّالِبِ وَتَدْرِيسِ الْمُعَلِّمِ.",
+      "additional_meanings_ar": [
+        "عَلَّمَ غَيْرَهُ مَادَّةً أَوْ شَرَحَ لَهُ دَرْسًا."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -19413,6 +19492,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=216",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَرَّسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -21893,23 +21999,30 @@
       "arabic": "دَرَجَةٌ",
       "meaning_ar": "مِقْدَارٌ نَسْتَعْمِلُهُ لِقِيَاسِ الْحَرَارَةِ وَغَيْرِهَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ» مِنْ «د ر ج». الْمُثَنَّى «دَرَجَتَانِ» وَ«دَرَجَتَيْنِ»، وَالْجَمْعُ «دَرَجَاتٌ». يَرِدُ الْجَمْعُ مَنْصُوبًا بِالْكَسْرَةِ، نَحْوَ «دَرَجَاتٍ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ» مِنْ «د ر ج». الْمُثَنَّى «دَرَجَتَانِ» وَ«دَرَجَتَيْنِ»، وَالْجَمْعُ «دَرَجَاتٌ». وَتُجْمَعُ دَرَجَةُ السُّلَّمِ أَيْضًا عَلَى «دَرَجٍ»، وَهُوَ مَعْنًى مُسْتَقِلٌّ."
       ],
       "collocations": [
         "دَرَجَةُ الْحَرَارَةِ",
         "تَفَاوُتُ الدَّرَجَاتِ",
-        "دَرَجَةٌ عَالِيَةٌ"
+        "دَرَجَةٌ عَالِيَةٌ",
+        "دَرَجَةُ الِاخْتِبَارِ"
       ],
       "examples_ar": [
+        "أَحْرَزَ أَخِي أَفْضَلَ دَرَجَةٍ فِي الِاخْتِبَارِ.",
+        "دَرَجَةُ الْحَرَارَةِ مُرْتَفِعَةٌ الْيَوْمَ، بَيْنَمَا انْخَفَضَتْ دَرَجَةُ الرُّطُوبَةِ.",
         "دَرَجَةُ الْحَرَارَةِ عِشْرُونَ.",
         "تَفَاضَلَ الْعَامِلُونَ فِي دَرَجَاتٍ مِهْنِيَّةٍ."
       ],
       "synonyms": [
-        "مَرْتَبَةٌ: فِي سِيَاقِ الْمَنَازِلِ وَتَفَاوُتِهَا."
+        "مَرْتَبَةٌ: فِي تَفَاوُتِ الْمَنَازِلِ.",
+        "عَلَامَةٌ: فِي تَقْيِيمِ الِاخْتِبَارِ.",
+        "مُسْتَوًى: فِي قِيَاسِ شِدَّةِ شَيْءٍ، لَا فِي كُلِّ وَحْدَةٍ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«دَرَجَةُ» فِي الْأَوَّلِ مُبْتَدَأٌ مَرْفُوعٌ مُضَافٌ، وَ«عِشْرُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ. وَ«دَرَجَاتٍ» فِي الثَّانِي اِسْمٌ مَجْرُورٌ بِـ«فِي»، وَ«مِهْنِيَّةٍ» نَعْتُهُ. وَمَعْنَى الدَّرَجَةِ بَعْدَ «رَفَعْنَا» فِي الْآيَةِ مَرْتَبَةٌ، لَا وَحْدَةُ قِيَاسٍ.",
+      "usage_note_ar": "«أَفْضَلَ» مَفْعُولٌ بِهِ، وَ«دَرَجَةٍ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الِاخْتِبَارِ الْمَطْبُوعِ. وَفِي مِثَالِ الطَّقْسِ «دَرَجَةُ» فِي الْجُمْلَةِ الْأُولَى مُبْتَدَأٌ، وَفِي الثَّانِيَةِ فَاعِلٌ. وَالدَّرَجَةُ فِي الرُّطُوبَةِ تَدُلُّ عَلَى مُسْتَوَاهَا، لَا عَلَى أَنَّ وَحْدَةَ قِيَاسِهَا هِيَ وَحْدَةُ الْحَرَارَةِ. «عِشْرُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ فِي مِثَالِ الْعَدَدِ. وَ«مِهْنِيَّةٍ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْمَرَاتِبِ. وَ«دَرَجَاتٍ» فِي شَاهِدِ الزُّخْرُفِ لِلْمَرَاتِبِ.",
       "additional_meanings_ar": [
+        "مَنْزِلَةٌ أَوْ مَرْتَبَةٌ، وَمِنْهَا نَتِيجَةٌ عَلَى سُلَّمِ التَّقْيِيمِ.",
+        "مِقْدَارٌ أَوْ مُسْتَوًى يُقَاسُ بِهِ شَيْءٌ؛ كَدَرَجَةِ الْحَرَارَةِ.",
         "مَنْزِلَةٌ أَوْ مَرْتَبَةٌ ضِمْنَ مَرَاتِبَ مُتَفَاوِتَةٍ."
       ],
       "source_group": "book1_chapter10_secondary",
@@ -21953,7 +22066,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درج",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura43-aya32.html",
-        "https://quran.ksu.edu.sa/tafseer/katheer/sura43-aya32.html"
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura43-aya32.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya228.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَرَجَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:228",
+        "print_column": "right",
+        "printed_sense_scope_ar": "الْمَنْزِلَةُ أَوِ الرُّتْبَةُ، وَمِقْيَاسُ الشَّيْءِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

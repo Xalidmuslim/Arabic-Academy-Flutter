@@ -875,6 +875,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["sources"], [
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درج",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_054":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (141, 145))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درج",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya228.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

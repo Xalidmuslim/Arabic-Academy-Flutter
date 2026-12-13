@@ -468,6 +468,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     'https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيم',
                 ])
+            elif entry["id"] == "editorial_daily_education_20261025_015":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (141, 145))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درج",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya228.html",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
