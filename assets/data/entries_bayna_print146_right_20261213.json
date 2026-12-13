@@ -1,0 +1,59 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print146_20261213_001",
+      "arabic": "ذِئْبٌ",
+      "meaning_ar": "حَيَوَانٌ مُفْتَرِسٌ مِنَ الثَّدْيِيَّاتِ، يَنْتَمِي إِلَى الْفَصِيلَةِ الْكَلْبِيَّةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ذ أ ب». الْمُؤَنَّثُ «ذِئْبَةٌ»، وَالْمُثَنَّى «ذِئْبَانِ» وَ«ذِئْبَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «ذِئَابٌ»، وَفِي الْوَسِيطِ أَيْضًا «أَذْؤُبٌ» وَ«ذُؤْبَانٌ»."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "عُوَاءُ الذِّئْبِ",
+        "قَطِيعٌ مِنَ الذِّئَابِ"
+      ],
+      "examples_ar": [
+        "وَأَخَافُ أَنْ يَأْكُلَهُ الذِّئْبُ.",
+        "سَمِعَ الرَّاعِي عُوَاءَ الذِّئْبِ."
+      ],
+      "usage_note_ar": "فِي الشَّاهِدِ الْقُرْآنِيِّ «يَأْكُلَ» مَنْصُوبٌ بِـ«أَنْ»، وَالْهَاءُ مَفْعُولٌ بِهِ، وَ«الذِّئْبُ» فَاعِلٌ مَرْفُوعٌ. وَفِي مِثَالِ الرَّاعِي «عُوَاءَ» مَفْعُولٌ بِهِ، وَ«الذِّئْبِ» مُضَافٌ إِلَيْهِ. يُقَالُ «عُوَاءُ الذِّئْبِ» لِصَوْتِهِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "right",
+        "printed_headword": "ذِئْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:13"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذأب",
+        "https://quran.com/12/13"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page146_right_editorial"
+    }
+  ]
+}

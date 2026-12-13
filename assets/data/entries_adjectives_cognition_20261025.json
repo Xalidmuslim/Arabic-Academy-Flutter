@@ -1466,24 +1466,64 @@
     {
       "id": "ind_adjective_cognition_20261025_058",
       "arabic": "ذَاتِيٌّ",
-      "meaning_ar": "يَتَعَلَّقُ بِرَأْيِ الشَّخْصِ أَوْ تَجْرِبَتِهِ وَمَشَاعِرِهِ الْخَاصَّةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَتَعَلَّقُ بِرَأْيِ الشَّخْصِ أَوْ تَجْرِبَتِهِ وَمَشَاعِرِهِ الْخَاصَّةِ.",
+      "additional_meanings_ar": [
+        "مَا يَتَوَلَّاهُ الشَّخْصُ بِنَفْسِهِ، أَوْ مَا يَعْمَلُ مِنْ غَيْرِ تَدَخُّلٍ مُبَاشِرٍ مِنْ غَيْرِهِ، وَذَلِكَ حَسَبَ السِّيَاقِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ ذَاتِيَّةٌ"
+        "صِفَةٌ عَلَى النِّسْبَةِ إِلَى «الذَّاتِ». الْمُذَكَّرُ «ذَاتِيٌّ» وَالْمُؤَنَّثُ «ذَاتِيَّةٌ». وَتُطَابِقُ الصِّفَةُ مَوْصُوفَهَا، فَيُقَالُ «تَقْيِيمَانِ ذَاتِيَّانِ» وَ«آرَاءٌ ذَاتِيَّةٌ»."
       ],
       "collocations": [
-        "رَأْيٌ ذَاتِيٌّ"
+        "رَأْيٌ ذَاتِيٌّ",
+        "خِدْمَةٌ ذَاتِيَّةٌ",
+        "ذَاتِيُّ الْحَرَكَةِ",
+        "تَقْيِيمٌ ذَاتِيٌّ"
       ],
       "examples_ar": [
-        "كَانَ تَقْيِيمُهُ ذَاتِيًّا لَا مَوْضُوعِيًّا."
+        "هَذَا الْمَطْعَمُ يُقَدِّمُ خِدْمَةً ذَاتِيَّةً؛ فَكُلُّ فَرْدٍ يَأْخُذُ مَا يُرِيدُ مِنْ طَعَامٍ، ثُمَّ يَدْفَعُ ثَمَنَ مَا أَخَذَ.",
+        "هَذِهِ آلَةٌ ذَاتِيَّةُ الْحَرَكَةِ.",
+        "كَانَ تَقْيِيمُهُ ذَاتِيًّا لَا مَوْضُوعِيًّا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِمَا يَقُومُ بِهِ الشَّيْءُ بِنَفْسِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْعَمِ «ذَاتِيَّةً» نَعْتٌ لِـ«خِدْمَةً» الْمَنْصُوبَةِ، وَفِي «آلَةٌ ذَاتِيَّةُ الْحَرَكَةِ» الصِّفَةُ مَرْفُوعَةٌ وَهِيَ مُضَافَةٌ إِلَى «الْحَرَكَةِ». يُقَابَلُ «ذَاتِيٌّ» بِـ«مَوْضُوعِيٍّ» فِي سِيَاقِ الْحُكْمِ وَالتَّقْيِيمِ دُونَ سِيَاقِ الْخِدْمَةِ أَوِ الْحَرَكَةِ.",
+      "synonyms": [
+        "شَخْصِيٌّ: فِيمَا يَتَعَلَّقُ بِتَقْيِيمِ الْفَرْدِ.",
+        "تِلْقَائِيٌّ: فِي بَعْضِ مَا يَعْمَلُ مِنْ غَيْرِ تَدَخُّلٍ مُبَاشِرٍ، لَا فِي كُلِّ خِدْمَةٍ ذَاتِيَّةٍ."
+      ],
+      "antonyms": [
+        "مَوْضُوعِيٌّ: فِي الْحُكْمِ وَالتَّقْيِيمِ دُونَ سَائِرِ الْمَعَانِي."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذات"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "right",
+        "printed_headword": "ذَاتِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_cognition_20261025_059",
