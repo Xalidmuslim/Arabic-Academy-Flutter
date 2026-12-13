@@ -462,11 +462,11 @@
       "arabic": "دِفَاعٌ",
       "meaning_ar": "حِمَايَةُ شَخْصٍ أَوْ شَيْءٍ، وَرَدُّ مَا يُهَدِّدُهُ.",
       "additional_meanings_ar": [
+        "مَصْدَرُ «دَافَعَ»؛ وَمِنْ مَعَانِيهِ رَدُّ مَا يُهَدِّدُ الشَّخْصَ أَوِ الشَّيْءَ.",
         "فِي الْقَضَاءِ: بَيَانُ الْحُجَجِ وَالطَّلَبَاتِ لِرَدِّ اتِّهَامٍ أَوْ دَعْوَى."
       ],
       "grammar": [
-        "مَصْدَرُ دَافَعَ يُدَافِعُ؛ الْجَذْرُ د ف ع، وَالْوَزْنُ فِعَالٌ. وَمِنْ مَصَادِرِ الْفِعْلِ أَيْضًا مُدَافَعَةٌ.",
-        "يَرِدُ مَعَ «عَنْ» لِذِكْرِ مَنْ أَوْ مَا يُدَافَعُ عَنْهُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» لِـ«دَافَعَ يُدَافِعُ» مِنْ «د ف ع». وَمِنْ مَصَادِرِ الْفِعْلِ أَيْضًا «مُدَافَعَةٌ». وَتَدْخُلُ «عَنْ» عَلَى مَا يُدَافَعُ عَنْهُ."
       ],
       "examples_ar": [
         "الدِّفَاعُ عَنِ الْحُقُوقِ يَحْتَاجُ إِلَى مَعْرِفَتِهَا.",
@@ -477,14 +477,14 @@
         "حُجَجُ الدِّفَاعِ"
       ],
       "synonyms": [
-        "حِمَايَةٌ: فِي دَفْعِ الضَّرَرِ عَمَّنْ يُهَدَّدُ.",
-        "مُدَافَعَةٌ: فِي رَدِّ مَا يُهَدِّدُ الشَّخْصَ أَوِ الشَّيْءَ."
+        "حِمَايَةٌ: فِي دَفْعِ الضَّرَرِ.",
+        "مُدَافَعَةٌ: فِي رَدِّ مَا يُهَدِّدُ الشَّخْصَ."
       ],
       "antonyms": [
-        "هُجُومٌ: فِي مُوَاجَهَةِ مَنْ يُبَادِرُ بِهِ.",
-        "اتِّهَامٌ: طَرَفُ الْمُقَابَلَةِ فِي سِيَاقِ الْمُحَاكَمَةِ، لَا ضِدٌّ لَفْظِيٌّ عَامٌّ."
+        "هُجُومٌ: فِي مُقَابَلَةِ الدِّفَاعِ عِنْدَ وُجُودِ مُهَاجِمٍ.",
+        "اتِّهَامٌ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمُحَاكَمَةِ."
       ],
-      "usage_note_ar": "لَا تَخْلِطْ بَيْنَ «الدِّفَاعِ عَنِ الْحَقِّ» وَ«دَفْعِ الْمَالِ». فِي الْمِثَالِ الْأَوَّلِ «الدِّفَاعُ» مُبْتَدَأٌ وَجُمْلَةُ «يَحْتَاجُ» خَبَرُهُ. وَفِي الثَّانِي «الْمُحَامِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ وَ«دِفَاعَهُ» مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«الدِّفَاعُ» مُبْتَدَأٌ فِي مِثَالِ الْحُقُوقِ، وَ«دِفَاعَهُ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمُحَامِي. الْمَطْبُوعُ يُحِيلُ إِلَى «دَافَعَ»، أَمَّا «دَفْعٌ» فَمَصْدَرُ «دَفَعَ». وَاتِّهَامٌ وَدِفَاعٌ مُتَقَابِلَانِ فِي الْمُحَاكَمَةِ، وَلَيْسَا ضِدَّيْنِ فِي جَمِيعِ الِاسْتِعْمَالَاتِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -525,9 +525,31 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دِفَاعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "دَافَعَ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v4u09_023",

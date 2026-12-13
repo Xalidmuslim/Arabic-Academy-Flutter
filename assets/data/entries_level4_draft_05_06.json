@@ -2213,20 +2213,26 @@
     {
       "id": "l4draft06_011",
       "arabic": "دَعْوَى",
-      "meaning_ar": "طَلَبٌ رَسْمِيٌّ يُقَدَّمُ إِلَى الْمَحْكَمَةِ لِحِمَايَةِ حَقٍّ.",
+      "meaning_ar": "طَلَبٌ رَسْمِيٌّ يُقَدَّمُ إِلَى الْمَحْكَمَةِ لِحِمَايَةِ حَقٍّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دَعَاوَى"
+        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ عَلَى «فَعْلَى» مِنْ «د ع و». الْمُثَنَّى «دَعْوَيَانِ» وَ«دَعْوَيَيْنِ». الْجَمْعُ الْمَطْبُوعُ «دَعَاوَى»، وَرَدَ أَيْضًا «دَعَاوٍ»."
       ],
       "collocations": [
-        "رَفْعُ دَعْوَى"
+        "رَفْعُ دَعْوَى",
+        "رَفْعُ دَعْوًى",
+        "دَعْوًى أَمَامَ الْقَضَاءِ"
       ],
       "examples_ar": [
         "رَفَعَ الْمُوَاطِنُ دَعْوَى."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُطَالَبَةٌ قَضَائِيَّةٌ: تَعْبِيرٌ مُوَضِّحٌ فِي هَذَا السِّيَاقِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "طَلَبٌ يُرْفَعُ أَمَامَ الْقَضَاءِ فِي نِزَاعٍ أَوْ لِلْمُطَالَبَةِ بِحَقٍّ."
+      ],
+      "usage_note_ar": "«دَعْوًى» مَفْعُولٌ بِهِ فِي مِثَالِ الْمُوَاطِنِ. وَ«دَعْوًى» مَنْصُوبَةٌ بِفَتْحَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. فِي الْمِثَالِ الْمَطْبُوعِ «يَزْعُمُ» يَنْسِبُ الْقَوْلَ إِلَى الشَّاكِي، وَلَا يَجْعَلُهُ حُكْمًا ثَابِتًا. «دَعْوَى» لِلْمُطَالَبَةِ هُنَا، وَ«دَعْوَةٌ» لِطَلَبِ الْحُضُورِ أَوِ الْحَثِّ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2250,7 +2256,34 @@
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دَعْوَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft06_012",

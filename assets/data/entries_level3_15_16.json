@@ -1809,18 +1809,25 @@
       "arabic": "دَفْتَرٌ",
       "meaning_ar": "أَوْرَاقٌ مَرْبُوطَةٌ نَكْتُبُ فِيهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دَفَاتِرُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ «فَعْلَلٍ». الْمُثَنَّى «دَفْتَرَانِ» وَ«دَفْتَرَيْنِ»، وَالْجَمْعُ «دَفَاتِرُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "دَفْتَرٌ صَغِيرٌ"
+        "دَفْتَرٌ صَغِيرٌ",
+        "دَفْتَرُ الدُّرُوسِ",
+        "دَفَاتِرُ التَّلَامِيذِ"
       ],
       "examples_ar": [
+        "أَخْرَجَ الطَّالِبُ دَفْتَرَهُ وَكَتَبَ فِيهِ مَا يَطْلُبُهُ مِنْهُ الْمُدَرِّسُ.",
         "حَفِظَ وَلِيدٌ دَفْتَرَهُ فِي الْحَقِيبَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كُرَّاسَةٌ: فِي مَعْنَى أَوْرَاقٍ مَضْمُومَةٍ لِلْكِتَابَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ أَوْرَاقٍ مَضْمُومَةٍ يُكْتَبُ فِيهَا، كَدَفْتَرِ الدُّرُوسِ."
+      ],
+      "usage_note_ar": "«وَلِيدٌ» فَاعِلٌ، وَ«دَفْتَرَهُ» مَفْعُولٌ بِهِ فِي مِثَالِ الْحَقِيبَةِ. فِي الْمِثَالِ الْمَطْبُوعِ «دَفْتَرَهُ» مَفْعُولٌ بِهِ لِـ«أَخْرَجَ»، وَ«مَا» مَفْعُولٌ بِهِ لِـ«كَتَبَ». وَ«كُرَّاسَةٌ» تُوَافِقُهُ فِي مَعْنَى أَوْرَاقِ الْكِتَابَةِ، لَا فِي كُلِّ سِيَاقٍ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1844,7 +1851,34 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفتر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دَفْتَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u16_004",

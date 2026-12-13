@@ -3380,20 +3380,29 @@
     {
       "id": "editorial_verbs_nature_20261025_087",
       "arabic": "دَفَنَ",
-      "meaning_ar": "وَضَعَ شَيْئًا فِي التُّرَابِ وَغَطَّاهُ بِهِ حَتَّى لَا يَظْهَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَضَعَ شَيْئًا فِي التُّرَابِ وَغَطَّاهُ بِهِ حَتَّى لَا يَظْهَرَ.",
+      "additional_meanings_ar": [
+        "وَضَعَ الشَّيْءَ فِي التُّرَابِ وَسَتَرَهُ بِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَدْفِنُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعِلُ» مِنْ «د ف ن». الْمُضَارِعُ «يَدْفِنُ»، وَالْأَمْرُ «اِدْفِنْ»، وَالْمَصْدَرُ «دَفْنٌ»، وَاسْمُ الْفَاعِلِ «دَافِنٌ»، وَاسْمُ الْمَفْعُولِ «مَدْفُونٌ». وَهُوَ مُتَعَدٍّ، وَيَرِدُ مَعَ «فِي» لِبَيَانِ الْمَكَانِ."
       ],
       "collocations": [
-        "دَفَنَ الْبُذُورَ"
+        "دَفَنَ الْبُذُورَ",
+        "دَفَنَ فِي التُّرَابِ"
       ],
       "examples_ar": [
-        "دَفَنَ الْفَلَّاحُ الْبُذُورَ فِي التُّرْبَةِ."
+        "دَفَنَ الْفَلَّاحُ الْبُذُورَ فِي التُّرْبَةِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى «دَفَنَ» إِلَى مَفْعُولٍ بِهِ، وَالْمُضَارِعُ «يَدْفِنُ». وَالْمُضَارِعُ الْمَبْنِيُّ لِلْمَجْهُولِ «يُدْفَنُ»، وَاسْمُ الْمَفْعُولِ «مَدْفُونٌ».",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْفَلَّاحُ» فَاعِلٌ، وَ«الْبُذُورَ» مَفْعُولٌ بِهِ، وَ«فِي التُّرْبَةِ» مُتَعَلِّقٌ بِالْفِعْلِ. الدَّفْنُ هُنَا سَتْرٌ فِي التُّرَابِ، فَلَا يُسَمَّى كُلُّ إِخْفَاءٍ دَفْنًا. وَ«دَفِينٌ» يَدُلُّ عَلَى مَا دُفِنَ أَوْ خَفِيَ.",
+      "synonyms": [
+        "وَارَى فِي التُّرَابِ: فِي سَتْرِ الشَّيْءِ فِيهِ.",
+        "طَمَرَ: فِي تَغْطِيَةِ الشَّيْءِ بِالتُّرَابِ."
+      ],
+      "antonyms": [
+        "أَخْرَجَ مِنَ التُّرَابِ: مُقَابِلٌ سِيَاقِيٌّ لِمَا دُفِنَ.",
+        "نَبَشَ: فِي سِيَاقِ فَتْحِ الْقَبْرِ، لَا فِي كُلِّ دَفْنٍ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -3417,7 +3426,32 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفن"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دَفَنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_088",

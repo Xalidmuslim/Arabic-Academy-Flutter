@@ -19776,23 +19776,28 @@
     {
       "id": "l1u9_003",
       "arabic": "دَفْتَرٌ",
-      "meaning_ar": "أَوْرَاقٌ مَرْبُوطَةٌ نَكْتُبُ فِيهَا الدُّرُوسَ وَالْمُلَاحَظَاتِ.",
+      "meaning_ar": "أَوْرَاقٌ مَرْبُوطَةٌ نَكْتُبُ فِيهَا الدُّرُوسَ وَالْمُلَاحَظَاتِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلَلٍ»، وَجَمْعُهُ «دَفَاتِرُ» عَلَى وَزْنِ «فَعَالِلَ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ «فَعْلَلٍ». الْمُثَنَّى «دَفْتَرَانِ» وَ«دَفْتَرَيْنِ»، وَالْجَمْعُ «دَفَاتِرُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "كُرَّاسَةٌ: فِي مَعْنَى أَوْرَاقٍ مُجَمَّعَةٍ لِلْكِتَابَةِ."
+        "كُرَّاسَةٌ: فِي مَعْنَى أَوْرَاقٍ مَضْمُومَةٍ لِلْكِتَابَةِ."
       ],
       "antonyms": [],
       "collocations": [
-        "دَفْتَرُ الْوَاجِبِ"
+        "دَفْتَرُ الْوَاجِبِ",
+        "دَفْتَرُ الدُّرُوسِ",
+        "دَفَاتِرُ التَّلَامِيذِ"
       ],
       "examples_ar": [
+        "أَخْرَجَ الطَّالِبُ دَفْتَرَهُ وَكَتَبَ فِيهِ مَا يَطْلُبُهُ مِنْهُ الْمُدَرِّسُ.",
         "كَتَبْتُ الْوَاجِبَ فِي دَفْتَرِي.",
         "اِشْتَرَيْتُ دَفْتَرًا لِلدُّرُوسِ."
       ],
-      "usage_note_ar": "الدَّفْتَرُ مَجْمُوعَةُ أَوْرَاقٍ، فَلَا تُسَمَّى الْوَرَقَةُ الْمُفْرَدَةُ دَفْتَرًا. وَ«دَفَاتِرُ» مَمْنُوعٌ مِنَ الصَّرْفِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْوَاجِبَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْكِتَابَةِ، وَ«دَفْتَرًا» مَفْعُولٌ بِهِ فِي مِثَالِ الشِّرَاءِ. فِي الْمِثَالِ الْمَطْبُوعِ «دَفْتَرَهُ» مَفْعُولٌ بِهِ لِـ«أَخْرَجَ»، وَ«مَا» مَفْعُولٌ بِهِ لِـ«كَتَبَ». وَ«كُرَّاسَةٌ» تُوَافِقُهُ فِي مَعْنَى أَوْرَاقِ الْكِتَابَةِ، لَا فِي كُلِّ سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ أَوْرَاقٍ مَضْمُومَةٍ يُكْتَبُ فِيهَا، كَدَفْتَرِ الدُّرُوسِ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -19827,6 +19832,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=24",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفتر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=25"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دَفْتَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -39817,12 +39848,13 @@
       "arabic": "دَعْوَةٌ",
       "meaning_ar": "طَلَبُ حُضُورِ شَخْصٍ إِلَى مَكَانٍ أَوْ مُنَاسَبَةٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «د ع و»، وَجَمْعُهُ «دَعَوَاتٌ». فِي مَعْنَى الْحَثِّ يَرِدُ مَعَ «إِلَى»: «دَعْوَةٌ إِلَى»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «دَعَا يَدْعُو»، وَجَذْرُهُ «د ع و». الْمُثَنَّى «دَعْوَتَانِ» وَ«دَعْوَتَيْنِ»، وَالْجَمْعُ «دَعَوَاتٌ». وَتُذْكَرُ الْغَايَةُ بَعْدَ «إِلَى»."
       ],
       "collocations": [
         "دَعْوَةُ الْأَقَارِبِ",
         "دَعْوَةُ الضُّيُوفِ",
-        "دَعْوَةٌ إِلَى التَّعَاوُنِ"
+        "دَعْوَةٌ إِلَى التَّعَاوُنِ",
+        "دَعْوَةٌ إِلَى حَفْلٍ"
       ],
       "examples_ar": [
         "أَرْسَلْنَا دَعْوَةً لِلضُّيُوفِ.",
@@ -39830,15 +39862,16 @@
       ],
       "synonyms": [
         "طَلَبُ الْحُضُورِ: فِي دَعْوَةِ الضُّيُوفِ.",
-        "حَثٌّ: إِذَا أُرِيدَ دَفْعُ النَّاسِ إِلَى أَمْرٍ."
+        "حَثٌّ: فِيمَا يُدْعَى النَّاسُ إِلَيْهِ مِنْ أَمْرٍ."
       ],
       "antonyms": [
         "صَدٌّ عَنْ: مُقَابِلٌ سِيَاقِيٌّ لِلدَّعْوَةِ إِلَى أَمْرٍ."
       ],
       "additional_meanings_ar": [
+        "طَلَبُ حُضُورِ شَخْصٍ أَوْ حَثُّهُ عَلَى قَبُولِ أَمْرٍ.",
         "حَثُّ النَّاسِ عَلَى قَبُولِ دِينٍ أَوْ فِكْرَةٍ أَوْ فِعْلِ شَيْءٍ."
       ],
-      "usage_note_ar": "«دَعْوَةٌ إِلَى الْإِسْلَامِ» غَيْرُ «دَعْوَةٍ إِلَى حَفْلٍ» فِي الْمُرَادِ، وَإِنِ اشْتَرَكَا فِي مَعْنَى الطَّلَبِ. وَ«دَعْوَةً» فِي الْمِثَالِ مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«دَعْوَةً» مَفْعُولٌ بِهِ فِي مِثَالَيِ الْإِرْسَالِ وَالتَّوْجِيهِ. وَ«إِلَى التَّعَاوُنِ» تُبَيِّنُ الْأَمْرَ الْمَدْعُوَّ إِلَيْهِ. «دَعْوَةٌ» غَيْرُ «دَعْوَى» بِمَعْنَى طَلَبٍ أَمَامَ الْقَضَاءِ. وَأَحَالَ الْمَطْبُوعُ إِلَى الْفِعْلِ «دَعَا» دُونَ سَوْقِ مِثَالٍ فِي هَذَا الْمَوْضِعِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=80",
@@ -39881,6 +39914,32 @@
           "printed_lesson_page": 286,
           "pdf_lesson_page": 80
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دَعْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "دَعَا",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
