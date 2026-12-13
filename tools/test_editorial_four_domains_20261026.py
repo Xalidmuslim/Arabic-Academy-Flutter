@@ -167,6 +167,10 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             elif entry["id"] == "editorial_culinary_20261026_033":
                 self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (142, 146))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/دقق"])
+            elif entry["id"] == "editorial_architecture_20261026_120":
+                meta = entry["source_provenance"]
+                self.assertEqual((meta["printed_page"], meta["pdf_page"]), (154, 158))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/رخم"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
