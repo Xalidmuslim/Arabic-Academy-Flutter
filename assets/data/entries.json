@@ -47523,21 +47523,34 @@
     {
       "id": "l2u05_031",
       "arabic": "رَسَبَ",
-      "meaning_ar": "لَمْ يَجْتَزْ امْتِحَانًا أَوْ مَرْحَلَةً دِرَاسِيَّةً.",
+      "meaning_ar": "لَمْ يَجْتَزْ امْتِحَانًا أَوْ مَرْحَلَةً دِرَاسِيَّةً.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَرْسُبُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ر س ب»، عَلَى «فَعَلَ يَفْعُلُ»: رَسَبَ، يَرْسُبُ، اُرْسُبْ، رُسُوبٌ وَرَسْبٌ. وَاسْمُ الْفَاعِلِ «رَاسِبٌ». يُقَالُ «رَسَبَ فِي الِامْتِحَانِ» وَ«رَسَبَ فِي الْمَاءِ»."
       ],
       "collocations": [
-        "رَسَبَ فِي الِامْتِحَانِ"
+        "رَسَبَ فِي الِامْتِحَانِ",
+        "رَسَبَ فِي الْمَاءِ"
       ],
       "examples_ar": [
-        "رَسَبَ الطَّالِبُ ثُمَّ أَعَادَ الدِّرَاسَةَ."
+        "لَمْ يَسْتَذْكِرِ الطَّالِبُ دُرُوسَهُ فَرَسَبَ فِي الِامْتِحَانِ.",
+        "رَسَبَ الثِّقْلُ الْمَعْدِنِيُّ فِي الْمَاءِ وَلَمْ يَطْفُ عَلَى سَطْحِهِ.",
+        "رَسَبَ الطَّالِبُ ثُمَّ أَعَادَ الدِّرَاسَةَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "أَخْفَقَ: فِي الِامْتِحَانِ.",
+        "غَاصَ: فِي الْمَاءِ إِلَى أَسْفَلَ."
+      ],
+      "antonyms": [
+        "نَجَحَ: فِي الِامْتِحَانِ.",
+        "طَفَا: فِي الْمَاءِ."
+      ],
+      "additional_meanings_ar": [
+        "غَاصَ فِي الْمَاءِ حَتَّى نَزَلَ إِلَى أَسْفَلِهِ."
+      ],
+      "usage_note_ar": "يُقَالُ «رَسَبَ فِي الِامْتِحَانِ» إِذَا لَمْ يَنْجَحْ، وَ«رَسَبَ فِي الْمَاءِ» إِذَا غَاصَ فِيهِ، فَلَا يُجْعَلُ «طَفَا» ضِدًّا لِلْمَعْنَى الدِّرَاسِيِّ. وَ«يَسْتَذْكِرِ» مَجْزُومٌ بِـ«لَمْ»، وَحُرِّكَ آخِرُهُ بِالْكَسْرِ لِالْتِقَاءِ السَّاكِنَيْنِ. وَ«دُرُوسَهُ» مَفْعُولٌ بِهِ مَنْصُوبٌ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسب"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -47560,6 +47573,34 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 155,
+        "pdf_page": 159,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "رَسَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 155,
+        "pdf_page": 159,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
