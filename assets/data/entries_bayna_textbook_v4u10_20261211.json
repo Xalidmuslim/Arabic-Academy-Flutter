@@ -419,20 +419,21 @@
         "وَيُطْلَقُ فِي اللُّغَةِ أَيْضًا عَلَى مَوْضِعِ الْخَتْنِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ» مِنْ «خ ت ن». يُسْتَعْمَلُ مُفْرَدًا لِلدَّلَالَةِ عَلَى الْفِعْلِ، وَيَقْبَلُ التَّثْنِيَةَ فِي الدَّلَالَةِ عَلَى الْمَوْضِعِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «خ ت ن». الْمُثَنَّى «خِتَانَانِ» فِي الرَّفْعِ، وَ«خِتَانَيْنِ» فِي النَّصْبِ وَالْجَرِّ."
       ],
-      "synonyms": [
-        "خَتْنٌ: فِي مَعْنَى الْفِعْلِ، لَا الْمَوْضِعِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "ذِكْرُ الْخِتَانِ",
-        "الْخِتَانُ فِي حَدِيثِ الْفِطْرَةِ"
+        "الْخِتَانُ فِي حَدِيثِ الْفِطْرَةِ",
+        "مَوْضِعُ الْخِتَانِ"
       ],
       "examples_ar": [
+        "إِذَا الْتَقَى الْخِتَانَانِ فَقَدْ وَجَبَ الْغُسْلُ.",
+        "يَرِدُ لَفْظُ الْخِتَانِ فِي كُتُبِ اللُّغَةِ.",
         "وَرَدَ ذِكْرُ الْخِتَانِ فِي حَدِيثِ الْفِطْرَةِ."
       ],
-      "usage_note_ar": "«الْخِتَانُ» بِكَسْرِ الْخَاءِ لَا يُخْلَطُ بِـ«الْخَتَنِ» بِفَتْحَتَيْنِ، وَهُوَ مِنْ أَلْفَاظِ الْمُصَاهَرَةِ. فِي الْمِثَالِ «ذِكْرُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْخِتَانِ» مُضَافٌ إِلَيْهِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا لِاسْمِ الْفِعْلِ أَوِ الْمَوْضِعِ.",
+      "usage_note_ar": "«لَفْظُ» فَاعِلٌ وَ«الْخِتَانِ» مُضَافٌ إِلَيْهِ. وَ«الْخِتَانَانِ» فِي الشَّاهِدِ فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ. وَيَرِدُ «خِتَانُ الْإِنَاثِ» تَسْمِيَةً مَعْجَمِيَّةً؛ وَتُسَمِّيهِ مُنَظَّمَةُ الصِّحَّةِ الْعَالَمِيَّةُ «تَشْوِيهَ الْأَعْضَاءِ التَّنَاسُلِيَّةِ الْأُنْثَوِيَّةِ»، وَهُوَ مُضِرٌّ وَلَا فَائِدَةَ صِحِّيَّةَ لَهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -470,12 +471,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ختن",
         "https://sunnah.com/bukhari:5889",
-        "https://islamweb.net/ar/library/content/125/783/خ-ت-ن"
+        "https://islamweb.net/ar/library/content/125/783/خ-ت-ن",
+        "https://dorar.net/h/EYyhDh1N/osoul",
+        "https://www.who.int/ar/news-room/fact-sheets/detail/female-genital-mutilation"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خِتَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left",
+        "hadith_reference": "Sahih Ibn Hibban 1183; wording also in Ibn Majah 608 as a report from Aisha"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v4u10_018",

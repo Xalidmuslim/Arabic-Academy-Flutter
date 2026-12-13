@@ -7089,22 +7089,24 @@
       "arabic": "خِدْمَةٌ",
       "meaning_ar": "عَمَلٌ يَقُومُ بِهِ شَخْصٌ لِيُسَاعِدَ غَيْرَهُ أَوْ يَقْضِيَ حَاجَتَهُ.",
       "synonyms": [
-        "مُسَاعَدَةٌ: إِذَا كَانَ الْمَقْصُودُ إِعَانَةَ شَخْصٍ."
+        "مُسَاعَدَةٌ: حِينَ يُقْصَدُ إِعَانَةُ شَخْصٍ."
       ],
       "antonyms": [],
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «خَدَمَ يَخْدُمُ»، وَالْجَذْرُ «خ د م». وَيُجْمَعُ عَلَى «خِدْمَاتٍ» إِذَا أُرِيدَتْ أَعْمَالٌ أَوْ مَنَافِعُ مُعَيَّنَةٌ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» لِـ«خَدَمَ»، وَمَادَّتُهُ «خ د م». وَيُجْمَعُ «خِدْمَاتٌ» عِنْدَ إِرَادَةِ الْأَعْمَالِ الْمُتَعَدِّدَةِ أَوْ أَنْوَاعِهَا."
       ],
       "collocations": [
         "أَيُّ خِدْمَةٍ؟",
         "خِدْمَةُ الْعِلْمِ",
-        "تَقْدِيمُ خِدْمَاتٍ"
+        "تَقْدِيمُ خِدْمَاتٍ",
+        "قَدَّمَ خِدْمَةً"
       ],
       "examples_ar": [
+        "قَدَّمَ الْمَرْكَزُ خِدْمَةً لِلْقُرَّاءِ.",
         "قَالَ الْبَائِعُ: أَيُّ خِدْمَةٍ؟",
         "يَعْمَلُ الْبَاحِثُونَ فِي خِدْمَةِ الْعِلْمِ."
       ],
-      "usage_note_ar": "لَا تَخْتَصُّ «خِدْمَةٌ» بِعَمَلٍ مَأْجُورٍ؛ فَخِدْمَةُ الْعِلْمِ تَعْنِي الْعَمَلَ لِنَفْعِهِ. وَ«خِدْمَاتُ الْمَرْكَزِ» أَعْمَالٌ مُعَيَّنَةٌ يُقَدِّمُهَا لِلنَّاسِ.",
+      "usage_note_ar": "«خِدْمَةً» مَفْعُولٌ بِهِ وَ«لِلْقُرَّاءِ» تُبَيِّنُ مَنِ انْتَفَعَ بِهَا. وَفِي «أَسْدَى إِلَيَّ خِدْمَةً» الْمَعْنَى إِعَانَةٌ مُقَدَّمَةٌ. وَفِي «خِدْمَةِ الْعِلْمِ» تُضَافُ إِلَى مَجَالٍ يُرَادُ نَفْعُهُ.",
       "additional_meanings_ar": [
         "الْعَمَلُ لِنَفْعِ قَضِيَّةٍ أَوْ مَجَالٍ كَالْعِلْمِ وَالتَّعْلِيمِ."
       ],
@@ -7149,6 +7151,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خدم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=209"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خِدْمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "print_column": "left",
+        "cross_reference": "خَدَمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -8808,22 +8837,28 @@
       "arabic": "خَدَمَ",
       "meaning_ar": "قَامَ بِعَمَلٍ لِيُسَاعِدَ شَخْصًا آخَرَ.",
       "synonyms": [
-        "أَعَانَ: إِذَا كَانَ الْمُرَادُ تَقْدِيمَ الْعَوْنِ، لَا كُلَّ خِدْمَةٍ."
+        "سَاعَدَ: إِذَا كَانَ الْمُرَادُ نَفْعَ شَخْصٍ وَإِعَانَتَهُ."
       ],
       "antonyms": [],
       "grammar": [
-        "فِعْلٌ صَحِيحٌ سَالِمٌ مُتَعَدٍّ مِنْ «خ د م» عَلَى «فَعَلَ يَفْعِلُ». مُضَارِعُهُ «يَخْدِمُ»، وَمَصْدَرُهُ «خِدْمَةٌ»، وَأَمْرُهُ «اِخْدِمْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «خَادِمٌ» وَ«مَخْدُومٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «خ د م». الْمُضَارِعُ «يَخْدُمُ» وَ«يَخْدِمُ» فِي الْوَسِيطِ، وَالْأَمْرُ «اُخْدُمْ» أَوْ «اِخْدِمْ» بِحَسَبِ الْبَابِ. الْمَصْدَرُ «خِدْمَةٌ»، وَاسْمُ الْفَاعِلِ «خَادِمٌ»، وَاسْمُ الْمَفْعُولِ «مَخْدُومٌ»."
       ],
       "collocations": [
         "خَدَمَ الزَّبُونَ",
-        "خَدَمَ بَعْضُهُمْ بَعْضًا"
+        "خَدَمَ بَعْضُهُمْ بَعْضًا",
+        "خَدَمَ الْوَطَنَ",
+        "يَخْدُمُ النَّاسَ"
       ],
       "examples_ar": [
+        "خَدَمَ الْجُنْدِيُّ الْوَطَنَ عُمْرَهُ كُلَّهُ.",
+        "خَدَمَ الْمُعَلِّمُ طُلَّابَهُ بِعِلْمِهِ.",
         "يَخْدِمُ الْبَائِعُ الزَّبَائِنَ فِي الْمَحَلِّ.",
         "يَتَعَاوَنُ الْجِيرَانُ لِيَخْدِمَ بَعْضُهُمْ بَعْضًا."
       ],
-      "usage_note_ar": "«الزَّبَائِنَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ. وَفِي الثَّانِي «يَخْدِمَ» مَنْصُوبٌ بِأَنْ مُضْمَرَةً بَعْدَ لَامِ التَّعْلِيلِ، وَ«بَعْضُهُمْ» فَاعِلٌ، وَ«بَعْضًا» مَفْعُولٌ بِهِ. وَيَرِدُ فِي الدَّرْسِ مَنْصُوبًا عَطْفًا عَلَى «تَسْتَقِيمَ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«طُلَّابَهُ» مَفْعُولٌ بِهِ، وَالْبَاءُ تُبَيِّنُ وَسِيلَةَ الْخِدْمَةِ. وَفِي مِثَالِ الْمَطْبُوعِ «الْوَطَنَ» مَفْعُولٌ بِهِ، وَ«عُمْرَهُ» ظَرْفُ زَمَانٍ. فِي «أَسْدَى لِي خِدْمَةً» جَاءَتْ «خِدْمَةً» مَفْعُولًا بِهِ لِـ«أَسْدَى» لِلدَّلَالَةِ عَلَى الْعَمَلِ الْمُقَدَّمِ.",
+      "additional_meanings_ar": [
+        "عَمِلَ فِي خِدْمَةِ شَخْصٍ أَوْ فِي خِدْمَةِ الْوَطَنِ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -8864,6 +8899,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خدم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خَدَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
