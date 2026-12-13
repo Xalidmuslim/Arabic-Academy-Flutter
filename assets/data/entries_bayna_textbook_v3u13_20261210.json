@@ -797,28 +797,35 @@
       "arabic": "حَدَّدَ",
       "meaning_ar": "عَيَّنَ شَيْئًا أَوْ بَيَّنَهُ بِدِقَّةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ يُفَعِّلُ»، مِنْ «ح د د». الْمُضَارِعُ «يُحَدِّدُ»، وَالْمَصْدَرُ «تَحْدِيدٌ»، وَالْأَمْرُ «حَدِّدْ»، وَاسْمُ الْفَاعِلِ «مُحَدِّدٌ»، وَاسْمُ الْمَفْعُولِ «مُحَدَّدٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ح د د»: حَدَّدَ يُحَدِّدُ تَحْدِيدًا. الْأَمْرُ «حَدِّدْ»، وَاسْمُ الْفَاعِلِ «مُحَدِّدٌ»، وَالْمَفْعُولِ «مُحَدَّدٌ». يَتَعَدَّى إِلَى الشَّيْءِ الْمُحَدَّدِ."
       ],
       "examples_ar": [
+        "حَدَّدَتِ الدَّوْلَةُ أَسْعَارَ الْأَغْذِيَةِ.",
+        "حَدِّدْ مَا تَحْتَاجُ إِلَيْهِ مِنْ مُسَاعَدَةٍ.",
+        "حَدَّدْنَا زَمَنَ بَدْءِ الدَّرْسِ.",
         "حَدَّدَ الْمُدِيرُ مَوْعِدَ الِاجْتِمَاعِ."
       ],
-      "usage_note_ar": "«الْمُدِيرُ» فَاعِلٌ، وَ«مَوْعِدَ» مَفْعُولٌ بِهِ مُضَافٌ. وَتَحْدِيدُ الْمَوْعِدِ تَعْيِينُهُ، أَمَّا تَحْدِيدُ الْأَرْضِ فَبَيَانُ حُدُودِهَا.",
+      "usage_note_ar": "«زَمَنَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«أَسْعَارَ» مَفْعُولٌ بِهِ فِي مِثَالِ الدَّوْلَةِ، وَ«مَا» فِي مِثَالِ الْأَمْرِ اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ. «حَدَّدَ الْمَوْعِدَ» أَيْ عَيَّنَهُ، وَلَيْسَ «حَدَّ مِنْهُ» بِمَعْنَى قَلَّلَهُ.",
       "collocations": [
         "حَدَّدَ الْمَوْعِدَ",
-        "حَدَّدَ حُدُودَ الْأَرْضِ"
+        "حَدَّدَ حُدُودَ الْأَرْضِ",
+        "حَدَّدَ الْحُدُودَ"
       ],
       "synonyms": [
-        "عَيَّنَ: فِي الْمَوْعِدِ.",
-        "حَدَّ: فِي بَيَانِ حُدُودِ مَكَانٍ."
+        "عَيَّنَ: فِي مَعْنَى تَعْيِينِ الْمَوْعِدِ.",
+        "بَيَّنَ الْحُدُودَ: فِي تَمْيِيزِ الْمَكَانِ."
       ],
       "antonyms": [
-        "تَرَكَهُ مُبْهَمًا: فِي مُقَابَلَةِ التَّعْيِينِ."
+        "تَرَكَهُ مُبْهَمًا: مُقَابِلٌ فِي سِيَاقِ التَّعْيِينِ."
       ],
       "additional_meanings_ar": [
         "وَضَعَ حُدُودَ الشَّيْءِ أَوْ مَيَّزَهُ بِهَا مِنْ غَيْرِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -857,7 +864,26 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "printed_headword": "حَدَّدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u13_029",

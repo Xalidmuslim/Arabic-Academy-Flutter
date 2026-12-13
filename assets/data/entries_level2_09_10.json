@@ -366,20 +366,25 @@
     {
       "id": "l2u09_006",
       "arabic": "حُدُودٌ",
-      "meaning_ar": "خُطُوطٌ أَوْ مَنَاطِقُ تُفْصِلُ بَيْنَ بِلَادٍ أَوْ أَمَاكِنَ.",
+      "meaning_ar": "خُطُوطٌ أَوْ فَوَاصِلُ تُبَيِّنُ أَيْنَ يَنْتَهِي شَيْءٌ وَيَبْدَأُ آخَرُ.",
       "grammar": [
-        "اِسْمُ جَمْعٍ؛ الْمُفْرَدُ حَدٌّ"
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ح د د»، وَمُفْرَدُهُ «حَدٌّ»."
       ],
       "collocations": [
         "الْحُدُودُ الدَّوْلِيَّةُ",
-        "حُدُودُ الْبِلَادِ"
+        "حُدُودُ الْبِلَادِ",
+        "حُدُودُ الدَّوْلَةِ",
+        "حُدُودُ الْمَسْؤُولِيَّةِ"
       ],
       "examples_ar": [
+        "مَرَرْنَا بِحُدُودِ الدَّوْلَتَيْنِ.",
         "عَبَرَ الْمُسَافِرُ الْحُدُودَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فَوَاصِلُ: فِي مَعْنَى الْخُطُوطِ الْفَاصِلَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«حُدُودٌ» جَمْعُ «حَدٍّ». فِي الْجُغْرَافِيَا هِيَ حَوَاجِزُ أَوْ خُطُوطٌ فَاصِلَةٌ، وَلَهَا فِي الْفِقْهِ مَعْنًى اصْطِلَاحِيٌّ آخَرُ.",
+      "usage_note_ar": "«حُدُودِ» اسْمٌ مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ، وَ«الدَّوْلَتَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. يُحِيلُ الْمَطْبُوعُ إِلَى «حَدٍّ»، فَلَا يُحْصَرُ الْجَمْعُ فِي حُدُودِ الدُّوَلِ.",
       "additional_meanings_ar": [
         "فِي الِاصْطِلَاحِ الْفِقْهِيِّ: عُقُوبَاتٌ مُقَدَّرَةٌ فِي الشَّرْعِ."
       ],
@@ -425,6 +430,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=153",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "printed_headword": "حُدُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَدٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

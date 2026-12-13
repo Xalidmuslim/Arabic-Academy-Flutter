@@ -320,26 +320,58 @@
     {
       "id": "editorial_astronomy_20261025_011",
       "arabic": "حَجْمٌ",
-      "meaning_ar": "مِقْدَارُ الْمَكَانِ الَّذِي يَشْغَلُهُ جِسْمٌ فِي الْفَرَاغِ.",
+      "meaning_ar": "مِقْدَارُ الْمَكَانِ الَّذِي يَشْغَلُهُ جِسْمٌ فِي الْفَرَاغِ.",
       "additional_meanings_ar": [
         "مِقْدَارُ أَمْرٍ غَيْرِ مَحْسُوسٍ كَالْمُشْكِلَةِ أَوِ الْعَمَلِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْجَامٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ح ج م». مُثَنَّاهُ «حَجْمَانِ»، وَمِنْ جَمْعِهِ «أَحْجَامٌ» وَ«حُجُومٌ»."
       ],
       "collocations": [
-        "حَجْمُ الْأَرْضِ"
+        "حَجْمُ الْأَرْضِ",
+        "حَجْمُ الْجِسْمِ",
+        "حَجْمُ الْمُشْكِلَةِ"
       ],
       "examples_ar": [
+        "الْفِيلُ كَبِيرُ الْحَجْمِ، وَالْفَأْرُ صَغِيرُ الْحَجْمِ.",
+        "ازْدَادَ حَجْمُ الْبَالُونِ.",
         "يَخْتَلِفُ حَجْمُ الْكَوْكَبِ عَنْ كُتْلَتِهِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلدَّلَالَةِ عَلَى مِقْدَارِ الْمُشْكِلَةِ أَوِ الْعَمَلِ أَيْضًا.",
-      "synonyms": [],
+      "usage_note_ar": "«حَجْمُ» فَاعِلٌ فِي مِثَالِ الِازْدِيَادِ، وَ«الْحَجْمِ» فِي «كَبِيرُ الْحَجْمِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْكَوْكَبِ تَدُلُّ الْكُتْلَةُ عَلَى مِقْدَارٍ آخَرَ غَيْرِ الْحَجْمِ.",
+      "synonyms": [
+        "مِقْدَارٌ: قَرِيبٌ فِي وَصْفِ الْأَمْرِ غَيْرِ الْمَحْسُوسِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجم"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "printed_headword": "حَجْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_astronomy_20261025_012",

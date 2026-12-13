@@ -2226,26 +2226,70 @@
     {
       "id": "semantic_polysemy_20261025_071",
       "arabic": "حَدِيثٌ",
-      "meaning_ar": "كَلَامٌ يَتَبَادَلُهُ النَّاسُ أَوْ خَبَرٌ يَنْقُلُونَهُ.",
+      "meaning_ar": "كَلَامٌ يَتَبَادَلُهُ النَّاسُ أَوْ خَبَرٌ يَنْقُلُونَهُ.",
       "additional_meanings_ar": [
-        "مَا نُقِلَ عَنِ النَّبِيِّ ﷺ مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ تَقْرِيرٍ فِي الِاصْطِلَاحِ."
+        "كَلَامٌ يُتَحَدَّثُ بِهِ، أَوْ خَبَرٌ يُرْوَى.",
+        "فِي اصْطِلَاحِ الْمُحَدِّثِينَ: مَا أُضِيفَ إِلَى النَّبِيِّ ﷺ مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ تَقْرِيرٍ أَوْ صِفَةٍ.",
+        "وَصْفٌ لِمَا جَدَّ أَوْ قَرُبَ عَهْدُهُ، فِي مُقَابَلَةِ «قَدِيمٍ».",
+        "مَا نُقِلَ عَنِ النَّبِيِّ ﷺ مِنْ قَوْلٍ أَوْ فِعْلٍ أَوْ تَقْرِيرٍ فِي الِاصْطِلَاحِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحَادِيثُ"
+        "اسْمٌ أَوْ صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ح د ث». جَمْعُهُ فِي الْكَلَامِ الْمَرْوِيِّ «أَحَادِيثُ». وَالْمُؤَنَّثُ مِنَ الصِّفَةِ «حَدِيثَةٌ»."
       ],
       "collocations": [
-        "عِلْمُ الْحَدِيثِ"
+        "عِلْمُ الْحَدِيثِ",
+        "حَدِيثٌ نَبَوِيٌّ",
+        "عَهْدٌ حَدِيثٌ"
       ],
       "examples_ar": [
-        "يَدْرُسُ الطَّالِبُ عِلْمَ الْحَدِيثِ."
+        "وَمَنْ أَصْدَقُ مِنَ اللَّهِ حَدِيثًا",
+        "مَنْ رَوَى هَذَا الْحَدِيثَ؟",
+        "هَذِهِ سَيَّارَةٌ حَدِيثَةٌ.",
+        "هَذَا الْمَبْنَى حَدِيثٌ، وَذَلِكَ الْمَبْنَى قَدِيمٌ.",
+        "يَدْرُسُ الطَّالِبُ عِلْمَ الْحَدِيثِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "حَدِيثُ الْأَصْدِقَاءِ كَلَامُهُمْ، أَمَّا الْحَدِيثُ النَّبَوِيُّ فَلَهُ مَعْنًى مُصْطَلَحِيٌّ.",
+      "synonyms": [
+        "كَلَامٌ: فِي مَعْنَى مَا يُتَحَدَّثُ بِهِ.",
+        "جَدِيدٌ: فِي وَصْفِ مَا قَرُبَ عَهْدُهُ."
+      ],
+      "antonyms": [
+        "قَدِيمٌ: ضِدُّ «حَدِيثٍ» فِي وَصْفِ الزَّمَنِ أَوِ الْعَهْدِ."
+      ],
+      "usage_note_ar": "«حَدِيثٌ» فِي مِثَالِ الْمَبْنَى خَبَرٌ مَرْفُوعٌ، وَفِي مِثَالِ السَّيَّارَةِ نَعْتٌ مُؤَنَّثٌ مَرْفُوعٌ. وَ«حَدِيثًا» فِي الْآيَةِ تَمْيِيزٌ مَنْصُوبٌ. لَا يُحْمَلُ كُلُّ «حَدِيثٍ» عَلَى الْحَدِيثِ النَّبَوِيِّ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدث",
+        "https://quran.com/4/87"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "printed_headword": "حَدِيثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:87"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 114,
+        "pdf_page": 118,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_072",
