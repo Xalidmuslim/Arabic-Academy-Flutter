@@ -950,21 +950,26 @@
       "arabic": "رُطَبٌ",
       "meaning_ar": "ثَمَرُ النَّخْلِ إِذَا لَانَ وَنَضِجَ بَعْدَ الْبُسْرِ وَقَبْلَ أَنْ يَصِيرَ تَمْرًا.",
       "grammar": [
-        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فُعَلٍ» مِنْ «ر ط ب»، وَوَاحِدَتُهُ «رُطَبَةٌ»."
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ مِنْ «ر ط ب» عَلَى وَزْنِ «فُعَلٍ». وَاحِدَتُهُ «رُطَبَةٌ» بِالتَّاءِ. وَذَكَرَ «الْوَسِيطُ» «أَرْطَابًا» وَ«رِطَابًا» فِي الْجَمْعِ."
       ],
       "examples_ar": [
+        "وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا",
         "قَدَّمَ الْمُضِيفُ رُطَبًا لِلضُّيُوفِ."
       ],
-      "usage_note_ar": "«الْمُضِيفُ» فَاعِلٌ، وَ«رُطَبًا» مَفْعُولٌ بِهِ، وَاللَّامُ تُبَيِّنُ مَنْ قُدِّمَ لَهُ. وَ«رُطَبٌ» بِضَمِّ الرَّاءِ وَفَتْحِ الطَّاءِ اسْمٌ لِثَمَرٍ فِي طَوْرٍ مُعَيَّنٍ، وَ«رَطْبٌ» بِفَتْحِ الرَّاءِ وَسُكُونِ الطَّاءِ صِفَةٌ.",
+      "usage_note_ar": "«رُطَبٌ» بِضَمِّ الرَّاءِ وَفَتْحِ الطَّاءِ اسْمٌ لِثَمَرٍ فِي طَوْرٍ مُعَيَّنٍ، وَ«رَطْبٌ» بِفَتْحِ الرَّاءِ وَسُكُونِ الطَّاءِ صِفَةٌ. «تُسَاقِطْ» فِي الشَّاهِدِ مَجْزُومَةٌ فِي جَوَابِ الطَّلَبِ، وَ«جَنِيًّا» نَعْتٌ مَنْصُوبٌ لِـ«رُطَبًا». وَفِي الْمِثَالِ التَّعْلِيمِيِّ «رُطَبًا» مَفْعُولٌ بِهِ.",
       "collocations": [
         "رُطَبُ النَّخْلِ",
-        "رُطَبَةٌ طَرِيَّةٌ"
+        "رُطَبَةٌ طَرِيَّةٌ",
+        "رُطَبٌ جَنِيٌّ"
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ثَمَرُ النَّخْلِ إِذَا نَضِجَ وَلَانَ بَعْدَ الْبُسْرِ وَقَبْلَ أَنْ يَصِيرَ تَمْرًا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_quran_excerpt_independently_verified",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1001,9 +1006,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رطب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رطب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya25.html",
+        "https://khzanah.com/books/86/text/ar/166"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "left",
+        "print_segment": "left_late",
+        "printed_headword": "رُطَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:25",
+        "printed_singular": "رُطَبَةٌ",
+        "quran_excerpt": "وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "left",
+        "print_segment": "left_late",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_024",
