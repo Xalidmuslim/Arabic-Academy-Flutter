@@ -1774,18 +1774,26 @@
       "arabic": "دُعَابَةٌ",
       "meaning_ar": "كَلَامٌ أَوْ فِعْلٌ يُقْصَدُ بِهِ الْمَزْحُ وَالْإِضْحَاكُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دُعَابَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعَالَةٍ» مِنْ «د ع ب». وَيَرِدُ مَصْدَرًا لِلْمِزَاحِ، وَيُثَنَّى «دُعَابَتَانِ» وَ«دُعَابَتَيْنِ» وَيُجْمَعُ «دُعَابَاتٌ» إِذَا أُرِيدَتْ طُرَفٌ مُعَيَّنَةٌ."
       ],
       "collocations": [
-        "دُعَابَةٌ خَفِيفَةٌ"
+        "دُعَابَةٌ خَفِيفَةٌ",
+        "دُعَابَةٌ لَطِيفَةٌ"
       ],
       "examples_ar": [
-        "قَالَ الرَّجُلُ دُعَابَةً لِأَصْدِقَائِهِ."
+        "قَالَ الرَّجُلُ دُعَابَةً لِأَصْدِقَائِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "مِزَاحٌ: فِي الْفِعْلِ أَوِ الْقَوْلِ عُمُومًا.",
+        "طُرْفَةٌ: فِي الْقَوْلِ الْمُضْحِكِ."
+      ],
+      "antonyms": [
+        "جِدٌّ: مُقَابِلٌ لِلْمِزَاحِ، لَا اسْمٌ مُضَادٌّ لِطُرْفَةٍ بِعَيْنِهَا."
+      ],
+      "usage_note_ar": "«دُعَابَةً» مَفْعُولٌ بِهِ فِي مِثَالِ الْأَصْدِقَاءِ. وَ«تُكْثِرْ» مَجْزُومٌ بِـ«لَا» النَّاهِيَةِ فِي الْمِثَالِ الْمَطْبُوعِ، وَ«الدُّعَابَةِ» مَجْرُورٌ بِـ«مِنْ». وَاللَّفْظُ فِي مِثَالِ الْأَصْدِقَاءِ لِطُرْفَةٍ وَاحِدَةٍ، وَفِي مِثَالِ الْإِكْثَارِ لِلْمِزَاحِ عُمُومًا.",
+      "additional_meanings_ar": [
+        "كَلَامٌ لَطِيفٌ أَوْ فِعْلٌ يُقْصَدُ بِهِ الْمِزَاحُ وَالْإِضْحَاكُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1809,7 +1817,35 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعب",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=دعابة"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دُعَابَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u08_004",

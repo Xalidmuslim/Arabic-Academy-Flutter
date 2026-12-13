@@ -230,24 +230,67 @@
       "arabic": "دَعَا",
       "meaning_ar": "طَلَبَ مِنْ شَخْصٍ أَنْ يَأْتِيَ إِلَى مَكَانٍ أَوْ يَشْتَرِكَ فِي نَشَاطٍ.",
       "additional_meanings_ar": [
-        "سَأَلَ اللَّهَ الْخَيْرَ أَوْ طَلَبَ مِنْهُ حَاجَةً بِالدُّعَاءِ."
+        "طَلَبَ مِنْ غَيْرِهِ أَنْ يَتَّبِعَ فِكْرَةً أَوْ يَدْخُلَ فِي دِينٍ.",
+        "طَلَبَ حُضُورَ شَخْصٍ، وَمِنْهُ دَعْوَتُهُ إِلَى الطَّعَامِ.",
+        "سَأَلَ اللَّهَ حَاجَةً وَتَضَرَّعَ إِلَيْهِ.",
+        "سَأَلَ اللَّهَ الْخَيْرَ أَوْ طَلَبَ مِنْهُ حَاجَةً بِالدُّعَاءِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَدْعُو"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «د ع و». الْمُضَارِعُ «يَدْعُو»، وَالْأَمْرُ «اُدْعُ»، وَالْمَصْدَرُ «دَعْوَةٌ» لِلدَّعْوَةِ إِلَى شَيْءٍ أَوْ لِلِاسْتِضَافَةِ، وَ«دُعَاءٌ» لِلسُّؤَالِ وَالتَّضَرُّعِ. اسْمُ الْفَاعِلِ «دَاعٍ»، وَاسْمُ الْمَفْعُولِ «مَدْعُوٌّ»."
       ],
       "collocations": [
-        "دَعَا صَدِيقَهُ"
+        "دَعَا صَدِيقَهُ",
+        "دَعَا إِلَى فِكْرَةٍ",
+        "دَعَاهُ إِلَى الطَّعَامِ",
+        "دَعَا اللَّهَ بِالْخَيْرِ"
       ],
       "examples_ar": [
+        "إِذَا دَعَاكَ صَدِيقُكَ فَأَجِبْ دَعْوَتَهُ.",
         "دَعَا الْأَبُ أَقَارِبَهُ إِلَى الْغَدَاءِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِسُؤَالِ اللَّهِ وَالطَّلَبِ مِنْهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "تَدُلُّ «إِلَى» عَلَى مَا يُدْعَى إِلَيْهِ، مِثْلَ الْفِكْرَةِ أَوِ الطَّعَامِ، وَتَدُلُّ الْبَاءُ فِي «دَعَا بِالْخَيْرِ» عَلَى الْمَطْلُوبِ. وَ«صَدِيقُكَ» فَاعِلٌ وَالْكَافُ مَفْعُولٌ بِهِ فِي «دَعَاكَ»، وَ«دَعْوَتَهُ» مَفْعُولٌ بِهِ لِـ«أَجِبْ». «أَقَارِبَهُ» مَفْعُولٌ بِهِ فِي مِثَالِ الْغَدَاءِ.",
+      "synonyms": [
+        "حَثَّ عَلَى: فِي الدَّعْوَةِ إِلَى فِعْلِ شَيْءٍ.",
+        "اِسْتَضَافَ: مُقَارِبٌ فِي الدَّعْوَةِ إِلَى ضِيَافَةٍ.",
+        "سَأَلَ اللَّهَ: فِي دُعَاءِ الْمَسْأَلَةِ."
+      ],
+      "antonyms": [
+        "نَهَى عَنْ: مُقَابِلٌ سِيَاقِيٌّ لِلْحَثِّ عَلَى فِعْلٍ، لَا لِكُلِّ دَعْوَةٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura41-aya33.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura40-aya60.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَعَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "41:33؛ 40:60",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_008",

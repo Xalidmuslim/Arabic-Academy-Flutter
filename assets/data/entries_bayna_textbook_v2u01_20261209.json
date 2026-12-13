@@ -757,9 +757,11 @@
       "id": "bayna_textbook_v2u01_026",
       "arabic": "دَسَمٌ",
       "meaning_ar": "مَا فِي الطَّعَامِ أَوِ الشَّرَابِ مِنْ دُهْنٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الدُّهْنُ الْمَوْجُودُ فِي اللَّحْمِ وَنَحْوِهِ مِنَ الْأَطْعِمَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «د س م». وَ«دَسِمٌ» صِفَةٌ بِكَسْرِ السِّينِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «د س م». يُسْتَعْمَلُ اسْمَ مَادَّةٍ غَيْرَ مَعْدُودَةٍ فِي هَذَا السِّيَاقِ. وَيُوصَفُ مَا فِيهِ الدَّسَمُ بِـ«دَسِمٍ»."
       ],
       "synonyms": [
         "دُهْنٌ: فِيمَا فِي الطَّعَامِ مِنَ الْمَادَّةِ الدُّهْنِيَّةِ."
@@ -767,13 +769,14 @@
       "antonyms": [],
       "collocations": [
         "كَامِلُ الدَّسَمِ",
-        "قَلِيلُ الدَّسَمِ"
+        "قَلِيلُ الدَّسَمِ",
+        "نِسْبَةُ الدَّسَمِ"
       ],
       "examples_ar": [
         "اخْتَلَفَ نَوْعَا الْحَلِيبِ فِي نِسْبَةِ الدَّسَمِ.",
         "قَرَأْتُ عِبَارَةَ «كَامِلُ الدَّسَمِ» عَلَى الْعُبْوَةِ."
       ],
-      "usage_note_ar": "تَأْتِي «دَسَمٌ» اسْمًا فِي «كَامِلُ الدَّسَمِ»؛ أَمَّا فِي «طَعَامٌ دَسِمٌ» فَاللَّفْظُ صِفَةٌ تُضْبَطُ بِكَسْرِ السِّينِ.",
+      "usage_note_ar": "«نَوْعَا» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«الدَّسَمِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ نِسْبَةِ الدَّسَمِ. وَ«عِبَارَةَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْعُبْوَةِ. وَ«كَامِلُ الدَّسَمِ» عِبَارَةٌ تُقَابِلُ «قَلِيلَ الدَّسَمِ» أَوْ «خَالِيًا مِنَ الدَّسَمِ» فِي وَصْفِ الْمُنْتَجِ؛ وَلَا ضِدَّ لِاسْمِ الْمَادَّةِ وَحْدَهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -812,7 +815,33 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دسم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=48"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَسَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_028",

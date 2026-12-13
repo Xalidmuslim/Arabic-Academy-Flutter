@@ -724,25 +724,30 @@
     {
       "id": "l2u11_012",
       "arabic": "دُعَاءٌ",
-      "meaning_ar": "سُؤَالُ اللَّهِ الْخَيْرَ وَطَلَبُ الْعَوْنِ مِنْهُ.",
+      "meaning_ar": "سُؤَالُ اللَّهِ الْخَيْرَ وَطَلَبُ الْعَوْنِ مِنْهُ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «دَعَا يَدْعُو»، وَالْجَذْرُ «د ع و». وَيُجْمَعُ عَلَى «أَدْعِيَةٍ» عِنْدَ إِرَادَةِ الصِّيَغِ الْمَعْرُوفَةِ."
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «دَعَا يَدْعُو»، عَلَى «فُعَالٍ» قَبْلَ الْإِعْلَالِ. انْقَلَبَتِ الْوَاوُ الْمُتَطَرِّفَةُ هَمْزَةً بَعْدَ الْأَلِفِ الزَّائِدَةِ. وَيُجْمَعُ عَلَى «أَدْعِيَةٍ» عِنْدَ إِرَادَةِ أَلْفَاظٍ أَوْ أَنْوَاعٍ مِنَ الدُّعَاءِ."
       ],
       "collocations": [
         "الدُّعَاءُ بِالْخَيْرِ",
         "الدُّعَاءُ بِالتَّوْفِيقِ",
-        "دُعَاءُ الْوَالِدَيْنِ"
+        "دُعَاءُ الْوَالِدَيْنِ",
+        "دُعَاءُ الْمَسْأَلَةِ",
+        "أَدْعِيَةٌ مَأْثُورَةٌ"
       ],
       "examples_ar": [
         "دَعَوْتُ اللَّهَ بِالشِّفَاءِ.",
         "طَلَبَ الطَّالِبُ مِنْ وَالِدَيْهِ الدُّعَاءَ لَهُ بِالتَّوْفِيقِ."
       ],
       "synonyms": [
-        "تَضَرُّعٌ إِلَى اللَّهِ: فِي سِيَاقِ الدُّعَاءِ بِتَذَلُّلٍ."
+        "تَضَرُّعٌ: فِي الدُّعَاءِ الْمَقْرُونِ بِالتَّذَلُّلِ.",
+        "سُؤَالُ اللَّهِ: فِي دُعَاءِ الْمَسْأَلَةِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "نَقُولُ «دَعَا اللَّهَ لَهُ بِالشِّفَاءِ»، فَاللَّامُ لِمَنْ يُرْجَى لَهُ الْخَيْرُ، وَالْبَاءُ تُبَيِّنُ الْمَطْلُوبَ. وَدُعَاءُ اللَّهِ لَا يُرَادِفُ دَعْوَةَ شَخْصٍ إِلَى الطَّعَامِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الدُّعَاءَ» مَفْعُولٌ بِهِ فِي مِثَالِ الطَّالِبِ، وَ«بِالتَّوْفِيقِ» تُبَيِّنُ الْمَطْلُوبَ، مِثْلَ «بِالشِّفَاءِ» فِي مِثَالِ «دَعَوْتُ». وَ«الدُّعَاءِ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ الْمَطْبُوعِ. وَ«دُعَاءٌ» هُنَا غَيْرُ «دَعْوَةٍ» بِمَعْنَى الِاسْتِضَافَةِ.",
+      "additional_meanings_ar": [
+        "مَا يَسْأَلُ بِهِ الْإِنْسَانُ رَبَّهُ أَوْ يُنَاجِيهِ بِهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -784,7 +789,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=196",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura14-aya39.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دُعَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "14:39",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -2068,25 +2101,34 @@
     {
       "id": "l2u11_031",
       "arabic": "دَعَا",
-      "meaning_ar": "سَأَلَ اللَّهَ أَمْرًا أَوْ طَلَبَ مِنْ شَخْصٍ الْحُضُورَ.",
+      "meaning_ar": "سَأَلَ اللَّهَ أَمْرًا أَوْ طَلَبَ مِنْ شَخْصٍ الْحُضُورَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَدْعُو"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «د ع و». الْمُضَارِعُ «يَدْعُو»، وَالْأَمْرُ «اُدْعُ»، وَالْمَصْدَرُ «دَعْوَةٌ» لِلدَّعْوَةِ إِلَى شَيْءٍ أَوْ لِلِاسْتِضَافَةِ، وَ«دُعَاءٌ» لِلسُّؤَالِ وَالتَّضَرُّعِ. اسْمُ الْفَاعِلِ «دَاعٍ»، وَاسْمُ الْمَفْعُولِ «مَدْعُوٌّ»."
       ],
       "collocations": [
         "دَعَا اللَّهَ",
-        "دَعَا إِلَى التَّعَاوُنِ"
+        "دَعَا إِلَى التَّعَاوُنِ",
+        "دَعَا إِلَى فِكْرَةٍ",
+        "دَعَاهُ إِلَى الطَّعَامِ",
+        "دَعَا اللَّهَ بِالْخَيْرِ"
       ],
       "examples_ar": [
-        "دَعَوْتُ اللَّهَ بِالْخَيْرِ."
+        "إِذَا دَعَاكَ صَدِيقُكَ فَأَجِبْ دَعْوَتَهُ.",
+        "دَعَوْتُ اللَّهَ بِالْخَيْرِ."
       ],
       "synonyms": [
-        "حَثَّ عَلَى: فِي الدَّعْوَةِ إِلَى فِعْلِ أَمْرٍ."
+        "حَثَّ عَلَى: فِي الدَّعْوَةِ إِلَى فِعْلِ شَيْءٍ.",
+        "اِسْتَضَافَ: مُقَارِبٌ فِي الدَّعْوَةِ إِلَى ضِيَافَةٍ.",
+        "سَأَلَ اللَّهَ: فِي دُعَاءِ الْمَسْأَلَةِ."
       ],
       "antonyms": [
-        "نَهَى عَنْ: فِي مُقَابَلَةِ الْحَثِّ عَلَى فِعْلٍ."
+        "نَهَى عَنْ: مُقَابِلٌ سِيَاقِيٌّ لِلْحَثِّ عَلَى فِعْلٍ، لَا لِكُلِّ دَعْوَةٍ."
       ],
-      "usage_note_ar": " وَفِي «دَعَا إِلَى التَّعَاوُنِ» يَحُثُّ السَّامِعِينَ عَلَيْهِ، وَلَا يَطْلُبُ حُضُورَهُمْ إِلَى مَكَانٍ.",
+      "usage_note_ar": "تَدُلُّ «إِلَى» عَلَى مَا يُدْعَى إِلَيْهِ، مِثْلَ الْفِكْرَةِ أَوِ الطَّعَامِ، وَتَدُلُّ الْبَاءُ فِي «دَعَا بِالْخَيْرِ» عَلَى الْمَطْلُوبِ. وَ«صَدِيقُكَ» فَاعِلٌ وَالْكَافُ مَفْعُولٌ بِهِ فِي «دَعَاكَ»، وَ«دَعْوَتَهُ» مَفْعُولٌ بِهِ لِـ«أَجِبْ». «اللَّهَ» مَفْعُولٌ بِهِ فِي مِثَالِ طَلَبِ الْخَيْرِ.",
       "additional_meanings_ar": [
+        "طَلَبَ مِنْ غَيْرِهِ أَنْ يَتَّبِعَ فِكْرَةً أَوْ يَدْخُلَ فِي دِينٍ.",
+        "طَلَبَ حُضُورَ شَخْصٍ، وَمِنْهُ دَعْوَتُهُ إِلَى الطَّعَامِ.",
+        "سَأَلَ اللَّهَ حَاجَةً وَتَضَرَّعَ إِلَيْهِ.",
         "حَثَّ غَيْرَهُ عَلَى أَمْرٍ أَوْ رَغَّبَهُ فِيهِ."
       ],
       "source_group": "level2_topic_curated_unverified",
@@ -2131,7 +2173,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura41-aya33.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura40-aya60.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَعَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "41:33؛ 40:60",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -1821,20 +1821,30 @@
     {
       "id": "l2u13_030",
       "arabic": "دَعَمَ",
-      "meaning_ar": "قَدَّمَ مُسَاعَدَةً تَجْعَلُ شَيْئًا أَقْوَى.",
+      "meaning_ar": "قَدَّمَ مُسَاعَدَةً تَجْعَلُ شَيْئًا أَقْوَى.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَدْعَمُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ عَلَى «فَعَلَ يَفْعَلُ» مِنْ «د ع م». الْمُضَارِعُ «يَدْعَمُ»، وَالْأَمْرُ «اِدْعَمْ»، وَالْمَصْدَرُ «دَعْمٌ»، وَاسْمُ الْفَاعِلِ «دَاعِمٌ»، وَاسْمُ الْمَفْعُولِ «مَدْعُومٌ»."
       ],
       "collocations": [
-        "دَعَمَ الْمَشْرُوعَ"
+        "دَعَمَ الْمَشْرُوعَ",
+        "دَعَمَ مُوَظَّفًا",
+        "دَعَمَ مَشْرُوعًا"
       ],
       "examples_ar": [
-        "دَعَمَتِ الْمُؤَسَّسَةُ الْمَشْرُوعَ."
+        "دَعَمَ الْمُدِيرُ الْمُوَظَّفَ الْفَقِيرَ، فَوَقَفَ بِجَانِبِهِ وَزَادَ رَاتِبَهُ.",
+        "دَعَمَتِ الْمُؤَسَّسَةُ الْمَشْرُوعَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "سَاعَدَ: فِي مَعُونَةِ شَخْصٍ.",
+        "أَعَانَ: فِي تَقْدِيمِ الْمَعُونَةِ."
+      ],
+      "antonyms": [
+        "خَذَلَ: مُقَابِلٌ سِيَاقِيٌّ فِي تَرْكِ مَنْ يَحْتَاجُ إِلَى الْمُسَاعَدَةِ."
+      ],
+      "additional_meanings_ar": [
+        "سَاعَدَ شَخْصًا أَوْ أَعَانَ عَلَى نَجَاحِ أَمْرٍ."
+      ],
+      "usage_note_ar": "«الْمُوَظَّفَ» مَفْعُولٌ بِهِ وَ«الْفَقِيرَ» نَعْتُهُ فِي الْمِثَالِ الْمَطْبُوعِ. وَ«الْمَشْرُوعَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمُؤَسَّسَةِ. وَ«دَعْمٌ» مَصْدَرُ «دَعَمَ»، أَمَّا «تَدْعِيمٌ» فَمَصْدَرُ «دَعَّمَ» بِتَشْدِيدِ الْعَيْنِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1858,7 +1868,36 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "printed_headword": "دَعَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left",
+        "continuation_printed_page": 142,
+        "continuation_pdf_page": 146
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 141,
+        "pdf_page": 145,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u14_001",
