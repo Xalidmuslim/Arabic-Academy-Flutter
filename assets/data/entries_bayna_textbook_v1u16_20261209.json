@@ -682,9 +682,11 @@
       "id": "bayna_textbook_v1u16_017",
       "arabic": "رَبِيعُ الْآخِرِ",
       "meaning_ar": "الشَّهْرُ الرَّابِعُ مِنَ السَّنَةِ الْهِجْرِيَّةِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الشَّهْرُ الرَّابِعُ فِي التَّقْوِيمِ الْهِجْرِيِّ الْقَمَرِيِّ، يَلِي رَبِيعَ الْأَوَّلِ وَيَسْبِقُ جُمَادَى الْأُولَى."
+      ],
       "grammar": [
-        "عَلَمٌ مُذَكَّرٌ مُرَكَّبٌ؛ «رَبِيعٌ» عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ر ب ع». وَمِنْ صِيَغِ التَّسْمِيَةِ الْمُوَثَّقَةِ «شَهْرُ رَبِيعٍ الْآخِرِ» بِالتَّنْوِينِ."
+        "عَلَمٌ مُذَكَّرٌ مُرَكَّبٌ؛ «رَبِيعٌ» عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ر ب ع». وَالْإِضَافَةُ فِي لَفْظِ الْمَدْخَلِ، وَتَرِدُ صِيغَةُ النَّعْتِ فِي «شَهْرُ رَبِيعٍ الْآخِرِ». وَيَجُوزُ ذِكْرُ «شَهْرٍ» وَتَرْكُهُ."
       ],
       "synonyms": [
         "رَبِيعُ الثَّانِي"
@@ -698,7 +700,7 @@
         "جَاءَ رَبِيعُ الْآخِرِ بَعْدَ رَبِيعِ الْأَوَّلِ.",
         "قَرَأْتُ اسْمَ رَبِيعِ الْآخِرِ فِي التَّقْوِيمِ."
       ],
-      "usage_note_ar": "تُكْسَرُ خَاءُ «الْآخِرِ»؛ فَهُوَ مُقَابِلُ «الْأَوَّلِ». وَ«رَبِيعُ الثَّانِي» تَسْمِيَةٌ أُخْرَى لِلشَّهْرِ نَفْسِهِ.",
+      "usage_note_ar": "تُكْسَرُ خَاءُ «الْآخِرِ»؛ فَهُوَ التَّالِي لِرَبِيعِ الْأَوَّلِ، وَلَا يُقَالُ «الْآخَرُ» بِفَتْحِ الْخَاءِ فِي هَذِهِ التَّسْمِيَةِ. وَ«رَبِيعُ الثَّانِي» اسْمٌ آخَرُ لِلشَّهْرِ نَفْسِهِ. فِي الْمِثَالِ الْأَوَّلِ «رَبِيعُ» فَاعِلٌ، وَ«رَبِيعِ» الثَّانِيَةُ مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ». وَفِي الْمِثَالِ الثَّانِي «اسْمَ» مَفْعُولٌ بِهِ وَ«رَبِيعِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -737,15 +739,45 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربع",
         "https://usul.ai/ar/t/dictionary-of-linguistic-correctness/587"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "رَبِيعُ الْآخِرِ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "hijri_month_number": 4
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_018",
       "arabic": "رَبِيعُ الْأَوَّلِ",
       "meaning_ar": "الشَّهْرُ الثَّالِثُ مِنَ السَّنَةِ الْهِجْرِيَّةِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الشَّهْرُ الثَّالِثُ فِي التَّقْوِيمِ الْهِجْرِيِّ الْقَمَرِيِّ، يَلِي صَفَرًا وَيَسْبِقُ رَبِيعَ الْآخِرِ."
+      ],
       "grammar": [
-        "عَلَمٌ مُذَكَّرٌ مُرَكَّبٌ؛ «رَبِيعٌ» عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ر ب ع». وَمِنْ صِيَغِ التَّسْمِيَةِ الْمُوَثَّقَةِ «شَهْرُ رَبِيعٍ الْأَوَّلِ» بِالتَّنْوِينِ."
+        "عَلَمٌ مُذَكَّرٌ مُرَكَّبٌ؛ «رَبِيعٌ» عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ر ب ع». وَالْإِضَافَةُ فِي لَفْظِ الْمَدْخَلِ، وَتَرِدُ صِيغَةُ النَّعْتِ فِي «شَهْرُ رَبِيعٍ الْأَوَّلِ». وَيُذْكَرُ اللَّفْظُ مُسْتَقِلًّا أَوْ بَعْدَ «شَهْرٍ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -757,7 +789,7 @@
         "جَاءَ رَبِيعُ الْأَوَّلِ بَعْدَ صَفَرٍ.",
         "قَرَأْتُ اسْمَ رَبِيعِ الْأَوَّلِ فِي التَّقْوِيمِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي اسْمِ هَذَا الشَّهْرِ «الْأَوَّلُ»، وَفِي اسْمِ جُمَادَى «الْأُولَى».",
+      "usage_note_ar": "«الْأَوَّلِ» لِلشَّهْرِ الْمُذَكَّرِ، وَ«الْأُولَى» فِي تَسْمِيَةِ «جُمَادَى الْأُولَى». فِي الْمِثَالِ الْأَوَّلِ «رَبِيعُ» فَاعِلٌ مَرْفُوعٌ، وَ«صَفَرٍ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ». وَفِي الثَّانِي «اسْمَ» مَفْعُولٌ بِهِ، وَ«رَبِيعِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -796,7 +828,38 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربع",
         "https://usul.ai/ar/t/dictionary-of-linguistic-correctness/587"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "رَبِيعُ الْأَوَّلِ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "hijri_month_number": 3,
+        "continuation_print_column": "left",
+        "continuation_printed_page": 152,
+        "continuation_pdf_page": 156
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_019",
