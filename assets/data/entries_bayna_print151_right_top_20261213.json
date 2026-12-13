@@ -1,0 +1,73 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print151_20261213_001",
+      "arabic": "رَاضٍ",
+      "meaning_ar": "مَنْ يَقْبَلُ الشَّيْءَ أَوِ الشَّخْصَ وَلَا يَسْخَطُ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "وَصْفُ الْعِيشَةِ بِأَنَّهَا «رَاضِيَةٌ» أَيْ مَرْضِيَّةٌ لِمَنْ يَعِيشُهَا."
+      ],
+      "grammar": [
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «رَضِيَ يَرْضَى رِضًا»، مِنْ مَادَّةِ «ر ض ي». هُوَ اسْمٌ مَنْقُوصٌ؛ فَيُقَالُ «رَاضٍ» فِي الرَّفْعِ وَالْجَرِّ نَكِرَةً، وَ«رَاضِيًا» فِي النَّصْبِ، وَ«الرَّاضِي» مَعَ «أَلْ». مُؤَنَّثُهُ «رَاضِيَةٌ»، وَجَمْعُ الْمُذَكَّرِ «رَاضُونَ» وَ«رَاضِينَ». يُقَالُ «رَاضٍ بِالشَّيْءِ» وَ«رَاضٍ عَنِ الشَّخْصِ»."
+      ],
+      "synonyms": [
+        "قَانِعٌ: فِي الرِّضَا بِمَا حَصَلَ لِلْمَرْءِ.",
+        "مَرْضِيَّةٌ: فِي وَصْفِ الْعِيشَةِ فِي الشَّاهِدِ."
+      ],
+      "antonyms": [
+        "سَاخِطٌ: فِي وَصْفِ الشَّخْصِ."
+      ],
+      "collocations": [
+        "رَاضٍ بِمَا أُوتِيَ",
+        "رَاضٍ عَنِ النَّتِيجَةِ"
+      ],
+      "examples_ar": [
+        "أَنَا رَاضٍ بِمَا آتَانِي اللَّهُ وَرَاضٍ عَنْ زَوْجَتِي.",
+        "فَهُوَ فِي عِيشَةٍ رَاضِيَةٍ."
+      ],
+      "usage_note_ar": "«رَاضٍ» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ الْمَحْذُوفَةِ فِي مِثَالِ «أَنَا». وَ«رَاضِيَةٍ» فِي الشَّاهِدِ الْقُرْآنِيِّ نَعْتٌ مَجْرُورٌ لِـ«عِيشَةٍ»، وَالْمَعْنَى عِيشَةٌ يَرْضَاهَا صَاحِبُهَا. وَاللَّفْظُ الْمَقْتَبَسُ وَارِدٌ فِي سُورَتَيِ الْحَاقَّةِ وَالْقَارِعَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَاضٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "69:21",
+        "printed_definite_form": "الرَّاضِي",
+        "parallel_quran_reference": "101:7"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://quran.com/69/21",
+        "https://chss.ksu.edu.sa/ar/node/4997",
+        "https://islamweb.net/ar/library/content/122/3173/رضي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura69-aya21.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura101-aya7.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page150_right_top_editorial"
+    }
+  ]
+}

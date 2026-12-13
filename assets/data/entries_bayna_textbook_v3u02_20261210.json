@@ -640,25 +640,33 @@
       "arabic": "رَاعَى",
       "meaning_ar": "أَخَذَ الشَّيْءَ فِي حُسْبَانِهِ وَتَصَرَّفَ عَلَى وَفْقِهِ.",
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ عَلَى «فَاعَلَ» مِنْ «ر ع ي»: رَاعَى، يُرَاعِي، رَاعِ، مُرَاعَاةٌ. اِسْمُ الْفَاعِلِ «مُرَاعٍ»، وَاسْمُ الْمَفْعُولِ «مُرَاعًى»."
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ عَلَى «فَاعَلَ» مِنْ «ر ع ي»: «رَاعَى، يُرَاعِي، رَاعِ، مُرَاعَاةٌ». وَاسْمُ الْفَاعِلِ «مُرَاعٍ» وَاسْمُ الْمَفْعُولِ «مُرَاعًى»."
       ],
       "examples_ar": [
+        "عَلَيْكَ أَنْ تُرَاعِيَ مَا جَاءَ فِي التَّقْرِيرِ، وَأَنْ تُرَاعِيَ التَّقَالِيدَ السَّائِدَةَ.",
         "رَاعَى الْمُعَلِّمُ فُرُوقَ الطُّلَّابِ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«فُرُوقَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«رَاعَى الْقَاعِدَةَ» أَيْ لَمْ يُهْمِلْهَا، أَمَّا «رَعَى الْغَنَمَ» فَفِعْلٌ آخَرُ.",
+      "usage_note_ar": "فِي شَاهِدِ الْكِتَابِ «أَنْ تُرَاعِيَ» فِيهِ الْفِعْلُ مَنْصُوبٌ بِـ«أَنْ» وَالْفَتْحَةُ ظَاهِرَةٌ عَلَى الْيَاءِ، وَ«مَا» اِسْمٌ مَوْصُولٌ مَفْعُولٌ بِهِ. وَ«التَّقَالِيدَ» مَفْعُولٌ بِهِ لِلْفِعْلِ الثَّانِي، وَ«السَّائِدَةَ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَفِي مِثَالِ الْمُعَلِّمِ «فُرُوقَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. لَا يُخْلَطُ «رَاعَى التَّقَالِيدَ» بِـ«رَعَى الْغَنَمَ».",
       "collocations": [
         "رَاعَى الْقَوَاعِدَ",
-        "رَاعَى آدَابَ الطَّرِيقِ"
+        "رَاعَى آدَابَ الطَّرِيقِ",
+        "رَاعَى التَّقَالِيدَ",
+        "رَاعَى مَا جَاءَ فِي التَّقْرِيرِ"
       ],
       "synonyms": [
-        "أَخَذَ فِي حُسْبَانِهِ: فِي مُرَاعَاةِ الظُّرُوفِ."
+        "اِلْتَزَمَ: فِي سِيَاقِ الْقَوَاعِدِ.",
+        "أَخَذَ فِي حُسْبَانِهِ: فِي سِيَاقِ الظُّرُوفِ."
       ],
       "antonyms": [
-        "أَهْمَلَ: فِي تَرْكِ مُرَاعَاةِ الشَّيْءِ."
+        "خَالَفَ: فِي سِيَاقِ الْقَوَاعِدِ.",
+        "أَهْمَلَ: فِي سِيَاقِ عَدَمِ اعْتِبَارِ الظُّرُوفِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَمِلَ وَفْقَ مَا يَقْتَضِيهِ قَانُونٌ أَوْ تَوْجِيهٌ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -697,7 +705,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=49",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَاعَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u02_023",
