@@ -929,14 +929,15 @@
       "arabic": "رَخَاءٌ",
       "meaning_ar": "سَعَةٌ فِي الْعَيْشِ وَتَيَسُّرٌ فِي أَسْبَابِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» بَعْدَ الْإِعْلَالِ، يُذْكَرُ فِي مَادَّةِ «ر خ و». وَيُسْتَعْمَلُ مُفْرَدًا فِي الْغَالِبِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» بَعْدَ الْإِعْلَالِ، يُذْكَرُ فِي مَادَّةِ «ر خ و». وَيَرِدُ مُفْرَدًا فِي الْغَالِبِ، وَيُضَافُ كَمَا فِي «رَخَاءُ الْعَيْشِ»."
       ],
       "synonyms": [
         "سَعَةٌ: فِي تَيَسُّرِ سُبُلِ الْعَيْشِ.",
-        "رَغَدٌ: حِينَ يُرَادُ طِيبُ الْعَيْشِ وَسَعَتُهُ."
+        "رَغَدٌ: فِي طِيبِ الْعَيْشِ وَسَعَتِهِ."
       ],
       "antonyms": [
         "ضِيقُ الْعَيْشِ: مُقَابِلٌ لِسَعَةِ الْعَيْشِ.",
+        "فَقْرٌ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمَعِيشَةِ.",
         "شِدَّةٌ: فِي مُقَابَلَةِ الرَّخَاءِ إِذَا كَانَ الْحَدِيثُ عَنِ الْمَعِيشَةِ."
       ],
       "collocations": [
@@ -944,10 +945,11 @@
         "فَتْرَةُ رَخَاءٍ"
       ],
       "examples_ar": [
+        "كَانَ الْمُسْلِمُونَ فِي الْأَنْدَلُسِ يَعِيشُونَ فِي رَخَاءٍ مِنَ الْعَيْشِ حَتَّى اخْتَلَفُوا فَعَاشُوا فِي ضِيقٍ.",
         "عَاشَ أَهْلُ الْقَرْيَةِ فِي رَخَاءٍ بَعْدَ سَنَوَاتٍ مِنَ الضِّيقِ.",
         "شَهِدَتِ الْبِلَادُ فَتْرَةَ رَخَاءٍ."
       ],
-      "usage_note_ar": "الرَّخَاءُ يَصِفُ سَعَةَ الْعَيْشِ، وَلَا يَدُلُّ وَحْدَهُ عَلَى الْأَمْنِ. وَفِي «فَتْرَةَ رَخَاءٍ» جَاءَ «رَخَاءٍ» مُضَافًا إِلَيْهِ.",
+      "usage_note_ar": "فِي مِثَالِ الْمَعْجَمِ «الْمُسْلِمُونَ» اسْمُ «كَانَ» مَرْفُوعٌ بِالْوَاوِ، وَ«يَعِيشُونَ» جُمْلَةٌ فِي مَحَلِّ نَصْبٍ خَبَرًا لَهَا، وَ«رَخَاءٍ» وَ«ضِيقٍ» مَجْرُورَانِ بِـ«فِي». هَذَا مِثَالٌ لِلْمُقَابَلَةِ، وَلَا يُقْصَدُ بِهِ اسْتِيفَاءُ أَسْبَابِ التَّغَيُّرِ التَّارِيخِيِّ. وَفِي مِثَالِ «فَتْرَةَ رَخَاءٍ» كَلِمَةُ «رَخَاءٍ» مُضَافٌ إِلَيْهِ، وَفِي مِثَالِ الْقَرْيَةِ مَجْرُورَةٌ بِـ«فِي». وَالرَّخَاءُ لَا يَدُلُّ وَحْدَهُ عَلَى الْأَمْنِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -988,7 +990,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رغد",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شدد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "رَخَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u09_032",

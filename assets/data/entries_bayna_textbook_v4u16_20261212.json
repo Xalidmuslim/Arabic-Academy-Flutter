@@ -430,7 +430,7 @@
       "arabic": "رَحًى",
       "meaning_ar": "آلَةٌ يُطْحَنُ بِهَا الْحَبُّ، وَمِنْهَا مَا يَتَأَلَّفُ مِنْ حَجَرَيْنِ مُسْتَدِيرَيْنِ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مَقْصُورٌ. يُكْتَبُ «رَحًى» وَ«رَحًا»، وَمِنْ جُمُوعِهِ «أَرْحَاءٌ» وَ«أَرْحِيَةٌ»."
+        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ، يَرِدُ فِي مَادَّةِ «ر ح و». كَتَبَ الْمَعْجَمُ الْمَدْخَلَ «رَحًى» وَ«رَحًا»، وَذَكَرَ جَمْعَيْ «أَرْحَاءٌ» وَ«أَرْحِيَةٌ». وَذَكَرَ «الْوَسِيطُ» أَيْضًا «أَرْحٍ» وَ«رُحِيٌّ»."
       ],
       "synonyms": [
         "مِطْحَنَةٌ: تَقْرِيبٌ فِي الْوَظِيفَةِ، وَهِيَ أَعَمُّ فِي أَنْوَاعِهَا."
@@ -443,8 +443,10 @@
       "examples_ar": [
         "عَرَضَ الْمَتْحَفُ رَحًى حَجَرِيَّةً."
       ],
-      "usage_note_ar": "«رَحًى» مَفْعُولٌ بِهِ مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«حَجَرِيَّةً» نَعْتٌ مَنْصُوبٌ. وَ«الرَّحَى» فِي «حَجَرِ الرَّحَى» مُضَافٌ إِلَيْهِ بِكَسْرَةٍ مُقَدَّرَةٍ. لَا ضِدَّ لَفْظِيًّا لِاسْمِ هَذِهِ الْآلَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الرَّحَى» اسْمٌ لِلْآلَةِ وَلَا يَخْتَصُّ بِأَحَدِ حَجَرَيْهَا. فِي مِثَالِ الْمَتْحَفِ «رَحًى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«حَجَرِيَّةً» نَعْتٌ مَنْصُوبٌ. وَفِي «حَجَرِ الرَّحَى» كَلِمَةُ «الرَّحَى» مُضَافٌ إِلَيْهِ بِكَسْرَةٍ مُقَدَّرَةٍ. كِلَا الرَّسْمَيْنِ لِلْمَدْخَلِ نَفْسِهِ، وَلَا ضِدَّ لَفْظِيًّا لِاسْمِ الْآلَةِ.",
+      "additional_meanings_ar": [
+        "رَحًى حَجَرِيَّةٌ: آلَةٌ مِنْ حَجَرَيْنِ مُسْتَدِيرَيْنِ، أَحَدُهُمَا فَوْقَ الْآخَرِ، تُوضَعُ الْحُبُوبُ مِنْ ثَقْبٍ فَوْقَهُمَا حَتَّى تُطْحَنَ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -480,12 +482,44 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الرحا"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الرحا",
+        "https://islamweb.net/ar/library/content/122/3078/رحا"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "رَحًى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_headword_variants": [
+          "رَحًى",
+          "رَحًا"
+        ],
+        "printed_plurals": [
+          "أَرْحَاءٌ",
+          "أَرْحِيَةٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_029",

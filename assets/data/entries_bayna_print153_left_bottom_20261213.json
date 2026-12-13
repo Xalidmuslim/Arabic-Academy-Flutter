@@ -1,0 +1,68 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print153_20261213_016",
+      "arabic": "رَحِيمٌ",
+      "meaning_ar": "«الرَّحِيمُ» اسْمٌ مِنْ أَسْمَاءِ اللَّهِ الْحُسْنَى.",
+      "additional_meanings_ar": [
+        "كَثِيرُ الرَّحْمَةِ وَالشَّفَقَةِ، فِي وَصْفِ الْإِنْسَانِ."
+      ],
+      "grammar": [
+        "وَزْنُهُ «فَعِيلٌ» مِنْ «ر ح م». وَهُوَ اسْمٌ لِلَّهِ فِي الشَّاهِدِ الْقُرْآنِيِّ. وَإِذَا وُصِفَ بِهِ الْإِنْسَانُ فَهُوَ صِفَةٌ، وَيُقَالُ «رَحِيمَةٌ»، وَمِنْ جُمُوعِهِ «رُحَمَاءُ». لَا تُنْقَلُ صِيغُ الْجَمْعِ إِلَى الِاسْمِ الْإِلَهِيِّ."
+      ],
+      "synonyms": [
+        "رَؤُوفٌ: فِي وَصْفِ الْإِنْسَانِ كَثِيرِ الرِّقَّةِ."
+      ],
+      "antonyms": [
+        "قَاسٍ: فِي مُقَابَلَةِ الرِّقَّةِ عِنْدَ وَصْفِ الْإِنْسَانِ."
+      ],
+      "collocations": [
+        "رَحِيمٌ بِالصِّغَارِ"
+      ],
+      "examples_ar": [
+        "وَإِلَهُكُمْ إِلَهٌ وَاحِدٌ لَا إِلَهَ إِلَّا هُوَ الرَّحْمَنُ الرَّحِيمُ.",
+        "كُنْ رَحِيمًا بِالصِّغَارِ فَقَدْ وَصَّى الرَّسُولُ ﷺ بِأَنْ نَكُونَ رُحَمَاءَ بِهِمْ."
+      ],
+      "usage_note_ar": "فِي الْآيَةِ «إِلَهُكُمْ» مُبْتَدَأٌ، وَ«إِلَهٌ» خَبَرٌ، وَ«وَاحِدٌ» نَعْتُهُ. وَفِي مِثَالِ الْمُخَاطَبِ «رَحِيمًا» خَبَرُ «كُنْ»، وَ«رُحَمَاءَ» خَبَرُ «نَكُونَ». مِثَالُ الْمُعْجَمِ عَنِ الرِّفْقِ بِالصِّغَارِ صِيَاغَةٌ تَعْلِيمِيَّةٌ، وَلَيْسَ نَصَّ حَدِيثٍ؛ وَمِنَ الشَّوَاهِدِ عَلَى الْمَعْنَى حَدِيثُ التِّرْمِذِيِّ فِي رَحْمَةِ الصَّغِيرِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "رَحِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:163",
+        "non_quran_printed_example_type": "dictionary_editorial_example_not_hadith_quote"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحم",
+        "https://quran.com/2/163",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=99605"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page153_left_bottom_editorial"
+    }
+  ]
+}
