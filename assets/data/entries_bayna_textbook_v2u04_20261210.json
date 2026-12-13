@@ -489,12 +489,14 @@
       "id": "bayna_textbook_v2u04_018",
       "arabic": "دُوَلٌ",
       "meaning_ar": "كِيَانَاتٌ سِيَاسِيَّةٌ، لِكُلٍّ مِنْهَا إِقْلِيمٌ وَسُكَّانٌ وَنِظَامُ حُكْمٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "كِيَانَاتٌ سِيَاسِيَّةٌ، لِكُلِّ وَاحِدَةٍ مِنْهَا إِقْلِيمٌ وَسُكَّانٌ وَنِظَامُ حُكْمٍ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعَلٍ» مِنْ «د و ل»، وَمُفْرَدُهُ «دَوْلَةٌ». وَيَرِدُ نَعْتُ الْجَمْعِ مُفْرَدًا مُؤَنَّثًا: «دُوَلٌ مُخْتَلِفَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلٍ» مِنْ «د و ل». الْمُفْرَدُ «دَوْلَةٌ»، وَفِي وَصْفِ الْجَمْعِ يُقَالُ «دُوَلٌ مُخْتَلِفَةٌ» بِالْمُفْرَدِ الْمُؤَنَّثِ."
       ],
       "synonyms": [
-        "بُلْدَانٌ: فِيمَا يُرَادُ بِهِ الْكِيَانَاتُ السِّيَاسِيَّةُ، وَلَا يَتَطَابَقُ اللَّفْظَانِ فِي كُلِّ سِيَاقٍ."
+        "بُلْدَانٌ: فِيمَا يُقْصَدُ بِهِ الْكِيَانُ السِّيَاسِيُّ، لَا فِي كُلِّ مَعْنَى لِلْبَلَدِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -505,7 +507,7 @@
         "تُشَارِكُ دُوَلٌ مُخْتَلِفَةٌ فِي الْمُؤْتَمَرِ.",
         "تَخْتَلِفُ أَنْظِمَةُ التَّعْلِيمِ بَيْنَ دُوَلِ الْعَالَمِ."
       ],
-      "usage_note_ar": "تَدُلُّ «الدَّوْلَةُ» هُنَا عَلَى الْكِيَانِ السِّيَاسِيِّ، وَ«الْحُكُومَةُ» عَلَى السُّلْطَةِ الَّتِي تُدِيرُ شُؤُونَهُ. وَقَدْ تَتَغَيَّرُ الْحُكُومَةُ وَتَبْقَى الدَّوْلَةُ.",
+      "usage_note_ar": "«دُوَلٌ» فَاعِلٌ فِي مِثَالِ الْمُؤْتَمَرِ، وَ«مُخْتَلِفَةٌ» نَعْتُهُ. وَفِي «بَيْنَ دُوَلِ الْعَالَمِ» «دُوَلِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَيْنَ» وَهِيَ مُضَافَةٌ إِلَى «الْعَالَمِ». وَلَيْسَتْ «دُوَلٌ» هُنَا جَمْعَ «دَوْرٍ» الَّذِي مَضَى فِي أَوَّلِ الصَّفْحَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -543,7 +545,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دول"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "printed_headword": "دُوَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "دَوْلَةٌ",
+        "print_column": "right",
+        "print_segment": "right_top"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right",
+        "print_segment": "right_top"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u04_019",

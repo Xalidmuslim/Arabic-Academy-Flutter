@@ -4,7 +4,8 @@ from test_bayna_print125_20261213 import all_rows, n
 
 class Print144RightTopAudit(unittest.TestCase):
     def test_exact_printed_top_and_existing_id(self):
-        rows = [e for e in all_rows() if e.get("source_provenance", {}).get("print_segment") == "right_top"]
+        rows = [e for e in all_rows() if e.get("source_provenance", {}).get("print_segment") == "right_top"
+                and e["source_provenance"]["printed_page"] == 144]
         heads = "دَنِيءٌ دُنْيَا دَهَا دَهَاءٌ دُهَاةٌ"
         self.assertEqual(len(rows), 5)
         self.assertEqual({e["source_provenance"]["printed_headword"] for e in rows}, set(map(n, heads.split())))
