@@ -1933,23 +1933,69 @@
       "id": "ind_noun_commerce_20261026_077",
       "arabic": "حَقٌّ",
       "meaning_ar": "مَنْفَعَةٌ أَوْ سُلْطَةٌ ثَابِتَةٌ لِشَخْصٍ بِمُقْتَضَى نِظَامٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الشَّيْءُ الثَّابِتُ أَوِ الصَّحِيحُ الَّذِي لَا يَبْطُلُ.",
+        "مَا يَثْبُتُ لِشَخْصٍ وَيَسْتَحِقُّهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حُقُوقٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» بَعْدَ الْإِدْغَامِ مِنْ «ح ق ق». جَمْعُ «حَقٍّ» فِي مَعْنَى الِاسْتِحْقَاقِ «حُقُوقٌ»."
       ],
       "collocations": [
-        "حَقُّ الْمُسْتَهْلِكِ"
+        "حَقُّ الْمُسْتَهْلِكِ",
+        "حَقُّ الْعَامِلِ",
+        "قَوْلُ الْحَقِّ"
       ],
       "examples_ar": [
-        "شَرَحَ الْمُوَظَّفُ حُقُوقَ الْعُمَلَاءِ."
+        "الْجَنَّةُ حَقٌّ وَالنَّارُ حَقٌّ.",
+        "إِنَّهُ لَحَقٌّ مِثْلَ مَا أَنَّكُمْ تَنْطِقُونَ",
+        "وَقُلْ جَاءَ الْحَقُّ وَزَهَقَ الْبَاطِلُ إِنَّ الْبَاطِلَ كَانَ زَهُوقًا",
+        "لِكُلِّ عَامِلٍ حَقٌّ فِي أَجْرِهِ.",
+        "شَرَحَ الْمُوَظَّفُ حُقُوقَ الْعُمَلَاءِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى الصِّدْقِ وَالْعَدْلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«حَقٌّ» مُبْتَدَأٌ مُؤَخَّرٌ فِي جُمْلَةِ الْأَجْرِ، وَخَبَرٌ فِي مِثْلِ «الْجَنَّةُ حَقٌّ». «الْبَاطِلُ» ضِدُّ «الْحَقِّ» بِمَعْنَى الثَّابِتِ الصَّحِيحِ.",
+      "synonyms": [
+        "ثَابِتٌ: فِي مَعْنَى الصِّحَّةِ وَالثُّبُوتِ.",
+        "اسْتِحْقَاقٌ: فِي مَا يَثْبُتُ لِلشَّخْصِ."
+      ],
+      "antonyms": [
+        "بَاطِلٌ: فِي مُقَابَلَةِ الْحَقِّ الثَّابِتِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقق",
+        "https://quran.com/51/23",
+        "https://quran.com/17/81",
+        "https://sunnah.com/bukhari:3435"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "printed_headword": "حَقٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "51:23; 17:81"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_commerce_20261026_078",

@@ -384,25 +384,32 @@
       "arabic": "حَقِيقَةٌ",
       "meaning_ar": "أَمْرٌ ثَابِتٌ وَمُوَافِقٌ لِلْوَاقِعِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ح ق ق»، وَجَمْعُهُ «حَقَائِقُ» عَلَى «فَعَائِلَ». هَذَا الْجَمْعُ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ح ق ق». الْمُثَنَّى «حَقِيقَتَانِ»، وَالْجَمْعُ «حَقَائِقُ»."
       ],
       "synonyms": [
-        "وَاقِعٌ: فِيمَا ثَبَتَ وُقُوعُهُ.",
-        "كُنْهٌ: إِذَا أُرِيدَتْ مَاهِيَّةُ الشَّيْءِ."
+        "وَاقِعَةٌ ثَابِتَةٌ: فِي سِيَاقِ الْأَحْدَاثِ.",
+        "مَعْنًى أَصْلِيٌّ: فِي سِيَاقِ دَلَالَةِ اللَّفْظِ."
       ],
       "antonyms": [
-        "وَهْمٌ: فِيمَا يُعْتَقَدُ وَلَا يُطَابِقُ الْوَاقِعَ."
+        "خَيَالٌ: فِي مُقَابَلَةِ الْأَمْرِ الثَّابِتِ.",
+        "مَجَازٌ: فِي مُقَابَلَةِ الِاسْتِعْمَالِ الْحَقِيقِيِّ."
       ],
       "collocations": [
         "حَقَائِقُ عِلْمِيَّةٌ",
-        "حَقِيقَةُ الْأَمْرِ"
+        "حَقِيقَةُ الْأَمْرِ",
+        "الْحَقِيقَةُ وَالْمَجَازُ"
       ],
       "examples_ar": [
+        "دُخُولُ الْمُسْلِمِينَ الْجَنَّةَ حَقِيقَةٌ.",
+        "رَأَيْتُ أَسَدًا فِي الْغَابَةِ.",
+        "رَأَيْتُ أَسَدًا فِي الْفَصْلِ.",
+        "أَوْضَحَ الشَّاهِدُ حَقِيقَةَ مَا جَرَى.",
         "بَحَثْنَا فِي حَقَائِقَ عِلْمِيَّةٍ.",
         "وَضَّحَ الْمُعَلِّمُ حَقِيقَةَ الْأَمْرِ."
       ],
-      "usage_note_ar": "«حَقَائِقَ» فِي «فِي حَقَائِقَ عِلْمِيَّةٍ» مَجْرُورٌ بِالْفَتْحَةِ، وَنَعْتُهُ مَجْرُورٌ بِالْكَسْرَةِ. وَمَعَ «أَلْ» نَقُولُ «فِي الْحَقَائِقِ».",
+      "usage_note_ar": "«حَقِيقَةَ» مَفْعُولٌ بِهِ. وَفِي تَمْثِيلِ الْمَطْبُوعِ يَكُونُ «أَسَدٌ» فِي مَعْنَاهُ الْأَصْلِيِّ إِذَا دَلَّ عَلَى الْحَيَوَانِ، وَيَكُونُ مَجَازًا عِنْدَ إِرَادَةِ الشَّجَاعِ.",
       "additional_meanings_ar": [
+        "مَا اسْتُعْمِلَ فِي مَعْنَاهُ الْأَصْلِيِّ، فِي مُقَابَلَةِ الْمَجَازِ.",
         "مَاهِيَّةُ الشَّيْءِ وَمَا يَكُونُ عَلَيْهِ فِي نَفْسِهِ."
       ],
       "book_reference": {
@@ -458,7 +465,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقق",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وهم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "printed_headword": "حَقِيقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u11_030",

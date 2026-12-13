@@ -310,27 +310,31 @@
       "arabic": "حَقْنٌ",
       "meaning_ar": "مَنْعُ سَفْكِ الدِّمَاءِ فِي قَوْلِهِمْ «حَقْنُ الدِّمَاءِ».",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ح ق ن». يُضَافُ إِلَى الدِّمَاءِ فِي مَعْنَى صِيَانَتِهَا، وَإِلَى الدَّوَاءِ فِي الِاسْتِعْمَالِ الطِّبِّيِّ."
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «ح ق ن». يُضَافُ إِلَى مَا يَقَعُ عَلَيْهِ الْفِعْلُ، نَحْوَ «حَقْنُ الدَّوَاءِ» وَ«حَقْنُ الدِّمَاءِ»."
       ],
       "examples_ar": [
+        "سَعَى الْوُسَطَاءُ إِلَى حَقْنِ الدِّمَاءِ.",
         "تَوَافَقَ الطَّرَفَانِ عَلَى الصُّلْحِ حَقْنًا لِلدِّمَاءِ."
       ],
-      "usage_note_ar": "«الطَّرَفَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«حَقْنًا» مَفْعُولٌ لِأَجْلِهِ. وَلَا يُرَادُ بِحَقْنِ الدِّمَاءِ هُنَا إِدْخَالُ مَادَّةٍ فِي الْجِسْمِ.",
+      "usage_note_ar": "«حَقْنِ» مَجْرُورٌ بِـ«إِلَى» وَهُوَ مُضَافٌ. الْمَعْنَى فِي «حَقْنِ الدِّمَاءِ» مَنْعُ سَفْكِهَا، وَفِي «حَقْنِ الدَّوَاءِ» إِدْخَالُهُ إِلَى الْجِسْمِ.",
       "collocations": [
         "حَقْنُ الدِّمَاءِ",
         "حَقْنُ الدَّوَاءِ"
       ],
       "synonyms": [
-        "صِيَانَةٌ: فِي صِيَانَةِ الدِّمَاءِ."
+        "مَنْعُ السَّفْكِ: فِي «حَقْنِ الدِّمَاءِ».",
+        "حَبْسٌ: فِي سِيَاقِ الْمَنْعِ مِنَ الْخُرُوجِ."
       ],
       "antonyms": [
-        "سَفْكٌ: فِي مُقَابَلَةِ مَنْعِ إِرَاقَةِ الدِّمَاءِ."
+        "سَفْكٌ: فِي مُقَابَلَةِ «حَقْنِ الدِّمَاءِ»."
       ],
       "additional_meanings_ar": [
+        "مَصْدَرُ «حَقَنَ»: إِدْخَالُ الدَّوَاءِ بِالْحُقْنَةِ، أَوْ مَنْعُ سَفْكِ الدِّمَاءِ، أَوْ حَبْسُ الشَّيْءِ.",
         "إِدْخَالُ دَوَاءٍ فِي الْجِسْمِ بِالْحُقْنَةِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -369,7 +373,27 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "printed_headword": "حَقْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَقَنَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_016",

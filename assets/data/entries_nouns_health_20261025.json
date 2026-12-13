@@ -551,23 +551,54 @@
       "id": "ind_noun_health_20261025_024",
       "arabic": "حُقْنَةٌ",
       "meaning_ar": "جُرْعَةٌ مِنْ دَوَاءٍ تُدْخَلُ بِأَدَاةٍ إِلَى جِسْمِ الْمَرِيضِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جُرْعَةٌ مِنَ الدَّوَاءِ تُدْخَلُ إِلَى الْجِسْمِ بِالْحَقْنِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حُقَنٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ح ق ن». الْمُثَنَّى «حُقْنَتَانِ»، وَالْجَمْعُ «حُقَنٌ»."
       ],
       "collocations": [
-        "حُقْنَةٌ عِلَاجِيَّةٌ"
+        "حُقْنَةٌ عِلَاجِيَّةٌ",
+        "حُقْنَةٌ مِنَ الدَّوَاءِ"
       ],
       "examples_ar": [
-        "جَهَّزَ الْمُمَرِّضُ الْحُقْنَةَ بِعِنَايَةٍ."
+        "أَعْطَتِ الْمُمَرِّضَةُ الْمَرِيضَ حُقْنَةً فَاسْتَقَرَّتْ حَالَتُهُ.",
+        "أَعْطَتِ الْمُمَرِّضَةُ الْمَرِيضَ حُقْنَةً.",
+        "جَهَّزَ الْمُمَرِّضُ الْحُقْنَةَ بِعِنَايَةٍ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْعِلَاجَاتِ الَّتِي تُعْطَى بِالْإِبَرِ.",
+      "usage_note_ar": "«الْمَرِيضَ» مَفْعُولٌ أَوَّلُ وَ«حُقْنَةً» مَفْعُولٌ ثَانٍ. الْمِحْقَنَةُ اسْمٌ لِلْأَدَاةِ، وَالْحُقْنَةُ فِي مَعْنَى الْمَطْبُوعِ اسْمٌ لِلدَّوَاءِ الَّذِي يُحْقَنُ بِهِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقن"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "printed_headword": "حُقْنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_025",

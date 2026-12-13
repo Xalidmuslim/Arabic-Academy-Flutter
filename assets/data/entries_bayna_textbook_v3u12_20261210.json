@@ -549,25 +549,31 @@
       "arabic": "حَقَدَ",
       "meaning_ar": "أَضْمَرَ فِي نَفْسِهِ ضِغْنًا عَلَى غَيْرِهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ح ق د». الْمُضَارِعُ «يَحْقِدُ»، وَالْمَصْدَرُ «حِقْدٌ»، وَالْأَمْرُ «اِحْقِدْ» فِي التَّصْرِيفِ، وَاسْمُ الْفَاعِلِ «حَاقِدٌ». وَيَرِدُ مَعَ «عَلَى»."
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ»: الْمَاضِي «حَقَدَ»، وَالْمُضَارِعُ «يَحْقِدُ»، وَالْمَصْدَرُ «حَقْدٌ» وَ«حِقْدٌ». الْأَمْرُ «احْقِدْ»، وَالْفَاعِلُ «حَاقِدٌ». يَرِدُ مَعَ «عَلَى»."
       ],
       "examples_ar": [
+        "حَقَدَ التَّاجِرُ عَلَى عَامِلِهِ فَحَرَمَهُ كَثِيرًا مِنْ حُقُوقِهِ.",
+        "حَقَدَ الرَّجُلُ عَلَى جَارِهِ بَعْدَ الْخِلَافِ.",
         "نَصَحَهُ صَدِيقُهُ أَلَّا يَحْقِدَ عَلَى زَمِيلِهِ."
       ],
-      "usage_note_ar": "«صَدِيقُهُ» فَاعِلٌ، وَالْهَاءُ فِي «نَصَحَهُ» مَفْعُولٌ بِهِ. وَ«يَحْقِدَ» مَنْصُوبٌ بِـ«أَنْ» فِي «أَلَّا». وَالْحِقْدُ ضِغْنٌ يَبْقَى، أَمَّا الْغَضَبُ فَقَدْ يَزُولُ سَرِيعًا.",
+      "usage_note_ar": "«جَارِهِ» مَجْرُورٌ بِـ«عَلَى». وَ«عَامِلِهِ» فِي مِثَالِ الْمَطْبُوعِ مَجْرُورٌ مِثْلُهُ. الْحِقْدُ ضِغْنٌ مَكْنُونٌ، وَلَيْسَ غَضَبًا عَابِرًا فَقَطْ.",
       "collocations": [
         "حَقَدَ عَلَيْهِ",
         "أَضْمَرَ الْحِقْدَ"
       ],
       "synonyms": [
-        "أَضْمَرَ ضِغْنًا"
+        "أَضْمَرَ الضِّغْنَ: فِي مَعْنَى الْعَدَاوَةِ الْمَكْنُونَةِ."
       ],
       "antonyms": [
-        "صَفَحَ عَنْهُ: فِي سِيَاقِ تَرْكِ الضِّغْنِ."
+        "صَفَحَ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ تَرْكِ الضِّغْنِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَضْمَرَ الْعَدَاوَةَ وَالْكَرَاهِيَةَ لِغَيْرِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -604,9 +610,29 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقد",
+        "https://sunna.alifta.gov.sa/BookToc/ViewServicePage?bookId=79&mainId=771809"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "printed_headword": "حَقَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 121,
+        "pdf_page": 125,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_024",
