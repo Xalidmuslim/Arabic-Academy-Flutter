@@ -1040,6 +1040,9 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (134, 138))
                 root = {"editorial_verbs_home_20261025_060": "خفض", "editorial_verbs_social_20261025_093": "خطط"}[e["id"]]
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root])
+            elif e["id"] == "editorial_verbs_nature_20261025_018":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (138, 142))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

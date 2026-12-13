@@ -662,26 +662,31 @@
       "id": "bayna_textbook_v2u01_025",
       "arabic": "دَائِمًا",
       "meaning_ar": "عَلَى وَجْهٍ مُسْتَمِرٍّ، أَوْ فِي كُلِّ مَرَّةٍ بِحَسَبِ السِّيَاقِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بِاسْتِمْرَارٍ مِنْ غَيْرِ اِنْقِطَاعٍ، أَوْ فِي كُلِّ مَرَّةٍ بِحَسَبِ السِّيَاقِ."
+      ],
       "grammar": [
-        "لَفْظٌ مَنْصُوبٌ مِنْ «دَائِمٌ»، وَهُوَ اسْمُ فَاعِلٍ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «د و م». يُسْتَعْمَلُ لِلدَّلَالَةِ عَلَى الِاسْتِمْرَارِ أَوِ التَّكْرَارِ."
+        "لَفْظٌ مَنْصُوبٌ مِنْ «دَائِمٍ» عَلَى «فَاعِلٍ» مِنْ «دَامَ يَدُومُ»، وَجَذْرُهُ «د و م». وَيَرِدُ «دَائِمًا» قَيْدًا لِاسْتِمْرَارِ الْفِعْلِ أَوْ تَكَرُّرِهِ."
       ],
       "synonyms": [
-        "بِاسْتِمْرَارٍ",
-        "عَلَى الدَّوَامِ"
+        "بِاسْتِمْرَارٍ: فِي عَدَمِ الِانْقِطَاعِ.",
+        "كُلَّ مَرَّةٍ: فِي الدَّلَالَةِ عَلَى التَّكْرَارِ."
       ],
       "antonyms": [
-        "أَحْيَانًا: فِي مُقَابَلَةِ التَّكْرَارِ الدَّائِمِ، لَا نَفْيًا لِوُقُوعِ الْفِعْلِ."
+        "أَحْيَانًا: مُقَابِلٌ سِيَاقِيٌّ إِذَا لَمْ يَتَكَرَّرِ الْفِعْلُ فِي كُلِّ مَرَّةٍ."
       ],
       "collocations": [
         "مَشْغُولٌ دَائِمًا",
-        "يَحْضُرُ دَائِمًا"
+        "يَحْضُرُ دَائِمًا",
+        "يَصِلُ دَائِمًا",
+        "يَذْكُرُ دَائِمًا"
       ],
       "examples_ar": [
+        "أُرَاجِعُ مَلْحُوظَاتِي دَائِمًا قَبْلَ الدَّرْسِ.",
         "تَصِلُ الْحَافِلَةُ دَائِمًا فِي الْمَوْعِدِ.",
         "هُوَ يَقْرَأُ دَائِمًا قَبْلَ النَّوْمِ."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ «دَائِمًا» عَلَى تَكْرَارِ الْفِعْلِ بِلَا تَخَلُّفٍ، وَلَا يَلْزَمُ أَنْ يَكُونَ الْفِعْلُ وَاقِعًا فِي كُلِّ لَحْظَةٍ.",
+      "usage_note_ar": "«مَلْحُوظَاتِي» مَفْعُولٌ بِهِ، وَ«دَائِمًا» يَدُلُّ هُنَا عَلَى تَكَرُّرِ الْمُرَاجَعَةِ. وَفِي مِثَالِ الْحَافِلَةِ يَعْنِي كُلَّ مَرَّةٍ، لَا أَنَّ الْوُصُولَ فِعْلٌ غَيْرُ مُنْقَطِعٍ. وَ«قَبْلَ النَّوْمِ» ظَرْفٌ فِي مِثَالِ الْقِرَاءَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -719,7 +724,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=39",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دوم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "printed_headword": "دَائِمًا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_026",

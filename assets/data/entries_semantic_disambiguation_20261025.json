@@ -1725,26 +1725,68 @@
     {
       "id": "semantic_polysemy_20261025_047",
       "arabic": "دَائِرَةٌ",
-      "meaning_ar": "شَكْلٌ مُسَطَّحٌ جَمِيعُ نِقَاطِ حَدِّهِ عَلَى بُعْدٍ وَاحِدٍ مِنْ مَرْكَزِهِ.",
+      "meaning_ar": "شَكْلٌ مُسَطَّحٌ جَمِيعُ نِقَاطِ حَدِّهِ عَلَى بُعْدٍ وَاحِدٍ مِنْ مَرْكَزِهِ.",
       "additional_meanings_ar": [
-        "مَسَارٌ مُغْلَقٌ يُمْكِنُ أَنْ يَمُرَّ فِيهِ تَيَّارٌ كَهْرَبَائِيٌّ."
+        "شَكْلٌ مُسْتَوٍ يَتَسَاوَى بُعْدُ جَمِيعِ نِقَاطِ حَدِّهِ الْمُنْحَنِي عَنْ نُقْطَةٍ تُسَمَّى الْمَرْكَزَ.",
+        "مُصِيبَةٌ أَوْ دَاهِيَةٌ، وَمِنْهُ «دَائِرَةُ السَّوْءِ».",
+        "مَسَارٌ مُغْلَقٌ يُمْكِنُ أَنْ يَمُرَّ فِيهِ تَيَّارٌ كَهْرَبَائِيٌّ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دَوَائِرُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «د و ر»، أُبْدِلَتْ عَيْنُهُ الْوَاوُ هَمْزَةً. الْمُثَنَّى «دَائِرَتَانِ» وَ«دَائِرَتَيْنِ»، وَالْجَمْعُ «دَوَائِرُ»."
       ],
       "collocations": [
-        "دَائِرَةٌ كَهْرَبَائِيَّةٌ"
+        "دَائِرَةٌ كَهْرَبَائِيَّةٌ",
+        "مَرْكَزُ الدَّائِرَةِ",
+        "مُحِيطُ الدَّائِرَةِ",
+        "دَائِرَةُ السَّوْءِ"
       ],
       "examples_ar": [
-        "فَحَصَ الْمُهَنْدِسُ الدَّائِرَةَ الْكَهْرَبَائِيَّةَ."
+        "رَسَمَتِ الطَّالِبَةُ دَائِرَةً عَلَى الْوَرَقَةِ.",
+        "خَشِيَ الْقَوْمُ دَائِرَةَ السَّوْءِ.",
+        "فَحَصَ الْمُهَنْدِسُ الدَّائِرَةَ الْكَهْرَبَائِيَّةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَاهِيَةٌ: فِي مَعْنَى الْمُصِيبَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "الدَّائِرَةُ فِي الْهَنْدَسَةِ شَكْلٌ، وَفِي الْكَهْرَبَاءِ مَسَارٌ لِلتَّيَّارِ.",
+      "usage_note_ar": "«دَائِرَةً» وَ«دَائِرَةَ السَّوْءِ» مَفْعُولَانِ بِهِ فِي مِثَالَيْهِمَا. وَفِي مِثَالِ الْمُهَنْدِسِ «الدَّائِرَةَ» اسْمٌ لِمَسَارِ التَّيَّارِ، أَمَّا فِي «الْعَمَلِيَّاتِ الدَّائِرَةَ» فَهِيَ نَعْتٌ بِمَعْنَى الْجَارِيَةِ. وَمُحِيطُ الدَّائِرَةِ الْخَطُّ الْمُحَدِّدُ لَهَا، لَا مِسَاحَتُهَا.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور",
+        "https://quran.com/9/98",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدائرة"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "printed_headword": "دَائِرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "9:98",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "printed_sense_scope_ar": "الشَّكْلُ الْهَنْدَسِيُّ وَالدَّاهِيَةُ. الدَّائِرَةُ الْكَهْرَبَائِيَّةُ وَالصِّفَةُ «الدَّائِرَةُ» اسْتِعْمَالَانِ آخَرَانِ لَا يُنْسَبَانِ إِلَى هَذَا الْمَوْضِعِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_048",

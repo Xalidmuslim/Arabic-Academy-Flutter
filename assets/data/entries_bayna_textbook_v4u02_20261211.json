@@ -1022,22 +1022,29 @@
       "arabic": "دَاعَبَ",
       "meaning_ar": "مَازَحَ شَخْصًا وَخَاطَبَهُ بِمَا يُدْخِلُ عَلَيْهِ السُّرُورَ مِنْ غَيْرِ إِيذَاءٍ.",
       "grammar": [
-        "فِعْلٌ عَلَى «فَاعَلَ» مِنْ «د ع ب». الْمُضَارِعُ «يُدَاعِبُ»، وَالْمَصْدَرُ «مُدَاعَبَةٌ»، وَالْأَمْرُ «دَاعِبْ»، وَاسْمُ الْفَاعِلِ «مُدَاعِبٌ»، وَاسْمُ الْمَفْعُولِ «مُدَاعَبٌ». يَتَعَدَّى إِلَى الشَّخْصِ مُبَاشَرَةً."
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَاعَلَ» مِنْ «د ع ب». الْمُضَارِعُ «يُدَاعِبُ»، وَالْأَمْرُ «دَاعِبْ»، وَالْمَصْدَرُ «مُدَاعَبَةٌ»، وَاسْمُ الْفَاعِلِ «مُدَاعِبٌ»، وَاسْمُ الْمَفْعُولِ «مُدَاعَبٌ»."
       ],
       "synonyms": [
-        "مَازَحَ: فِي الْكَلَامِ الْمَرِحِ."
+        "مَازَحَ: فِي الْكَلَامِ الظَّرِيفِ.",
+        "لَاعَبَ: فِي اللَّعِبِ."
       ],
       "antonyms": [],
       "collocations": [
         "دَاعَبَ صَدِيقَهُ",
-        "دَاعَبَهُ بِكَلَامٍ لَطِيفٍ"
+        "دَاعَبَهُ بِكَلَامٍ لَطِيفٍ",
+        "دَاعَبَ الطِّفْلَ",
+        "مُدَاعَبَةٌ لَطِيفَةٌ"
       ],
       "examples_ar": [
+        "دَاعَبَ الْأَبُ ابْنَهُ.",
+        "دَاعَبَ الْأَخُ الصَّغِيرَ بِكَلَامٍ لَطِيفٍ.",
         "دَاعَبَ الْأَبُ طِفْلَهُ بِكَلَامٍ لَطِيفٍ.",
         "يُدَاعِبُ الرَّجُلُ صَدِيقَهُ وَلَا يُسِيءُ إِلَيْهِ."
       ],
-      "usage_note_ar": "كُلٌّ مِنْ «طِفْلَهُ» وَ«صَدِيقَهُ» مَفْعُولٌ بِهِ فِي مِثَالِهِ، وَالنَّعْتُ «لَطِيفٍ» مَجْرُورٌ تَبَعًا لِـ«كَلَامٍ». لَا يُشْتَرَطُ فِي «دَاعَبَهُ» أَنْ يُبَادِلَهُ الْآخَرُ الْمِزَاحَ، بِخِلَافِ «تَدَاعَبَا».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الصَّغِيرَ» وَ«طِفْلَهُ» وَ«صَدِيقَهُ» وَ«ابْنَهُ» مَفَاعِيلُ بِهَا فِي أَمْثِلَتِهَا. «دَاعَبَ» قَدْ يَكُونُ بِكَلَامٍ أَوْ بِلَعِبٍ، وَ«مَازَحَ» أَخَصُّ إِذَا أُرِيدَ الْمِزَاحُ.",
+      "additional_meanings_ar": [
+        "لَاعَبَ غَيْرَهُ أَوْ مَازَحَهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1078,9 +1085,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "printed_headword": "دَاعَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v4u02_035",

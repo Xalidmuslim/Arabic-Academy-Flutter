@@ -396,7 +396,7 @@ void main() {
       expect(combustion.additionalMeanings, contains(contains('تَتَأَكْسَدُ')));
       final ongoing = chapter.singleWhere((w) => w.id == 'l2u16_030');
       expect(ongoing.isInChapter(2, 16), isTrue);
-      expect(ongoing.meaning, contains('كَهْرَبَائِيّ'));
+      expect(ongoing.meaning, contains('التَّيَّارُ الْكَهْرَبَائِيُّ'));
       expect(ongoing.additionalMeanings, contains(contains('جَارِيَةٌ')));
       final movement = chapter.singleWhere((w) => w.id == 'l2u07_024');
       expect(

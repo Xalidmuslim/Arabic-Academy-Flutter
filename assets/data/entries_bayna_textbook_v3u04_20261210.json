@@ -344,26 +344,31 @@
       "arabic": "دَاءٌ",
       "meaning_ar": "مَرَضٌ يُصِيبُ الْإِنْسَانَ أَوِ الْحَيَوَانَ أَوِ النَّبَاتَ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «د و ء». جَمْعُهُ «أَدْوَاءٌ» عَلَى «أَفْعَالٍ»."
+        "اِسْمٌ مُذَكَّرٌ أَجْوَفُ وَاوِيٌّ مَهْمُوزُ اللَّامِ، عَلَى «فَعَلٍ» مِنْ «د و أ» قَبْلَ الْإِعْلَالِ. الْمُثَنَّى «دَاءَانِ» وَ«دَاءَيْنِ»، وَالْجَمْعُ «أَدْوَاءٌ»."
       ],
       "examples_ar": [
+        "تَحَدَّثَ الطَّبِيبُ عَنْ دَاءٍ نَادِرٍ.",
         "ذَكَرَ الْبَاحِثُ دَاءً يُصِيبُ النَّبَاتَ."
       ],
-      "usage_note_ar": "«دَاءً» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يُصِيبُ النَّبَاتَ» نَعْتٌ لَهُ. وَالدَّاءُ هُوَ الْمَرَضُ، أَمَّا الدَّوَاءُ فَهُوَ مَا يُسْتَعْمَلُ لِلْمُعَالَجَةِ.",
+      "usage_note_ar": "«دَاءٍ» فِي الْمِثَالِ مَجْرُورٌ بِـ«عَنْ»، وَ«نَادِرٍ» نَعْتُهُ، وَ«دَاءً» مَفْعُولٌ بِهِ فِي مِثَالِ الْبَاحِثِ. لَا تُخْلَطُ «دَاءٌ» بِـ«دَوَاءٍ»؛ فَالْأُولَى لِلْمَرَضِ، وَالثَّانِيَةُ لِمَا يُتَدَاوَى بِهِ.",
       "collocations": [
         "دَاءٌ مُزْمِنٌ",
-        "دَاءٌ عُضَالٌ"
+        "دَاءٌ عُضَالٌ",
+        "دَاءٌ يُصِيبُ النَّبَاتَ",
+        "أَدْوَاءٌ مُخْتَلِفَةٌ"
       ],
       "synonyms": [
-        "مَرَضٌ",
-        "عِلَّةٌ: فِي مَعْنَى الْمَرَضِ."
+        "مَرَضٌ: فِي دَلَالَتِهِ الصِّحِّيَّةِ."
       ],
       "antonyms": [
-        "صِحَّةٌ: مُقَابِلٌ سِيَاقِيٌّ فِي وَصْفِ حَالِ الْبَدَنِ."
+        "صِحَّةٌ: مُقَابِلٌ سِيَاقِيٌّ لِحَالِ الْمَرَضِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَرَضٌ يُصِيبُ كَائِنًا حَيًّا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -400,9 +405,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدّاءُ"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدّاءُ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دوأ",
+        "https://www.islamweb.net/ar/library/content/122/2827/دوأ",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=8830"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "printed_headword": "دَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "hadith_reference": "صحيح البخاري 5688",
+        "printed_witness_note_ar": "ذُكِرَ الشَّاهِدُ فِي الْمَطْبُوعِ بِلَفْظِ «الْمَوْتِ»، وَفِي مَتْنِ صَحِيحِ الْبُخَارِيِّ «السَّامَ». لَمْ يُنْقَلِ الْمِثَالُ الطِّبِّيُّ إِلَى الْبِطَاقَةِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v3u04_024",

@@ -786,24 +786,66 @@
     {
       "id": "editorial_verbs_nature_20261025_018",
       "arabic": "دَارَ",
-      "meaning_ar": "تَحَرَّكَ حَوْلَ نُقْطَةٍ أَوْ مِحْوَرٍ أَوْ مَكَانٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَحَرَّكَ حَوْلَ نُقْطَةٍ أَوْ مِحْوَرٍ أَوْ مَكَانٍ.",
+      "additional_meanings_ar": [
+        "طَافَ حَوْلَ شَيْءٍ أَوْ تَحَرَّكَ حَوْلَ مِحْوَرٍ.",
+        "عَمِلَ وَاشْتَغَلَ، وَيُقَالُ لِلْمُحَرِّكِ.",
+        "فِي مِثَالِ اللَّفِّ وَرَدَ الْمَزِيدُ «أَدَارَ الشَّيْءَ حَوْلَ غَيْرِهِ»."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَدُورُ"
+        "فِعْلٌ أَجْوَفُ وَاوِيٌّ مِنْ «د و ر». الْمُضَارِعُ «يَدُورُ»، وَالْأَمْرُ «دُرْ»، وَالْمَصْدَرُ «دَوْرٌ» وَ«دَوَرَانٌ»، وَاسْمُ الْفَاعِلِ «دَائِرٌ». وَ«أَدَارَ» فِعْلٌ مَزِيدٌ مُتَعَدٍّ."
       ],
       "collocations": [
-        "دَارَ حَوْلَ الْبَيْتِ"
+        "دَارَ حَوْلَ الْبَيْتِ",
+        "دَارَ حَوْلَ الْمِحْوَرِ",
+        "دَارَ الْمُحَرِّكُ",
+        "دَوَرَانُ الْعَجَلَةِ"
       ],
       "examples_ar": [
+        "دَارَ مُحَرِّكُ السَّيَّارَةِ.",
         "دَارَتِ الْعَجَلَةُ بِسُرْعَةٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِحُدُوثِ حِوَارٍ أَوْ جَدَلٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُحَرِّكُ» فَاعِلٌ وَهُوَ مُضَافٌ. وَفِي مِثَالَيِ الْكَوْكَبِ وَالْعَجَلَةِ «حَوْلَ» ظَرْفٌ وَهُوَ مُضَافٌ. وَجَاءَ مِثَالُ اللَّفِّ فِي الْمَطْبُوعِ بِصِيغَةِ «أَدَارَ»، لَا «دَارَ».",
+      "synonyms": [
+        "طَافَ: فِي الدَّوَرَانِ حَوْلَ الشَّيْءِ.",
+        "اِشْتَغَلَ: فِي عَمَلِ الْمُحَرِّكِ."
+      ],
+      "antonyms": [
+        "تَوَقَّفَ: فِي مُقَابَلَةِ حَرَكَةِ الْمُحَرِّكِ أَوْ عَمَلِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "printed_headword": "دَارَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true,
+        "printed_derived_example_only": "أَدَارَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 138,
+        "pdf_page": 142,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_019",
