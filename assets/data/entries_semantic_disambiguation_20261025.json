@@ -56,23 +56,31 @@
     {
       "id": "semantic_polysemy_20261025_002",
       "arabic": "رَأْسٌ",
-      "meaning_ar": "الْجُزْءُ الْأَعْلَى مِنْ جِسْمِ الْإِنْسَانِ وَفِيهِ الدِّمَاغُ.",
+      "meaning_ar": "الْجُزْءُ الْأَعْلَى مِنْ جِسْمِ الْإِنْسَانِ وَفِيهِ الدِّمَاغُ.",
       "additional_meanings_ar": [
-        "أَعْلَى شَيْءٍ أَوْ مُقَدَّمَتُهُ."
+        "أَعْلَى شَيْءٍ أَوْ مُقَدَّمَتُهُ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنَ «ر أ س» عَلَى وَزْنِ «فَعْلٍ». الْمُثَنَّى «رَأْسَانِ» وَ«رَأْسَيْنِ»، وَالْجَمْعُ «رُؤُوسٌ» وَ«أَرْؤُسٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ر أ س». الْمُثَنَّى «رَأْسَانِ» وَ«رَأْسَيْنِ»، وَالْجَمْعُ «رُؤُوسٌ» عَلَى «فُعُولٍ» وَ«أَرْؤُسٌ» عَلَى «أَفْعُلٍ»."
       ],
       "collocations": [
-        "رَأْسُ الْجَبَلِ"
+        "رَأْسُ الْجَبَلِ",
+        "رَأْسُ الْإِنْسَانِ"
       ],
       "examples_ar": [
+        "رَأْسُ الْإِنْسَانِ يَخْتَلِفُ عَنْ رَأْسِ الْحَيَوَانِ.",
+        "صَعِدَ الرَّجُلُ إِلَى رَأْسِ الْجَبَلِ.",
+        "وَأَخَذَ بِرَأْسِ أَخِيهِ يَجُرُّهُ إِلَيْهِ.",
         "وَقَفَ الْمُتَسَلِّقُ عِنْدَ رَأْسِ الْجَبَلِ.",
         "غَطَّى الْمُسَافِرُ رَأْسَهُ بِقُبَّعَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "رَأْسُ الْإِنْسَانِ جُزْءٌ مِنَ الْجِسْمِ، أَمَّا رَأْسُ الْجَبَلِ فَهُوَ أَعْلَاهُ.",
+      "synonyms": [
+        "قِمَّةٌ: فِي «رَأْسِ الْجَبَلِ» وَنَحْوِهِ، لَا فِي عُضْوِ الْجِسْمِ."
+      ],
+      "antonyms": [
+        "أَسْفَلُ الْجَبَلِ: مُقَابِلٌ مَكَانِيٌّ فِي سِيَاقِ الْجَبَلِ فَقَطْ."
+      ],
+      "usage_note_ar": "«رَأْسُ» مُبْتَدَأٌ فِي مِثَالِ الْإِنْسَانِ. وَ«رَأْسِ» مَجْرُورٌ بِـ«عَنْ» أَوْ «إِلَى» أَوِ الْبَاءِ فِي أَمْثِلَةِ الْكِتَابِ، وَ«أَخِيهِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَفِي الْمِثَالَيْنِ التَّعْلِيمِيَّيْنِ «رَأْسِ» مُضَافٌ إِلَيْهِ بَعْدَ «عِنْدَ»، وَ«رَأْسَهُ» مَفْعُولٌ بِهِ لِـ«غَطَّى». وَ«رُؤُوسٌ» لَا «رُؤَسَاءُ» جَمْعُ هَذَا الِاسْمِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -93,10 +101,42 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأس"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأس",
+        "https://quran.com/7/150"
       ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "رَأْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:150"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_003",

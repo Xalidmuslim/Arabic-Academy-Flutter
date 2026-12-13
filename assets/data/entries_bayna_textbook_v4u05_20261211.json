@@ -487,14 +487,14 @@
       "arabic": "رُؤَسَاءُ",
       "meaning_ar": "أَشْخَاصٌ يَتَوَلَّوْنَ قِيَادَةَ جَمَاعَاتٍ أَوْ إِدَارَةَ مُؤَسَّسَاتٍ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ» لِـ«رَئِيسٍ»، مِنْ «ر أ س». وَالْمُؤَنَّثُ «رَئِيسَةٌ». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ» لِـ«رَئِيسٍ»، مِنْ «ر أ س». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ؛ فَيُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ بِـ«أَلْ»."
       ],
       "synonyms": [
-        "قَادَةٌ: لِمَنْ يَتَوَلَّوْنَ الْقِيَادَةَ.",
-        "مُدِيرُونَ: فِي إِدَارَةِ الْمَدَارِسِ وَنَحْوِهَا."
+        "قَادَةٌ: فِي الْقِيَادَةِ.",
+        "مُدِيرُونَ: فِي إِدَارَةِ الْمُؤَسَّسَاتِ."
       ],
       "antonyms": [
-        "مَرْؤُوسُونَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْعَلَاقَةِ الْإِدَارِيَّةِ."
+        "مَرْؤُوسُونَ: مُقَابِلٌ فِي عِلَاقَةِ الرِّئَاسَةِ."
       ],
       "collocations": [
         "رُؤَسَاءُ الْمَدَارِسِ",
@@ -504,7 +504,7 @@
         "اجْتَمَعَ رُؤَسَاءُ الْأَقْسَامِ فِي الْقَاعَةِ.",
         "تَحَدَّثْتُ مَعَ رُؤَسَاءَ مِنْ مَدَارِسَ مُخْتَلِفَةٍ."
       ],
-      "usage_note_ar": "«رُؤَسَاءُ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«الْأَقْسَامِ» مُضَافٌ إِلَيْهِ. وَ«رُؤَسَاءَ» فِي الثَّانِي مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِهِ مِنَ الصَّرْفِ. «رُؤَسَاءُ» جَمْعُ «رَئِيسٍ»، أَمَّا «رُؤُوسٌ» فَجَمْعُ «رَأْسٍ».",
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «رُؤَسَاءُ» فَاعِلٌ، وَ«الْأَقْسَامِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «رُؤَسَاءَ» مُضَافٌ إِلَيْهِ بَعْدَ «مَعَ»، مَجْرُورٌ بِالْفَتْحَةِ. «رُؤَسَاءُ» جَمْعُ «رَئِيسٍ»، وَ«رُؤُوسٌ» جَمْعُ «رَأْسٍ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -545,9 +545,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "رُؤَسَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَئِيسٌ",
+        "cross_reference_printed_page": 149
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u05_022",
