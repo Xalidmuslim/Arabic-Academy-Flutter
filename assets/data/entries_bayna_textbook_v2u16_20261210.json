@@ -803,25 +803,35 @@
       "arabic": "ذَنْبٌ",
       "meaning_ar": "فِعْلٌ خَاطِئٌ يُلَامُ فَاعِلُهُ عَلَيْهِ. وَيُسْتَعْمَلُ فِي الْمَعْصِيَةِ وَفِي مَسْؤُولِيَّةِ الْمَرْءِ عَنِ الْخَطَأِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ذ ن ب». الْجَمْعُ «ذُنُوبٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ذ ن ب». الْمُثَنَّى «ذَنْبَانِ، ذَنْبَيْنِ»، وَالْجَمْعُ «ذُنُوبٌ»."
       ],
       "examples_ar": [
+        "أَسْتَغْفِرُ اللَّهَ مِنْ ذُنُوبِي جَمِيعِهَا؛ صَغِيرِهَا وَكَبِيرِهَا.",
+        "غَافِرِ الذَّنْبِ وَقَابِلِ التَّوْبِ شَدِيدِ الْعِقَابِ.",
+        "إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا.",
         "لَا ذَنْبَ لِلْوَلَدِ فِي هَذَا الْخَطَإِ."
       ],
-      "usage_note_ar": "«ذَنْبَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَ«لِلْوَلَدِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ. وَ«ذَنَبٌ» بِفَتْحِ النُّونِ هُوَ الذَّيْلُ.",
+      "usage_note_ar": "فِي «غَافِرِ الذَّنْبِ» «الذَّنْبِ» مُضَافٌ إِلَيْهِ، وَفِي «يَغْفِرُ الذُّنُوبَ» «الذُّنُوبَ» مَفْعُولٌ بِهِ. وَفِي «مِنْ ذُنُوبِي جَمِيعِهَا» «جَمِيعِهَا» تَوْكِيدٌ مَجْرُورٌ. وَ«صَغِيرِهَا» بَدَلٌ مَجْرُورٌ، وَ«كَبِيرِهَا» مَعْطُوفٌ عَلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «ذَنْبَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَ«لِلْوَلَدِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ. لَا يُخْلَطُ «ذَنْبٌ» بِالسُّكُونِ بِـ«ذَنَبٍ» بِالْفَتْحِ لِلذَّيْلِ.",
       "collocations": [
         "لَا ذَنْبَ لَهُ",
-        "غُفْرَانُ الذَّنْبِ"
+        "غُفْرَانُ الذَّنْبِ",
+        "مَغْفِرَةُ الذُّنُوبِ"
       ],
       "synonyms": [
-        "إِثْمٌ، مَعْصِيَةٌ: فِي مُخَالَفَةِ مَا أَمَرَ اللَّهُ بِهِ."
+        "إِثْمٌ، مَعْصِيَةٌ: فِي سِيَاقِ الْمُخَالَفَةِ الدِّينِيَّةِ."
       ],
       "antonyms": [
+        "طَاعَةٌ: تُقَابِلُ الْمَعْصِيَةَ فِي السِّيَاقِ الدِّينِيِّ، لَا مُسَاءَلَةَ الشَّخْصِ عَنْ خَطَإٍ.",
         "حَسَنَةٌ: فِي مُقَابَلَةِ السَّيِّئَةِ فِي عَمَلِ الْمَرْءِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَعْصِيَةٌ أَوْ إِثْمٌ، وَهُوَ الْمَعْنَى الْمَطْبُوعُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -858,9 +868,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=201",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذنب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذنب",
+        "https://quran.com/40/3",
+        "https://quran.com/39/53"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 148,
+        "pdf_page": 152,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ذَنْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "40:3",
+        "additional_quran_reference": "39:53"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 148,
+        "pdf_page": 152,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_029",

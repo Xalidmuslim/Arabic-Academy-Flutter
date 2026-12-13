@@ -1059,6 +1059,13 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura41-aya33.html",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura40-aya60.html",
                 ])
+            elif e["id"] == "editorial_verbs_social_20261025_013":
+                provenance = e["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (148, 152, "right_top"))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذمم",
+                    "https://islamweb.net/ar/library/content/122/2955/ذمم",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
