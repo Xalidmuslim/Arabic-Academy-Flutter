@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print157_20261214_008",
+      "arabic": "رَفَّ",
+      "meaning_ar": "تَحَرَّكَ وَاهْتَزَّ، وَيُقَالُ لِجَنَاحَيِ الطَّائِرِ عِنْدَ حَرَكَتِهِمَا.",
+      "additional_meanings_ar": [
+        "يُقَالُ أَيْضًا فِي اضْطِرَابِ جَفْنِ الْعَيْنِ أَوِ الْحَاجِبِ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ر ف ف». الْمَاضِي «رَفَّ»، وَالْمُضَارِعُ «يَرِفُّ»، وَالْمَصْدَرُ «رَفٌّ» وَ«رَفِيفٌ». وَيَجِيءُ الْأَمْرُ قِيَاسًا «رِفَّ» بِالْإِدْغَامِ أَوْ «اِرْفِفْ» بِفَكِّهِ، وَاسْمُ الْفَاعِلِ «رَافٌّ» قِيَاسًا.",
+        "فِعْلٌ لَازِمٌ فِي مَعْنَى الِاهْتِزَازِ. يُقَالُ «رَفَّ جَنَاحُ الطَّائِرِ»، وَبِالْمُثَنَّى «رَفَّ جَنَاحَا الطَّائِرِ». وَلَا مَفْعُولَ بِهِ فِي هٰذَا الِاسْتِعْمَالِ."
+      ],
+      "synonyms": [
+        "اِهْتَزَّ: عِنْدَ تَكَرُّرِ الْحَرَكَةِ.",
+        "رَفْرَفَ: فِي حَرَكَةِ الْجَنَاحِ."
+      ],
+      "antonyms": [
+        "سَكَنَ: فِي مُقَابَلَةِ الِاهْتِزَازِ فَقَطْ."
+      ],
+      "collocations": [
+        "رَفَّ جَنَاحُ الطَّائِرِ",
+        "رَفَّ جَفْنُ الْعَيْنِ"
+      ],
+      "examples_ar": [
+        "يَرِفُّ جَنَاحَا الطَّائِرِ.",
+        "رَفَّ جَفْنُ عَيْنِهِ ثُمَّ سَكَنَ."
+      ],
+      "usage_note_ar": "فِي «يَرِفُّ جَنَاحَا الطَّائِرِ»، «جَنَاحَا» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَحُذِفَتْ نُونُهُ لِلْإِضَافَةِ؛ فَلَيْسَ مَفْعُولًا بِهِ. وَفِي الْمِثَالِ الثَّانِي «جَفْنُ» فَاعِلٌ، وَ«عَيْنِ» مُضَافٌ إِلَيْهِ. لَا تَخْلِطْ بَيْنَ الْفِعْلِ «رَفَّ» وَالِاسْمِ «رَفٌّ» الَّذِي تُوضَعُ عَلَيْهِ الْكُتُبُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "left",
+        "print_segment": "left_end",
+        "printed_headword": "رَفَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَرِفُّ",
+        "printed_masdars": [
+          "رَفًّا",
+          "رَفِيفًا"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "left",
+        "print_segment": "left_end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/رَفَّ?exact_search=true",
+        "https://islamweb.net/ar/library/content/122/3229/رفف"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_left_end_editorial",
+      "additional_meaning_evidence": [
+        {
+          "type": "independent_source_not_in_printed_headword",
+          "source": "https://www.arabicacademy.gov.eg/ar/محرك-البحث/رَفَّ?exact_search=true",
+          "locator": "المعجم الوسيط، رَفَّ، باب فَعَلَ يَفْعِلُ"
+        }
+      ]
+    }
+  ]
+}
