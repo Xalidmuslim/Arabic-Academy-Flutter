@@ -1117,7 +1117,7 @@
       "arabic": "رِضْوَانٌ",
       "meaning_ar": "الرِّضَا؛ وَيُسْتَعْمَلُ كَثِيرًا مَعَ اسْمِ اللَّهِ، كَمَا فِي الدُّعَاءِ بِرِضْوَانِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعْلَانٍ» لِـ«رَضِيَ / يَرْضَى» مِنْ «ر ض ي». وَرُوِيَ ضَمُّ الرَّاءِ أَيْضًا، وَالْكَسْرُ هُوَ الْمُوَافِقُ لِضَبْطِ الدَّرْسِ."
+        "مَصْدَرٌ مُذَكَّرٌ لِـ«رَضِيَ يَرْضَى» عَلَى «فِعْلَانٍ»، وَجَاءَ «رُضْوَانٌ» بِضَمِّ الرَّاءِ. «الْوَسِيطُ» يَضَعُهُ فِي مَادَّةِ «ر ض و»، وَ«لِسَانُ الْعَرَبِ» فِي «رَضِيَ»."
       ],
       "synonyms": [
         "رِضًا: فِي أَصْلِ الْمَعْنَى."
@@ -1127,13 +1127,14 @@
       ],
       "collocations": [
         "رِضْوَانُ اللَّهِ",
-        "طَلَبُ رِضْوَانِ اللَّهِ"
+        "طَلَبُ رِضْوَانِ اللَّهِ",
+        "اِبْتِغَاءُ الرِّضْوَانِ"
       ],
       "examples_ar": [
         "يَبْتَغِي الْمُؤْمِنُ رِضْوَانَ اللَّهِ.",
         "يَرْجُو الْمُؤْمِنُ أَنْ يَفُوزَ بِرِضْوَانِ رَبِّهِ."
       ],
-      "usage_note_ar": "«رِضْوَانَ» فِي الْأَوَّلِ مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«رِضْوَانِ» مَجْرُورٌ بِالْبَاءِ فِي الثَّانِي. وَفِي التَّرْكِيبَيْنِ يَأْتِي بَعْدَهُ مُضَافٌ إِلَيْهِ.",
+      "usage_note_ar": "الْكَسْرُ هُوَ الْوَارِدُ فِي هٰذَا الْمَوْضِعِ وَفِي الدَّرْسِ، وَالضَّمُّ لُغَةٌ مَنْقُولَةٌ. «رِضْوَانَ» فِي الْمِثَالِ الْأَوَّلِ مَفْعُولٌ بِهِ، وَ«رِضْوَانِ» مَجْرُورٌ بِالْبَاءِ فِي الثَّانِي. وَفِي التَّرْكِيبَيْنِ يَأْتِي بَعْدَهُ مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1171,13 +1172,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://islamweb.net/ar/library/content/122/3173/رضي",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya72.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya72.html",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رضو"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رِضْوَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَضِيَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_036",
