@@ -925,6 +925,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رذذ",
                             "https://www.islamweb.net/ar/library/content/122/3106/رذذ",
                         ])
+                    elif entry["id"] == "ind_noun_transport_20261026_015":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (156, 160))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصف', 'https://www.islamarchive.cc/maagem?search=رصف'])
+                    elif entry["id"] == "ind_noun_commerce_20261026_061":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (156, 160))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصد'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

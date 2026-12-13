@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print156_20261214_005",
+      "arabic": "رَصِينٌ",
+      "meaning_ar": "وَقُورٌ مُتَّزِنٌ فِي خُلُقِهِ أَوْ كَلَامِهِ.",
+      "additional_meanings_ar": [
+        "ثَابِتٌ مُحْكَمٌ؛ وَيُوصَفُ بِهِ الْبِنَاءُ.",
+        "مُحْكَمٌ فِي صِيَاغَتِهِ وَمَعْنَاهُ؛ وَيُوصَفُ بِهِ الرَّأْيُ أَوِ الْكَلَامُ."
+      ],
+      "grammar": [
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «رَصُنَ» وَجَذْرُهَا «ر ص ن». الْمُؤَنَّثُ «رَصِينَةٌ»، وَجَمْعُ التَّكْسِيرِ «رِصَانٌ» عَلَى «فِعَالٍ»."
+      ],
+      "synonyms": [
+        "رَزِينٌ وَوَقُورٌ: فِي وَصْفِ النَّاسِ.",
+        "مُحْكَمٌ وَثَابِتٌ: فِي وَصْفِ الْبِنَاءِ."
+      ],
+      "antonyms": [
+        "طَائِشٌ: فِي وَصْفِ السُّلُوكِ.",
+        "وَاهٍ: مُقَابِلٌ سِيَاقِيٌّ فِي وَصْفِ الْبِنَاءِ."
+      ],
+      "collocations": [
+        "رَأْيٌ رَصِينٌ",
+        "كَلَامٌ رَصِينٌ"
+      ],
+      "examples_ar": [
+        "هٰذَا رَجُلٌ رَصِينٌ فِي خُلُقِهِ وَكَلَامِهِ.",
+        "قَدَّمَتِ الْبَاحِثَةُ حُجَّةً رَصِينَةً."
+      ],
+      "usage_note_ar": "يَدُلُّ «رَصِينٌ» فِي وَصْفِ الْإِنْسَانِ عَلَى الْوَقَارِ، وَفِي وَصْفِ الرَّأْيِ عَلَى الْإِحْكَامِ؛ فَلَا تُحْمَلُ الْكَلِمَةُ عَلَى مَعْنًى وَاحِدٍ فِي كُلِّ سِيَاقٍ. «رَصِينٌ» فِي الْمِثَالِ الْمَطْبُوعِ نَعْتٌ مَرْفُوعٌ لِـ«رَجُلٌ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "printed_headword": "رَصِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "رِصَانٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصن",
+        "https://islamweb.net/ar/library/content/122/3161/رصن",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=رصن",
+        "https://mc.dlib.nyu.edu/files/books/auc_aco000956/auc_aco000956_hi.pdf#page=166"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page156_right_middle_lower_editorial"
+    }
+  ]
+}

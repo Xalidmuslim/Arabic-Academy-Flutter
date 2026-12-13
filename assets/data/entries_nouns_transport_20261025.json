@@ -369,24 +369,62 @@
     {
       "id": "ind_noun_transport_20261026_015",
       "arabic": "رَصِيفٌ",
-      "meaning_ar": "جُزْءٌ مُرْتَفِعٌ بِجَانِبِ الطَّرِيقِ أَوِ السِّكَّةِ لِسَيْرِ النَّاسِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ مُرْتَفِعٌ بِجَانِبِ الطَّرِيقِ أَوِ السِّكَّةِ لِسَيْرِ النَّاسِ.",
+      "additional_meanings_ar": [
+        "جَانِبٌ مِنَ الطَّرِيقِ مُخَصَّصٌ لِسَيْرِ الْمُشَاةِ دُونَ السَّيَّارَاتِ.",
+        "مَمَرٌّ بِجَانِبِ سِكَّةِ الْقِطَارِ فِي الْمَحَطَّةِ، يَسْتَعْمِلُهُ الرُّكَّابُ عِنْدَ الصُّعُودِ وَالنُّزُولِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَرْصِفَةٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ر ص ف» عَلَى «فَعِيلٍ»، وَجَمْعُ تَكْسِيرِهِ «أَرْصِفَةٌ» عَلَى «أَفْعِلَةٍ»."
       ],
       "collocations": [
-        "رَصِيفُ الْمَحَطَّةِ"
+        "رَصِيفُ الْمَحَطَّةِ",
+        "رَصِيفُ الشَّارِعِ"
       ],
       "examples_ar": [
-        "وَقَفَ الْمُسَافِرُ عَلَى الرَّصِيفِ."
+        "اِمْشِ عَلَى الرَّصِيفِ، وَابْتَعِدْ عَنْ طَرِيقِ السَّيَّارَاتِ.",
+        "وَقَفَ الْمُسَافِرُ عَلَى الرَّصِيفِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ مَعْنَاهُ بِسِيَاقِ الطَّرِيقِ أَوِ الْقِطَارِ.",
-      "synonyms": [],
+      "usage_note_ar": "يَتَبَيَّنُ الْمَعْنَى بِالْإِضَافَةِ: «رَصِيفُ الشَّارِعِ» لِلْمُشَاةِ، وَ«رَصِيفُ الْمَحَطَّةِ» لِلرُّكَّابِ. حُذِفَ حَرْفُ الْعِلَّةِ مِنْ آخِرِ الْأَمْرِ «اِمْشِ».",
+      "synonyms": [
+        "مَمَرُّ الْمُشَاةِ: تَقْرِيبٌ إِذَا كَانَ الْمَمَرُّ بِجَانِبِ الطَّرِيقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصف",
+        "https://www.islamarchive.cc/maagem?search=رصف"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "printed_headword": "رَصِيفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "أَرْصِفَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_transport_20261026_016",

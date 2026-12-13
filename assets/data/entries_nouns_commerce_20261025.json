@@ -1570,24 +1570,59 @@
     {
       "id": "ind_noun_commerce_20261026_061",
       "arabic": "رَصِيدٌ",
-      "meaning_ar": "الْمَبْلَغُ الْمُتَبَقِّي فِي حِسَابٍ بَعْدَ الْمُعَامَلَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "الْمَبْلَغُ الْمُتَبَقِّي فِي حِسَابٍ بَعْدَ الْمُعَامَلَاتِ.",
+      "additional_meanings_ar": [
+        "مَجْمُوعُ مَا لِلشَّخْصِ مِنْ مَالٍ أَوْ نَحْوِهِ فِي حِسَابِهِ عِنْدَ الْمَصْرِفِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَرْصِدَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ر ص د»، وَجَمْعُ التَّكْسِيرِ «أَرْصِدَةٌ» عَلَى «أَفْعِلَةٍ»."
       ],
       "collocations": [
-        "رَصِيدُ الْحِسَابِ"
+        "رَصِيدُ الْحِسَابِ",
+        "رَصِيدٌ فِي الْمَصْرِفِ",
+        "رَصِيدُ الْهَاتِفِ"
       ],
       "examples_ar": [
-        "تَحَقَّقَ الْمُوَظَّفُ مِنَ الرَّصِيدِ."
+        "مَا رَصِيدُكَ فِي الْمَصْرِفِ؟",
+        "تَحَقَّقَ الْمُوَظَّفُ مِنَ الرَّصِيدِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِرَصِيدِ الْهَاتِفِ.",
+      "usage_note_ar": "يُشِيرُ «الرَّصِيدُ» إِلَى الْمَبْلَغِ أَوِ الْقِيمَةِ الْمَوْجُودَةِ، لَا إِلَى الْحِسَابِ نَفْسِهِ. فِي السُّؤَالِ الْمَطْبُوعِ «مَا» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعِ خَبَرٍ مُقَدَّمٍ، وَ«رَصِيدُكَ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ إِلَى الْكَافِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصد"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "printed_headword": "رَصِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "أَرْصِدَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_commerce_20261026_062",

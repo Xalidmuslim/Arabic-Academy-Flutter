@@ -1560,24 +1560,70 @@
     {
       "id": "editorial_astronomy_20261025_058",
       "arabic": "رَصَدَ",
-      "meaning_ar": "تَابَعَ شَيْئًا بِدِقَّةٍ لِيَسْجُلَ حَرَكَتَهُ وَتَغَيُّرَاتِهِ. وَيُسْتَعْمَلُ فِي مَجَالِ الْعِلْمِ وَالتَّعَلُّمِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَابَعَ شَيْئًا بِدِقَّةٍ لِيُسَجِّلَ حَرَكَتَهُ وَتَغَيُّرَاتِهِ. وَيُسْتَعْمَلُ فِي مَجَالِ الْعِلْمِ وَالتَّعَلُّمِ.",
+      "additional_meanings_ar": [
+        "رَاقَبَ شَيْئًا أَوْ تَتَبَّعَ حَرَكَتَهُ وَتَغَيُّرَهُ.",
+        "أَثْبَتَ الْمَعْلُومَاتِ أَوْ دَوَّنَهَا فِي سِجِلٍّ.",
+        "وَقَفَ لَهُ أَوْ قَعَدَ يَنْتَظِرُهُ وَيُرَاقِبُهُ."
+      ],
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَرْصُدُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ر ص د» عَلَى «فَعَلَ يَفْعُلُ»: الْمَاضِي «رَصَدَ»، وَالْمُضَارِعُ «يَرْصُدُ»، وَالْمَصْدَرُ «رَصْدٌ»؛ وَوَرَدَ «رَصَدًا» فِي مَعْنَى التَّرَقُّبِ. الْأَمْرُ «اُرْصُدْ»، وَاسْمُ الْفَاعِلِ «رَاصِدٌ»، وَاسْمُ الْمَفْعُولِ «مَرْصُودٌ»."
       ],
       "collocations": [
-        "رَصَدَ الْكَوْكَبَ"
+        "رَصَدَ الْكَوْكَبَ",
+        "رَصَدَ النَّجْمَ",
+        "رَصَدَ الدَّرَجَةَ"
       ],
       "examples_ar": [
-        "رَصَدَ الْعَالِمُ الْكَوْكَبَ فِي اللَّيْلِ."
+        "رَصَدَ الْمُدِيرُ حَرَكَاتِ طُلَّابِهِ.",
+        "رَصَدَ الْمُعَلِّمُ الدَّرَجَاتِ فِي السِّجِلِّ.",
+        "رَصَدَ الْعَالِمُ الْكَوْكَبَ فِي اللَّيْلِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِرَصْدِ الْفَلَكِ وَالطَّقْسِ وَالْأَحْدَاثِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "تَدُلُّ هٰذِهِ الصِّيغَةُ عَلَى الْمُرَاقَبَةِ أَوِ التَّدْوِينِ بِحَسَبِ الْمَفْعُولِ، أَمَّا «أَرْصَدَ مَبْلَغًا لِلْمَشْرُوعِ» فَمَعْنَاهُ أَعَدَّهُ لَهُ. فِي الْمِثَالِ الْمَطْبُوعِ «حَرَكَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ؛ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ.",
+      "synonyms": [
+        "رَاقَبَ: فِي التَّتَبُّعِ.",
+        "دَوَّنَ: فِي تَسْجِيلِ الْمَعْلُومَاتِ.",
+        "تَرَقَّبَ: فِي الِانْتِظَارِ."
+      ],
+      "antonyms": [
+        "أَغْفَلَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمُتَابَعَةِ، لَا فِي جَمِيعِ الْمَعَانِي."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سجل"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "printed_headword": "رَصَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_masdar": "رَصْدًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_middle_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_astronomy_20261025_059",
