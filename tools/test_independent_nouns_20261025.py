@@ -756,6 +756,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_transport_20261026_072":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (110, 114))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدث"])
+                    elif entry["id"] in {
+                        "ind_noun_education_20261025_036", "ind_noun_technology_20261026_001", "ind_noun_transport_20261026_004",
+                    }:
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (111, 115))
+                        expected_root = {
+                            "ind_noun_education_20261025_036": "حشي",
+                            "ind_noun_technology_20261026_001": "حسب",
+                            "ind_noun_transport_20261026_004": "حفل",
+                        }[entry["id"]]
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + expected_root])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

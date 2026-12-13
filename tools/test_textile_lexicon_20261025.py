@@ -148,6 +148,9 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جورب",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الجورب",
                 ])
+            elif e["id"] == "editorial_textiles_20261025_019":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (111, 115))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حشي"])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)

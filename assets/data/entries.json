@@ -9712,19 +9712,25 @@
     {
       "id": "l1u4_004",
       "arabic": "حَافِلَةٌ",
-      "meaning_ar": "سَيَّارَةٌ كَبِيرَةٌ تَحْمِلُ عَدَدًا كَبِيرًا مِنَ الرُّكَّابِ.",
+      "meaning_ar": "سَيَّارَةٌ كَبِيرَةٌ تَحْمِلُ عَدَدًا كَبِيرًا مِنَ الرُّكَّابِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَافِلَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ»، مِنْ «ح ف ل». مُثَنَّاهُ «حَافِلَتَانِ»، وَالْجَمْعُ «حَافِلَاتٌ»."
       ],
       "collocations": [
+        "رُكُوبُ الْحَافِلَةِ",
+        "مَحَطَّةُ الْحَافِلَاتِ",
         "حَافِلَةُ الْمَدْرَسَةِ"
       ],
       "examples_ar": [
-        "أَرْكَبُ الْحَافِلَةَ كُلَّ صَبَاحٍ."
+        "أَرْكَبُ الْحَافِلَةَ مِنْ بَيْتِي إِلَى عَمَلِي كُلَّ يَوْمٍ.",
+        "وَصَلَتِ الْحَافِلَةُ إِلَى الْمَحَطَّةِ.",
+        "أَرْكَبُ الْحَافِلَةَ كُلَّ صَبَاحٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أُوتُوبِيسٌ: لَفْظٌ دَخِيلٌ يُطْلَقُ عَلَى هَذِهِ الْمَرْكَبَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْحَافِلَةُ» فَاعِلٌ فِي مِثَالِ الْوُصُولِ وَ«الْحَافِلَةَ» مَفْعُولٌ بِهِ فِي أَمْثِلَةِ الرُّكُوبِ. «كُلَّ» ظَرْفُ زَمَانٍ فِي «كُلَّ يَوْمٍ» وَ«كُلَّ صَبَاحٍ». وَ«حَافِلَةٌ» اسْمٌ لِمَرْكَبَةٍ هُنَا، لَا نَعْتٌ بِمَعْنَى «مَمْلُوءَةٌ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -9755,9 +9761,34 @@
       ],
       "source_group": "book1_chapter4_secondary",
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفل",
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 111,
+        "pdf_page": 115,
+        "printed_headword": "حَافِلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 111,
+        "pdf_page": 115,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -15894,26 +15925,29 @@
     {
       "id": "l1u7_010",
       "arabic": "حَاسُوبٌ",
-      "meaning_ar": "جِهَازٌ إِلِكْتُرُونِيٌّ نَسْتَخْدِمُهُ لِلْكِتَابَةِ وَالْحِسَابِ وَتَخْزِينِ الْمَعْلُومَاتِ.",
+      "meaning_ar": "جِهَازٌ إِلِكْتُرُونِيٌّ نَسْتَخْدِمُهُ لِلْكِتَابَةِ وَالْحِسَابِ وَتَخْزِينِ الْمَعْلُومَاتِ، وَيُعَالِجُ الْبَيَانَاتِ وَفْقَ تَعْلِيمَاتٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعُولٍ» مِنْ «ح س ب». الْمُفْرَدُ «حَاسُوبٌ»، وَالْجَمْعُ «حَوَاسِيبُ» عَلَى «فَوَاعِيلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَاعُولٍ» مِنْ «ح س ب». الْمُثَنَّى «حَاسُوبَانِ»، وَالْجَمْعُ «حَوَاسِيبُ» عَلَى «فَوَاعِيلَ»."
       ],
       "collocations": [
+        "حَاسُوبٌ مَحْمُولٌ",
         "جِهَازُ الْحَاسُوبِ",
         "شَبَكَةُ حَوَاسِيبَ",
         "شَاشَةُ الْحَاسُوبِ"
       ],
       "examples_ar": [
+        "اشْتَرَيْتُ حَاسُوبًا جَدِيدًا.",
+        "يُعَالِجُ الْحَاسُوبُ الْبَيَانَاتِ.",
         "فَتَحَ الطَّالِبُ مِلَفًّا عَلَى الْحَاسُوبِ.",
         "فِي الْمُخْتَبَرِ حَوَاسِيبُ جَدِيدَةٌ.",
         "نَدْرُسُ الْحَاسُوبَ يَوْمَ الْأَحَدِ.",
         "وَصَلَ الْفَنِّيُّ الْحَوَاسِيبَ بِالشَّبَكَةِ."
       ],
       "synonyms": [
-        "حَاسِبٌ آلِيٌّ: تَسْمِيَةٌ أُخْرَى لِلْجِهَازِ."
+        "حَاسِبٌ آلِيٌّ: اسْمٌ لِلْجِهَازِ فِي هَذَا الْمَعْنَى."
       ],
       "antonyms": [],
-      "usage_note_ar": "نَقُولُ «شَبَكَةُ حَوَاسِيبَ» بِفَتْحَةِ الْجَرِّ، وَ«شَبَكَةُ الْحَوَاسِيبِ» بِالْكَسْرَةِ مَعَ «أَلْ». وَفِي «وَصَلَ الْفَنِّيُّ الْحَوَاسِيبَ» الْجَمْعُ مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«الْحَاسُوبُ» فَاعِلٌ فِي مِثَالِ الْمُعَالَجَةِ. وَ«حَوَاسِيبُ» مُبْتَدَأٌ مُؤَخَّرٌ فِي مِثَالِ الْمُخْتَبَرِ، وَ«جَدِيدَةٌ» نَعْتُهُ عَلَى إِفْرَادِ الْمُؤَنَّثِ. وَ«الْحَوَاسِيبَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّوْصِيلِ. وَفِي «نَدْرُسُ الْحَاسُوبَ» يُرَادُ اسْمُ الْمَادَّةِ، لَا جِهَازٌ مُعَيَّنٌ.",
       "additional_meanings_ar": [
         "اِسْمُ مَادَّةٍ دِرَاسِيَّةٍ يَتَعَلَّمُ فِيهَا الطُّلَّابُ اسْتِخْدَامَ الْحَاسُوبِ أَوْ يَدْرُسُونَ مَبَادِئَ عَمَلِهِ."
       ],
@@ -15961,13 +15995,40 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب",
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الحاسوب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 111,
+        "pdf_page": 115,
+        "printed_headword": "حَاسُوبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 111,
+        "pdf_page": 115,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
