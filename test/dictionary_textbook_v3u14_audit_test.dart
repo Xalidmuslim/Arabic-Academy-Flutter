@@ -354,7 +354,12 @@ void main() {
         expect(ref['printed_headword'], label);
         expect(ref['pdf_lesson_page'], isNull);
         expect(card.grammar.length, greaterThan(1));
-        expect(card.examples, hasLength(2));
+        if (id == 'bayna_textbook_v3u14_043') {
+          expect(card.examples, hasLength(4));
+          expect(card.examples.where((example) => example.contains('ثَوَابُ')), hasLength(1));
+        } else {
+          expect(card.examples, hasLength(2));
+        }
       }
       final originalIngredient = words.singleWhere(
         (w) => w.id == 'editorial_daily_food_20261025_005',
