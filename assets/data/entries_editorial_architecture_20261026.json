@@ -1689,24 +1689,60 @@
     {
       "id": "editorial_architecture_20261026_075",
       "arabic": "حَصًى",
-      "meaning_ar": "قِطَعٌ صَغِيرَةٌ مِنَ الْحِجَارَةِ تُسْتَعْمَلُ فِي الْخَرَسَانَةِ وَالطُّرُقِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قِطَعٌ صَغِيرَةٌ مِنَ الْحِجَارَةِ تُسْتَعْمَلُ فِي الْخَرَسَانَةِ وَالطُّرُقِ.",
+      "additional_meanings_ar": [
+        "صِغَارُ الْحِجَارَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمُ جِنْسٍ جَمْعِيٌّ مَقْصُورٌ. وَوَاحِدَتُهُ «حَصَاةٌ»، وَمِنْ جَمْعِ الْوَاحِدَةِ «حَصَيَاتٌ»."
       ],
       "collocations": [
-        "حَصًى نَظِيفٌ"
+        "حَصًى نَظِيفٌ",
+        "حَصَى الطَّرِيقِ"
       ],
       "examples_ar": [
-        "نَقَلَتِ الشَّاحِنَةُ الْحَصَى إِلَى الْمَوْقِعِ."
+        "رَمَى الْحَاجُّ الْجَمْرَةَ بِسَبْعِ حَصَيَاتٍ.",
+        "وَمَنْ مَسَّ الْحَصَى فَقَدْ لَغَا",
+        "امْتَلَأَ الْمَمَرُّ بِحَصًى صَغِيرٍ.",
+        "نَقَلَتِ الشَّاحِنَةُ الْحَصَى إِلَى الْمَوْقِعِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ حَجْمُهُ بِحَسَبِ الْغَرَضِ.",
-      "synonyms": [],
+      "usage_note_ar": "«حَصًى» اسْمٌ مَجْرُورٌ بِالْبَاءِ وَعَلَامَةُ جَرِّهِ مُقَدَّرَةٌ عَلَى الْأَلِفِ. وَفِي «بِسَبْعِ حَصَيَاتٍ» الْمَعْدُودُ مُؤَنَّثٌ فَلَا تَاءَ فِي «سَبْعٍ».",
+      "synonyms": [
+        "حَصْبَاءُ: فِي الدَّلَالَةِ عَلَى صِغَارِ الْحِجَارَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/حصى",
+        "https://sunnah.com/muslim:857a"
+      ],
       "source_group": "independently_written_arabic_architecture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 119,
+        "pdf_page": 123,
+        "printed_headword": "حَصًى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 119,
+        "pdf_page": 123,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_architecture_20261026_076",

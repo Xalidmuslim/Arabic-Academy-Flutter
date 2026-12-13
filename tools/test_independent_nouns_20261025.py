@@ -793,6 +793,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حشر",
                             "https://animals.sandiegozoo.org/animals/scorpion",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_010":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (119, 123))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حصص'])
+                    elif entry["id"] == "ind_noun_environment_20261026_069":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (119, 123))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/حصى', 'https://sunnah.com/muslim:857a'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

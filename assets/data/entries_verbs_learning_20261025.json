@@ -3457,23 +3457,63 @@
       "id": "editorial_verbs_learning_20261025_097",
       "arabic": "حَضَرَ",
       "meaning_ar": "جَاءَ إِلَى مَكَانٍ أَوْ لِقَاءٍ وَكَانَ مَوْجُودًا فِيهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "قَدِمَ وَأَتَى، أَوْ كَانَ مَوْجُودًا فِي مَوْضِعٍ أَوْ مَجْلِسٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْضُرُ"
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ» مِنْ «ح ض ر». الْمَاضِي «حَضَرَ»، وَالْمُضَارِعُ «يَحْضُرُ»، وَالْمَصْدَرُ «حُضُورٌ»، وَالْفَاعِلُ «حَاضِرٌ». يَرِدُ لَازِمًا أَوْ مُتَعَدِّيًا إِلَى الْمَجْلِسِ وَنَحْوِهِ."
       ],
       "collocations": [
-        "حَضَرَ الدَّرْسَ"
+        "حَضَرَ الدَّرْسَ",
+        "حَضَرَ الْغَائِبُ"
       ],
       "examples_ar": [
-        "حَضَرَتِ الطَّالِبَةُ الْمُحَاضَرَةَ مُبَكِّرًا."
+        "حَضَرَ الْغَائِبُ.",
+        "وَإِذَا حَضَرَ الْقِسْمَةَ أُولُو الْقُرْبَى وَالْيَتَامَى وَالْمَسَاكِينُ فَارْزُقُوهُمْ مِنْهُ",
+        "حَضَرَتْ مَرْيَمُ الدَّرْسَ.",
+        "حَضَرَتِ الطَّالِبَةُ الْمُحَاضَرَةَ مُبَكِّرًا."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى اللِّقَاءِ أَوِ الْحَدَثِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الدَّرْسَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «الْقِسْمَةَ» مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«أُولُو» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. «حَضَرَ الْمُعَلِّمُ» غَيْرُ «حَضَّرَ دَرْسَهُ».",
+      "synonyms": [
+        "قَدِمَ: فِي سِيَاقِ الْمَجِيءِ.",
+        "أَتَى: فِي مَعْنَى الْوُصُولِ."
+      ],
+      "antonyms": [
+        "غَابَ: فِي مُقَابَلَةِ الْوُجُودِ وَالْحُضُورِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر",
+        "https://quran.com/4/8"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 119,
+        "pdf_page": 123,
+        "printed_headword": "حَضَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:8"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 119,
+        "pdf_page": 123,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_098",
