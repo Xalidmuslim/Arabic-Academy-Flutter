@@ -729,6 +729,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربط",
+                    "https://quran.com/18/14",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya14.html",
+                    "https://lisan.digital/ar/kok/ربط/sozluk/lisan",
+                    "https://lisan.digital/ar/kok/ربط/sozluk/esas",
                 ])
             elif e["id"] == "editorial_verbs_nature_20261025_002":
                 ref, = e["book_references"]

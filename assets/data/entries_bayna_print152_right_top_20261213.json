@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print152_20261213_002",
+      "arabic": "رَبَضَ",
+      "meaning_ar": "جَلَسَ وَمَكَثَ مُلَاصِقًا لِلْأَرْضِ، كَمَا يَفْعَلُ الْحَيَوَانُ إِذَا طَوَى قَوَائِمَهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ فِي هَذَا الْمَعْنَى، مِنْ «ر ب ض»: «رَبَضَ، يَرْبِضُ، اِرْبِضْ، رَبْضٌ». وَيَرِدُ «رُبُوضٌ» مَصْدَرًا، وَاسْمُ الْفَاعِلِ «رَابِضٌ». يُقَالُ «رَبَضَ فِي الْمَكَانِ» وَ«رَبَضَ عَلَى الْأَرْضِ»."
+      ],
+      "synonyms": [
+        "بَرَكَ: فِي سِيَاقِ جُلُوسِ الْحَيَوَانِ، وَيَخْتَلِفُ الِاسْتِعْمَالُ بِحَسَبِ نَوْعِهِ."
+      ],
+      "antonyms": [
+        "نَهَضَ: فِي مُقَابَلَةِ الْبَقَاءِ مُلَاصِقًا لِلْأَرْضِ."
+      ],
+      "collocations": [
+        "رَبَضَ عَلَى الْأَرْضِ",
+        "رَبَضَ فِي مَكَانِهِ"
+      ],
+      "examples_ar": [
+        "رَبَضَ كَلْبُ أَهْلِ الْكَهْفِ عَلَى بَابِ الْكَهْفِ."
+      ],
+      "usage_note_ar": "«كَلْبُ» فَاعِلٌ مَرْفُوعٌ مُضَافٌ، وَ«أَهْلِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْكَهْفِ». وَ«بَابِ» مَجْرُورٌ بِـ«عَلَى». الْمِثَالُ جُمْلَةٌ مَطْبُوعَةٌ فِي الْمُعْجَمِ، وَلَيْسَ نَصًّا قُرْآنِيًّا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَبَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربض"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page150_right_top_editorial"
+    }
+  ]
+}
