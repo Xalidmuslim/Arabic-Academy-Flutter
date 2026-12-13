@@ -423,7 +423,7 @@
       "meaning_ar": "نَبَاتَاتٌ صَالِحَةٌ لِلْأَكْلِ، يُؤْكَلُ مِنْهَا مِثْلُ الْوَرَقِ أَوِ الْجِذْرِ أَوِ الثَّمَرَةِ بِحَسَبِ النَّوْعِ، وَتُعَدُّ مِنْ أَصْنَافِ الطَّعَامِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ «خَضْرَاءَ» مِنْ «خ ض ر». وَقَعَتِ الْوَاوُ فِي مَوْضِعِ هَمْزَةِ التَّأْنِيثِ فِي «خَضْرَاوَاتٍ»."
+        "جَمْعُ «خَضْرَاءَ» مِنْ «خ ض ر»، وَتُقْلَبُ هَمْزَةُ التَّأْنِيثِ وَاوًا فِي الْجَمْعِ، فَتُقَالُ «خَضْرَاوَاتٌ» بِالْأَلِفِ بَعْدَ الرَّاءِ. يُنْصَبُ هَذَا الْجَمْعُ بِالْكَسْرَةِ نِيَابَةً عَنِ الْفَتْحَةِ."
       ],
       "synonyms": [
         "خُضَرٌ: فِي سِيَاقِ أَصْنَافِ الطَّعَامِ."
@@ -431,13 +431,15 @@
       "antonyms": [],
       "collocations": [
         "خَضْرَاوَاتٌ طَازَجَةٌ",
-        "تَنَاوُلُ الْخَضْرَاوَاتِ"
+        "تَنَاوُلُ الْخَضْرَاوَاتِ",
+        "سُوقُ الْخَضْرَاوَاتِ"
       ],
       "examples_ar": [
+        "تَطْبُخُ الْأُسْرَةُ الْخَضْرَاوَاتِ لِلْغَدَاءِ.",
         "وَضَعَتِ الْبَائِعَةُ الْخَضْرَاوَاتِ فِي الصُّنْدُوقِ.",
         "شَاهَدْنَا خَضْرَاوَاتٍ طَازَجَةً فِي السُّوقِ."
       ],
-      "usage_note_ar": "تُكْتَبُ «خَضْرَاوَاتٌ» بِأَلِفٍ قَبْلَ الْوَاوِ. وَفِي «اشْتَرَيْتُ خَضْرَاوَاتٍ» عَلَامَةُ النَّصْبِ الْكَسْرَةُ.",
+      "usage_note_ar": "«الْخَضْرَاوَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ فِي مِثَالَيِ الطَّبْخِ وَالْوَضْعِ، وَفِي «شَاهَدْنَا خَضْرَاوَاتٍ طَازَجَةً» جَاءَ النَّعْتُ الْمُفْرَدُ «طَازَجَةً» بِالْفَتْحَةِ. وَالْمُرَادُ أَصْنَافٌ مِنَ الطَّعَامِ، لَا الْوَصْفُ بِلَوْنٍ وَاحِدٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -476,7 +478,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خضر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 132,
+        "pdf_page": 136,
+        "printed_headword": "خَضْرَاوَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true,
+        "paired_headword": "خُضَرٌ",
+        "same_print_slot": "L8"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 132,
+        "pdf_page": 136,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u15_020",

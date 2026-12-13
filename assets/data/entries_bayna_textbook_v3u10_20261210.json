@@ -767,23 +767,25 @@
       "arabic": "خَصَائِصُ",
       "meaning_ar": "صِفَاتٌ أَوْ سِمَاتٌ تُمَيِّزُ شَيْئًا مِنْ غَيْرِهِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلُ»، وَمُفْرَدُهُ «خَصِيصَةٌ»، وَهِيَ اسْمٌ مُؤَنَّثٌ مِنْ «خ ص ص». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَنَّهُ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» مِنْ «خ ص ص»، وَمُفْرَدُهُ «خَصِيصَةٌ». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "examples_ar": [
+        "بَحَثْنَا فِي خَصَائِصَ مُهِمَّةٍ لِهَذِهِ الْمَادَّةِ.",
         "دَرَسْنَا خَصَائِصَ اللُّغَةِ."
       ],
-      "usage_note_ar": "«نَا» فَاعِلٌ، وَ«خَصَائِصَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «اللُّغَةِ». وَالْخَصِيصَةُ تُمَيِّزُ الشَّيْءَ، وَلَا يَلْزَمُ أَنْ تَكُونَ مَزِيَّةً حَسَنَةً.",
+      "usage_note_ar": "«خَصَائِصَ» مَجْرُورٌ بِالْفَتْحَةِ فِي هَذَا الْمِثَالِ، وَ«مُهِمَّةٍ» نَعْتٌ مَجْرُورٌ. وَفِي «دَرَسْنَا خَصَائِصَ اللُّغَةِ» هُوَ مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. الْخَصِيصَةُ تُمَيِّزُ شَيْئًا، وَالْخَصْلَةُ تُسْتَعْمَلُ كَثِيرًا لِطَبْعِ الشَّخْصِ وَسُلُوكِهِ.",
       "collocations": [
         "خَصَائِصُ اللُّغَةِ",
         "خَصَائِصُ الْمَادَّةِ"
       ],
       "synonyms": [
-        "سِمَاتٌ مُمَيِّزَةٌ"
+        "سِمَاتٌ مُمَيِّزَةٌ: فِي سِيَاقِ مَا يُمَيِّزُ شَيْئًا."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -822,7 +824,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 132,
+        "pdf_page": 136,
+        "printed_headword": "خَصَائِصُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 132,
+        "pdf_page": 136,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v3u10_022",

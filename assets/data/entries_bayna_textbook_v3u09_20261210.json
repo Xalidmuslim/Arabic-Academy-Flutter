@@ -577,25 +577,29 @@
       "arabic": "خَشْيَةٌ",
       "meaning_ar": "خَوْفٌ مِنْ شَيْءٍ يُتَوَقَّعُ أَوْ يُهَابُ، وَقَدْ يُصَاحِبُهُ تَوْقِيرٌ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خَشِيَ يَخْشَى»، مِنْ «خ ش ي». وَتَرِدُ مَعَ «مِنْ» أَوْ مُضَافَةً إِلَى مَا يُخْشَى."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» لِـ«خَشِيَ يَخْشَى»، مِنْ «خ ش ي». يُضَافُ إِلَى مَا يُخْشَى، أَوْ يَرِدُ مَعَ «مِنْ»."
       ],
       "examples_ar": [
+        "لَبِسْتُ الْمِعْطَفَ خَشْيَةَ الْبَرْدِ.",
         "تَمَهَّلَ السَّائِقُ خَشْيَةَ الِانْزِلَاقِ."
       ],
-      "usage_note_ar": "«السَّائِقُ» فَاعِلٌ، وَ«خَشْيَةَ» مَفْعُولٌ لِأَجْلِهِ مُضَافٌ إِلَى «الِانْزِلَاقِ». وَفِي «خَشْيَةٌ مِنَ اللَّهِ» يَدُلُّ السِّيَاقُ عَلَى التَّوْقِيرِ مَعَ الْخَوْفِ؛ وَلَا يَلْزَمُ ذَلِكَ فِي كُلِّ اسْتِعْمَالٍ.",
+      "usage_note_ar": "«خَشْيَةَ» مَفْعُولٌ لِأَجْلِهِ فِي مِثَالِ الْبَرْدِ وَمِثَالِ الِانْزِلَاقِ، وَهِيَ مُضَافَةٌ. قَدْ تَصْحَبُ الْخَشْيَةَ هَيْبَةٌ وَتَوْقِيرٌ، وَلَا يَلْزَمُ ذَلِكَ فِي كُلِّ سِيَاقٍ.",
       "collocations": [
         "خَشْيَةٌ مِنَ اللَّهِ",
-        "خَشْيَةُ الِانْزِلَاقِ"
+        "خَشْيَةُ الِانْزِلَاقِ",
+        "خَشْيَةُ الْبَرْدِ",
+        "خَشْيَةٌ مِنَ الْخَطَرِ"
       ],
       "synonyms": [
-        "خَوْفٌ"
+        "خَوْفٌ: فِي الدَّلَالَةِ الْعَامَّةِ."
       ],
       "antonyms": [
-        "أَمْنٌ: فِي مُقَابَلَةِ الْخَوْفِ مِنْ شَيْءٍ."
+        "أَمْنٌ: فِي مُقَابَلَةِ الْخَوْفِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -634,7 +638,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خشي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 132,
+        "pdf_page": 136,
+        "printed_headword": "خَشْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَشِيَ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 132,
+        "pdf_page": 136,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v3u09_026",
