@@ -359,6 +359,8 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=129",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=130",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=142",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya130.html",
+                    "https://quran-tafsir.net/hayyan/sura2-aya130.html",
                 ])
             elif e["id"] in {"editorial_verbs_home_20261025_062", "editorial_verbs_social_20261025_052"}:
                 ref, = e["book_references"]

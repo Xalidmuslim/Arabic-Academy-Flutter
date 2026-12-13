@@ -595,24 +595,29 @@
       "arabic": "رَغَدٌ",
       "meaning_ar": "سَعَةُ الرِّزْقِ وَطِيبُ الْعَيْشِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ر غ د»، وَيُسْتَعْمَلُ وَصْفًا أَيْضًا فِي مِثْلِ «رِزْقٌ رَغَدٌ»."
+        "مَصْدَرٌ عَلَى «فَعَلٍ» مِنْ «ر غ د»، وَيُسْتَعْمَلُ وَصْفًا أَيْضًا نَحْوُ «عِيشَةٌ رَغَدٌ». وَجَاءَ «رَغْدٌ» بِسُكُونِ الْغَيْنِ أَيْضًا فِي وَصْفِ الْعَيْشِ."
       ],
       "synonyms": [
         "رَخَاءٌ: فِي سَعَةِ الْعَيْشِ.",
-        "سَعَةٌ: إِذَا قُيِّدَتْ بِالرِّزْقِ أَوِ الْعَيْشِ."
+        "طَيِّبٌ وَوَاسِعٌ: فِي وَصْفِ الْعَيْشِ."
       ],
       "antonyms": [
-        "ضِيقُ الْعَيْشِ: مُقَابِلٌ لِسَعَتِهِ."
+        "ضِيقُ الْعَيْشِ: فِي مُقَابَلَةِ سَعَتِهِ."
       ],
       "collocations": [
         "رَغَدُ الْعَيْشِ",
-        "عَيْشٌ رَغَدٌ"
+        "عَيْشٌ رَغَدٌ",
+        "عِيشَةٌ رَغَدٌ"
       ],
       "examples_ar": [
+        "يَعِيشُ النَّاسُ هُنَا فِي رَغَدٍ.",
+        "اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا",
         "عَاشَ أَهْلُ الْقَرْيَةِ فِي رَغَدٍ مِنَ الْعَيْشِ."
       ],
-      "usage_note_ar": "«رَغَدًا» فِي النَّصِّ لَفْظٌ مَنْصُوبٌ يَدُلُّ عَلَى كَثْرَةِ الرِّزْقِ وَطِيبِهِ. وَ«رَغَدٍ» فِي الْمِثَالِ مَجْرُورٌ بِـ«فِي»، وَ«مِنَ الْعَيْشِ» تُبَيِّنُ الْمَقْصُودَ. لَا يَلْزَمُ مِنَ الرَّغَدِ إِسْرَافٌ أَوْ تَرَفٌ مَذْمُومٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "يَرِدُ «رَغَدٌ» مَجْرُورًا بِـ«فِي» فِي الْمِثَالِ الْمَطْبُوعِ. وَفِي الشَّاهِدِ «رَغَدًا» صِفَةٌ لِمَصْدَرٍ مَحْذُوفٍ عِنْدَ الْعُكْبَرِيِّ، أَيْ «أَكْلًا رَغَدًا». وَلَا يَلْزَمُ مِنْ سَعَةِ الْعَيْشِ إِسْرَافٌ.",
+      "additional_meanings_ar": [
+        "فِي وَصْفِ الْعَيْشِ: كَثِيرٌ وَاسِعٌ طَيِّبٌ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -649,12 +654,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رغد",
-        "https://quran.com/16/112"
+        "https://quran.com/16/112",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya35.html",
+        "https://ablibrary.net/book_content/b/7609/20?lang=ar"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_quran_excerpt_independently_verified",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رَغَدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:35",
+        "quran_excerpt": "اسْكُنْ أَنْتَ وَزَوْجُكَ الْجَنَّةَ وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u14_022",
