@@ -1,0 +1,63 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print158_20261214_009",
+      "arabic": "رَفْعٌ",
+      "meaning_ar": "إِعْلَاءُ الشَّيْءِ بَعْدَ انْخِفَاضِهِ، أَوْ زِيَادَةُ مِقْدَارِهِ أَوْ دَرَجَتِهِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ر ف ع»، لِلْفِعْلِ «رَفَعَ يَرْفَعُ». وَلَا يُقْصَدُ الْعَدَدُ فِي هٰذَا الِاسْتِعْمَالِ."
+      ],
+      "synonyms": [
+        "إِعْلَاءٌ: فِي الِارْتِفَاعِ.",
+        "زِيَادَةٌ: فِي الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "خَفْضٌ: فِي الِارْتِفَاعِ أَوِ الْمِقْدَارِ."
+      ],
+      "collocations": [
+        "رَفْعُ الصَّوْتِ",
+        "رَفْعُ الْمُسْتَوَى"
+      ],
+      "examples_ar": [
+        "سَاعَدْتُ الْعَامِلَ فِي رَفْعِ الصُّنْدُوقِ."
+      ],
+      "usage_note_ar": "يُعْرَفُ الْمَعْنَى مِنَ الْمُضَافِ إِلَيْهِ؛ فَـ«رَفْعُ الصُّنْدُوقِ» حَرَكَةٌ، وَ«رَفْعُ السِّعْرِ» زِيَادَةٌ. فِي الْمِثَالِ «رَفْعِ» مَجْرُورٌ بِـ«فِي»، وَ«الصُّنْدُوقِ» مُضَافٌ إِلَيْهِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 158,
+        "pdf_page": 162,
+        "print_column": "right",
+        "print_segment": "right_end",
+        "printed_headword": "رَفْعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَفَعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 158,
+        "pdf_page": 162,
+        "print_column": "right",
+        "print_segment": "right_end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفع"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_right_end_editorial"
+    }
+  ]
+}
