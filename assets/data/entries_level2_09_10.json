@@ -2757,21 +2757,28 @@
     {
       "id": "l2u10_014",
       "arabic": "رَائِحَةٌ",
-      "meaning_ar": "شَيْءٌ نَشْعُرُ بِهِ بِحَاسَّةِ الشَّمِّ.",
+      "meaning_ar": "شَيْءٌ نَشْعُرُ بِهِ بِحَاسَّةِ الشَّمِّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رَوَائِحُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ر و ح». وَجَمْعُهُ «رَوَائِحُ» عَلَى «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
         "رَائِحَةٌ طَيِّبَةٌ",
-        "رَائِحَةٌ كَرِيهَةٌ"
+        "رَائِحَةٌ كَرِيهَةٌ",
+        "حَاسَّةُ الشَّمِّ",
+        "رَوَائِحُ طَيِّبَةٌ"
       ],
       "examples_ar": [
+        "تَنْبَعِثُ مِنْ بَائِعِ الطِّيبِ رَوَائِحُ طَيِّبَةٌ، بَيْنَمَا تَنْبَعِثُ مِنْ دَوْرَاتِ الْمِيَاهِ رَوَائِحُ غَيْرُ طَيِّبَةٍ.",
         "لِلْوَرْدِ رَائِحَةٌ جَمِيلَةٌ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "رِيحٌ: إِذَا أُرِيدَ مَا يُشَمُّ، لَا الْهَوَاءُ الْمُتَحَرِّكُ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي شَاهِدِ الْكِتَابِ «رَوَائِحُ» فَاعِلٌ فِي الْجُمْلَتَيْنِ، وَ«طَيِّبَةٌ» نَعْتٌ فِي الْأُولَى، وَ«غَيْرُ» نَعْتٌ فِي الثَّانِيَةِ وَ«طَيِّبَةٍ» مُضَافٌ إِلَيْهِ. وَ«رَائِحَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي مِثَالِ الْوَرْدِ. وَالرَّائِحَةُ قَدْ تَكُونُ طَيِّبَةً أَوْ كَرِيهَةً، فَلَا تُسَاوِي «عِطْرًا» فِي كُلِّ سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "مَا يَنْبَعِثُ مِنَ الشَّيْءِ فَيُدْرَكُ بِالشَّمِّ، وَلَا يُشْتَرَطُ أَنْ يَكُونَ طَيِّبًا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2813,7 +2820,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرائحة"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 150,
+        "pdf_page": 154,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَائِحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 150,
+        "pdf_page": 154,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
