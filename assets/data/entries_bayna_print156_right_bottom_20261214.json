@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print156_20261214_006",
+      "arabic": "رَضَخَ",
+      "meaning_ar": "خَضَعَ وَأَذْعَنَ لِشَخْصٍ أَوْ لِأَمْرٍ.",
+      "additional_meanings_ar": [
+        "فِي مَعْنًى حِسِّيٍّ: شَدَخَ أَوْ كَسَرَ شَيْئًا صُلْبًا. وَيَرِدُ فِي الْمَعْجَمِ الْمَطْبُوعِ فِي وَصْفِ ضَرْبٍ شَدِيدٍ مُهْلِكٍ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ر ض خ». الْمَاضِي «رَضَخَ»، وَالْمُضَارِعُ فِي الْمَطْبُوعِ «يَرْضَخُ»، وَالْمَصْدَرُ «رَضْخٌ»، وَالْأَمْرُ «اِرْضَخْ»، وَاسْمُ الْفَاعِلِ «رَاضِخٌ». يَتَعَدَّى إِلَى الْمَفْعُولِ مُبَاشَرَةً فِي مَعْنَى الْكَسْرِ، وَإِلَى مَنْ يُخْضَعُ لَهُ بِاللَّامِ."
+      ],
+      "synonyms": [
+        "خَضَعَ وَأَذْعَنَ: فِي مَعْنَى الِاسْتِجَابَةِ عَلَى كُرْهٍ.",
+        "شَدَخَ: فِي الْمَعْنَى الْحِسِّيِّ."
+      ],
+      "antonyms": [
+        "قَاوَمَ: فِي سِيَاقِ رَفْضِ الْخُضُوعِ."
+      ],
+      "collocations": [
+        "رَضَخَ لِلشُّرُوطِ"
+      ],
+      "examples_ar": [
+        "رَضَخَ رَأْسَهُ بِالْحَجَرِ.",
+        "رَضَخَتِ الدُّوَلُ الصَّغِيرَةُ لِشُرُوطِ الدُّوَلِ الْكُبْرَى.",
+        "لَمْ يَرْضَخْ لِلضُّغُوطِ."
+      ],
+      "usage_note_ar": "تَدُلُّ اللَّامُ عَلَى مَنْ أَوْ مَا وَقَعَ لَهُ الْخُضُوعُ. فِي الْمِثَالِ الثَّانِي «الصَّغِيرَةُ» نَعْتٌ لِجَمْعٍ غَيْرِ عَاقِلٍ، فَجَاءَتْ مُفْرَدَةً مُؤَنَّثَةً. وَ«يَرْضَخْ» بَعْدَ «لَمْ» مَجْزُومٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "رَضَخَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continues_at": "left_top_same_printed_page",
+        "printed_present": "يَرْضَخُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رضخ",
+        "https://www.islamweb.net/ar/library/content/122/3012/index.php?ID=3170&bk_no=122&idfrom=3165&idto=3165&page=bookcontents_ver3"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page156_right_bottom_editorial"
+    }
+  ]
+}
