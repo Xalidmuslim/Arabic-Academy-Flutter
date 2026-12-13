@@ -30987,20 +30987,24 @@
       "arabic": "ذَبَحَ",
       "meaning_ar": "قَطَعَ حَلْقَ حَيَوَانٍ بِطَرِيقَةٍ مَخْصُوصَةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ذ ب ح» عَلَى وَزْنِ «فَعَلَ يَفْعَلُ»: ذَبَحَ، يَذْبَحُ، ذَبْحٌ، اِذْبَحْ. اِسْمُ الْفَاعِلِ «ذَابِحٌ»، وَاسْمُ الْمَفْعُولِ «مَذْبُوحٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ذ ب ح». الْمَاضِي «ذَبَحَ»، وَالْمُضَارِعُ «يَذْبَحُ»، وَالْأَمْرُ «اِذْبَحْ»، وَالْمَصْدَرُ «ذَبْحٌ». اِسْمُ الْفَاعِلِ «ذَابِحٌ» وَاسْمُ الْمَفْعُولِ «مَذْبُوحٌ»."
       ],
       "collocations": [
-        "ذَبَحَ الْهَدْيَ"
+        "ذَبَحَ الْهَدْيَ",
+        "ذَبَحَ الشَّاةَ",
+        "ذَبْحُ الْأُضْحِيَّةِ"
       ],
       "examples_ar": [
-        "ذَبَحَ الرَّجُلُ أُضْحِيَّةً."
+        "ذَبَحَ الْجَزَّارُ الشَّاةَ.",
+        "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تَذْبَحُوا بَقَرَةً.",
+        "ذَبَحَ الرَّجُلُ أُضْحِيَّةً."
       ],
-      "synonyms": [
-        "ذَكَّى: فِي سِيَاقِ ذَبْحِ الْحَيَوَانِ، وَالتَّذْكِيَةُ أَعَمُّ فِي اصْطِلَاحِهَا."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«ذَبَحَ» أَخَصُّ مِنْ «قَتَلَ»؛ لِأَنَّ «قَتَلَ» لَا يُعَيِّنُ كَيْفِيَّةً.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الشَّاهِدِ نُصِبَ «تَذْبَحُوا» بِـ«أَنْ» فَحُذِفَتِ النُّونُ، وَ«بَقَرَةً» مَفْعُولٌ بِهِ. وَفِي الْمِثَالَيْنِ «الشَّاةَ» وَ«أُضْحِيَّةً» مَفْعُولَانِ بِهِ كُلٌّ فِي جُمْلَتِهَا. وَ«الذَّبْحُ» مَصْدَرٌ، لَا اسْمٌ لِلْحَيَوَانِ.",
+      "additional_meanings_ar": [
+        "وَاسْتَعْمَلَ الْمَطْبُوعُ الْفِعْلَ فِي الْحَيَوَانِ وَالْإِنْسَانِ بِمَعْنَى قَطْعِ الْحُلْقُومِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -31048,7 +31052,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذبح",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
+        "https://quran.com/2/67"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "printed_headword": "ذَبَحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:67"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -46163,19 +46195,23 @@
       "arabic": "ذَاكِرَةٌ",
       "meaning_ar": "قُدْرَةُ الْعَقْلِ عَلَى حِفْظِ الْمَعْلُومَاتِ وَاسْتِرْجَاعِهَا.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ فِي هَذَا الْمَعْنَى عَلَى لَفْظِ مُؤَنَّثِ «ذَاكِرٍ» مِنْ «ذ ك ر». الْمُثَنَّى «ذَاكِرَتَانِ، ذَاكِرَتَيْنِ»، وَالْجَمْعُ «ذَاكِرَاتٌ»."
       ],
       "collocations": [
-        "ذَاكِرَةٌ قَوِيَّةٌ"
+        "ذَاكِرَةٌ قَوِيَّةٌ",
+        "تَقْوِيَةُ الذَّاكِرَةِ"
       ],
       "examples_ar": [
-        "تُسَاعِدُ الْمُرَاجَعَةُ عَلَى تَقْوِيَةِ الذَّاكِرَةِ."
+        "بَعْضُ النَّاسِ لَدَيْهِمْ ذَاكِرَةٌ قَوِيَّةٌ، يَتَذَكَّرُونَ كُلَّ مَا حَدَثَ فِي طُفُولَتِهِمْ.",
+        "تُسَاعِدُ الْمُرَاجَعَةُ عَلَى تَقْوِيَةِ الذَّاكِرَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "فِي «لَدَيْهِمْ ذَاكِرَةٌ قَوِيَّةٌ» الظَّرْفُ خَبَرٌ مُقَدَّمٌ وَ«ذَاكِرَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«قَوِيَّةٌ» نَعْتٌ. فِي مِثَالِ الْمُرَاجَعَةِ «الْمُرَاجَعَةُ» فَاعِلٌ، وَ«الذَّاكِرَةِ» مُضَافٌ إِلَيْهِ. وَهِيَ قُدْرَةٌ عَلَى الْحِفْظِ وَالِاسْتِرْجَاعِ، لَا الذِّكْرَى الَّتِي يَتَذَكَّرُهَا الشَّخْصُ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذكر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -46198,6 +46234,31 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "printed_headword": "ذَاكِرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

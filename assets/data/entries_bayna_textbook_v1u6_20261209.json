@@ -530,23 +530,28 @@
       "meaning_ar": "وَصْفٌ لِمَنْ يَتَوَجَّهُ إِلَى مَكَانٍ أَوْ يَهُمُّ بِالذَّهَابِ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «ذَهَبَ يَذْهَبُ ذَهَابًا»، جَذْرُهُ «ذ ه ب» وَوَزْنُهُ «فَاعِلٌ». مُؤَنَّثُهُ «ذَاهِبَةٌ»، وَمِنْ جُمُوعِهِ «ذَاهِبُونَ» وَ«ذَاهِبَاتٌ».",
-        "تُذْكَرُ الْوِجْهَةُ بَعْدَ «إِلَى»، وَيُذْكَرُ الْمُرَافِقُ بَعْدَ «مَعَ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «ذَهَبَ يَذْهَبُ». وَالْمُؤَنَّثُ «ذَاهِبَةٌ»، وَالْمُثَنَّى «ذَاهِبَانِ، ذَاهِبَيْنِ»، وَالْجَمْعُ «ذَاهِبُونَ، ذَاهِبِينَ» وَ«ذَاهِبَاتٌ»."
       ],
       "synonyms": [
-        "مُتَوَجِّهٌ: عِنْدَ ذِكْرِ الْوِجْهَةِ."
+        "مُتَوَجِّهٌ: إِذَا ذُكِرَتْ وَجْهَةٌ.",
+        "مَاشٍ: إِذَا كَانَ الذَّهَابُ عَلَى الْقَدَمَيْنِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "عَائِدٌ: مُقَابِلٌ سِيَاقِيٌّ بِالنِّسْبَةِ إِلَى نُقْطَةِ الِانْطِلَاقِ."
+      ],
       "collocations": [
         "ذَاهِبٌ إِلَى الْمَسْجِدِ",
-        "ذَاهِبٌ مَعَكَ"
+        "ذَاهِبٌ مَعَكَ",
+        "ذَاهِبٌ إِلَى الْعَمَلِ"
       ],
       "examples_ar": [
+        "أَنَا ذَاهِبٌ إِلَى الْعَمَلِ.",
+        "وَقَالَ إِنِّي ذَاهِبٌ إِلَى رَبِّي سَيَهْدِينِ.",
         "أَنَا ذَاهِبٌ إِلَى الْمَكْتَبَةِ.",
         "هِيَ ذَاهِبَةٌ مَعَ أُخْتِهَا.",
         "نَحْنُ ذَاهِبُونَ إِلَى الْمَدْرَسَةِ غَدًا."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ «أَنَا ذَاهِبٌ» عَلَى حَرَكَةٍ جَارِيَةٍ أَوْ عَلَى عَزْمٍ قَرِيبٍ، وَيُعْرَفُ ذَلِكَ مِنَ السِّيَاقِ. «بَاقٍ فِي مَكَانِهِ» يُقَابِلُهُ فِي سِيَاقِ الْمُغَادَرَةِ، وَلَيْسَ ضِدًّا لَهُ فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "«ذَاهِبٌ» خَبَرٌ فِي «أَنَا ذَاهِبٌ»، وَخَبَرُ «إِنَّ» فِي الشَّاهِدِ، وَ«إِلَى» لِلْوِجْهَةِ؛ فَيُقَالُ «إِلَى الْمَكْتَبَةِ». وَ«مَعَ أُخْتِهَا» تُبَيِّنُ الْمُصَاحَبَةَ، وَ«غَدًا» ظَرْفُ زَمَانٍ فِي مِثَالِ الْمَدْرَسَةِ. لَا يَلْزَمُ مِنَ الذَّهَابِ أَنْ يَكُونَ سَيْرًا عَلَى الْقَدَمَيْنِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -582,9 +587,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ذهب"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ذهب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذهب",
+        "https://quran.com/37/99"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "printed_headword": "ذَاهِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:99"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u6_013",

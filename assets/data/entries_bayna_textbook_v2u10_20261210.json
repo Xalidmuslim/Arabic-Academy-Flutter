@@ -1012,19 +1012,20 @@
       "arabic": "ذُبَابٌ",
       "meaning_ar": "اِسْمٌ لِحَشَرَاتٍ طَائِرَةٍ، مِنْهَا النَّوْعُ الَّذِي يُرَى كَثِيرًا فِي الْبُيُوتِ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فُعَالٍ» مِنْ «ذ ب ب»، وَوَاحِدَتُهُ «ذُبَابَةٌ» بِالتَّاءِ."
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فُعَالٍ» مِنْ «ذ ب ب». وَاحِدَتُهُ «ذُبَابَةٌ»، وَسَمَّاهُ الْمَطْبُوعُ جَمْعَهَا عَلَى سَبِيلِ التَّيْسِيرِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "الذُّبَابُ الْمَنْزِلِيُّ",
-        "ذُبَابَةٌ صَغِيرَةٌ"
+        "ذُبَابَةٌ صَغِيرَةٌ",
+        "ذُبَابُ الْفَوَاكِهِ"
       ],
       "examples_ar": [
         "يَحُومُ الذُّبَابُ حَوْلَ الطَّعَامِ الْمَكْشُوفِ.",
         "حَطَّتْ ذُبَابَةٌ عَلَى النَّافِذَةِ."
       ],
-      "usage_note_ar": "يَدُلُّ «ذُبَابٌ» عَلَى الْجِنْسِ، وَتَدُلُّ «ذُبَابَةٌ» عَلَى وَاحِدَةٍ. وَ«حَشَرَةٌ» أَعَمُّ مِنْ «ذُبَابَةٍ» فَلَيْسَتْ مُرَادِفًا لَهَا. وَ«الْمَكْشُوفِ» نَعْتٌ مَجْرُورٌ لِـ«الطَّعَامِ».",
+      "usage_note_ar": "فِي «يَحُومُ الذُّبَابُ» كَلِمَةُ «الذُّبَابُ» فَاعِلٌ مَرْفُوعٌ، وَ«حَوْلَ» ظَرْفٌ. وَفِي «حَطَّتْ ذُبَابَةٌ» كَلِمَةُ «ذُبَابَةٌ» فَاعِلٌ مُؤَنَّثٌ، وَلَيْسَ كُلُّ طَائِرٍ مِنَ الْحَشَرَاتِ ذُبَابًا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1059,7 +1060,33 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذبب",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الذُّبَابُ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "printed_headword": "ذُبَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ذُبَابَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 146,
+        "pdf_page": 150,
+        "print_column": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u10_029",
