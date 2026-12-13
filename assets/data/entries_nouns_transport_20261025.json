@@ -783,21 +783,62 @@
       "meaning_ar": "شَخْصٌ يَسِيرُ عَلَى قَدَمَيْهِ وَلَا يَرْكَبُ مَرْكَبَةً.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رَاجِلُونَ"
+        "اِسْمٌ وَصِفَةٌ عَلَى «فَاعِلٍ» مِنْ «ر ج ل». وَمِنْ جَمْعِهِ «رَاجِلُونَ» وَ«رَاجِلِينَ»، وَالْمَطْبُوعُ مِنْ جَمْعِهِ «رِجَالٌ» وَ«رَجَّالَةٌ»."
       ],
       "collocations": [
-        "مَمَرٌّ لِلرَّاجِلِينَ"
+        "مَمَرٌّ لِلرَّاجِلِينَ",
+        "ذَهَبَ رَاجِلًا"
       ],
       "examples_ar": [
-        "عَبَرَ الرَّاجِلُ الشَّارِعَ بِحَذَرٍ."
+        "يَذْهَبُ الطَّالِبُ إِلَى مَدْرَسَتِهِ رَاجِلًا.",
+        "وَأَذِّنْ فِي النَّاسِ بِالْحَجِّ يَأْتُوكَ رِجَالًا.",
+        "عَبَرَ الرَّاجِلُ الشَّارِعَ بِحَذَرٍ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْمُرُورِ وَالْمَشْيِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«رَاجِلًا» حَالٌ مَنْصُوبَةٌ مِنَ الطَّالِبِ فِي شَاهِدِ الْكِتَابِ، وَ«رِجَالًا» فِي الْآيَةِ حَالٌ بِمَعْنَى مُشَاةٍ، وَهُوَ جَمْعُ «رَاجِلٍ» هُنَا. وَفِي مِثَالِ الشَّارِعِ «الرَّاجِلُ» فَاعِلٌ مَرْفُوعٌ. لَا تُجْعَلُ دَلَالَةُ «رِجَالٍ» فِي كُلِّ سِيَاقٍ مُقْتَصِرَةً عَلَى الذُّكُورِ بِغَيْرِ قَرِينَةٍ.",
+      "synonyms": [
+        "مَاشٍ: فِي سِيَاقِ السَّيْرِ عَلَى الْقَدَمَيْنِ."
+      ],
+      "antonyms": [
+        "رَاكِبٌ: فِي تَقَابُلِ الْمَشْيِ وَالرُّكُوبِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجل",
+        "https://quran.com/22/27",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura22-aya27.html",
+        "https://islamweb.net/ar/library/content/122/3066/رجل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 150,
+        "pdf_page": 154,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رَاجِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "22:27"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 150,
+        "pdf_page": 154,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_transport_20261026_032",

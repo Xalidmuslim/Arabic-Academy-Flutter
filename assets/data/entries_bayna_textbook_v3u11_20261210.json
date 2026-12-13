@@ -850,25 +850,35 @@
       "arabic": "رَاجِعٌ",
       "meaning_ar": "عَائِدٌ إِلَى مَكَانٍ كَانَ فِيهِ، أَوْ إِلَى حَالٍ كَانَ عَلَيْهَا.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «رَجَعَ يَرْجِعُ»، وَجَذْرُهُ «ر ج ع». مُؤَنَّثُهُ «رَاجِعَةٌ»، وَمِنْ جَمْعِهِ «رَاجِعُونَ» وَ«رَاجِعَاتٌ» لِلْمُؤَنَّثِ."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «رَجَعَ يَرْجِعُ»، مِنْ «ر ج ع». الْمُؤَنَّثُ «رَاجِعَةٌ»، وَالْجَمْعُ «رَاجِعُونَ» وَ«رَاجِعِينَ»، وَلِلْمُؤَنَّثِ «رَاجِعَاتٌ». يَرِدُ مَعَ «مِنْ» لِمَبْدَإِ الرُّجُوعِ، وَمَعَ «إِلَى» لِلْغَايَةِ أَوْ لِنِسْبَةِ أَمْرٍ إِلَى سَبَبِهِ."
       ],
       "examples_ar": [
+        "قَابَلْتُ الْمُدَرِّسَ وَهُوَ رَاجِعٌ مِنَ الْمَدْرَسَةِ.",
+        "قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ.",
+        "بُرُودَةُ الْجَوِّ رَاجِعَةٌ إِلَى الْأَمْطَارِ وَالرِّيَاحِ.",
         "الْمُسَافِرُ رَاجِعٌ إِلَى بَلَدِهِ."
       ],
-      "usage_note_ar": "«الْمُسَافِرُ» مُبْتَدَأٌ، وَ«رَاجِعٌ» خَبَرٌ مَرْفُوعٌ، وَ«إِلَى» لِلْغَايَةِ. وَ«رَاجِعٌ» بِكَسْرِ الْجِيمِ اسْمٌ، وَ«رَاجَعَ» بِفَتْحِهَا فِعْلٌ، كَقَوْلِنَا «رَاجَعَ دَرْسَهُ».",
+      "usage_note_ar": "«رَاجِعٌ» خَبَرُ «هُوَ» فِي مِثَالِ الْمُدَرِّسِ، وَجُمْلَةُ «هُوَ رَاجِعٌ» حَالٌ. وَفِي الْآيَةِ «رَاجِعُونَ» خَبَرُ «إِنَّ» مَرْفُوعٌ بِالْوَاوِ. وَ«رَاجِعَةٌ» خَبَرُ «بُرُودَةُ» فِي مِثَالِ الْجَوِّ. وَفِي مِثَالِ الْمُسَافِرِ «رَاجِعٌ» خَبَرٌ مَرْفُوعٌ وَ«إِلَى» لِلْغَايَةِ لَا لِلسَّبَبِ.",
       "collocations": [
         "رَاجِعٌ إِلَى بَلَدِهِ",
-        "رَاجِعٌ مِنَ السَّفَرِ"
+        "رَاجِعٌ مِنَ السَّفَرِ",
+        "رَاجِعٌ إِلَى سَبَبٍ"
       ],
       "synonyms": [
-        "عَائِدٌ"
+        "عَائِدٌ: فِي الرُّجُوعِ.",
+        "مَرْدُودٌ إِلَى سَبَبٍ أَوْ مَنْسُوبٌ إِلَيْهِ: فِي سِيَاقِ التَّعْلِيلِ."
       ],
       "antonyms": [
-        "ذَاهِبٌ: فِي تَقَابُلِ الذَّهَابِ وَالرُّجُوعِ."
+        "ذَاهِبٌ: فِي تَقَابُلِ الذَّهَابِ وَالرُّجُوعِ، لَا فِي التَّعْلِيلِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْسُوبٌ إِلَى سَبَبٍ، كَمَا فِي «هَذَا رَاجِعٌ إِلَى سَبَبٍ مَعْرُوفٍ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -905,9 +915,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجع",
+        "https://quran.com/2/156",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya156.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 150,
+        "pdf_page": 154,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رَاجِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:156"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 150,
+        "pdf_page": 154,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_023",

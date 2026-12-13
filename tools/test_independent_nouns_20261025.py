@@ -908,6 +908,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         provenance = entry["source_provenance"]
                         self.assertEqual((provenance["printed_page"], provenance["pdf_page"]), (145, 149))
                         self.assertEqual(entry["sources"], ["https://www.eia.gov/tools/glossary/index.php?id=Diesel+fuel"])
+                    elif entry["id"] == "ind_noun_transport_20261026_031":
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (150, 154, "left"))
+                        self.assertEqual(provenance["quran_reference"], "22:27")
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجل",
+                            "https://quran.com/22/27",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura22-aya27.html",
+                            "https://islamweb.net/ar/library/content/122/3066/رجل",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
