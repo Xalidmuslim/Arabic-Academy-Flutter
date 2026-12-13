@@ -779,23 +779,30 @@
       "arabic": "خَبَرٌ",
       "meaning_ar": "مَا يَنْقُلُهُ شَخْصٌ عَنْ حَادِثَةٍ أَوْ أَمْرٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ب ر»، وَجَمْعُهُ «أَخْبَارٌ». فِي النَّحْوِ يَأْتِي الْخَبَرُ مُفْرَدًا أَوْ جُمْلَةً أَوْ شِبْهَ جُمْلَةٍ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ب ر»، وَجَمْعُهُ «أَخْبَارٌ» عَلَى «أَفْعَالٍ». وَيَرِدُ «الْخَبَرُ» مُصْطَلَحًا فِي النَّحْوِ لِمَا يُتِمُّ الْمَعْنَى مَعَ الْمُبْتَدَأِ."
       ],
       "collocations": [
         "خَبَرُ الْمُبْتَدَأِ",
         "خَبَرٌ يَقِينٌ",
-        "خَبَرُ الْمُبْتَدَإِ"
+        "خَبَرُ الْمُبْتَدَإِ",
+        "نَشْرَةُ الْأَخْبَارِ",
+        "خَبَرٌ عَاجِلٌ"
       ],
       "examples_ar": [
+        "هَلْ سَمِعْتَ الْأَخْبَارَ الْيَوْمَ؟",
+        "كَيْفَ أَخْبَارُكَ؟",
+        "قَدْ نَبَّأَنَا اللَّهُ مِنْ أَخْبَارِكُمْ",
+        "وَصَلَ خَبَرٌ عَنِ الرِّحْلَةِ.",
         "«جَمِيلٌ» خَبَرٌ فِي «الْبَيْتُ جَمِيلٌ».",
         "سَمِعْتُ خَبَرًا عَنِ الرِّحْلَةِ."
       ],
       "synonyms": [
-        "نَبَأٌ: فِي الْخَبَرِ الْمَنْقُولِ، وَلَا يُسْتَعْمَلُ هُنَا بَدَلَ الْمُصْطَلَحِ النَّحْوِيِّ."
+        "نَبَأٌ: فِي مَعْنَى الْمَعْلُومَةِ الْمَنْقُولَةِ، لَا فِي الْمُصْطَلَحِ النَّحْوِيِّ."
       ],
       "antonyms": [],
-      "usage_note_ar": "فِي «الْبَيْتُ جَمِيلٌ» الْأَوَّلُ مُبْتَدَأٌ، وَ«جَمِيلٌ» خَبَرٌ مَرْفُوعٌ. وَفِي «سَمِعْتُ خَبَرًا» التَّاءُ فَاعِلٌ وَ«خَبَرًا» مَفْعُولٌ بِهِ، وَلَا يُرَادُ بِهِ الْمُصْطَلَحُ النَّحْوِيُّ.",
+      "usage_note_ar": "«خَبَرٌ» فَاعِلٌ فِي مِثَالِ الْوُصُولِ، وَ«عَنِ الرِّحْلَةِ» تُبَيِّنُ مَوْضُوعَهُ. وَفِي «كَيْفَ أَخْبَارُكَ؟» «كَيْفَ» خَبَرٌ مُقَدَّمٌ، وَ«أَخْبَارُكَ» مُبْتَدَأٌ مُؤَخَّرٌ وَالْمَعْنَى السُّؤَالُ عَنِ الْحَالِ. وَ«الْخَبَرُ» فِي النَّحْوِ غَيْرُ «خَبَرٍ» يُنْشَرُ فِي الصَّحِيفَةِ.",
       "additional_meanings_ar": [
+        "مَا يُسْأَلُ عَنْهُ مِنْ أَحْوَالِ الْمُخَاطَبِ، نَحْوَ «كَيْفَ أَخْبَارُكَ؟».",
         "فِي النَّحْوِ: كَلِمَةٌ أَوْ تَرْكِيبٌ يُكْمِلُ مَعْنَى الْمُبْتَدَإِ."
       ],
       "source_group": "level2_topic_curated_unverified",
@@ -839,12 +846,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya94.html"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خَبَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "printed_news_and_condition_senses_not_grammatical_usage",
+        "quran_reference": "9:94",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "printed_news_and_condition_senses_not_grammatical_usage",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "l2u07_015",

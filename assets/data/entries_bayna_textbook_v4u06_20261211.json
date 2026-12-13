@@ -661,20 +661,25 @@
       "arabic": "خَبَزَ",
       "meaning_ar": "أَنْضَجَ الْعَجِينَ بِالْحَرَارَةِ حَتَّى يَصِيرَ خُبْزًا.",
       "grammar": [
-        "فِعْلٌ صَحِيحٌ سَالِمٌ مِنْ «خ ب ز» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَخْبِزُ»، وَالْمَصْدَرُ «خَبْزٌ»، وَالْأَمْرُ «اِخْبِزْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «خَابِزٌ» وَ«مَخْبُوزٌ». يَتَعَدَّى بِنَفْسِهِ إِلَى الْمَخْبُوزِ، وَتَدْخُلُ اللَّامُ عَلَى مَنْ يُخْبَزُ لَهُ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «خ ب ز». الْمُضَارِعُ «يَخْبِزُ»، وَالْأَمْرُ «اِخْبِزْ»، وَالْمَصْدَرُ «خَبْزٌ». اِسْمُ الْفَاعِلِ «خَابِزٌ»، وَاسْمُ الْمَفْعُولِ «مَخْبُوزٌ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَنْضَجَ الْعَجِينَ: فِي سِيَاقِ إِعْدَادِ الْخُبْزِ."
+      ],
       "antonyms": [],
       "collocations": [
         "خَبَزَ الْعَجِينَ",
         "خَبَزَ فِي الْفُرْنِ",
-        "خَبَزَ لِأَهْلِهِ"
+        "خَبَزَ لِأَهْلِهِ",
+        "يَخْبِزُ فِي الْفُرْنِ"
       ],
       "examples_ar": [
+        "خَبَزَ الْخَبَّازُ الْخُبْزَ.",
+        "خَبَزْنَا الْعَجِينَ فِي الْفُرْنِ.",
         "خَبَزَ الْعَامِلُ الْعَجِينَ فِي الْفُرْنِ.",
         "يَخْبِزُونَ لِأَهْلِ الْقَرْيَةِ كُلَّ صَبَاحٍ."
       ],
-      "usage_note_ar": "«الْعَجِينَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ. وَفِي الثَّانِي وَاوُ الْجَمَاعَةِ فَاعِلٌ، وَ«لِأَهْلِ» تَدُلُّ عَلَى مَنْ يُخْبَزُ لَهُ، وَ«كُلَّ» ظَرْفُ زَمَانٍ مَنْصُوبٌ. «الْخَبْزُ» بِفَتْحِ الْخَاءِ هُوَ الْعَمَلُ، وَ«الْخُبْزُ» بِضَمِّهَا هُوَ الطَّعَامُ.",
+      "usage_note_ar": "«الْعَجِينَ» مَفْعُولٌ بِهِ، وَ«فِي الْفُرْنِ» تُبَيِّنُ مَكَانَ الْخَبْزِ. وَفِي مِثَالِ الْمَطْبُوعِ «الْخَبَّازُ» فَاعِلٌ وَ«الْخُبْزَ» مَفْعُولٌ بِهِ. وَ«يَخْبِزُونَ» فِعْلٌ مَرْفُوعٌ بِثُبُوتِ النُّونِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -715,9 +720,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خَبَزَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v4u06_021",

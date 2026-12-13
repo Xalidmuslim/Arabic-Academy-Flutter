@@ -3680,24 +3680,67 @@
     {
       "id": "ind_noun_education_20261025_135",
       "arabic": "خَبَرٌ",
-      "meaning_ar": "جُزْءٌ يُتِمُّ الْمَعْنَى مَعَ الْمُبْتَدَأِ فِي الْجُمْلَةِ الِاسْمِيَّةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ يُتِمُّ الْمَعْنَى مَعَ الْمُبْتَدَأِ فِي الْجُمْلَةِ الِاسْمِيَّةِ.",
+      "additional_meanings_ar": [
+        "نَبَأٌ أَوْ مَا يُنْقَلُ عَنْ حَادِثَةٍ أَوْ حَالٍ.",
+        "مَا يُسْأَلُ عَنْهُ مِنْ أَحْوَالِ الْمُخَاطَبِ، نَحْوَ «كَيْفَ أَخْبَارُكَ؟»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَخْبَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ب ر»، وَجَمْعُهُ «أَخْبَارٌ» عَلَى «أَفْعَالٍ». وَيَرِدُ «الْخَبَرُ» مُصْطَلَحًا فِي النَّحْوِ لِمَا يُتِمُّ الْمَعْنَى مَعَ الْمُبْتَدَأِ."
       ],
       "collocations": [
-        "خَبَرُ الْمُبْتَدَأِ"
+        "خَبَرُ الْمُبْتَدَأِ",
+        "نَشْرَةُ الْأَخْبَارِ",
+        "خَبَرٌ عَاجِلٌ"
       ],
       "examples_ar": [
+        "هَلْ سَمِعْتَ الْأَخْبَارَ الْيَوْمَ؟",
+        "كَيْفَ أَخْبَارُكَ؟",
+        "قَدْ نَبَّأَنَا اللَّهُ مِنْ أَخْبَارِكُمْ",
+        "وَصَلَ خَبَرٌ عَنِ الرِّحْلَةِ.",
         "كَانَ الْخَبَرُ فِي الْمِثَالِ شِبْهَ جُمْلَةٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى الْمَعْلُومَةِ الْمَنْقُولَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«خَبَرٌ» فَاعِلٌ فِي مِثَالِ الْوُصُولِ، وَ«عَنِ الرِّحْلَةِ» تُبَيِّنُ مَوْضُوعَهُ. وَفِي «كَيْفَ أَخْبَارُكَ؟» «كَيْفَ» خَبَرٌ مُقَدَّمٌ، وَ«أَخْبَارُكَ» مُبْتَدَأٌ مُؤَخَّرٌ وَالْمَعْنَى السُّؤَالُ عَنِ الْحَالِ. وَ«الْخَبَرُ» فِي النَّحْوِ غَيْرُ «خَبَرٍ» يُنْشَرُ فِي الصَّحِيفَةِ.",
+      "synonyms": [
+        "نَبَأٌ: فِي مَعْنَى الْمَعْلُومَةِ الْمَنْقُولَةِ، لَا فِي الْمُصْطَلَحِ النَّحْوِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya94.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خَبَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "printed_news_and_condition_senses_not_grammatical_usage",
+        "quran_reference": "9:94",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "printed_news_and_condition_senses_not_grammatical_usage",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_136",

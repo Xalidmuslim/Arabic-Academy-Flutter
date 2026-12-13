@@ -12174,19 +12174,25 @@
     {
       "id": "l1u5_009",
       "arabic": "خُبْزٌ",
-      "meaning_ar": "طَعَامٌ يُصْنَعُ مِنَ الدَّقِيقِ وَالْمَاءِ وَيُخْبَزُ بِالْحَرَارَةِ.",
+      "meaning_ar": "طَعَامٌ يُصْنَعُ مِنَ الدَّقِيقِ وَالْمَاءِ وَيُخْبَزُ بِالْحَرَارَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «خ ب ز». وَاحِدَتُهُ «خُبْزَةٌ»، وَفِي جَمْعِ الْوَاحِدَةِ «خُبْزَاتٌ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خَبِيزٌ: فِيمَا خُبِزَ وَصَارَ خُبْزًا."
+      ],
       "antonyms": [],
       "collocations": [
-        "رَغِيفُ الْخُبْزِ"
+        "رَغِيفُ الْخُبْزِ",
+        "خُبْزٌ طَازَجٌ",
+        "خُبْزُ الشَّعِيرِ"
       ],
       "examples_ar": [
+        "وَقَالَ الْآخَرُ إِنِّي أَرَانِي أَحْمِلُ فَوْقَ رَأْسِي خُبْزًا",
+        "وَضَعَتِ الْأُمُّ خُبْزَةً عَلَى الْمَائِدَةِ.",
         "أَكَلْتُ الْخُبْزَ مَعَ الْجُبْنِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«خُبْزَةً» مَفْعُولٌ بِهِ، وَ«خُبْزًا» فِي الشَّاهِدِ مَفْعُولٌ بِهِ لِـ«أَحْمِلُ». يُقَالُ «خُبْزٌ» لِلطَّعَامِ، وَ«خَبْزٌ» بِالْفَتْحَةِ لِعَمَلِيَّةِ إِنْضَاجِ الْعَجِينِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -12218,7 +12224,36 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=133"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=133",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبز",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya36.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خُبْزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:36",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -48133,27 +48168,32 @@
       "arabic": "خِبْرَةٌ",
       "meaning_ar": "مَعْرِفَةٌ وَمَهَارَةٌ يَكْتَسِبُهَا الْإِنْسَانُ بِالْمُمَارَسَةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «خ ب ر». الْمُفْرَدُ «خِبْرَةٌ»، وَجَمْعُهُ «خِبْرَاتٌ».",
-        "يَأْتِي نَعْتُ هٰذَا الْجَمْعِ غَيْرِ الْعَاقِلِ بِصِيغَةِ الْمُفْرَدِ الْمُؤَنَّثِ، كَمَا فِي «خِبْرَاتٌ طَوِيلَةٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «خ ب ر»، وَمِنْ جَمْعِهِ «خِبْرَاتٌ». وَيُقَالُ «خِبْرَةٌ فِي مَجَالٍ» أَوْ «خِبْرَةٌ بِشَيْءٍ»."
       ],
       "collocations": [
         "خِبْرَةٌ مِهْنِيَّةٌ",
         "خِبْرَاتٌ مُتَنَوِّعَةٌ",
-        "اكْتِسَابُ الْخِبْرَةِ"
+        "اكْتِسَابُ الْخِبْرَةِ",
+        "خِبْرَةٌ فِي الصِّيَانَةِ",
+        "خِبْرَةٌ بِالْآلَاتِ"
       ],
       "examples_ar": [
+        "الْمُهَنْدِسُونَ ذَوُو خِبْرَةٍ بِعَمَلِ الْآلَاتِ، وَلَا خِبْرَةَ لَهُمْ بِالطِّبِّ.",
+        "لِلْعَامِلِ خِبْرَةٌ فِي صِيَانَةِ الْآلَاتِ.",
         "لَدَى الْعَامِلِ خِبْرَةٌ طَوِيلَةٌ.",
         "جَمَعَتِ الْمُهَنْدِسَةُ خِبْرَاتٍ مُتَنَوِّعَةً فِي أَثْنَاءِ عَمَلِهَا.",
         "اِسْتَفَادَ الْمُتَدَرِّبُ مِنْ خِبْرَةِ زَمِيلِهِ."
       ],
       "synonyms": [
-        "دِرَايَةٌ: إِذَا كَانَ الْمُرَادُ مَعْرِفَةً نَاشِئَةً عَنِ الْمُمَارَسَةِ."
+        "دِرَايَةٌ: فِي الْمَعْرِفَةِ الْعَمَلِيَّةِ."
       ],
       "antonyms": [
-        "قِلَّةُ الْخِبْرَةِ: مُقَابِلٌ سِيَاقِيٌّ، لَا ضِدٌّ مُفْرَدٌ."
+        "قِلَّةُ الْخِبْرَةِ: مُقَابَلَةٌ فِي دَرَجَةِ الْمَعْرِفَةِ الْعَمَلِيَّةِ."
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«خِبْرَةٌ» بِكَسْرِ الْخَاءِ هِيَ الْمَعْرِفَةُ الْمُكْتَسَبَةُ، أَمَّا «خَبَرٌ» بِفَتْحِ الْخَاءِ وَالْبَاءِ فَهُوَ مَا يُنْقَلُ عَنْ حَادِثَةٍ أَوْ شَأْنٍ، وَجَمْعُهُ «أَخْبَارٌ». فِي الْأَوَّلِ «خِبْرَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«طَوِيلَةٌ» نَعْتُهَا. وَفِي الثَّانِي «خِبْرَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَ«مُتَنَوِّعَةً» نَعْتٌ مَنْصُوبٌ بِالْفَتْحَةِ. وَفِي الثَّالِثِ «خِبْرَةِ» مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ إِلَى «زَمِيلِهِ».",
+      "additional_meanings_ar": [
+        "مَعْرِفَةٌ تَتَكَوَّنُ بِمُشَاهَدَةِ الْأَحْدَاثِ وَمُلَاحَظَتِهَا."
+      ],
+      "usage_note_ar": "«خِبْرَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«لِلْعَامِلِ» خَبَرٌ مُقَدَّمٌ. وَفِي مِثَالِ الْمَطْبُوعِ «ذَوُو» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ، وَ«خِبْرَةٍ» مُضَافٌ إِلَيْهِ. وَفِي «جَمَعَتِ الْمُهَنْدِسَةُ خِبْرَاتٍ» الْجَمْعُ مَنْصُوبٌ بِالْكَسْرَةِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
@@ -48214,6 +48254,34 @@
           "printed_lesson_page": 125,
           "pdf_lesson_page": 143
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "printed_headword": "خِبْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 130,
+        "pdf_page": 134,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
