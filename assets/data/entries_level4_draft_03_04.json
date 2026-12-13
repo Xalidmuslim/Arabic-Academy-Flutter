@@ -2239,18 +2239,27 @@
       "arabic": "دَيْنٌ",
       "meaning_ar": "مَالٌ يَجِبُ عَلَى شَخْصٍ أَنْ يُعِيدَهُ إِلَى مَنْ أَقْرَضَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دُيُونٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «د ي ن». الْمُثَنَّى «دَيْنَانِ» وَ«دَيْنَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «دُيُونٌ». وَالدَّائِنُ صَاحِبُ الْحَقِّ الْمَالِيِّ، وَالْمَدِينُ مَنْ عَلَيْهِ الدَّيْنُ."
       ],
       "collocations": [
-        "سَدَادُ الدَّيْنِ"
+        "سَدَادُ الدَّيْنِ",
+        "دَيْنٌ إِلَى أَجَلٍ"
       ],
       "examples_ar": [
-        "سَدَّدَ الرَّجُلُ دَيْنَهُ."
+        "إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوهُ.",
+        "سَدَّدَ الرَّجُلُ دَيْنَهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "قَرْضٌ: فِيمَا كَانَ سَبَبُ الدَّيْنِ فِيهِ الِاقْتِرَاضَ، لَا فِي كُلِّ دَيْنٍ.",
+        "اِلْتِزَامٌ مَالِيٌّ: تَقْرِيبٌ فِي سِيَاقِ مَا يَثْبُتُ فِي الذِّمَّةِ."
+      ],
+      "antonyms": [
+        "بَرَاءَةُ الذِّمَّةِ: مُقَابِلٌ سِيَاقِيٌّ لِوُجُودِ الدَّيْنِ."
+      ],
+      "additional_meanings_ar": [
+        "مَالٌ يَثْبُتُ فِي ذِمَّةِ شَخْصٍ لِغَيْرِهِ، وَذَكَرَ الْمَطْبُوعُ مِنْهُ الْقَرْضَ الَّذِي يُرَدُّ فِي أَجَلٍ مُحَدَّدٍ."
+      ],
+      "usage_note_ar": "«بِدَيْنٍ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِـ«تَدَايَنْتُمْ»، وَالْهَاءُ فِي «فَاكْتُبُوهُ» مَفْعُولٌ بِهِ يَعُودُ عَلَى الدَّيْنِ. وَفِي نَحْوِ «سَدَّدَ دَيْنَهُ» يَكُونُ «دَيْنَ» مَفْعُولًا بِهِ، وَفِي «سَدَادِ دَيْنِهِ» يَكُونُ «دَيْنِ» مُضَافًا إِلَيْهِ. «دَيْنٌ» بِالْفَتْحِ وَسُكُونِ الْيَاءِ لِلْمَالِ الْوَاجِبِ، وَ«دِينٌ» بِالْكَسْرِ لِلْمِلَّةِ أَوِ الْجَزَاءِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2274,7 +2283,36 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دين",
+        "https://quran.com/2/282"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "printed_headword": "دَيْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:282",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft04_013",

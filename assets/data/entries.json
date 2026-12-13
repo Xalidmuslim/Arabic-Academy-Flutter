@@ -20079,21 +20079,26 @@
     {
       "id": "l1u9_009",
       "arabic": "دِينَارٌ",
-      "meaning_ar": "وَحْدَةٌ نَقْدِيَّةٌ تُسْتَعْمَلُ فِي بَعْضِ الْبِلَادِ.",
+      "meaning_ar": "وَحْدَةٌ نَقْدِيَّةٌ تُسْتَعْمَلُ فِي بَعْضِ الْبِلَادِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «دَنَانِيرُ». «دَنَانِيرُ» مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ مُذَكَّرٌ مُعَرَّبٌ، أُورِدَ فِي مَادَّةِ «د ن ر». الْمُثَنَّى «دِينَارَانِ» وَ«دِينَارَيْنِ»، وَالْجَمْعُ «دَنَانِيرُ»، وَهُوَ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "ثَمَانُونَ دِينَارًا"
+        "ثَمَانُونَ دِينَارًا",
+        "دِينَارٌ ذَهَبِيٌّ",
+        "ثَلَاثَةُ دَنَانِيرَ"
       ],
       "examples_ar": [
+        "وَمِنْهُمْ مَنْ إِنْ تَأْمَنْهُ بِدِينَارٍ لَا يُؤَدِّهِ إِلَيْكَ.",
         "ثَمَنُ السِّلْعَةِ ثَمَانُونَ دِينَارًا.",
         "دَفَعْتُ ثَلَاثَةَ دَنَانِيرَ."
       ],
-      "usage_note_ar": "نَقُولُ «ثَمَانُونَ دِينَارًا» بِالتَّمْيِيزِ الْمُفْرَدِ الْمَنْصُوبِ، وَ«ثَلَاثَةُ دَنَانِيرَ» بِالْجَمْعِ الْمَجْرُورِ بِالْإِضَافَةِ، وَعَلَامَةُ جَرِّهِ الْفَتْحَةُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«بِدِينَارٍ» جَارٌّ وَمَجْرُورٌ فِي الشَّاهِدِ الْقُرْآنِيِّ. وَ«دِينَارًا» تَمْيِيزٌ فِي مِثَالِ الثَّمَنِ، وَ«دَنَانِيرَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ فِي «ثَلَاثَةَ دَنَانِيرَ». وَوَصْفُهُ بِأَنَّهُ ذَهَبِيٌّ يَخُصُّ الْعُمْلَةَ التَّارِيخِيَّةَ، لَا جَمِيعَ مَا يُسَمَّى دِينَارًا.",
+      "additional_meanings_ar": [
+        "عُمْلَةٌ ذَهَبِيَّةٌ فِي اسْتِعْمَالٍ تَارِيخِيٍّ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20127,7 +20132,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=26",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دنر",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27",
+        "https://quran.com/3/75"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "printed_headword": "دِينَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:75",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
