@@ -355,17 +355,19 @@
         "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «خ ر ق». الْمُثَنَّى «خِرْقَتَانِ» وَ«خِرْقَتَيْنِ»، وَالْجَمْعُ «خِرَقٌ» عَلَى «فِعَلٍ»."
       ],
       "synonyms": [
-        "قِطْعَةُ قُمَاشٍ: تَعْبِيرٌ مُقَارِبٌ."
+        "قِطْعَةُ قُمَاشٍ: تَعْبِيرٌ مُقَارِبٌ أَعَمُّ."
       ],
       "antonyms": [],
       "collocations": [
         "خِرْقَةٌ مِنَ الْقُطْنِ",
-        "خِرَقٌ قَدِيمَةٌ"
+        "خِرَقٌ قَدِيمَةٌ",
+        "خِرْقَةُ قُمَاشٍ",
+        "مَسَحَ بِخِرْقَةٍ"
       ],
       "examples_ar": [
         "مَسَحَ الرَّجُلُ الْمَكْتَبَ بِخِرْقَةٍ نَظِيفَةٍ."
       ],
-      "usage_note_ar": "«الْخِرَقِ» فِي الدَّرْسِ مَعْطُوفَةٌ عَلَى «الْقُطْنِ» وَ«الْكَتَّانِ»، فَهِيَ مَجْرُورَةٌ. وَ«خِرْقَةٍ» فِي الْمِثَالِ مَجْرُورَةٌ بِالْبَاءِ وَ«نَظِيفَةٍ» نَعْتُهَا. وَ«خَرْقٌ» بِفَتْحِ الْخَاءِ مَصْدَرٌ، لَا جَمْعُ «خِرْقَةٍ». لَا ضِدَّ لَفْظِيًّا لِاسْمِ قِطْعَةِ الْقُمَاشِ.",
+      "usage_note_ar": "«الْمَكْتَبَ» مَفْعُولٌ بِهِ، وَالْبَاءُ لِلِاسْتِعَانَةِ، وَ«نَظِيفَةٍ» نَعْتٌ مَجْرُورٌ. الْخِرْقَةُ قِطْعَةٌ لَا الثَّوْبُ كُلُّهُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -402,12 +404,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الخرقة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الخرقة",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرق",
+        "https://tafsir.app/lisan/خرق"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خِرْقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v4u13_019",

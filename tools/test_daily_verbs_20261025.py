@@ -696,6 +696,9 @@ class VerbLexiconTests(unittest.TestCase):
                     self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (120, 124))
                     sources.extend(["https://diwanalsunnah.com/ar/hadith/ibnmajah/2477", "https://dorar.net/h/BzrSOm9n/osoul"])
                     self.assertIn("يَحْفِرُ", ' '.join(e["grammar"]))
+                if e["id"] == "editorial_verbs_social_20261025_082":
+                    self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (131, 135))
+                    sources.extend(["https://quran.com/22/11", "https://quran.ksu.edu.sa/tafseer/tabary/sura39-aya15.html"])
                 self.assertEqual(e["sources"], sources)
             elif e["id"] == "editorial_verbs_social_20261025_011":
                 ref, = e["book_references"]

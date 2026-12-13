@@ -1,0 +1,488 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print131_20261213_001",
+      "arabic": "خَرَّ",
+      "meaning_ar": "جَرَى الْمَاءُ وَسُمِعَ لَهُ صَوْتٌ.",
+      "additional_meanings_ar": [
+        "سَقَطَ الشَّيْءُ مِنْ عُلُوٍّ، أَوْ هَوَى الشَّخْصُ إِلَى الْأَرْضِ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «خ ر ر»، لَازِمٌ فِي هَذَيْنِ الْمَعْنَيَيْنِ. وَرَدَ «يَخِرُّ» وَ«يَخُرُّ»، وَمِنْ مَصَادِرِهِ «خَرِيرٌ» لِلصَّوْتِ وَ«خُرُورٌ» لِلسُّقُوطِ. الْأَمْرُ مَعَ فَكِّ الْإِدْغَامِ «اِخْرِرْ» أَوْ «اُخْرُرْ» بِحَسَبِ الْبَابِ، وَاسْمُ الْفَاعِلِ «خَارٌّ»."
+      ],
+      "synonyms": [
+        "سَالَ: فِي جَرَيَانِ الْمَاءِ، مِنْ غَيْرِ دَلَالَةٍ عَلَى الصَّوْتِ.",
+        "سَقَطَ: فِي الْهُوِيِّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "خَرَّ الْمَاءُ",
+        "خَرَّ سَاجِدًا"
+      ],
+      "examples_ar": [
+        "خَرَّ الْمَاءُ مِنَ الْإِنَاءِ.",
+        "خَرَّ الْغُصْنُ الْيَابِسُ عَلَى الْأَرْضِ."
+      ],
+      "usage_note_ar": "«الْمَاءُ» وَ«الْغُصْنُ» فَاعِلَانِ، وَ«الْيَابِسُ» نَعْتٌ مَرْفُوعٌ. وَفِي «خَرَّ سَاجِدًا» جَاءَ «سَاجِدًا» حَالًا. سُقُوطُ السَّقْفِ فِي شَاهِدِ النَّحْلِ مِنَ الْمَعْنَى الثَّانِي، وَإِنْ جَاءَ بَعْدَ مِثَالِ جَرَيَانِ الْمَاءِ فِي الْمَطْبُوعِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَرَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:26",
+        "print_column": "right",
+        "hadith_note": "The printed wording has the same purport as Abu Dawud 2774 and is not presented as an exact verbal quotation."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya26.html",
+        "https://dorar.net/h/7rbtsyC4/osoul"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_005",
+      "arabic": "خَرَّجَ",
+      "meaning_ar": "دَرَّبَ شَخْصًا وَعَلَّمَهُ حَتَّى يَتَأَهَّلَ فِي عِلْمٍ أَوْ مِهْنَةٍ.",
+      "additional_meanings_ar": [
+        "عَزَا الْحَدِيثَ إِلَى مَصَادِرِهِ وَذَكَرَ إِسْنَادَهُ أَوْ بَيَّنَ طُرُقَهُ."
+      ],
+      "grammar": [
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «خ ر ج». الْمُضَارِعُ «يُخَرِّجُ»، وَالْأَمْرُ «خَرِّجْ»، وَالْمَصْدَرُ «تَخْرِيجٌ»، وَاسْمُ الْفَاعِلِ «مُخَرِّجٌ»، وَاسْمُ الْمَفْعُولِ «مُخَرَّجٌ»."
+      ],
+      "synonyms": [
+        "أَهَّلَ: فِي التَّدْرِيبِ وَالتَّعْلِيمِ.",
+        "عَزَا إِلَى الْمَصْدَرِ: فِي جَانِبٍ مِنْ تَخْرِيجِ الْحَدِيثِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "خَرَّجَتِ الْجَامِعَةُ طُلَّابًا",
+        "تَخْرِيجُ الْحَدِيثِ"
+      ],
+      "examples_ar": [
+        "خَرَّجَ الْمَعْهَدُ دُفْعَةً جَدِيدَةً مِنَ الْمُتَدَرِّبِينَ.",
+        "خَرَّجَ الْبَاحِثُ الْحَدِيثَ وَذَكَرَ مَصَادِرَهُ."
+      ],
+      "usage_note_ar": "«دُفْعَةً» وَ«الْحَدِيثَ» مَفْعُولَانِ بِهِ فِي مِثَالَيْهِمَا. يَتَخَرَّجُ الطَّالِبُ وَتُخَرِّجُهُ الْجَامِعَةُ. وَذِكْرُ مَصْدَرِ الْحَدِيثِ أَوْ إِسْنَادِهِ لَا يَعْنِي تَصْحِيحَهُ، فَقَدْ يُذْكَرُ حُكْمُهُ فِي عَمَلٍ زَائِدٍ عَلَى مُجَرَّدِ الْعَزْوِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَرَّجَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرج",
+        "https://tafsir.app/lisan/خرج"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_006",
+      "arabic": "خَرْسَاءُ",
+      "meaning_ar": "صِفَةٌ لِمُؤَنَّثٍ لَا يَسْتَطِيعُ النُّطْقَ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "صِفَةٌ مُؤَنَّثَةٌ عَلَى «فَعْلَاءَ» مِنْ «خ ر س»، مُذَكَّرُهَا «أَخْرَسُ»، وَجَمْعُهَا «خُرْسٌ». لَا تُنَوَّنُ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ، وَمُثَنَّاهَا «خَرْسَاوَانِ» وَ«خَرْسَاوَيْنِ»."
+      ],
+      "synonyms": [
+        "غَيْرُ قَادِرَةٍ عَلَى النُّطْقِ: شَرْحٌ مُحَايِدٌ لِلْمَعْنَى."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "فَتَاةٌ خَرْسَاءُ"
+      ],
+      "examples_ar": [
+        "جَاءَتْ «خَرْسَاءُ» فِي الْمُعْجَمِ مُؤَنَّثًا لِـ«أَخْرَسَ»."
+      ],
+      "usage_note_ar": "«خَرْسَاءُ» فِي الْمِثَالِ لَفْظٌ مَحْكِيٌّ وَهُوَ فِي مَحَلِّ رَفْعٍ فَاعِلًا. الْوَصْفُ مَتَّصِلٌ بِالنُّطْقِ لَا بِالسَّمْعِ، وَلَا يَصِحُّ اِسْتِنْتَاجُ أَنَّ الشَّخْصَ لَا يَسْمَعُ. وَفِي الْخِطَابِ الْمُعَاصِرِ يَصِحُّ الْوَصْفُ الْمُحَايِدُ «غَيْرُ قَادِرَةٍ عَلَى النُّطْقِ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَرْسَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَخْرَسُ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرس"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_007",
+      "arabic": "خِرَقٌ",
+      "meaning_ar": "قِطَعٌ مِنَ الثِّيَابِ أَوِ الْقُمَاشِ، وَلَا سِيَّمَا الْمُمَزَّقُ مِنْهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَلٍ» مِنْ «خ ر ق»، وَمُفْرَدُهُ «خِرْقَةٌ»."
+      ],
+      "synonyms": [
+        "قِطَعُ قُمَاشٍ: تَعْبِيرٌ أَعَمُّ فِي السِّيَاقِ الْمَادِّيِّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "خِرَقٌ نَظِيفَةٌ"
+      ],
+      "examples_ar": [
+        "جَمَعْتُ خِرَقًا نَظِيفَةً لِلْمَسْحِ."
+      ],
+      "usage_note_ar": "«خِرَقًا» مَفْعُولٌ بِهِ، وَ«نَظِيفَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. لَا تُخْلَطُ «خِرَقٌ» بِـ«خَرْقٍ» بِفَتْحِ الْخَاءِ وَسُكُونِ الرَّاءِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خِرَقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خِرْقَةٌ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرق",
+        "https://tafsir.app/lisan/خرق"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_010",
+      "arabic": "خَرُوفٌ",
+      "meaning_ar": "ذَكَرٌ مِنَ الضَّأْنِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعُولٍ» مِنْ «خ ر ف». الْمُثَنَّى «خَرُوفَانِ» وَ«خَرُوفَيْنِ»، وَالْجُمُوعُ «خِرَافٌ» وَ«خِرْفَانٌ» وَ«أَخْرِفَةٌ». وَجَاءَ فِي الْوَسِيطِ الْمُؤَنَّثُ بِالتَّاءِ."
+      ],
+      "synonyms": [
+        "كَبْشٌ: فِي الدَّلَالَةِ عَلَى ذَكَرِ الضَّأْنِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "خَرُوفٌ كَبِيرٌ",
+        "قَطِيعُ خِرَافٍ"
+      ],
+      "examples_ar": [
+        "رَعَى الْخَرُوفُ فِي الْمَرْعَى."
+      ],
+      "usage_note_ar": "«الْخَرُوفُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْمَرْعَى» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. «الضَّأْنُ» اِسْمٌ لِلْجِنْسِ، وَ«نَعْجَةٌ» تَدُلُّ عَلَى الْأُنْثَى، فَلَيْسَ أَحَدُ اللَّفْظَيْنِ مُرَادِفًا تَامًّا لِـ«خَرُوفٍ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَرُوفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "illustration_label_seen_on_print_page": 126
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرف"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_013",
+      "arabic": "خَزَائِنُ",
+      "meaning_ar": "أَمَاكِنُ أَوْ أَوْعِيَةٌ يُحْفَظُ فِيهَا مَا يُرَادُ خَزْنُهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» مِنْ «خ ز ن»، لِـ«خَزِينَةٍ» أَوْ «خِزَانَةٍ». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+      ],
+      "synonyms": [
+        "مَخَازِنُ: إِذَا أُرِيدَتْ أَمَاكِنُ حِفْظِ الْبَضَائِعِ وَالْمُؤَنِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "خَزَائِنُ الْأَرْضِ",
+        "خَزَائِنُ حَدِيدِيَّةٌ"
+      ],
+      "examples_ar": [
+        "وَضَعَ الْحَارِسُ الْوَثَائِقَ فِي خَزَائِنَ مُحْكَمَةٍ."
+      ],
+      "usage_note_ar": "«خَزَائِنَ» مَجْرُورٌ بِالْفَتْحَةِ، وَ«مُحْكَمَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي الْإِضَافَةِ تُقَالُ «فِي خَزَائِنِ الْأَرْضِ» بِالْكَسْرَةِ. جَمْعُ «خَزَّانٍ» لِلْوِعَاءِ «خَزَّانَاتٌ»، لَا «خَزَائِنُ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَزَائِنُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَزِينَةٌ",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خزن",
+        "https://www.arabicterminology.com/content/خَزِينَةٌ",
+        "https://tafsir.app/lisan/خزن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_014",
+      "arabic": "خَزَّانٌ",
+      "meaning_ar": "وِعَاءٌ يُجْمَعُ فِيهِ الْمَاءُ أَوْ غَيْرُهُ مِنَ السَّوَائِلِ وَيُحْفَظُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَّالٍ» مِنْ «خ ز ن». الْمُثَنَّى «خَزَّانَانِ» وَ«خَزَّانَيْنِ»، وَالْجَمْعُ «خَزَّانَاتٌ» فِي الِاسْتِعْمَالِ الْمُعَاصِرِ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "خَزَّانُ الْمَاءِ",
+        "خَزَّانُ الْوَقُودِ"
+      ],
+      "examples_ar": [
+        "اِمْتَلَأَ خَزَّانُ الْمَاءِ بِمَاءِ الْمَطَرِ."
+      ],
+      "usage_note_ar": "«خَزَّانُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْمَاءِ» مُضَافٌ إِلَيْهِ. يَدُلُّ «خَزَّانُ الْمَاءِ» عَلَى الْوِعَاءِ، أَمَّا «خَزِينَةُ الْمَالِ» فَمَوْضِعُ حِفْظِ الْمَالِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَزَّانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خزن",
+        "https://www.arabicterminology.com/content/خَزَّانٌ"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_015",
+      "arabic": "خَزَّنَ",
+      "meaning_ar": "حَفِظَ الشَّيْءَ فِي مَكَانٍ لِيَبْقَى إِلَى وَقْتِ الْحَاجَةِ إِلَيْهِ.",
+      "additional_meanings_ar": [
+        "حَفِظَ الْمَعْلُومَاتِ أَوِ الْمِلَفَّاتِ فِي ذَاكِرَةِ جِهَازٍ."
+      ],
+      "grammar": [
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «خ ز ن». الْمُضَارِعُ «يُخَزِّنُ»، وَالْأَمْرُ «خَزِّنْ»، وَالْمَصْدَرُ «تَخْزِينٌ»، وَاسْمُ الْفَاعِلِ «مُخَزِّنٌ»، وَاسْمُ الْمَفْعُولِ «مُخَزَّنٌ»."
+      ],
+      "synonyms": [
+        "خَزَنَ: فِي حِفْظِ الْمَادَّةِ.",
+        "حَفِظَ: فِي سِيَاقِ الْمِلَفَّاتِ الرَّقْمِيَّةِ."
+      ],
+      "antonyms": [
+        "حَذَفَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمِلَفَّاتِ، لَا فِي حِفْظِ الْبَضَائِعِ."
+      ],
+      "collocations": [
+        "خَزَّنَ الْبَضَائِعَ",
+        "خَزَّنَ الْمِلَفَّ"
+      ],
+      "examples_ar": [
+        "خَزَّنَ التَّاجِرُ الْبَضَائِعَ فِي مَخْزَنٍ جَافٍّ.",
+        "خَزَّنَتِ الْبَاحِثَةُ الْمِلَفَّ فِي الْحَاسُوبِ."
+      ],
+      "usage_note_ar": "«الْبَضَائِعَ» وَ«الْمِلَفَّ» مَفْعُولَانِ بِهِ، وَ«فِي» لِمَوْضِعِ الْحِفْظِ. يَدُلُّ «تَخْزِينُ الْمِلَفِّ» عَلَى الْحِفْظِ الرَّقْمِيِّ، لَا عَلَى وَضْعِ وَرَقٍ فِي خِزَانَةٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَزَّنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خزن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    },
+    {
+      "id": "bayna_print131_20261213_016",
+      "arabic": "خَزِينَةٌ",
+      "meaning_ar": "مَكَانٌ أَوْ وِعَاءٌ يُحْفَظُ فِيهِ الْمَالُ أَوِ الْأَشْيَاءُ الثَّمِينَةُ.",
+      "additional_meanings_ar": [
+        "فِي الْمَالِيَّةِ: مَصْرِفُ مَالِ الدَّوْلَةِ أَوْ مَوْضِعُ حِفْظِهِ."
+      ],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «خ ز ن». الْمُثَنَّى «خَزِينَتَانِ» وَ«خَزِينَتَيْنِ»، وَالْجَمْعُ «خَزَائِنُ»."
+      ],
+      "synonyms": [
+        "خِزَانَةٌ: فِي مَوْضِعِ حِفْظِ الْمَالِ وَالْمُقْتَنَيَاتِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "خَزِينَةُ الْمَالِ",
+        "الْخَزِينَةُ الْعَامَّةُ"
+      ],
+      "examples_ar": [
+        "أَغْلَقَ الْمُدِيرُ خَزِينَةَ الْمَالِ بَعْدَ الْعَمَلِ."
+      ],
+      "usage_note_ar": "«خَزِينَةَ» مَفْعُولٌ بِهِ وَهِيَ مُضَافَةٌ. وَفِي شَاهِدِ يُوسُفَ أُضِيفَتْ «خَزَائِنِ» إِلَى «الْأَرْضِ» فَجُرَّتْ بِالْكَسْرَةِ. «الْخَزِينَةُ الْعَامَّةُ» اسْتِعْمَالٌ مَالِيٌّ، وَلَيْسَتْ خِزَانَةً وَاحِدَةً فِي غُرْفَةٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَزِينَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "12:55",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خزن",
+        "https://www.arabicterminology.com/content/خَزِينَةٌ",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya55.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page131_editorial"
+    }
+  ]
+}

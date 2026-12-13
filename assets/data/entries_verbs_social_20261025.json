@@ -3202,25 +3202,30 @@
       "arabic": "خَسِرَ",
       "meaning_ar": "فَقَدَ مَالًا أَوْ فُرْصَةً أَوْ مَنْفَعَةً بِسَبَبِ عَمَلٍ أَوْ حَدَثٍ.",
       "additional_meanings_ar": [
+        "نَقَصَ مَالُهُ فِي تِجَارَةٍ أَوْ صَفْقَةٍ.",
+        "فَقَدَ شَيْئًا أَوْ أَضَاعَهُ.",
+        "لَمْ يَفُزْ فِي مُسَابَقَةٍ أَوْ مُبَارَاةٍ.",
         "لَمْ يَفُزْ فِي مُسَابَقَةٍ أَوْ مُبَارَاةٍ أَمَامَ مُنَافِسٍ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «خ س ر» عَلَى «فَعِلَ يَفْعَلُ». الْمُضَارِعُ «يَخْسَرُ»، وَمِنْ مَصَادِرِهِ «خُسْرَانٌ» وَ«خَسَارَةٌ»، وَالْأَمْرُ «اِخْسَرْ»، وَاسْمُ الْفَاعِلِ «خَاسِرٌ». يَرِدُ لَازِمًا، وَيَتَعَدَّى إِلَى مَا فُقِدَ أَوْ إِلَى الْمُنَافَسَةِ."
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعِلَ يَفْعَلُ» مِنْ «خ س ر». الْمُضَارِعُ «يَخْسَرُ»، وَالْأَمْرُ «اِخْسَرْ»، وَمِنْ مَصَادِرِهِ «خَسَارَةٌ» وَ«خُسْرَانٌ». اسْمُ الْفَاعِلِ «خَاسِرٌ». يَرِدُ لَازِمًا، وَيَتَعَدَّى إِلَى مَا فُقِدَ أَوْ إِلَى الْمُبَارَاةِ."
       ],
       "collocations": [
         "خَسِرَ الْمُبَارَاةَ",
-        "خَسِرَ مَالَهُ"
+        "خَسِرَ مَالَهُ",
+        "خَسِرَ فِي الصَّفْقَةِ"
       ],
       "examples_ar": [
-        "خَسِرَ التَّاجِرُ جُزْءًا مِنْ مَالِهِ."
+        "خَسِرَ التَّاجِرُ فِي الصَّفْقَةِ.",
+        "خَسِرَ التَّاجِرُ جُزْءًا مِنْ مَالِهِ."
       ],
-      "usage_note_ar": "فِي مِثَالِ التَّاجِرِ «جُزْءًا» مَفْعُولٌ بِهِ، وَفِي مِثَالِ الْفَرِيقِ «مُبَارَاةً» مَفْعُولٌ بِهِ وَ«وَاحِدَةً» نَعْتٌ. وَفِي «أَنَا أَخْسَرُ» فِعْلٌ مُضَارِعٌ لِلْمُتَكَلِّمِ لَا فِعْلٌ مَاضٍ مَزِيدٌ بِالْهَمْزَةِ.",
+      "usage_note_ar": "«التَّاجِرُ» فَاعِلٌ، وَ«فِي الصَّفْقَةِ» تُبَيِّنُ مَجَالَ الْخَسَارَةِ. «جُزْءًا» وَ«مُبَارَاةً» مَفْعُولَانِ بِهِ فِي مِثَالَيْهِمَا، وَ«وَاحِدَةً» نَعْتٌ. وَرَدَ أَيْضًا «خَسَرَ يَخْسِرُ» فِي الْوَسِيطِ، فَلَا يُخْلَطُ بَابُهُ بِـ«خَسِرَ يَخْسَرُ».",
       "synonyms": [
         "فَقَدَ: فِي ضَيَاعِ الْمَالِ أَوِ الْفُرْصَةِ.",
         "هُزِمَ: فِي سِيَاقِ الْمُنَافَسَةِ."
       ],
       "antonyms": [
-        "رَبِحَ: فِي مَعْنَى الْمَالِ أَوِ الْمَنْفَعَةِ.",
+        "رَبِحَ: فِي التِّجَارَةِ.",
         "فَازَ: فِي الْمُنَافَسَةِ."
       ],
       "book_references": [
@@ -3243,10 +3248,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خسر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خسر",
+        "https://quran.com/22/11",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura39-aya15.html"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "printed_headword": "خَسِرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "22:11; 39:15",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 131,
+        "pdf_page": 135,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_083",
