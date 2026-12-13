@@ -2060,20 +2060,29 @@
     {
       "id": "l2u14_004",
       "arabic": "خَطَرٌ",
-      "meaning_ar": "شَيْءٌ قَدْ يُسَبِّبُ ضَرَرًا أَوْ أَذًى.",
+      "meaning_ar": "شَيْءٌ قَدْ يُسَبِّبُ ضَرَرًا أَوْ أَذًى.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَخْطَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ط ر». الْمُثَنَّى «خَطَرَانِ» وَ«خَطَرَيْنِ»، وَالْجَمْعُ «أَخْطَارٌ»."
       ],
       "collocations": [
-        "خَطَرٌ كَبِيرٌ"
+        "خَطَرٌ كَبِيرٌ",
+        "خَطَرٌ عَلَى الْمَارَّةِ",
+        "مَصْدَرُ خَطَرٍ"
       ],
       "examples_ar": [
+        "يُشَكِّلُ الطَّرِيقُ الزَّلِقُ خَطَرًا عَلَى الْمَارَّةِ.",
         "يَجِبُ الِابْتِعَادُ عَنِ الْخَطَرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَخَاطِرُ: يُقَارِبُ «أَخْطَارًا» فِي سِيَاقِ مَوَاطِنِ الْأَذَى."
+      ],
+      "antonyms": [
+        "أَمَانٌ: مُقَابِلٌ سِيَاقِيٌّ لِوُجُودِ خَطَرٍ."
+      ],
+      "additional_meanings_ar": [
+        "مَا يُفْضِي إِلَى أَذًى أَوْ هَلَاكٍ أَوْ خَسَارَةٍ أَوْ تَلَفٍ."
+      ],
+      "usage_note_ar": "«خَطَرًا» مَفْعُولٌ بِهِ، وَ«الزَّلِقُ» نَعْتٌ لِـ«الطَّرِيقِ». وَفِي مِثَالِ الِابْتِعَادِ جُرَّ «الْخَطَرِ» بِـ«عَنْ». هُنَا اسْمٌ لِمَا يُخْشَى ضَرَرُهُ، لَا صِفَةٌ مِثْلُ «خَطِرٌ».",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2116,6 +2125,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خَطَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

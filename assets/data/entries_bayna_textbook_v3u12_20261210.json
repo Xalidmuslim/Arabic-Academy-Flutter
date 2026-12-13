@@ -639,26 +639,30 @@
       "arabic": "خَفْضٌ",
       "meaning_ar": "جَعْلُ الشَّيْءِ أَقَلَّ اِرْتِفَاعًا أَوْ قُوَّةً أَوْ مِقْدَارًا.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «خ ف ض»، لِـ«خَفَضَ يَخْفِضُ». وَيُضَافُ إِلَى الشَّيْءِ الَّذِي يُخْفَضُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «خ ف ض». وَ«تَخْفِيضٌ» مَصْدَرُ الْمَزِيدِ «خَفَّضَ»."
       ],
       "examples_ar": [
+        "أَدَّى خَفْضُ الْأَسْعَارِ إِلَى زِيَادَةِ الْمَبِيعَاتِ.",
         "طَلَبَ الْمُعَلِّمُ خَفْضَ الصَّوْتِ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«خَفْضَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الصَّوْتِ». وَالْخَفْضُ فِعْلُ مَنْ يُنْزِلُ الْمُسْتَوَى، وَالِانْخِفَاضُ حُصُولُ ذَلِكَ فِي الشَّيْءِ.",
+      "usage_note_ar": "«خَفْضُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الْأَسْعَارِ» مُضَافٌ إِلَيْهِ. وَ«خَفْضَ» مَفْعُولٌ بِهِ فِي مِثَالِ طَلَبِ الْمُعَلِّمِ. هُنَا مَصْدَرُ الْفِعْلِ؛ وَقَدْ يَرِدُ «الْخَفْضُ» فِي النَّحْوِ بِمَعْنَى الْجَرِّ.",
       "collocations": [
         "خَفْضُ الصَّوْتِ",
-        "خَفْضُ السِّعْرِ"
+        "خَفْضُ السِّعْرِ",
+        "خَفْضُ الْأَسْعَارِ"
       ],
       "synonyms": [
-        "تَقْلِيلٌ: فِي الْقُوَّةِ أَوِ الْمِقْدَارِ."
+        "إِنْقَاصٌ: فِي الْمِقْدَارِ."
       ],
       "antonyms": [
-        "رَفْعٌ",
-        "زِيَادَةٌ: فِي الْمِقْدَارِ."
+        "رَفْعٌ: فِي الْمُسْتَوَى."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَصْدَرُ «خَفَضَ» فِي مَعْنَى الْإِنْقَاصِ أَوِ الْحَطِّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -697,7 +701,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفض"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خَفْضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَفَضَ",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v3u12_025",

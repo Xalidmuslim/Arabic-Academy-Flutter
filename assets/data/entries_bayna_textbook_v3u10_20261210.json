@@ -853,25 +853,30 @@
       "arabic": "خُفٌّ",
       "meaning_ar": "مَا يُلْبَسُ فِي الرِّجْلِ مِنْ جِلْدٍ وَنَحْوِهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «خ ف ف» عَلَى «فُعْلٍ» فِي الْأَصْلِ مَعَ الْإِدْغَامِ. وَمِنْ جُمُوعِهِ «خِفَافٌ» وَ«أَخْفَافٌ»."
+        "اِسْمٌ مُذَكَّرٌ مُضَعَّفٌ عَلَى «فُعْلٍ» مِنْ «خ ف ف». الْمُثَنَّى «خُفَّانِ» وَ«خُفَّيْنِ»، وَالْجَمْعُ «أَخْفَافٌ» وَ«خِفَافٌ»."
       ],
       "examples_ar": [
+        "حَفِظَ التَّاجِرُ خُفَّيْنِ جِلْدِيَّيْنِ فِي صُنْدُوقٍ.",
         "لَبِسَ الْمُسَافِرُ خُفَّيْهِ."
       ],
-      "usage_note_ar": "«الْمُسَافِرُ» فَاعِلٌ، وَ«خُفَّيْهِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَخُفُّ الْإِنْسَانِ يُلْبَسُ، أَمَّا خُفُّ الْبَعِيرِ فَجُزْءٌ مِنْ رِجْلِهِ.",
+      "usage_note_ar": "«خُفَّيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ، وَ«جِلْدِيَّيْنِ» نَعْتُهُ. فِي مِثَالِ الْمُسَافِرِ وَفِي «رَجَعَ بِخُفَّيْ حُنَيْنٍ» حُذِفَتْ نُونُ الْمُثَنَّى لِلْإِضَافَةِ. يُضْرَبُ الْمَثَلُ لِمَنْ عَادَ وَلَمْ يَبْلُغْ مَا أَرَادَ.",
       "collocations": [
         "خُفٌّ مِنْ جِلْدٍ",
-        "خُفُّ الْبَعِيرِ"
+        "خُفُّ الْبَعِيرِ",
+        "خُفٌّ جِلْدِيٌّ",
+        "رَجَعَ بِخُفَّيْ حُنَيْنٍ"
       ],
       "synonyms": [
-        "حِذَاءٌ جِلْدِيٌّ: تَقْرِيبٌ فِي مَعْنَى الْمَلْبُوسِ."
+        "لِبَاسُ الْقَدَمِ: شَرْحٌ أَعَمُّ، وَالْخُفُّ فِي هَذِهِ الْمَادَّةِ جِلْدِيٌّ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "مَا يُلْبَسُ فِي الْقَدَمِ وَيُصْنَعُ مِنَ الْجِلْدِ.",
         "مَا يَطَأُ بِهِ الْبَعِيرُ الْأَرْضَ مِنْ رِجْلِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -911,7 +916,29 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفف",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْخُفُّ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خُفٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v3u10_023",

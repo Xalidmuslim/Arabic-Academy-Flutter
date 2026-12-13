@@ -425,23 +425,26 @@
       "id": "bayna_textbook_v1u13_013",
       "arabic": "خُطُوطٌ",
       "meaning_ar": "فِي سِيَاقِ السَّفَرِ الْجَوِّيِّ: شَرِكَاتٌ تُسَيِّرُ رِحْلَاتٍ بِالطَّائِرَاتِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «خَطٍّ»."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعُولٍ» مِنْ «خَطٍّ»، مِنْ «خ ط ط»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «خ ط ط»؛ الْمُفْرَدُ «خَطٌّ» وَمُثَنَّاهُ «خَطَّانِ» وَ«خَطَّيْنِ»."
       ],
-      "synonyms": [
-        "شَرِكَاتُ الطَّيَرَانِ: فِي سِيَاقِ أَسْمَاءِ الشَّرِكَاتِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "الْخُطُوطُ الْجَوِّيَّةُ",
-        "حَجْزٌ عَلَى خُطُوطٍ جَوِّيَّةٍ"
+        "حَجْزٌ عَلَى خُطُوطٍ جَوِّيَّةٍ",
+        "خُطُوطٌ مُسْتَقِيمَةٌ",
+        "خُطُوطٌ جَوِّيَّةٌ"
       ],
       "examples_ar": [
+        "رَسَمَتِ الطَّالِبَةُ خُطُوطًا مُسْتَقِيمَةً.",
         "حَجَزْتُ مَقْعَدًا عَلَى الْخُطُوطِ السُّعُودِيَّةِ.",
         "تُسَيِّرُ الْخُطُوطُ الْجَوِّيَّةُ رِحْلَاتٍ دَوْلِيَّةً."
       ],
-      "usage_note_ar": "فِي اسْمِ «الْخُطُوطِ السُّعُودِيَّةِ» يُرَادُ نَاقِلٌ جَوِّيٌّ. وَفِي «خُطُوطُ الطَّيَرَانِ بَيْنَ الْمُدُنِ» قَدْ يُرَادُ بِهَا مَسَارَاتُ الرِّحْلَاتِ.",
+      "usage_note_ar": "«خُطُوطًا» مَفْعُولٌ بِهِ، وَ«مُسْتَقِيمَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي مِثَالِ شَرِكَةِ الطَّيَرَانِ «الْخُطُوطِ» مَجْرُورَةٌ بِـ«عَلَى»، وَفِي مِثَالِ الرِّحْلَاتِ جَاءَتْ فَاعِلًا. الْمَطْبُوعُ هُنَا يُحِيلُ إِلَى الْمُفْرَدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -480,7 +483,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=133"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خُطُوطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَطٌّ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u13_014",

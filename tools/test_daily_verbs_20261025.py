@@ -1036,6 +1036,10 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_social_20261025_045":
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (130, 134))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/خجل", "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/المعجم-الوسيط-19/خجل?exact_search=true"])
+            elif e["id"] in {"editorial_verbs_home_20261025_060", "editorial_verbs_social_20261025_093"}:
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (134, 138))
+                root = {"editorial_verbs_home_20261025_060": "خفض", "editorial_verbs_social_20261025_093": "خطط"}[e["id"]]
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

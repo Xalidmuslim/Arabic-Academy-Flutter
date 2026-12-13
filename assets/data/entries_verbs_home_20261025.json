@@ -2021,24 +2021,60 @@
     {
       "id": "editorial_verbs_home_20261025_060",
       "arabic": "خَفَضَ",
-      "meaning_ar": "جَعَلَ شَيْئًا أَقَلَّ ارْتِفَاعًا أَوْ مِقْدَارًا مِمَّا كَانَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَعَلَ شَيْئًا أَقَلَّ ارْتِفَاعًا أَوْ مِقْدَارًا مِمَّا كَانَ.",
+      "additional_meanings_ar": [
+        "أَنْقَصَ مِقْدَارَ الشَّيْءِ أَوْ جَعَلَهُ دُونَ مُسْتَوَاهُ السَّابِقِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَخْفِضُ"
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ يَفْعِلُ» مِنْ «خ ف ض»: الْمُضَارِعُ «يَخْفِضُ»، «اِخْفِضْ»، «خَفْضٌ»، «خَافِضٌ»، «مَخْفُوضٌ». وَهُوَ مُتَعَدٍّ فِي مَعْنَى الْإِنْقَاصِ وَالْحَطِّ."
       ],
       "collocations": [
-        "خَفَضَ الصَّوْتَ"
+        "خَفَضَ الصَّوْتَ",
+        "خَفَضَ السِّعْرَ"
       ],
       "examples_ar": [
+        "خَفَضَ التَّاجِرُ سِعْرَ الْبِضَاعَةِ.",
         "خَفَضَ الْأَبُ صَوْتَ الْمِذْيَاعِ."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ عَلَى تَقْلِيلِ الْحَرَارَةِ أَوِ السِّعْرِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«سِعْرَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَكَذَلِكَ «صَوْتَ» فِي مِثَالِ الْمِذْيَاعِ. «خَفَضَ صَوْتَهُ» جَعَلَهُ دُونَ مَا كَانَ عَلَيْهِ، وَ«اِنْخَفَضَ صَوْتُهُ» يَجْعَلُ الصَّوْتَ فَاعِلًا.",
+      "synonyms": [
+        "حَطَّ: فِي الْمُسْتَوَى.",
+        "قَلَّلَ: فِي الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "رَفَعَ: فِي الْمُسْتَوَى وَالسِّعْرِ وَالصَّوْتِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفض"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خَفَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_061",

@@ -920,20 +920,31 @@
     {
       "id": "l2u15_019",
       "arabic": "خَطِيرٌ",
-      "meaning_ar": "مَا يُمْكِنُ أَنْ يُسَبِّبَ ضَرَرًا كَبِيرًا.",
+      "meaning_ar": "مَا يُمْكِنُ أَنْ يُسَبِّبَ ضَرَرًا كَبِيرًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ خَطِيرَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «خ ط ر». الْمُؤَنَّثُ «خَطِيرَةٌ»، وَالْمُثَنَّى «خَطِيرَانِ» وَ«خَطِيرَيْنِ»."
       ],
       "collocations": [
-        "تَلَوُّثٌ خَطِيرٌ"
+        "تَلَوُّثٌ خَطِيرٌ",
+        "أَمْرٌ خَطِيرٌ",
+        "تَحَوُّلَاتٌ خَطِيرَةٌ"
       ],
       "examples_ar": [
-        "بَعْضُ الْمُلَوِّثَاتِ خَطِيرَةٌ."
+        "نَاقَشَ الْمَجْلِسُ أَمْرًا خَطِيرًا يَتَوَقَّفُ عَلَيْهِ مُسْتَقْبَلُ الْمَدْرَسَةِ.",
+        "بَعْضُ الْمُلَوِّثَاتِ خَطِيرَةٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُهِمٌّ: فِي الشَّأْنِ وَالْأَثَرِ.",
+        "خَطِرٌ: فِي إِمْكَانِ الضَّرَرِ، لَا فِي كُلِّ أَمْرٍ مُهِمٍّ."
+      ],
+      "antonyms": [
+        "هَيِّنٌ: فِي مُقَابَلَةِ عِظَمِ الشَّأْنِ.",
+        "مَأْمُونٌ: مُقَابِلٌ سِيَاقِيٌّ لِمَا يُخْشَى ضَرَرُهُ."
+      ],
+      "additional_meanings_ar": [
+        "مُهِمٌّ ذُو شَأْنٍ؛ وَهَذَا هُوَ الْمَعْنَى فِي الْمَادَّةِ الْمَطْبُوعَةِ هُنَا."
+      ],
+      "usage_note_ar": "«خَطِيرًا» نَعْتٌ مَنْصُوبٌ لِـ«أَمْرًا»، وَ«مُسْتَقْبَلُ» فَاعِلٌ لِـ«يَتَوَقَّفُ» وَهُوَ مُضَافٌ. وَ«خَطِيرَةٌ» خَبَرٌ فِي مِثَالِ الْمُلَوِّثَاتِ وَلَا يُنْسَبُ هَذَا الْمَعْنَى إِلَى هَذَا الْمَوْضِعِ الْمَطْبُوعِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -957,7 +968,36 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خَطِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "printed_sense_scope_ar": "مُهِمٌّ ذُو شَأْنٍ؛ لَا يُنْسَبُ مَعْنَى إِمْكَانِ الضَّرَرِ إِلَى هٰذَا الْمَوْضِعِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u15_020",

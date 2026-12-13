@@ -772,25 +772,28 @@
       "arabic": "خُطْوَةٌ",
       "meaning_ar": "عَمَلٌ وَاحِدٌ أَوْ مَرْحَلَةٌ فِي سَبِيلِ بُلُوغِ غَايَةٍ.",
       "additional_meanings_ar": [
-        "مَا بَيْنَ الْقَدَمَيْنِ عِنْدَ الْخَطْوِ."
+        "مِقْدَارُ مَا بَيْنَ الْقَدَمَيْنِ عِنْدَ نَقْلِ إِحْدَاهُمَا فِي الْمَشْيِ.",
+        "مَا بَيْنَ الْقَدَمَيْنِ عِنْدَ الْخَطْوِ.",
+        "مَرَّةٌ وَاحِدَةٌ مِنَ الْخَطْوِ فِي الْمَشْيِ."
       ],
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «خ ط و». مُثَنَّاهُ «خُطْوَتَانِ» وَجَمْعُهُ «خُطُوَاتٌ» وَ«خُطًى»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «خ ط و». الْمُثَنَّى «خُطْوَتَانِ» وَ«خُطْوَتَيْنِ»، وَالْجَمْعُ «خُطًى» وَ«خُطُوَاتٌ»."
       ],
       "synonyms": [
-        "مَرْحَلَةٌ: فِيمَا كَانَ جُزْءًا مِنْ مَسَارِ عَمَلٍ.",
-        "إِجْرَاءٌ: فِيمَا كَانَ عَمَلًا مُحَدَّدًا لِغَرَضٍ."
+        "مَرْحَلَةٌ: فِي سِيَاقِ الْعَمَلِ لَا فِي مِقْدَارِ الْمَشْيِ."
       ],
       "antonyms": [],
       "collocations": [
         "خُطْوَةٌ أُولَى",
-        "خُطْوَةٌ إِلَى الْأَمَامِ"
+        "خُطْوَةٌ إِلَى الْأَمَامِ",
+        "خُطُوَاتُ الْعَمَلِ"
       ],
       "examples_ar": [
+        "رَجَعَ الطِّفْلُ خُطْوَتَيْنِ إِلَى الْوَرَاءِ.",
         "وَضْعُ خُطَّةٍ خُطْوَةٌ أُولَى فِي الْعَمَلِ.",
         "تَقَدَّمَ الطِّفْلُ خُطْوَةً وَاحِدَةً."
       ],
-      "usage_note_ar": "«خُطْوَةٌ» خَبَرٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«أُولَى» نَعْتٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ. وَفِي الثَّانِي «خُطْوَةً» مَنْصُوبَةٌ لِبَيَانِ مِقْدَارِ التَّقَدُّمِ، وَ«وَاحِدَةً» نَعْتٌ مَنْصُوبٌ. وَفِي ضَبْطِ «خُطْوَةٍ» ضَمَّةٌ عَلَى الْخَاءِ وَسُكُونٌ عَلَى الطَّاءِ؛ وَوَرَدَ «خَطْوَةٌ» بِفَتْحِ الْخَاءِ أَيْضًا.",
+      "usage_note_ar": "«خُطْوَتَيْنِ» مَنْصُوبَةٌ بِالْيَاءِ لِأَنَّهَا مُثَنَّى، وَهِيَ لِبَيَانِ مِقْدَارِ الرُّجُوعِ. وَ«خُطْوَةٌ» خَبَرٌ فِي مِثَالِ وَضْعِ الْخُطَّةِ. وَرَدَ الضَّمُّ هُنَا، وَأَثْبَتَ «الْوَسِيطُ» الْفَتْحَ أَيْضًا، وَلِكُلٍّ جُمُوعٌ مَذْكُورَةٌ فِيهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -826,13 +829,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطو",
+        "https://www.islamweb.net/ar/library/content/122/2237/"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "printed_headword": "خُطْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 134,
+        "pdf_page": 138,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v4u03_027",
