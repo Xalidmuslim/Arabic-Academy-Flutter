@@ -387,20 +387,26 @@
     {
       "id": "l4draft03_010",
       "arabic": "خَادِمٌ",
-      "meaning_ar": "حَاسُوبٌ أَوْ نِظَامٌ يُقَدِّمُ خِدْمَاتٍ لِأَجْهِزَةٍ أُخْرَى عَبْرَ شَبَكَةٍ.",
+      "meaning_ar": "حَاسُوبٌ أَوْ نِظَامٌ يُقَدِّمُ خِدْمَاتٍ لِأَجْهِزَةٍ أُخْرَى عَبْرَ شَبَكَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خَوَادِمُ"
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «خَدَمَ» وَجَذْرُهُ «خ د م». فِي خِدْمَةِ النَّاسِ يُجْمَعُ عَلَى «خَدَمٍ» وَ«خُدَّامٍ». وَيُقَالُ «خَادِمَةٌ»، وَجَاءَ «خَادِمٌ» لِلْمُؤَنَّثِ أَيْضًا فِي الْوَسِيطِ. وَفِي الِاسْتِعْمَالِ التِّقْنِيِّ «خَوَادِمُ»."
       ],
       "collocations": [
-        "خَادِمُ الْمَوْقِعِ"
+        "خَادِمُ الْمَوْقِعِ",
+        "خَادِمُ الْبَيْتِ",
+        "خَادِمُ الشَّبَكَةِ"
       ],
       "examples_ar": [
-        "يُرْسِلُ الْخَادِمُ الْمَعْلُومَاتِ عِنْدَ الطَّلَبِ."
+        "كَانَ أَنَسُ بْنُ مَالِكٍ خَادِمًا لِلرَّسُولِ ﷺ.",
+        "سَاعَدَ الْخَادِمُ الضَّيْفَ فِي حَمْلِ أَمْتِعَتِهِ.",
+        "يُرْسِلُ الْخَادِمُ الْمَعْلُومَاتِ عِنْدَ الطَّلَبِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "شَخْصٌ يَقُومُ بِخِدْمَةِ غَيْرِهِ."
+      ],
+      "usage_note_ar": "«الْخَادِمُ» فَاعِلٌ، وَ«الضَّيْفَ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْمَطْبُوعِ «خَادِمًا» خَبَرُ «كَانَ»، وَ«بْنُ مَالِكٍ» تَابِعٌ لِـ«أَنَسُ». أَمَّا فِي مِثَالِ التِّقْنِيَةِ فَالْخَادِمُ جِهَازٌ أَوْ بَرْنَامَجٌ وَهُوَ مَعْنًى آخَرُ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -424,7 +430,35 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خدم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 128,
+        "pdf_page": 132,
+        "printed_headword": "خَادِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "printed_person_sense_only_preserving_prior_computing_sense",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 128,
+        "pdf_page": 132,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "printed_person_sense_only_preserving_prior_computing_sense",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft03_011",

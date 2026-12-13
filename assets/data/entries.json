@@ -38646,20 +38646,28 @@
     {
       "id": "l2u03_005",
       "arabic": "خَاطِبٌ",
-      "meaning_ar": "رَجُلٌ يَطْلُبُ الزَّوَاجَ مِنِ امْرَأَةٍ.",
+      "meaning_ar": "رَجُلٌ يَطْلُبُ الزَّوَاجَ مِنِ امْرَأَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خُطَّابٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «خَطَبَ الْمَرْأَةَ» عَلَى «فَاعِلٍ»، مِنْ «خ ط ب». وَجَمْعُهُ فِي هَذَا الْمَعْنَى «خُطَّابٌ». وَ«الْخِطْبَةُ» بِكَسْرِ الْخَاءِ طَلَبُ الزَّوَاجِ."
       ],
       "collocations": [
-        "خَاطِبٌ جَادٌّ"
+        "خَاطِبٌ جَادٌّ",
+        "تَقَدَّمَ خَاطِبٌ",
+        "خُطَّابٌ كَثِيرُونَ"
       ],
       "examples_ar": [
+        "جَاءَ عَلِيٌّ خَاطِبًا فَاطِمَةَ لِيَتَزَوَّجَهَا.",
+        "تَقَدَّمَ خَاطِبٌ إِلَى أُسْرَةِ الْفَتَاةِ.",
         "سَأَلَ الْخَاطِبُ عَنِ الْأُسْرَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خَطِيبٌ: فِيمَنْ طَلَبَ الزَّوَاجَ، لَا فِي مَعْنَى مُلْقِي الْخُطْبَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَنْ يَطْلُبُ الزَّوَاجَ لِغَيْرِهِ فِي السِّيَاقِ."
+      ],
+      "usage_note_ar": "«خَاطِبٌ» فَاعِلٌ فِي مِثَالِ التَّقَدُّمِ، وَيَرِدُ حَالًا مَنْصُوبًا فِي الْمَطْبُوعِ. يَخْتَلِفُ «خَاطِبٌ» فِي الزَّوَاجِ عَنْ «مُخَاطِبٍ» الَّذِي يُوَجِّهُ الْكَلَامَ، وَ«الْخُطْبَةُ» بِالضَّمِّ كَلَامٌ يُلْقَى عَلَى النَّاسِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
@@ -38702,6 +38710,32 @@
           "printed_lesson_page": 47,
           "pdf_lesson_page": 65
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 128,
+        "pdf_page": 132,
+        "printed_headword": "خَاطِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 128,
+        "pdf_page": 132,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

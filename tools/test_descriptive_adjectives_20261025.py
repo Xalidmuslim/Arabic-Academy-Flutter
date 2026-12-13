@@ -548,6 +548,20 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
             elif entry["id"] == "ind_adjective_character_20261025_035":
                 self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (123, 127))
                 self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلم', 'https://quran.com/2/225', 'https://quran.com/5/101'])
+            elif entry["id"] == "ind_adjective_character_20261025_011":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (128, 132))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خون",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya58.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura40-aya19.html",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
+                ])
+            elif entry["id"] == "ind_adjective_context_20261025_032":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (128, 132))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمم",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

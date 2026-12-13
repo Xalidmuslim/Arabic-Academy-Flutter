@@ -379,24 +379,69 @@
     {
       "id": "ind_adjective_character_20261025_011",
       "arabic": "خَائِنٌ",
-      "meaning_ar": "يُخَالِفُ الْأَمَانَةَ أَوْ يَنْقُضُ الثِّقَةَ الَّتِي أُعْطِيَتْ لَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُخَالِفُ الْأَمَانَةَ أَوْ يَنْقُضُ الثِّقَةَ الَّتِي أُعْطِيَتْ لَهُ.",
+      "additional_meanings_ar": [
+        "فِي «خَائِنَةِ الْأَعْيُنِ»: مَا يَقَعُ مِنَ النَّظَرِ خُفْيَةً عَلَى وَجْهٍ فِيهِ خِيَانَةٌ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ خَائِنَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ مِنْ «خَانَ يَخُونُ خِيَانَةً»، مِنْ «خ و ن»، عَلَى «فَاعِلٍ» بَعْدَ الْإِعْلَالِ. الْمُؤَنَّثُ «خَائِنَةٌ»، وَالْجَمْعُ «خَائِنُونَ» وَ«خَوَنَةٌ»."
       ],
       "collocations": [
-        "شَخْصٌ خَائِنٌ"
+        "شَخْصٌ خَائِنٌ",
+        "خَائِنُ الْأَمَانَةِ",
+        "خَائِنَةُ الْأَعْيُنِ"
       ],
       "examples_ar": [
-        "انْكَشَفَ تَصَرُّفُ الْعَامِلِ الْخَائِنِ."
+        "إِنَّ اللَّهَ لَا يُحِبُّ الْخَائِنِينَ",
+        "يَعْلَمُ خَائِنَةَ الْأَعْيُنِ وَمَا تُخْفِي الصُّدُورُ",
+        "لَا يُؤْتَمَنُ مَنْ عُرِفَ بِأَنَّهُ خَائِنٌ لِلْعَهْدِ.",
+        "انْكَشَفَ تَصَرُّفُ الْعَامِلِ الْخَائِنِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي سِيَاقِ الْأَمَانَةِ وَالْعُهُودِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«خَائِنٌ» خَبَرُ «أَنَّ» فِي الْمِثَالِ، وَنَعْتٌ مَجْرُورٌ فِي «تَصَرُّفُ الْعَامِلِ الْخَائِنِ». وَ«الْخَائِنِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ. وَ«خَائِنَةَ الْأَعْيُنِ» مَفْعُولٌ بِهِ فِي الشَّاهِدِ الثَّانِي، وَالْمَعْنَى مَا تَخُونُ بِهِ الْأَعْيُنُ فِي النَّظَرِ خُفْيَةً.",
+      "synonyms": [
+        "غَادِرٌ: فِي نَقْضِ الْعَهْدِ أَوِ الثِّقَةِ."
+      ],
+      "antonyms": [
+        "أَمِينٌ: فِي حِفْظِ الْأَمَانَةِ.",
+        "وَفِيٌّ: فِي حِفْظِ الْعَهْدِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خون",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya58.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura40-aya19.html",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 128,
+        "pdf_page": 132,
+        "printed_headword": "خَائِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:58; 40:19",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 128,
+        "pdf_page": 132,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_character_20261025_012",
