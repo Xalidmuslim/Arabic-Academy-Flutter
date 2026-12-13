@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print149_20261213_010",
+      "arabic": "رِئَوِيٌّ",
+      "meaning_ar": "مَنْسُوبٌ إِلَى الرِّئَةِ أَوْ مُتَعَلِّقٌ بِالرِّئَتَيْنِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "صِفَةُ نَسَبٍ إِلَى «رِئَةٍ»، وَهِيَ فِي مَادَّةِ «ر أ ي» فِي الْوَسِيطِ. ضَبْطُهَا «رِئَوِيٌّ» بِكَسْرِ الرَّاءِ وَفَتْحِ الْهَمْزَةِ، وَالْمُؤَنَّثُ «رِئَوِيَّةٌ»."
+      ],
+      "synonyms": [
+        "مُتَعَلِّقٌ بِالرِّئَةِ: شَرْحٌ لِلنِّسْبَةِ، لَا لَفْظٌ مُفْرَدٌ آخَرُ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "اِلْتِهَابٌ رِئَوِيٌّ",
+        "وَظِيفَةٌ رِئَوِيَّةٌ"
+      ],
+      "examples_ar": [
+        "أُصِيبَ بِالْتِهَابٍ رِئَوِيٍّ، فَأَصْبَحَ لَا يَتَنَفَّسُ إِلَّا بِصُعُوبَةٍ.",
+        "قَرَأْتُ عَنْ وَظِيفَةٍ رِئَوِيَّةٍ."
+      ],
+      "usage_note_ar": "فِي شَاهِدِ الْكِتَابِ «رِئَوِيٍّ» نَعْتٌ مَجْرُورٌ لِـ«اِلْتِهَابٍ»، وَ«بِصُعُوبَةٍ» جَارٌّ وَمَجْرُورٌ يُبَيِّنُ كَيْفِيَّةَ التَّنَفُّسِ. وَفِي مِثَالِ الْقِرَاءَةِ «رِئَوِيَّةٍ» نَعْتٌ مَجْرُورٌ لِـ«وَظِيفَةٍ». لَا تُخْلَطُ الرِّئَةُ بِالرُّؤْيَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رِئَوِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرِّئَوِيُّ?exact_search=true"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page149_left_top_editorial"
+    }
+  ]
+}
