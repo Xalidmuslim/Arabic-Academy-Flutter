@@ -631,19 +631,25 @@
     {
       "id": "l3u13_012",
       "arabic": "حِوَارٌ",
-      "meaning_ar": "تَبَادُلُ الْكَلَامِ بِقَصْدِ فَهْمِ الرَّأْيِ.",
+      "meaning_ar": "تَبَادُلُ الْكَلَامِ بِقَصْدِ فَهْمِ الرَّأْيِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حِوَارَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «حَاوَرَ»، وَجَذْرُهُ «ح و ر». وَمِنْ مَصْدَرِهِ أَيْضًا «مُحَاوَرَةٌ». وَجَمْعُهُ بِاعْتِبَارِ الْمَرَّاتِ «حِوَارَاتٌ»."
       ],
       "collocations": [
-        "الْحِوَارُ الْأُسَرِيُّ"
+        "الْحِوَارُ الْأُسَرِيُّ",
+        "حِوَارٌ بَنَّاءٌ",
+        "حِوَارٌ بَيْنَ طَرَفَيْنِ"
       ],
       "examples_ar": [
+        "جَرَى حِوَارٌ هَادِئٌ بَيْنَ الطَّالِبَيْنِ.",
         "جَلَسَ الْأَبُ مَعَ ابْنِهِ لِلْحِوَارِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُحَاوَرَةٌ: فِي تَبَادُلِ الْكَلَامِ.",
+        "مُنَاقَشَةٌ: إِذَا دَارَ الْحِوَارُ حَوْلَ مَسْأَلَةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«حِوَارٌ» فَاعِلٌ وَ«هَادِئٌ» نَعْتٌ. الْحِوَارُ يَقْتَضِي تَبَادُلَ الْكَلَامِ، وَلَا يَقْتَضِي التَّخَاصُمَ أَوِ الِاخْتِلَافَ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -668,7 +674,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حِوَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَاوَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u13_013",
@@ -1591,20 +1623,31 @@
     {
       "id": "l3u14_002",
       "arabic": "حَيَاةٌ",
-      "meaning_ar": "حَالَةُ الْكَائِنِ الَّذِي يَنْمُو وَيَتَغَذَّى وَيَتَحَرَّكُ.",
+      "meaning_ar": "حَالَةُ الْكَائِنِ الَّذِي يَنْمُو وَيَتَغَذَّى وَيَتَحَرَّكُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «حَيِيَ يَحْيَا»، وَجَذْرُهُ «ح ي ي». وَجَمْعُهُ بِاعْتِبَارِ أَنْوَاعِهِ أَوْ أَفْرَادِهِ «حَيَوَاتٌ»."
       ],
       "collocations": [
-        "أَصْلُ الْحَيَاةِ"
+        "أَصْلُ الْحَيَاةِ",
+        "قَيْدُ الْحَيَاةِ",
+        "حَيَاةٌ يَوْمِيَّةٌ"
       ],
       "examples_ar": [
-        "الْمَاءُ ضَرُورِيٌّ لِلْحَيَاةِ."
+        "لَا يَزَالُ الْمَرِيضُ عَلَى قَيْدِ الْحَيَاةِ.",
+        "وَلَا يَمْلِكُونَ مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا",
+        "تَحْتَاجُ حَيَاةُ النَّبَاتِ إِلَى الْمَاءِ.",
+        "الْمَاءُ ضَرُورِيٌّ لِلْحَيَاةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "عَيْشٌ: فِي سِيَاقِ اسْتِمْرَارِ الْحَيَاةِ أَوْ طَرِيقَتِهَا."
+      ],
+      "antonyms": [
+        "مَوْتٌ: فِي مُقَابَلَةِ وُجُودِ الْحَيَاةِ."
+      ],
+      "usage_note_ar": "«حَيَاةُ» فَاعِلٌ وَ«النَّبَاتِ» مُضَافٌ إِلَيْهِ. يُقَالُ «عَلَى قَيْدِ الْحَيَاةِ» لِمَنْ لَا يَزَالُ حَيًّا. تُسْتَعْمَلُ أَيْضًا فِي نَحْوِ «الْحَيَاةِ الْيَوْمِيَّةِ».",
+      "additional_meanings_ar": [
+        "مُدَّةُ عَيْشِ الْإِنْسَانِ، أَوْ كَيْفِيَّةُ عَيْشِهِ فِي نَحْوِ «حَيَاةٍ هَادِئَةٍ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1628,7 +1671,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://quran.com/25/3"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "25:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u14_003",

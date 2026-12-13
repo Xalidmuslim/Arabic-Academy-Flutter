@@ -252,23 +252,31 @@
       "arabic": "حَوَى",
       "meaning_ar": "اشْتَمَلَ عَلَى شَيْءٍ وَضَمَّهُ إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ مِنْ «ح و ي»: حَوَى، يَحْوِي، احْوِ، حَوَايَةً. اِسْمُ الْفَاعِلِ «حَاوٍ»، وَاسْمُ الْمَفْعُولِ «مَحْوِيٌّ»."
+        "فِعْلٌ مُتَعَدٍّ لَفِيفٌ مَقْرُونٌ مِنْ «ح و ي». الْمَاضِي «حَوَى»، وَالْمُضَارِعُ «يَحْوِي»، وَالْأَمْرُ «اِحْوِ»، وَالْمَصْدَرُ «حَوَايَةٌ». اِسْمُ الْفَاعِلِ «حَاوٍ»، وَاسْمُ الْمَفْعُولِ «مَحْوِيٌّ»."
       ],
       "examples_ar": [
+        "يَحْوِي هَذَا الْمَنْزِلُ سِتَّ غُرَفٍ.",
+        "حَوَى الْكِتَابُ ثَلَاثَةَ فُصُولٍ.",
         "حَوَى الْكِتَابُ أَمْثِلَةً وَاضِحَةً."
       ],
-      "usage_note_ar": "«الْكِتَابُ» فَاعِلٌ وَ«أَمْثِلَةً» مَفْعُولٌ بِهِ وَ«وَاضِحَةً» نَعْتٌ. وَتُحْذَفُ أَلِفُ «حَوَى» قَبْلَ تَاءِ التَّأْنِيثِ فَيُقَالُ «حَوَتْ». وَيَتَعَدَّى «حَوَى» بِنَفْسِهِ وَ«اشْتَمَلَ» بِـ«عَلَى».",
+      "usage_note_ar": "«ثَلَاثَةَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«فُصُولٍ» مُضَافٌ إِلَيْهِ وَهُوَ تَمْيِيزُ الْعَدَدِ. يُقَالُ «حَوَى الْمَنْزِلُ غُرَفًا» بِغَيْرِ حَرْفِ جَرٍّ، وَ«اشْتَمَلَ الْمَنْزِلُ عَلَى غُرَفٍ». ضَبَطَ الْمَطْبُوعُ الْمَصْدَرَ «حِوَايَةً» بِالْكَسْرِ، وَضَبَطَهُ «الْوَسِيطُ» بِالْفَتْحِ.",
       "collocations": [
-        "حَوَى الْكِتَابُ أَمْثِلَةً"
+        "حَوَى الْكِتَابُ أَمْثِلَةً",
+        "يَحْوِي مَعْلُومَاتٍ",
+        "حَوَى الْكِتَابُ فُصُولًا"
       ],
       "synonyms": [
-        "اشْتَمَلَ عَلَى",
-        "ضَمَّ: فِي مَعْنَى الِاشْتِمَالِ."
+        "اشْتَمَلَ عَلَى: فِي مَعْنَى التَّضَمُّنِ.",
+        "أَحْرَزَ: فِي مَعْنَى التَّمَلُّكِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَحْرَزَ الشَّيْءَ وَمَلَكَهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -305,9 +313,31 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوي",
+        "https://lisan.digital/ar/kok/حوي/sozluk/kamus"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَوَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_masdar_as_read": "حِوَايَةً",
+        "masdar_status": "printed kasra differs from Academy Wasit fatha"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u04_021",

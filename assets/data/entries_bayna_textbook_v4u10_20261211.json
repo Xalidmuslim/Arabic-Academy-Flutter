@@ -324,22 +324,25 @@
       "arabic": "حَيَاءٌ",
       "meaning_ar": "خُلُقٌ يَحْمِلُ صَاحِبَهُ عَلَى اجْتِنَابِ مَا يَسْتَقْبِحُهُ مِنْ قَوْلٍ أَوْ فِعْلٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ مِنْ «حَيِيَ» عَلَى وَزْنِ «فَعَالٍ»، وَجَذْرُهُ «ح ي ي». قُلِبَتِ الْيَاءُ الْمُتَطَرِّفَةُ بَعْدَ الْأَلِفِ الزَّائِدَةِ هَمْزَةً. يُسْتَعْمَلُ مُفْرَدًا فِي وَصْفِ الْخُلُقِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مَعَ الْإِعْلَالِ، مِنْ «حَيِيَ يَحْيَا» فِي مَعْنَى اسْتَحْيَا، وَجَذْرُهُ «ح ي ي»."
       ],
       "synonyms": [
-        "حُشْمَةٌ: فِي مَعْنَى الْحَيَاءِ وَالتَّحَفُّظِ عَنِ الْقَبِيحِ."
+        "حِشْمَةٌ: فِي سِيَاقِ صَوْنِ السُّلُوكِ.",
+        "خَجَلٌ: فِيمَا يَشْتَرِكَانِ فِيهِ مِنَ الِانْقِبَاضِ."
       ],
       "antonyms": [
-        "وَقَاحَةٌ: فِي مَعْنَى الْجُرْأَةِ عَلَى الْقَبِيحِ وَقِلَّةِ الْحَيَاءِ."
+        "وَقَاحَةٌ: فِي مُقَابَلَةِ الِاحْتِشَامِ."
       ],
       "examples_ar": [
+        "مَنَعَهُ الْحَيَاءُ مِنَ الْإِسَاءَةِ.",
         "مَنَعَهُ الْحَيَاءُ مِنْ إِحْرَاجِ ضَيْفِهِ."
       ],
       "collocations": [
         "خَدَشَ حَيَاءَهُ",
-        "مَنَعَهُ الْحَيَاءُ"
+        "مَنَعَهُ الْحَيَاءُ",
+        "حَيَاءٌ مِنَ الْقَبِيحِ"
       ],
-      "usage_note_ar": "قَدْ يَكُونُ الْخَجَلُ اضْطِرَابًا أَوْ حَرَجًا، أَمَّا الْحَيَاءُ فَقَدْ يُرَادُ بِهِ خُلُقٌ دَائِمٌ. وَفِي الْمِثَالِ «الْحَيَاءُ» فَاعِلٌ مُؤَخَّرٌ، وَالْهَاءُ فِي «مَنَعَهُ» مَفْعُولٌ بِهِ، وَ«إِحْرَاجِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ.",
+      "usage_note_ar": "«الْحَيَاءُ» فَاعِلٌ وَالْهَاءُ فِي «مَنَعَهُ» مَفْعُولٌ بِهِ. «حَيَاءٌ» بِالْهَمْزَةِ فِي هَذَا الْمَعْنَى، وَ«حَيَاةٌ» بِالتَّاءِ لِحَالِ الْحَيِّ. لَا يُسَاوِي الْحَيَاءُ الْخَجَلَ فِي كُلِّ سِيَاقٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -378,12 +381,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحياء",
         "https://sunnah.com/muslim:35b",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحشمة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحشمة",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=حيي"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَيِيَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_017",

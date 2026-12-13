@@ -2751,17 +2751,23 @@
       "arabic": "حِوَارٌ",
       "meaning_ar": "تَبَادُلُ الْآرَاءِ وَالْأَفْكَارِ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ لِفَهْمِ مَوْضُوعٍ أَوْ مُنَاقَشَتِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حِوَارَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «حَاوَرَ»، وَجَذْرُهُ «ح و ر». وَمِنْ مَصْدَرِهِ أَيْضًا «مُحَاوَرَةٌ». وَجَمْعُهُ بِاعْتِبَارِ الْمَرَّاتِ «حِوَارَاتٌ»."
       ],
       "collocations": [
-        "حِوَارٌ طَرِيفٌ"
+        "حِوَارٌ طَرِيفٌ",
+        "حِوَارٌ بَنَّاءٌ",
+        "حِوَارٌ بَيْنَ طَرَفَيْنِ"
       ],
       "examples_ar": [
-        "دَارَ حِوَارٌ بَيْنَ الصَّدِيقَيْنِ."
+        "جَرَى حِوَارٌ هَادِئٌ بَيْنَ الطَّالِبَيْنِ.",
+        "دَارَ حِوَارٌ بَيْنَ الصَّدِيقَيْنِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُحَاوَرَةٌ: فِي تَبَادُلِ الْكَلَامِ.",
+        "مُنَاقَشَةٌ: إِذَا دَارَ الْحِوَارُ حَوْلَ مَسْأَلَةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "يَدُلُّ الْحِوَارُ غَالِبًا عَلَى مُنَاقَشَةِ مَوْضُوعٍ، وَقَدْ تَكُونُ الْمُحَادَثَةُ أَعَمَّ مِنْهُ.",
+      "usage_note_ar": "«حِوَارٌ» فَاعِلٌ وَ«هَادِئٌ» نَعْتٌ. الْحِوَارُ يَقْتَضِي تَبَادُلَ الْكَلَامِ، وَلَا يَقْتَضِي التَّخَاصُمَ أَوِ الِاخْتِلَافَ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2786,7 +2792,33 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حِوَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَاوَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u08_022",

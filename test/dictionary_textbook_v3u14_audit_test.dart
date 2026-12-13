@@ -290,13 +290,19 @@ void main() {
         final card = chapter.singleWhere((w) => w.id == id);
         expect(card.arabic, word);
         expect(card.grammar, isNotEmpty);
+        if (id == 'bayna_textbook_v3u14_036') {
+          expect(card.examples, anyElement(contains('الْمِجْهَرِ')));
+          expect(card.examples, anyElement(contains('الْحَدِيقَةِ')));
+          expect(card.examples, anyElement(contains('الْحِجَارَةِ')));
+        }
         expect(
           card.examples,
           hasLength(
             id == 'bayna_textbook_v3u14_016' ||
                     id == 'bayna_textbook_v3u14_020' ||
                     id == 'bayna_textbook_v3u14_024' ||
-                    id == 'bayna_textbook_v3u14_026'
+                    id == 'bayna_textbook_v3u14_026' ||
+                    id == 'bayna_textbook_v3u14_036'
                 ? 4
                 : id == 'ind_noun_health_20261025_139' ||
                       id == 'bayna_textbook_v3u14_015' ||

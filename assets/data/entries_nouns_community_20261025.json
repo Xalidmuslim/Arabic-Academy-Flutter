@@ -410,24 +410,63 @@
     {
       "id": "ind_noun_community_20261026_016",
       "arabic": "حَيٌّ",
-      "meaning_ar": "جُزْءٌ مِنْ مَدِينَةٍ تَسْكُنُهُ مَجْمُوعَةٌ مِنَ النَّاسِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ مِنْ مَدِينَةٍ تَسْكُنُهُ مَجْمُوعَةٌ مِنَ النَّاسِ.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَنْ فِيهِ حَيَاةٌ، خِلَافُ الْمَيِّتِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْيَاءٌ"
+        "«حَيٌّ» صِفَةٌ مُذَكَّرَةٌ مِنْ «ح ي ي» عَلَى «فَعْلٍ» مَعَ إِدْغَامِ الْيَاءَيْنِ، وَمُؤَنَّثُهَا «حَيَّةٌ»، وَجَمْعُهَا «أَحْيَاءٌ». وَيَرِدُ اللَّفْظُ اسْمًا لِجُزْءٍ مِنَ الْمَدِينَةِ، وَمِنْ جَمْعِهِ «أَحْيَاءٌ»."
       ],
       "collocations": [
-        "حَيٌّ سَكَنِيٌّ"
+        "حَيٌّ سَكَنِيٌّ",
+        "كَائِنٌ حَيٌّ"
       ],
       "examples_ar": [
-        "تَعَاوَنَ سُكَّانُ الْحَيِّ عَلَى التَّنْظِيفِ."
+        "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ أَفَلَا يُؤْمِنُونَ",
+        "عَادَ الطَّائِرُ حَيًّا إِلَى عُشِّهِ.",
+        "تَعَاوَنَ سُكَّانُ الْحَيِّ عَلَى التَّنْظِيفِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى غَيْرِ الْمَيِّتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«حَيًّا» حَالٌ مَنْصُوبَةٌ. «طَائِرٌ حَيٌّ» وَصْفٌ لِمَا فِيهِ حَيَاةٌ، وَ«حَيٌّ سَكَنِيٌّ» اسْمٌ لِمَكَانٍ. لَا يُسْتَعْمَلُ ضِدُّ الصِّفَةِ ضِدًّا لِاسْمِ الْمَكَانِ.",
+      "synonyms": [
+        "عَائِشٌ: فِي مَعْنَى ذِي الْحَيَاةِ.",
+        "مَحَلَّةٌ: فِي سِيَاقِ جُزْءِ الْمَدِينَةِ."
+      ],
+      "antonyms": [
+        "مَيِّتٌ: ضِدُّ الصِّفَةِ، لَا اسْمِ الْمَكَانِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://quran.com/21/30",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=حيي"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_printed_adjectival_sense_only; earlier textbook nominal sense remains primary",
+        "quran_reference": "21:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_017",
@@ -2457,21 +2496,53 @@
       "meaning_ar": "تَبَادُلُ الْكَلَامِ وَالْأَفْكَارِ بَيْنَ شَخْصَيْنِ أَوْ أَكْثَرَ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حِوَارَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «حَاوَرَ»، وَجَذْرُهُ «ح و ر». وَمِنْ مَصْدَرِهِ أَيْضًا «مُحَاوَرَةٌ». وَجَمْعُهُ بِاعْتِبَارِ الْمَرَّاتِ «حِوَارَاتٌ»."
       ],
       "collocations": [
-        "حِوَارٌ هَادِئٌ"
+        "حِوَارٌ هَادِئٌ",
+        "حِوَارٌ بَنَّاءٌ",
+        "حِوَارٌ بَيْنَ طَرَفَيْنِ"
       ],
       "examples_ar": [
+        "جَرَى حِوَارٌ هَادِئٌ بَيْنَ الطَّالِبَيْنِ.",
         "دَارَ حِوَارٌ بَيْنَ الْجِيرَانِ."
       ],
-      "usage_note_ar": "يَحْتَاجُ إِلَى الِاسْتِمَاعِ وَاحْتِرَامِ الْآخَرِ.",
-      "synonyms": [],
+      "usage_note_ar": "«حِوَارٌ» فَاعِلٌ وَ«هَادِئٌ» نَعْتٌ. الْحِوَارُ يَقْتَضِي تَبَادُلَ الْكَلَامِ، وَلَا يَقْتَضِي التَّخَاصُمَ أَوِ الِاخْتِلَافَ.",
+      "synonyms": [
+        "مُحَاوَرَةٌ: فِي تَبَادُلِ الْكَلَامِ.",
+        "مُنَاقَشَةٌ: إِذَا دَارَ الْحِوَارُ حَوْلَ مَسْأَلَةٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حِوَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَاوَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_095",

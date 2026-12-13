@@ -307,22 +307,26 @@
       "meaning_ar": "ظَرْفٌ يَدُلُّ عَلَى الْمَكَانِ الَّذِي يَقَعُ فِيهِ الْأَمْرُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "ظَرْفُ مَكَانٍ مَبْنِيٌّ عَلَى الضَّمِّ، يُضَافُ إِلَى جُمْلَةٍ اسْمِيَّةٍ أَوْ فِعْلِيَّةٍ.",
-        "فِي «جَلَسْتُ حَيْثُ جَلَسَ أَخِي» هُوَ فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ، وَالْجُمْلَةُ بَعْدَهُ فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ."
+        "ظَرْفُ مَكَانٍ مُبْهَمٌ مَبْنِيٌّ عَلَى الضَّمِّ. يُضَافُ إِلَى الْجُمَلِ، وَيَقَعُ فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ أَوْ فِي مَحَلِّ جَرٍّ بَعْدَ «مِنْ». وَيَرِدُ «حَيْثُمَا» أَدَاةً لِلشَّرْطِ."
       ],
       "synonyms": [
-        "فِي الْمَكَانِ الَّذِي: تَعْبِيرٌ مُقَارِبٌ فِي الدَّلَالَةِ الْمَكَانِيَّةِ."
+        "فِي الْمَكَانِ الَّذِي: فِي الِاسْتِعْمَالِ الْمَكَانِيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "حَيْثُ يَعِيشُ",
-        "مِنْ حَيْثُ أَتَيْتَ"
+        "مِنْ حَيْثُ أَتَيْتَ",
+        "مِنْ حَيْثُ يَبْدَأُ الطَّرِيقُ",
+        "حَيْثُ شِئْتَ"
       ],
       "examples_ar": [
+        "اِجْلِسْ حَيْثُ انْتَهَى بِكَ الْمَجْلِسُ.",
+        "وَحَيْثُ مَا كُنْتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ",
+        "جَلَسْتُ حَيْثُ يَدْخُلُ الضَّوْءُ.",
         "جَلَسْتُ حَيْثُ جَلَسَ أَخِي.",
         "أَقِمْ حَيْثُ الْهَوَاءُ نَقِيٌّ."
       ],
-      "usage_note_ar": "تَلِيهَا فِي هَذَا الِاسْتِعْمَالِ جُمْلَةٌ، لَا مُفْرَدٌ وَحْدَهُ. وَيَدْخُلُ عَلَيْهَا حَرْفُ الْجَرِّ، نَحْوَ «مِنْ حَيْثُ أَتَيْتَ».",
+      "usage_note_ar": "«حَيْثُ» فِي مَحَلِّ نَصْبٍ، وَجُمْلَةُ «يَدْخُلُ الضَّوْءُ» فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ. وَفِي رَسْمِ الشَّاهِدِ الْقُرْآنِيِّ كُتِبَتْ «حَيْثُ مَا» مَفْصُولَةً.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -358,9 +362,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/حيث"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/حيث",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya150.html",
+        "https://quran.com/2/144",
+        "https://mc.dlib.nyu.edu/files/books/columbia_aco003791/columbia_aco003791_hi.pdf#page=141"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيْثُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:144; 2:150"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u02_024",

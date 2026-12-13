@@ -924,23 +924,23 @@
       "arabic": "حَيْضٌ",
       "meaning_ar": "نُزُولُ دَمٍ مِنَ الرَّحِمِ بِصُورَةٍ دَوْرِيَّةٍ.",
       "grammar": [
-        "مَصْدَرُ «حَاضَ يَحِيضُ» مِنْ «ح ي ض»، عَلَى «فَعْلٍ». الْفِعْلُ أَجْوَفُ يَائِيٌّ وَلَازِمٌ فِي هَذَا الْمَعْنَى، وَيُقَالُ «حَائِضٌ» لِلْمَرْأَةِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «حَاضَتْ تَحِيضُ» وَجَذْرُهُ «ح ي ض». وَصِفَةُ الْمَرْأَةِ «حَائِضٌ» فِي هَذَا الْمَعْنَى."
       ],
       "synonyms": [
-        "مَحِيضٌ: فِي مَعْنَى الْحَيْضِ."
+        "طَمْثٌ: فِي سِيَاقِ الدَّوْرَةِ الشَّهْرِيَّةِ."
       ],
-      "antonyms": [
-        "طُهْرٌ: مُقَابِلٌ سِيَاقِيٌّ لِحَالِ الْحَيْضِ، وَلَهُ مَعَانٍ أُخْرَى."
-      ],
+      "antonyms": [],
       "collocations": [
         "أَيَّامُ الْحَيْضِ",
-        "اِنْقِطَاعُ الْحَيْضِ"
+        "اِنْقِطَاعُ الْحَيْضِ",
+        "دَمُ الْحَيْضِ"
       ],
       "examples_ar": [
+        "وَرَدَتْ كَلِمَةُ «حَيْضٍ» فِي الدَّرْسِ.",
         "ذَكَرَ الْمُعَلِّمُ الْفَرْقَ بَيْنَ الْحَيْضِ وَالنِّفَاسِ.",
         "تَحَدَّثَتِ الطَّبِيبَةُ عَنْ أَيَّامِ الْحَيْضِ."
       ],
-      "usage_note_ar": "«النِّفَاسُ» يَتَّصِلُ بِالْوِلَادَةِ وَلَيْسَ مُرَادِفًا لِلْحَيْضِ. وَ«النِّفَاسِ» فِي الْمِثَالِ الْأَوَّلِ مَعْطُوفٌ مَجْرُورٌ عَلَى «الْحَيْضِ».",
+      "usage_note_ar": "«كَلِمَةُ» فَاعِلٌ وَ«حَيْضٍ» مُضَافٌ إِلَيْهِ. «حَيْضٌ» بِالضَّادِ يَدُلُّ عَلَى مَعْنًى غَيْرِ «حَيْفٍ» بِالْفَاءِ، وَهُوَ الْجَوْرُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -980,7 +980,32 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيض",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفس"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيْضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَاضَتْ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u10_028",

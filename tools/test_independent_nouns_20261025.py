@@ -808,6 +808,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_health_20261025_038":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (124, 128))
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم', 'https://www.islamarchive.cc/maagem?search=حميا'])
+                    elif entry["id"] == "ind_noun_health_20261025_070":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (125, 129))
+                        self.assertEqual(entry["sources"], ['https://www.almougem.com/search.php?query=الحنجرة', 'https://tafsir.net/uploads/books/812/6670.pdf#page=36', 'https://quran.com/33/10'])
+                    elif entry["id"] == "ind_noun_community_20261026_016":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (125, 129))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي', 'https://quran.com/21/30', 'https://almougem.com/search.php?mdatabase=lmougem&query=حيي'])
+                    elif entry["id"] == "ind_noun_community_20261026_094":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (125, 129))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

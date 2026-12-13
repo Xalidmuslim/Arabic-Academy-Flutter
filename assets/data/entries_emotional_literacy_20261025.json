@@ -125,22 +125,25 @@
       "meaning_ar": "شُعُورٌ يَجْعَلُ الْإِنْسَانَ غَيْرَ قَادِرٍ عَلَى اخْتِيَارِ رَأْيٍ أَوْ طَرِيقٍ بِوُضُوحٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ح ي ر». يُقَالُ «حَارَ يَحَارُ حَيْرَةً»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «حَارَ يَحَارُ» فِي مَعْنَى تَرَدَّدَ، وَجَذْرُهُ «ح ي ر». وَمِنَ الصِّفَاتِ «حَيْرَانُ» وَ«حَيْرَى»."
       ],
       "collocations": [
         "الْحَيْرَةُ بَيْنَ الْخِيَارَاتِ",
-        "وَقَعَ فِي حَيْرَةٍ"
+        "وَقَعَ فِي حَيْرَةٍ",
+        "فِي حَيْرَةٍ",
+        "حَيْرَةٌ بَيْنَ خِيَارَيْنِ"
       ],
       "examples_ar": [
+        "وَقَفَ الطَّالِبُ فِي حَيْرَةٍ بَيْنَ جَوَابَيْنِ.",
         "وَقَفَ فِي حَيْرَةٍ بَيْنَ الْعَمَلَيْنِ."
       ],
-      "usage_note_ar": "الْحَيْرَةُ عَدَمُ اهْتِدَاءٍ إِلَى وَجْهٍ وَاضِحٍ لِلْعَمَلِ، أَمَّا الْقَلَقُ فَانْزِعَاجٌ نَفْسِيٌّ، وَقَدْ يَجْتَمِعَانِ. وَفِي الْمِثَالِ فَاعِلُ «وَقَفَ» ضَمِيرٌ مُسْتَتِرٌ، وَ«حَيْرَةٍ» مَجْرُورَةٌ بِـ«فِي»، وَ«بَيْنَ» ظَرْفٌ.",
+      "usage_note_ar": "«حَيْرَةٍ» مَجْرُورَةٌ بِـ«فِي». «حَيْرَةٌ» بِالْيَاءِ لِلتَّرَدُّدِ، وَ«حَرَارَةٌ» مِنْ مَادَّةٍ أُخْرَى. وَ«حَارَ فِي أَمْرِهِ» غَيْرُ «حَارٍّ» بِتَشْدِيدِ الرَّاءِ.",
       "synonyms": [
-        "تَرَدُّدٌ: فِي سِيَاقِ الِاخْتِيَارِ.",
-        "ارْتِبَاكٌ: فِي سِيَاقِ عَدَمِ وُضُوحِ مَا يُفْعَلُ."
+        "تَرَدُّدٌ: إِذَا لَمْ يَتَبَيَّنِ الِاخْتِيَارُ.",
+        "ارْتِبَاكٌ: فِي سِيَاقِ الِاضْطِرَابِ."
       ],
       "antonyms": [
-        "حَسْمٌ: فِي مُقَابَلَةِ التَّرَدُّدِ فِي الِاخْتِيَارِ."
+        "يَقِينٌ: فِي مُقَابَلَةِ التَّرَدُّدِ فِي الْحُكْمِ."
       ],
       "book_references": [
         {
@@ -165,7 +168,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حير"
       ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَارَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_emotional_20261025_004",

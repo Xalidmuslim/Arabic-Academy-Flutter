@@ -6613,20 +6613,31 @@
     {
       "id": "l1u3_001",
       "arabic": "حَيٌّ",
-      "meaning_ar": "جُزْءٌ مِنَ الْمَدِينَةِ فِيهِ بُيُوتٌ وَشَوَارِعُ يَسْكُنُ فِيهَا النَّاسُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "meaning_ar": "جُزْءٌ مِنَ الْمَدِينَةِ فِيهِ بُيُوتٌ وَشَوَارِعُ يَسْكُنُ فِيهَا النَّاسُ.",
+      "synonyms": [
+        "عَائِشٌ: فِي مَعْنَى ذِي الْحَيَاةِ.",
+        "مَحَلَّةٌ: فِي سِيَاقِ جُزْءِ الْمَدِينَةِ."
+      ],
+      "antonyms": [
+        "مَيِّتٌ: ضِدُّ الصِّفَةِ، لَا اسْمِ الْمَكَانِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْيَاءٌ"
+        "«حَيٌّ» صِفَةٌ مُذَكَّرَةٌ مِنْ «ح ي ي» عَلَى «فَعْلٍ» مَعَ إِدْغَامِ الْيَاءَيْنِ، وَمُؤَنَّثُهَا «حَيَّةٌ»، وَجَمْعُهَا «أَحْيَاءٌ». وَيَرِدُ اللَّفْظُ اسْمًا لِجُزْءٍ مِنَ الْمَدِينَةِ، وَمِنْ جَمْعِهِ «أَحْيَاءٌ»."
       ],
       "collocations": [
-        "حَيُّ الْمَطَارِ"
+        "حَيُّ الْمَطَارِ",
+        "كَائِنٌ حَيٌّ",
+        "حَيٌّ سَكَنِيٌّ"
       ],
       "examples_ar": [
-        "أَسْكُنُ فِي حَيٍّ قَرِيبٍ مِنَ الْجَامِعَةِ."
+        "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ أَفَلَا يُؤْمِنُونَ",
+        "عَادَ الطَّائِرُ حَيًّا إِلَى عُشِّهِ.",
+        "أَسْكُنُ فِي حَيٍّ قَرِيبٍ مِنَ الْجَامِعَةِ."
       ],
-      "usage_note_ar": "مِنْ مَعَانِيهِ أَيْضًا «لَيْسَ مَيِّتًا»، وَهُنَا يَدُلُّ عَلَى مَنْطِقَةٍ سَكَنِيَّةٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَيًّا» حَالٌ مَنْصُوبَةٌ. «طَائِرٌ حَيٌّ» وَصْفٌ لِمَا فِيهِ حَيَاةٌ، وَ«حَيٌّ سَكَنِيٌّ» اسْمٌ لِمَكَانٍ. لَا يُسْتَعْمَلُ ضِدُّ الصِّفَةِ ضِدًّا لِاسْمِ الْمَكَانِ.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَنْ فِيهِ حَيَاةٌ، خِلَافُ الْمَيِّتِ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -6658,7 +6669,35 @@
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://quran.com/21/30",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=حيي"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_printed_adjectival_sense_only; earlier textbook nominal sense remains primary",
+        "quran_reference": "21:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -30524,19 +30563,25 @@
     {
       "id": "l1u15_005",
       "arabic": "حَنْجَرَةٌ",
-      "meaning_ar": "جُزْءٌ مِنَ الْحَلْقِ يُسَاعِدُ عَلَى إِصْدَارِ الصَّوْتِ.",
+      "meaning_ar": "جُزْءٌ مِنَ الْحَلْقِ يُسَاعِدُ عَلَى إِصْدَارِ الصَّوْتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَنَاجِرُ"
+        "اِسْمٌ؛ مُؤَنَّثٌ رُبَاعِيٌّ مِنْ «ح ن ج ر» عَلَى «فَعْلَلَةٍ»، وَجَمْعُهُ «حَنَاجِرُ» عَلَى «فَعَالِلَ»."
       ],
       "collocations": [
-        "اِلْتِهَابُ الْحَنْجَرَةِ"
+        "اِلْتِهَابُ الْحَنْجَرَةِ",
+        "مَوْضِعُ الْحَنْجَرَةِ",
+        "صَوْتٌ حَنْجَرِيٌّ"
       ],
       "examples_ar": [
+        "وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ",
+        "رَسَمَ الطَّالِبُ مَوْضِعَ الْحَنْجَرَةِ فِي الْعُنُقِ.",
         "أَشْعُرُ بِأَلَمٍ فِي الْحَنْجَرَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حُلْقُومٌ: قَرِيبٌ فِي الِاسْتِعْمَالِ الْمَعْجَمِيِّ الْعَامِّ، لَا فِي تَعْيِينِ الْعُضْوِ تَشْرِيحِيًّا."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْحَنْجَرَةِ» مُضَافٌ إِلَيْهِ. وَفِي الشَّاهِدِ «الْحَنَاجِرَ» مَفْعُولٌ بِهِ. تُنْسَبُ الْهَمْزَةُ فِي التَّجْوِيدِ إِلَى أَقْصَى الْحَلْقِ، وَيُسَمَّى مَخْرَجُهَا فِي الدَّرْسِ الصَّوْتِيِّ حَنْجَرِيًّا.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -30572,7 +30617,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=194",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حنجر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=186",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192",
+        "https://www.almougem.com/search.php?query=الحنجرة",
+        "https://tafsir.net/uploads/books/812/6670.pdf#page=36",
+        "https://quran.com/33/10"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَنْجَرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "33:10"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -39662,26 +39735,37 @@
     {
       "id": "l2u03_023",
       "arabic": "حَيَاةٌ",
-      "meaning_ar": "الْحَالَةُ الَّتِي يَعِيشُ فِيهَا الْإِنْسَانُ وَيَعْمَلُ وَيَتَحَرَّكُ.",
+      "meaning_ar": "الْحَالَةُ الَّتِي يَعِيشُ فِيهَا الْإِنْسَانُ وَيَعْمَلُ وَيَتَحَرَّكُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَيَوَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «حَيِيَ يَحْيَا»، وَجَذْرُهُ «ح ي ي». وَجَمْعُهُ بِاعْتِبَارِ أَنْوَاعِهِ أَوْ أَفْرَادِهِ «حَيَوَاتٌ»."
       ],
       "collocations": [
-        "الْحَيَاةُ الزَّوْجِيَّةُ"
+        "الْحَيَاةُ الزَّوْجِيَّةُ",
+        "قَيْدُ الْحَيَاةِ",
+        "حَيَاةٌ يَوْمِيَّةٌ"
       ],
       "examples_ar": [
-        "تَحْتَاجُ الْحَيَاةُ الْأُسَرِيَّةُ إِلَى صَبْرٍ."
+        "لَا يَزَالُ الْمَرِيضُ عَلَى قَيْدِ الْحَيَاةِ.",
+        "وَلَا يَمْلِكُونَ مَوْتًا وَلَا حَيَاةً وَلَا نُشُورًا",
+        "تَحْتَاجُ حَيَاةُ النَّبَاتِ إِلَى الْمَاءِ.",
+        "تَحْتَاجُ الْحَيَاةُ الْأُسَرِيَّةُ إِلَى صَبْرٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "عَيْشٌ: فِي سِيَاقِ اسْتِمْرَارِ الْحَيَاةِ أَوْ طَرِيقَتِهَا."
+      ],
+      "antonyms": [
+        "مَوْتٌ: فِي مُقَابَلَةِ وُجُودِ الْحَيَاةِ."
+      ],
       "additional_meanings_ar": [
+        "مُدَّةُ عَيْشِ الْإِنْسَانِ، أَوْ كَيْفِيَّةُ عَيْشِهِ فِي نَحْوِ «حَيَاةٍ هَادِئَةٍ».",
         "طَرِيقَةُ الْعَيْشِ وَمَا يَجْرِي فِيهَا مِنْ أَعْمَالٍ، نَحْوَ «أُسْلُوبُ الْحَيَاةِ»."
       ],
-      "usage_note_ar": " وَلَا يُرَادُ بِأُسْلُوبِ الْحَيَاةِ مُجَرَّدُ الْبَقَاءِ حَيًّا.",
+      "usage_note_ar": "«حَيَاةُ» فَاعِلٌ وَ«النَّبَاتِ» مُضَافٌ إِلَيْهِ. يُقَالُ «عَلَى قَيْدِ الْحَيَاةِ» لِمَنْ لَا يَزَالُ حَيًّا. تُسْتَعْمَلُ أَيْضًا فِي نَحْوِ «الْحَيَاةِ الْيَوْمِيَّةِ».",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://quran.com/25/3"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -39720,6 +39804,32 @@
           "printed_lesson_page": 24,
           "pdf_lesson_page": 52
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "printed_headword": "حَيَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "25:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 125,
+        "pdf_page": 129,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
