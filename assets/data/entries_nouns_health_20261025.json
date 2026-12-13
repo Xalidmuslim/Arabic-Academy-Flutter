@@ -1540,19 +1540,24 @@
     {
       "id": "ind_noun_health_20261025_056",
       "arabic": "رِئَةٌ",
-      "meaning_ar": "عُضْوٌ فِي الصَّدْرِ يَسْتَقْبِلُ الْهَوَاءَ وَيُسَاعِدُ عَلَى تَبَادُلِ الْغَازَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عُضْوٌ فِي الصَّدْرِ يَسْتَقْبِلُ الْهَوَاءَ وَيُسَاعِدُ عَلَى تَبَادُلِ الْغَازَاتِ.",
+      "additional_meanings_ar": [
+        "عُضْوٌ مِنْ أَعْضَاءِ التَّنَفُّسِ؛ وَعِنْدَ الْإِنْسَانِ رِئَةٌ يُمْنَى وَرِئَةٌ يُسْرَى."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رِئَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ. يُورِدُهُ الْوَسِيطُ فِي مَادَّةِ «ر أ ي». وَعَلَى تَحْلِيلِ الْجَوْهَرِيِّ التَّاءُ عِوَضٌ مِنَ الْيَاءِ الْمَحْذُوفَةِ، فَوَزْنُهُ «فِعَةٌ» عَلَى هَذَا التَّحْلِيلِ. الْمُثَنَّى «رِئَتَانِ» وَ«رِئَتَيْنِ». الْجَمْعُ الْمَطْبُوعُ «رِئَاتٌ»، وَأَثْبَتَ الْوَسِيطُ «رِئُونَ» أَيْضًا."
       ],
       "collocations": [
         "صِحَّةُ الرِّئَةِ",
-        "الرِّئَةُ الْيُمْنَى"
+        "الرِّئَةُ الْيُمْنَى",
+        "الرِّئَةُ الْيُسْرَى",
+        "فَحْصُ الرِّئَتَيْنِ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ الرِّئَتَيْنِ."
+        "أُصِيبَ بِالْتِهَابٍ فِي الرِّئَةِ، فَلَزِمَ الْبَيْتَ بَعْدَ الْعِلَاجِ.",
+        "فَحَصَ الطَّبِيبُ الرِّئَتَيْنِ."
       ],
-      "usage_note_ar": "لِلْإِنْسَانِ رِئَتَانِ فِي الْعَادَةِ.",
+      "usage_note_ar": "الْهَمْزَةُ عَلَى نَبْرَةٍ لِكَسْرِ مَا قَبْلَهَا. وَفِي الشَّاهِدِ «أُصِيبَ» فِعْلٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الرِّئَةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«الْبَيْتَ» مَفْعُولٌ بِهِ لِـ«لَزِمَ». وَفِي مِثَالِ الْفَحْصِ «الرِّئَتَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -1575,10 +1580,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرئة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرئة",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://arabiclexicon.hawramani.com/رأى/"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رِئَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_057",
