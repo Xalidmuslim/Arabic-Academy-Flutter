@@ -258,6 +258,8 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلو",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura69-aya24.html",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/معنى%20خلا",
                 ])
             elif entry["id"] == "ind_adjective_context_20261025_192":
                 ref, = entry["book_references"]

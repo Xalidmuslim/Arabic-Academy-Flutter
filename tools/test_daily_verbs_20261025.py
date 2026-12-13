@@ -521,6 +521,9 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=170",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خوف",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura55-aya46.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya128.html",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
                 ])
             elif e["id"] == "editorial_verbs_nature_20261025_087":
                 ref, = e["book_references"]

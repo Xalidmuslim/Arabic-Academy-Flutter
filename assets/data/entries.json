@@ -5315,20 +5315,24 @@
     {
       "id": "l1u2_014",
       "arabic": "خَالٌ",
-      "meaning_ar": "أَخُو الْأُمِّ.",
+      "meaning_ar": "أَخُو الْأُمِّ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ قَرَابَةٍ مُذَكَّرٌ مِنْ «خ و ل». الْمُؤَنَّثُ «خَالَةٌ»، وَجَمْعُ الْمُذَكَّرِ «أَخْوَالٌ»، وَجَمْعُ الْمُؤَنَّثِ «خَالَاتٌ»."
+        "اِسْمٌ مُذَكَّرٌ مِنْ «خ و ل»، وَمُثَنَّاهُ «خَالَانِ»، وَمِنْ جَمْعِهِ «أَخْوَالٌ» عَلَى «أَفْعَالٍ». وَ«خَالَةٌ» أُخْتُ الْأُمِّ، وَجَمْعُهَا «خَالَاتٌ»."
       ],
       "collocations": [
         "خَالِي الطَّيِّبُ",
-        "خَالُ الطَّالِبِ"
+        "خَالُ الطَّالِبِ",
+        "أَخْوَالُ الطِّفْلِ",
+        "بَنَاتُ الْخَالِ"
       ],
       "examples_ar": [
+        "وَبَنَاتِ خَالِكَ وَبَنَاتِ خَالَاتِكَ اللَّاتِي هَاجَرْنَ مَعَكَ",
+        "جَاءَ خَالِي لِيَزُورَنَا.",
         "يَعِيشُ خَالِي مَعَ أُسْرَتِهِ."
       ],
-      "usage_note_ar": "أَخُو الْأُمِّ «خَالٌ»، وَأَخُو الْأَبِ «عَمٌّ». وَاللَّفْظَانِ يَدُلَّانِ عَلَى جِهَتَيْ قَرَابَةٍ، وَلَيْسَا ضِدَّيْنِ. وَ«خَالٌ» هُنَا غَيْرُ «خَالٍ» بِمَعْنَى فَارِغٍ.",
+      "usage_note_ar": "«خَالِي» فَاعِلٌ مَرْفُوعٌ، وَالضَّمَّةُ مُقَدَّرَةٌ قَبْلَ يَاءِ الْمُتَكَلِّمِ. وَفِي «بَنَاتِ خَالِكَ» «خَالِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ، وَهُوَ مُضَافٌ إِلَى الْكَافِ. «عَمٌّ» أَخُو الْأَبِ، وَلَيْسَ مُرَادِفًا لِاسْمِ الْقَرَابَةِ هَذَا. وَيَخْتَلِفُ «خَالٌ» هُنَا عَنِ «خَالٍ» بِمَعْنَى فَارِغٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -5367,7 +5371,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خول"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خول",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura33-aya50.html",
+        "https://www.islamweb.net/ar/library/content/122/2390/خول"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 129,
+        "pdf_page": 133,
+        "printed_headword": "خَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "33:50",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 129,
+        "pdf_page": 133,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
