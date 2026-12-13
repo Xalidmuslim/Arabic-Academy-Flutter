@@ -2040,24 +2040,56 @@
     {
       "id": "ind_noun_education_20261025_069",
       "arabic": "دِبْلُومٌ",
-      "meaning_ar": "شَهَادَةٌ تَعْلِيمِيَّةٌ تُعْطَى بَعْدَ بَرْنَامَجٍ دِرَاسِيٍّ مُحَدَّدٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَهَادَةٌ تَعْلِيمِيَّةٌ تُعْطَى بَعْدَ بَرْنَامَجٍ دِرَاسِيٍّ مُحَدَّدٍ.",
+      "additional_meanings_ar": [
+        "شَهَادَةٌ دِرَاسِيَّةٌ تُعْطَى بَعْدَ إِتْمَامِ دِرَاسَةٍ أَوْ تَدْرِيبٍ مُحَدَّدٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دِبْلُومَاتٌ"
+        "اِسْمٌ مُعَرَّبٌ مُذَكَّرٌ؛ لَا يُنْسَبُ إِلَى جَذْرٍ عَرَبِيٍّ. الْمُثَنَّى «دِبْلُومَانِ» وَ«دِبْلُومَيْنِ»، وَالْجَمْعُ «دِبْلُومَاتٌ»."
       ],
       "collocations": [
-        "دِبْلُومٌ مِهْنِيٌّ"
+        "دِبْلُومٌ مِهْنِيٌّ",
+        "دِبْلُومُ الدِّرَاسَاتِ الْعُلْيَا"
       ],
       "examples_ar": [
-        "أَكْمَلَ الْعَامِلُ دِبْلُومًا مِهْنِيًّا."
+        "حَصَلَتِ الْمُتَدَرِّبَةُ عَلَى دِبْلُومٍ بَعْدَ إِتْمَامِ الْبَرْنَامَجِ.",
+        "أَكْمَلَ الْعَامِلُ دِبْلُومًا مِهْنِيًّا."
       ],
-      "usage_note_ar": "تَخْتَلِفُ دَرَجَاتُهُ بِحَسَبِ النِّظَامِ التَّعْلِيمِيِّ.",
+      "usage_note_ar": "«دِبْلُومٍ» مَجْرُورٌ بِـ«عَلَى» فِي مِثَالِ الْمُتَدَرِّبَةِ، وَ«دِبْلُومًا» مَفْعُولٌ بِهِ فِي مِثَالِ الْعَامِلِ، وَ«مِهْنِيًّا» نَعْتُهُ. حَصَرَ الْمَطْبُوعُ تَعْرِيفَهُ هُنَا فِي شَهَادَةٍ دُونَ الْجَامِعِيَّةِ. وَفِي الِاسْتِعْمَالِ الْمُعَاصِرِ يُقَالُ أَيْضًا «دِبْلُومُ الدِّرَاسَاتِ الْعُلْيَا». فَلَا تُعْرَفُ رُتْبَةُ الشَّهَادَةِ مِنَ الِاسْمِ وَحْدَهُ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://library.ksaa.gov.sa/links/epubs/alttawor_book.pdf#page=377"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "printed_headword": "دِبْلُومٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "print_column": "left",
+        "printed_sense_scope_ar": "شَهَادَةٌ دِرَاسِيَّةٌ دُونَ الشَّهَادَةِ الْجَامِعِيَّةِ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_070",

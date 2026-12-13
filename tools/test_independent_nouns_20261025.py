@@ -865,6 +865,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             'https://dorar.net/h/d86WEh52/osoul',
                             'https://dorar.net/h/AOvgDMXk/osoul',
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_069":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (139, 143))
+                        self.assertEqual(entry["sources"], [
+                            "https://library.ksaa.gov.sa/links/epubs/alttawor_book.pdf#page=377",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

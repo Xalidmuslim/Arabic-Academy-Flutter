@@ -12195,24 +12195,26 @@
     {
       "id": "l1u5_007",
       "arabic": "دَجَاجٌ",
-      "meaning_ar": "نَوْعٌ مِنَ الطُّيُورِ الدَّاجِنَةِ الَّتِي نَأْكُلُ لَحْمَهَا وَبَيْضَهَا.",
+      "meaning_ar": "نَوْعٌ مِنَ الطُّيُورِ الدَّاجِنَةِ الَّتِي نَأْكُلُ لَحْمَهَا وَبَيْضَهَا.",
       "grammar": [
-        "اِسْمُ جِنْسٍ",
-        "«دَجَاجٌ» اِسْمُ جِنْسٍ جَمْعِيٌّ؛ وَاحِدَتُهُ «دَجَاجَةٌ»، وَجَذْرُهُ «د ج ج». وَيُطْلَقُ فِي سِيَاقِ الطَّعَامِ عَلَى لَحْمِ هَذَا الطَّائِرِ."
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فَعَالٍ» مِنْ «د ج ج». الْوَاحِدَةُ «دَجَاجَةٌ»، وَمُثَنَّاهَا «دَجَاجَتَانِ» وَ«دَجَاجَتَيْنِ»، وَجَمْعُهَا «دَجَاجَاتٌ». وَيُسَمَّى الذَّكَرُ «دِيكًا»."
       ],
       "synonyms": [
-        "لَحْمُ الدَّجَاجِ: فِي سِيَاقِ الطَّعَامِ."
+        "لَحْمُ الدَّجَاجِ: فِي سِيَاقِ الطَّهْيِ وَالطَّعَامِ دُونَ اسْمِ الْجِنْسِ."
       ],
       "antonyms": [],
       "collocations": [
-        "لَحْمُ الدَّجَاجِ"
+        "لَحْمُ الدَّجَاجِ",
+        "تَرْبِيَةُ الدَّجَاجِ"
       ],
       "examples_ar": [
-        "طَبَخْنَا الدَّجَاجَ لِلْغَدَاءِ.",
+        "لَحْمُ الدَّجَاجِ مِنَ اللُّحُومِ الْبَيْضَاءِ.",
+        "طَبَخْنَا الدَّجَاجَ لِلْغَدَاءِ.",
         "قَدَّمَ الطَّبَّاخُ الدَّجَاجَ مَعَ الْأَرُزِّ."
       ],
-      "usage_note_ar": "«رَبَّى الدَّجَاجَ» يَدُلُّ عَلَى الطَّيْرِ، وَ«أَكَلَ الدَّجَاجَ» يَدُلُّ عَلَى لَحْمِهِ؛ فَالسِّيَاقُ هُوَ الَّذِي يُعَيِّنُ الْمَعْنَى.",
+      "usage_note_ar": "«لَحْمُ» مُبْتَدَأٌ وَ«الدَّجَاجِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ الْمَطْبُوعِ. وَ«الدَّجَاجَ» مَفْعُولٌ بِهِ فِي مِثَالَيِ الطَّهْيِ وَالتَّقْدِيمِ. وَالْمُرَادُ بِهِ فِيهِمَا لَحْمُ الطَّيْرِ، لَا الطُّيُورُ الْحَيَّةُ. «دِيكٌ» اسْمُ الذَّكَرِ، وَلَيْسَ ضِدَّ اسْمِ الْجِنْسِ.",
       "additional_meanings_ar": [
+        "طَيْرٌ دَاجِنٌ يُرَبَّى لِلَحْمِهِ وَبَيْضِهِ.",
         "لَحْمُ هَذَا الطَّائِرِ فِي سِيَاقِ الْأَكْلِ وَالطَّهْيِ."
       ],
       "book_reference": {
@@ -12247,6 +12249,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دجج"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "printed_headword": "دَجَاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -27496,27 +27524,31 @@
     {
       "id": "l1u12_022",
       "arabic": "دَبَّرَ",
-      "meaning_ar": "فَكَّرَ فِي الْأَمْرِ وَنَظَّمَ طَرِيقَةَ الْقِيَامِ بِهِ.",
+      "meaning_ar": "فَكَّرَ فِي الْأَمْرِ وَنَظَّمَ طَرِيقَةَ الْقِيَامِ بِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُدَبِّرُ",
-        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ مِنْ «د ب ر»، عَلَى «فَعَّلَ». يُقَالُ «دَبَّرَ يُدَبِّرُ تَدْبِيرًا»، وَالْأَمْرُ «دَبِّرْ». وَاسْمُ الْفَاعِلِ «مُدَبِّرٌ» وَاسْمُ الْمَفْعُولِ «مُدَبَّرٌ». وَيَتَعَدَّى إِلَى الْمَفْعُولِ بِنَفْسِهِ: «دَبَّرَ الْأَمْرَ»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «د ب ر». الْمُضَارِعُ «يُدَبِّرُ»، وَالْأَمْرُ «دَبِّرْ»، وَالْمَصْدَرُ «تَدْبِيرٌ»، وَاسْمُ الْفَاعِلِ «مُدَبِّرٌ»، وَاسْمُ الْمَفْعُولِ «مُدَبَّرٌ». يَتَعَدَّى إِلَى الشَّيْءِ بِنَفْسِهِ."
       ],
       "collocations": [
-        "دَبَّرَ الْأَمْرَ",
-        "دَبَّرَ شُؤُونَ الْمَنْزِلِ"
+        "دَبَّرَ الْأَمْرَ",
+        "دَبَّرَ شُؤُونَ الْمَنْزِلِ",
+        "تَدْبِيرُ أُمُورِ الْبَيْتِ"
       ],
       "examples_ar": [
-        "دَبَّرَ أَبِي أُمُورَ الرِّحْلَةِ.",
+        "تَعْمَلُ الْأُمُّ الصَّالِحَةُ عَلَى تَدْبِيرِ أُمُورِ الْبَيْتِ.",
+        "دَبَّرَ أَبِي أُمُورَ الرِّحْلَةِ.",
         "دَبَّرَتِ الْأُسْرَةُ شُؤُونَهَا فِي غِيَابِ الْأَبِ."
       ],
       "synonyms": [
-        "نَظَّمَ أَوْ أَدَارَ: فِي شُؤُونِ الْمَنْزِلِ وَنَحْوِهَا."
+        "نَظَّمَ: فِي تَرْتِيبِ الشُّؤُونِ.",
+        "أَدَارَ: مُقَارِبٌ فِي تَوَلِّي الشُّؤُونِ."
       ],
       "antonyms": [
-        "أَهْمَلَ: ضِدٌّ سِيَاقِيٌّ فِي رِعَايَةِ الشُّؤُونِ وَتَنْظِيمِهَا، لَا فِي كُلِّ اسْتِعْمَالٍ."
+        "أَهْمَلَ: مُقَابِلٌ سِيَاقِيٌّ فِي رِعَايَةِ الشُّؤُونِ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ يَدُلُّ تَدْبِيرُ الْغِذَاءِ وَالْمَلْبَسِ عَلَى تَهْيِئَتِهِمَا وَتَنْظِيمِ شُؤُونِهِمَا. وَ«تَدَبَّرَ» يَدُلُّ عَلَى التَّأَمُّلِ، لَا عَلَى إِدَارَةِ الشَّيْءِ وَإِعْدَادِهِ بِالضَّرُورَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «تَدْبِيرِ» مَجْرُورٌ بِـ«عَلَى»، وَ«أُمُورِ» مُضَافٌ إِلَيْهِ. وَ«أُمُورَ» وَ«شُؤُونَ» مَفْعُولَانِ بِهِ فِي مِثَالَيِ الرِّحْلَةِ وَالْأُسْرَةِ. وَتَدْبِيرُ الْغِذَاءِ وَالْمَلْبَسِ فِي الدَّرْسِ هُوَ تَهْيِئَتُهُمَا وَتَنْظِيمُ شُؤُونِهِمَا. وَفِي الشَّاهِدِ «يُدَبِّرُ» مِنْ هَذَا الْفِعْلِ. وَ«تَدَبَّرَ» غَالِبًا لِلتَّأَمُّلِ فِي الْأَمْرِ وَعَاقِبَتِهِ.",
+      "additional_meanings_ar": [
+        "أَحْسَنَ تَنْظِيمَ الْأَمْرِ وَالتَّخْطِيطَ لَهُ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -27555,7 +27587,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=148",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دبر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دبر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura10-aya3.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "printed_headword": "دَبَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "10:3",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
