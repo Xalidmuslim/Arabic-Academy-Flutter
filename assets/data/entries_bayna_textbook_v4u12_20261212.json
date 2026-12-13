@@ -1251,21 +1251,25 @@
       "arabic": "خَمْرٌ",
       "meaning_ar": "شَرَابٌ مُسْكِرٌ، يُذْهِبُ تَمْيِيزَ شَارِبِهِ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ عَلَى «فَعْلٍ» مِنْ «خ م ر». يُؤَنَّثُ وَقَدْ يُذَكَّرُ، وَمِنْ جَمْعِهِ «خُمُورٌ»."
+        "اِسْمٌ يُؤَنَّثُ فِي الِاسْتِعْمَالِ الْمَشْهُورِ، وَقَدْ يُذَكَّرُ، عَلَى «فَعْلٍ» مِنْ «خ م ر». الْجَمْعُ «خُمُورٌ»."
       ],
       "synonyms": [
-        "شَرَابٌ مُسْكِرٌ: فِي الدَّلَالَةِ الْعَامَّةِ عَلَى الْمَشْرُوبِ."
+        "شَرَابٌ مُسْكِرٌ: شَرْحٌ فِي السِّيَاقِ الْمَطْبُوعِ."
       ],
       "antonyms": [],
       "collocations": [
         "شُرْبُ الْخَمْرِ",
-        "خُمُورٌ مُسْكِرَةٌ"
+        "خُمُورٌ مُسْكِرَةٌ",
+        "بَابُ الْأَشْرِبَةِ"
       ],
       "examples_ar": [
+        "ذَكَرَ الْمُؤَلِّفُ الْخَمْرَ فِي بَابِ الْأَشْرِبَةِ.",
         "يَتَجَنَّبُ الرَّجُلُ شُرْبَ الْخَمْرِ."
       ],
-      "usage_note_ar": "«الْخَمْرِ» فِي الدَّرْسِ مَجْرُورَةٌ بِكَافِ التَّشْبِيهِ، وَفِي الْمِثَالِ مُضَافٌ إِلَيْهِ، وَ«شُرْبَ» مَفْعُولٌ بِهِ. وَ«الْخِمَارُ» بِكَسْرِ الْخَاءِ غِطَاءٌ وَلَيْسَ شَرَابًا. «شَرَابٌ غَيْرُ مُسْكِرٍ» وَصْفٌ مُقَابِلٌ، لَا ضِدٌّ لَفْظِيٌّ وَاحِدٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْخَمْرَ» مَفْعُولٌ بِهِ، وَ«شُرْبَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ فِي مِثَالِ التَّجَنُّبِ، وَ«مُسْكِرٍ» نَعْتٌ لِـ«شَرَابٍ» فِي التَّعْرِيفِ. وَفِي شَاهِدِ يُوسُفَ عُبِّرَ عَنِ الْعِنَبِ بِمَا يَصِيرُ إِلَيْهِ؛ فَلَا يُفْهَمُ أَنَّ كُلَّ عَصِيرٍ خَمْرٌ.",
+      "additional_meanings_ar": [
+        "كُلُّ شَرَابٍ مُسْكِرٍ فِي الْمَعْنَى الْمَذْكُورِ فِي هَذِهِ الْمَادَّةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1301,12 +1305,42 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الخَمْرُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الخَمْرُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمر",
+        "https://quran.com/12/36",
+        "https://quran.com/5/90",
+        "https://sunnah.com/muslim/36/95",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya36.html"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "printed_headword": "خَمْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "12:36; 5:90",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true,
+        "hadith_reference": "صحيح مسلم 2003d"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v4u12_026",

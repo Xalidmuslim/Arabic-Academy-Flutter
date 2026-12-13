@@ -850,6 +850,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya76.html",
                         ])
+                    elif entry["id"] == "ind_noun_health_20261025_082":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (136, 140))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلو",
+                            "https://up.4read.net/zahef/books/1653671647.pdf#page=586",
+                            "https://wiki.dorar-aliraq.net/lisan-alarab/خلا",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

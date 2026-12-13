@@ -730,26 +730,32 @@
       "arabic": "خَلْوَةٌ",
       "meaning_ar": "اِنْفِرَادُ الشَّخْصِ بِنَفْسِهِ أَوْ بِغَيْرِهِ فِي مَكَانٍ بَعِيدٍ عَنِ النَّاسِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خ ل و»، وَجَمْعُهُ «خَلَوَاتٌ». وَيَرِدُ «فِي خَلْوَةٍ» وَ«خَلْوَةٌ بِـ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «خ ل و». الْمُثَنَّى «خَلْوَتَانِ» وَ«خَلْوَتَيْنِ»، وَالْجَمْعُ «خَلَوَاتٌ». وَتَرِدُ مَصْدَرًا لِـ«خَلَا» فِي مَعْنَى الِانْفِرَادِ."
       ],
       "examples_ar": [
+        "كَتَبَ الرَّجُلُ رِسَالَتَهُ فِي خَلْوَةٍ.",
         "أَرَادَ الْكَاتِبُ خَلْوَةً لِيُتِمَّ عَمَلَهُ."
       ],
-      "usage_note_ar": "«الْكَاتِبُ» فَاعِلٌ، وَ«خَلْوَةً» مَفْعُولٌ بِهِ، وَ«يُتِمَّ» مَنْصُوبٌ بِـ«أَنْ» الْمُضْمَرَةِ بَعْدَ لَامِ التَّعْلِيلِ. وَقَدْ تَكُونُ الْخَلْوَةُ مَعَ شَخْصٍ وَاحِدٍ بَعِيدًا عَنِ الْآخَرِينَ.",
+      "usage_note_ar": "«رِسَالَتَهُ» مَفْعُولٌ بِهِ، وَ«فِي خَلْوَةٍ» جَارٌّ وَمَجْرُورٌ. وَفِي مِثَالِ الْكَاتِبِ «خَلْوَةً» مَفْعُولٌ بِهِ، وَ«لِيُتِمَّ» فِيهِ لَامُ التَّعْلِيلِ وَيُبَيِّنُ غَايَةَ الْكَاتِبِ. تَدُلُّ الْخَلْوَةُ عَلَى الْمَكَانِ أَوْ حَالِ الِانْفِرَادِ، وَ«خَلَاءٌ» فِي الْمَادَّةِ السَّابِقَةِ مَكَانٌ مُنْبَسِطٌ مَكْشُوفٌ.",
       "collocations": [
         "فِي خَلْوَةٍ",
-        "خَلْوَةٌ لِلتَّفْكِيرِ"
+        "خَلْوَةٌ لِلتَّفْكِيرِ",
+        "جَلَسَ فِي خَلْوَةٍ",
+        "خَلْوَةٌ لِلتَّأَمُّلِ"
       ],
       "synonyms": [
-        "اِنْفِرَادٌ",
-        "عُزْلَةٌ: حِينَ يَنْفَرِدُ الْمَرْءُ بِنَفْسِهِ."
+        "اِنْفِرَادٌ: فِي مَعْنَى الْحَالِ لَا الْمَكَانِ.",
+        "عُزْلَةٌ: قَرِيبَةٌ إِذَا انْفَرَدَ الْمَرْءُ بِنَفْسِهِ."
       ],
       "antonyms": [
-        "مُخَالَطَةٌ: فِي مُقَابَلَةِ الِانْفِرَادِ."
+        "مُخَالَطَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِلِانْفِرَادِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَكَانٌ يَنْفَرِدُ فِيهِ الْمَرْءُ بِنَفْسِهِ أَوْ بِغَيْرِهِ مِنْ غَيْرِ تَدَخُّلِ آخَرِينَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -788,7 +794,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "printed_headword": "خَلْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v3u12_028",

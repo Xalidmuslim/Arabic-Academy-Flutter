@@ -2316,19 +2316,28 @@
     {
       "id": "ind_noun_health_20261025_082",
       "arabic": "خَلِيَّةٌ",
-      "meaning_ar": "وَحْدَةٌ حَيَّةٌ صَغِيرَةٌ تَتَكَوَّنُ مِنْهَا أَجْسَامُ الْكَائِنَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَحْدَةٌ حَيَّةٌ صَغِيرَةٌ تَتَكَوَّنُ مِنْهَا أَجْسَامُ الْكَائِنَاتِ.",
+      "additional_meanings_ar": [
+        "مَسْكَنٌ يَعِيشُ فِيهِ النَّحْلُ.",
+        "وَحْدَةٌ بِنَائِيَّةٌ وَوَظِيفِيَّةٌ فِي الْكَائِنَاتِ الْحَيَّةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خَلَايَا"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «خ ل و» مَعَ إِعْلَالِ اللَّامِ وَالْإِدْغَامِ. الْمُثَنَّى «خَلِيَّتَانِ» وَ«خَلِيَّتَيْنِ»، وَجَمْعُ التَّكْسِيرِ «خَلَايَا»."
       ],
       "collocations": [
-        "خَلِيَّةٌ حَيَّةٌ"
+        "خَلِيَّةٌ حَيَّةٌ",
+        "خَلِيَّةُ النَّحْلِ",
+        "خَلَايَا الْجِسْمِ"
       ],
       "examples_ar": [
-        "شَاهَدَ الطَّالِبُ خَلِيَّةً تَحْتَ الْمِجْهَرِ."
+        "أَخَذْتُ الْعَسَلَ مِنْ خَلِيَّةِ النَّحْلِ.",
+        "تَتَأَلَّفُ الْأَنْسِجَةُ الْحَيَّةُ مِنْ خَلَايَا.",
+        "شَاهَدَ الطَّالِبُ خَلِيَّةً تَحْتَ الْمِجْهَرِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْبُنَى الصَّغِيرَةِ فِي مَجَالَاتٍ أُخْرَى.",
-      "synonyms": [],
+      "usage_note_ar": "«خَلِيَّةِ» مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ فِي مِثَالِ النَّحْلِ. وَ«خَلِيَّةً» مَفْعُولٌ بِهِ فِي مِثَالِ الْمِجْهَرِ. وَ«خَلَايَا» مَجْرُورَةٌ وَعَلَامَةُ جَرِّهَا الْفَتْحَةُ الْمُقَدَّرَةُ فِي مِثَالِ الْأَنْسِجَةِ. تُبَيِّنُ الْإِضَافَةُ الْمَعْنَى: «خَلِيَّةُ النَّحْلِ» لِلْمَسْكَنِ وَ«خَلِيَّةُ الْجِسْمِ» لِلْوَحْدَةِ الْحَيَّةِ.",
+      "synonyms": [
+        "بَيْتُ النَّحْلِ: فِي مَعْنَى الْمَسْكَنِ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -2346,9 +2355,39 @@
           "attribution_note": "Headword and in-context sense verified visually against the second-edition textbook. Dictionary exposition is independently edited."
         }
       ],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلو",
+        "https://up.4read.net/zahef/books/1653671647.pdf#page=586",
+        "https://wiki.dorar-aliraq.net/lisan-alarab/خلا"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "printed_headword": "خَلِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_083",

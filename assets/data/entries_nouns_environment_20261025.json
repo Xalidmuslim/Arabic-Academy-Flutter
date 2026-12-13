@@ -964,18 +964,22 @@
       "id": "ind_noun_environment_20261026_041",
       "arabic": "خَلِيجٌ",
       "meaning_ar": "جُزْءٌ مِنَ الْبَحْرِ يَدْخُلُ فِي الْيَابِسَةِ وَتُحِيطُ بِهِ مِنْ جِهَاتٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اِمْتِدَادٌ مِنْ مِيَاهِ الْبَحْرِ يَدْخُلُ فِي الْبَرِّ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «خ ل ج»، وَجَمْعُهُ «خُلْجَانٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «خ ل ج». الْمُثَنَّى «خَلِيجَانِ» وَ«خَلِيجَيْنِ»، وَجَمْعُ التَّكْسِيرِ «خُلْجَانٌ»."
       ],
       "collocations": [
         "خَلِيجٌ صَغِيرٌ",
-        "خَلِيجٌ بَحْرِيٌّ"
+        "خَلِيجٌ بَحْرِيٌّ",
+        "خَلِيجُ الْعَقَبَةِ"
       ],
       "examples_ar": [
+        "رَسَتِ السَّفِينَةُ فِي خَلِيجٍ صَغِيرٍ.",
         "رَسَتِ الْقَوَارِبُ فِي الْخَلِيجِ."
       ],
-      "usage_note_ar": "يَدْخُلُ الْخَلِيجُ فِي الْيَابِسَةِ، وَلَا يُطْلَقُ عَلَى كُلِّ بَحْرٍ أَوْ مَمَرٍّ يَصِلُ بَيْنَ بَحْرَيْنِ. وَقَدْ يَدْخُلُ فِي اسْمِ مَكَانٍ مُعَيَّنٍ.",
+      "usage_note_ar": "«خَلِيجٍ» مَجْرُورٌ بِـ«فِي»، وَ«صَغِيرٍ» نَعْتُهُ، وَ«الْقَوَارِبُ» فَاعِلٌ فِي مِثَالِ الرُّسُوِّ الْآخَرِ. «خَلِيجَانِ» مُثَنَّى بِفَتْحِ الْجِيمِ بَعْدَ يَاءِ الْمُفْرَدِ، وَ«خُلْجَانٌ» جَمْعٌ بِضَمِّ الْخَاءِ وَسُكُونِ اللَّامِ. وَالْمَضِيقُ مَمَرٌّ بَحْرِيٌّ وَلَيْسَ مُرَادِفًا لِلْخَلِيجِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -1001,7 +1005,33 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلج"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "printed_headword": "خَلِيجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 136,
+        "pdf_page": 140,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_042",
