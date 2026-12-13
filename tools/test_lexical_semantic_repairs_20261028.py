@@ -74,7 +74,14 @@ class ReviewedLexicalRepairs(unittest.TestCase):
             context = [card["arabic"]]
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar"):
                 context.extend(card.get(field, []))
-            context.append(card["usage_note_ar"])
+            note = card["usage_note_ar"]
+            if entry_id == "editorial_verbs_home_20261025_018":
+                # This distinct printed lemma is valid only in the explicit contrast note.
+                contrast = normalized("«حَلُمَ» بِضَمِّهَا فِي الْحِلْمِ عِنْدَ الْغَضَبِ.")
+                note = normalized(note)
+                self.assertIn(contrast, note)
+                note = note.replace(contrast, "", 1)
+            context.append(note)
             text = normalized(" ".join(context))
             with self.subTest(entry_id=entry_id):
                 for marker in bad_stems[entry_id]:

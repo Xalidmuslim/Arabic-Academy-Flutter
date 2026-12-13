@@ -741,24 +741,31 @@
       "id": "bayna_textbook_v1u14_015",
       "arabic": "حَلَقَ",
       "meaning_ar": "أَزَالَ الشَّعْرَ عَنِ الرَّأْسِ أَوْ نَحْوِهِ بِآلَةِ الْحِلَاقَةِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَزَالَ الشَّعْرَ كُلَّهُ أَوْ أَزَالَ بَعْضَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ح ل ق» عَلَى وَزْنِ «فَعَلَ يَفْعِلُ»: حَلَقَ، يَحْلِقُ، حَلْقٌ وَحِلَاقَةٌ، اِحْلِقْ.",
-        "اِسْمُ الْفَاعِلِ «حَالِقٌ»، وَاسْمُ الْمَفْعُولِ «مَحْلُوقٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ» مِنْ «ح ل ق»: حَلَقَ يَحْلِقُ حَلْقًا، وَالْأَمْرُ «احْلِقْ»، وَالْفَاعِلُ «حَالِقٌ»، وَالْمَفْعُولُ «مَحْلُوقٌ». يَتَعَدَّى إِلَى الشَّعْرِ أَوْ مَوْضِعِهِ."
       ],
       "synonyms": [
-        "أَزَالَ الشَّعْرَ: فِي مَعْنَى الْحِلَاقَةِ."
+        "أَزَالَ الشَّعْرَ: فِي مَعْنَى الْحَلْقِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "تَرَكَ الشَّعْرَ: مُقَابِلٌ سِيَاقِيٌّ لِإِزَالَتِهِ."
+      ],
       "collocations": [
         "حَلَقَ رَأْسَهُ",
-        "حَلَقَ شَعْرَهُ"
+        "حَلَقَ شَعْرَهُ",
+        "حَلَقَ الشَّعْرَ"
       ],
       "examples_ar": [
+        "حَلَقَ الْمُعْتَمِرُ رَأْسَهُ بَعْدَ إِتْمَامِهِ السَّعْيَ.",
+        "وَلَا تَحْلِقُوا رُءُوسَكُمْ حَتَّى يَبْلُغَ الْهَدْيُ مَحِلَّهُ",
+        "حَلَقَ الرَّجُلُ شَعْرَهُ.",
         "حَلَقَ الْحَلَّاقُ شَعْرَ الزَّبُونِ.",
         "سَأَلَ الطَّالِبُ عَنْ مَعْنَى «حَلَقَ رَأْسَهُ»."
       ],
-      "usage_note_ar": "«حَلَقَ رَأْسَهُ» أَيْ أَزَالَ شَعْرَهُ. وَالْحَلْقُ غَيْرُ مُجَرَّدِ تَقْصِيرِ الشَّعْرِ. أَمَّا «حَلَّقَ الطَّائِرُ» فَمِنَ التَّحْلِيقِ فِي الْهَوَاءِ.",
+      "usage_note_ar": "«شَعْرَهُ» مَفْعُولٌ بِهِ. وَ«تَحْلِقُوا» فِعْلٌ مَجْزُومٌ بَعْدَ «لَا» النَّاهِيَةِ بِحَذْفِ النُّونِ. «حَلَقَ» بِحَاءٍ وَ«خَلَقَ» بِخَاءٍ فِعْلَانِ مُخْتَلِفَانِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -795,9 +802,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلق",
-        "https://wiki.dorar-aliraq.net/lisan-alarab/حلق"
+        "https://wiki.dorar-aliraq.net/lisan-alarab/حلق",
+        "https://quran.com/2/196"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "printed_headword": "حَلَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:196"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_016",

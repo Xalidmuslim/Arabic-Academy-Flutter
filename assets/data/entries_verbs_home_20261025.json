@@ -644,19 +644,27 @@
       "arabic": "حَلَمَ",
       "meaning_ar": "رَأَى صُوَرًا وَأَحْدَاثًا فِي أَثْنَاءِ نَوْمِهِ.",
       "additional_meanings_ar": [
-        "تَمَنَّى أَمْرًا فِي حَالَةِ الْيَقَظَةِ وَتَصَوَّرَ تَحَقُّقَهُ."
+        "رَأَى فِي نَوْمِهِ رُؤْيَا.",
+        "تَمَنَّى حُصُولَ شَيْءٍ فِي مِثْلِ «حَلَمَ بِالنَّجَاحِ».",
+        "تَمَنَّى أَمْرًا فِي حَالَةِ الْيَقَظَةِ وَتَصَوَّرَ تَحَقُّقَهُ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْلُمُ"
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ» مِنْ «ح ل م»: الْمَاضِي «حَلَمَ»، وَالْمُضَارِعُ «يَحْلُمُ»، وَالْمَصْدَرُ «حُلْمٌ» وَ«حُلُمٌ». وَيَرِدُ «حَلَمَ بِـ» لِمَا رَآهُ أَوْ تَمَنَّاهُ."
       ],
       "collocations": [
-        "حَلَمَ بِالسَّفَرِ"
+        "حَلَمَ بِالسَّفَرِ",
+        "حَلَمَ بِحَدِيقَةٍ",
+        "حَلَمَ بِالنَّجَاحِ"
       ],
       "examples_ar": [
-        "حَلَمَ الطِّفْلُ بِحَدِيقَةٍ جَمِيلَةٍ."
+        "حَلَمَ الطِّفْلُ بِحَدِيقَةٍ وَاسِعَةٍ.",
+        "حَلَمَ الطِّفْلُ بِحَدِيقَةٍ جَمِيلَةٍ."
       ],
-      "usage_note_ar": "يَأْتِي أَيْضًا لِتَمَنِّي شَيْءٍ فِي الْيَقَظَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«حَدِيقَةٍ» مَجْرُورَةٌ بِالْبَاءِ، وَ«وَاسِعَةٍ» نَعْتٌ مَجْرُورٌ. «حَلَمَ» بِفَتْحِ اللَّامِ فِي الرُّؤْيَا، وَ«حَلُمَ» بِضَمِّهَا فِي الْحِلْمِ عِنْدَ الْغَضَبِ.",
+      "synonyms": [
+        "رَأَى فِي نَوْمِهِ: فِي مَعْنَى الرُّؤْيَا.",
+        "تَمَنَّى: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -679,7 +687,30 @@
         "https://ablibrary.net/book_content/b/3500/145?lang=ar"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "printed_headword": "حَلَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_019",

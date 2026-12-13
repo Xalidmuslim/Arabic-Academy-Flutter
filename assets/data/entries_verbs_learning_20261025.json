@@ -2233,24 +2233,67 @@
     {
       "id": "editorial_verbs_learning_20261025_065",
       "arabic": "حَلَّلَ",
-      "meaning_ar": "فَصَلَ الْمَوْضُوعَ إِلَى عَنَاصِرَ لِدِرَاسَةِ كُلِّ عُنْصُرٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فَصَلَ الْمَوْضُوعَ إِلَى عَنَاصِرَ لِدِرَاسَةِ كُلِّ عُنْصُرٍ.",
+      "additional_meanings_ar": [
+        "دَرَسَ الشَّيْءَ وَفَحَصَهُ أَوْ فَصَلَ عَنَاصِرَهُ لِيَفْهَمَهُ.",
+        "جَعَلَ الشَّيْءَ حَلَالًا فِي السِّيَاقِ الدِّينِيِّ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُحَلِّلُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ح ل ل». الْمَاضِي «حَلَّلَ»، وَالْمُضَارِعُ «يُحَلِّلُ»، وَالْمَصْدَرُ «تَحْلِيلٌ». الْأَمْرُ «حَلِّلْ»، وَالْفَاعِلُ «مُحَلِّلٌ»، وَالْمَفْعُولُ «مُحَلَّلٌ». يَتَعَدَّى بِنَفْسِهِ."
       ],
       "collocations": [
-        "حَلَّلَ الْبَيَانَاتِ"
+        "حَلَّلَ الْبَيَانَاتِ",
+        "تَحْلِيلُ الْقَصِيدَةِ",
+        "تَحْلِيلُ النَّتَائِجِ"
       ],
       "examples_ar": [
-        "حَلَّلَ الْبَاحِثُ النَّتَائِجَ بِدِقَّةٍ."
+        "حَلَّلَ الْفَنِّيُّ دَمَ الْمَرِيضِ.",
+        "قَامَ النَّاقِدُ بِتَحْلِيلِ الْقَصِيدَةِ.",
+        "تَمَكَّنَ الطَّبِيبُ مِنْ تَحْلِيلِ نَفْسِيَّةِ الْمَرِيضِ.",
+        "حَلَّلَ الْبَاحِثُ النَّتَائِجَ لِيَفْهَمَ أَسْبَابَهَا.",
+        "حَلَّلَ الْبَاحِثُ النَّتَائِجَ بِدِقَّةٍ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْعُلُومِ وَاللُّغَةِ وَالْبَحْثِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«النَّتَائِجَ» مَفْعُولٌ بِهِ. وَ«الْقَصِيدَةِ» فِي «تَحْلِيلِ الْقَصِيدَةِ» مُضَافٌ إِلَيْهِ. التَّحْلِيلُ فِي الْبَحْثِ غَيْرُ «التَّحْلِيلِ» بِمَعْنَى الْإِبَاحَةِ.",
+      "synonyms": [
+        "فَحَصَ: فِي الدِّرَاسَةِ.",
+        "أَبَاحَ: فِي سِيَاقِ الْحِلِّ."
+      ],
+      "antonyms": [
+        "رَكَّبَ: فِي مُقَابَلَةِ تَفْكِيكِ الْعَنَاصِرِ.",
+        "حَرَّمَ: فِي مُقَابَلَةِ الْإِبَاحَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "printed_headword": "حَلَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_066",

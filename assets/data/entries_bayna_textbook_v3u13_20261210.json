@@ -890,27 +890,36 @@
       "arabic": "حَكِيمٌ",
       "meaning_ar": "ذُو حِكْمَةٍ يُحْسِنُ النَّظَرَ وَيَضَعُ الْأُمُورَ فِي مَوَاضِعِهَا.",
       "grammar": [
-        "صِفَةٌ مُذَكَّرَةٌ عَلَى «فَعِيلٍ» مِنْ «ح ك م». الْمُؤَنَّثُ «حَكِيمَةٌ»، وَجَمْعُ التَّكْسِيرِ «حُكَمَاءُ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ح ك م». الْمُؤَنَّثُ «حَكِيمَةٌ»، وَمِنْ جَمْعِهِ «حُكَمَاءُ»."
       ],
       "examples_ar": [
+        "لَا تَسْتَشِرْ إِلَّا حَكِيمًا.",
+        "إِنَّ اللَّهَ عَلِيمٌ حَكِيمٌ",
+        "أَخَذَ الطَّالِبُ بِرَأْيِ مُعَلِّمٍ حَكِيمٍ.",
         "اسْتَشَارَ الْفَتَى رَجُلًا حَكِيمًا."
       ],
-      "usage_note_ar": "«الْفَتَى» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«رَجُلًا» مَفْعُولٌ بِهِ، وَ«حَكِيمًا» نَعْتٌ. وَالْحَكِيمُ ذُو حِكْمَةٍ، أَمَّا الْحَاكِمُ فَيَتَوَلَّى الْحُكْمَ أَوِ الْقَضَاءَ.",
+      "usage_note_ar": "«حَكِيمٍ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ «لَا تَسْتَشِرْ إِلَّا حَكِيمًا» «حَكِيمًا» مَفْعُولٌ بِهِ فِي اسْتِثْنَاءٍ مُفَرَّغٍ. «الْحَكِيمُ» مِنْ أَسْمَاءِ اللَّهِ، وَذَلِكَ غَيْرُ وَصْفِ الْبَشَرِ بِحُسْنِ الرَّأْيِ.",
       "collocations": [
         "رَجُلٌ حَكِيمٌ",
-        "قَرَارٌ حَكِيمٌ"
+        "قَرَارٌ حَكِيمٌ",
+        "رَأْيٌ حَكِيمٌ"
       ],
       "synonyms": [
-        "رَشِيدٌ: فِي حُسْنِ التَّصَرُّفِ."
+        "سَدِيدُ الرَّأْيِ: فِي وَصْفِ الْإِنْسَانِ."
       ],
       "antonyms": [
-        "سَفِيهٌ: فِي وَصْفِ شَخْصٍ ضَعِيفِ الرَّأْيِ."
+        "سَفِيهٌ: فِي مُقَابَلَةِ حُسْنِ تَصَرُّفِ الْإِنْسَانِ."
       ],
       "additional_meanings_ar": [
+        "ذُو رَأْيٍ صَائِبٍ وَحُسْنِ تَصَرُّفٍ.",
+        "«الْحَكِيمُ» مِنْ أَسْمَاءِ اللَّهِ تَعَالَى.",
         "مُحْكَمٌ أَوْ صَائِبٌ، إِذَا وُصِفَ بِهِ قَوْلٌ أَوْ قَرَارٌ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -947,9 +956,30 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حكم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حكم",
+        "https://quran.com/9/28"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "printed_headword": "حَكِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:28"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_030",

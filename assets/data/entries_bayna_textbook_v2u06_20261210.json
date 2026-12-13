@@ -412,12 +412,14 @@
       "id": "bayna_textbook_v2u06_023",
       "arabic": "حُكُومَةٌ",
       "meaning_ar": "الْجِهَةُ الَّتِي تَتَوَلَّى إِدَارَةَ شُؤُونِ الدَّوْلَةِ وَتَنْفِيذَ سِيَاسَتِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "هَيْئَةٌ تَتَوَلَّى تَدْبِيرَ شُؤُونِ دَوْلَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «ح ك م»، وَجَمْعُهُ «حُكُومَاتٌ». فِي «قَالَتِ الْحُكُومَةُ» الْفِعْلُ مُؤَنَّثٌ، وَ«الْحُكُومَةُ» فَاعِلٌ."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «ح ك م». الْمُثَنَّى «حُكُومَتَانِ»، وَالْجَمْعُ «حُكُومَاتٌ»."
       ],
       "synonyms": [
-        "السُّلْطَةُ التَّنْفِيذِيَّةُ: تَعْبِيرٌ قَرِيبٌ إِذَا كَانَ الْمُرَادُ سُلْطَةَ تَنْفِيذِ سِيَاسَةِ الدَّوْلَةِ."
+        "السُّلْطَةُ التَّنْفِيذِيَّةُ: فِي سِيَاقِ الْمَهَامِّ التَّنْفِيذِيَّةِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -425,10 +427,12 @@
         "تَشْكِيلُ حُكُومَةٍ"
       ],
       "examples_ar": [
+        "قَرَّرَتِ الْحُكُومَةُ رَفْعَ سِعْرِ الْوَقُودِ.",
+        "وَضَعَتِ الْحُكُومَةُ خُطَّةً لِتَحْسِينِ التَّعْلِيمِ.",
         "أَعْلَنَتِ الْحُكُومَةُ خُطَّةً لِدَعْمِ التَّعْلِيمِ.",
         "تَشَاوَرَتْ حُكُومَاتٌ عِدَّةٌ فِي هٰذِهِ الْمَسْأَلَةِ."
       ],
-      "usage_note_ar": "الْحُكُومَةُ تُدِيرُ شُؤُونَ الدَّوْلَةِ وَلَيْسَتْ هِيَ الدَّوْلَةَ كُلَّهَا. وَ«مَجْلِسُ الْوُزَرَاءِ» قَدْ يَكُونُ جُزْءًا مِنْ بِنْيَتِهَا حَسَبَ النِّظَامِ.",
+      "usage_note_ar": "«الْحُكُومَةُ» فَاعِلٌ وَ«خُطَّةً» مَفْعُولٌ بِهِ. «الدَّوْلَةُ» أَعَمُّ مِنَ الْحُكُومَةِ، وَ«الْحُكْمُ» قَدْ يَدُلُّ عَلَى التَّدْبِيرِ نَفْسِهِ، لَا عَلَى الْهَيْئَةِ الَّتِي تَتَوَلَّاهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -466,33 +470,63 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حكم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "printed_headword": "حُكُومَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u06_025",
       "arabic": "حِلْسٌ",
       "meaning_ar": "بِسَاطٌ أَوْ كِسَاءٌ يُفْرَشُ فِي الْبَيْتِ لِلْجُلُوسِ عَلَيْهِ أَوْ لِوَضْعِ الْمَتَاعِ فَوْقَهُ.",
       "additional_meanings_ar": [
+        "كِسَاءٌ يُبْسَطُ فِي الْبَيْتِ لِلْجُلُوسِ أَوْ تُوضَعُ عَلَيْهِ الثِّيَابُ، أَوْ كِسَاءٌ يُوضَعُ تَحْتَ الرَّحْلِ.",
         "كِسَاءٌ يُوضَعُ عَلَى ظَهْرِ الدَّابَّةِ تَحْتَ السَّرْجِ أَوِ الرَّحْلِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ح ل س». مِنْ جُمُوعِهِ «أَحْلَاسٌ» وَ«حُلُوسٌ» وَ«حِلَسَةٌ»، وَكُلُّهَا جُمُوعُ تَكْسِيرٍ."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ح ل س». الْمُثَنَّى «حِلْسَانِ»، وَمِنْ جَمْعِهِ «أَحْلَاسٌ» وَ«حُلُوسٌ»."
       ],
       "synonyms": [
-        "فِرَاشٌ: فِيمَا يُفْرَشُ لِلْجُلُوسِ.",
-        "بِسَاطٌ: فِي سِيَاقِ مَا يُفْرَشُ فِي الْبَيْتِ."
+        "بِسَاطٌ: فِيمَا يُفْرَشُ فِي الْبَيْتِ.",
+        "كِسَاءٌ: فِي مَعْنَى الثَّوْبِ الْمَفْرُوشِ."
       ],
       "antonyms": [],
       "collocations": [
         "حِلْسُ السَّرْجِ",
         "فَرَشَ الْحِلْسَ",
-        "حِلْسُ بَيْتِهِ"
+        "حِلْسُ بَيْتِهِ",
+        "حِلْسُ الْبَيْتِ",
+        "حِلْسُ الرَّحْلِ"
       ],
       "examples_ar": [
+        "رَجُلٌ فَقِيرٌ لَا يَمْلِكُ إِلَّا حِلْسًا.",
+        "فَرَشَ الرَّجُلُ حِلْسًا وَجَلَسَ عَلَيْهِ.",
         "فَرَشَ الرَّجُلُ حِلْسًا عَلَى الْأَرْضِ وَجَلَسَ عَلَيْهِ.",
         "وَضَعَ الْفَارِسُ حِلْسًا تَحْتَ السَّرْجِ."
       ],
-      "usage_note_ar": "«فِرَاشٌ» فِي الدَّرْسِ شَرْحٌ لِلْحِلْسِ الَّذِي يُجْلَسُ عَلَيْهِ، وَلَا يُقَالُ لِكُلِّ فِرَاشٍ «حِلْسٌ». وَيُقَالُ «هُوَ حِلْسُ بَيْتِهِ» لِمَنْ يُلَازِمُ بَيْتَهُ وَلَا يَكَادُ يُفَارِقُهُ.",
+      "usage_note_ar": "«حِلْسًا» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْمَطْبُوعِ يَنْصِبُهُ «يَمْلِكُ» بَعْدَ اسْتِثْنَاءٍ مُفَرَّغٍ. «حِلْسُ الْبَيْتِ» غَيْرُ «حِلْسِ الرَّحْلِ» فِي الْمَوْضِعِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -530,9 +564,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحلس",
         "https://islamweb.net/ar/library/content/122/1873/حلس",
-        "https://books.rafed.net/view/2891/page/97"
+        "https://books.rafed.net/view/2891/page/97",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلس"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "printed_headword": "حِلْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 122,
+        "pdf_page": 126,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u06_026",
