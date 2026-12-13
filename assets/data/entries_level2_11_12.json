@@ -960,26 +960,31 @@
     {
       "id": "l2u11_016",
       "arabic": "حَرَامٌ",
-      "meaning_ar": "مَا مَنَعَهُ اللَّهُ وَنَهَى عَنْ فِعْلِهِ.",
+      "meaning_ar": "مَا مَنَعَهُ اللَّهُ وَنَهَى عَنْ فِعْلِهِ.",
       "grammar": [
-        "لَفْظٌ عَلَى «فَعَالٍ» مِنْ «ح ر م». يَأْتِي نَعْتًا فِي «عَمَلٌ حَرَامٌ»، وَخَبَرًا فِي «هٰذَا حَرَامٌ»."
+        "اسْمٌ يُسْتَعْمَلُ وَصْفًا عَلَى «فَعَالٍ» مِنْ «ح ر م». وَمِنْ مَصْدَرِ «حَرُمَ» «حَرَامٌ»، وَمِنْ وَصْفِ «حَرَّمَ» «مُحَرَّمٌ»."
       ],
       "collocations": [
         "مَالٌ حَرَامٌ",
-        "عَمَلٌ حَرَامٌ"
+        "عَمَلٌ حَرَامٌ",
+        "الْحَلَالُ وَالْحَرَامُ"
       ],
       "examples_ar": [
+        "لَحْمُ الْخِنْزِيرِ حَرَامٌ، وَلَحْمُ الْبَقَرِ حَلَالٌ.",
+        "قَالَ الْمُعَلِّمُ: الْغِشُّ حَرَامٌ.",
         "يَجِبُ الِابْتِعَادُ عَنِ الْحَرَامِ.",
         "يَسْأَلُ الْمَرْءُ عَمَّا إِذَا كَانَ هٰذَا الْعَمَلُ حَرَامًا."
       ],
       "synonyms": [
-        "مَحْظُورٌ: فِيمَا مَنَعَهُ الشَّرْعُ."
+        "مُحَرَّمٌ: فِي الْحُكْمِ الشَّرْعِيِّ."
       ],
       "antonyms": [
-        "حَلَالٌ: فِي تَقَابُلِ الْحُكْمَيْنِ الشَّرْعِيَّيْنِ."
+        "حَلَالٌ: فِي مُقَابَلَةِ التَّحْرِيمِ."
       ],
-      "usage_note_ar": "«حَرَامٌ» بِأَلِفٍ بَعْدَ الرَّاءِ يَدُلُّ هُنَا عَلَى مَا لَا يَجُوزُ. وَ«الْحَرَمُ» بِلَا أَلِفٍ بَعْدَ الرَّاءِ يَدُلُّ فِي «حَرَمِ مَكَّةَ» عَلَى مَكَانٍ لَهُ حُرْمَةٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَرَامٌ» خَبَرٌ مَرْفُوعٌ. وَفِي مِثَالِ الْمَطْبُوعِ «لَحْمُ» مُبْتَدَأٌ وَ«حَرَامٌ» خَبَرُهُ. لَيْسَ كُلُّ مَا يُمْنَعُ فِي نِظَامٍ يُسَمَّى حَرَامًا شَرْعًا.",
+      "additional_meanings_ar": [
+        "مَا لَا يَجُوزُ فِعْلُهُ شَرْعًا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1022,6 +1027,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=157",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

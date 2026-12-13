@@ -348,20 +348,19 @@
       "arabic": "حَرَارِيٌّ",
       "meaning_ar": "مَنْسُوبٌ إِلَى الْحَرَارَةِ أَوْ مُتَعَلِّقٌ بِهَا.",
       "grammar": [
-        "صِفَةُ نَسَبٍ مِنْ «حَرَارَةٍ»، عَلَى «فَعَالِيٍّ» بَعْدَ حَذْفِ تَاءِ التَّأْنِيثِ. جَذْرُهُ «ح ر ر» وَمُؤَنَّثُهُ «حَرَارِيَّةٌ»."
+        "صِفَةُ نَسَبٍ إِلَى «حَرَارَةٍ» مِنْ «ح ر ر». حُذِفَتْ تَاءُ التَّأْنِيثِ قَبْلَ يَاءِ النَّسَبِ. الْمُؤَنَّثُ «حَرَارِيَّةٌ»."
       ],
-      "synonyms": [
-        "مُتَعَلِّقٌ بِالْحَرَارَةِ: تَفْسِيرٌ لِلنَّسَبِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "طَاقَةٌ حَرَارِيَّةٌ",
         "عَازِلٌ حَرَارِيٌّ"
       ],
       "examples_ar": [
+        "يَسْتَعْمِلُ الْفَرِيقُ عَازِلًا حَرَارِيًّا.",
         "دَرَسَتِ الطَّالِبَةُ الطَّاقَةَ الْحَرَارِيَّةَ."
       ],
-      "usage_note_ar": "«الطَّاقَةَ» مَفْعُولٌ بِهِ وَ«الْحَرَارِيَّةَ» نَعْتٌ مَنْصُوبٌ فِي الْمِثَالِ. «حَرَارِيٌّ» نِسْبَةٌ إِلَى الْحَرَارَةِ، أَمَّا «سَاخِنٌ» فَوَصْفٌ لِارْتِفَاعِ دَرَجَةِ الْحَرَارَةِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا بِالنِّسْبَةِ.",
+      "usage_note_ar": "«حَرَارِيًّا» نَعْتٌ مَنْصُوبٌ لِـ«عَازِلًا». «حَرَارِيٌّ» يُبَيِّنُ الصِّلَةَ بِالْحَرَارَةِ وَلَا يَسْتَلْزِمُ أَنَّ الشَّيْءَ حَارٌّ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -402,8 +401,29 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرَارِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَرَارَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_027",

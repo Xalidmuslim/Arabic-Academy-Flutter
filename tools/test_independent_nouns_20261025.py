@@ -769,6 +769,18 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_environment_20261026_084":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (112, 116))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوي"])
+                    elif entry["id"] == "ind_noun_education_20261025_120":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["continuation_printed_page"], p["continuation_pdf_page"]), (115, 119, 116, 120))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرف",
+                            "https://quran.com/22/11",
+                            "https://sunnah.com/bukhari:4992",
+                            "https://sunnah.com/ibnabishayba/23",
+                        ])
+                    elif entry["id"] == "ind_noun_environment_20261026_023":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (115, 119))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

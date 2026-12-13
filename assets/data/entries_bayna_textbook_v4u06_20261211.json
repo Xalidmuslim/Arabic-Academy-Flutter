@@ -568,10 +568,10 @@
       "arabic": "حَرَثَ",
       "meaning_ar": "قَلَبَ تُرْبَةَ الْأَرْضِ وَهَيَّأَهَا لِلزَّرْعِ.",
       "grammar": [
-        "فِعْلٌ صَحِيحٌ سَالِمٌ مُتَعَدٍّ مِنْ «ح ر ث» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَحْرُثُ»، وَالْمَصْدَرُ «حَرْثٌ»، وَالْأَمْرُ «اُحْرُثْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «حَارِثٌ» وَ«مَحْرُوثٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ» مِنْ «ح ر ث»: حَرَثَ يَحْرُثُ حَرْثًا. الْأَمْرُ «احْرُثْ»، وَالْفَاعِلُ «حَارِثٌ»، وَالْمَفْعُولُ «مَحْرُوثٌ». يَتَعَدَّى إِلَى الْأَرْضِ."
       ],
       "synonyms": [
-        "فَلَحَ الْأَرْضَ: فِي سِيَاقِ شَقِّ تُرْبَتِهَا."
+        "زَرَعَ: فِي السِّيَاقِ الْأَوْسَعِ، لَا فِي كُلِّ سِيَاقٍ."
       ],
       "antonyms": [],
       "collocations": [
@@ -579,11 +579,16 @@
         "حَرَثَ الْحَقْلَ بِالْمِحْرَاثِ"
       ],
       "examples_ar": [
+        "يَحْرُثُ الْمُزَارِعُ أَرْضَهُ.",
+        "أَفَرَأَيْتُمْ مَا تَحْرُثُونَ",
+        "حَرَثَ الْمُزَارِعُ الْحَقْلَ قَبْلَ نَثْرِ الْبُذُورِ.",
         "حَرَثَ الْفَلَّاحُ الْحَقْلَ قَبْلَ الْبَذْرِ.",
         "يَحْرُثُ الْعَامِلُ الْأَرْضَ بِالْمِحْرَاثِ."
       ],
-      "usage_note_ar": "كُلٌّ مِنْ «الْحَقْلَ» وَ«الْأَرْضَ» مَفْعُولٌ بِهِ فِي مِثَالِهِ. وَ«الْمِحْرَاثِ» مَجْرُورٌ بِالْبَاءِ الَّتِي تَدُلُّ عَلَى آلَةِ الْعَمَلِ. الْحَرْثُ تَهْيِئَةٌ لِلتُّرْبَةِ، وَالْبَذْرُ وَضْعُ الْبُذُورِ فِيهَا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحَقْلَ» مَفْعُولٌ بِهِ، وَ«قَبْلَ» ظَرْفُ زَمَانٍ. وَفِي مِثَالِ الْمَطْبُوعِ «أَرْضَهُ» مَفْعُولٌ بِهِ. الْحَرْثُ فِي الِاسْتِعْمَالِ الْخَاصِّ تَهْيِئَةٌ لِلزَّرْعِ، وَلَيْسَ هُوَ الْحَصَادَ.",
+      "additional_meanings_ar": [
+        "زَرَعَ، فِي اسْتِعْمَالٍ أَوْسَعَ وَرَدَ فِي الْمَطْبُوعِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -619,13 +624,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرث"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرث",
+        "https://quran.com/56/63"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرَثَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "56:63"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u06_015",

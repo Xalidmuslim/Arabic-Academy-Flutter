@@ -519,24 +519,65 @@
     {
       "id": "ind_noun_environment_20261026_023",
       "arabic": "حَرَارَةٌ",
-      "meaning_ar": "خَاصِّيَّةٌ تُبَيِّنُ مَدَى سُخُونَةِ جِسْمٍ أَوْ بُرُودَتِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "خَاصِّيَّةٌ تُبَيِّنُ مَدَى سُخُونَةِ جِسْمٍ أَوْ بُرُودَتِهِ.",
+      "additional_meanings_ar": [
+        "سُخُونَةُ الشَّيْءِ، وَمِنْهَا سُخُونَةُ الْجَوِّ أَوِ الْجِسْمِ.",
+        "حُمَّى أَوِ ارْتِفَاعُ دَرَجَةِ حَرَارَةِ الْجِسْمِ فِي سِيَاقِ الْمَرَضِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَرَارَاتٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ح ر ر». تَرِدُ مُضَافًا إِلَيْهَا فِي «دَرَجَةُ الْحَرَارَةِ»، وَتُجْمَعُ «حَرَارَاتٌ» عِنْدَ تَعَدُّدِ الْأَنْوَاعِ أَوِ الْمَقَادِيرِ."
       ],
       "collocations": [
-        "دَرَجَةُ الْحَرَارَةِ"
+        "دَرَجَةُ الْحَرَارَةِ",
+        "حَرَارَةُ الْجَوِّ"
       ],
       "examples_ar": [
+        "تَشْتَدُّ الْحَرَارَةُ فِي الصَّيْفِ.",
+        "ارْتَفَعَتْ دَرَجَةُ الْحَرَارَةِ الْيَوْمَ.",
+        "شَعَرَ الْمَرِيضُ بِحَرَارَةٍ فِي جِسْمِهِ.",
+        "قَاسَ الطَّبِيبُ دَرَجَةَ حَرَارَةِ الطِّفْلِ.",
         "قَاسَ الْعَامِلُ حَرَارَةَ الْغُرْفَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي الطَّقْسِ وَالطِّبِّ وَالْفِيزِيَاءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«دَرَجَةَ» مَفْعُولٌ بِهِ، وَ«حَرَارَةِ» وَ«الطِّفْلِ» مُضَافٌ إِلَيْهِمَا فِي إِضَافَتَيْنِ. لَا تُسْتَعْمَلُ «حُمَّى» لِحَرَارَةِ الْجَوِّ. وَفِي السِّيَاقِ الْعِلْمِيِّ تُفَرَّقُ الْحَرَارَةُ عَنْ دَرَجَةِ الْحَرَارَةِ.",
+      "synonyms": [
+        "سُخُونَةٌ: فِي وَصْفِ الْجَوِّ وَالْأَجْسَامِ.",
+        "حُمَّى: فِي سِيَاقِ الْمَرَضِ."
+      ],
+      "antonyms": [
+        "بُرُودَةٌ: فِي مُقَابَلَةِ السُّخُونَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرَارَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_024",

@@ -653,26 +653,30 @@
       "arabic": "حَرْبٌ",
       "meaning_ar": "قِتَالٌ يَقَعُ بَيْنَ دُوَلٍ أَوْ جَمَاعَاتٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ» مِنْ «ح ر ب»، وَجَمْعُهُ «حُرُوبٌ» عَلَى «فُعُولٍ». نَقُولُ «حَرْبٌ شَدِيدَةٌ»، وَفِي الْجَمْعِ «حُرُوبٌ شَدِيدَةٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ» مِنْ «ح ر ب». جَمْعُهُ «حُرُوبٌ»، وَمُثَنَّاهُ «حَرْبَانِ»."
       ],
       "synonyms": [
-        "قِتَالٌ: فِي وُقُوعِ الْمُوَاجَهَةِ، وَقَدْ يَكُونُ الْقِتَالُ أَقْصَرَ وَأَضْيَقَ نِطَاقًا مِنَ الْحَرْبِ.",
-        "مُكَافَحَةٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+        "قِتَالٌ: حِينَ يُرَادُ الْقِتَالُ بَيْنَ الطَّرَفَيْنِ."
       ],
       "antonyms": [
-        "سِلْمٌ: فِي مُقَابَلَةِ حَالَةِ الْحَرْبِ."
+        "سِلْمٌ: فِي مُقَابَلَةِ الْحَرْبِ."
       ],
       "collocations": [
         "اِنْدِلَاعُ الْحَرْبِ",
         "وَضْعُ حَدٍّ لِلْحَرْبِ",
-        "انْتِهَاءُ الْحُرُوبِ"
+        "انْتِهَاءُ الْحُرُوبِ",
+        "انْتِهَاءُ الْحَرْبِ",
+        "الْحَرْبُ وَالسِّلْمُ"
       ],
       "examples_ar": [
+        "قَامَتِ الْحَرْبُ بَيْنَ الدَّوْلَتَيْنِ.",
+        "كُلَّمَا أَوْقَدُوا نَارًا لِلْحَرْبِ أَطْفَأَهَا اللَّهُ",
+        "انْتَهَتِ الْحَرْبُ وَعَادَ النَّاسُ إِلَى دِيَارِهِمْ.",
         "اِنْتَهَتِ الْحَرْبُ بَعْدَ مُفَاوَضَاتٍ طَوِيلَةٍ.",
         "يَعْمَلُ الْمُتَطَوِّعُونَ عَلَى مُسَاعَدَةِ الْمُتَضَرِّرِينَ مِنَ الْحَرْبِ.",
         "بَدَأَتِ الْبَلَدِيَّةُ حَرْبًا عَلَى الْفَسَادِ."
       ],
-      "usage_note_ar": "لَا يُسَمَّى كُلُّ خِلَافٍ حَرْبًا. وَتَرِدُ «حَرْبٌ» مَجَازًا فِي نَحْوِ «الْحَرْبِ عَلَى الْفَسَادِ»، أَيْ مُكَافَحَتِهِ. وَ«طَوِيلَةٍ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِـ«مُفَاوَضَاتٍ».",
+      "usage_note_ar": "«الْحَرْبُ» فَاعِلٌ مُؤَنَّثٌ فِي الْمِثَالِ. وَ«الدَّوْلَتَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. «نَارُ الْحَرْبِ» صُورَةٌ لِاشْتِدَادِهَا.",
       "additional_meanings_ar": [
         "تَرِدُ مَجَازًا لِلدَّلَالَةِ عَلَى مُكَافَحَةِ أَمْرٍ بِشِدَّةٍ."
       ],
@@ -729,9 +733,38 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=183"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=183",
+        "https://quran.com/5/64"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:64"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u09_024",

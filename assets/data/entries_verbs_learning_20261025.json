@@ -1129,19 +1129,24 @@
     {
       "id": "editorial_verbs_learning_20261025_034",
       "arabic": "حَذَّرَ",
-      "meaning_ar": "نَبَّهَ شَخْصًا إِلَى خَطَرٍ مُحْتَمَلٍ لِيَتَجَنَّبَهُ.",
+      "meaning_ar": "نَبَّهَ شَخْصًا إِلَى خَطَرٍ مُحْتَمَلٍ لِيَتَجَنَّبَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُحَذِّرُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ح ذ ر»: الْمَاضِي «حَذَّرَ»، وَالْمُضَارِعُ «يُحَذِّرُ»، وَالْمَصْدَرُ «تَحْذِيرٌ»، وَالْأَمْرُ «حَذِّرْ»، وَالْفَاعِلُ «مُحَذِّرٌ» وَالْمَفْعُولُ «مُحَذَّرٌ». يَتَعَدَّى إِلَى الشَّخْصِ، وَيَرِدُ الْمَحْذُورُ بَعْدَ «مِنْ» أَوْ مَفْعُولًا ثَانِيًا."
       ],
       "collocations": [
-        "حَذَّرَ مِنَ الْخَطَرِ"
+        "حَذَّرَ مِنَ الْخَطَرِ",
+        "حَذَّرَهُ مِنَ الْخَطَرِ"
       ],
       "examples_ar": [
-        "حَذَّرَ الْمُدَرِّسُ الطُّلَّابَ مِنَ الْإِهْمَالِ."
+        "وَيُحَذِّرُكُمُ اللَّهُ نَفْسَهُ وَاللَّهُ رَءُوفٌ بِالْعِبَادِ",
+        "حَذَّرَ الْمُعَلِّمُ طُلَّابَهُ مِنْ نِسْيَانِ الْمَوْعِدِ.",
+        "حَذَّرَ الْمُدَرِّسُ الطُّلَّابَ مِنَ الْإِهْمَالِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِمِنْ عِنْدَ ذِكْرِ الْخَطَرِ.",
-      "synonyms": [],
+      "usage_note_ar": "«طُلَّابَهُ» مَفْعُولٌ بِهِ وَ«نِسْيَانِ» مَجْرُورٌ. وَفِي الشَّاهِدِ «اللَّهُ» فَاعِلٌ، وَ«كُمْ» مَفْعُولٌ بِهِ أَوَّلُ، وَ«نَفْسَهُ» ثَانٍ. الْمُحَذِّرُ يُنَبِّهُ غَيْرَهُ؛ أَمَّا الْحَذِرُ فَيَنْتَبِهُ هُوَ.",
+      "synonyms": [
+        "نَبَّهَ إِلَى: فِي سِيَاقِ الْخَطَرِ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -1165,10 +1170,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حذر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=46"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=46",
+        "https://quran.com/3/30"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَذَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_035",
@@ -1824,26 +1855,62 @@
     {
       "id": "editorial_verbs_learning_20261025_055",
       "arabic": "حَرَّرَ",
-      "meaning_ar": "أَعَدَّ نَصًّا لِلْكِتَابَةِ وَالنَّشْرِ وَرَتَّبَ عِبَارَاتِهِ.",
+      "meaning_ar": "أَعَدَّ نَصًّا لِلْكِتَابَةِ وَالنَّشْرِ وَرَتَّبَ عِبَارَاتِهِ.",
       "additional_meanings_ar": [
-        "أَزَالَ قَيْدًا عَنْ شَخْصٍ أَوْ شَيْءٍ وَجَعَلَهُ حُرًّا."
+        "أَعْتَقَ إِنْسَانًا وَهُوَ مِنْ إِزَالَةِ الْقَيْدِ.",
+        "أَزَالَ قَيْدًا عَنْ شَخْصٍ أَوْ شَيْءٍ وَجَعَلَهُ حُرًّا."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُحَرِّرُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ح ر ر»: الْمَاضِي «حَرَّرَ»، وَالْمُضَارِعُ «يُحَرِّرُ»، وَالْمَصْدَرُ «تَحْرِيرٌ». الْأَمْرُ «حَرِّرْ»، وَالْفَاعِلُ «مُحَرِّرٌ» وَالْمَفْعُولُ «مُحَرَّرٌ». يَتَعَدَّى إِلَى الشَّخْصِ أَوِ النَّصِّ."
       ],
       "collocations": [
-        "حَرَّرَ الْمَقَالَ"
+        "حَرَّرَ الْمَقَالَ",
+        "حَرَّرَ رِسَالَةً",
+        "حَرَّرَ نَصًّا"
       ],
       "examples_ar": [
-        "حَرَّرَ الصَّحَفِيُّ الْخَبَرَ بِدِقَّةٍ."
+        "حَرَّرْتُ كَثِيرًا مِنَ الرَّسَائِلِ لِأَصْدِقَائِي.",
+        "حَرَّرَ الْكَاتِبُ مَقَالَتَهُ قَبْلَ نَشْرِهَا.",
+        "حَرَّرَ الصَّحَفِيُّ الْخَبَرَ بِدِقَّةٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِتَخْلِيصِ شَيْءٍ مِنْ قَيْدٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مَقَالَتَهُ» مَفْعُولٌ بِهِ. وَ«كَثِيرًا» فِي الْمِثَالِ الْمَطْبُوعِ مَفْعُولٌ بِهِ. تَحْرِيرُ الرِّسَالَةِ كِتَابَتُهَا أَوْ إِعْدَادُ نَصِّهَا، لَا إِطْلَاقُهَا مِنْ قَيْدٍ.",
+      "synonyms": [
+        "أَعْتَقَ: فِي إِزَالَةِ الرِّقِّ.",
+        "كَتَبَ: فِي إِنْشَاءِ الرِّسَالَةِ."
+      ],
+      "antonyms": [
+        "اسْتَعْبَدَ: فِي مُقَابَلَةِ الْعِتْقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_056",

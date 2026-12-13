@@ -415,24 +415,27 @@
       "arabic": "حَرَّةٌ",
       "meaning_ar": "أَرْضٌ تُغَطِّيهَا حِجَارَةٌ سَوْدَاءُ مِنْ أَثَرِ الْبَرَاكِينِ.",
       "additional_meanings_ar": [
+        "أَرْضٌ تُغَطِّيهَا حِجَارَةٌ سَوْدَاءُ، وَمِنْهَا أَرَاضٍ تَكَوَّنَتْ مِنْ آثَارِ الْبَرَاكِينِ.",
         "وَتُطْلَقُ فِي مَعْنًى آخَرَ عَلَى بَثْرَةٍ صَغِيرَةٍ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ح ر ر»، عَلَى «فَعْلَةٍ» بَعْدَ الْإِدْغَامِ. الْمُثَنَّى «حَرَّتَانِ» وَ«حَرَّتَيْنِ»، وَالْجَمْعُ «حِرَارٌ» وَ«حَرَّاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ح ر ر» بَعْدَ الْإِدْغَامِ. مِنْ جَمْعِهِ «حَرَّاتٌ» وَ«حِرَارٌ»."
       ],
       "synonyms": [
-        "بَثْرَةٌ صَغِيرَةٌ: فِي مَعْنَى الْبَثْرَةِ فَقَطْ."
+        "لَابَةٌ: فِي مَعْنَى الْأَرْضِ ذَاتِ الْحِجَارَةِ السَّوْدَاءِ."
       ],
       "antonyms": [],
       "collocations": [
         "بَيْنَ حَرَّتَيْنِ",
-        "حَرَّةٌ بُرْكَانِيَّةٌ"
+        "حَرَّةٌ بُرْكَانِيَّةٌ",
+        "حَرَّةُ الْمَدِينَةِ"
       ],
       "examples_ar": [
+        "مَرَرْنَا بِحَرَّةٍ قُرْبَ الْمَدِينَةِ.",
         "مَرَّ الْمُسَافِرُ بِحَرَّةٍ قُرْبَ الْمَدِينَةِ.",
         "ظَهَرَتْ حَرَّةٌ صَغِيرَةٌ عَلَى يَدِهِ."
       ],
-      "usage_note_ar": "الْفَتْحُ فِي «حَرَّةٍ» يُمَيِّزُهَا مِنْ «حُرَّةٍ» الَّتِي هِيَ مُؤَنَّثُ «حُرٍّ». وَفِي الدَّرْسِ «حَرَّتَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَفِي الْمِثَالِ الْأَوَّلِ «بِحَرَّةٍ» جَارٌّ وَمَجْرُورٌ، وَفِي الثَّانِي «حَرَّةٌ» فَاعِلٌ وَ«صَغِيرَةٌ» نَعْتُهُ. وَلَا تَضَادَّ لَفْظِيًّا فِي الْمَعْنَيَيْنِ، وَلَا يُطَابِقُهَا كُلُّ وَصْفٍ لِأَرْضٍ حَجَرِيَّةٍ.",
+      "usage_note_ar": "«حَرَّةٍ» مَجْرُورَةٌ بِالْبَاءِ، وَ«الْمَدِينَةِ» مُضَافٌ إِلَيْهِ. «حَرَّةٌ» بِفَتْحِ الْحَاءِ اسْمٌ لِلْأَرْضِ، وَلَيْسَتْ «حُرَّةٌ» بِضَمِّهَا، مُؤَنَّثَ «حُرٍّ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -468,13 +471,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحَرَّةُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحَرَّةُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر",
+        "https://ar.wikisource.org/wiki/معجم_البلدان/الجزء_الثالث"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u11_017",

@@ -214,25 +214,30 @@
       "id": "bayna_textbook_v1u10_015",
       "arabic": "حَرٌّ",
       "meaning_ar": "ارْتِفَاعُ دَرَجَةِ الْحَرَارَةِ، وَخُصُوصًا فِي الْجَوِّ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سُخُونَةٌ، وَخُصُوصًا سُخُونَةُ الْجَوِّ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مُضَعَّفُ الرَّاءِ مِنْ «ح ر ر»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ح ر ر» بَعْدَ الْإِدْغَامِ. وَالصِّفَةُ فِي وَصْفِ الْجَوِّ «حَارٌّ» وَمُؤَنَّثُهَا «حَارَّةٌ»."
       ],
       "synonyms": [
-        "حَرَارَةٌ: عِنْدَ ارْتِفَاعِهَا."
+        "سُخُونَةٌ: فِي مَعْنَى ارْتِفَاعِ دَرَجَةِ الْحَرَارَةِ."
       ],
       "antonyms": [
-        "بَرْدٌ"
+        "بَرْدٌ: فِي وَصْفِ الْجَوِّ."
       ],
       "collocations": [
         "حَرُّ الصَّيْفِ",
-        "حَرٌّ شَدِيدٌ"
+        "حَرٌّ شَدِيدٌ",
+        "اشْتَدَّ الْحَرُّ",
+        "مَوْجَةُ حَرٍّ"
       ],
       "examples_ar": [
+        "وَقَالُوا لَا تَنْفِرُوا فِي الْحَرِّ قُلْ نَارُ جَهَنَّمَ أَشَدُّ حَرًّا",
         "اشْتَدَّ الْحَرُّ فِي الظَّهِيرَةِ.",
         "جَلَسْنَا فِي الظِّلِّ اتِّقَاءَ الْحَرِّ."
       ],
-      "usage_note_ar": "«حَرٌّ» بِفَتْحِ الْحَاءِ اسْمٌ لِلْحَرَارَةِ هُنَا، وَ«حَارٌّ» صِفَةٌ، وَ«حُرٌّ» بِضَمِّهَا ضِدُّ «عَبْدٍ» فِي مَعْنًى آخَرَ.",
+      "usage_note_ar": "«الْحَرُّ» فَاعِلٌ. وَفِي الشَّاهِدِ «حَرًّا» تَمْيِيزٌ بَعْدَ «أَشَدُّ». فَتْحُ الْحَاءِ فِي «حَرٍّ» لِلسُّخُونَةِ، وَضَمُّهَا فِي «حُرٍّ» خِلَافُ الْعَبْدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -270,9 +275,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برد",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55",
+        "https://quran.com/9/81"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "printed_headword": "حَرٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:81"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 115,
+        "pdf_page": 119,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u10_017",
