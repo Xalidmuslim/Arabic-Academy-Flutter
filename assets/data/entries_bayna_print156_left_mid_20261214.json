@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print156_20261214_008",
+      "arabic": "رَضِيعٌ",
+      "meaning_ar": "طِفْلٌ فِي زَمَنِ الرَّضَاعَةِ، وَقَيَّدَهُ الْمَعْجَمُ الْمَطْبُوعُ بِمَا دُونَ السَّنَتَيْنِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ وَصِفَةٌ مِنْ «ر ض ع» عَلَى «فَعِيلٍ». الْمُؤَنَّثُ «رَضِيعَةٌ»، وَفِي الْمَطْبُوعِ «رُضَعَاءُ» وَ«رُضَّعٌ». وَجَاءَ «رُضُعٌ» أَيْضًا، وَمِنْ جَمْعِ الْمُؤَنَّثِ «رَضِيعَاتٌ»."
+      ],
+      "synonyms": [
+        "طِفْلٌ رَاضِعٌ: فِي هٰذَا الْمَعْنَى."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "طِفْلٌ رَضِيعٌ",
+        "أَطْفَالٌ رُضَّعٌ"
+      ],
+      "examples_ar": [
+        "أَرْضَعَتِ الْمَرْأَةُ الرَّضِيعَ بَعْدَ مَوْتِ أُمِّهِ."
+      ],
+      "usage_note_ar": "الرَّضِيعُ هُوَ مَنْ يَتَنَاوَلُ اللَّبَنَ بِالرَّضَاعَةِ، وَ«الْمُرْضِعَةُ» هِيَ الَّتِي تُرْضِعُهُ. فِي الْمِثَالِ «الْمَرْأَةُ» فَاعِلٌ، وَ«الرَّضِيعَ» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«مَوْتِ» مُضَافٌ إِلَيْهِ. وَالتَّحْدِيدُ الزَّمَنِيُّ هُنَا مِنْ تَعْرِيفِ الْمَعْجَمِ، لَا حُكْمٌ فِقْهِيٌّ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "left",
+        "print_segment": "left_mid",
+        "printed_headword": "رَضِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "رُضَعَاءُ",
+          "رُضَّعٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "left",
+        "print_segment": "left_mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رضع",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=رضيع"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page156_left_mid_editorial"
+    }
+  ]
+}
