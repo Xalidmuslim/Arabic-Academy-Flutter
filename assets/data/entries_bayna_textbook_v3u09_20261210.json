@@ -667,26 +667,26 @@
       "arabic": "دُرَّةٌ",
       "meaning_ar": "لُؤْلُؤَةٌ كَبِيرَةٌ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «د ر ر»، عَلَى «فُعْلَةٍ» فِي الْأَصْلِ بَعْدَ الْإِدْغَامِ. وَمِنْ جُمُوعِهِ «دُرَرٌ»، وَ«دُرٌّ» اِسْمُ جِنْسٍ."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «د ر ر». أَصْلُ وَزْنِهِ «فُعْلَةٌ» قَبْلَ إِدْغَامِ الرَّاءَيْنِ. الْمُثَنَّى «دُرَّتَانِ» وَ«دُرَّتَيْنِ»، وَمِنْ جُمُوعِهَا «دُرَرٌ» وَ«دُرٌّ»."
       ],
       "examples_ar": [
         "رَأَيْتُ دُرَّةً فِي الْعِقْدِ."
       ],
-      "usage_note_ar": "التَّاءُ فِي «رَأَيْتُ» فَاعِلٌ، وَ«دُرَّةً» مَفْعُولٌ بِهِ. وَ«دُرَّةٌ» بِضَمِّ الدَّالِ لُؤْلُؤَةٌ، وَلَيْسَتْ «دِرَّةً» بِكَسْرِهَا. وَقَدْ يُقَالُ «دُرَّةُ التَّاجِ» لِأَثْمَنِ مَا فِيهِ مَجَازًا.",
+      "usage_note_ar": "«دُرَّةً» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي مِثَالِ الْعِقْدِ. ضَمَّةُ الدَّالِ تُمَيِّزُهَا مِنْ «دِرَّةٍ». وَفِي الشَّاهِدِ الْمَطْبُوعِ «دُرِّيٌّ» صِفَةٌ لِـ«كَوْكَبٌ»، لَا لَفْظُ «دُرَّةٍ». وَوَجَّهَ الطَّبَرِيُّ وَابْنُ كَثِيرٍ الْقِرَاءَةَ بِالضَّمِّ بِلَا هَمْزٍ بِالنِّسْبَةِ إِلَى الدُّرِّ، وَذَكَرَا قِرَاءَاتٍ بِالْهَمْزِ.",
       "collocations": [
         "دُرَّةُ التَّاجِ",
-        "دُرَّةٌ ثَمِينَةٌ"
+        "دُرَّةٌ ثَمِينَةٌ",
+        "عِقْدٌ مِنَ الدُّرَرِ"
       ],
       "synonyms": [
-        "لُؤْلُؤَةٌ: فِي الْمَعْنَى الْحَقِيقِيِّ.",
-        "نَفِيسَةٌ: وَصْفٌ فِي السِّيَاقِ الْمَجَازِيِّ."
+        "لُؤْلُؤَةٌ كَبِيرَةٌ: تَعْبِيرٌ مُوَضِّحٌ لِلْمَعْنَى الْحِسِّيِّ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
         "شَيْءٌ نَفِيسٌ بَيْنَ أَشْيَاءَ أُخْرَى، عَلَى سَبِيلِ الْمَجَازِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -720,9 +720,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درر",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدُّرَّةُ"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدُّرَّةُ",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya35.html",
+        "https://quran.com/24%3A35/tafsirs/ar-tafsir-ibn-kathir"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 140,
+        "pdf_page": 144,
+        "printed_headword": "دُرَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "24:35",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 140,
+        "pdf_page": 144,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v3u09_028",
