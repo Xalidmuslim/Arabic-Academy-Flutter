@@ -1225,23 +1225,27 @@
       "arabic": "دَخْلٌ",
       "meaning_ar": "مَالٌ يَعُودُ عَلَى شَخْصٍ أَوْ أُسْرَةٍ أَوْ مُؤَسَّسَةٍ مِنْ عَمَلٍ أَوْ مَصْدَرٍ آخَرَ.",
       "grammar": [
-        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «د خ ل». هُنَا اسْمٌ لِمَا يَدْخُلُ مِنَ الْمَالِ، لَا الْفِعْلُ الْمَاضِي. وَيُسْتَعْمَلُ مُفْرَدًا فِي الْمِقْدَارِ الْإِجْمَالِيِّ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «د خ ل». جَمْعُهُ «دُخُولٌ» عِنْدَ تَعَدُّدِ الْأَشْخَاصِ أَوِ الْجِهَاتِ وَاخْتِلَافِ مَا يَرِدُ إِلَيْهِمْ، وَيَبْقَى مُفْرَدًا عِنْدَ إِرَادَةِ الْمَبْلَغِ الْإِجْمَالِيِّ."
       ],
       "synonyms": [
-        "إِيرَادٌ: فِي الْمَالِ الْوَارِدِ؛ وَلَا يَلْزَمُ أَنْ يَتَسَاوَيَا فِي كُلِّ حِسَابٍ."
+        "إِيرَادٌ: فِيمَا يَرِدُ مِنَ الْمَالِ، دُونَ تَطَابُقٍ فِي كُلِّ حِسَابٍ."
       ],
       "antonyms": [],
       "collocations": [
         "دَخْلٌ شَهْرِيٌّ",
         "دَخْلُ الْأُسْرَةِ",
-        "مَصْدَرُ الدَّخْلِ"
+        "مَصْدَرُ الدَّخْلِ",
+        "الدَّخْلُ السَّنَوِيُّ"
       ],
       "examples_ar": [
+        "يَعْمَلُ أَبِي فِي الزِّرَاعَةِ، وَدَخْلُهُ السَّنَوِيُّ يَزِيدُ عَلَى أَلْفِ دِينَارٍ.",
         "زَادَ دَخْلُ الْأُسْرَةِ هَذَا الشَّهْرَ.",
         "تَدَّخِرُ الْأُسْرَةُ جُزْءًا مِنْ دَخْلِهَا."
       ],
-      "usage_note_ar": "إِنَّ النَّفَقَاتِ تُقَابِلُ الدَّخْلَ فِي الْمُوَازَنَةِ، وَلَيْسَتْ ضِدًّا لُغَوِيًّا لَهُ. فِي الْأَوَّلِ «دَخْلُ» فَاعِلٌ وَ«الشَّهْرَ» بَدَلٌ مِنِ اسْمِ الْإِشَارَةِ الْوَاقِعِ ظَرْفًا. فِي الثَّانِي «جُزْءًا» مَفْعُولٌ بِهِ وَ«دَخْلِ» مَجْرُورٌ بِـ«مِنْ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«دَخْلُهُ» مُبْتَدَأٌ فِي الْمِثَالِ الْمَطْبُوعِ، وَ«السَّنَوِيُّ» نَعْتُهُ، وَ«يَزِيدُ» مَعَ مَا بَعْدَهُ خَبَرُهُ. وَ«دَخْلُ» فَاعِلٌ فِي مِثَالِ الزِّيَادَةِ، وَ«هَذَا الشَّهْرَ» ظَرْفُ زَمَانٍ، وَ«جُزْءًا» مَفْعُولٌ بِهِ فِي مِثَالِ الِادِّخَارِ. وَجَمْعُ «دَخْلٍ» يُوَافِقُ مَصْدَرَ «دَخَلَ» فِي اللَّفْظِ دُونَ الْمَعْنَى. وَالنَّفَقَاتُ تُقَابِلُ الدَّخْلَ فِي الْمُوَازَنَةِ وَلَيْسَتْ ضِدًّا لُغَوِيًّا.",
+      "additional_meanings_ar": [
+        "مَا يَحْصُلُ عَلَيْهِ شَخْصٌ مِنْ مَالٍ مُقَابِلَ عَمَلِهِ، وَيُقَاسُ غَالِبًا فِي مُدَّةٍ مُعَيَّنَةٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1281,9 +1285,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 140,
+        "pdf_page": 144,
+        "printed_headword": "دَخْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right",
+        "printed_sense_scope_ar": "مَا يَحْصُلُ عَلَيْهِ الْفَرْدُ مُقَابِلَ عَمَلِهِ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 140,
+        "pdf_page": 144,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v4u01_034",
