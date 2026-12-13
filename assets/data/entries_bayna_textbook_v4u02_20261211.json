@@ -923,17 +923,18 @@
       "arabic": "حَسَنَةٌ",
       "meaning_ar": "جَيِّدَةٌ أَوْ مَحْمُودَةٌ، وَهِيَ مُؤَنَّثُ «حَسَنٍ».",
       "additional_meanings_ar": [
+        "خَيْرٌ مِنْ قَوْلٍ أَوْ فِعْلٍ.",
+        "خَيْرٌ أَوْ نِعْمَةٌ يَنَالُهَا الْمَرْءُ، كَمَا فِي الدُّعَاءِ الْقُرْآنِيِّ.",
         "عَمَلٌ صَالِحٌ يَفْعَلُهُ الْإِنْسَانُ؛ وَهَذَا اسْتِعْمَالٌ اسْمِيٌّ."
       ],
       "grammar": [
-        "صِفَةٌ مُؤَنَّثَةٌ مِنْ «ح س ن» عَلَى «فَعَلَةٍ»، وَمُذَكَّرُهَا «حَسَنٌ». وَإِذَا اسْتُعْمِلَتْ اسْمًا لِلْعَمَلِ الصَّالِحِ فَجَمْعُهَا «حَسَنَاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ» مِنْ «ح س ن». جَمْعُهُ «حَسَنَاتٌ». وَتَأْتِي «حَسَنَةٌ» صِفَةً مُؤَنَّثَةً لِـ«حَسَنٍ» أَيْضًا."
       ],
       "synonyms": [
-        "طَيِّبَةٌ: فِي وَصْفِ مَا يُحْمَدُ.",
-        "عَمَلٌ صَالِحٌ: فِي الِاسْتِعْمَالِ الِاسْمِيِّ."
+        "خَيْرٌ: فِي مَعْنَى الْعَمَلِ النَّافِعِ أَوِ النِّعْمَةِ."
       ],
       "antonyms": [
-        "سَيِّئَةٌ: ضِدُّهَا فِي وَصْفِ أَمْرٍ سَيِّئٍ، وَفِي الِاسْمِ تَدُلُّ عَلَى الْعَمَلِ السَّيِّئِ."
+        "سَيِّئَةٌ: فِي مُقَابَلَةِ الْحَسَنَةِ."
       ],
       "collocations": [
         "أُسْوَةٌ حَسَنَةٌ",
@@ -941,10 +942,13 @@
         "عَمِلَ حَسَنَةً"
       ],
       "examples_ar": [
+        "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+        "إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ",
+        "فَعَلَتِ الطَّالِبَةُ حَسَنَةً.",
         "هَذِهِ سِيرَةٌ حَسَنَةٌ.",
         "فَعَلَ الرَّجُلُ حَسَنَةً."
       ],
-      "usage_note_ar": "«حَسَنَةٌ» فِي الْأَوَّلِ نَعْتٌ مَرْفُوعٌ لِـ«سِيرَةٌ»، كَمَا فِي «أُسْوَةٌ حَسَنَةٌ». وَفِي الثَّانِي «حَسَنَةً» اسْمٌ مَنْصُوبٌ عَلَى أَنَّهُ مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«حَسَنَةً» مَفْعُولٌ بِهِ فِي الْمِثَالِ. وَفِي «أَعْمَالٌ حَسَنَةٌ» صِفَةٌ، وَلَيْسَتْ اسْمًا لِعَمَلٍ وَاحِدٍ. وَفِي دُعَاءِ الْآيَةِ أُرِيدَ بِهَا الْخَيْرُ فِي الدُّنْيَا أَوِ الْآخِرَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -980,13 +984,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن",
+        "https://quran.com/2/201",
+        "https://quran.com/11/114"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 118,
+        "pdf_page": 122,
+        "printed_headword": "حَسَنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:201; 11:114"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 118,
+        "pdf_page": 122,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_034",

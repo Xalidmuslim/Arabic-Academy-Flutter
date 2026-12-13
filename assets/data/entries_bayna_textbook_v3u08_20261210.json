@@ -700,24 +700,32 @@
       "arabic": "حَشَا",
       "meaning_ar": "مَلَأَ جَوْفَ شَيْءٍ بِمَادَّةٍ أَوْ بِشَيْءٍ آخَرَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مُتَعَدٍّ مِنْ «ح ش و»: حَشَا، يَحْشُو، حَشْوٌ، اُحْشُ. وَاسْمُ الْفَاعِلِ «حَاشٍ»، وَاسْمُ الْمَفْعُولِ «مَحْشُوٌّ». وَتُذْكَرُ مَادَّةُ الْحَشْوِ بَعْدَ الْبَاءِ."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «ح ش و»: حَشَا يَحْشُو حَشْوًا. الْأَمْرُ «احْشُ»، وَالْفَاعِلُ «حَاشٍ»، وَالْمَفْعُولُ «مَحْشُوٌّ». يَرِدُ مَعَ الْوِعَاءِ وَالْمَادَّةِ."
       ],
       "examples_ar": [
+        "حَشَا الْعَامِلُ الْوِسَادَةَ قُطْنًا.",
+        "حَشَا الطَّاهِي الْفَطِيرَةَ بِالْجُبْنِ.",
         "حَشَا الْخَيَّاطُ الْوِسَادَةَ بِالْقُطْنِ."
       ],
-      "usage_note_ar": "«الْخَيَّاطُ» فَاعِلٌ، وَ«الْوِسَادَةَ» مَفْعُولٌ بِهِ، وَ«بِالْقُطْنِ» يَدُلُّ عَلَى مَادَّةِ الْحَشْوِ. وَ«حَشَا» فِعْلٌ آخِرُهُ أَلِفٌ قَائِمَةٌ لِأَنَّ أَصْلَهَا وَاوٌ.",
+      "usage_note_ar": "«الْفَطِيرَةَ» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِالْجُبْنِ» لِلْمَادَّةِ. وَ«قُطْنًا» فِي مِثَالِ الْمَطْبُوعِ يَدُلُّ عَلَى مَا حُشِيَتْ بِهِ الْوِسَادَةُ. «الْحَشَا» فِي الْمَطْبُوعِ اسْمٌ لِمَا فِي الْجَوْفِ وَجَمْعُهُ «أَحْشَاءٌ»؛ وَلَيْسَ تَصْرِيفًا لِلْفِعْلِ.",
       "collocations": [
-        "حَشَا الْوِسَادَةَ بِالْقُطْنِ"
+        "حَشَا الْوِسَادَةَ بِالْقُطْنِ",
+        "حَشَا الْوِسَادَةَ قُطْنًا",
+        "حَشَا الْفَطِيرَةَ بِالْجُبْنِ"
       ],
       "synonyms": [
-        "مَلَأَ: فِي مَلْءِ الْجَوْفِ بِمَادَّةٍ."
+        "مَلَأَ: فِي مَعْنَى مَلْءِ الْجَوْفِ."
       ],
       "antonyms": [
-        "أَفْرَغَ: فِي مُقَابَلَةِ مَلْءِ الْجَوْفِ."
+        "أَفْرَغَ: فِي مُقَابَلَةِ الْمَلْءِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَلَأَ شَيْئًا بِمَادَّةٍ تَدْخُلُ فِي جَوْفِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -756,7 +764,26 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حشو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 118,
+        "pdf_page": 122,
+        "printed_headword": "حَشَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 118,
+        "pdf_page": 122,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_025",
