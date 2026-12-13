@@ -5176,22 +5176,28 @@
     {
       "id": "ind_noun_community_20261026_205",
       "arabic": "حُفْرَةٌ",
-      "meaning_ar": "تَجْوِيفٌ فِي سَطْحِ الْأَرْضِ أَوِ الطَّرِيقِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَجْوِيفٌ فِي سَطْحِ الْأَرْضِ أَوِ الطَّرِيقِ.",
+      "additional_meanings_ar": [
+        "فَجْوَةٌ فِي الْأَرْضِ أَوْ فِي سَطْحٍ نَحْوَهَا."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ح ف ر»، وَجَمْعُهُ «حُفَرٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ح ف ر». الْمُثَنَّى «حُفْرَتَانِ»، وَالْجَمْعُ «حُفَرٌ»."
       ],
       "collocations": [
         "حُفْرَةٌ فِي الشَّارِعِ",
         "حُفْرَةٌ فِي الطَّرِيقِ",
-        "رَدَمَ الْحُفْرَةَ"
+        "رَدَمَ الْحُفْرَةَ",
+        "حُفْرَةٌ عَمِيقَةٌ"
       ],
       "examples_ar": [
-        "أَبْلَغَ السَّائِقُ عَنْ حُفْرَةٍ فِي الطَّرِيقِ."
+        "كَادَ الرَّجُلُ أَنْ يَقَعَ فِي الْحُفْرَةِ.",
+        "مَنْ حَفَرَ حُفْرَةً لِأَخِيهِ وَقَعَ فِيهَا.",
+        "امْتَلَأَتِ الْحُفْرَةُ بِالْمَاءِ.",
+        "أَبْلَغَ السَّائِقُ عَنْ حُفْرَةٍ فِي الطَّرِيقِ."
       ],
-      "usage_note_ar": "«السَّائِقُ» فَاعِلٌ وَ«حُفْرَةٍ» مَجْرُورٌ بِـ«عَنْ». وَالْحُفْرَةُ تَجْوِيفٌ، أَمَّا الْحَفْرُ فَهُوَ الْعَمَلُ الَّذِي قَدْ يُحْدِثُهَا.",
+      "usage_note_ar": "«الْحُفْرَةُ» فَاعِلٌ. وَ«مَنْ حَفَرَ حُفْرَةً لِأَخِيهِ وَقَعَ فِيهَا» مَثَلٌ يُضْرَبُ لِعَاقِبَةِ الْغَدْرِ، وَلَا يُعْرَضُ عَلَى أَنَّهُ حَدِيثٌ.",
       "synonyms": [
-        "تَجْوِيفٌ: فِي سَطْحٍ."
+        "فَجْوَةٌ: فِي مَعْنَى الْفَرَاغِ الْغَائِرِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -5217,7 +5223,32 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفر"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "printed_headword": "حُفْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_206",

@@ -2573,18 +2573,23 @@
       "arabic": "حَظِيرَةٌ",
       "meaning_ar": "مَكَانٌ مَحْدُودٌ تُحْفَظُ فِيهِ الْحَيَوَانَاتُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَظَائِرُ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ح ظ ر». مُثَنَّاهُ «حَظِيرَتَانِ»، وَجَمْعُهُ «حَظَائِرُ» عَلَى «فَعَائِلَ»."
       ],
       "collocations": [
         "حَظِيرَةُ الْمَاشِيَةِ"
       ],
       "examples_ar": [
-        "نَظَّفَ الرَّاعِي الْحَظِيرَةَ."
+        "عَادَتِ الْأَغْنَامُ إِلَى حَظِيرَتِهَا.",
+        "نَظَّفَ الرَّاعِي الْحَظِيرَةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "زَرِيبَةٌ: فِي مَعْنَى مَأْوَى الْمَاشِيَةِ الْمُحَاطِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَظِيرَتِهَا» مَجْرُورَةٌ بِـ«إِلَى». «السِّيَاجُ» حَاجِزٌ حَوْلَ الْمَكَانِ، أَمَّا «الْحَظِيرَةُ» فَهِيَ الْمَكَانُ الْمُحَاطُ بِهِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُحَاطٌ بِسِيَاجٍ أَوْ سُورٍ لِحِفْظِ الْحَيَوَانَاتِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2608,7 +2613,32 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حظر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "printed_headword": "حَظِيرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u10_017",

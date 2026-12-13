@@ -547,29 +547,33 @@
     {
       "id": "l3u01_011",
       "arabic": "حِفْظٌ",
-      "meaning_ar": "إِبْقَاءُ الْكَلَامِ فِي الذَّاكِرَةِ لِيَسْتَطِيعَ الْإِنْسَانُ إِعَادَتَهُ.",
+      "meaning_ar": "إِبْقَاءُ الْكَلَامِ فِي الذَّاكِرَةِ لِيَسْتَطِيعَ الْإِنْسَانُ إِعَادَتَهُ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ» مِنْ «ح ف ظ»: حَفِظَ يَحْفَظُ حِفْظًا. يُضَافُ إِلَى مَا يُحْفَظُ، كَـ«حِفْظِ الْقُرْآنِ»، وَهُوَ هُنَا اِسْمٌ لَا فِعْلٌ."
+        "مَصْدَرٌ عَلَى «فِعْلٍ» مِنْ «ح ف ظ». يُضَافُ إِلَى الشَّيْءِ الْمَحْفُوظِ، نَحْوَ «حِفْظُ الْمَالِ» وَ«حِفْظُ النَّصِّ»."
       ],
       "collocations": [
         "حِفْظُ الْقُرْآنِ",
         "حِفْظُ الْأَمْنِ",
-        "حِفْظُ الْأَمَانَةِ"
+        "حِفْظُ الْأَمَانَةِ",
+        "حِفْظُ الْحُقُوقِ",
+        "حِفْظُ النَّصِّ"
       ],
       "examples_ar": [
+        "يَحْتَاجُ حِفْظُ النَّصِّ إِلَى التَّكْرَارِ.",
         "يُوَاظِبُ الطَّالِبُ عَلَى الْحِفْظِ.",
         "دُرِّسَ الْقُرْآنُ وَخُصِّصَ وَقْتٌ لِحِفْظِهِ."
       ],
       "synonyms": [
-        "اِسْتِظْهَارٌ: فِي مَعْنَى حِفْظِ النُّصُوصِ.",
-        "صَوْنٌ: فِي مَعْنَى حِمَايَةِ الشَّيْءِ."
+        "صَوْنٌ: فِي الْحِمَايَةِ.",
+        "اسْتِظْهَارٌ: فِي حِفْظِ النَّصِّ."
       ],
       "antonyms": [
-        "نِسْيَانٌ: مُقَابِلٌ سِيَاقِيٌّ فِي الْحِفْظِ عَنْ ظَهْرِ قَلْبٍ.",
-        "إِضَاعَةٌ: فِي مُقَابَلَةِ صَوْنِ الْأَمَانَةِ."
+        "إِضَاعَةٌ: فِي مُقَابَلَةِ الصَّوْنِ.",
+        "نِسْيَانٌ: فِي سِيَاقِ الذَّاكِرَةِ."
       ],
-      "usage_note_ar": "«الْحِفْظِ» مَجْرُورٌ بِـ«عَلَى» فِي الْمِثَالِ الْأَوَّلِ. وَفِي الثَّانِي «حِفْظِ» مَجْرُورٌ بِاللَّامِ وَالضَّمِيرُ مُضَافٌ إِلَيْهِ. «حِفْظُ الشِّعْرِ» إِبْقَاؤُهُ فِي الذَّاكِرَةِ، وَ«حِفْظُ الْأَمَانَةِ» صَوْنُهَا مِنَ الضَّيَاعِ.",
+      "usage_note_ar": "«حِفْظُ» فَاعِلٌ وَ«النَّصِّ» مُضَافٌ إِلَيْهِ. لَيْسَ حِفْظُ الْمِلَفِّ حِفْظًا عَنْ ظَهْرِ قَلْبٍ؛ فَالسِّيَاقُ يُعَيِّنُ الْمَعْنَى.",
       "additional_meanings_ar": [
+        "مَصْدَرُ «حَفِظَ»: صَوْنُ الشَّيْءِ، أَوْ إِثْبَاتُهُ فِي الذَّاكِرَةِ.",
         "صَوْنُ الشَّيْءِ مِنَ الضَّيَاعِ أَوِ التَّلَفِ، أَوِ الْمُحَافَظَةُ عَلَى حَالٍ مَطْلُوبَةٍ."
       ],
       "book_reference": {
@@ -631,6 +635,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "printed_headword": "حِفْظٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَفِظَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

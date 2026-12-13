@@ -216,26 +216,70 @@
     {
       "id": "editorial_verbs_learning_20261025_008",
       "arabic": "حَفِظَ",
-      "meaning_ar": "ثَبَّتَ مَعْلُومَةً فِي ذَاكِرَتِهِ لِيَتَذَكَّرَهَا بَعْدَ ذَلِكَ.",
+      "meaning_ar": "ثَبَّتَ مَعْلُومَةً فِي ذَاكِرَتِهِ لِيَتَذَكَّرَهَا بَعْدَ ذَلِكَ.",
       "additional_meanings_ar": [
-        "صَانَ شَيْئًا مِنَ الضَّيَاعِ أَوِ التَّلَفِ وَأَبْقَاهُ سَلِيمًا."
+        "حَرَسَ الشَّيْءَ وَصَانَهُ مِنَ الضَّيَاعِ أَوِ التَّلَفِ.",
+        "اسْتَظْهَرَ الْكَلَامَ وَأَثْبَتَهُ فِي ذَاكِرَتِهِ.",
+        "صَانَ شَيْئًا مِنَ الضَّيَاعِ أَوِ التَّلَفِ وَأَبْقَاهُ سَلِيمًا."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْفَظُ"
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعِلَ» مِنْ «ح ف ظ»: الْمَاضِي «حَفِظَ»، وَالْمُضَارِعُ «يَحْفَظُ»، وَالْمَصْدَرُ «حِفْظٌ». الْأَمْرُ «احْفَظْ»، وَالْفَاعِلُ «حَافِظٌ» وَالْمَفْعُولُ «مَحْفُوظٌ». يَتَعَدَّى بِنَفْسِهِ."
       ],
       "collocations": [
-        "حَفِظَ الْقَصِيدَةَ"
+        "حَفِظَ الْقَصِيدَةَ",
+        "حَفِظَ الْمَالَ",
+        "حَفِظَ السُّورَةَ"
       ],
       "examples_ar": [
-        "حَفِظَ الطَّالِبُ عَشْرَ كَلِمَاتٍ."
+        "حَفِظَ الرَّجُلُ مَالَهُ الْمُودَعَ.",
+        "وَحِفْظًا مِنْ كُلِّ شَيْطَانٍ مَارِدٍ",
+        "حَفِظَ الطُّلَّابُ السُّورَةَ.",
+        "حَفِظَتِ الطَّالِبَةُ الْقَصِيدَةَ.",
+        "حَفِظَ الطَّالِبُ عَشْرَ كَلِمَاتٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِصَوْنِ الشَّيْءِ مِنَ الضَّيَاعِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْقَصِيدَةَ» مَفْعُولٌ بِهِ. وَفِي «مَالَهُ الْمُودَعَ» «الْمُودَعَ» نَعْتٌ مَنْصُوبٌ، وَهُوَ اسْمُ مَفْعُولٍ مِنْ «أَوْدَعَ». «حَفِظَ النَّصَّ» أَثْبَتَهُ فِي ذَاكِرَتِهِ، وَ«حَافَظَ عَلَيْهِ» قَدْ يَدُلُّ عَلَى صَوْنِهِ فَقَطْ.",
+      "synonyms": [
+        "صَانَ: فِي الْحِمَايَةِ.",
+        "اسْتَظْهَرَ: فِي حِفْظِ النَّصِّ."
+      ],
+      "antonyms": [
+        "أَضَاعَ: فِي مُقَابَلَةِ الصَّوْنِ.",
+        "نَسِيَ: فِي مُقَابَلَةِ الْحِفْظِ عَنْ ظَهْرِ قَلْبٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ",
+        "https://quran.com/37/7"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "printed_headword": "حَفِظَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:7"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_009",

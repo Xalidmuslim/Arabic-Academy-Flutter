@@ -690,6 +690,8 @@ class VerbLexiconTests(unittest.TestCase):
                 ]
                 if pos == 22:
                     sources.append("https://ibnalarabi.com/books/qamus-muhit.php?id=3094")
+                    self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (120, 124))
+                    sources.extend(["https://diwanalsunnah.com/ar/hadith/ibnmajah/2477", "https://dorar.net/h/BzrSOm9n/osoul"])
                     self.assertIn("يَحْفِرُ", ' '.join(e["grammar"]))
                 self.assertEqual(e["sources"], sources)
             elif e["id"] == "editorial_verbs_social_20261025_011":
@@ -1010,6 +1012,9 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_learning_20261025_097":
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (119, 123))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر', 'https://quran.com/4/8'])
+            elif e["id"] == "editorial_verbs_learning_20261025_008":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (120, 124))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حفظ', 'https://quran.com/37/7'])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

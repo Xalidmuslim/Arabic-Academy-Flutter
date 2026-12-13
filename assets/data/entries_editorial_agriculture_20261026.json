@@ -1690,24 +1690,55 @@
     {
       "id": "editorial_agriculture_20261026_074",
       "arabic": "حَظِيرَةٌ",
-      "meaning_ar": "مَكَانٌ مُسَيَّجٌ تُحْفَظُ فِيهِ الْحَيَوَانَاتُ وَتُرْعَى.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ مُسَيَّجٌ تُحْفَظُ فِيهِ الْحَيَوَانَاتُ وَتُرْعَى.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُحَاطٌ بِسِيَاجٍ أَوْ سُورٍ لِحِفْظِ الْحَيَوَانَاتِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَظَائِرُ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ح ظ ر». مُثَنَّاهُ «حَظِيرَتَانِ»، وَجَمْعُهُ «حَظَائِرُ» عَلَى «فَعَائِلَ»."
       ],
       "collocations": [
-        "حَظِيرَةُ الْأَبْقَارِ"
+        "حَظِيرَةُ الْأَبْقَارِ",
+        "حَظِيرَةُ الْمَاشِيَةِ"
       ],
       "examples_ar": [
-        "نَظَّفَ الْعَامِلُ الْحَظِيرَةَ."
+        "عَادَتِ الْأَغْنَامُ إِلَى حَظِيرَتِهَا.",
+        "نَظَّفَ الْعَامِلُ الْحَظِيرَةَ."
       ],
-      "usage_note_ar": "تَحْتَاجُ إِلَى تَهْوِيَةٍ وَمَاءِ وَنَظَافَةٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«حَظِيرَتِهَا» مَجْرُورَةٌ بِـ«إِلَى». «السِّيَاجُ» حَاجِزٌ حَوْلَ الْمَكَانِ، أَمَّا «الْحَظِيرَةُ» فَهِيَ الْمَكَانُ الْمُحَاطُ بِهِ.",
+      "synonyms": [
+        "زَرِيبَةٌ: فِي مَعْنَى مَأْوَى الْمَاشِيَةِ الْمُحَاطِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حظر"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "printed_headword": "حَظِيرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 120,
+        "pdf_page": 124,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_agriculture_20261026_075",

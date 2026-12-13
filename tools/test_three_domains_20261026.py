@@ -195,6 +195,9 @@ class NewDomainNounsTest(unittest.TestCase):
                 elif entry["id"] == "editorial_sports_20261026_098":
                     self.assertEqual(entry["source_provenance"]["printed_page"], 103)
                     self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/جري'])
+                elif entry["id"] == "editorial_time_20261026_079":
+                    self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (120, 124))
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر"])
                 else:
                     self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar",
