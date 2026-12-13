@@ -1024,6 +1024,12 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_social_20261025_032":
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (124, 128))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمي', 'https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمو', 'https://www.islamweb.net/ar/library/content/122/1912/حما'])
+            elif e["id"] == "editorial_verbs_home_20261025_071":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (129, 133))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبأ",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/خَبَّأَ?exact_search=true",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

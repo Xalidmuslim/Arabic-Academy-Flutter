@@ -66,20 +66,24 @@
       "arabic": "خَامِسٌ",
       "meaning_ar": "وَصْفٌ لِمَا يَأْتِي بَعْدَ الرَّابِعِ وَقَبْلَ السَّادِسِ فِي التَّرْتِيبِ.",
       "grammar": [
-        "عَدَدٌ تَرْتِيبِيٌّ عَلَى وَزْنِ «فَاعِلٍ»، مِنَ الْجَذْرِ «خ م س». مُؤَنَّثُهُ «خَامِسَةٌ». وَإِذَا جَاءَ نَعْتًا وَافَقَ مَنْعُوتَهُ فِي التَّذْكِيرِ وَالتَّأْنِيثِ وَالتَّعْرِيفِ وَالتَّنْكِيرِ وَالْإِعْرَابِ."
+        "صِفَةٌ عَدَدِيَّةٌ عَلَى «فَاعِلٍ» مِنْ «خ م س». مُؤَنَّثُهَا «خَامِسَةٌ»، وَتُوَافِقُ الْمَوْصُوفَ فِي التَّذْكِيرِ وَالتَّأْنِيثِ وَالْإِعْرَابِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "الدَّوْرُ الْخَامِسُ",
         "الصَّفْحَةُ الْخَامِسَةُ",
-        "الْمَرْتَبَةُ الْخَامِسَةُ"
+        "الْمَرْتَبَةُ الْخَامِسَةُ",
+        "الطَّابِقُ الْخَامِسُ"
       ],
       "examples_ar": [
+        "الْحَجُّ هُوَ الرُّكْنُ الْخَامِسُ مِنْ أَرْكَانِ الْإِسْلَامِ.",
+        "وَالْخَامِسَةُ أَنَّ لَعْنَتَ اللَّهِ عَلَيْهِ إِنْ كَانَ مِنَ الْكَاذِبِينَ",
+        "وَصَلَ الْمُتَسَابِقُ الْخَامِسُ إِلَى خَطِّ النِّهَايَةِ.",
         "يَعْمَلُ أَخِي فِي الطَّابِقِ الْخَامِسِ.",
         "قَرَأْتُ الصَّفْحَةَ الْخَامِسَةَ مِنَ الْكِتَابِ."
       ],
-      "usage_note_ar": "«خَامِسٌ» يُبَيِّنُ الْمَوْقِعَ فِي التَّرْتِيبِ، أَمَّا «خَمْسَةٌ» وَ«خَمْسٌ» فَتُبَيِّنَانِ عَدَدَ الْأَشْيَاءِ. وَ«خُمُسٌ» جُزْءٌ مِنْ خَمْسَةِ أَجْزَاءٍ مُتَسَاوِيَةٍ.",
+      "usage_note_ar": "«الْخَامِسُ» نَعْتٌ مَرْفُوعٌ فِي مِثَالِ الْمُتَسَابِقِ، وَمَجْرُورٌ فِي «الطَّابِقِ الْخَامِسِ». وَ«الْخَامِسَةَ» نَعْتٌ مَنْصُوبٌ فِي «قَرَأْتُ الصَّفْحَةَ الْخَامِسَةَ». وَاعْتُمِدَ الرَّفْعُ فِي «وَالْخَامِسَةُ» فِي الشَّاهِدِ الْمَطْبُوعِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -132,9 +136,40 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الخامس",
         "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=139"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=139",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمس",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya7.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 129,
+        "pdf_page": 133,
+        "printed_headword": "خَامِسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:7",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 129,
+        "pdf_page": 133,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u3_033",

@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print129_20261213_015",
+      "arabic": "خِبَاءٌ",
+      "meaning_ar": "خَيْمَةٌ صَغِيرَةٌ تُقَامُ عَلَى عَمُودَيْنِ أَوْ ثَلَاثَةٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ مَمْدُودٌ عَلَى «فِعَالٍ» فِي صُورَتِهِ، وَجَمْعُهُ «أَخْبِيَةٌ» عَلَى «أَفْعِلَةٍ». يَرِدُ فِي «الْوَسِيطِ» فِي مَادَّةِ «خ ب أ»، وَفِي «لِسَانِ الْعَرَبِ» ذُكِرَ الْخِلَافُ فِي أَصْلِ هَمْزَتِهِ."
+      ],
+      "synonyms": [
+        "خَيْمَةٌ: لَفْظٌ أَعَمُّ، يَشْمَلُ الْخِبَاءَ فِي هَذَا الْمَعْنَى."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "نَصَبَ خِبَاءً",
+        "أَخْبِيَةٌ صَغِيرَةٌ"
+      ],
+      "examples_ar": [
+        "دَخَلَتِ الْفَتَاةُ خِبَاءَهَا عِنْدَمَا جَاءَ الْغُرَبَاءُ.",
+        "نَصَبَ الْمُسَافِرُ خِبَاءً قُرْبَ الْبِئْرِ."
+      ],
+      "usage_note_ar": "«خِبَاءً» مَفْعُولٌ بِهِ، وَيُكْتَبُ تَنْوِينُهُ مِنْ غَيْرِ أَلِفٍ زَائِدَةٍ بَعْدَ الْهَمْزَةِ. وَفِي مِثَالِ الْمَطْبُوعِ «خِبَاءَهَا» مَفْعُولٌ بِهِ أَيْضًا، وَ«عِنْدَمَا جَاءَ الْغُرَبَاءُ» يُبَيِّنُ وَقْتَ الدُّخُولِ. وَتَبْقَى الْخَاءُ مَكْسُورَةً.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 129,
+        "pdf_page": 133,
+        "printed_headword": "خِبَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 129,
+        "pdf_page": 133,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الخباء",
+        "https://mc.dlib.nyu.edu/files/books/columbia_aco001719/columbia_aco001719_lo.pdf#page=116",
+        "https://download.almohsinlibrary.com/ARAB/ARAB069.pdf#page=164"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page129_left_editorial"
+    }
+  ]
+}
