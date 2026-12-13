@@ -3216,24 +3216,29 @@
     {
       "id": "l2u14_023",
       "arabic": "حِمَايَةٌ",
-      "meaning_ar": "حِفْظُ شَخْصٍ أَوْ شَيْءٍ مِنَ الْخَطَرِ وَالضَّرَرِ.",
+      "meaning_ar": "حِفْظُ شَخْصٍ أَوْ شَيْءٍ مِنَ الْخَطَرِ وَالضَّرَرِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِلْفِعْلِ «حَمَى يَحْمِي»، مِنْ «ح م ي»، عَلَى وَزْنِ «فِعَالَةٍ»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ»، مِنْ «حَمَى يَحْمِي»، وَجَذْرُهُ «ح م ي»."
       ],
       "collocations": [
         "حِمَايَةُ الْأَطْفَالِ",
-        "حِمَايَةُ الْمُجْتَمَعِ"
+        "حِمَايَةُ الْمُجْتَمَعِ",
+        "حِمَايَةُ الْبِيئَةِ",
+        "حِمَايَةٌ مِنَ الضَّرَرِ"
       ],
       "examples_ar": [
-        "تَهْتَمُّ الدَّوْلَةُ بِحِمَايَةِ الْأَطْفَالِ."
+        "حِمَايَةُ الْمَكْتَبَةِ مَسْؤُولِيَّةُ الْجَمِيعِ.",
+        "تَهْتَمُّ الدَّوْلَةُ بِحِمَايَةِ الْأَطْفَالِ."
       ],
       "synonyms": [
-        "صَوْنٌ: فِي مَعْنَى الْحِفْظِ مِنَ الضَّرَرِ.",
-        "وِقَايَةٌ: عِنْدَ مَنْعِ الضَّرَرِ قَبْلَ وُقُوعِهِ."
+        "صَوْنٌ: فِي مَعْنَى الْحِفْظِ.",
+        "وِقَايَةٌ: فِي مَنْعِ الضَّرَرِ قَبْلَ وُقُوعِهِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "تَعْرِيضٌ لِلْخَطَرِ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُقْصَدُ مَنْعُ الْخَطَرِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "«حِمَايَةُ الْمُجْتَمَعِ» تَدُلُّ عَلَى حِفْظِ أَفْرَادِهِ مِنَ الضَّرَرِ. وَيُذْكَرُ الضَّرَرُ بَعْدَ «مِنْ» فِي نَحْوِ «حِمَايَةُ الشَّجَرِ مِنَ التَّلَفِ».",
+      "usage_note_ar": "«حِمَايَةُ» مُبْتَدَأٌ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«الْمَكْتَبَةِ» مُضَافٌ إِلَيْهِ. يُقَالُ «حِمَايَةٌ مِنَ الضَّرَرِ»، وَلَا تَدُلُّ الْكَلِمَةُ فِي ذَاتِهَا عَلَى وُقُوعِ الضَّرَرِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
@@ -3271,7 +3276,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=153",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمي",
-        "https://arabvocab.com/book/2"
+        "https://arabvocab.com/book/2",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمو"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حِمَايَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَمَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

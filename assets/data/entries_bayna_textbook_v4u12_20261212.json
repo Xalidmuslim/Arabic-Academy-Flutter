@@ -867,27 +867,33 @@
       "arabic": "حَمَّلَ",
       "meaning_ar": "جَعَلَ الْغَيْرَ يَحْمِلُ شَيْئًا أَوْ كَلَّفَهُ حَمْلَهُ.",
       "additional_meanings_ar": [
+        "وَضَعَ الْمَتَاعَ عَلَى وَسِيلَةِ النَّقْلِ لِيُنْقَلَ.",
+        "أَلْقَى عَلَى شَخْصٍ مَسْؤُولِيَّةً، مَجَازًا.",
         "أَلْقَى عَلَى شَخْصٍ مَسْؤُولِيَّةً أَوْ تَبِعَةً."
       ],
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ مِنْ «ح م ل» عَلَى «فَعَّلَ». الْمَاضِي «حَمَّلَ»، وَالْمُضَارِعُ «يُحَمِّلُ»، وَالْأَمْرُ «حَمِّلْ»، وَالْمَصْدَرُ «تَحْمِيلٌ». اسْمُ الْفَاعِلِ «مُحَمِّلٌ» وَاسْمُ الْمَفْعُولِ «مُحَمَّلٌ». يَتَعَدَّى إِلَى مَفْعُولَيْنِ فِي «حَمَّلَهُ الْمَتَاعَ»."
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «ح م ل»: حَمَّلَ، يُحَمِّلُ، حَمِّلْ، تَحْمِيلٌ. اِسْمُ الْفَاعِلِ «مُحَمِّلٌ»، وَاسْمُ الْمَفْعُولِ «مُحَمَّلٌ». يَتَعَدَّى إِلَى مَفْعُولَيْنِ فِي «حَمَّلْتُهُ الْمَتَاعَ»."
       ],
       "synonyms": [
-        "كَلَّفَ بِالْحَمْلِ: فِي مَعْنَى إِلْقَاءِ الْحِمْلِ عَلَى الْغَيْرِ.",
-        "أَلْزَمَ: فِي إِسْنَادِ الْمَسْؤُولِيَّةِ."
+        "كَلَّفَ بِالْحَمْلِ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "أَلْزَمَ: فِي سِيَاقِ إِسْنَادِ الْمَسْؤُولِيَّةِ."
       ],
       "antonyms": [
-        "فَرَّغَ: مُقَابِلٌ سِيَاقِيٌّ لِتَحْمِيلِ وَسِيلَةِ نَقْلٍ.",
-        "أَعْفَى مِنْ: فِي مُقَابَلَةِ إِلْزَامِهِ بِالْمَسْؤُولِيَّةِ."
+        "فَرَّغَ: فِي مُقَابَلَةِ تَحْمِيلِ وَسِيلَةِ النَّقْلِ.",
+        "أَعْفَى مِنْ: فِي مُقَابَلَةِ الْإِلْزَامِ."
       ],
       "collocations": [
         "حَمَّلَ الشَّاحِنَةَ الْبَضَائِعَ",
-        "حَمَّلَهُ الْمَسْؤُولِيَّةَ"
+        "حَمَّلَهُ الْمَسْؤُولِيَّةَ",
+        "حَمَّلَهُ الرَّسَائِلَ",
+        "حَمَّلَ الشَّاحِنَةَ"
       ],
       "examples_ar": [
+        "وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ",
+        "حَمَّلَ الْعَامِلُ الْعَرَبَةَ الصَّنَادِيقَ.",
         "حَمَّلَ الْعَامِلُ الشَّاحِنَةَ الصَّنَادِيقَ."
       ],
-      "usage_note_ar": "لَا يَدُلُّ «حَمَلَ» وَ«حَمَّلَ» عَلَى الدَّوْرِ نَفْسِهِ. مَنْ «حَمَلَ الصَّنْدُوقَ» فَقَدْ قَامَ بِالْحَمْلِ، وَمَنْ «حَمَّلَ غَيْرَهُ الصَّنْدُوقَ» جَعَلَ الْغَيْرَ يَحْمِلُهُ. فِي الْمِثَالِ «الْعَامِلُ» فَاعِلٌ، وَ«الشَّاحِنَةَ» وَ«الصَّنَادِيقَ» مَفْعُولَانِ بِهِ.",
+      "usage_note_ar": "«الْعَرَبَةَ» وَ«الصَّنَادِيقَ» مَفْعُولَانِ. فِي سِيَاقِ النَّقْلِ يَتَعَلَّقُ التَّحْمِيلُ بِوَضْعِ الْمَتَاعِ عَلَى الْوَسِيلَةِ، وَالتَّفْرِيغُ بِإِخْرَاجِهِ مِنْهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -918,12 +924,35 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل",
+        "https://quran.com/2/286"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حَمَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:286"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u12_021",

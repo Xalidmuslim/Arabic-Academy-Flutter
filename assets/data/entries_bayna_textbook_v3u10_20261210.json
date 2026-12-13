@@ -670,23 +670,28 @@
       "arabic": "حَنَّ",
       "meaning_ar": "مَدَّ صَوْتَهُ، وَيُقَالُ ذَلِكَ فِي صَوْتِ الْإِبِلِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ح ن ن». الْمُضَارِعُ «يَحِنُّ»، وَالْمَصْدَرُ «حَنِينٌ» لِلصَّوْتِ وَالشَّوْقِ، وَ«حَنَانٌ» لِلْعَطْفِ. وَهُوَ لَازِمٌ، وَمِنْ صِيَغِ أَمْرِهِ «حِنَّ»، وَاسْمُ الْفَاعِلِ «حَانٌّ». وَيَرِدُ مَعَ «إِلَى» فِي الشَّوْقِ وَ«عَلَى» فِي الْعَطْفِ."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مُضَعَّفٌ مِنْ «ح ن ن»، عَلَى «فَعَلَ يَفْعِلُ» قَبْلَ الْإِدْغَامِ: حَنَّ، يَحِنُّ، حِنَّ، حَنِينٌ. وَ«حَنَانٌ» مَصْدَرُ الْعَطْفِ. اِسْمُ الْفَاعِلِ «حَانٌّ»."
       ],
       "examples_ar": [
+        "يَحِنُّ الْمُغْتَرِبُ إِلَى دِيَارِهِ.",
+        "تَحِنُّ الْأُمُّ إِلَى وَلَدِهَا.",
+        "حَنَّ الْمُسَافِرُ إِلَى أَهْلِهِ.",
         "حَنَّ الْمُغْتَرِبُ إِلَى وَطَنِهِ."
       ],
-      "usage_note_ar": "«الْمُغْتَرِبُ» فَاعِلٌ، وَ«إِلَى وَطَنِهِ» تُعَيِّنُ مَا يَشْتَاقُ إِلَيْهِ. وَ«حَنَّ الْجَمَلُ» يَدُلُّ عَلَى صَوْتِهِ، فَلَا يُحْمَلُ عَلَى مَعْنَى الشَّوْقِ دُونَ سِيَاقٍ.",
+      "usage_note_ar": "«الْمُسَافِرُ» فَاعِلٌ. يَغْلِبُ «حَنَّ إِلَى» مَعَ الشَّوْقِ وَ«حَنَّ عَلَى» مَعَ الْعَطْفِ، وَمِثَالُ الْأُمِّ فِي الْمَطْبُوعِ يَحْتَمِلُ الشَّوْقَ.",
       "collocations": [
         "حَنَّ إِلَى وَطَنِهِ",
-        "حَنَّ عَلَى الطِّفْلِ"
+        "حَنَّ عَلَى الطِّفْلِ",
+        "حَنَّ إِلَى دِيَارِهِ",
+        "حَنَّ عَلَى طِفْلِهِ"
       ],
       "synonyms": [
-        "صَوَّتَ: فِي الصَّوْتِ.",
-        "اِشْتَاقَ: فِي «حَنَّ إِلَى».",
-        "عَطَفَ: فِي «حَنَّ عَلَى»."
+        "صَوَّتَ: فِي صَوْتِ الْإِبِلِ.",
+        "اِشْتَاقَ: فِي مَعْنَى الشَّوْقِ.",
+        "عَطَفَ: فِي مَعْنَى الرِّقَّةِ."
       ],
       "antonyms": [
-        "سَكَتَ: فِي الصَّوْتِ.",
+        "سَكَتَ: فِي مُقَابَلَةِ التَّصْوِيتِ.",
         "قَسَا عَلَى: فِي مُقَابَلَةِ الْعَطْفِ."
       ],
       "additional_meanings_ar": [
@@ -694,7 +699,10 @@
         "عَطَفَ عَلَى غَيْرِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -733,7 +741,26 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حنن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حَنَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_021",

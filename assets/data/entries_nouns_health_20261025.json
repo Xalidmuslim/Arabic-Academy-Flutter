@@ -990,24 +990,57 @@
     {
       "id": "ind_noun_health_20261025_038",
       "arabic": "حُمَّى",
-      "meaning_ar": "ارْتِفَاعٌ فِي دَرَجَةِ حَرَارَةِ الْجِسْمِ عَنْ مُعَدَّلِهَا الْمُعْتَادِ.",
+      "meaning_ar": "ارْتِفَاعٌ فِي دَرَجَةِ حَرَارَةِ الْجِسْمِ عَنْ مُعَدَّلِهَا الْمُعْتَادِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُؤَنَّثٌ مَقْصُورٌ، يُذْكَرُ فِي مَادَّةِ «ح م م». الْجَمْعُ «حُمَّيَاتٌ» بِفَتْحِ الْمِيمِ الْمُشَدَّدَةِ. وَ«حُمِّيَّاتٌ» وَجْهٌ آخَرُ عَلَى النِّسْبَةِ."
       ],
       "collocations": [
-        "حُمَّى شَدِيدَةٌ"
+        "حُمَّى شَدِيدَةٌ",
+        "أَصَابَتْهُ الْحُمَّى",
+        "شَعَرَ بِالْحُمَّى"
       ],
       "examples_ar": [
-        "اشْتَكَى الْمَرِيضُ مِنَ الْحُمَّى."
+        "أَصَابَتْهُ الْحُمَّى فَلَزِمَ الْفِرَاشَ.",
+        "أَصَابَتِ الْمَرِيضَ حُمَّى.",
+        "اشْتَكَى الْمَرِيضُ مِنَ الْحُمَّى."
       ],
-      "usage_note_ar": "هِيَ عَلَامَةٌ تَحْتَاجُ أَحْيَانًا إِلَى تَقْيِيمٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمَرِيضَ» مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«حُمَّى» فَاعِلٌ مُؤَخَّرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. «حُمَّى» بِضَمِّ الْحَاءِ اسْمٌ، وَ«حَمَّى» بِفَتْحِهَا فِعْلٌ.",
+      "synonyms": [
+        "ارْتِفَاعُ حَرَارَةِ الْجِسْمِ: تَقْرِيبٌ فِي السِّيَاقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم",
+        "https://www.islamarchive.cc/maagem?search=حميا"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حُمَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_039",

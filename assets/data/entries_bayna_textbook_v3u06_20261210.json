@@ -493,23 +493,30 @@
       "arabic": "حَمْلَةٌ",
       "meaning_ar": "جُهُودٌ مُنَظَّمَةٌ تُبْذَلُ فِي مُدَّةٍ لِتَحْقِيقِ غَرَضٍ مُحَدَّدٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ح م ل». وَجَمْعُهُ «حَمْلَاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ح م ل». الْمُثَنَّى «حَمْلَتَانِ» وَالْجَمْعُ «حَمْلَاتٌ». وَتُسْتَعْمَلُ الصِّيغَةُ أَيْضًا اسْمَ مَرَّةٍ مِنْ «حَمَلَ عَلَيْهِ»."
       ],
       "examples_ar": [
+        "أَطْلَقَتِ الْبَلَدِيَّةُ حَمْلَةً لِتَنْظِيفِ الْحَيِّ.",
         "نَظَّمَتِ الْمَدْرَسَةُ حَمْلَةً لِتَشْجِيعِ الْقِرَاءَةِ."
       ],
-      "usage_note_ar": "«الْمَدْرَسَةُ» فَاعِلٌ، وَ«حَمْلَةً» مَفْعُولٌ بِهِ، وَاللَّامُ فِي «لِتَشْجِيعِ» لِلتَّعْلِيلِ. وَ«حَمْلَةٌ» بِسُكُونِ الْمِيمِ غَيْرُ «حَمَلَةٍ» بِفَتْحِهَا، فَهَذِهِ جَمْعُ «حَامِلٍ».",
+      "usage_note_ar": "«حَمْلَةً» مَفْعُولٌ بِهِ. «حَمْلَةٌ» بِسُكُونِ الْمِيمِ لِجَمَاعَةٍ أَوْ لِنَشَاطٍ مُنَظَّمٍ، وَ«حَمَلَةٌ» بِفَتْحِ الْمِيمِ جَمْعُ «حَامِلٍ» فِي نَحْوِ «حَمَلَةُ الْأَمَانَةِ».",
       "collocations": [
         "حَمْلَةٌ تَوْعَوِيَّةٌ",
-        "حَمْلَةٌ لِتَشْجِيعِ الْقِرَاءَةِ"
+        "حَمْلَةٌ لِتَشْجِيعِ الْقِرَاءَةِ",
+        "حَمْلَةُ تَوْعِيَةٍ",
+        "حَمْلَةٌ لِتَنْظِيفِ الْحَيِّ"
       ],
       "synonyms": [
-        "مَبَادَرَةٌ مُنَظَّمَةٌ: فِي سِيَاقِ التَّوْعِيَةِ."
+        "فَرِيقٌ مُكَلَّفٌ: فِي مَعْنَى الْجَمَاعَةِ.",
+        "مُبَادَرَةٌ مُنَظَّمَةٌ: فِي سِيَاقِ التَّوْعِيَةِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمَاعَةٌ عُهِدَ إِلَيْهَا أَدَاءُ مُهِمَّةٍ مُعَيَّنَةٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -541,9 +548,29 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل",
+        "https://www.arabicterminology.com/content/حَمْلَة-مفرد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حَمْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u06_029",

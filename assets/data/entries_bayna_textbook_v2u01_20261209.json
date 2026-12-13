@@ -506,7 +506,7 @@
       "meaning_ar": "نِظَامٌ فِي الطَّعَامِ يُرَاعَى فِيهِ تَرْكُ أَطْعِمَةٍ أَوْ تَقْلِيلُهَا لِغَرَضٍ صِحِّيٍّ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فِعْلَةٍ»، وَهُوَ مِنْ «حَمَى الْمَرِيضَ» أَيْ مَنَعَهُ مَا يَضُرُّهُ. تُبَوِّبُهُ بَعْضُ الْمَعَاجِمِ فِي «ح م ي» وَمَعْجَمُ الْمَجْمَعِ تَحْتَ «ح م و». وَيُجْمَعُ فِي مَعْنَى الْأَنْظِمَةِ عَلَى «حِمْيَاتٍ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ»، مِنْ «حَمَى الْمَرِيضَ مَا يَضُرُّهُ». يُبَوِّبُهُ «الْوَسِيطُ» فِي مَادَّةِ «ح م و». يُجْمَعُ بِاعْتِبَارِ الْأَنْظِمَةِ عَلَى «حِمْيَاتٍ»."
       ],
       "synonyms": [
         "نِظَامٌ غِذَائِيٌّ مُقَيَّدٌ: فِي هَذَا السِّيَاقِ."
@@ -514,13 +514,16 @@
       "antonyms": [],
       "collocations": [
         "اِتِّبَاعُ حِمْيَةٍ",
-        "حِمْيَةٌ غِذَائِيَّةٌ"
+        "حِمْيَةٌ غِذَائِيَّةٌ",
+        "اِتِّبَاعُ الْحِمْيَةِ",
+        "نِظَامُ حِمْيَةٍ"
       ],
       "examples_ar": [
+        "شَرَحَ الْمُعَلِّمُ مَعْنَى كَلِمَةِ «حِمْيَةٍ».",
         "يَتَحَدَّثُ الدَّرْسُ عَنْ مَعْنَى الْحِمْيَةِ.",
         "شَرَحَ الْمُعَلِّمُ تَرْكِيبَ «اِتِّبَاعُ الْحِمْيَةِ»."
       ],
-      "usage_note_ar": "تُكْسَرُ الْحَاءُ وَتَسْكُنُ الْمِيمُ فِي «حِمْيَةٍ». وَ«حُمًّى» تُطْلَقُ عَلَى حَالَةٍ مَرَضِيَّةٍ، وَ«حَمِيَّةٌ» بِفَتْحِ الْحَاءِ وَتَشْدِيدِ الْيَاءِ قَدْ تَدُلُّ عَلَى الْأَنَفَةِ.",
+      "usage_note_ar": "«مَعْنَى» مَفْعُولٌ بِهِ، وَ«كَلِمَةِ» مُضَافٌ إِلَيْهِ. «حِمْيَةٌ» بِكَسْرِ الْحَاءِ وَسُكُونِ الْمِيمِ فِي الطَّعَامِ، وَ«حَمِيَّةٌ» بِفَتْحِ الْحَاءِ وَكَسْرِ الْمِيمِ لِلْأَنَفَةِ وَنَحْوِهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -560,9 +563,36 @@
         "https://islamweb.net/ar/library/index.php?ID=1913&bk_no=122&idfrom=1912&idto=1912&page=bookcontents",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=40",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=46"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=46",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمي",
+        "https://dorar.net/h/POad1kiW",
+        "https://hadithm6.ma/hadith/173053.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حِمْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_024",

@@ -805,6 +805,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_commerce_20261026_077":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (121, 125))
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حقق', 'https://quran.com/51/23', 'https://quran.com/17/81', 'https://sunnah.com/bukhari:3435'])
+                    elif entry["id"] == "ind_noun_health_20261025_038":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (124, 128))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم', 'https://www.islamarchive.cc/maagem?search=حميا'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -3408,19 +3408,29 @@
     {
       "id": "l3u10_030",
       "arabic": "حَمَى",
-      "meaning_ar": "مَنَعَ الْخَطَرَ أَوِ الضَّرَرَ عَنْ شَخْصٍ أَوْ شَيْءٍ.",
+      "meaning_ar": "مَنَعَ الْخَطَرَ أَوِ الضَّرَرَ عَنْ شَخْصٍ أَوْ شَيْءٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَحْمِي"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ مِنْ «ح م ي»: الْمَاضِي «حَمَى»، وَالْمُضَارِعُ «يَحْمِي»، وَالْأَمْرُ «اِحْمِ»، وَالْمَصْدَرُ «حِمَايَةٌ» وَ«حَمْيٌ». اِسْمُ الْفَاعِلِ «حَامٍ»، وَاسْمُ الْمَفْعُولِ «مَحْمِيٌّ»."
       ],
       "collocations": [
-        "حَمَى الْمَاشِيَةَ"
+        "حَمَى الْمَاشِيَةَ",
+        "حَمَاهُ مِنَ الْبَرْدِ",
+        "حِمَايَةُ الْبِيئَةِ"
       ],
       "examples_ar": [
-        "حَمَى الرَّاعِي الْقَطِيعَ."
+        "يَحْمِي الرَّاعِي الْغَنَمَ مِنَ الذِّئْبِ.",
+        "حِمَايَةُ الْبِيئَةِ مَسْؤُولِيَّةُ الْجَمِيعِ.",
+        "يَحْمِي السُّورُ الْحَدِيقَةَ مِنَ الرِّيَاحِ.",
+        "حَمَى الرَّاعِي الْقَطِيعَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "صَانَ: فِي الْحِفْظِ.",
+        "وَقَى: فِي دَفْعِ الضَّرَرِ."
+      ],
+      "antonyms": [
+        "عَرَّضَ لِلضَّرَرِ: مُقَابِلٌ سِيَاقِيٌّ."
+      ],
+      "usage_note_ar": "«الْحَدِيقَةَ» مَفْعُولٌ بِهِ، وَالْجَارُّ وَالْمَجْرُورُ «مِنَ الرِّيَاحِ» يُبَيِّنَانِ مَا يُدْفَعُ ضَرَرُهُ. يُقَالُ «حَمَاهُ مِنَ الضَّرَرِ» وَ«دَافَعَ عَنْهُ». هَذَا الْمَدْخَلُ لِلْحِفْظِ لَا لِشِدَّةِ الْحَرِّ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -3445,7 +3455,38 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمي",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمو",
+        "https://www.islamweb.net/ar/library/content/122/1912/حما"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "printed_headword": "حَمَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_column_position": "left:7",
+        "homograph_on_same_page": "left:5 pending; not this sense"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 124,
+        "pdf_page": 128,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     }
   ]
 }

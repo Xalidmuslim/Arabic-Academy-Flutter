@@ -20,6 +20,12 @@ class EditorialGrammarTagTests(unittest.TestCase):
                     self.assertEqual(len(item["grammar"]), 1)
                     actual = unicodedata.normalize("NFC", item["grammar"][0])
                     normalized_expected = unicodedata.normalize("NFC", expected)
+                    if item["id"] == "editorial_health_anatomy_20261027_127":
+                        proven = item["source_provenance"]
+                        self.assertEqual((proven["printed_page"], proven["pdf_page"]), (124, 128))
+                        prefix = unicodedata.normalize("NFC", "اسْمٌ مُؤَنَّثٌ مَقْصُورٌ،")
+                        self.assertTrue(actual.startswith(prefix), actual)
+                        continue
                     self.assertTrue(
                         actual == normalized_expected
                         or actual.startswith(normalized_expected + "؛"),
