@@ -770,24 +770,29 @@
       "arabic": "حِلْيَةٌ",
       "meaning_ar": "زِينَةٌ يُتَجَمَّلُ بِهَا شَخْصٌ أَوْ شَيْءٌ.",
       "additional_meanings_ar": [
+        "مَا يُتَزَيَّنُ بِهِ، كَقِطْعَةٍ مِنْ حُلِيٍّ أَوْ زِينَةٍ لِشَيْءٍ.",
         "وَصْفُ هَيْئَةِ الشَّخْصِ وَسِمَاتِهِ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ح ل ي» عَلَى «فِعْلَةٍ». الْمُثَنَّى «حِلْيَتَانِ» وَ«حِلْيَتَيْنِ»، وَمِنْ جُمُوعِهَا «حِلًى» وَ«حِلْيَاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ح ل ي». وَمِنْ جَمْعِهِ «حِلًى» وَ«حُلِيٌّ» فِي لُغَةٍ."
       ],
       "synonyms": [
-        "زِينَةٌ: لِمَا يُتَجَمَّلُ بِهِ.",
-        "صِفَةٌ: فِيمَا يُوصَفُ بِهِ الشَّخْصُ، وَهِيَ أَعَمُّ."
+        "زِينَةٌ: فِي سِيَاقِ مَا يُتَزَيَّنُ بِهِ."
       ],
       "antonyms": [],
       "collocations": [
         "حِلْيَةُ السَّيْفِ",
-        "حِلْيَةٌ لِلْجِدَارِ"
+        "حِلْيَةٌ لِلْجِدَارِ",
+        "حِلْيَةُ الْبَابِ",
+        "حِلْيَةٌ مِنْ ذَهَبٍ"
       ],
       "examples_ar": [
+        "وَتَسْتَخْرِجُوا مِنْهُ حِلْيَةً تَلْبَسُونَهَا",
+        "أَوَمَنْ يُنَشَّأُ فِي الْحِلْيَةِ وَهُوَ فِي الْخِصَامِ غَيْرُ مُبِينٍ",
+        "ثَبَّتَتْ مَرْيَمُ حِلْيَةً فَوْقَ الْبَابِ.",
         "ثَبَّتَتْ مَرْيَمُ حِلْيَةً خَشَبِيَّةً فَوْقَ الْبَابِ."
       ],
-      "usage_note_ar": "لَا تَخْتَصُّ «الْحِلْيَةُ» بِمَا يُلْبَسُ؛ قَدْ تَكُونُ زِينَةً لِلْجِدَارِ. وَفِي الدَّرْسِ الشَّخْصُ مُشَبَّهٌ بِالزِّينَةِ. «حِلْيَةٌ» خَبَرٌ مَرْفُوعٌ، وَجُمْلَةُ «تُجَمِّلُ الْجِدَارَ» نَعْتٌ. وَفِي الْمِثَالِ «حِلْيَةً» مَفْعُولٌ بِهِ وَ«خَشَبِيَّةً» نَعْتٌ مَنْصُوبٌ. لَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لَهَذِهِ الدَّلَالَاتِ.",
+      "usage_note_ar": "«حِلْيَةً» مَفْعُولٌ بِهِ فِي الْمِثَالِ وَفِي «تَسْتَخْرِجُوا مِنْهُ حِلْيَةً». وَفِي الشَّاهِدِ الثَّانِي «الْحِلْيَةِ» مَجْرُورَةٌ بِـ«فِي».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -823,12 +828,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحِلْيةُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الحِلْيةُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلي",
+        "https://quran.com/16/14",
+        "https://quran.com/43/18",
+        "https://lisan.digital/ar/kok/حلي/sozluk/tac"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حِلْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:14; 43:18"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u12_020",

@@ -771,22 +771,28 @@
       "arabic": "حِمَارٌ",
       "meaning_ar": "حَيَوَانٌ مِنَ الْفَصِيلَةِ الْخَيْلِيَّةِ، لَهُ أُذُنَانِ طَوِيلَتَانِ، وَيُسْتَعَانُ بِالْأَلِيفِ مِنْهُ فِي حَمْلِ الْمَتَاعِ وَالرُّكُوبِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ح م ر». الْأُنْثَى «أَتَانٌ»، وَمِنْ جُمُوعِهِ «حَمِيرٌ» وَ«أَحْمِرَةٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ح م ر». الْمُؤَنَّثُ «أَتَانٌ» فِي الِاسْتِعْمَالِ الْمَعْرُوفِ، وَالْجَمْعُ «حَمِيرٌ» وَ«حُمُرٌ» وَ«أَحْمِرَةٌ»."
       ],
-      "synonyms": [
-        "عَيْرٌ: اِسْمٌ آخَرُ لِلْحِمَارِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "حِمَارٌ أَلِيفٌ",
-        "ظَهْرُ الْحِمَارِ"
+        "ظَهْرُ الْحِمَارِ",
+        "رَكِبَ الْحِمَارَ",
+        "حَمِيرُ الْقَرْيَةِ"
       ],
       "examples_ar": [
+        "رَأَيْتُ الْمُزَارِعَ يَحْمِلُ الْقَمْحَ عَلَى حِمَارِهِ.",
+        "مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا",
+        "وَالْخَيْلَ وَالْبِغَالَ وَالْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةً",
+        "سَارَ الْحِمَارُ فِي طَرِيقِ الْقَرْيَةِ.",
         "حَمَلَ الْحِمَارُ الْحَطَبَ إِلَى الْقَرْيَةِ.",
         "سَارَتِ الْحَمِيرُ فِي طَرِيقٍ ضَيِّقٍ."
       ],
-      "usage_note_ar": "«حَمِيرٌ» جَمْعُ «حِمَارٍ». وَفِي «سَارَتِ الْحَمِيرُ» أُنِّثَ الْفِعْلُ لِأَنَّ الْفَاعِلَ جَمْعٌ لِغَيْرِ الْعَاقِلِ. وَالْبَغْلُ حَيَوَانٌ آخَرُ، لَيْسَ مُرَادِفًا لِلْحِمَارِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحِمَارُ» فَاعِلٌ. وَفِي مِثَالِ الْمَطْبُوعِ «حِمَارِهِ» مَجْرُورٌ بِـ«عَلَى». الْحِمَارُ غَيْرُ الْحِصَانِ وَغَيْرُ الْبَغْلِ، وَلَا يُعَدُّ أَحَدُهُمَا ضِدًّا لَهُ.",
+      "additional_meanings_ar": [
+        "حَيَوَانٌ مِنْ فَصِيلَةِ الْخَيْلِيَّاتِ، يُسْتَخْدَمُ لِلرُّكُوبِ وَحَمْلِ الْأَثْقَالِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -823,9 +829,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمر",
-        "https://islamweb.net/ar/library/content/122/1894/حمر"
+        "https://islamweb.net/ar/library/content/122/1894/حمر",
+        "https://quran.com/62/5",
+        "https://quran.com/16/8"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حِمَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "62:5; 16:8"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u09_025",

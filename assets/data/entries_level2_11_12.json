@@ -3638,20 +3638,31 @@
     {
       "id": "l2u12_019",
       "arabic": "حُلْمٌ",
-      "meaning_ar": "صُورَةٌ أَوْ فِكْرَةٌ يَرَاهَا النَّائِمُ، وَقَدْ يَعْنِي أُمْنِيَةً.",
+      "meaning_ar": "صُورَةٌ أَوْ فِكْرَةٌ يَرَاهَا النَّائِمُ، وَقَدْ يَعْنِي أُمْنِيَةً.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْلَامٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ح ل م». وَمِنْ جَمْعِهِ «أَحْلَامٌ»."
       ],
       "collocations": [
-        "حُلْمُ الْمُسْتَقْبَلِ"
+        "حُلْمُ الْمُسْتَقْبَلِ",
+        "رَوَى حُلْمَهُ",
+        "أَضْغَاثُ أَحْلَامٍ"
       ],
       "examples_ar": [
+        "رَأَى الْمَلِكُ حُلْمًا أَقْلَقَهُ فَنَادَى يُوسُفَ عَلَيْهِ السَّلَامُ لِيُعَبِّرَهُ لَهُ.",
+        "قَالُوا أَضْغَاثُ أَحْلَامٍ وَمَا نَحْنُ بِتَأْوِيلِ الْأَحْلَامِ بِعَالِمِينَ",
+        "رَوَى الطِّفْلُ حُلْمَهُ بَعْدَ اسْتِيقَاظِهِ.",
         "حُلْمِي أَنْ أَكُونَ طَبِيبًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "رُؤْيَا: فِي النَّوْمِ.",
+        "أُمْنِيَّةٌ: فِي سِيَاقِ التَّمَنِّي مَجَازًا."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حُلْمَهُ» مَفْعُولٌ بِهِ. وَ«أَحْلَامٍ» فِي «أَضْغَاثُ أَحْلَامٍ» مُضَافٌ إِلَيْهِ. يُفَرِّقُ الْمَطْبُوعُ هُنَا بَيْنَ «حُلْمٍ» لِمَا يُرَى فِي النَّوْمِ وَ«حُلُمٍ» لِلْبُلُوغِ، مَعَ تَدَاخُلِ الِاسْتِعْمَالِ فِي الْمَعَاجِمِ.",
+      "additional_meanings_ar": [
+        "مَا يَرَاهُ النَّائِمُ فِي نَوْمِهِ.",
+        "مَا يَتَمَنَّاهُ الْإِنْسَانُ فِي يَقَظَتِهِ، مَجَازًا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3675,7 +3686,36 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلم",
+        "https://quran.com/12/44"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حُلْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:44"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u12_020",

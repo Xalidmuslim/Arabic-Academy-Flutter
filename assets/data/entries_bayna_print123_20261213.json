@@ -1,0 +1,527 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print123_20261213_002",
+      "arabic": "حُلُمٌ",
+      "meaning_ar": "بُلُوغُ الْإِنْسَانِ حَدَّ الِاحْتِلَامِ، وَهُوَ الْمَعْنَى الَّذِي خَصَّهُ الْمَطْبُوعُ بِهَذَا الْعُنْوَانِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعُلٍ» مِنْ «ح ل م»، وَيَرِدُ مَصْدَرًا. وَتَرِدُ هَذِهِ الصِّيغَةُ أَيْضًا فِي الْمَعَاجِمِ لِمَا يُرَى فِي النَّوْمِ."
+      ],
+      "synonyms": [
+        "بُلُوغٌ: فِي سِيَاقِ بُلُوغِ حَدِّ الِاحْتِلَامِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "بَلَغَ الْحُلُمَ"
+      ],
+      "examples_ar": [
+        "وَإِذَا بَلَغَ الْأَطْفَالُ مِنْكُمُ الْحُلُمَ فَلْيَسْتَأْذِنُوا كَمَا اسْتَأْذَنَ الَّذِينَ مِنْ قَبْلِهِمْ",
+        "بَلَغَ الْفَتَى الْحُلُمَ."
+      ],
+      "usage_note_ar": "«الْحُلُمَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «الْأَطْفَالُ» فَاعِلٌ وَ«الْحُلُمَ» مَفْعُولٌ بِهِ. وَ«الْحُلُمُ» لَيْسَ مُرَادِفًا لِـ«الرُّشْدِ» فِي كُلِّ سِيَاقٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حُلُمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:59"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلم",
+        "https://quran.com/24/59"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_003",
+      "arabic": "حِلْمٌ",
+      "meaning_ar": "ضَبْطُ النَّفْسِ وَالتَّأَنِّي عِنْدَ الْغَضَبِ.",
+      "additional_meanings_ar": [
+        "الْعَقْلُ فِي بَعْضِ السِّيَاقَاتِ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ح ل م». يُسْتَعْمَلُ اسْمًا لِلْعَقْلِ أَيْضًا؛ وَمِنْ جَمْعِهِ فِي هَذَا الْمَعْنَى «أَحْلَامٌ» وَ«حُلُومٌ»."
+      ],
+      "synonyms": [
+        "أَنَاةٌ: فِي سِيَاقِ التَّأَنِّي.",
+        "عَقْلٌ: فِي مَعْنَى التَّعَقُّلِ."
+      ],
+      "antonyms": [
+        "طَيْشٌ: فِي مُقَابَلَةِ ضَبْطِ النَّفْسِ."
+      ],
+      "collocations": [
+        "الْحِلْمُ عِنْدَ الْغَضَبِ"
+      ],
+      "examples_ar": [
+        "إِنَّ فِيكَ خَصْلَتَيْنِ يُحِبُّهُمَا اللَّهُ تَعَالَى: الْحِلْمُ وَالْأَنَاةُ.",
+        "أَمْ تَأْمُرُهُمْ أَحْلَامُهُمْ بِهَذَا",
+        "حَبَسَ الْحِلْمُ الرَّجُلَ عَنِ الْعَجَلَةِ."
+      ],
+      "usage_note_ar": "«الْحِلْمُ» فَاعِلٌ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «أَحْلَامُهُمْ» فَاعِلٌ وَالْمَعْنَى عُقُولُهُمْ. «حِلْمٌ» بِكَسْرِ الْحَاءِ غَيْرُ «حُلْمٍ» لِمَا يُرَى فِي النَّوْمِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حِلْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "52:32"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلم",
+        "https://quran.com/52/32",
+        "https://sunnah.com/muslim:17a",
+        "https://dorar.net/h/nBKmaEy3/osoul"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_004",
+      "arabic": "حَلُوَ",
+      "meaning_ar": "صَارَ حُلْوَ الطَّعْمِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ لَازِمٌ مِنْ «ح ل و». الْمَاضِي الْمَطْبُوعُ «حَلُوَ» عَلَى «فَعُلَ»، وَالْمُضَارِعُ «يَحْلُو»، وَالْمَصْدَرُ «حَلَاوَةٌ». وَ«حَلَا» وَجْهٌ آخَرُ، وَهُوَ الْمَدْخَلُ فِي «الْوَسِيطِ»."
+      ],
+      "synonyms": [
+        "حَلَا: وَجْهٌ لُغَوِيٌّ فِي هَذَا الْمَعْنَى."
+      ],
+      "antonyms": [
+        "مَرَّ: فِي مُقَابَلَةِ حَلَاوَةِ الطَّعْمِ."
+      ],
+      "collocations": [
+        "حَلُوَ الطَّعْمُ"
+      ],
+      "examples_ar": [
+        "حَلُوَ التُّفَّاحُ بَعْدَ نُضْجِهِ.",
+        "حَلُوَ طَعْمُ الثَّمَرِ بَعْدَ نُضْجِهِ."
+      ],
+      "usage_note_ar": "«طَعْمُ» فَاعِلٌ وَ«الثَّمَرِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْمَطْبُوعِ «التُّفَّاحُ» فَاعِلٌ. أَثْبَتَ «لِسَانُ الْعَرَبِ» «حَلُوَ» إِلَى جَانِبِ «حَلَا»، فَلَا تُسْتَبْدَلُ وَاوُ الْعُنْوَانِ بِأَلِفٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَلُوَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلو",
+        "https://www.islamicbook.ws/adab/la/lsan-alarb-080.html",
+        "https://lisan.digital/ar/kok/حلو/sozluk/tac"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_006",
+      "arabic": "حَلْوِيَّاتٌ",
+      "meaning_ar": "أَصْنَافٌ مِنَ الْحَلْوَى وَالْمَأْكُولَاتِ الْحُلْوَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "لَفْظُ جَمْعٍ يُسْتَعْمَلُ لِأَصْنَافِ الْحَلْوَى، وَآخِرُهُ «ـِيَّاتٌ». فَصَلَ الْمَطْبُوعُ بَيْنَهُ وَبَيْنَ «حَلْوَى» وَأَحَالَ كِلَيْهِمَا إِلَى «حَلَاوَةٍ»."
+      ],
+      "synonyms": [
+        "أَصْنَافُ الْحَلْوَى: فِي سِيَاقِ تَعَدُّدِ الْأَنْوَاعِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَحَلُّ حَلْوِيَّاتٍ"
+      ],
+      "examples_ar": [
+        "اشْتَرَى الضَّيْفُ بَعْضَ الْحَلْوِيَّاتِ."
+      ],
+      "usage_note_ar": "«الْحَلْوِيَّاتِ» مُضَافٌ إِلَيْهِ. «مَحَلُّ حَلْوِيَّاتٍ» يَدُلُّ عَلَى بَيْعِ أَصْنَافٍ مِنَ الْحَلْوَى، لَا عَلَى صِفَةِ الْحَلَاوَةِ الْمُجَرَّدَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَلْوِيَّاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَلَاوَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلو",
+        "https://www.almougem.com/search.php?query=حلويات"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_010",
+      "arabic": "حَلِيفٌ",
+      "meaning_ar": "شَخْصٌ أَوْ دَوْلَةٌ دَخَلَتْ مَعَ طَرَفٍ آخَرَ فِي عَهْدٍ عَلَى التَّنَاصُرِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ عَلَى «فَعِيلٍ» مِنْ «ح ل ف». يُقَالُ «حَلِيفَةٌ» لِلْمُؤَنَّثِ، وَ«حَلِيفَانِ» لِلْمُثَنَّى، وَ«حُلَفَاءُ» لِلْجَمْعِ."
+      ],
+      "synonyms": [
+        "مُتَحَالِفٌ: فِي سِيَاقِ الْحِلْفِ."
+      ],
+      "antonyms": [
+        "خَصْمٌ: فِي سِيَاقِ النِّزَاعِ، لَا لِكُلِّ مَنْ لَمْ يَكُنْ حَلِيفًا."
+      ],
+      "collocations": [
+        "حَلِيفٌ فِي الْعَهْدِ",
+        "دَوْلَةٌ حَلِيفَةٌ"
+      ],
+      "examples_ar": [
+        "تَعَاوَنَتِ الدَّوْلَةُ مَعَ حَلِيفَتِهَا."
+      ],
+      "usage_note_ar": "«حَلِيفَتِهَا» مُضَافٌ إِلَيْهِ بَعْدَ «مَعَ». وَ«حُلَفَاءَ» فِي جُمْلَةٍ نَحْوَ «كَانُوا حُلَفَاءَ» خَبَرٌ مَنْصُوبٌ. الْحَلِيفُ أَخَصُّ مِنَ الصَّدِيقِ فِي الدَّلَالَةِ عَلَى الْعَهْدِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَلِيفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلف"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_012",
+      "arabic": "حُمَّ",
+      "meaning_ar": "أَصَابَتْهُ الْحُمَّى.",
+      "additional_meanings_ar": [
+        "قُدِّرَ وَقُضِيَ فِي نَحْوِ «حُمَّ الْقَضَاءُ»."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ح م م»، مَبْنِيٌّ لِلْمَجْهُولِ: حُمَّ يُحَمُّ. وَمَنْ أَصَابَتْهُ الْحُمَّى «مَحْمُومٌ»."
+      ],
+      "synonyms": [
+        "أُصِيبَ بِالْحُمَّى: فِي سِيَاقِ الْمَرَضِ.",
+        "قُدِّرَ: فِي سِيَاقِ الْقَضَاءِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "حُمَّ الْمَرِيضُ",
+        "حُمَّ الْقَضَاءُ"
+      ],
+      "examples_ar": [
+        "حُمَّ الْمُدِيرُ فَتَرَكَ الْعَمَلَ.",
+        "إِذَا حُمَّ الْقَضَاءُ، لَمْ يَنْفَعِ الدَّوَاءُ.",
+        "حُمَّ الْمَسَافِرُ فَلَزِمَ غُرْفَتَهُ."
+      ],
+      "usage_note_ar": "«الْمَسَافِرُ» نَائِبُ فَاعِلٍ. وَفِي «حُمَّ الْقَضَاءُ» الْمَعْنَى «قُدِّرَ»، لَا الْمَرَضُ. ضَمُّ الْحَاءِ فِي الْمَاضِي هُنَا مِنْ بِنَاءِ الْفِعْلِ لِلْمَجْهُولِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حُمَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_013",
+      "arabic": "حَمَاةٌ",
+      "meaning_ar": "أُمُّ الزَّوْجِ أَوْ أُمُّ الزَّوْجَةِ فِي الِاسْتِعْمَالِ الْمَطْبُوعِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُؤَنَّثٌ فِي مَادَّةِ «ح م و». يُمْكِنُ جَمْعُهُ بِالْأَلِفِ وَالتَّاءِ. وَيَخُصُّ «لِسَانُ الْعَرَبِ» أُمَّ الزَّوْجِ بِهَذِهِ التَّسْمِيَةِ فِي نَقْلِهِ عَنِ الْجَوْهَرِيِّ."
+      ],
+      "synonyms": [
+        "أُمُّ الزَّوْجِ: فِي اسْتِعْمَالٍ مَعْرُوفٍ.",
+        "أُمُّ الزَّوْجَةِ: فِي اسْتِعْمَالِ الْمَطْبُوعِ أَيْضًا."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "حَمَاةُ الْمَرْأَةِ"
+      ],
+      "examples_ar": [
+        "زَارَتِ الْمَرْأَةُ حَمَاتَهَا."
+      ],
+      "usage_note_ar": "«حَمَاتَهَا» مَفْعُولٌ بِهِ. «حَمَاةٌ» بِفَتْحِ الْحَاءِ اسْمُ قَرَابَةٍ، وَ«حُمَاةٌ» بِضَمِّ الْحَاءِ جَمْعُ «حَامٍ». لَا يُسْتَبْدَلُ أَحَدُهُمَا بِالْآخَرِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَمَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمو",
+        "https://www.islamweb.net/ar/library/content/122/1912/حما"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_015",
+      "arabic": "حَمَاسٌ",
+      "meaning_ar": "شِدَّةُ الرَّغْبَةِ فِي الْعَمَلِ وَقُوَّةُ الْإِقْبَالِ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "شَجَاعَةٌ وَشِدَّةٌ فِي بَعْضِ السِّيَاقَاتِ."
+      ],
+      "grammar": [
+        "اسْمٌ وَمَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ح م س». وَيَرِدُ «حَمَاسَةٌ» أَيْضًا فِي الْمَعْنَى الْمُنَاسِبِ."
+      ],
+      "synonyms": [
+        "حَمَاسَةٌ: فِي سِيَاقِ قُوَّةِ الْإِقْبَالِ.",
+        "شَجَاعَةٌ: فِي سِيَاقِ الْجُرْأَةِ."
+      ],
+      "antonyms": [
+        "فُتُورٌ: فِي مُقَابَلَةِ قُوَّةِ الْإِقْبَالِ.",
+        "جُبْنٌ: فِي مُقَابَلَةِ الشَّجَاعَةِ."
+      ],
+      "collocations": [
+        "حَمَاسٌ لِلْعَمَلِ",
+        "حَمَاسُ الطُّلَّابِ"
+      ],
+      "examples_ar": [
+        "أَقْبَلَ الطُّلَّابُ عَلَى الْمَشْرُوعِ بِحَمَاسٍ."
+      ],
+      "usage_note_ar": "«حَمَاسٍ» مَجْرُورٌ بِالْبَاءِ. قَدْ يَدُلُّ اللَّفْظُ عَلَى قُوَّةِ الْإِقْبَالِ، وَقَدْ يَرِدُ فِي الشَّجَاعَةِ. «الْحَمَاسُ» وَ«الْغَضَبُ» لَيْسَا مُتَرَادِفَيْنِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَمَاسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمس"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_017",
+      "arabic": "حَمَامٌ",
+      "meaning_ar": "اسْمُ جِنْسٍ يَدُلُّ عَلَى طُيُورِ الْحَمَامِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فَعَالٍ»، وَوَاحِدَتُهُ بِالتَّاءِ «حَمَامَةٌ». لَا تُشَدَّدُ مِيمُهُ."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "سِرْبُ حَمَامٍ",
+        "حَمَامُ الزَّاجِلِ"
+      ],
+      "examples_ar": [
+        "طَارَ الْحَمَامُ مِنْ سَطْحِ الْبَيْتِ."
+      ],
+      "usage_note_ar": "«الْحَمَامُ» فَاعِلٌ. «حَمَامٌ» اسْمٌ لِلطَّيْرِ، وَ«حَمَّامٌ» اسْمٌ لِلْمَكَانِ. وَيُقَالُ «سِرْبُ حَمَامٍ» لِجَمَاعَةٍ مِنْهُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَمَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَمَامَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    },
+    {
+      "id": "bayna_print123_20261213_018",
+      "arabic": "حَمَامَةٌ",
+      "meaning_ar": "وَاحِدَةٌ مِنْ طُيُورِ الْحَمَامِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمُ وَاحِدَةٍ مُؤَنَّثٌ لَفْظًا عَلَى «فَعَالَةٍ». الْمُثَنَّى «حَمَامَتَانِ»، وَاسْمُ الْجِنْسِ الْجَمْعِيُّ «حَمَامٌ»."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "حَمَامَةٌ بَيْضَاءُ",
+        "عُشُّ الْحَمَامَةِ"
+      ],
+      "examples_ar": [
+        "اشْتَرَيْتُ مِنْ سُوقِ الطُّيُورِ عِشْرِينَ حَمَامَةً.",
+        "حَطَّتْ حَمَامَةٌ عَلَى حَافَّةِ النَّافِذَةِ."
+      ],
+      "usage_note_ar": "«حَمَامَةٌ» فَاعِلٌ مَرْفُوعٌ. وَفِي آخِرِ مِثَالِ الْمَطْبُوعِ «حَمَامَةً» تَمْيِيزٌ مَنْصُوبٌ بَعْدَ «عِشْرِينَ». الْحَمَامُ الزَّاجِلُ نَوْعٌ يُذْكَرُ فِي سِيَاقِ نَقْلِ الرَّسَائِلِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "printed_headword": "حَمَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continuation_printed_page": 124,
+        "continuation_pdf_page": 128
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 123,
+        "pdf_page": 127,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "continuation_printed_page": 124,
+        "continuation_pdf_page": 128
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page123_editorial"
+    }
+  ]
+}
