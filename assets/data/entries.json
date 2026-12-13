@@ -22408,22 +22408,29 @@
     {
       "id": "l1u10_014",
       "arabic": "دَافِئٌ",
-      "meaning_ar": "مَا كَانَتْ حَرَارَتُهُ مُرِيحَةً بَيْنَ الْحَرِّ وَالْبَرْدِ.",
+      "meaning_ar": "مَا كَانَتْ حَرَارَتُهُ مُرِيحَةً بَيْنَ الْحَرِّ وَالْبَرْدِ.",
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَاعِلٍ»، مِنْ «د ف أ». الْمُؤَنَّثُ «دَافِئَةٌ»."
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «د ف أ»، مَهْمُوزَةُ اللَّامِ. الْمُؤَنَّثُ «دَافِئَةٌ»، وَالْمُثَنَّى «دَافِئَانِ» وَ«دَافِئَيْنِ»، وَالْجَمْعُ السَّالِمُ «دَافِئُونَ» وَ«دَافِئَاتٌ» بِحَسَبِ الْمَوْصُوفِ."
       ],
       "collocations": [
-        "شَايٌ دَافِئٌ"
+        "شَايٌ دَافِئٌ",
+        "جَوٌّ دَافِئٌ"
       ],
       "examples_ar": [
-        "اِشْرَبْ هَذَا الشَّايَ الدَّافِئَ."
+        "الْعَصِيرُ بَارِدٌ وَالشَّايُ دَافِئٌ.",
+        "كَانَ جَوُّ الْغُرْفَةِ دَافِئًا.",
+        "اِشْرَبْ هَذَا الشَّايَ الدَّافِئَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فِيهِ دِفْءٌ: شَرْحٌ فِي الْحَرَارَةِ."
+      ],
       "antonyms": [
-        "بَارِدٌ"
+        "بَارِدٌ: فِي دَرَجَةِ الْحَرَارَةِ."
       ],
-      "usage_note_ar": "فِي وَصْفِ الشَّرَابِ، «دَافِئٌ» أَخَفُّ حَرَارَةً مِنْ «سَاخِنٌ». وَفِي وَصْفِ الْجَوِّ، يَدُلُّ عَلَى دِفْءٍ لَا عَلَى حَرٍّ شَدِيدٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«دَافِئًا» خَبَرُ «كَانَ»، وَ«الدَّافِئَ» نَعْتٌ مَنْصُوبٌ فِي مِثَالِ الشَّايِ. وَ«دَافِئٌ» خَبَرٌ فِي الْمِثَالِ الْمَطْبُوعِ. وَصْفُ الشَّيْءِ بِالدِّفْءِ لَا يَقْتَضِي غَلَيَانَهُ.",
+      "additional_meanings_ar": [
+        "فِيهِ حَرَارَةٌ تُقَابِلُ الْبُرُودَةَ، وَغَالِبًا يُرَادُ مَا لَيْسَ حَارًّا حَرَارَةً شَدِيدَةً."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -22456,7 +22463,34 @@
         "https://www.isalkini.com/6855/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=65"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=65",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفأ"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "printed_headword": "دَافِئٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

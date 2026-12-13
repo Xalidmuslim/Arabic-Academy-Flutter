@@ -4175,20 +4175,28 @@
     {
       "id": "l2u14_037",
       "arabic": "دَافَعَ",
-      "meaning_ar": "حَاوَلَ حِمَايَةَ شَخْصٍ أَوْ حَقٍّ مِنَ الضَّرَرِ.",
+      "meaning_ar": "حَاوَلَ حِمَايَةَ شَخْصٍ أَوْ حَقٍّ مِنَ الضَّرَرِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُدَافِعُ"
+        "فِعْلٌ عَلَى «فَاعَلَ» مِنْ «د ف ع». الْمُضَارِعُ «يُدَافِعُ»، وَالْأَمْرُ «دَافِعْ»، وَالْمَصْدَرُ «دِفَاعٌ» وَ«مُدَافَعَةٌ»، وَاسْمُ الْفَاعِلِ «مُدَافِعٌ». تُبَيِّنُ «عَنْ» مَا يُحَامَى عَنْهُ."
       ],
       "collocations": [
-        "دَافَعَ عَنِ الْحَقِّ"
+        "دَافَعَ عَنِ الْحَقِّ",
+        "دَافَعَ عَنْ حَقِّهِ",
+        "دَافَعَ عَنْ مُوَكِّلِهِ"
       ],
       "examples_ar": [
-        "دَافَعَ الْمُحَامِي عَنِ الْمُتَّهَمِ."
+        "دَافَعَ الْمُحَامِي عَنِ الْمُتَّهَمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "حَامَى عَنْ: فِي الْحِمَايَةِ وَالنُّصْرَةِ."
+      ],
+      "antonyms": [
+        "هَاجَمَ: فِي مُقَابَلَةِ الدِّفَاعِ مِنْ هُجُومٍ."
+      ],
+      "additional_meanings_ar": [
+        "حَامَى عَنْ شَخْصٍ أَوْ حَقٍّ وَانْتَصَرَ لَهُ."
+      ],
+      "usage_note_ar": "«الْمُحَامِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ. وَ«عَنْ» تَدْخُلُ عَلَى مَنْ يُدَافَعُ عَنْهُ، مِثْلَ «الْمُتَّهَمِ» وَ«مُوَكِّلِهِ». وَفِي الشَّاهِدِ الْفِعْلُ «يُدَافِعُ»، لَا «يَدْفَعُ».",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -4212,7 +4220,35 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دفع",
+        "https://quran.com/22/38"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "printed_headword": "دَافَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "22:38",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ]
     },
     {
       "id": "l2u14_038",

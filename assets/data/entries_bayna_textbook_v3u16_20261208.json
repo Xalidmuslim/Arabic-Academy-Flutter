@@ -2734,27 +2734,30 @@
       "id": "bayna_textbook_v3u16_027",
       "arabic": "دَانٍ",
       "meaning_ar": "قَرِيبٌ فِي الْمَكَانِ أَوِ الزَّمَانِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "قَرِيبٌ، خِلَافُ الْقَاصِي أَوِ الْبَعِيدِ."
+      ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «دَنَا يَدْنُو دُنُوًّا»، مِنَ الْجَذْرِ «د ن و»، عَلَى «فَاعِلٍ» قَبْلَ الْإِعْلَالِ.",
-        "اِسْمٌ مَنْقُوصٌ؛ مُؤَنَّثُهُ «دَانِيَةٌ»، وَمُثَنَّاهُ «دَانِيَانِ» وَ«دَانِيَيْنِ»، وَمِنْ جَمْعِهِ «دُنَاةٌ»، وَلِلْمُؤَنَّثِ «دَوَانٍ». وَيَرِدُ مَعَ «مِنْ» وَ«إِلَى»."
+        "اِسْمُ فَاعِلٍ مَنْقُوصٌ مِنْ «دَنَا يَدْنُو»، وَجَذْرُهُ «د ن و». فِي النَّكِرَةِ «دَانٍ» لِلرَّفْعِ وَالْجَرِّ، وَ«دَانِيًا» لِلنَّصْبِ. وَمَعَ «أَلْ»: «الدَّانِي». الْمُؤَنَّثُ «دَانِيَةٌ»."
       ],
       "synonyms": [
-        "قَرِيبٌ: فِي الزَّمَانِ وَالْمَكَانِ."
+        "قَرِيبٌ: فِي الْمَكَانِ أَوِ الزَّمَانِ."
       ],
       "antonyms": [
-        "بَعِيدٌ: فِي الزَّمَانِ وَالْمَكَانِ."
+        "بَعِيدٌ: فِي الْمَسَافَةِ أَوِ الزَّمَانِ.",
+        "قَاصٍ: فِي مُقَابَلَةِ الدَّانِي."
       ],
       "collocations": [
         "مَكَانٌ دَانٍ",
         "دَانٍ مِنَ الْبَيْتِ",
-        "قُطُوفٌ دَانِيَةٌ"
+        "قُطُوفٌ دَانِيَةٌ",
+        "دَانٍ مِنَ الشَّيْءِ"
       ],
       "examples_ar": [
         "الْمَنْزِلُ دَانٍ مِنَ النَّهْرِ.",
         "رَأَيْتُ غُصْنًا دَانِيًا مِنَ الْأَرْضِ."
       ],
-      "usage_note_ar": "تُحْذَفُ يَاءُ الْمَنْقُوصِ النَّكِرَةِ فِي الرَّفْعِ وَالْجَرِّ، وَتَبْقَى فِي النَّصْبِ. «دَانٍ» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«دَانِيًا» نَعْتٌ مَنْصُوبٌ بِفَتْحَةٍ ظَاهِرَةٍ، وَ«مِنَ» جَارَّةٌ فِي الْمِثَالَيْنِ. لَا يُخْلَطُ «دَانٍ» بِـ«دَنِيءٍ».",
+      "usage_note_ar": "«دَانٍ» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ الْمَحْذُوفَةِ فِي مِثَالِ الْمَنْزِلِ. وَتَثْبُتُ الْيَاءُ فِي «دَانِيًا» لِأَنَّهُ نَعْتٌ مَنْصُوبٌ فِي مِثَالِ الْغُصْنِ. «دَانٍ» مِنْ «دَنَا»، لَا مِنْ «دَانَ» بِمَعْنَى خَضَعَ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -2772,11 +2775,13 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دنو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دنو",
+        "https://quran.com/69/22",
+        "https://quran.com/69/23"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2791,7 +2796,30 @@
         "printed_headword": "دَانٍ",
         "attribution_note": "Index has the active participle; the lesson uses قَرِيب. No exact witness."
       },
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "printed_headword": "دَانٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "69:22–23",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 139,
+        "pdf_page": 143,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v3u16_041",
