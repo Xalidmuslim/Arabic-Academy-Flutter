@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print153_20261213_011",
+      "arabic": "رَحِمٌ",
+      "meaning_ar": "عُضْوٌ فِي بَطْنِ الْأُنْثَى يَتَكَوَّنُ فِيهِ الْجَنِينُ.",
+      "additional_meanings_ar": [
+        "صِلَةُ الْقُرْبَى."
+      ],
+      "grammar": [
+        "اِسْمٌ عَلَى «فَعِلٍ» مِنْ «ر ح م». يُؤَنَّثُ فِي مَعْنَى الْعُضْوِ، وَفِي مَعْنَى الْقَرَابَةِ وَرَدَ التَّذْكِيرُ وَالتَّأْنِيثُ. وَالْجَمْعُ «أَرْحَامٌ»."
+      ],
+      "synonyms": [
+        "قَرَابَةٌ: فِي مَعْنَى صِلَةِ الْقُرْبَى."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "صِلَةُ الرَّحِمِ",
+        "أُولُو الْأَرْحَامِ"
+      ],
+      "examples_ar": [
+        "هُوَ الَّذِي يُصَوِّرُكُمْ فِي الْأَرْحَامِ كَيْفَ يَشَاءُ.",
+        "وَأُولُو الْأَرْحَامِ بَعْضُهُمْ أَوْلَى بِبَعْضٍ فِي كِتَابِ اللَّهِ."
+      ],
+      "usage_note_ar": "فِي آيَةِ آلِ عِمْرَانَ «الْأَرْحَامِ» مَجْرُورَةٌ بِـ«فِي»، وَالضَّمِيرُ فِي «يُصَوِّرُكُمْ» مَفْعُولٌ بِهِ. وَفِي شَاهِدِ الْقَرَابَةِ «أُولُو» مُبْتَدَأٌ مَرْفُوعٌ بِالْوَاوِ، وَ«الْأَرْحَامِ» مُضَافٌ إِلَيْهِ؛ وَ«بَعْضُهُمْ أَوْلَى بِبَعْضٍ» جُمْلَةُ الْخَبَرِ. وَرَدَ هَذَا اللَّفْظُ فِي الْأَنْفَالِ وَالْأَحْزَابِ. لَا يُخْلَطُ «رَحِمٌ» بِالْفِعْلِ «رَحِمَ» الدَّالِّ عَلَى الرَّحْمَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رَحِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "3:6",
+          "8:75",
+          "33:6"
+        ],
+        "printed_plural": "أَرْحَامٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحم",
+        "https://quran.com/3/6",
+        "https://quran.com/8/75",
+        "https://quran.com/33/6"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page153_left_top_editorial"
+    }
+  ]
+}

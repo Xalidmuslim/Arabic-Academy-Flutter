@@ -25175,21 +25175,24 @@
     {
       "id": "l1u11_006",
       "arabic": "رِحْلَةٌ",
-      "meaning_ar": "اِنْتِقَالٌ إِلَى مَكَانٍ آخَرَ لِلسَّفَرِ أَوِ الزِّيَارَةِ.",
+      "meaning_ar": "اِنْتِقَالٌ إِلَى مَكَانٍ آخَرَ لِلسَّفَرِ أَوِ الزِّيَارَةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فِعْلَةٍ»، مِنْ «ر ح ل». الْجَمْعُ «رِحْلَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ر ح ل». وَفِي الْمَطْبُوعِ جَمْعُ الْمُؤَنَّثِ السَّالِمُ «رِحْلَاتٌ» وَجَمْعُ التَّكْسِيرِ «رِحَلٌ»."
       ],
       "collocations": [
         "رِحْلَةٌ قَصِيرَةٌ"
       ],
       "examples_ar": [
+        "خَرَجَ الْأَصْدِقَاءُ فِي رِحْلَةٍ إِلَى الْبَحْرِ.",
+        "لِإِيلَافِ قُرَيْشٍ ۝ إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ.",
         "كَانَتْ رِحْلَتُنَا جَمِيلَةً."
       ],
       "synonyms": [
-        "سَفْرَةٌ: إِذَا كَانَ الْمَقْصُودُ سَفَرَةً وَاحِدَةً."
+        "سَفْرَةٌ: إِذَا كَانَ الْمَقْصُودُ سَفْرَةً وَاحِدَةً.",
+        "نُزْهَةٌ: إِذَا كَانَ الْغَرَضُ التَّرْوِيحَ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الرِّحْلَةُ» انْتِقَالٌ لَهُ وِجْهَةٌ أَوْ غَرَضٌ. وَ«النُّزْهَةُ» تَكُونُ لِلتَّرْوِيحِ، فَلَا تُسَمَّى كُلُّ رِحْلَةٍ نُزْهَةً.",
+      "usage_note_ar": "«الْأَصْدِقَاءُ» فَاعِلٌ فِي الشَّاهِدِ الْأَوَّلِ، وَ«رِحْلَةٍ» مَجْرُورَةٌ بِـ«فِي». فِي الشَّاهِدِ الْقُرْآنِيِّ «رِحْلَةَ» مَفْعُولٌ بِهِ لِلْمَصْدَرِ «إِيلَافِهِمْ»، وَ«الشِّتَاءِ» مُضَافٌ إِلَيْهِ، وَ«الصَّيْفِ» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ «كَانَتْ رِحْلَتُنَا جَمِيلَةً» كَلِمَةُ «رِحْلَتُنَا» اسْمُ «كَانَتْ»، وَ«جَمِيلَةً» خَبَرُهَا. وَلَا تُسَمَّى كُلُّ رِحْلَةٍ نُزْهَةً؛ فَقَدْ تَكُونُ لِلتِّجَارَةِ أَوِ الْعَمَلِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
@@ -25233,7 +25236,46 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
+        "https://quran.com/106/1",
+        "https://quran.com/106/2",
+        "https://www.alhamdlilah.com/e3rab-aya-2-sora-106.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رِحْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "106:1",
+          "106:2"
+        ],
+        "printed_plurals": [
+          "رِحْلَاتٌ",
+          "رِحَلٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
