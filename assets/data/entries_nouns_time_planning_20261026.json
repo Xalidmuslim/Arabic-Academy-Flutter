@@ -148,24 +148,55 @@
     {
       "id": "editorial_time_20261026_005",
       "arabic": "دَقِيقَةٌ",
-      "meaning_ar": "وَحْدَةٌ زَمَنِيَّةٌ تَسَاوِي سِتِّينَ ثَانِيَةً.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَحْدَةٌ زَمَنِيَّةٌ تَسَاوِي سِتِّينَ ثَانِيَةً.",
+      "additional_meanings_ar": [
+        "وَحْدَةٌ مِنَ الزَّمَنِ تُسَاوِي جُزْءًا مِنْ سِتِّينَ جُزْءًا مِنَ السَّاعَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ دَقَائِقُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «د ق ق». الْمُثَنَّى «دَقِيقَتَانِ» وَ«دَقِيقَتَيْنِ»، وَالْجَمْعُ «دَقَائِقُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "دَقِيقَةُ انْتِظَارٍ"
+        "دَقِيقَةُ انْتِظَارٍ",
+        "خَمْسُ دَقَائِقَ",
+        "دَقِيقَةٌ وَاحِدَةٌ"
       ],
       "examples_ar": [
         "انْتَظَرَ الْمُرَاجِعُ خَمْسَ دَقَائِقَ."
       ],
-      "usage_note_ar": "تَرِدُ أَيْضًا بِمَعْنَى الشَّيْءِ الصَّغِيرِ أَوِ الْمُحْكَمِ.",
+      "usage_note_ar": "«خَمْسَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ فِي مِثَالِ الِانْتِظَارِ، وَ«دَقَائِقَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ. «دَقِيقَةٌ» هُنَا وَحْدَةُ زَمَنٍ، أَمَّا فِي «مَلْحُوظَةٌ دَقِيقَةٌ» فَهِيَ صِفَةٌ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دقق"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دَقِيقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_time_20261026_006",

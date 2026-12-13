@@ -939,28 +939,34 @@
     {
       "id": "l4draft01_021",
       "arabic": "دِقَّةٌ",
-      "meaning_ar": "الْقُرْبُ مِنَ الصَّوَابِ وَتَجَنُّبُ الْأَخْطَاءِ وَالزِّيَادَةِ.",
+      "meaning_ar": "الْقُرْبُ مِنَ الصَّوَابِ وَتَجَنُّبُ الْأَخْطَاءِ وَالزِّيَادَةِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «د ق ق»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» قَبْلَ إِدْغَامِ الْقَافَيْنِ، مِنْ «د ق ق». وَفِي الْإِحَالَةِ الْمَطْبُوعَةِ يُرْجَعُ إِلَى «دَقَّ يَدِقُّ دِقَّةً» فِي الصِّغَرِ."
       ],
       "collocations": [
         "دِقَّةُ الْقِيَاسِ",
         "دِقَّةُ الْفَحْصِ",
-        "دِقَّةُ الْوَصْفِ"
+        "دِقَّةُ الْوَصْفِ",
+        "دِقَّةُ الْعَمَلِ",
+        "غَايَةُ الدِّقَّةِ"
       ],
       "examples_ar": [
-        "تَحْتَاجُ التَّجْرِبَةُ إِلَى الدِّقَّةِ."
+        "كَانَ الْهِلَالُ فِي غَايَةِ الدِّقَّةِ.",
+        "تَحْتَاجُ التَّجْرِبَةُ إِلَى الدِّقَّةِ."
       ],
       "synonyms": [
-        "ضَبْطٌ: فِي سِيَاقِ الْقِيَاسِ.",
-        "عِنَايَةٌ بِالتَّفَاصِيلِ: فِي سِيَاقِ الْفَحْصِ."
+        "إِحْكَامٌ: فِي الْعَمَلِ.",
+        "صِغَرٌ: فِي حَجْمِ الشَّيْءِ."
       ],
       "antonyms": [
-        "عَدَمُ الدِّقَّةِ",
-        "تَقْرِيبٌ: مُقَابِلٌ سِيَاقِيٌّ لِلضَّبْطِ فِي الْقِيَاسِ."
+        "غِلَظٌ: فِي مُقَابَلَةِ رِقَّةِ الشَّيْءِ.",
+        "عَدَمُ الضَّبْطِ: فِي مُقَابَلَةِ دِقَّةِ الْعَمَلِ."
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "فِي «بِكُلِّ دِقَّةٍ» تَدُلُّ الدِّقَّةُ عَلَى عِنَايَةِ الْفَاحِصِ بِالتَّفَاصِيلِ، أَمَّا دِقَّةُ الْقِيَاسِ فَتَتَعَلَّقُ بِمُقَارَبَةِ النَّتِيجَةِ لِلْمِقْدَارِ الْمَقْصُودِ. وَفِي الْمِثَالِ «التَّجْرِبَةُ» فَاعِلٌ وَ«الدِّقَّةِ» مَجْرُورَةٌ بِـ«إِلَى».",
+      "additional_meanings_ar": [
+        "إِحْكَامُ الْعَمَلِ وَضَبْطُ تَفَاصِيلِهِ.",
+        "صِغَرُ الشَّيْءِ أَوْ رِقَّتُهُ."
+      ],
+      "usage_note_ar": "«الدِّقَّةِ» مَجْرُورَةٌ بِـ«إِلَى» فِي مِثَالِ التَّجْرِبَةِ، وَمُضَافٌ إِلَيْهِ فِي مِثَالِ الْهِلَالِ. «دِقَّةُ الْعَمَلِ» إِحْكَامُهُ، وَ«دِقَّةُ الشَّيْءِ» قَدْ تَكُونُ صِغَرَهُ. وَلَا تُخْلَطُ «دِقَّةٌ» بِـ«دَقَّةٍ» لِطَرْقَةٍ أَوْ نَبْضَةٍ وَاحِدَةٍ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1003,6 +1009,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دقق"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "printed_headword": "دِقَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "دَقَّ",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 142,
+        "pdf_page": 146,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

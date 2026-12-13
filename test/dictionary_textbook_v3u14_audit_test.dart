@@ -407,7 +407,7 @@ void main() {
       final precise = chapter.singleWhere(
         (w) => w.id == 'editorial_daily_food_20261025_006',
       );
-      expect(precise.additionalMeanings, contains(contains('التَّفَاصِيلَ')));
+      expect(precise.additionalMeanings, contains(contains('التَّفَاصِيلَ')));
       final dryness = chapter.singleWhere((w) => w.id == 'l2u15_022');
       expect(
         dryness.additionalMeanings,
