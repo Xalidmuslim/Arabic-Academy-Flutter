@@ -844,6 +844,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://quran.com/4/92",
                             "https://tafsir.app/lisan/خطأ",
                         ])
+                    elif entry["id"] == "ind_noun_community_20261026_097":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (135, 139))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya76.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

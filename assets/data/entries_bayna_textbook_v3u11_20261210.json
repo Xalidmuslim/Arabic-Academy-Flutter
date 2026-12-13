@@ -489,25 +489,30 @@
       "arabic": "خُلْفٌ",
       "meaning_ar": "عَدَمُ الْوَفَاءِ بِوَعْدٍ أَوْ بِمِيعَادٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «خ ل ف». يُضَافُ إِلَى الْوَعْدِ أَوِ الْمِيعَادِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «خ ل ف». يُقَالُ «خُلْفُ الْوَعْدِ» وَ«إِخْلَافُ الْوَعْدِ». وَالْخَاءُ مَضْمُومَةٌ فِي هَذَا الْمَعْنَى."
       ],
       "examples_ar": [
+        "يُضْعِفُ خُلْفُ الْوَعْدِ الثِّقَةَ بَيْنَ النَّاسِ.",
         "حَذَّرَ الْمُدَرِّبُ مِنْ خُلْفِ الْوَعْدِ."
       ],
-      "usage_note_ar": "«الْمُدَرِّبُ» فَاعِلٌ، وَ«خُلْفِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَ«خُلْفُ الْوَعْدِ» بِضَمِّ الْخَاءِ غَيْرُ «خَلْفَ الْبَيْتِ» بِفَتْحِهَا، فَالثَّانِي ظَرْفُ مَكَانٍ.",
+      "usage_note_ar": "«خُلْفُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الثِّقَةَ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ التَّحْذِيرِ جُرَّ «خُلْفِ» بِـ«مِنْ». لَا يُخْلَطُ «خُلْفٌ» بِـ«خَلْفَ» الَّذِي يَدُلُّ عَلَى الْجِهَةِ.",
       "collocations": [
         "خُلْفُ الْوَعْدِ",
-        "خُلْفُ الْمَوَاعِيدِ"
+        "خُلْفُ الْمَوَاعِيدِ",
+        "حَذَّرَ مِنْ خُلْفِ الْوَعْدِ"
       ],
       "synonyms": [
-        "إِخْلَافُ الْوَعْدِ"
+        "إِخْلَافُ الْوَعْدِ: فِي عَدَمِ الْوَفَاءِ."
       ],
       "antonyms": [
-        "الْوَفَاءُ بِالْوَعْدِ"
+        "الْوَفَاءُ بِالْوَعْدِ: فِي هَذَا السِّيَاقِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَدَمُ الْوَفَاءِ بِالْوَعْدِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -546,7 +551,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خُلْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v3u11_018",

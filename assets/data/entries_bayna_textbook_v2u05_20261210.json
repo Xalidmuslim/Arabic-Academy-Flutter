@@ -1081,13 +1081,15 @@
       "arabic": "خِلَالَ",
       "meaning_ar": "فِي مُدَّةِ شَيْءٍ، أَوْ فِي الْوَقْتِ الَّذِي يَحْدُثُ فِيهِ.",
       "additional_meanings_ar": [
+        "فِي مُدَّةِ شَيْءٍ، أَوْ فِي مَكَانٍ يَقَعُ بَيْنَ أَشْيَاءَ.",
         "مِنْ خِلَالِ شَيْءٍ: بِوَاسِطَتِهِ أَوْ عَنْ طَرِيقِهِ."
       ],
       "grammar": [
-        "يَرِدُ ظَرْفَ زَمَانٍ مَنْصُوبًا مُضَافًا، نَحْوُ «خِلَالَ الدِّرَاسَةِ». وَإِذَا سَبَقَتْهُ «مِنْ» جُرَّ: «مِنْ خِلَالِ الدِّرَاسَةِ». مَادَّتُهُ «خ ل ل»."
+        "ظَرْفُ زَمَانٍ أَوْ مَكَانٍ عَلَى «فِعَالٍ»، مَنْصُوبٌ فِي الِاسْتِعْمَالِ الظَّرْفِيِّ وَهُوَ مُضَافٌ. وَيُجَرُّ فِي «مِنْ خِلَالِ»."
       ],
       "synonyms": [
-        "أَثْنَاءَ: فِي الدَّلَالَةِ عَلَى الزَّمَنِ."
+        "أَثْنَاءَ: فِي الزَّمَانِ.",
+        "بَيْنَ: فِي الْمَكَانِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -1096,10 +1098,11 @@
         "مِنْ خِلَالِ التَّجْرِبَةِ"
       ],
       "examples_ar": [
+        "مَشَيْنَا خِلَالَ الْحَدِيقَةِ.",
         "تَعَلَّمْتُ مَهَارَاتٍ جَدِيدَةً خِلَالَ الدِّرَاسَةِ.",
         "فَهِمَ الطَّالِبُ الْقَاعِدَةَ مِنْ خِلَالِ التَّجْرِبَةِ."
       ],
-      "usage_note_ar": "«خِلَالَ الدَّرْسِ» تُبَيِّنُ الزَّمَنَ، وَ«مِنْ خِلَالِ التَّجْرِبَةِ» قَدْ تُبَيِّنُ الْوَسِيلَةَ. فَلَا تُسْتَبْدَلُ «أَثْنَاءَ» بِالتَّرْكِيبِ الثَّانِي إِذَا كَانَ الْمُرَادُ الْوَسِيلَةَ.",
+      "usage_note_ar": "«خِلَالَ» مَنْصُوبٌ فِي مِثَالِ الْحَدِيقَةِ وَفِي مِثَالِ الدِّرَاسَةِ. وَفِي «مِنْ خِلَالِ التَّجْرِبَةِ» يُجَرُّ بِـ«مِنْ»، وَ«التَّجْرِبَةِ» مُضَافٌ إِلَيْهِ. هَذَا الْوَجْهُ الثَّانِي مِنَ الْعُنْوَانِ الْمَطْبُوعِ «خِلَالٌ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1135,9 +1138,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلل",
+        "https://quran.com/17/5"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خِلَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "17:5",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "printed_inflected_editorial_form": "خِلَالَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u05_033",

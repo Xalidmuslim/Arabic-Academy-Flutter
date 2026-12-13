@@ -1610,26 +1610,29 @@
       "arabic": "خَلَعَ",
       "meaning_ar": "نَزَعَ مَلْبَسًا أَوْ حِذَاءً عَنْ جِسْمِهِ بَعْدَ أَنْ كَانَ يَلْبَسُهُ.",
       "additional_meanings_ar": [
+        "أَزَالَ الشَّيْءَ أَوْ نَزَعَهُ مِنْ مَوْضِعِهِ، وَمِنْهُ نَزْعُ اللِّبَاسِ.",
         "أَزَالَ شَخْصًا مِنْ مَنْصِبٍ أَوْ وِلَايَةٍ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «خ ل ع» عَلَى وَزْنِ «فَعَلَ يَفْعَلُ»: خَلَعَ، يَخْلَعُ، خَلْعٌ، اِخْلَعْ.",
-        "اِسْمُ الْفَاعِلِ «خَالِعٌ»، وَاسْمُ الْمَفْعُولِ «مَخْلُوعٌ»."
+        "فِعْلٌ مُتَعَدٍّ ثُلَاثِيٌّ مِنْ «خ ل ع»: الْمُضَارِعُ «يَخْلَعُ»، وَالْأَمْرُ «اِخْلَعْ»، وَالْمَصْدَرُ «خَلْعٌ»، وَ«خَالِعٌ» وَ«مَخْلُوعٌ»."
       ],
       "collocations": [
-        "خَلَعَ الْمِعْطَفَ"
+        "خَلَعَ الْمِعْطَفَ",
+        "خَلَعَ الْحِذَاءَ",
+        "خَلَعَ الْمِسْمَارَ"
       ],
       "examples_ar": [
+        "خَلَعَ النَّجَّارُ الْمِسْمَارَ مِنَ اللَّوْحِ.",
         "خَلَعَ حِذَاءَهُ عِنْدَ الْبَابِ."
       ],
-      "usage_note_ar": "يَسْتَعْمِلُ الْفِعْلَ أَيْضًا مَعَ خَلْعِ شَخْصٍ مِنْ مَنْصِبِهِ.",
+      "usage_note_ar": "«الْمِسْمَارَ» مَفْعُولٌ بِهِ، وَ«حِذَاءَهُ» مَفْعُولٌ بِهِ فِي مِثَالِ الْبَابِ. وَفِي شَاهِدِ سُورَةِ طٰهٰ «نَعْلَيْكَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ، وَحُذِفَتْ نُونُ التَّثْنِيَةِ لِلْإِضَافَةِ.",
       "synonyms": [
-        "نَزَعَ: فِي مَعْنَى خَلْعِ اللِّبَاسِ.",
-        "عَزَلَ: فِي مَعْنَى إِزَالَةِ شَخْصٍ مِنْ مَنْصِبِهِ."
+        "نَزَعَ: فِي اللِّبَاسِ وَالشَّيْءِ الْمُثَبَّتِ.",
+        "أَزَالَ: أَعَمُّ فِي التَّنْحِيَةِ مِنَ الْمَوْضِعِ."
       ],
       "antonyms": [
-        "لَبِسَ: فِي سِيَاقِ اللِّبَاسِ.",
-        "وَلَّى: فِي مُقَابَلَةِ الْعَزْلِ بِالتَّوْلِيَةِ."
+        "لَبِسَ: فِي اللِّبَاسِ.",
+        "أَثْبَتَ: فِي مُقَابَلَةِ نَزْعِ شَيْءٍ مُثَبَّتٍ."
       ],
       "book_references": [
         {
@@ -1651,10 +1654,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلع",
+        "https://quran.com/20/12"
       ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خَلَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "20:12",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_060",

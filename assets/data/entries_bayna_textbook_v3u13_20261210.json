@@ -1150,26 +1150,33 @@
       "arabic": "خَلَقَ",
       "meaning_ar": "أَوْجَدَ الشَّيْءَ وَأَنْشَأَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعُلُ» مِنْ «خ ل ق». الْمُضَارِعُ «يَخْلُقُ»، وَالْمَصْدَرُ «خَلْقٌ»، وَالْأَمْرُ «اُخْلُقْ» فِي التَّصْرِيفِ، وَاسْمُ الْفَاعِلِ «خَالِقٌ»، وَاسْمُ الْمَفْعُولِ «مَخْلُوقٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «خ ل ق»: الْمُضَارِعُ «يَخْلُقُ»، وَالْأَمْرُ الصَّرْفِيُّ «اُخْلُقْ»، وَالْمَصْدَرُ «خَلْقٌ»، وَاسْمُ الْفَاعِلِ «خَالِقٌ»، وَاسْمُ الْمَفْعُولِ «مَخْلُوقٌ»."
       ],
       "examples_ar": [
+        "خَلَقَ اللَّهُ السَّمَاوَاتِ وَالْأَرْضَ.",
         "خَلَقَ اللَّهُ الْإِنْسَانَ."
       ],
-      "usage_note_ar": "«اللَّهُ» فَاعِلٌ، وَ«الْإِنْسَانَ» مَفْعُولٌ بِهِ. وَ«خَلْقٌ» بِفَتْحِ الْخَاءِ مَصْدَرٌ، أَمَّا «خُلُقٌ» بِضَمِّهَا فَيُرَادُ بِهِ السَّجِيَّةُ.",
+      "usage_note_ar": "«السَّمَاوَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَ«الْأَرْضَ» مَعْطُوفٌ عَلَيْهِ. وَ«الْإِنْسَانَ» مَفْعُولٌ بِهِ فِي مِثَالِهِ. وَفِي «هَذَا خَلْقُ اللَّهِ» يَرِدُ الْمَصْدَرُ «خَلْقُ»، لَا الْفِعْلُ.",
       "collocations": [
         "خَلَقَ اللَّهُ الْكَوْنَ",
-        "خَلَقَ الْإِنْسَانَ"
+        "خَلَقَ الْإِنْسَانَ",
+        "خَلَقَ اللَّهُ الْإِنْسَانَ",
+        "مَا خَلَقَ اللَّهُ"
       ],
       "synonyms": [
-        "أَوْجَدَ",
-        "أَنْشَأَ: فِي الْإِيجَادِ."
+        "أَوْجَدَ: فِي مَعْنَى الْإِنْشَاءِ.",
+        "أَبْدَعَ: فِي مَعْنَى الْإِحْدَاثِ، لَا فِي كُلِّ اسْتِعْمَالَاتِهِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "أَفْنَى: مُقَابِلٌ سِيَاقِيٌّ لِلْإِيجَادِ لَا لِكُلِّ مَعْنًى."
+      ],
       "additional_meanings_ar": [
+        "أَوْجَدَ وَأَنْشَأَ وَأَبْدَعَ.",
         "قَدَّرَ الشَّيْءَ، وَمِنْهُ تَقْدِيرُ الْأَدِيمِ قَبْلَ قَطْعِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1223,9 +1230,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلق",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
+        "https://quran.com/13/16",
+        "https://quran.com/31/11",
+        "https://quran.com/3/47"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خَلَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "13:16; 31:11; 3:47",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v3u13_034",

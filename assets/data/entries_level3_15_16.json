@@ -838,20 +838,28 @@
     {
       "id": "l3u15_016",
       "arabic": "خُلُقٌ",
-      "meaning_ar": "صِفَةٌ فِي الْإِنْسَانِ تَظْهَرُ فِي تَصَرُّفَاتِهِ.",
+      "meaning_ar": "صِفَةٌ فِي الْإِنْسَانِ تَظْهَرُ فِي تَصَرُّفَاتِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَخْلَاقٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعُلٍ» مِنْ «خ ل ق». الْمُثَنَّى «خُلُقَانِ» وَ«خُلُقَيْنِ»، وَالْجَمْعُ «أَخْلَاقٌ»."
       ],
       "collocations": [
-        "خُلُقٌ حَسَنٌ"
+        "خُلُقٌ حَسَنٌ",
+        "حُسْنُ الْخُلُقِ",
+        "أَخْلَاقٌ مَحْمُودَةٌ"
       ],
       "examples_ar": [
-        "الصِّدْقُ خُلُقٌ مَحْمُودٌ."
+        "يَعْرِفُ النَّاسُ خُلُقَهُ مِنْ مُعَامَلَتِهِ لَهُمْ.",
+        "الصِّدْقُ خُلُقٌ مَحْمُودٌ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَجِيَّةٌ: فِيمَا رَسَخَ مِنْ صِفَاتِ النَّفْسِ.",
+        "طَبْعٌ: مُقَارِبٌ فِي الصِّفَاتِ الرَّاسِخَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "صِفَةٌ رَاسِخَةٌ تَظْهَرُ فِي سُلُوكِ الْإِنْسَانِ وَتُوصَفُ بِحُسْنٍ أَوْ قُبْحٍ."
+      ],
+      "usage_note_ar": "«خُلُقَهُ» مَفْعُولٌ بِهِ، وَ«خُلُقٌ» خَبَرٌ فِي مِثَالِ الصِّدْقِ. وَ«خُلُقٍ» مَجْرُورٌ فِي شَاهِدِ سُورَةِ الْقَلَمِ. ضَمُّ الْخَاءِ وَاللَّامِ يُمَيِّزُهُ مِنْ «خَلْقٍ» مَصْدَرِ الْإِيجَادِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -893,7 +901,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلق",
+        "https://quran.com/68/4"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خُلُقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "68:4",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -439,24 +439,26 @@
       "arabic": "خِلَافَةٌ",
       "meaning_ar": "قِيَامُ شَخْصٍ مَقَامَ غَيْرِهِ وَتَوَلِّيهِ مَا كَانَ يَتَوَلَّاهُ.",
       "additional_meanings_ar": [
+        "رِئَاسَةُ الْمُسْلِمِينَ أَوْ إِمَامَتُهُمْ فِي السِّيَاقِ التَّارِيخِيِّ.",
         "نِظَامٌ تَارِيخِيٌّ لِلْحُكْمِ يَتَوَلَّاهُ خَلِيفَةٌ، أَوْ الْفَتْرَةُ الَّتِي يَتَوَلَّى فِيهَا الْخَلِيفَةُ الْحُكْمَ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «خ ل ف». وَهُوَ مِنْ مَصَادِرِ «خَلَفَ». وَ«خُلَفَاءُ» جَمْعُ «خَلِيفَةٍ»، لَا جَمْعُ «خِلَافَةٍ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «خ ل ف»، وَهُوَ مَصْدَرُ «خَلَفَ» فِي الْقِيَامِ مَقَامَ الْغَيْرِ. وَ«الْخَلِيفَةُ» اسْمُ مَنْ تَوَلَّى هَذَا الْمَنْصِبَ."
       ],
       "synonyms": [
-        "نِيَابَةٌ: فِي الْقِيَامِ مَقَامَ غَيْرِهِ.",
-        "إِمَامَةٌ كُبْرَى: فِي الِاصْطِلَاحِ السِّيَاسِيِّ التَّارِيخِيِّ."
+        "إِمَامَةٌ: مُقَارِبٌ فِي السِّيَاقِ التَّارِيخِيِّ، وَلَيْسَ مُطَابِقًا فِي جَمِيعِ اسْتِعْمَالَاتِهِ."
       ],
       "antonyms": [],
       "collocations": [
         "تَوَلَّى الْخِلَافَةَ",
-        "فِي زَمَنِ الْخِلَافَةِ"
+        "فِي زَمَنِ الْخِلَافَةِ",
+        "تَارِيخُ الْخِلَافَةِ"
       ],
       "examples_ar": [
+        "بَدَأَتِ الْخِلَافَةُ بِأَبِي بَكْرٍ الصِّدِّيقِ.",
         "دَرَسَ الطَّالِبُ تَارِيخَ الْخِلَافَةِ."
       ],
-      "usage_note_ar": "«خِلَافَةٌ» غَيْرُ «خِلَافٍ» بِمَعْنَى عَدَمِ الِاتِّفَاقِ. وَفِي الْمِثَالِ «تَارِيخَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْخِلَافَةِ». لَا يُعَدُّ اسْمُ نِظَامٍ آخَرَ ضِدًّا لِهَذَا الْمُصْطَلَحِ.",
+      "usage_note_ar": "«الْخِلَافَةُ» فَاعِلٌ فِي مِثَالِ بَدْءِ الْخِلَافَةِ، وَ«الصِّدِّيقِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الدِّرَاسَةِ «تَارِيخَ» مَفْعُولٌ بِهِ وَ«الْخِلَافَةِ» مُضَافٌ إِلَيْهِ. لَا تُخْلَطُ «خِلَافَةٌ» بِـ«خِلَافٍ» بِمَعْنَى النِّزَاعِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -488,12 +490,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الخِلَافَةُ?exact_search=true",
-        "https://sina.birzeit.edu/qabas/lemma/2021852900"
+        "https://sina.birzeit.edu/qabas/lemma/2021852900",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خِلَافَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      }
     },
     {
       "id": "bayna_textbook_v4u13_022",

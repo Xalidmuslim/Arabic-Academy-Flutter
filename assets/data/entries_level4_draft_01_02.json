@@ -1475,27 +1475,31 @@
     {
       "id": "l4draft01_032",
       "arabic": "خُلَاصَةٌ",
-      "meaning_ar": "عَرْضٌ قَصِيرٌ يَجْمَعُ أَهَمَّ نَتَائِجِ كَلَامٍ أَوْ دِرَاسَةٍ.",
+      "meaning_ar": "عَرْضٌ قَصِيرٌ يَجْمَعُ أَهَمَّ نَتَائِجِ كَلَامٍ أَوْ دِرَاسَةٍ.",
       "grammar": [
         "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعَالَةٍ» مِنْ «خ ل ص». الْمُثَنَّى «خُلَاصَتَانِ» وَ«خُلَاصَتَيْنِ»، وَالْجَمْعُ «خُلَاصَاتٌ»."
       ],
       "collocations": [
-        "خُلَاصَةُ الْبَحْثِ"
+        "خُلَاصَةُ الْبَحْثِ",
+        "خُلَاصَةُ الدَّرْسِ",
+        "كَتَبَ خُلَاصَةً"
       ],
       "examples_ar": [
-        "كَتَبَتِ الطَّالِبَةُ خُلَاصَةً وَاضِحَةً."
+        "كَتَبَ الطَّالِبُ خُلَاصَةَ الدَّرْسِ.",
+        "كَتَبَتِ الطَّالِبَةُ خُلَاصَةً وَاضِحَةً."
       ],
       "synonyms": [
-        "مُلَخَّصٌ: فِي إِيجَازِ الْكَلَامِ.",
-        "مُسْتَخْلَصٌ: فِي دَلَالَةِ الْمَادَّةِ."
+        "مُوجَزٌ: فِي عَرْضِ أَهَمِّ الْمَعَانِي.",
+        "مُلَخَّصٌ: فِي اخْتِصَارِ نَصٍّ."
       ],
       "antonyms": [
-        "تَفْصِيلٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْخُلَاصَةِ فِي عَرْضِ الْكَلَامِ."
+        "النَّصُّ الْكَامِلُ: مُقَابِلٌ سِيَاقِيٌّ لِمُلَخَّصِهِ."
       ],
       "additional_meanings_ar": [
+        "مُوجَزٌ يَجْمَعُ أَهَمَّ مَا وَرَدَ فِي كَلَامٍ أَوْ دَرْسٍ.",
         "مَا اسْتُخْلِصَ مِنْ شَيْءٍ، كَخُلَاصَةِ النَّبَاتِ."
       ],
-      "usage_note_ar": "«الْخُلَاصَةُ» فِي الدَّرْسِ مُبْتَدَأٌ، وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنَّ الْأَصْحَابَ خَمْسَةٌ» خَبَرُهُ. وَفِي مِثَالِ الْبِطَاقَةِ «خُلَاصَةً» مَفْعُولٌ بِهِ، وَ«وَاضِحَةً» نَعْتٌ. لَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لِخُلَاصَةِ النَّبَاتِ.",
+      "usage_note_ar": "«خُلَاصَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الدَّرْسِ». وَفِي مِثَالِ الطَّالِبَةِ «خُلَاصَةً» مَفْعُولٌ بِهِ، وَ«وَاضِحَةً» نَعْتٌ مَنْصُوبٌ. الْخُلَاصَةُ تَحْفَظُ أَهَمَّ الْمَعَانِي، وَلَا تَسْتَوْعِبُ كُلَّ التَّفَاصِيلِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1538,6 +1542,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلص"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "printed_headword": "خُلَاصَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 135,
+        "pdf_page": 139,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
