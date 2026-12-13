@@ -3603,24 +3603,60 @@
     {
       "id": "editorial_verbs_nature_20261025_094",
       "arabic": "حَجَبَ",
-      "meaning_ar": "مَنَعَ الضَّوْءَ أَوِ الرُّؤْيَةَ مِنَ الْوُصُولِ إِلَى مَوْضِعٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَتَرَ شَيْئًا أَوْ مَنَعَ الضَّوْءَ أَوِ الرُّؤْيَةَ مِنَ الْوُصُولِ إِلَى مَوْضِعٍ.",
+      "additional_meanings_ar": [
+        "مَنَعَ شَخْصًا مِنَ الدُّخُولِ أَوِ الْوُصُولِ إِلَى شَيْءٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْجُبُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ح ج ب». الْمَاضِي «حَجَبَ»، وَالْمُضَارِعُ «يَحْجُبُ»، وَالْمَصْدَرُ «حَجْبٌ»، وَالْأَمْرُ «احْجُبْ». وَاسْمُ الْفَاعِلِ «حَاجِبٌ»، وَاسْمُ الْمَفْعُولِ «مَحْجُوبٌ». يَتَعَدَّى، وَيَرِدُ مَعَ «عَنْ» أَوْ «مِنْ» بِحَسَبِ الْمَعْنَى."
       ],
       "collocations": [
-        "حَجَبَ الضَّوْءَ"
+        "حَجَبَ الضَّوْءَ"
       ],
       "examples_ar": [
-        "حَجَبَتِ السِّتَارَةُ ضَوْءَ الشَّمْسِ."
+        "حَجَبَتِ السُّحُبُ الشَّمْسَ.",
+        "حَجَبَ الْجِدَارُ الرُّؤْيَةَ عَنِ الْمَارَّةِ.",
+        "حَجَبَتِ السِّتَارَةُ ضَوْءَ الشَّمْسِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِمَنْعِ الْوُصُولِ إِلَى شَيْءٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الرُّؤْيَةَ» مَفْعُولٌ بِهِ، وَكَذَلِكَ «ضَوْءَ» فِي مِثَالِ السِّتَارَةِ. وَفِي «حَجَبَتِ السُّحُبُ» جَاءَ الْفِعْلُ مُؤَنَّثًا وَفَاعِلُهُ جَمْعٌ لِغَيْرِ الْعَاقِلِ. الْحَجْبُ عَنِ الرُّؤْيَةِ غَيْرُ مَنْعِ الشَّخْصِ مِنَ الدُّخُولِ.",
+      "synonyms": [
+        "سَتَرَ: فِي مَنْعِ الرُّؤْيَةِ.",
+        "مَنَعَ: فِي صَرْفِ شَخْصٍ عَنِ الدُّخُولِ."
+      ],
+      "antonyms": [
+        "كَشَفَ: فِي إِظْهَارِ مَا سُتِرَ.",
+        "سَمَحَ لَهُ بِالدُّخُولِ: فِي مُقَابَلَةِ الْمَنْعِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجب"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حَجَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_nature_20261025_095",

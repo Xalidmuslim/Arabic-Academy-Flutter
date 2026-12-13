@@ -258,20 +258,24 @@
       "arabic": "حَجَرٌ",
       "meaning_ar": "قِطْعَةٌ صُلْبَةٌ مِنَ الصَّخْرِ.",
       "grammar": [
-        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ح ج ر». جَمْعُهُ «أَحْجَارٌ» وَ«حِجَارَةٌ»، وَمُثَنَّاهُ «حَجَرَانِ» وَ«حَجَرَيْنِ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ح ج ر». مُثَنَّاهُ «حَجَرَانِ»، وَمِنْ جُمُوعِهِ «أَحْجَارٌ» وَ«حِجَارٌ» وَ«حِجَارَةٌ»."
       ],
       "synonyms": [
-        "قِطْعَةٌ مِنَ الصَّخْرِ: تَفْسِيرٌ لِلْمَعْنَى الْحِسِّيِّ."
+        "قِطْعَةُ صَخْرٍ: فِي الدَّلَالَةِ عَلَى جُزْءٍ مُنْفَصِلٍ."
       ],
       "antonyms": [],
       "collocations": [
         "حَجَرُ الرَّحَى",
-        "حَجَرُ الْبِنَاءِ"
+        "حَجَرُ الْبِنَاءِ",
+        "حَجَرٌ صُلْبٌ"
       ],
       "examples_ar": [
+        "قَذَفَهُ بِالْحَجَرِ.",
+        "فَقُلْنَا اضْرِبْ بِعَصَاكَ الْحَجَرَ",
+        "وَضَعَ الْبَنَّاءُ حَجَرًا فِي الْجِدَارِ.",
         "رَأَيْتُ حَجَرَ الرَّحَى فِي الطَّاحُونَةِ الْقَدِيمَةِ."
       ],
-      "usage_note_ar": "«حَجَرَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الرَّحَى»، وَ«الْقَدِيمَةِ» نَعْتٌ لِـ«الطَّاحُونَةِ». «حَجَرٌ» بِفَتْحِ الْجِيمِ غَيْرُ «حَجْرٍ» بِسُكُونِهَا فِي مَعْنَى الْمَنْعِ. وَلَا ضِدَّ لَفْظِيًّا لِاسْمِ الْحَجَرِ.",
+      "usage_note_ar": "«حَجَرًا» مَفْعُولٌ بِهِ، وَكَذَلِكَ «الْحَجَرَ» فِي الشَّاهِدِ الْقُرْآنِيِّ. وَ«حَجَرَ» فِي مِثَالِ الرَّحَى مَفْعُولٌ بِهِ مُضَافٌ. الْفَتْحَةُ الْأَخِيرَةُ فِي «ضَرَبَ الْحَجَرَ» إِعْرَابٌ، وَلَا تَجْعَلُ الِاسْمَ فِعْلًا كَـ«حَجَرَ عَلَيْهِ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -308,12 +312,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجر",
+        "https://quran.com/2/60"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حَجَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:60"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_023",

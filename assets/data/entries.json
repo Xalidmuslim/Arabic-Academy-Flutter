@@ -28655,20 +28655,28 @@
     {
       "id": "l1u14_001",
       "arabic": "حَجٌّ",
-      "meaning_ar": "عِبَادَةٌ يَذْهَبُ الْمُسْلِمُ لِأَدَائِهَا إِلَى مَكَّةَ فِي أَوْقَاتٍ مُحَدَّدَةٍ وَبِأَعْمَالٍ مَعْلُومَةٍ.",
+      "meaning_ar": "عِبَادَةٌ يَذْهَبُ الْمُسْلِمُ لِأَدَائِهَا إِلَى مَكَّةَ فِي أَوْقَاتٍ مُحَدَّدَةٍ وَبِأَعْمَالٍ مَعْلُومَةٍ، وَهِيَ الرُّكْنُ الْخَامِسُ مِنْ أَرْكَانِ الْإِسْلَامِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «حَجَّ يَحُجُّ»، وَالْجَذْرُ «ح ج ج». وَهُوَ اسْمٌ لِعِبَادَةٍ مَعْلُومَةٍ فِي الِاسْتِعْمَالِ الشَّرْعِيِّ."
       ],
       "collocations": [
-        "أَدَاءُ الْحَجِّ"
+        "أَدَاءُ الْحَجِّ",
+        "مَنَاسِكُ الْحَجِّ",
+        "مَوْسِمُ الْحَجِّ"
       ],
       "examples_ar": [
-        "يُرِيدُ وَالِدِي أَنْ يَحُجَّ."
+        "الْحَجُّ أَشْهُرٌ مَعْلُومَاتٌ",
+        "يَسْتَعِدُّ النَّاسُ لِلْحَجِّ.",
+        "يُرِيدُ وَالِدِي أَنْ يَحُجَّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَصْدٌ: فِي الِاسْتِعْمَالِ اللُّغَوِيِّ، لَا فِي الدَّلَالَةِ عَلَى الْعِبَادَةِ بِخُصُوصِهَا."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحَجِّ» اسْمٌ مَجْرُورٌ بِاللَّامِ. وَفِي الشَّاهِدِ «الْحَجُّ» مُبْتَدَأٌ، وَ«أَشْهُرٌ» خَبَرٌ عَلَى أَحَدِ وُجُوهِ التَّقْدِيرِ، وَ«مَعْلُومَاتٌ» نَعْتٌ. وَفِي الْمِثَالِ الْآخَرِ «يَحُجَّ» مَنْصُوبٌ بِـ«أَنْ». الْعُمْرَةُ نُسُكٌ آخَرُ، لَا ضِدُّ الْحَجِّ.",
+      "additional_meanings_ar": [
+        "الْقَصْدُ وَالتَّوَجُّهُ إِلَى مَكَانٍ أَوْ شَخْصٍ فِي الِاسْتِعْمَالِ اللُّغَوِيِّ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -28699,7 +28707,36 @@
           "order_note": "curated holiday and summer vacation glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجج",
+        "https://quran.com/2/197"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حَجٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَجَّ",
+        "quran_reference": "2:197"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u14_002",

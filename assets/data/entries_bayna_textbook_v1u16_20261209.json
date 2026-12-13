@@ -405,13 +405,15 @@
       "id": "bayna_textbook_v1u16_013",
       "arabic": "حَجَّ",
       "meaning_ar": "قَصَدَ بَيْتَ اللَّهِ الْحَرَامَ لِأَدَاءِ مَنَاسِكِ الْحَجِّ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "قَصَدَ مَكَانًا أَوْ شَخْصًا فِي الِاسْتِعْمَالِ اللُّغَوِيِّ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ح ج ج»؛ الْمَاضِي حَجَّ، وَالْمُضَارِعُ يَحُجُّ، وَالْمَصْدَرُ حَجٌّ، وَالْأَمْرُ حُجَّ أَوِ احْجُجْ. وَاسْمُ الْفَاعِلِ حَاجٌّ.",
-        "يُقَالُ «حَجَّ» دُونَ مَفْعُولٍ مُصَرَّحٍ بِهِ، وَ«حَجَّ الْبَيْتَ» بِالنَّصْبِ، وَ«حَجَّ إِلَى الْبَيْتِ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ح ج ج»: حَجَّ يَحُجُّ حَجًّا. أَمْرُهُ «حُجَّ»، وَاسْمُ الْفَاعِلِ «حَاجٌّ». يَرِدُ مُتَعَدِّيًا فِي «حَجَّ الْبَيْتَ» وَيُسْتَعْمَلُ دُونَ ذِكْرِ الْمَفْعُولِ."
       ],
       "synonyms": [
-        "أَدَّى الْحَجَّ: فِي مَعْنَى أَدَاءِ الْمَنَاسِكِ."
+        "قَصَدَ: فِي أَصْلِ الْمَعْنَى اللُّغَوِيِّ.",
+        "أَدَّى الْحَجَّ: فِي مَعْنَى النُّسُكِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -419,10 +421,12 @@
         "يَحُجُّ هَذَا الْعَامَ"
       ],
       "examples_ar": [
+        "فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا",
+        "حَجَّ الرَّجُلُ مَعَ أُسْرَتِهِ.",
         "حَجَّ أَبِي مَعَ أَخِيهِ.",
         "يُرِيدُ خَالِدٌ أَنْ يَحُجَّ هَذَا الْعَامَ."
       ],
-      "usage_note_ar": "«حَجَّ» فِعْلٌ وَ«حَجٌّ» مَصْدَرُهُ. وَالْعُمْرَةُ نُسُكٌ آخَرُ، فَلَا يُجْعَلُ «اعْتَمَرَ» مُرَادِفًا لِـ«حَجَّ».",
+      "usage_note_ar": "«الرَّجُلُ» فَاعِلٌ، وَ«الْبَيْتَ» مَفْعُولٌ بِهِ فِي الشَّاهِدِ. وَ«يَحُجَّ» فِي مِثَالِ خَالِدٍ مَنْصُوبٌ بِـ«أَنْ». وَإِذَا اتَّصَلَتْ تَاءُ الْفَاعِلِ فُكَّ الْإِدْغَامُ، نَحْوَ «حَجَجْتُ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -460,9 +464,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجج",
         "https://islamweb.net/ar/library/content/122/1626/حجج",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217",
+        "https://quran.com/2/158"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حَجَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:158"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_014",

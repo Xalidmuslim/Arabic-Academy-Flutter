@@ -488,10 +488,10 @@
       "arabic": "حُجَّاجٌ",
       "meaning_ar": "أَشْخَاصٌ يَقْصِدُونَ بَيْتَ اللَّهِ الْحَرَامَ لِأَدَاءِ مَنَاسِكِ الْحَجِّ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَّالٍ» مِنْ «ح ج ج». مُفْرَدُهُ «حَاجٌّ»، وَمُؤَنَّثُ الْمُفْرَدِ «حَاجَّةٌ». وَمِنْ جُمُوعِ «حَاجٍّ» أَيْضًا «حَجِيجٌ»، وَمِنْ جُمُوعِ «حَاجَّةٍ» «حَوَاجُّ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَّالٍ» مِنْ «ح ج ج». مُفْرَدُهُ «حَاجٌّ»، وَمُؤَنَّثُ الْمُفْرَدِ «حَاجَّةٌ». وَمِنْ جَمْعِ «حَاجٍّ» أَيْضًا «حَجِيجٌ»."
       ],
       "synonyms": [
-        "حَجِيجٌ: جَمْعٌ آخَرُ بِالْمَعْنَى نَفْسِهِ."
+        "حَجِيجٌ: جَمْعٌ آخَرُ لِمَنْ يُؤَدُّونَ الْحَجَّ."
       ],
       "antonyms": [],
       "collocations": [
@@ -499,10 +499,11 @@
         "خِدْمَةُ الْحُجَّاجِ"
       ],
       "examples_ar": [
+        "عَادَ الْحُجَّاجُ بَعْدَ إِتْمَامِ مَنَاسِكِهِمْ.",
         "وَصَلَ الْحُجَّاجُ إِلَى مَكَّةَ.",
         "تُسَاعِدُ الْفِرَقُ الْحُجَّاجَ فِي تَنْظِيمِ رِحْلَتِهِمْ."
       ],
-      "usage_note_ar": "«الْحُجَّاجُ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«الْحُجَّاجَ» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي الثَّانِي. «الْمُعْتَمِرُونَ» يُؤَدُّونَ الْعُمْرَةَ، فَلَا يُجْعَلُ اللَّفْظَانِ مُتَرَادِفَيْنِ. وَ«الْحِجَاجُ» لَفْظٌ آخَرُ بِكَسْرِ الْحَاءِ وَمِنْ غَيْرِ تَشْدِيدِ الْجِيمِ.",
+      "usage_note_ar": "«الْحُجَّاجُ» فَاعِلٌ فِي مِثَالَيِ الْعَوْدَةِ وَالْوُصُولِ، وَ«الْحُجَّاجَ» مَفْعُولٌ بِهِ فِي مِثَالِ مُسَاعَدَةِ الْفِرَقِ. «حُجَّاجٌ» جَمْعُ الْحَاجِّ، أَمَّا «حُجَجٌ» فَجَمْعُ «حُجَّةٍ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -543,9 +544,30 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حُجَّاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَاجٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_020",

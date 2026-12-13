@@ -177,28 +177,33 @@
     {
       "id": "bayna_textbook_v3u03_020",
       "arabic": "حِجَابٌ",
-      "meaning_ar": "مَا يَحْجُبُ الرُّؤْيَةَ أَوْ يَسْتُرُ شَيْئًا مِنْ شَيْءٍ.",
+      "meaning_ar": "مَا يَحْجُبُ الرُّؤْيَةَ أَوْ يَسْتُرُ شَيْئًا مِنْ شَيْءٍ، كَالسِّتَارِ الْفَاصِلِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ح ج ب»، وَمُثَنَّاهُ «حِجَابَانِ»، وَمِنْ جُمُوعِهِ «حُجُبٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ح ج ب». جَمْعُهُ «حُجُبٌ»."
       ],
       "examples_ar": [
+        "وَإِذَا سَأَلْتُمُوهُنَّ مَتَاعًا فَاسْأَلُوهُنَّ مِنْ وَرَاءِ حِجَابٍ",
+        "وُضِعَ حِجَابٌ بَيْنَ الْغُرْفَتَيْنِ.",
         "حَجَبَتِ السِّتَارَةُ الضَّوْءَ فَكَانَتْ حِجَابًا."
       ],
-      "usage_note_ar": "«الضَّوْءَ» مَفْعُولٌ بِهِ، وَ«حِجَابًا» خَبَرُ «كَانَ» مَنْصُوبٌ. وَفِي سِيَاقِ اللِّبَاسِ يُفْهَمُ الْمُرَادُ مِنَ السِّيَاقِ، فَلَا يُسَاوَى دَائِمًا بِالنِّقَابِ.",
+      "usage_note_ar": "«حِجَابٌ» نَائِبُ فَاعِلٍ، وَ«حِجَابٍ» فِي الْآيَةِ مُضَافٌ إِلَيْهِ بَعْدَ «وَرَاءِ». وَ«حِجَابًا» خَبَرُ «كَانَتْ» فِي مِثَالِ السِّتَارَةِ. سِيَاقُ الْآيَةِ هُنَا سِيَاقُ سَاتِرٍ فَاصِلٍ؛ وَمَعْنَى اللِّبَاسِ يُذْكَرُ عَلَى حِدَةٍ.",
       "collocations": [
         "حِجَابٌ يَحْجُبُ الرُّؤْيَةَ",
-        "اِرْتِدَاءُ الْحِجَابِ"
+        "اِرْتِدَاءُ الْحِجَابِ",
+        "مِنْ وَرَاءِ حِجَابٍ"
       ],
       "synonyms": [
-        "سِتْرٌ: فِي مَعْنَى السَّاتِرِ.",
-        "غِطَاءُ الرَّأْسِ: وَصْفٌ فِي سِيَاقِ لِبَاسِ الْمَرْأَةِ."
+        "سَاتِرٌ: فِي مَا يَمْنَعُ الرُّؤْيَةَ.",
+        "غِطَاءُ الرَّأْسِ: فِي سِيَاقِ اللِّبَاسِ بِخُصُوصِهِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
         "مَا تَسْتُرُ بِهِ الْمَرْأَةُ رَأْسَهَا فِي سِيَاقِ اللِّبَاسِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -235,9 +240,30 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجب",
+        "https://quran.com/33/53"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حِجَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "33:53"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_023",

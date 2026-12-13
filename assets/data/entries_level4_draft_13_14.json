@@ -639,20 +639,31 @@
     {
       "id": "l4u13_014",
       "arabic": "حُجَّةٌ",
-      "meaning_ar": "دَلِيلٌ يُقَدَّمُ لِلدِّفَاعِ عَنْ رَأْيٍ أَوْ إِثْبَاتِ أَمْرٍ.",
+      "meaning_ar": "دَلِيلٌ يُقَدَّمُ لِإِثْبَاتِ قَوْلٍ أَوْ رَأْيٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حُجَجٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ح ج ج». الْمُثَنَّى «حُجَّتَانِ»، وَالْجَمْعُ «حُجَجٌ»."
       ],
       "collocations": [
-        "حُجَّةٌ مَنْطِقِيَّةٌ"
+        "حُجَّةٌ مَنْطِقِيَّةٌ",
+        "أَقَامَ حُجَّةً عَلَى رَأْيِهِ"
       ],
       "examples_ar": [
-        "دَعَمَ الْمُحَاضِرُ رَأْيَهُ بِحُجَّةٍ."
+        "هَلْ لَدَيْكَ حُجَّةٌ عَلَى مَا تَقُولُ؟",
+        "مَا حُجَّتُكَ فِي تَرْكِ الدِّرَاسَةِ؟",
+        "لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى اللَّهِ حُجَّةٌ بَعْدَ الرُّسُلِ",
+        "هَذِهِ حُجَّةٌ عَلَى صِحَّةِ الْخَبَرِ.",
+        "دَعَمَ الْمُحَاضِرُ رَأْيَهُ بِحُجَّةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَلِيلٌ: فِي الِاسْتِدْلَالِ.",
+        "بُرْهَانٌ: فِي الْحُجَّةِ الْبَيِّنَةِ.",
+        "عُذْرٌ: فِي سِيَاقِ تَعْلِيلِ التَّصَرُّفِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَا يُحْتَجُّ بِهِ لِلدِّفَاعِ عَنْ رَأْيٍ أَوْ تَعْلِيلِ تَصَرُّفٍ."
+      ],
+      "usage_note_ar": "«حُجَّةٌ» خَبَرٌ فِي مِثَالِ الْخَبَرِ، وَمُبْتَدَأٌ مُؤَخَّرٌ فِي «هَلْ لَدَيْكَ حُجَّةٌ؟». وَفِي الشَّاهِدِ «حُجَّةٌ» اسْمُ «يَكُونَ» مُؤَخَّرٌ. قَدْ تُسَاقُ الْحُجَّةُ لِلِاسْتِدْلَالِ، وَقَدْ تُذْكَرُ فِي مَقَامِ الِاعْتِذَارِ، فَلَا يَلْزَمُ أَنْ تَكُونَ قَاطِعَةً.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -676,7 +687,37 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجج",
+        "https://quran.com/4/165"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "printed_headword": "حُجَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:165"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 113,
+        "pdf_page": 117,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4u13_015",
