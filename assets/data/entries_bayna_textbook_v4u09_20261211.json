@@ -655,8 +655,7 @@
       "arabic": "رَافِضٌ",
       "meaning_ar": "مَنْ لَا يَقْبَلُ شَيْئًا أَوْ لَا يُوَافِقُ عَلَيْهِ؛ وَيُوصَفُ بِهِ الْمَوْقِفُ الدَّالُّ عَلَى ذَلِكَ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ عَلَى وَزْنِ فَاعِلٍ مِنْ رَفَضَ يَرْفُضُ رَفْضًا؛ الْجَذْرُ ر ف ض.",
-        "الْمُؤَنَّثُ رَافِضَةٌ، وَالْجَمْعُ لِلْعَاقِلِ رَافِضُونَ وَرَافِضَاتٌ."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «رَفَضَ رَفْضًا»، مِنْ «ر ف ض». مُؤَنَّثُهُ «رَافِضَةٌ»، وَجَمْعُ الْمُذَكَّرِ «رَافِضُونَ» وَ«رَافِضِينَ»، وَلِلْمُؤَنَّثِ «رَافِضَاتٌ». يَتَعَدَّى الْفِعْلُ إِلَى الْمَفْعُولِ مُبَاشَرَةً، وَيَرِدُ الْوَصْفُ مَعَ «لِـ» فِي نَحْوِ «رَافِضٌ لِلشَّرْطِ»."
       ],
       "examples_ar": [
         "أَنَا رَافِضٌ لِهَذَا الشَّرْطِ.",
@@ -664,18 +663,19 @@
       ],
       "collocations": [
         "مَوْقِفٌ رَافِضٌ",
-        "رَافِضٌ لِلْمُقْتَرَحِ"
+        "رَافِضٌ لِلْمُقْتَرَحِ",
+        "رَافِضٌ لِلشَّرْطِ"
       ],
       "synonyms": [
-        "غَيْرُ قَابِلٍ: فِي عَدَمِ الْقَبُولِ.",
-        "مُعَارِضٌ: فِي الْمَوْقِفِ مِنْ رَأْيٍ أَوْ مُقْتَرَحٍ."
+        "غَيْرُ مُوَافِقٍ: فِي سِيَاقِ عَدَمِ قَبُولِ رَأْيٍ أَوْ شَرْطٍ."
       ],
       "antonyms": [
-        "قَابِلٌ: فِي قَبُولِ الْعَرْضِ.",
-        "مُؤَيِّدٌ: فِي الْمَوْقِفِ مِنْ رَأْيٍ أَوْ مُقْتَرَحٍ."
+        "قَابِلٌ أَوْ مُوَافِقٌ: فِي سِيَاقِ قَبُولِ الْمُقْتَرَحِ أَوِ الشَّرْطِ."
       ],
-      "usage_note_ar": "«رَافِضٌ» يَدُلُّ عَلَى مَنْ يَرْفُضُ، وَ«مَرْفُوضٌ» عَلَى مَا لَمْ يُقْبَلْ. وَفِي الْمِثَالِ الْأَوَّلِ «رَافِضٌ» خَبَرٌ مَرْفُوعٌ. وَفِي الثَّانِي «رَافِضَةً» نَعْتٌ مَنْصُوبٌ لِـ«مَوَاقِفَ»، وَأُفْرِدَ وَأُنِّثَ لِأَنَّ الْمَوْصُوفَ جَمْعُ غَيْرِ عَاقِلٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«رَافِضٌ» خَبَرُ «أَنَا» فِي مِثَالِ الشَّرْطِ، وَ«رَافِضَةً» نَعْتٌ مَنْصُوبٌ مُفْرَدٌ مُؤَنَّثٌ لِـ«مَوَاقِفَ»، وَ«لِلْمُقْتَرَحِ» مُتَعَلِّقٌ بِهِ. فِي الْكِتَابِ إِحَالَةٌ إِلَى الْفِعْلِ «رَفَضَ»، أَمَّا الشَّاهِدَانِ فَمِنَ التَّحْرِيرِ.",
+      "additional_meanings_ar": [
+        "مَنْ لَا يَقْبَلُ الْأَمْرَ أَوْ لَا يُوَافِقُ عَلَيْهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -716,9 +716,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "رَافِضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَفَضَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u09_026",
