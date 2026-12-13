@@ -646,24 +646,63 @@
     {
       "id": "ind_noun_environment_20261026_025",
       "arabic": "رَعْدٌ",
-      "meaning_ar": "صَوْتٌ قَوِيٌّ يَنْتُجُ عَنْ التَّمَدُّدِ السَّرِيعِ لِلْهَوَاءِ بَعْدَ الْبَرْقِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صَوْتٌ قَوِيٌّ يَنْتُجُ عَنْ التَّمَدُّدِ السَّرِيعِ لِلْهَوَاءِ بَعْدَ الْبَرْقِ.",
+      "additional_meanings_ar": [
+        "صَوْتٌ مُدَوٍّ يُسْمَعُ عِنْدَ حُدُوثِ الْبَرْقِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رُعُودٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ر ع د» عَلَى «فَعْلٍ». جَاءَ جَمْعُ التَّكْسِيرِ «رُعُودٌ» عَلَى «فُعُولٍ»."
       ],
       "collocations": [
-        "صَوْتُ الرَّعْدِ"
+        "صَوْتُ الرَّعْدِ",
+        "دَوِيُّ الرَّعْدِ"
       ],
       "examples_ar": [
-        "سَمِعَ الْأَطْفَالُ الرَّعْدَ مِنَ النَّافِذَةِ."
+        "اِسْمَعِ الرَّعْدَ، سَيَنْزِلُ الْمَطَرُ إِنْ شَاءَ اللَّهُ.",
+        "أَوْ كَصَيِّبٍ مِنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ",
+        "سَمِعَ الْأَطْفَالُ الرَّعْدَ مِنَ النَّافِذَةِ."
       ],
-      "usage_note_ar": "يَصِلُ صَوْتُهُ بَعْدَ رُؤْيَةِ الْبَرْقِ غَالِبًا.",
+      "usage_note_ar": "الرَّعْدُ يُسْمَعُ، وَالْبَرْقُ يُرَى، وَالصَّاعِقَةُ لَيْسَتْ اسْمًا لِمُجَرَّدِ صَوْتِ الرَّعْدِ. «الرَّعْدَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمُعْجَمِ، وَ«رَعْدٌ» مَعْطُوفٌ مَرْفُوعٌ فِي الشَّاهِدِ الْقُرْآنِيِّ. وَكَسْرَةُ الْعَيْنِ فِي «اِسْمَعِ الرَّعْدَ» لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya19.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَعْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:19",
+        "printed_plural": "رُعُودٌ",
+        "quran_excerpt": "أَوْ كَصَيِّبٍ مِنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ يَجْعَلُونَ أَصَابِعَهُمْ فِي آذَانِهِمْ مِنَ الصَّوَاعِقِ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_quran_excerpt_independently_verified",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_026",

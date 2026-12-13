@@ -1,0 +1,122 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print157_20261214_001",
+      "arabic": "رُعَافٌ",
+      "meaning_ar": "الدَّمُ الَّذِي يَسِيلُ مِنَ الْأَنْفِ، أَوْ سَيَلَانُ هٰذَا الدَّمِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «ر ع ف». يُسْتَعْمَلُ لِلدَّمِ النَّازِلِ وَحَدَثِ نُزُولِهِ، وَلَا يُقْصَدُ الْعَدَدُ فِي هٰذَا الِاسْتِعْمَالِ."
+      ],
+      "synonyms": [
+        "نَزِيفُ الْأَنْفِ: فِي مَعْنَى سَيَلَانِ الدَّمِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "رُعَافُ الْأَنْفِ",
+        "تَوَقُّفُ الرُّعَافِ"
+      ],
+      "examples_ar": [
+        "نَزَلَ رُعَافٌ كَثِيرٌ مِنْ أَنْفِهِ.",
+        "تَوَقَّفَ الرُّعَافُ."
+      ],
+      "usage_note_ar": "الرُّعَافُ أَخَصُّ مِنَ النَّزِيفِ؛ فَهُوَ فِي هٰذَا الْمَعْنَى مِنَ الْأَنْفِ. فِي مِثَالِ الْمُعْجَمِ «رُعَافٌ» فَاعِلٌ مَرْفُوعٌ، وَ«كَثِيرٌ» نَعْتُهُ. يَذْكُرُ «الْوَسِيطُ» مَعْنًى قَدِيمًا آخَرَ لِلْمَطَرِ الْكَثِيرِ، وَلَيْسَ هُوَ الْمَعْنَى الْمَطْبُوعَ هُنَا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رُعَافٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعف",
+        "https://www.islamweb.net/ar/library/content/122/3197/رعف"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_right_top_editorial"
+    },
+    {
+      "id": "bayna_print157_20261214_002",
+      "arabic": "رُعْبٌ",
+      "meaning_ar": "خَوْفٌ شَدِيدٌ وَفَزَعٌ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ر ع ب» عَلَى وَزْنِ «فُعْلٍ». فِي مَعْنَى شِدَّةِ الْخَوْفِ لَا يُقْصَدُ بِهِ الْعَدَدُ."
+      ],
+      "synonyms": [
+        "فَزَعٌ شَدِيدٌ."
+      ],
+      "antonyms": [
+        "طُمَأْنِينَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِحَالِ الْفَزَعِ."
+      ],
+      "collocations": [
+        "أَصَابَهُ الرُّعْبُ",
+        "شَعَرَ بِالرُّعْبِ"
+      ],
+      "examples_ar": [
+        "أَظْلَمَ الْجَوُّ فَأَصَابَ الْأَطْفَالَ الرُّعْبُ.",
+        "سَأُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ"
+      ],
+      "usage_note_ar": "الرُّعْبُ أَشَدُّ مِنْ مُطْلَقِ الْخَوْفِ. فِي الْمِثَالِ «الْأَطْفَالَ» مَفْعُولٌ بِهِ مُقَدَّمٌ وَ«الرُّعْبُ» فَاعِلٌ مُؤَخَّرٌ. وَفِي الْجُزْءِ الْمَذْكُورِ مِنَ الشَّاهِدِ الْقُرْآنِيِّ «الرُّعْبَ» مَفْعُولٌ بِهِ لِـ«أُلْقِي».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رُعْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:12",
+        "quran_excerpt": "سَأُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ",
+        "quoted_scope": "lexical_clause_with_headword_from_longer_printed_excerpt"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "lexical_subset_of_printed_quran_excerpt_independently_verified"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya12.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_right_top_editorial"
+    }
+  ]
+}
