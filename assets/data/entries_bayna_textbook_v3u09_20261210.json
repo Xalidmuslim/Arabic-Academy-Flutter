@@ -486,27 +486,33 @@
       "arabic": "حَزِينٌ",
       "meaning_ar": "مُتَأَلِّمٌ نَفْسِيًّا مِنْ مَكْرُوهٍ أَوْ فَقْدٍ.",
       "grammar": [
-        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «حَزِنَ يَحْزَنُ»، مِنْ «ح ز ن». الْمُؤَنَّثُ «حَزِينَةٌ»، وَمِنْ جُمُوعِهِ «حُزَنَاءُ» وَ«حَزَانَى»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ح ز ن». الْمُؤَنَّثُ «حَزِينَةٌ»، وَمِنْ جَمْعِهِ «حُزَنَاءُ»."
       ],
       "examples_ar": [
+        "الْمُسْلِمُ حَزِينٌ لِمَا يُصِيبُ إِخْوَتَهُ مِنْ ظُلْمٍ.",
+        "كَانَتْ سَلْمَى حَزِينَةً عَلَى فِرَاقِ صَدِيقَتِهَا.",
         "رَجَعَ الطِّفْلُ حَزِينًا."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«حَزِينًا» حَالٌ تُبَيِّنُ هَيْئَتَهُ عِنْدَ الرُّجُوعِ. وَ«حَزِينٌ» يَدُلُّ عَلَى الْحُزْنِ، أَمَّا «مُحْزِنٌ» فَيَدُلُّ عَلَى مَا يُحْدِثُ الْحُزْنَ.",
+      "usage_note_ar": "«حَزِينَةً» خَبَرُ «كَانَتْ» مَنْصُوبٌ. وَفِي مِثَالِ الْمَطْبُوعِ «حَزِينٌ» خَبَرٌ مَرْفُوعٌ، وَاللَّامُ فِي «لِمَا» لِلسَّبَبِ. لَا يَلْزَمُ أَنْ يَكُونَ الْحَزِينُ غَاضِبًا.",
       "collocations": [
         "رَجُلٌ حَزِينٌ",
-        "رَجَعَ حَزِينًا"
+        "رَجَعَ حَزِينًا",
+        "حَزِينٌ عَلَى الْفِرَاقِ"
       ],
       "synonyms": [
-        "مَحْزُونٌ",
-        "أَسِيفٌ: إِذَا دَلَّ السِّيَاقُ عَلَى شِدَّةِ الْحُزْنِ."
+        "مَغْمُومٌ: فِي مَعْنَى مَنْ أَصَابَهُ الْغَمُّ."
       ],
       "antonyms": [
-        "فَرِحٌ",
-        "مَسْرُورٌ"
+        "فَرِحٌ: فِي وَصْفِ الْحَالِ الْمُقَابِلَةِ.",
+        "مَسْرُورٌ: فِي مُقَابَلَةِ ذَهَابِ السُّرُورِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ أَصَابَهُ الْحُزْنُ فَذَهَبَ سُرُورُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -545,7 +551,26 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حَزِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u09_024",

@@ -149,6 +149,9 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             elif entry["id"] == "editorial_architecture_20261026_007":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 73)
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بهو"])
+            elif entry["id"] == "editorial_culinary_20261026_107":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (117, 121))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسو'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

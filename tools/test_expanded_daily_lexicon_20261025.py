@@ -436,6 +436,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_society_20261025_029":
                 self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (116, 120))
                 self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرف'])
+            elif entry["id"] == "editorial_daily_food_20261025_045":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (117, 121))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسو'])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

@@ -2651,29 +2651,32 @@
     {
       "id": "l3u16_019",
       "arabic": "حُزْنٌ",
-      "meaning_ar": "شُعُورٌ بِالْأَلَمِ النَّفْسِيِّ عِنْدَ فُقْدِ شَيْءٍ مَحْبُوبٍ.",
+      "meaning_ar": "شُعُورٌ بِالْأَلَمِ النَّفْسِيِّ عِنْدَ فُقْدِ شَيْءٍ مَحْبُوبٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ح ز ن»، لِـ«حَزِنَ يَحْزَنُ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ح ز ن»، وَهُوَ مَصْدَرُ «حَزِنَ». وَمِنْ جَمْعِهِ «أَحْزَانٌ»."
       ],
       "collocations": [
         "الْحُزْنُ الشَّدِيدُ",
-        "حُزْنٌ مِنَ الْخَيْبَةِ"
+        "حُزْنٌ مِنَ الْخَيْبَةِ",
+        "شِدَّةُ الْحُزْنِ"
       ],
       "examples_ar": [
+        "وَابْيَضَّتْ عَيْنَاهُ مِنَ الْحُزْنِ فَهُوَ كَظِيمٌ",
+        "خَفَّ حُزْنُهَا بَعْدَ زِيَارَةِ صَدِيقَتِهَا.",
         "وَصَفَ الْكَاتِبُ حُزْنَهُ."
       ],
       "synonyms": [
-        "أَسًى: فِي مَعْنَى الْأَلَمِ النَّفْسِيِّ.",
-        "غَمٌّ: فِي سِيَاقِ الضِّيقِ النَّفْسِيِّ."
+        "غَمٌّ: فِي الضِّيقِ وَذَهَابِ السُّرُورِ.",
+        "أَسًى: فِي سِيَاقِ الْأَلَمِ النَّفْسِيِّ."
       ],
       "antonyms": [
-        "فَرَحٌ",
-        "سُرُورٌ"
+        "سُرُورٌ: فِي مُقَابَلَةِ الْحُزْنِ."
       ],
       "additional_meanings_ar": [
+        "غَمٌّ وَأَسًى يُصِيبَانِ الْإِنْسَانَ.",
         "أَلَمٌ نَفْسِيٌّ يَنْشَأُ عَنِ الْخَيْبَةِ أَوْ عَنِ الْقَلَقِ عَلَى أَمْرٍ."
       ],
-      "usage_note_ar": "الْحُزْنُ قَدْ يَنْشَأُ عَنِ الْفَقْدِ أَوْ عَنِ الْخَيْبَةِ، وَ«الْأَسَى عَلَى مَا فَاتَ» يُشِيرُ إِلَى سَبَبٍ مَاضٍ. وَفِي الْمِثَالِ «الْكَاتِبُ» فَاعِلٌ وَ«حُزْنَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى الضَّمِيرِ.",
+      "usage_note_ar": "«حُزْنُهَا» فَاعِلٌ مَرْفُوعٌ، وَ«الْحُزْنِ» فِي الشَّاهِدِ مَجْرُورٌ بِـ«مِنْ»، وَهِيَ لِلسَّبَبِ هُنَا. وَ«عَيْنَاهُ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2715,7 +2718,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن",
+        "https://quran.com/12/84"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حُزْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:84"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

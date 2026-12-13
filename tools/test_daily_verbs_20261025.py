@@ -998,6 +998,15 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_learning_20261025_055":
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (115, 119))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر"])
+            elif e["id"] == "editorial_verbs_social_20261025_043":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (117, 121))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن', 'https://quran.com/9/40'])
+            elif e["id"] == "editorial_verbs_learning_20261025_073":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (117, 121))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب'])
+            elif e["id"] == "editorial_verbs_learning_20261025_088":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (117, 121))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن', 'https://dorar.net/h/iAB84gFu/osoul', 'https://dorar.net/h/hDjq9rrt/osoul'])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

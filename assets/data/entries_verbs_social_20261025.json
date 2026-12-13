@@ -1433,23 +1433,60 @@
       "id": "editorial_verbs_social_20261025_043",
       "arabic": "حَزِنَ",
       "meaning_ar": "شَعَرَ بِالْأَسَى بِسَبَبِ فَقْدٍ أَوْ أَمْرٍ مُؤْلِمٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ذَهَبَ سُرُورُهُ وَأَصَابَهُ حُزْنٌ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْزَنُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ عَلَى «فَعِلَ» مِنْ «ح ز ن». الْمَاضِي «حَزِنَ»، وَالْمُضَارِعُ «يَحْزَنُ»، وَالْمَصْدَرُ «حُزْنٌ» أَوْ «حَزَنٌ»، وَالْأَمْرُ «احْزَنْ». وَمِنْ صِفَاتِهِ «حَزِينٌ»."
       ],
       "collocations": [
-        "حَزِنَ عَلَى صَدِيقِهِ"
+        "حَزِنَ عَلَى صَدِيقِهِ",
+        "حَزِنَ عَلَى فِرَاقِهِ"
       ],
       "examples_ar": [
+        "إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+        "حَزِنَ الطِّفْلُ عَلَى فِرَاقِ صَدِيقِهِ.",
         "حَزِنَ الْوَلَدُ عَلَى فِرَاقِ صَدِيقِهِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِعَلَى أَوْ لِسَبَبِ الْحُزْنِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«عَلَى فِرَاقِ» لِبَيَانِ سَبَبِ الْحُزْنِ، وَيَرِدُ السَّبَبُ بِاللَّامِ أَيْضًا. «تَحْزَنْ» فِي الشَّاهِدِ مَجْزُومٌ بِـ«لَا» النَّاهِيَةِ.",
+      "synonyms": [
+        "اغْتَمَّ: فِي مَعْنَى ذَهَابِ السُّرُورِ."
+      ],
+      "antonyms": [
+        "فَرِحَ: فِي مُقَابَلَةِ الْحُزْنِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن",
+        "https://quran.com/9/40"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حَزِنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:40"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_social_20261025_044",

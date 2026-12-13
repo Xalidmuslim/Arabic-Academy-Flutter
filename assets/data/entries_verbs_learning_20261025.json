@@ -2513,26 +2513,60 @@
     {
       "id": "editorial_verbs_learning_20261025_073",
       "arabic": "حَسَبَ",
-      "meaning_ar": "أَجْرَى عَمَلِيَّاتٍ عَلَى الْأَعْدَادِ لِمَعْرِفَةِ نَتِيجَةٍ.",
+      "meaning_ar": "أَجْرَى عَمَلِيَّاتٍ عَلَى الْأَعْدَادِ لِمَعْرِفَةِ نَتِيجَةٍ.",
       "additional_meanings_ar": [
-        "ظَنَّ أَنَّ شَيْئًا صَحِيحٌ أَوْ تَوَقَّعَ حُدُوثَهُ."
+        "عَدَّ الشَّيْءَ وَأَحْصَاهُ.",
+        "ظَنَّ أَنَّ شَيْئًا صَحِيحٌ أَوْ تَوَقَّعَ حُدُوثَهُ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَحْسُبُ"
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ» مِنْ «ح س ب». الْمَاضِي «حَسَبَ»، وَالْمُضَارِعُ «يَحْسُبُ» فِي الْمَطْبُوعِ، وَالْمَصْدَرُ «حِسَابٌ». وَالْفَاعِلُ «حَاسِبٌ». يَتَعَدَّى إِلَى الشَّيْءِ الْمَعْدُودِ."
       ],
       "collocations": [
-        "حَسَبَ الْمَجْمُوعَ"
+        "حَسَبَ الْمَجْمُوعَ",
+        "حَسَبَ النُّقُودَ",
+        "حَسَبَ الْعَدَدَ"
       ],
       "examples_ar": [
-        "حَسَبَ الطَّالِبُ مَجْمُوعَ الْأَرْقَامِ."
+        "احْسُبْ نُقُودَكَ قَبْلَ مُغَادَرَةِ الْمَصْرِفِ.",
+        "حَسَبَ أَمِينُ الْمَكْتَبَةِ عَدَدَ الْكُتُبِ.",
+        "حَسَبَ الطَّالِبُ مَجْمُوعَ الْأَرْقَامِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى ظَنَّ وَقَدَّرَ.",
-      "synonyms": [],
+      "usage_note_ar": "«عَدَدَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَفِي مِثَالِ الْمَطْبُوعِ «نُقُودَكَ» مَفْعُولٌ بِهِ. «حَسَبَ» هُنَا لِلْعَدِّ، وَ«حَسِبَ» بِكَسْرِ السِّينِ لِلظَّنِّ.",
+      "synonyms": [
+        "عَدَّ: فِي مَعْنَى الْعَدِّ.",
+        "أَحْصَى: فِي اسْتِقْصَاءِ الْعَدَدِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حَسَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_074",
@@ -3047,24 +3081,61 @@
     {
       "id": "editorial_verbs_learning_20261025_088",
       "arabic": "حَسَّنَ",
-      "meaning_ar": "زَادَ جَوْدَةَ شَيْءٍ أَوْ جَعَلَهُ أَقْرَبَ إِلَى الصَّوَابِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "زَادَ جَوْدَةَ شَيْءٍ أَوْ جَعَلَهُ أَقْرَبَ إِلَى الصَّوَابِ.",
+      "additional_meanings_ar": [
+        "غَيَّرَ شَيْئًا إِلَى الْأَحْسَنِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُحَسِّنُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ح س ن». الْمَاضِي «حَسَّنَ»، وَالْمُضَارِعُ «يُحَسِّنُ»، وَالْمَصْدَرُ «تَحْسِينٌ»، وَالْأَمْرُ «حَسِّنْ». وَالْفَاعِلُ «مُحَسِّنٌ»، وَالْمَفْعُولُ «مُحَسَّنٌ»."
       ],
       "collocations": [
-        "حَسَّنَ الْخَطَّ"
+        "حَسَّنَ الْخَطَّ",
+        "تَحْسِينُ الْأَدَاءِ"
       ],
       "examples_ar": [
-        "حَسَّنَ الطَّالِبُ خَطَّهُ بِالْمُمَارَسَةِ."
+        "هُنَاكَ دُرُوسٌ فِي تَحْسِينِ الْخَطِّ.",
+        "حَسَّنَ الطَّالِبُ خَطَّهُ بِالتَّدْرِيبِ.",
+        "حَسَّنَ الطَّالِبُ خَطَّهُ بِالْمُمَارَسَةِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى الشَّيْءِ الَّذِي تَغَيَّرَ إِلَى الْأَفْضَلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«خَطَّهُ» مَفْعُولٌ بِهِ. وَفِي الدُّعَاءِ الْمَطْبُوعِ يُفَرَّقُ بَيْنَ «خَلْقِي» لِلصُّورَةِ وَ«خُلُقِي» لِلسَّجِيَّةِ. وَ«أَحْسَنْتَ» فِي رِوَايَةِ أَحْمَدَ لَفْظٌ آخَرُ، لَا تَصْرِيفٌ لِـ«حَسَّنَ».",
+      "synonyms": [
+        "جَوَّدَ: فِي مَعْنَى رَفْعِ جَوْدَةِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "أَسَاءَ إِلَيْهِ أَوْ أَفْسَدَهُ: بِحَسَبِ سِيَاقِ التَّغْيِيرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن",
+        "https://dorar.net/h/iAB84gFu/osoul",
+        "https://dorar.net/h/hDjq9rrt/osoul"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حَسَّنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_089",

@@ -317,23 +317,31 @@
       "id": "bayna_textbook_v2u03_018",
       "arabic": "حَسَبٌ",
       "meaning_ar": "مَا لِلْمَرْءِ مِنْ مَكَانَةٍ تُحْمَدُ لِفَضَائِلِهِ أَوْ لِمَآثِرِ أُسْرَتِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَرَفُ الْمَرْءِ وَمَا يُعَدُّ لَهُ أَوْ لِآبَائِهِ مِنْ مَفَاخِرَ.",
+        "قَدْرُ الشَّيْءِ، نَحْوَ «بِحَسَبِ الْعَمَلِ»."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «ح س ب»، وَهُوَ مَصْدَرُ «حَسُبَ يَحْسُبُ» فِي مَعْنَى كَرُمَ، وَصِفَةُ صَاحِبِ الْحَسَبِ «حَسِيبٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ح س ب»، وَهُوَ مَصْدَرُ «حَسُبَ» فِي هَذَا الْمَعْنَى. وَيَرِدُ اسْمًا لِلْقَدْرِ أَيْضًا."
       ],
       "synonyms": [
-        "شَرَفٌ: فِيمَا يَتَّصِلُ بِمَكَانَةِ الْمَرْءِ وَمَآثِرِ أُسْرَتِهِ."
+        "شَرَفٌ: فِي مَعْنَى مَفَاخِرِ الْمَرْءِ أَوْ آبَائِهِ.",
+        "قَدْرٌ: فِي مَعْنَى الْمِقْدَارِ."
       ],
       "antonyms": [],
       "collocations": [
         "كَرِيمُ الْحَسَبِ",
-        "الْحَسَبُ وَالنَّسَبُ"
+        "الْحَسَبُ وَالنَّسَبُ",
+        "ذُو حَسَبٍ",
+        "بِحَسَبِ الْعَمَلِ"
       ],
       "examples_ar": [
+        "تُنْكَحُ الْمَرْأَةُ لِأَرْبَعٍ: لِمَالِهَا وَلِحَسَبِهَا",
+        "هَذَا رَجُلٌ ذُو حَسَبٍ.",
         "وَصَفَ الرَّاوِي الرَّجُلَ بِأَنَّهُ كَرِيمُ الْحَسَبِ.",
         "قَدْ يَشْتَهِرُ الْمَرْءُ بِحَسَبِهِ وَيَجْهَلُ النَّاسُ تَفَاصِيلَ نَسَبِهِ."
       ],
-      "usage_note_ar": "النَّسَبُ بَيَانُ الِانْتِسَابِ إِلَى الْآبَاءِ، وَالْحَسَبُ مَا يُحْمَدُ مِنَ الْمَآثِرِ. وَلَا تَخْلِطْ بَيْنَ «حَسَبٌ» وَ«حَسْبُكَ» بِمَعْنَى «يَكْفِيكَ».",
+      "usage_note_ar": "«حَسَبٍ» مُضَافٌ إِلَيْهِ. وَفِي الشَّاهِدِ «لِحَسَبِهَا» جَارٌّ وَمَجْرُورٌ. «حَسَبُ الشَّيْءِ» قَدْ يَعْنِي قَدْرَهُ، أَمَّا «حَسْبُكَ» بِسُكُونِ السِّينِ فَلِلْكِفَايَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -371,9 +379,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=78",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب",
-        "https://islamweb.net/ar/library/content/122/1737/حسب"
+        "https://islamweb.net/ar/library/content/122/1737/حسب",
+        "https://sunnah.com/bukhari:5090"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حَسَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u03_022",

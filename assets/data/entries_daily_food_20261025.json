@@ -1206,24 +1206,58 @@
     {
       "id": "editorial_daily_food_20261025_045",
       "arabic": "حَسَاءٌ",
-      "meaning_ar": "طَعَامٌ سَائِلٌ أَوْ شِبْهُ سَائِلٍ يُصْنَعُ بِطَهْيِ مُكَوِّنَاتٍ فِي الْمَاءِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "طَعَامٌ سَائِلٌ أَوْ شِبْهُ سَائِلٍ يُصْنَعُ بِطَهْيِ مُكَوِّنَاتٍ فِي الْمَاءِ.",
+      "additional_meanings_ar": [
+        "طَعَامٌ سَائِلٌ، كَشُورْبَةِ الْخُضْرَاوَاتِ أَوِ الْعَدَسِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ح س و». يُسْتَعْمَلُ اسْمَ جِنْسٍ، وَيَرِدُ مُضَافًا لِبَيَانِ نَوْعِهِ."
       ],
       "collocations": [
-        "حَسَاءُ الْخُضْرَوَاتِ"
+        "حَسَاءُ الْخُضْرَوَاتِ",
+        "حَسَاءُ الْعَدَسِ",
+        "حَسَاءُ الدَّجَاجِ"
       ],
       "examples_ar": [
-        "قَدَّمَتْ حَسَاءً دَافِئًا لِلْأُسْرَةِ."
+        "حَسَاءُ الدَّجَاجِ بِالْخُضْرَاوَاتِ طَيِّبُ الْمَذَاقِ.",
+        "قَدَّمَتِ الْأُمُّ حَسَاءَ الْعَدَسِ عِنْدَ الْعَشَاءِ.",
+        "قَدَّمَتْ حَسَاءً دَافِئًا لِلْأُسْرَةِ."
       ],
-      "usage_note_ar": "يُقَدَّمُ غَالِبًا فِي وَعَاءٍ عَمِيقٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«حَسَاءَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَفِي مِثَالِ الْمَطْبُوعِ «حَسَاءُ» مُبْتَدَأٌ وَ«طَيِّبُ» خَبَرٌ. قَدْ يَكُونُ الْمَرَقُ مَادَّةً لِلْحَسَاءِ وَلَا يَسْتَلْزِمُ أَنْ يَكُونَا شَيْئًا وَاحِدًا فِي كُلِّ سِيَاقٍ.",
+      "synonyms": [
+        "شُرْبَةٌ: فِي مَعْنَى الطَّعَامِ السَّائِلِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسو"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "printed_headword": "حَسَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 117,
+        "pdf_page": 121,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_046",
