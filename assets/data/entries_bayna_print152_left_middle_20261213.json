@@ -1,0 +1,65 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print152_20261213_014",
+      "arabic": "رَجَّ",
+      "meaning_ar": "هَزَّ الشَّيْءَ وَحَرَّكَهُ بِشِدَّةٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ر ج ج»؛ الْمُضَارِعُ «يَرُجُّ»، وَالْمَصْدَرُ الْمَطْبُوعُ «رَجٌّ»، وَفِي «الْوَسِيطِ» أَيْضًا «رَجَّةٌ». وَالْأَمْرُ «رُجَّ»، وَاسْمُ الْفَاعِلِ «رَاجٌّ»، وَاسْمُ الْمَفْعُولِ «مَرْجُوجٌ». يَتَعَدَّى إِلَى الْمَفْعُولِ مُبَاشَرَةً."
+      ],
+      "synonyms": [
+        "هَزَّ: فِي تَحْرِيكِ الشَّيْءِ بِشِدَّةٍ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "رَجَّ الزُّجَاجَةَ",
+        "رَجَّ الشَّيْءَ رَجًّا"
+      ],
+      "examples_ar": [
+        "رُجَّ زُجَاجَةَ الدَّوَاءِ قَبْلَ اسْتِعْمَالِهَا.",
+        "إِذَا رُجَّتِ الْأَرْضُ رَجًّا."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الدَّوَاءِ «زُجَاجَةَ» مَفْعُولٌ بِهِ، وَ«الدَّوَاءِ» مُضَافٌ إِلَيْهِ، وَ«قَبْلَ» ظَرْفُ زَمَانٍ. فِي الْآيَةِ «رُجَّتْ» مَاضٍ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الْأَرْضُ» نَائِبُ فَاعِلٍ، وَ«رَجًّا» مَفْعُولٌ مُطْلَقٌ. تَدُلُّ شَدَّةُ الْحَرَكَةِ عَلَى مَا يَزِيدُ عَلَى مُطْلَقِ «حَرَّكَ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "رَجَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "56:4",
+        "printed_present": "يَرُجُّ",
+        "printed_verbal_noun": "رَجٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 152,
+        "pdf_page": 156,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجج",
+        "https://quran.com/56/4"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page152_left_middle_editorial"
+    }
+  ]
+}
