@@ -1673,20 +1673,27 @@
     {
       "id": "l4u12_012",
       "arabic": "رِشْوَةٌ",
-      "meaning_ar": "مَالٌ أَوْ مَنْفَعَةٌ تُقَدَّمُ لِلْحُصُولِ عَلَى قَرَارٍ غَيْرِ مُسْتَحَقٍّ.",
+      "meaning_ar": "مَالٌ أَوْ مَنْفَعَةٌ تُقَدَّمُ لِلْحُصُولِ عَلَى قَرَارٍ غَيْرِ مُسْتَحَقٍّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رِشًا"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ر ش و». يُضْبَطُ «رِشْوَةٌ» بِالْكَسْرِ عَلَى «فِعْلَةٍ»، وَ«رُشْوَةٌ» بِالضَّمِّ عَلَى «فُعْلَةٍ». وَجَمْعُ التَّكْسِيرِ «رُشًى»، وَوَرَدَ «رِشًى»."
       ],
       "collocations": [
-        "مَنْعُ الرِّشْوَةِ"
+        "مَنْعُ الرِّشْوَةِ",
+        "قَبُولُ الرِّشْوَةِ",
+        "رَفْضُ الرِّشْوَةِ"
       ],
       "examples_ar": [
-        "رَفَضَ الْمُوَظَّفُ الرِّشْوَةَ."
+        "قَدَّمَتِ الشَّرِكَةُ أَمْوَالًا كَثِيرَةً لِأَحَدِ الْمُوَظَّفِينَ رِشْوَةً؛ لِتَكْسِبَ الْعَطَاءَ.",
+        "رَفَضَ الْمُوَظَّفُ الرِّشْوَةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَالٌ مَدْفُوعٌ لِلْمُحَابَاةِ: تَقْرِيبٌ إِذَا كَانَ الْمَبْذُولُ مَالًا."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَا يُبْذَلُ لِإِحْقَاقِ بَاطِلٍ أَوْ إِبْطَالِ حَقٍّ."
+      ],
+      "usage_note_ar": "يُسْتَعْمَلُ اللَّفْظُ فِي مَعْنَى الْمَنْفَعَةِ غَيْرِ الْمُسْتَحَقَّةِ الَّتِي يُقْصَدُ بِبَذْلِهَا التَّأْثِيرُ فِي قَرَارٍ؛ فَلَيْسَ كُلُّ هَدِيَّةٍ رِشْوَةً. وَالْفِعْلُ «رَشَا» لِلْبَاذِلِ، وَ«اِرْتَشَى» لِلْآخِذِ. فِي مِثَالِ الْمُعْجَمِ «أَمْوَالًا» مَفْعُولٌ بِهِ، وَ«تَكْسِبَ» مَنْصُوبٌ بَعْدَ لَامِ التَّعْلِيلِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -1710,7 +1717,42 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشو",
+        "https://www.islamweb.org/ar/library/content/122/3151/رشا"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رِشْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword_variants": [
+          "رِشْوَةٌ",
+          "رُشْوَةٌ"
+        ],
+        "printed_plural": "رُشًى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 156,
+        "pdf_page": 160,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4u12_013",
