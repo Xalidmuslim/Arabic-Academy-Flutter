@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print149_20261213_014",
+      "arabic": "رُؤْيَةٌ",
+      "meaning_ar": "إِبْصَارُ الشَّيْءِ بِالْعَيْنِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«رَأَى»، مِنْ «ر أ ي» عَلَى «فُعْلَةٍ». الْهَمْزَةُ سَاكِنَةٌ بَعْدَ ضَمَّةٍ، فَكُتِبَتْ عَلَى وَاوٍ."
+      ],
+      "synonyms": [
+        "إِبْصَارٌ: فِي مَعْنَى إِدْرَاكِ الشَّيْءِ بِالْعَيْنِ.",
+        "مُشَاهَدَةٌ: إِذَا كَانَ الْمُرَادُ الْمُعَايَنَةَ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "رُؤْيَةُ الْجَبَلِ",
+        "وُضُوحُ الرُّؤْيَةِ"
+      ],
+      "examples_ar": [
+        "أَتَاحَ لَنَا الْمَكَانُ رُؤْيَةَ الْجَبَلِ بِوُضُوحٍ."
+      ],
+      "usage_note_ar": "«رُؤْيَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي الْمِثَالِ، وَ«الْجَبَلِ» مُضَافٌ إِلَيْهِ. وَ«رُؤْيَةٌ» تَنْتَهِي بِتَاءٍ مَرْبُوطَةٍ، وَ«رُؤْيَا» تَنْتَهِي بِأَلِفٍ وَتَدُلُّ غَالِبًا عَلَى مَا يُرَى فِي الْمَنَامِ. انْظُرْ «رَأَى» فِي تَفْصِيلِ الْمَعَانِي.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "رُؤْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَأَى",
+        "cross_reference_printed_page": 149
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page149_left_bottom_editorial"
+    }
+  ]
+}

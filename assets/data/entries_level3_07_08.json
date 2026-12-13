@@ -400,7 +400,7 @@
       "arabic": "رُؤْيَا",
       "meaning_ar": "مَا يَرَاهُ الْإِنْسَانُ فِي نَوْمِهِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ عَلَى «فُعْلَى» مِنْ «ر أ ي». جَمْعُ التَّكْسِيرِ «رُؤًى». حَرَكَاتُ آخِرِهِ مُقَدَّرَةٌ عَلَى الْأَلِفِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَى» مِنْ «ر أ ي»، مَخْتُومٌ بِأَلِفِ التَّأْنِيثِ الْمَقْصُورَةِ، فَلَا يُنَوَّنُ مُفْرَدُهُ. وَالْجَمْعُ «رُؤًى». حَرَكَاتُ آخِرِ الْمُفْرَدِ مُقَدَّرَةٌ عَلَى الْأَلِفِ."
       ],
       "collocations": [
         "رُؤْيَا صَالِحَةٌ",
@@ -408,13 +408,14 @@
         "تَعْبِيرُ الرُّؤْيَا"
       ],
       "examples_ar": [
-        "حَكَى الرَّجُلُ رُؤْيَاهُ."
+        "لَقَدْ صَدَقَ اللَّهُ رَسُولَهُ الرُّؤْيَا بِالْحَقِّ.",
+        "حَكَى الرَّجُلُ رُؤْيَاهُ."
       ],
       "synonyms": [
-        "حُلْمٌ: فِي أَصْلِ مَا يُرَى فِي النَّوْمِ، مَعَ اخْتِلَافِ الِاسْتِعْمَالِ فِي بَعْضِ السِّيَاقَاتِ."
+        "حُلْمٌ: فِي مَعْنَى مَا يُرَى فِي النَّوْمِ عُمُومًا، دُونَ إِلْغَاءِ التَّفْرِيقِ فِي سِيَاقِ الْحَدِيثِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الرَّجُلُ» فَاعِلٌ، وَ«رُؤْيَا» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ وَالْهَاءُ مُضَافٌ إِلَيْهِ. وَ«رُؤْيَا» تَخُصُّ الْمَنَامَ فِي هَذَا الِاسْتِعْمَالِ، وَ«رُؤْيَةٌ» تَرِدُ لِلْإِبْصَارِ أَوِ التَّصَوُّرِ.",
+      "usage_note_ar": "فِي شَاهِدِ الْآيَةِ «اللَّهُ» فَاعِلٌ وَ«الرُّؤْيَا» مَنْصُوبَةٌ بِفَتْحَةٍ مُقَدَّرَةٍ. وَفِي «حَكَى الرَّجُلُ رُؤْيَاهُ» «رُؤْيَا» مَفْعُولٌ بِهِ وَهَاءُ الضَّمِيرِ مُضَافٌ إِلَيْهِ. وَيَتَقَارَبُ «حُلْمٌ» وَ«رُؤْيَا» فِي أَصْلِ مَا يُرَى نَوْمًا، وَيَرِدُ تَفْرِيقٌ بَيْنَهُمَا فِي سِيَاقِ الْحَدِيثِ. وَ«رُؤْيَةٌ» بِالتَّاءِ لَيْسَتْ صُورَةً إِمْلَائِيَّةً لِهَذِهِ الْكَلِمَةِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -457,7 +458,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://quran.com/48/27",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura48-aya27.html",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=10768"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "رُؤْيَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "48:27",
+        "quran_excerpt_scope": "Only the opening clause, ending at بِالْحَقِّ, is reproduced.",
+        "hadith_wording_note": "The printed non-verse wording is not labelled a verbatim report from al-Bukhari; reference 6984 supports the specific distinction."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 149,
+        "pdf_page": 153,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
