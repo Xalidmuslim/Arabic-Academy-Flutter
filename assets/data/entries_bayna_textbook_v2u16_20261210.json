@@ -904,22 +904,28 @@
       "arabic": "الذَّهَبُ الْأَسْوَدُ",
       "meaning_ar": "تَسْمِيَةٌ مَجَازِيَّةٌ لِلنَّفْطِ؛ تُشَبِّهُهُ بِالذَّهَبِ فِي قِيمَتِهِ.",
       "grammar": [
-        "تَرْكِيبٌ وَصْفِيٌّ مُعَرَّفٌ: «الذَّهَبُ» اِسْمٌ مُذَكَّرٌ مِنْ «ذ ه ب»، وَ«الْأَسْوَدُ» نَعْتٌ مُذَكَّرٌ عَلَى وَزْنِ «أَفْعَلَ» مِنْ «س و د»."
+        "تَرْكِيبٌ وَصْفِيٌّ: «الذَّهَبُ» مَوْصُوفٌ مُذَكَّرٌ فِي هَذَا التَّرْكِيبِ، وَ«الْأَسْوَدُ» نَعْتٌ عَلَى «أَفْعَلَ»."
       ],
       "examples_ar": [
+        "تُنْتِجُ السُّعُودِيَّةُ الذَّهَبَ الْأَسْوَدَ.",
         "يُطْلَقُ اسْمُ الذَّهَبِ الْأَسْوَدِ عَلَى النَّفْطِ."
       ],
-      "usage_note_ar": "«اسْمُ» نَائِبُ فَاعِلٍ، وَ«الذَّهَبِ» مُضَافٌ إِلَيْهِ، وَ«الْأَسْوَدِ» نَعْتٌ مَجْرُورٌ. وَالتَّسْمِيَةُ لَا تَدُلُّ عَلَى مَعْدِنِ الذَّهَبِ.",
+      "usage_note_ar": "فِي الشَّاهِدِ «السُّعُودِيَّةُ» فَاعِلٌ، وَ«الذَّهَبَ» مَفْعُولٌ بِهِ، وَ«الْأَسْوَدَ» نَعْتٌ مَنْصُوبٌ. وَفِي «يُطْلَقُ اسْمُ» «اسْمُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ، وَ«الذَّهَبِ» مُضَافٌ إِلَيْهِ، وَ«الْأَسْوَدِ» نَعْتُهُ. وَهُوَ مَجَازٌ لِلنَّفْطِ، فَلَا يُفَسَّرُ بِمَعْدِنٍ أَسْوَدَ وَلَا بِالْفَحْمِ فِي هَذَا الشَّاهِدِ.",
       "collocations": [
-        "تَسْمِيَةُ الذَّهَبِ الْأَسْوَدِ"
+        "تَسْمِيَةُ الذَّهَبِ الْأَسْوَدِ",
+        "إِنْتَاجُ النَّفْطِ",
+        "الذَّهَبُ الْأَسْوَدُ"
       ],
       "synonyms": [
-        "النَّفْطُ، الْبِتْرُولُ: فِي هَذَا الِاسْتِعْمَالِ الْمَجَازِيِّ."
+        "النَّفْطُ، الْبِتْرُولُ: فِي هَذِهِ التَّسْمِيَةِ الْمَجَازِيَّةِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَسْمِيَةٌ مَجَازِيَّةٌ لِلنَّفْطِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -959,7 +965,30 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/أسود",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذهب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 148,
+        "pdf_page": 152,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "الذَّهَبُ الْأَسْوَدُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 148,
+        "pdf_page": 152,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_030",
