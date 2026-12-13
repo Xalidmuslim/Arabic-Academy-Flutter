@@ -1688,24 +1688,62 @@
     {
       "id": "ind_adjective_material_20261025_071",
       "arabic": "حَادٌّ",
-      "meaning_ar": "لَهُ طَرَفٌ قَاطِعٌ أَوْ شَدِيدُ الْقُوَّةِ فِي أَثَرِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَهُ طَرَفٌ قَاطِعٌ يُمْكِنُ أَنْ يَشُقَّ الشَّيْءَ.",
+      "additional_meanings_ar": [
+        "شَدِيدٌ فِي أَثَرِهِ، مِثْلُ أَلَمٍ حَادٍّ.",
+        "فِي وَصْفِ الْمَرَضِ: مَا يَبْدَأُ بِسُرْعَةٍ أَوْ يَكُونُ قَصِيرَ الْمُدَّةِ نِسْبَةً إِلَى الْمُزْمِنِ، وَلَا يَلْزَمُ أَنْ يَكُونَ شَدِيدًا."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ حَادَّةٌ"
+        "صِفَةٌ مِنْ «ح د د» عَلَى «فَاعِلٍ» بَعْدَ إِدْغَامِ الدَّالَيْنِ. الْمُؤَنَّثُ «حَادَّةٌ»."
       ],
       "collocations": [
-        "نَصْلٌ حَادٌّ"
+        "طَرَفٌ حَادٌّ",
+        "أَلَمٌ حَادٌّ",
+        "نَصْلٌ حَادٌّ"
       ],
       "examples_ar": [
-        "حَفِظَ الْعَامِلُ الْأَدَاةَ الْحَادَّةَ فِي غِمْدِهَا."
+        "لِهَذِهِ الْوَرَقَةِ طَرَفٌ حَادٌّ.",
+        "حَفِظَ الْعَامِلُ الْأَدَاةَ الْحَادَّةَ فِي غِمْدِهَا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلصَّوْتِ وَالرَّائِحَةِ وَالْخِلَافِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«حَادٌّ» نَعْتٌ مَرْفُوعٌ فِي مِثَالِ الطَّرَفِ، وَ«حَادٍّ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْأَلَمِ. وَ«الْحَادَّةَ» نَعْتٌ مَنْصُوبٌ لِلْأَدَاةِ. الشِّدَّةُ وَسُرْعَةُ الظُّهُورِ دَلَالَتَانِ تَتَمَيَّزَانِ بِالسِّيَاقِ. وَيَرِدُ اللَّفْظُ أَيْضًا لِوَصْفِ الصَّوْتِ وَالرَّائِحَةِ وَالْخِلَافِ.",
+      "synonyms": [
+        "قَاطِعٌ: فِي وَصْفِ الطَّرَفِ.",
+        "شَدِيدٌ: فِي وَصْفِ الْأَلَمِ."
+      ],
+      "antonyms": [
+        "كَلِيلٌ: فِي وَصْفِ الْحَدِّ أَوِ الْأَدَاةِ الْقَاطِعَةِ.",
+        "خَفِيفٌ: فِي وَصْفِ شِدَّةِ الْأَلَمِ.",
+        "مُزْمِنٌ: فِي مُدَّةِ الْمَرَضِ وَسَيْرِهِ، لَا فِي شِدَّتِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدد"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 110,
+        "pdf_page": 114,
+        "printed_headword": "حَادٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 110,
+        "pdf_page": 114,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_material_20261025_072",

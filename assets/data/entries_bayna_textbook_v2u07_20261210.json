@@ -313,27 +313,29 @@
       "arabic": "حَارَبَ",
       "meaning_ar": "قَاتَلَ خَصْمًا أَوْ دَخَلَ مَعَهُ فِي حَرْبٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ، عَلَى «فَاعَلَ» مِنْ «ح ر ب». يُقَالُ «حَارَبَ يُحَارِبُ»، وَمَصْدَرُهُ «مُحَارَبَةٌ»، وَأَمْرُهُ «حَارِبْ»، وَاسْمُ الْفَاعِلِ «مُحَارِبٌ»، وَاسْمُ الْمَفْعُولِ «مُحَارَبٌ».",
-        "يَتَعَدَّى إِلَى الْمَفْعُولِ مُبَاشَرَةً: «حَارَبَ الْخَصْمَ» وَ«حَارَبَ الْفَسَادَ»."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ» مِنْ «ح ر ب»: حَارَبَ يُحَارِبُ مُحَارَبَةً. وَرَدَ فِي الْمَطْبُوعِ أَيْضًا «حَرْبًا». أَمْرُهُ «حَارِبْ»، وَاسْمُ الْفَاعِلِ «مُحَارِبٌ»."
       ],
       "synonyms": [
-        "قَاتَلَ: فِي الْحَرْبِ.",
-        "كَافَحَ وَقَاوَمَ: فِي مُوَاجَهَةِ ظَاهِرَةٍ أَوْ مَنْعِ انْتِشَارِهَا."
+        "قَاتَلَ: فِي السِّيَاقِ الْحَرْبِيِّ.",
+        "قَاوَمَ: فِي الْمَعْنَى الْمَجَازِيِّ."
       ],
       "antonyms": [
-        "سَالَمَ: فِي مُقَابَلَةِ الْقِتَالِ."
+        "سَالَمَ: فِي مُقَابَلَةِ الْحَرْبِ."
       ],
       "collocations": [
+        "مُحَارَبَةُ الْجَهْلِ",
         "مُحَارَبَةُ الْفَسَادِ",
         "حَارَبَ الْجَهْلَ"
       ],
       "examples_ar": [
+        "وَإِرْصَادًا لِمَنْ حَارَبَ اللَّهَ وَرَسُولَهُ",
+        "تَحُثُّ الْمَدْرَسَةُ عَلَى مُحَارَبَةِ الْجَهْلِ بِالْعِلْمِ.",
         "حَارَبَتِ الْمُؤَسَّسَةُ الْفَسَادَ بِالرَّقَابَةِ.",
         "حَارَبَ الْجَيْشُ خَصْمَهُ ثُمَّ تَوَقَّفَ الْقِتَالُ."
       ],
-      "usage_note_ar": "فِي «حَارَبَ الْجَهْلَ» أَوْ «حَارَبَ ثَقَافَةً» اسْتِعْمَالٌ مَجَازِيٌّ، فَلَا يَلْزَمُ مِنْهُ قِتَالٌ بِالسِّلَاحِ.",
+      "usage_note_ar": "«الْجَهْلِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الْمَدْرَسَةِ، وَ«الْفَسَادَ» وَ«خَصْمَهُ» مَفْعُولَانِ بِهِمَا فِي مِثَالَيِ الْمُؤَسَّسَةِ وَالْجَيْشِ. فِي الشَّاهِدِ «اللَّهَ» مَفْعُولٌ بِهِ وَ«رَسُولَهُ» مَعْطُوفٌ عَلَيْهِ. مَعْنَى الْمُقَاوَمَةِ فِي «حَارَبَ الْجَهْلَ» مَجَازِيٌّ.",
       "additional_meanings_ar": [
-        "قَاوَمَ ظَاهِرَةً أَوْ عَمِلَ عَلَى مَنْعِ انْتِشَارِهَا، نَحْوَ «حَارَبَ الْجَهْلَ»."
+        "قَاوَمَ ظَاهِرَةً أَوْ عَمِلَ عَلَى مَنْعِ انْتِشَارِهَا."
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -368,13 +370,40 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرب",
+        "https://quran.com/9/107",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=187",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=188"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 110,
+        "pdf_page": 114,
+        "printed_headword": "حَارَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:107"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 110,
+        "pdf_page": 114,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u07_029",
