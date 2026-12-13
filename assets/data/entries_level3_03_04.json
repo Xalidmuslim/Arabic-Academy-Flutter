@@ -2256,20 +2256,26 @@
     {
       "id": "l3u04_006",
       "arabic": "رَاوٍ",
-      "meaning_ar": "شَخْصٌ يَنْقُلُ حَدِيثًا أَوْ خَبَرًا عَمَّنْ سَمِعَهُ مِنْهُ.",
+      "meaning_ar": "شَخْصٌ يَنْقُلُ حَدِيثًا أَوْ خَبَرًا عَمَّنْ سَمِعَهُ مِنْهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رُوَاةٌ"
+        "اِسْمُ فَاعِلٍ مَنْقُوصٌ عَلَى «فَاعِلٍ» مِنْ «رَوَى يَرْوِي رِوَايَةً»، مِنْ «ر و ي». يُقَالُ «رَاوٍ» فِي الرَّفْعِ وَالْجَرِّ نَكِرَةً، وَ«رَاوِيًا» فِي النَّصْبِ، وَ«الرَّاوِي» مَعَ «أَلْ». مُؤَنَّثُهُ «رَاوِيَةٌ»، وَجَمْعُهُ الْمَطْبُوعُ «رُوَاةٌ»."
       ],
       "collocations": [
-        "رَاوِي الْحَدِيثِ"
+        "رَاوِي الْحَدِيثِ",
+        "رَاوِي الْقِصَّةِ"
       ],
       "examples_ar": [
-        "نَقَلَ الرَّاوِي الْخَبَرَ."
+        "أَبُو هُرَيْرَةَ مِنْ أَشْهَرِ رُوَاةِ الْحَدِيثِ الشَّرِيفِ.",
+        "نَقَلَ الرَّاوِي الْخَبَرَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَاقِلٌ: فِي سِيَاقِ نَقْلِ الْحَدِيثِ أَوِ الْقِصَّةِ، وَهُوَ أَعَمُّ مِنْهُ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أَبُو» مُبْتَدَأٌ مَرْفُوعٌ بِالْوَاوِ، وَ«هُرَيْرَةَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ. وَ«رُوَاةِ» مُضَافٌ إِلَيْهِ بَعْدَ «أَشْهَرِ»، وَهُوَ مُضَافٌ إِلَى «الْحَدِيثِ». وَفِي مِثَالِ الْخَبَرِ «الرَّاوِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ. لَا يُخْلَطُ «رَاوٍ» بِـ«رَاعٍ».",
+      "additional_meanings_ar": [
+        "مَنْ يَرْوِي حَدِيثًا أَوْ شِعْرًا أَوْ قِصَّةً وَيَنْقُلُ ذَلِكَ إِلَى غَيْرِهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2293,7 +2299,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روي",
+        "https://chss.ksu.edu.sa/ar/node/4997"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "رَاوٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_definite_form": "الرَّاوِي",
+        "printed_plural": "رُوَاةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 151,
+        "pdf_page": 155,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u04_007",
