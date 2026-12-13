@@ -410,21 +410,23 @@
       "arabic": "خَطَابَةٌ",
       "meaning_ar": "فَنُّ إِلْقَاءِ الْكَلَامِ عَلَى جَمْعٍ مِنَ النَّاسِ لِبَيَانِ فِكْرَةٍ أَوْ لِلتَّأْثِيرِ فِيهِمْ وَإِقْنَاعِهِمْ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «خَطُبَ يَخْطُبُ» فِي مَعْنَى صَارَ خَطِيبًا، وَالْجَذْرُ «خ ط ب». وَيَرِدُ «فَنُّ الْخَطَابَةِ» بِالْإِضَافَةِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «خ ط ب». يَرِدُ مَصْدَرًا لِـ«خَطَبَ» عِنْدَ إِلْقَاءِ الْخُطْبَةِ، وَلِـ«خَطُبَ» عِنْدَ صَيْرُورَتِهِ خَطِيبًا. وَيَرِدُ اسْمًا لِلْفَنِّ."
       ],
       "synonyms": [
-        "فَنُّ إِلْقَاءِ الْخُطَبِ: شَرْحٌ قَرِيبٌ فِي سِيَاقِ الْفَنِّ."
+        "فَنُّ إِلْقَاءِ الْخُطَبِ: شَرْحٌ لِلْمَعْنَى الْفَنِّيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "فَنُّ الْخَطَابَةِ",
-        "مَهَارَةُ الْخَطَابَةِ"
+        "مَهَارَةُ الْخَطَابَةِ",
+        "التَّدَرُّبُ عَلَى الْخَطَابَةِ"
       ],
       "examples_ar": [
+        "تَعَلَّمَ الطَّالِبُ الْخَطَابَةَ فِي الْمَدْرَسَةِ.",
         "تَدَرَّبَ الطُّلَّابُ عَلَى فَنِّ الْخَطَابَةِ.",
         "تَعَلَّمَ الْخَطِيبُ كَيْفَ يُلْقِي خُطْبَةً أَمَامَ الْجُمْهُورِ."
       ],
-      "usage_note_ar": "«الْخَطَابَةُ» اسْمٌ لِلْفَنِّ، وَ«الْخُطْبَةُ» كَلَامٌ وَاحِدٌ يُلْقَى، وَ«الْخِطْبَةُ» بِكَسْرِ الْخَاءِ طَلَبُ الزَّوَاجِ.",
+      "usage_note_ar": "«الْخَطَابَةَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّعَلُّمِ، وَتُجَرُّ بِالْإِضَافَةِ فِي «فَنِّ الْخَطَابَةِ». «خُطْبَةً» فِي مِثَالِ الْخَطِيبِ مَفْعُولٌ بِهِ لِـ«يُلْقِي». الْخُطْبَةُ كَلَامٌ مُعَيَّنٌ، وَالْخَطَابَةُ قَدْ تَدُلُّ عَلَى الْفَنِّ كُلِّهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -463,7 +465,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خَطَابَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "خَطَبَ",
+        "print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u07_030",

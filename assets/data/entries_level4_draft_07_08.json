@@ -2922,18 +2922,29 @@
       "arabic": "خَطٌّ",
       "meaning_ar": "طَرِيقَةٌ لِكِتَابَةِ الْحُرُوفِ وَتَشْكِيلِهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خُطُوطٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مَعَ إِدْغَامِ الطَّاءَيْنِ، مِنْ «خ ط ط». الْمُثَنَّى «خَطَّانِ» وَ«خَطَّيْنِ»، وَالْجَمْعُ «خُطُوطٌ» عَلَى «فُعُولٍ»."
       ],
       "collocations": [
-        "الْخَطُّ الْعَرَبِيُّ"
+        "الْخَطُّ الْعَرَبِيُّ",
+        "خَطُّ النَّسْخِ",
+        "خَطُّ الرُّقْعَةِ",
+        "خُطُوطٌ جَوِّيَّةٌ"
       ],
       "examples_ar": [
-        "تَعَلَّمَتِ الطَّالِبَةُ أَسَاسِيَّاتِ الْخَطِّ."
+        "كَتَبَتِ الطَّالِبَةُ عُنْوَانَهَا بِخَطِّ النَّسْخِ.",
+        "يَرْبِطُ خَطُّ السِّكَّةِ الْحَدِيدِيَّةِ بَيْنَ الْمَدِينَتَيْنِ.",
+        "تَعَلَّمَتِ الطَّالِبَةُ أَسَاسِيَّاتِ الْخَطِّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كِتَابَةٌ: فِي رَسْمِ الْحُرُوفِ، لَا فِي كُلِّ مَعْنًى.",
+        "مَسَارٌ: فِي النَّقْلِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَسَارٌ مُحَدَّدٌ لِلنَّقْلِ بَرًّا أَوْ بَحْرًا أَوْ جَوًّا.",
+        "شَكْلٌ مَرْسُومٌ يَمْتَدُّ مِنْ نُقْطَةٍ إِلَى أُخْرَى."
+      ],
+      "usage_note_ar": "«عُنْوَانَهَا» مَفْعُولٌ بِهِ، وَ«خَطِّ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ. وَ«خَطُّ» فَاعِلٌ فِي مِثَالِ السِّكَّةِ. فِي «أَتَعَلَّمُ خَطَّ النَّسْخِ» جَاءَ «خَطَّ» مَفْعُولًا بِهِ، وَ«أَسَاسِيَّاتِ» مَنْصُوبَةٌ بِالْكَسْرَةِ فِي مِثَالِ تَعَلُّمِ الطَّالِبَةِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2957,7 +2968,37 @@
           "attribution_note": "Level-four independent teaching dictionary draft; not checked against publisher's printed unit vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خَطٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "continuation_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft08_028",

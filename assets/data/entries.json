@@ -15602,24 +15602,32 @@
       "arabic": "خَطَأٌ",
       "meaning_ar": "شَيْءٌ غَيْرُ صَحِيحٍ فِي الْكَلَامِ أَوِ الْعَمَلِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ط أ»، وَجَمْعُهُ «أَخْطَاءٌ». وَهَمْزَتُهُ عَلَى أَلِفٍ فِي الْمُفْرَدِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ط أ»، وَهُوَ مَهْمُوزُ اللَّامِ. الْمُثَنَّى «خَطَآنِ» وَ«خَطَأَيْنِ»، وَجَمْعُ التَّكْسِيرِ «أَخْطَاءٌ»."
       ],
       "collocations": [
         "جَوَابٌ خَطَأٌ",
         "خَطَأٌ كَبِيرٌ",
-        "تَصْحِيحُ الْخَطَأِ"
+        "تَصْحِيحُ الْخَطَأِ",
+        "خَطَأٌ فِي الْجَوَابِ",
+        "حَدَثَ خَطَأً"
       ],
       "examples_ar": [
+        "أَجَابَ الطَّالِبُ خَطَأً.",
+        "كَسَرَ الطِّفْلُ الْكُوبَ خَطَأً.",
         "فِي هَذِهِ الْجُمْلَةِ خَطَأٌ."
       ],
       "synonyms": [
-        "غَلَطٌ: فِي عَدَمِ مُوَافَقَةِ الصَّوَابِ."
+        "غَلَطٌ: فِي مُخَالَفَةِ الصَّوَابِ.",
+        "سَهْوٌ: حِينَ يَكُونُ سَبَبُ الْخَطَأِ غَفْلَةً."
       ],
       "antonyms": [
-        "صَوَابٌ"
+        "صَوَابٌ: فِي الْجَوَابِ أَوِ الْحُكْمِ.",
+        "عَمْدٌ: فِي مُقَابَلَةِ الْفِعْلِ بِغَيْرِ قَصْدٍ."
       ],
-      "usage_note_ar": "فِي «فِي هَذِهِ الْجُمْلَةِ خَطَأٌ» «خَطَأٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي «هَذَا خَطَأٌ كَبِيرٌ» «هَذَا» مُبْتَدَأٌ، وَ«خَطَأٌ» خَبَرٌ، وَ«كَبِيرٌ» نَعْتٌ. وَلَا يَدُلُّ الْخَطَأُ دَائِمًا عَلَى تَعَمُّدِ الْفِعْلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "يُفْهَمُ «خَطَأً» فِي الْمِثَالِ الْأَوَّلِ عَلَى أَنَّهُ وَصْفٌ لِطَرِيقَةِ الْإِجَابَةِ، وَفِي الثَّانِي عَلَى أَنَّ الْكَسْرَ وَقَعَ بِغَيْرِ قَصْدٍ. «خَطَأٌ» فِي «فِي هَذِهِ الْجُمْلَةِ خَطَأٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«الْخَطَأَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّصْحِيحِ.",
+      "additional_meanings_ar": [
+        "مَا يَحْدُثُ دُونَ تَعَمُّدٍ أَوْ قَصْدٍ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -15659,7 +15667,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطأ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطأ",
+        "https://quran.com/4/92",
+        "https://tafsir.app/lisan/خطأ"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خَطَأٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "4:92",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -26465,20 +26503,30 @@
     {
       "id": "l1u12_009",
       "arabic": "خَطٌّ",
-      "meaning_ar": "شَكْلٌ مَرْسُومٌ يَمْتَدُّ مِنْ نُقْطَةٍ إِلَى أُخْرَى، وَقَدْ يَعْنِي طَرِيقَةَ الْكِتَابَةِ.",
+      "meaning_ar": "شَكْلٌ مَرْسُومٌ يَمْتَدُّ مِنْ نُقْطَةٍ إِلَى أُخْرَى، وَقَدْ يَعْنِي طَرِيقَةَ الْكِتَابَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ خُطُوطٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مَعَ إِدْغَامِ الطَّاءَيْنِ، مِنْ «خ ط ط». الْمُثَنَّى «خَطَّانِ» وَ«خَطَّيْنِ»، وَالْجَمْعُ «خُطُوطٌ» عَلَى «فُعُولٍ»."
       ],
       "collocations": [
-        "خَطُّ النَّسْخِ"
+        "خَطُّ النَّسْخِ",
+        "خَطُّ الرُّقْعَةِ",
+        "خُطُوطٌ جَوِّيَّةٌ"
       ],
       "examples_ar": [
-        "أَتَعَلَّمُ خَطَّ النَّسْخِ."
+        "كَتَبَتِ الطَّالِبَةُ عُنْوَانَهَا بِخَطِّ النَّسْخِ.",
+        "يَرْبِطُ خَطُّ السِّكَّةِ الْحَدِيدِيَّةِ بَيْنَ الْمَدِينَتَيْنِ.",
+        "أَتَعَلَّمُ خَطَّ النَّسْخِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كِتَابَةٌ: فِي رَسْمِ الْحُرُوفِ، لَا فِي كُلِّ مَعْنًى.",
+        "مَسَارٌ: فِي النَّقْلِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عُنْوَانَهَا» مَفْعُولٌ بِهِ، وَ«خَطِّ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ. وَ«خَطُّ» فَاعِلٌ فِي مِثَالِ السِّكَّةِ. فِي «أَتَعَلَّمُ خَطَّ النَّسْخِ» جَاءَ «خَطَّ» مَفْعُولًا بِهِ، وَ«أَسَاسِيَّاتِ» مَنْصُوبَةٌ بِالْكَسْرَةِ فِي مِثَالِ تَعَلُّمِ الطَّالِبَةِ.",
+      "additional_meanings_ar": [
+        "مَسَارٌ مُحَدَّدٌ لِلنَّقْلِ بَرًّا أَوْ بَحْرًا أَوْ جَوًّا.",
+        "شَكْلٌ مَرْسُومٌ يَمْتَدُّ مِنْ نُقْطَةٍ إِلَى أُخْرَى."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -26500,7 +26548,37 @@
           "order_note": "curated hobby lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خَطٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "right",
+        "printed_examples_checked_not_reproduced": true,
+        "continuation_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u12_010",
@@ -40813,24 +40891,34 @@
     {
       "id": "l2u03_034",
       "arabic": "خَطَبَ",
-      "meaning_ar": "طَلَبَ امْرَأَةً لِلزَّوَاجِ.",
+      "meaning_ar": "طَلَبَ امْرَأَةً لِلزَّوَاجِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَخْطُبُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «خ ط ب». الْمُضَارِعُ «يَخْطُبُ» وَالْأَمْرُ «اُخْطُبْ». فِي الْإِلْقَاءِ «خَطَابَةٌ» وَ«خُطْبَةٌ»، وَفِي طَلَبِ الزَّوَاجِ «خِطْبَةٌ». وَمِنْ صِيَغِ الْفَاعِلِ «خَاطِبٌ»، وَيُسْتَعْمَلُ «خَطِيبٌ» لِلْمُلْقِي أَوْ لِمَنْ طَلَبَ الزَّوَاجَ."
       ],
       "collocations": [
-        "خَطَبَ الْفَتَاةَ"
+        "خَطَبَ الْفَتَاةَ",
+        "خَطَبَ فِي النَّاسِ",
+        "خَطَبَ امْرَأَةً مِنْ أَهْلِهَا"
       ],
       "examples_ar": [
-        "خَطَبَ الشَّابُّ فَتَاةً مِنْ أُسْرَةٍ مَعْرُوفَةٍ."
+        "خَطَبَ الْإِمَامُ فِي النَّاسِ بَعْدَ الصَّلَاةِ.",
+        "خَطَبَ الشَّابُّ فَتَاةً مِنْ أُسْرَةٍ مَعْرُوفَةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَلْقَى خُطْبَةً: فِي الْإِلْقَاءِ.",
+        "طَلَبَ الزَّوَاجَ: شَرْحٌ لِمَعْنَى الْخِطْبَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "يَخْتَلِفُ عَنْ «خَطَبَ فِي النَّاسِ» أَيْ أَلْقَى خُطْبَةً.",
+      "additional_meanings_ar": [
+        "أَلْقَى خُطْبَةً عَلَى جَمْعٍ مِنَ النَّاسِ."
+      ],
+      "usage_note_ar": "«الْإِمَامُ» فَاعِلٌ وَ«فِي النَّاسِ» تُبَيِّنُ مَنِ اسْتَمَعَ. وَفِي مِثَالِ طَلَبِ الزَّوَاجِ «فَتَاةً» مَفْعُولٌ بِهِ، وَ«مَعْرُوفَةٍ» نَعْتٌ لِـ«أُسْرَةٍ». وَفِي آيَةِ الْبَقَرَةِ «خِطْبَةِ» بِكَسْرِ الْخَاءِ وَمَعْنَاهَا طَلَبُ الزَّوَاجِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطب",
+        "https://quran.com/2/235",
+        "https://tafsir.app/lisan/خطب"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -40869,6 +40957,33 @@
           "printed_lesson_page": 47,
           "pdf_lesson_page": 65
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خَطَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "2:235",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": false,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

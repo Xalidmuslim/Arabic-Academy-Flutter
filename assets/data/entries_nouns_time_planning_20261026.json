@@ -2378,20 +2378,23 @@
     {
       "id": "editorial_time_20261026_093",
       "arabic": "خُطَّةٌ",
-      "meaning_ar": "تَرْتِيبٌ مُقْتَرَحٌ لِلْخُطُوَاتِ اللَّازِمَةِ لِتَحْقِيقِ هَدَفٍ.",
+      "meaning_ar": "تَرْتِيبٌ مُقْتَرَحٌ لِلْخُطُوَاتِ اللَّازِمَةِ لِتَحْقِيقِ هَدَفٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «خ ط ط». الْمُثَنَّى «خُطَّتَانِ» وَ«خُطَّتَيْنِ»، وَالْجَمْعُ «خُطَطٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مَعَ إِدْغَامِ الطَّاءَيْنِ مِنْ «خ ط ط». الْمُثَنَّى «خُطَّتَانِ» وَ«خُطَّتَيْنِ»، وَالْجَمْعُ «خُطَطٌ»."
       ],
       "collocations": [
         "خُطَّةُ الْعَمَلِ",
-        "خُطَّةٌ مَرِنَةٌ"
+        "خُطَّةٌ مَرِنَةٌ",
+        "خُطَّةُ عَمَلٍ",
+        "سَارَ وَفْقَ خُطَّةٍ"
       ],
       "examples_ar": [
+        "سَارَ الْفَرِيقُ وَفْقَ خُطَّةٍ مُحَدَّدَةٍ.",
         "وَضَعَتِ الْأُسْرَةُ خُطَّةً لِلرِّحْلَةِ.",
         "عَدَّلَ الشَّابُّ خُطَّتَهُ بَعْدَ التَّدْرِيبِ."
       ],
-      "usage_note_ar": "يُمْكِنُ تَعْدِيلُهَا عِنْدَ تَغَيُّرِ الظُّرُوفِ. «خُطَّةً» فِي الْأَوَّلِ وَ«خُطَّتَهُ» فِي الثَّانِي، وَكُلٌّ مِنْهُمَا مَفْعُولٌ بِهِ، وَالْهَاءُ فِي الثَّانِي مُضَافٌ إِلَيْهِ. وَالْخُطَّةُ هُنَا تَرْتِيبٌ لِعَمَلٍ مُسْتَقْبَلٍ، لَا مَكَانٌ مُخَصَّصٌ لِلسَّكَنِ.",
+      "usage_note_ar": "«وَفْقَ» مَنْصُوبٌ وَهُوَ مُضَافٌ إِلَى «خُطَّةٍ»، وَ«مُحَدَّدَةٍ» نَعْتٌ مَجْرُورٌ. وَ«خُطَّةً» وَ«خُطَّتَهُ» مَفْعُولَانِ بِهِ فِي مِثَالَيِ الْوَضْعِ وَالتَّعْدِيلِ. «الْخُطَّةُ» تَرْتِيبٌ مُسْبَقٌ، وَ«الْخُطْوَةُ» مَرْحَلَةٌ وَاحِدَةٌ مِنَ الْعَمَلِ.",
       "synonyms": [
         "بَرْنَامَجُ عَمَلٍ: مُقَارِبٌ عِنْدَ تَرْتِيبِ الْخُطُوَاتِ لِهَدَفٍ."
       ],
@@ -2419,7 +2422,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطط"
       ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خُطَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_time_20261026_094",

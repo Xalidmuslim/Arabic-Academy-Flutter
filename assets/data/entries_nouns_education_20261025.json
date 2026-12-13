@@ -1841,24 +1841,68 @@
     {
       "id": "ind_noun_education_20261025_064",
       "arabic": "خَطَأٌ",
-      "meaning_ar": "فِعْلٌ أَوْ جَوَابٌ يُخَالِفُ الصَّوَابَ أَوِ الْقَاعِدَةَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فِعْلٌ أَوْ جَوَابٌ يُخَالِفُ الصَّوَابَ أَوِ الْقَاعِدَةَ.",
+      "additional_meanings_ar": [
+        "مَا يَحْدُثُ دُونَ تَعَمُّدٍ أَوْ قَصْدٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَخْطَاءٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «خ ط أ»، وَهُوَ مَهْمُوزُ اللَّامِ. الْمُثَنَّى «خَطَآنِ» وَ«خَطَأَيْنِ»، وَجَمْعُ التَّكْسِيرِ «أَخْطَاءٌ»."
       ],
       "collocations": [
-        "خَطَأٌ إِمْلَائِيٌّ"
+        "خَطَأٌ إِمْلَائِيٌّ",
+        "خَطَأٌ فِي الْجَوَابِ",
+        "حَدَثَ خَطَأً"
       ],
       "examples_ar": [
-        "صَحَّحَتِ الطَّالِبَةُ الْخَطَأَ فِي الْجُمْلَةِ."
+        "أَجَابَ الطَّالِبُ خَطَأً.",
+        "كَسَرَ الطِّفْلُ الْكُوبَ خَطَأً.",
+        "صَحَّحَتِ الطَّالِبَةُ الْخَطَأَ فِي الْجُمْلَةِ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ بِغَيْرِ قَصْدٍ أَوْ نَاتِجًا عَنْ سُوءِ فَهْمٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُفْهَمُ «خَطَأً» فِي الْمِثَالِ الْأَوَّلِ عَلَى أَنَّهُ وَصْفٌ لِطَرِيقَةِ الْإِجَابَةِ، وَفِي الثَّانِي عَلَى أَنَّ الْكَسْرَ وَقَعَ بِغَيْرِ قَصْدٍ. «خَطَأٌ» فِي «فِي هَذِهِ الْجُمْلَةِ خَطَأٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«الْخَطَأَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّصْحِيحِ.",
+      "synonyms": [
+        "غَلَطٌ: فِي مُخَالَفَةِ الصَّوَابِ.",
+        "سَهْوٌ: حِينَ يَكُونُ سَبَبُ الْخَطَأِ غَفْلَةً."
+      ],
+      "antonyms": [
+        "صَوَابٌ: فِي الْجَوَابِ أَوِ الْحُكْمِ.",
+        "عَمْدٌ: فِي مُقَابَلَةِ الْفِعْلِ بِغَيْرِ قَصْدٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطأ",
+        "https://quran.com/4/92",
+        "https://tafsir.app/lisan/خطأ"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "printed_headword": "خَطَأٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "quran_reference": "4:92",
+        "print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 133,
+        "pdf_page": 137,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "left"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_065",
