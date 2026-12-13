@@ -1070,6 +1070,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذمم",
                     "https://islamweb.net/ar/library/content/122/2955/ذمم",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_042":
+                provenance = e["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (155, 159, "left_top"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشش"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

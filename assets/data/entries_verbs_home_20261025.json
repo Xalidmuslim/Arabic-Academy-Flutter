@@ -1475,21 +1475,57 @@
       "meaning_ar": "نَثَرَ سَائِلًا فِي قَطَرَاتٍ صَغِيرَةٍ عَلَى سَطْحٍ أَوْ مَكَانٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَرُشُّ"
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ر ش ش»، عَلَى «فَعَلَ يَفْعُلُ» فِي الْأَصْلِ. الْمُضَارِعُ «يَرُشُّ»، وَالْمَصْدَرُ «رَشٌّ»، وَالْأَمْرُ «رُشَّ» أَوْ «اُرْشُشْ». اِسْمُ الْفَاعِلِ «رَاشٌّ»، وَاسْمُ الْمَفْعُولِ «مَرْشُوشٌ»."
       ],
       "collocations": [
-        "رَشَّ الْمَاءَ"
+        "رَشَّ الْمَاءَ",
+        "رَشَّ الْأَرْضَ بِالْمَاءِ"
       ],
       "examples_ar": [
-        "رَشَّ الْعَامِلُ الْمَاءَ عَلَى النَّبَاتِ."
+        "يَرُشُّ الْمُزَارِعُ الْأَرْضَ لِيَسْقِيَ الزَّرْعَ.",
+        "رَشَّ الْعَامِلُ الْمَاءَ عَلَى النَّبَاتِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَعَ الْمَاءِ وَغَيْرِهِ مِنَ السَّوَائِلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُقَالُ «رَشَّ الْمَاءَ عَلَى النَّبَاتِ» أَوْ «رَشَّ النَّبَاتَ بِالْمَاءِ». وَالرَّشُّ يَكُونُ بِتَفْرِيقِ السَّائِلِ قَطَرَاتٍ، فَلَا يُسَاوِي كُلَّ صَبٍّ. «الْأَرْضَ» مَفْعُولٌ بِهِ لِـ«يَرُشُّ»، وَ«يَسْقِيَ» مَنْصُوبٌ بَعْدَ لَامِ التَّعْلِيلِ، وَ«الزَّرْعَ» مَفْعُولُهُ.",
+      "synonyms": [
+        "نَضَحَ: فِي سِيَاقِ الْمَاءِ.",
+        "نَثَرَ: فِي سِيَاقِ تَفْرِيقِ السَّائِلِ قَطَرَاتٍ."
+      ],
+      "antonyms": [
+        "جَفَّفَ: مُقَابِلٌ سِيَاقِيٌّ لِلتَّبْلِيلِ، لَا لِكُلِّ مَعَانِي «رَشَّ»."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رشش"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 155,
+        "pdf_page": 159,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رَشَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 155,
+        "pdf_page": 159,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_043",

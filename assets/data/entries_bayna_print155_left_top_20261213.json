@@ -1,0 +1,63 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print155_20261213_007",
+      "arabic": "رَسَنٌ",
+      "meaning_ar": "حَبْلٌ تُقَادُ بِهِ الدَّابَّةُ وَيُتَحَكَّمُ فِي سَيْرِهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ر س ن»، وَجَمْعَا التَّكْسِيرِ «أَرْسُنٌ» عَلَى «أَفْعُلٍ» وَ«أَرْسَانٌ» عَلَى «أَفْعَالٍ»."
+      ],
+      "synonyms": [
+        "زِمَامٌ: قَرِيبٌ مِنْهُ فِي سِيَاقِ قِيَادَةِ الدَّابَّةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "رَسَنُ الْحِصَانِ",
+        "أَمْسَكَ بِالرَّسَنِ"
+      ],
+      "examples_ar": [
+        "أَمْسِكْ رَسَنَ الْحِصَانِ وَوَجِّهْهُ."
+      ],
+      "usage_note_ar": "يُطْلَقُ «الرَّسَنُ» عَلَى الْحَبْلِ الَّذِي تُقَادُ بِهِ الدَّابَّةُ، لَا عَلَى كُلِّ حَبْلٍ. وَ«الْمَرْسَنُ» قَدْ يَدُلُّ عَلَى مَوْضِعِ الرَّسَنِ مِنْ أَنْفِهَا. فِي مِثَالِ الْمُعْجَمِ «رَسَنَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الْحِصَانِ» مُضَافٌ إِلَيْهِ. وَ«وَجِّهْهُ» فِعْلُ أَمْرٍ اتَّصَلَتْ بِهِ هَاءُ الْمَفْعُولِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 155,
+        "pdf_page": 159,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "رَسَنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "أَرْسُنٌ",
+          "أَرْسَانٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 155,
+        "pdf_page": 159,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page155_left_top_editorial"
+    }
+  ]
+}
