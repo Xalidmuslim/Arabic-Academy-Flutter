@@ -49,24 +49,59 @@
     {
       "id": "editorial_home_20261025_003",
       "arabic": "دَلْوٌ",
-      "meaning_ar": "إِنَاءٌ لَهُ مِقْبَضٌ يُحْمَلُ فِيهِ الْمَاءُ أَوْ غَيْرُهُ مِنَ الْمَوَادِّ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ لَهُ مِقْبَضٌ يُحْمَلُ فِيهِ الْمَاءُ أَوْ غَيْرُهُ مِنَ الْمَوَادِّ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ يُسْتَقَى بِهِ مِنَ الْبِئْرِ؛ وَوَصَفَ الْمَطْبُوعُ الدَّلْوَ الْجِلْدِيَّةَ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ عَلَى «فَعْلٍ» مِنْ «د ل و». التَّأْنِيثُ أَشْهَرُ، وَوَرَدَ التَّذْكِيرُ. الْمُثَنَّى «دَلْوَانِ» وَ«دَلْوَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «دِلَاءٌ». وَمِنْ جُمُوعِهِ الْمَعْجَمِيَّةِ «أَدْلٍ» وَ«دُلِيٌّ»."
       ],
       "collocations": [
-        "دَلْوُ الْمَاءِ"
+        "دَلْوُ الْمَاءِ",
+        "دَلْوُ الْبِئْرِ",
+        "أَدْلَى دَلْوَهُ"
       ],
       "examples_ar": [
-        "مَلَأَ الرَّجُلُ الدَّلْوَ بِالْمَاءِ."
+        "فَأَرْسَلُوا وَارِدَهُمْ فَأَدْلَى دَلْوَهُ.",
+        "مَلَأَ الرَّجُلُ الدَّلْوَ بِالْمَاءِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
+      "usage_note_ar": "«وَارِدَهُمْ» مَفْعُولٌ بِهِ لِـ«أَرْسَلُوا»، وَ«دَلْوَهُ» مَفْعُولٌ بِهِ لِـ«أَدْلَى». وَ«الدَّلْوَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمَلْءِ. ذِكْرُ الْجِلْدِ يَصِفُ مَادَّةَ الدَّلْوِ فِي التَّعْرِيفِ الْمَطْبُوعِ، وَلَيْسَ شَرْطًا لِاسْمِهَا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دلو",
+        "https://download.almohsinlibrary.com/ARAB/ARAB069.pdf#page=194",
+        "https://quran.com/12/19"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 143,
+        "pdf_page": 147,
+        "printed_headword": "دَلْوٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:19",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 143,
+        "pdf_page": 147,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_home_20261025_004",

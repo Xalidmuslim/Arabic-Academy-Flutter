@@ -4592,24 +4592,73 @@
     {
       "id": "ind_noun_community_20261026_174",
       "arabic": "دَلِيلٌ",
-      "meaning_ar": "شَيْءٌ يُسْتَعْمَلُ لِإِثْبَاتِ صِحَّةِ قَوْلٍ أَوْ وَاقِعَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَيْءٌ يُسْتَعْمَلُ لِإِثْبَاتِ صِحَّةِ قَوْلٍ أَوْ وَاقِعَةٍ.",
+      "additional_meanings_ar": [
+        "مُرْشِدٌ يَدُلُّ غَيْرَهُ عَلَى مَكَانٍ أَوْ شَخْصٍ.",
+        "مَا يُسْتَدَلُّ بِهِ، كَعَلَامَةٍ أَوْ بُرْهَانٍ.",
+        "كُتَيِّبٌ أَوْ مَرْجِعٌ مُوجَزٌ يُرْشِدُ قَارِئَهُ إِلَى الْمَعْلُومَاتِ الَّتِي يَطْلُبُهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَدِلَّةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «د ل ل»، وَالْمُؤَنَّثُ لِلشَّخْصِ «دَلِيلَةٌ». الْمُثَنَّى «دَلِيلَانِ» وَ«دَلِيلَيْنِ». «أَدِلَّاءُ» لِلْمُرْشِدِينَ وَ«أَدِلَّةٌ» لِمَا يُسْتَدَلُّ بِهِ، وَيَرِدُ «أَدِلَّةٌ» لِلْأَشْخَاصِ أَيْضًا فِي الْوَسِيطِ. وَ«دَلَائِلُ» جَمْعٌ مُثْبَتٌ فِي مَوْضِعِ إِحَالَتِهِ."
       ],
       "collocations": [
-        "دَلِيلٌ وَاضِحٌ"
+        "دَلِيلٌ وَاضِحٌ",
+        "دَلِيلُ الْهَاتِفِ",
+        "دَلِيلٌ عَلَى صِحَّةِ الْقَوْلِ",
+        "دَلِيلُ السُّيَّاحِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْبَاحِثُ دَلِيلًا عَلَى قَوْلِهِ."
+        "وَلَوْ شَاءَ لَجَعَلَهُ سَاكِنًا ثُمَّ جَعَلْنَا الشَّمْسَ عَلَيْهِ دَلِيلًا.",
+        "بَحَثْتُ فِي دَلِيلِ الْهَاتِفِ عَنْ رَقْمِ هَاتِفِ صَدِيقِي.",
+        "قَدَّمَ الْبَاحِثُ دَلِيلًا عَلَى قَوْلِهِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْعُلُومِ وَالْقَانُونِ وَالْمُنَاقَشَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«دَلِيلٍ» مَجْرُورٌ بِـ«فِي» فِي مِثَالِ الْهَاتِفِ، وَ«الْهَاتِفِ» مُضَافٌ إِلَيْهِ. وَ«دَلِيلًا» مَفْعُولٌ بِهِ فِي مِثَالِ تَقْدِيمِ الْبُرْهَانِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «الشَّمْسَ» مَفْعُولٌ أَوَّلُ وَ«دَلِيلًا» مَفْعُولٌ ثَانٍ. الْمُرْشِدُ شَخْصٌ، وَالدَّلِيلُ عَلَى صِحَّةِ أَمْرٍ شَيْءٌ يُسْتَدَلُّ بِهِ، وَدَلِيلُ الْهَاتِفِ مَرْجِعٌ لِلْأَرْقَامِ.",
+      "synonyms": [
+        "مُرْشِدٌ: إِذَا كَانَ شَخْصًا يَدُلُّ غَيْرَهُ.",
+        "بُرْهَانٌ: فِيمَا يُثْبِتُ صِحَّةَ قَوْلٍ.",
+        "قَرِينَةٌ: فِيمَا يُسْتَدَلُّ بِهِ وَلَا يَكُونُ بُرْهَانًا قَاطِعًا.",
+        "مَرْجِعٌ إِرْشَادِيٌّ: فِي مَعْنَى الْكِتَابِ أَوِ الْفِهْرِسِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دلل",
+        "https://quran.com/25/45",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=%D8%AF%D9%84"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 143,
+        "pdf_page": 147,
+        "printed_headword": "دَلِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_three_glosses_cross_column_selected_printed_examples",
+        "quran_reference": "25:45",
+        "print_column": "right",
+        "continuation_printed_page": 143,
+        "continuation_pdf_page": 147,
+        "continuation_print_column": "left",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 143,
+        "pdf_page": 147,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_three_glosses_cross_column_selected_printed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_175",

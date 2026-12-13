@@ -847,23 +847,28 @@
       "id": "bayna_textbook_v2u01_028",
       "arabic": "دُكْتُورٌ",
       "meaning_ar": "طَبِيبٌ فِي سِيَاقِ خِطَابِ مَنْ يُمَارِسُ الطِّبَّ، وَهُوَ أَيْضًا لَقَبٌ لِمَنْ حَصَلَ عَلَى الدُّكْتُورَاهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "طَبِيبٌ، أَوْ لَقَبُ مَنْ نَالَ شَهَادَةَ الدُّكْتُورَاهِ.",
+        "صَاحِبُ شَهَادَةِ الدُّكْتُورَاهِ فِي تَخَصُّصٍ عِلْمِيٍّ."
+      ],
       "grammar": [
-        "لَفْظٌ مُعَرَّبٌ؛ الْمُؤَنَّثُ «دُكْتُورَةٌ»، وَمِنْ جُمُوعِهِ «دَكَاتِرَةٌ». وَفِي «يَا دُكْتُورُ» يُبْنَى الْمُنَادَى الْمَقْصُودُ عَلَى الضَّمِّ."
+        "اِسْمٌ مُعَرَّبٌ مُذَكَّرٌ، مُؤَنَّثُهُ «دُكْتُورَةٌ»، وَمُثَنَّاهُ «دُكْتُورَانِ» وَ«دُكْتُورَيْنِ»، وَمِنْ جُمُوعِهِ «دَكَاتِرَةٌ». لَا يُرَدُّ إِلَى جَذْرٍ عَرَبِيٍّ."
       ],
       "synonyms": [
-        "طَبِيبٌ: فِي السِّيَاقِ الطِّبِّيِّ الَّذِي وَرَدَ فِيهِ اللَّفْظُ فِي الدَّرْسِ."
+        "طَبِيبٌ: فِي السِّيَاقِ الطِّبِّيِّ.",
+        "حَامِلُ الدُّكْتُورَاهِ: فِي مَعْنَى صَاحِبِ الشَّهَادَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "يَا دُكْتُورُ",
-        "لَقَبُ الدُّكْتُورِ"
+        "لَقَبُ الدُّكْتُورِ",
+        "دُكْتُورٌ فِي التَّارِيخِ"
       ],
       "examples_ar": [
         "قَالَ الْمَرِيضُ: شُكْرًا يَا دُكْتُورُ.",
         "أَلْقَى الدُّكْتُورُ مُحَاضَرَةً فِي التَّارِيخِ."
       ],
-      "usage_note_ar": "قَدْ يُخَاطَبُ الطَّبِيبُ بِـ«يَا دُكْتُورُ»؛ وَلَا يَلْزَمُ أَنْ يَكُونَ كُلُّ مَنْ يَحْمِلُ لَقَبَ الدُّكْتُورِ طَبِيبًا.",
+      "usage_note_ar": "«دُكْتُورُ» فِي «يَا دُكْتُورُ» مُنَادًى مَقْصُودٌ مَبْنِيٌّ عَلَى الضَّمِّ فِي مَحَلِّ نَصْبٍ. وَ«الدُّكْتُورُ» فَاعِلٌ فِي مِثَالِ الْمُحَاضَرَةِ. لَقَبُ «دُكْتُورٍ» فِي التَّارِيخِ مَثَلًا لَا يَدُلُّ بِذَاتِهِ عَلَى أَنَّ صَاحِبَهُ طَبِيبٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -901,7 +906,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=39",
         "https://www.islamarchive.cc/maagem?search=دكتور"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 143,
+        "pdf_page": 147,
+        "printed_headword": "دُكْتُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "دُكْتُورَاهْ",
+        "print_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 143,
+        "pdf_page": 147,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_029",

@@ -191,9 +191,10 @@
         "دَكَّ التُّرَابَ"
       ],
       "examples_ar": [
+        "إِذَا دُكَّتِ الْأَرْضُ دَكًّا دَكًّا",
         "دَكَّتِ الْآلَةُ التُّرَابَ لِتَسْوِيَتِهِ."
       ],
-      "usage_note_ar": "«الْآلَةُ» فَاعِلٌ وَ«التُّرَابَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ الْمَطْبُوعِ «دُكَّتِ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الْأَرْضُ» نَائِبُ فَاعِلٍ، وَ«دَكًّا» مَفْعُولٌ مُطْلَقٌ. وَفِعْلُ «دَكَّ» بِالْكَافِ غَيْرُ «دَقَّ» بِالْقَافِ.",
+      "usage_note_ar": "«الْآلَةُ» فَاعِلٌ وَ«التُّرَابَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ الْمَطْبُوعِ «دُكَّتِ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الْأَرْضُ» نَائِبُ فَاعِلٍ، وَ«دَكًّا» مَفْعُولٌ مُطْلَقٌ، وَالثَّانِي تَوْكِيدٌ لَفْظِيٌّ لَهُ. وَفِعْلُ «دَكَّ» بِالْكَافِ غَيْرُ «دَقَّ» بِالْقَافِ.",
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -201,10 +202,9 @@
         "pdf_page": 146,
         "printed_headword": "دَكَّ",
         "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
-        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_example_continues_next_page",
         "quran_reference": "89:21",
         "print_column": "left",
-        "printed_examples_checked_not_reproduced": true,
         "continuation_printed_page": 143,
         "continuation_pdf_page": 147
       },
@@ -214,12 +214,13 @@
         "pdf_page": 146,
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
         "checked_on": "2026-12-13",
-        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
-        "evidence_scope": "standalone_headword_and_gloss_printed_examples_checked_not_reproduced",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_example_continues_next_page",
         "editorial_case_ending_not_printed": false,
         "print_column": "left"
       },
       "example_evidence": [
+        "printed_source_example",
         "editorial_example_i3rab_reviewed"
       ],
       "sources": [
