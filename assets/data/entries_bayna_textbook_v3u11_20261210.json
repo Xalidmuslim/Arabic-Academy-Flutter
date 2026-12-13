@@ -758,23 +758,27 @@
       "arabic": "دِيَةٌ",
       "meaning_ar": "مَالٌ يُؤَدَّى تَعْوِيضًا عَنِ الْقَتْلِ أَوِ الْجِرَاحَةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «و د ي»، حُذِفَتْ فَاؤُهُ وَهِيَ الْوَاوُ، وَعُوِّضَ عَنْهَا بِالتَّاءِ. وَمِنْ جُمُوعِهِ «دِيَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «و د ي»، حُذِفَتْ وَاوُهُ الْأُولَى وَعُوِّضَ عَنْهَا بِالتَّاءِ. الْمُثَنَّى «دِيَتَانِ» وَ«دِيَتَيْنِ»، وَالْجَمْعُ «دِيَاتٌ»."
       ],
       "examples_ar": [
+        "وَمَنْ قَتَلَ مُؤْمِنًا خَطَأً فَتَحْرِيرُ رَقَبَةٍ مُؤْمِنَةٍ وَدِيَةٌ مُسَلَّمَةٌ إِلَى أَهْلِهِ.",
         "تَكَلَّمَ الرَّاوِي عَنْ قَبُولِ الدِّيَةِ."
       ],
-      "usage_note_ar": "«الرَّاوِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«قَبُولِ» مَجْرُورٌ بِـ«عَنْ» مُضَافٌ إِلَى «الدِّيَةِ». وَ«التَّعْوِيضُ» أَعَمُّ، فَلَا يُسَمَّى كُلُّ مَالٍ يُدْفَعُ تَعْوِيضًا دِيَةً.",
+      "usage_note_ar": "«دِيَةٌ» مَعْطُوفَةٌ عَلَى «تَحْرِيرُ» فِي الشَّاهِدِ الْقُرْآنِيِّ، وَ«مُسَلَّمَةٌ» نَعْتٌ مَرْفُوعٌ. وَ«الدِّيَةِ» مُضَافٌ إِلَيْهِ فِي «قَبُولِ الدِّيَةِ». الْمُرَادُ نَوْعٌ مُحَدَّدٌ مِنَ التَّعْوِيضِ، وَلَيْسَ كُلُّ تَعْوِيضٍ دِيَةً.",
       "collocations": [
         "قَبُولُ الدِّيَةِ",
         "أَدَاءُ الدِّيَةِ"
       ],
       "synonyms": [
-        "تَعْوِيضٌ مَالِيٌّ: تَقْرِيبٌ فِي سِيَاقِ الْقَتْلِ أَوِ الْجِرَاحَةِ."
+        "تَعْوِيضٌ مَالِيٌّ: تَقْرِيبٌ فِي سِيَاقِ الْقَتْلِ أَوِ الْإِصَابَةِ، لَا تَرَادُفٌ عَامٌّ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَالٌ يُؤَدَّى تَعْوِيضًا عَنِ الْقَتْلِ أَوِ الْإِصَابَةِ، وَخَصَّ الْمَطْبُوعُ بِالذِّكْرِ مَا يُسَلَّمُ إِلَى أَهْلِ الْقَتِيلِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -812,9 +816,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ودي",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدِّيَةُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الدِّيَةُ?exact_search=true",
+        "https://quran.com/4/92"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "printed_headword": "دِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:92",
+        "print_column": "right",
+        "print_segment": "right_bottom"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right",
+        "print_segment": "right_bottom"
+      }
     },
     {
       "id": "bayna_textbook_v3u11_021",

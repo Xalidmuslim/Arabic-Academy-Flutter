@@ -1917,24 +1917,60 @@
     {
       "id": "ind_noun_transport_20261026_077",
       "arabic": "دِيزِلٌ",
-      "meaning_ar": "نَوْعٌ مِنَ الْوَقُودِ يُسْتَعْمَلُ فِي مُحَرِّكَاتٍ مُعَيَّنَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَوْعٌ مِنَ الْوَقُودِ يُسْتَعْمَلُ فِي مُحَرِّكَاتٍ مُعَيَّنَةٍ.",
+      "additional_meanings_ar": [
+        "وَقُودٌ يُسْتَخْدَمُ فِي مُحَرِّكَاتِ الدِّيزِلِ، مِثْلَ مُحَرِّكَاتِ بَعْضِ الشَّاحِنَاتِ وَالْجَرَّارَاتِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ مُعَرَّبٌ فِي مَعْنَى الْوَقُودِ، لَا يُرَدُّ إِلَى جَذْرٍ عَرَبِيٍّ. يُضَافُ إِلَيْهِ «وَقُودٌ» أَوْ «مُحَرِّكٌ» لِبَيَانِ الْمَقْصُودِ."
       ],
       "collocations": [
-        "مُحَرِّكُ دِيزِلٍ"
+        "مُحَرِّكُ دِيزِلٍ",
+        "وَقُودُ الدِّيزِلِ",
+        "مُحَرِّكُ الدِّيزِلِ"
       ],
       "examples_ar": [
-        "تَزَوَّدَتِ الشَّاحِنَةُ بِوَقُودِ الدِّيزِلِ."
+        "اِرْتَفَعَتْ أَسْعَارُ الْوَقُودِ عُمُومًا وَالدِّيزِلِ خُصُوصًا فِي الشِّتَاءِ.",
+        "تَزَوَّدَتِ الشَّاحِنَةُ بِوَقُودِ الدِّيزِلِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي النَّقْلِ وَالْآلَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الدِّيزِلِ» مُضَافٌ إِلَيْهِ فِي «وَقُودِ الدِّيزِلِ». وَفِي مِثَالِ الْمَطْبُوعِ «الدِّيزِلِ» مَعْطُوفٌ عَلَى «الْوَقُودِ» بَعْدَ «أَسْعَارُ». يَدُلُّ اللَّفْظُ فِي السِّيَاقِ عَلَى الْوَقُودِ أَوْ عَلَى تَسْمِيَةِ نَوْعِ الْمُحَرِّكِ، وَالْبِنْزِينُ نَوْعٌ آخَرُ مِنَ الْوَقُودِ لَا ضِدٌّ لَهُ.",
+      "synonyms": [
+        "وَقُودُ الدِّيزِلِ: إِذَا أُرِيدَتِ الْمَادَّةُ الْمُسْتَعْمَلَةُ فِي الْمُحَرِّكِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.eia.gov/tools/glossary/index.php?id=Diesel+fuel"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "printed_headword": "دِيزِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_column": "right",
+        "print_segment": "right_bottom"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right",
+        "print_segment": "right_bottom"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_transport_20261026_078",

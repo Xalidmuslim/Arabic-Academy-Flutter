@@ -4,7 +4,8 @@ from test_bayna_print125_20261213 import all_rows, n
 
 class Print144RightBottomAudit(unittest.TestCase):
     def test_exact_printed_right_and_retained_ids(self):
-        rows = [e for e in all_rows() if e.get("source_provenance", {}).get("print_segment") == "right_bottom"]
+        rows = [e for e in all_rows() if e.get("source_provenance", {}).get("print_segment") == "right_bottom"
+                and e["source_provenance"]["printed_page"] == 144]
         heads = "دَهْرٌ دُهِشَ دَهْشَةٌ دُهْنٌ دَهِيَ دَوَاءٌ"
         self.assertEqual(len(rows), 6)
         self.assertEqual({e["source_provenance"]["printed_headword"] for e in rows}, set(map(n, heads.split())))

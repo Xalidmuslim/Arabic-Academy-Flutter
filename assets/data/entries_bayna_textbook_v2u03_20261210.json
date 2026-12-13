@@ -508,24 +508,30 @@
       "id": "bayna_textbook_v2u03_023",
       "arabic": "دِينٌ",
       "meaning_ar": "مَا يَعْتَقِدُهُ الْمَرْءُ وَيَتَعَبَّدُ بِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يَعْتَقِدُهُ الْمَرْءُ وَيَتَعَبَّدُ بِهِ. وَيَرِدُ فِي «يَوْمِ الدِّينِ» بِمَعْنَى الْحِسَابِ وَالْجَزَاءِ.",
+        "الْحِسَابُ وَالْجَزَاءُ فِي «يَوْمِ الدِّينِ»، أَيْ يَوْمِ الْقِيَامَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «د ي ن» عَلَى وَزْنِ «فِعْلٍ». جَمْعُهُ «أَدْيَانٌ»، وَالنِّسْبَةُ إِلَيْهِ «دِينِيٌّ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «د ي ن». جَمْعُهُ فِي مَعْنَى الْمِلَّةِ «أَدْيَانٌ»، وَالنِّسْبَةُ إِلَيْهِ «دِينِيٌّ». وَفِي «يَوْمِ الدِّينِ» لَا يُرَادُ جَمْعُ الْمِلَلِ."
       ],
       "synonyms": [
-        "مِلَّةٌ: فِي مَعْنَى مَا يَعْتَقِدُهُ النَّاسُ وَيَتَعَبَّدُونَ بِهِ.",
-        "دِيَانَةٌ: فِي الدَّلَالَةِ عَلَى الدِّينِ الَّذِي يَتَّبِعُهُ الْمَرْءُ."
+        "مِلَّةٌ: فِيمَا يَعْتَقِدُهُ الْمَرْءُ وَيَتَعَبَّدُ بِهِ.",
+        "دِيَانَةٌ: فِي مَعْنَى الدِّينِ الَّذِي يَتَّبِعُهُ الْمَرْءُ.",
+        "جَزَاءٌ: فِي تَرْكِيبِ «يَوْمِ الدِّينِ»."
       ],
       "antonyms": [],
       "collocations": [
         "ذَاتُ الدِّينِ",
-        "تَعَالِيمُ الدِّينِ"
+        "تَعَالِيمُ الدِّينِ",
+        "يَوْمُ الدِّينِ"
       ],
       "examples_ar": [
+        "وَقَالُوا يَا وَيْلَنَا هَذَا يَوْمُ الدِّينِ.",
         "يَحْرِصُ الطَّالِبُ عَلَى فَهْمِ تَعَالِيمِ دِينِهِ.",
         "قَرَأَ الْبَاحِثُ كِتَابًا فِي تَارِيخِ الْأَدْيَانِ."
       ],
-      "usage_note_ar": "«دِينٌ» بِكَسْرِ الدَّالِ وَمَدِّ الصَّوْتِ بِالْيَاءِ. وَأَمَّا «دَيْنٌ» بِفَتْحِ الدَّالِ وَسُكُونِ الْيَاءِ فَهُوَ مَا يَثْبُتُ لِغَيْرِكَ فِي ذِمَّتِكَ.",
+      "usage_note_ar": "«الدِّينِ» مُضَافٌ إِلَيْهِ فِي «يَوْمُ الدِّينِ»، وَ«يَوْمُ» خَبَرٌ لِـ«هَذَا» فِي الشَّاهِدِ. وَ«دِينِهِ» مُضَافٌ إِلَيْهِ بَعْدَ «تَعَالِيمِ»، وَ«الْأَدْيَانِ» مُضَافٌ إِلَيْهِ بَعْدَ «تَارِيخِ». «دِينٌ» بِالْكَسْرِ غَيْرُ «دَيْنٍ» بِالْفَتْحِ وَسُكُونِ الْيَاءِ لِمَالٍ يَجِبُ رَدُّهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -561,9 +567,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دين"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دين",
+        "https://quran.com/37/20"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "printed_headword": "دِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_two_glosses_with_selected_printed_example",
+        "quran_reference": "37:20",
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_examples_checked_not_reproduced": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 145,
+        "pdf_page": 149,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_editorial_examples_used",
+        "evidence_scope": "standalone_headword_and_two_glosses_with_selected_printed_example",
+        "editorial_case_ending_not_printed": true,
+        "print_column": "right",
+        "print_segment": "right_bottom"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u03_024",
