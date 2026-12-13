@@ -366,23 +366,27 @@
       "arabic": "حَاوِيَةٌ",
       "meaning_ar": "وِعَاءٌ كَبِيرٌ لِحِفْظِ الْأَشْيَاءِ أَوْ جَمْعِهَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ح و ي»، وَجَمْعُهُ «حَاوِيَاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «حَوَى يَحْوِي»، وَالْجَذْرُ «ح و ي». مُثَنَّاهُ «حَاوِيَتَانِ»، وَالْجَمْعُ «حَاوِيَاتٌ»."
       ],
       "collocations": [
+        "حَاوِيَةُ شَحْنٍ",
         "حَاوِيَةُ النُّفَايَاتِ",
         "حَاوِيَاتُ النُّفَايَاتِ"
       ],
       "examples_ar": [
+        "أَرْسَلْتُ أَثَاثَ مَنْزِلِي فِي حَاوِيَةٍ كَبِيرَةٍ.",
+        "وُضِعَتِ الْبَضَائِعُ فِي حَاوِيَةِ شَحْنٍ.",
         "وَضَعَ الْعَامِلُ النُّفَايَاتِ فِي الْحَاوِيَةِ.",
         "جَمَعَ الْعَامِلُ الْوَرَقَ فِي حَاوِيَةٍ مُخَصَّصَةٍ لَهُ."
       ],
       "synonyms": [
-        "وِعَاءٌ: لَفْظٌ أَعَمُّ يَصْدُقُ عَلَى الْحَاوِيَةِ.",
-        "وِعَاءُ النُّفَايَاتِ: فِي سِيَاقِ جَمْعِ النُّفَايَاتِ."
+        "وِعَاءٌ: لَفْظٌ أَعَمُّ فِي مَعْنَى الِاحْتِوَاءِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "يَدُلُّ اللَّفْظُ فِي دَرْسِ النَّظَافَةِ عَلَى وِعَاءٍ لِجَمْعِ النُّفَايَاتِ. وَيَرِدُ أَيْضًا فِي نَقْلِ الْبَضَائِعِ. وَ«مُخَصَّصَةٍ» نَعْتٌ مَجْرُورٌ لِـ«حَاوِيَةٍ» فِي الْمِثَالِ.",
+      "additional_meanings_ar": [
+        "وِعَاءٌ كَبِيرٌ تُجْمَعُ فِيهِ الْبَضَائِعُ لِتُنْقَلَ دُفْعَةً وَاحِدَةً، كَمَا فِي حَاوِيَاتِ الشَّحْنِ."
+      ],
+      "usage_note_ar": "«الْبَضَائِعُ» نَائِبُ فَاعِلٍ، وَ«حَاوِيَةِ» مَجْرُورَةٌ بِـ«فِي». وَ«كَبِيرَةٍ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْأَثَاثِ، وَ«مُخَصَّصَةٍ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْوَرَقِ. يَتَبَيَّنُ نَوْعُ الْحَاوِيَةِ مِنَ الْإِضَافَةِ: حَاوِيَةُ شَحْنٍ أَوْ حَاوِيَةُ نُفَايَاتٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -426,6 +430,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوي",
         "https://momah.gov.sa/sites/default/files/2025-04/V17.17122024%20dlyl%20akhtyar%20mwaq%60%20alhawyat%20.pdf#page=9"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَاوِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَوَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

@@ -587,26 +587,62 @@
     {
       "id": "semantic_polysemy_20261025_019",
       "arabic": "حَالٌ",
-      "meaning_ar": "وَضْعٌ يَكُونُ عَلَيْهِ الشَّخْصُ أَوِ الشَّيْءُ.",
+      "meaning_ar": "الْوَضْعُ الَّذِي يَكُونُ عَلَيْهِ الشَّخْصُ أَوِ الشَّيْءُ.",
       "additional_meanings_ar": [
-        "اِسْمٌ مَنْصُوبٌ فِي النَّحْوِ يُبَيِّنُ هَيْئَةَ صَاحِبِهِ عِنْدَ حُدُوثِ الْفِعْلِ."
+        "الْوَقْتُ الْحَاضِرُ؛ وَ«فِي الْحَالِ» بِمَعْنَى «فَوْرًا».",
+        "فِي النَّحْوِ: وَصْفٌ يُبَيِّنُ هَيْئَةَ صَاحِبِهِ وَقْتَ حُدُوثِ الْفِعْلِ، نَحْوَ «مَسْرُورًا» فِي «رَجَعَ الطَّالِبُ مَسْرُورًا»."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْوَالٌ"
+        "اسْمٌ مِنْ «ح و ل»، يُذَكَّرُ وَيُؤَنَّثُ، وَمِنْ جَمْعِهِ «أَحْوَالٌ». وَفِي النَّحْوِ يُطْلَقُ عَلَى وَصْفٍ فَضْلَةٍ يُبَيِّنُ هَيْئَةَ صَاحِبِهِ، وَالْأَصْلُ فِيهِ النَّصْبُ."
       ],
       "collocations": [
-        "الْحَالُ فِي النَّحْوِ"
+        "فِي الْحَالِ",
+        "حَالُ الطَّقْسِ",
+        "الْحَالُ فِي النَّحْوِ"
       ],
       "examples_ar": [
-        "«مَسْرُورًا» حَالٌ فِي «رَجَعَ الطَّالِبُ مَسْرُورًا»."
+        "سَأُحْضِرُهُ فِي الْحَالِ.",
+        "تَغَيَّرَتْ حَالُ الطَّقْسِ فِي الْمَسَاءِ.",
+        "«مَسْرُورًا» حَالٌ فِي «رَجَعَ الطَّالِبُ مَسْرُورًا»."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "فِي الْكَلَامِ الْعَادِيِّ نَسْأَلُ «كَيْفَ الْحَالُ؟»، أَمَّا النَّحْوِيُّونَ فَلِلْحَالِ عِنْدَهُمْ مَعْنًى مُحَدَّدٌ.",
+      "synonyms": [
+        "وَضْعٌ: فِي مَعْنَى الْهَيْئَةِ.",
+        "فَوْرًا: مُقَابِلٌ تَعْبِيرِيٌّ لِـ«فِي الْحَالِ»."
+      ],
+      "antonyms": [
+        "لَاحِقًا: مُقَابِلٌ لِـ«فِي الْحَالِ» فِي تَوْقِيتِ الْفِعْلِ."
+      ],
+      "usage_note_ar": "«حَالُ» فَاعِلٌ فِي مِثَالِ الطَّقْسِ، وَ«حَالِي» مَجْرُورَةٌ بِـ«عَنْ» فِي مِثَالِ السُّؤَالِ. وَ«مَسْرُورًا» فِي مِثَالِ رُجُوعِ الطَّالِبِ حَالٌ نَحْوِيَّةٌ. «فِي الْحَالِ» تَدُلُّ عَلَى الْفَوْرِ؛ وَلَا تَدُلُّ «حَالٌ» فِي كُلِّ سِيَاقٍ عَلَى السُّرْعَةِ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_020",

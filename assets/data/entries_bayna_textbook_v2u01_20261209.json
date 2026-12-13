@@ -227,22 +227,25 @@
       "meaning_ar": "الْوَضْعُ الَّذِي يَكُونُ عَلَيْهِ شَخْصٌ أَوْ شَيْءٌ فِي وَقْتٍ مُعَيَّنٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ح و ل»، وَجَمْعُهُ «حَالَاتٌ». وَلَفْظُ «حَالٍ» الْقَرِيبُ مِنْهُ يُجْمَعُ عَلَى «أَحْوَالٍ»."
+        "اسْمٌ مُؤَنَّثٌ مِنْ «ح و ل». الْمُثَنَّى «حَالَتَانِ»، وَالْجَمْعُ «حَالَاتٌ»."
       ],
       "synonyms": [
-        "حَالٌ",
-        "وَضْعٌ: فِيمَا يَكُونُ عَلَيْهِ الشَّخْصُ أَوِ الشَّيْءُ."
+        "وَضْعٌ: فِي وَصْفِ الْهَيْئَةِ.",
+        "حَالٌ: فِي وَصْفِ مَا يَكُونُ عَلَيْهِ الشَّخْصُ أَوِ الشَّيْءُ."
       ],
       "antonyms": [],
       "collocations": [
+        "حَالَةٌ اقْتِصَادِيَّةٌ",
         "حَالَةُ الْمَرِيضِ",
         "حَالَةٌ صِحِّيَّةٌ"
       ],
       "examples_ar": [
+        "الْحَالَةُ الِاقْتِصَادِيَّةُ مُنْهَارَةٌ هَذِهِ الْأَيَّامَ.",
+        "وَصَفَ الْفَنِّيُّ حَالَةَ الْجِهَازِ.",
         "سَأَلْنَا عَنْ حَالَةِ الْمَرِيضِ.",
         "الْآلَةُ فِي حَالَةٍ جَيِّدَةٍ."
       ],
-      "usage_note_ar": "تَدُلُّ «حَالَةٌ» عَلَى وَصْفِ الْوَضْعِ، وَلَا تَدُلُّ وَحْدَهَا عَلَى اسْمِ مَرَضٍ أَوْ عَلَى تَشْخِيصٍ.",
+      "usage_note_ar": "«حَالَةَ» مَفْعُولٌ بِهِ وَ«الْجِهَازِ» مُضَافٌ إِلَيْهِ. وَ«مُنْهَارَةٌ» خَبَرٌ فِي الْمِثَالِ الْمَطْبُوعِ، وَ«هَذِهِ الْأَيَّامَ» تَحْدِيدٌ لِلزَّمَانِ. «جَيِّدَةٍ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْآلَةِ. يُقَالُ «فِي حَالَةِ الْمَرَضِ»، وَلَا تُسْتَبْدَلُ «حَالَةٌ» بِـ«حَالٌ» فِي تَرْكِيبِ «فِي الْحَالِ» بِمَعْنَى «فَوْرًا».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -281,7 +284,32 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=40"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَالَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_020",
@@ -289,22 +317,26 @@
       "meaning_ar": "بَذَلَ جُهْدًا لِيَفْعَلَ شَيْئًا أَوْ لِيَبْلُغَ مَا يُرِيدُهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «فَاعَلَ» مِنْ «ح و ل»: الْمَاضِي حَاوَلَ، وَالْمُضَارِعُ يُحَاوِلُ، وَالْمَصْدَرُ مُحَاوَلَةٌ، وَالْأَمْرُ حَاوِلْ، وَاسْمُ الْفَاعِلِ مُحَاوِلٌ.",
-        "يَتَعَدَّى إِلَى اسْمٍ، نَحْوَ «حَاوَلَ الْخُرُوجَ»، أَوْ إِلَى مَصْدَرٍ مُؤَوَّلٍ، نَحْوَ «حَاوَلَ أَنْ يَخْرُجَ»."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ» مِنْ «ح و ل»: حَاوَلَ يُحَاوِلُ مُحَاوَلَةً. الْأَمْرُ «حَاوِلْ»، وَاسْمُ الْفَاعِلِ «مُحَاوِلٌ». يَتَعَدَّى إِلَى مَصْدَرٍ صَرِيحٍ أَوْ مُؤَوَّلٍ وَنَحْوِ ذَلِكَ."
       ],
       "synonyms": [
-        "سَعَى إِلَى: فِي مَعْنَى بَذْلِ الْجُهْدِ لِبُلُوغِ الْغَايَةِ."
+        "سَعَى إِلَى: فِي بَذْلِ الْجُهْدِ لِبُلُوغِ الْغَايَةِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "أَحْجَمَ عَنْ: مُقَابِلٌ عِنْدَ تَرْكِ الْإِقْدَامِ عَلَى الْفِعْلِ."
+      ],
       "collocations": [
+        "حَاوَلَ أَنْ يُجِيبَ",
         "حَاوَلَ الْوُصُولَ",
         "حَاوَلَ أَنْ يَفْهَمَ"
       ],
       "examples_ar": [
+        "حَاوِلْ أَنْ تُجِيبَ عَنْ جَمِيعِ الْأَسْئِلَةِ.",
+        "حَاوَلَتِ الطَّالِبَةُ تَرْتِيبَ الْأَفْكَارِ.",
         "حَاوَلَ الطَّالِبُ أَنْ يَحُلَّ الْمَسْأَلَةَ.",
         "حَاوَلْنَا فَتْحَ الْبَابِ."
       ],
-      "usage_note_ar": "لَا يَدُلُّ «حَاوَلَ» وَحْدَهُ عَلَى النَّجَاحِ أَوِ الْفَشَلِ؛ فَقَدْ تَتَحَقَّقُ الْغَايَةُ وَقَدْ لَا تَتَحَقَّقُ.",
+      "usage_note_ar": "«تَرْتِيبَ» مَفْعُولٌ بِهِ، وَمِثْلُهُ «فَتْحَ» فِي مِثَالِ الْبَابِ. وَ«أَنْ تُجِيبَ» مَصْدَرٌ مُؤَوَّلٌ فِي مَحَلِّ نَصْبٍ فِي مِثَالِ الْكِتَابِ، كَمَا فِي «أَنْ يَحُلَّ الْمَسْأَلَةَ». الْمُحَاوَلَةُ بَذْلُ جُهْدٍ وَلَيْسَتْ ضَمَانًا لِلنَّجَاحِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -345,7 +377,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=40"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَاوَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_021",

@@ -835,23 +835,24 @@
         "مَا يُوضَعُ عَلَيْهِ شَيْءٌ لِيَسْتَقِرَّ، كَحَامِلِ السَّبُّورَةِ."
       ],
       "grammar": [
-        "اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «حَمَلَ / يَحْمِلُ» مِنْ «ح م ل». وَفِي الْحَمْلِ الْعَامِّ يُقَالُ «حَامِلَةٌ»، وَفِي حَمْلِ الْجَنِينِ يَشِيعُ «امْرَأَةٌ حَامِلٌ». وَجَمْعُ الْحَامِلِ بِمَعْنَى الْمِسْنَدِ «حَوَامِلُ»."
+        "اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «حَمَلَ»، وَالْجَذْرُ «ح م ل». فِي النَّقْلِ: «حَامِلٌ» وَ«حَامِلَةٌ». وَفِي الْحَمْلِ بِجَنِينٍ يُقَالُ «امْرَأَةٌ حَامِلٌ»، وَأَثْبَتَ «الْوَسِيطُ» «حَامِلَةٌ» أَيْضًا."
       ],
       "synonyms": [
-        "نَاقِلٌ: إِذَا كَانَ فِي الْحَمْلِ نَقْلٌ.",
-        "مِسْنَدٌ: إِذَا كَانَ الْمَقْصُودُ مَا يُسْنَدُ إِلَيْهِ الشَّيْءُ."
+        "حُبْلَى: فِي وَصْفِ الْمَرْأَةِ الَّتِي فِي بَطْنِهَا جَنِينٌ.",
+        "نَاقِلٌ: إِذَا كَانَ الْحَمْلُ نَقْلًا."
       ],
       "antonyms": [],
       "collocations": [
-        "حَامِلُ حَقِيبَةٍ",
         "امْرَأَةٌ حَامِلٌ",
-        "حَامِلُ السَّبُّورَةِ"
+        "حَامِلُ السَّبُّورَةِ",
+        "حَامِلُ حَقِيبَةٍ"
       ],
       "examples_ar": [
+        "هَذِهِ امْرَأَةٌ حَامِلٌ.",
         "هَذَا الرَّجُلُ حَامِلُ صُنْدُوقٍ.",
         "وَضَعَ الْمُعَلِّمُ السَّبُّورَةَ عَلَى الْحَامِلِ."
       ],
-      "usage_note_ar": "فِي الْأَوَّلِ «حَامِلُ» خَبَرٌ مَرْفُوعٌ وَ«صُنْدُوقٍ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «الْحَامِلِ» مَجْرُورٌ بِـ«عَلَى». وَ«حَامِلُكَ» فِي الدَّرْسِ خَبَرُ «إِنَّ»، وَالْكَافُ فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ وَهِيَ مَفْعُولٌ فِي الْمَعْنَى.",
+      "usage_note_ar": "«امْرَأَةٌ» خَبَرٌ وَ«حَامِلٌ» نَعْتٌ فِي الْمِثَالِ. وَ«حَامِلُ» خَبَرٌ وَ«صُنْدُوقٍ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الرَّجُلِ. وَ«الْحَامِلِ» مَجْرُورٌ بِـ«عَلَى» فِي مِثَالِ السَّبُّورَةِ. مَعْنَى الْمَطْبُوعِ هُنَا وَصْفُ الْمَرْأَةِ، لَا اسْمُ الْأَدَاةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -892,9 +893,30 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَامِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَمَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_032",

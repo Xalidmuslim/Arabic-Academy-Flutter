@@ -3782,20 +3782,27 @@
     {
       "id": "l2u14_034",
       "arabic": "حَاكَمَ",
-      "meaning_ar": "نَظَرَ فِي تُهْمَةِ شَخْصٍ أَمَامَ الْقَضَاءِ.",
+      "meaning_ar": "نَظَرَ فِي تُهْمَةِ شَخْصٍ أَمَامَ الْقَضَاءِ أَوِ اسْتَجْوَبَهُ فِيمَا نُسِبَ إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُحَاكِمُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ» مِنْ «ح ك م»: حَاكَمَ يُحَاكِمُ مُحَاكَمَةً. الْأَمْرُ «حَاكِمْ»، وَاسْمُ الْفَاعِلِ «مُحَاكِمٌ»، وَاسْمُ الْمَفْعُولِ «مُحَاكَمٌ». يَتَعَدَّى إِلَى الشَّخْصِ، وَيَرِدُ مَعَ «إِلَى» لِذِكْرِ مَنْ يُدْعَى إِلَى حُكْمِهِ."
       ],
       "collocations": [
-        "حَاكَمَ الْمُتَّهَمَ"
+        "حَاكَمَ الْمُتَّهَمَ"
       ],
       "examples_ar": [
-        "حَاكَمَتِ الْمَحْكَمَةُ الْمُتَّهَمَ."
+        "حَاكَمَ الرَّجُلُ السَّارِقَ.",
+        "حَاكَمَ الْقَاضِي الْمُتَّهَمَ بَعْدَ سَمَاعِ الشُّهُودِ.",
+        "حَاكَمَتِ الْمَحْكَمَةُ الْمُتَّهَمَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "اسْتَجْوَبَ: فِي سُؤَالِ الْمُتَّهَمِ، وَلَا يَشْمَلُ كُلَّ مَرَاحِلِ الْمُحَاكَمَةِ.",
+        "خَاصَمَ: فِي سِيَاقِ رَفْعِ الْخُصُومَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "خَاصَمَ شَخْصًا وَدَعَاهُ إِلَى الْمَحْكَمَةِ أَوْ إِلَى حُكْمِ مَنْ يَفْصِلُ بَيْنَهُمَا."
+      ],
+      "usage_note_ar": "«الْمُتَّهَمَ» مَفْعُولٌ بِهِ، وَكَذَلِكَ «السَّارِقَ» فِي مِثَالِ الْكِتَابِ. وَفِي «حَاكَمَتِ الْمَحْكَمَةُ» كُسِرَتِ التَّاءُ فِي الْوَصْلِ. لَا يَلْزَمُ مِنَ الْمُحَاكَمَةِ حُكْمٌ بِالْإِدَانَةِ، فَالتَّبْرِئَةُ قَدْ تَكُونُ نَتِيجَتَهَا.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3819,7 +3826,34 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حكم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَاكَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَكَمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u14_035",

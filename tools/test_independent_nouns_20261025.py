@@ -766,6 +766,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "ind_noun_transport_20261026_004": "حفل",
                         }[entry["id"]]
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + expected_root])
+                    elif entry["id"] == "ind_noun_environment_20261026_084":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (112, 116))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوي"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

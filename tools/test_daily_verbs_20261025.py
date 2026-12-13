@@ -467,10 +467,12 @@ class VerbLexiconTests(unittest.TestCase):
                                   ref["pdf_glossary_page"], ref["printed_lesson_page"],
                                   ref["pdf_lesson_page"]), (26, 434, 228, 302, 96))
                 self.assertEqual(ref["printed_headword"], "حاوَرَ / يُحاوِرُ")
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (112, 116))
                 self.assertEqual(e["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور",
+                    "https://quran.com/18/37",
                 ])
             elif e["id"] == "editorial_verbs_social_20261025_094":
                 ref, added = e["book_references"]
@@ -985,6 +987,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura104-aya2.html",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya173.html",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_007":
+                self.assertEqual(e["book_references"], [])
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (112, 116))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حبو"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

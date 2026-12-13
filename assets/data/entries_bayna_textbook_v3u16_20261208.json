@@ -456,24 +456,25 @@
       "meaning_ar": "مَيْلُ الْقَلْبِ إِلَى شَخْصٍ أَوْ شَيْءٍ، وَمَا يَصْحَبُ هَذَا الْمَيْلَ مِنْ مَوَدَّةٍ أَوْ تَعَلُّقٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ يَدُلُّ عَلَى الْمَحَبَّةِ، وَوَزْنُهُ «فُعْلٌ» قَبْلَ الْإِدْغَامِ، جَذْرُهُ «ح ب ب»، وَهُوَ مُذَكَّرٌ. يُقَالُ: أَحَبَّ يُحِبُّ، وَيُسْتَعْمَلُ «حُبٌّ» غَيْرَ مَعْدُودٍ فِي هَذَا الْمَعْنَى."
+        "مَصْدَرٌ عَلَى «فُعْلٍ» مِنْ «ح ب ب». وَيَرِدُ مَصْدَرًا فِي الْقُرْآنِ مَعَ «أَحَبَّ يُحِبُّ»، وَيُسْتَعْمَلُ اسْمًا لِلْمَوَدَّةِ."
       ],
       "synonyms": [
-        "مَحَبَّةٌ.",
-        "مَوَدَّةٌ: فِيمَا يَكُونُ بَيْنَ النَّاسِ."
+        "مَوَدَّةٌ: فِي مَيْلِ الْقَلْبِ إِلَى شَخْصٍ.",
+        "مَحَبَّةٌ: فِي الْمَيْلِ وَالتَّعَلُّقِ."
       ],
       "antonyms": [
-        "بُغْضٌ."
+        "بُغْضٌ: فِي نَقِيضِ الْمَحَبَّةِ."
       ],
       "collocations": [
-        "حُبُّ الْوَالِدَيْنِ",
-        "حُبُّ الْقِرَاءَةِ"
+        "حُبُّ الْقِرَاءَةِ",
+        "حُبُّ الْوَالِدَيْنِ"
       ],
       "examples_ar": [
+        "يَزْدَادُ حُبُّهَا لِلْقِرَاءَةِ.",
         "يَظْهَرُ حُبُّ الْوَالِدَيْنِ لِأَوْلَادِهِمَا فِي عِنَايَتِهِمَا بِهِمْ.",
         "نَمَا حُبُّ الْقِرَاءَةِ فِي نَفْسِهَا."
       ],
-      "usage_note_ar": "«حُبٌّ» بِضَمِّ الْحَاءِ لِلْمَحَبَّةِ، وَ«حَبٌّ» بِفَتْحِهَا يُقَالُ لِلْحُبُوبِ، فَلَا تُبَدِّلِ الْحَرَكَةَ. وَيُبَيِّنُ السِّيَاقُ فِي «حُبُّ الْوَالِدَيْنِ» أَهُمَا يُحِبَّانِ أَمْ هُمَا الْمَحْبُوبَانِ.",
+      "usage_note_ar": "«حُبُّهَا» فَاعِلٌ فِي مِثَالِ الِازْدِيَادِ، وَ«حُبُّ الْوَالِدَيْنِ» فَاعِلٌ وَمُضَافٌ إِلَيْهِ فِي مِثَالِ الْعِنَايَةِ. وَفِي «نَمَا حُبُّ الْقِرَاءَةِ» «حُبُّ» فَاعِلٌ. بِضَمِّ الْحَاءِ يَدُلُّ عَلَى الْمَوَدَّةِ، وَبِكَسْرِهَا «حِبٌّ» لِلْمَحْبُوبِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -510,7 +511,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حبب",
         "https://www.islamweb.net/ar/library/content/122/1556/حبب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حُبٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v3u16_024",

@@ -2213,21 +2213,31 @@
       "arabic": "حَالٌ",
       "meaning_ar": "الْوَضْعُ الَّذِي يَكُونُ عَلَيْهِ الشَّخْصُ أَوِ الشَّيْءُ.",
       "synonyms": [
-        "وَضْعٌ"
+        "وَضْعٌ: فِي مَعْنَى الْهَيْئَةِ.",
+        "فَوْرًا: مُقَابِلٌ تَعْبِيرِيٌّ لِـ«فِي الْحَالِ»."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "لَاحِقًا: مُقَابِلٌ لِـ«فِي الْحَالِ» فِي تَوْقِيتِ الْفِعْلِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَحْوَالٌ"
+        "اسْمٌ مِنْ «ح و ل»، يُذَكَّرُ وَيُؤَنَّثُ، وَمِنْ جَمْعِهِ «أَحْوَالٌ». وَفِي النَّحْوِ يُطْلَقُ عَلَى وَصْفٍ فَضْلَةٍ يُبَيِّنُ هَيْئَةَ صَاحِبِهِ، وَالْأَصْلُ فِيهِ النَّصْبُ."
       ],
       "collocations": [
+        "فِي الْحَالِ",
+        "حَالُ الطَّقْسِ",
         "كَيْفَ الْحَالُ؟",
         "حَالُ الْمَرِيضِ"
       ],
       "examples_ar": [
+        "سَأُحْضِرُهُ فِي الْحَالِ.",
+        "تَغَيَّرَتْ حَالُ الطَّقْسِ فِي الْمَسَاءِ.",
         "سَأَلَنِي عَنْ حَالِي."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ لِلسُّؤَالِ عَنِ الصِّحَّةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَالُ» فَاعِلٌ فِي مِثَالِ الطَّقْسِ، وَ«حَالِي» مَجْرُورَةٌ بِـ«عَنْ» فِي مِثَالِ السُّؤَالِ. وَ«مَسْرُورًا» فِي مِثَالِ رُجُوعِ الطَّالِبِ حَالٌ نَحْوِيَّةٌ. «فِي الْحَالِ» تَدُلُّ عَلَى الْفَوْرِ؛ وَلَا تَدُلُّ «حَالٌ» فِي كُلِّ سِيَاقٍ عَلَى السُّرْعَةِ.",
+      "additional_meanings_ar": [
+        "الْوَقْتُ الْحَاضِرُ؛ وَ«فِي الْحَالِ» بِمَعْنَى «فَوْرًا».",
+        "فِي النَّحْوِ: وَصْفٌ يُبَيِّنُ هَيْئَةَ صَاحِبِهِ وَقْتَ حُدُوثِ الْفِعْلِ، نَحْوَ «مَسْرُورًا» فِي «رَجَعَ الطَّالِبُ مَسْرُورًا»."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=131",
@@ -2263,6 +2273,30 @@
           "printed_lesson_page": 337,
           "pdf_lesson_page": 131
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

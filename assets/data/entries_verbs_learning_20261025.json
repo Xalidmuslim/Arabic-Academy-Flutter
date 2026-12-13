@@ -682,18 +682,27 @@
       "id": "editorial_verbs_learning_20261025_026",
       "arabic": "حَاوَرَ",
       "meaning_ar": "تَبَادَلَ الْكَلَامَ وَالْأَسْئِلَةَ مَعَ شَخْصٍ لِفَهْمِ رَأْيِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "نَاقَشَهُ أَوْ جَادَلَهُ فِي رَأْيٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُحَاوِرُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ» مِنْ «ح و ر»: الْمَاضِي «حَاوَرَ»، وَالْمُضَارِعُ «يُحَاوِرُ»، وَالْمَصْدَرُ «حِوَارٌ» وَ«مُحَاوَرَةٌ». أَمْرُهُ «حَاوِرْ»، وَاسْمُ الْفَاعِلِ «مُحَاوِرٌ». يَتَعَدَّى إِلَى الشَّخْصِ، وَيُذْكَرُ مَوْضُوعُ الْحِوَارِ بِـ«فِي»."
       ],
       "collocations": [
-        "حَاوَرَ الضَّيْفَ"
+        "حَاوَرَهُ فِي مَسْأَلَةٍ",
+        "حَاوَرَ الضَّيْفَ"
       ],
       "examples_ar": [
+        "حَاوَرَ الْعَالِمُ خَصْمَهُ فَغَلَبَهُ.",
+        "قَالَ لَهُ صَاحِبُهُ وَهُوَ يُحَاوِرُهُ أَكَفَرْتَ بِالَّذِي خَلَقَكَ مِنْ تُرَابٍ",
+        "حَاوَرَ الطَّالِبُ زَمِيلَهُ فِي مَسْأَلَةٍ.",
         "حَاوَرَ الْمُذِيعُ الْبَاحِثَ فِي الْبَرْنَامَجِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى الشَّخْصِ الَّذِي يَجْرِي مَعَهُ الْحِوَارُ.",
-      "synonyms": [],
+      "usage_note_ar": "«زَمِيلَهُ» مَفْعُولٌ بِهِ، وَكَذَلِكَ «خَصْمَهُ» وَ«الْبَاحِثَ» فِي مِثَالَيِ الْعَالِمِ وَالْمُذِيعِ. وَجُمْلَةُ «وَهُوَ يُحَاوِرُهُ» فِي مَحَلِّ نَصْبٍ حَالٌ. الْحِوَارُ أَعَمُّ مِنَ الْجِدَالِ، فَقَدْ يَكُونُ مِنْ غَيْرِ خُصُومَةٍ.",
+      "synonyms": [
+        "نَاقَشَ: فِي تَبَادُلِ الْحُجَجِ.",
+        "جَاوَبَ: فِي تَبَادُلِ الْكَلَامِ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -715,10 +724,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور",
+        "https://quran.com/18/37"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "printed_headword": "حَاوَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:37"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 112,
+        "pdf_page": 116,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_learning_20261025_027",
