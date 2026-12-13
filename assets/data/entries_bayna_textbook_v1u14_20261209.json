@@ -1083,7 +1083,7 @@
       "meaning_ar": "ذَكَرٌ بَالِغٌ مِنَ الْبَشَرِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنَ «ر ج ل» عَلَى وَزْنِ «فَعُلٍ». جَمْعُهُ «رِجَالٌ»، وَمُثَنَّاهُ «رَجُلَانِ» وَ«رَجُلَيْنِ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعُلٍ» مِنْ «ر ج ل». جَمْعُهُ الْمَطْبُوعُ «رِجَالٌ»، وَمُثَنَّاهُ «رَجُلَانِ» فِي الرَّفْعِ وَ«رَجُلَيْنِ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "synonyms": [],
       "antonyms": [
@@ -1094,10 +1094,12 @@
         "رَجُلٌ مُسَافِرٌ"
       ],
       "examples_ar": [
+        "فَإِنْ لَمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَامْرَأَتَانِ.",
+        "الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ.",
         "وَقَفَ رَجُلٌ عِنْدَ مَدْخَلِ الْمَدْرَسَةِ.",
         "سَأَلْتُ رَجُلَيْنِ عَنِ الطَّرِيقِ."
       ],
-      "usage_note_ar": "«رَجُلٌ» بِفَتْحِ الرَّاءِ وَضَمِّ الْجِيمِ لِلذَّكَرِ الْبَالِغِ. وَ«رِجْلٌ» بِكَسْرِ الرَّاءِ وَسُكُونِ الْجِيمِ اسْمُ عُضْوٍ مِنَ الْجِسْمِ.",
+      "usage_note_ar": "«رَجُلٌ» بِفَتْحِ الرَّاءِ وَضَمِّ الْجِيمِ، وَ«رِجْلٌ» بِكَسْرِ الرَّاءِ وَسُكُونِ الْجِيمِ لِعُضْوِ الْجِسْمِ. فِي شَاهِدِ الْبَقَرَةِ «رَجُلَيْنِ» خَبَرُ «يَكُونَا» مَنْصُوبٌ بِالْيَاءِ، وَ«رَجُلٌ وَامْرَأَتَانِ» مَرْفُوعَانِ. وَفِي شَاهِدِ النِّسَاءِ «الرِّجَالُ» مُبْتَدَأٌ وَ«قَوَّامُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «رَجُلٌ» فَاعِلٌ، وَ«رَجُلَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1151,9 +1153,45 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
+        "https://quran.com/2/282",
+        "https://quran.com/4/34"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَجُلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "رِجَالٌ",
+        "quran_references": [
+          "2:282",
+          "4:34"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_023",

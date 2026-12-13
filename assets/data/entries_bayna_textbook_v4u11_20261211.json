@@ -782,7 +782,7 @@
         "وَيَتَعَدَّى إِلَى مَفْعُولٍ بِهِ بِمَعْنَى حَرَّكَ الشَّيْءَ وَهَزَّهُ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ر ج ف»؛ رَجَفَ يَرْجُفُ، وَأَمْرُهُ «اُرْجُفْ»، وَمِنْ مَصَادِرِهِ «رَجْفٌ» وَ«رُجُوفٌ» وَ«رَجَفَانٌ». اسْمُ فَاعِلِهِ «رَاجِفٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مِنْ «ر ج ف»؛ الْمُضَارِعُ «يَرْجُفُ»، وَالْأَمْرُ «اُرْجُفْ»، وَاسْمُ الْفَاعِلِ «رَاجِفٌ». وَالْمَصْدَرَانِ فِي الْمَعْجَمِ «رَجْفٌ» وَ«رَجَفَانٌ»، وَفِي «الْوَسِيطِ» أَيْضًا «رُجُوفٌ». يَرِدُ لَازِمًا فِي الِارْتِعَاشِ وَالِاهْتِزَازِ، وَمُتَعَدِّيًا بِمَعْنَى التَّحْرِيكِ."
       ],
       "synonyms": [
         "اِهْتَزَّ وَاضْطَرَبَ: فِي الِاسْتِعْمَالِ اللَّازِمِ.",
@@ -797,10 +797,12 @@
         "رَجَفَتِ الْأَرْضُ"
       ],
       "examples_ar": [
+        "رَجَفَ الْوَلَدُ مِنْ شِدَّةِ الْبَرْدِ.",
+        "يَوْمَ تَرْجُفُ الرَّاجِفَةُ.",
         "رَجَفَتِ النَّخْلَةُ عِنْدَ هُبُوبِ الرِّيحِ.",
         "رَجَفَتِ الرِّيحُ الْغُصْنَ الضَّعِيفَ."
       ],
-      "usage_note_ar": "«النَّخْلَةُ» فِي الدَّرْسِ وَفِي الْمِثَالِ الْأَوَّلِ فَاعِلٌ مَرْفُوعٌ، وَكُسِرَتْ تَاءُ التَّأْنِيثِ فِي الْوَصْلِ لِالْتِقَاءِ السَّاكِنَيْنِ. وَفِي الْمِثَالِ الثَّانِي «الرِّيحُ» فَاعِلٌ وَ«الْغُصْنَ» مَفْعُولٌ بِهِ. لَا يُخْلَطُ «رَجَفَ الشَّيْءُ» بِـ«أَرْجَفَ فُلَانٌ» إِذَا نَشَرَ الْأَخْبَارَ الْمُثِيرَةَ لِلِاضْطِرَابِ.",
+      "usage_note_ar": "«الْوَلَدُ» فَاعِلٌ، وَ«مِنْ شِدَّةِ الْبَرْدِ» لِبَيَانِ السَّبَبِ. وَفِي الْآيَةِ «يَوْمَ» ظَرْفُ زَمَانٍ، وَ«تَرْجُفُ» مُضَارِعٌ مَرْفُوعٌ، وَ«الرَّاجِفَةُ» فَاعِلٌ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «النَّخْلَةُ» فَاعِلٌ، وَفِي الْمِثَالِ الْمُتَعَدِّي «الرِّيحُ» فَاعِلٌ وَ«الْغُصْنَ» مَفْعُولٌ بِهِ وَ«الضَّعِيفَ» نَعْتُهُ. لَا يُخْلَطُ مَعَ «أَرْجَفَ» بِمَعْنَى نَشَرَ أَخْبَارًا مُثِيرَةً لِلِاضْطِرَابِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -837,13 +839,45 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رجف",
-        "https://sunna.alifta.gov.sa/MatnService/HadithItemServiceData?inx=1&itemId=5342&mainId=0&serviceId=Ghareeb"
+        "https://sunna.alifta.gov.sa/MatnService/HadithItemServiceData?inx=1&itemId=5342&mainId=0&serviceId=Ghareeb",
+        "https://quran.com/79/6"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "رَجَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "79:6",
+        "printed_present": "يَرْجُفُ",
+        "printed_verbal_nouns": [
+          "رَجْفٌ",
+          "رَجَفَانٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 153,
+        "pdf_page": 157,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u11_022",
