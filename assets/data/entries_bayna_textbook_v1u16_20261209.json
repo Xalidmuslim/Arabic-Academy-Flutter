@@ -315,24 +315,26 @@
     {
       "id": "bayna_textbook_v1u16_012",
       "arabic": "جَوَّالَةٌ",
-      "meaning_ar": "جَمَاعَةٌ مِنَ الْكَشَّافَةِ، مِنْ أَنْشِطَتِهَا الرِّحْلَاتُ الْمَيْدَانِيَّةُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَمَاعَةٌ مِنَ الْكَشَّافَةِ، مِنْ أَنْشِطَتِهَا الرِّحْلَاتُ الْمَيْدَانِيَّةُ وَخِدْمَةُ الْمُجْتَمَعِ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «جَوَّالٍ» فِي الْمَطْبُوعِ، أَيْ مَنْ يَكْثُرُ تَجَوُّلُهُ دَاخِلَ بَلَدِهِ أَوْ خَارِجَهُ."
+      ],
       "grammar": [
-        "لَفْظٌ جَمْعِيٌّ فِي هَذَا الِاسْتِعْمَالِ عَلَى صُورَةِ «فَعَّالَةٍ» مِنْ «ج و ل»؛ وَاحِدُهُ لِلْمُذَكَّرِ «جَوَّالٌ»."
+        "اسْمٌ عَلَى «فَعَّالَةٍ» مِنْ «ج و ل». وَرَدَ فِي الْمَطْبُوعِ جَمْعًا لِـ«جَوَّالٍ»، وَاسْمًا لِفِرْقَةٍ مِنَ الْكَشَّافَةِ."
       ],
-      "synonyms": [
-        "كَشَّافَةٌ: لَفْظٌ أَعَمُّ، يَقْرُبُ مِنْهُ فِي سِيَاقِ الْفَرِيقِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
+        "فِرْقَةُ الْجَوَّالَةِ",
         "فَرِيقُ الْجَوَّالَةِ",
         "مُخَيَّمُ الْجَوَّالَةِ"
       ],
       "examples_ar": [
+        "شَارَكَتِ الْجَوَّالَةُ فِي خِدْمَةِ الْحَيِّ.",
         "سَارَ فَرِيقُ الْجَوَّالَةِ فِي مَمَرٍّ جَبَلِيٍّ.",
         "شَارَكْتُ مَعَ الْجَوَّالَةِ فِي رِحْلَةٍ إِلَى الْجِبَالِ."
       ],
-      "usage_note_ar": "يَدُلُّ اللَّفْظُ فِي الْوَحْدَةِ عَلَى جَمَاعَةٍ، لَا عَلَى شَخْصٍ وَاحِدٍ. وَ«الْهَاتِفُ الْجَوَّالُ» اِسْتِعْمَالٌ آخَرُ لِلَّفْظِ «جَوَّالٌ».",
+      "usage_note_ar": "«الْجَوَّالَةُ» فَاعِلٌ فِي مِثَالِ الْخِدْمَةِ. وَهِيَ مُضَافٌ إِلَيْهِ فِي مِثَالِ «فَرِيقُ الْجَوَّالَةِ» وَبَعْدَ «مَعَ». التَّسْمِيَةُ الْكَشْفِيَّةُ لَا تَعْنِي الْهَاتِفَ الْجَوَّالَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -366,14 +368,38 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
         "https://m.mu.edu.sa/ar/news/4092",
         "https://www.spa.gov.sa/w730411",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 109,
+        "pdf_page": 113,
+        "printed_headword": "جَوَّالَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 109,
+        "pdf_page": 113,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_013",

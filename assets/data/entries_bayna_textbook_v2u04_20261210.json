@@ -253,22 +253,21 @@
       "meaning_ar": "أَشْخَاصٌ يَسْكُنُونَ بِالْقُرْبِ مِنْ مَسْكَنِ غَيْرِهِمْ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فِعْلَانٍ» لِـ«جَارٍ» مِنْ «ج و ر». وَمُؤَنَّثُ الْمُفْرَدِ «جَارَةٌ»، وَمِنْ جُمُوعِ «جَارٍ» أَيْضًا «جِيرَةٌ» وَ«أَجْوَارٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعْلَانٍ» لِـ«جَارٍ» مِنْ «ج و ر»، وَمِنْ جَمْعِ «جَارٍ» أَيْضًا «جِوَارٌ» فِي بَعْضِ الْمَعَاجِمِ."
       ],
-      "synonyms": [
-        "جِيرَةٌ: فِيمَنْ تَتَقَارَبُ مَسَاكِنُهُمْ.",
-        "مُجَاوِرُونَ: فِي سِيَاقِ الْمَسَاكِنِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
+        "جِيرَانُ الْحَيِّ",
         "جِيرَانُ الْقَرْيَةِ",
         "جِيرَانٌ مُتَعَاوِنُونَ"
       ],
       "examples_ar": [
+        "تَبَادَلَ الْجِيرَانُ التَّحِيَّةَ.",
         "سَاعَدَ الْجِيرَانُ الْأُسْرَةَ بَعْدَ السَّفَرِ.",
         "تَعَرَّفْتُ إِلَى جِيرَانِي فِي الْحَيِّ."
       ],
-      "usage_note_ar": "«الْأَهْلُ» يَدُلُّ عَلَى الْأُسْرَةِ وَنَحْوِهَا، أَمَّا «الْجِيرَانُ» فَتَجْمَعُهُمْ مُجَاوَرَةُ الْمَسْكَنِ، وَلَا تَلْزَمُ مِنْهَا الْقَرَابَةُ.",
+      "usage_note_ar": "«الْجِيرَانُ» فَاعِلٌ وَ«التَّحِيَّةَ» مَفْعُولٌ بِهِ. وَ«جِيرَانِي» مَجْرُورَةٌ بِـ«إِلَى» فِي مِثَالِ التَّعَرُّفِ. الْجَارُ يَدُلُّ عَلَى قُرْبِ الْمَسْكَنِ، لَا عَلَى قَرَابَةِ النَّسَبِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -302,11 +301,36 @@
         }
       ],
       "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=100",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جور"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=100"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 109,
+        "pdf_page": 113,
+        "printed_headword": "جِيرَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "جَارٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 109,
+        "pdf_page": 113,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u04_015",
