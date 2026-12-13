@@ -304,6 +304,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرص",
+                    "https://quran.com/9/128",
                 ])
             elif entry["id"] == "ind_adjective_context_20261025_051":
                 ref, = entry["book_references"]

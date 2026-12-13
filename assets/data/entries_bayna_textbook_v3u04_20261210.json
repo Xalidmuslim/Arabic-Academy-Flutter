@@ -163,24 +163,29 @@
       "arabic": "حَرُمَ",
       "meaning_ar": "كَانَ مَمْنُوعًا شَرْعًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ح ر م»، عَلَى «فَعُلَ يَفْعُلُ»: حَرُمَ يَحْرُمُ، وَمَصْدَرُهُ حُرْمَةٌ. وَالصِّفَةُ «حَرَامٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ عَلَى «فَعُلَ» مِنْ «ح ر م»: حَرُمَ يَحْرُمُ حَرَامًا وَحُرْمَةً. وَيَرِدُ «عَلَى» قَبْلَ مَنْ يَتَوَجَّهُ إِلَيْهِ الْمَنْعُ."
       ],
       "examples_ar": [
+        "يَحْرُمُ عَلَى الْإِنْسَانِ أَكْلُ مَالِ غَيْرِهِ بِالْبَاطِلِ.",
         "يَحْرُمُ أَخْذُ مَالِ الْغَيْرِ بِغَيْرِ حَقٍّ."
       ],
-      "usage_note_ar": "«أَخْذُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ. وَ«يَحْرُمُ» لَازِمٌ، أَمَّا «يُحَرِّمُ» بِضَمِّ الْيَاءِ وَتَشْدِيدِ الرَّاءِ فَيَتَعَدَّى إِلَى مَا يَقَعُ عَلَيْهِ التَّحْرِيمُ.",
+      "usage_note_ar": "«أَكْلُ» فَاعِلٌ مُؤَخَّرٌ. وَفِي الشَّاهِدِ الْمَطْبُوعِ «حُرِّمَتْ» مِنْ «حَرَّمَ» مَبْنِيًّا لِلْمَجْهُولِ؛ لَيْسَتْ تَصْرِيفًا لِـ«حَرُمَ».",
       "collocations": [
-        "حَرُمَ عَلَيْهِ الْفِعْلُ"
+        "حَرُمَ عَلَيْهِ الْفِعْلُ",
+        "يَحْرُمُ عَلَيْهِ"
       ],
       "synonyms": [
-        "لَمْ يَجُزْ: فِي سِيَاقِ الْحُكْمِ الشَّرْعِيِّ."
+        "لَمْ يَجُزْ: فِي مَعْنَى الْمَنْعِ الشَّرْعِيِّ."
       ],
       "antonyms": [
-        "حَلَّ: فِي مُقَابَلَةِ الْحُرْمَةِ."
+        "حَلَّ: فِي مُقَابَلَةِ التَّحْرِيمِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صَارَ مَمْنُوعًا وَلَمْ يَجُزْ فِعْلُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -217,9 +222,30 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=88",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم",
+        "https://quran.com/4/23"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرُمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "quran_reference": "4:23"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u04_020",

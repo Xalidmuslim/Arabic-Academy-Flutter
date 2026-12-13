@@ -817,23 +817,56 @@
       "id": "editorial_daily_society_20261025_029",
       "arabic": "حِرْفَةٌ",
       "meaning_ar": "عَمَلٌ يَعْتَمِدُ عَلَى مَهَارَةٍ يَدَوِيَّةٍ أَوْ صِنَاعِيَّةٍ مُتَخَصِّصَةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَمَلٌ يَتَّخِذُهُ الْإِنْسَانُ وَسِيلَةً لِكَسْبِ عَيْشِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ح ر ف»، وَجَمْعُهُ «حِرَفٌ». وَ«حِرَفِيٌّ» مَنْسُوبٌ إِلَى الْحِرْفَةِ."
       ],
       "collocations": [
-        "حِرْفَةٌ تَقْلِيدِيَّةٌ"
+        "حِرْفَةٌ تَقْلِيدِيَّةٌ",
+        "تَعَلُّمُ حِرْفَةٍ",
+        "حِرْفَةُ النِّسَاجَةِ"
       ],
       "examples_ar": [
+        "تَعَلَّمَتْ مَرْيَمُ حِرْفَةَ النِّسَاجَةِ.",
         "تَعَلَّمَ حِرْفَةَ النِّجَارَةِ مِنْ وَالِدِهِ."
       ],
-      "usage_note_ar": "يَكْثُرُ اسْتِعْمَالُهَا فِي الْأَعْمَالِ الْيَدَوِيَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«حِرْفَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. الْمَطْبُوعُ يَسْتَعْمِلُ «الْحِرْفَةَ» فِي التِّجَارَةِ وَالرَّعْيِ وَغَيْرِهِمَا، وَلَا يَحْصُرُهَا فِي صُنْعِ شَيْءٍ بِالْيَدِ. وَهِيَ بِكَسْرِ الْحَاءِ، بِخِلَافِ «حَرْفٍ».",
+      "synonyms": [
+        "مِهْنَةٌ: فِي مَعْنَى عَمَلٍ لِكَسْبِ الْعَيْشِ.",
+        "صِنْعَةٌ: فِيمَا يَتَطَلَّبُ مَهَارَةً عَمَلِيَّةً."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرف"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حِرْفَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_030",

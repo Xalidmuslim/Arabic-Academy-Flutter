@@ -781,6 +781,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_environment_20261026_023":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (115, 119))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرر"])
+                    elif entry["id"] == "ind_noun_community_20261026_043":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (116, 120))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرف'])
+                    elif entry["id"] == "ind_noun_education_20261025_122":
+                        self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (116, 120))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرك'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

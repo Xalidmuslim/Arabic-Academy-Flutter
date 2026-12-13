@@ -962,20 +962,28 @@
     {
       "id": "l2u15_020",
       "arabic": "حَرِيقٌ",
-      "meaning_ar": "اشْتِعَالُ النَّارِ فِي مَكَانٍ أَوْ شَيْءٍ.",
+      "meaning_ar": "اشْتِعَالُ النَّارِ فِي مَكَانٍ أَوْ شَيْءٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ حَرَائِقُ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ح ر ق». وَجَمْعُهُ «حَرَائِقُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "حَرِيقُ الْغَابَةِ"
+        "حَرِيقُ الْغَابَةِ",
+        "إِطْفَاءُ الْحَرَائِقِ"
       ],
       "examples_ar": [
-        "تَسَبَّبَ الْجَفَافُ فِي حَرِيقٍ."
+        "جُنُودُ الْمَطَافِئِ مُسْتَعِدُّونَ لِإِطْفَاءِ الْحَرَائِقِ.",
+        "فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ الْحَرِيقِ",
+        "أَخْمَدَ رِجَالُ الْإِطْفَاءِ الْحَرِيقَ.",
+        "تَسَبَّبَ الْجَفَافُ فِي حَرِيقٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "اشْتِعَالٌ: فِي سِيَاقِ النَّارِ."
+      ],
+      "antonyms": [
+        "انْطِفَاءٌ: فِي مُقَابَلَةِ الِاشْتِعَالِ، لَا اسْمًا لِحَادِثَةٍ مُقَابِلَةٍ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْحَرِيقَ» مَفْعُولٌ بِهِ. وَ«الْحَرَائِقِ» فِي «إِطْفَاءِ الْحَرَائِقِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ مَعَ «أَلْ». الْحَرِيقُ اشْتِعَالٌ، وَالْحَرْقُ قَدْ يَدُلُّ عَلَى أَثَرِ النَّارِ أَوِ الْإِصَابَةِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1017,7 +1025,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرق",
+        "https://quran.com/85/10"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرِيقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "85:10"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

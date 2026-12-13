@@ -574,23 +574,30 @@
       "arabic": "حَرَمٌ",
       "meaning_ar": "مَكَانٌ لَهُ حُرْمَةٌ خَاصَّةٌ وَحُدُودٌ مَعْرُوفَةٌ، وَيُرَادُ بِـ«الْحَرَمِ» فِي هَذَا الدَّرْسِ حَرَمُ مَكَّةَ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ح ر م». وَمِنْ جُمُوعِهِ «أَحْرَامٌ». وَيُقَالُ «الْحَرَمَانِ» لِحَرَمَيْ مَكَّةَ وَالْمَدِينَةِ."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ح ر م». وَجَمْعُهُ فِي الْمَطْبُوعِ «أَحْرَامٌ»."
       ],
-      "synonyms": [],
-      "antonyms": [
-        "الْحِلُّ: مَا خَرَجَ عَنْ حُدُودِ الْحَرَمِ، فِي مُقَابَلَةٍ مَكَانِيَّةٍ."
+      "synonyms": [
+        "الْمَسْجِدُ الْحَرَامُ: فِي الِاسْتِعْمَالِ الْخَاصِّ فَقَطْ."
       ],
+      "antonyms": [],
       "collocations": [
         "أَهْلُ الْحَرَمِ",
         "حُدُودُ الْحَرَمِ",
-        "حَرَمُ مَكَّةَ"
+        "حَرَمُ مَكَّةَ",
+        "الْحَرَمُ الْمَكِّيُّ"
       ],
       "examples_ar": [
+        "أَوَلَمْ نُمَكِّنْ لَهُمْ حَرَمًا آمِنًا",
+        "يُصَلِّي الْمُعْتَمِرُ فِي الْحَرَمِ.",
+        "يَدْخُلُ الزُّوَّارُ حَرَمَ مَكَّةَ.",
         "عَبَرْنَا حُدُودَ الْحَرَمِ.",
         "حَرَمُ مَكَّةَ أَوْسَعُ مِنَ الْمَسْجِدِ الْحَرَامِ."
       ],
-      "usage_note_ar": "«حُدُودَ» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«الْحَرَمِ» مُضَافٌ إِلَيْهِ فِي الْأَوَّلِ. وَفِي الثَّانِي «حَرَمُ» مُبْتَدَأٌ وَهُوَ مُضَافٌ، وَ«مَكَّةَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ. «الْحَرَمُ» اِسْمُ مَكَانٍ هُنَا، وَ«الْحَرَامُ» فِي «الْمَسْجِدِ الْحَرَامِ» صِفَةٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَرَمَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«مَكَّةَ» مُضَافٌ إِلَيْهِ بِالْفَتْحَةِ لِمَنْعِهَا مِنَ الصَّرْفِ. قَدْ يُرَادُ بِـ«الْحَرَمِ» الْمَسْجِدُ الْحَرَامُ فِي بَعْضِ السِّيَاقَاتِ، وَلَا تَقْتَصِرُ حُدُودُ حَرَمِ مَكَّةَ عَلَى الْمَسْجِدِ.",
+      "additional_meanings_ar": [
+        "مَا لَهُ حُرْمَةٌ فَلَا يَجُوزُ انْتِهَاكُهُ، وَمِنْهُ الْمَكَانُ الَّذِي لَهُ حُدُودٌ وَحُرْمَةٌ خَاصَّةٌ.",
+        "الْمَسْجِدُ الْحَرَامُ بِمَكَّةَ فِي اسْتِعْمَالٍ خَاصٍّ ذَكَرَهُ الْمَطْبُوعُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -626,13 +633,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=93",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم",
+        "https://quran.com/28/57"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "28:57"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_021",

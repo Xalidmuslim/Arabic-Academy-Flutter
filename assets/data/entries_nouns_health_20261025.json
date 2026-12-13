@@ -731,27 +731,28 @@
     {
       "id": "ind_noun_health_20261025_030",
       "arabic": "حَرْقٌ",
-      "meaning_ar": "إِصَابَةٌ فِي الْجِلْدِ أَوِ الْأَنْسِجَةِ بِسَبَبِ حَرَارَةٍ أَوْ مَادَّةٍ ضَارَّةٍ.",
+      "meaning_ar": "إِصَابَةٌ فِي الْجِلْدِ أَوِ الْأَنْسِجَةِ بِسَبَبِ حَرَارَةٍ أَوْ مَادَّةٍ ضَارَّةٍ.",
       "additional_meanings_ar": [
+        "مَصْدَرُ «حَرَقَ»، وَهُوَ إِصَابَةُ شَيْءٍ بِالنَّارِ بِحَيْثُ تَتْرُكُ فِيهِ أَثَرًا.",
         "إِحْرَاقُ شَيْءٍ، وَفِي «حَرْقِ الْوَقُودِ» يُرَادُ الْفِعْلُ، لَا الْإِصَابَةُ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «حَرَقَ»، وَجَذْرُهُ «ح ر ق». وَيُسْتَعْمَلُ اسْمًا لِلْإِصَابَةِ، وَجَمْعُهُ بِهَذَا الْمَعْنَى «حُرُوقٌ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ح ر ق». وَفِي وَصْفِ الْإِصَابَاتِ يُسْتَعْمَلُ أَيْضًا «حَرْقٌ» وَمِنْ جَمْعِهِ «حُرُوقٌ»."
       ],
       "collocations": [
         "حَرْقٌ جِلْدِيٌّ",
-        "حَرْقُ الْوَقُودِ"
+        "حَرْقُ الْوَقُودِ",
+        "أَثَرُ حَرْقٍ"
       ],
       "examples_ar": [
-        "حَذَّرَ الْمُعَلِّمُ مِنْ خَطَرِ الْحُرُوقِ."
+        "مَنَعَ الْمُشْرِفُ حَرْقَ الْأَوْرَاقِ قُرْبَ الْمَبْنَى.",
+        "حَذَّرَ الْمُعَلِّمُ مِنْ خَطَرِ الْحُرُوقِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ دَرَجَاتُ الْحُرُوقِ حَسَبَ شِدَّتِهَا. فِي «مِنْ حَرْقِ الْوَقُودِ» «حَرْقِ» مَجْرُورٌ بِـ«مِنْ»، وَ«الْوَقُودِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الطِّبِّيِّ «الْحُرُوقِ» مُضَافٌ إِلَيْهِ بَعْدَ «خَطَرِ». جَمْعُ «حُرُوقٍ» يَدُلُّ هُنَا عَلَى إِصَابَاتٍ، لَا عَلَى عَمَلِيَّاتِ إِحْرَاقٍ.",
+      "usage_note_ar": "«حَرْقَ» مَفْعُولٌ بِهِ وَ«الْأَوْرَاقِ» مُضَافٌ إِلَيْهِ. يُحِيلُ الْمَطْبُوعُ إِلَى الْفِعْلِ «حَرَقَ». وَقَدْ يَدُلُّ «حَرْقٌ» عَلَى الْإِصَابَةِ، أَمَّا «حَرِيقٌ» فَيَدُلُّ عَلَى اشْتِعَالِ النَّارِ.",
       "synonyms": [
-        "إِحْرَاقٌ: فِي مَعْنَى الْعَمَلِيَّةِ."
+        "إِحْرَاقٌ: فِي مَعْنَى إِحْدَاثِ أَثَرِ النَّارِ."
       ],
-      "antonyms": [
-        "إِطْفَاءٌ: مُقَابِلٌ سِيَاقِيٌّ فِي شَأْنِ النَّارِ، لَا ضِدٌّ لِاسْمِ الْإِصَابَةِ."
-      ],
+      "antonyms": [],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -775,7 +776,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرق"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرْقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "حَرَقَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_031",

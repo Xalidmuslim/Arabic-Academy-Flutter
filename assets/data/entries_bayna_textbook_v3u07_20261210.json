@@ -169,24 +169,29 @@
       "arabic": "حَرَّمَ",
       "meaning_ar": "جَعَلَ الشَّيْءَ حَرَامًا أَوْ مَمْنُوعًا.",
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ مِنْ «ح ر م» عَلَى «فَعَّلَ». الْمَاضِي «حَرَّمَ»، وَالْمُضَارِعُ «يُحَرِّمُ»، وَالْمَصْدَرُ «تَحْرِيمٌ»، وَالْأَمْرُ «حَرِّمْ»، وَاسْمُ الْفَاعِلِ «مُحَرِّمٌ»، وَاسْمُ الْمَفْعُولِ «مُحَرَّمٌ»."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ح ر م»: حَرَّمَ يُحَرِّمُ تَحْرِيمًا. الْأَمْرُ «حَرِّمْ»، وَالْفَاعِلُ «مُحَرِّمٌ» وَالْمَفْعُولُ «مُحَرَّمٌ». وَيَرِدُ «حَرَّمَ شَيْئًا عَلَى فُلَانٍ»."
       ],
       "examples_ar": [
+        "وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا",
+        "حَرَّمَ اللَّهُ الظُّلْمَ.",
         "حَرَّمَ الشَّرْعُ الظُّلْمَ."
       ],
-      "usage_note_ar": "«الشَّرْعُ» فَاعِلٌ وَ«الظُّلْمَ» مَفْعُولٌ بِهِ. وَ«يُحَرِّمُ» يَجْعَلُ الشَّيْءَ حَرَامًا؛ أَمَّا «يَحْرُمُ» فَيَدُلُّ عَلَى كَوْنِهِ حَرَامًا، وَ«يُحْرَمُ مِنْ» يَدُلُّ عَلَى الْمَنْعِ مِنَ الْحُصُولِ عَلَى شَيْءٍ.",
+      "usage_note_ar": "«اللَّهُ» فَاعِلٌ وَ«الظُّلْمَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «الرِّبَا» مَفْعُولٌ بِهِ مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. «حَرَّمَ» غَيْرُ «حَرُمَ» اللَّازِمِ وَ«حَرَمَ فُلَانًا الشَّيْءَ» الَّذِي مَصْدَرُهُ «حِرْمَانٌ».",
       "collocations": [
-        "تَحْرِيمُ الظُّلْمِ"
+        "تَحْرِيمُ الظُّلْمِ",
+        "حَرَّمَ الشَّيْءَ عَلَى فُلَانٍ"
       ],
       "synonyms": [
-        "حَظَرَ: فِي مَعْنَى الْمَنْعِ."
+        "مَنَعَ: فِي الْقَدْرِ الْمُشْتَرَكِ مِنَ الْمَنْعِ."
       ],
       "antonyms": [
-        "أَحَلَّ: فِي مُقَابَلَةِ التَّحْرِيمِ."
+        "أَحَلَّ: فِي الْحُكْمِ الشَّرْعِيِّ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -219,33 +224,58 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم",
-        "https://islamweb.net/ar/library/content/122/1710/%D8%AD%D8%B1%D9%85"
+        "https://islamweb.net/ar/library/content/122/1710/%D8%AD%D8%B1%D9%85",
+        "https://quran.com/2/275"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرَّمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:275"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u07_020",
       "arabic": "حِرْمَانٌ",
       "meaning_ar": "مَنْعُ شَخْصٍ مِنَ الْحُصُولِ عَلَى شَيْءٍ أَوْ فَقْدُهُ إِيَّاهُ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعْلَانٍ» لِـ«حَرَمَ يَحْرِمُ»، مِنْ «ح ر م». وَيَرِدُ مَعَ «مِنْ» لِذِكْرِ مَا فُقِدَ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعْلَانٍ» مِنْ «ح ر م»: حَرَمَ يَحْرِمُ حِرْمَانًا. يُقَالُ «حَرَمَهُ الشَّيْءَ» أَوْ «حَرَمَهُ مِنْهُ»."
       ],
       "examples_ar": [
+        "عَانَى أَهْلُ الْقَرْيَةِ حِرْمَانًا مِنَ الْمَاءِ.",
         "تَحَدَّثَ الْكَاتِبُ عَنْ حِرْمَانِ الْأَطْفَالِ مِنَ التَّعْلِيمِ."
       ],
-      "usage_note_ar": "«الْكَاتِبُ» فَاعِلٌ، وَ«حِرْمَانِ» مَجْرُورٌ بِـ«عَنْ» وَهُوَ مُضَافٌ إِلَى «الْأَطْفَالِ». وَالْحِرْمَانُ مَنْعُ الْوُصُولِ إِلَى شَيْءٍ، وَالتَّحْرِيمُ جَعْلُ الشَّيْءِ حَرَامًا.",
+      "usage_note_ar": "«حِرْمَانًا» مَفْعُولٌ بِهِ، وَ«الْمَاءِ» مَجْرُورٌ بِـ«مِنْ». «الْحِرْمَانُ» يَتَعَلَّقُ بِفَقْدِ شَيْءٍ أَوْ مَنْعِهِ عَنْ شَخْصٍ، وَ«التَّحْرِيمُ» يَتَعَلَّقُ بِالْحُكْمِ عَلَى فِعْلٍ أَوْ شَيْءٍ.",
       "collocations": [
         "الْحِرْمَانُ مِنَ التَّعْلِيمِ"
       ],
       "synonyms": [
-        "مَنْعٌ: فِي سِيَاقِ الْحُصُولِ عَلَى شَيْءٍ."
+        "مَنْعٌ: فِيمَا يُمْنَعُ عَنِ الشَّخْصِ."
       ],
       "antonyms": [
-        "إِتَاحَةٌ: فِي مُقَابَلَةِ الْمَنْعِ."
+        "إِعْطَاءٌ: فِي مُقَابَلَةِ مَنْعِ شَيْءٍ عَنْهُ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْعُ شَخْصٍ مِنْ شَيْءٍ، أَوْ فَقْدُهُ مَا يَحْتَاجُ إِلَيْهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -284,7 +314,26 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حِرْمَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u07_021",

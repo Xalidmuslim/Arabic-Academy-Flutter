@@ -625,23 +625,29 @@
       "id": "ind_adjective_character_20261025_021",
       "arabic": "حَرِيصٌ",
       "meaning_ar": "شَدِيدُ الِاهْتِمَامِ بِحِفْظِ شَيْءٍ أَوْ تَحْقِيقِ أَمْرٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَدِيدُ الرَّغْبَةِ فِي شَيْءٍ أَوْ شَدِيدُ الْعِنَايَةِ بِهِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ حَرِيصَةٌ. وَهِيَ عَلَى «فَعِيلٍ» مِنْ «ح ر ص»، وَالْجَمْعُ «حَرِيصُونَ» وَ«حِرَاصٌ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ح ر ص». الْمُؤَنَّثُ «حَرِيصَةٌ»، وَمِنْ جَمْعِهِ «حُرَصَاءُ» وَ«حِرَاصٌ». وَيَرِدُ مَعَ «عَلَى»."
       ],
       "collocations": [
         "أَبٌ حَرِيصٌ",
-        "حَرِيصٌ عَلَى إِتْقَانِ عَمَلِهِ"
+        "حَرِيصٌ عَلَى إِتْقَانِ عَمَلِهِ",
+        "حَرِيصٌ عَلَى الْوَقْتِ"
       ],
       "examples_ar": [
+        "الْمُعَلِّمُ حَرِيصٌ عَلَى تَفَوُّقِ طُلَّابِهِ.",
+        "لَقَدْ جَاءَكُمْ رَسُولٌ مِنْ أَنْفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُمْ",
+        "الطَّالِبُ حَرِيصٌ عَلَى إِتْمَامِ دُرُوسِهِ.",
         "كَانَ الْأَبُ حَرِيصًا عَلَى تَعْلِيمِ أَوْلَادِهِ."
       ],
-      "usage_note_ar": "تَأْتِي «عَلَى» لِبَيَانِ مَا يُعْنَى الْمَرْءُ بِهِ، نَحْوَ «حَرِيصٌ عَلَى الْوَقْتِ». وَالْحِرْصُ قَدْ يَكُونُ عِنَايَةً مَحْمُودَةً، وَلَا يَلْزَمُ أَنْ يَدُلَّ عَلَى الطَّمَعِ. وَفِي الْمِثَالِ «الْأَبُ» اسْمُ «كَانَ» وَ«حَرِيصًا» خَبَرُهَا.",
+      "usage_note_ar": "«حَرِيصٌ» خَبَرٌ. «حَرِيصٌ عَلَى شَيْءٍ» شَدِيدُ الِاهْتِمَامِ بِهِ، وَ«حَرِيصٌ عَلَيْكُمْ» فِي الشَّاهِدِ أَيْ مُهْتَمٌّ بِنَفْعِكُمْ. لَا يُسَاوِي هَذَا الِاسْتِعْمَالُ الْجَشَعَ.",
       "synonyms": [
-        "مُهْتَمٌّ: فِي سِيَاقِ الْعِنَايَةِ بِأَمْرٍ."
+        "مُهْتَمٌّ: إِذَا أُرِيدَتِ الْعِنَايَةُ، وَفِي «حَرِيصٍ» دَلَالَةٌ عَلَى شِدَّتِهَا."
       ],
       "antonyms": [
-        "مُهْمِلٌ: فِي مُقَابَلَةِ الْعِنَايَةِ بِشَيْءٍ."
+        "غَيْرُ مُبَالٍ: فِي مُقَابَلَةِ شِدَّةِ الْعِنَايَةِ."
       ],
       "book_references": [
         {
@@ -663,10 +669,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرص"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرص",
+        "https://quran.com/9/128"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرِيصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:128"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_character_20261025_022",

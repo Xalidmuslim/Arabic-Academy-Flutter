@@ -744,10 +744,10 @@
       "arabic": "حَرَقَ",
       "meaning_ar": "أَثَّرَ فِي الشَّيْءِ بِالنَّارِ، فَأَتْلَفَهُ أَوْ تَرَكَ فِيهِ أَثَرًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مُتَعَدٍّ مِنْ «ح ر ق»، عَلَى «فَعَلَ يَفْعِلُ» فِي هَذَا الْمَعْنَى. مَصْدَرُهُ «حَرْقٌ»، وَأَمْرُهُ «اِحْرِقْ»، وَاسْمُ الْفَاعِلِ «حَارِقٌ»، وَاسْمُ الْمَفْعُولِ «مَحْرُوقٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ» مِنْ «ح ر ق»: حَرَقَ يَحْرِقُ حَرْقًا، وَالْفَاعِلُ «حَارِقٌ»، وَالْمَفْعُولُ «مَحْرُوقٌ». يَتَعَدَّى إِلَى الشَّيْءِ؛ وَ«احْتَرَقَ» لَازِمٌ فِي وَصْفِهِ."
       ],
       "synonyms": [
-        "أَحْرَقَ: فِي التَّأْثِيرِ فِي الشَّيْءِ بِالنَّارِ."
+        "أَحْرَقَ: فِي سِيَاقِ تَأْثِيرِ النَّارِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -755,10 +755,11 @@
         "آثَارُ الْحَرْقِ"
       ],
       "examples_ar": [
+        "حَرَقَتِ النَّارُ جُزْءًا مِنَ الْقُمَاشِ.",
         "حَرَقَتِ النَّارُ طَرَفَ الْوَرَقَةِ.",
         "تُحْرَقُ بَعْضُ الْمُخَلَّفَاتِ فِي مَرَافِقَ مُخَصَّصَةٍ."
       ],
-      "usage_note_ar": "فِي «تُحْرَقُ بَعْضُ الْمُخَلَّفَاتِ» الْفِعْلُ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«بَعْضُ» نَائِبُ فَاعِلٍ. وَ«اِحْتَرَقَتِ الْوَرَقَةُ» يُسْنِدُ الْفِعْلَ إِلَى الشَّيْءِ الَّذِي تَأَثَّرَ. وَ«أَطْفَأَ» يُقَابِلُ «أَشْعَلَ» فِي النَّارِ، وَلَا يَعْكِسُ أَثَرَ الْحَرْقِ.",
+      "usage_note_ar": "«النَّارُ» فَاعِلٌ وَ«جُزْءًا» مَفْعُولٌ بِهِ. «أَحْرَقَ» فِي مِثَالِ الْكِتَابِ رُبَاعِيٌّ، وَ«حَرِّقُوهُ» فِي الشَّاهِدِ مِنْ «حَرَّقَ» بِالتَّشْدِيدِ، فَلَا يُنْسَبُ أَيٌّ مِنْهُمَا إِلَى تَصْرِيفِ الثُّلَاثِيِّ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -796,9 +797,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=61",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرق",
-        "https://ablibrary.net/book_content/b/3498/42?lang=ar"
+        "https://ablibrary.net/book_content/b/3498/42?lang=ar",
+        "https://quran.com/21/68"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "printed_headword": "حَرَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "quran_reference": "21:68"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 116,
+        "pdf_page": 120,
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-13",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u10_024",
