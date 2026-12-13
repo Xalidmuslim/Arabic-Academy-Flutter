@@ -973,24 +973,27 @@
       "arabic": "رَعْشَةٌ",
       "meaning_ar": "حَرَكَةٌ مُتَتَابِعَةٌ غَيْرُ إِرَادِيَّةٍ فِي الْجِسْمِ أَوْ فِي جُزْءٍ مِنْهُ، كَمَا يَحْدُثُ مِنَ الْبَرْدِ أَوِ الْخَوْفِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ر ع ش». الْمُثَنَّى «رَعْشَتَانِ» وَ«رَعْشَتَيْنِ»، وَالْجَمْعُ «رَعْشَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ر ع ش» عَلَى «فَعْلَةٍ». الْمُثَنَّى «رَعْشَتَانِ» وَ«رَعْشَتَيْنِ»، وَالْجَمْعُ «رَعْشَاتٌ». أَثْبَتَ «الْوَسِيطُ» «رَعْشَةً» وَ«رِعْشَةً» فِي مَعْنَى الرِّعْدَةِ."
       ],
       "synonyms": [
         "رِعْدَةٌ: فِي الِارْتِجَافِ.",
         "رَجْفَةٌ: إِذَا أُرِيدَ ارْتِجَافُ الْجِسْمِ، لَا زَلْزَلَةُ الْأَرْضِ."
       ],
       "antonyms": [
-        "سُكُونٌ: مُقَابِلٌ سِيَاقِيٌّ لِلِارْتِجَافِ، لَا ضِدٌّ خَاصٌّ بِاسْمِ الْمَرَّةِ."
+        "سُكُونٌ: مُقَابِلٌ سِيَاقِيٌّ لِلِارْتِجَافِ."
       ],
       "collocations": [
         "أَخَذَتْهُ رَعْشَةٌ",
         "رَعْشَةُ الْبَرْدِ"
       ],
       "examples_ar": [
+        "أَصَابَتْهُ الرَّعْشَةُ فِي أَثْنَاءِ الْحُمَّى.",
         "أَحَسَّتِ الطِّفْلَةُ بِرَعْشَةٍ مِنَ الْبَرْدِ."
       ],
-      "usage_note_ar": "أَثْبَتَ الْوَسِيطُ الْفَتْحَ وَالْكَسْرَ فِي مَعْنَى الرِّعْدَةِ؛ وَضَبْطُ الدَّرْسِ بِالْفَتْحِ. «رَعْشَةٌ» فِي «أَخَذَتْنِي رَعْشَةٌ» فَاعِلٌ مُؤَخَّرٌ، وَيَاءُ الْمُتَكَلِّمِ مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ «الطِّفْلَةُ» فَاعِلٌ، وَ«بِرَعْشَةٍ» جَارٌّ وَمَجْرُورٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "الْفَتْحُ هُوَ الْمَطْبُوعُ هُنَا وَفِي الدَّرْسِ، وَالْكَسْرُ وَجْهٌ آخَرُ فِي مَعْنَى الِارْتِجَافِ. أَمَّا «الرِّعْشَةُ» بِمَعْنَى الْعَجَلَةِ فَمَعْنًى آخَرُ. «الرَّعْشَةُ» فِي مِثَالِ الْمُعْجَمِ فَاعِلٌ مُؤَخَّرٌ، وَهَاءُ «أَصَابَتْهُ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الدَّرْسِ «أَخَذَتْنِي رَعْشَةٌ» الْيَاءُ مَفْعُولٌ بِهِ، وَفِي التَّعْلِيمِيِّ «بِرَعْشَةٍ» جَارٌّ وَمَجْرُورٌ.",
+      "additional_meanings_ar": [
+        "رَجْفَةٌ وَاضْطِرَابٌ غَيْرُ إِرَادِيٍّ فِي الْجِسْمِ أَوْ فِي جُزْءٍ مِنْهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1030,8 +1033,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_mid",
+        "printed_headword": "رَعْشَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "رَعْشَاتٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 157,
+        "pdf_page": 161,
+        "print_column": "right",
+        "print_segment": "right_mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u11_024",
