@@ -1,0 +1,63 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print171_20261214_014",
+      "arabic": "سَادِنٌ",
+      "meaning_ar": "خَادِمُ مَكَانٍ يُعْهَدُ إِلَيْهِ بِحِفْظِهِ، وَمِنْ ذَلِكَ سَادِنُ الْكَعْبَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «سَدَنَ» (س د ن). الْمُؤَنَّثُ «سَادِنَةٌ»، وَجَمْعُ التَّكْسِيرِ الْمَطْبُوعُ «سَدَنَةٌ». وَاسْمُ الْعَمَلِ «السِّدَانَةُ»."
+      ],
+      "synonyms": [
+        "خَادِمٌ: وَلَكِنَّ «سَادِنًا» أَخَصُّ مِنْهُ فِي هَذَا الِاسْتِعْمَالِ.",
+        "حَاجِبٌ: فِي حِجَابَةِ الْكَعْبَةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "سَادِنُ الْكَعْبَةِ",
+        "سِدَانَةُ الْكَعْبَةِ"
+      ],
+      "examples_ar": [
+        "قَالَ رَسُولُ اللَّهِ ﷺ لِسَادِنِ الْكَعْبَةِ يَوْمَ الْفَتْحِ: «خُذُوهَا يَا بَنِي شَيْبَةَ، لَا يَنْزِعُهَا عَنْكُمْ إِلَّا ظَالِمٌ»."
+      ],
+      "usage_note_ar": "هَذَا لَفْظُ الْمِثَالِ فِي الْمُعْجَمِ. وَفِي رِوَايَةِ الطَّبَرَانِيِّ عَنْ ابْنِ عَبَّاسٍ «يَا بَنِي طَلْحَةَ» وَ«لَا يَنْزِعُهَا مِنْكُمْ»، مَعَ زِيَادَةِ «خَالِدَةً تَالِدَةً». «سَادِنِ» مَجْرُورٌ بِاللَّامِ وَ«الْكَعْبَةِ» مُضَافٌ إِلَيْهِ، وَ«ظَالِمٌ» فَاعِلٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سَادِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "سَدَنَةٌ",
+        "hadith_witness": "al-Tabarani al-Awsat 490: differing address and preposition; print example preserved"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدن",
+        "https://hdith.com/encyclopedia/book/b-13/h/331005"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page171_left_middle_editorial"
+    }
+  ]
+}

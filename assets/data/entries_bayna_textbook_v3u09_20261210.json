@@ -754,28 +754,33 @@
       "arabic": "سَادَ",
       "meaning_ar": "عَمَّ أَوْ غَلَبَ فِي مَكَانٍ أَوْ بَيْنَ نَاسٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «س و د». الْمُضَارِعُ «يَسُودُ»، وَالْأَمْرُ «سُدْ»، وَمِنْ مَصَادِرِهِ «سِيَادَةٌ». وَيَتَعَدَّى فِي مِثْلِ «سَادَ قَوْمَهُ»."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «س و د». الْمَاضِي «سَادَ»، وَالْمُضَارِعُ «يَسُودُ»، وَالْمَصْدَرَانِ الْمَطْبُوعَانِ «سِيَادَةٌ» وَ«سُؤْدُدٌ»، وَالْأَمْرُ «سُدْ»، وَاسْمُ الْفَاعِلِ «سَائِدٌ». يُقَالُ «سَادَ قَوْمَهُ» وَ«سَادَ السَّلَامُ» وَ«سَادَ السَّلَامُ الْعَالَمَ»."
       ],
       "examples_ar": [
+        "سَادَتْ قُرَيْشٌ الْعَرَبَ قَبْلَ الْإِسْلَامِ.",
+        "سَادَ السَّلَامُ الْعَالَمَ بَعْدَ بَعْثَةِ النَّبِيِّ ﷺ.",
         "سَادَ الْهُدُوءُ فِي الْمَجْلِسِ."
       ],
-      "usage_note_ar": "«الْهُدُوءُ» فَاعِلٌ مَرْفُوعٌ، وَ«فِي الْمَجْلِسِ» يَدُلُّ عَلَى مَكَانِ انْتِشَارِهِ. وَ«سَادَ قَوْمَهُ» مَعْنَاهُ صَارَ سَيِّدَهُمْ، أَمَّا «اِسْوَدَّ» فَيَدُلُّ عَلَى اللَّوْنِ.",
+      "usage_note_ar": "«قُرَيْشٌ» فَاعِلٌ وَ«الْعَرَبَ» مَفْعُولٌ بِهِ. وَفِي الثَّانِي «السَّلَامُ» فَاعِلٌ وَ«الْعَالَمَ» مَفْعُولٌ بِهِ، وَالْمُرَادُ الِانْتِشَارُ لَا الرِّيَاسَةُ. «سَائِدٌ» عَلَى الصَّفْحَةِ السَّابِقَةِ عُنْوَانٌ مُسْتَقِلٌّ، وَلَا يُعَدُّ مِثَالُ الْفِعْلِ هُنَاكَ عُنْوَانًا مُكَرَّرًا.",
       "collocations": [
         "سَادَ الْهُدُوءُ",
         "سَادَ قَوْمَهُ"
       ],
       "synonyms": [
-        "عَمَّ: فِي الِانْتِشَارِ.",
-        "تَرَأَّسَ: فِي مَعْنَى السِّيَادَةِ عَلَى جَمَاعَةٍ."
+        "تَزَعَّمَ: فِي تَوَلِّي السِّيَادَةِ.",
+        "عَمَّ: فِي الِانْتِشَارِ."
       ],
-      "antonyms": [
-        "اِنْحَسَرَ: مُقَابِلٌ سِيَاقِيٌّ لِلِانْتِشَارِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "أَصْبَحَ سَيِّدًا وَزَعِيمًا.",
+        "عَمَّ وَانْتَشَرَ.",
+        "تَقَدَّمَ قَوْمَهُ وَتَوَلَّى أَمْرَهُمْ فِي سِيَاقِ السِّيَادَةِ.",
         "تَوَلَّى السِّيَادَةَ عَلَى قَوْمِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -809,7 +814,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سود"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سَادَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَسُودُ",
+        "printed_verbal_nouns": [
+          "سِيَادَةً",
+          "سُؤْدُدًا"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_029",
