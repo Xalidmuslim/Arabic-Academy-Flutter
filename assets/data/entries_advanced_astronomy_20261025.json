@@ -1094,27 +1094,32 @@
     {
       "id": "editorial_astronomy_20261025_040",
       "arabic": "سُرْعَةٌ",
-      "meaning_ar": "مِقْدَارُ الْمَسَافَةِ الَّتِي يَقْطَعُهَا جِسْمٌ خِلَالَ وَقْتٍ مُحَدَّدٍ.",
+      "meaning_ar": "مِقْدَارُ الْمَسَافَةِ الَّتِي يَقْطَعُهَا جِسْمٌ خِلَالَ وَقْتٍ مُحَدَّدٍ.",
       "additional_meanings_ar": [
+        "مَا يُقَابِلُ الْبُطْءَ فِي السَّيْرِ أَوْ فِي إِنْجَازِ عَمَلٍ.",
         "مُعَدَّلُ تَكَرُّرِ عَمَلٍ أَوْ حَدَثٍ فِي وَحْدَةٍ زَمَنِيَّةٍ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «س ر ع» عَلَى «فُعْلَةٍ». وَتُجْمَعُ عَلَى «سُرْعَاتٍ» إِذَا أُرِيدَتْ مَقَادِيرُ مُخْتَلِفَةٌ."
+        "مَصْدَرُ «سَرُعَ»، وَهُوَ اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «س ر ع»."
       ],
       "collocations": [
         "سُرْعَةُ الضَّوْءِ",
         "سُرْعَةُ الْحَرَكَةِ",
-        "سُرْعَةُ الدَّقَّاتِ"
+        "سُرْعَةُ الدَّقَّاتِ",
+        "بِسُرْعَةٍ",
+        "سُرْعَةُ الْقِطَارِ"
       ],
       "examples_ar": [
-        "تَبْلُغُ سُرْعَةُ الضَّوْءِ قِيمَةً كَبِيرَةً."
+        "الْقِطَارُ أَشَدُّ سُرْعَةً مِنَ السَّيَّارَةِ.",
+        "أَقْبَلَ الْوَلَدُ عَلَى أُمِّهِ بِسُرْعَةٍ يُقَبِّلُ يَدَهَا.",
+        "تَبْلُغُ سُرْعَةُ الضَّوْءِ قِيمَةً كَبِيرَةً."
       ],
-      "usage_note_ar": "سُرْعَةُ السَّيْرِ تَتَعَلَّقُ بِالْمَسَافَةِ وَالزَّمَنِ، أَمَّا سُرْعَةُ تَكَرُّرِ الْأَحْدَاثِ فَتَتَعَلَّقُ بِعَدَدِهَا فِي مُدَّةٍ.",
+      "usage_note_ar": "«أَشَدُّ» خَبَرٌ مَرْفُوعٌ، وَ«سُرْعَةً» تَمْيِيزٌ مَنْصُوبٌ. فِي الْمِثَالِ الثَّانِي «بِسُرْعَةٍ» جَارٌّ وَمَجْرُورٌ، وَجُمْلَةُ «يُقَبِّلُ يَدَهَا» فِي مَحَلِّ نَصْبٍ حَالٌ مِنَ الْوَلَدِ. وَفِي الْفِيزِيَاءِ تُحْسَبُ السُّرْعَةُ الْمُتَوَسِّطَةُ بِقِسْمَةِ الْمَسَافَةِ الْمَقْطُوعَةِ عَلَى الزَّمَنِ.",
       "synonyms": [
-        "مُعَدَّلٌ: فِي تَكَرُّرِ الْحَدَثِ بِالنِّسْبَةِ إِلَى الزَّمَنِ."
+        "عَجَلَةٌ: حِينَ يُرَادُ تَعْجِيلُ الْفِعْلِ، وَقَدْ تَدُلُّ عَلَى قِلَّةِ التَّأَنِّي."
       ],
       "antonyms": [
-        "بُطْءٌ: فِي وَصْفِ الْحَرَكَةِ أَوِ الْعَمَلِ."
+        "بُطْءٌ"
       ],
       "book_references": [
         {
@@ -1139,7 +1144,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرع"
       ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سُرْعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_astronomy_20261025_041",

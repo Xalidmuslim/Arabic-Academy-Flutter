@@ -384,11 +384,15 @@
       "id": "bayna_textbook_v2u15_031",
       "arabic": "سَرَطَانٌ",
       "meaning_ar": "اسْمٌ يُطْلَقُ عَلَى مَجْمُوعَةٍ مِنَ الْأَمْرَاضِ تَنْشَأُ عَنْ نُمُوِّ خَلَايَا غَيْرِ طَبِيعِيَّةٍ دُونَ ضَبْطٍ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلَانٍ» مِنْ «س ر ط». وَيَرِدُ فِي مَعْنَى الْمَرَضِ مُفْرَدًا فِي الْغَالِبِ."
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ أَمْرَاضٍ تَنْشَأُ عَنْ نُمُوٍّ غَيْرِ مَضْبُوطٍ لِخَلَايَا شَاذَّةٍ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلَانٍ» مِنْ «س ر ط». يَرِدُ فِي مَعْنَى الْمَرَضِ مُفْرَدًا فِي الْغَالِبِ."
+      ],
+      "synonyms": [
+        "الْأَوْرَامُ الْخَبِيثَةُ: تَسْمِيَةٌ طِبِّيَّةٌ تَرِدُ فِي هَذَا السِّيَاقِ؛ وَلَيْسَ كُلُّ وَرَمٍ سَرَطَانًا."
+      ],
       "antonyms": [],
       "collocations": [
         "مَرَضُ السَّرَطَانِ",
@@ -397,9 +401,9 @@
       "examples_ar": [
         "قَرَأَ الطَّالِبُ مَقَالًا عَنْ مَرَضِ السَّرَطَانِ."
       ],
-      "usage_note_ar": "«مَقَالًا» مَفْعُولٌ بِهِ، وَ«مَرَضِ» مَجْرُورٌ بِـ«عَنْ» وَهُوَ مُضَافٌ إِلَى «السَّرَطَانِ». وَقَدْ يَدُلُّ اللَّفْظُ فِي سِيَاقٍ آخَرَ عَلَى حَيَوَانٍ أَوْ عَلَى اسْمِ بُرْجٍ.",
+      "usage_note_ar": "«قَرَأَ» فِعْلٌ مَاضٍ، وَ«الطَّالِبُ» فَاعِلٌ، وَ«مَقَالًا» مَفْعُولٌ بِهِ، وَ«مَرَضِ» مَجْرُورٌ بِـ«عَنْ» وَهُوَ مُضَافٌ إِلَى «السَّرَطَانِ». لَا يَلْزَمُ أَنْ يَكُونَ كُلُّ وَرَمٍ سَرَطَانًا. وَقَدْ يَدُلُّ اللَّفْظُ فِي سِيَاقٍ آخَرَ عَلَى حَيَوَانٍ أَوْ عَلَى اسْمِ بُرْجٍ.",
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -437,9 +441,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=170",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرط",
-        "https://www.who.int/ar/news-room/fact-sheets/detail/cancer"
+        "https://www.who.int/ar/news-room/fact-sheets/detail/cancer",
+        "https://training.seer.cancer.gov/disease/history/"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سَرَطَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_example_review": "printed_example_checked_and_not_reused_in_teaching_due_to_medical_context"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true,
+        "printed_example_review": "printed_example_checked_and_not_reused_in_teaching_due_to_medical_context"
+      }
     },
     {
       "id": "bayna_textbook_v2u15_032",
