@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print168_20261214_012",
+      "arabic": "زَوْبَعَةٌ",
+      "meaning_ar": "رِيحٌ شَدِيدَةٌ تَدُورُ وَتَرْفَعُ مَا تَحْمِلُ مِنْ غُبَارٍ أَوْ نَحْوِهِ.",
+      "additional_meanings_ar": [
+        "مَجَازًا: ضَجَّةٌ وَاضْطِرَابٌ وَهَيَجَانٌ يُثِيرُهَا خَبَرٌ أَوْ حَدَثٌ."
+      ],
+      "grammar": [
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَوْعَلَةٍ»، وَرَدَ فِي الْوَسِيطِ فِي مَادَّةِ «ز ب ع». جَمْعُهُ «زَوَابِعُ» وَهُوَ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
+      ],
+      "synonyms": [
+        "عَاصِفَةٌ دَوَّارَةٌ: فِي مَعْنَى الرِّيحِ.",
+        "ضَجَّةٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "هُدُوءٌ: فِي سِيَاقِ غِيَابِ الِاضْطِرَابِ، لَا بَدِيلًا عَنْ ضِدٍّ لِكُلِّ مَعْنًى."
+      ],
+      "collocations": [
+        "زَوْبَعَةٌ غُبَارِيَّةٌ",
+        "زَوْبَعَةٌ فِي وَسَائِلِ الْإِعْلَامِ"
+      ],
+      "examples_ar": [
+        "أَحْدَثَ خِطَابُ الْقَائِدِ زَوْبَعَةً فِي وَسَائِلِ الْإِعْلَامِ.",
+        "هَذِهِ زَوْبَعَةٌ عَمَّا قَلِيلٍ تَزُولُ.",
+        "رَفَعَتِ الزَّوْبَعَةُ تِرَابًا فَوْقَ الطَّرِيقِ."
+      ],
+      "usage_note_ar": "يَدُلُّ الْمِثَالَانِ الْمَطْبُوعَانِ عَلَى الِاضْطِرَابِ مَجَازًا، وَلَا يَلْزَمُ مِنْهُمَا وُقُوعُ رِيحٍ. «زَوْبَعَةً» فِي الْمِثَالِ الْأَوَّلِ مَفْعُولٌ بِهِ، وَ«زَوْبَعَةٌ» فِي الثَّانِي خَبَرٌ مَرْفُوعٌ. فِي «عَمَّا قَلِيلٍ» تَبْقَى «قَلِيلٍ» مَجْرُورَةً بِحَرْفِ الْجَرِّ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "زَوْبَعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "زَوَابِعُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زبع"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page168_left_tail_editorial"
+    }
+  ]
+}
