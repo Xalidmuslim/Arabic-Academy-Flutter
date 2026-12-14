@@ -1150,21 +1150,21 @@
       "examples_ar": [
         "فَضَّلَتِ الطَّالِبَةُ رُكُوبَ الْقِطَارِ."
       ],
-      "usage_note_ar": "«الطَّالِبَةُ» فَاعِلٌ، وَ«رُكُوبَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الْقِطَارِ». وَالرُّكُوبُ فِعْلُ الرَّاكِبِ، أَمَّا الْمَرْكُوبُ فَهُوَ مَا يَرْكَبُهُ.",
+      "usage_note_ar": "الْمَدْخَلُ الْمَطْبُوعُ إِحَالَةٌ إِلَى «رَكِبَ»، وَلَا مِثَالَ مُسْتَقِلًّا فِيهِ. «الرُّكُوبُ» فِعْلُ الرَّاكِبِ، وَ«الْمَرْكُوبُ» مَا يَرْكَبُهُ. فِي الْمِثَالِ «الطَّالِبَةُ» فَاعِلٌ، وَ«رُكُوبَ» مَفْعُولٌ بِهِ، وَ«الْقِطَارِ» مُضَافٌ إِلَيْهِ.",
       "collocations": [
         "رُكُوبُ الْقِطَارِ",
         "رُكُوبُ الدَّابَّةِ"
       ],
       "synonyms": [
         "اعْتِلَاءٌ: فِي رُكُوبِ الدَّابَّةِ.",
-        "صُعُودٌ إِلَى: فِي وَسِيلَةِ النَّقْلِ."
+        "صُعُودٌ إِلَى: فِي سِيَاقِ وَسِيلَةِ النَّقْلِ."
       ],
       "antonyms": [
         "نُزُولٌ: فِي سِيَاقِ الرُّكُوبِ وَالنُّزُولِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1203,7 +1203,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "printed_headword": "رُكُوبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَكِبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_029",
