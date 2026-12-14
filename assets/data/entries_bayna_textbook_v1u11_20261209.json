@@ -327,10 +327,11 @@
       "id": "bayna_textbook_v1u11_020",
       "arabic": "زَرْقَاءُ",
       "meaning_ar": "صِفَةٌ لِمَا لَوْنُهُ كَلَوْنِ السَّمَاءِ الصَّافِيَةِ، وَهِيَ مُؤَنَّثُ «أَزْرَقَ».",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَا لَوْنُهُ كَلَوْنِ السَّمَاءِ الصَّافِيَةِ، وَهِيَ مُؤَنَّثُ «أَزْرَقُ»."
+      ],
       "grammar": [
-        "صِفَةُ لَوْنٍ مُؤَنَّثَةٌ عَلَى وَزْنِ «فَعْلَاءَ»، مِنْ «ز ر ق». الْمُذَكَّرُ «أَزْرَقُ»، وَالْجَمْعُ «زُرْقٌ».",
-        "مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+        "صِفَةٌ عَلَى «فَعْلَاءَ»، مِنْ «ز ر ق». مُذَكَّرُهَا «أَزْرَقُ» وَجَمْعُهُمَا «زُرْقٌ». «زَرْقَاءُ» مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -342,7 +343,7 @@
         "اِشْتَرَى أَخِي سَيَّارَةً زَرْقَاءَ.",
         "تَبْدُو السَّمَاءُ زَرْقَاءَ فِي الصَّبَاحِ."
       ],
-      "usage_note_ar": "«زَرْقَاءُ» لِلْمُؤَنَّثِ وَلَيْسَتْ جَمْعًا. وَنَقُولُ «عَيْنَانِ زَرْقَاوَانِ» فِي التَّثْنِيَةِ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «أَزْرَقُ» وَلَمْ يُورِدْ مِثَالًا هُنَا. فِي مِثَالِ الشِّرَاءِ «زَرْقَاءَ» نَعْتٌ مَنْصُوبٌ لِـ«سَيَّارَةً» مِنْ غَيْرِ تَنْوِينٍ، وَفِي مِثَالِ السَّمَاءِ «زَرْقَاءَ» حَالٌ مَنْصُوبَةٌ. سَائِرُ الْأَلْوَانِ لَيْسَتْ أَضْدَادًا لِلْأَزْرَقِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -380,7 +381,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرق"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "زَرْقَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَزْرَقُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u11_023",
