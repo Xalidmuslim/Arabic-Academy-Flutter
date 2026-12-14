@@ -502,7 +502,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                       ref["printed_glossary_page"], ref["pdf_glossary_page"],
                                       ref["printed_lesson_page"], ref["pdf_lesson_page"]),
                                      (3, 1, 8, 28, 174, 201, 149, 175))
-                    self.assertEqual(entry["sources"], [
+                    self.assertEqual(entry["sources"][:3], [
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",

@@ -25473,20 +25473,27 @@
     {
       "id": "l1u10_039",
       "arabic": "سَحَابٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنْ قَطَرَاتِ الْمَاءِ الصَّغِيرَةِ تَظْهَرُ فِي السَّمَاءِ.",
+      "meaning_ar": "مَجْمُوعَةٌ مِنْ قَطَرَاتِ الْمَاءِ الصَّغِيرَةِ تَظْهَرُ فِي السَّمَاءِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سُحُبٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فَعَالٍ» مِنْ «س ح ب». الْوَاحِدَةُ «سَحَابَةٌ»، وَيُذْكَرُ مَعَهُ «سُحُبٌ» فِي الْمَطْبُوعِ. وَيَجُوزُ تَذْكِيرُ السَّحَابِ وَتَأْنِيثُهُ بِاعْتِبَارِ لَفْظِهِ أَوْ مَعْنَاهُ."
       ],
       "collocations": [
-        "سَحَابٌ أَبْيَضُ"
+        "سَحَابٌ أَبْيَضُ",
+        "سَحَابٌ مَرْكُومٌ",
+        "سَحَابٌ ثَقِيلٌ"
       ],
       "examples_ar": [
-        "السَّمَاءُ مُمْتَلِئَةٌ بِالسَّحَابِ."
+        "ظَهَرَ سَحَابٌ ثَقِيلٌ فَوْقَ الْمَدِينَةِ.",
+        "السَّمَاءُ مُمْتَلِئَةٌ بِالسَّحَابِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "غَيْمٌ: فِي هَذَا الْمَعْنَى."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«سَحَابٌ» فَاعِلٌ مَرْفُوعٌ، وَ«ثَقِيلٌ» نَعْتٌ مَرْفُوعٌ. وَفِي «السَّحَابُ» لَا شَدَّةَ عَلَى الْحَاءِ؛ فَلَا يُخْلَطُ بِـ«السَّحَّابِ» الَّذِي يُغْلَقُ بِهِ الثَّوْبُ أَوِ الْحَقِيبَةُ.",
+      "additional_meanings_ar": [
+        "مَا يَظْهَرُ فِي السَّمَاءِ مِنْ تَجَمُّعِ قَطَرَاتِ مَاءٍ صَغِيرَةٍ أَوْ بَلُّورَاتِ جَلِيدٍ أَوْ كِلَيْهِمَا."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -25508,7 +25515,40 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
+        "https://cloudatlas.wmo.int/definition-of-a-cloud.html",
+        "https://arabacademy-sy.org/uploads/academy_publication/books/ibnduraid.pdf#page=93"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سَحَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَحَابَةٌ",
+        "printed_related_form": "سُحُبٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u11_001",
