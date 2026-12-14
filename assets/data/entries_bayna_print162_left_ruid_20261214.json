@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print162_20261214_013",
+      "arabic": "رُوَيْدًا",
+      "meaning_ar": "لَفْظٌ يُطْلَبُ بِهِ التَّمَهُّلُ وَتَرْكُ الْعَجَلَةِ.",
+      "additional_meanings_ar": [
+        "قَلِيلًا؛ وَيُرَادُ بِهِ قِلَّةُ الْمُهْلَةِ فِي الشَّاهِدِ الْقُرْآنِيِّ."
+      ],
+      "grammar": [
+        "صِيغَةُ تَصْغِيرٍ عَلَى «فُعَيْلٍ» مِنْ مَادَّةِ «ر و د». يُفَرَّقُ فِي الِاسْتِعْمَالِ بَيْنَ «رُوَيْدَكَ» اسْمِ فِعْلِ أَمْرٍ، وَ«رُوَيْدًا» الْمُنَوَّنَةِ الَّتِي تَرِدُ مَصْدَرًا أَوْ نَعْتًا لِمَصْدَرٍ مَحْذُوفٍ."
+      ],
+      "synonyms": [
+        "تَمَهَّلْ: فِي الطَّلَبِ.",
+        "قَلِيلًا: فِي قَدْرِ الْمُهْلَةِ."
+      ],
+      "antonyms": [
+        "عَجِّلْ: فِي مُقَابَلَةِ طَلَبِ التَّمَهُّلِ.",
+        "طَوِيلًا: فِي مُقَابَلَةِ قِصَرِ الْمُهْلَةِ."
+      ],
+      "collocations": [
+        "رُوَيْدَكَ",
+        "أَمْهَلَهُ رُوَيْدًا"
+      ],
+      "examples_ar": [
+        "رُوَيْدَكَ يَا مُحَمَّدُ حَتَّى أَلْحَقَ بِكَ.",
+        "فَمَهِّلِ الْكَافِرِينَ أَمْهِلْهُمْ رُوَيْدًا"
+      ],
+      "usage_note_ar": "فِي «رُوَيْدَكَ» الْكَافُ لِلْخِطَابِ، وَ«مُحَمَّدُ» مُنَادًى عَلَمٌ مُفْرَدٌ مَبْنِيٌّ عَلَى الضَّمِّ، وَ«أَلْحَقَ» مَنْصُوبٌ بَعْدَ «حَتَّى». وَفِي الْآيَةِ يُفَسَّرُ «رُوَيْدًا» بِمُهْلَةٍ قَصِيرَةٍ، وَأَعْرَبَهُ النَّحَّاسُ نَعْتًا لِمَصْدَرٍ مَحْذُوفٍ. وَذَكَرَ السُّيُوطِيُّ هَذَا الْوَجْهَ وَجَوَّزَ الْحَالَ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "left",
+        "print_segment": "left_ruid",
+        "printed_headword": "رُوَيْدًا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "86:17"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "left",
+        "print_segment": "left_ruid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رود",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura86-aya17.html",
+        "https://www.islamweb.net/ar/library/content/232/4448/",
+        "https://ar.wikisource.org/wiki/إعراب_القرآن_للسيوطي/السادس"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_left_ruid_editorial"
+    }
+  ]
+}
