@@ -1561,29 +1561,34 @@
       "arabic": "سَلْبٌ",
       "meaning_ar": "أَخْذُ مَا فِي يَدِ الْغَيْرِ قَهْرًا، أَوْ تَجْرِيدُهُ مِمَّا لَهُ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «س ل ب»، لِـ«سَلَبَ يَسْلُبُ». وَيُضَافُ إِلَى الْمَأْخُوذِ، نَحْوَ «سَلْبُ الْحَقِّ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «س ل ب»؛ الْفِعْلُ «سَلَبَ يَسْلُبُ». وَيَرِدُ اسْمًا لِلنَّفْيِ فِي مُقَابَلَةِ الْإِيجَابِ."
       ],
       "examples_ar": [
+        "قُلِ الْإِجَابَةَ سَلْبًا كَانَتْ أَمْ إِيجَابًا.",
         "رَفَضَ السُّكَّانُ سَلْبَ حُقُوقِهِمْ."
       ],
-      "usage_note_ar": "«السُّكَّانُ» فَاعِلٌ، وَ«سَلْبَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «حُقُوقِهِمْ». وَمَصْدَرُ الْفِعْلِ «سَلْبٌ» بِالسُّكُونِ، أَمَّا «سَلَبٌ» بِفَتْحِ اللَّامِ فَاسْمٌ لِمَا يُؤْخَذُ مِنْ مَتَاعٍ فِي بَعْضِ السِّيَاقَاتِ.",
+      "usage_note_ar": "فِي الْمَطْبُوعِ «الْإِجَابَةَ» مَفْعُولٌ بِهِ لِـ«قُلْ»، وَ«سَلْبًا» خَبَرُ «كَانَتْ» مُقَدَّمٌ عَلَيْهَا، وَاسْمُهَا ضَمِيرٌ يَعُودُ إِلَى الْإِجَابَةِ. وَ«إِيجَابًا» مَعْطُوفٌ عَلَى «سَلْبًا». وَفِي الْمِثَالِ الْآخَرِ «سَلْبَ» مَفْعُولٌ بِهِ لِـ«رَفَضَ» وَهُوَ مُضَافٌ. لَا يُخْلَطُ بَيْنَ «سَلْبٍ» بِالسُّكُونِ وَ«سَلَبٍ» بِالْفَتْحِ.",
       "collocations": [
         "سَلْبُ الْحُقُوقِ",
-        "السَّلْبُ وَالنَّهْبُ"
+        "السَّلْبُ وَالنَّهْبُ",
+        "السَّلْبُ وَالْإِيجَابُ"
       ],
       "synonyms": [
-        "نَهْبٌ: فِي أَخْذِ الْمَتَاعِ قَهْرًا.",
-        "نَفْيٌ: فِي الِاسْتِعْمَالِ الْمَنْطِقِيِّ."
+        "اِنْتِزَاعٌ: فِي مَعْنَى الْأَخْذِ مِنَ الْغَيْرِ.",
+        "نَفْيٌ: فِي مَعْنَى عَدَمِ الْإِثْبَاتِ."
       ],
       "antonyms": [
-        "رَدٌّ: إِذَا رُدَّ مَا أُخِذَ.",
-        "إِثْبَاتٌ: فِي مُقَابَلَةِ النَّفْيِ."
+        "إِيجَابٌ: فِي مَعْنَى النَّفْيِ فَقَطْ.",
+        "رَدُّ الْحَقِّ: مُقَابِلٌ سِيَاقِيٌّ فِي مَعْنَى الْأَخْذِ."
       ],
       "additional_meanings_ar": [
+        "أَخْذُ الشَّيْءِ مِنْ صَاحِبِهِ وَانْتِزَاعُهُ.",
+        "النَّفْيُ، وَهُوَ خِلَافُ الْإِيجَابِ.",
         "فِي الْمَنْطِقِ: نَفْيُ النِّسْبَةِ فِي الْقَضِيَّةِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1622,7 +1627,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 180,
+        "pdf_page": 184,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "سَلْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "printed_numbered_nominal_sense_under_verb",
+        "host_printed_headword": "سَلَبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 180,
+        "pdf_page": 184,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "printed_numbered_nominal_sense_under_verb",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_031",
