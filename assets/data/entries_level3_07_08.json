@@ -3619,18 +3619,30 @@
       "arabic": "سَخِرَ",
       "meaning_ar": "اسْتَهْزَأَ بِشَخْصٍ أَوْ شَيْءٍ وَأَظْهَرَ الِاحْتِقَارَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَسْخَرُ"
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ عَلَى «فَعِلَ» مِنْ «س خ ر». الْمُضَارِعُ «يَسْخَرُ»، وَالْمَصْدَرُ فِي الْمَطْبُوعِ «سُخْرِيَةٌ»، وَوَرَدَ «سَخَرٌ» وَ«سُخْرٌ» أَيْضًا. الْأَمْرُ «اِسْخَرْ»، وَاسْمُ الْفَاعِلِ «سَاخِرٌ»، وَيُقَالُ «مَسْخُورٌ مِنْهُ». يَتَعَدَّى بِـ«مِنْ» أَوِ الْبَاءِ، وَالشَّوَاهِدُ الْمَطْبُوعَةُ بِـ«مِنْ»."
       ],
       "collocations": [
-        "سَخِرَ مِنَ النَّاسِ"
+        "سَخِرَ مِنَ النَّاسِ",
+        "سَخِرَ مِنْ قَوْلِهِ",
+        "لَا تَسْخَرْ مِنْ أَحَدٍ"
       ],
       "examples_ar": [
+        "سَخِرَ الْكُفَّارُ مِنْ نُوحٍ عَلَيْهِ السَّلَامُ، وَهُوَ يَصْنَعُ السَّفِينَةَ.",
+        "وَيَصْنَعُ الْفُلْكَ وَكُلَّمَا مَرَّ عَلَيْهِ مَلَأٌ مِنْ قَوْمِهِ سَخِرُوا مِنْهُ قَالَ إِنْ تَسْخَرُوا مِنَّا فَإِنَّا نَسْخَرُ مِنْكُمْ كَمَا تَسْخَرُونَ",
+        "فَيَسْخَرُونَ مِنْهُمْ سَخِرَ اللَّهُ مِنْهُمْ وَلَهُمْ عَذَابٌ أَلِيمٌ",
         "لَا تَسْخَرْ مِنْ أَحَدٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "هَزِئَ بِهِ",
+        "اِسْتَهْزَأَ بِهِ"
+      ],
+      "antonyms": [
+        "اِحْتَرَمَهُ: فِي مُقَابَلَةِ الِانْتِقَاصِ مِنْ شَأْنِهِ."
+      ],
+      "usage_note_ar": "«وَهُوَ يَصْنَعُ» جُمْلَةٌ حَالِيَّةٌ، وَ«نُوحٍ» مَجْرُورٌ بِـ«مِنْ». وَفِي الشَّاهِدِ الْأَوَّلِ «تَسْخَرُوا» فِعْلُ الشَّرْطِ مَجْزُومٌ بِحَذْفِ النُّونِ. وَفِي الثَّانِي «عَذَابٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«أَلِيمٌ» نَعْتُهُ؛ وَذَكَرَ ابْنُ كَثِيرٍ أَنَّ قَوْلَهُ «سَخِرَ اللَّهُ مِنْهُمْ» مِنْ بَابِ الْمُقَابَلَةِ وَالْجَزَاءِ. وَ«تَسْخَرْ» بَعْدَ «لَا» النَّاهِيَةِ مَجْزُومٌ بِالسُّكُونِ.",
+      "additional_meanings_ar": [
+        "هَزِئَ بِشَخْصٍ أَوْ بِشَيْءٍ وَانْتَقَصَ مِنْ شَأْنِهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3654,7 +3666,45 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سخر",
+        "https://quran.com/11/38",
+        "https://quran.com/9/79",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura9-aya79.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سَخِرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "11:38",
+          "9:79"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u08_032",
