@@ -961,6 +961,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             'https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes',
                             'https://islamweb.net/ar/library/content/122/3553/زلل',
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_104":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["quran_reference"]), (168, 172, "20:131"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زهر",
+                            "https://quran.com/ta-ha/131",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya131.html",
+                            "https://www.islamweb.net/ar/library/content/69/338/سورة-طه",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

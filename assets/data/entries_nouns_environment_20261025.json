@@ -2856,24 +2856,78 @@
     {
       "id": "ind_noun_environment_20261026_104",
       "arabic": "زَهْرَةٌ",
-      "meaning_ar": "جُزْءٌ مِنَ النَّبَاتِ يَحْمِلُ أَعْضَاءَ التَّكَاثُرِ وَيَظْهَرُ بِأَلْوَانٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ مِنَ النَّبَاتِ يَحْمِلُ أَعْضَاءَ التَّكَاثُرِ وَيَظْهَرُ بِأَلْوَانٍ.",
+      "additional_meanings_ar": [
+        "وَاحِدَةٌ مِنْ نَوْرِ الشَّجَرِ وَالنَّبَاتِ.",
+        "أَوَّلُ الشَّبَابِ وَنَضَارَتُهُ فِي نَحْوِ «زَهْرَةِ الشَّبَابِ».",
+        "الزِّينَةُ وَالْبَهْجَةُ فِي نَحْوِ «زَهْرَةِ الْحَيَاةِ الدُّنْيَا»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ زُهُورٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ز ه ر». وَاحِدَةُ «زَهْرٍ»، وَمِنْ جُمُوعِهَا «أَزْهَارٌ» وَ«زُهُورٌ» فِي مَعْنَى النَّبَاتِ."
       ],
       "collocations": [
-        "زَهْرَةٌ عَطِرَةٌ"
+        "زَهْرَةٌ عَطِرَةٌ",
+        "زَهْرَةُ التُّفَّاحِ",
+        "زَهْرَةُ الشَّبَابِ",
+        "زَهْرَةُ الْحَيَاةِ الدُّنْيَا"
       ],
       "examples_ar": [
-        "قَطَفَتِ الطِّفْلَةُ زَهْرَةً مِنَ الْحَدِيقَةِ."
+        "لِشَجَرَةِ التُّفَّاحِ زَهْرٌ طَيِّبُ الرَّائِحَةِ.",
+        "تُوُفِّيَ وَهُوَ فِي زَهْرَةِ الشَّبَابِ.",
+        "وَلَا تَمُدَّنَّ عَيْنَيْكَ إِلَى مَا مَتَّعْنَا بِهِ أَزْوَاجًا مِنْهُمْ زَهْرَةَ الْحَيَاةِ الدُّنْيَا",
+        "تَفَتَّحَتْ زَهْرَةٌ فِي الْحَدِيقَةِ.",
+        "قَطَفَتِ الطِّفْلَةُ زَهْرَةً مِنَ الْحَدِيقَةِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلزِّينَةِ وَالْعِلْمِ بِالنَّبَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي «زَهْرَةِ الشَّبَابِ» اسْتِعْمَالٌ مَجَازِيٌّ، لَا دَلَالَةٌ عَلَى زَهْرَةِ نَبَاتٍ. فِي الْمِثَالِ الْأَوَّلِ «زَهْرٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«طَيِّبُ» نَعْتٌ مَرْفُوعٌ وَهُوَ مُضَافٌ. «زَهْرَةَ» فِي الْآيَةِ مَنْصُوبَةٌ، وَمِنْ أَوْجُهِ نَصْبِهَا أَنْ يَدُلَّ «مَتَّعْنَا» عَلَى فِعْلٍ مُقَدَّرٍ؛ وَذَكَرَ الْمُعْرِبُونَ أَوْجُهًا أُخْرَى.",
+      "synonyms": [
+        "نَضَارَةُ الشَّبَابِ: فِي سِيَاقِ بَدَايَةِ الْعُمْرِ.",
+        "زِينَةٌ وَبَهْجَةٌ: فِي وَصْفِ الدُّنْيَا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زهر",
+        "https://quran.com/ta-ha/131",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya131.html",
+        "https://www.islamweb.net/ar/library/content/69/338/سورة-طه"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "زَهْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:131",
+        "printed_plurals": [
+          "زَهْرٌ",
+          "أَزْهَارٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_105",
