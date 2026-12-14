@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print169_20261214_004",
+      "arabic": "زِيَادَةٌ",
+      "meaning_ar": "نُمُوُّ الشَّيْءِ أَوْ اِرْتِفَاعُ عَدَدِهِ أَوْ مِقْدَارِهِ.",
+      "additional_meanings_ar": [
+        "مَا فَاضَ عَنِ الْحَدِّ أَوْ جَاوَزَ الْمِقْدَارَ الْمَعْهُودَ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ز ي د»، وَفِعْلُهُ «زَادَ يَزِيدُ». وَيُجْمَعُ عَلَى «زِيَادَاتٍ» إِذَا أُرِيدَتْ مَوَاضِعُ الزِّيَادَةِ أَوْ أَنْوَاعُهَا."
+      ],
+      "synonyms": [
+        "نُمُوٌّ: فِي تَغَيُّرِ الْمِقْدَارِ.",
+        "فَائِضٌ: فِيمَا يَتَجَاوَزُ الْحَدَّ أَوِ الْحَاجَةَ."
+      ],
+      "antonyms": [
+        "نُقْصَانٌ: فِي مُقَابِلِ اِرْتِفَاعِ الْمِقْدَارِ.",
+        "عَجْزٌ: فِي مُقَابِلِ الْفَائِضِ فِي سِيَاقِ الْمَوَارِدِ."
+      ],
+      "collocations": [
+        "زِيَادَةٌ فِي الْإِنْتَاجِ",
+        "زِيَادَةُ الْوَزْنِ"
+      ],
+      "examples_ar": [
+        "هُنَاكَ زِيَادَةٌ فِي الْإِنْتَاجِ هَذَا الْعَامَ.",
+        "زِيَادَةُ وَزْنِ الْجِسْمِ مُضِرَّةٌ.",
+        "سَجَّلَ الْمَصْنَعُ زِيَادَةً فِي عَدَدِ الْقِطَعِ."
+      ],
+      "usage_note_ar": "قَدْ تَدُلُّ الزِّيَادَةُ عَلَى مُجَرَّدِ النُّمُوِّ مِنْ غَيْرِ حُكْمٍ عَلَيْهِ، وَقَدْ تَدُلُّ عَلَى مَا فَاقَ حَدًّا مُعَيَّنًا. فِي الْمِثَالِ الْأَوَّلِ «زِيَادَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَفِي الثَّانِي «زِيَادَةُ» مُبْتَدَأٌ وَ«مُضِرَّةٌ» خَبَرُهُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "زِيَادَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيد"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page169_right_tail_editorial"
+    }
+  ]
+}

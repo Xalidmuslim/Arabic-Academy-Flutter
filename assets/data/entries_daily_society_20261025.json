@@ -335,23 +335,66 @@
       "id": "editorial_daily_society_20261025_011",
       "arabic": "زِيَارَةٌ",
       "meaning_ar": "ذَهَابُ شَخْصٍ إِلَى مَكَانٍ أَوْ إِلَى شَخْصٍ لِلِاجْتِمَاعِ بِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ذَهَابُ إِنْسَانٍ إِلَى شَخْصٍ لِلِقَائِهِ أَوْ إِلَى مَكَانٍ لِغَرَضٍ مَعْلُومٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ز و ر». الْفِعْلُ «زَارَ يَزُورُ»، وَالْجَمْعُ «زِيَارَاتٌ». يَتَعَدَّى الْفِعْلُ مُبَاشَرَةً: «زَارَ الْمَرِيضَ»، وَيُقَالُ «ذَهَبَ فِي زِيَارَةٍ إِلَى مَكَانٍ»."
       ],
       "collocations": [
-        "زِيَارَةٌ عَائِلِيَّةٌ"
+        "زِيَارَةٌ عَائِلِيَّةٌ",
+        "زِيَارَةُ الْمَرِيضِ",
+        "زِيَارَةُ مَكَانٍ"
       ],
       "examples_ar": [
+        "الزِّيَارَةُ بَيْنَ الْأَحِبَّةِ فِي اللَّهِ عَمَلٌ طَيِّبٌ.",
+        "زِيَارَةُ الْمَرْضَى فِي الْمُسْتَشْفَى تُخَفِّفُ عَنْهُمْ.",
+        "زِيَارَةُ الْأَرَاضِي الْمُقَدَّسَةِ أَمَلُ كُلِّ مُسْلِمٍ.",
+        "قُمْنَا بِزِيَارَةٍ إِلَى الْمَتْحَفِ.",
         "قَامَ بِزِيَارَةٍ لِقَرِيبِهِ الْمَرِيضِ."
       ],
-      "usage_note_ar": "تَكُونُ لِلْمَوَدَّةِ أَوِ الْعَمَلِ أَوْ أَغْرَاضٍ أُخْرَى.",
-      "synonyms": [],
+      "usage_note_ar": "الْعِيَادَةُ زِيَارَةٌ لِلْمَرِيضِ، فَلَا تُسَمَّى كُلُّ زِيَارَةٍ عِيَادَةً. فِي مِثَالِ الْمُسْتَشْفَى «زِيَارَةُ» مُبْتَدَأٌ وَ«الْمَرْضَى» مُضَافٌ إِلَيْهِ، وَجُمْلَةُ «تُخَفِّفُ عَنْهُمْ» خَبَرٌ. وَفِي الْمِثَالِ الْأَخِيرِ «أَمَلُ» خَبَرٌ مَرْفُوعٌ.",
+      "synonyms": [
+        "عِيَادَةٌ: فِي زِيَارَةِ الْمَرِيضِ خَاصَّةً."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زور"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "زِيَارَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_examples_continue_in_left_column": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_012",
