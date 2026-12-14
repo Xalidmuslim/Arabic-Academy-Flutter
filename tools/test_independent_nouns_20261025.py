@@ -974,6 +974,8 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["cross_reference"]), (170, 174, "سَأَلَ"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سأل"])
+                    elif lemma == "سَائِقٌ":
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوق"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

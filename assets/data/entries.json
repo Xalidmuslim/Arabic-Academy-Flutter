@@ -44589,26 +44589,30 @@
     {
       "id": "l2u04_022",
       "arabic": "سَائِقٌ",
-      "meaning_ar": "شَخْصٌ يَقُودُ سَيَّارَةً أَوْ وَسِيلَةَ نَقْلٍ.",
+      "meaning_ar": "شَخْصٌ يَقُودُ سَيَّارَةً أَوْ وَسِيلَةَ نَقْلٍ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «سَاقَ يَسُوقُ»، وَجَذْرُهُ «س و ق». الْمُؤَنَّثُ «سَائِقَةٌ»، وَالْجَمْعُ «سَائِقُونَ» وَ«سَائِقَاتٌ»."
+        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «سَاقَ يَسُوقُ» (س و ق)، قُلِبَتِ الْوَاوُ هَمْزَةً بَعْدَ أَلِفِ «فَاعِلٍ». الْمُؤَنَّثُ «سَائِقَةٌ»، وَالْجَمْعُ «سُوَّاقٌ» وَ«سَائِقُونَ» فِي الرَّفْعِ وَ«سَائِقِينَ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "collocations": [
         "سَائِقُ الْحَافِلَةِ",
-        "سَائِقُ سَيَّارَةٍ"
+        "سَائِقُ سَيَّارَةٍ",
+        "سَائِقُ قِطَارٍ"
       ],
       "examples_ar": [
+        "سَاقَ السَّائِقُ الْإِبِلَ إِلَى الْمَاءِ.",
+        "تَوَقَّفَ سَائِقُ الْحَافِلَةِ عِنْدَ الْمَحَطَّةِ.",
         "تَوَقَّفَ السَّائِقُ عِنْدَ الْإِشَارَةِ.",
         "سَأَلَ السَّائِقُ عَنِ الطَّرِيقِ إِلَى الْجَامِعَةِ."
       ],
       "synonyms": [
-        "قَائِدُ مَرْكَبَةٍ: فِي سِيَاقِ الْمُرُورِ."
+        "قَائِدٌ: فِي مِثْلِ «قَائِدُ الْمَرْكَبَةِ»."
       ],
-      "antonyms": [
-        "رَاكِبٌ: مُقَابِلٌ سِيَاقِيٌّ فِي اخْتِلَافِ الدَّوْرِ، لَا ضِدٌّ لُغَوِيٌّ مُطْلَقٌ."
+      "antonyms": [],
+      "additional_meanings_ar": [
+        "مَنْ يَسُوقُ الْإِبِلَ أَوِ الْغَنَمَ.",
+        "مَنْ يَقُودُ وَسِيلَةَ نَقْلٍ كَالسَّيَّارَةِ أَوِ الْقِطَارِ."
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "السَّائِقُ هُوَ الَّذِي يَتَوَلَّى قِيَادَةَ الْمَرْكَبَةِ، وَالرَّاكِبُ قَدْ يَسْتَعْمِلُهَا مِنْ غَيْرِ أَنْ يَقُودَهَا.",
+      "usage_note_ar": "فِي الْأَوَّلِ «الْإِبِلَ» مَفْعُولٌ بِهِ، وَفِي الثَّانِي «سَائِقُ» فَاعِلٌ وَ«الْحَافِلَةِ» مُضَافٌ إِلَيْهِ. لَا يَلْزَمُ مِنْ سَوْقِ الْمَاشِيَةِ رَعْيُهَا، فَلَيْسَ «رَاعٍ» مُرَادِفًا تَامًّا لِـ«سَائِقٍ».",
       "sources": [
         "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -44642,6 +44646,35 @@
           "printed_lesson_page": 81,
           "pdf_lesson_page": 109
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "printed_headword": "سَائِقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
