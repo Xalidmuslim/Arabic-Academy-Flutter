@@ -1,0 +1,65 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print171_20261214_001",
+      "arabic": "سَابَ",
+      "meaning_ar": "ذَهَبَ حَيْثُ شَاءَ.",
+      "additional_meanings_ar": [
+        "مَضَى فِي كَلَامِهِ مِنْ غَيْرِ رَوِيَّةٍ؛ هَذَا مَعْنًى يُثْبِتُهُ «الْمُعْجَمُ الْوَسِيطُ»، وَلَيْسَ فِي الْمَادَّةِ الْمَطْبُوعَةِ هُنَا."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ لَازِمٌ مِنْ «س ي ب»: الْمَاضِي «سَابَ»، وَالْمُضَارِعُ «يَسِيبُ»، وَالْمَصْدَرُ الْمَطْبُوعُ «سَيْبٌ». وَيَرِدُ «سَيَبَانٌ» فِي «الْمُعْجَمِ الْوَسِيطِ» أَيْضًا. الْأَمْرُ «سِبْ»، وَاسْمُ الْفَاعِلِ «سَائِبٌ»."
+      ],
+      "synonyms": [
+        "ذَهَبَ حَيْثُ شَاءَ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "سَابَ فِي الْبِلَادِ",
+        "سَابَ فِي كَلَامِهِ"
+      ],
+      "examples_ar": [
+        "تَرَكَ الْأَبُ تَرْبِيَةَ وَلَدِهِ فَسَابَ وَضَاعَ مُسْتَقْبَلُهُ.",
+        "سَابَتِ الدَّابَّةُ فِي الْفَلَاةِ."
+      ],
+      "usage_note_ar": "فَاعِلُ «سَابَ» فِي الْمِثَالِ الْمَطْبُوعِ ضَمِيرٌ يَعُودُ عَلَى الْوَلَدِ، لَا عَلَى الْأَبِ؛ وَ«مُسْتَقْبَلُهُ» فَاعِلُ «ضَاعَ». «سَيَّبَهُ» جَعَلَهُ يَسِيبُ، فَهُوَ مُتَعَدٍّ بِخِلَافِ «سَابَ» فِي هَذَا الِاسْتِعْمَالِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "سَابَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَسِيبُ",
+        "printed_verbal_noun": "سَيْبًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سيب"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page171_right_open_editorial"
+    }
+  ]
+}

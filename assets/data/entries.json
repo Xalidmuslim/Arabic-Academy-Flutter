@@ -40032,19 +40032,30 @@
       "arabic": "سَابَقَ",
       "meaning_ar": "حَاوَلَ أَنْ يَسْبِقَ غَيْرَهُ فِي الْجَرْيِ أَوْ غَيْرِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُسَابِقُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «س ب ق»: الْمَاضِي «سَابَقَ»، وَالْمُضَارِعُ «يُسَابِقُ»، وَالْمَصْدَرَانِ «سِبَاقٌ» وَ«مُسَابَقَةٌ»، وَالْأَمْرُ «سَابِقْ»، وَاسْمُ الْفَاعِلِ «مُسَابِقٌ»، وَاسْمُ الْمَفْعُولِ «مُسَابَقٌ». يَتَعَدَّى إِلَى مَنْ يُنَافِسُهُ، نَحْوَ «سَابَقَهُ فِي الْجَرْيِ»."
       ],
       "collocations": [
-        "سَابَقَ صَدِيقَهُ"
+        "سَابَقَ صَدِيقَهُ",
+        "سَابَقَ فِي الْجَرْيِ"
       ],
       "examples_ar": [
+        "سَابَقَ النَّبِيُّ ﷺ عَائِشَةَ فَسَبَقَهَا، فَقَالَ لَهَا: «هَذِهِ بِتِلْكَ».",
         "سَابَقَ أَحْمَدُ صَدِيقَهُ فِي الْجَرْيِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَافَسَ: فِي سِيَاقِ السِّبَاقِ.",
+        "أَسْرَعَ: فِي وَصْفِ الْعَجَلَةِ، وَلَا يَسْتَلْزِمُ وُجُودَ مُنَافِسٍ بِخِلَافِ «سَابَقَ فُلَانًا»."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "نَافَسَ غَيْرَهُ فِي سِبَاقٍ لِيَسْبِقَهُ.",
+        "أَسْرَعَ فِي سِيَاقِ الْمُسَابَقَةِ."
+      ],
+      "usage_note_ar": "«سَابَقَ» يَدُلُّ عَلَى الْمُنَافَسَةِ وَلَا يُثْبِتُ الْفَوْزَ؛ وَ«سَبَقَهُ» يُثْبِتُ التَّقَدُّمَ عَلَيْهِ. «عَائِشَةَ» مَفْعُولٌ بِهِ. صَاغَ الْمُعْجَمُ الْقِصَّةَ بِالْغَائِبِ؛ وَرِوَايَةُ أَبِي دَاوُدَ بِضَمِيرِ عَائِشَةَ وَتَزِيدُ «السَّبْقَةِ» بَعْدَ «بِتِلْكَ».",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبق",
+        "https://sunnah.com/abudawud:2578"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -40067,6 +40078,39 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "سَابَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يُسَابِقُ",
+        "printed_verbal_nouns": [
+          "سِبَاقًا",
+          "مُسَابَقَةً"
+        ],
+        "hadith_witness": "Abu Dawud 2578; dictionary paraphrase with shorter quoted words"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
