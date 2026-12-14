@@ -1113,20 +1113,27 @@
       "arabic": "سُمٌّ",
       "meaning_ar": "مَادَّةٌ تُحْدِثُ ضَرَرًا بَالِغًا لِلْكَائِنِ الْحَيِّ وَقَدْ تُهْلِكُهُ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «س م م»، عَلَى «فُعْلٍ» فِي الْأَصْلِ مَعَ إِدْغَامِ الْمِيمَيْنِ، وَجَمْعُهُ «سُمُومٌ»."
+        "اِسْمٌ مُذَكَّرٌ مِنْ «س م م»، عَلَى وَزْنِ «فُعْلٍ» مَعَ إِدْغَامِ الْمِيمَيْنِ. وَجَمْعُ التَّكْسِيرِ الْمَطْبُوعُ «سُمُومٌ» عَلَى «فُعُولٍ»."
       ],
       "examples_ar": [
+        "تَأَثَّرَ الرَّسُولُ ﷺ بِالسُّمِّ مِنَ الطَّعَامِ الَّذِي أُهْدِيَ إِلَيْهِ فِي غَزْوَةِ خَيْبَرَ.",
+        "كَثُرَتِ السُّمُومُ فِي هَذَا الْعَصْرِ.",
         "ذَكَرَ الرَّاوِي سُمًّا فِي الْقِصَّةِ."
       ],
-      "usage_note_ar": "«الرَّاوِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«سُمًّا» مَفْعُولٌ بِهِ. وَ«سُمٌّ» اِسْمٌ لِمَادَّةٍ، أَمَّا «سَامٌّ» فَصِفَةٌ لِمَا فِيهِ سُمٌّ أَوْ مَا لَهُ أَثَرٌ سُمِّيٌّ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ الْأَوَّلِ «الرَّسُولُ» فَاعِلٌ، وَ«السُّمِّ» مَجْرُورٌ بِالْبَاءِ، وَ«الطَّعَامِ» مَجْرُورٌ بِـ«مِنْ»، وَ«الَّذِي» نَعْتٌ لَهُ، وَ«أُهْدِيَ» فِعْلٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَنَائِبُ فَاعِلِهِ ضَمِيرٌ يَعُودُ عَلَى الطَّعَامِ. «غَزْوَةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«خَيْبَرَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ فِي هَذَا الضَّبْطِ. فِي الثَّانِي «السُّمُومُ» فَاعِلٌ وَ«الْعَصْرِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مَجْرُورٌ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الرَّاوِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ وَ«سُمًّا» مَفْعُولٌ بِهِ. «سَامٌّ» صِفَةٌ وَلَيْسَ مُرَادِفًا لِاسْمِ الْمَادَّةِ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لَهُ.",
       "collocations": [
-        "مَادَّةٌ سَامَّةٌ"
+        "مَادَّةٌ سَامَّةٌ",
+        "السُّمُّ وَالسُّمُومُ"
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَادَّةٌ تَضُرُّ الْإِنْسَانَ أَوِ الْحَيَوَانَ أَوِ النَّبَاتَ، وَقَدْ تُهْلِكُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1165,7 +1172,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سُمٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_031",
