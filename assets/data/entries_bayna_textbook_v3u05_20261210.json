@@ -401,26 +401,35 @@
       "arabic": "سَالِفٌ",
       "meaning_ar": "سَابِقٌ فِي الزَّمَنِ أَوْ مُتَقَدِّمٌ عَلَى غَيْرِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «سَلَفَ يَسْلُفُ» عَلَى «فَاعِلٍ»، مِنْ «س ل ف». الْمُؤَنَّثُ «سَالِفَةٌ». وَجَمْعُ الْمُذَكَّرِ السَّالِمِ «سَالِفُونَ» فِي الرَّفْعِ وَ«سَالِفِينَ» فِي النَّصْبِ وَالْجَرِّ."
+        "صِفَةٌ مُشْتَقَّةٌ، اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «سَلَفَ يَسْلُفُ» (س ل ف) بِمَعْنَى تَقَدَّمَ وَمَضَى. الْمُؤَنَّثُ «سَالِفَةٌ»، وَجَمْعُ التَّكْسِيرِ الْمَطْبُوعُ «سَوَالِفُ»."
       ],
       "examples_ar": [
+        "فِي الزَّمَانِ السَّالِفِ كَانَتِ الْكِتَابَةُ عَلَى الْجُلُودِ وَالْعِظَامِ.",
+        "الْأَشْخَاصُ السَّالِفُ ذِكْرُهُمْ قَابَلُوا صِعَابًا كَثِيرَةً.",
         "قَرَأْتُ أَخْبَارَ السَّالِفِينَ."
       ],
-      "usage_note_ar": "التَّاءُ فِي «قَرَأْتُ» فَاعِلٌ، وَ«أَخْبَارَ» مَفْعُولٌ بِهِ، وَ«السَّالِفِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«السَّالِفُونَ» فِي سِيَاقِ التَّارِيخِ مَنْ سَبَقُونَا، لَا مَنْ يُعَاصِرُونَنَا.",
+      "usage_note_ar": "«السَّالِفِ» نَعْتٌ مَجْرُورٌ فِي الْمِثَالِ الْأَوَّلِ. وَ«السَّالِفُ» فِي الثَّانِي نَعْتٌ سَبَبِيٌّ، فَبَقِيَ مُفْرَدًا لِأَنَّ «ذِكْرُهُمْ» فَاعِلُ اسْمِ الْفَاعِلِ؛ وَجُمْلَةُ «قَابَلُوا» خَبَرُ «الْأَشْخَاصُ».",
       "collocations": [
         "أَخْبَارُ السَّالِفِينَ",
-        "عَهْدٌ سَالِفٌ"
+        "عَهْدٌ سَالِفٌ",
+        "الزَّمَانُ السَّالِفُ",
+        "السَّالِفُ ذِكْرُهُ"
       ],
       "synonyms": [
-        "سَابِقٌ",
-        "مَاضٍ: فِي وَصْفِ الزَّمَنِ."
+        "مَاضٍ",
+        "سَابِقٌ: فِي التَّقَدُّمِ الزَّمَنِيِّ."
       ],
       "antonyms": [
-        "لَاحِقٌ: فِي التَّرْتِيبِ الزَّمَنِيِّ."
+        "حَاضِرٌ: فِي وَصْفِ الزَّمَنِ.",
+        "لَاحِقٌ: فِي مُقَابَلَةِ السَّابِقِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَاضٍ أَوْ سَابِقٌ؛ خِلَافُ الْحَاضِرِ فِي السِّيَاقِ الزَّمَنِيِّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -459,7 +468,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلف"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "printed_headword": "سَالِفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "سَوَالِفُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u05_020",
