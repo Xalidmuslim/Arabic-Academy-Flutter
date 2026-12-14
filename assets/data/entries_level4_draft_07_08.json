@@ -471,20 +471,27 @@
     {
       "id": "l4draft07_012",
       "arabic": "سَجْعٌ",
-      "meaning_ar": "تَشَابُهُ أَوَاخِرِ الْجُمَلِ فِي الْأَصْوَاتِ فِي النَّثْرِ.",
+      "meaning_ar": "تَشَابُهُ أَوَاخِرِ الْجُمَلِ فِي الْأَصْوَاتِ فِي النَّثْرِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرُ «سَجَعَ» عَلَى «فَعْلٍ» مِنْ «س ج ع». يُقَالُ «سَجَعَ يَسْجَعُ سَجْعًا»، وَمِنْ جُمُوعِ «سَجْعٍ» «أَسْجَاعٌ» وَ«سُجُوعٌ»."
       ],
       "collocations": [
-        "السَّجْعُ فِي النَّثْرِ"
+        "السَّجْعُ فِي النَّثْرِ",
+        "سَجْعٌ مُتَكَلَّفٌ",
+        "سَجْعٌ غَيْرُ مَوْزُونٍ"
       ],
       "examples_ar": [
-        "اسْتَعْمَلَ الْخَطِيبُ السَّجْعَ."
+        "جَعَلَ الْخَطِيبُ خُطْبَتَهُ سَجْعًا مُتَكَلَّفًا.",
+        "اسْتَعْمَلَ الْخَطِيبُ السَّجْعَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "نَثْرٌ مُقَفًّى: فِي شَرْحِ الْمُصْطَلَحِ الْبَلَاغِيِّ."
+      ],
+      "antonyms": [
+        "نَثْرٌ مُرْسَلٌ: مُقَابَلَةٌ بَلَاغِيَّةٌ مِنْ جِهَةِ عَدَمِ الْتِزَامِ تَشَابُهِ الْفَوَاصِلِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«خُطْبَتَهُ» مَفْعُولٌ بِهِ أَوَّلُ، وَ«سَجْعًا» مَفْعُولٌ بِهِ ثَانٍ لِـ«جَعَلَ»، وَ«مُتَكَلَّفًا» نَعْتٌ مَنْصُوبٌ. الْفَرْقُ هُنَا أَنَّ السَّجْعَ فِي النَّثْرِ، وَلَا يَلْزَمُهُ وَزْنُ الشِّعْرِ. وَمَا ذَكَرَهُ الْمَطْبُوعُ مِنَ التَّغَنِّي بِهِ لَيْسَ شَرْطًا فِي تَعْرِيفِهِ الْبَلَاغِيِّ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -508,7 +515,37 @@
           "attribution_note": "Level-four independent teaching dictionary draft; not checked against publisher's printed unit vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سجع",
+        "https://books.rafed.net/view/3078/page/204"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "left",
+        "print_segment": "left_last",
+        "printed_headword": "سَجْعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "left",
+        "print_segment": "left_last",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft07_013",
