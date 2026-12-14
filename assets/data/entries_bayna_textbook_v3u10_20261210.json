@@ -1297,30 +1297,32 @@
       "arabic": "سَاقَ",
       "meaning_ar": "دَفَعَ شَيْئًا أَوْ حَيَوَانًا إِلَى السَّيْرِ وَوَجَّهَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مُتَعَدٍّ، مِنْ «س و ق»، عَلَى «فَعَلَ يَفْعُلُ» فِي الْأَصْلِ. الْمُضَارِعُ «يَسُوقُ»، وَالْمَصْدَرُ «سَوْقٌ»، وَالْأَمْرُ «سُقْ»، وَاسْمُ الْفَاعِلِ «سَائِقٌ»، وَاسْمُ الْمَفْعُولِ «مَسُوقٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مُتَعَدٍّ مِنْ «س و ق»: الْمَاضِي «سَاقَ»، وَالْمُضَارِعُ «يَسُوقُ»، وَالْمَصْدَرَانِ الْمَطْبُوعَانِ «سَوْقٌ» وَ«سِيَاقَةٌ»، وَالْأَمْرُ «سُقْ»، وَاسْمُ الْفَاعِلِ «سَائِقٌ»، وَاسْمُ الْمَفْعُولِ «مَسُوقٌ». يُقَالُ «سَاقَهُ إِلَى مَكَانٍ»، وَيُبَيَّنُ الِاتِّجَاهُ بِقَوْلِهِمْ «بِاتِّجَاهِ الْبَحْرِ»."
       ],
       "examples_ar": [
+        "سَاقَ السَّيَّارَةَ بِاتِّجَاهِ الْبَحْرِ.",
+        "وَنَسُوقُ الْمُجْرِمِينَ إِلَى جَهَنَّمَ وِرْدًا",
         "سَاقَ الرَّاعِي الْغَنَمَ إِلَى الْمَرْعَى."
       ],
-      "usage_note_ar": "«الرَّاعِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«الْغَنَمَ» مَفْعُولٌ بِهِ، وَ«إِلَى» لِلْغَايَةِ. وَ«يُسَاقُ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«سَاقٌ» اسْمٌ لِجُزْءٍ مِنَ الرِّجْلِ لَا فِعْلٌ.",
+      "usage_note_ar": "كُلٌّ مِنْ «السَّيَّارَةَ» وَ«الْمُجْرِمِينَ» مَفْعُولٌ بِهِ فِي مِثَالِهِ. وَ«جَهَنَّمَ» مَجْرُورَةٌ بِـ«إِلَى» وَعَلَامَةُ جَرِّهَا الْفَتْحَةُ لِلْمَنْعِ مِنَ الصَّرْفِ. لَا يُخْلَطُ الْفِعْلُ «سَاقَ» بِاسْمِ الْعُضْوِ «سَاقٌ».",
       "collocations": [
         "سَاقَ الْمَاشِيَةَ",
         "سَاقَ السَّيَّارَةَ",
         "سَاقَ الْحَدِيثَ"
       ],
       "synonyms": [
-        "قَادَ: فِي تَوْجِيهِ السَّيْرِ أَوِ السَّيَّارَةِ.",
-        "سَرَدَ: فِي «سَاقَ الْحَدِيثَ»."
+        "قَادَ: فِي تَوْجِيهِ الْمَرْكَبَةِ أَوِ الْحَيَوَانِ."
       ],
-      "antonyms": [
-        "أَوْقَفَ: فِي مُقَابَلَةِ تَسْيِيرِ الْمَرْكَبَةِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "قَادَ إِنْسَانًا أَوْ حَيَوَانًا أَوْ وَسِيلَةَ نَقْلٍ وَوَجَّهَهَا إِلَى الْمَكَانِ الَّذِي يَرِيدُهُ.",
         "قَادَ مَرْكَبَةً وَوَجَّهَ حَرَكَتَهَا.",
         "سَرَدَ الْحَدِيثَ وَتَابَعَ أَجْزَاءَهُ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1357,9 +1359,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوق",
+        "https://quran.com/19/86"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "printed_headword": "سَاقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:86",
+        "printed_present": "يَسُوقُ",
+        "printed_verbal_nouns": [
+          "سَوْقًا",
+          "سِيَاقَةً"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_031",

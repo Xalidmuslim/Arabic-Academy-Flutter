@@ -13930,23 +13930,29 @@
       "arabic": "سَافَرَ",
       "meaning_ar": "ذَهَبَ مِنْ بَلَدٍ أَوْ مَدِينَةٍ إِلَى مَكَانٍ بَعِيدٍ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «فَاعَلَ» مِنْ «س ف ر»: سَافَرَ، يُسَافِرُ، سَفَرٌ وَمُسَافَرَةٌ، سَافِرْ؛ وَاسْمُ الْفَاعِلِ «مُسَافِرٌ».",
-        "فِعْلٌ لَازِمٌ؛ «مِنْ» لِمَبْدَإِ السَّفَرِ، وَ«إِلَى» لِلْوِجْهَةِ، وَالْبَاءُ لِلْوَسِيلَةِ."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «س ف ر»، لَازِمٌ فِي هَذَا الْمَعْنَى. الْمَاضِي «سَافَرَ»، وَالْمُضَارِعُ «يُسَافِرُ»، وَالْمَصْدَرُ الْمَطْبُوعُ «سَفَرٌ»، وَالْأَمْرُ «سَافِرْ»، وَاسْمُ الْفَاعِلِ «مُسَافِرٌ». يُقَالُ «سَافَرَ مِنْ بَلَدِهِ إِلَى بَلَدٍ آخَرَ»."
       ],
       "synonyms": [
-        "ارْتَحَلَ: فِي مَعْنَى الِانْتِقَالِ مِنْ مَكَانٍ إِلَى آخَرَ."
+        "رَحَلَ: فِي الِانْتِقَالِ مِنْ مَكَانٍ إِلَى آخَرَ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "أَقَامَ: فِي مُقَابَلَةِ السَّفَرِ."
+      ],
       "collocations": [
         "سَافَرَ إِلَى مِصْرَ",
-        "سَافَرَ بِالْجَوِّ"
+        "سَافَرَ بِالْجَوِّ",
+        "سَافَرَ إِلَى مَدِينَةٍ",
+        "سَافَرَ لِلْعَمَلِ"
       ],
       "examples_ar": [
+        "يُسَافِرُ النَّاسُ فِي الْمَاضِي عَلَى ظُهُورِ الدَّوَابِّ لِلدِّرَاسَةِ أَوِ الْعَمَلِ، بَعِيدًا عَنْ أَوْطَانِهِمْ.",
         "سَافَرْنَا بِالطَّائِرَةِ.",
         "سَافَرْنَا إِلَى مِصْرَ بِالْبَحْرِ."
       ],
-      "usage_note_ar": "«سَافَرَ إِلَى مِصْرَ» يُبَيِّنُ الْوِجْهَةَ، وَ«سَافَرَ بِالْبَحْرِ» يُبَيِّنُ طَرِيقَ السَّفَرِ. وَ«عَادَ» يُقَابِلُ الذَّهَابَ فِي سِيَاقِ رِحْلَةٍ، وَلَا يُضَادُّ «سَافَرَ» فِي جَمِيعِ السِّيَاقَاتِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "الْمُضَارِعُ «يُسَافِرُ» هُنَا وَارِدٌ فِي حِكَايَةِ حَالٍ مَاضِيَةٍ، وَقَرِينَتُهُ «فِي الْمَاضِي». «بَعِيدًا» يَدُلُّ عَلَى الْبُعْدِ عَنِ الْأَوْطَانِ، وَ«لِلدِّرَاسَةِ» تَبَيِّنُ غَايَةَ السَّفَرِ.",
+      "additional_meanings_ar": [
+        "خَرَجَ مِنْ مَكَانٍ إِلَى آخَرَ بَعِيدٍ عَنْهُ لِعَمَلٍ أَوْ نُزْهَةٍ أَوْ نَحْوِهِمَا."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -13987,6 +13993,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "printed_headword": "سَافَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يُسَافِرُ",
+        "printed_verbal_noun": "سَفَرًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
