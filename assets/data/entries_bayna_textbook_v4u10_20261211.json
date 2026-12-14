@@ -625,13 +625,15 @@
       ],
       "collocations": [
         "الرَّوَائِحُ الْكَرِيهَةُ",
-        "رَوَائِحُ الْأَزْهَارِ"
+        "رَوَائِحُ الْأَزْهَارِ",
+        "رَوَائِحُ طَيِّبَةٌ"
       ],
       "examples_ar": [
+        "اِنْتَشَرَتْ رَوَائِحُ الْأَزْهَارِ فِي الْحَدِيقَةِ.",
         "فَاحَتْ رَوَائِحُ الْأَزْهَارِ فِي الْحَدِيقَةِ.",
         "تَحَدَّثَ الطَّالِبُ عَنْ رَوَائِحَ مُخْتَلِفَةٍ."
       ],
-      "usage_note_ar": "فِي «مُسَبِّبَاتِ الرَّوَائِحِ الْكَرِيهَةِ» «الرَّوَائِحِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ لِدُخُولِ «أَلْ»، وَ«الْكَرِيهَةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. فِي الْمِثَالِ الْأَوَّلِ «رَوَائِحُ» فَاعِلٌ، وَفِي الثَّانِي «رَوَائِحَ» مَجْرُورَةٌ بِالْفَتْحَةِ وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ.",
+      "usage_note_ar": "هَذَا الْمَدْخَلُ فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى «رَائِحَةٍ». فِي «مُسَبِّبَاتِ الرَّوَائِحِ الْكَرِيهَةِ» «الرَّوَائِحِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ لِدُخُولِ «أَلْ»، وَ«الْكَرِيهَةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. فِي الْمِثَالِ الْأَوَّلِ «رَوَائِحُ» فَاعِلٌ، وَفِي الثَّانِي «رَوَائِحَ» مَجْرُورَةٌ بِالْفَتْحَةِ وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي مِثَالِ الِانْتِشَارِ «رَوَائِحُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -668,13 +670,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرائحة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الرائحة",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 161,
+        "pdf_page": 165,
+        "print_column": "left",
+        "print_segment": "left_crossrefs",
+        "printed_headword": "رَوَائِحُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "رَائِحَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 161,
+        "pdf_page": 165,
+        "print_column": "left",
+        "print_segment": "left_crossrefs",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_020",
