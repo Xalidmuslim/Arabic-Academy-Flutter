@@ -85,8 +85,10 @@
     {
       "id": "ind_noun_education_20261025_002",
       "arabic": "رَوْضَةٌ",
-      "meaning_ar": "مُؤَسَّسَةٌ تَعْلِيمِيَّةٌ لِلْأَطْفَالِ قَبْلَ الْمَرْحَلَةِ الِابْتِدَائِيَّةِ.",
+      "meaning_ar": "مُؤَسَّسَةٌ تَعْلِيمِيَّةٌ لِلْأَطْفَالِ قَبْلَ الْمَرْحَلَةِ الِابْتِدَائِيَّةِ.",
       "additional_meanings_ar": [
+        "بُسْتَانٌ أَوْ حَدِيقَةٌ فِيهَا خُضْرَةٌ وَمَاءٌ.",
+        "مَرْحَلَةٌ دِرَاسِيَّةٌ قَبْلَ الْمَرْحَلَةِ التَّمْهِيدِيَّةِ أَوِ الِابْتِدَائِيَّةِ، كَمَا وَرَدَ فِي الْمَطْبُوعِ.",
         "بُسْتَانٌ أَوْ مَوْضِعٌ مُخْضَرٌّ بِالنَّبَاتِ."
       ],
       "grammar": [
@@ -94,16 +96,19 @@
       ],
       "collocations": [
         "رَوْضَةُ أَطْفَالٍ",
-        "رَوْضَةُ الْأَطْفَالِ"
+        "رَوْضَةُ الْأَطْفَالِ",
+        "رَوْضَةٌ خَضْرَاءُ"
       ],
       "examples_ar": [
+        "فَأَمَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ فَهُمْ فِي رَوْضَةٍ يُحْبَرُونَ",
+        "أَلْحَقَ الْأَبُ ابْنَهُ بِالرَّوْضَةِ.",
         "تَعَلَّمَ الطِّفْلُ الْأَلْوَانَ فِي الرَّوْضَةِ.",
         "يَلْعَبُ الْأَطْفَالُ فِي سَاحَةِ الرَّوْضَةِ.",
         "مَرَرْنَا بِرَوْضَةٍ خَضْرَاءَ."
       ],
-      "usage_note_ar": "«رَوْضَةُ الْأَطْفَالِ» مُؤَسَّسَةٌ، وَ«رَوْضَةٌ خَضْرَاءُ» مَكَانٌ مُخْضَرٌّ. وَيَضَعُ الدَّرْسُ الرَّوْضَةَ بَعْدَ الْحَضَانَةِ فِي تَرْتِيبِهِ.",
+      "usage_note_ar": "«رَوْضَةُ الْأَطْفَالِ» قَدْ تَدُلُّ عَلَى الْمُؤَسَّسَةِ أَوِ الْمَرْحَلَةِ، وَ«رَوْضَةٌ خَضْرَاءُ» مَكَانٌ مُخْضَرٌّ. وَيَضَعُ الدَّرْسُ الرَّوْضَةَ بَعْدَ الْحَضَانَةِ فِي تَرْتِيبِهِ. فِي الشَّاهِدِ «رَوْضَةٍ» مَجْرُورَةٌ بِـ«فِي»، وَ«يُحْبَرُونَ» فِعْلٌ مَبْنِيٌّ لِلْمَجْهُولِ. وَفِي مِثَالِ الْإِلْحَاقِ «الْأَبُ» فَاعِلٌ وَ«ابْنَهُ» مَفْعُولٌ بِهِ. وَفِي مِثَالَيِ الْأَطْفَالِ «الرَّوْضَةِ» مَجْرُورَةٌ بِـ«فِي» فِي الْأَوَّلِ، وَبِالْإِضَافَةِ فِي الثَّانِي. «خَضْرَاءَ» فِي الْمِثَالِ الْأَخِيرِ نَعْتٌ مَجْرُورٌ بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ.",
       "synonyms": [
-        "بُسْتَانٌ: فِي مَعْنَى الْمَكَانِ الْمُخْضَرِّ."
+        "حَدِيقَةٌ أَوْ بُسْتَانٌ: فِي مَعْنَى الْمَكَانِ الْمُخْضَرِّ."
       ],
       "antonyms": [],
       "book_references": [
@@ -129,7 +134,47 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روض"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "right_to_left",
+        "print_segment": "left_open",
+        "printed_headword": "رَوْضَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "30:15",
+        "quran_source": "https://quran.ksu.edu.sa/tafseer/tabary/sura30-aya15.html",
+        "printed_columns": [
+          "right",
+          "left"
+        ],
+        "printed_plurals": [
+          "رِيَاضٌ",
+          "رَوْضَاتٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "right_to_left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_003",
