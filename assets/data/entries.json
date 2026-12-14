@@ -9831,19 +9831,21 @@
     {
       "id": "l1u3_046",
       "arabic": "السَّبْتُ",
-      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ، يَأْتِي بَعْدَ الْجُمُعَةِ وَقَبْلَ الْأَحَدِ.",
+      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ، يَأْتِي بَعْدَ الْجُمُعَةِ وَقَبْلَ الْأَحَدِ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ يَوْمٍ"
+        "اِسْمُ يَوْمٍ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «س ب ت». يَرِدُ مَعَ «أَلْ» إِذَا أُرِيدَ اسْمُ الْيَوْمِ. وَذَكَرَ الْوَسِيطُ لِلْفَظِ «السَّبْتِ» «سُبُوتًا» وَ«أَسْبُتًا»، وَالْأَشْيَعُ فِي الْإِشَارَةِ إِلَى أَكْثَرَ مِنْ يَوْمٍ «أَيَّامُ السَّبْتِ»."
       ],
       "collocations": [
-        "يَوْمُ السَّبْتِ"
+        "يَوْمُ السَّبْتِ",
+        "صَبَاحُ السَّبْتِ"
       ],
       "examples_ar": [
-        "نَزُورُ جَدَّتَنَا يَوْمَ السَّبْتِ."
+        "وَلَقَدْ عَلِمْتُمُ الَّذِينَ اعْتَدَوْا مِنْكُمْ فِي السَّبْتِ",
+        "نَزُورُ جَدَّتَنَا يَوْمَ السَّبْتِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«السَّبْتِ» اسْمٌ مَجْرُورٌ بِـ«فِي» فِي الشَّاهِدِ، وَهُوَ مُضَافٌ إِلَيْهِ فِي «يَوْمَ السَّبْتِ». السِّينُ شَمْسِيَّةٌ فَتُدْغَمُ فِيهَا لَامُ «أَلْ». وَلَا يُخْلَطُ اسْمُ الْيَوْمِ «السَّبْتُ» بِـ«السُّبَاتِ» فِي مَعْنَى النَّوْمِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -9876,7 +9878,37 @@
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبت",
+        "https://quran.com/2/65"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "right",
+        "print_segment": "right_lower",
+        "printed_headword": "السَّبْتُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:65"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "right",
+        "print_segment": "right_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

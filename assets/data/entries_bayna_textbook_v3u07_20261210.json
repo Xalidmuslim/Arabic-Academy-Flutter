@@ -340,25 +340,29 @@
       "arabic": "سَبَّبَ",
       "meaning_ar": "كَانَ سَبَبًا فِي حُدُوثِ شَيْءٍ أَوْ أَدَّى إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «س ب ب»: سَبَّبَ، يُسَبِّبُ، تَسْبِيبٌ، سَبِّبْ. اِسْمُ الْفَاعِلِ «مُسَبِّبٌ» وَاسْمُ الْمَفْعُولِ «مُسَبَّبٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «س ب ب»: سَبَّبَ، يُسَبِّبُ، تَسْبِيبٌ، سَبِّبْ. اِسْمُ الْفَاعِلِ «مُسَبِّبٌ»، وَاسْمُ الْمَفْعُولِ «مُسَبَّبٌ». يَتَعَدَّى بِنَفْسِهِ، وَالْفِعْلُ «تَسَبَّبَ» عَلَى «تَفَعَّلَ» وَيَرِدُ مَعَ «فِي»."
       ],
       "examples_ar": [
+        "تَسَبَّبَتِ الْأَمْطَارُ فِي انْقِطَاعِ الِاتِّصَالَاتِ وَالْمُوَاصَلَاتِ.",
         "سَبَّبَ الْمَطَرُ تَأَخُّرَ الْحَافِلَةِ."
       ],
-      "usage_note_ar": "«الْمَطَرُ» فَاعِلٌ وَ«تَأَخُّرَ» مَفْعُولٌ بِهِ. وَيَتَعَدَّى «سَبَّبَ» إِلَى النَّتِيجَةِ بِنَفْسِهِ، أَمَّا «تَسَبَّبَ» فَيَأْتِي مَعَ «فِي».",
+      "usage_note_ar": "الْمِثَالُ الْمَطْبُوعُ لِلْفِعْلِ «تَسَبَّبَ» لَا لِلْفِعْلِ «سَبَّبَ». «الْأَمْطَارُ» فَاعِلٌ مَرْفُوعٌ، وَأُنِّثَ الْفِعْلُ مَعَ جَمْعِ غَيْرِ الْعَاقِلِ. كُسِرَتِ التَّاءُ عِنْدَ الْوَصْلِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَفِي «سَبَّبَ الْمَطَرُ تَأَخُّرَ الْحَافِلَةِ» «تَأَخُّرَ» مَفْعُولٌ بِهِ.",
       "collocations": [
-        "سَبَّبَ تَأْخِيرًا"
+        "سَبَّبَ تَأْخِيرًا",
+        "سَبَّبَ ضَرَرًا",
+        "تَسَبَّبَ فِي انْقِطَاعِ الْمُوَاصَلَاتِ"
       ],
       "synonyms": [
-        "أَدَّى إِلَى",
-        "أَحْدَثَ: فِي سِيَاقِ إِيجَادِ نَتِيجَةٍ."
+        "أَحْدَثَ: فِي سِيَاقِ إِيجَادِ نَتِيجَةٍ.",
+        "أَدَّى إِلَى: فِي سِيَاقِ تَرَتُّبِ النَّتِيجَةِ."
       ],
       "antonyms": [
-        "مَنَعَ: مُقَابِلٌ سِيَاقِيٌّ لِإِحْدَاثِ نَتِيجَةٍ."
+        "مَنَعَ: مُقَابَلَةٌ سِيَاقِيَّةٌ فِي إِحْدَاثِ نَتِيجَةٍ أَوْ مَنْعِهَا."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -397,7 +401,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "right",
+        "print_segment": "right_lower",
+        "printed_headword": "سَبَّبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يُسَبِّبُ",
+        "printed_verbal_noun": "تَسْبِيبًا",
+        "printed_example_uses": "تَسَبَّبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "right",
+        "print_segment": "right_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u07_023",

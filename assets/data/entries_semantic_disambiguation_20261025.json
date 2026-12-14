@@ -1269,24 +1269,30 @@
     {
       "id": "semantic_polysemy_20261025_030",
       "arabic": "سَبَبٌ",
-      "meaning_ar": "أَمْرٌ يَحْدُثُ فَيُؤَدِّي إِلَى نَتِيجَةٍ.",
+      "meaning_ar": "أَمْرٌ يَحْدُثُ فَيُؤَدِّي إِلَى نَتِيجَةٍ.",
       "additional_meanings_ar": [
+        "مَا يُؤَدِّي إِلَى نَتِيجَةٍ حَسَنَةٍ أَوْ سَيِّئَةٍ.",
         "وَسِيلَةٌ يَسْتَعِينُ بِهَا الْإِنْسَانُ لِلْوُصُولِ إِلَى غَايَةٍ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنَ «س ب ب» عَلَى وَزْنِ «فَعَلٍ». جَمْعُهُ «أَسْبَابٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «س ب ب»، وَجَمْعُهُ «أَسْبَابٌ» عَلَى «أَفْعَالٍ». الْبَاءَانِ فِي «سَبَبٌ» غَيْرُ مُدْغَمَتَيْنِ لِتَحَرُّكِ الْأُولَى. يُضَافُ إِلَى النَّتِيجَةِ فِي «سَبَبُ النَّجَاحِ»، وَتَدْخُلُ عَلَيْهِ الْبَاءُ فِي «بِسَبَبِ الْإِهْمَالِ»."
       ],
       "collocations": [
-        "أَسْبَابُ النَّجَاحِ"
+        "أَسْبَابُ النَّجَاحِ",
+        "سَبَبُ النَّجَاحِ",
+        "بِسَبَبِ الْإِهْمَالِ"
       ],
       "examples_ar": [
-        "الْعِلْمُ وَالْعَمَلُ مِنْ أَسْبَابِ النَّجَاحِ."
+        "سَبَبُ هَزِيمَةِ الْمُسْلِمِينَ فِي غَزْوَةِ أُحُدٍ عَدَمُ طَاعَةِ أَوَامِرِ الرَّسُولِ ﷺ.",
+        "رَسَبَ الطَّالِبُ بِسَبَبِ الْإِهْمَالِ.",
+        "الْعِلْمُ وَالْعَمَلُ مِنْ أَسْبَابِ النَّجَاحِ."
       ],
       "synonyms": [
-        "عِلَّةٌ: فِي بَعْضِ سِيَاقَاتِ التَّعْلِيلِ."
+        "عِلَّةٌ: فِي بَعْضِ سِيَاقَاتِ التَّعْلِيلِ.",
+        "وَسِيلَةٌ: فِي مَعْنَى مَا يُتَوَصَّلُ بِهِ إِلَى غَايَةٍ."
       ],
       "antonyms": [],
-      "usage_note_ar": "فِي «سَبَبِ الْحَادِثِ» نَسْأَلُ عَمَّا أَدَّى إِلَيْهِ، وَفِي «أَسْبَابِ النَّجَاحِ» نَذْكُرُ وَسَائِلَ تَحْقِيقِهِ.",
+      "usage_note_ar": "«سَبَبُ» مُبْتَدَأٌ وَ«عَدَمُ» خَبَرٌ، وَكِلَاهُمَا مُضَافٌ. وَفِي الْمِثَالِ الثَّانِي «سَبَبِ» مَجْرُورٌ بِالْبَاءِ وَمُضَافٌ إِلَى «الْإِهْمَالِ». «النَّتِيجَةُ» مَا يَتَرَتَّبُ عَلَى السَّبَبِ، وَلَيْسَتْ ضِدًّا لَهُ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1310,7 +1316,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبب"
       ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "right",
+        "print_segment": "right_lower",
+        "printed_headword": "سَبَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "أَسْبَابٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "right",
+        "print_segment": "right_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_031",
