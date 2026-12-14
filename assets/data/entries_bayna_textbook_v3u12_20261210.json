@@ -823,27 +823,34 @@
       "arabic": "سَارَعَ",
       "meaning_ar": "بَادَرَ إِلَى فِعْلِ شَيْءٍ وَلَمْ يُؤَخِّرْهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ يُفَاعِلُ»، مِنْ «س ر ع». الْمَصْدَرُ «مُسَارَعَةٌ»، وَالْأَمْرُ «سَارِعْ»، وَاسْمُ الْفَاعِلِ «مُسَارِعٌ». وَيَرِدُ مَعَ «إِلَى» أَوْ «فِي»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «س ر ع»: الْمَاضِي «سَارَعَ»، وَالْمُضَارِعُ «يُسَارِعُ»، وَالْمَصْدَرُ الْمَطْبُوعُ «مُسَارَعَةٌ»، وَالْأَمْرُ «سَارِعْ»، وَاسْمُ الْفَاعِلِ «مُسَارِعٌ». يُقَالُ «سَارَعَ إِلَى الْخَيْرِ» وَ«سَارَعَ فِي الْخَيْرَاتِ»."
       ],
       "examples_ar": [
+        "سَارَعَ الْمُسْلِمُونَ إِلَى مُسَاعَدَةِ إِخْوَانِهِمْ فِي الشَّرْقِ وَالْغَرْبِ.",
+        "إِنَّهُمْ كَانُوا يُسَارِعُونَ فِي الْخَيْرَاتِ",
         "سَارَعَ الْجَارُ إِلَى مُسَاعَدَةِ جَارِهِ."
       ],
-      "usage_note_ar": "«الْجَارُ» فَاعِلٌ، وَ«مُسَاعَدَةِ» مَجْرُورَةٌ بِـ«إِلَى» وَهِيَ مُضَافَةٌ. وَالْمُسَارَعَةُ بَدْءُ الْفِعْلِ دُونَ إِبْطَاءٍ، أَمَّا السُّرْعَةُ فَقَدْ تَصِفُ كَيْفِيَّةَ الْحَرَكَةِ.",
+      "usage_note_ar": "«الْمُسْلِمُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «يُسَارِعُونَ» مُضَارِعٌ مَرْفُوعٌ بِثُبُوتِ النُّونِ، وَالْجُمْلَةُ الْفِعْلِيَّةُ خَبَرُ «كَانُوا». «إِلَى» فِي الْمِثَالِ لِلْوِجْهَةِ، وَ«فِي» فِي الْآيَةِ لِمَجَالِ الْمُسَارَعَةِ.",
       "collocations": [
         "سَارَعَ إِلَى الْمُسَاعَدَةِ",
-        "سَارَعَ فِي الْخَيْرِ"
+        "سَارَعَ فِي الْخَيْرِ",
+        "سَارَعَ فِي الْخَيْرَاتِ"
       ],
       "synonyms": [
         "بَادَرَ",
-        "أَسْرَعَ إِلَى"
+        "عَجِلَ: فِي مَعْنَى عَدَمِ التَّأَخُّرِ."
       ],
       "antonyms": [
         "تَبَاطَأَ",
-        "تَأَخَّرَ عَنْ"
+        "تَمَهَّلَ: إِذَا كَانَ فِي مُقَابَلَةِ الْمُبَادَرَةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَجِلَ وَبَادَرَ إِلَى فِعْلِ الشَّيْءِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -880,9 +887,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura21-aya90.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "left",
+        "print_segment": "left_last",
+        "printed_headword": "سَارَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "21:90 (excerpt)",
+        "printed_present": "يُسَارِعُ",
+        "printed_verbal_noun": "مُسَارَعَةً"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "left",
+        "print_segment": "left_last",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_030",
