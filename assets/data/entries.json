@@ -40348,18 +40348,27 @@
       "arabic": "زَوَاجٌ",
       "meaning_ar": "عَقْدٌ يَجْمَعُ بَيْنَ رَجُلٍ وَامْرَأَةٍ لِتَكْوِينِ أُسْرَةٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ز و ج». مِنْ مَادَّتِهِ «تَزَوَّجَ» وَ«زَوَّجَ»، وَمَصْدَرُ الْأَخِيرِ «تَزْوِيجٌ»."
       ],
       "collocations": [
-        "عَقْدُ الزَّوَاجِ"
+        "عَقْدُ الزَّوَاجِ",
+        "حَفْلُ الزَّوَاجِ"
       ],
       "examples_ar": [
-        "يُرِيدُ أَخِي الزَّوَاجَ بَعْدَ الدِّرَاسَةِ."
+        "حَضَرَ الْأَقَارِبُ عَقْدَ الزَّوَاجِ.",
+        "يُرِيدُ أَخِي الزَّوَاجَ بَعْدَ الدِّرَاسَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "نِكَاحٌ: فِي مَعْنَى عَقْدِ الزَّوَاجِ.",
+        "قِرَانٌ: فِي مِثْلِ «عَقْدِ الْقِرَانِ»."
+      ],
+      "antonyms": [
+        "طَلَاقٌ: فِي سِيَاقِ إِنْهَاءِ رَابِطَةِ الزَّوَاجِ، لَا فِي كُلِّ سِيَاقٍ."
+      ],
+      "additional_meanings_ar": [
+        "اِقْتِرَانُ الزَّوْجِ بِالزَّوْجَةِ بِعَقْدٍ."
+      ],
+      "usage_note_ar": "يَدُلُّ «الزَّوَاجُ» عَلَى الِاقْتِرَانِ، وَ«الزَّوْجُ» اسْمٌ لِأَحَدِ الطَّرَفَيْنِ. فِي الْمِثَالِ «عَقْدَ» مَفْعُولٌ بِهِ، وَ«الزَّوَاجِ» مُضَافٌ إِلَيْهِ. أَحَالَ الْمَطْبُوعُ إِلَى «زَوَّجَ» وَلَمْ يُورِدْ مِثَالًا هُنَا.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
@@ -40402,6 +40411,34 @@
           "printed_lesson_page": 15,
           "pdf_lesson_page": 43
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "printed_headword": "زَوَاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "زَوَّجَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
