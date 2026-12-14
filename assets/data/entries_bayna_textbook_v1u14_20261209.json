@@ -1356,22 +1356,27 @@
       "id": "bayna_textbook_v1u14_026",
       "arabic": "سَبْعَةَ عَشَرَ",
       "meaning_ar": "عَدَدٌ أَصْلِيٌّ يُسَاوِي ١٧، وَهَذِهِ صُورَتُهُ مَعَ الْمَعْدُودِ الْمُذَكَّرِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الْعَدَدُ الَّذِي يَلِي سِتَّةَ عَشَرَ وَيَسْبِقُ ثَمَانِيَةَ عَشَرَ، وَرَمْزُهُ «١٧»."
+      ],
       "grammar": [
-        "عَدَدٌ مُرَكَّبٌ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. صَدْرُهُ يُخَالِفُ الْمَعْدُودَ وَعَجُزُهُ يُوَافِقُهُ.",
-        "لِلْمُؤَنَّثِ «سَبْعَ عَشْرَةَ»، وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
+        "عَدَدٌ مُرَكَّبٌ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. صِيغَتُهُ مَعَ الْمَعْدُودِ الْمُذَكَّرِ «سَبْعَةَ عَشَرَ»، وَمَعَ الْمُؤَنَّثِ «سَبْعَ عَشْرَةَ». يُخَالِفُ الْجُزْءُ الْأَوَّلُ جِنْسَ الْمَعْدُودِ وَيُوَافِقُهُ الثَّانِي. التَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "سَبْعَةَ عَشَرَ قَلَمًا",
-        "سَبْعَ عَشْرَةَ صُورَةً"
+        "سَبْعَ عَشْرَةَ صُورَةً",
+        "سَبْعَةَ عَشَرَ كِتَابًا",
+        "سَبْعَ عَشْرَةَ صَفْحَةً"
       ],
       "examples_ar": [
+        "قَرَأْتُ سَبْعَةَ عَشَرَ كِتَابًا.",
+        "حَضَرَتْ سَبْعَ عَشْرَةَ طَالِبَةً.",
         "عَدَدْتُ سَبْعَةَ عَشَرَ قَلَمًا فِي الْعُلْبَةِ.",
         "فِي الْأَلْبُومِ سَبْعَ عَشْرَةَ صُورَةً."
       ],
-      "usage_note_ar": "«صُورَةً» فِي «سَبْعَ عَشْرَةَ صُورَةً» تَمْيِيزٌ مُفْرَدٌ، عَلَى الرَّغْمِ مِنْ أَنَّ الْعَدَدَ يَدُلُّ عَلَى أَكْثَرَ مِنْ وَاحِدَةٍ.",
+      "usage_note_ar": "الْعَدَدُ فِي الْمِثَالِ الْأَوَّلِ فِي مَحَلِّ نَصْبِ مَفْعُولٍ بِهِ، وَفِي الثَّانِي فِي مَحَلِّ رَفْعِ فَاعِلٍ، وَلَا تَتَغَيَّرُ فَتْحَةُ جُزْأَيْهِ. وَ«كِتَابًا» وَ«طَالِبَةً» تَمْيِيزَانِ مَنْصُوبَانِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1407,9 +1412,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=165",
-        "https://books.rafed.net/view/1870/page/412"
+        "https://books.rafed.net/view/1870/page/412",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "printed_headword": "سَبْعَ / سَبْعَةَ عَشَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_expanded_feminine": "سَبْعَ عَشْرَةَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_027",

@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print173_20261214_016",
+      "arabic": "سَبُعٌ",
+      "meaning_ar": "حَيَوَانٌ مُفْتَرِسٌ ذُو نَابٍ، مِثْلُ الْأَسَدِ وَالنَّمِرِ وَالذِّئْبِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعُلٍ» مِنْ «س ب ع»، وَيَرِدُ «سَبْعٌ» بِإِسْكَانِ الْبَاءِ فِي مَعْنَى الْحَيَوَانِ أَيْضًا. الْجَمْعُ الْمَطْبُوعُ «سِبَاعٌ»، وَفِي الْوَسِيطِ «أَسْبُعٌ» وَ«سُبُوعٌ» أَيْضًا."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "سَبُعٌ مُفْتَرِسٌ",
+        "سِبَاعُ الْغَابَةِ"
+      ],
+      "examples_ar": [
+        "غَابَاتُ إِفْرِيقِيَا مَلِيئَةٌ بِالسِّبَاعِ.",
+        "وَمَا أَكَلَ السَّبُعُ إِلَّا مَا ذَكَّيْتُمْ"
+      ],
+      "usage_note_ar": "«غَابَاتُ» مُبْتَدَأٌ وَ«مَلِيئَةٌ» خَبَرٌ مُفْرَدٌ مُؤَنَّثٌ لِأَنَّ الْمُبْتَدَأَ جَمْعُ غَيْرِ عَاقِلٍ. «السَّبُعُ» فَاعِلُ «أَكَلَ» فِي الشَّاهِدِ؛ لَا يَدُلُّ عَلَى الْعَدَدِ «سَبْعٌ» وَلَا عَلَى الْكَسْرِ «سُبْعٌ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "printed_headword": "سَبُعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:3",
+        "printed_plural": "سِبَاعٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 173,
+        "pdf_page": 177,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبع",
+        "https://quran.com/5/3"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page173_left_open_editorial"
+    }
+  ]
+}
