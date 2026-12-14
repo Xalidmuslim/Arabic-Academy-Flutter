@@ -2687,24 +2687,63 @@
       "arabic": "رِوَايَةٌ",
       "meaning_ar": "نَقْلُ خَبَرٍ أَوْ حَدِيثٍ عَنْ شَخْصٍ.",
       "additional_meanings_ar": [
-        "عَمَلٌ أَدَبِيٌّ طَوِيلٌ يَسْرُدُ أَحْدَاثًا وَشَخْصِيَّاتٍ."
+        "صِيغَةٌ مِنْ صِيَغِ نَقْلِ الْخَبَرِ أَوِ الْحَدِيثِ.",
+        "عَمَلٌ أَدَبِيٌّ طَوِيلٌ يَسْرُدُ أَحْدَاثًا وَشَخْصِيَّاتٍ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رِوَايَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ فِي صُورَةِ «فِعَالَةٍ» مِنْ «ر و ي». وَهُوَ مَصْدَرُ «رَوَى» فِي مَعْنَى النَّقْلِ، وَيُطْلَقُ اسْمًا لِلْقِصَّةِ الطَّوِيلَةِ. الْمُثَنَّى «رِوَايَتَانِ» وَ«رِوَايَتَيْنِ»، وَالْجَمْعُ «رِوَايَاتٌ»."
       ],
       "collocations": [
-        "رِوَايَةٌ أَدَبِيَّةٌ"
+        "رِوَايَةٌ أَدَبِيَّةٌ",
+        "رِوَايَةُ الْحَدِيثِ"
       ],
       "examples_ar": [
-        "قَرَأْتُ رِوَايَةً أَدَبِيَّةً طَوِيلَةً."
+        "قَرَأْتُ رِوَايَةً بَعْدَ فَرَاغِي مِنَ الدَّرْسِ.",
+        "لِهَذَا الْحَدِيثِ رِوَايَتَانِ.",
+        "قَرَأْتُ رِوَايَةً أَدَبِيَّةً طَوِيلَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قِصَّةٌ طَوِيلَةٌ: لِلْمَعْنَى الْأَدَبِيِّ.",
+        "نَقْلُ الْخَبَرِ: فِي مَعْنَى الْمَصْدَرِ.",
+        "صِيغَةُ النَّقْلِ: فِي مَعْنَى الْوَجْهِ الْمَنْقُولِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "رِوَايَةُ الْحَدِيثِ نَقْلٌ لِلْخَبَرِ، وَالرِّوَايَةُ الْأَدَبِيَّةُ نَوْعٌ مِنَ الْكِتَابَةِ.",
+      "usage_note_ar": "يُفَرَّقُ بَيْنَ نَقْلِ الْخَبَرِ، وَالصِّيغَةِ الْمَنْقُولَةِ مِنْهُ، وَالرِّوَايَةِ الْأَدَبِيَّةِ. فِي مِثَالِ «قَرَأْتُ» «رِوَايَةً» مَفْعُولٌ بِهِ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ إِلَى «فَرَاغِي». وَفِي الثَّانِي «لِهَذَا الْحَدِيثِ» خَبَرٌ مُقَدَّمٌ، وَ«رِوَايَتَانِ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِالْأَلِفِ. وَفِي مِثَالِ «رِوَايَةً أَدَبِيَّةً طَوِيلَةً» النَّعْتَانِ مَنْصُوبَانِ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روي",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الرواية"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "رِوَايَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_071",
