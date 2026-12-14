@@ -1251,28 +1251,34 @@
       "arabic": "زَهْوٌ",
       "meaning_ar": "بُسْرٌ ظَهَرَتْ فِيهِ حُمْرَةٌ أَوْ صُفْرَةٌ قَبْلَ أَنْ يَصِيرَ رُطَبًا.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ز ه و»، وَيَرِدُ أَيْضًا مَصْدَرًا. وَ«زَهْوًا» هِيَ الصِّيغَةُ الْمَنْصُوبَةُ مِنْ «زَهْوٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ز ه و». الْفِعْلُ «زَهَا يَزْهُو»، وَمِنْ مَصَادِرِهِ أَيْضًا «زُهُوٌّ». وَوَاحِدَةُ الزَّهْوِ فِي سِيَاقِ الْبُسْرِ «زَهْوَةٌ»."
       ],
       "examples_ar": [
+        "زَادَ الْمَطَرُ النَّبَاتَ نَضَارَةً وَزَهْوًا.",
         "صَارَ الْبُسْرُ زَهْوًا."
       ],
-      "usage_note_ar": "«الْبُسْرُ» اسْمُ «صَارَ»، وَ«زَهْوًا» خَبَرُهَا مَنْصُوبٌ. وَفِي «زَهَا زَهْوًا» يَكُونُ مَصْدَرًا، وَفِي مِثَالِ الثَّمَرِ اسْمًا لِثَمَرٍ فِي طَوْرٍ مُعَيَّنٍ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «زَهَا» وَلَمْ يُورِدْ مِثَالًا هُنَا. فِي الدَّرْسِ يَدُلُّ «الزَّهْوُ» عَلَى الْبُسْرِ عِنْدَ تَلَوُّنِهِ، فَلَا يُحْمَلُ عَلَى الْفَخْرِ. «نَضَارَةً» تَمْيِيزٌ مَنْصُوبٌ، وَ«زَهْوًا» مَعْطُوفٌ عَلَيْهِ.",
       "collocations": [
         "زَهْوُ النَّخْلِ",
-        "فَخْرٌ وَزَهْوٌ"
+        "فَخْرٌ وَزَهْوٌ",
+        "زَهْوُ النَّبَاتِ",
+        "زَهْوُ الْبُسْرِ"
       ],
       "synonyms": [
-        "بُسْرٌ مُلَوَّنٌ: فِي وَصْفِ الثَّمَرِ.",
-        "تَعَاظُمٌ: فِي مَعْنَى الْكِبْرِ."
+        "الِاخْتِيَالُ: فِي سِيَاقِ الْفَخْرِ.",
+        "النَّضَارَةُ: فِي سِيَاقِ النَّبَاتِ."
       ],
       "antonyms": [
-        "تَوَاضُعٌ: فِي مُقَابَلَةِ الْكِبْرِ، لَا فِي وَصْفِ الثَّمَرِ."
+        "التَّوَاضُعُ: إِذَا أُرِيدَ بِالزَّهْوِ الْخُيَلَاءُ."
       ],
       "additional_meanings_ar": [
+        "مَصْدَرُ «زَهَا» فِي سِيَاقِ الْفَخْرِ وَالِاخْتِيَالِ.",
+        "نَضَارَةُ النَّبَاتِ وَحُسْنُ مَنْظَرِهِ.",
         "فَخْرٌ وَتَعَاظُمٌ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1310,9 +1316,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زهو",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الزَّهْوُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الزَّهْوُ?exact_search=true"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "زَهْوٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "زَهَا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 168,
+        "pdf_page": 172,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_028",
