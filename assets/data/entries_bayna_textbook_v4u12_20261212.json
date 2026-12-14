@@ -1658,7 +1658,7 @@
       "arabic": "سَرَّ",
       "meaning_ar": "أَدْخَلَ السُّرُورَ عَلَى شَخْصٍ وَأَفْرَحَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «س ر ر». الْمَاضِي «سَرَّ»، وَالْمُضَارِعُ «يَسُرُّ»، وَالْأَمْرُ «سُرَّ»، وَالْمَصْدَرُ «سُرُورٌ» وَ«مَسَرَّةٌ». اسْمُ الْفَاعِلِ «سَارٌّ» وَاسْمُ الْمَفْعُولِ «مَسْرُورٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «س ر ر»، عَلَى وَزْنِ «فَعَلَ» قَبْلَ الْإِدْغَامِ. الْمُضَارِعُ «يَسُرُّ»، وَالْمَصْدَرُ «سُرُورٌ» وَ«مَسَرَّةٌ»، وَالْأَمْرُ «سُرَّ». اسْمُ الْفَاعِلِ «سَارٌّ»، وَاسْمُ الْمَفْعُولِ «مَسْرُورٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ."
       ],
       "synonyms": [
         "أَفْرَحَ",
@@ -1673,9 +1673,13 @@
         "خَبَرٌ سَارٌّ"
       ],
       "examples_ar": [
+        "سَرَّنِي أَنْ حَجَجْتَ هَذَا الْعَامَ.",
+        "عَادَ الْمُسْلِمُ مِنْ مَكَّةَ بَعْدَ أَدَاءِ الْعُمْرَةِ مَسْرُورًا.",
+        "وَيَنْقَلِبُ إِلَى أَهْلِهِ مَسْرُورًا",
+        "إِنَّهَا بَقَرَةٌ صَفْرَاءُ فَاقِعٌ لَوْنُهَا تَسُرُّ النَّاظِرِينَ",
         "سَرَّنِي وُصُولُ رِسَالَتِكَ."
       ],
-      "usage_note_ar": "«سَرَّ» بِفَتْحِ السِّينِ فِعْلٌ، وَ«سِرٌّ» بِكَسْرِهَا اسْمٌ لِمَا يُكْتَمُ. فِي الدَّرْسِ الْهَاءُ فِي «يَسُرُّهُ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ يَاءُ الْمُتَكَلِّمِ مَفْعُولٌ بِهِ، وَ«وُصُولُ» فَاعِلٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ إِلَى «رِسَالَتِكَ».",
+      "usage_note_ar": "فِي «سَرَّنِي أَنْ حَجَجْتَ» الْمَصْدَرُ الْمُؤَوَّلُ فَاعِلٌ، وَالْيَاءُ مَفْعُولٌ بِهِ؛ وَ«هَذَا» فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ. «مَسْرُورًا» حَالٌ فِي مِثَالِ الْعُمْرَةِ وَفِي الشَّاهِدِ الْأَوَّلِ. وَفِي الشَّاهِدِ الثَّانِي «لَوْنُهَا» فَاعِلٌ لِـ«فَاقِعٌ»، وَ«النَّاظِرِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ. وَفِي «سَرَّنِي وُصُولُ رِسَالَتِكَ» الْيَاءُ مَفْعُولٌ بِهِ وَ«وُصُولُ» فَاعِلٌ. لَا يُخْلَطُ «سَرَّ» بِـ«أَسَرَّ الْخَبَرَ» أَيْ كَتَمَهُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1712,12 +1716,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر",
+        "https://quran.com/84/9",
+        "https://quran.com/2/69"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 176,
+        "pdf_page": 180,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "سَرَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 176,
+        "pdf_page": 180,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u12_031",

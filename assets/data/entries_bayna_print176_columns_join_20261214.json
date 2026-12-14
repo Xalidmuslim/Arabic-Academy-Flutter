@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print176_20261214_010",
+      "arabic": "سَذَاجَةٌ",
+      "meaning_ar": "بَسَاطَةٌ فِي التَّعَامُلِ أَوِ الْأَدَاءِ أَوِ الْأَخْلَاقِ؛ وَقَدْ تَدُلُّ بِحَسَبِ السِّيَاقِ عَلَى قِلَّةِ التَّجْرِبَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «سَذِجَ يَسْذَجُ». الصِّفَةُ «سَاذَجٌ»، وَالْمُؤَنَّثُ «سَاذَجَةٌ»."
+      ],
+      "synonyms": [
+        "بَسَاطَةٌ: فِي التَّعَامُلِ وَالْأَدَاءِ.",
+        "غَرَارَةٌ: فِي سِيَاقِ قِلَّةِ التَّجْرِبَةِ."
+      ],
+      "antonyms": [
+        "حِنْكَةٌ: فِي سِيَاقِ التَّجْرِبَةِ وَحُسْنِ التَّصَرُّفِ، لَا فِي كُلِّ بَسَاطَةٍ."
+      ],
+      "collocations": [
+        "سَذَاجَةُ التَّصَرُّفِ",
+        "سَذَاجَةٌ فِي النَّظَرِ إِلَى الْأُمُورِ"
+      ],
+      "examples_ar": [
+        "فِي آرَاءِ الْأَطْفَالِ سَذَاجَةٌ؛ فَهُمْ يَنْظُرُونَ إِلَى الْعَالَمِ مِنْ خِلَالِ خَيَالِهِمْ."
+      ],
+      "usage_note_ar": "«سَذَاجَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ، وَ«فِي آرَاءِ الْأَطْفَالِ» خَبَرٌ مُقَدَّمٌ. «هُمْ» مُبْتَدَأٌ وَجُمْلَةُ «يَنْظُرُونَ» خَبَرُهُ؛ وَ«خِلَالِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. لَيْسَتْ كُلُّ بَسَاطَةٍ نَقْصًا فِي الْخِبْرَةِ؛ فَيُعْرَفُ الْمَقْصُودُ مِنَ السِّيَاقِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 176,
+        "pdf_page": 180,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "سَذَاجَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 176,
+        "pdf_page": 180,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabdict.com/ar/عربي-عربي/سذاجة"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page176_columns_join_editorial"
+    }
+  ]
+}
