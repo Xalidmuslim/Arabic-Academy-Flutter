@@ -980,6 +980,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["source_provenance"]["printed_page"], 171)
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحل",
                                                            "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya39.html"])
+                    elif entry["id"] == "ind_noun_education_20261025_043":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (177, 181, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سطر"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
