@@ -61,6 +61,15 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
             elif entry["id"] == "editorial_law_civics_20261027_001":
                 self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (141, 145))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الدستور"])
+            elif entry["id"] == "editorial_health_anatomy_20261027_041":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["quran_reference"]), (166, 170, "11:106; 25:12"))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زفر",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya106.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya12.html",
+                    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

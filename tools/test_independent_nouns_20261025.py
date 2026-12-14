@@ -942,6 +942,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["printed_plurals"]), (161, 165, ["رِمَالٌ"]))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/رمل"])
+                    elif entry["id"] == "ind_noun_health_20261025_054":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["quran_reference"]), (166, 170, "11:106; 25:12"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زفر",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya106.html",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya12.html",
+                            "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
