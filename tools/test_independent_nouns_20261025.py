@@ -970,6 +970,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya131.html",
                             "https://www.islamweb.net/ar/library/content/69/338/سورة-طه",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_060":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["cross_reference"]), (170, 174, "سَأَلَ"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سأل"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

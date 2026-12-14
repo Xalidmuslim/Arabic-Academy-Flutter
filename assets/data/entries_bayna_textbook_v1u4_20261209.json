@@ -328,9 +328,9 @@
     {
       "id": "bayna_textbook_v1u4_014",
       "arabic": "سَـ",
-      "meaning_ar": "حَرْفٌ يَدْخُلُ عَلَى الْفِعْلِ الْمُضَارِعِ لِيَدُلَّ عَلَى وُقُوعِهِ فِي الْمُسْتَقْبَلِ.",
+      "meaning_ar": "حَرْفٌ يَدْخُلُ عَلَى أَوَّلِ الْفِعْلِ الْمُضَارِعِ فَيَدُلُّ عَلَى الِاسْتِقْبَالِ.",
       "grammar": [
-        "حَرْفُ اسْتِقْبَالٍ مَبْنِيٌّ عَلَى الْفَتْحِ، لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. يَتَّصِلُ بِالْمُضَارِعِ كِتَابَةً وَلَا يَعْمَلُ فِيهِ. لَا جَذْرَ صَرْفِيًّا لَهُ فِي هَذَا الِاسْتِعْمَالِ."
+        "حَرْفُ اِسْتِقْبَالٍ مَبْنِيٌّ عَلَى الْفَتْحِ، لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ، وَلَا يَغَيِّرُ إِعْرَابَ الْفِعْلِ. يُكْتَبُ مُتَّصِلًا بِالْمُضَارِعِ."
       ],
       "synonyms": [
         "سَوْفَ: تُشَارِكُ السِّينَ فِي الدَّلَالَةِ عَلَى الِاسْتِقْبَالِ، وَتُكْتَبُ مُنْفَصِلَةً."
@@ -338,13 +338,18 @@
       "antonyms": [],
       "collocations": [
         "سَأَكْتُبُ",
-        "سَيَصِلُ"
+        "سَيَصِلُ",
+        "سَيَعْلَمُ",
+        "سَنَعُودُ"
       ],
       "examples_ar": [
+        "سَنَعُودُ إِلَى بَلَدِنَا بَعْدَ شَهْرٍ إِنْ شَاءَ اللَّهُ.",
+        "كَلَّا سَيَعْلَمُونَ ثُمَّ كَلَّا سَيَعْلَمُونَ",
+        "سَيَبْدَأُ الدَّرْسُ غَدًا.",
         "سَأَزُورُكَ غَدًا.",
         "سَتَبْدَأُ الْحِصَّةُ بَعْدَ قَلِيلٍ."
       ],
-      "usage_note_ar": "نَكْتُبُ «سَأَقْرَأُ» بِغَيْرِ فَاصِلٍ، وَفِي «سَوْفَ أَقْرَأُ» نَكْتُبُ «سَوْفَ» كَلِمَةً مُسْتَقِلَّةً. وَلَا نَدْخِلُ السِّينَ عَلَى الْمَاضِي أَوِ الْأَمْرِ.",
+      "usage_note_ar": "السِّينُ فِي أَعْلَى الصَّفْحَةِ حَرْفُ هِجَاءٍ، وَفِي هَذِهِ الْمَادَّةِ حَرْفُ مَعْنًى مُتَّصِلٌ بِالْفِعْلِ. «يَعْلَمُونَ» فِي الْآيَتَيْنِ مُضَارِعٌ مَرْفُوعٌ بِثُبُوتِ النُّونِ. لَا يَلْزَمُ مِنَ السِّينِ وَحْدَهَا حُكْمٌ قَاطِعٌ بِقُرْبِ الْوَقْتِ؛ فَقَدْ اخْتَلَفَ النُّحَاةُ فِي تَقْدِيرِ الْفَرْقِ بَيْنَهَا وَبَيْنَ «سَوْفَ». وَلَا تَدْخُلُ السِّينُ عَلَى الْمَاضِي أَوِ الْأَمْرِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -382,9 +387,44 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=106",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/حروف-الاستقبال",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سَوْفَ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/سَوْفَ?exact_search=true",
+        "https://quran.com/an-naba/4-5",
+        "https://ablibrary.net/book_content/b/11478/140?lang=ar",
+        "https://lib.rafed.net/view.php?b_id=1952&page=90&type=c_fbook"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "س",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "78:4–5",
+        "editorial_vocalized_headword": "سَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u4_015",
