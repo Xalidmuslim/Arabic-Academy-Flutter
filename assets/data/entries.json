@@ -24938,19 +24938,28 @@
     {
       "id": "l1u10_037",
       "arabic": "رِيحٌ",
-      "meaning_ar": "هَوَاءٌ يَتَحَرَّكُ مِنْ مَكَانٍ إِلَى آخَرَ.",
+      "meaning_ar": "هَوَاءٌ يَتَحَرَّكُ مِنْ مَكَانٍ إِلَى آخَرَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رِيَاحٌ"
+        "اِسْمٌ مُؤَنَّثٌ جَذْرُهُ «ر و ح»، وَأَصْلُ الْيَاءِ وَاوٌ. وَجَمْعُهُ «رِيَاحٌ»، وَوَرَدَ «أَرْوَاحٌ» وَ«أَرْيَاحٌ» أَيْضًا."
       ],
       "collocations": [
-        "رِيحٌ قَوِيَّةٌ"
+        "رِيحٌ قَوِيَّةٌ",
+        "هُبُوبُ الرِّيحِ",
+        "رِيحٌ طَيِّبَةٌ"
       ],
       "examples_ar": [
-        "هَبَّتْ رِيحٌ قَوِيَّةٌ."
+        "تَهُبُّ الرِّيحُ مِنْ جِهَةِ الشَّمَالِ فِي الصَّيْفِ.",
+        "وَأَمَّا عَادٌ فَأُهْلِكُوا بِرِيحٍ صَرْصَرٍ عَاتِيَةٍ",
+        "وَأَرْسَلْنَا الرِّيَاحَ لَوَاقِحَ",
+        "هَبَّتْ رِيحٌ قَوِيَّةٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "هَوَاءٌ مُتَحَرِّكٌ: تَفْسِيرٌ لِمَعْنَى الرِّيحِ."
+      ],
+      "antonyms": [
+        "سُكُونُ الْهَوَاءِ: مُقَابِلٌ سِيَاقِيٌّ لِهُبُوبِ الرِّيحِ."
+      ],
+      "usage_note_ar": "ذَكَرَ الْمَطْبُوعُ غَلَبَةَ اسْتِعْمَالِ الْجَمْعِ فِي النَّفْعِ وَالْمُفْرَدِ فِي الضَّرَرِ، وَهَذَا لَيْسَ مُطَّرِدًا؛ فَقَدْ جَاءَ «بِرِيحٍ طَيِّبَةٍ» فِي سُورَةِ يُونُسَ. وَمِثَالُ رِيحِ الشَّمَالِ مِثَالٌ لِلِاسْتِعْمَالِ، لَا قَاعِدَةٌ لِلطَّقْسِ. فِي الْمِثَالِ الْأَوَّلِ «الرِّيحُ» فَاعِلٌ، وَ«الشَّمَالِ» مُضَافٌ إِلَيْهِ. وَفِي شَاهِدِ الْحَاقَّةِ «رِيحٍ» مَجْرُورَةٌ بِالْبَاءِ وَ«صَرْصَرٍ» وَ«عَاتِيَةٍ» نَعْتَانِ، وَفِي شَاهِدِ الْحِجْرِ «الرِّيَاحَ» مَفْعُولٌ بِهِ وَ«لَوَاقِحَ» حَالٌ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «رِيحٌ» فَاعِلٌ وَ«قَوِيَّةٌ» نَعْتٌ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
@@ -24973,7 +24982,49 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura69-aya6.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya22.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura10-aya22.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 163,
+        "pdf_page": 167,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "رِيحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "رِيَاحٌ"
+        ],
+        "quran_references": [
+          "69:6",
+          "15:22"
+        ],
+        "editorial_counterexample_reference": "10:22"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 163,
+        "pdf_page": 167,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u10_038",
