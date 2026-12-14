@@ -1366,19 +1366,20 @@
       "arabic": "رَهِينٌ",
       "meaning_ar": "مَا جُعِلَ رَهْنًا أَوْ حُبِسَ بِحَقٍّ يَتَعَلَّقُ بِهِ.",
       "grammar": [
-        "صِفَةٌ مُذَكَّرَةٌ عَلَى «فَعِيلٍ» بِمَعْنَى الْمَفْعُولِ مِنْ «ر ه ن». الْمُؤَنَّثُ «رَهِينَةٌ». وَيَرِدُ مَعَ «بِـ» فِي «رَهِينٌ بِعَمَلِهِ»."
+        "صِفَةٌ مُذَكَّرَةٌ عَلَى «فَعِيلٍ» بِمَعْنَى الْمَفْعُولِ مِنْ «ر ه ن». الْمُؤَنَّثُ «رَهِينَةٌ». وَالْجَمْعُ الْمَذْكُورُ فِي الْمَطْبُوعِ «رَهَائِنُ». وَيَرِدُ مَعَ «بِـ» فِي «رَهِينٌ بِعَمَلِهِ»."
       ],
       "examples_ar": [
+        "كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ",
         "يَبْقَى النَّجَاحُ رَهِينًا بِالْمُثَابَرَةِ."
       ],
-      "usage_note_ar": "«النَّجَاحُ» اسْمُ «يَبْقَى»، وَ«رَهِينًا» خَبَرُهَا، وَ«الْمُثَابَرَةِ» مَجْرُورَةٌ بِالْبَاءِ. وَ«رَهِينٌ» يَدُلُّ فِي هَذَا الْمِثَالِ عَلَى الِارْتِبَاطِ، لَا عَلَى حَبْسِ شَخْصٍ.",
+      "usage_note_ar": "فِي الشَّاهِدِ «كُلُّ» مُبْتَدَأٌ مَرْفُوعٌ، وَ«امْرِئٍ» مُضَافٌ إِلَيْهِ، وَ«رَهِينٌ» خَبَرٌ مَرْفُوعٌ، وَالْبَاءُ وَمَجْرُورُهَا مُتَعَلِّقَانِ بِهِ. وَفِي مِثَالِ الْمُثَابَرَةِ «النَّجَاحُ» اسْمُ «يَبْقَى»، وَ«رَهِينًا» خَبَرُهَا، وَ«الْمُثَابَرَةِ» مَجْرُورَةٌ بِالْبَاءِ. وَيَدُلُّ اللَّفْظُ فِي الْمِثَالِ عَلَى الِارْتِبَاطِ، لَا عَلَى حَبْسِ شَخْصٍ.",
       "collocations": [
         "رَهِينٌ بِعَمَلِهِ",
         "رَهِينٌ بِشَرْطٍ"
       ],
       "synonyms": [
         "مَرْهُونٌ: فِي الرَّهْنِ.",
-        "مُرْتَبِطٌ: فِي تَعَلُّقِ النَّتِيجَةِ بِسَبَبٍ."
+        "مُرْتَبِطٌ: فِي مَعْنَى تَعَلُّقِ النَّتِيجَةِ بِسَبَبٍ."
       ],
       "antonyms": [
         "طَلِيقٌ: فِي مُقَابَلَةِ الْحَبْسِ.",
@@ -1388,7 +1389,8 @@
         "مَا يَتَوَقَّفُ عَلَى شَيْءٍ أَوْ يَرْتَبِطُ بِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1425,9 +1427,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رهن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رهن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura52-aya21.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 161,
+        "pdf_page": 165,
+        "print_column": "left",
+        "print_segment": "left_rahim",
+        "printed_headword": "رَهِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "52:21",
+        "printed_plurals": [
+          "رَهَائِنُ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 161,
+        "pdf_page": 165,
+        "print_column": "left",
+        "print_segment": "left_rahim",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_036",
