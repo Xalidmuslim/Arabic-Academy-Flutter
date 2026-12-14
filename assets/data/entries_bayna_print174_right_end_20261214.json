@@ -1,0 +1,73 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print174_20261214_008",
+      "arabic": "سَتَرَ",
+      "meaning_ar": "غَطَّى شَيْئًا أَوْ حَجَبَهُ عَنْ نَظَرِ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "أَخْفَى مَا اطَّلَعَ عَلَيْهِ مِنْ عَيْبٍ وَلَمْ يُشِعْهُ، وَمِنْ هَذَا الْمَعْنَى سَتْرُ الْإِنْسَانِ فِي الْحَدِيثِ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مُتَعَدٍّ مِنْ «س ت ر»: سَتَرَ، يَسْتُرُ، سَتْرٌ، اُسْتُرْ. وَفِي «الْوَسِيطِ» وَجْهٌ آخَرُ بِكَسْرِ التَّاءِ فِي الْمُضَارِعِ «يَسْتِرُ». اسْمُ الْفَاعِلِ «سَاتِرٌ»، وَاسْمُ الْمَفْعُولِ «مَسْتُورٌ»."
+      ],
+      "synonyms": [
+        "حَجَبَ وَغَطَّى: فِي السَّتْرِ الْحِسِّيِّ.",
+        "أَخْفَى: فِي مَعْنَى عَدَمِ الْإِظْهَارِ."
+      ],
+      "antonyms": [
+        "كَشَفَ: فِي السَّتْرِ الْحِسِّيِّ.",
+        "أَظْهَرَ أَوْ فَضَحَ: فِي مُقَابَلَةِ سَتْرِ مَا لَا يَرِيدُ الْمَرْءُ إِظْهَارَهُ."
+      ],
+      "collocations": [
+        "سَتَرَ عَوْرَتَهُ",
+        "سَتَرَ عَيْبَ غَيْرِهِ"
+      ],
+      "examples_ar": [
+        "يَسْتُرُ الْمُسْلِمُ عَوْرَتَهُ.",
+        "مَنْ سَتَرَ أَخَاهُ الْمُسْلِمَ فِي الدُّنْيَا سَتَرَهُ اللَّهُ يَوْمَ الْقِيَامَةِ"
+      ],
+      "usage_note_ar": "«عَوْرَتَهُ» مَفْعُولٌ بِهِ. وَفِي الْحَدِيثِ «مَنْ» شَرْطِيَّةٌ، وَ«سَتَرَ» فِعْلُ الشَّرْطِ، وَ«أَخَاهُ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْأَلِفِ، وَ«الْمُسْلِمَ» نَعْتٌ مَنْصُوبٌ. وَجُمْلَةُ «سَتَرَهُ اللَّهُ» جَوَابُ الشَّرْطِ، وَاللَّهُ هُوَ الْفَاعِلُ فِي الْجَوَابِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_end",
+        "printed_headword": "سَتَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَسْتُرُ",
+        "printed_verbal_noun": "سَتْرًا",
+        "printed_example_continues_in_left_column": true,
+        "hadith_reference": "مسند أحمد 23185"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ستر",
+        "https://dorar.net/h/9ySBiEAC/osoul",
+        "https://sunnah.com/bukhari:2442"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page174_right_end_editorial"
+    }
+  ]
+}
