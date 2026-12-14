@@ -3884,18 +3884,25 @@
       "arabic": "سِلْكٌ",
       "meaning_ar": "خَيْطٌ طَوِيلٌ رَفِيعٌ مِنْ مَعْدِنٍ يُسْتَعْمَلُ لِنَقْلِ الْكَهْرَبَاءِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسْلَاكٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ» مِنْ «س ل ك». جَمْعُ التَّكْسِيرِ «سُلُوكٌ» فِي الْمَطْبُوعِ، وَ«أَسْلَاكٌ» وَارِدَةٌ فِي أَمْثِلَتِهِ وَفِي الْوَسِيطِ."
       ],
       "collocations": [
-        "سِلْكٌ كَهْرَبَائِيٌّ"
+        "سِلْكٌ كَهْرَبَائِيٌّ",
+        "أَسْلَاكُ الْكَهْرَبَاءِ",
+        "الْأَسْلَاكُ الشَّائِكَةُ"
       ],
       "examples_ar": [
-        "يَرْبِطُ السِّلْكُ الْجِهَازَ بِالطَّاقَةِ."
+        "يَرْبِطُ السِّلْكُ الْجِهَازَ بِالطَّاقَةِ.",
+        "وَصَلْتُ الْجِهَازَ بِسِلْكٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خَيْطٌ: تَعْبِيرٌ أَعَمُّ فِي وَصْفِ الشَّكْلِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "خَيْطٌ مَمْدُودٌ مِنْ مَعْدِنٍ أَوْ بِلَاسْتِيكٍ أَوْ مَادَّةٍ أُخْرَى، يُسْتَعْمَلُ لِأَغْرَاضٍ مُتَنَوِّعَةٍ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «السِّلْكُ» فَاعِلٌ وَ«الْجِهَازَ» مَفْعُولٌ بِهِ، وَفِي الثَّانِي «الْجِهَازَ» مَفْعُولٌ بِهِ وَ«سِلْكٍ» مَجْرُورٌ بِالْبَاءِ. وَ«سُلُوكٌ» جَمْعٌ هُنَا، وَقَدْ تَكُونُ مَصْدَرًا فِي «سُلُوكِ الطَّرِيقِ»؛ يُعْرَفُ الْفَرْقُ مِنَ السِّيَاقِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3919,7 +3926,36 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلك"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سِلْكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u16_032",
