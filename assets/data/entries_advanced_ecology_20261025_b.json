@@ -303,24 +303,63 @@
     {
       "id": "editorial_earth_20261025_b_013",
       "arabic": "رَمَادٌ",
-      "meaning_ar": "بَقَايَا دَقِيقَةٌ تَنْتُجُ عَنْ احْتِرَاقِ مَادَّةٍ أَوْ ثَوَرَانِ بُرْكَانٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "بَقَايَا دَقِيقَةٌ تَنْتُجُ عَنْ احْتِرَاقِ مَادَّةٍ أَوْ ثَوَرَانِ بُرْكَانٍ.",
+      "additional_meanings_ar": [
+        "مَا يَبْقَى مِنَ الْحَطَبِ وَنَحْوِهِ بَعْدَ احْتِرَاقِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ر م د». لَا يُعَدُّ فِي الِاسْتِعْمَالِ الْعَادِيِّ إِلَّا بِذِكْرِ قَدْرٍ أَوْ قِطْعَةٍ أَوْ نَوْعٍ."
       ],
       "collocations": [
-        "الرَّمَادُ الْبُرْكَانِيُّ"
+        "الرَّمَادُ الْبُرْكَانِيُّ",
+        "رَمَادُ الْحَطَبِ",
+        "تَطَايَرَ الرَّمَادُ"
       ],
       "examples_ar": [
-        "غَطَّى الرَّمَادُ بَعْضَ الطُّرُقِ."
+        "أَخَذَ الرَّمَادَ مِنْ مَوْضِعِ النَّارِ فَنَثَرَهُ.",
+        "مَثَلُ الَّذِينَ كَفَرُوا بِرَبِّهِمْ أَعْمَالُهُمْ كَرَمَادٍ اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ",
+        "غَطَّى الرَّمَادُ بَعْضَ الطُّرُقِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "يُفَرَّقُ بَيْنَ «الرَّمَادِ»، وَهُوَ الْبَقَايَا الدَّقِيقَةُ، وَ«الْجَمْرِ»، وَهُوَ مَا تَوَهَّجَ مِنَ الْوَقُودِ؛ فَلَيْسَا مُتَرَادِفَيْنِ. فِي الْمِثَالِ الْأَوَّلِ «الرَّمَادَ» مَفْعُولٌ بِهِ وَ«النَّارِ» مُضَافٌ إِلَيْهِ. وَفِي الْآيَةِ «كَرَمَادٍ» جَارٌّ وَمَجْرُورٌ فِي مَوْضِعِ الْخَبَرِ لِـ«أَعْمَالُهُمْ»، وَ«اشْتَدَّتْ بِهِ الرِّيحُ» صِفَةٌ لِـ«رَمَادٍ»، وَ«عَاصِفٍ» نَعْتٌ لِـ«يَوْمٍ». وَفِي «غَطَّى الرَّمَادُ بَعْضَ الطُّرُقِ» «الرَّمَادُ» فَاعِلٌ وَ«بَعْضَ» مَفْعُولٌ بِهِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رمد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura14-aya18.html"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "printed_headword": "رَمَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "14:18",
+        "verse_excerpt_only": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_quran_excerpt_checked_against_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_earth_20261025_b_014",
