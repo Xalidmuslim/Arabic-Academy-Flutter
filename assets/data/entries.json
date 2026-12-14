@@ -7919,19 +7919,27 @@
       "id": "l1u3_016",
       "arabic": "سَجَّادَةٌ",
       "meaning_ar": "قِطْعَةٌ مِنْ نَسِيجٍ نَفْرُشُهَا عَلَى الْأَرْضِ.",
-      "synonyms": [],
+      "synonyms": [
+        "بِسَاطٌ: مُقَارِبٌ فِي مَعْنَى الْمَفْرُوشِ عَلَى الْأَرْضِ، وَهُوَ أَعَمُّ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سَجَّادَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَّالَةٍ» مِنْ «س ج د». جَمْعُ الْمُؤَنَّثِ السَّالِمُ «سَجَّادَاتٌ»، وَجَمْعُ التَّكْسِيرِ «سَجَاجِيدُ»، وَكِلَاهُمَا مَطْبُوعٌ. الْمُثَنَّى «سَجَّادَتَانِ» رَفْعًا وَ«سَجَّادَتَيْنِ» نَصْبًا وَجَرًّا."
       ],
       "collocations": [
-        "سَجَّادَةُ الْغُرْفَةِ"
+        "سَجَّادَةُ الْغُرْفَةِ",
+        "سَجَّادَةُ الصَّلَاةِ",
+        "سَجَّادَةٌ مَنْسُوجَةٌ"
       ],
       "examples_ar": [
-        "فَرَشْنَا سَجَّادَةً فِي غُرْفَةِ الْجُلُوسِ."
+        "فَرَشْتُ سَجَّادَةً عَلَى أَرْضِ الْغُرْفَةِ.",
+        "وُضِعَتْ سَجَاجِيدُ فِي الْقَاعَةِ.",
+        "فَرَشْنَا سَجَّادَةً فِي غُرْفَةِ الْجُلُوسِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«سَجَّادَةً» فِي الْمِثَالِ الْأَوَّلِ مَفْعُولٌ بِهِ، وَ«سَجَاجِيدُ» فِي الثَّانِي نَائِبُ فَاعِلٍ مَرْفُوعٌ بِالضَّمَّةِ، وَلَا يُنَوَّنُ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ. وَ«سَجَّادَةُ الصَّلَاةِ» نَوْعٌ مِنَ السَّجَّادَةِ، لَا مَعْنَاهَا الْوَحِيدُ.",
+      "additional_meanings_ar": [
+        "قِطْعَةٌ مِنْ نَسِيجٍ تُفْرَشُ عَلَى الْأَرْضِ لِلصَّلَاةِ أَوِ النَّوْمِ أَوْ غَيْرِهِمَا."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -7963,7 +7971,41 @@
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سجد",
+        "https://mc.dlib.nyu.edu/files/books/aub_aco003352/aub_aco003352_hi.pdf#page=185"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "left",
+        "print_segment": "left_upper",
+        "printed_headword": "سَجَّادَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_plurals": [
+          "سَجَّادَاتٌ",
+          "سَجَاجِيدُ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "left",
+        "print_segment": "left_upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

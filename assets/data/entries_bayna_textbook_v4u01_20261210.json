@@ -1616,22 +1616,25 @@
       "arabic": "سَجَائِرُ",
       "meaning_ar": "لَفَائِفُ صَغِيرَةٌ يَكُونُ فِيهَا تَبْغٌ مُعَدٌّ لِلتَّدْخِينِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ لِـ«سِيجَارَةٍ» عَلَى «فَعَائِلُ» بِحَسَبِ الصُّورَةِ الصَّرْفِيَّةِ، وَالْكَلِمَةُ دَخِيلَةٌ. جَمْعُهَا مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِلَّا مَعَ أَلْ أَوِ الْإِضَافَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلُ»، مُفْرَدُهُ فِي هَذَا الْمَعْجَمِ «سِجَارَةٌ». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ فَيُمْنَعُ مِنَ الصَّرْفِ."
       ],
-      "synonyms": [
-        "لَفَائِفُ تَبْغٍ: وَصْفٌ تَوْضِيحِيٌّ لِهَذَا النَّوْعِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "عُلْبَةُ سَجَائِرَ",
-        "أَنْوَاعُ السَّجَائِرِ"
+        "أَنْوَاعُ السَّجَائِرِ",
+        "دُخَانُ السَّجَائِرِ",
+        "تَدْخِينُ السَّجَائِرِ"
       ],
       "examples_ar": [
+        "يَتَجَنَّبُ الطِّفْلُ دُخَانَ السَّجَائِرِ.",
         "وَضَعَ الرَّجُلُ عُلْبَةَ سَجَائِرَ عَلَى الرَّفِّ.",
         "قَرَأْتُ عَنْ أَضْرَارِ السَّجَائِرِ."
       ],
-      "usage_note_ar": "فِي «عُلْبَةَ سَجَائِرَ» جُرَّتْ «سَجَائِرَ» بِالْفَتْحَةِ، فَهِيَ مُضَافٌ إِلَيْهِ وَلَيْسَتْ هِيَ الْمُضَافَ. وَفِي «أَضْرَارِ السَّجَائِرِ» جُرَّتْ بِالْكَسْرَةِ لِوُجُودِ أَلْ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«دُخَانَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَمُضَافٌ، وَ«السَّجَائِرِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ لِأَنَّهُ مُعَرَّفٌ بِـ«أَلْ». لَا يُطْلَقُ اسْمُ «السَّجَائِرِ» عَلَى التَّبْغِ نَفْسِهِ. وَرَدَ الْمُفْرَدُ بِالْيَاءِ «سِيجَارَةٌ» أَيْضًا، وَالْإِحَالَةُ هُنَا وَفْقَ الضَّبْطِ الْمَطْبُوعِ.",
+      "additional_meanings_ar": [
+        "لَفَائِفُ صَغِيرَةٌ مِنَ التَّبْغِ يَحِيطُ بِهَا وَرَقٌ رَقِيقٌ، وَهِيَ مُعَدَّةٌ لِلتَّدْخِينِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1667,13 +1670,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
-        "https://www.who.int/ar/news-room/fact-sheets/detail/tobacco"
+        "https://www.who.int/ar/news-room/fact-sheets/detail/tobacco",
+        "https://en.pons.com/translate/english-arabic/cigarettes",
+        "https://marjah.net/post/67100"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "left",
+        "print_segment": "left_upper",
+        "printed_headword": "سَجَائِرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سِجَارَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "left",
+        "print_segment": "left_upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u01_039",
