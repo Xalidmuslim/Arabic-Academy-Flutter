@@ -25026,18 +25026,26 @@
       "arabic": "سَاحِلٌ",
       "meaning_ar": "الْأَرْضُ الْقَرِيبَةُ مِنَ الْبَحْرِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سَوَاحِلُ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «س ح ل»، غَلَبَ فِيهِ اسْمُ الْمَكَانِ. جَمْعُهُ الْمَطْبُوعُ «سَوَاحِلُ» عَلَى «فَوَاعِلَ». النِّسْبَةُ «سَاحِلِيٌّ»."
       ],
       "collocations": [
-        "سَاحِلُ الْبَحْرِ"
+        "سَاحِلُ الْبَحْرِ",
+        "مَدِينَةٌ سَاحِلِيَّةٌ"
       ],
       "examples_ar": [
-        "نَذْهَبُ إِلَى السَّاحِلِ."
+        "تَقَعُ مَدِينَةُ جُدَّةَ عَلَى السَّاحِلِ الشَّرْقِيِّ لِلْبَحْرِ الْأَحْمَرِ.",
+        "فَاقْذِفِيهِ فِي الْيَمِّ فَلْيُلْقِهِ الْيَمُّ بِالسَّاحِلِ",
+        "نَذْهَبُ إِلَى السَّاحِلِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "شَاطِئٌ: فِي مَعْنَى حَافَّةِ الْمَاءِ، وَقَدْ يَتَّسِعُ السَّاحِلُ لِمِنْطَقَةٍ مِنَ الْبَرِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "يَتِمُّ تَفْسِيرُ الْكَلِمَةِ وَشَاهِدَاهَا فِي أَعْلَى الْعَمُودِ الْأَيْسَرِ مِنَ الصَّفْحَةِ نَفْسِهَا. «السَّاحِلِ» مَجْرُورٌ بِـ«عَلَى» فِي مِثَالِ جُدَّةَ، وَبِالْبَاءِ فِي الْآيَةِ. «الْيَمُّ» فَاعِلُ «فَلْيُلْقِهِ»، وَالْهَاءُ مَفْعُولٌ بِهِ.",
+      "additional_meanings_ar": [
+        "الْجُزْءُ مِنَ الْبَرِّ الْمُجَاوِرُ لِلْبَحْرِ أَوِ الْمُحِيطِ.",
+        "قَدْ يُطْلَقُ عَلَى حَافَّةِ النَّهْرِ، كَمَا فِي تَفْسِيرِ شَاهِدِ الْمَادَّةِ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -25059,7 +25067,41 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya39.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "printed_headword": "سَاحِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:39 (excerpt)",
+        "printed_plural": "سَوَاحِلُ",
+        "printed_example_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 171,
+        "pdf_page": 175,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u10_037",

@@ -976,6 +976,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سأل"])
                     elif lemma == "سَائِقٌ":
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوق"])
+                    elif entry["id"] == "ind_noun_environment_20261026_045":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 171)
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحل",
+                                                           "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya39.html"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
