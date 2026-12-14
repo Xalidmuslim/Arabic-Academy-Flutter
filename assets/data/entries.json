@@ -7725,19 +7725,26 @@
       "id": "l1u3_013",
       "arabic": "سَرِيرٌ",
       "meaning_ar": "قِطْعَةٌ مِنَ الْأَثَاثِ يَنَامُ عَلَيْهَا الْإِنْسَانُ.",
-      "synonyms": [],
+      "synonyms": [
+        "فِرَاشٌ: فِيمَا يُنَامُ عَلَيْهِ عَامَّةً، وَهُوَ أَعَمُّ مِنَ السَّرِيرِ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسِرَّةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «س ر ر». لَهُ جَمْعَا تَكْسِيرٍ: «سُرُرٌ» عَلَى «فُعُلٍ» وَ«أَسِرَّةٌ» عَلَى «أَفْعِلَةٍ» بَعْدَ الْإِدْغَامِ."
       ],
       "collocations": [
-        "سَرِيرُ النَّوْمِ"
+        "سَرِيرُ النَّوْمِ",
+        "سَرِيرٌ مُرِيحٌ"
       ],
       "examples_ar": [
+        "تُوضَعُ الْأَسِرَّةُ فِي غُرَفِ النَّوْمِ عَادَةً.",
+        "فِيهَا سُرُرٌ مَرْفُوعَةٌ",
         "فِي غُرْفَتِي سَرِيرٌ وَخِزَانَةٌ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْأَسِرَّةُ» نَائِبُ فَاعِلٍ، وَ«عَادَةً» مَنْصُوبَةٌ تُبَيِّنُ الِاعْتِيَادَ. وَفِي الشَّاهِدِ «فِيهَا» خَبَرٌ مُقَدَّمٌ، وَ«سُرُرٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مَرْفُوعَةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَكَذَلِكَ «فِي غُرْفَتِي» خَبَرٌ مُقَدَّمٌ، وَ«سَرِيرٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«خِزَانَةٌ» مَعْطُوفَةٌ عَلَيْهِ. وَفِي «نَامَ الطِّفْلُ عَلَى سَرِيرِهِ»، «الطِّفْلُ» فَاعِلٌ وَ«سَرِيرِ» مَجْرُورٌ بِـ«عَلَى».",
+      "additional_meanings_ar": [
+        "قِطْعَةٌ مِنَ الْأَثَاثِ يُنَامُ عَلَيْهَا، وَقَدْ تُصْنَعُ مِنَ الْخَشَبِ أَوِ الْحَدِيدِ أَوْ غَيْرِهِمَا."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -7769,7 +7776,38 @@
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر",
+        "https://quran.com/88/13"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "سَرِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "88:13"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
