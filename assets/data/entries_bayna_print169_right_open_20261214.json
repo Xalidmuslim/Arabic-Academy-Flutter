@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print169_20261214_001",
+      "arabic": "زُورٌ",
+      "meaning_ar": "كَذِبٌ وَبَاطِلٌ فِي الْقَوْلِ، وَمِنْهُ الشَّهَادَةُ بِخِلَافِ الْحَقِّ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ز و ر». يُسْتَعْمَلُ فِي الْإِضَافَةِ فِي نَحْوِ «قَوْلُ الزُّورِ» وَ«شَهَادَةُ الزُّورِ»."
+      ],
+      "synonyms": [
+        "كَذِبٌ: فِي سِيَاقِ الْقَوْلِ.",
+        "بَاطِلٌ: فِي وَصْفِ الشَّهَادَةِ الْكَاذِبَةِ."
+      ],
+      "antonyms": [
+        "صِدْقٌ: فِي مُقَابِلِ الْكَذِبِ.",
+        "حَقٌّ: فِي مُقَابِلِ الْبَاطِلِ."
+      ],
+      "collocations": [
+        "قَوْلُ الزُّورِ",
+        "شَهَادَةُ الزُّورِ"
+      ],
+      "examples_ar": [
+        "حَرَّمَ الْإِسْلَامُ شَهَادَةَ الزُّورِ، بِأَنْ يَتَّهِمَ شَخْصٌ آخَرَ بِجُرْمٍ لَمْ يَفْعَلْهُ.",
+        "وَاجْتَنِبُوا قَوْلَ الزُّورِ",
+        "لَمْ يَرْضَ الشَّاهِدُ أَنْ يَقُولَ زُورًا."
+      ],
+      "usage_note_ar": "الزُّورُ بِضَمِّ الزَّايِ هُنَا اسْمٌ لِلْبَاطِلِ، وَلَا يُخْلَطُ بِـ«زَوْرٍ» بِفَتْحِهَا فِي مَعَانٍ أُخْرَى. «قَوْلَ» فِي الْآيَةِ مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«الزُّورِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ. الِاتِّهَامُ بِجُرْمٍ لَمْ يَقَعْ مِنَ الْمُتَّهَمِ مِثَالٌ، لَا حَصْرٌ لِشَهَادَةِ الزُّورِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "زُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "22:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زور",
+        "https://quran.com/al-hajj/30"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page169_right_open_editorial"
+    }
+  ]
+}
