@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print174_20261214_005",
+      "arabic": "سَتَائِرُ",
+      "meaning_ar": "مَا يُوضَعُ أَوْ يُعَلَّقُ لِيَحْجُبَ الضَّوْءَ أَوْ لِيَسْتُرَ مَا وَرَاءَهُ، كَسَتَائِرِ النَّوَافِذِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلُ» مِنْ «س ت ر»، مُفْرَدُهُ «سِتَارَةٌ»، وَهُوَ اسْمٌ مُؤَنَّثٌ. وَالْجَمْعُ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَنَّهُ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+      ],
+      "synonyms": [
+        "أَسْتَارٌ: فِي مَعْنَى مَا يُحْجَبُ بِهِ شَيْءٌ؛ وَهُوَ لَفْظٌ أَعَمُّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "سَتَائِرُ النَّوَافِذِ",
+        "سَتَائِرُ الْمَسْرَحِ"
+      ],
+      "examples_ar": [
+        "حَجَبَتِ السَّتَائِرُ ضَوْءَ الشَّمْسِ.",
+        "وَقَفْتُ أَمَامَ سَتَائِرَ سَمِيكَةٍ."
+      ],
+      "usage_note_ar": "«السَّتَائِرُ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَأُنِّثَ فِعْلُهُ لِأَنَّهُ جَمْعُ غَيْرِ عَاقِلٍ. فِي الْمِثَالِ الثَّانِي «سَتَائِرَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ، وَ«سَمِيكَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَتَائِرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سِتَارَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ستر"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page174_right_middle_editorial"
+    }
+  ]
+}

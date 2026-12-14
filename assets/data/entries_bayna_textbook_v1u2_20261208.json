@@ -274,20 +274,22 @@
       "meaning_ar": "عَدَدٌ بَيْنَ الْخَمْسَةِ وَالسَّبْعَةِ، وَرَمْزُهُ «٦».",
       "additional_meanings_ar": [],
       "grammar": [
-        "اسْمُ عَدَدٍ. يُقَالُ «سِتَّةُ كُتُبٍ» لِأَنَّ «كِتَابًا» مُذَكَّرٌ، وَ«سِتُّ سَاعَاتٍ» لِأَنَّ «سَاعَةً» مُؤَنَّثَةٌ. وَالْمَعْدُودُ جَمْعٌ مَجْرُورٌ بِالْإِضَافَةِ.",
-        "أَصْلُهُ عِنْدَ أَهْلِ اللُّغَةِ «سِدْسَةٌ» مِنْ «س د س»، وَفِي اللَّفْظِ الْمُسْتَعْمَلِ تَاءٌ مُشَدَّدَةٌ."
+        "اِسْمُ عَدَدٍ، وَيُذْكَرُ فِي الْمَعَاجِمِ فِي مَادَّةِ «س د س». يُقَالُ «سِتَّةُ أَيَّامٍ» لِأَنَّ «يَوْمًا» مُذَكَّرٌ، وَ«سِتُّ لَيَالٍ» لِأَنَّ «لَيْلَةً» مُؤَنَّثٌ. يَكُونُ الْمَعْدُودُ جَمْعًا مَجْرُورًا بِالْإِضَافَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "سِتَّةُ كُتُبٍ",
-        "سِتُّ سَاعَاتٍ"
+        "سِتُّ سَاعَاتٍ",
+        "سِتَّةُ أَيَّامٍ",
+        "سِتُّ لَيَالٍ"
       ],
       "examples_ar": [
+        "إِنَّ رَبَّكُمُ اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ فِي سِتَّةِ أَيَّامٍ",
         "فِي الْحَقِيبَةِ سِتَّةُ كُتُبٍ.",
         "نَامَ الطِّفْلُ سِتَّ سَاعَاتٍ."
       ],
-      "usage_note_ar": "«سِتَّةٌ» لِلْعَدَدِ، وَ«سَادِسٌ» لِلتَّرْتِيبِ. وَلَا تَخْلِطْ بَيْنَ الْعَدَدِ «سِتَّةٌ» وَالْكَسْرِ «سُدْسٌ».",
+      "usage_note_ar": "«سِتَّةِ» فِي الشَّاهِدِ اسْمٌ مَجْرُورٌ بِـ«فِي»، وَ«أَيَّامٍ» مُضَافٌ إِلَيْهِ. وَيَرِدُ هَذَا الْمَقْطَعُ فِي مَوْضِعَيْنِ فِي الْقُرْآنِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
@@ -324,9 +326,44 @@
         "https://www.islamweb.net/ar/library/content/122/3945/index.php?ID=3701&bk_no=122&idfrom=3694&idto=3694&page=bookcontents_ver3",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدس",
         "https://www.islamweb.net/ar/library/content/124/2147/",
-        "https://books.rafed.net/view/1870/page/405"
+        "https://books.rafed.net/view/1870/page/405",
+        "https://quran.com/7/54",
+        "https://quran.com/10/3"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سِتَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_parallel_references": [
+          "7:54",
+          "10:3"
+        ],
+        "quran_reference_printed": false
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u2_022",

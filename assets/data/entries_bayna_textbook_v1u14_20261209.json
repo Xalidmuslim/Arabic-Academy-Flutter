@@ -1451,22 +1451,27 @@
       "id": "bayna_textbook_v1u14_027",
       "arabic": "سِتَّةَ عَشَرَ",
       "meaning_ar": "عَدَدٌ أَصْلِيٌّ يُسَاوِي ١٦، وَهَذِهِ صُورَتُهُ مَعَ الْمَعْدُودِ الْمُذَكَّرِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَدَدٌ أَصْلِيٌّ يُسَاوِي «١٦»، يَلِي خَمْسَةَ عَشَرَ وَيَسْبِقُ سَبْعَةَ عَشَرَ."
+      ],
       "grammar": [
-        "عَدَدٌ مُرَكَّبٌ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. صَدْرُهُ يُخَالِفُ الْمَعْدُودَ وَعَجُزُهُ يُوَافِقُهُ.",
-        "لِلْمُؤَنَّثِ «سِتَّ عَشْرَةَ»، وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
+        "عَدَدٌ مُرَكَّبٌ مَبْنِيٌّ عَلَى فَتْحِ الْجُزْأَيْنِ. يُقَالُ مَعَ الْمُذَكَّرِ «سِتَّةَ عَشَرَ»، وَمَعَ الْمُؤَنَّثِ «سِتَّ عَشْرَةَ». يُخَالِفُ أَوَّلُ الْجُزْأَيْنِ جِنْسَ الْمَعْدُودِ وَيُوَافِقُهُ ثَانِيهِ، وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "سِتَّةَ عَشَرَ قَلَمًا",
-        "سِتَّ عَشْرَةَ وَرَقَةً"
+        "سِتَّ عَشْرَةَ وَرَقَةً",
+        "سِتَّةَ عَشَرَ كِتَابًا",
+        "سِتَّ عَشْرَةَ صَفْحَةً"
       ],
       "examples_ar": [
+        "وَصَلَ سِتَّةَ عَشَرَ طَالِبًا.",
+        "حَضَرَتْ سِتَّ عَشْرَةَ طَالِبَةً.",
         "جَمَعْتُ سِتَّةَ عَشَرَ قَلَمًا.",
         "كَتَبْتُ الْمُلَاحَظَاتِ فِي سِتَّ عَشْرَةَ صَفْحَةً."
       ],
-      "usage_note_ar": "فِي «فِي سِتَّ عَشْرَةَ صَفْحَةً» الْعَدَدُ فِي مَحَلِّ جَرٍّ بِـ«فِي»، وَ«صَفْحَةً» تَمْيِيزُهُ الْمَنْصُوبُ.",
+      "usage_note_ar": "الْعَدَدُ فِي كِلَا الْمِثَالَيْنِ فِي مَحَلِّ رَفْعِ فَاعِلٍ، وَهُوَ مَبْنِيٌّ عَلَى الْفَتْحِ. «طَالِبًا» وَ«طَالِبَةً» تَمْيِيزَانِ مَنْصُوبَانِ. لَا تُزَادُ تَاءٌ عَلَى «سِتَّ» إِذَا كَانَ الْمَعْدُودُ مُؤَنَّثًا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1502,9 +1507,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=165",
-        "https://books.rafed.net/view/1870/page/412"
+        "https://books.rafed.net/view/1870/page/412",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدس"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سِتَّ / سِتَّةَ عَشَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_expanded_feminine": "سِتَّ عَشْرَةَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 174,
+        "pdf_page": 178,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_030",
