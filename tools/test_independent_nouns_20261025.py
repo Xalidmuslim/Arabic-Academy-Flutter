@@ -938,6 +938,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعد",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya19.html",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_068":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["printed_plurals"]), (161, 165, ["رِمَالٌ"]))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/رمل"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
