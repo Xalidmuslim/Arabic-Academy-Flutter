@@ -317,20 +317,31 @@
     {
       "id": "l2u11_005",
       "arabic": "زَكَاةٌ",
-      "meaning_ar": "مَالٌ مَفْرُوضٌ يُخْرَجُ لِمَنْ يَسْتَحِقُّهُ بِشُرُوطٍ مَعْلُومَةٍ.",
+      "meaning_ar": "مَالٌ مَفْرُوضٌ يُخْرَجُ لِمَنْ يَسْتَحِقُّهُ بِشُرُوطٍ مَعْلُومَةٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ مِنْ «ز ك و». أَلِفُهُ مُنْقَلِبَةٌ عَنْ وَاوٍ، وَالتَّاءُ لِلتَّأْنِيثِ. وَ«تَزْكِيَةٌ» مَصْدَرُ «زَكَّى»؛ فَلَا يُخْلَطُ الْمَصْدَرَانِ."
       ],
       "collocations": [
-        "إِخْرَاجُ الزَّكَاةِ"
+        "إِخْرَاجُ الزَّكَاةِ",
+        "زَكَاةُ الْمَالِ",
+        "زَكَاةُ الْفِطْرِ",
+        "زَكَاةُ النَّفْسِ"
       ],
       "examples_ar": [
-        "أَخْرَجَ الرَّجُلُ زَكَاةَ مَالِهِ."
+        "زَكَاةُ الْفِطْرِ وَاجِبَةٌ عَلَى كُلِّ مُسْلِمٍ.",
+        "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ",
+        "أَخْرَجَ الرَّجُلُ زَكَاةَ مَالِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَمَاءٌ: فِي الْمَعْنَى اللُّغَوِيِّ.",
+        "طَهَارَةٌ: فِي مَعْنَى الصَّلَاحِ.",
+        "صَدَقَةٌ وَاجِبَةٌ: فِي مَعْنَى الْبَذْلِ الْمَفْرُوضِ، لَا كُلُّ صَدَقَةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ فِي عُنْوَانِ «زَكَاةٌ» إِلَى «زَكَا»، وَوَرَدَ الْمِثَالَانِ تَحْتَ تِلْكَ الْمَادَّةِ، لَا تَحْتَ عُنْوَانِ الِاسْمِ. «زَكَاةُ» مُبْتَدَأٌ وَ«وَاجِبَةٌ» خَبَرٌ فِي مِثَالِ الْفِطْرِ، وَلَيْسَ الْمِثَالُ تَفْصِيلًا لِشُرُوطِ الْحُكْمِ. «الزَّكَاةَ» مَفْعُولٌ بِهِ لِـ«آتُوا». وَفِي مِثَالِ الْإِخْرَاجِ «زَكَاةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. «الرَّجُلُ» فَاعِلٌ فِي مِثَالِ الْإِخْرَاجِ الْمُضَافِ.",
+      "additional_meanings_ar": [
+        "مَصْدَرُ «زَكَا»، وَيُطْلَقُ فِي اللُّغَةِ عَلَى النَّمَاءِ وَالطَّهَارَةِ وَالصَّلَاحِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -354,7 +365,42 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زكو",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya43.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "printed_headword": "زَكَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference_examples_under_referenced_headword",
+        "cross_reference": "زَكَا",
+        "quran_reference": "2:43",
+        "printed_examples_under_headword": "زَكَا",
+        "quran_reference_kind": "parallel_phrase_not_unique_in_print"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference_examples_under_referenced_headword",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u11_006",

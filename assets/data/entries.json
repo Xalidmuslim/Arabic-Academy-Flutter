@@ -33023,19 +33023,23 @@
     {
       "id": "l1u15_016",
       "arabic": "زُكَامٌ",
-      "meaning_ar": "مَرَضٌ شَائِعٌ يُسَبِّبُ سَيَلَانَ الْأَنْفِ وَالْعُطَاسَ.",
+      "meaning_ar": "مَرَضٌ شَائِعٌ يُسَبِّبُ سَيَلَانَ الْأَنْفِ وَالْعُطَاسَ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنَ «ز ك م» عَلَى وَزْنِ «فُعَالٍ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «ز ك م». يُقَالُ «زُكِمَ» وَ«أُصِيبَ بِالزُّكَامِ»، وَالْمُصَابُ «مَزْكُومٌ»."
       ],
       "collocations": [
-        "أَعْرَاضُ الزُّكَامِ"
+        "أَعْرَاضُ الزُّكَامِ",
+        "أُصِيبَ بِالزُّكَامِ"
       ],
       "examples_ar": [
-        "أُصِبْتُ بِالزُّكَامِ."
+        "يُصَابُ كَثِيرٌ مِنَ النَّاسِ، خَاصَّةَ الْأَطْفَالِ، بِالزُّكَامِ فِي مَوْسِمِ الشِّتَاءِ.",
+        "أُصِبْتُ بِالزُّكَامِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَزْلَةُ بَرْدٍ: فِي الِاسْتِعْمَالِ الطِّبِّيِّ الشَّائِعِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«الزُّكَامُ» اسْمٌ لِلْمَرَضِ، وَ«سَيَلَانُ الْأَنْفِ» وَصْفٌ لِعَرَضٍ، فَلَا يَتَطَابَقُ اللَّفْظَانِ.",
+      "usage_note_ar": "الزُّكَامُ مَرَضٌ فِي الْجِهَازِ التَّنَفُّسِيِّ الْعُلْوِيِّ. وَقَدْ يُطْلَقُ «الرَّشْحُ» عَلَى سَيَلَانِ الْأَنْفِ وَحْدَهُ، وَهُوَ عَرَضٌ لَا يَدُلُّ بِذَاتِهِ عَلَى كُلِّ حَالَةٍ مِنَ الزُّكَامِ. وَذِكْرُ الشِّتَاءِ فِي مِثَالِ الْمَطْبُوعِ لَا يَعْنِي أَنَّ الزُّكَامَ لَا يَقَعُ فِي غَيْرِهِ. «كَثِيرٌ» نَائِبُ فَاعِلٍ، وَ«الْأَطْفَالِ» مُضَافٌ إِلَيْهِ، وَالْبَاءُ فِي «بِالزُّكَامِ» تَتَعَلَّقُ بِـ«يُصَابُ» كَمَا فِي الْمِثَالِ الْآخَرِ «أُصِبْتُ بِالزُّكَامِ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -33070,7 +33074,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زكم",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
+        "https://www.cdc.gov/common-cold/about/",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=%D8%B2%D9%83%D9%85"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "printed_headword": "زُكَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "left",
+        "print_segment": "left_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
