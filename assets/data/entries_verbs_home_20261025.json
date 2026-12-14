@@ -2290,24 +2290,69 @@
       "arabic": "سَحَبَ",
       "meaning_ar": "جَذَبَ شَيْئًا نَحْوَ نَفْسِهِ أَوْ أَخْرَجَهُ مِنْ مَوْضِعِهِ.",
       "additional_meanings_ar": [
-        "أَخَذَ مَالًا مِنْ حِسَابٍ مَصْرِفِيٍّ أَوْ أَزَالَ طَلَبًا سَابِقًا."
+        "جَرَّ الشَّيْءَ نَحْوَهُ أَوْ عَلَى سَطْحٍ.",
+        "أَخَذَ مَالًا مِنْ رَصِيدِهِ الْمَصْرِفِيِّ.",
+        "تَرَاجَعَ عَنْ رَأْيٍ أَوْ أَلْغَى طَلَبًا سَابِقًا.",
+        "أَخَذَ مَالًا مِنْ حِسَابٍ مَصْرِفِيٍّ أَوْ أَزَالَ طَلَبًا سَابِقًا."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَسْحَبُ"
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مُتَعَدٍّ عَلَى «فَعَلَ» مِنْ «س ح ب». الْمُضَارِعُ «يَسْحَبُ»، وَالْمَصْدَرُ «سَحْبٌ»، وَالْأَمْرُ «اِسْحَبْ»، وَاسْمُ الْفَاعِلِ «سَاحِبٌ»، وَاسْمُ الْمَفْعُولِ «مَسْحُوبٌ». يَتَعَدَّى إِلَى الشَّيْءِ بِنَفْسِهِ."
       ],
       "collocations": [
-        "سَحَبَ الدُّرْجَ"
+        "سَحَبَ الدُّرْجَ",
+        "سَحَبَ الْحَقِيبَةَ عَلَى الْأَرْضِ",
+        "سَحَبَ مَالًا مِنَ الْحِسَابِ",
+        "سَحَبَ طَلَبَهُ"
       ],
       "examples_ar": [
-        "سَحَبَتِ الْفَتَاةُ الدُّرْجَ بِهُدُوءٍ."
+        "لَمْ يَسْتَطِعِ الطِّفْلُ حَمْلَ الْحَقِيبَةِ، فَسَحَبَهَا عَلَى الْأَرْضِ.",
+        "يَوْمَ يُسْحَبُونَ فِي النَّارِ عَلَى وُجُوهِهِمْ",
+        "سَحَبَتِ الْفَتَاةُ الدُّرْجَ بِهُدُوءٍ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِأَخْذِ الْمَالِ مِنَ الْحِسَابِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«حَمْلَ» مَفْعُولٌ بِهِ لِـ«يَسْتَطِعْ». حُرِّكَتِ الْعَيْنُ بِالْكَسْرِ فِي الْوَصْلِ. وَ«يُسْحَبُونَ» فِعْلٌ مُضَارِعٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَوَاوُ الْجَمَاعَةِ نَائِبُ فَاعِلٍ. لَا يَلْزَمُ مِنْ سَحْبِ الْمَالِ حَرَكَةُ الْجَرِّ الْحِسِّيَّةُ.",
+      "synonyms": [
+        "جَرَّ: فِي مَعْنَى تَحْرِيكِ الشَّيْءِ بِجَرِّهِ عَلَى سَطْحٍ.",
+        "جَذَبَ: فِي مَعْنَى تَحْرِيكِ الشَّيْءِ نَحْوَ الْجَاذِبِ."
+      ],
+      "antonyms": [
+        "دَفَعَ: فِي مَعْنَى تَحْرِيكِ الشَّيْءِ بَعِيدًا عَنِ الدَّافِعِ فِي مُقَابِلِ جَرِّهِ نَحْوَهُ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura54-aya48.html"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَحَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "54:48"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_064",
