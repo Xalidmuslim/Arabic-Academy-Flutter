@@ -1,0 +1,240 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print167_20261214_013",
+      "arabic": "زَنَدَ",
+      "meaning_ar": "قَدَحَ النَّارَ وَأَشْعَلَهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مُتَعَدٍّ مِنْ «ز ن د». مَصْدَرُهُ «زَنْدٌ». فِي الْمَطْبُوعِ وَ«تَاجِ الْعَرُوسِ»: «يَزْنِدُ» عَلَى «يَفْعِلُ»، وَفِي «الْوَسِيطِ»: «يَزْنُدُ» عَلَى «يَفْعُلُ». الْأَمْرُ عَلَى الْوَجْهَيْنِ «اِزْنِدْ» وَ«اُزْنُدْ» عَلَى التَّرْتِيبِ."
+      ],
+      "synonyms": [
+        "قَدَحَ النَّارَ",
+        "أَشْعَلَ النَّارَ: فِي سِيَاقِ إِيقَادِهَا."
+      ],
+      "antonyms": [
+        "أَطْفَأَ النَّارَ: فِي سِيَاقِ إِشْعَالِهَا."
+      ],
+      "collocations": [
+        "زَنَدَ النَّارَ"
+      ],
+      "examples_ar": [
+        "أَطْفَأَ الْمَطَرُ النَّارَ، فَأَزْنِدْهَا لَنَا يَا غُلَامُ.",
+        "اِزْنِدِ النَّارَ لِنُسَخِّنَ الْمَاءَ."
+      ],
+      "usage_note_ar": "وَرَدَ الْأَمْرُ فِي مِثَالِ الْمَطْبُوعِ «فَأَزْنِدْهَا» بِهَمْزَةِ قَطْعٍ. إِذَا بُنِيَ مِنَ الثُّلَاثِيِّ «زَنَدَ يَزْنِدُ» فَالْقِيَاسُ «فَازْنِدْهَا» بِهَمْزَةِ وَصْلٍ، وَهُوَ غَيْرُ «أَزْنَدَ يُزْنِدُ» بِمَعْنَى زَادَ فِي «الْوَسِيطِ». «النَّارَ» مَفْعُولٌ بِهِ، وَ«غُلَامُ» مُنَادًى نَكِرَةٌ مَقْصُودَةٌ مَبْنِيٌّ عَلَى الضَّمِّ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "زَنَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَزْنِدُ",
+        "printed_verbal_noun": "زَنْدٌ",
+        "printed_imperative_in_sentence": "فَأَزْنِدْهَا",
+        "editorial_form_in_same_context": "فَازْنِدْهَا",
+        "known_discrepancy": "printed_imperative_uses_hamzat_al_qat_while_regular_form_I_has_hamzat_al_wasl"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_discrepancy_documented",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example_with_documented_form_difference",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زند",
+        "https://ablibrary.net/book_content/b/7591/478?lang=ar"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page167_left_tail_editorial"
+    },
+    {
+      "id": "bayna_print167_20261214_014",
+      "arabic": "زَنْدٌ",
+      "meaning_ar": "مَا تُقْدَحُ بِهِ النَّارُ وَتُشْعَلُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ز ن د». مِنْ جُمُوعِهِ «زِنَادٌ» وَ«أَزْنُدٌ»."
+      ],
+      "synonyms": [
+        "قَدَّاحَةٌ: لِلْأَدَاةِ الْحَدِيثَةِ الَّتِي تُشْبِهُ مَا فِي صُورَةِ الْمَطْبُوعِ.",
+        "وَلَّاعَةٌ: فِي سِيَاقِ الْأَدَاةِ الْحَدِيثَةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "قَدَحَ بِالزَّنْدِ",
+        "شَرَارَةُ الزَّنْدِ"
+      ],
+      "examples_ar": [
+        "لَمْ أَسْتَطِعْ إِشْعَالَ النَّارِ؛ فَلَيْسَ لَدَيَّ زَنْدٌ.",
+        "كَانَ الزَّنْدُ يُصْنَعُ مِنَ الْخَشَبِ."
+      ],
+      "usage_note_ar": "الْقَدْحُ هُنَا مِنْ مَعَانِي «الزَّنْدِ»، وَهُوَ غَيْرُ «الزَّنْدِ» فِي التَّشْرِيحِ. «لَدَيَّ» خَبَرُ «لَيْسَ» مُقَدَّمٌ، وَ«زَنْدٌ» اسْمُهَا مُؤَخَّرٌ مَرْفُوعٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "زَنْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زند",
+        "https://ablibrary.net/book_content/b/7591/478?lang=ar"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page167_left_tail_editorial"
+    },
+    {
+      "id": "bayna_print167_20261214_015",
+      "arabic": "زَنْدَقَةٌ",
+      "meaning_ar": "إِظْهَارُ الْإِيمَانِ مَعَ إِبْطَانِ الْكُفْرِ فِي أَحَدِ اسْتِعْمَالَاتِ الْمُصْطَلَحِ.",
+      "additional_meanings_ar": [
+        "لَفْظٌ اسْتُعْمِلَ تَارِيخِيًّا اسْتِعْمَالَاتٍ أُخْرَى، مِنْهَا الْقَوْلُ بِأَزَلِيَّةِ الْعَالَمِ وَإِطْلَاقُهُ عَلَى بَعْضِ مَذَاهِبِ الثَّنَوِيَّةِ.",
+        "وَفِي الِاسْتِعْمَالِ الْوَاسِعِ: وَصْفٌ لِمُخَالَفَةِ مَا هُوَ مَعْلُومٌ مِنَ الدِّينِ بِالضَّرُورَةِ، وَمَرَدُّ تَحْدِيدِهِ إِلَى سِيَاقِ الِاسْتِعْمَالِ."
+      ],
+      "grammar": [
+        "اسْمٌ مُؤَنَّثٌ عَلَى صُورَةِ «فَعْلَلَةٍ» مِنْ مَادَّةِ «ز ن د ق». وَمِنْ أَلْفَاظِ هَذِهِ الْمَادَّةِ «تَزَنْدَقَ» وَ«زِنْدِيقٌ»؛ وَمِنْ جُمُوعِ «زِنْدِيقٍ»: «زَنَادِقَةٌ» وَ«زَنَادِيقُ»."
+      ],
+      "synonyms": [
+        "النِّفَاقُ الِاعْتِقَادِيُّ: فِي سِيَاقِ إِظْهَارِ الْإِيمَانِ وَإِبْطَانِ الْكُفْرِ خَاصَّةً."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَفْهُومُ الزَّنْدَقَةِ",
+        "مُصْطَلَحُ الزَّنْدَقَةِ"
+      ],
+      "examples_ar": [
+        "أَظْهَرَ الْحَلَّاجُ الزَّنْدَقَةَ فِي عَصْرِهِ.",
+        "يَخْتَلِفُ مَعْنَى الزَّنْدَقَةِ بِاخْتِلَافِ السِّيَاقِ التَّارِيخِيِّ."
+      ],
+      "usage_note_ar": "الزَّنْدَقَةُ اسْمٌ لِلْمَذْهَبِ أَوِ الْوَصْفِ، وَ«زِنْدِيقٌ» اسْمٌ لِلْمَوْصُوفِ؛ فَلَا يُجْعَلُ أَحَدُهُمَا تَعْرِيفًا لِلْآخَرِ دُونَ تَمْيِيزٍ. فِي الْمِثَالِ الْمَنْقُولِ «الزَّنْدَقَةَ» مَفْعُولٌ بِهِ. وَنَقْلُ مِثَالِ الْكِتَابِ لَا يُقْصَدُ بِهِ إِصْدَارُ حُكْمٍ عَلَى شَخْصٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "زَنْدَقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_gloss_switches_from_concept_to_person": true,
+        "printed_additional_gloss_transcribed": "مَنْ يُخَالِفُ مَا هُوَ مَعْلُومٌ مِنَ الدِّينِ بِالضَّرُورَةِ بِالشَّكِّ أَوِ الْإِيحَاءِ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://islamport.com/l/mjm/5363/403.htm",
+        "https://awkafonline.gov.eg/content-sections/99/2819/الزندقة"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page167_left_tail_editorial"
+    },
+    {
+      "id": "bayna_print167_20261214_016",
+      "arabic": "زِنْزَانَةٌ",
+      "meaning_ar": "حُجْرَةٌ ضَيِّقَةٌ فِي السِّجْنِ يُحْبَسُ فِيهَا السَّجِينُ، وَقَدْ يُحْبَسُ فِيهَا وَحْدَهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُفْرَدٌ مُؤَنَّثٌ. يُجْمَعُ بِالْأَلِفِ وَالتَّاءِ عَلَى «زِنْزَانَاتٍ»، وَجَمْعُ التَّكْسِيرِ «زَنَازِينُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
+      ],
+      "synonyms": [
+        "غُرْفَةُ الْحَبْسِ: فِي سِيَاقِ الْحَبْسِ دَاخِلَ السِّجْنِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "زِنْزَانَةٌ اِنْفِرَادِيَّةٌ",
+        "بَابُ الزِّنْزَانَةِ"
+      ],
+      "examples_ar": [
+        "كَانَ جُرْمُهُ كَبِيرًا؛ فَوُضِعَ فِي زِنْزَانَةٍ مُنْفَرِدًا.",
+        "أُغْلِقَ بَابُ الزِّنْزَانَةِ."
+      ],
+      "usage_note_ar": "السِّجْنُ هُوَ الْمَكَانُ بِجُمْلَتِهِ، وَالزِّنْزَانَةُ حُجْرَةٌ فِيهِ. «مُنْفَرِدًا» حَالٌ مِنْ نَائِبِ الْفَاعِلِ الْمُسْتَتِرِ فِي «وُضِعَ»، وَلَيْسَ وَصْفًا لِلزِّنْزَانَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "زِنْزَانَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://islamport.com/l/mjm/5363/403.htm",
+        "https://www.arabdict.com/ar/عربي-عربي/زِنْزانة"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page167_left_tail_editorial"
+    }
+  ]
+}
