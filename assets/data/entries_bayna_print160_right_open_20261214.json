@@ -1,0 +1,68 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print160_20261214_001",
+      "arabic": "رَكَزَ",
+      "meaning_ar": "غَرَزَ شَيْئًا فِي شَيْءٍ وَأَثْبَتَهُ فِيهِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ مِنْ «ر ك ز»، عَلَى «فَعَلَ يَفْعُلُ»: رَكَزَ يَرْكُزُ رَكْزًا. وَالْأَمْرُ «اُرْكُزْ»، وَاسْمُ الْفَاعِلِ «رَاكِزٌ»، وَاسْمُ الْمَفْعُولِ «مَرْكُوزٌ». يَرِدُ مُتَعَدِّيًا إِلَى الشَّيْءِ بِنَفْسِهِ وَإِلَى مَوْضِعِهِ بِـ«فِي»."
+      ],
+      "synonyms": [
+        "غَرَزَ: فِي إِدْخَالِ الشَّيْءِ فِي مَوْضِعِهِ.",
+        "أَثْبَتَ: فِي تَثْبِيتِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "نَزَعَ أَوِ اقْتَلَعَ: فِي إِخْرَاجِ مَا غُرِزَ."
+      ],
+      "collocations": [
+        "رَكَزَ الْعَصَا فِي الْأَرْضِ"
+      ],
+      "examples_ar": [
+        "رَكَزَ الْمُقَاتِلُ حَرْبَتَهُ فِي الْأَرْضِ.",
+        "رَكَزَ الْبُسْتَانِيُّ وَتِدًا فِي التُّرَابِ."
+      ],
+      "usage_note_ar": "«رَكَزَ» بِتَخْفِيفِ الْكَافِ فِي هَذَا الْمَدْخَلِ، وَ«رَكَّزَ» بِتَشْدِيدِهَا فِعْلٌ آخَرُ. فِي شَاهِدِ الْكِتَابِ «الْمُقَاتِلُ» فَاعِلٌ وَ«حَرْبَتَهُ» مَفْعُولٌ بِهِ، وَالْهَاءُ مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْبُسْتَانِيِّ «وَتِدًا» مَفْعُولٌ بِهِ وَ«فِي التُّرَابِ» مُتَعَلِّقٌ بِالْفِعْلِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "رَكَزَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَرْكُزُ",
+        "printed_masdars": [
+          "رَكْزًا"
+        ],
+        "running_header_same_word_not_separate_entry": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركز"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_right_open_editorial"
+    }
+  ]
+}

@@ -1079,6 +1079,14 @@ class VerbLexiconTests(unittest.TestCase):
             elif e["id"] == "editorial_verbs_learning_20261025_077":
                 self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (156, 160))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/رصد'])
+            elif e["id"] == "editorial_verbs_nature_20261025_003":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (160, 164))
+                self.assertEqual(e["sources"], [
+                    'https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركض',
+                    'https://islamweb.net/ar/library/content/122/3257/ركض',
+                    'https://quran.ksu.edu.sa/tafseer/tabary/sura38-aya42.html',
+                    'https://quran.ksu.edu.sa/tafseer/tabary/sura21-aya12.html',
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
