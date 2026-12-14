@@ -3649,18 +3649,31 @@
       "arabic": "رَوَى",
       "meaning_ar": "نَقَلَ حَدِيثًا أَوْ خَبَرًا عَنْ شَخْصٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَرْوِي"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ، جَذْرُهُ «ر و ي»، وَوَزْنُهُ «فَعَلَ يَفْعِلُ».",
+        "الْمَاضِي رَوَى، وَالْمُضَارِعُ يَرْوِي، وَالْأَمْرُ اِرْوِ. وَالْمَصْدَرُ رِوَايَةٌ لِلنَّقْلِ، وَرَيٌّ لِلسَّقْيِ.",
+        "اِسْمُ الْفَاعِلِ رَاوٍ، وَالْمَفْعُولِ مَرْوِيٌّ. يُقَالُ: رَوَى الْحَدِيثَ عَنْ فُلَانٍ."
       ],
       "collocations": [
-        "رَوَى الْحَدِيثَ"
+        "رَوَى الْحَدِيثَ",
+        "رَوَى الْحَدِيثَ عَنْ فُلَانٍ",
+        "رَوَى الزَّرْعَ"
       ],
       "examples_ar": [
-        "رَوَى الصَّحَابِيُّ حَدِيثًا."
+        "رَوَى أَبُو هُرَيْرَةَ أَحَادِيثَ كَثِيرَةً عَنِ الرَّسُولِ ﷺ.",
+        "رَوَى الْمُزَارِعُ زَرْعَهُ.",
+        "رَوَى الصَّحَابِيُّ حَدِيثًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَقَلَ: فِي الْحَدِيثِ وَالشِّعْرِ.",
+        "حَكَى: فِي الْقِصَّةِ.",
+        "سَقَى: فِي الزَّرْعِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "يُفَرَّقُ بَيْنَ «رَوَى الزَّرْعَ» أَيْ سَقَاهُ، وَ«رَوِيَ مِنَ الْمَاءِ» أَيْ شَرِبَ حَتَّى زَالَ ظَمَؤُهُ. فِي شَاهِدِ الْحَدِيثِ «أَبُو» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«هُرَيْرَةَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ، وَ«أَحَادِيثَ» مَفْعُولٌ بِهِ وَ«كَثِيرَةً» نَعْتٌ. وَفِي شَاهِدِ السَّقْيِ «الْمُزَارِعُ» فَاعِلٌ وَ«زَرْعَهُ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الصَّحَابِيُّ» فَاعِلٌ وَ«حَدِيثًا» مَفْعُولٌ بِهِ.",
+      "additional_meanings_ar": [
+        "نَقَلَ حَدِيثًا أَوْ شِعْرًا أَوْ قِصَّةً شِفَاهَةً، كَمَا وَرَدَ فِي الْمَطْبُوعِ.",
+        "سَقَى الزَّرْعَ وَأَوْصَلَ إِلَيْهِ الْمَاءَ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3703,6 +3716,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روي"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "رَوَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_masdars": [
+          "رِوَايَةٌ",
+          "رَيٌّ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 162,
+        "pdf_page": 166,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
