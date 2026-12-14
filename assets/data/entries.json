@@ -46144,12 +46144,13 @@
     {
       "id": "l2u04_039",
       "arabic": "سُكَّانٌ",
-      "meaning_ar": "النَّاسُ الَّذِينَ يَعِيشُونَ فِي مَكَانٍ مُعَيَّنٍ.",
+      "meaning_ar": "النَّاسُ الَّذِينَ يَعِيشُونَ فِي مَكَانٍ مُعَيَّنٍ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعَّالٍ» مِنْ «س ك ن». مُفْرَدُهُ «سَاكِنٌ»، وَمُؤَنَّثُ الْمُفْرَدِ «سَاكِنَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعَّالٍ» مِنْ «س ك ن». مُفْرَدُهُ «سَاكِنٌ» وَمُؤَنَّثُ الْمُفْرَدِ «سَاكِنَةٌ». وَ«سَاكِنٌ» اسْمُ فَاعِلٍ مِنْ «سَكَنَ»."
       ],
       "collocations": [
-        "سُكَّانُ الْمَدِينَةِ"
+        "سُكَّانُ الْمَدِينَةِ",
+        "عَدَدُ السُّكَّانِ"
       ],
       "examples_ar": [
         "يَزْدَادُ عَدَدُ سُكَّانِ الْمَدِينَةِ.",
@@ -46160,10 +46161,10 @@
         "أَهْلُ الْمَكَانِ: عِنْدَ الدَّلَالَةِ عَلَى مَنْ يَسْكُنُونَهُ."
       ],
       "antonyms": [
-        "زُوَّارٌ: مُقَابِلٌ سِيَاقِيٌّ فِي التَّمْيِيزِ بَيْنَ الْمُقِيمِ وَمَنْ يَأْتِي لِلزِّيَارَةِ."
+        "زُوَّارٌ: مُقَابِلٌ سِيَاقِيٌّ لَا ضِدٌّ مُطْلَقٌ."
       ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "«سُكَّانُ الْمَدِينَةِ» هُمُ الَّذِينَ يَسْكُنُونَهَا. وَ«عَدَدُ السُّكَّانِ» هُوَ عَدَدُ هَؤُلَاءِ النَّاسِ، لَا عَدَدُ الْمَسَاكِنِ.",
+      "usage_note_ar": "«عَدَدُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«سُكَّانِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْمَدِينَةِ». وَفِي الْمِثَالِ الثَّانِي «كَثِيرٌ» فَاعِلٌ وَ«سُكَّانِ» مَجْرُورٌ بِـ«مِنْ». وَ«عَدَدُ السُّكَّانِ» عَدَدُ النَّاسِ، لَا عَدَدُ الْمَسَاكِنِ. وَلَا يُخْلَطُ بَيْنَ «سُكَّانِ الْمَدِينَةِ» وَ«سُكَّانِ السَّفِينَةِ» إِذَا أُرِيدَ بِالثَّانِيَةِ آلَةُ تَوْجِيهِهَا.",
       "sources": [
         "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -46197,6 +46198,34 @@
           "printed_lesson_page": 77,
           "pdf_lesson_page": 105
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "سُكَّانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَاكِنٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
