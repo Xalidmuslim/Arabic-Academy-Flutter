@@ -3130,24 +3130,60 @@
     {
       "id": "ind_noun_environment_20261026_110",
       "arabic": "سَمَادٌ",
-      "meaning_ar": "مَادَّةٌ تُضَافُ إِلَى التُّرْبَةِ لِتَزْوِيدِ النَّبَاتِ بِالْعَنَاصِرِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَادَّةٌ تُضَافُ إِلَى التُّرْبَةِ لِتَزْوِيدِ النَّبَاتِ بِالْعَنَاصِرِ.",
+      "additional_meanings_ar": [
+        "مَادَّةٌ طَبِيعِيَّةٌ أَوْ كِيمْيَائِيَّةٌ تُضَافُ إِلَى التُّرْبَةِ لِتَحْسِينِ خُصُوبَتِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَسْمِدَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَالٍ» مِنْ «س م د». الْمُثَنَّى «سَمَادَانِ» وَ«سَمَادَيْنِ» إِذَا أُرِيدَ نَوْعَانِ أَوْ قِسْمَانِ، وَجَمْعُ التَّكْسِيرِ «أَسْمِدَةٌ» عَلَى وَزْنِ «أَفْعِلَةٍ». وَالْفِعْلُ «سَمَّدَ الْأَرْضَ»، وَمَصْدَرُهُ «تَسْمِيدٌ»."
       ],
       "collocations": [
-        "سَمَادٌ عُضْوِيٌّ"
+        "سَمَادٌ عُضْوِيٌّ",
+        "سَمَادٌ زِرَاعِيٌّ",
+        "خُصُوبَةُ التُّرْبَةِ"
       ],
       "examples_ar": [
-        "أَضَافَ الْمُزَارِعُ سَمَادًا إِلَى التُّرْبَةِ."
+        "زَادَتْ كَمِّيَّةُ الْمَحَاصِيلِ بَعْدَ اسْتِعْمَالِ الْأَسْمِدَةِ.",
+        "أَضَافَ الْمُزَارِعُ سَمَادًا إِلَى التُّرْبَةِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَنْوَاعُهُ فِي الْمَصْدَرِ وَالِاسْتِعْمَالِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي الْمَطْبُوعِ «كَمِّيَّةُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الْمَحَاصِيلِ» مُضَافٌ إِلَيْهِ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مُضَافٌ إِلَى «اسْتِعْمَالِ»، وَ«الْأَسْمِدَةِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الْمُزَارِعُ» فَاعِلٌ، وَ«سَمَادًا» مَفْعُولٌ بِهِ، وَ«التُّرْبَةِ» مَجْرُورَةٌ بِـ«إِلَى». «السَّمَادُ» اسْمُ الْمَادَّةِ، وَ«التَّسْمِيدُ» اسْمُ الْعَمَلِيَّةِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا لِاسْمِ الْمَادَّةِ.",
+      "synonyms": [
+        "مُخَصِّبٌ زِرَاعِيٌّ: تَعْبِيرٌ قَرِيبٌ فِي سِيَاقِ خُصُوبَةِ التُّرْبَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمد"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "سَمَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_111",
