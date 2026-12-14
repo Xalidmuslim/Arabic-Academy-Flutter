@@ -1,0 +1,67 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print170_20261214_005",
+      "arabic": "سَئِمَ",
+      "meaning_ar": "مَلَّ وَضَجِرَ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مَهْمُوزُ الْعَيْنِ عَلَى «فَعِلَ يَفْعَلُ» مِنْ «س أ م»: الْمَاضِي «سَئِمَ»، وَالْمُضَارِعُ «يَسْأَمُ»، وَالْمَصْدَرُ «سَأَمٌ». يُقَالُ «سَئِمَ الشَّيْءَ» أَوْ «سَئِمَ مِنْهُ»، وَاسْمُ الْفَاعِلِ «سَائِمٌ». وَمِنْ صِيَغِ الْمُبَالَغَةِ «سَؤُومٌ»."
+      ],
+      "synonyms": [
+        "مَلَّ",
+        "ضَجِرَ: فِي سِيَاقِ الْمَلَلِ وَالضِّيقِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "سَئِمَ الِانْتِظَارَ",
+        "سَئِمَ مِنَ التَّكْرَارِ"
+      ],
+      "examples_ar": [
+        "سَئِمَ لَبِيدٌ مِنْ طُولِ الْحَيَاةِ.",
+        "الْجُلُوسُ فِي مَكَانٍ وَاحِدٍ وَقْتًا طَوِيلًا يُسَبِّبُ السَّأَمَ وَلَا يَتَحَمَّلُهُ أَحَدٌ.",
+        "سَئِمَ الطَّالِبُ الِانْتِظَارَ."
+      ],
+      "usage_note_ar": "«لَبِيدٌ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«مِنْ طُولِ» جَارٌّ وَمَجْرُورٌ، وَ«الْحَيَاةِ» مُضَافٌ إِلَيْهِ. وَ«وَقْتًا» ظَرْفُ زَمَانٍ مَنْصُوبٌ فِي الْمِثَالِ الثَّانِي، وَ«السَّأَمَ» مَفْعُولٌ بِهِ. تُعْرَفُ دَلَالَةُ «سَائِمٍ» مِنَ السِّيَاقِ؛ فَقَدْ يَدُلُّ عَلَى مَنْ سَئِمَ، وَقَدْ يَكُونُ مِنْ «سَامَتِ الْمَاشِيَةُ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "printed_headword": "سَئِمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَسْأَمُ",
+        "printed_verbal_noun": "سَأَمًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سئم",
+        "https://ar.wikisource.org/wiki/لسان_العرب/سنبل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page170_right_close_editorial"
+    }
+  ]
+}

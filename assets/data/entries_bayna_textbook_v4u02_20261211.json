@@ -1276,24 +1276,27 @@
       "arabic": "سَأَمٌ",
       "meaning_ar": "مَلَلٌ وَضِيقٌ يَنْشَآنِ مِنَ اسْتِمْرَارِ شَيْءٍ أَوْ تَكَرُّرِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «س أ م»، لِـ«سَئِمَ / يَسْأَمُ». وَمِنْ مَصَادِرِهِ أَيْضًا «سَأْمٌ» وَ«سَآمَةٌ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «س أ م»؛ يُقَالُ «سَئِمَ يَسْأَمُ سَأَمًا». وَالْمُرَادُ هُنَا اسْمُ الْحَالِ، لَا مَصْدَرُ الْمَرَّةِ."
       ],
       "synonyms": [
-        "مَلَلٌ: فِي وَصْفِ مَا يَعْرِضُ لِلنَّفْسِ عِنْدَ تَكَرُّرِ الشَّيْءِ."
+        "مَلَلٌ",
+        "ضَجَرٌ: إِذَا صَحِبَ الْمَلَلَ ضِيقٌ."
       ],
-      "antonyms": [
-        "اِسْتِمْتَاعٌ: مُقَابَلَةٌ سِيَاقِيَّةٌ حِينَ يُقَابَلُ الْمَلَلُ بِالْمُتْعَةِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "الشُّعُورُ بِالسَّأَمِ",
-        "دَفْعُ السَّأَمِ"
+        "دَفْعُ السَّأَمِ",
+        "شَعَرَ بِالسَّأَمِ",
+        "دَفَعَ السَّأَمَ"
       ],
       "examples_ar": [
         "شَعَرَ الطَّالِبُ بِالسَّأَمِ مِنْ تِكْرَارِ التَّمْرِينِ.",
         "أَزَالَ تَنْوِيعُ الْأَنْشِطَةِ السَّأَمَ."
       ],
-      "usage_note_ar": "«السَّأَمِ» مَجْرُورٌ بِالْبَاءِ فِي الْأَوَّلِ، وَ«السَّأَمَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَضَبْطُ الْهَمْزَةِ فِي هَذِهِ الصُّورَةِ «سَأَمٌ» بِالْفَتْحَةِ، مُوَافِقٌ لِضَبْطِ الدَّرْسِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى الْفِعْلِ «سَئِمَ». تُرْسَمُ الْهَمْزَةُ فِي «سَأَمٌ» عَلَى أَلِفٍ، وَفِي «سَئِمَ» عَلَى نَبْرَةٍ. لَا يُخْلَطُ بَيْنَ «سَأَمٌ» وَ«سَامٌّ».",
+      "additional_meanings_ar": [
+        "مَلَلٌ وَضَجَرٌ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1329,13 +1332,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سئم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سئم",
+        "https://ar.wikisource.org/wiki/لسان_العرب/سنبل"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "printed_headword": "سَأَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَئِمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 170,
+        "pdf_page": 174,
+        "print_column": "right",
+        "print_segment": "right_close",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_040",
