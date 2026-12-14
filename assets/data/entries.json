@@ -44505,21 +44505,34 @@
     {
       "id": "l2u04_025",
       "arabic": "زِحَامٌ",
-      "meaning_ar": "وُجُودُ عَدَدٍ كَبِيرٍ مِنَ النَّاسِ أَوِ السَّيَّارَاتِ فِي مَكَانٍ.",
+      "meaning_ar": "وُجُودُ عَدَدٍ كَبِيرٍ مِنَ النَّاسِ أَوِ السَّيَّارَاتِ فِي مَكَانٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ز ح م». وَهُوَ مِنْ مَصَادِرِ «زَحَمَ» وَ«زَاحَمَ»؛ وَيُسْتَعْمَلُ اسْمًا لِحَالَةِ الِاكْتِظَاظِ. لَا حَاجَةَ إِلَى جَمْعِهِ فِي هَذَا الِاسْتِعْمَالِ."
       ],
       "collocations": [
-        "زِحَامُ السَّيَّارَاتِ"
+        "زِحَامُ السَّيَّارَاتِ",
+        "زِحَامٌ شَدِيدٌ",
+        "زِحَامُ الْمُرُورِ"
       ],
       "examples_ar": [
-        "يَزْدَادُ الزِّحَامُ فِي الصَّبَاحِ."
+        "كَانَ الزِّحَامُ شَدِيدًا فِي الصَّبَاحِ؛ لِذَا وَصَلْتُ إِلَى الْمَكْتَبِ مُتَأَخِّرًا.",
+        "يَزْدَادُ الزِّحَامُ فِي الصَّبَاحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "اِزْدِحَامٌ، اِكْتِظَاظٌ: فِي امْتِلَاءِ الْمَكَانِ.",
+        "تَدَافُعٌ: عِنْدَ دَفْعِ بَعْضِ النَّاسِ بَعْضًا."
+      ],
+      "antonyms": [
+        "خُلُوٌّ مِنَ الزِّحَامِ: مُقَابِلٌ سِيَاقِيٌّ فِي وَصْفِ الطَّرِيقِ أَوِ الْمَكَانِ."
+      ],
+      "additional_meanings_ar": [
+        "اِمْتِلَاءُ الْمَكَانِ بِالنَّاسِ أَوِ الْأَشْيَاءِ حَتَّى يَضِيقَ بِهَا.",
+        "يُسْتَعْمَلُ فِي تَدَافُعِ النَّاسِ وَفِي كَثْرَةِ السَّيَّارَاتِ الَّتِي تُعِيقُ الْمُرُورَ."
+      ],
+      "usage_note_ar": "يُقَالُ «زِحَامٌ» بِكَسْرِ الزَّايِ. الزِّحَامُ لَا يَقْتَضِي أَنْ يَدْفَعَ النَّاسُ بَعْضُهُمْ بَعْضًا فِي كُلِّ سِيَاقٍ. «الزِّحَامُ» فِي شَاهِدِ الْكِتَابِ اِسْمُ «كَانَ» مَرْفُوعٌ، وَ«شَدِيدًا» خَبَرُهَا مَنْصُوبٌ، وَ«مُتَأَخِّرًا» حَالٌ مِنْ فَاعِلِ «وَصَلْتُ». وَفِي الْمِثَالِ الْآخَرِ «الزِّحَامُ» فَاعِلٌ لِـ«يَزْدَادُ».",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زحم"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -44542,6 +44555,33 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 165,
+        "pdf_page": 169,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "printed_headword": "زِحَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 165,
+        "pdf_page": 169,
+        "print_column": "left",
+        "print_segment": "left_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

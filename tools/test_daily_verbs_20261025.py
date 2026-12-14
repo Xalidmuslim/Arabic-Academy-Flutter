@@ -1087,6 +1087,16 @@ class VerbLexiconTests(unittest.TestCase):
                     'https://quran.ksu.edu.sa/tafseer/tabary/sura38-aya42.html',
                     'https://quran.ksu.edu.sa/tafseer/tabary/sura21-aya12.html',
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_006":
+                provenance = e["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]),
+                                 (165, 169, "left"))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زحف",
+                    "https://quran.com/al-anfal/15",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya15.html",
+                ])
+                self.assertEqual(e["example_evidence"][2], "printed_quran_excerpt")
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
