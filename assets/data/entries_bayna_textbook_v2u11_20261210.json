@@ -594,23 +594,28 @@
       "arabic": "زَمَانٌ",
       "meaning_ar": "وَقْتٌ أَوْ مُدَّةٌ تَقَعُ فِيهَا الْأَحْدَاثُ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ز م ن»، وَمِنْ جُمُوعِهِ «أَزْمِنَةٌ» وَ«أَزْمَانٌ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ز م ن»، وَجَمْعُهُ «أَزْمِنَةٌ» وَ«أَزْمَانٌ». قَدْ يَقَعُ ظَرْفًا لِلدَّلَالَةِ عَلَى الْمُدَّةِ."
       ],
       "synonyms": [
-        "زَمَنٌ: فِي الدَّلَالَةِ عَلَى الْوَقْتِ.",
-        "عَصْرٌ: فِيمَا يُقْصَدُ بِهِ فَتْرَةٌ تَارِيخِيَّةٌ."
+        "مُدَّةٌ وَوَقْتٌ: فِي تَعْيِينِ الْفَتْرَةِ.",
+        "عَصْرٌ: فِي الْوَقْتِ الْمُتَّصِفِ بِأَحْوَالٍ وَأَحْدَاثٍ مَعْلُومَةٍ."
       ],
       "antonyms": [],
       "collocations": [
         "فِي كُلِّ زَمَانٍ",
-        "زَمَانٌ قَدِيمٌ"
+        "زَمَانٌ قَدِيمٌ",
+        "زَمَانُ الْعَجَائِبِ"
       ],
       "examples_ar": [
+        "سَكَنَ بِلَالُ بْنُ رَبَاحٍ الشَّامَ زَمَانًا.",
+        "هَذَا الزَّمَانُ زَمَانُ الْعَجَائِبِ.",
         "يَخْتَلِفُ أُسْلُوبُ الْعَيْشِ مِنْ زَمَانٍ إِلَى آخَرَ.",
         "قَرَأْنَا عَنْ زَمَانٍ قَدِيمٍ."
       ],
-      "usage_note_ar": "«الزَّمَانُ» يَدُلُّ عَلَى الْوَقْتِ وَ«الْمَكَانُ» عَلَى الْمَوْضِعِ، وَلَيْسَا ضِدَّيْنِ. وَ«قَدِيمٍ» فِي الْمِثَالِ نَعْتٌ مَجْرُورٌ لِـ«زَمَانٍ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «زَمَانًا» ظَرْفُ زَمَانٍ مَنْصُوبٌ. وَفِي الثَّانِي «الزَّمَانُ» بَدَلٌ مِنْ «هَذَا» أَوْ عَطْفُ بَيَانٍ، وَ«زَمَانُ الْعَجَائِبِ» خَبَرٌ. وَفِي مِثَالِ الِاخْتِلَافِ «زَمَانٍ» مَجْرُورٌ بِـ«مِنْ»، وَ«آخَرَ» مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ. وَفِي «عَنْ زَمَانٍ قَدِيمٍ» كِلَاهُمَا مَجْرُورٌ.",
+      "additional_meanings_ar": [
+        "الْعَصْرُ الَّذِي يَعِيشُ فِيهِ النَّاسُ أَوْ الَّذِي يُحَدَّدُ بِأَحْوَالِهِ وَأَحْدَاثِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -647,9 +652,43 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=74",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زمن",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقت"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقت",
+        "https://ar.wikisource.org/wiki/بلال"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "right",
+        "print_segment": "right_end",
+        "printed_headword": "زَمَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "أَزْمِنَةٌ",
+          "أَزْمَانٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "right",
+        "print_segment": "right_end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u11_038",
