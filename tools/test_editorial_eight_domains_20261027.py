@@ -70,6 +70,16 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya12.html",
                     "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
                 ])
+            elif entry["id"] == "editorial_geology_climate_20261027_019":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["quran_reference"]), (167, 171, "99:1; 33:11"))
+                self.assertEqual(entry["sources"], [
+                    'https://www.arabicacademy.gov.eg/ar/search_engine/roots/زلزل',
+                    'https://quran.com/az-zalzalah/1',
+                    'https://quran.com/al-ahzab/11',
+                    'https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes',
+                    'https://islamweb.net/ar/library/content/122/3553/زلل',
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

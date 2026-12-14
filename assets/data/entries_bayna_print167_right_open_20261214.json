@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print167_20261214_001",
+      "arabic": "زُلَالٌ",
+      "meaning_ar": "مَاءٌ صَافٍ عَذْبٌ سَهْلُ الشُّرْبِ.",
+      "additional_meanings_ar": [
+        "وَيُوصَفُ بِهِ الصَّافِي مِنْ غَيْرِ الْمَاءِ، كَالذَّهَبِ وَالْفِضَّةِ.",
+        "وَفِي الِاسْتِعْمَالِ الْعِلْمِيِّ اسْمٌ لِطَائِفَةٍ مِنَ الْبُرُوتِينَاتِ الذَّائِبَةِ فِي الْمَاءِ."
+      ],
+      "grammar": [
+        "اسْمٌ وَصِفَةٌ عَلَى «فُعَالٍ» مِنْ «ز ل ل». يُقَالُ «مَاءٌ زُلَالٌ» وَ«هَذَا الزُّلَالُ»."
+      ],
+      "synonyms": [
+        "صَافٍ عَذْبٌ: فِي وَصْفِ الْمَاءِ.",
+        "نَقِيٌّ: فِي وَصْفِ الصَّافِي مِنْ غَيْرِ الْمَاءِ."
+      ],
+      "antonyms": [
+        "كَدِرٌ: فِي مُقَابَلَةِ الصَّفَاءِ.",
+        "مَالِحٌ: فِي مُقَابَلَةِ الْعُذُوبَةِ فِي وَصْفِ الْمَاءِ."
+      ],
+      "collocations": [
+        "مَاءٌ زُلَالٌ",
+        "ذَهَبٌ زُلَالٌ"
+      ],
+      "examples_ar": [
+        "اِشْرَبْ مِنْ هَذَا الْمَاءِ الزُّلَالِ.",
+        "هَذَا ذَهَبٌ زُلَالٌ.",
+        "يُوجَدُ الزُّلَالُ فِي مَصْلِ الدَّمِ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «الْمَاءِ» بَدَلٌ مِنِ اسْمِ الْإِشَارَةِ أَوْ عَطْفُ بَيَانٍ، وَ«الزُّلَالِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الذَّهَبِ «زُلَالٌ» نَعْتٌ مَرْفُوعٌ، وَفِي مِثَالِ الدَّمِ «الزُّلَالُ» نَائِبُ فَاعِلٍ. وَلَا يُحْمَلُ الِاسْمُ الْعِلْمِيُّ عَلَى مَعْنَى الْمَاءِ الْعَذْبِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "زُلَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زلل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page167_right_open_editorial"
+    }
+  ]
+}

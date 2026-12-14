@@ -1061,21 +1061,23 @@
       "meaning_ar": "هَزَّاتٌ تُحَرِّكُ أَجْزَاءً مِنَ الْأَرْضِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فَعَالِلَ» مِنْ «ز ل ز ل». الْمُفْرَدُ «زَلْزَالٌ». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ، فَيُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ بِـ«أَلْ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَالِلَ» مِنْ «ز ل ز ل». مُفْرَدُهُ «زِلْزَالٌ». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "هَزَّاتٌ أَرْضِيَّةٌ"
+        "هَزَّاتٌ أَرْضِيَّةٌ: فِي الِاسْتِعْمَالِ الْجِيُولُوجِيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "زَلَازِلُ قَوِيَّةٌ",
-        "حِزَامُ الزَّلَازِلِ"
+        "حِزَامُ الزَّلَازِلِ",
+        "مِنْطَقَةٌ مَعْرُوفَةٌ بِالزَّلَازِلِ",
+        "رَصْدُ الزَّلَازِلِ"
       ],
       "examples_ar": [
         "تَعَرَّضَتِ الْمَدِينَةُ لِزَلَازِلَ مُتَكَرِّرَةٍ.",
         "يَرْصُدُ الْعُلَمَاءُ الزَّلَازِلَ بِأَجْهِزَةٍ خَاصَّةٍ."
       ],
-      "usage_note_ar": "الزَّلْزَالُ هَزَّةٌ فِي الْأَرْضِ. وَقَدْ يَنْشَأُ عَنْ بَعْضِ الزَّلَازِلِ أَثَرٌ فِي الْبَحْرِ، لَكِنَّ «زَلَازِلُ» لَا تَعْنِي «أَمْوَاجًا».",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «زِلْزَالٍ» وَلَمْ يَضَعْ مِثَالًا هُنَا. فِي مِثَالِ الْمَدِينَةِ «زَلَازِلَ» مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ وَ«مُتَكَرِّرَةٍ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الرَّصْدِ «الزَّلَازِلَ» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَقَدْ تَكُونُ الْهَزَّةُ ضَعِيفَةً أَوْ شَدِيدَةً. وَ«الزُّلَازِلُ» بِضَمِّ الزَّايِ اسْمٌ لِلْمَاءِ الْعَذْبِ فِي الْوَسِيطِ، فَلَا يُخْلَطُ بِجَمْعِ الزِّلْزَالِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1113,7 +1115,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زلزل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "زَلَازِلُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "زِلْزَالٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 167,
+        "pdf_page": 171,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u04_031",
