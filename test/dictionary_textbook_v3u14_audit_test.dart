@@ -363,6 +363,12 @@ void main() {
         if (id == 'bayna_textbook_v3u14_043') {
           expect(card.examples, hasLength(4));
           expect(card.examples.where((example) => example.contains('ثَوَابُ')), hasLength(1));
+        } else if (id == 'editorial_verbs_home_20261025_043') {
+          expect(card.examples, hasLength(4));
+          expect(card.examples.any((example) => example.contains('مَسْكُوبٍ')), isTrue);
+          expect(card.examples.any((example) => example.contains('الشَّايِ')), isTrue);
+          expect(card.examples.any((example) => example.contains('الْحَلِيبَ')), isTrue);
+          expect(card.examples.any((example) => example.contains('الْمَكْسُورِ')), isTrue);
         } else {
           expect(card.examples, hasLength(2));
         }

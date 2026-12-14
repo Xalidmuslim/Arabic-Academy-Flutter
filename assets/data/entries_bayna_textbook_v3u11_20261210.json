@@ -1461,27 +1461,36 @@
       "arabic": "سَكَتَ",
       "meaning_ar": "كَفَّ عَنِ الْكَلَامِ أَوْ لَمْ يَتَكَلَّمْ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «س ك ت» عَلَى «فَعَلَ يَفْعُلُ». الْمَصْدَرُ «سُكُوتٌ» وَ«سَكْتٌ»، وَالْأَمْرُ «اُسْكُتْ»، وَاسْمُ الْفَاعِلِ «سَاكِتٌ». وَيُقَالُ «سَكَتَ عَنْ كَذَا» لِمَا لَمْ يَذْكُرْهُ."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ سَالِمٌ لَازِمٌ مِنْ «س ك ت»، عَلَى وَزْنِ «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَسْكُتُ»، وَالْمَصْدَرُ «سُكُوتٌ»، وَالْأَمْرُ «اُسْكُتْ»، وَاسْمُ الْفَاعِلِ «سَاكِتٌ». وَ«سَكَتَ عَنِ الشَّيْءِ» أَمْسَكَ عَنِ الْكَلَامِ فِيهِ."
       ],
       "examples_ar": [
+        "كَانَ الطُّلَّابُ يَتَحَدَّثُونَ، فَلَمَّا دَخَلَ الْمُدِيرُ سَكَتُوا.",
+        "وَلَمَّا سَكَتَ عَنْ مُوسَى الْغَضَبُ",
         "سَكَتَ الطُّلَّابُ عِنْدَ دُخُولِ الْمُعَلِّمِ."
       ],
-      "usage_note_ar": "«الطُّلَّابُ» فَاعِلٌ مَرْفُوعٌ، وَ«عِنْدَ» ظَرْفُ زَمَانٍ مُضَافٌ. وَ«سَكَتَ» لَازِمٌ، أَمَّا «أَسْكَتَ غَيْرَهُ» فَيَدُلُّ عَلَى جَعْلِهِ يَسْكُتُ.",
+      "usage_note_ar": "«الطُّلَّابُ» اسْمُ «كَانَ»، وَجُمْلَةُ «يَتَحَدَّثُونَ» خَبَرُهَا، وَوَاوُ «سَكَتُوا» فَاعِلٌ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «الْغَضَبُ» فَاعِلٌ مُؤَخَّرٌ، وَلَيْسَ مُوسَى فَاعِلًا؛ فَالْمَعْنَى زَوَالُ الْغَضَبِ عَنْهُ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الطُّلَّابُ» فَاعِلٌ، وَ«عِنْدَ» ظَرْفٌ مُضَافٌ إِلَى «دُخُولِ».",
       "collocations": [
         "سَكَتَ عَنِ الْجَوَابِ",
-        "سَكَتَ الْخَطِيبُ"
+        "سَكَتَ الْخَطِيبُ",
+        "سَكَتَ عَنِ الْكَلَامِ",
+        "سَكَتَ عَنِ الْأَمْرِ"
       ],
       "synonyms": [
-        "صَمَتَ",
-        "كَفَّ عَنِ الْكَلَامِ"
+        "صَمَتَ: فِي تَرْكِ الْكَلَامِ.",
+        "زَالَ وَهَدَأَ: فِي سِيَاقِ الْغَضَبِ."
       ],
       "antonyms": [
-        "تَكَلَّمَ",
-        "نَطَقَ"
+        "تَكَلَّمَ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "اِشْتَدَّ: مُقَابِلٌ سِيَاقِيٌّ إِذَا وَصَفْنَا الْغَضَبَ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صَمَتَ وَتَوَقَّفَ عَنِ الْكَلَامِ.",
+        "ذَهَبَ وَزَالَ؛ يُقَالُ مَجَازًا: «سَكَتَ الْغَضَبُ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1518,9 +1527,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سكت"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سكت",
+        "https://quran.com/7/154"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سَكَتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:154"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u11_030",
