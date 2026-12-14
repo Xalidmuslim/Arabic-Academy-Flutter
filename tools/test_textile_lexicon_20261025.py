@@ -105,7 +105,9 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 self.assertEqual(e["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيى",
+                    "https://ablibrary.net/book_content/b/3502/367?lang=ar",
                 ])
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (169, 173))
             elif e["id"] == "editorial_textiles_20261025_046":
                 self.assertEqual(e["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",

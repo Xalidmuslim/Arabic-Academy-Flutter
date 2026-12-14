@@ -1121,21 +1121,27 @@
     {
       "id": "editorial_textiles_20261025_039",
       "arabic": "زِيٌّ",
-      "meaning_ar": "نَوْعٌ مُحَدَّدٌ مِنَ اللِّبَاسِ يَرْتَدِيهِ أَهْلُ مِهْنَةٍ أَوْ جَمَاعَةٍ أَوْ مُنَاسَبَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَوْعٌ مُحَدَّدٌ مِنَ اللِّبَاسِ يَرْتَدِيهِ أَهْلُ مِهْنَةٍ أَوْ جَمَاعَةٍ أَوْ مُنَاسَبَةٍ.",
+      "additional_meanings_ar": [
+        "لِبَاسٌ لَهُ هَيْئَةٌ تُمَيِّزُ أَهْلَ بَلَدٍ أَوْ جَمَاعَةً أَوْ مُؤَسَّسَةً."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «أَزْيَاءٌ». وَيَأْتِي نَعْتُهُ مُذَكَّرًا فِي مِثْلِ «زِيٌّ مَدْرَسِيٌّ»."
+        "اسْمٌ مُذَكَّرٌ، جَمْعُهُ «أَزْيَاءٌ»، وَمِنْ أَلْفَاظِهِ «تَزَيَّا». ذَكَرَ «لِسَانُ الْعَرَبِ» أَنَّ ابْنَ جِنِّي يَرُدُّ اشْتِقَاقَهُ إِلَى «زَوَى»."
       ],
       "collocations": [
         "زِيٌّ مَدْرَسِيٌّ",
-        "زِيٌّ مُوَحَّدٌ"
+        "زِيٌّ مُوَحَّدٌ",
+        "زِيٌّ مِهْنِيٌّ",
+        "أَزْيَاءُ الْبِلَادِ"
       ],
       "examples_ar": [
-        "ارْتَدَى الطَّالِبُ الزِّيَّ الْمَدْرَسِيَّ."
+        "يَلْبَسُ الْجُنُودُ زِيًّا مُوَحَّدًا فِي كُلِّ الْجُيُوشِ.",
+        "اِرْتَدَى الطَّالِبُ زِيَّ الْمَدْرَسَةِ.",
+        "ارْتَدَى الطَّالِبُ الزِّيَّ الْمَدْرَسِيَّ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«الزِّيَّ» مَفْعُولٌ بِهِ، وَ«الْمَدْرَسِيَّ» نَعْتٌ مَنْصُوبٌ. وَ«زِيٌّ» يَدُلُّ عَلَى هَيْئَةٍ أَوْ نَوْعٍ مِنَ اللِّبَاسِ، لَا عَلَى قِطْعَةٍ وَاحِدَةٍ مِنْهُ بِالضَّرُورَةِ.",
+      "usage_note_ar": "يُؤْخَذُ مِنَ السِّيَاقِ أَنَّ «زِيًّا» لَيْسَ مُطْلَقَ الثَّوْبِ، بَلْ هُوَ لِبَاسٌ لَهُ هَيْئَةٌ مَعْرُوفَةٌ. «زِيًّا» مَفْعُولٌ بِهِ، وَ«مُوَحَّدًا» نَعْتُهُ. يُفَرَّقُ فِي الضَّبْطِ بَيْنَ «زِيٍّ» بِكَسْرِ الزَّايِ وَاسْمِ الْحَرْفِ «زَايٍ».",
       "synonyms": [
-        "لِبَاسٌ خَاصٌّ: إِذَا تَمَيَّزَتْ بِهِ جَمَاعَةٌ أَوْ مُنَاسَبَةٌ."
+        "لِبَاسٌ: لَفْظٌ أَعَمُّ، وَيَقْرُبُ مِنْ «زِيٍّ» إِذَا دَلَّ عَلَى هَيْئَةٍ مُعَيَّنَةٍ."
       ],
       "antonyms": [],
       "book_references": [
@@ -1155,10 +1161,40 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيى"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زيى",
+        "https://ablibrary.net/book_content/b/3502/367?lang=ar"
       ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "زِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "أَزْيَاءٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 169,
+        "pdf_page": 173,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_040",
