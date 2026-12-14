@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print176_20261214_001",
+      "arabic": "سَدَّ",
+      "meaning_ar": "أَغْلَقَ بَابًا أَوْ مَمَرًّا، أَوْ مَلَأَ فَجْوَةً وَرَدَمَهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «س د د»؛ أَصْلُ وَزْنِهِ «فَعَلَ». الْمُضَارِعُ «يَسُدُّ»، وَالْمَصْدَرُ «سَدٌّ»، وَالْأَمْرُ «سُدَّ» وَيَجُوزُ فَكُّ الْإِدْغَامِ فَيُقَالُ «اُسْدُدْ». اسْمُ الْفَاعِلِ «سَادٌّ»، وَاسْمُ الْمَفْعُولِ «مَسْدُودٌ». يَتَعَدَّى إِلَى مَفْعُولٍ، وَالْبَاءُ لِمَا يُسَدُّ بِهِ."
+      ],
+      "synonyms": [
+        "أَغْلَقَ: فِي الْبَابِ وَالْمَمَرِّ.",
+        "رَدَمَ: فِي الْفَجْوَةِ."
+      ],
+      "antonyms": [
+        "فَتَحَ: فِي مُقَابَلَةِ إِغْلَاقِ الْبَابِ أَوِ الْمَمَرِّ."
+      ],
+      "collocations": [
+        "سَدَّ الْبَابَ",
+        "سَدَّ الْفَجْوَةَ بِالتُّرَابِ"
+      ],
+      "examples_ar": [
+        "سَدَّ الْوَلَدُ الْبَابَ.",
+        "سَدَّ الْفَجْوَةَ بَيْنَ الْجِدَارَيْنِ بِالتُّرَابِ."
+      ],
+      "usage_note_ar": "«الْوَلَدُ» فَاعِلٌ وَ«الْبَابَ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ الثَّانِي «الْفَجْوَةَ» مَفْعُولٌ بِهِ، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ، وَ«الْجِدَارَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِلتَّثْنِيَةِ؛ وَالْبَاءُ فِي «بِالتُّرَابِ» لِبَيَانِ مَا اسْتُعْمِلَ فِي السَّدِّ. وَلَا يُخْلَطُ «يَسُدُّ» فِي الْإِغْلَاقِ بِـ«يَسِدُّ» فِي مَعْنَى الِاسْتِقَامَةِ الَّذِي ذَكَرَهُ الْوَسِيطُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 176,
+        "pdf_page": 180,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سَدَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 176,
+        "pdf_page": 180,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدد",
+        "https://islamweb.net/ar/library/content/122/3759/سدد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فجو"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page176_right_top_editorial"
+    }
+  ]
+}
