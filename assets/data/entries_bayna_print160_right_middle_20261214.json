@@ -1,0 +1,74 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print160_20261214_003",
+      "arabic": "رَكَعَ",
+      "meaning_ar": "اِنْحَنَى وَخَفَضَ رَأْسَهُ وَظَهْرَهُ.",
+      "additional_meanings_ar": [
+        "رَكَعَ الْمُصَلِّي: اِنْحَنَى بَعْدَ الْقِيَامِ لِلرُّكُوعِ فِي الصَّلَاةِ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ر ك ع»، عَلَى «فَعَلَ يَفْعَلُ»: رَكَعَ يَرْكَعُ رُكُوعًا. وَالْأَمْرُ «اِرْكَعْ»، وَاسْمُ الْفَاعِلِ «رَاكِعٌ»، وَمِنْ جَمْعِهِ «رُكَّعٌ». وَيَرِدُ مَعَ «اللَّامِ» بَيَانًا لِمَنْ يُخْلَصُ لَهُ الرُّكُوعُ."
+      ],
+      "synonyms": [
+        "اِنْحَنَى: فِي مَعْنَى الْحَرَكَةِ."
+      ],
+      "antonyms": [
+        "اِسْتَقَامَ أَوِ اعْتَدَلَ: فِي مُقَابَلَةِ الِانْحِنَاءِ."
+      ],
+      "collocations": [
+        "رَكَعَ الْمُصَلِّي",
+        "رَكَعَ لِلَّهِ",
+        "رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ"
+      ],
+      "examples_ar": [
+        "اِرْكَعْ لِلَّهِ وَالنَّاسُ نِيَامٌ.",
+        "وَإِذَا قِيلَ لَهُمُ ارْكَعُوا لَا يَرْكَعُونَ",
+        "رَكَعَ الْمُصَلِّي بَعْدَ الْقِرَاءَةِ."
+      ],
+      "usage_note_ar": "الرُّكُوعُ حَرَكَةٌ، وَالرَّكْعَةُ وَحْدَةٌ مِنَ الصَّلَاةِ تَشْتَمِلُ عَلَيْهَا. فِي الْمِثَالِ الْأَوَّلِ «اِرْكَعْ» أَمْرٌ فَاعِلُهُ مُسْتَتِرٌ، وَالْوَاوُ لِلْحَالِ، وَ«النَّاسُ نِيَامٌ» جُمْلَةٌ اسْمِيَّةٌ فِي مَحَلِّ نَصْبٍ حَالٌ. وَفِي الْآيَةِ «قِيلَ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«ارْكَعُوا» أَمْرٌ مَبْنِيٌّ عَلَى حَذْفِ النُّونِ، وَ«يَرْكَعُونَ» مَرْفُوعٌ بِثُبُوتِهَا. وَفِي الْمِثَالِ الْمُحَرَّرِ «الْمُصَلِّي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "رَكَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "77:48",
+        "printed_present": "يَرْكَعُ",
+        "printed_masdars": [
+          "رُكُوعًا"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 160,
+        "pdf_page": 164,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_quran_verse_checked",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura77-aya48.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page157_right_middle_editorial"
+    }
+  ]
+}
