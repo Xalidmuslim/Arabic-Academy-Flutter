@@ -232,7 +232,9 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
+                    "https://sina.birzeit.edu/qabas/lemma/202002387",
                 ])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 166)
             elif entry["id"] == "ind_adjective_character_20261025_053":
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["source_type"]),

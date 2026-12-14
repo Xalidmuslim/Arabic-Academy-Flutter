@@ -2635,20 +2635,24 @@
     {
       "id": "ind_adjective_context_20261025_093",
       "arabic": "زِرَاعِيٌّ",
-      "meaning_ar": "يَتَعَلَّقُ بِزِرَاعَةِ الْأَرْضِ وَرِعَايَةِ الْمَحَاصِيلِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَتَعَلَّقُ بِزِرَاعَةِ الْأَرْضِ وَرِعَايَةِ الْمَحَاصِيلِ.",
+      "additional_meanings_ar": [
+        "مَنْسُوبٌ إِلَى الزِّرَاعَةِ أَوْ مُتَعَلِّقٌ بِهَا."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ زِرَاعِيَّةٌ"
+        "صِفَةٌ مَنْسُوبَةٌ عَلَى «فِعَالِيٍّ» مِنْ «زِرَاعَةٍ»، وَجَذْرُهَا «ز ر ع». الْمُؤَنَّثُ «زِرَاعِيَّةٌ». تَحْذِفُ تَاءَ «زِرَاعَةٍ» عِنْدَ النِّسْبَةِ وَتُلْحِقُ يَاءَ النَّسَبِ."
       ],
       "collocations": [
         "نَشَاطٌ زِرَاعِيٌّ",
         "ثَرْوَةٌ زِرَاعِيَّةٌ",
-        "مَحَاصِيلُ زِرَاعِيَّةٌ"
+        "مَحَاصِيلُ زِرَاعِيَّةٌ",
+        "مُعَدَّاتٌ زِرَاعِيَّةٌ",
+        "مَوْسِمٌ زِرَاعِيٌّ"
       ],
       "examples_ar": [
-        "وَصَلَتْ مُعَدَّاتٌ زِرَاعِيَّةٌ إِلَى الْمَزْرَعَةِ."
+        "وَصَلَتْ مُعَدَّاتٌ زِرَاعِيَّةٌ إِلَى الْمَزْرَعَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْأَرَاضِي وَالْمُنْتَجَاتِ وَالْأَعْمَالِ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «زَرَعَ» وَلَمْ يُورِدْ مِثَالًا هُنَا. فِي الْمِثَالِ الْمُضَافِ «مُعَدَّاتٌ» فَاعِلٌ مَرْفُوعٌ وَ«زِرَاعِيَّةٌ» نَعْتٌ مَرْفُوعٌ أُنِّثَ وَأُفْرِدَ لِأَنَّ الْمَوْصُوفَ جَمْعُ غَيْرِ الْعَاقِلِ. ضُبِطَ بِالْكَسْرِ فِي الْمَطْبُوعِ وَفِي مَعْجَمِ قَبَسٍ؛ وَفِي مُدْخَلٍ مِنَ الْوَسِيطِ ضَبْطٌ بِالْفَتْحِ، وَيَرِدُ فِيهِ الْكَسْرُ فِي «الصَّرْفِ الزِّرَاعِيِّ». مُقَابَلَةُ «زِرَاعِيٍّ» بِـ«صِنَاعِيٍّ» تَصِحُّ فِي تَصْنِيفِ الْقِطَاعَاتِ، وَلَا تَجْعَلُ الصِّفَتَيْنِ ضِدَّيْنِ دَائِمًا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -2671,10 +2675,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
+        "https://sina.birzeit.edu/qabas/lemma/202002387"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "زِرَاعِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "زَرَعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_context_20261025_094",

@@ -51051,9 +51051,9 @@
     {
       "id": "l2u06_032",
       "arabic": "زَرَعَ",
-      "meaning_ar": "وَضَعَ الْبُذُورَ أَوِ النَّبَاتَ فِي الْأَرْضِ لِيَنْمُوَ.",
+      "meaning_ar": "وَضَعَ الْبُذُورَ أَوِ النَّبَاتَ فِي الْأَرْضِ لِيَنْمُوَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَزْرَعُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعَلُ» مِنْ «ز ر ع»: الْمَاضِي «زَرَعَ»، وَالْمُضَارِعُ «يَزْرَعُ»، وَالْمَصْدَرَانِ «زَرْعٌ» وَ«زِرَاعَةٌ». الْأَمْرُ «اِزْرَعْ»، وَاسْمُ الْفَاعِلِ «زَارِعٌ»، وَاسْمُ الْمَفْعُولِ «مَزْرُوعٌ». يَتَعَدَّى إِلَى مَا يُزْرَعُ أَوْ إِلَى الْأَرْضِ."
       ],
       "collocations": [
         "زَرَعَ الْقَمْحَ",
@@ -51061,16 +51061,26 @@
         "زَرَعَ الْبُذُورَ"
       ],
       "examples_ar": [
-        "زَرَعَ الْفَلَّاحُ الْقَمْحَ."
+        "قَالَ تَزْرَعُونَ سَبْعَ سِنِينَ دَأَبًا",
+        "ثُمَّ يُخْرِجُ بِهِ زَرْعًا مُخْتَلِفًا أَلْوَانُهُ",
+        "زَرَعَ الْفَلَّاحُ الْقَمْحَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بَذَرَ: عِنْدَ وَضْعِ الْحَبِّ فِي التُّرْبَةِ.",
+        "غَرَسَ: عِنْدَ وَضْعِ الشَّتْلَةِ فِي التُّرْبَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "بَذَرَ الْحَبَّ فِي الْأَرْضِ وَتَعَهَّدَهُ بِالسَّقْيِ وَغَيْرِهِ لِيَنْبُتَ.",
+        "يُقَالُ «زَرَعَ الْحَبَّ» إِذَا بَذَرَهُ، وَ«زَرَعَ الْأَرْضَ» إِذَا فَلَحَهَا لِلزِّرَاعَةِ. وَيُقَالُ لِوَضْعِ الشَّتَلَاتِ فِي التُّرْبَةِ فِي الِاسْتِعْمَالِ الْمُعَاصِرِ."
+      ],
+      "usage_note_ar": "فِي ١٢:٤٧ «تَزْرَعُونَ» مُضَارِعٌ مَرْفُوعٌ بِثُبُوتِ النُّونِ، وَ«سَبْعَ» ظَرْفُ زَمَانٍ مُضَافٌ إِلَى «سِنِينَ». فِي ٣٩:٢١ «زَرْعًا» مَفْعُولٌ بِهِ لِـ«يُخْرِجُ»، وَ«مُخْتَلِفًا» نَعْتٌ سَبَبِيٌّ، وَ«أَلْوَانُهُ» فَاعِلٌ لِاسْمِ الْفَاعِلِ «مُخْتَلِفًا». وَفِي مِثَالِ الْفَلَّاحِ «الْقَمْحَ» مَفْعُولٌ بِهِ. الْحَصَادُ مَرْحَلَةٌ لَاحِقَةٌ لِلزَّرْعِ لَا ضِدٌّ لَهُ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya47.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura39-aya21.html"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -51109,6 +51119,40 @@
           "printed_lesson_page": 385,
           "pdf_lesson_page": 179
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "زَرَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:47; 39:21",
+        "printed_present": "يَزْرَعُ",
+        "printed_verbal_nouns": [
+          "زَرْعٌ",
+          "زِرَاعَةٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 166,
+        "pdf_page": 170,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
