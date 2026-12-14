@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print172_20261214_013",
+      "arabic": "سَاوَرَ",
+      "meaning_ar": "هَجَمَ عَلَى غَيْرِهِ أَوِ انْتَابَهُ، بِحَسَبِ السِّيَاقِ.",
+      "additional_meanings_ar": [
+        "يُقَالُ «سَاوَرَتْهُ الشُّكُوكُ» أَيْ غَشِيَتْهُ وَعَرَضَتْ لَهُ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «س و ر»: الْمَاضِي «سَاوَرَ»، وَالْمُضَارِعُ «يُسَاوِرُ»، وَالْمَصْدَرُ «مُسَاوَرَةٌ»، وَالْأَمْرُ «سَاوِرْ»، وَاسْمُ الْفَاعِلِ «مُسَاوِرٌ». يَتَعَدَّى إِلَى مَنْ يَهْجُمُ عَلَيْهِ شَيْءٌ أَوْ يَنْتَابُهُ."
+      ],
+      "synonyms": [
+        "هَجَمَ عَلَى: فِي الْهُجُومِ.",
+        "انْتَابَ: فِي مِثْلِ الشُّكُوكِ وَالْمَخَاوِفِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "سَاوَرَهُ الشَّكُّ",
+        "سَاوَرَتْهُ مَخَاوِفُ"
+      ],
+      "examples_ar": [
+        "سَاوَرَتْهُ الشُّكُوكُ فِي أَهْدَافِ مُؤَلِّفِ الْكِتَابِ.",
+        "سَاوَرَتْهُ الْمَخَاوِفُ عِنْدَ تَأَخُّرِ الْمُسَافِرِ."
+      ],
+      "usage_note_ar": "هَاءُ «سَاوَرَتْهُ» مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«الشُّكُوكُ» فَاعِلٌ مُؤَخَّرٌ. الْفِعْلُ يَتَّصِفُ بِالتَّأْنِيثِ الْمُفْرَدِ هُنَا لِأَنَّ الْفَاعِلَ جَمْعُ غَيْرِ عَاقِلٍ. لَا يُخْلَطُ «سَاوَرَ» بِـ«سَاوَمَ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "left",
+        "print_segment": "left_last",
+        "printed_headword": "سَاوَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يُسَاوِرُ",
+        "printed_verbal_noun": "مُسَاوَرَةً"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 172,
+        "pdf_page": 176,
+        "print_column": "left",
+        "print_segment": "left_last",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سور"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page172_left_last_editorial"
+    }
+  ]
+}
