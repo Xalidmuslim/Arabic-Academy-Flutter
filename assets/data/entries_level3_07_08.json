@@ -2303,18 +2303,27 @@
       "arabic": "سُخْرِيَةٌ",
       "meaning_ar": "كَلَامٌ أَوْ فِعْلٌ يُقْصَدُ بِهِ الِاسْتِهْزَاءُ بِشَخْصٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِلْفِعْلِ «سَخِرَ» مِنْ «س خ ر»، وَضَبْطُهُ فِي الْمَطْبُوعِ «سُخْرِيَةٌ» بِغَيْرِ تَشْدِيدِ الْيَاءِ. وَأَثْبَتَ الْوَسِيطُ «سُخْرِيَّةٌ» أَيْضًا. يُقَالُ: «السُّخْرِيَةُ مِنْ فُلَانٍ»."
       ],
       "collocations": [
-        "السُّخْرِيَةُ مِنَ النَّاسِ"
+        "السُّخْرِيَةُ مِنَ النَّاسِ",
+        "السُّخْرِيَةُ مِنْ كَلَامِهِ"
       ],
       "examples_ar": [
+        "السُّخْرِيَةُ مِنَ النَّاسِ تُؤْذِيهِمْ.",
         "لَا تَسْخَرْ مِنَ الْآخَرِينَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "اِسْتِهْزَاءٌ",
+        "هُزْءٌ"
+      ],
+      "antonyms": [
+        "اِحْتِرَامٌ: فِي مُقَابَلَةِ الِانْتِقَاصِ مِنَ الشَّخْصِ."
+      ],
+      "usage_note_ar": "«السُّخْرِيَةُ» مُبْتَدَأٌ، وَ«مِنَ النَّاسِ» مُتَعَلِّقٌ بِالْمَصْدَرِ، وَ«تُؤْذِيهِمْ» جُمْلَةُ الْخَبَرِ. وَفِي «لَا تَسْخَرْ مِنَ الْآخَرِينَ» جَزَمَتْ «لَا» النَّاهِيَةُ الْفِعْلَ. لَا تُخْلَطُ «السُّخْرِيَةُ» بِـ«السُّخْرَةِ» فِي مَعْنَى الْعَمَلِ الْقَسْرِيِّ.",
+      "additional_meanings_ar": [
+        "هُزْءٌ وَاسْتِهْزَاءٌ بِشَخْصٍ أَوْ بِشَيْءٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2357,6 +2366,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سخر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "سُخْرِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَخِرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 175,
+        "pdf_page": 179,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
