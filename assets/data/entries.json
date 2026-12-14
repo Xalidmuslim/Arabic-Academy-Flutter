@@ -21664,17 +21664,22 @@
       "arabic": "سِلْعَةٌ",
       "meaning_ar": "شَيْءٌ يَعْرِضُهُ الْبَائِعُ لِلْبَيْعِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سِلَعٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فِعْلَةٍ»، مِنْ «س ل ع». جَمْعُ التَّكْسِيرِ «سِلَعٌ» عَلَى وَزْنِ «فِعَلٍ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بِضَاعَةٌ: فِي السِّيَاقِ التِّجَارِيِّ؛ وَقَدْ تَدُلُّ الْبِضَاعَةُ عَلَى مَجْمُوعِ مَا يُعْرَضُ لِلْبَيْعِ."
+      ],
       "antonyms": [],
       "collocations": [
-        "سِلْعَةٌ جَيِّدَةٌ"
+        "سِلْعَةٌ جَيِّدَةٌ",
+        "سِلْعَةٌ مَعْرُوضَةٌ",
+        "ثَمَنُ السِّلْعَةِ"
       ],
       "examples_ar": [
+        "كَانَتْ قُرَيْشٌ تَبِيعُ سِلَعَهَا فِي الصَّيْفِ فِي الشَّامِ، وَتَشْتَرِي سِلَعَهَا مِنَ الْيَمَنِ فِي الشِّتَاءِ.",
         "هَذِهِ سِلْعَةٌ مُفِيدَةٌ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الْمَطْبُوعِ «قُرَيْشٌ» اسْمُ «كَانَتْ»، وَجُمْلَةُ «تَبِيعُ» خَبَرُهَا، وَ«تَشْتَرِي» مَعْطُوفَةٌ عَلَيْهَا. وَ«سِلَعَ» مَفْعُولٌ بِهِ فِي الْمَوْضِعَيْنِ، وَهُوَ مُضَافٌ. وَفِي الْمِثَالِ الْآخَرِ «هَذِهِ» مُبْتَدَأٌ وَ«سِلْعَةٌ» خَبَرٌ وَ«مُفِيدَةٌ» نَعْتٌ. وَضَبْطُ الْمُفْرَدِ بِالسُّكُونِ: «سِلْعَةٌ»، وَضَبْطُ الْجَمْعِ بِالْفَتْحِ: «سِلَعٌ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
@@ -21697,7 +21702,36 @@
           "order_note": "curated text and independent glossary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلع"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سِلْعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u9_019",

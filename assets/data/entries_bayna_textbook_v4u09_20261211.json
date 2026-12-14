@@ -949,8 +949,7 @@
       "arabic": "سِلَعٌ",
       "meaning_ar": "بَضَائِعُ تُعْرَضُ لِلْبَيْعِ وَالشِّرَاءِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ فِعَلٍ؛ الْجَذْرُ س ل ع، وَمُفْرَدُهُ سِلْعَةٌ عَلَى وَزْنِ فِعْلَةٍ.",
-        "يُوصَفُ جَمْعُ غَيْرِ الْعَاقِلِ بِالْمُفْرَدِ الْمُؤَنَّثِ، نَحْوَ «سِلَعٌ مُسْتَوْرَدَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فِعَلٍ» مِنْ «س ل ع»، وَمُفْرَدُهُ «سِلْعَةٌ» عَلَى وَزْنِ «فِعْلَةٍ». وَيُوصَفُ بِالْمُفْرَدِ الْمُؤَنَّثِ: «سِلَعٌ مَحَلِّيَّةٌ»."
       ],
       "examples_ar": [
         "تُعْرَضُ فِي السُّوقِ سِلَعٌ مَحَلِّيَّةٌ.",
@@ -958,13 +957,14 @@
       ],
       "collocations": [
         "سِلَعٌ اسْتِهْلَاكِيَّةٌ",
-        "سِلَعٌ مُسْتَوْرَدَةٌ"
+        "سِلَعٌ مُسْتَوْرَدَةٌ",
+        "سِلَعٌ مَحَلِّيَّةٌ"
       ],
       "synonyms": [
         "بَضَائِعُ: فِي سِيَاقِ التِّجَارَةِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "الْخَدَمَاتُ تُقَابِلُ السِّلَعَ فِي التَّصْنِيفِ الِاقْتِصَادِيِّ، وَلَكِنَّهَا لَيْسَتْ ضِدًّا لُغَوِيًّا لَهَا. فِي الْمِثَالِ الْأَوَّلِ «سِلَعٌ» نَائِبُ فَاعِلٍ مَرْفُوعٌ وَ«مَحَلِّيَّةٌ» نَعْتُهُ. وَفِي الثَّانِي «سِلَعًا» مَفْعُولٌ بِهِ مَنْصُوبٌ.",
+      "usage_note_ar": "فِي الْأَوَّلِ «سِلَعٌ» نَائِبُ فَاعِلٍ مُؤَخَّرٌ، وَ«مَحَلِّيَّةٌ» نَعْتٌ مَرْفُوعٌ مُفْرَدٌ مُؤَنَّثٌ. وَفِي الثَّانِي «التَّاجِرُ» فَاعِلٌ وَ«سِلَعًا» مَفْعُولٌ بِهِ. وَ«سِلَعٌ» جَمْعٌ، وَلِلدَّلَالَةِ عَلَى وَاحِدَةٍ يُقَالُ «سِلْعَةٌ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1006,9 +1006,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سِلَعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سِلْعَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 181,
+        "pdf_page": 185,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u09_030",
