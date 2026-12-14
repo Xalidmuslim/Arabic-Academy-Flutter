@@ -295,6 +295,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفن",
+                        "https://quran.com/18/79",
                     ])
                 elif entry["id"] == "ind_noun_technology_20261026_006":
                     ref, = entry["book_references"]
