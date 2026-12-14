@@ -588,6 +588,16 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya59.html",
                     "https://samih-atef-elzein.com/BookDetails.aspx?Bookid=25&Counter=13&Edition=10&SubBook=191",
                 ])
+            elif entry["id"] == "ind_adjective_character_20261025_044":
+                self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (159, 163))
+                self.assertEqual(entry["sources"], [
+                    'https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقق',
+                    'https://www.arabicacademy.gov.eg/ar/محرك-البحث/%D8%A7%D9%84%D8%B1%D9%91%D9%8E%D9%82%D9%90%D9%8A%D9%82%D9%8F?exact_search=true',
+                    'https://www.islamweb.net/ar/library/content/122/3247/رقق',
+                    'https://dorar.net/h/3gyLfu1P/osoul',
+                    'https://sunnah.com/bukhari:6452',
+                    'https://sunnah.com/bukhari:3754',
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
