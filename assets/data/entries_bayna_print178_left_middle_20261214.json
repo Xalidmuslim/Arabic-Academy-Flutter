@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print178_20261214_017",
+      "arabic": "سِفْرٌ",
+      "meaning_ar": "كِتَابٌ، وَيُطْلَقُ وَلَا سِيَّمَا عَلَى الْكِتَابِ الْكَبِيرِ.",
+      "additional_meanings_ar": [
+        "جُزْءٌ مِنْ أَجْزَاءِ التَّوْرَاةِ فِي الِاسْتِعْمَالِ الْمُخَصَّصِ."
+      ],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» بِكَسْرِ السِّينِ وَسُكُونِ الْفَاءِ. جَمْعُ التَّكْسِيرِ «أَسْفَارٌ» عَلَى «أَفْعَالٍ»."
+      ],
+      "synonyms": [
+        "كِتَابٌ: وَهُوَ أَعَمُّ فِي الِاسْتِعْمَالِ.",
+        "مُجَلَّدٌ: إِذَا أُرِيدَ كِتَابٌ جُمِعَ فِي مُجَلَّدٍ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "سِفْرٌ كَبِيرٌ",
+        "أَسْفَارُ التَّوْرَاةِ"
+      ],
+      "examples_ar": [
+        "أَلَّفَ ابْنُ تَيْمِيَّةَ أَسْفَارًا كَثِيرَةً، جُمِعَتْ فِي الْفَتَاوَى الْكُبْرَى وَغَيْرِهَا.",
+        "مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا",
+        "قَرَأَ الْبَاحِثُ سِفْرًا فِي تَارِيخِ الْمَدِينَةِ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «ابْنُ» فَاعِلٌ، وَ«أَسْفَارًا» مَفْعُولٌ بِهِ، وَ«كَثِيرَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي الشَّاهِدِ «مَثَلُ» مُبْتَدَأٌ، وَ«كَمَثَلِ» خَبَرٌ، وَ«أَسْفَارًا» مَفْعُولٌ بِهِ لِـ«يَحْمِلُ». وَفِي مِثَالِ الْبَاحِثِ «الْبَاحِثُ» فَاعِلٌ وَ«سِفْرًا» مَفْعُولٌ بِهِ. الْجَمْعُ «أَسْفَارٌ» يَشْتَرِكُ فِيهِ «سَفَرٌ» وَ«سِفْرٌ»، وَيُعْرَفُ الْمَقْصُودُ بِالسِّيَاقِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 178,
+        "pdf_page": 182,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سِفْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "62:5"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 178,
+        "pdf_page": 182,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر",
+        "https://quran.com/62/5"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page178_left_middle_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left_middle",
+  "printed_page": 178,
+  "pdf_page": 182
+}
