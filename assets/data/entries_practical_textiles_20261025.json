@@ -677,26 +677,70 @@
     {
       "id": "editorial_textiles_20261025_024",
       "arabic": "رُقْعَةٌ",
-      "meaning_ar": "قِطْعَةٌ صَغِيرَةٌ مِنْ قُمَاشٍ تُوضَعُ فَوْقَ مَوْضِعٍ مُمَزَّقٍ لِإِصْلَاحِهِ.",
+      "meaning_ar": "قِطْعَةٌ صَغِيرَةٌ مِنْ قُمَاشٍ تُوضَعُ فَوْقَ مَوْضِعٍ مُمَزَّقٍ لِإِصْلَاحِهِ.",
       "additional_meanings_ar": [
+        "قِطْعَةٌ مِنْ جِلْدٍ أَوْ وَرَقٍ يُكْتَبُ عَلَيْهَا.",
+        "خَطُّ الرُّقْعَةِ: نَوْعٌ مِنَ الْخَطِّ الْعَرَبِيِّ الشَّائِعِ فِي الْكِتَابَةِ الْيَدَوِيَّةِ وَالرَّسَائِلِ.",
         "جُزْءٌ مَحْدُودٌ مِنْ أَرْضٍ أَوْ سَطْحٍ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ رُقَعٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ر ق ع». الْمُثَنَّى «رُقْعَتَانِ»، وَالْجَمْعُ الْمَطْبُوعُ «رِقَاعٌ»، وَفِي «الْوَسِيطِ» أَيْضًا «رُقَعٌ»."
       ],
       "collocations": [
-        "رُقْعَةٌ قُطْنِيَّةٌ"
+        "رُقْعَةٌ قُطْنِيَّةٌ",
+        "رَقَعَ الثَّوْبَ بِرُقْعَةٍ",
+        "خَطُّ الرُّقْعَةِ",
+        "رُقْعَةٌ مِنَ الْأَرْضِ"
       ],
       "examples_ar": [
-        "خَاطَتْ رُقْعَةً فَوْقَ الثَّقْبِ."
+        "كَانَ الْقُرْآنُ يُكْتَبُ عَلَى الرِّقَاعِ فِي عَهْدِ الرَّسُولِ ﷺ.",
+        "رَقَعْتُ الثَّوْبَ الْمُمَزَّقَ بِرُقْعَةٍ وَلَبِسْتُهُ.",
+        "خَطُّ الرُّقْعَةِ أَيْسَرُ وَأَسْرَعُ فِي الْكِتَابَةِ.",
+        "خَاطَتْ رُقْعَةً فَوْقَ الثَّقْبِ."
       ],
-      "usage_note_ar": "قَدْ تُطْلَقُ عَلَى مَسَاحَةٍ صَغِيرَةٍ مِنَ الْأَرْضِ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «الْقُرْآنُ» اسْمُ «كَانَ»، وَجُمْلَةُ «يُكْتَبُ» خَبَرُهَا. وَفِي الثَّانِي «الْمُمَزَّقَ» نَعْتٌ مَنْصُوبٌ لِـ«الثَّوْبَ». وَفِي الثَّالِثِ «الرُّقْعَةِ» مُضَافٌ إِلَيْهِ، وَ«أَيْسَرُ» خَبَرٌ وَ«أَسْرَعُ» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ الْخِيَاطَةِ «رُقْعَةً» مَفْعُولٌ بِهِ. وَتَعْنِي «رُقْعَةُ الْأَرْضِ» جُزْءًا مِنْهَا، لَا الْقِطْعَةَ الَّتِي تُرْقَعُ بِهَا ثِيَابٌ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقع",
+        "https://sunnah.com/tirmidhi:3954"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 159,
+        "pdf_page": 163,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "printed_headword": "رُقْعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "رِقَاعٌ"
+        ],
+        "printed_gloss_editorial_paraphrase": "قِطْعَةٌ مِنَ الْقُمَاشِ أَوِ الْجِلْدِ يُرْقَعُ بِهَا مَوْضِعٌ مُمَزَّقٌ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 159,
+        "pdf_page": 163,
+        "print_column": "right",
+        "print_segment": "right_open",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_pedagogical_example_with_historical_parallel_not_hadith_quote",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_025",
