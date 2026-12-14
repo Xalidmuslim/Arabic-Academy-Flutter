@@ -1023,28 +1023,33 @@
       "arabic": "سُلْطَانٌ",
       "meaning_ar": "سُلْطَةٌ وَقُدْرَةٌ عَلَى إِنْفَاذِ الْأَمْرِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلَانٍ» مِنْ «س ل ط». وَيُجْمَعُ لَقَبُ الْحَاكِمِ عَلَى «سَلَاطِينُ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلَانٍ» مِنْ «س ل ط». وَيُجْمَعُ لَقَبُ الْحَاكِمِ عَلَى «سَلَاطِينُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "examples_ar": [
+        "فَتَحَ السُّلْطَانُ مُحَمَّدٌ الْفَاتِحُ الْقُسْطَنْطِينِيَّةَ.",
         "عَرَفَ النَّاسُ حُدُودَ سُلْطَانِ الْحَاكِمِ."
       ],
-      "usage_note_ar": "«النَّاسُ» فَاعِلٌ، وَ«حُدُودَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«سُلْطَانِ» مُضَافٌ إِلَيْهِ. وَيُفَرَّقُ بَيْنَ «سُلْطَانِ الْحَاكِمِ» بِمَعْنَى سُلْطَتِهِ وَ«السُّلْطَانِ» لَقَبًا لَهُ، وَ«سُلْطَانٍ مُبِينٍ» بِمَعْنَى حُجَّةٍ ظَاهِرَةٍ.",
+      "usage_note_ar": "فِي الْمَطْبُوعِ «السُّلْطَانُ» فَاعِلٌ، وَ«مُحَمَّدٌ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«الْفَاتِحُ» نَعْتٌ، وَ«الْقُسْطَنْطِينِيَّةَ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ الْآخَرِ «النَّاسُ» فَاعِلٌ، وَ«حُدُودَ» مَفْعُولٌ بِهِ، وَ«سُلْطَانِ» مُضَافٌ إِلَيْهِ لِلدَّلَالَةِ عَلَى السُّلْطَةِ، لَا عَلَى شَخْصِ الْحَاكِمِ. وَقَدْ يُطْلَقُ عَلَى دَوْلَةِ السُّلْطَانِ اسْمُ «سَلْطَنَةٍ».",
       "collocations": [
         "سُلْطَانُ الْحَاكِمِ",
-        "سُلْطَانٌ مُبِينٌ"
+        "سُلْطَانٌ مُبِينٌ",
+        "السُّلْطَانُ مُحَمَّدٌ الْفَاتِحُ"
       ],
       "synonyms": [
-        "سُلْطَةٌ: فِي مَعْنَى النُّفُوذِ.",
-        "حَاكِمٌ: فِي مَعْنَى اللَّقَبِ.",
+        "حَاكِمٌ وَأَمِيرٌ: فِي مَعْنَى اللَّقَبِ، وَلَيْسَ كُلُّ حَاكِمٍ سُلْطَانًا.",
+        "سُلْطَةٌ: فِي مَعْنَى الْقُدْرَةِ عَلَى إِنْفَاذِ الْأَمْرِ.",
         "بُرْهَانٌ: فِي مَعْنَى الْحُجَّةِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "عَجْزٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْقُدْرَةِ عَلَى إِنْفَاذِ الْأَمْرِ."
+      ],
       "additional_meanings_ar": [
         "لَقَبُ حَاكِمٍ.",
         "حُجَّةٌ وَبُرْهَانٌ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1078,7 +1083,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سلط"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 180,
+        "pdf_page": 184,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "سُلْطَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 180,
+        "pdf_page": 184,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_030",
