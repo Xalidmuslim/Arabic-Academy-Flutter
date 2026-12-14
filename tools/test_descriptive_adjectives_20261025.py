@@ -598,6 +598,15 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     'https://sunnah.com/bukhari:6452',
                     'https://sunnah.com/bukhari:3754',
                 ])
+            elif entry["id"] == "ind_adjective_material_20261025_042":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (164, 168, "left"))
+                self.assertEqual(p["cross_reference"], "زَهَا")
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زهو",
+                    "https://www.arabdict.com/ar/عربي-عربي/زاه",
+                ])
             elif entry["id"] == "ind_adjective_context_20261025_079":
                 p = entry["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (164, 168, "right"))

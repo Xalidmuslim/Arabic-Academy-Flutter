@@ -1099,24 +1099,67 @@
     {
       "id": "ind_adjective_material_20261025_042",
       "arabic": "زَاهٍ",
-      "meaning_ar": "شَدِيدُ الْوُضُوحِ وَالْجَمَالِ فِي اللَّوْنِ أَوِ الْمَظْهَرِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَدِيدُ الْوُضُوحِ وَالْجَمَالِ فِي اللَّوْنِ أَوِ الْمَظْهَرِ.",
+      "additional_meanings_ar": [
+        "يُقَالُ «لَوْنٌ زَاهٍ» إِذَا كَانَ سَاطِعًا مُشْرِقًا، وَقَدْ يُوصَفُ بِهِ مَنِ اخْتَالَ وَأُعْجِبَ بِنَفْسِهِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ زَاهِيَةٌ"
+        "صِفَةٌ وَاسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «زَهَا يَزْهُو»، جَذْرُهُ «ز ه و»، وَالْمُؤَنَّثُ «زَاهِيَةٌ». وَهُوَ اسْمٌ مَنْقُوصٌ؛ فَيُقَالُ «لَوْنٌ زَاهٍ»، وَ«لَوْنًا زَاهِيًا»، وَ«اللَّوْنُ الزَّاهِي»."
       ],
       "collocations": [
-        "لَوْنٌ زَاهٍ"
+        "لَوْنٌ زَاهٍ",
+        "أَلْوَانٌ زَاهِيَةٌ"
       ],
       "examples_ar": [
-        "اخْتَارَ الرَّسَّامُ أَلْوَانًا زَاهِيَةً."
+        "هَذَا لَوْنٌ زَاهٍ.",
+        "رَسَمَتِ الطِّفْلَةُ بِلَوْنٍ زَاهٍ.",
+        "اخْتَارَ الرَّسَّامُ أَلْوَانًا زَاهِيَةً."
       ],
-      "usage_note_ar": "يَرِدُ لِلْأَلْوَانِ الْقَوِيَّةِ وَالْمَشَاهِدِ الْجَمِيلَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «زَهَا»، وَلَمْ يَذْكُرْ شَاهِدًا هُنَا. تُحْذَفُ يَاءُ «زَاهٍ» عِنْدَ التَّنْكِيرِ فِي الرَّفْعِ وَالْجَرِّ. فَهِيَ نَعْتٌ مَرْفُوعٌ فِي «لَوْنٌ زَاهٍ» وَنَعْتٌ مَجْرُورٌ فِي «بِلَوْنٍ زَاهٍ». وَفِي «أَلْوَانًا زَاهِيَةً» «زَاهِيَةً» نَعْتٌ مَنْصُوبٌ مُؤَنَّثٌ مُفْرَدٌ؛ لِأَنَّ مَوْصُوفَهُ جَمْعُ غَيْرِ عَاقِلٍ.",
+      "synonyms": [
+        "سَاطِعٌ، مُشْرِقٌ: فِي وَصْفِ اللَّوْنِ.",
+        "مُخْتَالٌ: فِي وَصْفِ مَنِ اعْتَزَّ بِنَفْسِهِ اعْتِزَازًا مُتَكَبِّرًا."
+      ],
+      "antonyms": [
+        "بَاهِتٌ: فِي وَصْفِ اللَّوْنِ.",
+        "مُتَوَاضِعٌ: فِي مُقَابَلَةِ الِاخْتِيَالِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زهو",
+        "https://www.arabdict.com/ar/عربي-عربي/زاه"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 164,
+        "pdf_page": 168,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "زَاهٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "زَهَا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 164,
+        "pdf_page": 168,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_material_20261025_043",
