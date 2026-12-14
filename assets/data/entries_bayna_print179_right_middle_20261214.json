@@ -1,0 +1,136 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print179_20261214_003",
+      "arabic": "سَقَرُ",
+      "meaning_ar": "اِسْمٌ مِنْ أَسْمَاءِ جَهَنَّمَ؛ وَرَدَ فِي الْقُرْآنِ لِلدَّلَالَةِ عَلَى نَارِ الْآخِرَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "عَلَمٌ مَمْنُوعٌ مِنَ الصَّرْفِ، فَيُرْفَعُ بِالضَّمَّةِ وَيُنْصَبُ وَيُجَرُّ بِالْفَتْحَةِ بِلَا تَنْوِينٍ. نَقَلَ لِسَانُ الْعَرَبِ خِلَافًا فِي أَصْلِهِ؛ فَمَنْ جَعَلَهُ عَرَبِيًّا عَلَّلَ مَنْعَهُ بِالْعَلَمِيَّةِ وَالتَّأْنِيثِ، وَمَنْ جَعَلَهُ أَعْجَمِيًّا عَلَّلَ ذَلِكَ بِالْعَلَمِيَّةِ وَالْعُجْمَةِ. لَا جَمْعَ لَهُ فِي هَذَا الْمَعْنَى."
+      ],
+      "synonyms": [
+        "جَهَنَّمُ: اسْمٌ لِلنَّارِ أَيْضًا فِي سِيَاقِ التَّفْسِيرِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَسُّ سَقَرَ",
+        "مِنْ سَقَرَ"
+      ],
+      "examples_ar": [
+        "صَلِّ يَا فَتَى، وَانْجُ مِنْ سَقَرَ.",
+        "ذُوقُوا مَسَّ سَقَرَ",
+        "وَرَدَ اسْمُ «سَقَرَ» فِي سُورَةِ الْمُدَّثِّرِ."
+      ],
+      "usage_note_ar": "تَظْهَرُ عَلَامَةٌ كَتَنْوِينِ الضَّمِّ فِي رَأْسِ الْمَدْخَلِ الْمَطْبُوعِ؛ أَمَّا فِي الشَّاهِدِ فَالِاسْمُ «سَقَرَ» بِفَتْحَةٍ مِنْ غَيْرِ تَنْوِينٍ. اعْتُمِدَ ضَبْطُ «سَقَرُ» فِي الْمَدْخَلِ التَّعْلِيمِيِّ خَارِجَ النَّقْلِ الْحَرْفِيِّ. وَفِي مِثَالِ الْمَطْبُوعِ «صَلِّ» وَ«انْجُ» أَمْرَانِ مَبْنِيَّانِ عَلَى حَذْفِ حَرْفِ الْعِلَّةِ، وَ«سَقَرَ» بَعْدَ «مِنْ» مَجْرُورٌ بِالْفَتْحَةِ. وَفِي الشَّاهِدِ «مَسَّ» مَفْعُولٌ بِهِ مُضَافٌ وَ«سَقَرَ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «اسْمُ» فَاعِلٌ مُضَافٌ، وَ«سَقَرَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَقَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "54:48",
+        "printed_headword_terminal_status": "source_apparent_tanween_normative_diptote_open"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://quran.com/54/48",
+        "https://ar.wikisource.org/wiki/لسان_العرب/سقح_-",
+        "https://quran.com/74/42"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page179_right_middle_editorial"
+    },
+    {
+      "id": "bayna_print179_20261214_005",
+      "arabic": "سَقْفٌ",
+      "meaning_ar": "أَعْلَى الْغُرْفَةِ أَوِ الْبِنَاءِ مِمَّا يُغَطِّيهِ مِنْ فَوْقٍ.",
+      "additional_meanings_ar": [
+        "الْحَدُّ الْأَقْصَى الَّذِي لَا يَتَجَاوَزُهُ الشَّيْءُ، مِثْلُ الْإِنْتَاجِ وَالْإِنْفَاقِ."
+      ],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «س ق ف». فِي الْمَطْبُوعِ «أَسْقُفٌ» عَلَى «أَفْعُلٍ» وَ«سُقُوفٌ» عَلَى «فُعُولٍ». وَتَرِدُ «سُقُفٌ» جَمْعًا أَيْضًا، كَمَا فِي قِرَاءَةِ حَفْصٍ لِآيَةِ الزُّخْرُفِ ٣٣؛ لَيْسَتْ شَاهِدًا مَطْبُوعًا فِي هَذَا الْمَدْخَلِ."
+      ],
+      "synonyms": [
+        "غِطَاءٌ عُلْوِيٌّ: فِي مَعْنَى سَقْفِ الْبِنَاءِ.",
+        "حَدٌّ أَقْصَى، حَدٌّ أَعْلَى: فِي حُدُودِ الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "أَرْضِيَّةٌ: فِي مُقَابَلَةِ سَقْفِ الْغُرْفَةِ.",
+        "حَدٌّ أَدْنَى: فِي مُقَابَلَةِ الْحَدِّ الْأَعْلَى."
+      ],
+      "collocations": [
+        "سَقْفُ الْغُرْفَةِ",
+        "سَقْفُ الْإِنْتَاجِ",
+        "أَسْقُفُ الْمَبَانِي"
+      ],
+      "examples_ar": [
+        "سَقْفُ الْغُرْفَةِ مُزَيَّنٌ بِمَصَابِيحِ الْإِضَاءَةِ.",
+        "حُدِّدَ سَقْفُ الْإِنْتَاجِ فِي الْمَصْنَعِ بِأَلْفِ وَحْدَةٍ يَوْمِيًّا.",
+        "اِرْتَفَعَ سَقْفُ الْإِنْفَاقِ فِي الْمَشْرُوعِ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الْغُرْفَةِ «سَقْفُ» مُبْتَدَأٌ مُضَافٌ، وَ«مُزَيَّنٌ» خَبَرٌ، وَ«مَصَابِيحِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِلْإِضَافَةِ، مَعَ أَنَّهَا عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ. وَفِي مِثَالِ الْمَصْنَعِ «حُدِّدَ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«سَقْفُ» نَائِبُ فَاعِلٍ مُضَافٌ، وَ«وَحْدَةٍ» مُضَافٌ إِلَيْهِ بَعْدَ «أَلْفِ». وَفِي الْمِثَالِ التَّعْلِيمِيِّ «سَقْفُ» فَاعِلٌ وَ«الْإِنْفَاقِ» مُضَافٌ إِلَيْهِ. السَّقْفُ فِي الْمَعْنَى الْمَجَازِيِّ حَدٌّ لَا غِطَاءٌ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَقْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 179,
+        "pdf_page": 183,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سقف",
+        "https://quran.com/43/33",
+        "https://digitallibrary.un.org/record/3890932"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page179_right_middle_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_middle",
+  "printed_page": 178,
+  "pdf_page": 182
+}
