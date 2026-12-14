@@ -769,9 +769,11 @@
       "arabic": "سَرِقَةٌ",
       "meaning_ar": "أَخْذُ مَالِ الْغَيْرِ خُفْيَةً بِغَيْرِ حَقٍّ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِـ«سَرَقَ يَسْرِقُ»، مِنْ «س ر ق»، عَلَى وَزْنِ «فَعِلَةٍ». وَيُجْمَعُ عَلَى «سَرِقَاتٍ» إِذَا أُرِيدَتْ حَوَادِثُ مُتَعَدِّدَةٌ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعِلَةٍ» مِنْ «س ر ق». وَإِذَا أُرِيدَتْ وَقَائِعُ مُتَعَدِّدَةٌ جُمِعَ عَلَى «سَرِقَاتٍ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "اِخْتِلَاسٌ: يُقَارِبُهُ فِي بَعْضِ سِيَاقَاتِ الْأَخْذِ خُفْيَةً."
+      ],
       "antonyms": [],
       "collocations": [
         "سَرِقَةُ الْمَالِ",
@@ -780,10 +782,12 @@
       "examples_ar": [
         "أَخْبَرَ الْمُعَلِّمُ الطُّلَّابَ عَنْ سَرِقَةٍ وَقَعَتْ فِي الْقِصَّةِ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«الطُّلَّابَ» مَفْعُولٌ بِهِ، وَ«سَرِقَةٍ» اسْمٌ مَجْرُورٌ بِـ«عَنْ». وَلَيْسَ كُلُّ فَقْدٍ لِلشَّيْءِ سَرِقَةً.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«الطُّلَّابَ» مَفْعُولٌ بِهِ، وَ«سَرِقَةٍ» اسْمٌ مَجْرُورٌ بِـ«عَنْ»، وَجُمْلَةُ «وَقَعَتْ فِي الْقِصَّةِ» نَعْتٌ لَهَا. وَلَيْسَ كُلُّ فَقْدٍ لِلشَّيْءِ سَرِقَةً.",
+      "additional_meanings_ar": [
+        "مَصْدَرُ «سَرَقَ»؛ وَهِيَ أَخْذُ مَالِ الْغَيْرِ خُفْيَةً بِغَيْرِ حَقٍّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -822,7 +826,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرق"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَرِقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَرَقَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u14_033",

@@ -171,6 +171,12 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رقع",
                     "https://sunnah.com/tirmidhi:3954",
                 ])
+            elif e["id"] == "editorial_textiles_20261025_034":
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (177, 181))
+                self.assertEqual(e["sources"], [
+                    "https://www.islamweb.net/ar/library/content/122/3814/?idfrom=&idto=&start=",
+                    "https://library.ksaa.gov.sa/links/epubs/muejam_sahih_allahn.pdf#page=163",
+                ])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)

@@ -933,23 +933,29 @@
       "arabic": "سَرَقَ",
       "meaning_ar": "أَخَذَ مَا يَمْلِكُهُ غَيْرُهُ بِغَيْرِ حَقٍّ خُفْيَةً.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ مِنْ «س ر ق». الْمُضَارِعُ «يَسْرِقُ»، وَالْمَصْدَرُ «سَرِقَةٌ»، وَالْأَمْرُ «اِسْرِقْ»، وَاسْمُ الْفَاعِلِ «سَارِقٌ»، وَاسْمُ الْمَفْعُولِ «مَسْرُوقٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ سَالِمٌ مُتَعَدٍّ إِلَى مَفْعُولٍ، عَلَى «فَعَلَ يَفْعِلُ». يُقَالُ: «سَرَقَ، يَسْرِقُ، سَرِقَةً، اِسْرِقْ»؛ وَاسْمُ الْفَاعِلِ «سَارِقٌ»، وَاسْمُ الْمَفْعُولِ «مَسْرُوقٌ»."
       ],
       "examples_ar": [
+        "سَرَقَ اللِّصُّ كَثِيرًا مِنْ أَمْوَالِ السُّكَّانِ فِي الْعِمَارَةِ.",
+        "يُبَايِعْنَكَ عَلَى أَنْ لَا يُشْرِكْنَ بِاللَّهِ شَيْئًا وَلَا يَسْرِقْنَ",
         "قُبِضَ عَلَى مَنْ سَرَقَ الْمَالَ."
       ],
-      "usage_note_ar": "«مَنْ» اِسْمٌ مَوْصُولٌ، وَ«سَرَقَ الْمَالَ» صِلَتُهُ، وَ«الْمَالَ» مَفْعُولٌ بِهِ. وَاسْتِعَارَةُ الشَّيْءِ تَقُومُ عَلَى الْإِذْنِ وَالرَّدِّ، وَهِيَ غَيْرُ السَّرِقَةِ.",
+      "usage_note_ar": "«اللِّصُّ» فَاعِلٌ وَ«كَثِيرًا» مَفْعُولٌ بِهِ، وَ«السُّكَّانِ» مُضَافٌ إِلَيْهِ. وَفِي الشَّاهِدِ الْأَفْعَالُ الثَّلَاثَةُ مَبْنِيَّةٌ عَلَى السُّكُونِ لِاتِّصَالِهَا بِنُونِ النِّسْوَةِ، وَ«يَسْرِقْنَ» مَعْطُوفٌ عَلَى «يُشْرِكْنَ». وَفِي الْمِثَالِ الْأَخِيرِ «مَنْ» مَوْصُولٌ مَجْرُورٌ، وَ«سَرَقَ الْمَالَ» صِلَتُهُ. الِاسْتِعَارَةُ بِإِذْنٍ وَالرَّدُّ لَيْسَا مِنَ السَّرِقَةِ.",
       "collocations": [
         "سَرَقَ الْمَالَ",
         "مَالٌ مَسْرُوقٌ"
       ],
       "synonyms": [
-        "اِخْتَلَسَ: فِي الْأَخْذِ خُفْيَةً."
+        "اِخْتَلَسَ: فِي الْأَخْذِ خُفْيَةً، وَقَدْ يَدُلُّ عَلَى سُرْعَةِ الْأَخْذِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَخَذَ الشَّيْءَ خُفْيَةً وَبِغَيْرِ حَقٍّ، دُونَ عِلْمِ صَاحِبِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -986,9 +992,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=22",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرق",
+        "https://quran.com/60/12"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَرَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "60:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 177,
+        "pdf_page": 181,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_032",
