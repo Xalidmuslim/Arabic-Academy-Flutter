@@ -1377,21 +1377,26 @@
       "id": "editorial_daily_society_20261025_042",
       "arabic": "سِعْرٌ",
       "meaning_ar": "مِقْدَارٌ مِنَ الْمَالِ يُطْلَبُ مُقَابِلَ سِلْعَةٍ أَوْ خِدْمَةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "قِيمَةٌ مَالِيَّةٌ يُطْلَبُ دَفْعُهَا مُقَابِلَ سِلْعَةٍ أَوْ خِدْمَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «س ع ر»، وَجَمْعُهُ «أَسْعَارٌ» عَلَى «أَفْعَالٍ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «س ع ر»، وَجَمْعُ التَّكْسِيرِ «أَسْعَارٌ» عَلَى «أَفْعَالٍ»."
       ],
       "collocations": [
         "سِعْرٌ مُنَاسِبٌ",
         "أَسْعَارُ الْوَقُودِ",
-        "سِعْرُ السِّلْعَةِ"
+        "سِعْرُ السِّلْعَةِ",
+        "سِعْرُ الذَّهَبِ"
       ],
       "examples_ar": [
+        "مَا سِعْرُ الذَّهَبِ فِي هَذَا الْبَلَدِ؟",
         "سَأَلَ عَنْ سِعْرِ الْكِتَابِ."
       ],
-      "usage_note_ar": "«سِعْرِ» فِي الْمِثَالِ مَجْرُورٌ بِـ«عَنْ» وَ«الْكِتَابِ» مُضَافٌ إِلَيْهِ. وَ«التَّكْلِفَةُ» مَا يُنْفَقُ عَلَى الشَّيْءِ، وَقَدْ تَخْتَلِفُ عَنْ سِعْرِ بَيْعِهِ.",
+      "usage_note_ar": "«مَا» اِسْتِفْهَامٌ، وَ«سِعْرُ» مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«الذَّهَبِ» مُضَافٌ إِلَيْهِ، وَ«الْبَلَدِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنِ اسْمِ الْإِشَارَةِ. وَفِي «سَأَلَ عَنْ سِعْرِ الْكِتَابِ» جُرَّ «سِعْرِ» بِـ«عَنْ». وَفِي «سَأَلَ الْمُشْتَرِي عَنِ السِّعْرِ» كُسِرَتِ النُّونُ فِي الْوَصْلِ لِالْتِقَاءِ السَّاكِنَيْنِ. التَّكْلِفَةُ مَا يُنْفَقُ، وَقَدْ تَخْتَلِفُ عَنْ سِعْرِ الْبَيْعِ.",
       "synonyms": [
-        "ثَمَنٌ: فِيمَا يُطْلَبُ مُقَابِلَ السِّلْعَةِ."
+        "ثَمَنٌ: فِي السِّلْعَةِ أَوْ مَا يُطْلَبُ مُقَابِلَهَا.",
+        "قِيمَةٌ: حِينَ يُرَادُ الْمَبْلَغُ الْمَالِيُّ."
       ],
       "antonyms": [],
       "book_references": [
@@ -1417,7 +1422,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعر"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 178,
+        "pdf_page": 182,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سِعْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 178,
+        "pdf_page": 182,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_043",

@@ -1,0 +1,65 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print178_20261214_006",
+      "arabic": "سُعَدَاءُ",
+      "meaning_ar": "جَمْعُ «سَعِيدٍ»؛ وَهُمْ مَنْ يَشْعُرُونَ بِالسَّعَادَةِ أَوْ يَعِيشُونَ فِيهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ»، وَمُفْرَدُهُ «سَعِيدٌ» عَلَى «فَعِيلٍ». لَا يُنَوَّنُ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+      ],
+      "synonyms": [
+        "فَرِحُونَ: فِي سِيَاقِ السُّرُورِ."
+      ],
+      "antonyms": [
+        "أَشْقِيَاءُ: فِي سِيَاقِ سَعَادَةِ الْعَيْشِ وَشَقَائِهِ."
+      ],
+      "collocations": [
+        "أُنَاسٌ سُعَدَاءُ"
+      ],
+      "examples_ar": [
+        "عَادَ الْأَطْفَالُ سُعَدَاءَ."
+      ],
+      "usage_note_ar": "«الْأَطْفَالُ» فَاعِلٌ مَرْفُوعٌ، وَ«سُعَدَاءَ» حَالٌ مَنْصُوبَةٌ بِلَا تَنْوِينٍ. وَلَا تَلْزَمُ مُرَادَفَةُ «فَرِحُونَ» فِي كُلِّ سِيَاقٍ؛ فَقَدْ يَكُونُ الْفَرَحُ وَقْتِيًّا، وَالسَّعَادَةُ أَطْوَلَ مُدَّةً.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 178,
+        "pdf_page": 182,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سُعَدَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَعِيدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 178,
+        "pdf_page": 182,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-14",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page178_right_middle_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_middle",
+  "printed_page": 178,
+  "pdf_page": 182
+}
