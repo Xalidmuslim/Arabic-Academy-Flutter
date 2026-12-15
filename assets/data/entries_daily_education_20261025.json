@@ -1264,23 +1264,65 @@
       "id": "editorial_daily_education_20261025_044",
       "arabic": "فَهْمٌ",
       "meaning_ar": "إِدْرَاكُ مَعْنَى الْكَلَامِ أَوِ الْمَعْلُومَةِ وَالْقُدْرَةُ عَلَى تَفْسِيرِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِدْرَاكُ الْمَعْنَى أَوِ الْمَقْصُودِ، وَقَدْ يُوصَفُ الْفَهْمُ بِالصَّوَابِ أَوِ الْخَطَأِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «فَهِمَ يَفْهَمُ». يُضَافُ إِلَى مَا يُفْهَمُ: «فَهْمُ النَّصِّ»."
       ],
       "collocations": [
-        "فَهْمُ النَّصِّ"
+        "فَهْمُ النَّصِّ",
+        "اخْتِبَارُ الْفَهْمِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ فَهْمُ النَّصِّ إِلَى تَرْكِيزٍ."
+        "فِي الْكِتَابِ أَسْئِلَةٌ لِاخْتِبَارِ الْفَهْمِ.",
+        "لَمْ أَسْتَطِعْ فَهْمَ مَا تَعْنِي.",
+        "هَذَا فَهْمٌ خَاطِئٌ لِكَلَامِي.",
+        "يَحْتَاجُ فَهْمُ النَّصِّ إِلَى تَرْكِيزٍ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ سَطْحِيًّا أَوْ عَمِيقًا بِحَسَبِ الْإِدْرَاكِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«أَسْئِلَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«فَهْمَ» مَفْعُولٌ بِهِ لِـ«أَسْتَطِعْ». وَفِي الْمِثَالِ الثَّالِثِ «فَهْمٌ» خَبَرٌ وَ«خَاطِئٌ» نَعْتٌ. وَلَا يَسْتَلْزِمُ حِفْظُ اللَّفْظِ فَهْمَ الْمَعْنَى.",
+      "synonyms": [
+        "إِدْرَاكُ الْمَعْنَى",
+        "اسْتِيعَابٌ: فِي سِيَاقِ الْمَعْنَى."
+      ],
+      "antonyms": [
+        "عَدَمُ الْفَهْمِ: مُقَابَلَةٌ دَلَالِيَّةٌ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فهم"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 261,
+        "pdf_page": 266,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَهْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 261,
+        "pdf_page": 266,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_045",
