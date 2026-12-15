@@ -1723,24 +1723,30 @@
       "id": "bayna_textbook_v1u14_037",
       "arabic": "طَافَ",
       "meaning_ar": "دَارَ حَوْلَ شَيْءٍ؛ وَمِنْ ذَلِكَ الدَّوَرَانُ حَوْلَ الْكَعْبَةِ فِي الطَّوَافِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "دَارَ بِشَيْءٍ أَوْ حَوْلَهُ.",
+        "وَيُقَالُ «طَافَ عَلَى الشَّيْءِ» إِذَا أَحَاطَ بِهِ أَوْ نَزَلَ بِهِ فِي سِيَاقٍ يَدُلُّ عَلَى ذَلِكَ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «ط و ف»: طَافَ، يَطُوفُ، طَوْفٌ وَطَوَافٌ، طُفْ. اِسْمُ الْفَاعِلِ «طَائِفٌ».",
-        "لَازِمٌ فِي هَذَا الْمَعْنَى؛ يُقَالُ «طَافَ بِالْكَعْبَةِ» وَ«طَافَ حَوْلَ الْكَعْبَةِ»."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «ط و ف»: «طَافَ، يَطُوفُ، طَوَافًا، طُفْ». وَاسْمُ الْفَاعِلِ «طَائِفٌ». وَيُسْتَعْمَلُ مَعَ الْبَاءِ أَوْ «حَوْلَ»، وَمَعَ «عَلَى» حَسَبَ الدَّلَالَةِ."
       ],
       "synonyms": [
-        "دَارَ حَوْلَهُ"
+        "دَارَ حَوْلَ: فِي الْحَرَكَةِ.",
+        "أَحَاطَ بِـ: فِي الْمَعْنَى الثَّانِي."
       ],
       "antonyms": [],
       "collocations": [
         "طَافَ بِالْكَعْبَةِ",
-        "طَافَ حَوْلَ الْكَعْبَةِ"
+        "طَافَ حَوْلَ الْكَعْبَةِ",
+        "طَافَ حَوْلَ الْمَبْنَى"
       ],
       "examples_ar": [
+        "طَافَ الْحُجَّاجُ حَوْلَ الْكَعْبَةِ.",
+        "فَطَافَ عَلَيْهَا طَائِفٌ مِنْ رَبِّكَ وَهُمْ نَائِمُونَ",
         "طَافَ الْمُعْتَمِرُ بِالْكَعْبَةِ.",
         "طَافَ الزَّائِرُ حَوْلَ الْمَبْنَى."
       ],
-      "usage_note_ar": "تَظْهَرُ وَاوُ الْجَذْرِ فِي «يَطُوفُ»، وَتُحْذَفُ فِي «طُفْتُ» وَ«طُفْ». وَ«طَوَافٌ» مَصْدَرٌ لَا فِعْلٌ.",
+      "usage_note_ar": "«الْحُجَّاجُ» فَاعِلٌ وَ«حَوْلَ» ظَرْفٌ مُضَافٌ. وَفِي الْآيَةِ «طَائِفٌ» فَاعِلٌ مُؤَخَّرٌ، وَجُمْلَةُ «وَهُمْ نَائِمُونَ» فِي مَحَلِّ نَصْبٍ حَالًا. وَفِي «بِالْكَعْبَةِ» الْبَاءُ حَرْفُ جَرٍّ، وَفِي «حَوْلَ الْمَبْنَى» الْمَبْنَى مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1777,9 +1783,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=158",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوف",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura68-aya19.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 213,
+        "pdf_page": 217,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَافَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "68:19"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 213,
+        "pdf_page": 217,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u14_038",

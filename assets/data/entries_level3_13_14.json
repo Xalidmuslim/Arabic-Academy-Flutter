@@ -240,18 +240,29 @@
       "arabic": "طَاعَةٌ",
       "meaning_ar": "الْعَمَلُ بِأَمْرِ شَخْصٍ فِيمَا يَجُوزُ وَيَصْلُحُ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ط و ع»، يَرِدُ مَصْدَرًا لِـ«طَاعَ» وَاسْمَ مَصْدَرٍ لِـ«أَطَاعَ». وَيَرِدُ جَمْعُ «طَاعَاتٌ» فِي سِيَاقِ أَفْعَالِ الطَّاعَةِ."
       ],
       "collocations": [
-        "طَاعَةُ الْوَالِدَيْنِ"
+        "طَاعَةُ الْوَالِدَيْنِ",
+        "طَاعَةٌ فِي الْمَعْرُوفِ"
       ],
       "examples_ar": [
-        "تَكُونُ الطَّاعَةُ فِي الْمَعْرُوفِ."
+        "طَاعَةُ الْوَالِدَيْنِ مِنْ طَاعَةِ اللَّهِ.",
+        "قُلْ لَا تُقْسِمُوا طَاعَةٌ مَعْرُوفَةٌ",
+        "تَكُونُ الطَّاعَةُ فِي الْمَعْرُوفِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "اِمْتِثَالٌ",
+        "اِنْقِيَادٌ"
+      ],
+      "antonyms": [
+        "مَعْصِيَةٌ",
+        "عِصْيَانٌ"
+      ],
+      "usage_note_ar": "«طَاعَةُ الْوَالِدَيْنِ» مُبْتَدَأٌ مُضَافٌ. وَفِي الْآيَةِ «تُقْسِمُوا» مَجْزُومٌ بِحَذْفِ النُّونِ، وَ«مَعْرُوفَةٌ» تَابِعَةٌ لِـ«طَاعَةٌ» فِي الرَّفْعِ. وَفِي «تَكُونُ الطَّاعَةُ فِي الْمَعْرُوفِ» «الطَّاعَةُ» اسْمُ «تَكُونُ».",
+      "additional_meanings_ar": [
+        "اِنْقِيَادٌ وَامْتِثَالٌ لِأَمْرٍ أَوْ نَهْيٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -275,7 +286,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya53.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 213,
+        "pdf_page": 217,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَاعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:53"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 213,
+        "pdf_page": 217,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u13_005",
