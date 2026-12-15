@@ -1863,24 +1863,62 @@
     {
       "id": "ind_noun_commerce_20261026_071",
       "arabic": "ضَمَانٌ",
-      "meaning_ar": "تَعَهُّدٌ بِإِصْلَاحِ عَيْبٍ أَوْ تَحَمُّلِ مَسْؤُولِيَّةٍ وَفْقَ شُرُوطٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَعَهُّدٌ بِإِصْلَاحِ عَيْبٍ أَوْ تَحَمُّلِ مَسْؤُولِيَّةٍ وَفْقَ شُرُوطٍ.",
+      "additional_meanings_ar": [
+        "تَحَمُّلُ مَسْؤُولِيَّةٍ أَوِ الْتِزَامُ أَدَاءِ شَيْءٍ؛ مَصْدَرُ «ضَمِنَ».",
+        "وَيُقَالُ فِي الْبَيْعِ لِلتَّعَهُّدِ بِالْإِصْلَاحِ أَوِ التَّعْوِيضِ وَفْقَ شُرُوطٍ مَعْلُومَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ضَمَانَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ض م ن» لِـ«ضَمِنَ يَضْمَنُ». وَيُجْمَعُ «ضَمَانَاتٌ» إِذَا أُرِيدَتْ تَعَهُّدَاتٌ مُتَعَدِّدَةٌ."
       ],
       "collocations": [
-        "ضَمَانُ الْمُنْتَجِ"
+        "ضَمَانُ الْمُنْتَجِ",
+        "وَثِيقَةُ الضَّمَانِ",
+        "ضَمَانُ الثَّمَنِ",
+        "شُرُوطُ الضَّمَانِ"
       ],
       "examples_ar": [
-        "احْتَفَظَ الْعَمِيلُ بِوَثِيقَةِ الضَّمَانِ."
+        "احْتَفَظَ الْعَمِيلُ بِوَثِيقَةِ الضَّمَانِ."
       ],
-      "usage_note_ar": "لَهُ أَحْكَامٌ تَخْتَلِفُ بِحَسَبِ الْعَقْدِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي «يَشْمَلُ الْجِهَازُ ضَمَانًا لِسَنَةٍ» «ضَمَانًا» مَفْعُولٌ بِهِ، وَفِي «بِوَثِيقَةِ الضَّمَانِ» وَ«شُرُوطَ الضَّمَانِ» هُوَ مُضَافٌ إِلَيْهِ. وَمُدَّةُ الضَّمَانِ فِي الْمِثَالِ وَصْفٌ لِتَعَهُّدٍ بِعَيْنِهِ، لَا جُزْءٌ مِنْ مَعْنَى اللَّفْظِ.",
+      "synonyms": [
+        "كَفَالَةٌ: فِي مَعْنَى تَحَمُّلِ الْمَسْؤُولِيَّةِ.",
+        "تَعَهُّدٌ: فِي الْمَعْنَى الْعَامِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمن"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 210,
+        "pdf_page": 214,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَمَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَمِنَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 210,
+        "pdf_page": 214,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_commerce_20261026_072",

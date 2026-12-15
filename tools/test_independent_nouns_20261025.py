@@ -1043,6 +1043,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         source = entry["source_provenance"]
                         self.assertEqual((source["printed_page"], source["pdf_page"]), (209, 213))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرب"])
+                    elif entry["id"] in {"ind_noun_commerce_20261026_071", "ind_noun_education_20261025_124"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"]), (210, 214))
+                        root = "ضمن" if entry["id"] == "ind_noun_commerce_20261026_071" else "ضمم"
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
