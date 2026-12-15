@@ -12463,24 +12463,30 @@
       "arabic": "فَعَلَ",
       "meaning_ar": "قَامَ بِعَمَلٍ أَوْ أَنْجَزَ شَيْئًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، جَذْرُهُ «ف ع ل»، وَوَزْنُ الْمَاضِي «فَعَلَ». الْمُضَارِعُ «يَفْعَلُ»، وَالْأَمْرُ «اِفْعَلْ»، وَالْمَصْدَرُ «فَعْلٌ»، وَاسْمُ الْفَاعِلِ «فَاعِلٌ»، وَاسْمُ الْمَفْعُولِ «مَفْعُولٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَقَدْ يُحْذَفُ إِذَا دَلَّ عَلَيْهِ السِّيَاقُ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْعَلُ»، وَالْمَصْدَرُ «فِعْلٌ»، وَالْأَمْرُ «افْعَلْ»، وَاسْمُ الْفَاعِلِ «فَاعِلٌ» وَاسْمُ الْمَفْعُولِ «مَفْعُولٌ»."
       ],
       "collocations": [
-        "فَعَلَ خَيْرًا"
+        "فَعَلَ خَيْرًا",
+        "فَعَلَ الْخَيْرَ"
       ],
       "examples_ar": [
+        "افْعَلْ مَا يَأْمُرُكَ اللَّهُ بِهِ.",
+        "لَمْ يَفْعَلُوا مَا طُلِبَ مِنْهُمْ.",
+        "قَالُوا مَنْ فَعَلَ هَذَا بِآلِهَتِنَا إِنَّهُ لَمِنَ الظَّالِمِينَ",
         "مَاذَا تَفْعَلُ بَعْدَ الصَّلَاةِ؟",
         "فَعَلَ الْمُتَطَوِّعُ خَيْرًا."
       ],
       "synonyms": [
-        "عَمِلَ: فِي مَعْنَى الْقِيَامِ بِعَمَلٍ.",
-        "قَامَ بِـ: فِي سِيَاقِ ذِكْرِ الْعَمَلِ."
+        "عَمِلَ",
+        "أَتَى بِـ"
       ],
       "antonyms": [
-        "تَرَكَ: فِي مُقَابَلَةِ الْقِيَامِ بِالْفِعْلِ الْمَذْكُورِ."
+        "تَرَكَ: فِي مُقَابَلَةِ فِعْلِ الشَّيْءِ."
       ],
-      "usage_note_ar": "«تَفْعَلُ» فِي السُّؤَالِ مُضَارِعٌ مَرْفُوعٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الصَّلَاةِ» مُضَافٌ إِلَيْهِ. وَ«خَيْرًا» فِي الْمِثَالِ الثَّانِي مَفْعُولٌ بِهِ. «فَعَلَ» فِعْلٌ، أَمَّا «فَعْلٌ» فَمَصْدَرٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ فِي الْمِثَالَيْنِ. وَ«يَفْعَلُوا» مَجْزُومٌ بِـ«لَمْ» بِحَذْفِ النُّونِ. وَفِي الشَّاهِدِ «مَنْ» لِلِاسْتِفْهَامِ وَ«هَذَا» مَفْعُولٌ بِهِ لِـ«فَعَلَ».",
+      "additional_meanings_ar": [
+        "عَمِلَ الشَّيْءَ وَأَتَى بِهِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -12531,8 +12537,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فعل"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فعل",
+        "https://quran.com/21/59"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَعَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "21:59"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_015",
@@ -16937,18 +16975,26 @@
       "arabic": "فِكْرَةٌ",
       "meaning_ar": "مَعْنًى يَخْطُرُ فِي الْعَقْلِ وَيُمْكِنُ أَنْ نَعْمَلَ بِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَفْكَارٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ف ك ر»، وَمِنْ جَمْعِهِ «فِكَرٌ»."
       ],
       "collocations": [
-        "فِكْرَةٌ طَيِّبَةٌ"
+        "فِكْرَةٌ طَيِّبَةٌ",
+        "فِكْرَةٌ جَدِيدَةٌ",
+        "عَرَضَ فِكْرَةً"
       ],
       "examples_ar": [
-        "هَذِهِ فِكْرَةٌ جَيِّدَةٌ."
+        "عَرَضَ الْكَاتِبُ فِكْرَةً جَدِيدَةً عَلَى زُمَلَائِهِ.",
+        "هَذِهِ فِكْرَةٌ جَيِّدَةٌ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "رَأْيٌ: فِي مَعْنَى النَّظَرِ.",
+        "اقْتِرَاحٌ: عِنْدَ عَرْضِ حَلٍّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكَاتِبُ» فَاعِلٌ، وَ«فِكْرَةً» مَفْعُولٌ بِهِ، وَ«جَدِيدَةً» نَعْتُهُ. وَ«فِكْرَةٌ» تَدُلُّ عَلَى مَعْنًى مُعَيَّنٍ، أَمَّا «فِكْرٌ» فَيَدُلُّ أَيْضًا عَلَى عَمَلِ الْعَقْلِ عُمُومًا.",
+      "additional_meanings_ar": [
+        "مَا يَخْطُرُ لِلْإِنْسَانِ أَوْ يَتَوَصَّلُ إِلَيْهِ مِنْ رَأْيٍ أَوِ اقْتِرَاحٍ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -16970,7 +17016,36 @@
           "order_note": "curated noun verb prayer terms order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فكر"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِكْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u6_004",
@@ -34309,22 +34384,32 @@
       "arabic": "فَقَدَ",
       "meaning_ar": "لَمْ يَعُدْ يَعْرِفُ مَكَانَ شَيْءٍ كَانَ عِنْدَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ف ق د»: فَقَدَ، يَفْقِدُ، فَقْدٌ، اِفْقِدْ؛ فَاقِدٌ، مَفْقُودٌ. يَتَعَدَّى إِلَى الْمَفْعُولِ بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْقِدُ»، وَالْمَصْدَرُ «فَقْدٌ» وَ«فِقْدَانٌ»، وَاسْمُ الْفَاعِلِ «فَاقِدٌ»، وَاسْمُ الْمَفْعُولِ «مَفْقُودٌ»."
       ],
       "collocations": [
-        "فَقَدَ الْحَقِيبَةَ"
+        "فَقَدَ الْحَقِيبَةَ",
+        "فَقَدَ مِحْفَظَتَهُ",
+        "فَقَدَ مَكَانَتَهُ"
       ],
       "examples_ar": [
+        "فَقَدَ كُلَّ مَا لَدَيْهِ مِنْ مَالٍ.",
+        "لَمْ يَفْقِدْ مَكَانَتَهُ رَغْمَ مَا ارْتَكَبَهُ مِنْ أَخْطَاءَ.",
+        "أَيْنَ فَقَدْتَ مِحْفَظَتَكَ؟",
+        "قَالُوا نَفْقِدُ صُوَاعَ الْمَلِكِ",
         "فَقَدْتُ حَقِيبَتِي."
       ],
       "synonyms": [
-        "أَضَاعَ: فِي مَعْنَى فَقْدِ شَيْءٍ كَانَ فِي حَوْزَتِهِ."
+        "خَسِرَ: فِي الْمَالِ.",
+        "أَضَاعَ: إِذَا دَلَّ السِّيَاقُ عَلَى التَّسَبُّبِ فِي الضَّيَاعِ."
       ],
       "antonyms": [
-        "وَجَدَ: مُقَابِلٌ سِيَاقِيٌّ فِي الْبَحْثِ عَنِ الشَّيْءِ الْمَفْقُودِ."
+        "وَجَدَ: فِي مُقَابَلَةِ الْفَقْدِ.",
+        "اسْتَرَدَّ: فِي عَوْدَةِ مَا فُقِدَ."
       ],
-      "usage_note_ar": "«فَقَدَ حَقِيبَتَهُ» يَعْنِي أَنَّهَا لَمْ تَعُدْ فِي حَوْزَتِهِ. أَمَّا «نَسِيَ حَقِيبَتَهُ» فَيَدُلُّ عَلَى النِّسْيَانِ، وَقَدْ يَعْرِفُ بَعْدَ ذَلِكَ أَيْنَ تَرَكَهَا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كُلَّ» وَ«مَكَانَتَهُ» وَ«مِحْفَظَتَكَ» مَفَاعِيلُ بِهَا فِي الْأَمْثِلَةِ. وَ«صُوَاعَ» مَفْعُولٌ بِهِ لِـ«نَفْقِدُ». وَ«فَقَدَ» لَا يَسْتَلْزِمُ أَنَّ الْفَاعِلَ تَسَبَّبَ فِي الضَّيَاعِ.",
+      "additional_meanings_ar": [
+        "لَمْ يَعُدْ يَمْلِكُ أَوْ يَجِدُ مَا كَانَ عِنْدَهُ."
+      ],
       "source_group": "book1_chapter13_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -34358,8 +34443,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=136",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقد",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=137"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=137",
+        "https://quran.com/12/72"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَقَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:72"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u13_018",
@@ -39349,20 +39466,30 @@
     {
       "id": "l1u16_002",
       "arabic": "فَقِيرٌ",
-      "meaning_ar": "شَخْصٌ لَا يَمْلِكُ مَا يَكْفِيهِ لِحَاجَاتِهِ الْأَسَاسِيَّةِ.",
+      "meaning_ar": "شَخْصٌ لَا يَمْلِكُ مَا يَكْفِيهِ لِحَاجَاتِهِ الْأَسَاسِيَّةِ.",
       "grammar": [
-        "صِفَةٌ؛ الْجَمْعُ فُقَرَاءُ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ف ق ر»، وَمُؤَنَّثُهَا «فَقِيرَةٌ» وَجَمْعُهَا «فُقَرَاءُ»."
       ],
       "collocations": [
-        "مُسَاعَدَةُ الْفَقِيرِ"
+        "مُسَاعَدَةُ الْفَقِيرِ",
+        "مُسَاعَدَةُ الْفُقَرَاءِ"
       ],
       "examples_ar": [
+        "عَلَى الْأَغْنِيَاءِ مُسَاعَدَةُ الْفُقَرَاءِ.",
+        "إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ",
         "نُسَاعِدُ الْفُقَرَاءَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "مُعْوِزٌ",
+        "مُحْتَاجٌ: فِي قِلَّةِ الْمَالِ."
+      ],
+      "antonyms": [
+        "غَنِيٌّ"
+      ],
+      "usage_note_ar": "«الْأَغْنِيَاءِ» مَجْرُورٌ بِـ«عَلَى»، وَ«مُسَاعَدَةُ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي الشَّاهِدِ «لِلْفُقَرَاءِ» جَارٌّ وَمَجْرُورٌ. وَاجْتِمَاعُ «الْفُقَرَاءِ» وَ«الْمَسَاكِينِ» فِي الْآيَةِ لَا يَسْتَلْزِمُ أَنَّهُمَا مُتَرَادِفَانِ فِي كُلِّ سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "قَلِيلُ الْمَالِ أَوْ مَنْ لَا يَجِدُ مَا يَكْفِيهِ."
+      ],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -39384,7 +39511,39 @@
           "order_note": "curated holiday and summer vacation glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقر",
+        "https://quran.com/9/60"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَقِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:60"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u16_003",

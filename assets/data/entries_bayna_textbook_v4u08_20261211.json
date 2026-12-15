@@ -1105,27 +1105,27 @@
       "arabic": "فَقِيهٌ",
       "meaning_ar": "عَالِمٌ بِالْفِقْهِ، يَعْرِفُ أَحْكَامَهُ وَيَفْهَمُ مَسَائِلَهُ.",
       "additional_meanings_ar": [
+        "عَالِمٌ بِالْفِقْهِ وَمُتَخَصِّصٌ فِي الْأَحْكَامِ الشَّرْعِيَّةِ.",
         "فِي الِاسْتِعْمَالِ اللُّغَوِيِّ الْأَعَمِّ: عَالِمٌ فَاهِمٌ بِمَا يُتَكَلَّمُ فِيهِ."
       ],
       "grammar": [
-        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ف ق ه»، وَتُسْتَعْمَلُ اسْمًا لِلْعَالِمِ بِالْفِقْهِ. الْمُؤَنَّثُ «فَقِيهَةٌ»، وَالْجَمْعُ «فُقَهَاءُ» عَلَى «فُعَلَاءَ»، وَجَمْعُ الْمُؤَنَّثِ «فَقِيهَاتٌ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ف ق ه»، وَجَمْعُهَا «فُقَهَاءُ»، وَالْمُؤَنَّثُ «فَقِيهَةٌ»."
       ],
       "collocations": [
         "فَقِيهٌ فِي الْمَذْهَبِ",
-        "فُقَهَاءُ الْبَلَدِ"
+        "فُقَهَاءُ الْبَلَدِ",
+        "فُقَهَاءُ الْمَذْهَبِ"
       ],
       "examples_ar": [
+        "شَرَحَ الْفُقَهَاءُ عُلُومَ الشَّرِيعَةِ شَرْحًا وَافِيًا.",
         "بَحَثَ فَقِيهٌ مَسْأَلَةً فِي الْمُعَامَلَاتِ.",
         "شَاوَرَ الطَّالِبُ فَقِيهَةً فِي الْمَسْأَلَةِ."
       ],
       "synonyms": [
-        "عَالِمٌ بِالْفِقْهِ: فِي الِاصْطِلَاحِ.",
-        "فَاهِمٌ: قَرِيبٌ فِي الِاسْتِعْمَالِ اللُّغَوِيِّ الْأَعَمِّ."
+        "عَالِمٌ بِالْفِقْهِ: شَرْحٌ مُقَيَّدٌ."
       ],
-      "antonyms": [
-        "جَاهِلٌ بِالْفِقْهِ: مُقَابِلٌ فِي مَعْرِفَةِ هَذَا الْعِلْمِ، لَا فِي الْعِلْمِ مُطْلَقًا."
-      ],
-      "usage_note_ar": "«فَقِيهٌ» فَاعِلٌ مَرْفُوعٌ، وَ«فَقِيهَةً» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَفِي الدَّرْسِ «فَقِيهٌ» مَعْطُوفٌ عَلَى «عَالِمٌ». وَكَلِمَةُ «فَقِيهٍ» تَدُلُّ هُنَا عَلَى الِاخْتِصَاصِ بِالْفِقْهِ، لَا عَلَى مَنْصِبِ الْقَضَاءِ أَوِ الْإِفْتَاءِ بِالضَّرُورَةِ.",
+      "antonyms": [],
+      "usage_note_ar": "«الْفُقَهَاءُ» فَاعِلٌ، وَ«عُلُومَ» مَفْعُولٌ بِهِ، وَ«شَرْحًا» مَفْعُولٌ مُطْلَقٌ. وَالْفَقِيهُ بَعْضُ أَهْلِ الْعِلْمِ، فَلَا يُطْلَقُ اسْمُهُ عَلَى كُلِّ مُتَخَصِّصٍ فِي عِلْمٍ آخَرَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1165,9 +1165,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَقِيهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u08_034",

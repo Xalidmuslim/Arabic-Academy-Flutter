@@ -675,20 +675,28 @@
     {
       "id": "l2u07_010",
       "arabic": "فِعْلٌ",
-      "meaning_ar": "كَلِمَةٌ تَدُلُّ عَلَى حُدُوثِ عَمَلٍ فِي زَمَنٍ مُعَيَّنٍ.",
+      "meaning_ar": "كَلِمَةٌ تَدُلُّ عَلَى حُدُوثِ عَمَلٍ فِي زَمَنٍ مُعَيَّنٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَفْعَالٌ"
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فِعْلٍ» مِنْ «ف ع ل»، وَمِنْ جَمْعِهِ «أَفْعَالٌ» وَ«فِعَالٌ». وَأَقْسَامُ الْفِعْلِ فِي النَّحْوِ مَاضٍ وَمُضَارِعٌ وَأَمْرٌ."
       ],
       "collocations": [
-        "فِعْلٌ مَاضٍ"
+        "فِعْلٌ مَاضٍ",
+        "فِعْلٌ حَسَنٌ"
       ],
       "examples_ar": [
+        "الْعِبْرَةُ بِالْأَفْعَالِ، لَا بِالْأَقْوَالِ.",
         "«كَتَبَ» فِعْلٌ مَاضٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "عَمَلٌ: فِي الْمَعْنَى غَيْرِ النَّحْوِيِّ."
+      ],
+      "antonyms": [
+        "قَوْلٌ: مُقَابَلَةٌ سِيَاقِيَّةٌ فِي مِثَالِ الْعِبْرَةِ."
+      ],
+      "usage_note_ar": "«الْعِبْرَةُ» مُبْتَدَأٌ، وَ«بِالْأَفْعَالِ» فِي مَوْضِعِ الْخَبَرِ. وَالْفِعْلُ فِي هَذَا الْمِثَالِ عَمَلٌ، لَا قِسْمٌ مِنْ أَقْسَامِ الْكَلِمَةِ.",
+      "additional_meanings_ar": [
+        "عَمَلٌ أَوْ حَدَثٌ؛ وَفِي النَّحْوِ كَلِمَةٌ تَدُلُّ عَلَى حَدَثٍ مُرْتَبِطٍ بِزَمَنٍ أَوْ طَلَبِ وُقُوعِهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -712,7 +720,36 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فعل"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِعْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u07_011",

@@ -1831,25 +1831,31 @@
       "id": "bayna_textbook_v2u01_045",
       "arabic": "فَكَّرَ",
       "meaning_ar": "أَعْمَلَ عَقْلَهُ فِي أَمْرٍ لِيَفْهَمَهُ أَوْ لِيَهْتَدِيَ إِلَى رَأْيٍ فِيهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَعْمَلَ عَقْلَهُ فِي أَمْرٍ لِيَصِلَ إِلَى نَتِيجَةٍ أَوْ حَلٍّ."
+      ],
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ» مِنْ «ف ك ر». الْمَاضِي فَكَّرَ، وَالْمُضَارِعُ يُفَكِّرُ، وَالْمَصْدَرُ تَفْكِيرٌ، وَالْأَمْرُ فَكِّرْ، وَاسْمُ الْفَاعِلِ مُفَكِّرٌ.",
-        "يَتَعَدَّى إِلَى مَوْضُوعِ التَّفْكِيرِ بِـ«فِي»، نَحْوَ «فَكَّرَ فِي الْمُشْكِلَةِ»."
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُفَكِّرُ»، وَالْمَصْدَرُ «تَفْكِيرٌ»، وَالْأَمْرُ «فَكِّرْ»، وَاسْمُ الْفَاعِلِ «مُفَكِّرٌ». وَيَرِدُ مَعَ «فِي»."
       ],
       "synonyms": [
-        "تَفَكَّرَ",
-        "تَأَمَّلَ: إِذَا أُرِيدَ النَّظَرُ الذِّهْنِيُّ."
+        "تَأَمَّلَ",
+        "تَدَبَّرَ: فِي سِيَاقِ النَّظَرِ بِتَأَنٍّ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "تَصَرَّفَ بِلَا تَفْكِيرٍ: مُقَابَلَةٌ فِي السِّيَاقِ."
+      ],
       "collocations": [
         "فَكَّرَ فِي الْمُشْكِلَةِ",
-        "فَكَّرَ قَبْلَ الْجَوَابِ"
+        "فَكَّرَ قَبْلَ الْجَوَابِ",
+        "فَكَّرَ فِي حَلٍّ"
       ],
       "examples_ar": [
+        "فَكِّرْ جَيِّدًا قَبْلَ أَنْ تَبْدَأَ بِعَمَلِ شَيْءٍ.",
+        "إِنَّهُ فَكَّرَ وَقَدَّرَ",
         "فَكَّرَ الطَّالِبُ فِي السُّؤَالِ قَبْلَ أَنْ يُجِيبَ.",
         "فَكِّرْ فِي خُطَّتِكَ قَبْلَ السَّفَرِ."
       ],
-      "usage_note_ar": "«فَكَّرَ فِي الْمَسْأَلَةِ» يَدُلُّ عَلَى عَمَلِ الذِّهْنِ، وَلَا يَقْتَضِي أَنَّهُ وَجَدَ الْحَلَّ.",
+      "usage_note_ar": "«جَيِّدًا» يُبَيِّنُ هَيْئَةَ التَّفْكِيرِ، وَ«قَبْلَ» ظَرْفٌ. وَجُمْلَةُ «فَكَّرَ» خَبَرُ «إِنَّ» فِي الْآيَةِ. وَالتَّفْكِيرُ لَا يَدُلُّ بِذَاتِهِ عَلَى صِحَّةِ النَّتِيجَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1887,9 +1893,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فكر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=41",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
+        "https://quran.com/74/18"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَكَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "74:18"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u01_047",

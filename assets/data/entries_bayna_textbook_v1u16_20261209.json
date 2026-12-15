@@ -1626,26 +1626,29 @@
       "id": "bayna_textbook_v1u16_037",
       "arabic": "فُقَرَاءُ",
       "meaning_ar": "أَشْخَاصٌ لَا يَجِدُونَ مَا يَكْفِي حَاجَاتِهِمُ الْأَسَاسِيَّةَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «فَقِيرٍ»، أَيْ مَنْ لَا يَجِدُونَ مَا يَكْفِيهِمْ. اُنْظُرْ: «فَقِيرٌ»."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعَلَاءَ» مِنْ «ف ق ر»، مُفْرَدُهُ «فَقِيرٌ». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ؛ وَيُجَرُّ بِالْكَسْرَةِ مَعَ «أَلْ»، نَحْوَ «لِلْفُقَرَاءِ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ» مِنْ «ف ق ر»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "synonyms": [
-        "مُحْتَاجُونَ: فِي الْحَاجَةِ إِلَى الْمَالِ.",
-        "مَسَاكِينُ: فِي الِاسْتِعْمَالِ الْعَامِّ، لَا فِي كُلِّ تَفْرِيقٍ فِقْهِيٍّ."
+        "مُعْوِزُونَ",
+        "مُحْتَاجُونَ: فِي الْحَاجَةِ الْمَالِيَّةِ."
       ],
       "antonyms": [
-        "أَغْنِيَاءُ"
+        "أَغْنِيَاءُ: فِي الْمَعْنَى الْمَالِيِّ."
       ],
       "collocations": [
         "مُسَاعَدَةُ الْفُقَرَاءِ",
         "فُقَرَاءُ الْحَيِّ"
       ],
       "examples_ar": [
+        "سَاعَدَ الْمُحْسِنُ الْفُقَرَاءَ.",
         "جَمَعَ الطُّلَّابُ مَلَابِسَ لِلْفُقَرَاءِ.",
         "تَعَاوَنَ أَهْلُ الْحَيِّ عَلَى مُسَاعَدَةِ الْفُقَرَاءِ."
       ],
-      "usage_note_ar": "الْمُفْرَدُ «فَقِيرٌ». وَقَدْ يُفَرَّقُ فِي بَعْضِ السِّيَاقَاتِ الْفِقْهِيَّةِ بَيْنَ «الْفُقَرَاءِ» وَ«الْمَسَاكِينِ»، فَلَا يَتَطَابَقُ اللَّفْظَانِ فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "«الْفُقَرَاءَ» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَيُجَرُّ بِالْكَسْرَةِ بَعْدَ «أَلْ»، مِثْلَ «لِلْفُقَرَاءِ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1686,7 +1689,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=212",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=230"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فُقَرَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "فَقِيرٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u16_040",

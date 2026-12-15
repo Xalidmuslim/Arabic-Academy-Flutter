@@ -3317,23 +3317,71 @@
       "id": "editorial_verbs_home_20261025_076",
       "arabic": "فَقَدَ",
       "meaning_ar": "غَابَ عَنْهُ شَيْءٌ كَانَ عِنْدَهُ أَوْ لَمْ يَعُدْ يَجِدُهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "لَمْ يَعُدْ يَمْلِكُ أَوْ يَجِدُ مَا كَانَ عِنْدَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَفْقِدُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْقِدُ»، وَالْمَصْدَرُ «فَقْدٌ» وَ«فِقْدَانٌ»، وَاسْمُ الْفَاعِلِ «فَاقِدٌ»، وَاسْمُ الْمَفْعُولِ «مَفْقُودٌ»."
       ],
       "collocations": [
-        "فَقَدَ مِفْتَاحَهُ"
+        "فَقَدَ مِفْتَاحَهُ",
+        "فَقَدَ مِحْفَظَتَهُ",
+        "فَقَدَ مَكَانَتَهُ"
       ],
       "examples_ar": [
-        "فَقَدَ الرَّجُلُ قَلَمَهُ فِي الْحَدِيقَةِ."
+        "فَقَدَ كُلَّ مَا لَدَيْهِ مِنْ مَالٍ.",
+        "لَمْ يَفْقِدْ مَكَانَتَهُ رَغْمَ مَا ارْتَكَبَهُ مِنْ أَخْطَاءَ.",
+        "أَيْنَ فَقَدْتَ مِحْفَظَتَكَ؟",
+        "قَالُوا نَفْقِدُ صُوَاعَ الْمَلِكِ",
+        "فَقَدَ الرَّجُلُ قَلَمَهُ فِي الْحَدِيقَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْأَشْيَاءِ وَالْأَشْخَاصِ وَالْمَعَانِي.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«كُلَّ» وَ«مَكَانَتَهُ» وَ«مِحْفَظَتَكَ» مَفَاعِيلُ بِهَا فِي الْأَمْثِلَةِ. وَ«صُوَاعَ» مَفْعُولٌ بِهِ لِـ«نَفْقِدُ». وَ«فَقَدَ» لَا يَسْتَلْزِمُ أَنَّ الْفَاعِلَ تَسَبَّبَ فِي الضَّيَاعِ.",
+      "synonyms": [
+        "خَسِرَ: فِي الْمَالِ.",
+        "أَضَاعَ: إِذَا دَلَّ السِّيَاقُ عَلَى التَّسَبُّبِ فِي الضَّيَاعِ."
+      ],
+      "antonyms": [
+        "وَجَدَ: فِي مُقَابَلَةِ الْفَقْدِ.",
+        "اسْتَرَدَّ: فِي عَوْدَةِ مَا فُقِدَ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقد",
+        "https://quran.com/12/72"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَقَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:72"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_077",

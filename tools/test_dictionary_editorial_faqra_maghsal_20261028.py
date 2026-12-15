@@ -22,23 +22,26 @@ class EditorialFaqraMaghsalTests(unittest.TestCase):
         e = entry_in("assets/data/entries_nouns_education_20261025.json",
                      "ind_noun_education_20261025_042")
         self.assertEqual(e["arabic"], "فِقْرَةٌ")
-        self.assertIn("الْجَمْعُ فِقَرَاتٌ", e["grammar"][0])
+        self.assertIn("فِقَرَاتٌ", e["grammar"][0])
+        self.assertIn("فِقْرَاتٌ", e["grammar"][0])
         self.assertIn("فِقْرَةٌ قَصِيرَةٌ", e["collocations"])
 
     def test_vertebra_has_anatomical_faqara_not_paragraph_lemma(self):
         e = entry_in("assets/data/entries_editorial_health_anatomy_20261027.json",
                      "editorial_health_anatomy_20261027_095")
         self.assertEqual(e["arabic"], "فَقَرَةٌ")
-        self.assertIn("الْجَمْعُ فَقَرَاتٌ", e["grammar"][0])
-        self.assertIn("فَقَرَةٌ قَطَنِيَّةٌ", e["collocations"])
+        self.assertIn("فَقَرَاتٌ", e["grammar"][0])
+        self.assertEqual(e["source_provenance"]["printed_headword"], "فَقْرَةٌ")
+        self.assertIn(unicodedata.normalize("NFC", "فَقَرَةٌ قَطَنِيَّةٌ"), e["collocations"])
 
     def test_two_distinct_lemmas_do_not_mix_meanings(self):
         merged = {e["arabic"]: e for e in load_corpus()["entries"]}
         self.assertNotIn("فَقْرَةٌ", merged)
         self.assertIn("فِقْرَةٌ", merged)
         self.assertIn("فَقَرَةٌ", merged)
-        self.assertNotIn("الْعَمُودِ الْفَقَرِيِّ", merged["فِقْرَةٌ"]["meaning_ar"])
-        self.assertIn("الْعَمُودِ الْفَقَرِيِّ", merged["فَقَرَةٌ"]["meaning_ar"])
+        vertebral = unicodedata.normalize("NFC", "الْعَمُودِ الْفَقَرِيِّ")
+        self.assertNotIn(vertebral, unicodedata.normalize("NFC", merged["فِقْرَةٌ"]["meaning_ar"]))
+        self.assertIn(vertebral, unicodedata.normalize("NFC", merged["فَقَرَةٌ"]["meaning_ar"]))
 
     def test_mighsala_washing_machine_is_not_a_sink_headword(self):
         e = entry_in("assets/data/entries_practical_home_20261025.json",

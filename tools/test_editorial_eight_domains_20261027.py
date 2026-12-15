@@ -96,6 +96,10 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
                 self.assertEqual(p["corrected_legacy_headword"], unicodedata.normalize("NFC", "غَضْرُوفٌ"))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/الغضروف",
                                                     "https://ziydia.com/book/503/page/5954"])
+            elif entry["id"] == "editorial_health_anatomy_20261027_095":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (259, 264, "right"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقر', 'https://wiki.dorar-aliraq.net/lisan-alarab/فقر'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

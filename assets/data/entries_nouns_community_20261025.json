@@ -983,26 +983,31 @@
     {
       "id": "ind_noun_community_20261026_037",
       "arabic": "فَقْرٌ",
-      "meaning_ar": "حَالَةٌ يَنْقُصُ فِيهَا مَا يَحْتَاجُ إِلَيْهِ الشَّخْصُ مِنْ مَالٍ وَمَوَارِدَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَالَةٌ يَنْقُصُ فِيهَا مَا يَحْتَاجُ إِلَيْهِ الشَّخْصُ مِنْ مَالٍ وَمَوَارِدَ.",
+      "additional_meanings_ar": [
+        "عَوَزٌ وَحَاجَةٌ نَاتِجَانِ عَنْ قِلَّةِ مَا يَكْفِي الْإِنْسَانَ."
+      ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ق ر»، وَيُسْتَعْمَلُ مُفْرَدًا لِلدَّلَالَةِ عَلَى الْحَالِ. وَمَنْ يُوصَفُ بِهِ «فَقِيرٌ»، وَجَمْعُهُ «فُقَرَاءُ»."
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فَعْلٍ» مِنْ «ف ق ر»، وَالصِّفَةُ «فَقِيرٌ»."
       ],
       "collocations": [
         "مُكَافَحَةُ الْفَقْرِ",
         "شِدَّةُ الْفَقْرِ",
-        "الْخُرُوجُ مِنَ الْفَقْرِ"
+        "الْخُرُوجُ مِنَ الْفَقْرِ",
+        "الِاسْتِعَاذَةُ مِنَ الْفَقْرِ"
       ],
       "examples_ar": [
+        "اسْتَعِيذُوا بِاللَّهِ مِنَ الْفَقْرِ.",
         "أَعَدَّتِ الْجَمْعِيَّةُ بَرْنَامَجًا لِمُكَافَحَةِ الْفَقْرِ.",
         "يَسْعَى الْمُجْتَمَعُ إِلَى الْحَدِّ مِنَ الْفَقْرِ."
       ],
-      "usage_note_ar": "«فَقْرٌ» اسْمٌ لِلْحَالِ، وَ«فُقَرَاءُ» جَمْعٌ لِلْأَشْخَاصِ الْمَوْصُوفِينَ بِهَا. وَلَا يَسْتَلْزِمُ وَصْفُ الشَّخْصِ بِالْفَقْرِ الْحُكْمَ عَلَى خُلُقِهِ.",
+      "usage_note_ar": "وَاوُ الْجَمَاعَةِ فَاعِلٌ فِي «اسْتَعِيذُوا»، وَ«مِنَ الْفَقْرِ» مَا يُسْتَعَاذُ مِنْهُ. وَاللَّفْظُ فِي الْمَطْبُوعِ «اسْتَعِيذُوا»، وَفِي رِوَايَةِ النَّسَائِيِّ «تَعَوَّذُوا»؛ فَلَا يُنْسَبُ نَصُّ الْمَطْبُوعِ إِلَيْهَا حَرْفِيًّا.",
       "synonyms": [
-        "عَوَزٌ: فِي شِدَّةِ الْحَاجَةِ إِلَى الْمَالِ أَوِ الْمَوَارِدِ."
+        "عَوَزٌ",
+        "حَاجَةٌ"
       ],
       "antonyms": [
-        "غِنًى: فِي مُقَابَلَةِ قِلَّةِ ذَاتِ الْيَدِ."
+        "غِنًى"
       ],
       "book_references": [
         {
@@ -1025,10 +1030,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقر",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غني"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غني",
+        "https://sunnah.com/nasai:5461"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_supplication_distinct_from_cited_hadith_wording",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَقْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_038",

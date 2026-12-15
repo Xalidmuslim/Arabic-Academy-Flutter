@@ -845,22 +845,25 @@
       "arabic": "فِقْهٌ",
       "meaning_ar": "الْعِلْمُ بِالْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ، مِثْلَ أَحْكَامِ الْعِبَادَاتِ وَالْمُعَامَلَاتِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «فَقِهَ يَفْقَهُ»، وَالْجَذْرُ «ف ق ه». وَيُسْتَعْمَلُ مُفْرَدًا اِسْمًا لِلْعِلْمِ. وَ«فَقِيهٌ» اسْمٌ لِمَنْ عُرِفَ بِالْفِقْهِ، وَجَمْعُهُ «فُقَهَاءُ»."
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فِعْلٍ» مِنْ «ف ق ه»، وَالنِّسْبَةُ «فِقْهِيٌّ»، وَالْمُتَخَصِّصُ فِيهِ «فَقِيهٌ»."
       ],
       "synonyms": [
-        "فَهْمٌ: فِي الْمَعْنَى اللُّغَوِيِّ، لَا اِسْمًا مَرَادِفًا لِلْعِلْمِ."
+        "فَهْمٌ: فِي الْمَعْنَى اللُّغَوِيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "عِلْمُ الْفِقْهِ",
-        "فِقْهُ الْعِبَادَاتِ"
+        "فِقْهُ الْعِبَادَاتِ",
+        "مَسْأَلَةٌ فِقْهِيَّةٌ"
       ],
       "examples_ar": [
+        "تَخَصَّصَ أَخِي فِي عِلْمِ الْفِقْهِ.",
         "يَدْرُسُ الطَّالِبُ فِقْهَ الْعِبَادَاتِ.",
         "يَبْحَثُ الْفِقْهُ فِي أَحْكَامِ الْمُعَامَلَاتِ أَيْضًا."
       ],
-      "usage_note_ar": "«الْفِقْهُ» فِي تَعْدَادِ الْعُلُومِ الْإِسْلَامِيَّةِ اسْمُ عِلْمٍ مُعَيَّنٍ، وَفِي اللُّغَةِ يَأْتِي بِمَعْنَى الْفَهْمِ. فَلَا تُسْتَبْدَلُ كَلِمَةُ «فَهْمٍ» بِـ«فِقْهٍ» فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "«أَخِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«عِلْمِ» مَجْرُورَةٌ بِـ«فِي»، وَ«الْفِقْهِ» مُضَافٌ إِلَيْهِ. وَالْفَهْمُ أَعَمُّ مِنَ الِاسْتِعْمَالِ الِاصْطِلَاحِيِّ.",
       "additional_meanings_ar": [
+        "الْفَهْمُ؛ وَ«الْفِقْهُ» فِي الِاصْطِلَاحِ عِلْمٌ بِالْأَحْكَامِ الشَّرْعِيَّةِ الْعَمَلِيَّةِ.",
         "الْفَهْمُ وَإِدْرَاكُ الْمَعْنَى فِي أَصْلِ الِاسْتِعْمَالِ."
       ],
       "book_reference": {
@@ -901,7 +904,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فقه",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=180"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِقْهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u07_041",

@@ -1326,24 +1326,67 @@
     {
       "id": "ind_adjective_character_20261025_043",
       "arabic": "فَظٌّ",
-      "meaning_ar": "خَشِنُ الْكَلَامِ وَالطَّبْعِ لَا يَلِينُ فِي مُعَامَلَةِ النَّاسِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "خَشِنُ الْكَلَامِ وَالطَّبْعِ لَا يَلِينُ فِي مُعَامَلَةِ النَّاسِ.",
+      "additional_meanings_ar": [
+        "قَاسٍ جَافٌّ فِي مُعَامَلَتِهِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ فَظَّةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ مِنْ «ف ظ ظ» عَلَى «فَعْلٍ» بَعْدَ الْإِدْغَامِ؛ الْمُؤَنَّثُ «فَظَّةٌ» وَمِنْ جَمْعِهَا «أَفْظَاظٌ»."
       ],
       "collocations": [
-        "شَخْصٌ فَظٌّ"
+        "شَخْصٌ فَظٌّ",
+        "فَظٌّ فِي كَلَامِهِ"
       ],
       "examples_ar": [
-        "نَفَرَ النَّاسُ مِنَ الْأُسْلُوبِ الْفَظِّ."
+        "لَا يَنْبَغِي أَنْ يَكُونَ الْمُرَبِّي فَظًّا.",
+        "وَلَوْ كُنْتَ فَظًّا غَلِيظَ الْقَلْبِ لَانْفَضُّوا مِنْ حَوْلِكَ",
+        "نَفَرَ النَّاسُ مِنَ الْأُسْلُوبِ الْفَظِّ."
       ],
-      "usage_note_ar": "يَرِدُ لِذَمِّ الْغِلْظَةِ فِي الْمُعَامَلَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُرَبِّي» اسْمُ «يَكُونُ»، وَ«فَظًّا» خَبَرُهَا، وَفِي الشَّاهِدِ «فَظًّا» خَبَرُ «كُنْتَ»، وَ«غَلِيظَ الْقَلْبِ» وَصْفٌ آخَرُ. وَالْفَظَاظَةُ تَتَّصِلُ بِجَفَاءِ الْمُعَامَلَةِ، لَا بِغِلَظِ الْأَجْسَامِ.",
+      "synonyms": [
+        "جَافٌّ",
+        "قَاسٍ"
+      ],
+      "antonyms": [
+        "لَيِّنٌ",
+        "رَفِيقٌ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فظظ",
+        "https://quran.com/3/159"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَظٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:159"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 259,
+        "pdf_page": 264,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_044",
