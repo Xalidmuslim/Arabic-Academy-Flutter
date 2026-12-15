@@ -939,22 +939,25 @@
       "arabic": "فِي أَمَانِ اللَّهِ",
       "meaning_ar": "عِبَارَةُ وَدَاعٍ يُدْعَى بِهَا لِلْمُخَاطَبِ أَنْ يَكُونَ فِي حِفْظِ اللَّهِ.",
       "grammar": [
-        "شِبْهُ جُمْلَةٍ؛ «فِي» حَرْفُ جَرٍّ، وَ«أَمَانِ» اِسْمٌ مَجْرُورٌ وَهُوَ مُضَافٌ، وَلَفْظُ الْجَلَالَةِ مُضَافٌ إِلَيْهِ."
+        "«فِي» حَرْفُ جَرٍّ؛ «أَمَانِ» مَجْرُورٌ وَهُوَ مُضَافٌ، وَلَفْظُ الْجَلَالَةِ مُضَافٌ إِلَيْهِ."
       ],
       "synonyms": [
-        "فِي حِفْظِ اللَّهِ: دُعَاءٌ قَرِيبٌ عِنْدَ الْوَدَاعِ.",
-        "مَعَ السَّلَامَةِ: تَحِيَّةٌ تُقَارِبُهَا فِي سِيَاقِ الْوَدَاعِ."
+        "مَعَ السَّلَامَةِ: فِي مَقَامِ الْوَدَاعِ."
       ],
       "antonyms": [],
       "collocations": [
-        "قَالَ عِنْدَ الْوَدَاعِ: فِي أَمَانِ اللَّهِ."
+        "قَالَ عِنْدَ الْوَدَاعِ: فِي أَمَانِ اللَّهِ.",
+        "سَافِرْ فِي أَمَانِ اللَّهِ"
       ],
       "examples_ar": [
+        "قَالَ الْأَبُ لِابْنِهِ عِنْدَ الْوَدَاعِ: فِي أَمَانِ اللَّهِ.",
         "وَدَّعَتِ الْأُمُّ ابْنَهَا وَقَالَتْ: فِي أَمَانِ اللَّهِ.",
         "قَالَ صَدِيقِي قَبْلَ السَّفَرِ: فِي أَمَانِ اللَّهِ."
       ],
-      "usage_note_ar": "تُقَالُ فِي خِتَامِ اللِّقَاءِ أَوْ قَبْلَ الرَّحِيلِ، وَلَيْسَتْ هُنَا تَحِيَّةَ ابْتِدَاءِ اللِّقَاءِ. وَ«فِي حِفْظِ اللَّهِ» أَقْرَبُ إِلَى مَعْنَى الدُّعَاءِ مِنْ مُطْلَقِ «مَعَ السَّلَامَةِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "التَّرْكِيبُ دُعَاءٌ فِي مَقَامِ الْوَدَاعِ. وَ«مَعَ السَّلَامَةِ» مُشَابِهٌ فِي مَقَامِهِ، لَا فِي كُلِّ دَلَالَةِ أَلْفَاظِهِ.",
+      "additional_meanings_ar": [
+        "دُعَاءٌ بِالْحِفْظِ وَالسَّلَامَةِ يُقَالُ عِنْدَ الْوَدَاعِ لِلْمُسَافِرِ وَغَيْرِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -994,7 +997,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=184",
         "https://library.ksaa.gov.sa/links/epubs/abhath_wadirasat_mae_maehad_allughawiaat_alearabiat_bijamieat_almalik_sueud1.pdf#page=43"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِي أَمَانِ اللَّهِ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u07_043",

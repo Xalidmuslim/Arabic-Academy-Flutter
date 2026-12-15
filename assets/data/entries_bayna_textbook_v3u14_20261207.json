@@ -977,23 +977,26 @@
       "id": "bayna_textbook_v3u14_057",
       "arabic": "فِيتَامِينَاتٌ",
       "meaning_ar": "مَوَادُّ عُضْوِيَّةٌ مُتَنَوِّعَةٌ يَحْتَاجُ إِلَيْهَا الْجِسْمُ بِكَمِّيَّاتٍ قَلِيلَةٍ لِيَنْمُوَ وَتَعْمَلَ أَعْضَاؤُهُ عَمَلًا سَلِيمًا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُرَكَّبَاتٌ عُضْوِيَّةٌ يَحْتَاجُ إِلَيْهَا الْجِسْمُ بِمَقَادِيرَ صَغِيرَةٍ لِيُؤَدِّيَ وَظَائِفَهُ."
+      ],
       "grammar": [
-        "جَمْعٌ بِالْأَلِفِ وَالتَّاءِ لِاسْمٍ مُعَرَّبٍ مُفْرَدُهُ «فِيتَامِينٌ». لَا يُنْسَبُ إِلَى جَذْرٍ عَرَبِيٍّ.",
-        "يُرْفَعُ بِالضَّمَّةِ، وَيُنْصَبُ وَيُجَرُّ بِالْكَسْرَةِ. وَيُوصَفُ فِي الْغَالِبِ بِالْمُفْرَدِ الْمُؤَنَّثِ: «فِيتَامِينَاتٌ مُتَنَوِّعَةٌ»."
+        "جَمْعُ «فِيتَامِينٍ» بِالْأَلِفِ وَالتَّاءِ. اللَّفْظُ مُعَرَّبٌ، فَلَا يُرَدُّ إِلَى وَزْنٍ عَرَبِيٍّ ثُلَاثِيٍّ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "فِيتَامِينَاتٌ ذَائِبَةٌ فِي الْمَاءِ",
         "نَقْصُ الْفِيتَامِينَاتِ",
-        "مَصَادِرُ الْفِيتَامِينَاتِ"
+        "مَصَادِرُ الْفِيتَامِينَاتِ",
+        "فِيتَامِينَاتُ الْغِذَاءِ"
       ],
       "examples_ar": [
+        "تَنَاوَلَ الْمَرِيضُ كَثِيرًا مِنَ الْفِيتَامِينَاتِ.",
         "تَحْتَوِي بَعْضُ الْفَوَاكِهِ عَلَى فِيتَامِينَاتٍ مُتَنَوِّعَةٍ.",
         "عَرَضَ الْمُعَلِّمُ صُوَرًا لِأَطْعِمَةٍ تَحْتَوِي عَلَى فِيتَامِينَاتٍ مُخْتَلِفَةٍ."
       ],
-      "usage_note_ar": "«الْمُغَذِّيَاتُ الدَّقِيقَةُ» تَشْمَلُ الْفِيتَامِينَاتِ وَالْمَعَادِنَ؛ فَهِيَ أَعَمُّ مِنَ الْفِيتَامِينَاتِ. وَتَسْمِيَةُ مَادَّةٍ «فِيتَامِينًا» لَا تَعْنِي أَنَّهَا مُكَمِّلٌ غِذَائِيٌّ.",
+      "usage_note_ar": "«كَثِيرًا» مَفْعُولٌ بِهِ، وَ«الْفِيتَامِينَاتِ» مَجْرُورٌ بِـ«مِنْ». وَالْأَخْذُ بِمِقْدَارٍ كَبِيرٍ وَارِدٌ فِي مِثَالِ الْكِتَابِ، لَا فِي صِيغَةِ نَصِيحَةٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1028,9 +1031,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=128",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فيتامين",
-        "https://www.who.int/ar/news-room/fact-sheets/detail/healthy-diet"
+        "https://www.who.int/ar/news-room/fact-sheets/detail/healthy-diet",
+        "https://www.who.int/ar/health-topics/micronutrients"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِيتَامِينَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u14_072",

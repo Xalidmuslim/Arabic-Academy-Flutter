@@ -2817,21 +2817,24 @@
     {
       "id": "editorial_agriculture_20261026_110",
       "arabic": "فُولٌ",
-      "meaning_ar": "نَبَاتٌ بُقُولِيٌّ تُؤْكَلُ بُذُورُهُ وَتُسْتَعْمَلُ غِذَاءً.",
+      "meaning_ar": "نَبَاتٌ بُقُولِيٌّ تُؤْكَلُ بُذُورُهُ وَتُسْتَعْمَلُ غِذَاءً.",
       "additional_meanings_ar": [
+        "نَبَاتٌ بَقْلِيٌّ تُؤْكَلُ حَبَّاتُهُ؛ وَيُطْلَقُ اسْمُهُ عَلَى الْحَبِّ نَفْسِهِ.",
         "«الْفُولُ السُّودَانِيُّ»: نَبَاتٌ بُقُولِيٌّ آخَرُ تَنْضَجُ ثِمَارُهُ تَحْتَ التُّرَابِ وَتُؤْكَلُ بُذُورُهُ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فُولَاتٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ، وَالْوَاحِدَةُ «فُولَةٌ». وَضَبْطُ الْفَاءِ بِالضَّمِّ."
       ],
       "collocations": [
         "حُبُوبُ الْفُولِ",
-        "الْفُولُ السُّودَانِيُّ"
+        "الْفُولُ السُّودَانِيُّ",
+        "فُولٌ مَطْبُوخٌ"
       ],
       "examples_ar": [
-        "زَرَعَ الْفَلَّاحُ الْفُولَ فِي الْحَقْلِ."
+        "يَتَنَاوَلُ النَّاسُ الْفُولَ فِي الْفُطُورِ وَالْعَشَاءِ.",
+        "زَرَعَ الْفَلَّاحُ الْفُولَ فِي الْحَقْلِ."
       ],
-      "usage_note_ar": "لَا يُقْصَدُ بِـ«الْفُولِ السُّودَانِيِّ» الْفُولُ الْمَعْرُوفُ فِي مِثْلِ «الْفُولِ الْمُدَمَّسِ». فَهُمَا نَبَاتَانِ مِنَ الْبُقُولِيَّاتِ لَكِنَّهُمَا مُخْتَلِفَانِ.",
+      "usage_note_ar": "«النَّاسُ» فَاعِلٌ وَ«الْفُولَ» مَفْعُولٌ بِهِ، وَالْمُرَادُ الْحَبُّ الْمَأْكُولُ، لَا النَّبَاتُ بِأَجْزَائِهِ كُلِّهَا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -2857,7 +2860,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فول"
       ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_111",

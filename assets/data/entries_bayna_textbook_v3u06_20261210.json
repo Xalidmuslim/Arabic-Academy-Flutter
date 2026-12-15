@@ -1014,23 +1014,28 @@
       "arabic": "فِيزِيَاء",
       "meaning_ar": "عِلْمٌ يَدْرُسُ الْمَادَّةَ وَالطَّاقَةَ وَالْقَوَانِينَ الَّتِي تَحْكُمُ ظَوَاهِرَ مِثْلَ الْحَرَكَةِ وَالضَّوْءِ.",
       "grammar": [
-        "اِسْمُ عِلْمٍ مُؤَنَّثٌ، وَصِفَةُ النِّسْبَةِ إِلَيْهِ «فِيزِيَائِيٌّ»."
+        "اِسْمُ عِلْمٍ مُعَرَّبٌ؛ وَالنِّسْبَةُ «فِيزِيَائِيٌّ»، وَالْمُؤَنَّثُ «فِيزِيَائِيَّةٌ»."
       ],
       "examples_ar": [
+        "أُسْتَاذُنَا عَالِمٌ فِي الْفِيزِيَاءِ.",
         "تَدْرُسُ الطَّالِبَةُ الْفِيزِيَاءَ فِي الْجَامِعَةِ."
       ],
-      "usage_note_ar": "«الطَّالِبَةُ» فَاعِلٌ وَ«الْفِيزِيَاءَ» مَفْعُولٌ بِهِ. وَ«فِيزِيَائِيٌّ» قَدْ يَصِفُ شَيْئًا مُتَعَلِّقًا بِهَذَا الْعِلْمِ، وَقَدْ يُطْلَقُ عَلَى عَالِمٍ مُتَخَصِّصٍ فِيهِ.",
+      "usage_note_ar": "«أُسْتَاذُنَا» مُبْتَدَأٌ وَ«عَالِمٌ» خَبَرٌ. وَ«عِلْمُ الطَّبِيعَةِ» تَسْمِيَةٌ لِلْفِيزِيَاءِ فِي سِيَاقِ الْكِتَابِ، وَلَا يَعْنِي جَمِيعَ الْعُلُومِ الطَّبِيعِيَّةِ.",
       "collocations": [
         "عِلْمُ الْفِيزِيَاءِ",
-        "قَانُونٌ فِيزِيَائِيٌّ"
+        "قَانُونٌ فِيزِيَائِيٌّ",
+        "قَوَانِينُ الْفِيزِيَاءِ"
       ],
       "synonyms": [
-        "عِلْمُ الطَّبِيعَةِ: فِي الِاسْمِ الْمُخَصَّصِ لِهَذَا الْعِلْمِ."
+        "عِلْمُ الطَّبِيعَةِ: تَسْمِيَةٌ فِي سِيَاقِ الْمَطْبُوعِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عِلْمٌ يَدْرُسُ خَوَاصَّ الْمَادَّةِ وَالطَّاقَةِ وَقَوَانِينَ حَرَكَتِهَا وَتَفَاعُلِهَا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1069,7 +1074,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/عِلْمُ%20الطَّبِيعَةِ?exact_search=true"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِيزِيَاء",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u06_041",

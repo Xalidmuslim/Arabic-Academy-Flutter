@@ -324,12 +324,15 @@ void main() {
                       id == 'bayna_textbook_v3u14_027' ||
                       id == 'bayna_textbook_v3u14_029' ||
                       id == 'bayna_textbook_v3u14_032' ||
-                      id == 'bayna_textbook_v3u14_053'
+                      id == 'bayna_textbook_v3u14_053' ||
+                      id == 'bayna_textbook_v3u14_057'
                 ? 3
                 : 2,
           ),
         );
-        if (id == 'bayna_textbook_v3u14_029') {
+        if (id == 'bayna_textbook_v3u14_057') {
+          expect(card.examples.first, 'تَنَاوَلَ الْمَرِيضُ كَثِيرًا مِنَ الْفِيتَامِينَاتِ.');
+        } else if (id == 'bayna_textbook_v3u14_029') {
           expect(card.examples.first, 'حَافِظْ عَلَى نَظَافَةِ جِسْمِكَ.');
         } else if (id == 'bayna_textbook_v3u14_032') {
           expect(card.examples.first, 'يُصْهَرُ بِهِ مَا فِي بُطُونِهِمْ وَالْجُلُودُ');

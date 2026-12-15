@@ -21144,20 +21144,29 @@
     {
       "id": "l1u7_029",
       "arabic": "فِي",
-      "meaning_ar": "حَرْفٌ يَدُلُّ عَلَى وُجُودِ شَيْءٍ دَاخِلَ مَكَانٍ أَوْ زَمَنٍ.",
+      "meaning_ar": "حَرْفٌ يَدُلُّ عَلَى وُجُودِ شَيْءٍ دَاخِلَ مَكَانٍ أَوْ زَمَنٍ.",
       "grammar": [
-        "حَرْفُ جَرٍّ"
+        "حَرْفُ جَرٍّ مَبْنِيٌّ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ؛ يَجُرُّ الِاسْمَ الظَّاهِرَ، وَيَدْخُلُ عَلَى الضَّمِيرِ نَحْوَ «فِيهِ». لَا يُطْلَبُ لَهُ جَذْرٌ صَرْفِيٌّ كَجُذُورِ الْأَسْمَاءِ وَالْأَفْعَالِ."
       ],
       "collocations": [
-        "فِي الْمَدْرَسَةِ"
+        "فِي الْمَدْرَسَةِ",
+        "فِي الْبَيْتِ",
+        "فِي الصَّبَاحِ"
       ],
       "examples_ar": [
-        "أَنَا فِي الصَّفِّ."
+        "الْكِتَابُ فِي الْحَقِيبَةِ.",
+        "رَجَعْتُ فِي الْمَسَاءِ.",
+        "عُذِّبَتِ الْمَرْأَةُ فِي هِرَّةٍ حَبَسَتْهَا.",
+        "أَنَا فِي الصَّفِّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بِسَبَبِ: فِي الدَّلَالَةِ السَّبَبِيَّةِ فَقَطْ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحَقِيبَةِ» مَجْرُورَةٌ وَالظَّرْفِيَّةُ مَكَانِيَّةٌ، وَ«الْمَسَاءِ» مَجْرُورٌ وَالظَّرْفِيَّةُ زَمَانِيَّةٌ. وَفِي مِثَالِ الْهِرَّةِ الدَّلَالَةُ سَبَبِيَّةٌ لَا مَكَانِيَّةٌ.",
+      "additional_meanings_ar": [
+        "حَرْفُ جَرٍّ يَدُلُّ عَلَى الظَّرْفِيَّةِ الْمَكَانِيَّةِ أَوِ الزَّمَانِيَّةِ. وَقَدْ يَدُلُّ عَلَى السَّبَبِ فِي سِيَاقَاتٍ مُعَيَّنَةٍ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -21195,8 +21204,39 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
+        "https://sunnah.com/bukhari:2365"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِي",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_variant_note": "فِي الْمَطْبُوعِ «الْمَرْأَةُ»، وَفِي لَفْظِ الْبُخَارِيِّ «امْرَأَةٌ» بِالتَّنْكِيرِ؛ فَلَا يُعْزَى لَفْظُ الْمَطْبُوعِ إِلَيْهِ حَرْفِيًّا."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u7_030",
@@ -27481,24 +27521,30 @@
     {
       "id": "l1u10_020",
       "arabic": "فَوْقَ",
-      "meaning_ar": "كَلِمَةٌ تَدُلُّ عَلَى أَنَّ شَيْئًا أَعْلَى مِنْ شَيْءٍ آخَرَ.",
+      "meaning_ar": "كَلِمَةٌ تَدُلُّ عَلَى أَنَّ شَيْئًا أَعْلَى مِنْ شَيْءٍ آخَرَ.",
       "grammar": [
-        "ظَرْفُ مَكَانٍ يُضَافُ إِلَى مَا بَعْدَهُ فِي نَحْوِ «فَوْقَ الْبَيْتِ». وَيُجَرُّ فِي نَحْوِ «مِنْ فَوْقِ الْجِسْرِ»."
+        "ظَرْفُ مَكَانٍ مُعْرَبٌ فِي نَحْوِ «فَوْقَ الْمَدِينَةِ»، وَهُوَ مُضَافٌ وَمَا بَعْدَهُ مُضَافٌ إِلَيْهِ."
       ],
       "collocations": [
-        "فَوْقَ الطَّاوِلَةِ"
+        "فَوْقَ الطَّاوِلَةِ",
+        "فَوْقَ الْمُعَدَّلِ"
       ],
       "examples_ar": [
-        "الْكِتَابُ فَوْقَ الطَّاوِلَةِ."
+        "تُحَلِّقُ الطَّائِرَةُ فَوْقَ الْمَدِينَةِ.",
+        "وَهُوَ الْقَاهِرُ فَوْقَ عِبَادِهِ",
+        "الْكِتَابُ فَوْقَ الطَّاوِلَةِ."
       ],
       "synonyms": [
-        "أَعْلَى: فِي تَحْدِيدِ الْمَكَانِ."
+        "أَعْلَى: فِي الدَّلَالَةِ عَلَى الْعُلُوِّ؛ وَيَخْتَلِفُ التَّرْكِيبُ."
       ],
       "antonyms": [
-        "تَحْتَ"
+        "تَحْتَ: فِي الدَّلَالَةِ الْمَكَانِيَّةِ.",
+        "دُونَ: فِي سِيَاقِ الْمِقْدَارِ."
       ],
-      "usage_note_ar": "فِي «طَارَ الطَّائِرُ فَوْقَ الْبَيْتِ» لَا يَلْزَمُ أَنْ يُلَامِسَ الطَّائِرُ السَّطْحَ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فَوْقَ» فِي مِثَالِ الطَّائِرَةِ ظَرْفٌ مَنْصُوبٌ، وَ«الْمَدِينَةِ» مُضَافٌ إِلَيْهِ. وَ«فَوْقَ الْمُعَدَّلِ» لِلْمِقْدَارِ، لَا لِلْمَكَانِ.",
+      "additional_meanings_ar": [
+        "ظَرْفٌ يَدُلُّ عَلَى مَوْضِعٍ أَعْلَى مِنْ مَوْضِعٍ آخَرَ، وَقَدْ يَدُلُّ عَلَى تَجَاوُزِ قَدْرٍ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -27530,8 +27576,44 @@
       "sources": [
         "https://www.isalkini.com/6855/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=57"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=57",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوق",
+        "https://quran.com/6/18",
+        "https://quran.com/6/61"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَوْقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:18",
+        "quran_references": [
+          "6:18",
+          "6:61"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 262,
+        "pdf_page": 267,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u10_021",
