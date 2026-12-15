@@ -1209,28 +1209,33 @@
       "arabic": "طُولٌ",
       "meaning_ar": "مِقْدَارُ امْتِدَادِ الشَّيْءِ مِنْ طَرَفٍ إِلَى طَرَفٍ.",
       "additional_meanings_ar": [
+        "وَيُسْتَعْمَلُ فِي مَعْنَى مُدَّةٍ مُتَّصِلَةٍ، نَحْوَ «طُولَ اللَّيْلِ» أَيْ طِيلَتَهُ.",
         "مِقْدَارُ امْتِدَادِ الزَّمَنِ. وَيَرِدُ «طُولَ اللَّيْلِ» لِاسْتِغْرَاقِ مُدَّتِهِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فُعْلٍ» مِنْ «ط و ل». وَهُوَ مِنْ مَصَادِرِ «طَالَ يَطُولُ». وَالصِّفَةُ «طَوِيلٌ» وَمُؤَنَّثُهَا «طَوِيلَةٌ».",
-        "يَرِدُ مَنْصُوبًا عَلَى الظَّرْفِيَّةِ فِي «طُولَ الْوَقْتِ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ط و ل»، وَهُوَ مِنْ مَصَادِرِ «طَالَ يَطُولُ». وَيُنْصَبُ عَلَى الظَّرْفِيَّةِ فِي نَحْوِ «طُولَ حَيَاتِهِ»."
       ],
       "synonyms": [
-        "امْتِدَادٌ: فِي مَعْنَى الْبُعْدِ الْمَكَانِيِّ.",
-        "مُدَّةٌ: فِيمَا يَتَّصِلُ بِالزَّمَنِ."
+        "امْتِدَادٌ: فِي قِيَاسِ الشَّيْءِ.",
+        "طِيلَةُ: فِي مَعْنَى مُدَّةٍ مُتَّصِلَةٍ."
       ],
       "antonyms": [
-        "قِصَرٌ: إِذَا كَانَ الْمَقْصُودُ زِيَادَةَ الِامْتِدَادِ أَوِ الزَّمَنِ."
+        "قِصَرٌ: فِي مُقَابَلَةِ الِامْتِدَادِ الطَّوِيلِ."
       ],
       "collocations": [
         "طُولُ الطَّرِيقِ",
-        "طُولَ الْوَقْتِ"
+        "طُولَ الْوَقْتِ",
+        "طُولُ اللَّوْحِ",
+        "طُولَ اللَّيْلِ",
+        "الطُّولُ وَالْعَرْضُ"
       ],
       "examples_ar": [
+        "طُولُ الْمَائِدَةِ مِتْرٌ وَاحِدٌ، وَعَرْضُهَا نِصْفُ الْمِتْرِ.",
+        "لَمْ يَظْلِمْ أَحَدًا طُولَ حَيَاتِهِ.",
         "قَاسَ النَّجَّارُ طُولَ اللَّوْحِ.",
         "بَقِيَ الْحَارِسُ مُسْتَيْقِظًا طُولَ اللَّيْلِ."
       ],
-      "usage_note_ar": "فِي «طُولُ اللَّوْحِ» الْمَقْصُودُ الْمِقْدَارُ. وَفِي «سَهِرَ طُولَ اللَّيْلِ» تَدُلُّ الْكَلِمَةُ عَلَى مُدَّةِ اللَّيْلِ كُلِّهَا.",
+      "usage_note_ar": "«طُولُ» مُبْتَدَأٌ وَ«مِتْرٌ» خَبَرٌ، وَ«وَاحِدٌ» نَعْتٌ. وَفِي مِثَالِ الْقِيَاسِ «طُولَ» مَفْعُولٌ بِهِ. وَفِي مِثَالَيِ الْحَيَاةِ وَاللَّيْلِ «طُولَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ. وَالْعَرْضُ بُعْدٌ آخَرُ غَيْرُ الطُّولِ، وَلَيْسَ مُرَادِفًا لِلْقِصَرِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1268,7 +1273,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طول"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 219,
+        "pdf_page": 223,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 219,
+        "pdf_page": 223,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u03_041",

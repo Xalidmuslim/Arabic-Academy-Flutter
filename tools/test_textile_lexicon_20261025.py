@@ -188,6 +188,10 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 pr = e["source_provenance"]
                 self.assertEqual((pr["printed_page"], pr["pdf_page"], pr["print_column"]), (215, 219, "right"))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرز"])
+            elif e["id"] == "editorial_textiles_20261025_053":
+                pr = e["source_provenance"]
+                self.assertEqual((pr["printed_page"], pr["pdf_page"], pr["print_column"]), (219, 223, "right"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوي"])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)

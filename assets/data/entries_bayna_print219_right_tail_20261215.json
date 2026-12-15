@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print219_20261215_294",
+      "arabic": "طَوَّقَ",
+      "meaning_ar": "أَحَاطَ بِشَيْءٍ مِنْ جَوَانِبِهِ.",
+      "additional_meanings_ar": [
+        "وَيُقَالُ «طَوَّقَ الْعُنُقَ بِقِلَادَةٍ» إِذَا جَعَلَهَا عَلَيْهِ كَالطَّوْقِ."
+      ],
+      "grammar": [
+        "فِعْلٌ مُتَعَدٍّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ مِنْ «ط و ق»: «طَوَّقَ، يُطَوِّقُ، تَطْوِيقًا، طَوِّقْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُطَوِّقٌ» وَ«مُطَوَّقٌ». وَيُقَالُ «طَوَّقَ الشَّيْءَ» أَوْ «طَوَّقَهُ بِشَيْءٍ»."
+      ],
+      "synonyms": [
+        "أَحَاطَ بِـ: فِي مَعْنَى الْإِحَاطَةِ مِنَ الْجَوَانِبِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "طَوَّقَ الْمَكَانَ",
+        "طَوَّقَ الْحَدِيقَةَ بِسُورٍ"
+      ],
+      "examples_ar": [
+        "طَوَّقَ الْبُسْتَانِيُّ الْحَدِيقَةَ بِسُورٍ قَصِيرٍ."
+      ],
+      "usage_note_ar": "«الْبُسْتَانِيُّ» فَاعِلٌ وَ«الْحَدِيقَةَ» مَفْعُولٌ بِهِ، وَ«قَصِيرٍ» نَعْتٌ مَجْرُورٌ لِـ«سُورٍ». وَ«طَوَّقَ» يَتَعَدَّى إِلَى الْمَكَانِ مُبَاشَرَةً، وَأَمَّا «أَحَاطَ» فَيُقَالُ مَعَهُ «أَحَاطَ بِالْمَكَانِ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 219,
+        "pdf_page": 223,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَوَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_example_treatment": "editorial_neutral_example_distinguished"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 219,
+        "pdf_page": 223,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوق"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page219_right_tail_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_tail",
+  "printed_page": 219,
+  "pdf_page": 223
+}
