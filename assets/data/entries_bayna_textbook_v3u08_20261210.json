@@ -1401,23 +1401,24 @@
       "arabic": "شُعَرَاءُ",
       "meaning_ar": "أَشْخَاصٌ يَنْظِمُونَ الشِّعْرَ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ» لِـ«شَاعِرٍ»، مِنْ «ش ع ر». الْمُؤَنَّثُ الْمُفْرَدُ «شَاعِرَةٌ». وَ«شُعَرَاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ»، وَوَاحِدُهُ «شَاعِرٌ» مِنْ «ش ع ر». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
       ],
       "examples_ar": [
         "اجْتَمَعَ شُعَرَاءُ فِي الْمَجْلِسِ."
       ],
-      "usage_note_ar": "«شُعَرَاءُ» فَاعِلٌ مَرْفُوعٌ بِالضَّمَّةِ بِلَا تَنْوِينٍ. وَالشَّاعِرُ يَنْظِمُ الشِّعْرَ، أَمَّا الْمُنْشِدُ فَقَدْ يُلْقِي شِعْرَ غَيْرِهِ.",
+      "usage_note_ar": "فِي «اجْتَمَعَ شُعَرَاءُ فِي الْمَجْلِسِ» «شُعَرَاءُ» فَاعِلٌ مَرْفُوعٌ بِالضَّمَّةِ مِنْ غَيْرِ تَنْوِينٍ. وَفِي الْجَرِّ يُقَالُ «لِشُعَرَاءَ» بِلَا إِضَافَةٍ وَ«لِشُعَرَاءِ الْعَرَبِ» مَعَ الْإِضَافَةِ. وَ«كُتَّابُ النَّثْرِ» قَدْ يُقَابِلُونَ الشُّعَرَاءَ فِي سِيَاقٍ أَدَبِيٍّ، لَكِنَّهُمْ لَيْسُوا ضِدًّا لَفْظِيًّا لَهُمْ.",
       "collocations": [
         "شُعَرَاءُ الْعَصْرِ",
-        "جَمَاعَةٌ مِنَ الشُّعَرَاءِ"
+        "جَمَاعَةٌ مِنَ الشُّعَرَاءِ",
+        "شُعَرَاءُ الْعَرَبِ"
       ],
       "synonyms": [
-        "نَاظِمُو الشِّعْرِ: وَصْفٌ لِمَنْ يَصُوغُهُ."
+        "نَاظِمُو الشِّعْرِ: تَقْرِيبٌ لِمَعْنَى الْجَمْعِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1457,7 +1458,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شعر",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya224.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 192,
+        "pdf_page": 196,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شُعَرَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "شَاعِرٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 192,
+        "pdf_page": 196,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_035",
