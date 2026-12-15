@@ -2753,24 +2753,62 @@
     {
       "id": "editorial_agriculture_20261026_111",
       "arabic": "عَدَسٌ",
-      "meaning_ar": "نَبَاتٌ بُقُولِيٌّ يُزْرَعُ لِحُبُوبِهِ الصَّغِيرَةِ الْمَأْكُولَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَبَاتٌ بُقُولِيٌّ يُزْرَعُ لِحُبُوبِهِ الصَّغِيرَةِ الْمَأْكُولَةِ.",
+      "additional_meanings_ar": [
+        "وَيُقَالُ «عَدَسٌ» لِلْحُبُوبِ الَّتِي تُطْبَخُ وَتُؤْكَلُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ع د س». وَيَرِدُ اسْمَ جِنْسٍ لِلْحَبِّ، وَالْوَاحِدَةُ «عَدَسَةٌ»."
       ],
       "collocations": [
-        "مَحْصُولُ الْعَدَسِ"
+        "مَحْصُولُ الْعَدَسِ",
+        "حَبُّ الْعَدَسِ",
+        "حَسَاءُ الْعَدَسِ"
       ],
       "examples_ar": [
-        "حَصَدَ الْفَلَّاحُ الْعَدَسَ بَعْدَ نُضْجِهِ."
+        "مِمَّا تُنْبِتُ الْأَرْضُ مِنْ بَقْلِهَا وَقِثَّائِهَا وَفُومِهَا وَعَدَسِهَا وَبَصَلِهَا",
+        "طَبَخَتِ الْأُمُّ حَسَاءَ الْعَدَسِ.",
+        "حَصَدَ الْفَلَّاحُ الْعَدَسَ بَعْدَ نُضْجِهِ."
       ],
-      "usage_note_ar": "تَتَنَوَّعُ أَلْوَانُ الْحُبُوبِ وَأَحْجَامُهَا.",
+      "usage_note_ar": "«الْأَرْضُ» فَاعِلُ «تُنْبِتُ»، وَ«عَدَسِهَا» مَعْطُوفٌ عَلَى «بَقْلِهَا» فَهُوَ مَجْرُورٌ. وَفِي مِثَالِ الطَّبْخِ «حَسَاءَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْعَدَسِ» مُضَافٌ إِلَيْهِ. وَ«بُقُولٌ» اسْمٌ أَعَمُّ مِنَ الْعَدَسِ، فَلَا يُعَدُّ مُرَادِفًا تَامًّا لَهُ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدس",
+        "https://quran.com/2/61"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَدَسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:61"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_112",
