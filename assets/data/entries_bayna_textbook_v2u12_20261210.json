@@ -793,25 +793,27 @@
       "arabic": "شُيُوخٌ",
       "meaning_ar": "جَمَاعَةٌ مِنْ كِبَارِ السِّنِّ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» لِـ«شَيْخٍ»، مِنْ «ش ي خ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ش ي خ»."
       ],
-      "synonyms": [
-        "كِبَارُ السِّنِّ: فِي مَعْنَى الْعُمْرِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "شَبَابٌ: فِي سِيَاقِ الْمُقَابَلَةِ بَيْنَ الْمَرْحَلَتَيْنِ."
+        "شَبَابٌ: فِي مُقَابَلَةِ كِبَارِ السِّنِّ فَقَطْ."
       ],
       "collocations": [
         "خِبْرَةُ الشُّيُوخِ",
-        "الشَّبَابُ وَالشُّيُوخُ"
+        "الشَّبَابُ وَالشُّيُوخُ",
+        "شُيُوخُ الْقَرْيَةِ"
       ],
       "examples_ar": [
         "اِسْتَفَادَ الشَّبَابُ مِنْ خِبْرَةِ الشُّيُوخِ."
       ],
-      "usage_note_ar": "«الشُّيُوخِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ. وَقَدْ يُطْلَقُ «الشَّيْخُ» لَقَبًا عَلَى عَالِمٍ أَوْ رَئِيسٍ، فَلَا يَلْزَمُ أَنْ يَكُونَ كَبِيرَ السِّنِّ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «حَضَرَ شُيُوخُ الْقَرْيَةِ» «شُيُوخُ» فَاعِلٌ مُضَافٌ. وَقَدْ يَتَعَلَّقُ اللَّفْظُ بِالسِّنِّ أَوْ بِاللَّقَبِ، وَلَا يُفْصَلُ بَيْنَ الْمَعْنَيَيْنِ بِلَا سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «شَيْخٍ»؛ اُنْظُرْ «شَيْخٌ».",
+        "يُسْتَعْمَلُ لِكِبَارِ السِّنِّ، وَيُسْتَعْمَلُ أَيْضًا لِجَمَاعَةٍ مِنَ الْعُلَمَاءِ أَوِ الْمُعَلِّمِينَ بِحَسَبِ السِّيَاقِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -850,7 +852,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شيخ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 196,
+        "pdf_page": 200,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شُيُوخٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "running_header_and_unlabelled_cross_reference",
+        "cross_reference": "شَيْخٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 196,
+        "pdf_page": 200,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "running_header_and_unlabelled_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u12_033",
