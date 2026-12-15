@@ -1075,23 +1075,27 @@
       "arabic": "طَالَعَ",
       "meaning_ar": "قَرَأَ كِتَابًا أَوْ دَاوَمَ النَّظَرَ فِي شَيْءٍ يَقْرَؤُهُ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ» مِنْ «ط ل ع»: طَالَعَ، يُطَالِعُ، مُطَالَعَةً، طَالِعْ. اِسْمُ الْفَاعِلِ «مُطَالِعٌ»، وَاسْمُ الْمَفْعُولِ «مُطَالَعٌ».",
-        "يَتَعَدَّى إِلَى الْمَقْرُوءِ بِنَفْسِهِ. وَقَدْ لَا يُذْكَرُ الْمَفْعُولُ إِذَا كَانَ الْمُرَادُ ذِكْرَ الْقِرَاءَةِ بِعَامَّةٍ."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «ط ل ع»: «طَالَعَ، يُطَالِعُ، مُطَالَعَةً، طَالِعْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُطَالِعٌ» وَ«مُطَالَعٌ»."
       ],
       "synonyms": [
-        "قَرَأَ: فِي نَحْوِ «طَالَعَ كِتَابًا»."
+        "قَرَأَ",
+        "اِطَّلَعَ عَلَى: فِي النَّظَرِ فِي النَّصِّ."
       ],
       "antonyms": [],
       "collocations": [
         "طَالَعَ كِتَابًا",
-        "يُطَالِعُ فِي الْمَكْتَبَةِ"
+        "يُطَالِعُ فِي الْمَكْتَبَةِ",
+        "مُطَالَعَةُ الرَّسَائِلِ"
       ],
       "examples_ar": [
+        "طَالَعْتُ الْكِتَابَ وَالرِّسَالَةَ، وَعَلَّقْتُ عَلَيْهِمَا.",
         "طَالَعَتِ الطَّالِبَةُ كِتَابًا.",
         "يُطَالِعُ الطَّالِبُ فِي الْمَكْتَبَةِ."
       ],
-      "usage_note_ar": "«كِتَابًا» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَالْكَسْرَةُ عَلَى تَاءِ التَّأْنِيثِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَفِي الثَّانِي «الطَّالِبُ» فَاعِلٌ، وَلَمْ يُذْكَرِ الْمَفْعُولُ. يُقَالُ «طَالَعَ الْكِتَابَ»، وَيُقَالُ «اطَّلَعَ عَلَى الْكِتَابِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "التَّاءُ فِي «طَالَعْتُ» فَاعِلٌ وَ«الْكِتَابَ» مَفْعُولٌ بِهِ وَ«الرِّسَالَةَ» مَعْطُوفَةٌ مَنْصُوبَةٌ، وَضَمِيرُ «عَلَيْهِمَا» يَعُودُ عَلَيْهِمَا. وَفِي «يُطَالِعُ الطَّالِبُ فِي الْمَكْتَبَةِ» الْمَفْعُولُ غَيْرُ مَذْكُورٍ. وَلَا يُخْلَطُ بَيْنَ «طَالَعَ» الْفِعْلِ وَ«طَالِعٌ» اسْمِ الْفَاعِلِ مِنْ «طَلَعَ».",
+      "additional_meanings_ar": [
+        "قَرَأَ نَصًّا أَوِ اطَّلَعَ عَلَى مَا فِيهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1131,9 +1135,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 213,
+        "pdf_page": 217,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "طَالَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 213,
+        "pdf_page": 217,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u05_031",

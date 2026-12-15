@@ -203,6 +203,10 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرع",
                     "https://ar.wikisource.org/wiki/لسان_العرب/حرف_الضاد",
                 ])
+            elif entry["id"] == "editorial_culinary_20261026_004":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"]), (213, 217))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طهو"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
