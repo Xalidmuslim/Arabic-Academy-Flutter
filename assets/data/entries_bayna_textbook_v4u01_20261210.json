@@ -1903,23 +1903,30 @@
       "arabic": "ضِرَارٌ",
       "meaning_ar": "إِيقَاعُ الضَّرَرِ بِالْغَيْرِ. وَمِنْ صُوَرِهِ أَنْ يُقَابِلَ الْمَرْءُ ضَرَرًا بِضَرَرٍ.",
       "grammar": [
-        "مَصْدَرُ «ضَارَّ / يُضَارُّ» عَلَى وَزْنِ «فِعَالٍ» مِنْ «ض ر ر»، وَمِنْ مَصَادِرِهِ أَيْضًا «مُضَارَّةٌ».",
-        "فِي اللَّفْظِ الْمَرْوِيِّ «لَا ضَرَرَ وَلَا ضِرَارَ» يَرِدُ «ضِرَارَ» مَبْنِيًّا عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ اسْمًا لِـ«لَا» النَّافِيَةِ لِلْجِنْسِ."
+        "مَصْدَرُ «ضَارَّ يُضَارُّ» عَلَى «فِعَالٍ» مِنْ «ض ر ر»، وَمِنْ مَصَادِرِهِ «مُضَارَّةٌ». وَ«ضِرَارَ» فِي «لَا ضَرَرَ وَلَا ضِرَارَ» اسْمٌ لِـ«لَا» النَّافِيَةِ لِلْجِنْسِ مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ."
       ],
       "synonyms": [
-        "مُضَارَّةٌ: مَصْدَرٌ آخَرُ لِلْفِعْلِ نَفْسِهِ."
+        "مُضَارَّةٌ",
+        "إِضْرَارٌ: فِي إِيقَاعِ الْأَذَى."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "نَفْعٌ: فِي الْمُقَابَلَةِ الْعَامَّةِ، لَا فِي خُصُوصِ الرَّدِّ بِالْمِثْلِ."
+      ],
       "collocations": [
         "ضِرَارُ الْجَارِ",
-        "لَا ضَرَرَ وَلَا ضِرَارَ"
+        "لَا ضَرَرَ وَلَا ضِرَارَ",
+        "الضِّرَارُ بِالْغَيْرِ"
       ],
       "examples_ar": [
+        "وَالَّذِينَ اتَّخَذُوا مَسْجِدًا ضِرَارًا",
         "يَتَجَنَّبُ الْعَاقِلُ ضِرَارَ جَارِهِ.",
         "حَذَّرَ الْمُرْشِدُ مِنَ الضِّرَارِ."
       ],
-      "usage_note_ar": "لَا تَضْبِطْ «ضِرَارًا» بِفَتْحِ الضَّادِ؛ أَوَّلُهُ مَكْسُورٌ، خِلَافَ «ضَرَرٍ». فِي الْأَوَّلِ «ضِرَارَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَفِي الثَّانِي «الضِّرَارِ» مَجْرُورٌ بِـ«مِنْ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«ضِرَارًا» فِي الْآيَةِ مَفْعُولٌ لِأَجْلِهِ؛ فَالسِّيَاقُ يَدُلُّ عَلَى الْقَصْدِ وَلَا يَقْتَضِي تَبَادُلَ الْأَذَى. وَفِي «يَتَجَنَّبُ الْعَاقِلُ ضِرَارَ جَارِهِ» «ضِرَارَ» مَفْعُولٌ بِهِ، وَفِي «مِنَ الضِّرَارِ» هُوَ مَجْرُورٌ.",
+      "additional_meanings_ar": [
+        "إِلْحَاقُ الضَّرَرِ بِالْغَيْرِ.",
+        "قَدْ يَكُونُ بِمُقَابَلَةِ الضَّرَرِ بِمِثْلِهِ، وَلَا يَلْزَمُ التَّبَادُلُ فِي كُلِّ سِيَاقٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1956,13 +1963,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرر",
-        "https://sunna.alifta.gov.sa/BookToc/ViewServicePage?BookID=39&mainId=377554"
+        "https://sunna.alifta.gov.sa/BookToc/ViewServicePage?BookID=39&mainId=377554",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya107.html"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضِرَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَرَّ",
+        "quran_reference": "9:107"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u01_046",

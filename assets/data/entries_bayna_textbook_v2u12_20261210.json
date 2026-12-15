@@ -883,27 +883,36 @@
       "arabic": "ضَرَّ",
       "meaning_ar": "أَصَابَ شَخْصًا أَوْ شَيْئًا بِضَرَرٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ض ر ر». الْمُضَارِعُ «يَضُرُّ»، وَالْمَصْدَرُ «ضَرٌّ» وَ«ضَرَرٌ»، وَالْأَمْرُ «ضُرَّ»، وَاسْمُ الْفَاعِلِ «ضَارٌّ»، وَاسْمُ الْمَفْعُولِ «مَضْرُورٌ». يَتَعَدَّى بِنَفْسِهِ وَبِالْبَاءِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مُتَعَدٍّ مِنْ «ض ر ر»: «ضَرَّ، يَضُرُّ، ضَرًّا، ضُرَّ». وَمِنْ مَصَادِرِهِ «ضَرَرٌ» وَ«ضُرٌّ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «ضَارٌّ» وَ«مَضْرُورٌ». يَرِدُ مُتَعَدِّيًا بِنَفْسِهِ وَبِالْبَاءِ."
       ],
       "synonyms": [
-        "آذَى: فِيمَا يُوقِعُ الْأَذَى."
+        "آذَى",
+        "أَضَرَّ بِـ"
       ],
       "antonyms": [
-        "نَفَعَ."
+        "نَفَعَ"
       ],
       "collocations": [
         "يَضُرُّ بِالصِّحَّةِ",
-        "ضَرَّهُ الْإِهْمَالُ"
+        "ضَرَّهُ الْإِهْمَالُ",
+        "ضَرَّ بِالصِّحَّةِ",
+        "لَا يَنْفَعُ وَلَا يَضُرُّ"
       ],
       "examples_ar": [
+        "وَلَا تَدْعُ مِنْ دُونِ اللَّهِ مَا لَا يَنْفَعُكَ وَلَا يَضُرُّكَ",
+        "وَمَنْ يَنْقَلِبْ عَلَى عَقِبَيْهِ فَلَنْ يَضُرَّ اللَّهَ شَيْئًا",
         "ضَرَّ الْإِهْمَالُ بِصِحَّةِ الطَّالِبِ.",
         "ضَرَّ الْجَفَافُ النَّبَاتَ."
       ],
-      "usage_note_ar": "جَاءَ مَا تَأَثَّرَ بِالضَّرَرِ مَجْرُورًا بِالْبَاءِ فِي الْمِثَالِ الْأَوَّلِ، وَمَفْعُولًا بِهِ فِي الثَّانِي. وَيُقَابِلُ «ضَرَّ» فِي سِيَاقِ النَّفْعِ «نَفَعَ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«تَدْعُ» مَجْزُومٌ بِحَذْفِ حَرْفِ الْعِلَّةِ، وَفِي الثَّانِي «يَضُرَّ» مَنْصُوبٌ بِـ«لَنْ» وَ«اللَّهَ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالَيْنِ التَّعْلِيمِيَّيْنِ «بِصِحَّةِ» جَارٌّ وَمَجْرُورٌ، وَ«النَّبَاتَ» مَفْعُولٌ بِهِ. وَ«ضَرَّ» فِعْلٌ، وَ«الضُّرُّ» بِضَمِّ الضَّادِ اسْمٌ لِمَا يُصِيبُ الْإِنْسَانَ مِنْ سُوءٍ.",
+      "additional_meanings_ar": [
+        "أَلْحَقَ الْأَذَى أَوِ السُّوءَ بِشَخْصٍ أَوْ شَيْءٍ."
+      ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -940,9 +949,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرر",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura10-aya106.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya144.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَرَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "10:106; 3:144"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_034",

@@ -119,6 +119,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=148",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضدد",
+                        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya82.html",
                     ])
                     ref, = entry["book_references"]
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")

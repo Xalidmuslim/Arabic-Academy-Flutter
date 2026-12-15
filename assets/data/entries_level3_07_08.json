@@ -2068,18 +2068,24 @@
       "arabic": "ضَحِكٌ",
       "meaning_ar": "خُرُوجُ أَصْوَاتٍ مِنَ الْفَمِ مَعَ ابْتِسَامَةٍ بِسَبَبِ فَرَحٍ أَوْ مَوْقِفٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعِلٍ» مِنْ «ض ح ك». وَيَرِدُ الْمَصْدَرُ أَيْضًا «ضَحْكٌ» بِالسُّكُونِ."
       ],
       "collocations": [
-        "صَوْتُ الضَّحِكِ"
+        "صَوْتُ الضَّحِكِ",
+        "ضَحِكٌ خَفِيفٌ",
+        "ضَحِكٌ بِصَوْتٍ عَالٍ"
       ],
       "examples_ar": [
-        "مَلَأَ الضَّحِكُ الْغُرْفَةَ."
+        "مَلَأَ الضَّحِكُ الْغُرْفَةَ."
       ],
       "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "بُكَاءٌ: فِي مُقَابَلَةِ التَّعْبِيرِ الظَّاهِرِ."
+      ],
+      "usage_note_ar": "«الضَّحِكُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْغُرْفَةَ» مَفْعُولٌ بِهِ. الْكَسْرَةُ تَحْتَ الْحَاءِ فِي الْمَطْبُوعِ؛ وَيُفَرِّقُ التَّنْوِينُ هُنَا بَيْنَ الْمَصْدَرِ «ضَحِكٌ» وَالْفِعْلِ «ضَحِكَ». وَالِابْتِسَامُ أَخَفُّ، وَقَدْ يَكُونُ بِلَا صَوْتٍ.",
+      "additional_meanings_ar": [
+        "مَا يَظْهَرُ عَلَى الْوَجْهِ أَوْ يُسْمَعُ عِنْدَ الضَّحِكِ؛ وَهُوَ مَصْدَرُ «ضَحِكَ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2103,7 +2109,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضحك",
+        "https://ar.wikisource.org/wiki/لسان_العرب/حرف_الضاد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَحِكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَحِكَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u08_007",
@@ -3471,7 +3507,7 @@
         "سَخِرَ مِنْهُ: فِي مَعْنَى الِاسْتِهْزَاءِ."
       ],
       "antonyms": [
-        "بَكَى: مُقَابَلَةٌ فِي التَّعْبِيرِ الْظَّاهِرِ."
+        "بَكَى: مُقَابَلَةٌ فِي التَّعْبِيرِ الظَّاهِرِ."
       ],
       "usage_note_ar": "«الصَّبِيُّ» فَاعِلٌ وَ«نُكْتَةً» مَفْعُولٌ بِهِ. وَالْآيَةُ الْأُولَى فِيهَا «أَضْحَكَ» الْمَزِيدُ الْمُتَعَدِّي لِلتَّسْبِيبِ. وَفِي الثَّانِيَةِ «تَضْحَكُونَ» مَرْفُوعٌ بِثُبُوتِ النُّونِ وَجُمْلَتُهُ خَبَرُ «كُنْتُمْ». وَ«ضَحِكَ مِنْ» قَدْ يَدُلُّ عَلَى السَّبَبِ الْمُضْحِكِ دُونَ السُّخْرِيَّةِ.",
       "additional_meanings_ar": [
