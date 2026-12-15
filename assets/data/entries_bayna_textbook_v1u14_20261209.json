@@ -2044,12 +2044,15 @@
       "id": "bayna_textbook_v1u14_042",
       "arabic": "عِنْدَ",
       "meaning_ar": "ظَرْفٌ يَدُلُّ بِحَسَبِ السِّيَاقِ عَلَى وَقْتِ وُقُوعِ شَيْءٍ، أَوْ عَلَى مَوْضِعٍ قَرِيبٍ مِنْ شَيْءٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ظَرْفٌ يُبَيِّنُ الْمَكَانَ أَوِ الزَّمَانَ، وَقَدْ يَدُلُّ عَلَى مَا يَمْلِكُهُ الشَّخْصُ."
+      ],
       "grammar": [
-        "ظَرْفٌ يُسْتَعْمَلُ لِلزَّمَانِ وَالْمَكَانِ. يُضَافُ إِلَى اسْمٍ أَوْ ضَمِيرٍ، وَيَجُرُّهُ حَرْفُ الْجَرِّ فِي نَحْوِ «مِنْ عِنْدِ»."
+        "اِسْمٌ ظَرْفِيٌّ عَلَى «فِعْلٍ» مِنْ «ع ن د». وَيَقَعُ مُضَافًا، مِثْلَ «عِنْدَ الْبَابِ» وَ«عِنْدَكَ»، وَيَرِدُ مَجْرُورًا بِـ«مِنْ» فِي سِيَاقٍ آخَرَ."
       ],
       "synonyms": [
-        "لَدَى: فِي بَعْضِ سِيَاقَاتِ الْمَكَانِ."
+        "لَدَى: فِي سِيَاقِ الْحُضُورِ أَوِ الْمِلْكِ.",
+        "بِجَانِبِ: إِذَا دَلَّ السِّيَاقُ عَلَى الْقُرْبِ الْمَكَانِيِّ."
       ],
       "antonyms": [],
       "collocations": [
@@ -2057,10 +2060,13 @@
         "عِنْدَ الْبَابِ"
       ],
       "examples_ar": [
+        "يَقِفُ الْحَارِسُ عِنْدَ الْبَابِ.",
+        "أَسْتَيْقِظُ كُلَّ يَوْمٍ عِنْدَ الْفَجْرِ.",
+        "هَلْ عِنْدَكَ سَيَّارَةٌ؟",
         "اسْتَيْقَظَ الْمُسَافِرُ عِنْدَ الْفَجْرِ.",
         "وَقَفَ الزَّائِرُ عِنْدَ الْبَابِ."
       ],
-      "usage_note_ar": "فِي «عِنْدَ الْفَجْرِ» ظَرْفُ زَمَانٍ، وَفِي «عِنْدَ الْبَابِ» ظَرْفُ مَكَانٍ. وَفِي «مِنْ عِنْدِهِ» جُرَّ الظَّرْفُ بِحَرْفِ الْجَرِّ.",
+      "usage_note_ar": "«عِنْدَ الْبَابِ» ظَرْفُ مَكَانٍ، وَ«عِنْدَ الْفَجْرِ» ظَرْفُ زَمَانٍ. وَفِي «هَلْ عِنْدَكَ سَيَّارَةٌ؟» شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«سَيَّارَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -2098,7 +2104,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عند"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِنْدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u14_045",

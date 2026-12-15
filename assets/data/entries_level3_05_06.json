@@ -1034,24 +1034,32 @@
     {
       "id": "l3u05_021",
       "arabic": "عُنْوَانٌ",
-      "meaning_ar": "كَلِمَاتٌ قَلِيلَةٌ تُسَمِّي نَصًّا أَوْ كِتَابًا وَتُعَرِّفُ بِمَوْضُوعِهِ.",
+      "meaning_ar": "كَلِمَاتٌ قَلِيلَةٌ تُسَمِّي نَصًّا أَوْ كِتَابًا وَتُعَرِّفُ بِمَوْضُوعِهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «عَنَاوِينُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
+        "اِسْمٌ مُذَكَّرٌ، وَفِي الْمَطْبُوعِ «عَنَاوِينُ» جَمْعًا، وَيَرِدُ الْفِعْلُ «عَنْوَنَ» فِي جَعْلِ عُنْوَانٍ لِشَيْءٍ."
       ],
       "collocations": [
         "عُنْوَانُ الْقِصَّةِ",
-        "عُنْوَانُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ"
+        "عُنْوَانُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ",
+        "عُنْوَانُ الْبَيْتِ",
+        "عُنْوَانُ الْمُعْجَمِ"
       ],
       "examples_ar": [
+        "هَلْ تَعْرِفُ عُنْوَانَ بَيْتِهِ؟",
+        "اُكْتُبْ عُنْوَانَكَ عَلَى الظَّرْفِ.",
+        "مَا عُنْوَانُ هَذَا الْمُعْجَمِ؟",
         "قَرَأْتُ عُنْوَانَ الْقِصَّةِ أَوَّلًا.",
         "سَجَّلْتُ عُنْوَانَ الْمُرْسَلِ إِلَيْهِ."
       ],
       "synonyms": [
-        "اِسْمُ النَّصِّ: فِي عُنْوَانِ الْكِتَابِ أَوِ الْمَقَالِ، لَا فِي الْعُنْوَانِ الْبَرِيدِيِّ."
+        "مَوْقِعٌ مُحَدَّدٌ: إِذَا دَلَّ السِّيَاقُ عَلَى الْمَكَانِ.",
+        "اِسْمٌ: فِي سِيَاقِ كِتَابٍ أَوْ نَصٍّ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«عُنْوَانُ الْكِتَابِ» يُسَمِّي الْكِتَابَ، وَ«عُنْوَانُ الْبَرِيدِ» يُعَرِّفُ جِهَةَ الْمُرَاسَلَةِ. وَيُجَرُّ «عَنَاوِينَ» بِالْفَتْحَةِ بِلَا «أَلْ» وَلَا إِضَافَةٍ.",
+      "usage_note_ar": "«عُنْوَانَ» مَفْعُولٌ بِهِ لِـ«تَعْرِفُ» أَوْ «اكْتُبْ». وَفِي «مَا عُنْوَانُ هَذَا الْمُعْجَمِ؟» «مَا» خَبَرٌ مُقَدَّمٌ وَ«عُنْوَانُ» مُبْتَدَأٌ. وَعُنْوَانُ الْبَيْتِ لِلدَّلَالَةِ عَلَى الْمَكَانِ، وَعُنْوَانُ الْكِتَابِ اسْمُهُ.",
       "additional_meanings_ar": [
+        "وَصْفُ مَكَانٍ يُدَلُّ بِهِ عَلَيْهِ.",
+        "وَيُطْلَقُ عَلَى اسْمِ كِتَابٍ أَوْ نَصٍّ.",
         "بَيَانٌ يُعَيِّنُ مَوْضِعًا أَوْ جِهَةً لِلْمُرَاسَلَةِ، مِثْلَ عُنْوَانِ الْمَنْزِلِ أَوِ الْبَرِيدِ الْإِلِكْتُرُونِيِّ."
       ],
       "book_reference": {
@@ -1095,8 +1103,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنن"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنن",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنون"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُنْوَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u05_022",

@@ -2383,27 +2383,32 @@
       "arabic": "عَنَى",
       "meaning_ar": "قَصَدَ شَيْئًا بِقَوْلِهِ، أَوْ دَلَّ الْكَلَامُ عَلَيْهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ع ن ي». الْمُضَارِعُ «يَعْنِي»، وَالْمَصْدَرُ «عَنْيٌ» فِي الْقَصْدِ وَ«عِنَايَةٌ» فِي الِاهْتِمَامِ، وَالْأَمْرُ «اِعْنِ» فِي التَّصْرِيفِ، وَاسْمُ الْفَاعِلِ «عَانٍ»، وَاسْمُ الْمَفْعُولِ «مَعْنِيٌّ». يَتَعَدَّى بِنَفْسِهِ وَيَأْتِي مَعَ «بِـ» لِلَّفْظِ أَوِ الْوَسِيلَةِ."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ع ن ي» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْنِي»، وَالْمَصْدَرُ «عَنْيٌ»، وَالْأَمْرُ «اِعْنِ»، وَاسْمُ الْفَاعِلِ «عَانٍ»، وَاسْمُ الْمَفْعُولِ «مَعْنِيٌّ»."
       ],
       "examples_ar": [
+        "مَاذَا تَعْنِي بِهَذَا الْكَلَامِ؟",
+        "أَعْنِي أَنِّي لَا أُوَافِقُ عَلَى رَأْيِكَ.",
         "عَنَى الْكَاتِبُ بِهَذِهِ الْعِبَارَةِ مَعْنًى خَاصًّا."
       ],
-      "usage_note_ar": "«الْكَاتِبُ» فَاعِلٌ، وَ«مَعْنًى» مَفْعُولٌ بِهِ مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«خَاصًّا» نَعْتٌ. وَ«عَنَى» غَيْرُ «عَانَى» الَّذِي يَدُلُّ عَلَى مُقَاسَاةِ مَشَقَّةٍ.",
+      "usage_note_ar": "«مَاذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ لِـ«تَعْنِي». وَ«أَنِّي لَا أُوَافِقُ عَلَى رَأْيِكَ» مَصْدَرٌ مُؤَوَّلٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ لِـ«أَعْنِي». وَ«عَنَى» بِالْأَلِفِ الْمَقْصُورَةِ غَيْرُ «عَنَا» يَعْنُو لِلْخُضُوعِ.",
       "collocations": [
         "مَاذَا تَعْنِي؟",
-        "هَذَا الْأَمْرُ يَعْنِينِي"
+        "هَذَا الْأَمْرُ يَعْنِينِي",
+        "عَنَى بِقَوْلِهِ"
       ],
       "synonyms": [
-        "قَصَدَ: فِي قَوْلِ شَخْصٍ.",
-        "دَلَّ عَلَى: فِي الْكَلَامِ.",
-        "خَصَّ: فِي السِّيَاقِ الشَّخْصِيِّ."
+        "قَصَدَ",
+        "أَرَادَ: فِي سِيَاقِ الْمَعْنَى."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "قَصَدَ مَعْنًى أَوْ أَرَادَهُ بِقَوْلِهِ.",
         "خَصَّ شَخْصًا وَاتَّصَلَ بِشَأْنِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2442,7 +2447,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عني"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَنَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u13_050",

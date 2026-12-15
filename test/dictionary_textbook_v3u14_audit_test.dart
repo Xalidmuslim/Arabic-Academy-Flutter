@@ -306,7 +306,9 @@ void main() {
         expect(
           card.examples,
           hasLength(
-            id == 'bayna_textbook_v3u14_016' ||
+            id == 'bayna_textbook_v3u14_054'
+                ? 5
+                : id == 'bayna_textbook_v3u14_016' ||
                     id == 'bayna_textbook_v3u14_020' ||
                     id == 'bayna_textbook_v3u14_024' ||
                     id == 'bayna_textbook_v3u14_026' ||

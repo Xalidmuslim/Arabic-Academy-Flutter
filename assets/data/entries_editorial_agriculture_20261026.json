@@ -3047,24 +3047,57 @@
     {
       "id": "editorial_agriculture_20261026_121",
       "arabic": "عُنْقُودٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ الثِّمَارِ الصَّغِيرَةِ تَتَدَلَّى عَلَى سَاقٍ وَاحِدَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَجْمُوعَةٌ مِنَ الثِّمَارِ الصَّغِيرَةِ تَتَدَلَّى عَلَى سَاقٍ وَاحِدَةٍ.",
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ حَبَّاتِ عِنَبٍ مُتَّصِلَةٌ بِعُودٍ وَاحِدٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَنَاقِيدُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلُولٍ» مِنْ «ع ن ق د». وَفِي الْمَطْبُوعِ «عَنَاقِيدُ» جَمْعًا."
       ],
       "collocations": [
-        "عُنْقُودُ عِنَبٍ"
+        "عُنْقُودُ عِنَبٍ",
+        "عَنَاقِيدُ الْعِنَبِ"
       ],
       "examples_ar": [
-        "قَطَفَتِ الْأُمُّ عُنْقُودًا مِنَ الْعِنَبِ."
+        "فِي مَحَلِّ الْفَاكِهَةِ عَنَاقِيدُ مِنَ الْعِنَبِ.",
+        "قَطَفَتِ الْأُمُّ عُنْقُودًا مِنَ الْعِنَبِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِتَجَمُّعِ الْأَشْيَاءِ.",
+      "usage_note_ar": "«فِي مَحَلِّ» خَبَرٌ مُقَدَّمٌ، وَ«عَنَاقِيدُ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِلَا تَنْوِينٍ. وَ«الْعِنَبُ» الثَّمَرُ، وَ«الْعُنْقُودُ» مَجْمُوعَةٌ مُتَّصِلَةٌ مِنْهُ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنقد"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُنْقُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 239,
+        "pdf_page": 244,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_122",

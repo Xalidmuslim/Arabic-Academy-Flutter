@@ -229,6 +229,11 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_segment"]),
                                  (236, 241, "left"))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/علف"])
+            elif entry["id"] == "editorial_agriculture_20261026_121":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]),
+                                 (239, 244, "left"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنقد"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
