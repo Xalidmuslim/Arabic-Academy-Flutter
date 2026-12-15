@@ -3772,24 +3772,59 @@
     {
       "id": "editorial_architecture_20261026_165",
       "arabic": "صَدَأٌ",
-      "meaning_ar": "تَغَيُّرٌ كِيمِيَائِيٌّ يَظْهَرُ عَلَى الْحَدِيدِ مَعَ الْمَاءِ وَالْأُكْسِجِينِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَغَيُّرٌ كِيمِيَائِيٌّ يَظْهَرُ عَلَى الْحَدِيدِ مَعَ الْمَاءِ وَالْأُكْسِجِينِ.",
+      "additional_meanings_ar": [
+        "طَبَقَةٌ تَظْهَرُ عَلَى الْحَدِيدِ بِسَبَبِ تَفَاعُلِهِ مَعَ الْأُكْسِجِينِ وَالرُّطُوبَةِ، وَغَالِبًا يَكُونُ لَوْنُهَا بُنِّيًّا مُحْمَرًّا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ص د أ». وَآخِرُهُ هَمْزَةٌ عَلَى أَلِفٍ لِفَتْحِ مَا قَبْلَهَا. وَيُقَالُ «صَدِئَ الْحَدِيدُ»."
       ],
       "collocations": [
-        "إِزَالَةُ الصَّدَإِ"
+        "إِزَالَةُ الصَّدَإِ",
+        "صَدَأُ الْحَدِيدِ"
       ],
       "examples_ar": [
-        "نَظَّفَ الْعَامِلُ الصَّدَأَ مِنَ الْحَدِيدِ."
+        "لَا تَضَعِ الْحَدِيدَ فِي الْمَاءِ؛ فَيُصِيبَهُ الصَّدَأُ.",
+        "نَظَّفَ الْعَامِلُ الصَّدَأَ مِنَ الْحَدِيدِ."
       ],
-      "usage_note_ar": "يَظْهَرُ غَالِبًا بِلَوْنٍ بُنِّيٍّ أَوْ مُحْمَرٍّ.",
-      "synonyms": [],
+      "usage_note_ar": "«تَضَعِ» مُضَارِعٌ مَجْزُومٌ، وَالْكَسْرَةُ لِلْوَصْلِ. وَ«يُصِيبَهُ» مَنْصُوبٌ بَعْدَ فَاءِ السَّبَبِيَّةِ فِي جَوَابِ النَّهْيِ، وَ«الصَّدَأُ» فَاعِلٌ. وَذِكْرُ الْمَاءِ فِي مِثَالِ الْمَطْبُوعِ يَشْرَحُ أَثَرَ الرُّطُوبَةِ، وَلَا يُغْنِي عَنْ ذِكْرِ دَوْرِ الْأُكْسِجِينِ.",
+      "synonyms": [
+        "أَكْسَدَةُ الْحَدِيدِ: شَرْحٌ لِلْعَمَلِيَّةِ، وَالصَّدَأُ نَاتِجُهَا فِي هَذَا السِّيَاقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.winter.group.shef.ac.uk/webelements/iron/chemistry.html"
+      ],
       "source_group": "independently_written_arabic_architecture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَدَأٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_architecture_20261026_166",

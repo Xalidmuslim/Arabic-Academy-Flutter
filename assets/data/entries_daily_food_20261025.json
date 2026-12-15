@@ -1066,24 +1066,60 @@
     {
       "id": "editorial_daily_food_20261025_035",
       "arabic": "صَحْنٌ",
-      "meaning_ar": "إِنَاءٌ مُسَطَّحٌ أَوْ قَلِيلُ الْعُمْقِ يُوضَعُ فِيهِ الطَّعَامُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ مُسَطَّحٌ أَوْ قَلِيلُ الْعُمْقِ يُوضَعُ فِيهِ الطَّعَامُ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ يُوضَعُ فِيهِ الطَّعَامُ وَيُقَدَّمُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ص ح ن». مُثَنَّاهُ «صَحْنَانِ، صَحْنَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «صُحُونٌ»."
       ],
       "collocations": [
-        "صَحْنُ الْأَرُزِّ"
+        "صَحْنُ الْأَرُزِّ",
+        "صَحْنُ الطَّعَامِ"
       ],
       "examples_ar": [
-        "وَضَعَ الْخُبْزَ فِي الصَّحْنِ."
+        "وَزَّعَ الْكَرِيمُ صُحُونَ الطَّعَامِ عَلَى الْمَسَاكِينِ.",
+        "وَضَعَ الْخُبْزَ فِي الصَّحْنِ."
       ],
-      "usage_note_ar": "تَكُونُ الصُّحُونُ مِنَ الْخَزَفِ أَوِ الزُّجَاجِ أَوْ غَيْرِهِمَا.",
-      "synonyms": [],
+      "usage_note_ar": "«الْكَرِيمُ» فَاعِلٌ، وَ«صُحُونَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«الْمَسَاكِينِ» مَجْرُورٌ بِـ«عَلَى»، وَجُرَّ بِالْكَسْرَةِ مَعَ «أَلْ». وَفِي «صَحْنِ الْمَسْجِدِ» مَعْنًى آخَرُ هُوَ سَاحَتُهُ.",
+      "synonyms": [
+        "طَبَقٌ: فِي إِنَاءِ تَقْدِيمِ الطَّعَامِ.",
+        "إِنَاءٌ: أَعَمُّ مِنْ «صَحْنٍ»."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحن"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَحْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_036",

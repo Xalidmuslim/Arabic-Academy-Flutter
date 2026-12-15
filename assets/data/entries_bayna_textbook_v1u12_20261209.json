@@ -780,23 +780,27 @@
       "id": "bayna_textbook_v1u12_020",
       "arabic": "صُحُفٌ",
       "meaning_ar": "مَنْشُورَاتٌ دَوْرِيَّةٌ تَنْشُرُ الْأَخْبَارَ وَالْمَقَالَاتِ، وَقَدْ تُنْشَرُ إِلِكْتُرُونِيًّا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «صَحِيفَةٍ»؛ اُنْظُرْ «صَحِيفَةٌ».",
+        "يُسْتَعْمَلُ لِلْجَرَائِدِ وَلِلصَّفَحَاتِ أَوِ الْكُتُبِ الْمَكْتُوبَةِ بِحَسَبِ السِّيَاقِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعُلٍ» مِنْ «صَحِيفَةٍ»، وَجَذْرُهُ «ص ح ف»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُلٍ» مِنْ «ص ح ف». وَمِنْ جُمُوعِ «صَحِيفَةٍ» أَيْضًا «صَحَائِفُ»."
       ],
       "synonyms": [
-        "جَرَائِدُ: فِي مَعْنَى مَطْبُوعَاتِ الْأَخْبَارِ."
+        "جَرَائِدُ: فِي سِيَاقِ الْمَطْبُوعَاتِ الدَّوْرِيَّةِ."
       ],
       "antonyms": [],
       "collocations": [
         "صُحُفٌ يَوْمِيَّةٌ",
-        "صُحُفٌ إِلِكْتُرُونِيَّةٌ"
+        "صُحُفٌ إِلِكْتُرُونِيَّةٌ",
+        "الصُّحُفُ الْيَوْمِيَّةُ"
       ],
       "examples_ar": [
         "قَرَأْتُ صُحُفًا عِدَّةً فِي الصَّبَاحِ.",
         "تَنْشُرُ الصُّحُفُ أَخْبَارَ الْمَدِينَةِ."
       ],
-      "usage_note_ar": "«صُحُفٌ» فِي سِيَاقِ الْأَخْبَارِ جَمْعُ «صَحِيفَةٍ». وَفِي سِيَاقٍ آخَرَ، نَحْوُ «صُحُفُ إِبْرَاهِيمَ»، لَا يُرَادُ بِهَا الْجَرَائِدُ.",
+      "usage_note_ar": "فِي «قَرَأْتُ صُحُفًا صَبَاحًا» «صُحُفًا» مَفْعُولٌ بِهِ. وَيَدُلُّ «الصُّحُفُ الْأُولَى» عَلَى الْكُتُبِ الْمُنَزَّلَةِ فِي سِيَاقِهِ، لَا عَلَى الْجَرَائِدِ الْحَدِيثَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -834,9 +838,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحف",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=110"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=110",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura87-aya18.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صُحُفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَحِيفَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u12_022",

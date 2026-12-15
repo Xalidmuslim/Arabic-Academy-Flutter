@@ -649,7 +649,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + ("صخر" if rock else "قطر"),
-                            *(["https://arabiclexicon.hawramani.com/صَخَرَ/?book=9"] if rock else []),
+                            *([
+                                "https://arabiclexicon.hawramani.com/صَخَرَ/?book=9",
+                                "https://quran.ksu.edu.sa/tafseer/saadi/sura18-aya63.html",
+                            ] if rock else []),
                         ])
                     elif entry["id"] == "ind_noun_transport_20261026_095":
                         self.assertEqual(entry["book_references"], [])

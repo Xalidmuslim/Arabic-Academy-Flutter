@@ -11476,18 +11476,27 @@
       "arabic": "صَحِيفَةٌ",
       "meaning_ar": "أَوْرَاقٌ مَطْبُوعَةٌ فِيهَا أَخْبَارٌ وَمَقَالَاتٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ صُحُفٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ص ح ف». وَفِي الْمَطْبُوعِ «صُحُفٌ» وَ«صَحَائِفُ» جَمْعًا لَهُ. وَمُثَنَّاهُ «صَحِيفَتَانِ، صَحِيفَتَيْنِ»."
       ],
       "collocations": [
-        "صَحِيفَةُ الْيَوْمِ"
+        "صَحِيفَةُ الْيَوْمِ",
+        "صَحِيفَةٌ يَوْمِيَّةٌ"
       ],
       "examples_ar": [
-        "يَقْرَأُ جَدِّي الصَّحِيفَةَ."
+        "مِنْ أَشْهَرِ الصُّحُفِ فِي الْعَالَمِ الْعَرَبِيِّ صَحِيفَةُ الْحَيَاةِ وَصَحِيفَةُ الْأَهْرَامِ.",
+        "إِنَّ هَذَا لَفِي الصُّحُفِ الْأُولَى",
+        "يَقْرَأُ جَدِّي الصَّحِيفَةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جَرِيدَةٌ: فِي الِاسْتِعْمَالِ الْإِعْلَامِيِّ.",
+        "كِتَابٌ: فِي سِيَاقِ الصُّحُفِ الْمُنَزَّلَةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِنْ أَشْهَرِ الصُّحُفِ» خَبَرٌ مُقَدَّمٌ وَ«صَحِيفَةُ» مُبْتَدَأٌ مُؤَخَّرٌ. وَالْجُمْلَةُ مِثَالٌ صَحَفِيٌّ مَطْبُوعٌ، لَا تَرْتِيبٌ حَدِيثٌ لِشُهْرَةِ الْجَرَائِدِ. وَفِي الشَّاهِدِ «هَذَا» اسْمُ «إِنَّ»، وَاللَّامُ مُزَحْلَقَةٌ، وَ«فِي الصُّحُفِ» فِي مَوْضِعِ الْخَبَرِ. وَ«الْأُولَى» نَعْتٌ، وَالصُّحُفُ هُنَا لَيْسَتْ جَرَائِدَ.",
+      "additional_meanings_ar": [
+        "جَرِيدَةٌ تَنْشُرُ الْأَخْبَارَ وَالْمَقَالَاتِ.",
+        "وَرَقَةٌ مَكْتُوبَةٌ أَوْ كِتَابٌ، حَسَبَ السِّيَاقِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -11519,7 +11528,38 @@
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=109"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=109",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحف",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura87-aya18.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَحِيفَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "87:18"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -15916,24 +15956,32 @@
       "arabic": "صَحِيحٌ",
       "meaning_ar": "مَا كَانَ مُوَافِقًا لِلْحَقِيقَةِ أَوْ خَالِيًا مِنَ الْخَطَإِ.",
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ مِنْ «صَحَّ يَصِحُّ»، جَذْرُهَا «ص ح ح»، وَوَزْنُهَا «فَعِيلٌ». الْمُؤَنَّثُ «صَحِيحَةٌ»، وَمِنْ جُمُوعِهَا «صِحَاحٌ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «صَحَّ يَصِحُّ». وَالْمُؤَنَّثُ «صَحِيحَةٌ». وَجَمْعُ الْعَاقِلِ فِي الْمَطْبُوعِ «أَصِحَّاءُ»، وَيُذْكَرُ «صِحَاحٌ» أَيْضًا لِلْعَاقِلِ وَغَيْرِهِ فِي «الْوَسِيطِ»."
       ],
       "collocations": [
-        "جَوَابٌ صَحِيحٌ"
+        "جَوَابٌ صَحِيحٌ",
+        "صَحِيحُ الْجِسْمِ"
       ],
       "examples_ar": [
+        "كَانَ الرَّجُلُ صَحِيحَ الْجِسْمِ، لَمْ يَشْكُ مِنْ أَيِّ مَرَضٍ قَبْلَ وَفَاتِهِ.",
+        "هَذَا الْجَوَابُ صَحِيحٌ، وَذَاكَ الْجَوَابُ خَطَأٌ.",
         "جَوَابُكَ صَحِيحٌ.",
         "طَابَقْتُ الْأَرْقَامَ فَوَجَدْتُ النَّتِيجَةَ صَحِيحَةً.",
         "وَضَعَتِ الطَّالِبَةُ عَلَامَةً بِجَانِبِ الْجَوَابِ الصَّحِيحِ."
       ],
       "synonyms": [
-        "سَلِيمٌ: فِي وَصْفِ جَوَابٍ خَالٍ مِنَ الْخَطَإِ."
+        "سَلِيمٌ وَمُعَافًى: فِي صِحَّةِ الْبَدَنِ.",
+        "صَائِبٌ: فِي الْجَوَابِ."
       ],
       "antonyms": [
+        "مَرِيضٌ: فِي صِحَّةِ الْبَدَنِ.",
         "خَاطِئٌ"
       ],
-      "usage_note_ar": "فِي «جَوَابُكَ صَحِيحٌ» تَكُونُ الصِّفَةُ خَبَرًا، وَفِي «الْجَوَابِ الصَّحِيحِ» تَكُونُ نَعْتًا يَتْبَعُ الِاسْمَ فِي الْجَرِّ. هَذَا الِاسْتِعْمَالُ غَيْرُ الِاصْطِلَاحِ فِي «حَدِيثٌ صَحِيحٌ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«صَحِيحَ» خَبَرُ «كَانَ» وَهُوَ مُضَافٌ إِلَى «الْجِسْمِ». وَ«يَشْكُ» مَجْزُومٌ بِحَذْفِ الْوَاوِ بَعْدَ «لَمْ». وَفِي الثَّانِي «صَحِيحٌ» وَ«خَطَأٌ» خَبَرَانِ فِي جُمْلَتَيْنِ. وَفِي رَسْمِ الْمَطْبُوعِ «٢ × ٢ = ٤» مِثَالُ صَوَابٍ، وَ«٢ + ٤ = ٧» مِثَالُ خَطَإٍ مَقْصُودٍ؛ وَنَاتِجُ الْجَمْعِ الصَّحِيحُ ٦. وَلَا يُخْلَطُ «صَحِيحٌ» بِصِفَةِ النِّسْبَةِ «صِحِّيٌّ».",
+      "additional_meanings_ar": [
+        "سَلِيمٌ خَالٍ مِنْ مَرَضٍ أَوْ عَيْبٍ فِي سِيَاقِ وَصْفِ الْجِسْمِ.",
+        "صَوَابٌ أَوْ مُوَافِقٌ لِلْوَاقِعِ فِي الْجَوَابِ وَالْخَبَرِ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -15966,7 +16014,39 @@
         "https://www.isalkini.com/6846/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الصحيح"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الصحيح",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَحِيحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_illustration_note": "arithmetic_examples_labelled_correct_and_deliberately_wrong"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -16366,23 +16446,29 @@
     {
       "id": "l1u6_017",
       "arabic": "صَدَقَ",
-      "meaning_ar": "قَالَ الْحَقَّ وَلَمْ يَكْذِبْ.",
+      "meaning_ar": "قَالَ الْحَقَّ وَلَمْ يَكْذِبْ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَصْدُقُ"
+        "فِعْلٌ ثُلَاثِيٌّ عَلَى «فَعَلَ يَفْعُلُ»: «صَدَقَ، يَصْدُقُ، صِدْقًا، اُصْدُقْ». وَمِنَ الْمَصَادِرِ «صَدْقٌ» أَيْضًا فِي «الْوَسِيطِ». وَيُقَالُ «صَدَقَ فِي قَوْلِهِ»، وَاسْمُ الْفَاعِلِ «صَادِقٌ»."
       ],
       "collocations": [
         "صَدَقَ فِي كَلَامِهِ",
         "صَدَقَ فِي قَوْلِهِ"
       ],
       "examples_ar": [
-        "صَدَقَ الطَّالِبُ فِي جَوَابِهِ."
+        "صَدَقَ الْمُؤْمِنُ فِي قَوْلِهِ: لَا إِلَهَ إِلَّا اللَّهُ.",
+        "قُلْ صَدَقَ اللَّهُ فَاتَّبِعُوا مِلَّةَ إِبْرَاهِيمَ حَنِيفًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+        "صَدَقَ الطَّالِبُ فِي جَوَابِهِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَالَ الْحَقَّ: فِي صِدْقِ الْقَوْلِ."
+      ],
       "antonyms": [
-        "كَذَبَ: فِي الْإِخْبَارِ عَنْ شَيْءٍ."
+        "كَذَبَ: فِي الْإِخْبَارِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمُؤْمِنُ» فَاعِلٌ. وَفِي الشَّاهِدِ لَفْظُ الْجَلَالَةِ فَاعِلُ «صَدَقَ»، وَ«مِلَّةَ» مَفْعُولٌ بِهِ، وَ«حَنِيفًا» حَالٌ مِنْ «إِبْرَاهِيمَ». وَ«صَدَقَ» إِخْبَارٌ بِالْحَقِّ، وَ«صَدَّقَ» قَبُولٌ لِصِدْقِ الْخَبَرِ.",
+      "additional_meanings_ar": [
+        "أَخْبَرَ بِمَا يُوَافِقُ الْحَقِيقَةَ وَلَمْ يَكْذِبْ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -16422,7 +16508,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدق",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura3-aya95.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَدَقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:95"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -34569,20 +34685,33 @@
     {
       "id": "l1u15_011",
       "arabic": "صَدْرٌ",
-      "meaning_ar": "الْجِزْءُ الْأَمَامِيُّ الْعُلْوِيُّ مِنَ الْجِسْمِ.",
+      "meaning_ar": "الْجِزْءُ الْأَمَامِيُّ الْعُلْوِيُّ مِنَ الْجِسْمِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنَ «ص د ر» عَلَى وَزْنِ «فَعْلٍ»، وَجَمْعُهُ «صُدُورٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ص د ر»، وَجَمْعُهُ «صُدُورٌ». وَيَأْتِي مُضَافًا فِي الْمَعْنَى الثَّانِي: «صَدْرُ الْإِسْلَامِ»."
       ],
       "collocations": [
-        "فَحْصُ الصَّدْرِ"
+        "فَحْصُ الصَّدْرِ",
+        "صَدْرُ الْإِنْسَانِ",
+        "صَدْرُ النَّهَارِ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ صَدْرِي."
+        "أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ",
+        "جَاءَ فِي صَدْرِ النَّهَارِ.",
+        "قَرَأَ صَدْرَ الْكِتَابِ.",
+        "كَانَ الْمُسْلِمُونَ أَقْوَى إِيمَانًا فِي صَدْرِ الْإِسْلَامِ.",
+        "فَحَصَ الطَّبِيبُ صَدْرِي."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«الصَّدْرُ» فِي الْفَحْصِ جُزْءٌ مِنَ الْجِسْمِ. وَفِي «صَدْرُ الْكِتَابِ» يَدُلُّ عَلَى مُقَدَّمَتِهِ.",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "مُقَدَّمَةٌ وَبِدَايَةٌ: فِي صَدْرِ الْكِتَابِ وَالنَّهَارِ."
+      ],
+      "antonyms": [
+        "آخِرُهُ: فِي مُقَابَلَةِ الْبِدَايَةِ، لَا فِي الْمَعْنَى التَّشْرِيحِيِّ."
+      ],
+      "usage_note_ar": "«نَشْرَحْ» مَجْزُومٌ بِـ«لَمْ» وَ«صَدْرَكَ» مَفْعُولٌ بِهِ. وَ«صَدْرِ» مَجْرُورٌ فِي مِثَالِ النَّهَارِ وَمَنْصُوبٌ فِي مِثَالِ الْكِتَابِ. وَفِي الْأَخِيرِ «أَقْوَى» خَبَرُ «كَانَ» وَ«إِيمَانًا» تَمْيِيزٌ. وَالْجُمْلَةُ الْأَخِيرَةُ مِثَالٌ مَطْبُوعٌ عَلَى الْبِدَايَةِ، لَا حُكْمٌ عَلَى إِيمَانِ فَرْدٍ.",
+      "additional_meanings_ar": [
+        "الْجُزْءُ الْأَمَامِيُّ مِنَ الْجِسْمِ بَيْنَ الْعُنُقِ وَالْبَطْنِ.",
+        "أَوَّلُ شَيْءٍ أَوْ مُقَدَّمَتُهُ، نَحْوَ «صَدْرِ النَّهَارِ» وَ«صَدْرِ الْكِتَابِ»."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -34617,7 +34746,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura94-aya1.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَدْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "94:1"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -34951,22 +35112,25 @@
     {
       "id": "l1u15_017",
       "arabic": "صُدَاعٌ",
-      "meaning_ar": "أَلَمٌ يُصِيبُ الرَّأْسَ.",
+      "meaning_ar": "أَلَمٌ يُصِيبُ الرَّأْسَ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «ص د ع»؛ وَيُقَالُ «صُدَاعٌ شَدِيدٌ» وَ«أُصِيبَ بِصُدَاعٍ»."
       ],
       "collocations": [
         "صُدَاعٌ شَدِيدٌ"
       ],
       "examples_ar": [
+        "أُصِبْتُ بِصُدَاعٍ شَدِيدٍ بَعْدَ الْحَادِثِ.",
         "عِنْدِي صُدَاعٌ الْيَوْمَ."
       ],
       "synonyms": [
-        "وَجَعُ الرَّأْسِ"
+        "أَلَمُ الرَّأْسِ: شَرْحٌ مُوَافِقٌ فِي السِّيَاقِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الصُّدَاعُ» أَلَمٌ فِي الرَّأْسِ، فَكُلُّ صُدَاعٍ أَلَمٌ، وَلَيْسَ كُلُّ أَلَمٍ صُدَاعًا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أُصِبْتُ» فِعْلٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَالتَّاءُ نَائِبُ فَاعِلٍ، وَ«شَدِيدٍ» نَعْتٌ مَجْرُورٌ. وَذِكْرُ الْحَادِثِ سِيَاقٌ لُغَوِيٌّ فِي الْمَطْبُوعِ، وَلَا يُعَيِّنُ سَبَبَ كُلِّ صُدَاعٍ أَوْ تَشْخِيصَهُ.",
+      "additional_meanings_ar": [
+        "أَلَمٌ فِي الرَّأْسِ، قَدْ يَكُونُ فِي جَانِبٍ مِنْهُ أَوْ فِي جَانِبَيْهِ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -35001,6 +35165,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صُدَاعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 200,
+        "pdf_page": 204,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

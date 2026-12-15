@@ -2178,20 +2178,24 @@
     {
       "id": "ind_noun_environment_20261026_070",
       "arabic": "صَخْرَةٌ",
-      "meaning_ar": "قِطْعَةٌ صُلْبَةٌ مِنْ مَوَادِّ الْقِشْرَةِ الْأَرْضِيَّةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قِطْعَةٌ صُلْبَةٌ مِنْ مَوَادِّ الْقِشْرَةِ الْأَرْضِيَّةِ.",
+      "additional_meanings_ar": [
+        "حَجَرٌ كَبِيرٌ صُلْبٌ أَوْ قِطْعَةٌ مِنَ الصَّخْرِ."
+      ],
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ص خ ر»، وَمِنْ جُمُوعِهِ «صُخُورٌ» عَلَى «فُعُولٍ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ». وَفِي الْمَطْبُوعِ «صَخْرٌ» لِلْجِنْسِ وَ«صُخُورٌ» جَمْعًا. وَمُثَنَّاهُ «صَخْرَتَانِ، صَخْرَتَيْنِ»."
       ],
       "collocations": [
-        "صَخْرَةٌ كَبِيرَةٌ"
+        "صَخْرَةٌ كَبِيرَةٌ",
+        "صَخْرَةٌ صُلْبَةٌ"
       ],
       "examples_ar": [
-        "جَلَسَ الصَّيَّادُ عَلَى صَخْرَةٍ."
+        "قَالَ أَرَأَيْتَ إِذْ أَوَيْنَا إِلَى الصَّخْرَةِ",
+        "جَلَسَ الصَّيَّادُ عَلَى صَخْرَةٍ."
       ],
-      "usage_note_ar": "تُدْرَسُ أَنْوَاعُهَا فِي الْجِيُولُوجِيَا. «الصُّخُورَ» مَفْعُولٌ بِهِ فِي الدَّرْسِ. «صَخْرَةٌ» تَدُلُّ عَلَى قِطْعَةٍ، وَ«الصَّخْرُ» يَأْتِي لِلْجِنْسِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ الْقِطْعَةِ.",
+      "usage_note_ar": "«إِذْ» ظَرْفُ زَمَانٍ، وَ«أَوَيْنَا» فِعْلٌ وَفَاعِلٌ، وَ«الصَّخْرَةِ» مَجْرُورَةٌ بِـ«إِلَى». وَالْعِبَارَةُ مِنْ كَلَامِ فَتَى مُوسَى، وَالْمَقْطَعُ الْمَطْبُوعُ يَنْتَهِي هُنَا، وَلَا يَتَنَاوَلُ بَقِيَّةَ الْآيَةِ.",
       "synonyms": [
-        "حَجَرٌ كَبِيرٌ صُلْبٌ: تَفْسِيرٌ لِمَعْنَى الْقِطْعَةِ."
+        "حَجَرٌ كَبِيرٌ صُلْبٌ: تَعْبِيرٌ وَصْفِيٌّ."
       ],
       "antonyms": [],
       "book_references": [
@@ -2215,10 +2219,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صخر",
-        "https://arabiclexicon.hawramani.com/صَخَرَ/?book=9"
+        "https://arabiclexicon.hawramani.com/صَخَرَ/?book=9",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura18-aya63.html"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَخْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:63"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_072",
