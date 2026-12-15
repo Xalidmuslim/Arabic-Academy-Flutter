@@ -487,22 +487,31 @@
     {
       "id": "editorial_time_20261026_013",
       "arabic": "قَرْنٌ",
-      "meaning_ar": "مُدَّةٌ زَمَنِيَّةٌ تَبْلُغُ مِئَةَ سَنَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُدَّةٌ زَمَنِيَّةٌ تَبْلُغُ مِئَةَ سَنَةٍ.",
+      "additional_meanings_ar": [
+        "مُدَّةٌ مِنْ مِئَةِ سَنَةٍ. وَيَرِدُ لِجِيلٍ مِنَ النَّاسِ، وَلِمَا يَنْتُؤُ فِي رَأْسِ بَعْضِ الْحَيَوَانَاتِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «ق ر ن»، وَجَمْعُهُ «قُرُونٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، وَتَثْنِيَتُهُ «قَرْنَانِ» وَجَمْعُهُ «قُرُونٌ»."
       ],
       "collocations": [
         "الْقَرْنُ الْعِشْرُونَ",
-        "الْقَرْنُ التَّاسِعُ عَشَرَ"
+        "الْقَرْنُ التَّاسِعُ عَشَرَ",
+        "قَرْنٌ زَمَنِيٌّ",
+        "قَرْنُ الثَّوْرِ"
       ],
       "examples_ar": [
+        "نَطَحَ الثَّوْرُ الرَّجُلَ بِقَرْنِهِ.",
+        "مَرَّ عَلَى وَفَاةِ جَدِّي قَرْنٌ.",
+        "نَحْنُ فِي الْقَرْنِ الْخَامِسَ عَشَرَ الْهِجْرِيِّ.",
+        "قَالَ فَمَا بَالُ الْقُرُونِ الْأُولَى",
         "دَرَسَ الطَّالِبُ حَوَادِثَ الْقَرْنِ الْمَاضِي.",
         "تَغَيَّرَتِ الْمَدِينَةُ فِي الْقَرْنِ التَّاسِعَ عَشَرَ."
       ],
-      "usage_note_ar": "«الْقَرْنُ التَّاسِعُ عَشَرَ» مُدَّةٌ فِي التَّارِيخِ، وَ«قَرْنُ الثَّوْرِ» جُزْءٌ مِنْ رَأْسِهِ. وَلَا يُخْلَطُ بَيْنَ الْمَعْنَيَيْنِ.",
+      "usage_note_ar": "«قَرْنٌ» فَاعِلُ «مَرَّ». وَ«الْقُرُونِ الْأُولَى» فِي الشَّاهِدِ أَجْيَالٌ سَابِقَةٌ، لَا مِئَاتُ السِّنِينَ عَلَى وَجْهِ الْعَدِّ الزَّمَنِيِّ.",
       "synonyms": [
-        "مِئَةُ سَنَةٍ: فِي الْمَعْنَى الزَّمَنِيِّ."
+        "مِئَةُ سَنَةٍ: فِي حِسَابِ الزَّمَنِ.",
+        "جِيلٌ: فِي سِيَاقِ النَّاسِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -525,10 +534,43 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرن",
+        "https://quran.com/20/51"
       ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 270,
+        "pdf_page": 275,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَرْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:51"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 270,
+        "pdf_page": 275,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_014",

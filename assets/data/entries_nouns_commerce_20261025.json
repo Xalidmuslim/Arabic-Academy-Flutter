@@ -1859,24 +1859,62 @@
     {
       "id": "ind_noun_commerce_20261026_064",
       "arabic": "قِسْطٌ",
-      "meaning_ar": "جُزْءٌ مِنْ مَبْلَغٍ يُدْفَعُ فِي مَوْعِدٍ مُحَدَّدٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ مِنْ مَبْلَغٍ يُدْفَعُ فِي مَوْعِدٍ مُحَدَّدٍ.",
+      "additional_meanings_ar": [
+        "نَصِيبٌ أَوْ جُزْءٌ؛ وَيُقَالُ لِدَفْعَةٍ مِنْ ثَمَنٍ يُؤَدَّى عَلَى دَفَعَاتٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَقْسَاطٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ»، وَجَمْعُهُ «أَقْسَاطٌ». وَ«الْقِسْطُ» بِهَذَا الضَّبْطِ يَرِدُ أَيْضًا بِمَعْنَى الْعَدْلِ فِي سِيَاقٍ آخَرَ."
       ],
       "collocations": [
-        "قِسْطٌ شَهْرِيٌّ"
+        "قِسْطٌ شَهْرِيٌّ",
+        "قِسْطٌ مِنَ الرَّاحَةِ"
       ],
       "examples_ar": [
+        "تَبِيعُ الشَّرِكَةُ السَّيَّارَاتِ بِالْأَقْسَاطِ.",
+        "أَخَذْتُ قِسْطًا مِنَ الرَّاحَةِ.",
         "دَفَعَ الْعَمِيلُ الْقِسْطَ فِي مَوْعِدِهِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الدَّفْعِ الْمُجَزَّأِ.",
-      "synonyms": [],
+      "usage_note_ar": "«بِالْأَقْسَاطِ» تَبْيِينٌ لِطَرِيقَةِ الدَّفْعِ، وَ«قِسْطًا» مَفْعُولٌ بِهِ فِي مِثَالِ الرَّاحَةِ. وَالْمِثَالُ وَصْفٌ لِاسْتِعْمَالِ اللَّفْظِ.",
+      "synonyms": [
+        "نَصِيبٌ",
+        "دَفْعَةٌ: فِي سِيَاقِ الثَّمَنِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قسط"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 270,
+        "pdf_page": 275,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِسْطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 270,
+        "pdf_page": 275,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_065",
