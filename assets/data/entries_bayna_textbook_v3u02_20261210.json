@@ -854,26 +854,35 @@
       "arabic": "غَائِطٌ",
       "meaning_ar": "مَوْضِعٌ مُنْخَفِضٌ مِنَ الْأَرْضِ، وَيُطْلَقُ فِي بَعْضِ السِّيَاقَاتِ عَلَى مَوْضِعِ قَضَاءِ الْحَاجَةِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ «فَاعِلٍ» مِنْ «غ و ط». وَجَمْعُهُ «غُوطٌ» وَ«غِيَاطٌ» فِي مَعْنَى الْمَوَاضِعِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» بَعْدَ الْإِعْلَالِ، مِنْ «غ و ط»."
       ],
       "examples_ar": [
+        "الْبَوْلُ وَالْغَائِطُ نَجِسَانِ.",
+        "أَوْ جَاءَ أَحَدٌ مِنْكُمْ مِنَ الْغَائِطِ",
         "تَجَمَّعَ الْمَاءُ فِي غَائِطٍ مِنَ الْأَرْضِ."
       ],
-      "usage_note_ar": "«الْمَاءُ» فَاعِلٌ، وَ«غَائِطٍ» مَجْرُورٌ بِـ«فِي». وَيُفْهَمُ الْمَوْضِعُ مِنْ سِيَاقِ الْمَجِيءِ، وَالْبِرَازُ مِنْ نَحْوِ فَحْصِ الْغَائِطِ.",
+      "usage_note_ar": "«الْبَوْلُ» مُبْتَدَأٌ وَ«الْغَائِطُ» مَعْطُوفٌ عَلَيْهِ وَ«نَجِسَانِ» خَبَرٌ مَرْفُوعٌ بِالْأَلِفِ. وَ«الْغَائِطِ» فِي الشَّاهِدِ مَجْرُورٌ بِـ«مِنْ». وَفِي التَّعْبِيرِ الْقُرْآنِيِّ كِنَايَةٌ عَنْ قَضَاءِ الْحَاجَةِ.",
       "collocations": [
         "أَتَى الْغَائِطَ",
-        "فَحْصُ الْغَائِطِ"
+        "فَحْصُ الْغَائِطِ",
+        "قَضَاءُ الْحَاجَةِ"
       ],
       "synonyms": [
-        "مُنْخَفَضٌ: فِي مَعْنَى الْمَوْضِعِ.",
-        "بِرَازٌ: فِي مَعْنَى الْفَضَلَاتِ الْخَارِجَةِ."
+        "مَنْخَفَضٌ: فِي مَعْنَى الْمَكَانِ.",
+        "بُرَازٌ: فِي مَعْنَى مَا يَخْرُجُ مِنَ الْجِسْمِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "مُرْتَفَعٌ: فِي مَعْنَى الْمَكَانِ فَقَطْ."
+      ],
       "additional_meanings_ar": [
+        "مَكَانٌ مُنْخَفِضٌ مِنَ الْأَرْضِ.",
+        "وَيُطْلَقُ عَلَى الْبُرَازِ، وَهُوَ مَا يَخْرُجُ مِنْ دُبُرِ الْإِنْسَانِ غَيْرَ الرِّيحِ.",
         "الْفَضَلَاتُ الَّتِي تَخْرُجُ مِنَ الْأَمْعَاءِ عِنْدَ التَّبَرُّزِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt_multiple_exact_matches",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -910,9 +919,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=48",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غوط"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غوط",
+        "https://quran.com/4/43",
+        "https://quran.com/5/6"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَائِطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "parallel_quran_references": [
+          "4:43",
+          "5:6"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u02_027",

@@ -3622,24 +3622,65 @@
     {
       "id": "editorial_time_20261026_138",
       "arabic": "عِيدٌ",
-      "meaning_ar": "يَوْمٌ أَوْ مُنَاسَبَةٌ تَتَكَرَّرُ وَيَحْتَفِلُ بِهَا النَّاسُ.",
+      "meaning_ar": "مُنَاسَبَةٌ يَحْتَفِلُ بِهَا النَّاسُ وَتَتَكَرَّرُ عَادَةً.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْيَادٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» بَعْدَ الْإِعْلَالِ، مِنْ «ع و د». جَمْعُهُ «أَعْيَادٌ»."
       ],
       "collocations": [
-        "يَوْمُ الْعِيدِ"
+        "يَوْمُ الْعِيدِ",
+        "عِيدُ الْفِطْرِ",
+        "عِيدُ الْأَضْحَى",
+        "عِيدُ الْمِيلَادِ"
       ],
       "examples_ar": [
+        "يَأْتِي عِيدُ الْفِطْرِ بَعْدَ رَمَضَانَ وَعِيدُ الْأَضْحَى فِي الْعَاشِرِ مِنْ ذِي الْحِجَّةِ.",
+        "يَحْتَفِلُ الْمَسِيحِيُّونَ بِعِيدِ الْمِيلَادِ.",
+        "تَكُونُ لَنَا عِيدًا لِأَوَّلِنَا وَآخِرِنَا",
         "زَارَتِ الْأُسْرَةُ الْأَقَارِبَ فِي الْعِيدِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ الْأَعْيَادُ بِحَسَبِ الدِّينِ وَالثَّقَافَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«عِيدُ الْفِطْرِ» فَاعِلٌ وَ«عِيدُ الْأَضْحَى» مَعْطُوفٌ عَلَيْهِ. وَ«عِيدًا» خَبَرُ «تَكُونُ» مَنْصُوبٌ فِي الشَّاهِدِ الْقُرْآنِيِّ. وَ«الْعِيدُ» مُنَاسَبَةٌ لِلاِحْتِفَالِ، وَ«الْعُطْلَةُ» تَوَقُّفٌ عَنِ الْعَمَلِ أَوِ الدِّرَاسَةِ، فَلَا يَتَطَابَقُ اللَّفْظَانِ.",
+      "synonyms": [
+        "مُنَاسَبَةٌ احْتِفَالِيَّةٌ: وَهُوَ تَعْبِيرٌ أَعَمُّ مِنَ الْعِيدِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود",
+        "https://quran.com/5/114"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 241,
+        "pdf_page": 246,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:114"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 241,
+        "pdf_page": 246,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_139",

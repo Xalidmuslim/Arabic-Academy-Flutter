@@ -660,20 +660,24 @@
     {
       "id": "l2u15_013",
       "arabic": "غَازٌ",
-      "meaning_ar": "مَادَّةٌ تَنْتَشِرُ فِي الْهَوَاءِ وَلَا تَمْلِكُ شَكْلًا ثَابِتًا.",
+      "meaning_ar": "مَادَّةٌ فِي حَالَةٍ لَا يَثْبُتُ لَهَا شَكْلٌ أَوْ حَجْمٌ مِنْ ذَاتِهَا، بَلْ تَنْتَشِرُ فِي الْحَيِّزِ الْمُتَاحِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ غَازَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ لِمَادَّةٍ. وَيُجْمَعُ عَلَى «غَازَاتٍ» فِي تَعْدَادِ الْأَنْوَاعِ. وَلَا يُخْلَطُ بِـ«غَازٍ» اسْمِ الْفَاعِلِ مِنْ «غَزَا»."
       ],
       "collocations": [
-        "غَازٌ طَبِيعِيٌّ"
+        "غَازٌ طَبِيعِيٌّ",
+        "غَازَاتُ الْهَوَاءِ",
+        "الْحَالَةُ الْغَازِيَّةُ"
       ],
       "examples_ar": [
-        "يُسْتَعْمَلُ الْغَازُ فِي الطَّهْيِ."
+        "اِرْتَفَعَ سِعْرُ الْغَازِ هَذِهِ الْأَيَّامَ.",
+        "الْهَوَاءُ خَلِيطٌ مِنْ غَازَاتٍ.",
+        "يُسْتَعْمَلُ الْغَازُ فِي الطَّهْيِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«سِعْرُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«الْغَازِ» مُضَافٌ إِلَيْهِ. وَ«هَذِهِ» فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ، وَ«الْأَيَّامَ» بَدَلٌ مَنْصُوبٌ. «الْهَوَاءُ» مُبْتَدَأٌ وَ«خَلِيطٌ» خَبَرٌ. وَفِي الْمَطْبُوعِ مِثَالٌ مُوجَزٌ: «كَالْهَوَاءِ». وَالْهَوَاءُ يَتَكَوَّنُ مِنْ غَازَاتٍ، فَلَا يُعَدُّ غَازًا مُفْرَدًا بِمَعْنَى الْمَادَّةِ النَّقِيَّةِ. وَعَدَمُ اللَّوْنِ لَيْسَ شَرْطًا فِي الْحَالَةِ الْغَازِيَّةِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -697,7 +701,41 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غاز",
+        "https://science.nasa.gov/earth/facts/",
+        "https://chem.libretexts.org/Courses/Heartland_Community_College/CHEM_120%3A_Fundamentals_of_Chemistry/06%3A_Gases/6.01%3A_Gases_Intro"
+      ],
+      "example_evidence": [
+        "printed_source_example_continues_next_page",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَازٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "example_continuation_printed_page": 243,
+        "example_continuation_pdf_page": 248
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u15_014",
@@ -1170,18 +1208,23 @@
       "arabic": "غَابَةٌ",
       "meaning_ar": "أَرْضٌ وَاسِعَةٌ تَنْبُتُ فِيهَا أَشْجَارٌ كَثِيرَةٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ غَابَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «غ ي ب» عَلَى «فَعَلَةٍ» بَعْدَ الْإِعْلَالِ، وَجَمْعُهُ «غَابَاتٌ»."
       ],
       "collocations": [
-        "حِمَايَةُ الْغَابَةِ"
+        "حِمَايَةُ الْغَابَةِ",
+        "أَشْجَارُ الْغَابَةِ",
+        "غَابَةٌ كَثِيفَةٌ"
       ],
       "examples_ar": [
+        "تَكْثُرُ الْأَشْجَارُ الضَّخْمَةُ فِي الْغَابَةِ.",
         "تَعِيشُ حَيَوَانَاتٌ فِي الْغَابَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "الْغَابَةُ تُعْرَفُ بِكَثْرَةِ أَشْجَارِهَا؛ وَلَا تَلْزَمُ مُقَابَلَتُهَا بِالصَّحْرَاءِ فِي كُلِّ سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ تَكْثُرُ فِيهِ الْأَشْجَارُ وَغَيْرُهَا مِنَ النَّبَاتَاتِ الْبَرِّيَّةِ."
+      ],
+      "usage_note_ar": "«الْأَشْجَارُ» فَاعِلٌ، وَ«الضَّخْمَةُ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«فِي الْغَابَةِ» تَدُلُّ عَلَى الْمَكَانِ. وَالْغَابَةُ لَا تَلْزَمُ أَنْ تَكُونَ حَدِيقَةً مَزْرُوعَةً وَمُنَظَّمَةً.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1224,7 +1267,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=65",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَابَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u15_022",

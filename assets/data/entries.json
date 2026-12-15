@@ -33433,22 +33433,30 @@
       "arabic": "غَادَرَ",
       "meaning_ar": "تَرَكَ مَكَانًا وَذَهَبَ إِلَى مَكَانٍ آخَرَ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ عَلَى وَزْنِ «فَاعَلَ» مِنْ «غ د ر»: غَادَرَ، يُغَادِرُ، مُغَادَرَةٌ، غَادِرْ؛ مُغَادِرٌ. يَتَعَدَّى إِلَى الْمَكَانِ، وَقَدْ يُحْذَفُ الْمَفْعُولُ."
+        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «غ د ر». الْمُضَارِعُ «يُغَادِرُ»، وَالْمَصْدَرُ «مُغَادَرَةٌ»، وَالْأَمْرُ «غَادِرْ»، وَاسْمُ الْفَاعِلِ «مُغَادِرٌ»، وَاسْمُ الْمَفْعُولِ «مُغَادَرٌ»."
       ],
       "collocations": [
-        "غَادَرَ الْمَطَارَ"
+        "غَادَرَ الْمَطَارَ",
+        "غَادَرَ الْمَكَانَ"
       ],
       "examples_ar": [
-        "تُغَادِرُ الطَّائِرَةُ صَبَاحًا."
+        "غَادَرَتِ الطَّائِرَةُ الْمَطَارَ قَبْلَ الْعَصْرِ.",
+        "وَحَشَرْنَاهُمْ فَلَمْ نُغَادِرْ مِنْهُمْ أَحَدًا",
+        "تُغَادِرُ الطَّائِرَةُ صَبَاحًا."
       ],
       "synonyms": [
-        "رَحَلَ: فِي مَعْنَى تَرْكِ الْمَكَانِ."
+        "رَحَلَ عَنْ: فِي تَرْكِ الْمَكَانِ.",
+        "تَرَكَ: فِي سِيَاقِ الْإِبْقَاءِ."
       ],
       "antonyms": [
-        "بَقِيَ: فِي مُقَابَلَةِ الْمُغَادَرَةِ بِالْمُكْثِ."
+        "وَصَلَ: فِي سِيَاقِ السَّفَرِ.",
+        "بَقِيَ: فِي مُقَابَلَةِ الرَّحِيلِ."
       ],
-      "usage_note_ar": "«غَادَرَ الْمَطَارَ» يَدُلُّ عَلَى تَرْكِ الْمَطَارِ، وَ«وَصَلَ إِلَى الْمَطَارِ» يَدُلُّ عَلَى بُلُوغِهِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الطَّائِرَةُ» فَاعِلٌ وَ«الْمَطَارَ» مَفْعُولٌ بِهِ. وَ«نُغَادِرْ» مَجْزُومٌ بِـ«لَمْ»، وَ«أَحَدًا» مَفْعُولٌ بِهِ. وَالْمُرَادُ فِي الشَّاهِدِ تَرْكُ أَحَدٍ وَإِبْقَاؤُهُ، لَا خُرُوجُهُ مِنْ مَكَانٍ.",
+      "additional_meanings_ar": [
+        "تَرَكَ الْمَكَانَ وَانْصَرَفَ عَنْهُ.",
+        "تَرَكَ شَخْصًا أَوْ شَيْئًا فَأَبْقَاهُ."
+      ],
       "source_group": "book1_chapter13_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -33482,8 +33490,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=132",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غدر",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=133"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=133",
+        "https://quran.com/18/47"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَادَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:47",
+        "continued_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u13_014",
@@ -37468,20 +37507,36 @@
     {
       "id": "l1u15_023",
       "arabic": "غَابَ",
-      "meaning_ar": "لَمْ يَحْضُرْ إِلَى الْمَكَانِ الْمُتَوَقَّعِ.",
+      "meaning_ar": "لَمْ يَحْضُرْ إِلَى الْمَكَانِ الْمُتَوَقَّعِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَغِيبُ"
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مِنْ «غ ي ب». الْمُضَارِعُ «يَغِيبُ»، وَالْأَمْرُ «غِبْ»، وَاسْمُ الْفَاعِلِ «غَائِبٌ». «غِيَابٌ» وَ«غَيْبَةٌ» لِعَدَمِ الْحُضُورِ، وَ«غَيْبُوبَةٌ» فِي سِيَاقِ غِيَابِ الْوَعْيِ، وَ«غِيبَةٌ» لِذِكْرِ الْغَائِبِ بِمَا يَكْرَهُ."
       ],
       "collocations": [
-        "غَابَ عَنِ الدَّرْسِ"
+        "غَابَ عَنِ الدَّرْسِ",
+        "غَابَ عَنِ الْوَعْيِ"
       ],
       "examples_ar": [
-        "غَابَ الطَّالِبُ لِأَنَّهُ مَرِيضٌ."
+        "حَضَرَ الطُّلَّابُ الدَّرْسَ إِلَّا سَعِيدًا فَقَدْ غَابَ.",
+        "غَابَ السَّائِقُ عَنِ الْوَعْيِ بَعْدَ الْحَادِثِ.",
+        "بَعْدَ سَفَرِ الرَّجُلِ غَابَهُ صَاحِبُهُ.",
+        "وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا",
+        "غَابَ الطَّالِبُ لِأَنَّهُ مَرِيضٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "لَمْ يَحْضُرْ: فِي مَعْنَى الْغِيَابِ.",
+        "فَقَدَ الْوَعْيَ: فِي السِّيَاقِ الطِّبِّيِّ.",
+        "اغْتَابَ: فِي مَعْنَى ذِكْرِ الْغَائِبِ بِمَا يَكْرَهُ."
+      ],
+      "antonyms": [
+        "حَضَرَ: فِي مُقَابَلَةِ الْغِيَابِ.",
+        "أَفَاقَ: فِي مُقَابَلَةِ فَقْدِ الْوَعْيِ."
+      ],
+      "usage_note_ar": "«الطُّلَّابُ» فَاعِلٌ، وَ«سَعِيدًا» مُسْتَثْنًى مَنْصُوبٌ. وَ«السَّائِقُ» فَاعِلُ «غَابَ» فِي مَعْنَى فَقْدِ الْوَعْيِ. وَفِي «غَابَهُ صَاحِبُهُ» الْهَاءُ مَفْعُولٌ بِهِ. وَالشَّاهِدُ الْقُرْآنِيُّ مِنْ «اغْتَابَ»، لَا مِنَ الثُّلَاثِيِّ بِلَفْظِهِ.",
+      "additional_meanings_ar": [
+        "لَمْ يَحْضُرْ أَوْ لَمْ يَكُنْ ظَاهِرًا أَوْ مَوْجُودًا فِي الْمَكَانِ.",
+        "غَابَ عَنِ الْوَعْيِ: زَالَ وَعْيُهُ.",
+        "غَابَ شَخْصًا: ذَكَرَهُ فِي غِيَابِهِ بِمَا يَكْرَهُ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -37503,7 +37558,41 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب",
+        "https://quran.com/49/12"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt_derivative",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَابَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "49:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 242,
+        "pdf_page": 247,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u15_024",
@@ -38517,19 +38606,26 @@
     {
       "id": "l1u16_001",
       "arabic": "عِيدٌ",
-      "meaning_ar": "يَوْمٌ يَفْرَحُ فِيهِ النَّاسُ بِمُنَاسَبَةٍ مَعْرُوفَةٍ وَيَجْتَمِعُونَ.",
+      "meaning_ar": "مُنَاسَبَةٌ يَحْتَفِلُ بِهَا النَّاسُ وَتَتَكَرَّرُ عَادَةً.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ؛ الْجَمْعُ «أَعْيَادٌ»، وَالْمُثَنَّى «عِيدَانِ» وَ«عِيدَيْنِ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» بَعْدَ الْإِعْلَالِ، مِنْ «ع و د». جَمْعُهُ «أَعْيَادٌ»."
       ],
       "collocations": [
-        "عِيدُ الْفِطْرِ"
+        "عِيدُ الْفِطْرِ",
+        "عِيدُ الْأَضْحَى",
+        "عِيدُ الْمِيلَادِ"
       ],
       "examples_ar": [
+        "يَأْتِي عِيدُ الْفِطْرِ بَعْدَ رَمَضَانَ وَعِيدُ الْأَضْحَى فِي الْعَاشِرِ مِنْ ذِي الْحِجَّةِ.",
+        "يَحْتَفِلُ الْمَسِيحِيُّونَ بِعِيدِ الْمِيلَادِ.",
+        "تَكُونُ لَنَا عِيدًا لِأَوَّلِنَا وَآخِرِنَا",
         "نَزُورُ الْأَقَارِبَ فِي الْعِيدِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُنَاسَبَةٌ احْتِفَالِيَّةٌ: وَهُوَ تَعْبِيرٌ أَعَمُّ مِنَ الْعِيدِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "يُقَالُ «أَيَّامُ الْعِيدِ». وَ«عِيدٌ» يُسَمِّي الْيَوْمَ أَوِ الْمُنَاسَبَةَ، لَا الْفَرَحَ الَّذِي يَشْعُرُ بِهِ النَّاسُ.",
+      "usage_note_ar": "«عِيدُ الْفِطْرِ» فَاعِلٌ وَ«عِيدُ الْأَضْحَى» مَعْطُوفٌ عَلَيْهِ. وَ«عِيدًا» خَبَرُ «تَكُونُ» مَنْصُوبٌ فِي الشَّاهِدِ الْقُرْآنِيِّ. وَ«الْعِيدُ» مُنَاسَبَةٌ لِلاِحْتِفَالِ، وَ«الْعُطْلَةُ» تَوَقُّفٌ عَنِ الْعَمَلِ أَوِ الدِّرَاسَةِ، فَلَا يَتَطَابَقُ اللَّفْظَانِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
@@ -38570,8 +38666,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=158",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود",
+        "https://quran.com/5/114"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 241,
+        "pdf_page": 246,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:114"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 241,
+        "pdf_page": 246,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u16_002",
