@@ -141,6 +141,10 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya286.html",
                     "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
                 ])
+            elif e["id"] == "editorial_astronomy_20261025_034":
+                source = e["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (220, 224, "right"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طيف"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             self.assertEqual(e["editorial_level_hint"], 4)

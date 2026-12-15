@@ -21557,21 +21557,25 @@
     {
       "id": "l1u8_018",
       "arabic": "طَيَرَانٌ",
-      "meaning_ar": "حَرَكَةُ الطَّائِرِ أَوِ الطَّائِرَةِ فِي السَّمَاءِ.",
+      "meaning_ar": "حَرَكَةُ الطَّائِرِ أَوِ الطَّائِرَةِ فِي السَّمَاءِ.",
       "grammar": [
-        "مَصْدَرُ «طَارَ يَطِيرُ» عَلَى وَزْنِ «فَعَلَانٍ»، جَذْرُهُ «ط ي ر». وَيُسْتَعْمَلُ أَيْضًا اسْمًا لِلْمَجَالِ."
+        "مَصْدَرُ «طَارَ يَطِيرُ» عَلَى «فَعَلَانٍ» مِنْ «ط ي ر». وَ«طَيْرٌ» مَصْدَرٌ آخَرُ لِلْفِعْلِ؛ وَيُسْتَعْمَلُ اللَّفْظُ أَيْضًا اسْمًا لِلْمَجَالِ."
       ],
       "collocations": [
-        "كُلِّيَّةُ الطَّيَرَانِ"
+        "كُلِّيَّةُ الطَّيَرَانِ",
+        "طَيَرَانُ الطُّيُورِ"
       ],
       "examples_ar": [
         "أُرِيدُ أَنْ أَدْرُسَ الطَّيَرَانَ.",
         "رَاقَبْتُ طَيَرَانَ الطُّيُورِ فَوْقَ الْبَحْرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "طَيْرٌ: بِوَصْفِهِ مَصْدَرًا لِـ«طَارَ»."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«طَيَرَانُ الطَّائِرِ» حَرَكَتُهُ فِي الْجَوِّ، وَ«دِرَاسَةُ الطَّيَرَانِ» دِرَاسَةٌ لِمَجَالٍ. وَ«إِقْلَاعٌ» اسْمٌ لِبِدَايَةِ رِحْلَةِ الطَّائِرَةِ، لَا لِلطَّيَرَانِ كُلِّهِ.",
+      "usage_note_ar": "«الطَّيَرَانَ» فِي «أَنْ أَدْرُسَ الطَّيَرَانَ» مَفْعُولٌ بِهِ، وَالْمَصْدَرُ الْمُؤَوَّلُ مَفْعُولُ «أُرِيدُ». وَ«طَيَرَانَ» فِي مِثَالِ الْمُرَاقَبَةِ مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«إِقْلَاعٌ» بَدْءُ طَيَرَانِ الطَّائِرَةِ، لَا الطَّيَرَانُ كُلُّهُ.",
       "additional_meanings_ar": [
+        "حَرَكَةُ الطَّائِرِ أَوِ الطَّائِرَةِ فِي الْهَوَاءِ.",
         "مَجَالٌ يَخْتَصُّ بِتَشْغِيلِ الطَّائِرَاتِ وَقِيَادَتِهَا وَمَا يَتَّصِلُ بِذَلِكَ."
       ],
       "source_group": "book1_chapter8_secondary",
@@ -21607,6 +21611,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=214",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 220,
+        "pdf_page": 224,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "طَيَرَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "طَارَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 220,
+        "pdf_page": 224,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

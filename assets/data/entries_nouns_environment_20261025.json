@@ -2188,24 +2188,67 @@
     {
       "id": "ind_noun_environment_20261026_067",
       "arabic": "طِينٌ",
-      "meaning_ar": "تُرْبَةٌ نَاعِمَةٌ تَخْتَلِطُ بِالْمَاءِ فَتُصْبِحُ قَابِلَةً لِلتَّشْكِيلِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تُرْبَةٌ نَاعِمَةٌ تَخْتَلِطُ بِالْمَاءِ فَتُصْبِحُ قَابِلَةً لِلتَّشْكِيلِ.",
+      "additional_meanings_ar": [
+        "تُرَابٌ مُخْتَلِطٌ بِالْمَاءِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَطْيَانٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ط ي ن» عَلَى «فِعْلٍ»، وَمِنْ جَمْعِ التَّكْسِيرِ «أَطْيَانٌ»."
       ],
       "collocations": [
-        "طِينٌ رَطْبٌ"
+        "طِينٌ رَطْبٌ",
+        "الْبِنَاءُ بِالطِّينِ"
       ],
       "examples_ar": [
-        "شَكَّلَ الطِّفْلُ إِنَاءً مِنَ الطِّينِ."
+        "كَانَتْ مُعْظَمُ الْبُيُوتِ فِي الْمَاضِي تُبْنَى مِنَ الطِّينِ.",
+        "قَالَ أَنَا خَيْرٌ مِنْهُ خَلَقْتَنِي مِنْ نَارٍ وَخَلَقْتَهُ مِنْ طِينٍ",
+        "شَكَّلَ الطِّفْلُ إِنَاءً مِنَ الطِّينِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي الْبِنَاءِ وَالْفَخَّارِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مُعْظَمُ» اسْمُ «كَانَتْ» وَهُوَ مُضَافٌ، وَجُمْلَةُ «تُبْنَى» خَبَرُهَا، وَنَائِبُ الْفَاعِلِ ضَمِيرٌ يَعُودُ عَلَى الْبُيُوتِ. وَفِي مِثَالِ الطِّفْلِ «إِنَاءً» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «طِينٍ» مَجْرُورٌ بِـ«مِنْ»؛ وَالْكَلَامُ الْمَحْكِيُّ قَوْلُ إِبْلِيسَ.",
+      "synonyms": [
+        "وَحْلٌ: إِذَا كَانَ الطِّينُ رَخْوًا رَطْبًا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طين",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya12.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura38-aya76.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 220,
+        "pdf_page": 224,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "طِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": [
+          "7:12",
+          "38:76"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 220,
+        "pdf_page": 224,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt_or_full_verse_shared_wording",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_068",

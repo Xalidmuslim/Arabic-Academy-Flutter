@@ -1064,6 +1064,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طقس",
                             "https://www.mofradat.com/طقس",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_067":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["quran_reference"]),
+                                         (220, 224, ["7:12", "38:76"]))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طين",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya12.html",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura38-aya76.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

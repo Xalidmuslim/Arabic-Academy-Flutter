@@ -777,9 +777,11 @@
       "id": "bayna_textbook_v2u02_033",
       "arabic": "طُيُورٌ",
       "meaning_ar": "حَيَوَانَاتٌ لَهَا رِيشٌ وَمَنَاقِيرُ وَأَجْنِحَةٌ، وَيَقْدِرُ كَثِيرٌ مِنْهَا عَلَى الطَّيَرَانِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ طَائِرٍ؛ وَمِنْهَا مَا يَطِيرُ وَمَا لَا يَطِيرُ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعُولٍ» مِنْ «ط ي ر»، وَمُفْرَدُهُ «طَائِرٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ط ي ر». الْمُفْرَدُ «طَائِرٌ»، وَمِنْ أَلْفَاظِ جَمْعِهِ «طَيْرٌ» وَ«أَطْيَارٌ»."
       ],
       "synonyms": [
         "طَيْرٌ: فِي الدَّلَالَةِ عَلَى جَمَاعَةِ الطُّيُورِ."
@@ -793,7 +795,7 @@
         "رَأَيْنَا طُيُورًا فَوْقَ الْبُحَيْرَةِ.",
         "تَعِيشُ بَعْضُ الطُّيُورِ قُرْبَ الْمَاءِ."
       ],
-      "usage_note_ar": "لَا يَلْزَمُ أَنْ تَطِيرَ كُلُّ الطُّيُورِ. وَ«الطَّيْرُ» يَدُلُّ عَلَى الْجَمْعِ فِي نَحْوِ «مُشَاهَدَةُ الطَّيْرِ».",
+      "usage_note_ar": "«طُيُورًا» مَفْعُولٌ بِهِ فِي مِثَالِ الرُّؤْيَةِ، وَ«فَوْقَ» ظَرْفٌ. وَ«بَعْضُ» فَاعِلٌ مُضَافٌ فِي مِثَالِ الْمَاءِ. وَلَيْسَ كُلُّ حَيَوَانٍ يَطِيرُ مِنَ الطُّيُورِ؛ فَالْخُفَّاشُ مِنَ الثَّدْيِيَّاتِ، وَإِنْ ظَهَرَ رَسْمُهُ ضِمْنَ صُوَرِ الصَّفْحَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -829,9 +831,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير",
+        "https://www.si.edu/spotlight/bats/batfacts"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 220,
+        "pdf_page": 224,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "طُيُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "طَائِرٌ",
+        "print_illustrations_science_note": "bat_caption_is_not_a_lexical_headword_or_biological_classification"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 220,
+        "pdf_page": 224,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u02_036",
