@@ -3801,25 +3801,30 @@
       "arabic": "فُرْصَةٌ",
       "meaning_ar": "وَقْتٌ أَوْ ظَرْفٌ مُنَاسِبٌ لِفِعْلِ شَيْءٍ مُفِيدٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ف ر ص». جَمْعُ التَّكْسِيرِ «فُرَصٌ».",
-        "فِي «فُرَصُ عَمَلٍ» الْجَمْعُ «فُرَصُ» مُضَافٌ وَ«عَمَلٍ» مُضَافٌ إِلَيْهِ. وَيَجُوزُ وَصْفُهُ بِالْمُفْرَدِ الْمُؤَنَّثِ: «فُرَصٌ كَثِيرَةٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ف ر ص»، وَالْجَمْعُ «فُرَصٌ»."
       ],
       "collocations": [
         "فُرْصَةُ عَمَلٍ",
         "فُرَصُ عَمَلٍ",
-        "اِنْتَهَزَ فُرْصَةً"
+        "اِنْتَهَزَ فُرْصَةً",
+        "اغْتَنَمَ فُرْصَةً",
+        "فُرْصَةٌ مُنَاسِبَةٌ"
       ],
       "examples_ar": [
+        "وَجَدَ التَّاجِرُ فُرَصًا عَدِيدَةً وَلَكِنَّهُ لَمْ يَسْتَفِدْ مِنْهَا.",
+        "كَانَ الْمُوَاطِنُ يَبْحَثُ عَنْ فُرْصَةٍ لِيُقَابِلَ الْوَزِيرَ.",
         "وَجَدَ الشَّابُّ فُرْصَةَ عَمَلٍ.",
         "أَتَاحَ الْمَعْرِضُ لِلْخَرِّيجِينَ فُرَصَ عَمَلٍ جَدِيدَةً."
       ],
       "synonyms": [
-        "سَانِحَةٌ: فِي سِيَاقِ مَا يُتَاحُ لِلِانْتِفَاعِ بِهِ.",
-        "مَجَالٌ: فِيمَا يَتَّسِعُ لِعَمَلٍ أَوْ مُبَادَرَةٍ."
+        "إِمْكَانٌ مُتَاحٌ",
+        "سَانِحَةٌ: فِي السِّيَاقِ الَّذِي يَدُلُّ عَلَى الْإِمْكَانِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«فُرْصَةٌ» مَا يُتَاحُ لِلِانْتِفَاعِ، وَلَيْسَتْ نَفْسَ النَّتِيجَةِ. فَمَنْ وَجَدَ فُرْصَةَ عَمَلٍ قَدْ يَتَقَدَّمُ إِلَيْهَا، وَلَا يَلْزَمُ أَنْ يَحْصُلَ عَلَى الْوَظِيفَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فُرَصًا» مَفْعُولٌ بِهِ، وَ«عَدِيدَةً» نَعْتُهُ. وَ«لِيُقَابِلَ» فِعْلٌ مَنْصُوبٌ بَعْدَ لَامِ التَّعْلِيلِ. وَ«وَجَدَ فُرْصَةً» غَيْرُ «اسْتَفَادَ مِنْهَا»؛ فَالْأَوَّلُ لَا يَدُلُّ عَلَى اغْتِنَامِهَا.",
+      "additional_meanings_ar": [
+        "وَقْتٌ أَوْ حَالٌ مُنَاسِبَةٌ لِفِعْلِ شَيْءٍ أَوْ نَيْلِ مَطْلُوبٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3863,7 +3868,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرص",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=149"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فُرْصَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u12_012",

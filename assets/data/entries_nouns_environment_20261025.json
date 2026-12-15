@@ -4016,24 +4016,64 @@
     {
       "id": "ind_noun_environment_20261026_119",
       "arabic": "فَرَاشَةٌ",
-      "meaning_ar": "حَشَرَةٌ لَهَا جَنَاحَانِ مُلَوَّنَانِ فِي كُلِّ جَانِبٍ غَالِبًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَشَرَةٌ لَهَا جَنَاحَانِ مُلَوَّنَانِ فِي كُلِّ جَانِبٍ غَالِبًا.",
+      "additional_meanings_ar": [
+        "حَشَرَةٌ مُجَنَّحَةٌ مِنْ رُتْبَةِ حَرْشَفِيَّاتِ الْأَجْنِحَةِ، وَمِنْهَا أَنْوَاعٌ زَاهِيَةُ الْأَلْوَانِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فَرَاشَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ف ر ش»؛ يُقَالُ «فَرَاشَاتٌ»، وَفِي الْمَطْبُوعِ «فَرَاشٌ» لِلْجَمْعِ."
       ],
       "collocations": [
-        "فَرَاشَةٌ مُلَوَّنَةٌ"
+        "فَرَاشَةٌ مُلَوَّنَةٌ",
+        "جَنَاحُ الْفَرَاشَةِ",
+        "أَلْوَانُ الْفَرَاشَاتِ"
       ],
       "examples_ar": [
-        "حَطَّتْ فَرَاشَةٌ عَلَى الزَّهْرَةِ."
+        "مَا أَجْمَلَ أَلْوَانَ هَذِهِ الْفَرَاشَاتِ!",
+        "تَطِيرُ الْفَرَاشَةُ مِنْ زَهْرَةٍ إِلَى أُخْرَى.",
+        "يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ",
+        "حَطَّتْ فَرَاشَةٌ عَلَى الزَّهْرَةِ."
       ],
-      "usage_note_ar": "تَمُرُّ بِمَرَاحِلَ مِنَ التَّحَوُّلِ.",
+      "usage_note_ar": "«مَا» فِي «مَا أَجْمَلَ» لِلتَّعَجُّبِ، وَ«أَلْوَانَ» مَفْعُولٌ بِهِ. وَ«الْفَرَاشَةُ» فَاعِلُ «تَطِيرُ». وَالْكَافُ فِي «كَالْفَرَاشِ» لِلتَّشْبِيهِ، وَالْفَاءُ مَفْتُوحَةٌ؛ لِأَنَّ الْمُرَادَ الْحَشَرَاتُ لَا فُرُشُ النَّوْمِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرش",
+        "https://quran.com/101/4"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَاشَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "101:4"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_120",

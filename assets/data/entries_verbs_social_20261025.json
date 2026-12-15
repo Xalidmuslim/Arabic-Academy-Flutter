@@ -1808,24 +1808,67 @@
     {
       "id": "editorial_verbs_social_20261025_042",
       "arabic": "فَرِحَ",
-      "meaning_ar": "شَعَرَ بِالسُّرُورِ لِوُقُوعِ شَيْءٍ يُحِبُّهُ أَوْ يَتَمَنَّاهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَعَرَ بِالسُّرُورِ لِوُقُوعِ شَيْءٍ يُحِبُّهُ أَوْ يَتَمَنَّاهُ.",
+      "additional_meanings_ar": [
+        "أَصْبَحَ مَسْرُورًا وَشَعَرَ بِالسُّرُورِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَفْرَحُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ف ر ح» عَلَى «فَعِلَ يَفْعَلُ»؛ الْمُضَارِعُ «يَفْرَحُ»، وَالْمَصْدَرُ «فَرَحٌ»، وَالْأَمْرُ «افْرَحْ»، وَالصِّفَةُ «فَرِحٌ»."
       ],
       "collocations": [
-        "فَرِحَ بِالنَّجَاحِ"
+        "فَرِحَ بِالنَّجَاحِ",
+        "فَرِحَ بِالْخَبَرِ"
       ],
       "examples_ar": [
+        "فَرِحْتُ بِانْتِصَارِ الْحَقِّ.",
+        "وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ",
         "فَرِحَتِ الْأُسْرَةُ بِنَجَاحِ ابْنِهَا."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِالْبَاءِ لِسَبَبِ السُّرُورِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "الْفَاعِلُ تَاءُ الْمُتَكَلِّمِ فِي «فَرِحْتُ»، وَالْبَاءُ سَبَبِيَّةٌ. وَ«يَوْمَئِذٍ» ظَرْفٌ، وَ«الْمُؤْمِنُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَ«فَرِحَ» لَازِمٌ، أَمَّا «أَفْرَحَ» فَيَتَعَدَّى إِلَى مَنْ جُعِلَ فَرِحًا.",
+      "synonyms": [
+        "سُرَّ",
+        "ابْتَهَجَ"
+      ],
+      "antonyms": [
+        "حَزِنَ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح",
+        "https://quran.com/30/4"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرِحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "30:4",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_043",

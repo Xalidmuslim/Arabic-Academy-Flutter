@@ -3624,20 +3624,32 @@
     {
       "id": "l3u02_023",
       "arabic": "فَرَاغٌ",
-      "meaning_ar": "وَقْتٌ يَكُونُ فِيهِ الشَّخْصُ غَيْرَ مَشْغُولٍ بِعَمَلٍ.",
+      "meaning_ar": "وَقْتٌ يَكُونُ فِيهِ الشَّخْصُ غَيْرَ مَشْغُولٍ بِعَمَلٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرٌ عَلَى «فَعَالٍ» مِنْ «ف ر غ». وَيُقَالُ «فَرَاغَاتٌ» فِي الْمَوَاضِعِ الْخَالِيَةِ."
       ],
       "collocations": [
-        "وَقْتُ الْفَرَاغِ"
+        "وَقْتُ الْفَرَاغِ",
+        "وَقْتُ فَرَاغٍ",
+        "فَرَاغٌ فِي النَّصِّ"
       ],
       "examples_ar": [
+        "أَكْمِلِ الْفَرَاغَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.",
+        "لَدَى الشَّبَابِ وَقْتُ فَرَاغٍ طَوِيلٌ.",
         "أَقْرَأُ الْكُتُبَ فِي وَقْتِ الْفَرَاغِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "خَلَاءٌ: فِي الْمَكَانِ.",
+        "وَقْتٌ غَيْرُ مَشْغُولٍ: فِي سِيَاقِ الزَّمَنِ."
+      ],
+      "antonyms": [
+        "امْتِلَاءٌ: فِي الْمَعْنَى الْمَكَانِيِّ.",
+        "انْشِغَالٌ: فِي سِيَاقِ الْوَقْتِ."
+      ],
+      "usage_note_ar": "«الْفَرَاغَ» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِالْكَلِمَةِ» لِمَا يُمْلَأُ بِهِ. وَ«وَقْتُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«فَرَاغٍ» مُضَافٌ إِلَيْهِ، وَ«طَوِيلٌ» نَعْتٌ لِـ«وَقْتٌ». وَفَرَاغُ التَّمْرِينِ غَيْرُ وَقْتِ الْفَرَاغِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ أَوْ مَوْضِعٌ خَالٍ، وَيُطْلَقُ عَلَى وَقْتٍ لَا عَمَلَ فِيهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3661,7 +3673,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرغ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَاغٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u02_024",

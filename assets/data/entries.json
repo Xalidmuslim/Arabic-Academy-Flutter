@@ -31597,20 +31597,26 @@
     {
       "id": "l1u12_012",
       "arabic": "فَرَسٌ",
-      "meaning_ar": "حَيَوَانٌ كَبِيرٌ يَرْكَبُهُ الْإِنْسَانُ وَيُسْتَعْمَلُ فِي السَّبَاقِ.",
+      "meaning_ar": "حَيَوَانٌ كَبِيرٌ يَرْكَبُهُ الْإِنْسَانُ وَيُسْتَعْمَلُ فِي السَّبَاقِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَفْرَاسٌ"
+        "اِسْمٌ عَلَى «فَعَلٍ» مِنْ «ف ر س»؛ جَمْعُهُ «أَفْرَاسٌ». وَ«حِصَانٌ» يَدُلُّ بِالْأَصْلِ عَلَى ذَكَرِ الْخَيْلِ."
       ],
       "collocations": [
         "رُكُوبُ الْفَرَسِ"
       ],
       "examples_ar": [
+        "رَكِبَ الْفَارِسُ فَرَسَهُ.",
         "يَرْكَبُ الْفَارِسُ الْفَرَسَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَاحِدٌ مِنَ الْخَيْلِ",
+        "حِصَانٌ: إِذَا كَانَ الْمُرَادُ ذَكَرَ الْخَيْلِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْفَارِسُ» فَاعِلٌ، وَ«فَرَسَهُ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«فَرَسٌ» بِفَتْحِ الْفَاءِ وَالرَّاءِ لِلْحَيَوَانِ، وَ«فُرْسٌ» بِضَمِّ الْفَاءِ وَسُكُونِ الرَّاءِ اسْمٌ لِلْقَوْمِ.",
+      "additional_meanings_ar": [
+        "وَاحِدٌ مِنَ الْخَيْلِ؛ وَيُسْتَعْمَلُ اللَّفْظُ لِلذَّكَرِ وَالْأُنْثَى."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -31632,7 +31638,36 @@
           "order_note": "curated hobby lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرس"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u12_013",
@@ -42962,27 +42997,33 @@
       "arabic": "فَرَاغٌ",
       "meaning_ar": "وَقْتٌ لَا يَكُونُ فِيهِ الْإِنْسَانُ مَشْغُولًا بِعَمَلٍ وَاجِبٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ مِنْ «ف ر غ» عَلَى «فَعَالٍ». وَيُجْمَعُ عَلَى «فَرَاغَاتٍ» إِذَا أُرِيدَتِ الْفُسَحُ الْخَالِيَةُ الْمَعْدُودَةُ."
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرٌ عَلَى «فَعَالٍ» مِنْ «ف ر غ». وَيُقَالُ «فَرَاغَاتٌ» فِي الْمَوَاضِعِ الْخَالِيَةِ."
       ],
       "collocations": [
         "وَقْتُ الْفَرَاغِ",
         "الْفَرَاغُ قَبْلَ الشُّغْلِ",
-        "فَرَاغٌ بَيْنَ سَطْرَيْنِ"
+        "فَرَاغٌ بَيْنَ سَطْرَيْنِ",
+        "وَقْتُ فَرَاغٍ",
+        "فَرَاغٌ فِي النَّصِّ"
       ],
       "examples_ar": [
+        "أَكْمِلِ الْفَرَاغَ بِالْكَلِمَةِ الْمُنَاسِبَةِ.",
+        "لَدَى الشَّبَابِ وَقْتُ فَرَاغٍ طَوِيلٌ.",
         "أَقْرَأُ فِي وَقْتِ الْفَرَاغِ."
       ],
       "synonyms": [
-        "وَقْتٌ حُرٌّ: إِذَا أُرِيدَ عَدَمُ الِانْشِغَالِ.",
-        "فُسْحَةٌ خَالِيَةٌ: فِي مَعْنَى الْمَكَانِ."
+        "خَلَاءٌ: فِي الْمَكَانِ.",
+        "وَقْتٌ غَيْرُ مَشْغُولٍ: فِي سِيَاقِ الزَّمَنِ."
       ],
       "antonyms": [
-        "شُغْلٌ: فِي وَصْفِ الْوَقْتِ."
+        "امْتِلَاءٌ: فِي الْمَعْنَى الْمَكَانِيِّ.",
+        "انْشِغَالٌ: فِي سِيَاقِ الْوَقْتِ."
       ],
       "additional_meanings_ar": [
+        "مَكَانٌ أَوْ مَوْضِعٌ خَالٍ، وَيُطْلَقُ عَلَى وَقْتٍ لَا عَمَلَ فِيهِ.",
         "مَكَانٌ خَالٍ فِي شَيْءٍ أَوْ بَيْنَ شَيْئَيْنِ."
       ],
-      "usage_note_ar": "«وَقْتِ» مَجْرُورٌ بِـ«فِي» وَهُوَ مُضَافٌ إِلَى «الْفَرَاغِ». وَفَرَاغُ الْوَقْتِ عَدَمُ الِانْشِغَالِ، وَفَرَاغُ الْمَكَانِ خُلُوُّهُ مِمَّا يَشْغَلُهُ.",
+      "usage_note_ar": "«الْفَرَاغَ» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِالْكَلِمَةِ» لِمَا يُمْلَأُ بِهِ. وَ«وَقْتُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«فَرَاغٍ» مُضَافٌ إِلَيْهِ، وَ«طَوِيلٌ» نَعْتٌ لِـ«وَقْتٌ». وَفَرَاغُ التَّمْرِينِ غَيْرُ وَقْتِ الْفَرَاغِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
@@ -43025,7 +43066,35 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 89
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَاغٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u02_005",

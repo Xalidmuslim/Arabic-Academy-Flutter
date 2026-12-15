@@ -830,29 +830,34 @@
       "arabic": "فَرْدٌ",
       "meaning_ar": "شَخْصٌ وَاحِدٌ مِنْ جَمَاعَةٍ أَوْ مُجْتَمَعٍ.",
       "additional_meanings_ar": [
+        "وَاحِدٌ مِنْ جَمَاعَةٍ، أَوْ شَخْصٌ وَاحِدٌ، وَقَدْ يُرَادُ بِهِ مَا لَا مَثِيلَ لَهُ.",
         "وَاحِدٌ مِنْ شَيْئَيْنِ مُتَقَابِلَيْنِ، كَفَرْدِ الْحِذَاءِ.",
         "فِي الْعَدَدِ: مَا لَا يَنْقَسِمُ عَلَى اثْنَيْنِ دُونَ بَاقٍ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ر د». وَالْجَمْعُ «أَفْرَادٌ» عَلَى «أَفْعَالٍ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ر د»؛ الْجَمْعُ «أَفْرَادٌ». وَيَأْتِي «فَرْدٌ» صِفَةً لِمَا انْفَرَدَ."
       ],
       "synonyms": [
-        "شَخْصٌ: فِي سِيَاقِ الْفَرْدِ مِنْ جَمَاعَةٍ.",
-        "وَاحِدٌ: فِي تَعْيِينِ وَاحِدٍ مِنْ شَفْعٍ."
+        "وَاحِدٌ: فِي مَعْنَى الْعَدَدِ.",
+        "فَرِيدٌ: فِي انْعِدَامِ النَّظِيرِ."
       ],
       "antonyms": [
-        "جَمَاعَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِشَخْصٍ وَاحِدٍ.",
-        "زَوْجٌ: فِي الْعَدَدِ فَقَطْ."
+        "جَمَاعَةٌ: مُقَابَلَةٌ عِنْدَ تَمْيِيزِ الْفَرْدِ مِنَ الْمَجْمُوعِ."
       ],
       "collocations": [
         "حُقُوقُ الْفَرْدِ",
         "أَفْرَادُ الْأُسْرَةِ",
-        "عَدَدٌ فَرْدٌ"
+        "عَدَدٌ فَرْدٌ",
+        "فَرْدٌ مِنَ الْجَمَاعَةِ",
+        "فَرْدًا فَرْدًا"
       ],
       "examples_ar": [
+        "دَخَلَ الطُّلَّابُ فَرْدًا فَرْدًا.",
+        "وَكُلُّهُمْ آتِيهِ يَوْمَ الْقِيَامَةِ فَرْدًا",
+        "كَانَ الْخَلِيلُ فَرْدًا فِي عُلُومِ اللُّغَةِ.",
         "تَحْمِي الْقَوَانِينُ حُقُوقَ الْفَرْدِ وَالْجَمَاعَةِ."
       ],
-      "usage_note_ar": "«الْفَرْدِ» فِي الدَّرْسِ وَفِي الْمِثَالِ مُضَافٌ إِلَيْهِ، وَ«الْجَمَاعَةِ» مَعْطُوفَةٌ عَلَيْهِ. «حُقُوقَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. «فَرْدٌ» لَا يَعْنِي أَنَّ الشَّخْصَ مُنْعَزِلٌ، وَ«فَرِيدٌ» يُسْتَعْمَلُ لِمَا لَا نَظِيرَ لَهُ.",
+      "usage_note_ar": "«فَرْدًا فَرْدًا» حَالٌ تُفِيدُ الدُّخُولَ مُتَتَابِعِينَ وَاحِدًا بَعْدَ وَاحِدٍ. وَ«فَرْدًا» فِي الْآيَةِ حَالٌ، وَفِي مِثَالِ الْخَلِيلِ خَبَرُ «كَانَ». وَالِانْفِرَادُ قَدْ يَكُونُ فِي الْعَدَدِ أَوْ فِي انْعِدَامِ النَّظِيرِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -888,12 +893,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الفرد"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الفرد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرد",
+        "https://quran.com/19/95"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:95"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u14_026",

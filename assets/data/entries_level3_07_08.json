@@ -2374,20 +2374,30 @@
     {
       "id": "l3u08_009",
       "arabic": "فَرَحٌ",
-      "meaning_ar": "شُعُورٌ بِالسُّرُورِ عِنْدَ حُدُوثِ شَيْءٍ مَحْبُوبٍ.",
+      "meaning_ar": "شُعُورٌ بِالسُّرُورِ عِنْدَ حُدُوثِ شَيْءٍ مَحْبُوبٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فَعَلٍ» مِنْ «فَرِحَ يَفْرَحُ»، وَيُقَالُ «أَفْرَاحٌ»، وَيُسْتَعْمَلُ الْجَمْعُ لِمُنَاسَبَاتِ السُّرُورِ."
       ],
       "collocations": [
-        "فَرَحٌ شَدِيدٌ"
+        "فَرَحٌ شَدِيدٌ",
+        "فَرَحٌ بِالنَّجَاحِ",
+        "أَفْرَاحُ الْأُسْرَةِ"
       ],
       "examples_ar": [
+        "شَعَرَ الْأَبُ بِالْفَرَحِ بِنَجَاحِ ابْنِهِ.",
         "امْتَلَأَ الْبَيْتُ بِالْفَرَحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "سُرُورٌ",
+        "ابْتِهَاجٌ"
+      ],
+      "antonyms": [
+        "حُزْنٌ"
+      ],
+      "usage_note_ar": "«الْفَرَحَ» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِنَجَاحِ» سَبَبِيَّةٌ. وَ«فَرَحٌ» بِفَتْحِ الرَّاءِ مَصْدَرٌ، وَ«فَرِحٌ» بِكَسْرِهَا صِفَةٌ.",
+      "additional_meanings_ar": [
+        "سُرُورٌ وَابْتِهَاجٌ يَشْعُرُ بِهِمَا الْإِنْسَانُ. اُنْظُرْ: «فَرِحَ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2411,7 +2421,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "فَرِحَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 255,
+        "pdf_page": 260,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_010",
