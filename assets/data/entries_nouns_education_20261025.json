@@ -1595,24 +1595,70 @@
     {
       "id": "ind_noun_education_20261025_050",
       "arabic": "قَاعِدَةٌ",
-      "meaning_ar": "حُكْمٌ عَامٌّ يُسْتَعْمَلُ لِتَنْظِيمِ أَمْثِلَةٍ أَوْ أَفْعَالٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حُكْمٌ عَامٌّ يُسْتَعْمَلُ لِتَنْظِيمِ أَمْثِلَةٍ أَوْ أَفْعَالٍ.",
+      "additional_meanings_ar": [
+        "ضَابِطٌ عَامٌّ يَنْطَبِقُ عَلَى جُزْئِيَّاتٍ مُتَعَدِّدَةٍ.",
+        "أَسَاسٌ يُرْفَعُ عَلَيْهِ بِنَاءٌ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قَوَاعِدُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ق ع د»، وَجَمْعُهُ «قَوَاعِدُ» عَلَى «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "قَاعِدَةٌ نَحْوِيَّةٌ"
+        "قَاعِدَةٌ نَحْوِيَّةٌ",
+        "قَوَاعِدُ اللُّغَةِ",
+        "قَوَاعِدُ الْبَيْتِ"
       ],
       "examples_ar": [
-        "حَفِظَ الطَّالِبُ قَاعِدَةً جَدِيدَةً."
+        "دَرَسْنَا قَوَاعِدَ اللُّغَةِ الْعَرَبِيَّةِ.",
+        "لِكُلِّ عِلْمٍ قَوَاعِدُ.",
+        "وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ",
+        "حَفِظَ الطَّالِبُ قَاعِدَةً جَدِيدَةً."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِأَسَاسِ الشَّيْءِ فِي الْبِنَاءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«قَوَاعِدَ» مَفْعُولٌ بِهِ لِـ«دَرَسْنَا» وَمُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ فِي «لِكُلِّ عِلْمٍ قَوَاعِدُ». وَفِي الشَّاهِدِ «الْقَوَاعِدَ» مَفْعُولٌ بِهِ وَهِيَ أُسُسُ الْبِنَاءِ، لَا ضَوَابِطُ النَّحْوِ.",
+      "synonyms": [
+        "ضَابِطٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "أَسَاسٌ: فِي الْبِنَاءِ."
+      ],
+      "antonyms": [
+        "اسْتِثْنَاءٌ: مُقَابَلَةٌ فِي سِيَاقِ الْقَاعِدَةِ الْعَامَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قعد",
+        "https://quran.com/2/127"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَاعِدَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:127"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_051",

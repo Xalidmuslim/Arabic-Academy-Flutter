@@ -1411,7 +1411,7 @@
       "arabic": "قُبَاءُ",
       "meaning_ar": "اِسْمُ مَوْضِعٍ فِي الْمَدِينَةِ الْمُنَوَّرَةِ، فِيهِ مَسْجِدُ قُبَاءَ.",
       "grammar": [
-        "عَلَمُ مَكَانٍ عَلَى «فُعَالٍ» فِي ضَبْطِهِ الْمَمْدُودِ؛ لَا يُطْلَبُ لَهُ جَمْعٌ. يُؤَنَّثُ بِاعْتِبَارِ الْبُقْعَةِ فَيُمْنَعُ مِنَ الصَّرْفِ، وَيُذَكَّرُ بِاعْتِبَارِ الْمَوْضِعِ فَيُصْرَفُ."
+        "عَلَمُ مَكَانٍ، بِضَمِّ الْقَافِ وَمَدِّ آخِرِهِ فِي الْمَطْبُوعِ. وَوَرَدَ الصَّرْفُ فِي لَفْظِ الْحَدِيثِ «قُبَاءٍ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1420,10 +1420,13 @@
         "مَسْجِدُ قُبَاءٍ"
       ],
       "examples_ar": [
+        "الصَّلَاةُ فِي مَسْجِدِ قُبَاءٍ كَعُمْرَةٍ",
         "زُرْنَا مَسْجِدَ قُبَاءَ."
       ],
-      "usage_note_ar": "«مَسْجِدَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«قُبَاءَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ عَلَى لُغَةِ مَنْ يَمْنَعُهُ مِنَ الصَّرْفِ؛ وَوَرَدَ الصَّرْفُ فِي «مَسْجِدِ قُبَاءٍ». وَلَا تَخْلِطْ بَيْنَ «قُبَاءَ» بِضَمِّ الْقَافِ وَ«قَبَاءٍ» بِفَتْحِهَا، وَهُوَ لِبَاسٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الصَّلَاةُ» مُبْتَدَأٌ وَ«كَعُمْرَةٍ» فِي مَوْضِعِ الْخَبَرِ، وَ«قُبَاءٍ» مُضَافٌ إِلَيْهِ. وَتَتِمَّةُ الْمَادَّةِ وَالشَّاهِدُ فِي أَعْلَى الصَّفْحَةِ التَّالِيَةِ.",
+      "additional_meanings_ar": [
+        "مَوْضِعٌ قُرْبَ الْمَدِينَةِ النَّبَوِيَّةِ، نَزَلَ فِيهِ رَسُولُ اللَّهِ ﷺ فِي هِجْرَتِهِ، وَفِيهِ مَسْجِدُ قُبَاءٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1461,12 +1464,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبو",
         "https://turath.io/book/5756?page=2126",
-        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=1952"
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=1952",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبأ",
+        "https://sunnah.com/tirmidhi:324"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_hadith_wording_attested",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُبَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_page": 266,
+        "print_continuation_pdf_page": 271,
+        "hadith_reference": "Jami at-Tirmidhi 324"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u04_033",

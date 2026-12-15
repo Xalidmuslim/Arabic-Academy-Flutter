@@ -4466,23 +4466,35 @@
       "arabic": "قَالَ",
       "meaning_ar": "نَطَقَ بِكَلَامٍ لِيُخْبِرَ غَيْرَهُ بِشَيْءٍ.",
       "synonyms": [
-        "تَكَلَّمَ"
+        "تَكَلَّمَ",
+        "تَحَدَّثَ"
       ],
-      "antonyms": [],
+      "antonyms": [
+        "سَكَتَ: فِي مُقَابَلَةِ التَّكَلُّمِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَقُولُ؛ الْأَمْرُ قُلْ"
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ؛ «قَالَ»، وَالْمُضَارِعُ «يَقُولُ»، وَالْمَصْدَرُ «قَوْلٌ»، وَالْأَمْرُ «قُلْ»، وَاسْمُ الْفَاعِلِ «قَائِلٌ»، وَاسْمُ الْمَفْعُولِ «مَقُولٌ»."
       ],
       "collocations": [
         "قَالَ الْحَقَّ"
       ],
       "examples_ar": [
+        "قُلِ الْحَقِيقَةَ دَائِمًا.",
+        "وَإِذْ قَالَ رَبُّكَ لِلْمَلَائِكَةِ إِنِّي جَاعِلٌ فِي الْأَرْضِ خَلِيفَةً قَالُوا أَتَجْعَلُ فِيهَا مَنْ يُفْسِدُ فِيهَا وَيَسْفِكُ الدِّمَاءَ وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ قَالَ إِنِّي أَعْلَمُ مَا لَا تَعْلَمُونَ",
+        "وَمِنَ النَّاسِ مَنْ يَقُولُ آمَنَّا بِاللَّهِ وَبِالْيَوْمِ الْآخِرِ وَمَا هُمْ بِمُؤْمِنِينَ",
+        "قُلْ هُوَ اللَّهُ أَحَدٌ",
         "قَالَ الْمُدَرِّسُ: اِفْتَحُوا الْكِتَابَ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحَقِيقَةَ» مَفْعُولٌ بِهِ بَعْدَ «قُلْ»، وَالْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ. يُقَالُ «قَالَ لَهُ» لِتَعْيِينِ الْمُخَاطَبِ، وَقَدْ يَأْتِي بَعْدَهُ كَلَامٌ مَحْكِيٌّ.",
+      "additional_meanings_ar": [
+        "تَكَلَّمَ بِكَلَامٍ أَوْ نَطَقَ بِهِ."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول",
+        "https://quran.com/2/30",
+        "https://quran.com/2/8",
+        "https://quran.com/112/1"
       ],
       "book_reference": {
         "book": 1,
@@ -4512,7 +4524,44 @@
           "printed_headword": "قَالَ / يَقُولُ",
           "attribution_note": "Verified as one printed glossary pair. The exact lesson occurrence has not been located; no lesson page is claimed."
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_quran_full_verse",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَالَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:30",
+        "print_continuation_column": "left",
+        "quran_references": [
+          "2:30",
+          "2:8",
+          "112:1"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "level1_topic1_039",
@@ -23514,20 +23563,33 @@
     {
       "id": "l1u9_002",
       "arabic": "قَاعِدَةٌ",
-      "meaning_ar": "أَصْلٌ أَوْ قَانُونٌ نَتَّبِعُهُ فِي عَمَلٍ أَوْ عِلْمٍ.",
+      "meaning_ar": "أَصْلٌ أَوْ قَانُونٌ نَتَّبِعُهُ فِي عَمَلٍ أَوْ عِلْمٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قَوَاعِدُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ق ع د»، وَجَمْعُهُ «قَوَاعِدُ» عَلَى «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "ضَابِطٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "أَسَاسٌ: فِي الْبِنَاءِ."
+      ],
+      "antonyms": [
+        "اسْتِثْنَاءٌ: مُقَابَلَةٌ فِي سِيَاقِ الْقَاعِدَةِ الْعَامَّةِ."
+      ],
       "collocations": [
-        "قَاعِدَةٌ نَحْوِيَّةٌ"
+        "قَاعِدَةٌ نَحْوِيَّةٌ",
+        "قَوَاعِدُ اللُّغَةِ",
+        "قَوَاعِدُ الْبَيْتِ"
       ],
       "examples_ar": [
-        "نَدْرُسُ قَوَاعِدَ اللُّغَةِ الْعَرَبِيَّةِ."
+        "دَرَسْنَا قَوَاعِدَ اللُّغَةِ الْعَرَبِيَّةِ.",
+        "لِكُلِّ عِلْمٍ قَوَاعِدُ.",
+        "وَإِذْ يَرْفَعُ إِبْرَاهِيمُ الْقَوَاعِدَ مِنَ الْبَيْتِ",
+        "نَدْرُسُ قَوَاعِدَ اللُّغَةِ الْعَرَبِيَّةِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَوَاعِدَ» مَفْعُولٌ بِهِ لِـ«دَرَسْنَا» وَمُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ فِي «لِكُلِّ عِلْمٍ قَوَاعِدُ». وَفِي الشَّاهِدِ «الْقَوَاعِدَ» مَفْعُولٌ بِهِ وَهِيَ أُسُسُ الْبِنَاءِ، لَا ضَوَابِطُ النَّحْوِ.",
+      "additional_meanings_ar": [
+        "ضَابِطٌ عَامٌّ يَنْطَبِقُ عَلَى جُزْئِيَّاتٍ مُتَعَدِّدَةٍ.",
+        "أَسَاسٌ يُرْفَعُ عَلَيْهِ بِنَاءٌ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -23549,7 +23611,40 @@
           "order_note": "curated text and independent glossary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قعد",
+        "https://quran.com/2/127"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَاعِدَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:127"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 265,
+        "pdf_page": 270,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u9_003",
