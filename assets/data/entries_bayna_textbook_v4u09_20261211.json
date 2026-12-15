@@ -1670,28 +1670,27 @@
       "arabic": "غَزْوٌ",
       "meaning_ar": "مُهَاجَمَةُ قَوْمٍ فِي دِيَارِهِمْ بِالْقِتَالِ.",
       "additional_meanings_ar": [
+        "مَصْدَرُ «غَزَا»، أَيْ خُرُوجٌ لِلْقِتَالِ أَوْ هُجُومٌ. اُنْظُرْ: «غَزَا».",
         "مَجَازًا: امْتِدَادُ نُفُوذٍ مِنَ الْخَارِجِ لِلسَّيْطَرَةِ أَوْ لِفَرْضِ تَأْثِيرٍ قَوِيٍّ، كَمَا فِي الْغَزْوِ الِاقْتِصَادِيِّ."
       ],
       "grammar": [
-        "مَصْدَرُ غَزَا يَغْزُو؛ الْجَذْرُ غ ز و، وَالْوَزْنُ فَعْلٌ.",
-        "غَزْوَةٌ اسْمُ مَرَّةٍ، وَجَمْعُهَا غَزَوَاتٌ."
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «غ ز و». وَتُسْتَعْمَلُ «غَزْوَةٌ» لِمَرَّةٍ أَوْ حَمْلَةٍ مِنَ الْغَزْوِ."
       ],
       "examples_ar": [
+        "تَحَدَّثَ الْمُؤَرِّخُ عَنِ الْغَزْوِ.",
         "ذَكَرَ الْمُؤَرِّخُ غَزْوَ الْبِلَادِ فِي كِتَابِهِ.",
         "تَنَاوَلَ الْبَاحِثُ مَعْنَى الْغَزْوِ الثَّقَافِيِّ."
       ],
       "collocations": [
         "غَزْوٌ عَسْكَرِيٌّ",
-        "غَزْوٌ اقْتِصَادِيٌّ"
+        "غَزْوٌ اقْتِصَادِيٌّ",
+        "أَخْبَارُ الْغَزْوِ"
       ],
       "synonyms": [
-        "اجْتِيَاحٌ: حِينَ يُرَادُ الدُّخُولُ بِالْقُوَّةِ وَالسَّيْطَرَةُ.",
-        "تَغَلْغُلٌ: تَعْبِيرٌ مُقَارِبٌ عِنْدَ الْحَدِيثِ عَنْ تَوَسُّعِ النُّفُوذِ."
+        "هُجُومٌ: فِي سِيَاقِ الْقِتَالِ."
       ],
-      "antonyms": [
-        "دِفَاعٌ عَنْ: مُقَابِلٌ سِيَاقِيٌّ لِدَوْرِ الْمُهَاجِمِ فِي الْمُوَاجَهَةِ، لَا ضِدٌّ لِكُلِّ اسْتِعْمَالٍ."
-      ],
-      "usage_note_ar": "لَا يَلْزَمُ مِنَ الْغَزْوِ حُصُولُ الِاحْتِلَالِ. وَفِي الِاسْتِعْمَالِ الْمَجَازِيِّ لَا يُرَادُ الْقِتَالُ نَفْسُهُ. فِي الْمِثَالِ الْأَوَّلِ «غَزْوَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْبِلَادِ». وَفِي الثَّانِي «الْغَزْوِ» مُضَافٌ إِلَيْهِ وَ«الثَّقَافِيِّ» نَعْتٌ مَجْرُورٌ.",
+      "antonyms": [],
+      "usage_note_ar": "«الْغَزْوِ» مَجْرُورٌ بِـ«عَنْ» فِي الْمِثَالِ. وَ«غَزْوٌ» بِفَتْحِ الْغَيْنِ، وَ«غُزَاةٌ» بِضَمِّهَا جَمْعُ «غَازٍ»، فَلَا يُخْلَطُ بَيْنَ الْمَصْدَرِ وَجَمْعِ اسْمِ الْفَاعِلِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1727,14 +1726,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غزو",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غزو"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَزْوٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَزَا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u09_040",

@@ -2062,26 +2062,29 @@
       "arabic": "غُرَبَاءُ",
       "meaning_ar": "أَشْخَاصٌ بَعِيدُونَ عَنْ وَطَنِهِمْ أَوْ غَيْرُ مَعْرُوفِينَ لِمَنْ حَوْلَهُمْ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ» لِـ«غَرِيبٍ»، مِنْ «غ ر ب». وَيُمْنَعُ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلَاءَ» مِنْ «غ ر ب». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
       ],
       "examples_ar": [
+        "وَصَلَ غُرَبَاءُ إِلَى الْقَرْيَةِ.",
         "اسْتَقْبَلَ الْمُضِيفُ ضُيُوفًا غُرَبَاءَ."
       ],
-      "usage_note_ar": "«الْمُضِيفُ» فَاعِلٌ، وَ«ضُيُوفًا» مَفْعُولٌ بِهِ، وَ«غُرَبَاءَ» نَعْتٌ مَنْصُوبٌ بِلَا تَنْوِينٍ. وَ«غُرَبَاءُ» فِي وَصْفِ النَّاسِ غَيْرُ «غَرَائِبَ» الَّتِي تَرِدُ فِي وَصْفِ الْأُمُورِ الْعَجِيبَةِ.",
+      "usage_note_ar": "«غُرَبَاءُ» فَاعِلٌ مَرْفُوعٌ بِلَا تَنْوِينٍ. وَقَدْ يَكُونُ الْغَرِيبُ غَيْرَ مَعْرُوفٍ فِي مَكَانٍ، أَوْ بَعِيدًا عَنْ وَطَنِهِ؛ فَيُعْرَفُ الْمَعْنَى بِالسِّيَاقِ.",
       "collocations": [
-        "ضُيُوفٌ غُرَبَاءُ"
+        "ضُيُوفٌ غُرَبَاءُ",
+        "قَوْمٌ غُرَبَاءُ"
       ],
       "synonyms": [
-        "مُغْتَرِبُونَ: فِي سِيَاقِ الْبُعْدِ عَنِ الْوَطَنِ.",
-        "مَجْهُولُونَ: بِالنِّسْبَةِ إِلَى مَنْ لَا يَعْرِفُهُمْ."
+        "غَيْرُ مَعْرُوفِينَ: فِي سِيَاقِ الْمَكَانِ أَوِ الْمَجْمُوعَةِ."
       ],
       "antonyms": [
-        "أَهْلُ الْبَلَدِ: فِي مُقَابَلَةِ الْغُرْبَةِ الْمَكَانِيَّةِ.",
-        "مَعْرُوفُونَ: فِي مُقَابَلَةِ مَنْ لَا يُعْرَفُونَ."
+        "مَعْرُوفُونَ: فِي مُقَابَلَةِ عَدَمِ الْمَعْرِفَةِ فَقَطْ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «غَرِيبٍ». اُنْظُرْ: «غَرِيبٌ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2115,7 +2118,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غُرَبَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَرِيبٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_045",

@@ -1563,26 +1563,66 @@
     {
       "id": "editorial_textiles_20261025_050",
       "arabic": "غَزَلَ",
-      "meaning_ar": "حَوَّلَ أَلْيَافَ الْقُطْنِ أَوِ الصُّوفِ إِلَى خُيُوطٍ بِفَتْلِهَا مَعًا.",
+      "meaning_ar": "حَوَّلَ أَلْيَافَ الْقُطْنِ أَوِ الصُّوفِ إِلَى خُيُوطٍ بِفَتْلِهَا مَعًا.",
       "additional_meanings_ar": [
-        "قَالَ شِعْرًا أَوْ كَلَامًا فِي الْحُبِّ وَالْجَمَالِ."
+        "فَتَلَ الصُّوفَ أَوْ نَحْوَهُ وَجَعَلَهُ خُيُوطًا.",
+        "قَالَ شِعْرًا أَوْ كَلَامًا فِي الْحُبِّ وَالْجَمَالِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَغْزِلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «غ ز ل»؛ الْمُضَارِعُ «يَغْزِلُ»، وَالْمَصْدَرُ «غَزْلٌ»، وَالْأَمْرُ «اِغْزِلْ»، وَاسْمُ الْفَاعِلِ «غَازِلٌ»، وَاسْمُ الْمَفْعُولِ «مَغْزُولٌ»."
       ],
       "collocations": [
-        "غَزَلَ الصُّوفَ"
+        "غَزَلَ الصُّوفَ",
+        "غَزَلَ الْقُطْنَ"
       ],
       "examples_ar": [
-        "غَزَلَتِ الْمَرْأَةُ الصُّوفَ بِالْمِغْزَلِ."
+        "غَزَلَتِ الْفَتَاةُ لِأَخِيهَا جُبَّةً مِنَ الصُّوفِ.",
+        "وَلَا تَكُونُوا كَالَّتِي نَقَضَتْ غَزْلَهَا مِنْ بَعْدِ قُوَّةٍ",
+        "غَزَلَتِ الْمَرْأَةُ الصُّوفَ بِالْمِغْزَلِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِنَظْمِ كَلَامِ الْمَدْحِ وَالْحُبِّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْفَتَاةُ» فَاعِلٌ، وَ«جُبَّةً» مَفْعُولٌ بِهِ فِي تَعْبِيرِ الْمَطْبُوعِ؛ أَيْ غَزَلَتِ الصُّوفَ الَّذِي صُنِعَتْ مِنْهُ الْجُبَّةُ. وَ«غَزْلَهَا» مَفْعُولٌ بِهِ لِـ«نَقَضَتْ». وَفِي التَّمْيِيزِ الدَّقِيقِ الْغَزْلُ صُنْعُ الْخَيْطِ، وَالنَّسْجُ صُنْعُ النَّسِيجِ مِنَ الْخُيُوطِ.",
+      "synonyms": [
+        "فَتَلَ: فِي سِيَاقِ صُنْعِ الْخَيْطِ."
+      ],
+      "antonyms": [
+        "نَقَضَ الْغَزْلَ: فِي مُقَابَلَةِ فَتْلِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غزل",
+        "https://quran.com/16/92"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt_nominal_derivative",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَزَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:92"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_textiles_20261025_051",
@@ -1944,24 +1984,65 @@
     {
       "id": "editorial_textiles_20261025_061",
       "arabic": "غَسَلَ",
-      "meaning_ar": "نَظَّفَ شَيْئًا بِالْمَاءِ وَقَدْ يَسْتَعْمِلُ الصَّابُونَ لِإِزَالَةِ الْأَوْسَاخِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَظَّفَ شَيْئًا بِالْمَاءِ وَقَدْ يَسْتَعْمِلُ الصَّابُونَ لِإِزَالَةِ الْأَوْسَاخِ.",
+      "additional_meanings_ar": [
+        "نَظَّفَ شَيْئًا بِالْمَاءِ، وَقَدْ يَسْتَعْمِلُ الصَّابُونَ أَوْ نَحْوَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَغْسِلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَغْسِلُ»، وَالْمَصْدَرُ «غَسْلٌ»، وَالْأَمْرُ «اِغْسِلْ»، وَاسْمُ الْفَاعِلِ «غَاسِلٌ»، وَاسْمُ الْمَفْعُولِ «مَغْسُولٌ»."
       ],
       "collocations": [
-        "غَسَلَ الثِّيَابَ"
+        "غَسَلَ الثِّيَابَ",
+        "غَسَلَ يَدَيْهِ"
       ],
       "examples_ar": [
-        "غَسَلَتِ الْأُمُّ الثِّيَابَ بِالْمَاءِ وَالصَّابُونِ."
+        "اِغْسِلْ يَدَيْكَ قَبْلَ الطَّعَامِ وَبَعْدَهُ.",
+        "فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ",
+        "غَسَلَتِ الْأُمُّ الثِّيَابَ بِالْمَاءِ وَالصَّابُونِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي أَعْمَالِ النَّظَافَةِ وَالطَّهَارَةِ وَغَيْرِهِمَا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«يَدَيْكَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِلتَّثْنِيَةِ. وَ«وُجُوهَكُمْ» مَفْعُولٌ بِهِ، وَ«أَيْدِيَكُمْ» مَعْطُوفٌ عَلَيْهِ. وَذِكْرُ «إِلَى الْمَرَافِقِ» فِي الشَّاهِدِ لِحَدِّ غَسْلِ الْأَيْدِي فِي هَذَا السِّيَاقِ.",
+      "synonyms": [
+        "نَظَّفَ بِالْمَاءِ: تَعْبِيرٌ وَصْفِيٌّ."
+      ],
+      "antonyms": [
+        "وَسَّخَ: فِي مُقَابَلَةِ التَّنْظِيفِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غسل",
+        "https://quran.com/5/6"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَسَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:6"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_textiles_20261025_062",

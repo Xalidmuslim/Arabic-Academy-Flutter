@@ -3157,24 +3157,64 @@
     {
       "id": "editorial_astronomy_20261026_143",
       "arabic": "غُرُوبٌ",
-      "meaning_ar": "اخْتِفَاءُ جِسْمٍ فَلَكِيٍّ تَحْتَ الْأُفُقِ كَمَا يَرَاهُ الرَّاصِدُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اخْتِفَاءُ جِسْمٍ فَلَكِيٍّ تَحْتَ الْأُفُقِ كَمَا يَرَاهُ الرَّاصِدُ.",
+      "additional_meanings_ar": [
+        "اخْتِفَاءُ الشَّيْءِ وَزَوَالُهُ عَنِ النَّظَرِ، وَيَكْثُرُ فِي الشَّمْسِ عِنْدَ انْتِهَاءِ النَّهَارِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فُعُولٍ» مِنْ «غَرَبَ يَغْرُبُ» وَجَذْرُهُ «غ ر ب»."
       ],
       "collocations": [
-        "غُرُوبُ الشَّمْسِ"
+        "غُرُوبُ الشَّمْسِ",
+        "قَبْلَ الْغُرُوبِ"
       ],
       "examples_ar": [
+        "وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا",
         "جَلَسَتِ الْأُسْرَةُ تَنْتَظِرُ الْغُرُوبَ."
       ],
-      "usage_note_ar": "يَتَغَيَّرُ وَقْتُهُ بِحَسَبِ الْيَوْمِ وَالْمَكَانِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«طُلُوعِ» مُضَافٌ إِلَيْهِ بَعْدَ «قَبْلَ»، وَ«غُرُوبِهَا» مُضَافٌ إِلَيْهِ فِي الْمَوْضِعِ الثَّانِي، وَالضَّمِيرُ لِلشَّمْسِ. وَالْمَطْبُوعُ يَذْكُرُ الِاخْتِفَاءَ عُمُومًا، وَالشَّاهِدُ يَخُصُّ الشَّمْسَ.",
+      "synonyms": [
+        "اخْتِفَاءٌ: فِي مَعْنَى الزَّوَالِ عَنِ النَّظَرِ."
+      ],
+      "antonyms": [
+        "شُرُوقٌ: فِي سِيَاقِ الشَّمْسِ.",
+        "ظُهُورٌ: فِي مَعْنَى الِاخْتِفَاءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
+        "https://quran.com/20/130"
+      ],
       "source_group": "independently_written_arabic_astronomy_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غُرُوبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:130"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261026_144",

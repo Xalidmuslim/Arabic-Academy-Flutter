@@ -1404,27 +1404,28 @@
       "arabic": "غَزَا",
       "meaning_ar": "خَرَجَ لِقِتَالِ عَدُوٍّ أَوْ هَاجَمَ بَلَدًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «غ ز و». الْمُضَارِعُ «يَغْزُو»، وَالْمَصْدَرُ «غَزْوٌ»، وَالْأَمْرُ «اُغْزُ»، وَاسْمُ الْفَاعِلِ «غَازٍ»."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ؛ الْمُضَارِعُ «يَغْزُو»، وَالْمَصْدَرُ «غَزْوٌ»، وَاسْمُ الْفَاعِلِ «غَازٍ»، وَمِنْ جَمْعِهِ «غُزَاةٌ». وَيَتَعَدَّى فِي مَعْنَى الْهُجُومِ."
       ],
       "examples_ar": [
+        "غَزَا الْعَدُوُّ أَطْرَافَ الْبِلَادِ، وَلَكِنْ رُدَّ خَائِبًا.",
         "غَزَا الضَّبَابُ الْوَادِيَ."
       ],
-      "usage_note_ar": "«الضَّبَابُ» فَاعِلٌ، وَ«الْوَادِيَ» مَفْعُولٌ بِهِ. وَفِي هَذَا الْمِثَالِ دَلَّ «غَزَا» مَجَازًا عَلَى الِانْتِشَارِ فِي الْوَادِي، لَا عَلَى الْقِتَالِ.",
+      "usage_note_ar": "«الْعَدُوُّ» فَاعِلٌ وَ«أَطْرَافَ» مَفْعُولٌ بِهِ. وَ«يَغْزُ» مَجْزُومٌ بِـ«لَمْ» بِحَذْفِ حَرْفِ الْعِلَّةِ. وَخِتَامُ مَا نَسَبَهُ الْمَطْبُوعُ إِلَى الْحَدِيثِ «مَاتَ مِيتَةَ جَاهِلِيَّةٍ» لَا يُطَابِقُ مَا فِي صَحِيحِ مُسْلِمٍ «مَاتَ عَلَى شُعْبَةٍ مِنْ نِفَاقٍ».",
       "collocations": [
-        "غَزَا الضَّبَابُ الْوَادِيَ"
+        "غَزَا الضَّبَابُ الْوَادِيَ",
+        "غَزَا الْبَلَدَ"
       ],
       "synonyms": [
-        "هَاجَمَ: فِي الْمَعْنَى الْحَرْبِيِّ.",
-        "غَشِيَ: فِي مَجَازِ الِانْتِشَارِ."
+        "هَاجَمَ: فِي مَعْنَى الْهُجُومِ."
       ],
-      "antonyms": [
-        "اِنْحَسَرَ: مُقَابِلٌ سِيَاقِيٌّ لِلِانْتِشَارِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "خَرَجَ لِلْقِتَالِ أَوْ هَاجَمَ قَوْمًا.",
         "اِنْتَشَرَ فِي شَيْءٍ وَغَشِيَهُ، عَلَى سَبِيلِ الْمَجَازِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1456,9 +1457,35 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غزو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غزو",
+        "https://sunnah.com/muslim:1910"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَزَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "comparison_reference": "صحيح مسلم 1910",
+        "printed_hadith_ending_differs": "مَاتَ مِيتَةَ جَاهِلِيَّةٍ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_039",

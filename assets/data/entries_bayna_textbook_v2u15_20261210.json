@@ -572,26 +572,33 @@
       "arabic": "غَرَسَ",
       "meaning_ar": "وَضَعَ جُذُورَ نَبْتَةٍ أَوْ شَجَرَةٍ فِي التُّرْبَةِ لِتَنْمُوَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «غ ر س»، عَلَى «فَعَلَ يَفْعِلُ»: غَرَسَ، يَغْرِسُ، اِغْرِسْ، غَرْسٌ وَغِرَاسَةٌ.",
-        "اِسْمُ الْفَاعِلِ «غَارِسٌ»، وَاسْمُ الْمَفْعُولِ «مَغْرُوسٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَغْرِسُ»، وَالْمَصْدَرُ «غَرْسٌ»، وَالْأَمْرُ «اِغْرِسْ»، وَاسْمُ الْفَاعِلِ «غَارِسٌ»، وَاسْمُ الْمَفْعُولِ «مَغْرُوسٌ»."
       ],
       "examples_ar": [
+        "مَنْ غَرَسَ غَرْسًا، فَهُوَ أَحَقُّ بِثَمَرِهِ.",
+        "مَنْ غَرَسَ حَصَدَ، وَمَنْ جَدَّ وَجَدَ.",
         "غَرَسَ الْبُسْتَانِيُّ شَجَرَةً فِي الْحَدِيقَةِ."
       ],
-      "usage_note_ar": "«شَجَرَةً» مَفْعُولٌ بِهِ، وَ«الْحَدِيقَةِ» مَجْرُورَةٌ بِـ«فِي». وَ«زَرَعَ» أَعَمُّ، فَيُقَالُ أَيْضًا فِي الْبُذُورِ، وَ«غَرَسَ» أَخَصُّ فِي هَذَا الْمَعْنَى.",
+      "usage_note_ar": "«غَرْسًا» مَفْعُولٌ بِهِ إِذَا أُرِيدَ بِالْغَرْسِ الْمَغْرُوسُ، وَ«بِثَمَرِهِ» يُبَيِّنُ جِهَةَ الْأَحَقِّيَّةِ. وَالْغَرْسُ يَكْثُرُ فِي تَثْبِيتِ الشَّتْلَةِ، أَمَّا الْبَذْرُ فَفِي إِلْقَاءِ الْبُذُورِ، وَالزَّرْعُ أَعَمُّ.",
       "collocations": [
         "غَرَسَ فَسِيلَةً",
-        "غَرَسَ الْأَشْجَارَ"
+        "غَرَسَ الْأَشْجَارَ",
+        "غَرَسَ شَجَرَةً",
+        "غَرَسَ شَتْلَةً"
       ],
       "synonyms": [
-        "شَتَلَ: إِذَا نَقَلَ شَتْلَةً إِلَى مَوْضِعِ غَرْسِهَا."
+        "زَرَعَ: فِي سِيَاقِ الزِّرَاعَةِ، وَهُوَ أَعَمُّ."
       ],
       "antonyms": [
-        "اِقْتَلَعَ: فِي مَعْنَى نَزْعِ النَّبْتَةِ مِنْ أَصْلِهَا."
+        "قَلَعَ: فِي مُقَابَلَةِ غَرْسِ النَّبَاتِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ثَبَّتَ نَبْتَةً أَوْ شَجَرَةً فِي التُّرْبَةِ لِتَنْمُوَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -631,7 +638,30 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرس",
         "https://www.arabicacademy.gov.eg/storage/options/pdfs/Rylev5sywmb4jMo_1682652357.pdf#page=118"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَرَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u15_042",

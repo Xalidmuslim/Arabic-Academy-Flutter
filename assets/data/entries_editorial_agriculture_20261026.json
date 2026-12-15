@@ -1041,24 +1041,62 @@
     {
       "id": "editorial_agriculture_20261026_045",
       "arabic": "غَرْسٌ",
-      "meaning_ar": "وَضْعُ نَبَاتٍ أَوْ شَجَرَةٍ فِي حُفْرَةٍ بِالتُّرْبَةِ لِتَنْمُوَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَضْعُ نَبَاتٍ أَوْ شَجَرَةٍ فِي حُفْرَةٍ بِالتُّرْبَةِ لِتَنْمُوَ.",
+      "additional_meanings_ar": [
+        "وَضْعُ النَّبْتَةِ فِي التُّرْبَةِ لِتَنْمُوَ. اُنْظُرْ: «غَرَسَ»."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «غَرَسَ». وَقَدْ يُطْلَقُ اسْمًا لِلْمَغْرُوسِ."
       ],
       "collocations": [
-        "غَرْسُ الْأَشْجَارِ"
+        "غَرْسُ الْأَشْجَارِ",
+        "غَرْسُ الشَّتَلَاتِ"
       ],
       "examples_ar": [
-        "غَرَسَ الطِّفْلُ شَجَرَةً مَعَ أَبِيهِ."
+        "غَرْسُ الْأَشْجَارِ نَافِعٌ لِلْبِيئَةِ.",
+        "غَرَسَ الطِّفْلُ شَجَرَةً مَعَ أَبِيهِ."
       ],
-      "usage_note_ar": "يُرَاعَى عُمْقُ الْحُفْرَةِ وَحَجْمُ الْجُذُورِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«غَرْسُ» مُبْتَدَأٌ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«نَافِعٌ» خَبَرٌ. وَفِي «غَرْسُ الشَّتَلَاتِ» يُرَادُ الْعَمَلُ، وَفِي «سَقَى غَرْسَهُ» يُرَادُ مَا غَرَسَهُ.",
+      "synonyms": [
+        "زِرَاعَةٌ: تَعْبِيرٌ أَعَمُّ فِي سِيَاقِ النَّبَاتِ."
+      ],
+      "antonyms": [
+        "قَلْعٌ: فِي مُقَابَلَةِ غَرْسِ الشَّتَلَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرس"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَرْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَرَسَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_046",

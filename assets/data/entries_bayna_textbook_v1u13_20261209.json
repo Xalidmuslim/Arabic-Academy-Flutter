@@ -726,23 +726,29 @@
       "id": "bayna_textbook_v1u13_021",
       "arabic": "غَرْبٌ",
       "meaning_ar": "جِهَةٌ مِنَ الْجِهَاتِ الْأَرْبَعِ، تُقَابِلُ الشَّرْقَ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "اِسْمُ جِهَةٍ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «غ ر ب». النِّسْبَةُ «غَرْبِيٌّ». وَيُسْتَعْمَلُ ظَرْفًا فِي «غَرْبَ الْمَدِينَةِ»."
+      "additional_meanings_ar": [
+        "جِهَةُ غُرُوبِ الشَّمْسِ فِي التَّقْسِيمِ الْعَامِّ لِلْجِهَاتِ، وَهِيَ مُقَابِلَةٌ لِلشَّرْقِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "اِسْمُ جِهَةٍ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «غ ر ب». وَيُسْتَعْمَلُ ظَرْفًا فِي «غَرْبًا» وَ«غَرْبَ الْمَدِينَةِ»."
+      ],
+      "synonyms": [
+        "الْجِهَةُ الْغَرْبِيَّةُ: تَعْبِيرٌ وَصْفِيٌّ."
+      ],
       "antonyms": [
         "شَرْقٌ"
       ],
       "collocations": [
         "غَرْبُ الْبِلَادِ",
-        "إِلَى الْغَرْبِ"
+        "إِلَى الْغَرْبِ",
+        "غَرْبَ الْمَدِينَةِ"
       ],
       "examples_ar": [
+        "اِتَّجِهْ غَرْبًا عِنْدَ شَارِعِ طَارِقٍ.",
         "يَقَعُ الْبَيْتُ غَرْبَ الْمَدْرَسَةِ.",
         "سَافَرْنَا إِلَى غَرْبِ الْبِلَادِ."
       ],
-      "usage_note_ar": "«الْغَرْبُ» اسْمُ الْجِهَةِ وَ«الْغُرُوبُ» غِيَابُ الشَّمْسِ عَنِ الْأُفُقِ؛ لِذَلِكَ نَقُولُ «جِهَةُ الْغَرْبِ» وَ«وَقْتُ الْغُرُوبِ».",
+      "usage_note_ar": "«غَرْبًا» ظَرْفُ مَكَانٍ مَنْصُوبٌ، وَ«طَارِقٍ» مُضَافٌ إِلَيْهِ مِنْ تَرْكِيبِ «شَارِعِ طَارِقٍ». وَجِهَةُ الْغَرْبِ عَامَّةٌ، وَلَا تَتَطَابَقُ مَعَ نُقْطَةِ الْغُرُوبِ كُلَّ يَوْمٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -780,7 +786,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=139",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَرْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }

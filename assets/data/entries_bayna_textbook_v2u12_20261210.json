@@ -1203,20 +1203,28 @@
       "arabic": "غَزْوَةٌ",
       "meaning_ar": "حَمْلَةٌ مِنَ الْقِتَالِ، وَهِيَ مَرَّةٌ وَاحِدَةٌ مِنَ الْغَزْوِ. وَيَرِدُ اللَّفْظُ فِي أَسْمَاءِ وَقَائِعَ تَارِيخِيَّةٍ.",
       "grammar": [
-        "اِسْمُ مَرَّةٍ مُؤَنَّثٌ مِنْ «غَزَا يَغْزُو»، وَزْنُهُ «فَعْلَةٌ»، وَجَذْرُهُ «غ ز و». جَمْعُهُ «غَزَوَاتٌ»."
+        "اِسْمُ مَرَّةٍ عَلَى «فَعْلَةٍ» مِنْ «غَزَا». وَالْجَمْعُ «غَزَوَاتٌ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حَمْلَةٌ: فِي الْمَعْنَى التَّارِيخِيِّ الْعَامِّ، وَهُوَ أَعَمُّ."
+      ],
       "antonyms": [],
       "collocations": [
-        "دِرَاسَةُ الْغَزَوَاتِ"
+        "دِرَاسَةُ الْغَزَوَاتِ",
+        "غَزْوَةُ بَدْرٍ",
+        "غَزَوَاتُ السِّيرَةِ"
       ],
       "examples_ar": [
+        "وَقَعَتْ غَزْوَةُ بَدْرٍ فِي السَّنَةِ الثَّانِيَةِ مِنَ الْهِجْرَةِ.",
         "دَرَسَ الطَّالِبُ مَعْنَى كَلِمَةِ «غَزْوَةٍ» فِي الْمُعْجَمِ."
       ],
-      "usage_note_ar": "«الْغَزْوُ» مَصْدَرٌ، وَ«الْغَزْوَةُ» اسْمٌ لِمَرَّةٍ مِنْهُ. وَلَيْسَتْ كُلُّ «وَقْعَةٍ» غَزْوَةً. وَ«كَلِمَةِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«غَزْوَةُ» فَاعِلُ «وَقَعَتْ» وَهِيَ مُضَافَةٌ إِلَى «بَدْرٍ». وَفِي اصْطِلَاحِ السِّيرَةِ لَا تَلْزَمُ مُبَاشَرَةُ الْقِتَالِ فِي كُلِّ مَا يُسَمَّى غَزْوَةً.",
+      "additional_meanings_ar": [
+        "مَرَّةٌ أَوْ حَمْلَةٌ مِنَ الْغَزْوِ؛ وَفِي اصْطِلَاحِ كُتُبِ السِّيرَةِ تُسَمَّى الْحَمْلَةُ الَّتِي شَارَكَ فِيهَا النَّبِيُّ ﷺ غَزْوَةً."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1255,7 +1263,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غزو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَزْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u12_038",

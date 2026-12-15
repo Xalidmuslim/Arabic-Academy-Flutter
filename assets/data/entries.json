@@ -7171,16 +7171,22 @@
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ غُرَفٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «غ ر ف»، وَفِي الْمَطْبُوعِ حَسَبَ السِّيَاقِ «غُرَفٌ» وَ«غُرْفَاتٌ»."
       ],
       "collocations": [
-        "غُرْفَةُ النَّوْمِ"
+        "غُرْفَةُ النَّوْمِ",
+        "غُرْفَةُ نَوْمٍ",
+        "غُرْفَةُ جُلُوسٍ",
+        "غُرْفَةُ طَعَامٍ"
       ],
       "examples_ar": [
+        "فِي بَيْتِنَا أَرْبَعُ غُرَفٍ: غُرْفَةُ جُلُوسٍ، وَغُرْفَةُ نَوْمٍ، وَغُرْفَةُ طَعَامٍ، وَمَطْبَخٌ.",
         "يَقْرَأُ سَعِيدٌ فِي غُرْفَتِهِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فِي بَيْتِنَا» خَبَرٌ مُقَدَّمٌ وَ«أَرْبَعُ» مُبْتَدَأٌ مُؤَخَّرٌ؛ وَ«غُرَفٍ» مُضَافٌ إِلَيْهِ. وَعَدَّ الْمِثَالُ الْمَطْبَخَ ضِمْنَ الْحُجَرِ بِحَسَبِ تَقْسِيمِ هَذَا الْبَيْتِ.",
+      "additional_meanings_ar": [
+        "حُجْرَةٌ فِي بَيْتٍ أَوْ مَبْنًى."
+      ],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
         "source_type": "independent_secondary_vocabulary_glossary",
@@ -7226,8 +7232,36 @@
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرف"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غُرْفَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 245,
+        "pdf_page": 250,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u2_028",
@@ -12573,20 +12607,30 @@
     {
       "id": "l1u4_017",
       "arabic": "غَسَلَ",
-      "meaning_ar": "نَظَّفَ شَيْئًا بِالْمَاءِ وَمَا يُسَاعِدُ عَلَى التَّنْظِيفِ.",
+      "meaning_ar": "نَظَّفَ شَيْئًا بِالْمَاءِ وَمَا يُسَاعِدُ عَلَى التَّنْظِيفِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَغْسِلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَغْسِلُ»، وَالْمَصْدَرُ «غَسْلٌ»، وَالْأَمْرُ «اِغْسِلْ»، وَاسْمُ الْفَاعِلِ «غَاسِلٌ»، وَاسْمُ الْمَفْعُولِ «مَغْسُولٌ»."
       ],
       "collocations": [
-        "غَسَلَ الْمَلَابِسَ"
+        "غَسَلَ الْمَلَابِسَ",
+        "غَسَلَ يَدَيْهِ",
+        "غَسَلَ الثِّيَابَ"
       ],
       "examples_ar": [
+        "اِغْسِلْ يَدَيْكَ قَبْلَ الطَّعَامِ وَبَعْدَهُ.",
+        "فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ",
         "تَغْسِلُ أُخْتِي الْمَلَابِسَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "نَظَّفَ بِالْمَاءِ: تَعْبِيرٌ وَصْفِيٌّ."
+      ],
+      "antonyms": [
+        "وَسَّخَ: فِي مُقَابَلَةِ التَّنْظِيفِ."
+      ],
+      "usage_note_ar": "«يَدَيْكَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِلتَّثْنِيَةِ. وَ«وُجُوهَكُمْ» مَفْعُولٌ بِهِ، وَ«أَيْدِيَكُمْ» مَعْطُوفٌ عَلَيْهِ. وَذِكْرُ «إِلَى الْمَرَافِقِ» فِي الشَّاهِدِ لِحَدِّ غَسْلِ الْأَيْدِي فِي هَذَا السِّيَاقِ.",
+      "additional_meanings_ar": [
+        "نَظَّفَ شَيْئًا بِالْمَاءِ، وَقَدْ يَسْتَعْمِلُ الصَّابُونَ أَوْ نَحْوَهُ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -12619,8 +12663,39 @@
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=106"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=106",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غسل",
+        "https://quran.com/5/6"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَسَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:6"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 246,
+        "pdf_page": 251,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_018",
