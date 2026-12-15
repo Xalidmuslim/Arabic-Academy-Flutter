@@ -2454,10 +2454,11 @@
       "arabic": "ظَرِيفٌ",
       "meaning_ar": "لَطِيفُ الرُّوحِ وَالْحَدِيثِ، يَأْنَسُ النَّاسُ بِمُجَالَسَتِهِ.",
       "additional_meanings_ar": [
+        "لَطِيفُ الْحَدِيثِ وَالْمُجَالَسَةِ.",
         "حَسَنُ الْهَيْئَةِ أَوِ الْأَدَبِ فِي بَعْضِ اسْتِعْمَالَاتِ اللَّفْظِ."
       ],
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ظَرُفَ»، وَجَذْرُهَا «ظ ر ف». الْمُؤَنَّثُ «ظَرِيفَةٌ»، وَالْمُثَنَّى «ظَرِيفَانِ» وَ«ظَرِيفَيْنِ»، وَمِنْ جَمْعِهِ «ظُرَفَاءُ»."
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ظَرُفَ»، جَذْرُهَا «ظ ر ف». الْمُؤَنَّثُ «ظَرِيفَةٌ»، وَالْمُثَنَّى «ظَرِيفَانِ، ظَرِيفَيْنِ»، وَمِنْ جَمْعِهِ «ظُرَفَاءُ» وَ«ظِرَافٌ»."
       ],
       "synonyms": [
         "لَطِيفٌ: فِي الْحَدِيثِ وَالْمُعَامَلَةِ.",
@@ -2473,7 +2474,7 @@
       "examples_ar": [
         "جَلَسْتُ مَعَ صَدِيقٍ ظَرِيفٍ."
       ],
-      "usage_note_ar": "«ظَرِيفٌ» فِي الدَّرْسِ خَبَرُ «لَكِنَّ»، وَ«مُمْتِعٌ» وَصْفٌ آخَرُ. وَفِي الْمِثَالِ «مَعَ» ظَرْفٌ مُضَافٌ إِلَى «صَدِيقٍ»، وَ«ظَرِيفٍ» نَعْتٌ مَجْرُورٌ. «ظَرْفٌ» فِي النَّحْوِ اسْمٌ لِمَعْنًى آخَرَ؛ فَلَا يُفَسَّرُ بِهِ هَذَا الْوَصْفُ. وَلَا ضِدَّ مُطَّرِدًا لِلْحُسْنِ فِي جَمِيعِ اسْتِعْمَالَاتِهِ.",
+      "usage_note_ar": "«ظَرِيفٌ» فِي الدَّرْسِ خَبَرُ «لَكِنَّ»، وَ«مُمْتِعٌ» وَصْفٌ آخَرُ. وَفِي الْمِثَالِ «مَعَ» ظَرْفٌ مُضَافٌ إِلَى «صَدِيقٍ»، وَ«ظَرِيفٍ» نَعْتٌ مَجْرُورٌ. وَإِحَالَةُ الْمَطْبُوعِ إِلَى «ظَرُفَ» بِضَمِّ الرَّاءِ، لَا إِلَى «ظَرْفٌ» الَّذِي بِمَعْنَى الْوِعَاءِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -2513,8 +2514,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 221,
+        "pdf_page": 225,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "ظَرِيفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ظَرُفَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 221,
+        "pdf_page": 225,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u12_042",
