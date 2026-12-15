@@ -1107,24 +1107,60 @@
     {
       "id": "editorial_verbs_home_20261025_027",
       "arabic": "عَطَسَ",
-      "meaning_ar": "أَخْرَجَ الْهَوَاءَ مِنْ أَنْفِهِ وَفَمِهِ فَجْأَةً بِقُوَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَخْرَجَ الْهَوَاءَ مِنْ أَنْفِهِ وَفَمِهِ فَجْأَةً بِقُوَّةٍ.",
+      "additional_meanings_ar": [
+        "انْدَفَعَ الْهَوَاءُ فَجْأَةً مِنْ أَنْفِهِ وَفَمِهِ مَعَ صَوْتٍ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَعْطِسُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ع ط س». الْمُضَارِعُ الْمَطْبُوعُ «يَعْطُسُ»، وَوَرَدَ «يَعْطِسُ» أَيْضًا. وَالْمَصْدَرُ «عَطْسٌ» وَ«عُطَاسٌ»، وَاسْمُ الْفَاعِلِ «عَاطِسٌ»."
       ],
       "collocations": [
-        "عَطَسَ مَرَّتَيْنِ"
+        "عَطَسَ مَرَّتَيْنِ",
+        "عَطَسَ عَطْسَةً",
+        "تَشْمِيتُ الْعَاطِسِ"
       ],
       "examples_ar": [
-        "عَطَسَ الرَّجُلُ عِنْدَ دُخُولِ الْغُبَارِ."
+        "إِذَا عَطَسَ أَحَدُكُمْ فَحَمِدَ اللَّهَ فَشَمِّتُوهُ",
+        "عَطَسَ الرَّجُلُ عِنْدَ دُخُولِ الْغُبَارِ."
       ],
-      "usage_note_ar": "يَحْدُثُ غَالِبًا بِسَبَبِ تَهَيُّجِ الْأَنْفِ.",
+      "usage_note_ar": "«أَحَدُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى الضَّمِيرِ «كُمْ». وَ«اللَّهَ» مَفْعُولٌ بِهِ لِـ«حَمِدَ». وَ«فَشَمِّتُوهُ» جَوَابُ «إِذَا» فِي الْمَقْطَعِ الْمَطْبُوعِ؛ أَيْ ادْعُوا لَهُ بِالرَّحْمَةِ. وَالْعُطَاسُ غَيْرُ السُّعَالِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطس",
+        "https://sunnah.com/muslim:2992",
+        "https://www.islamweb.net/ar/library/content/123/3320/فصل-العين"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_hadith_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَطَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_028",

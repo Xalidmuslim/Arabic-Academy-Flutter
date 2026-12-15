@@ -3111,24 +3111,28 @@
     {
       "id": "l2u10_015",
       "arabic": "عِطْرٌ",
-      "meaning_ar": "سَائِلٌ أَوْ مَادَّةٌ لَهَا رَائِحَةٌ جَمِيلَةٌ.",
+      "meaning_ar": "سَائِلٌ أَوْ مَادَّةٌ لَهَا رَائِحَةٌ جَمِيلَةٌ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ع ط ر»، وَجَمْعُهُ «عُطُورٌ» عَلَى «فُعُولٍ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ع ط ر»، وَجَمْعُهُ «عُطُورٌ». وَ«عَطِرٌ» بِفَتْحِ الْعَيْنِ وَكَسْرِ الطَّاءِ صِفَةٌ."
       ],
       "collocations": [
         "زُجَاجَةُ عِطْرٍ",
-        "عِطْرٌ طَيِّبٌ"
+        "عِطْرٌ طَيِّبٌ",
+        "عِطْرُ الْمِسْكِ"
       ],
       "examples_ar": [
+        "اِشْتَرَى لِأَخِيهِ عِطْرًا مِنَ الْمِسْكِ.",
         "اسْتَعْمَلْتُ عِطْرًا طَيِّبًا.",
         "اِشْتَرَى زُجَاجَةَ عِطْرٍ."
       ],
       "synonyms": [
-        "طِيبٌ: فِي مَعْنَى مَا يُتَطَيَّبُ بِهِ."
+        "طِيبٌ: فِيمَا يُتَطَيَّبُ بِهِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«عِطْرٌ» بِكَسْرِ الْعَيْنِ اسْمٌ لِمَا يُتَطَيَّبُ بِهِ، وَ«عَطِرٌ» بِفَتْحِهَا صِفَةٌ لِمَا طَابَتْ رَائِحَتُهُ. وَ«عِطْرٍ» مُضَافٌ إِلَيْهِ بَعْدَ «زُجَاجَةَ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عِطْرًا» مَفْعُولٌ بِهِ، وَالْجَارُّ وَالْمَجْرُورُ «مِنَ الْمِسْكِ» يُبَيِّنَانِ نَوْعَهُ. وَالْعِطْرُ اسْمٌ لِلْمَادَّةِ، أَمَّا الرَّائِحَةُ فَهِيَ مَا تُدْرِكُهُ حَاسَّةُ الشَّمِّ.",
+      "additional_meanings_ar": [
+        "مَادَّةٌ طَيِّبَةُ الرَّائِحَةِ يُتَطَيَّبُ بِهَا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3172,7 +3176,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=48",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طيب"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِطْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u10_016",

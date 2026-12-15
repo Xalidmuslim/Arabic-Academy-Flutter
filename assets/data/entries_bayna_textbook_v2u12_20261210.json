@@ -1104,28 +1104,35 @@
       "arabic": "عَطَاءٌ",
       "meaning_ar": "بَذْلُ مَا يَنْفَعُ الْغَيْرَ، مِنْ مَالٍ أَوْ عِلْمٍ أَوْ جُهْدٍ.",
       "grammar": [
-        "اِسْمُ مَصْدَرٍ لِـ«أَعْطَى يُعْطِي»، مِنْ «ع ط و». وَالْمَصْدَرُ الْقِيَاسِيُّ «إِعْطَاءٌ». وَيَجِيءُ «عَطَاءٌ» اسْمًا لِمَا يُعْطَى."
+        "اِسْمٌ مَمْدُودٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ع ط و». وَمِنْ جَمْعِهِ فِي مَعْنَى مَا يُعْطَى «أَعْطِيَةٌ»، وَمِنْ مَادَّتِهِ «أَعْطَى» وَ«إِعْطَاءٌ»."
       ],
       "synonyms": [
-        "بَذْلٌ: فِي مَعْنَى الْفِعْلِ.",
-        "عَطِيَّةٌ: فِي مَعْنَى الشَّيْءِ الْمُعْطَى."
+        "عَطِيَّةٌ: فِي مَعْنَى مَا يُعْطَى.",
+        "بَذْلٌ: فِي مَعْنَى فِعْلِ الْإِعْطَاءِ."
       ],
       "antonyms": [
         "مَنْعٌ: فِي مُقَابَلَةِ الْبَذْلِ."
       ],
       "collocations": [
         "الْعَطَاءُ وَالْعَمَلُ",
-        "عَطَاءُ الْمُعَلِّمِ"
+        "عَطَاءُ الْمُعَلِّمِ",
+        "قَبِلَ الْعَطَاءَ",
+        "عَطَاءٌ وَافِرٌ"
       ],
       "examples_ar": [
+        "قَبِلَ الْغَرِيبُ عَطَاءَ الْأَمِيرِ.",
+        "وَمَا كَانَ عَطَاءُ رَبِّكَ مَحْظُورًا",
         "يَظْهَرُ عَطَاءُ الْمُعَلِّمِ فِي أَثَرِهِ فِي طُلَّابِهِ."
       ],
-      "usage_note_ar": "«عَطَاءُ» فَاعِلٌ فِي الْمِثَالِ. وَقَدْ يَكُونُ الْعَطَاءُ عَمَلًا وَنَفْعًا لَا مَالًا، وَأَمَّا «الْعَطِيَّةُ» فَهِيَ مَا يُعْطَى.",
+      "usage_note_ar": "«الْغَرِيبُ» فَاعِلٌ وَ«عَطَاءَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «عَطَاءُ» اسْمُ «كَانَ» مَرْفُوعٌ، وَ«مَحْظُورًا» خَبَرُهَا. وَيَخْتَلِفُ «الْعَطَاءُ» فِي مَعْنَى الشَّيْءِ الْمُعْطَى عَنْ «الْإِعْطَاءِ» فِي مَعْنَى حُصُولِ الْفِعْلِ.",
       "additional_meanings_ar": [
+        "مَا يُقَدَّمُ لِلْغَيْرِ، وَيَأْتِي أَيْضًا بِمَعْنَى الْبَذْلِ.",
         "مَا يُعْطَى لِشَخْصٍ مِنْ مَالٍ أَوْ غَيْرِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1162,9 +1169,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطو",
+        "https://quran.com/17/20"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَطَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:20"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u12_036",
