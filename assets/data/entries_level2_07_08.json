@@ -494,14 +494,15 @@
     {
       "id": "l2u07_008",
       "arabic": "صَرْفٌ",
-      "meaning_ar": "عِلْمٌ يَدْرُسُ بِنَاءَ الْكَلِمَةِ وَتَغَيُّرَ صِيَغِهَا.",
+      "meaning_ar": "عِلْمٌ يَدْرُسُ بِنَاءَ الْكَلِمَةِ وَتَغَيُّرَ صِيَغِهَا.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ص ر ف»، وَهُوَ فِي الْأَصْلِ مَصْدَرُ «صَرَفَ يَصْرِفُ». وَ«عِلْمُ الصَّرْفِ» تَرْكِيبٌ إِضَافِيٌّ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ص ر ف». وَهُوَ بِسُكُونِ الرَّاءِ خِلَافَ الْفِعْلِ «صَرَفَ»."
       ],
       "collocations": [
         "عِلْمُ الصَّرْفِ",
         "صَرْفُ الْعُمْلَاتِ",
-        "صَرْفُ النَّظَرِ عَنْهُ"
+        "صَرْفُ النَّظَرِ عَنْهُ",
+        "سِعْرُ الصَّرْفِ"
       ],
       "examples_ar": [
         "دَرَسْنَا صِيَغَ الْأَفْعَالِ فِي الصَّرْفِ.",
@@ -509,13 +510,14 @@
         "سَأَلْنَا عَنْ سِعْرِ صَرْفِ الْعُمْلَةِ."
       ],
       "synonyms": [
-        "التَّصْرِيفُ: فِي اسْمِ الْعِلْمِ اللُّغَوِيِّ.",
-        "تَحْوِيلٌ: فِي صَرْفِ الشَّيْءِ عَنْ جِهَتِهِ.",
-        "تَبْدِيلٌ: فِي صَرْفِ الْعُمْلَاتِ."
+        "تَبْدِيلُ الْعُمْلَةِ: فِي الْمَعْنَى الْمَالِيِّ."
       ],
       "antonyms": [],
-      "usage_note_ar": "يَعْنَى الصَّرْفُ بِبِنْيَةِ الْكَلِمَةِ وَصِيَغِهَا؛ أَمَّا النَّحْوُ فَيَنْظُرُ فِي تَرْكِيبِ الْجُمْلَةِ وَمَوَاقِعِ الْكَلِمَاتِ فِيهَا. وَالسِّيَاقُ يُمَيِّزُ عِلْمَ الصَّرْفِ مِنْ صَرْفِ الْعُمْلَاتِ.",
+      "usage_note_ar": "الْمَطْبُوعُ فِي هَذَا الْمَوْضِعِ يُحِيلُ إِلَى الْفِعْلِ. وَأَمَّا الْمَوْضِعُ الدِّرَاسِيُّ فَيُرِيدُ عِلْمَ أَبْنِيَةِ الْكَلِمَاتِ. وَفِي «يَدْرُسُ عِلْمُ الصَّرْفِ أَوْزَانَ الْأَفْعَالِ» «عِلْمُ» فَاعِلٌ وَ«أَوْزَانَ» مَفْعُولٌ بِهِ. وَ«صَرْفِ» مُضَافٌ إِلَيْهِ فِي «سِعْرِ صَرْفِ الْعُمْلَةِ».",
       "additional_meanings_ar": [
+        "مَصْدَرُ «صَرَفَ»؛ اُنْظُرْ «صَرَفَ».",
+        "عِلْمٌ يَدْرُسُ أَبْنِيَةَ الْكَلِمَاتِ وَتَغَيُّرَ صِيَغِهَا.",
+        "مُبَادَلَةُ عُمْلَةٍ بِعُمْلَةٍ فِي سِيَاقِ الْمَالِ.",
         "تَحْوِيلُ شَيْءٍ عَنْ جِهَتِهِ أَوْ إِبْعَادُهُ عَنْ أَمْرٍ.",
         "مُبَادَلَةُ عُمْلَةٍ بِعُمْلَةٍ أُخْرَى."
       ],
@@ -562,6 +564,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرف",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=183"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَرْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَرَفَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

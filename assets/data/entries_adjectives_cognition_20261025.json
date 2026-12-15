@@ -1245,24 +1245,64 @@
     {
       "id": "ind_adjective_cognition_20261025_046",
       "arabic": "صَرِيحٌ",
-      "meaning_ar": "يُبَيِّنُ الْمَقْصُودَ بِوُضُوحٍ دُونَ تَلْمِيحٍ أَوْ إِخْفَاءٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُبَيِّنُ الْمَقْصُودَ بِوُضُوحٍ دُونَ تَلْمِيحٍ أَوْ إِخْفَاءٍ.",
+      "additional_meanings_ar": [
+        "بَيِّنٌ لَا غُمُوضَ فِيهِ.",
+        "وَيُقَالُ «شَخْصٌ صَرِيحٌ» لِمَنْ يُبْدِي مَا يُرِيدُ قَوْلَهُ مِنْ غَيْرِ لَفٍّ. وَيَأْتِي أَيْضًا بِمَعْنَى «خَالِصٌ»."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ صَرِيحَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ص ر ح»، وَالْمُؤَنَّثُ «صَرِيحَةٌ». وَالْجَمْعُ الْمَطْبُوعُ «صُرَحَاءُ» فِي وَصْفِ الْأَشْخَاصِ."
       ],
       "collocations": [
-        "جَوَابٌ صَرِيحٌ"
+        "جَوَابٌ صَرِيحٌ",
+        "رَدٌّ صَرِيحٌ",
+        "صَرِيحٌ مَعَ غَيْرِهِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْمُدِيرُ رَدًّا صَرِيحًا."
+        "كَانَ الْوَلَدُ صَرِيحًا مَعَ وَالِدِهِ، حَيْثُ اعْتَرَفَ لَهُ بِكُلِّ مَا فَعَلَ.",
+        "قَدَّمَ الْمُدِيرُ رَدًّا صَرِيحًا."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْقَوْلِ وَالْأَحْكَامِ وَالْمَوَاقِفِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْوَلَدُ» اسْمُ «كَانَ» وَ«صَرِيحًا» خَبَرُهَا. وَ«حَيْثُ» ظَرْفٌ مُضَافٌ إِلَى الْجُمْلَةِ. وَفِي «قَدَّمَ الْمُدِيرُ رَدًّا صَرِيحًا» «صَرِيحًا» نَعْتٌ مَنْصُوبٌ. وَالصَّرَاحَةُ ضِدُّ الْغُمُوضِ فِي الْعِبَارَةِ، وَلَيْسَتْ شَهَادَةً بِصِدْقِ كُلِّ خَبَرٍ.",
+      "synonyms": [
+        "وَاضِحٌ وَبَيِّنٌ: فِي وَصْفِ الْكَلَامِ.",
+        "خَالِصٌ: فِي مَعْنَى عَدَمِ الشَّوْبِ."
+      ],
+      "antonyms": [
+        "غَامِضٌ: فِي وَصْفِ الْكَلَامِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرح"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَرِيحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_cognition_20261025_047",

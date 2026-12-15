@@ -266,6 +266,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَرَخَ?exact_search=true",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرخ",
                 ])
             elif e["id"] == "editorial_verbs_social_20261025_029":
                 ref, v4 = e["book_references"]
@@ -1135,6 +1136,12 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صبب",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura80-aya25.html",
+                ])
+            elif e["id"] == "editorial_verbs_social_20261025_080":
+                self.assertEqual(e["source_provenance"]["printed_page"], 201)
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرف",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya146.html",
                 ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])

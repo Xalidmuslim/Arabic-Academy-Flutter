@@ -700,19 +700,26 @@
         "عَدُوٌّ"
       ],
       "synonyms": [
-        "رَفِيقٌ"
+        "رَفِيقٌ",
+        "صَاحِبٌ: عِنْدَ إِرَادَةِ الْمَوَدَّةِ، لَا مُجَرَّدِ الْمُرَافَقَةِ."
       ],
       "collocations": [
-        "صَدِيقٌ قَدِيمٌ"
+        "صَدِيقٌ قَدِيمٌ",
+        "صَدِيقٌ حَمِيمٌ"
       ],
       "examples_ar": [
+        "اِلْتَقَى الْأَصْدِقَاءُ فِي بَيْتِ صَدِيقٍ قَدِيمٍ، وَتَنَاقَشُوا فِي أُمُورٍ كَثِيرَةٍ.",
+        "وَلَا صَدِيقٍ حَمِيمٍ",
         "ذَهَبْتُ مَعَ صَدِيقِي."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَصْدِقَاءُ؛ الْمُؤَنَّثُ صَدِيقَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ص د ق». وَمُؤَنَّثُهُ «صَدِيقَةٌ»، وَالْجَمْعُ الْمَطْبُوعُ «أَصْدِقَاءُ». وَ«أَصْدِقَاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْأَصْدِقَاءُ» فَاعِلٌ مَرْفُوعٌ، وَ«صَدِيقٍ» مُضَافٌ إِلَيْهِ وَ«قَدِيمٍ» نَعْتُهُ. وَالْجَرُّ فِي «وَلَا صَدِيقٍ حَمِيمٍ» يَتَّصِلُ بِمَا سَبَقَ فِي الْآيَةِ السَّابِقَةِ. وَفِي «ذَهَبْتُ مَعَ صَدِيقِي» التَّاءُ فَاعِلٌ وَ«مَعَ» ظَرْفٌ مُضَافٌ إِلَى «صَدِيقِي».",
+      "additional_meanings_ar": [
+        "رَفِيقٌ تَرْبِطُكَ بِهِ مَوَدَّةٌ وَثِقَةٌ.",
+        "وَيُوَصَفُ الْقَرِيبُ الشَّدِيدُ الصِّلَةِ بِأَنَّهُ «صَدِيقٌ حَمِيمٌ»."
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -740,7 +747,38 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدق",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya101.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَدِيقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:101"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

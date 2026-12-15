@@ -843,25 +843,29 @@
       "id": "editorial_verbs_home_20261025_022",
       "arabic": "صَرَخَ",
       "meaning_ar": "رَفَعَ صَوْتَهُ رَفْعًا شَدِيدًا، كَمَا يَفْعَلُ مَنْ يُصِيبُهُ خَوْفٌ أَوْ أَلَمٌ أَوْ غَضَبٌ، أَوْ مَنْ يُرِيدُ أَنْ يُنَبِّهَ غَيْرَهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "رَفَعَ صَوْتَهُ جِدًّا فَنَادَى أَوْ صَاحَ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَصْرُخُ",
-        "ثُلَاثِيٌّ لَازِمٌ مِنْ «ص ر خ»، عَلَى «فَعَلَ يَفْعُلُ»: صَرَخَ يَصْرُخُ صُرَاخًا وَصَرِيخًا، وَالْأَمْرُ «اُصْرُخْ»، وَاسْمُ الْفَاعِلِ «صَارِخٌ». وَيُذْكَرُ سَبَبُهُ بَعْدَ «مِنْ» فِي مِثْلِ «صَرَخَ مِنَ الْخَوْفِ»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ص ر خ»، عَلَى «فَعَلَ يَفْعُلُ»: «صَرَخَ، يَصْرُخُ، صُرَاخًا وَصَرِيخًا، اُصْرُخْ». وَيَرِدُ مَعَ «مِنْ» لِلسَّبَبِ وَ«فِي» فِي نَحْوِ «صَرَخَ فِي وَجْهِهِ».",
+        "الْمُضَارِعُ «يَصْرُخُ»."
       ],
       "collocations": [
         "صَرَخَ مِنَ الْأَلَمِ",
         "صَرَخَ مِنَ الْخَوْفِ"
       ],
       "examples_ar": [
+        "دَخَلَ اللِّصُّ الْبَيْتَ؛ فَصَرَخَتِ الْمَرْأَةُ بِصَوْتٍ عَالٍ.",
         "صَرَخَ الْوَلَدُ حِينَ سَقَطَ.",
         "صَرَخَ الْعَامِلُ لِيُنَبِّهَ زُمَلَاءَهُ."
       ],
-      "usage_note_ar": "«صَرَخَ» أَخَصُّ مِنْ «صَاحَ»، فَالْأَوَّلُ يَدُلُّ عَلَى شِدَّةِ الصَّوْتِ. وَالصُّرَاخُ قَدْ يَكُونُ لِلتَّنْبِيهِ، فَلَا يَلْزَمُ أَنْ يَكُونَ مِنْ خَوْفٍ.",
+      "usage_note_ar": "«اللِّصُّ» فَاعِلٌ وَ«الْبَيْتَ» مَفْعُولٌ بِهِ، وَ«الْمَرْأَةُ» فَاعِلُ «صَرَخَتْ». وَ«عَالٍ» نَعْتٌ مَجْرُورٌ لِـ«صَوْتٍ». وَفِي «صَرَخَ الْعَامِلُ لِيُنَبِّهَ زُمَلَاءَهُ» اللَّامُ لِلتَّعْلِيلِ وَ«زُمَلَاءَهُ» مَفْعُولُ «يُنَبِّهَ». وَفِي «صَرَخَ الْوَلَدُ حِينَ سَقَطَ» «حِينَ» ظَرْفُ زَمَانٍ.",
       "synonyms": [
-        "صَاحَ: إِذَا رَفَعَ صَوْتَهُ شَدِيدًا."
+        "صَاحَ",
+        "نَادَى بِصَوْتٍ عَالٍ: فِي النِّدَاءِ."
       ],
       "antonyms": [
-        "سَكَتَ: مُقَابِلٌ عِنْدَ الْكَفِّ عَنِ الصُّرَاخِ؛ وَلَيْسَ عَدَمُ الصُّرَاخِ سُكُوتًا بِالضَّرُورَةِ."
+        "هَمَسَ: فِي مُقَابَلَةِ رَفْعِ الصَّوْتِ خُصُوصًا."
       ],
       "book_references": [
         {
@@ -882,10 +886,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَرَخَ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَرَخَ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرخ"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَرَخَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 201,
+        "pdf_page": 205,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_023",
