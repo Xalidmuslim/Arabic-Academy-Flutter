@@ -869,23 +869,29 @@
       "id": "bayna_textbook_v2u02_036",
       "arabic": "عَقْلٌ",
       "meaning_ar": "قُدْرَةُ الْإِنْسَانِ عَلَى الْفَهْمِ وَالتَّفْكِيرِ وَالتَّمْيِيزِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا بِهِ يَفْهَمُ الْإِنْسَانُ وَيُفَكِّرُ وَيُمَيِّزُ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «ع ق ل» عَلَى وَزْنِ «فَعْلٍ». وَجَمْعُهُ «عُقُولٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ع ق ل»، وَجَمْعُهُ «عُقُولٌ». وَيَرِدُ مَصْدَرًا لِـ«عَقَلَ»."
       ],
       "synonyms": [
-        "ذِهْنٌ: فِيمَا يَتَّصِلُ بِالْفَهْمِ وَالتَّفْكِيرِ."
+        "لُبٌّ: فِي مَعْنَى الْعَقْلِ الرَّاجِحِ."
       ],
       "antonyms": [],
       "collocations": [
         "عَقْلٌ رَاجِحٌ",
-        "عَمَلُ الْعَقْلِ"
+        "عَمَلُ الْعَقْلِ",
+        "رَجَاحَةُ الْعَقْلِ",
+        "إِعْمَالُ الْعَقْلِ"
       ],
       "examples_ar": [
+        "مَيَّزَ اللَّهُ الْإِنْسَانَ عَنِ الْحَيَوَانِ بِالْعَقْلِ.",
+        "الْعَاقِلُ يَسْتَشِيرُ عَقْلَهُ قَبْلَ الْقَوْلِ وَالْعَمَلِ.",
         "يَسْتَعْمِلُ الْإِنْسَانُ عَقْلَهُ فِي حَلِّ الْمُشْكِلَاتِ.",
         "تُسَاعِدُ الْقِرَاءَةُ عَلَى تَنْمِيَةِ الْعَقْلِ."
       ],
-      "usage_note_ar": "يُقَابَلُ «الْعَقْلُ» بِـ«الْجِسْمِ» فِي سِيَاقِ الدَّرْسِ لِلتَّمْيِيزِ بَيْنَ جَانِبَيْنِ، وَلَيْسَ «الْجِسْمُ» ضِدًّا لِـ«الْعَقْلِ».",
+      "usage_note_ar": "«اللَّهُ» فَاعِلٌ وَ«الْإِنْسَانَ» مَفْعُولٌ بِهِ. وَ«الْعَاقِلُ» مُبْتَدَأٌ، وَ«عَقْلَ» مَفْعُولٌ بِهِ لِـ«يَسْتَشِيرُ». وَالِاسْتِشَارَةُ هُنَا تَعْبِيرٌ مَجَازِيٌّ عَنِ التَّفْكِيرِ قَبْلَ التَّصَرُّفِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -923,7 +929,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=57",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَقْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u02_037",

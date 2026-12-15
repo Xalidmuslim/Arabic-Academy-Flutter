@@ -3227,21 +3227,30 @@
       "arabic": "عُقُوبَةٌ",
       "meaning_ar": "جَزَاءٌ يُفْرَضُ عَلَى مَنْ خَالَفَ قَاعِدَةً أَوْ قَانُونًا.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مِنْ «ع ق ب»، عَلَى وَزْنِ «فُعُولَةٍ». جَمْعُهُ «عُقُوبَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «ع ق ب». وَجَمْعُهُ «عُقُوبَاتٌ». وَمِنْ مَادَّتِهِ «عَاقَبَ يُعَاقِبُ»."
       ],
       "collocations": [
         "عُقُوبَةٌ قَانُونِيَّةٌ",
-        "فَرَضَ عُقُوبَاتٍ"
+        "فَرَضَ عُقُوبَاتٍ",
+        "فَرَضَ عُقُوبَةً",
+        "عُقُوبَةٌ بَدَنِيَّةٌ"
       ],
       "examples_ar": [
+        "حَكَمَ عَلَيْهِ الْقَاضِي بِعُقُوبَةِ الْجَلْدِ.",
+        "يَنْهَى كَثِيرٌ مِنْ رِجَالِ التَّرْبِيَةِ عَنِ الْعُقُوبَةِ الْبَدَنِيَّةِ.",
         "تَخْتَلِفُ الْعُقُوبَةُ بِحَسَبِ الْجَرِيمَةِ."
       ],
       "synonyms": [
-        "جَزَاءٌ: عِنْدَ الْحَدِيثِ عَنْ جَزَاءِ الْمُخَالَفَةِ."
+        "عِقَابٌ"
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«عُقُوبَةٌ» تَدُلُّ عَلَى جَزَاءٍ مُعَيَّنٍ، وَيُقَالُ «عُقُوبَاتٌ» لِأَكْثَرَ مِنْ عُقُوبَةٍ. وَقَدْ يَرِدُ «الْعِقَابُ» اسْمًا عَامًّا لِلْمُعَاقَبَةِ.",
+      "antonyms": [
+        "مُكَافَأَةٌ: فِي تَقَابُلِ نَوْعَيِ الْجَزَاءِ.",
+        "عَفْوٌ: فِي مُقَابَلَةِ فَرْضِ الْعُقُوبَةِ."
+      ],
+      "additional_meanings_ar": [
+        "جَزَاءٌ عَلَى عَمَلٍ سَيِّئٍ أَوْ مُخَالَفَةٍ."
+      ],
+      "usage_note_ar": "«الْقَاضِي» فَاعِلُ «حَكَمَ»، وَ«بِعُقُوبَةِ» جَارٌّ وَمَجْرُورٌ. وَ«كَثِيرٌ» فَاعِلُ «يَنْهَى». وَ«الْبَدَنِيَّةِ» نَعْتٌ مَجْرُورٌ. وَكُلُّ عُقُوبَةٍ جَزَاءٌ، وَلَيْسَ كُلُّ جَزَاءٍ عُقُوبَةً.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
@@ -3280,7 +3289,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=149",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقب",
         "https://arabvocab.com/book/2"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُقُوبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u14_018",

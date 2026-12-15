@@ -1334,34 +1334,43 @@
       "arabic": "عَقَدَ",
       "meaning_ar": "جَعَلَ فِي حَبْلٍ أَوْ نَحْوِهِ عُقْدَةً، أَوْ شَدَّ طَرَفَيْهِ بِعُقْدَةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ع ق د» عَلَى «فَعَلَ يَفْعِلُ». الْمَصْدَرُ «عَقْدٌ»، وَالْأَمْرُ «اِعْقِدْ»، وَاسْمُ الْفَاعِلِ «عَاقِدٌ»، وَاسْمُ الْمَفْعُولِ «مَعْقُودٌ». يَتَعَدَّى فِي عَقْدِ الْحَبْلِ وَالْعَهْدِ، وَيَلْزَمُ فِي «عَقَدَ السَّائِلُ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ع ق د» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْقِدُ»، وَالْمَصْدَرُ «عَقْدٌ»، وَالْأَمْرُ «اِعْقِدْ»، وَاسْمُ الْفَاعِلِ «عَاقِدٌ»، وَاسْمُ الْمَفْعُولِ «مَعْقُودٌ»."
       ],
       "examples_ar": [
+        "وَقَّعْتُ عَقْدَ الْبَيْعِ.",
+        "عَقَدَ الْوُزَرَاءُ اجْتِمَاعًا طَارِئًا.",
         "عَقَدَ الْبَحَّارُ طَرَفَيِ الْحَبْلِ."
       ],
-      "usage_note_ar": "«الْبَحَّارُ» فَاعِلٌ، وَ«طَرَفَيِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ؛ لِأَنَّهُ مُثَنًّى حُذِفَتْ نُونُهُ لِلْإِضَافَةِ. وَ«عَقَدَ» بِغَيْرِ تَشْدِيدٍ، أَمَّا «عَقَّدَ الْمَسْأَلَةَ» فَمَعْنَاهُ جَعَلَهَا أَصْعَبَ.",
+      "usage_note_ar": "«الْحَبْلَ» مَفْعُولٌ بِهِ. وَفِي «وَقَّعْتُ عَقْدَ الْبَيْعِ» «عَقْدَ» اسْمٌ مَنْصُوبٌ لَا فِعْلٌ. وَفِي مِثَالِ الْوُزَرَاءِ «اجْتِمَاعًا» مَفْعُولٌ بِهِ، وَ«طَارِئًا» نَعْتٌ.",
       "collocations": [
         "عَقَدَ الْحَبْلَ",
         "عَقَدَ عَهْدًا",
         "عَقَدَ اجْتِمَاعًا",
-        "عَقَدَ الْعَزْمَ عَلَى السَّفَرِ"
+        "عَقَدَ الْعَزْمَ عَلَى السَّفَرِ",
+        "عَقَدَ الْبَيْعَ"
       ],
       "synonyms": [
-        "شَدَّ: فِي الْحَبْلِ.",
-        "أَبْرَمَ: فِي الْعَهْدِ.",
+        "رَبَطَ: فِي الْحَبْلِ.",
+        "أَبْرَمَ: فِي الْبَيْعِ وَالِاتِّفَاقِ.",
         "أَقَامَ: فِي الِاجْتِمَاعِ."
       ],
       "antonyms": [
-        "حَلَّ: فِي الْعُقْدَةِ.",
-        "نَقَضَ: فِي الْعَهْدِ."
+        "حَلَّ",
+        "فَكَّ: فِي الْحَبْلِ.",
+        "فَسَخَ: فِي مُقَابَلَةِ إِبْرَامِ الْعَقْدِ."
       ],
       "additional_meanings_ar": [
+        "رَبَطَ طَرَفَيْ حَبْلٍ أَوْ جَعَلَ فِيهِ عُقْدَةً.",
+        "عَقَدَ الْبَيْعَ: أَتَمَّهُ وَأَجْرَاهُ.",
+        "عَقَدَ اجْتِمَاعًا: أَقَامَهُ وَجَمَعَ الْمُشَارِكِينَ فِيهِ.",
         "أَبْرَمَ عَهْدًا أَوْ وَثَّقَ اتِّفَاقًا.",
         "أَقَامَ اجْتِمَاعًا.",
         "جَمُدَ أَوْ غَلُظَ؛ يُقَالُ فِي السَّائِلِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example_nominal_derivative",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1395,7 +1404,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَقَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_038",

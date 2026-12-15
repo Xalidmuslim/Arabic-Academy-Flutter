@@ -1711,23 +1711,24 @@
     {
       "id": "l3u06_002",
       "arabic": "عُقُولٌ",
-      "meaning_ar": "قُدْرَاتُ النَّاسِ عَلَى التَّفْكِيرِ وَالْفَهْمِ.",
+      "meaning_ar": "قُدْرَاتُ النَّاسِ عَلَى التَّفْكِيرِ وَالْفَهْمِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» لِـ«عَقْلٍ»، مِنْ «ع ق ل»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ع ق ل»."
       ],
       "collocations": [
-        "هِجْرَةُ الْعُقُولِ"
+        "هِجْرَةُ الْعُقُولِ",
+        "عُقُولُ النَّاسِ",
+        "تَنْمِيَةُ الْعُقُولِ"
       ],
       "examples_ar": [
+        "يُنَمِّي التَّعْلِيمُ عُقُولَ الطُّلَّابِ.",
         "تَحْتَاجُ الْبِلَادُ إِلَى عُقُولٍ مُبْدِعَةٍ."
       ],
-      "synonyms": [
-        "أَذْهَانٌ: فِي مَعْنَى قُوَى التَّفْكِيرِ.",
-        "كُفَاءَاتٌ: فِي سِيَاقِ الْخُبْرَاتِ الْمُهَاجِرَةِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«عُقُولٌ» جَمْعُ «عَقْلٍ». وَفِي «هِجْرَةِ الْعُقُولِ» يُرَادُ أَصْحَابُ الْخِبْرَاتِ؛ فَالْهِجْرَةُ تَقَعُ مِنَ الْأَشْخَاصِ. وَفِي الْمِثَالِ «الْبِلَادُ» فَاعِلٌ وَ«مُبْدِعَةٍ» نَعْتٌ مَجْرُورٌ.",
+      "usage_note_ar": "«عُقُولَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ. وَ«عُقُولٌ» جَمْعُ «عَقْلٍ»، وَلَا يَحِلُّ مَحَلَّ «عُقَلَاءُ» لِلدَّلَالَةِ عَلَى الْأَشْخَاصِ أَنْفُسِهِمْ.",
       "additional_meanings_ar": [
+        "جَمْعُ «عَقْلٍ». اُنْظُرْ: «عَقْلٌ».",
         "أَصْحَابُ الْمَعْرِفَةِ وَالْخِبْرَةِ، مَجَازًا فِي نَحْوِ «هِجْرَةِ الْعُقُولِ»."
       ],
       "book_reference": {
@@ -1768,7 +1769,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقل",
         "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
-      ]
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُقُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَقْلٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 235,
+        "pdf_page": 240,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u06_003",
