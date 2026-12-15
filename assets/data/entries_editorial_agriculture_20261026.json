@@ -1481,24 +1481,62 @@
     {
       "id": "editorial_agriculture_20261026_065",
       "arabic": "سُنْبُلَةٌ",
-      "meaning_ar": "جُزْءٌ مِنْ نَبَاتِ الْحُبُوبِ يَحْمِلُ حَبَّاتِهِ عِنْدَ النُّضْجِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ مِنْ نَبَاتِ الْحُبُوبِ يَحْمِلُ حَبَّاتِهِ عِنْدَ النُّضْجِ.",
+      "additional_meanings_ar": [
+        "مَا يَحْمِلُ الْحُبُوبَ فِي أَعْلَى سَاقِ الْقَمْحِ وَنَحْوِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سَنَابِلُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فُعْلُلَةٍ» مِنْ «س ن ب ل». وَمُثَنَّاهُ «سُنْبُلَتَانِ» وَ«سُنْبُلَتَيْنِ»، وَجَمْعُهُ «سَنَابِلُ» وَ«سُنْبُلَاتٌ». وَ«سَنَابِلُ» مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَنَّهَا عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "سُنْبُلَةُ قَمْحٍ"
+        "سُنْبُلَةُ قَمْحٍ",
+        "سُنْبُلَةُ شَعِيرٍ",
+        "نُضْجُ السَّنَابِلِ"
       ],
       "examples_ar": [
-        "أَمْسَكَ الطِّفْلُ سُنْبُلَةً نَاضِجَةً."
+        "لَا تَحْصُدِ الْقَمْحَ قَبْلَ نُضْجِ سَنَابِلِهِ.",
+        "فِي كُلِّ سُنْبُلَةٍ مِائَةُ حَبَّةٍ",
+        "أَمْسَكَ الطِّفْلُ سُنْبُلَةً نَاضِجَةً."
       ],
-      "usage_note_ar": "تَظْهَرُ فِي الْقَمْحِ وَالشَّعِيرِ وَنَبَاتَاتٍ أُخْرَى.",
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «لَا» نَاهِيَةٌ، وَ«تَحْصُدِ» مَجْزُومٌ بِالسُّكُونِ، وَحُرِّكَتِ الدَّالُ بِالْكَسْرِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَ«الْقَمْحَ» مَفْعُولٌ بِهِ، وَ«قَبْلَ» ظَرْفٌ مُضَافٌ، وَ«سَنَابِلِهِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِلْإِضَافَةِ. وَفِي الْمُقْتَطَفِ «فِي كُلِّ سُنْبُلَةٍ» خَبَرٌ مُقَدَّمٌ، وَ«مِائَةُ» مُبْتَدَأٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ، وَ«حَبَّةٍ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «سُنْبُلَةً» مَفْعُولٌ بِهِ وَ«نَاضِجَةً» نَعْتٌ. السُّنْبُلَةُ لَا تُسَاوِي الْحَبَّةَ الْوَاحِدَةَ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لَهَا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سنبل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya261.html"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "سُنْبُلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:261"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_agriculture_20261026_066",
