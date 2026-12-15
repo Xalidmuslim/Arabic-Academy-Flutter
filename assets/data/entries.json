@@ -15781,20 +15781,26 @@
       "arabic": "قَلِيلٌ",
       "meaning_ar": "مَا كَانَ عَدَدُهُ أَوْ مِقْدَارُهُ صَغِيرًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ قَلِيلَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «قَلِيلَةٌ»، وَمِنْ جَمْعِهِ «قَلَائِلُ»."
       ],
       "synonyms": [],
       "antonyms": [
         "كَثِيرٌ"
       ],
       "collocations": [
-        "مَاءٌ قَلِيلٌ"
+        "مَاءٌ قَلِيلٌ",
+        "قَلِيلٌ مِنَ الْفَاكِهَةِ"
       ],
       "examples_ar": [
+        "فِي السَّلَّةِ قَلِيلٌ مِنَ الْفَاكِهَةِ.",
+        "خُذِ الْقَلِيلَ، وَأَعْطِ الْكَثِيرَ.",
+        "كَانُوا قَلِيلًا مِنَ اللَّيْلِ مَا يَهْجَعُونَ",
         "بَقِيَ قَلِيلٌ مِنَ الْمَاءِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَلِيلٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«الْقَلِيلَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَلَا يَلْزَمُ أَنْ يَدُلَّ عَلَى صِغَرِ حَجْمِ الْوَاحِدِ.",
+      "additional_meanings_ar": [
+        "مَا قَلَّ عَدَدُهُ أَوْ قَدْرُهُ، خِلَافُ الْكَثِيرِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -15825,8 +15831,40 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلل",
+        "https://quran.com/51/17"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَلِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "51:17"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_023",
@@ -23886,18 +23924,24 @@
       "arabic": "قَلَمٌ",
       "meaning_ar": "أَدَاةٌ نَسْتَعْمِلُهَا لِكِتَابَةِ الْحُرُوفِ وَالْكَلِمَاتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَقْلَامٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ»؛ وَالْجَمْعُ «أَقْلَامٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "قَلَمٌ أَزْرَقُ"
+        "قَلَمٌ أَزْرَقُ",
+        "قَلَمُ الْحِبْرِ",
+        "قَلَمُ الرَّصَاصِ"
       ],
       "examples_ar": [
+        "أَكْتُبُ بِقَلَمِ الْحِبْرِ، لَا بِقَلَمِ الرَّصَاصِ.",
+        "الَّذِي عَلَّمَ بِالْقَلَمِ",
         "أُرِيدُ قَلَمًا لِلْكِتَابَةِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «قَلَمِ الْحِبْرِ» كَلِمَةُ «الْحِبْرِ» مُضَافٌ إِلَيْهِ. وَيَرِدُ «قَلَمُ الرَّصَاصِ» اسْمًا لِنَوْعٍ آخَرَ.",
+      "additional_meanings_ar": [
+        "أَدَاةٌ يُكْتَبُ بِهَا أَوْ يُرْسَمُ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -23919,7 +23963,39 @@
           "order_note": "curated text and independent glossary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلم",
+        "https://quran.com/96/4"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَلَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "96:4"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u9_005",
@@ -24241,21 +24317,26 @@
     {
       "id": "l1u9_010",
       "arabic": "قَمِيصٌ",
-      "meaning_ar": "لِبَاسٌ يُغَطِّي الْجِزْءَ الْعُلْوِيَّ مِنَ الْجَسَدِ.",
+      "meaning_ar": "لِبَاسٌ يُغَطِّي الْجِزْءَ الْعُلْوِيَّ مِنَ الْجَسَدِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ق م ص». الْجَمْعُ «قُمْصَانٌ» وَ«أَقْمِصَةٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ»؛ وَمِنْ جَمْعِهِ «قُمْصَانٌ» وَ«أَقْمِصَةٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "قَمِيصٌ أَزْرَقُ"
+        "قَمِيصٌ أَزْرَقُ",
+        "قَمِيصٌ أَبْيَضُ"
       ],
       "examples_ar": [
+        "أُفَضِّلُ الْقُمْصَانَ الْبَيْضَاءَ.",
+        "وَجَاءُوا عَلَى قَمِيصِهِ بِدَمٍ كَذِبٍ",
         "أُرِيدُ قَمِيصًا أَبْيَضَ.",
         "عَلَّقَ الْبَائِعُ قُمْصَانًا مُلَوَّنَةً."
       ],
-      "usage_note_ar": "فِي حِوَارِ التَّسَوُّقِ يُفَرَّقُ بَيْنَ «الْقَمِيصِ» الَّذِي يُلْبَسُ عَلَى الْجُزْءِ الْعُلْوِيِّ، وَ«الثَّوْبِ» الطَّوِيلِ. وَ«لِبَاسٌ» أَعَمُّ مِنْهُمَا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَمِيصِ» مَجْرُورٌ بِـ«عَلَى» فِي الشَّاهِدِ وَمُضَافٌ إِلَى الضَّمِيرِ. وَ«لِبَاسٌ» أَعَمُّ مِنْ «قَمِيصٍ».",
+      "additional_meanings_ar": [
+        "لِبَاسٌ يُلْبَسُ عَلَى أَعْلَى الْجِسْمِ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -24304,8 +24385,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/القميص",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمص",
+        "https://quran.com/12/18"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَمِيصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:18"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u9_011",
@@ -33874,20 +33987,25 @@
     {
       "id": "l1u12_029",
       "arabic": "قَمَرٌ",
-      "meaning_ar": "جِرْمٌ فِي السَّمَاءِ يَدُورُ حَوْلَ الْأَرْضِ وَنَرَاهُ لَيْلًا.",
+      "meaning_ar": "جِرْمٌ فِي السَّمَاءِ يَدُورُ حَوْلَ الْأَرْضِ وَنَرَاهُ لَيْلًا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَقْمَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ»؛ وَالْجَمْعُ «أَقْمَارٌ»."
       ],
       "collocations": [
-        "ضَوْءُ الْقَمَرِ"
+        "ضَوْءُ الْقَمَرِ",
+        "قَمَرُ الْأَرْضِ"
       ],
       "examples_ar": [
-        "الْقَمَرُ جَمِيلٌ اللَّيْلَةَ."
+        "يُضِيءُ الْقَمَرُ الْقَرْيَةَ لَيْلًا.",
+        "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ حَتَّى عَادَ كَالْعُرْجُونِ الْقَدِيمِ",
+        "الْقَمَرُ جَمِيلٌ اللَّيْلَةَ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْقَمَرُ» فَاعِلٌ فِي مِثَالِ الْإِضَاءَةِ، وَ«الْقَرْيَةَ» مَفْعُولٌ بِهِ. وَقَمَرُ الْأَرْضِ تَابِعٌ طَبِيعِيٌّ، لَا نَجْمٌ بِالْمَعْنَى الْفَلَكِيِّ.",
+      "additional_meanings_ar": [
+        "جِرْمٌ طَبِيعِيٌّ يَدُورُ حَوْلَ كَوْكَبٍ؛ وَيُرَادُ بِـ«الْقَمَرِ» غَالِبًا قَمَرُ الْأَرْضِ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -33909,7 +34027,41 @@
           "order_note": "curated hobby lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمر",
+        "https://quran.com/36/39",
+        "https://science.nasa.gov/moon/facts/"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَمَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "36:39",
+        "print_definition_review_note": "يُسَمِّيهِ الْمَطْبُوعُ نَجْمًا؛ وَحُرِّرَ التَّعْرِيفُ لِلتَّمْيِيزِ بَيْنَ الْقَمَرِ وَالنَّجْمِ فَلَكِيًّا."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u13_001",

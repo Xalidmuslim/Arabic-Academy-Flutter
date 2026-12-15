@@ -665,26 +665,63 @@
     {
       "id": "editorial_astronomy_20261025_020",
       "arabic": "قَمَرٌ",
-      "meaning_ar": "جِرْمٌ طَبِيعِيٌّ يَدُورُ حَوْلَ كَوْكَبٍ وَيَعْكِسُ ضَوْءَ النَّجْمِ.",
+      "meaning_ar": "جِرْمٌ طَبِيعِيٌّ يَدُورُ حَوْلَ كَوْكَبٍ وَيَعْكِسُ ضَوْءَ النَّجْمِ.",
       "additional_meanings_ar": [
-        "جِهَازٌ صِنَاعِيٌّ يُرْسَلُ لِيَدُورَ فِي مَدَارٍ مُحَدَّدٍ."
+        "جِرْمٌ طَبِيعِيٌّ يَدُورُ حَوْلَ كَوْكَبٍ؛ وَيُرَادُ بِـ«الْقَمَرِ» غَالِبًا قَمَرُ الْأَرْضِ.",
+        "جِهَازٌ صِنَاعِيٌّ يُرْسَلُ لِيَدُورَ فِي مَدَارٍ مُحَدَّدٍ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَقْمَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ»؛ وَالْجَمْعُ «أَقْمَارٌ»."
       ],
       "collocations": [
         "قَمَرُ الْأَرْضِ"
       ],
       "examples_ar": [
+        "يُضِيءُ الْقَمَرُ الْقَرْيَةَ لَيْلًا.",
+        "وَالْقَمَرَ قَدَّرْنَاهُ مَنَازِلَ حَتَّى عَادَ كَالْعُرْجُونِ الْقَدِيمِ",
         "يَدُورُ الْقَمَرُ حَوْلَ الْأَرْضِ."
       ],
-      "usage_note_ar": "قَدْ يَأْتِي مَعَ «صِنَاعِيٍّ» لِجِهَازٍ يَدُورُ فِي مَدَارٍ.",
+      "usage_note_ar": "«الْقَمَرُ» فَاعِلٌ فِي مِثَالِ الْإِضَاءَةِ، وَ«الْقَرْيَةَ» مَفْعُولٌ بِهِ. وَقَمَرُ الْأَرْضِ تَابِعٌ طَبِيعِيٌّ، لَا نَجْمٌ بِالْمَعْنَى الْفَلَكِيِّ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمر",
+        "https://quran.com/36/39",
+        "https://science.nasa.gov/moon/facts/"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَمَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "36:39",
+        "print_definition_review_note": "يُسَمِّيهِ الْمَطْبُوعُ نَجْمًا؛ وَحُرِّرَ التَّعْرِيفُ لِلتَّمْيِيزِ بَيْنَ الْقَمَرِ وَالنَّجْمِ فَلَكِيًّا."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261025_021",

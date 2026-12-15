@@ -2145,25 +2145,29 @@
       "arabic": "قِمَّةٌ",
       "meaning_ar": "أَعْلَى جُزْءٍ مِنْ جَبَلٍ أَوْ مُرْتَفَعٍ.",
       "additional_meanings_ar": [
+        "أَعْلَى الشَّيْءِ، كَأَعْلَى الْجَبَلِ، وَتُسْتَعْمَلُ مَجَازًا لِلدَّرَجَةِ الْعُلْيَا.",
         "أَعْلَى مَرْتَبَةٍ يَبْلُغُهَا الْمَرْءُ فِي مَجَالٍ، وَهُوَ مَعْنًى مَجَازِيٌّ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ق م م»، وَجَمْعُهُ «قِمَمٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مَعَ إِدْغَامِ الْمِيمَيْنِ؛ وَالْجَمْعُ «قِمَمٌ»."
       ],
       "collocations": [
         "قِمَّةٌ ثَلْجِيَّةٌ",
-        "قِمَّةُ الْعِلْمِ"
+        "قِمَّةُ الْعِلْمِ",
+        "قِمَّةُ الْجَبَلِ"
       ],
       "examples_ar": [
+        "وَصَلَ الْمُتَسَلِّقُ إِلَى قِمَّةِ الْجَبَلِ.",
+        "وَصَلَ إِلَى الْقِمَّةِ بِجُهُودِهِ وَكِفَاحِهِ.",
         "وَصَلَ الْمُتَسَلِّقُ إِلَى الْقِمَّةِ.",
         "بَلَغَ الْعَالِمُ الْقِمَّةَ فِي تَخَصُّصِهِ."
       ],
-      "usage_note_ar": "تَرِدُ مَجَازًا لِأَعْلَى دَرَجَةٍ فِي مَجَالٍ. «الْقِمَّةِ» مَجْرُورَةٌ بِـ«إِلَى» فِي الْأَوَّلِ، وَ«الْقِمَّةَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَالْبُلُوغُ فِي الثَّانِي لِمَرْتَبَةٍ مَعْنَوِيَّةٍ لَا لِمَكَانٍ مُرْتَفِعٍ.",
+      "usage_note_ar": "«قِمَّةِ» مَجْرُورٌ بِـ«إِلَى» فِي الْمِثَالَيْنِ، وَهُوَ مُضَافٌ فِي الْأَوَّلِ. وَفِي الثَّانِي دَلَالَةٌ مَجَازِيَّةٌ لِأَعْلَى دَرَجَةٍ.",
       "synonyms": [
-        "ذُرْوَةٌ: فِي أَعْلَى الْمُرْتَفَعِ أَوْ فِي أَعْلَى مَرْتَبَةٍ."
+        "ذِرْوَةٌ"
       ],
       "antonyms": [
-        "سَفْحٌ: مُقَابِلٌ مَكَانِيٌّ لِقِمَّةِ الْجَبَلِ، لَا ضِدٌّ لِكُلِّ مَعْنًى."
+        "سَفْحٌ: مُقَابَلَةٌ فِي وَصْفِ الْجَبَلِ."
       ],
       "book_references": [
         {
@@ -2188,7 +2192,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمم"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِمَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_061",

@@ -3009,24 +3009,62 @@
     {
       "id": "editorial_agriculture_20261026_113",
       "arabic": "قَمْحٌ",
-      "meaning_ar": "نَبَاتٌ نَجِيلِيٌّ تُطْحَنُ حُبُوبُهُ لِصِنَاعَةِ الدَّقِيقِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَبَاتٌ نَجِيلِيٌّ تُطْحَنُ حُبُوبُهُ لِصِنَاعَةِ الدَّقِيقِ.",
+      "additional_meanings_ar": [
+        "نَبَاتٌ حَبِّيٌّ يُطْحَنُ حَبُّهُ لِيُصْنَعَ مِنْهُ الدَّقِيقُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ جِنْسٍ عَلَى «فَعْلٍ»؛ وَالْوَاحِدَةُ «قَمْحَةٌ». وَيَرِدُ «قُمُوحٌ» جَمْعًا."
       ],
       "collocations": [
-        "مَوْسِمُ الْقَمْحِ"
+        "مَوْسِمُ الْقَمْحِ",
+        "حَبُّ الْقَمْحِ"
       ],
       "examples_ar": [
-        "حَصَدَ الْفَلَّاحُ الْقَمْحَ فِي الصَّيْفِ."
+        "يُصْنَعُ الْخُبْزُ مِنَ الْقَمْحِ.",
+        "الْقَمْحُ غِذَاءٌ لِكَثِيرٍ مِنَ النَّاسِ.",
+        "حَصَدَ الْفَلَّاحُ الْقَمْحَ فِي الصَّيْفِ."
       ],
-      "usage_note_ar": "تَتَنَوَّعُ أَصْنَافُهُ وَطُرُقُ زِرَاعَتِهِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْخُبْزُ» نَائِبُ فَاعِلٍ، وَ«الْقَمْحُ» مُبْتَدَأٌ فِي الْمِثَالِ الثَّانِي. وَالدَّقِيقُ نَاتِجُ الطَّحْنِ، لَا مُرَادِفٌ لِلْقَمْحِ.",
+      "synonyms": [
+        "حِنْطَةٌ",
+        "بُرٌّ"
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمح"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَمْحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_114",

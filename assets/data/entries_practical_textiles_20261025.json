@@ -302,24 +302,59 @@
     {
       "id": "editorial_textiles_20261025_007",
       "arabic": "قُمَاشٌ",
-      "meaning_ar": "مَادَّةٌ مَنْسُوجَةٌ أَوْ مَصْنُوعَةٌ مِنَ الْأَلْيَافِ تُقَصُّ وَتُخَاطُ لِصُنْعِ الْمَلَابِسِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَادَّةٌ مَنْسُوجَةٌ أَوْ مَصْنُوعَةٌ مِنَ الْأَلْيَافِ تُقَصُّ وَتُخَاطُ لِصُنْعِ الْمَلَابِسِ.",
+      "additional_meanings_ar": [
+        "نَسِيجٌ يُصْنَعُ مِنَ الْقُطْنِ أَوِ الْحَرِيرِ أَوْ غَيْرِهِمَا."
+      ],
       "grammar": [
-        "اِسْمُ جِنْسٍ؛ الْجَمْعُ أَقْمِشَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعَالٍ»؛ وَالْجَمْعُ «أَقْمِشَةٌ»."
       ],
       "collocations": [
-        "قُمَاشٌ سَمِيكٌ"
+        "قُمَاشٌ سَمِيكٌ",
+        "قُمَاشٌ قُطْنِيٌّ"
       ],
       "examples_ar": [
-        "قَصَّ الْخَيَّاطُ الْقُمَاشَ عَلَى الْمَقَاسِ."
+        "يَبِيعُ هَذَا التَّاجِرُ أَنْوَاعًا جَمِيلَةً مِنَ الْأَقْمِشَةِ.",
+        "قَصَّ الْخَيَّاطُ الْقُمَاشَ عَلَى الْمَقَاسِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ الْقُمَاشُ فِي السُّمْكِ وَالنُّعُومَةِ وَالْمَتَانَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أَنْوَاعًا» مَفْعُولٌ بِهِ وَ«جَمِيلَةً» نَعْتٌ. وَالْقُمَاشُ مَادَّةٌ، وَالثَّوْبُ قَدْ يَدُلُّ عَلَى لِبَاسٍ مَصْنُوعٍ مِنْهَا.",
+      "synonyms": [
+        "نَسِيجٌ: فِي مَعْنَى الْمَادَّةِ الْمَنْسُوجَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قمش"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُمَاشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_textiles_20261025_008",

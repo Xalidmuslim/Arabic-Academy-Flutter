@@ -1490,11 +1490,11 @@
       "arabic": "قُمَامَةٌ",
       "meaning_ar": "مَا يُجْمَعُ لِيُطْرَحَ مِنْ أَوْسَاخٍ وَنُفَايَاتٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فُعَالَةٍ» مِنْ «ق م م». يُسْتَعْمَلُ مُفْرَدًا لِلدَّلَالَةِ عَلَى جُمْلَةِ مَا يُجْمَعُ وَيُطْرَحُ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعَالَةٍ»، وَمِنْ جَمْعِهِ «قُمَامَاتٌ»."
       ],
       "synonyms": [
-        "نُفَايَاتٌ.",
-        "مُخَلَّفَاتٌ: فِيمَا يُطْرَحُ مِنْهَا."
+        "نُفَايَاتٌ",
+        "مُخَلَّفَاتٌ: فِي سِيَاقِ مَا يُطْرَحُ."
       ],
       "antonyms": [],
       "collocations": [
@@ -1502,10 +1502,13 @@
         "جَمْعُ الْقُمَامَةِ"
       ],
       "examples_ar": [
+        "جَمَعَ الْعَامِلُ الْقُمَامَةَ فِي الْحَاوِيَةِ.",
         "أَلْقَى الْعَامِلُ الْقُمَامَةَ فِي الْحَاوِيَةِ."
       ],
-      "usage_note_ar": "«الْقُمَامَةُ» مَا يُجْمَعُ وَيُطْرَحُ؛ أَمَّا «الْكَنْسُ» فَهُوَ فِعْلُ جَمْعِ مَا عَلَى الْأَرْضِ. فِي الدَّرْسِ «الْقُمَامَةُ» نَائِبُ فَاعِلٍ بَعْدَ «تُرْمَى»، وَفِي مِثَالِ الْبِطَاقَةِ «الْقُمَامَةَ» مَفْعُولٌ بِهِ. «النَّظَافَةُ» حَالَةٌ، وَلَيْسَتْ ضِدًّا لَفْظِيًّا لِاسْمِ النُّفَايَاتِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْقُمَامَةَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ التَّحْرِيرِيِّ. وَلَيْسَتْ «قُمَامَةٌ» بِمَعْنَى «قِمَّةٍ».",
+      "additional_meanings_ar": [
+        "مُخَلَّفَاتٌ يُتَخَلَّصُ مِنْهَا، كَمَا يَجْتَمِعُ مِنْ نُفَايَاتِ الْبُيُوتِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1545,8 +1548,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُمَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 275,
+        "pdf_page": 280,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_031",
