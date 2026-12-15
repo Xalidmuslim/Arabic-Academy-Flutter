@@ -35492,22 +35492,29 @@
     {
       "id": "l1u15_014",
       "arabic": "ضَغْطٌ",
-      "meaning_ar": "قُوَّةٌ تَقَعُ عَلَى شَيْءٍ، وَمِنْهُ ضَغْطُ الدَّمِ.",
+      "meaning_ar": "قُوَّةٌ تَقَعُ عَلَى شَيْءٍ، وَمِنْهُ ضَغْطُ الدَّمِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ض غ ط». وَفِعْلُهُ «ضَغَطَ يَضْغَطُ»."
       ],
       "collocations": [
-        "ضَغْطُ الدَّمِ"
+        "ضَغْطُ الدَّمِ",
+        "ضَغْطُ الْهَوَاءِ",
+        "ضَغْطٌ نَفْسِيٌّ"
       ],
       "examples_ar": [
-        "قَاسَ الطَّبِيبُ ضَغْطَ الدَّمِ."
+        "قَاسَ الطَّبِيبُ ضَغْطَ الدَّمِ."
       ],
       "synonyms": [
-        "ضَغْطُ الدَّمِ: فِي سِيَاقِ الْقِيَاسِ الطِّبِّيِّ."
+        "تَضْيِيقٌ: فِي الضَّغْطِ الْمَعْنَوِيِّ."
       ],
-      "antonyms": [],
-      "usage_note_ar": "فِي «قَاسَ الطَّبِيبُ الضَّغْطَ» الْمَقْصُودُ ضَغْطُ الدَّمِ. أَمَّا فِي «ضَغَطَ الزِّرَّ» فَالْفِعْلُ يَدُلُّ عَلَى دَفْعِ الزِّرِّ.",
+      "antonyms": [
+        "تَخْفِيفٌ: فِي سِيَاقِ إِزَالَةِ الشِّدَّةِ، لَا فِي الْقِيَاسِ الْفِيزِيَائِيِّ."
+      ],
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ، وَ«ضَغْطَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الدَّمِ» مُضَافٌ إِلَيْهِ. وَ«ضَغْطُ الدَّمِ» لَا يَعْنِي بِذَاتِهِ ارْتِفَاعَهُ، وَهُوَ مَصْدَرٌ فِي التَّرْكِيبِ لَا فِعْلٌ.",
       "additional_meanings_ar": [
+        "فِعْلُ الضَّغْطِ عَلَى شَيْءٍ، وَهُوَ مَصْدَرُ «ضَغَطَ».",
+        "فِي الِاسْتِعْمَالِ الْفِيزِيَائِيِّ هُوَ الْقُوَّةُ الْعَمُودِيَّةُ لِوَحْدَةِ الْمِسَاحَةِ. وَ«ضَغْطُ الدَّمِ» ضَغْطُ الدَّمِ عَلَى جُدْرَانِ الشَّرَايِينِ.",
+        "وَقَدْ يَدُلُّ فِي سِيَاقٍ آخَرَ عَلَى التَّضْيِيقِ أَوِ الْإِلْحَاحِ عَلَى شَخْصٍ.",
         "فِي سِيَاقِ الْفَحْصِ يُرَادُ بِـ«الضَّغْطِ» ضَغْطُ الدَّمِ."
       ],
       "source_group": "book1_chapter15_secondary",
@@ -35544,7 +35551,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضغط",
         "https://arabica.dohainstitute.org/Pages/hypertension.aspx",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/ضغط%20الدم",
+        "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَغْطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَغَطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -36772,20 +36808,30 @@
     {
       "id": "l1u15_035",
       "arabic": "ضَغَطَ",
-      "meaning_ar": "وَضَعَ قُوَّةً عَلَى شَيْءٍ فَدَفَعَهُ.",
+      "meaning_ar": "وَضَعَ قُوَّةً عَلَى شَيْءٍ فَدَفَعَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَضْغَطُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعَلُ»: «ضَغَطَ، يَضْغَطُ، ضَغْطًا، اِضْغَطْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «ضَاغِطٌ» وَ«مَضْغُوطٌ». وَيَرِدُ مُتَعَدِّيًا بِنَفْسِهِ وَبِـ«عَلَى» حَسَبَ الدَّلَالَةِ."
       ],
       "collocations": [
-        "ضَغَطَ عَلَى الزِّرِّ"
+        "ضَغَطَ عَلَى الزِّرِّ",
+        "ضَغَطَ عَلَيْهِ لِيُوَافِقَ"
       ],
       "examples_ar": [
-        "ضَغَطَ الطَّبِيبُ عَلَى الْمَوْضِعِ."
+        "ضَغَطَتْ عَلَى الزِّرِّ فَأَضَاءَ الْمِصْبَاحُ.",
+        "ضَغَطَ الطَّبِيبُ عَلَى الْمَوْضِعِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "كَبَسَ: عِنْدَ الضَّغْطِ الْحِسِّيِّ.",
+        "ضَيَّقَ عَلَى: فِي الضَّغْطِ الْمَعْنَوِيِّ."
+      ],
+      "antonyms": [
+        "أَرْخَى: مُقَابَلَةٌ فِي سِيَاقِ الْقَبْضِ وَالضَّغْطِ الْحِسِّيِّ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الزِّرِّ «عَلَى الزِّرِّ» جَارٌّ وَمَجْرُورٌ، وَ«الْمِصْبَاحُ» فَاعِلُ «أَضَاءَ». وَفِي «ضَغَطَ الطَّبِيبُ عَلَى الْمَوْضِعِ» «الطَّبِيبُ» فَاعِلٌ مَرْفُوعٌ. وَالْمَعْنَى الثَّانِي فِي الْمَطْبُوعِ يَذْكُرُ «ضَغْطَ الدَّمِ»، وَهُوَ اسْتِعْمَالٌ لِلْمَصْدَرِ لَا لِصِيغَةِ الْفِعْلِ.",
+      "additional_meanings_ar": [
+        "أَثَّرَ بِقُوَّةٍ عَلَى شَيْءٍ.",
+        "ضَغَطَ عَلَى فُلَانٍ: ضَيَّقَ عَلَيْهِ أَوْ حَمَلَهُ بِالْإِلْحَاحِ وَالشِّدَّةِ عَلَى فِعْلٍ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -36807,7 +36853,36 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضغط"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَغَطَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u15_036",
