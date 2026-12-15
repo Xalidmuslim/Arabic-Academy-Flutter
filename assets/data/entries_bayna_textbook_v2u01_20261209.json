@@ -1991,9 +1991,11 @@
       "id": "bayna_textbook_v2u01_049",
       "arabic": "كَامِلٌ",
       "meaning_ar": "تَامٌّ لَمْ يَنْقُصْ مِنْهُ مَا يَقْتَضِيهِ السِّيَاقُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَامٌّ لَا نَقْصَ فِيهِ بِحَسَبِ مَا يُرَادُ مِنْهُ."
+      ],
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «ك م ل». الْمُؤَنَّثُ «كَامِلَةٌ»، وَيُجْمَعُ لِلْمُذَكَّرِ الْعَاقِلِ «كَامِلُونَ»."
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «كَمَلَ»؛ وَالْمُؤَنَّثُ «كَامِلَةٌ»."
       ],
       "synonyms": [
         "تَامٌّ"
@@ -2003,13 +2005,16 @@
       ],
       "collocations": [
         "كَامِلُ الدَّسَمِ",
-        "يَوْمٌ كَامِلٌ"
+        "يَوْمٌ كَامِلٌ",
+        "شَهْرٌ كَامِلٌ"
       ],
       "examples_ar": [
+        "قَضَيْتُ فِي تِلْكَ الْبِلَادِ شَهْرًا كَامِلًا.",
+        "أَعَادَ إِلَيْهِ حَقَّهُ كَامِلًا.",
         "أَمْضَيْنَا يَوْمًا كَامِلًا فِي الْقَرْيَةِ.",
         "قَرَأَ الطَّالِبُ النَّصَّ كَامِلًا."
       ],
-      "usage_note_ar": "فِي «كَامِلُ الدَّسَمِ» يَتَعَلَّقُ الْوَصْفُ بِالدَّسَمِ، وَلَا يَدُلُّ عَلَى أَنَّ كُلَّ صِفَاتِ الشَّيْءِ تَامَّةٌ.",
+      "usage_note_ar": "«كَامِلًا» نَعْتٌ لِـ«شَهْرًا» فِي الْمِثَالِ الْأَوَّلِ، وَحَالٌ فِي الثَّانِي تُبَيِّنُ أَنَّ الْحَقَّ أُعِيدَ كُلُّهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2048,7 +2053,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كمل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=48"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَامِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u01_050",

@@ -535,6 +535,8 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبد",
                         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكَبِدُ?exact_search=true",
+                        "https://sunnah.com/bukhari:2363",
+                        "https://www.ncbi.nlm.nih.gov/books/NBK500014/",
                     ])
                 elif entry["id"] == "ind_noun_community_20261026_197":
                     ref, = entry["book_references"]

@@ -2480,28 +2480,28 @@
     {
       "id": "ind_noun_health_20261025_076",
       "arabic": "كَبِدٌ",
-      "meaning_ar": "عُضْوٌ فِي الْبَطْنِ يَشْتَرِكُ فِي تَنْظِيمِ مَوَادِّ الْجِسْمِ وَتَصْفِيَتِهَا.",
+      "meaning_ar": "عُضْوٌ فِي الْبَطْنِ يَشْتَرِكُ فِي تَنْظِيمِ مَوَادِّ الْجِسْمِ وَتَصْفِيَتِهَا.",
       "additional_meanings_ar": [
+        "عُضْوٌ يَقَعُ مُعْظَمُهُ فِي أَعْلَى الْجُزْءِ الْأَيْمَنِ مِنَ الْبَطْنِ.",
         "وَسَطُ الشَّيْءِ، نَحْوَ «كَبِدُ السَّمَاءِ»."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِلٍ» مِنْ «ك ب د»، وَجَمْعُهُ «أَكْبَادٌ»."
+        "اِسْمٌ؛ وَزْنُهُ «فَعِلٌ»، وَيُذَكَّرُ وَيُؤَنَّثُ فِي اللُّغَةِ؛ وَمِنْ جَمْعِهِ «أَكْبَادٌ»."
       ],
       "collocations": [
         "وَظَائِفُ الْكَبِدِ",
         "كَبِدٌ رَطْبَةٌ",
-        "كَبِدُ السَّمَاءِ"
+        "كَبِدُ السَّمَاءِ",
+        "وَجَعٌ فِي الْكَبِدِ"
       ],
       "examples_ar": [
-        "شَرَحَ الطَّبِيبُ دَوْرَ الْكَبِدِ."
+        "يَشْكُو الْمَرِيضُ مِنْ وَجَعٍ فِي الْكَبِدِ.",
+        "فِي كُلِّ كَبِدٍ رَطْبَةٍ أَجْرٌ",
+        "شَرَحَ الطَّبِيبُ دَوْرَ الْكَبِدِ."
       ],
-      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ، وَ«دَوْرَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الْكَبِدِ». وَفِي التَّعْبِيرِ «ذَاتُ كَبِدٍ رَطْبَةٍ» تُرَادُ ذَاتٌ حَيَّةٌ، لَا الْعُضْوُ مُفْرَدًا. وَ«الْكَبَدُ» بِفَتْحِ الْبَاءِ يَرِدُ بِمَعْنَى الْمَشَقَّةِ.",
-      "synonyms": [
-        "وَسَطٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
-      ],
-      "antonyms": [
-        "طَرَفٌ: فِي مُقَابَلَةِ الْوَسَطِ فَقَطْ."
-      ],
+      "usage_note_ar": "«الْكَبِدِ» مَجْرُورٌ بِـ«فِي»، وَ«وَجَعٍ» مَجْرُورٌ بِـ«مِنْ». وَفِي شَاهِدِ «كَبِدٍ رَطْبَةٍ» نَعْتٌ مُؤَنَّثٌ.",
+      "synonyms": [],
+      "antonyms": [],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -2523,10 +2523,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبد",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكَبِدُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكَبِدُ?exact_search=true",
+        "https://sunnah.com/bukhari:2363",
+        "https://www.ncbi.nlm.nih.gov/books/NBK500014/"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَبِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "Sahih al-Bukhari 2363"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_077",

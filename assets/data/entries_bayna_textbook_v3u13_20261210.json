@@ -2666,26 +2666,29 @@
       "arabic": "كَافَأَ",
       "meaning_ar": "جَازَى شَخْصًا عَلَى مَا قَدَّمَهُ مِنْ عَمَلٍ أَوْ إِحْسَانٍ.",
       "grammar": [
-        "فِعْلٌ مَهْمُوزُ اللَّامِ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ يُفَاعِلُ»، مِنْ «ك ف أ». الْمُضَارِعُ «يُكَافِئُ»، وَالْمَصْدَرُ «مُكَافَأَةٌ»، وَالْأَمْرُ «كَافِئْ»، وَاسْمُ الْفَاعِلِ «مُكَافِئٌ»، وَاسْمُ الْمَفْعُولِ «مُكَافَأٌ». يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ، وَالْبَاءُ لِلْمُكَافَأَةِ، وَ«عَلَى» لِلسَّبَبِ."
+        "فِعْلٌ مَزِيدٌ مَهْمُوزُ اللَّامِ عَلَى «فَاعَلَ»؛ «كَافَأَ يُكَافِئُ مُكَافَأَةً»، وَالْأَمْرُ «كَافِئْ»، وَاسْمُ الْفَاعِلِ «مُكَافِئٌ»."
       ],
       "examples_ar": [
+        "أُكَافِئُ ابْنِي إِذَا جَاءَ بِعَمَلٍ حَسَنٍ.",
+        "يُكَافِئُ الْمُدِيرُ الْعُمَّالَ الْمُخْلِصِينَ فِي عَمَلِهِمْ.",
         "كَافَأَ الْمُدِيرُ الْمُوَظَّفَ عَلَى إِتْقَانِهِ."
       ],
-      "usage_note_ar": "«الْمُدِيرُ» فَاعِلٌ وَ«الْمُوَظَّفَ» مَفْعُولٌ بِهِ، وَ«إِتْقَانِ» مَجْرُورٌ بِـ«عَلَى». وَتُكْتَبُ هَمْزَةُ «كَافَأَ» عَلَى أَلِفٍ وَهَمْزَةُ «يُكَافِئُ» عَلَى نَبْرَةٍ.",
+      "usage_note_ar": "«الْعُمَّالَ» مَفْعُولٌ بِهِ، وَ«الْمُخْلِصِينَ» نَعْتٌ مَنْصُوبٌ بِالْيَاءِ. وَ«كَافَأَ» غَيْرُ «كَافَحَ».",
       "collocations": [
         "كَافَأَهُ عَلَى عَمَلِهِ",
         "كَافَأَهُ بِهَدِيَّةٍ"
       ],
       "synonyms": [
-        "جَازَاهُ",
-        "أَثَابَهُ: فِي الْجَزَاءِ الْحَسَنِ."
+        "جَازَى: فِي سِيَاقِ الْمُكَافَأَةِ."
       ],
-      "antonyms": [
-        "عَاقَبَهُ: فِي مُقَابَلَةِ الْجَزَاءِ الْحَسَنِ."
+      "antonyms": [],
+      "additional_meanings_ar": [
+        "جَازَى شَخْصًا وَأَعْطَاهُ مُكَافَأَةً عَلَى عَمَلٍ أَوْ صَنِيعٍ."
       ],
-      "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2724,7 +2727,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفأ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَافَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u13_053",

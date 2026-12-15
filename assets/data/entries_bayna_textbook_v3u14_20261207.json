@@ -1777,20 +1777,19 @@
       "arabic": "كَامِنٌ",
       "meaning_ar": "خَافٍ أَوْ مُسْتَتِرٌ، لَا يَظْهَرُ لِلنَّاظِرِ.",
       "additional_meanings_ar": [
+        "مُخْتَفٍ أَوْ غَيْرُ ظَاهِرٍ؛ وَقَدْ يُقَالُ لِمَا لَمْ يَبْدُ أَثَرُهُ بَعْدُ.",
         "مَوْجُودٌ، وَلَكِنْ لَمْ يَظْهَرْ أَثَرُهُ بَعْدُ؛ كَمَوْهِبَةٍ أَوْ خَطَرٍ.",
         "قَلِيلُ النَّشَاطِ أَوْ مُتَوَقِّفُ النَّشَاطِ مُؤَقَّتًا؛ كَبَعْضِ الْكَائِنَاتِ فِي ظُرُوفٍ غَيْرِ مُلَائِمَةٍ."
       ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى وَزْنِ «فَاعِلٍ»، وَالْجَذْرُ «ك م ن». يُقَالُ «كَمَنَ فِي الْمَكَانِ» وَ«كَمَنَ لَهُ». وَالْمَصْدَرُ «كُمُونٌ».",
-        "الْمُؤَنَّثُ «كَامِنَةٌ»، وَالْمُثَنَّى الْمُذَكَّرُ «كَامِنَانِ» وَ«كَامِنَيْنِ»، وَالْجَمْعُ لِلْعَاقِلِ «كَامِنُونَ» وَ«كَامِنِينَ»، وَجَمْعُ الْمُؤَنَّثِ «كَامِنَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «كَمَنَ»، وَالْمُؤَنَّثُ «كَامِنَةٌ»، وَمِنْ جَمْعِهِ «كَوَامِنُ»."
       ],
       "synonyms": [
-        "مُسْتَتِرٌ: فِي عَدَمِ الظُّهُورِ.",
-        "خَامِلٌ: إِذَا كَانَ الْمُرَادُ قِلَّةَ النَّشَاطِ."
+        "مُخْتَفٍ",
+        "مُسْتَتِرٌ"
       ],
       "antonyms": [
-        "ظَاهِرٌ: فِي ضِدِّ الِاسْتِتَارِ وَخَفَاءِ الْأَثَرِ.",
-        "نَشِيطٌ: فِي ضِدِّ الْكُمُونِ الْمُتَعَلِّقِ بِالنَّشَاطِ."
+        "ظَاهِرٌ"
       ],
       "collocations": [
         "خَطَرٌ كَامِنٌ",
@@ -1798,10 +1797,11 @@
         "كَائِنَاتٌ كَامِنَةٌ"
       ],
       "examples_ar": [
+        "النَّفْطُ كَامِنٌ تَحْتَ الْأَرْضِ.",
         "كَشَفَتِ الْمُعَلِّمَةُ عَنْ مَوْهِبَةٍ كَامِنَةٍ عِنْدَ الطِّفْلِ.",
         "تَبْقَى بَعْضُ الْبُذُورِ كَامِنَةً حَتَّى تَلَائِمَهَا الظُّرُوفُ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ الشَّيْءُ الْكَامِنُ مَوْجُودًا مِنْ غَيْرِ أَنْ نَرَى أَثَرَهُ. وَفِي سِيَاقِ الْكَائِنَاتِ لَا يَعْنِي الْكُمُونُ الْمَوْتَ، بَلْ يَدُلُّ عَلَى حَالَةٍ يُمْكِنُ أَنْ يَعُودَ بَعْدَهَا النَّشَاطُ.",
+      "usage_note_ar": "«كَامِنٌ» خَبَرٌ لِـ«النَّفْطِ» فِي الْمِثَالِ، وَ«تَحْتَ» ظَرْفُ مَكَانٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1837,7 +1837,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=128",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كمن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَامِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u14_066",

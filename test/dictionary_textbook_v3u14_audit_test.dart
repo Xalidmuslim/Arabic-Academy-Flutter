@@ -303,6 +303,11 @@ void main() {
           expect(card.examples, anyElement(contains('الْكَائِنَاتِ الْحَيَّةِ')));
           expect(card.examples, anyElement(contains('الْمِجْهَرِ')));
         }
+        if (id == 'bayna_textbook_v3u14_062') {
+          expect(card.examples, anyElement(contains('تَحْتَ الْأَرْضِ')));
+          expect(card.examples, anyElement(contains('مَوْهِبَةٍ')));
+          expect(card.examples, anyElement(contains('الْبُذُورِ')));
+        }
         if (id == 'bayna_textbook_v3u14_036') {
           expect(card.examples, anyElement(contains('الْمِجْهَرِ')));
           expect(card.examples, anyElement(contains('الْحَدِيقَةِ')));
@@ -331,7 +336,8 @@ void main() {
                       id == 'bayna_textbook_v3u14_029' ||
                       id == 'bayna_textbook_v3u14_032' ||
                       id == 'bayna_textbook_v3u14_053' ||
-                      id == 'bayna_textbook_v3u14_057'
+                      id == 'bayna_textbook_v3u14_057' ||
+                      id == 'bayna_textbook_v3u14_062'
                 ? 3
                 : 2,
           ),

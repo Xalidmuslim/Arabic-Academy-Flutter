@@ -21201,23 +21201,25 @@
       "arabic": "كَانَ",
       "meaning_ar": "فِعْلٌ يَدْخُلُ عَلَى الْجُمْلَةِ الِاسْمِيَّةِ، فَيَدُلُّ عَلَى ثُبُوتِ الْخَبَرِ لِلِاسْمِ فِي زَمَنٍ يُعْرَفُ مِنْ صِيغَتِهِ وَالسِّيَاقِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ، جَذْرُهُ «ك و ن». الْمَاضِي «كَانَ»، وَالْمُضَارِعُ «يَكُونُ»، وَالْأَمْرُ «كُنْ»، وَالْمَصْدَرُ «كَوْنٌ».",
-        "يَرْفَعُ الِاسْمَ وَيَنْصِبُ الْخَبَرَ عِنْدَ الِاسْتِعْمَالِ النَّاقِصِ نَحْوِيًّا، وَيَكْتَفِي بِفَاعِلٍ إِذَا كَانَ تَامًّا."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ؛ «كَانَ يَكُونُ كَوْنًا». يَرْفَعُ الِاسْمَ وَيَنْصِبُ الْخَبَرَ عِنْدَ نُقْصَانِهِ، وَيَرْفَعُ فَاعِلًا عِنْدَ تَمَامِهِ."
       ],
       "collocations": [
-        "كَانَ طَالِبًا"
+        "كَانَ طَالِبًا",
+        "كَانَ الْأَمْرُ كَذَا"
       ],
       "examples_ar": [
+        "كَانَ الْمَطَرُ غَزِيرًا أَمْسِ.",
+        "وَكَانَ بِالْمُؤْمِنِينَ رَحِيمًا",
+        "وَإِنْ كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ",
         "كَانَ الْجَوُّ بَارِدًا.",
         "سَأَكُونُ طَبِيبًا.",
         "كَانَ حَادِثٌ فِي الطَّرِيقِ."
       ],
-      "synonyms": [
-        "حَدَثَ: فِي الِاسْتِعْمَالِ التَّامِّ بِمَعْنَى الْوُقُوعِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "فِي «كَانَ الْجَوُّ بَارِدًا» «الْجَوُّ» اسْمُ «كَانَ» وَ«بَارِدًا» خَبَرُهَا. وَفِي «سَأَكُونُ طَبِيبًا» دَلَّتِ السِّينُ مَعَ الْمُضَارِعِ عَلَى الْمُسْتَقْبَلِ. وَ«حَادِثٌ» فِي الْمِثَالِ الثَّالِثِ فَاعِلٌ لِـ«كَانَ» التَّامَّةِ.",
+      "usage_note_ar": "«الْمَطَرُ» اسْمُ «كَانَ»، وَ«غَزِيرًا» خَبَرُهَا. وَفِي شَاهِدِ الْعُسْرَةِ «ذُو» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ عَلَى تَحْلِيلِ «كَانَ» التَّامَّةِ.",
       "additional_meanings_ar": [
+        "فِعْلٌ نَاسِخٌ إِذَا كَانَ نَاقِصًا، وَيَدُلُّ عَلَى الْحُصُولِ أَوِ الْوُجُودِ إِذَا جَاءَ تَامًّا فِي نَحْوِ الشَّاهِدِ الْمَطْبُوعِ.",
         "قَدْ يَأْتِي تَامًّا بِمَعْنَى حَدَثَ أَوْ وُجِدَ، نَحْوَ «كَانَ حَادِثٌ فِي الطَّرِيقِ»."
       ],
       "source_group": "book1_chapter7_secondary",
@@ -21252,8 +21254,43 @@
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=188",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون",
+        "https://quran.com/33/43",
+        "https://quran.com/2/280"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَانَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "33:43",
+        "secondary_quran_reference": "2:280"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u7_027",

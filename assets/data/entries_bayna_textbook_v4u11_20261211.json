@@ -1754,16 +1754,14 @@
       "arabic": "كَاهِلٌ",
       "meaning_ar": "مَا بَيْنَ الْكَتِفَيْنِ أَوْ مَوْصِلُ الْعُنُقِ مِنْ أَعْلَى الظَّهْرِ.",
       "additional_meanings_ar": [
+        "أَعْلَى الظَّهْرِ مِمَّا بَيْنَ الْكَتِفَيْنِ أَوْ مَا يَقْرُبُ مِنْهُمَا.",
         "فِي نَحْوِ «حَمَلَ الْأَمْرَ عَلَى كَاهِلِهِ»: تَحَمَّلَ مَسْؤُولِيَّتَهُ.",
         "فِي نَحْوِ «كَاهِلُ الْقَوْمِ»: مَنْ يَعْتَمِدُونَ عَلَيْهِ عِنْدَ الشَّدَائِدِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ك ه ل». الْمُثَنَّى «كَاهِلَانِ» وَ«كَاهِلَيْنِ»، وَالْجَمْعُ «كَوَاهِلُ» عَلَى «فَوَاعِلَ»، فَلَا يُنَوَّنُ وَيُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ بِـ«أَلْ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ»؛ وَالْجَمْعُ «كَوَاهِلُ»."
       ],
-      "synonyms": [
-        "مَوْصِلُ الْعُنُقِ: فِي الدَّلَالَةِ التَّشْرِيحِيَّةِ.",
-        "سَنَدٌ: فِيمَنْ يَعْتَمِدُ عَلَيْهِ قَوْمُهُ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "عَلَى كَاهِلِهِ",
@@ -1771,10 +1769,11 @@
         "كَاهِلُ الْقَوْمِ"
       ],
       "examples_ar": [
+        "حَمَلَ الْكِيسَ عَلَى كَاهِلِهِ.",
         "وَضَعَ الرَّجُلُ الرِّدَاءَ عَلَى كَاهِلِهِ.",
         "تَقَعُ هَذِهِ الْمَسْؤُولِيَّةُ عَلَى كَاهِلِ الْمُدِيرِ."
       ],
-      "usage_note_ar": "«كَاهِلٌ» مَوْضِعٌ مِنْ أَعْلَى الظَّهْرِ، وَ«كَهْلٌ» وَصْفٌ لِلسِّنِّ. «كَاهِلِهِ» فِي الدَّرْسِ مَجْرُورٌ بِـ«عَنْ»، وَ«كَاهِلِ» فِي الْمِثَالَيْنِ مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ. وَفِي الثَّانِي «الْمَسْؤُولِيَّةُ» بَدَلٌ مِنِ اسْمِ الْإِشَارَةِ أَوْ عَطْفُ بَيَانٍ. وَلَا ضِدَّ لَفْظِيًّا ثَابِتًا لِهَذِهِ الدَّلَالَاتِ.",
+      "usage_note_ar": "«كَاهِلِ» مَجْرُورٌ بِـ«عَلَى»، وَهُوَ مُضَافٌ إِلَى الضَّمِيرِ. وَيَرِدُ «عَلَى كَاهِلِهِ» مَجَازًا فِي الْمَسْؤُولِيَّةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1810,13 +1809,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكاهِلُ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكاهِلُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كهل"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَاهِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 279,
+        "pdf_page": 284,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u11_038",
