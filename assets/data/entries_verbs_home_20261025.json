@@ -3007,24 +3007,64 @@
     {
       "id": "editorial_verbs_home_20261025_075",
       "arabic": "عَثَرَ",
-      "meaning_ar": "وَجَدَ شَيْئًا بَعْدَ بَحْثٍ عَنْهُ أَوْ مِنْ غَيْرِ تَوَقُّعٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَجَدَ شَيْئًا بَعْدَ بَحْثٍ عَنْهُ أَوْ مِنْ غَيْرِ تَوَقُّعٍ.",
+      "additional_meanings_ar": [
+        "وَجَدَ شَيْئًا أَوِ اطَّلَعَ عَلَيْهِ بَعْدَ خَفَاءٍ.",
+        "وَعَثَرَ فِي مَشْيِهِ: زَلَّ أَوْ كَبَا."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَعْثُرُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ع ث ر». الْمُضَارِعُ «يَعْثُرُ»، وَيَرِدُ بِكَسْرِ الثَّاءِ أَيْضًا فِي الْمَعْجَمِ. وَ«عُثُورٌ» مَصْدَرٌ فِي سِيَاقِ الْوُجْدَانِ، وَمِنْ مَصَادِرِ الزَّلَلِ «عَثْرٌ» وَ«عِثَارٌ». وَيُقَالُ «عَثَرَ عَلَى الشَّيْءِ» فِي مَعْنَى الْوُجْدَانِ."
       ],
       "collocations": [
-        "عَثَرَ عَلَى الْمِفْتَاحِ"
+        "عَثَرَ عَلَى الْمِفْتَاحِ",
+        "عَثَرَ عَلَى كِتَابٍ",
+        "عَثَرَ فِي مَشْيِهِ"
       ],
       "examples_ar": [
-        "عَثَرَ عَلَى الْمِفْتَاحِ تَحْتَ الْكُرْسِيِّ."
+        "عَثَرْتُ عَلَى الْكِتَابِ النَّادِرِ فِي مَكْتَبَةٍ مَهْجُورَةٍ.",
+        "عَثَرَ الطِّفْلُ فِي طَرِيقِهِ.",
+        "عَثَرَ عَلَى الْمِفْتَاحِ تَحْتَ الْكُرْسِيِّ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِعَلَى فِي مَعْنَى الْوُجُودِ بَعْدَ الْبَحْثِ.",
-      "synonyms": [],
+      "usage_note_ar": "تَاءُ الْمُتَكَلِّمِ فَاعِلٌ فِي «عَثَرْتُ». وَ«النَّادِرِ» نَعْتٌ مَجْرُورٌ لِـ«الْكِتَابِ»، وَ«مَهْجُورَةٍ» نَعْتٌ مَجْرُورٌ لِـ«مَكْتَبَةٍ». وَفِي مِثَالِ الطِّفْلِ «الطِّفْلُ» فَاعِلٌ. وَفِي مِثَالِ الْمِفْتَاحِ «تَحْتَ» ظَرْفُ مَكَانٍ مُضَافٌ إِلَى «الْكُرْسِيِّ». وَ«عَثَرَ عَلَى» يُفِيدُ الْوُجْدَانَ فِي هَذَا السِّيَاقِ، وَ«عَثَرَ فِي مَشْيِهِ» يُفِيدُ الزَّلَلَ.",
+      "synonyms": [
+        "وَجَدَ: فِي مَعْنَى الْعُثُورِ عَلَى شَيْءٍ.",
+        "زَلَّ: فِي مَعْنَى التَّعَثُّرِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عثر"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "عَثَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_verbs_home_20261025_076",

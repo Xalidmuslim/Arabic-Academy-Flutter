@@ -1766,24 +1766,27 @@
       "arabic": "عُثُورٌ",
       "meaning_ar": "وِجْدَانُ شَيْءٍ أَوْ شَخْصٍ بَعْدَ بَحْثٍ أَوْ عَلَى غَيْرِ تَوَقُّعٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «عَثَرَ عَلَى» وَجَذْرُهُ «ع ث ر». تُدْخِلُ «عَلَى» مَا يُعْثَرُ عَلَيْهِ."
+        "مَصْدَرُ «عَثَرَ عَلَى» فِي مَعْنَى الْوُجْدَانِ، عَلَى «فُعُولٍ» مِنْ «ع ث ر»."
       ],
       "synonyms": [
-        "وِجْدَانٌ: فِي مَعْنَى إِدْرَاكِ الْمَطْلُوبِ.",
-        "اِكْتِشَافٌ: فِيمَا كَانَ مَجْهُولًا أَوْ خَافِيًا."
+        "وِجْدَانٌ",
+        "اِكْتِشَافٌ: فِيمَا كَانَ خَافِيًا."
       ],
       "antonyms": [
-        "عَدَمُ الْعُثُورِ: نَفْيُ نَتِيجَةِ الْبَحْثِ."
+        "عَدَمُ الْعُثُورِ: نَفْيُ نَتِيجَةِ الْبَحْثِ، لَا ضِدٌّ مُفْرَدٌ."
       ],
       "collocations": [
         "الْعُثُورُ عَلَى الْمَفَاتِيحِ",
-        "الْعُثُورُ عَلَى حَلٍّ"
+        "الْعُثُورُ عَلَى حَلٍّ",
+        "الْعُثُورُ عَلَى شَيْءٍ",
+        "بَعْدَ الْعُثُورِ عَلَيْهِ"
       ],
       "examples_ar": [
+        "أُعْلِنَ الْعُثُورُ عَلَى الْمَفَاتِيحِ.",
         "سَاعَدَنِي صَدِيقِي عَلَى الْعُثُورِ عَلَى الْمِفْتَاحِ.",
         "سَرَّنِي الْعُثُورُ عَلَى حَلٍّ لِلْمُشْكِلَةِ."
       ],
-      "usage_note_ar": "«الْعُثُورِ» مَجْرُورٌ بِـ«عَلَى» فِي الْأَوَّلِ وَ«الْمِفْتَاحِ» مَجْرُورٌ بِـ«عَلَى» الثَّانِيَةِ. وَفِي الْمِثَالِ الثَّانِي «الْعُثُورُ» فَاعِلٌ مَرْفُوعٌ. «عَثَرَ عَلَى الشَّيْءِ» غَيْرُ «عَثَرَ بِحَجَرٍ» أَيْ تَعَثَّرَ بِهِ.",
+      "usage_note_ar": "«أُعْلِنَ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الْعُثُورُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ. وَ«عَلَى الْمَفَاتِيحِ» مُتَعَلِّقٌ بِالْمَصْدَرِ. وَفِي «سَاعَدَنِي صَدِيقِي» الْيَاءُ مَفْعُولٌ بِهِ وَ«صَدِيقِي» فَاعِلٌ. وَفِي «سَرَّنِي الْعُثُورُ» «الْعُثُورُ» فَاعِلٌ مَرْفُوعٌ. وَ«عُثُورٌ» بِضَمِّ الْعَيْنِ مَصْدَرٌ، لَا «عَثُورٌ» بِفَتْحِهَا الَّذِي يُوصَفُ بِهِ مَنْ يَكْثُرُ عِثَارُهُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1824,9 +1827,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "عُثُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَثَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u03_044",
