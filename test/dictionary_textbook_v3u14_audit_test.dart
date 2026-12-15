@@ -313,7 +313,8 @@ void main() {
                     id == 'bayna_textbook_v3u14_036' ||
                     id == 'bayna_textbook_v3u14_047' ||
                     id == 'bayna_textbook_v3u14_045' ||
-                    id == 'bayna_textbook_v3u14_049'
+                    id == 'bayna_textbook_v3u14_049' ||
+                    id == 'bayna_textbook_v3u14_052'
                 ? 4
                 : id == 'ind_noun_health_20261025_139' ||
                       id == 'bayna_textbook_v3u14_015' ||
@@ -329,6 +330,11 @@ void main() {
           expect(card.examples.first, 'حَافِظْ عَلَى نَظَافَةِ جِسْمِكَ.');
         } else if (id == 'bayna_textbook_v3u14_032') {
           expect(card.examples.first, 'يُصْهَرُ بِهِ مَا فِي بُطُونِهِمْ وَالْجُلُودُ');
+        } else if (id == 'bayna_textbook_v3u14_052') {
+          expect(card.examples[0], contains('فَأَهْلَكَهُ الظَّمَأُ'));
+          expect(card.examples[1], 'ذَلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأٌ وَلَا نَصَبٌ');
+          expect(card.examples[2], contains('مَسِيرَةٍ طَوِيلَةٍ'));
+          expect(card.examples[3], 'أَذْهَبَ شُرْبُ الْمَاءِ ظَمَأَهُ.');
         }
       }
       final oxygen = chapter.singleWhere((w) => w.id == 'l2u15_014');

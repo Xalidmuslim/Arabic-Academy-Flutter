@@ -117,15 +117,16 @@
     {
       "id": "l3u09_003",
       "arabic": "ظُلْمٌ",
-      "meaning_ar": "أَخْذُ حَقِّ شَخْصٍ أَوْ مُعَامَلَتُهُ بِغَيْرِ عَدْلٍ.",
+      "meaning_ar": "أَخْذُ حَقِّ شَخْصٍ أَوْ مُعَامَلَتُهُ بِغَيْرِ عَدْلٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ظَلَمَ يَظْلِمُ»، وَجَذْرُهُ «ظ ل م». وَيَرِدُ مَصْدَرُ الْفِعْلِ بِفَتْحِ الظَّاءِ أَيْضًا: «ظَلْمٌ»."
       ],
       "collocations": [
-        "رَفْعُ الظُّلْمِ"
+        "رَفْعُ الظُّلْمِ",
+        "وُقُوعُ الظُّلْمِ"
       ],
       "examples_ar": [
-        "الظُّلْمُ يُؤْذِي الْمُجْتَمَعَ."
+        "الظُّلْمُ يُؤْذِي الْمُجْتَمَعَ."
       ],
       "synonyms": [
         "جَوْرٌ"
@@ -133,8 +134,10 @@
       "antonyms": [
         "عَدْلٌ"
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الظُّلْمُ» فِي الْمِثَالِ مُبْتَدَأٌ، وَجُمْلَةُ «يُؤْذِي الْمُجْتَمَعَ» خَبَرٌ. وَهَذَا الْمَصْدَرُ لِمُجَاوَزَةِ الْحَقِّ، لَا لِذَهَابِ الضَّوْءِ الَّذِي يُعَبَّرُ عَنْهُ بِـ«ظَلَامٌ».",
+      "additional_meanings_ar": [
+        "جَوْرٌ وَمُجَاوَزَةٌ لِلْحَقِّ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -158,7 +161,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ظُلْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ظَلَمَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u09_004",
@@ -1699,27 +1731,36 @@
     {
       "id": "l3u09_029",
       "arabic": "ظَلَمَ",
-      "meaning_ar": "أَخَذَ حَقَّ غَيْرِهِ أَوْ أَضَرَّ بِهِ بِغَيْرِ حَقٍّ.",
+      "meaning_ar": "أَخَذَ حَقَّ غَيْرِهِ أَوْ أَضَرَّ بِهِ بِغَيْرِ حَقٍّ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ مِنْ «ظ ل م». الْمُضَارِعُ «يَظْلِمُ»، وَالْمَصْدَرُ «ظُلْمٌ»، وَالْأَمْرُ «اِظْلِمْ»، وَاسْمُ الْفَاعِلِ «ظَالِمٌ» وَالْمَفْعُولِ «مَظْلُومٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ظ ل م» عَلَى «فَعَلَ يَفْعِلُ»: «ظَلَمَ، يَظْلِمُ، ظُلْمٌ، اِظْلِمْ»، وَمِنْ مَصَادِرِهِ «ظَلْمٌ». اسْمُ الْفَاعِلِ «ظَالِمٌ»، وَاسْمُ الْمَفْعُولِ «مَظْلُومٌ».",
+        "يَتَعَدَّى إِلَى مَنْ وَقَعَ عَلَيْهِ الظُّلْمُ، وَيُنْصَبُ حَقُّهُ أَيْضًا فِي مِثْلِ «ظَلَمَهُ حَقَّهُ»."
       ],
       "collocations": [
         "ظَلَمَ الْجَارَ",
         "ظَلَمَ غَيْرَهُ",
-        "ظَلَمَ نَفْسَهُ"
+        "ظَلَمَ نَفْسَهُ",
+        "ظَلَمَ غَيْرَهُ حَقَّهُ"
       ],
       "examples_ar": [
+        "حَكَمَ الْقَاضِي فِي الْقَضِيَّةِ؛ فَعَدَلَ وَلَمْ يَظْلِمِ الْمُتَّهَمَ.",
+        "وَمَنْ يَتَعَدَّ حُدُودَ اللَّهِ فَقَدْ ظَلَمَ نَفْسَهُ",
+        "إِنَّ الشِّرْكَ لَظُلْمٌ عَظِيمٌ",
         "لَا تَظْلِمْ أَحَدًا."
       ],
       "synonyms": [
-        "جَارَ عَلَيْهِ: فِي مُعَامَلَتِهِ بِغَيْرِ عَدْلٍ."
+        "جَارَ",
+        "تَعَدَّى: فِي مُجَاوَزَةِ الْحَقِّ."
       ],
       "antonyms": [
         "أَنْصَفَهُ",
         "عَدَلَ مَعَهُ"
       ],
-      "usage_note_ar": "يَتَعَدَّى «ظَلَمَ» إِلَى الْمَظْلُومِ بِنَفْسِهِ. وَ«ظَلَمَ» فِعْلٌ، أَمَّا «ظُلْمٌ» فَمَصْدَرٌ. وَلَا يُخْلَطُ «ظَالِمٌ» بِـ«مُظْلِمٍ» فِي وَصْفِ مَا قَلَّ ضَوْؤُهُ. فِي «لَا تَظْلِمْ أَحَدًا» «لَا» نَاهِيَةٌ، وَ«تَظْلِمْ» مَجْزُومٌ، وَ«أَحَدًا» مَفْعُولٌ بِهِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي مِثَالِ الْقَاضِي «يَظْلِمِ» مَجْزُومٌ بِـ«لَمْ» وَحُرِّكَتِ الْمِيمُ بِالْكَسْرِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ، وَ«الْمُتَّهَمَ» مَفْعُولٌ بِهِ. وَ«يَتَعَدَّ» فِعْلُ الشَّرْطِ مَجْزُومٌ بِحَذْفِ حَرْفِ الْعِلَّةِ، وَ«نَفْسَهُ» مَفْعُولٌ بِهِ. وَ«ظُلْمٌ» فِي الشَّاهِدِ الْآخَرِ خَبَرُ «إِنَّ» وَاللَّامُ مُزَحْلَقَةٌ. وَ«تَظْلِمْ» فِي مِثَالِ النَّهْيِ مَجْزُومٌ بِـ«لَا» النَّاهِيَةِ.",
+      "additional_meanings_ar": [
+        "جَارَ فَتَجَاوَزَ الْحَقَّ أَوِ اعْتَدَى عَلَى حَقِّ غَيْرِهِ.",
+        "وَيُقَالُ «ظَلَمَ نَفْسَهُ» إِذَا جَنَى عَلَيْهَا أَوْ عَرَّضَهَا لِلضَّرَرِ بِفِعْلِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
@@ -1757,7 +1798,42 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم",
-        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
+        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+        "https://quran.com/65/1",
+        "https://quran.com/31/13"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ظَلَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": [
+          "65:1",
+          "31:13"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt_related_masdar",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
