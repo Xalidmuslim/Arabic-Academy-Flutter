@@ -34123,22 +34123,25 @@
     {
       "id": "l1u14_008",
       "arabic": "عَرَفَةُ",
-      "meaning_ar": "مَوْضِعٌ قُرْبَ مَكَّةَ يَقِفُ فِيهِ الْحُجَّاجُ يَوْمَ عَرَفَةَ.",
+      "meaning_ar": "مَوْضِعٌ قُرْبَ مَكَّةَ يَقِفُ فِيهِ الْحُجَّاجُ يَوْمَ عَرَفَةَ.",
       "grammar": [
-        "عَلَمُ مَكَانٍ مُؤَنَّثٌ مَمْنُوعٌ مِنَ الصَّرْفِ؛ فَيُجَرُّ بِالْفَتْحَةِ فِي «بِعَرَفَةَ»."
+        "اِسْمُ عَلَمٍ لِمَكَانٍ. فِي الشَّاهِدِ «مِنْ عَرَفَاتٍ» جَاءَ بِالْكَسْرَةِ وَالتَّنْوِينِ. وَ«عَرَفَةُ» تُجَرُّ بِالْفَتْحَةِ فِي نَحْوِ «بِعَرَفَةَ»."
       ],
       "collocations": [
-        "الْوُقُوفُ بِعَرَفَةَ"
+        "الْوُقُوفُ بِعَرَفَةَ",
+        "الْإِفَاضَةُ مِنْ عَرَفَاتٍ"
       ],
       "examples_ar": [
-        "يَقِفُ الْحُجَّاجُ بِعَرَفَةَ."
+        "الْحَجُّ عَرَفَةُ",
+        "فَإِذَا أَفَضْتُمْ مِنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِنْدَ الْمَشْعَرِ الْحَرَامِ",
+        "يَقِفُ الْحُجَّاجُ بِعَرَفَةَ."
       ],
-      "synonyms": [
-        "عَرَفَاتٌ: اِسْمٌ آخَرُ لِلْمَوْضِعِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«عَرَفَةُ» اسْمٌ لِلْمَوْضِعِ فِي «بِعَرَفَةَ»، وَ«يَوْمُ عَرَفَةَ» اسْمٌ لِلْيَوْمِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عَرَفَةُ» خَبَرٌ مَرْفُوعٌ فِي الْحَدِيثِ. وَ«عَرَفَاتٍ» فِي الشَّاهِدِ مَجْرُورَةٌ بِـ«مِنْ». وَفِي «إِلَى عَرَفَاتٍ» وَ«عَنْ عَرَفَاتٍ» تَعَلُّقٌ بِالْمَكَانِ. وَ«يَوْمُ عَرَفَةَ» اسْمٌ لِلْيَوْمِ بِالْإِضَافَةِ، لَا دَلَالَةُ الْمَكَانِ وَحْدَهَا.",
+      "additional_meanings_ar": [
+        "مَوْضِعٌ يَقِفُ فِيهِ الْحُجَّاجُ فِي الْيَوْمِ التَّاسِعِ مِنْ ذِي الْحِجَّةِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -34172,8 +34175,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://ablibrary.net/book_content/b/1928/104",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف",
+        "https://sunnah.com/tirmidhi:889",
+        "https://quran.com/2/198"
+      ],
+      "example_evidence": [
+        "printed_hadith_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرَفَات / عَرَفَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:198"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u14_009",

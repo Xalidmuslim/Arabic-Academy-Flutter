@@ -321,7 +321,8 @@ void main() {
                       id == 'bayna_textbook_v3u14_018' ||
                       id == 'bayna_textbook_v3u14_027' ||
                       id == 'bayna_textbook_v3u14_029' ||
-                      id == 'bayna_textbook_v3u14_032'
+                      id == 'bayna_textbook_v3u14_032' ||
+                      id == 'bayna_textbook_v3u14_053'
                 ? 3
                 : 2,
           ),
@@ -330,6 +331,8 @@ void main() {
           expect(card.examples.first, 'حَافِظْ عَلَى نَظَافَةِ جِسْمِكَ.');
         } else if (id == 'bayna_textbook_v3u14_032') {
           expect(card.examples.first, 'يُصْهَرُ بِهِ مَا فِي بُطُونِهِمْ وَالْجُلُودُ');
+        } else if (id == 'bayna_textbook_v3u14_053') {
+          expect(card.examples.first, 'سَالَ الْعَرَقُ مِنْ جَبِينِ اللَّاعِبِ.');
         } else if (id == 'bayna_textbook_v3u14_052') {
           expect(card.examples[0], contains('فَأَهْلَكَهُ الظَّمَأُ'));
           expect(card.examples[1], 'ذَلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأٌ وَلَا نَصَبٌ');

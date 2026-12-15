@@ -1945,23 +1945,27 @@
       "id": "bayna_textbook_v1u14_040",
       "arabic": "عَرَفَاتٌ",
       "meaning_ar": "مَوْضِعٌ مَعْرُوفٌ قُرْبَ مَكَّةَ، وَهُوَ مِنْ مَشَاعِرِ الْحَجِّ، وَيُسَمَّى أَيْضًا عَرَفَةَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَوْضِعٌ يَقِفُ فِيهِ الْحُجَّاجُ فِي الْيَوْمِ التَّاسِعِ مِنْ ذِي الْحِجَّةِ."
+      ],
       "grammar": [
-        "عَلَمُ مَكَانٍ عَلَى صُورَةِ جَمْعِ الْمُؤَنَّثِ السَّالِمِ، وَالْمُسَمَّى مَوْضِعٌ وَاحِدٌ. مِنْ إِعْرَابِهِ «عَرَفَاتٌ» رَفْعًا وَ«عَرَفَاتٍ» جَرًّا وَنَصْبًا."
+        "اِسْمُ عَلَمٍ لِمَكَانٍ. فِي الشَّاهِدِ «مِنْ عَرَفَاتٍ» جَاءَ بِالْكَسْرَةِ وَالتَّنْوِينِ. وَ«عَرَفَةُ» تُجَرُّ بِالْفَتْحَةِ فِي نَحْوِ «بِعَرَفَةَ»."
       ],
-      "synonyms": [
-        "عَرَفَةُ: اِسْمٌ آخَرُ لِلْمَوْضِعِ"
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "فِي عَرَفَاتٍ",
-        "الذَّهَابُ إِلَى عَرَفَاتٍ"
+        "الذَّهَابُ إِلَى عَرَفَاتٍ",
+        "الْوُقُوفُ بِعَرَفَةَ",
+        "الْإِفَاضَةُ مِنْ عَرَفَاتٍ"
       ],
       "examples_ar": [
+        "الْحَجُّ عَرَفَةُ",
+        "فَإِذَا أَفَضْتُمْ مِنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِنْدَ الْمَشْعَرِ الْحَرَامِ",
         "تَحَدَّثَ الدَّلِيلُ عَنْ عَرَفَاتٍ.",
         "وَصَلَ الْحُجَّاجُ إِلَى عَرَفَاتٍ."
       ],
-      "usage_note_ar": "«عَرَفَاتٌ» اِسْمُ مَوْضِعٍ. أَمَّا فِي عِبَارَةِ «يَوْمُ عَرَفَةَ» فَالْعِبَارَةُ كُلُّهَا اِسْمٌ لِلْيَوْمِ، لَا لِلْمَكَانِ.",
+      "usage_note_ar": "«عَرَفَةُ» خَبَرٌ مَرْفُوعٌ فِي الْحَدِيثِ. وَ«عَرَفَاتٍ» فِي الشَّاهِدِ مَجْرُورَةٌ بِـ«مِنْ». وَفِي «إِلَى عَرَفَاتٍ» وَ«عَنْ عَرَفَاتٍ» تَعَلُّقٌ بِالْمَكَانِ. وَ«يَوْمُ عَرَفَةَ» اسْمٌ لِلْيَوْمِ بِالْإِضَافَةِ، لَا دَلَالَةُ الْمَكَانِ وَحْدَهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1999,9 +2003,42 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://ablibrary.net/book_content/b/1928/104",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya198.html",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف",
+        "https://sunnah.com/tirmidhi:889",
+        "https://quran.com/2/198"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_hadith_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرَفَات / عَرَفَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:198"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v1u14_042",

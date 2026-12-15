@@ -2269,14 +2269,16 @@
       "arabic": "عَرَّضَ",
       "meaning_ar": "جَعَلَ الشَّخْصَ أَوِ الشَّيْءَ فِي حَالٍ يُمْكِنُ أَنْ يُصِيبَهُ فِيهَا شَيْءٌ؛ كَتَعْرِيضِهِ لِلْخَطَرِ.",
       "additional_meanings_ar": [
+        "جَعَلَ الشَّيْءَ عُرْضَةً لِمَا يُصِيبُهُ.",
+        "وَعَرَّضَ بِالْأَمْرِ: أَلْمَحَ إِلَيْهِ دُونَ أَنْ يُصَرِّحَ بِهِ.",
         "أَشَارَ إِلَى مَعْنًى بِغَيْرِ تَصْرِيحٍ؛ يُقَالُ: عَرَّضَ بِالْأَمْرِ."
       ],
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ عَلَى «فَعَّلَ» مِنْ «ع ر ض». الْمُضَارِعُ «يُعَرِّضُ»، وَالْأَمْرُ «عَرِّضْ»، وَالْمَصْدَرُ «تَعْرِيضٌ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُعَرِّضٌ» وَ«مُعَرَّضٌ».",
-        "يَتَعَدَّى إِلَى الشَّيْءِ، وَإِلَى مَا يَقَعُ لَهُ بِاللَّامِ، وَيَأْتِي مَعَ الْبَاءِ فِي مَعْنَى التَّلْمِيحِ."
+        "فِعْلٌ عَلَى «فَعَّلَ» مِنْ «ع ر ض». الْمُضَارِعُ «يُعَرِّضُ»، وَالْمَصْدَرُ «تَعْرِيضٌ»، وَالْأَمْرُ «عَرِّضْ»، وَاسْمُ الْفَاعِلِ «مُعَرِّضٌ» وَاسْمُ الْمَفْعُولِ «مُعَرَّضٌ»."
       ],
       "synonyms": [
-        "أَلْمَحَ: فِي الدَّلَالَةِ غَيْرِ الصَّرِيحَةِ."
+        "جَعَلَهُ عُرْضَةً: فِي مَعْنَى التَّسْبِيبِ.",
+        "أَلْمَحَ إِلَى: فِي مَعْنَى التَّلْمِيحِ."
       ],
       "antonyms": [
         "حَمَى: فِي مُقَابَلَةِ التَّعْرِيضِ لِلْخَطَرِ.",
@@ -2284,13 +2286,16 @@
       ],
       "collocations": [
         "عَرَّضَهُ لِلْخَطَرِ",
-        "عَرَّضَ بِالْمَوْضُوعِ"
+        "عَرَّضَ بِالْمَوْضُوعِ",
+        "عَرَّضَ نَفْسَهُ لِلْخَطَرِ",
+        "عَرَّضَ بِالْمَسْأَلَةِ"
       ],
       "examples_ar": [
+        "عَرَّضَ نَفْسَهُ لِلْهَلَاكِ.",
         "عَرَّضَ الْإِهْمَالُ الْمَعْدَاتِ لِلتَّلَفِ.",
         "عَرَّضَ الْكَاتِبُ بِالْمَشْكِلَةِ وَلَمْ يُسَمِّهَا."
       ],
-      "usage_note_ar": "لَا تَحْذِفِ الشَّدَّةَ، فَـ«عَرَضَ» فِعْلٌ آخَرُ. «الْمَعْدَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ، وَ«التَّلَفِ» مَجْرُورٌ بِاللَّامِ. وَفِي الثَّانِي «الْمَشْكِلَةِ» مَجْرُورَةٌ بِالْبَاءِ.",
+      "usage_note_ar": "«نَفْسَهُ» مَفْعُولٌ بِهِ، وَاللَّامُ فِي «لِلْهَلَاكِ» تُدْخِلُ مَا تَعَرَّضَ لَهُ. وَفِي مِثَالِ الْإِهْمَالِ «الْمُعَدَّاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَفِي مِثَالِ الْكَاتِبِ تَأْتِي الْبَاءُ مَعَ مَا أَلْمَحَ إِلَيْهِ. وَ«عَرَّضَ» بِالشَّدَّةِ غَيْرُ «عَرَضَ» فِي مَعْنَى أَظْهَرَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2330,9 +2335,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرَّضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u01_051",
