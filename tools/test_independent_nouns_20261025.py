@@ -1056,6 +1056,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         source = entry["source_provenance"]
                         self.assertEqual((source["printed_page"], source["pdf_page"]), (212, 216))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"])
+                    elif entry["id"] == "ind_noun_environment_20261026_004":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]),
+                                         (217, 221, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طقس",
+                            "https://www.mofradat.com/طقس",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

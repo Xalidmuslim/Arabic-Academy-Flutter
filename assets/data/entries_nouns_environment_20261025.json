@@ -135,24 +135,59 @@
     {
       "id": "ind_noun_environment_20261026_004",
       "arabic": "طَقْسٌ",
-      "meaning_ar": "حَالَةُ الْجَوِّ فِي مَكَانٍ وَوَقْتٍ مُحَدَّدَيْنِ.",
+      "meaning_ar": "حَالَةُ الْجَوِّ فِي مَكَانٍ وَوَقْتٍ مُحَدَّدَيْنِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَطْقَاسٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ». وَفِي مَعْنَى الْجَوِّ يَرِدُ غَالِبًا مُفْرَدًا؛ وَ«طُقُوسٌ» جَمْعٌ يَشِيعُ فِي مَعْنَى الشَّعَائِرِ."
       ],
       "collocations": [
-        "تَوَقُّعَاتُ الطَّقْسِ"
+        "تَوَقُّعَاتُ الطَّقْسِ",
+        "تَقْرِيرُ الطَّقْسِ",
+        "طَقْسُ الْيَوْمِ"
       ],
       "examples_ar": [
-        "تَابَعَ الْمُسَافِرُ تَقْرِيرَ الطَّقْسِ."
+        "كَيْفَ الطَّقْسُ الْيَوْمَ؟ أَحَارٌّ هُوَ أَمْ بَارِدٌ؟",
+        "تَابَعَ الْمُسَافِرُ تَقْرِيرَ الطَّقْسِ."
       ],
-      "usage_note_ar": "يَشْمَلُ الْحَرَارَةَ وَالْهَوَاءَ وَالْمَطَرَ.",
-      "synonyms": [],
+      "usage_note_ar": "«كَيْفَ» خَبَرٌ مُقَدَّمٌ فِي مَحَلِّ رَفْعٍ، وَ«الطَّقْسُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«الْيَوْمَ» ظَرْفُ زَمَانٍ. وَ«حَارٌّ» خَبَرٌ مُقَدَّمٌ وَ«هُوَ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«أَ» هَمْزَةُ الِاسْتِفْهَامِ وَلَيْسَتْ مِنْ بِنْيَةِ «حَارٍّ». وَفِي الْمِثَالِ الْآخَرِ «تَقْرِيرَ» مَفْعُولٌ بِهِ وَ«الطَّقْسِ» مُضَافٌ إِلَيْهِ. وَالطَّقْسُ حَالُ الْجَوِّ مُدَّةً قَصِيرَةً، وَالْمُنَاخُ يُوصَفُ عَلَى مُدَدٍ طَوِيلَةٍ.",
+      "synonyms": [
+        "حَالَةُ الْجَوِّ"
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طقس",
+        "https://www.mofradat.com/طقس"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَقْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_005",
