@@ -434,27 +434,40 @@
       "arabic": "طَابَ",
       "meaning_ar": "حَسُنَ أَوْ لَذَّ أَوْ صَارَ مَقْبُولًا لِلنَّفْسِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ أَجْوَفُ يَائِيٌّ مِنْ «ط ي ب»: طَابَ يَطِيبُ طِيبًا، وَالْأَمْرُ «طِبْ». وَمِنْ صِفَاتِهِ «طَيِّبٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ لَازِمٌ مِنْ «ط ي ب»: «طَابَ، يَطِيبُ، طِيبًا، طِبْ». وَيَرِدُ «طِيبَةٌ» أَيْضًا، وَيُقَالُ «طَيِّبٌ» فِي الصِّفَةِ."
       ],
       "examples_ar": [
+        "يَطِيبُ الْهَوَاءُ فِي الرَّبِيعِ لَيْلًا.",
+        "فَانْكِحُوا مَا طَابَ لَكُمْ مِنَ النِّسَاءِ مَثْنَى وَثُلَاثَ وَرُبَاعَ",
+        "طَابَ الطَّعَامُ.",
         "طَابَ الْهَوَاءُ بَعْدَ الْمَطَرِ."
       ],
-      "usage_note_ar": "«الْهَوَاءُ» فَاعِلٌ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ. وَ«طَابَ نَوْمُكُمْ» فِعْلٌ مَاضٍ يُسْتَعْمَلُ فِي الدُّعَاءِ بِطِيبِ النَّوْمِ، لَا فِي الْإِخْبَارِ فَقَطْ.",
+      "usage_note_ar": "«الْهَوَاءُ» فَاعِلٌ وَ«لَيْلًا» ظَرْفُ زَمَانٍ. وَفِي الْآيَةِ «مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ مَفْعُولًا بِهِ، وَجُمْلَةُ «طَابَ لَكُمْ» صِلَتُهُ. وَ«الطَّعَامُ» فَاعِلٌ فِي مِثَالِ اللَّذَّةِ. وَلَا تُفْهَمُ دَلَالَةُ الْحِلِّ مِنْ كُلِّ سِيَاقٍ فِيهِ «طَابَ».",
       "collocations": [
         "طَابَ النَّوْمُ",
-        "طَابَ لَهُ الْمَقَامُ"
+        "طَابَ لَهُ الْمَقَامُ",
+        "طَابَ الْهَوَاءُ",
+        "طَابَ الطَّعَامُ"
       ],
       "synonyms": [
         "حَسُنَ",
-        "لَذَّ: فِي سِيَاقِ الطَّعْمِ أَوِ الْإِحْسَاسِ."
+        "لَذَّ: فِي الطَّعَامِ.",
+        "حَلَّ: بِقَرِينَةِ الْحِلِّ."
       ],
       "antonyms": [
-        "سَاءَ",
-        "خَبُثَ: فِي بَعْضِ سِيَاقَاتِ الطَّعْمِ وَالرَّائِحَةِ."
+        "سَاءَ: فِي الْحَالِ",
+        "خَبُثَ: فِي مُقَابَلَةِ الطِّيبِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صَارَ حَسَنًا أَوْ مَقْبُولًا أَوْ مُرِيحًا.",
+        "طَابَ الطَّعَامُ: صَارَ لَذِيذًا.",
+        "وَقَدْ يَدُلُّ عَلَى الْحِلِّ وَالْمَشْرُوعِيَّةِ إِذَا دَلَّ السِّيَاقُ عَلَى ذَلِكَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -491,9 +504,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طيب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طيب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya3.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 212,
+        "pdf_page": 216,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "طَابَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 212,
+        "pdf_page": 216,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u07_025",
