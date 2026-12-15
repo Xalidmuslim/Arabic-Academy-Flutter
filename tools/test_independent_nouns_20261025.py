@@ -1280,6 +1280,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (282, 287, "left"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/كرم"])
+                    elif entry["id"] == "ind_noun_environment_20261026_032":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (284, 289, "right"))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسف', 'https://science.nasa.gov/eclipses/'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

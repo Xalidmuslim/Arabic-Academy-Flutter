@@ -629,24 +629,60 @@
     {
       "id": "ind_adjective_character_20261025_016",
       "arabic": "كَسُولٌ",
-      "meaning_ar": "قَلِيلُ النَّشَاطِ يَتَجَنَّبُ بَذْلَ الْجُهْدِ مَعَ قُدْرَتِهِ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَلِيلُ النَّشَاطِ يَتَجَنَّبُ بَذْلَ الْجُهْدِ مَعَ قُدْرَتِهِ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "كَثِيرُ الْكَسَلِ، يَتَثَاقَلُ عَنِ الْعَمَلِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ كَسُولَةٌ"
+        "صِفَةٌ عَلَى «فَعُولٍ». الْمُؤَنَّثُ «كَسُولٌ» فِي هَذَا الِاسْتِعْمَالِ."
       ],
       "collocations": [
         "طَالِبٌ كَسُولٌ"
       ],
       "examples_ar": [
-        "تَأَخَّرَ الْعَامِلُ الْكَسُولُ عَنْ مَهَمَّتِهِ."
+        "مَنْ يُسَاعِدُ هَذَا الْكَسُولَ؟",
+        "تَأَخَّرَ الْعَامِلُ الْكَسُولُ عَنْ مَهَمَّتِهِ."
       ],
-      "usage_note_ar": "لَا يُطْلَقُ عَلَى الْمُتْعَبِ لِمُجَرَّدِ حَاجَتِهِ إِلَى الرَّاحَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْكَسُولَ» نَعْتٌ مَنْصُوبٌ، وَاسْمُ الْإِشَارَةِ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ لِـ«يُسَاعِدُ».",
+      "synonyms": [
+        "كَسْلَانُ"
+      ],
+      "antonyms": [
+        "نَشِيطٌ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسل"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 284,
+        "pdf_page": 289,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَسُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 284,
+        "pdf_page": 289,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_017",
