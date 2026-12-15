@@ -3110,18 +3110,28 @@
       "arabic": "سِيرَةٌ",
       "meaning_ar": "أَخْبَارُ حَيَاةِ شَخْصٍ وَأَحْدَاثُهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سِيَرٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «س ي ر» عَلَى «فِعْلَةٍ». مُثَنَّاهُ «سِيرَتَانِ» وَ«سِيرَتَيْنِ»، وَجَمْعُهُ «سِيَرٌ»."
       ],
       "collocations": [
-        "السِّيرَةُ النَّبَوِيَّةُ"
+        "السِّيرَةُ النَّبَوِيَّةُ",
+        "سِيرَةٌ ذَاتِيَّةٌ"
       ],
       "examples_ar": [
-        "نَقْرَأُ السِّيرَةَ النَّبَوِيَّةَ."
+        "هَلْ قَرَأْتَ سِيرَةَ الرَّسُولِ ﷺ؟",
+        "قَالَ خُذْهَا وَلَا تَخَفْ سَنُعِيدُهَا سِيرَتَهَا الْأُولَى",
+        "نَقْرَأُ السِّيرَةَ النَّبَوِيَّةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "تَارِيخُ الْحَيَاةِ: فِي مَعْنَى أَخْبَارِ الشَّخْصِ.",
+        "طَرِيقَةٌ وَسُنَّةٌ: فِي مَعْنَى النَّهْجِ الْمُتَّبَعِ.",
+        "حَالَةٌ وَهَيْئَةٌ: فِي مَعْنَى الْوَصْفِ الَّذِي يَكُونُ عَلَيْهِ الشَّيْءُ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الْمِثَالِ «قَرَأْتَ» فِعْلٌ وَفَاعِلٌ، وَ«سِيرَةَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الرَّسُولِ». وَفِي الشَّاهِدِ «سِيرَتَهَا» مَنْصُوبَةٌ؛ وَمِنْ أَوْجُهِهَا النَّصْبُ عَلَى نَزْعِ الْخَافِضِ، أَيْ «إِلَى سِيرَتِهَا»، وَ«الْأُولَى» نَعْتٌ. وَفِي «نَقْرَأُ السِّيرَةَ النَّبَوِيَّةَ» «السِّيرَةَ» مَفْعُولٌ بِهِ، وَ«النَّبَوِيَّةَ» نَعْتٌ. مَعْنَى الْآيَةِ الْهَيْئَةُ السَّابِقَةُ لِلْعَصَا، لَا تَارِيخُ الْحَيَاةِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذِهِ الْمَعَانِي.",
+      "additional_meanings_ar": [
+        "الطَّرِيقَةُ وَالسُّنَّةُ.",
+        "الْحَالُ أَوِ الْهَيْئَةُ الَّتِي يَكُونُ عَلَيْهَا الشَّيْءُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3145,7 +3155,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سير",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura20-aya21.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 185,
+        "pdf_page": 189,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "سِيرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:21",
+        "example_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 185,
+        "pdf_page": 189,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u04_021",
