@@ -1091,6 +1091,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_sense_number"]),
                                          (226, 231, 2))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"])
+                    elif entry["id"] == "ind_noun_community_20261026_101":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"]), (229, 234))
+                        self.assertEqual(source["cross_reference"], "عَدَلَ")
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

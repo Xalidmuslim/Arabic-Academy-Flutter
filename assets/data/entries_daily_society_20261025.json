@@ -2650,23 +2650,63 @@
       "id": "editorial_daily_society_20261025_079",
       "arabic": "عَدْلٌ",
       "meaning_ar": "إِعْطَاءُ كُلِّ ذِي حَقٍّ حَقَّهُ دُونَ مُحَابَاةٍ أَوْ ظُلْمٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِنْصَافٌ وَإِعْطَاءُ كُلِّ ذِي حَقٍّ حَقَّهُ دُونَ ظُلْمٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «عَدَلَ يَعْدِلُ» مِنْ «ع د ل». وَفِي مَعْنَى تَرْكِ الشَّيْءِ يَرِدُ «عُدُولٌ»."
       ],
       "collocations": [
-        "الْعَدْلُ بَيْنَ النَّاسِ"
+        "الْعَدْلُ بَيْنَ النَّاسِ",
+        "حَكَمَ بِالْعَدْلِ"
       ],
       "examples_ar": [
+        "الْعَدْلُ أَسَاسٌ لِحِفْظِ الْحُقُوقِ.",
         "حَرَصَ الْقَاضِي عَلَى الْعَدْلِ."
       ],
-      "usage_note_ar": "يَشْمَلُ الْأَحْكَامَ وَالْمُعَامَلَاتِ وَالتَّصَرُّفَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْعَدْلُ» مُبْتَدَأٌ وَ«أَسَاسٌ» خَبَرٌ. وَفِي «بِالْعَدْلِ» أَوْ «عَلَى الْعَدْلِ» أَوْ «إِلَى الْعَدْلِ» الْمَصْدَرُ مَجْرُورٌ بِحَرْفِ الْجَرِّ. وَهُوَ مِنْ «عَدَلَ بَيْنَ النَّاسِ» إِذَا أَنْصَفَ، لَا مِنْ «عَدَلَ عَنْ رَأْيِهِ» إِذَا تَرَكَهُ.",
+      "synonyms": [
+        "إِنْصَافٌ",
+        "قِسْطٌ: فِي مَعْنَى الْعَدْلِ."
+      ],
+      "antonyms": [
+        "ظُلْمٌ",
+        "جَوْرٌ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَدْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَدَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_society_20261025_080",

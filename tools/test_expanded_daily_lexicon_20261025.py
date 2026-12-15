@@ -518,6 +518,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق",
                     "https://sunnah.com/bukhari:5426",
                 ])
+            elif entry["id"] == "editorial_daily_society_20261025_079":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"]), (229, 234))
+                self.assertEqual(source["cross_reference"], "عَدَلَ")
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

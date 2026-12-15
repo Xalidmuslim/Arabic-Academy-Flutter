@@ -1,0 +1,66 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print229_20261215_379",
+      "arabic": "عَدَّلَ",
+      "meaning_ar": "غَيَّرَ الشَّيْءَ أَوْ أَصْلَحَ فِيهِ مَا فِيهِ مِنِ اعْوِجَاجٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ عَلَى «فَعَّلَ» مِنْ «ع د ل». الْمُضَارِعُ «يُعَدِّلُ»، وَالْمَصْدَرُ «تَعْدِيلٌ»، وَالْأَمْرُ «عَدِّلْ». اسْمُ الْفَاعِلِ «مُعَدِّلٌ»، وَاسْمُ الْمَفْعُولِ «مُعَدَّلٌ». يَتَعَدَّى إِلَى الشَّيْءِ بِنَفْسِهِ."
+      ],
+      "usage_note_ar": "«عَدِّلْ» فِعْلُ أَمْرٍ فَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَ«سُلُوكَكَ» مَفْعُولٌ بِهِ. وَ«مَعَ» ظَرْفٌ يَدُلُّ عَلَى الْمُصَاحَبَةِ وَهُوَ مُضَافٌ. وَ«عَدَّلَ الْخُطَّةَ» بِالشَّدَّةِ تَغْيِيرٌ، وَ«عَدَلَ عَنْهَا» بِغَيْرِ شَدَّةٍ تَرْكٌ لَهَا.",
+      "synonyms": [
+        "غَيَّرَ: فِي سِيَاقِ إِدْخَالِ تَغْيِيرٍ.",
+        "قَوَّمَ: فِي سِيَاقِ إِصْلَاحِ الِاعْوِجَاجِ."
+      ],
+      "antonyms": [
+        "أَبْقَى عَلَى حَالِهِ: فِي مُقَابَلَةِ التَّغْيِيرِ."
+      ],
+      "collocations": [
+        "عَدَّلَ الْخُطَّةَ",
+        "عَدَّلَ سُلُوكَهُ"
+      ],
+      "examples_ar": [
+        "عَدِّلْ سُلُوكَكَ مَعَ النَّاسِ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَدَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page229_right_tail_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_tail",
+  "printed_page": 229,
+  "pdf_page": 234
+}

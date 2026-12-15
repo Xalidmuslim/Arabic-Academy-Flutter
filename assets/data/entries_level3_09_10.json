@@ -49,26 +49,32 @@
     {
       "id": "l3u09_002",
       "arabic": "عَدْلٌ",
-      "meaning_ar": "إِعْطَاءُ كُلِّ شَخْصٍ حَقَّهُ وَعَدَمُ ظُلْمِهِ.",
+      "meaning_ar": "إِعْطَاءُ كُلِّ شَخْصٍ حَقَّهُ وَعَدَمُ ظُلْمِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «عَدَلَ يَعْدِلُ»، وَجَذْرُهُ «ع د ل»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «عَدَلَ يَعْدِلُ» مِنْ «ع د ل». وَفِي مَعْنَى تَرْكِ الشَّيْءِ يَرِدُ «عُدُولٌ»."
       ],
       "collocations": [
         "الْعَدْلُ بَيْنَ النَّاسِ",
-        "الْحُكْمُ بِالْعَدْلِ"
+        "الْحُكْمُ بِالْعَدْلِ",
+        "حَكَمَ بِالْعَدْلِ"
       ],
       "examples_ar": [
+        "الْعَدْلُ أَسَاسٌ لِحِفْظِ الْحُقُوقِ.",
         "يَحْكُمُ الْقَاضِي بِالْعَدْلِ.",
         "دَعَا الْمُعَلِّمُ إِلَى الْعَدْلِ بَيْنَ النَّاسِ."
       ],
       "synonyms": [
-        "إِنْصَافٌ"
+        "إِنْصَافٌ",
+        "قِسْطٌ: فِي مَعْنَى الْعَدْلِ."
       ],
       "antonyms": [
-        "ظُلْمٌ"
+        "ظُلْمٌ",
+        "جَوْرٌ"
       ],
-      "usage_note_ar": "«الْعَدْلُ» لَيْسَ مُطَابِقًا لِـ«الْمُسَاوَاةِ» فِي كُلِّ سِيَاقٍ؛ فَهُوَ إِعْطَاءُ كُلِّ ذِي حَقٍّ حَقَّهُ. وَ«الْعَدْلِ» فِي الْمِثَالِ مَجْرُورٌ بِـ«إِلَى».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْعَدْلُ» مُبْتَدَأٌ وَ«أَسَاسٌ» خَبَرٌ. وَفِي «بِالْعَدْلِ» أَوْ «عَلَى الْعَدْلِ» أَوْ «إِلَى الْعَدْلِ» الْمَصْدَرُ مَجْرُورٌ بِحَرْفِ الْجَرِّ. وَهُوَ مِنْ «عَدَلَ بَيْنَ النَّاسِ» إِذَا أَنْصَفَ، لَا مِنْ «عَدَلَ عَنْ رَأْيِهِ» إِذَا تَرَكَهُ.",
+      "additional_meanings_ar": [
+        "إِنْصَافٌ وَإِعْطَاءُ كُلِّ ذِي حَقٍّ حَقَّهُ دُونَ ظُلْمٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -112,7 +118,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم"
-      ]
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَدْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَدَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u09_003",
