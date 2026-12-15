@@ -541,24 +541,61 @@
     {
       "id": "ind_noun_environment_20261026_019",
       "arabic": "سَيْلٌ",
-      "meaning_ar": "مَاءٌ كَثِيرٌ يَجْرِي بِقُوَّةٍ بَعْدَ هُطُولِ الْأَمْطَارِ.",
+      "meaning_ar": "مَاءٌ كَثِيرٌ يَجْرِي بِقُوَّةٍ بَعْدَ هُطُولِ الْأَمْطَارِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سُيُولٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «س ي ل». وَهُوَ أَحَدُ مَصَادِرِ «سَالَ يَسِيلُ»، وَيُسْتَعْمَلُ اسْمًا لِلْمَاءِ الْجَارِفِ. مُثَنَّاهُ «سَيْلَانِ» وَ«سَيْلَيْنِ»، وَجَمْعُهُ «سُيُولٌ»."
       ],
       "collocations": [
-        "سَيْلٌ جَارِفٌ"
+        "سَيْلٌ جَارِفٌ",
+        "مَجْرَى السَّيْلِ"
       ],
       "examples_ar": [
-        "أَغْلَقَتِ السُّلُطَاتُ الطَّرِيقَ بِسَبَبِ السَّيْلِ."
+        "أَغْرَقَتِ السُّيُولُ الْقَرْيَةَ.",
+        "فَأَرْسَلْنَا عَلَيْهِمْ سَيْلَ الْعَرِمِ",
+        "أَغْلَقَتِ السُّلُطَاتُ الطَّرِيقَ بِسَبَبِ السَّيْلِ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ خَطِرًا فِي الْأَوْدِيَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «السُّيُولُ» فَاعِلٌ وَ«الْقَرْيَةَ» مَفْعُولٌ بِهِ؛ وَأُنِّثَ الْفِعْلُ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي الشَّاهِدِ «سَيْلَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْعَرِمِ» مُضَافٌ إِلَيْهِ. وَفِي «أَغْلَقَتِ السُّلُطَاتُ الطَّرِيقَ بِسَبَبِ السَّيْلِ» «السَّيْلِ» مُضَافٌ إِلَيْهِ. قَدْ يَنْشَأُ السَّيْلُ عَنِ الْمَطَرِ، وَلَكِنَّ الْمَطَرَ لَا يَدُلُّ دَائِمًا عَلَى الْمَاءِ الْجَارِفِ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِلسَّيْلِ.",
+      "synonyms": [
+        "فَيَضَانٌ: قَرِيبٌ عِنْدَ غَمْرِ الْمَاءِ مَكَانًا، وَلَا يَدُلُّ بِذَاتِهِ عَلَى سُرْعَةِ الْجَرَيَانِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سيل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura34-aya16.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 185,
+        "pdf_page": 189,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "سَيْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "34:16"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 185,
+        "pdf_page": 189,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_020",
