@@ -1309,25 +1309,33 @@
       "arabic": "طَبَّقَ",
       "meaning_ar": "جَعَلَ الْقَاعِدَةَ أَوِ الْقَرَارَ مَعْمُولًا بِهِ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «ط ب ق». الْمُضَارِعُ «يُطَبِّقُ»، وَالْمَصْدَرُ «تَطْبِيقٌ»، وَالْأَمْرُ «طَبِّقْ»، وَاسْمُ الْفَاعِلِ «مُطَبِّقٌ» وَالْمَفْعُولِ «مُطَبَّقٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ عَلَى «فَعَّلَ» مِنْ «ط ب ق»: «طَبَّقَ، يُطَبِّقُ، تَطْبِيقًا، طَبِّقْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُطَبِّقٌ» وَ«مُطَبَّقٌ»، وَيُقَالُ «طَبَّقَ الشَّيْءَ عَلَى كَذَا»."
       ],
       "examples_ar": [
+        "بَعْدَ أَنْ دَرَسْنَا النَّحْوَ نَظَرِيًّا طَبَّقْنَاهُ عَمَلِيًّا.",
+        "عَلَى الْجَمِيعِ تَطْبِيقُ التَّوْجِيهَاتِ الَّتِي وَرَدَتْ فِي الْقَرَارِ.",
         "طَبَّقَ الطَّالِبُ الْقَاعِدَةَ عَلَى الْمِثَالِ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«الْقَاعِدَةَ» مَفْعُولٌ بِهِ، وَ«عَلَى الْمِثَالِ» يَدُلُّ عَلَى مَوْضِعِ التَّطْبِيقِ. وَ«طَبَّقَ الْقَاعِدَةَ» غَيْرُ «طَابَقَهَا» بِمَعْنَى وَافَقَهَا.",
+      "usage_note_ar": "«النَّحْوَ» مَفْعُولٌ بِهِ وَالْهَاءُ فِي «طَبَّقْنَاهُ» مَفْعُولٌ بِهِ. وَفِي «عَلَى الْجَمِيعِ تَطْبِيقُ» «تَطْبِيقُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَهُوَ مَصْدَرٌ لَا فِعْلٌ. وَفِي «طَبَّقَ الطَّالِبُ الْقَاعِدَةَ عَلَى الْمِثَالِ» «الْقَاعِدَةَ» مَفْعُولٌ بِهِ.",
       "collocations": [
         "طَبَّقَ الْقَاعِدَةَ",
-        "طَبَّقَ الْقَرَارَ"
+        "طَبَّقَ الْقَرَارَ",
+        "تَطْبِيقُ التَّوْجِيهَاتِ"
       ],
       "synonyms": [
-        "نَفَّذَ: فِي سِيَاقِ الْقَرَارِ."
+        "نَفَّذَ: فِي الْأَوَامِرِ وَالتَّوْجِيهَاتِ.",
+        "أَعْمَلَ: فِي الْقَوَاعِدِ."
       ],
       "antonyms": [
-        "عَطَّلَ: فِي مُقَابَلَةِ الْعَمَلِ بِالْقَرَارِ."
+        "أَهْمَلَ: فِي مُقَابَلَةِ تَنْفِيذِ التَّوْجِيهِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "نَفَّذَ الشَّيْءَ أَوْ نَقَلَهُ مِنَ النَّظَرِ إِلَى الْعَمَلِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example_related_masdar",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1366,7 +1374,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=22",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَبَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_037",

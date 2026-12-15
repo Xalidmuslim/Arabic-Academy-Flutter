@@ -2153,26 +2153,32 @@
       "arabic": "طَبْعٌ",
       "meaning_ar": "السَّجِيَّةُ وَمَا يَغْلِبُ عَلَى الْإِنْسَانِ مِنْ خُلُقٍ وَتَصَرُّفٍ.",
       "additional_meanings_ar": [
+        "سَجِيَّةٌ أَوْ خُلُقٌ يَظْهَرُ فِي السُّلُوكِ.",
+        "وَ«بِالطَّبْعِ» تَرْكِيبٌ يُسْتَعْمَلُ لِلتَّأْكِيدِ بِمَعْنَى «بِالتَّأْكِيدِ» أَوْ «طَبِيعِيًّا». وَ«طَبْعُ الْكِتَابِ» مَصْدَرٌ بِمَعْنَى إِخْرَاجِ نُسَخِهِ.",
         "مَصْدَرُ «طَبَعَ» فِي إِظْهَارِ نَصٍّ أَوْ صُورَةٍ عَلَى وَرَقٍ وَنَحْوِهِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ط ب ع». وَمِنْ جُمْلَةِ جَمْعِهِ «طِبَاعٌ» فِي دَلَالَةِ السَّجِيَّةِ. وَيَرِدُ مَصْدَرًا فِي «طَبْعِ الْكُتُبِ»."
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ط ب ع» عَلَى «فَعْلٍ». وَجَمْعُهُ فِي مَعْنَى السَّجِيَّةِ «طِبَاعٌ». وَفِي مَعْنَى إِخْرَاجِ النُّسَخِ هُوَ مَصْدَرُ «طَبَعَ»."
       ],
       "synonyms": [
-        "سَجِيَّةٌ: فِي دَلَالَةِ الْخُلُقِ.",
-        "طِبَاعَةٌ: فِي اسْتِنْسَاخِ النُّصُوصِ وَالصُّوَرِ."
+        "سَجِيَّةٌ: فِي الْخُلُقِ.",
+        "طِبَاعَةٌ: فِي إِخْرَاجِ النُّسَخِ."
       ],
       "antonyms": [],
       "collocations": [
         "لِينُ الطَّبْعِ",
         "جَفَاءُ الطَّبْعِ",
-        "طَبْعُ الْكِتَابِ"
+        "طَبْعُ الْكِتَابِ",
+        "بِالطَّبْعِ"
       ],
       "examples_ar": [
+        "الْكَذِبُ مِنَ الطِّبَاعِ غَيْرِ الْحَمِيدَةِ.",
+        "سَتَزُورُنَا، أَلَيْسَ كَذَلِكَ؟ بَلَى، بِالطَّبْعِ.",
+        "كَانَ الصِّدْقُ مِنْ طَبْعِهِ.",
         "أَحَبَّ النَّاسُ لِينَ طَبْعِهِ.",
         "تَمَّ طَبْعُ الْكِتَابِ."
       ],
-      "usage_note_ar": "«طَبْعِهِ» فِي الدَّرْسِ مُضَافٌ إِلَيْهِ مِنْ «جَفَاءِ طَبْعِهِ». وَفِي الْمِثَالِ الْأَوَّلِ «لِينَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «طَبْعِهِ». وَفِي الثَّانِي «طَبْعُ» فَاعِلٌ وَ«الْكِتَابِ» مُضَافٌ إِلَيْهِ. وَلَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لِهَذِهِ الدَّلَالَاتِ.",
+      "usage_note_ar": "«الْكَذِبُ» مُبْتَدَأٌ وَ«غَيْرِ» نَعْتٌ مَجْرُورٌ. وَ«بَلَى» تُجِيبُ النَّفْيَ فِي «أَلَيْسَ كَذَلِكَ؟»، وَ«بِالطَّبْعِ» لِلتَّوْكِيدِ. وَفِي «تَمَّ طَبْعُ الْكِتَابِ» «طَبْعُ» فَاعِلٌ. وَفِي «لِينَ طَبْعِهِ» «طَبْعِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -2212,9 +2218,35 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَبْعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u12_039",

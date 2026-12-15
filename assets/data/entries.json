@@ -10482,20 +10482,26 @@
     {
       "id": "l1u3_042",
       "arabic": "طَبَخَ",
-      "meaning_ar": "أَعَدَّ الطَّعَامَ بِاسْتِعْمَالِ الْحَرَارَةِ لِيَصْلُحَ لِلْأَكْلِ.",
-      "synonyms": [],
+      "meaning_ar": "أَعَدَّ الطَّعَامَ بِاسْتِعْمَالِ الْحَرَارَةِ لِيَصْلُحَ لِلْأَكْلِ.",
+      "synonyms": [
+        "طَهَا"
+      ],
       "antonyms": [],
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ مِنْ «ط ب خ» عَلَى «فَعَلَ يَفْعُلُ»: طَبَخَ، يَطْبُخُ، اُطْبُخْ، طَبْخٌ. اِسْمُ الْفَاعِلِ «طَابِخٌ» وَاسْمُ الْمَفْعُولِ «مَطْبُوخٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ مِنْ «ط ب خ»: «طَبَخَ، يَطْبُخُ، طَبْخًا، اُطْبُخْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «طَابِخٌ» وَ«مَطْبُوخٌ»."
       ],
       "collocations": [
-        "طَبَخَ الطَّعَامَ"
+        "طَبَخَ الطَّعَامَ",
+        "طَبَخَ الْخُضْرَوَاتِ"
       ],
       "examples_ar": [
-        "طَبَخَتْ أُمِّي الطَّعَامَ فِي الْمَطْبَخِ."
+        "طَبَخَتِ الْأُمُّ الطَّعَامَ، فَقَطَّعَتِ الْخُضْرَوَاتِ، وَوَضَعَتْ مَعَهَا اللَّحْمَ وَقَلِيلًا مِنَ الْبَهَارَاتِ.",
+        "طَبَخَتْ أُمِّي الطَّعَامَ فِي الْمَطْبَخِ."
       ],
-      "usage_note_ar": "«أُمِّي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الطَّعَامَ» مَفْعُولٌ بِهِ. وَ«طَبَخَ» أَعَمُّ مِنْ «سَلَقَ»، لِأَنَّ السَّلْقَ نَوْعٌ مِنَ الطَّبْخِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْأُمُّ» فَاعِلٌ، وَ«الطَّعَامَ» مَفْعُولٌ بِهِ. وَ«الْخُضْرَوَاتِ» مَنْصُوبَةٌ بِالْكَسْرَةِ لِأَنَّهَا جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَفِي «طَبَخَتْ أُمِّي الطَّعَامَ» «أُمِّي» فَاعِلٌ وَالْيَاءُ مُضَافٌ إِلَيْهِ. وَلَا يَسْتَلْزِمُ كُلُّ طَبْخٍ اسْتِعْمَالَ نَارٍ مُبَاشِرَةٍ.",
+      "additional_meanings_ar": [
+        "أَعَدَّ الطَّعَامَ بِالْحَرَارَةِ حَتَّى نَضِجَ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10536,6 +10542,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=193",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبخ"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَبَخَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -11734,20 +11767,27 @@
     {
       "id": "l1u4_008",
       "arabic": "طَبَقٌ",
-      "meaning_ar": "إِنَاءٌ مُسَطَّحٌ نَضَعُ فِيهِ الطَّعَامَ لِنَأْكُلَ مِنْهُ.",
+      "meaning_ar": "إِنَاءٌ مُسَطَّحٌ نَضَعُ فِيهِ الطَّعَامَ لِنَأْكُلَ مِنْهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَطْبَاقٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ط ب ق»، وَجَمْعُهُ «أَطْبَاقٌ»."
       ],
       "collocations": [
-        "طَبَقُ الطَّعَامِ"
+        "طَبَقُ الطَّعَامِ",
+        "طَبَقٌ مِنَ الْبَيْضِ"
       ],
       "examples_ar": [
+        "اِشْتَرَيْتُ طَبَقًا مِنَ الْبَيْضِ.",
         "أَغْسِلُ الْأَطْبَاقَ بَعْدَ الْغَدَاءِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "صَحْفَةٌ: فِي إِنَاءِ الطَّعَامِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«طَبَقًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْبَيْضِ» يُبَيِّنُ الْمُحْتَوَى. وَفِي «أَغْسِلُ الْأَطْبَاقَ» «الْأَطْبَاقَ» مَفْعُولٌ وَالْمُرَادُ الْأَوَانِي. وَمِثَالُ الذَّهَبِ وَالْفِضَّةِ فِي الْمَطْبُوعِ حِكَايَةٌ بِالْمَعْنَى؛ فِي «صَحِيحِ الْبُخَارِيِّ» وَرَدَ لَفْظُ «صِحَافِهَا».",
+      "additional_meanings_ar": [
+        "إِنَاءٌ يُوضَعُ فِيهِ الطَّعَامُ أَوْ يُقَدَّمُ فِيهِ.",
+        "وَقَدْ يُرَادُ بِهِ مَا فِيهِ مِنَ الطَّعَامِ، نَحْوُ «طَبَقٌ مِنَ الْخُضْرَوَاتِ»."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -11778,7 +11818,37 @@
         }
       ],
       "source_group": "book1_chapter4_secondary",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق",
+        "https://sunnah.com/bukhari:5426"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَبَقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u4_009",

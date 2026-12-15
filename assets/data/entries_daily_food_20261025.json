@@ -1124,24 +1124,62 @@
     {
       "id": "editorial_daily_food_20261025_036",
       "arabic": "طَبَقٌ",
-      "meaning_ar": "إِنَاءٌ تُقَدَّمُ فِيهِ الْأَطْعِمَةُ أَوْ نَوْعٌ مُعَيَّنٌ مِنَ الطَّعَامِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ تُقَدَّمُ فِيهِ الْأَطْعِمَةُ أَوْ نَوْعٌ مُعَيَّنٌ مِنَ الطَّعَامِ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ يُوضَعُ فِيهِ الطَّعَامُ أَوْ يُقَدَّمُ فِيهِ.",
+        "وَقَدْ يُرَادُ بِهِ مَا فِيهِ مِنَ الطَّعَامِ، نَحْوُ «طَبَقٌ مِنَ الْخُضْرَوَاتِ»."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ط ب ق»، وَجَمْعُهُ «أَطْبَاقٌ»."
       ],
       "collocations": [
-        "طَبَقُ السَّلَطَةِ"
+        "طَبَقُ السَّلَطَةِ",
+        "طَبَقُ الطَّعَامِ",
+        "طَبَقٌ مِنَ الْبَيْضِ"
       ],
       "examples_ar": [
-        "قَدَّمَ طَبَقًا مِنَ الْخُضْرَوَاتِ."
+        "اِشْتَرَيْتُ طَبَقًا مِنَ الْبَيْضِ.",
+        "قَدَّمَ طَبَقًا مِنَ الْخُضْرَوَاتِ."
       ],
-      "usage_note_ar": "يَدُلُّ أَحْيَانًا عَلَى الْوَجْبَةِ وَأَحْيَانًا عَلَى الْإِنَاءِ.",
-      "synonyms": [],
+      "usage_note_ar": "«طَبَقًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْبَيْضِ» يُبَيِّنُ الْمُحْتَوَى. وَفِي «أَغْسِلُ الْأَطْبَاقَ» «الْأَطْبَاقَ» مَفْعُولٌ وَالْمُرَادُ الْأَوَانِي. وَمِثَالُ الذَّهَبِ وَالْفِضَّةِ فِي الْمَطْبُوعِ حِكَايَةٌ بِالْمَعْنَى؛ فِي «صَحِيحِ الْبُخَارِيِّ» وَرَدَ لَفْظُ «صِحَافِهَا».",
+      "synonyms": [
+        "صَحْفَةٌ: فِي إِنَاءِ الطَّعَامِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق",
+        "https://sunnah.com/bukhari:5426"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَبَقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_food_20261025_037",

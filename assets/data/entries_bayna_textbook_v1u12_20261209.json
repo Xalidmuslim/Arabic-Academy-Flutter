@@ -875,23 +875,26 @@
       "id": "bayna_textbook_v1u12_022",
       "arabic": "طَبْخٌ",
       "meaning_ar": "إِعْدَادُ الطَّعَامِ بِاسْتِعْمَالِ الْحَرَارَةِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِعْدَادُ الطَّعَامِ بِالْحَرَارَةِ لِيَنْضَجَ."
+      ],
       "grammar": [
-        "مَصْدَرُ «طَبَخَ يَطْبُخُ» مِنْ «ط ب خ» عَلَى وَزْنِ «فَعْلٍ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ط ب خ»؛ فِعْلُهُ «طَبَخَ يَطْبُخُ»."
       ],
       "synonyms": [
-        "طَهْيٌ"
+        "طَهْوٌ"
       ],
       "antonyms": [],
       "collocations": [
         "طَبْخُ الطَّعَامِ",
-        "تَعَلُّمُ الطَّبْخِ"
+        "تَعَلُّمُ الطَّبْخِ",
+        "طَبْخُ الْخُضْرَوَاتِ"
       ],
       "examples_ar": [
         "أُحِبُّ طَبْخَ الْخُضْرَوَاتِ.",
         "اِتَّفَقْنَا عَلَى طَبْخِ الْأَرُزِّ لِلْغَدَاءِ."
       ],
-      "usage_note_ar": "«طَبْخٌ» بِسُكُونِ الْبَاءِ اسْمٌ لِلْعَمَلِ. أَمَّا «طَبَخَ» بِفَتْحِ الْبَاءِ فَفِعْلٌ مَاضٍ.",
+      "usage_note_ar": "فِي «أُحِبُّ طَبْخَ الْخُضْرَوَاتِ» «طَبْخَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي «عَلَى طَبْخِ الْأَرُزِّ» هُوَ مَجْرُورٌ، وَالْأَرُزُّ مَفْعُولٌ لِلْمَصْدَرِ فِي الْمَعْنَى. وَ«الطَّبْخُ» مَصْدَرٌ، لَا صِيغَةُ الْمَاضِي «طَبَخَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -930,7 +933,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبخ",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=109"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَبْخٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "طَبَخَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u12_023",

@@ -511,6 +511,13 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضيف",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura51-aya24.html",
                 ])
+            elif entry["id"] == "editorial_daily_food_20261025_036":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"]), (214, 218))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبق",
+                    "https://sunnah.com/bukhari:5426",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
