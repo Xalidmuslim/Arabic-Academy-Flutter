@@ -1658,25 +1658,33 @@
       "arabic": "شُؤْمٌ",
       "meaning_ar": "مَا يُعَدُّ نَحْسًا أَوْ يُتَشَاءَمُ مِنْهُ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ش أ م». وَهَمْزَتُهُ عَلَى وَاوٍ لِضَمِّ مَا قَبْلَهَا."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ش أ م»، وَيُسْتَعْمَلُ مَصْدَرًا، فَلَا يُطْلَبُ لَهُ جَمْعٌ فِي اسْتِعْمَالِهِ الْمَصْدَرِيِّ."
       ],
       "examples_ar": [
+        "كَانَتْ بَرَاقِشُ شُؤْمًا عَلَى قَوْمِهَا.",
+        "لَا تَجُرَّ الشُّؤْمَ عَلَى أَصْحَابِكَ.",
         "عَدَّ الرَّاوِي مَا حَدَثَ شُؤْمًا عَلَى الْقَوْمِ."
       ],
-      "usage_note_ar": "«الرَّاوِي» فَاعِلٌ، وَ«مَا» مَفْعُولٌ أَوَّلُ، وَ«شُؤْمًا» مَفْعُولٌ ثَانٍ. وَالشُّؤْمُ لَفْظٌ يَدُلُّ عَلَى مَا يَعُدُّهُ النَّاسُ نَحْسًا، وَالتَّشَاؤُمُ هُوَ تَوَقُّعُ الشَّرِّ.",
+      "usage_note_ar": "فِي الْأَوَّلِ «بَرَاقِشُ» اسْمُ «كَانَ»، وَ«شُؤْمًا» خَبَرُهَا. وَفِي الثَّانِي «لَا» نَاهِيَةٌ، وَ«تَجُرَّ» مَجْزُومٌ، وَفُتِحَ آخِرُهُ مَعَ إِدْغَامِ الرَّاءَيْنِ، وَ«الشُّؤْمَ» مَفْعُولٌ بِهِ. وَفِي «عَدَّ الرَّاوِي مَا حَدَثَ شُؤْمًا» «مَا» مَفْعُولٌ بِهِ أَوَّلُ، وَ«شُؤْمًا» ثَانٍ. وَكُرْهُ عَاقِبَةِ أَمْرٍ لَا يَعْنِي أَنَّ الشَّيْءَ يَجْلِبُ الضَّرَرَ بِذَاتِهِ.",
       "collocations": [
         "شُؤْمٌ عَلَى الْقَوْمِ",
-        "عَدَّهُ شُؤْمًا"
+        "عَدَّهُ شُؤْمًا",
+        "جَرَّ الشُّؤْمَ عَلَيْهِ"
       ],
       "synonyms": [
-        "نَحْسٌ"
+        "نَحْسٌ: فِي مَعْنَى سُوءِ الْحَظِّ.",
+        "شَرٌّ: فِي سِيَاقِ الْعَاقِبَةِ السَّيِّئَةِ."
       ],
       "antonyms": [
-        "يُمْنٌ: فِي مُقَابَلَةِ النَّحْسِ."
+        "يُمْنٌ: ضِدُّ الشُّؤْمِ، وَمَعْنَاهُ الْبَرَكَةُ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَرٌّ أَوْ أَمْرٌ تَسُوءُ عَاقِبَتُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1713,9 +1721,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شأم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شأم",
+        "https://www.islamweb.net/ar/library/content/122/4094/شأم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يمن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 186,
+        "pdf_page": 190,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شُؤْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 186,
+        "pdf_page": 190,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_032",
