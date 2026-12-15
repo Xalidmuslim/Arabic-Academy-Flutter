@@ -3644,24 +3644,64 @@
     {
       "id": "editorial_time_20261026_139",
       "arabic": "عُطْلَةٌ",
-      "meaning_ar": "مُدَّةٌ يَتَوَقَّفُ فِيهَا الْعَمَلُ أَوِ الدِّرَاسَةُ لِلرَّاحَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُدَّةٌ يَتَوَقَّفُ فِيهَا الْعَمَلُ أَوِ الدِّرَاسَةُ لِلرَّاحَةِ.",
+      "additional_meanings_ar": [
+        "إِجَازَةٌ أَوْ مُدَّةٌ يَتَوَقَّفُ فِيهَا الْعَمَلُ أَوِ الدِّرَاسَةُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عُطَلٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ع ط ل». جَمْعُ التَّكْسِيرِ الْمَذْكُورُ فِي الْمَطْبُوعِ «عُطَلٌ»."
       ],
       "collocations": [
-        "عُطْلَةٌ أُسْبُوعِيَّةٌ"
+        "عُطْلَةٌ أُسْبُوعِيَّةٌ",
+        "عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ",
+        "عُطْلَةُ الْعِيدِ"
       ],
       "examples_ar": [
+        "سَافَرَ فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ.",
+        "زُرْتُهُ فِي عُطْلَةِ الْعِيدِ.",
         "قَضَتِ الْأُسْرَةُ الْعُطْلَةَ فِي الْمَنْزِلِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنْ عُطْلٍ بِمَعْنَى خَلَلِ الْآلَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«عُطْلَةِ» مَجْرُورَةٌ بِـ«فِي» فِي الْمِثَالَيْنِ، وَ«نِهَايَةِ» وَ«الْعِيدِ» مُضَافٌ إِلَيْهِ. وَ«عُطْلَةٌ» غَيْرُ «عَطَلٍ» الَّذِي يُطْلَقُ عَلَى الْخَلَلِ فِي جِهَازٍ.",
+      "synonyms": [
+        "إِجَازَةٌ"
+      ],
+      "antonyms": [
+        "دَوَامٌ: فِي مُقَابَلَةِ إِجَازَةِ الْعَمَلِ أَوِ الدِّرَاسَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطل"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُطْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_140",

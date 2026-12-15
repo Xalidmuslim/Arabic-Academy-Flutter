@@ -224,6 +224,11 @@ class NewDomainNounsTest(unittest.TestCase):
                     p = entry["source_provenance"]
                     self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (214, 218, "left"))
                     self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبل"])
+                elif entry["id"] == "editorial_time_20261026_139":
+                    p = entry["source_provenance"]
+                    self.assertEqual((p["printed_page"], p["pdf_page"], p["print_segment"]),
+                                     (234, 239, "right_tail"))
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطل"])
                 else:
                     self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar",

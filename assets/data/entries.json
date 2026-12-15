@@ -11714,26 +11714,32 @@
     {
       "id": "l1u4_005",
       "arabic": "عُطْلَةٌ",
-      "meaning_ar": "وَقْتٌ يَتَوَقَّفُ فِيهِ الْعَمَلُ أَوِ الدِّرَاسَةُ لِلرَّاحَةِ.",
+      "meaning_ar": "وَقْتٌ يَتَوَقَّفُ فِيهِ الْعَمَلُ أَوِ الدِّرَاسَةُ لِلرَّاحَةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فُعْلَةٍ»، مِنَ الْجَذْرِ «ع ط ل». جَمْعُهُ «عُطَلٌ» وَ«عُطْلَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ع ط ل». جَمْعُ التَّكْسِيرِ الْمَذْكُورُ فِي الْمَطْبُوعِ «عُطَلٌ»."
       ],
       "collocations": [
-        "عُطْلَةُ الْأُسْبُوعِ"
+        "عُطْلَةُ الْأُسْبُوعِ",
+        "عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ",
+        "عُطْلَةُ الْعِيدِ"
       ],
       "examples_ar": [
+        "سَافَرَ فِي عُطْلَةِ نِهَايَةِ الْأُسْبُوعِ.",
+        "زُرْتُهُ فِي عُطْلَةِ الْعِيدِ.",
         "بَدَأَتِ الْعُطْلَةُ الصَّيْفِيَّةُ.",
         "قَضَيْنَا الْعُطْلَةَ مَعَ أُسْرَتِنَا.",
         "تَنْتَهِي الْعُطْلَةُ غَدًا وَيَعُودُ الطُّلَّابُ إِلَى الْمَدْرَسَةِ."
       ],
       "synonyms": [
-        "إِجَازَةٌ: فِي التَّوَقُّفِ الْمُقَرَّرِ عَنِ الدِّرَاسَةِ أَوِ الْعَمَلِ."
+        "إِجَازَةٌ"
       ],
       "antonyms": [
-        "دَوَامٌ: فِي سِيَاقِ الْحُضُورِ بِانْتِظَامٍ فِي أَيَّامِ الدِّرَاسَةِ أَوِ الْعَمَلِ."
+        "دَوَامٌ: فِي مُقَابَلَةِ إِجَازَةِ الْعَمَلِ أَوِ الدِّرَاسَةِ."
       ],
-      "usage_note_ar": "«عُطْلَةٌ» تَدُلُّ هُنَا عَلَى تَوَقُّفٍ مُقَرَّرٍ عَنِ الدِّرَاسَةِ أَوِ الْعَمَلِ، وَ«عُطْلٌ» فِي «عُطْلُ الْجِهَازِ» يَدُلُّ عَلَى خَلَلٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عُطْلَةِ» مَجْرُورَةٌ بِـ«فِي» فِي الْمِثَالَيْنِ، وَ«نِهَايَةِ» وَ«الْعِيدِ» مُضَافٌ إِلَيْهِ. وَ«عُطْلَةٌ» غَيْرُ «عَطَلٍ» الَّذِي يُطْلَقُ عَلَى الْخَلَلِ فِي جِهَازٍ.",
+      "additional_meanings_ar": [
+        "إِجَازَةٌ أَوْ مُدَّةٌ يَتَوَقَّفُ فِيهَا الْعَمَلُ أَوِ الدِّرَاسَةُ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -11776,7 +11782,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطل"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُطْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u4_006",
