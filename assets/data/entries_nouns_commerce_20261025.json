@@ -3430,24 +3430,59 @@
     {
       "id": "ind_noun_commerce_20261026_132",
       "arabic": "ضَرِيبَةٌ",
-      "meaning_ar": "مَبْلَغٌ تَفْرِضُهُ الدَّوْلَةُ وَفْقَ نِظَامٍ عَلَى مَالٍ أَوْ نَشَاطٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَبْلَغٌ تَفْرِضُهُ الدَّوْلَةُ وَفْقَ نِظَامٍ عَلَى مَالٍ أَوْ نَشَاطٍ.",
+      "additional_meanings_ar": [
+        "مَا تُلْزِمُ الدَّوْلَةُ بِأَدَائِهِ مِنْ مَالٍ وَفْقَ نِظَامٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ضَرَائِبُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ض ر ب». وَجَمْعُهُ «ضَرَائِبُ» عَلَى «فَعَائِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
-        "ضَرِيبَةُ الْمَبِيعَاتِ"
+        "ضَرِيبَةُ الْمَبِيعَاتِ",
+        "ضَرِيبَةُ الدَّخْلِ",
+        "فَرْضُ الضَّرِيبَةِ",
+        "دَفْعُ الضَّرِيبَةِ"
       ],
       "examples_ar": [
-        "حَسَبَ الْمُحَاسِبُ مَبْلَغَ الضَّرِيبَةِ."
+        "دَفَعَ التُّجَّارُ لِلدَّوْلَةِ ضَرَائِبَ كَثِيرَةً.",
+        "حَسَبَ الْمُحَاسِبُ مَبْلَغَ الضَّرِيبَةِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَنْوَاعُهَا وَنِسَبُهَا بَيْنَ الدُّوَلِ.",
+      "usage_note_ar": "«التُّجَّارُ» فَاعِلٌ، وَ«ضَرَائِبَ» مَفْعُولٌ بِهِ غَيْرُ مُنَوَّنٍ، وَ«كَثِيرَةً» نَعْتٌ. وَ«الضَّرِيبَةَ» مَفْعُولٌ بِهِ فِي مِثَالِ الشَّرِكَةِ، وَهِيَ مُضَافٌ إِلَيْهِ فِي «مَبْلَغَ الضَّرِيبَةِ». وَالرَّسْمُ قَدْ يَخْتَصُّ بِمُقَابِلِ خِدْمَةٍ، فَلَا يُسْتَبْدَلُ بِالضَّرِيبَةِ فِي كُلِّ مَوْضِعٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرب"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَرِيبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_commerce_20261026_133",

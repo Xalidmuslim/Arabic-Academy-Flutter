@@ -913,23 +913,30 @@
       "id": "bayna_textbook_v2u03_035",
       "arabic": "ضَرُورَةٌ",
       "meaning_ar": "حَاجَةٌ شَدِيدَةٌ تَدْعُو إِلَى فِعْلِ شَيْءٍ أَوْ تَنَاوُلِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حَاجَةٌ مُلِحَّةٌ لَا يُسْتَغْنَى عَنْهَا فِي حَالٍ مَا.",
+        "وَ«ضَرُورَاتُ الْحَيَاةِ» مَا لَا يَسْتَقِيمُ الْعَيْشُ بِدُونِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعُولَةٍ» مِنْ «ض ر ر». الْجَمْعُ «ضَرُورَاتٌ»، وَفِي الْمَعْجَمِ أَيْضًا «ضَرَائِرُ». وَالنِّسْبَةُ «ضَرُورِيٌّ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعُولَةٍ» مِنْ «ض ر ر». الْجَمْعُ «ضَرُورَاتٌ»، وَفِي الْمَعْجَمِ أَيْضًا «ضَرَائِرُ». وَالنِّسْبَةُ «ضَرُورِيٌّ»."
       ],
       "synonyms": [
-        "حَاجَةٌ مُلِحَّةٌ: فِيمَا يَصْعُبُ الِاسْتِغْنَاءُ عَنْهُ."
+        "حَاجَةٌ مُلِحَّةٌ"
       ],
-      "antonyms": [],
+      "antonyms": [
+        "كَمَالِيَّةٌ: فِي مُقَابَلَةِ الضَّرُورَاتِ وَالْكَمَالِيَّاتِ."
+      ],
       "collocations": [
         "عِنْدَ الضَّرُورَةِ",
-        "مِنْ ضَرُورَاتِ الْحَيَاةِ"
+        "مِنْ ضَرُورَاتِ الْحَيَاةِ",
+        "ضَرُورَاتُ الْحَيَاةِ"
       ],
       "examples_ar": [
+        "تُعَدُّ الْكَهْرَبَاءُ مِنْ ضَرُورَاتِ الْحَيَاةِ فِي هَذَا الْعَصْرِ.",
         "لَا نَسْتَعْمِلُ هَذَا الْمَخْرَجَ إِلَّا عِنْدَ الضَّرُورَةِ.",
         "الْمَاءُ مِنْ ضَرُورَاتِ الْحَيَاةِ."
       ],
-      "usage_note_ar": "«عِنْدَ الضَّرُورَةِ» تَعْنِي عِنْدَ وُجُودِ حَاجَةٍ شَدِيدَةٍ، لَا عِنْدَ مُجَرَّدِ الرَّغْبَةِ. وَ«ضَرَائِرُ» جَمْعٌ يُطْلَقُ أَيْضًا عَلَى زَوْجَاتِ رَجُلٍ وَاحِدٍ؛ فَالسِّيَاقُ يُبَيِّنُ الْمُرَادَ.",
+      "usage_note_ar": "«الْكَهْرَبَاءُ» نَائِبُ فَاعِلٍ، وَ«ضَرُورَاتِ» مَجْرُورَةٌ بِـ«مِنْ». وَفِي «عِنْدَ الضَّرُورَةِ» الْمُضَافُ إِلَيْهِ مَجْرُورٌ. وَ«الْمَاءُ» مُبْتَدَأٌ فِي الْمِثَالِ الْآخَرِ. وَالضَّرُورَةُ أَخَصُّ مِنْ مُطْلَقِ الْحَاجَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -967,7 +974,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَرُورَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u03_036",

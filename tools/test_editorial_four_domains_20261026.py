@@ -196,6 +196,13 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 source = entry["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"]), (200, 204))
                 self.assertIn("https://www.winter.group.shef.ac.uk/webelements/iron/chemistry.html", entry["sources"])
+            elif entry["id"] == "editorial_agriculture_20261026_083":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"]), (209, 213))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرع",
+                    "https://ar.wikisource.org/wiki/لسان_العرب/حرف_الضاد",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

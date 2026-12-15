@@ -3157,20 +3157,32 @@
     {
       "id": "l4draft02_022",
       "arabic": "ضَرَرٌ",
-      "meaning_ar": "أَذًى يُصِيبُ الشَّخْصَ أَوِ الْمَالَ أَوِ الْمُجْتَمَعَ.",
+      "meaning_ar": "أَذًى يُصِيبُ الشَّخْصَ أَوِ الْمَالَ أَوِ الْمُجْتَمَعَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَضْرَارٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ض ر ر» عَلَى «فَعَلٍ» مِنْ غَيْرِ إِدْغَامٍ. وَجَمْعُهُ «أَضْرَارٌ»، وَيَرِدُ مَصْدَرًا لِـ«ضَرَّ»."
       ],
       "collocations": [
-        "دَفْعُ الضَّرَرِ"
+        "دَفْعُ الضَّرَرِ",
+        "أَلْحَقَ بِهِ ضَرَرًا",
+        "تَجَنُّبُ الضَّرَرِ"
       ],
       "examples_ar": [
-        "يَجِبُ تَجَنُّبُ الضَّرَرِ."
+        "لَا ضَرَرَ وَلَا ضِرَارَ",
+        "غَيْرُ أُولِي الضَّرَرِ",
+        "يَجِبُ تَجَنُّبُ الضَّرَرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "أَذًى",
+        "خَسَارَةٌ: فِي السِّيَاقِ الْمَالِيِّ."
+      ],
+      "antonyms": [
+        "نَفْعٌ: فِي مُقَابَلَةِ الْأَذَى."
+      ],
+      "additional_meanings_ar": [
+        "أَذًى يُصِيبُ النَّفْسَ أَوِ الْمَالَ وَنَحْوَهُمَا.",
+        "وَيَرِدُ بِمَعْنَى الْخَسَارَةِ فِي الْمَالِ، وَبِمَعْنَى مَا يَمْنَعُ الْمَرْءَ مِنَ الْقُدْرَةِ عَلَى فِعْلٍ، كَمَرَضٍ أَوْ عَاهَةٍ."
+      ],
+      "usage_note_ar": "فِي الْحَدِيثِ «ضَرَرَ» وَ«ضِرَارَ» مَبْنِيَّانِ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ فِي هَذِهِ الرِّوَايَةِ. وَفِي الْآيَةِ «أُولِي» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ، وَ«الضَّرَرِ» مُضَافٌ إِلَيْهِ. وَفِي «يَجِبُ تَجَنُّبُ الضَّرَرِ» «تَجَنُّبُ» فَاعِلٌ. وَيَدُلُّ الْآخِرُ فِي الْحَدِيثِ عَلَى الْمُضَارَّةِ، وَلَيْسَ مُجَرَّدَ تَكْرَارٍ لِاسْمِ الْأَثَرِ فِي كُلِّ سِيَاقٍ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3212,7 +3224,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya95.html",
+        "https://ablibrary.net/book_content/b/13343/27?lang=ar"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَرَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:95"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_hadith_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

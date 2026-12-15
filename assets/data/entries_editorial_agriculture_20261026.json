@@ -2021,23 +2021,58 @@
       "id": "editorial_agriculture_20261026_083",
       "arabic": "ضَرْعٌ",
       "meaning_ar": "عُضْوٌ فِي بَعْضِ الْحَيَوَانَاتِ يُنْتِجُ الْحَلِيبَ وَيُخْزِنُهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عُضْوُ إِفْرَازِ اللَّبَنِ عِنْدَ الْبَقَرِ وَنَحْوِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ضُرُوعٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ض ر ع». جَمْعُ التَّكْسِيرِ «ضُرُوعٌ»."
       ],
       "collocations": [
-        "صِحَّةُ الضَّرْعِ"
+        "صِحَّةُ الضَّرْعِ",
+        "ضَرْعُ الْبَقَرَةِ",
+        "اللَّبَنُ فِي الضَّرْعِ"
       ],
       "examples_ar": [
-        "فَحَصَ الْمُرَبِّي ضَرْعَ الْبَقَرَةِ."
+        "يَرْضَعُ الْعِجْلُ مِنْ ضَرْعِ أُمِّهِ.",
+        "فَحَصَ الْمُرَبِّي ضَرْعَ الْبَقَرَةِ."
       ],
-      "usage_note_ar": "تَتَطَلَّبُ سَلَامَتُهُ عِنَايَةً عِنْدَ الْحَلْبِ.",
+      "usage_note_ar": "«الْعِجْلُ» فَاعِلٌ، وَ«ضَرْعِ» مَجْرُورٌ بِـ«مِنْ»، وَ«أُمِّهِ» مُضَافٌ إِلَيْهِ. وَفِي «فَحَصَ الْمُرَبِّي ضَرْعَ الْبَقَرَةِ» «ضَرْعَ» مَفْعُولٌ بِهِ. وَ«الثَّدْيُ» مُقَابِلٌ عِنْدَ الْإِنْسَانِ، لَا بَدِيلٌ لِكُلِّ اسْتِعْمَالٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرع",
+        "https://ar.wikisource.org/wiki/لسان_العرب/حرف_الضاد"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَرْعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 209,
+        "pdf_page": 213,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_agriculture_20261026_084",
