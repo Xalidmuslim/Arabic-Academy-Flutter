@@ -1673,6 +1673,7 @@
       "arabic": "عَامَلَ",
       "meaning_ar": "تَصَرَّفَ مَعَ شَخْصٍ عَلَى وَجْهٍ مُعَيَّنٍ فِي الْقَوْلِ أَوِ الْفِعْلِ.",
       "additional_meanings_ar": [
+        "وَيُقَالُ فِي سِيَاقِ الْبَيْعِ وَالشِّرَاءِ وَمَا يُشْبِهُهُمَا.",
         "دَخَلَ مَعَ غَيْرِهِ فِي مُعَامَلَةٍ، كَبَيْعٍ أَوْ شِرَاءٍ."
       ],
       "grammar": [
@@ -1680,7 +1681,7 @@
       ],
       "synonyms": [
         "تَصَرَّفَ مَعَ: فِي مَعْنَى طَرِيقَةِ السُّلُوكِ.",
-        "تَعَامَلَ مَعَ: عِنْدَ الْحَدِيثِ عَنْ مُعَامَلَةٍ مُتَبَادَلَةٍ."
+        "تَعَامَلَ مَعَ: إِذَا كَانَ الْمَقْصُودُ مُعَامَلَةً مُتَبَادَلَةً."
       ],
       "antonyms": [],
       "collocations": [
@@ -1688,10 +1689,11 @@
         "مُعَامَلَةٌ حَسَنَةٌ"
       ],
       "examples_ar": [
+        "كَانَ الرَّسُولُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُعَامِلُ الْأَطْفَالَ بِرِفْقٍ.",
         "عَامَلَ الْمُعَلِّمُ تِلْمِيذَهُ بِرِفْقٍ.",
         "تُعَامِلُ الْبَائِعَةُ زَبَائِنَهَا مُعَامَلَةً حَسَنَةً."
       ],
-      "usage_note_ar": "«تِلْمِيذَهُ» وَ«زَبَائِنَهَا» كُلٌّ مِنْهُمَا مَفْعُولٌ بِهِ فِي مِثَالِهِ. «مُعَامَلَةً» مَفْعُولٌ مُطْلَقٌ مَنْصُوبٌ وَ«حَسَنَةً» نَعْتُهُ. الْفِعْلُ لَا يَدُلُّ بِوَحْدِهِ عَلَى الْإِحْسَانِ أَوِ الْإِسَاءَةِ؛ فَيُبَيِّنُ السِّيَاقُ نَوْعَ الْمُعَامَلَةِ.",
+      "usage_note_ar": "«الرَّسُولُ» اِسْمُ «كَانَ» وَجُمْلَةُ «يُعَامِلُ» خَبَرُهَا، وَ«الْأَطْفَالَ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْبَائِعَةِ «زَبَائِنَهَا» مَفْعُولٌ بِهِ، وَ«مُعَامَلَةً» مَفْعُولٌ مُطْلَقٌ، وَ«حَسَنَةً» نَعْتٌ لَهُ. وَفِي مِثَالِ الْمُعَلِّمِ «تِلْمِيذَهُ» مَفْعُولٌ بِهِ، وَ«بِرِفْقٍ» لِبَيَانِ كَيْفِيَّةِ الْمُعَامَلَةِ. وَيَخْتَلِفُ «عَامَلَ فُلَانًا» عَنْ «عَمِلَ مَعَ فُلَانٍ» الَّذِي يَدُلُّ عَلَى الِاشْتِرَاكِ فِي عَمَلٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1731,9 +1733,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 226,
+        "pdf_page": 231,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "عَامَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 226,
+        "pdf_page": 231,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u03_043",

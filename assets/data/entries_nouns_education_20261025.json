@@ -3131,29 +3131,64 @@
     {
       "id": "ind_noun_education_20261025_100",
       "arabic": "عَامِلٌ",
-      "meaning_ar": "شَيْءٌ أَوْ ظَرْفٌ يُسَاهِمُ فِي حُدُوثِ نَتِيجَةٍ أَوْ تَغَيُّرٍ.",
+      "meaning_ar": "شَيْءٌ أَوْ ظَرْفٌ يُسَاهِمُ فِي حُدُوثِ نَتِيجَةٍ أَوْ تَغَيُّرٍ.",
       "additional_meanings_ar": [
-        "شَخْصٌ يُؤَدِّي عَمَلًا يَدَوِيًّا أَوْ مِهْنِيًّا لِكَسْبِ الرِّزْقِ."
+        "شَخْصٌ يُؤَدِّي عَمَلًا يَدَوِيًّا أَوْ مِهْنِيًّا لِكَسْبِ الرِّزْقِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَوَامِلُ",
-        "اِسْمٌ؛ الْجَمْعُ عُمَّالٌ"
+        "اِسْمٌ عَلَى «فَاعِلٍ» مِنْ «ع م ل»، وَجَمْعُهُ فِي هَذَا الْمَعْنَى «عَوَامِلُ» عَلَى «فَوَاعِلَ». وَفِي مَعْنَى الشَّخْصِ يَرِدُ «عُمَّالٌ»."
       ],
       "collocations": [
-        "عَامِلٌ مُؤَثِّرٌ",
-        "عَامِلُ الْمَخْزَنِ"
+        "عَامِلٌ مُؤَثِّرٌ",
+        "عَامِلُ الْمَخْزَنِ",
+        "عَوَامِلُ الِاسْتِقْرَارِ"
       ],
       "examples_ar": [
-        "دَرَسَ الْبَاحِثُ الْعَوَامِلَ الْمُؤَثِّرَةَ.",
-        "رَتَّبَ الْعَامِلُ الصَّنَادِيقَ."
+        "مِنْ عَوَامِلِ الِاسْتِقْرَارِ فِي الْمُجْتَمَعِ إِقَامَةُ الْعَدْلِ.",
+        "دَرَسَ الْبَاحِثُ الْعَوَامِلَ الْمُؤَثِّرَةَ.",
+        "رَتَّبَ الْعَامِلُ الصَّنَادِيقَ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْشَّخْصِ الَّذِي يَعْمَلُ. يَرِدُ أَيْضًا لِلْعَامِلِ الْمُؤَثِّرِ فِي نَتِيجَةٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«مِنْ عَوَامِلِ الِاسْتِقْرَارِ» خَبَرٌ مُقَدَّمٌ وَ«إِقَامَةُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ. وَفِي مِثَالِ الْبَاحِثِ «الْعَوَامِلَ» مَفْعُولٌ بِهِ وَ«الْمُؤَثِّرَةَ» نَعْتُهُ. وَفِي مِثَالِ الصَّنَادِيقِ «الْعَامِلُ» فَاعِلٌ بِمَعْنَى الشَّخْصِ، وَ«الصَّنَادِيقَ» مَفْعُولٌ بِهِ. وَلَا يَلْزَمُ أَنْ يَكُونَ الْعَامِلُ السَّبَبَ الْوَحِيدَ.",
+      "synonyms": [
+        "مُؤَثِّرٌ: فِيمَا يُسَاهِمُ فِي النَّتِيجَةِ.",
+        "مُسَبِّبٌ: حِينَ يُرَادُ مَا يُحْدِثُ النَّتِيجَةَ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 226,
+        "pdf_page": 231,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "عَامِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_sense_number": 2
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 226,
+        "pdf_page": 231,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_101",
