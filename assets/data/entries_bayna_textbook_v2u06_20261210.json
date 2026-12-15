@@ -1286,24 +1286,28 @@
       "arabic": "عُودٌ",
       "meaning_ar": "قِطْعَةٌ مِنَ الْخَشَبِ يُمْكِنُ أَنْ تُسْتَعْمَلَ عَصًا أَوْ مَقْبَضًا.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ع و د». مِنْ جُمُوعِ التَّكْسِيرِ «أَعْوَادٌ» وَ«عِيدَانٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ع و د». وَفِي الْمَطْبُوعِ «عِيدَانٌ» وَ«أَعْوَادٌ» جَمْعًا."
       ],
       "synonyms": [
-        "عَصًا: فِيمَا يُتَّخَذُ مِنَ الْخَشَبِ لِلِاسْتِنَادِ أَوِ الْإِمْسَاكِ بِهِ.",
-        "خَشَبَةٌ: فِي سِيَاقِ قِطْعَةٍ مِنَ الْخَشَبِ."
+        "خَشَبَةٌ"
       ],
       "antonyms": [],
       "collocations": [
         "عُودٌ خَشَبِيٌّ",
         "عِيدَانُ الْخَشَبِ",
-        "عُودُ الْبَخُورِ"
+        "عُودُ الْبَخُورِ",
+        "عُودٌ مِنَ الْخَشَبِ",
+        "عِيدَانٌ صَغِيرَةٌ"
       ],
       "examples_ar": [
+        "حَرَقْنَا الْعِيدَانَ لَيْلًا، خَوْفًا مِنَ الْحَيَوَانَاتِ.",
+        "هَلْ تَسْتَطِيعُ كَسْرَ هَذَا الْعُودِ؟",
         "قَطَعَ النَّجَّارُ عُودًا خَشَبِيًّا طَوِيلًا.",
         "جَمَعَ الطِّفْلُ أَعْوَادًا صَغِيرَةً مِنَ الْأَرْضِ."
       ],
-      "usage_note_ar": "الْعُودُ فِي الدَّرْسِ قِطْعَةُ خَشَبٍ جُعِلَتْ مَقْبَضًا لِأَدَاةٍ. وَمَعْنَى آلَةِ الْعَزْفِ أَوِ الطِّيبِ يُعْرَفُ مِنَ السِّيَاقِ.",
+      "usage_note_ar": "«الْعِيدَانَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَ«لَيْلًا» ظَرْفٌ. وَفِي السُّؤَالِ «كَسْرَ» مَفْعُولٌ بِهِ لِـ«تَسْتَطِيعُ». وَ«عُودٌ» بِضَمِّ الْعَيْنِ لِلْخَشَبِ، وَ«عَوْدٌ» بِفَتْحِهَا لِلرُّجُوعِ.",
       "additional_meanings_ar": [
+        "قِطْعَةٌ مِنَ الْخَشَبِ.",
         "آلَةٌ مُوسِيقِيَّةٌ وَتَرِيَّةٌ يُعْزَفُ عَلَيْهَا.",
         "خَشَبٌ طَيِّبُ الرَّائِحَةِ يُتَبَخَّرُ بِهِ."
       ],
@@ -1344,7 +1348,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u06_045",

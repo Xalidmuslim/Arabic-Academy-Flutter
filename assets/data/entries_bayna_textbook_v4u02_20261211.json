@@ -1851,11 +1851,10 @@
       "arabic": "عَوَامِلُ",
       "meaning_ar": "أَسْبَابٌ أَوْ مُؤَثِّرَاتٌ تُسْهِمُ فِي حُدُوثِ شَيْءٍ أَوْ فِي تَغْيِيرِهِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ لِـ«عَامِلٍ» مِنْ «ع م ل» عَلَى «فَوَاعِلَ»، مِنْ صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ فَلَا يُنَوَّنُ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِلَ» مِنْ «ع م ل». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "أَسْبَابٌ: عِنْدَ الدَّلَالَةِ عَلَى مَا يُسْهِمُ فِي الْحُدُوثِ.",
-        "مُؤَثِّرَاتٌ: عِنْدَ الدَّلَالَةِ عَلَى مَا يُحْدِثُ أَثَرًا."
+        "أَسْبَابٌ: فِي سِيَاقِ الْعَوَامِلِ الْمُؤَثِّرَةِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -1863,11 +1862,14 @@
         "عَوَامِلُ التَّغْيِيرِ"
       ],
       "examples_ar": [
+        "لِهَذِهِ النَّتِيجَةِ عَوَامِلُ عَدِيدَةٌ.",
         "تَكَامَلَتْ عَوَامِلُ النَّجَاحِ فِي الْمَشْرُوعِ.",
         "بَحَثْنَا فِي عَوَامِلِ التَّغْيِيرِ."
       ],
-      "usage_note_ar": "«عَوَامِلُ» فَاعِلٌ مَرْفُوعٌ، وَ«عَوَامِلِ» مَجْرُورٌ بِـ«فِي» بِالْكَسْرَةِ لِأَنَّهُ مُضَافٌ. وَهَذَا الْمَعْنَى غَيْرُ «عَامِلٍ» بِمَعْنَى الشَّخْصِ الَّذِي يَعْمَلُ، فَمِنْ جُمُوعِهِ «عُمَّالٌ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عَوَامِلُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«عَدِيدَةٌ» نَعْتٌ. وَ«عَوَامِلُ» فِي هَذَا الْمَعْنَى لِلْأَسْبَابِ، وَ«عُمَّالٌ» جَمْعُ «عَامِلٍ» فِي مَعْنَى صَاحِبِ الْمِهْنَةِ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «عَامِلٌ»؛ أُمُورٌ تُسَاهِمُ فِي نَتِيجَةٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1907,9 +1909,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَوَامِلُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَامِلٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u02_047",

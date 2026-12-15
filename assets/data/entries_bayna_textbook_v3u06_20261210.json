@@ -922,24 +922,30 @@
       "arabic": "عَوْدَةٌ",
       "meaning_ar": "رُجُوعٌ إِلَى مَكَانٍ أَوْ حَالٍ سَابِقَةٍ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ع و د». يُقَالُ «عَادَ يَعُودُ عَوْدَةً». وَالْجَمْعُ «عَوْدَاتٌ» لِلْمَرَّاتِ الْمَعْدُودَةِ."
+        "مَصْدَرٌ عَلَى «فَعْلَةٍ» مِنْ «عَادَ يَعُودُ»، وَجَذْرُهُ «ع و د». وَجَاءَ مَقْرُونًا بِـ«عَوْدٍ» فِي الْمَطْبُوعِ."
       ],
       "examples_ar": [
+        "قَرَّرْتُ الْعَوْدَةَ فِي الْمَسَاءِ.",
         "انْتَظَرْنَا عَوْدَةَ الْمُسَافِرِ إِلَى بَيْتِهِ."
       ],
-      "usage_note_ar": "«نَا» فَاعِلٌ، وَ«عَوْدَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«مِنْ» تُبَيِّنُ مَوْضِعَ الِانْطِلَاقِ، وَ«إِلَى» تُبَيِّنُ الْوِجْهَةَ.",
+      "usage_note_ar": "«الْعَوْدَةَ» مَفْعُولٌ بِهِ لِـ«قَرَّرْتُ»، وَ«فِي الْمَسَاءِ» ظَرْفٌ. وَقَدْ يُرَادُ الرُّجُوعُ إِلَى الْمَكَانِ أَوِ اسْتِئْنَافُ عَمَلٍ.",
       "collocations": [
-        "الْعَوْدَةُ إِلَى الْوَطَنِ"
+        "الْعَوْدَةُ إِلَى الْوَطَنِ",
+        "الْعَوْدَةُ فِي الْمَسَاءِ"
       ],
       "synonyms": [
-        "رُجُوعٌ"
+        "رُجُوعٌ",
+        "عَوْدٌ"
       ],
       "antonyms": [
-        "ذَهَابٌ: فِي مُقَابَلَةِ الرُّجُوعِ فِي السَّفَرِ."
+        "ذَهَابٌ: فِي مُقَابَلَةِ الرُّجُوعِ الْمَكَانِيِّ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "رُجُوعٌ إِلَى مَكَانٍ أَوْ فِعْلٍ بَعْدَ مُفَارَقَتِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -978,7 +984,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَوْدٌ وَعَوْدَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u06_039",

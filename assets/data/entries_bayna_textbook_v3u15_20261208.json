@@ -1634,28 +1634,27 @@
       "arabic": "عَوَاطِفُ",
       "meaning_ar": "مَشَاعِرُ وَمُيُولٌ نَفْسِيَّةٌ نَحْوَ أَشْخَاصٍ أَوْ أَشْيَاءَ، كَالْحُبِّ وَالنُّفُورِ.",
       "additional_meanings_ar": [
+        "جَمْعُ «عَاطِفَةٌ»؛ مَشَاعِرُ تُؤَثِّرُ فِي النَّفْسِ.",
         "مَشَاعِرُ رِقَّةٍ وَحُنُوٍّ فِي مِثْلِ «عَوَاطِفُ الْأَبِ»."
       ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ لِـ«عَاطِفَةٍ» مِنْ «ع ط ف». وَزْنُهُ «فَوَاعِلُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ.",
-        "يُمْنَعُ مِنَ الصَّرْفِ: «تَأَثَّرَ بِعَوَاطِفَ مُخْتَلِفَةٍ»، وَيُجَرُّ بِالْكَسْرَةِ مَعَ «أَلْ» أَوِ الْإِضَافَةِ. يَأْتِي وَصْفُهُ مُفْرَدًا مُؤَنَّثًا فِي نَحْوِ «عَوَاطِفُ صَادِقَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِلَ» مِنْ «ع ط ف». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "مَشَاعِرُ: قَرِيبٌ فِي الِاسْتِعْمَالِ الْعَامِّ وَلَيْسَ مُسَاوِيًا لَهُ حِينَ يُرَادُ مَيْلٌ نَفْسِيٌّ مُسْتَقِرٌّ.",
-        "مَشَاعِرُ الْحُنُوِّ: فِي سِيَاقِ الرِّقَّةِ وَالْعَطْفِ."
+        "مَشَاعِرُ"
       ],
-      "antonyms": [
-        "قَسْوَةُ الْقَلْبِ: تُقَابِلُ الْحُنُوَّ فِي سِيَاقٍ خَاصٍّ، لَا جَمِيعَ الْعَوَاطِفِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "عَوَاطِفُ دَافِئَةٌ",
-        "أَثَارَ الْعَوَاطِفَ"
+        "أَثَارَ الْعَوَاطِفَ",
+        "عَوَاطِفُ الْإِنْسَانِ"
       ],
       "examples_ar": [
+        "احْتَرَمَ عَوَاطِفَ صَدِيقِهِ.",
         "أَثَارَ الْخَبَرُ عَوَاطِفَ مُتَبَايِنَةً.",
         "تَحَدَّثَ بِصَرَاحَةٍ عَنْ عَوَاطِفِهِ تُجَاهَ أُسْرَتِهِ."
       ],
-      "usage_note_ar": "يَذْكُرُ الدَّرْسُ «الْعَوَاطِفَ السَّامِيَةَ» وَ«الْعَوَاطِفَ الدَّافِئَةَ». هَذَانِ وَصْفَانِ لِنَوْعٍ مِنَ الْعَوَاطِفِ، وَلَا يَدُلُّ الْجَمْعُ وَحْدَهُ دَائِمًا عَلَى مَشَاعِرَ طَيِّبَةٍ.",
+      "usage_note_ar": "«عَوَاطِفَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَالْعَوَاطِفُ مَشَاعِرُ مُتَنَوِّعَةٌ، وَلَا تَنْحَصِرُ فِي عَاطِفَةِ الْمَحَبَّةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1693,7 +1692,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عطف",
         "https://www.arabdict.com/ar/عربي-عربي/العاطفة"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَوَاطِفُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَاطِفَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 240,
+        "pdf_page": 245,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u15_028",
