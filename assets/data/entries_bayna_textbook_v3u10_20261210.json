@@ -1512,21 +1512,28 @@
       "arabic": "شَاةٌ",
       "meaning_ar": "وَاحِدَةٌ مِنَ الضَّأْنِ أَوِ الْمَعْزِ.",
       "grammar": [
-        "اِسْمُ وَحْدَةٍ مُؤَنَّثٌ لَفْظًا مِنْ «ش و ه». أَصْلُهُ «شَاهَةٌ» عَلَى «فَعَلَةٍ» قَبْلَ الْإِعْلَالِ وَالْحَذْفِ. وَمِنْ جُمُوعِهِ «شِيَاهٌ»، وَ«شَاءٌ» اسْمُ جِنْسٍ جَمْعِيٌّ."
+        "اِسْمٌ مُؤَنَّثُ اللَّفْظِ، وَجَذْرُهُ «ش و ه»، وَأَصْلُهُ «شَاهَةٌ» عَلَى مَا فِي «الْمِصْبَاحِ الْمُنِيرِ». مُثَنَّاهُ «شَاتَانِ» وَ«شَاتَيْنِ»، وَمِنْ جُمُوعِهِ «شَاءٌ» وَ«شِيَاهٌ». وَتَصْغِيرُهُ «شُوَيْهَةٌ»."
       ],
       "examples_ar": [
+        "رَعَتِ الشَّاةُ فِي الْحَقْلِ.",
         "رَأَى الطِّفْلُ شَاةً فِي الْمَرْعَى."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«شَاةً» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَالتَّاءُ فِي «شَاةٍ» لَا تَدُلُّ وَحْدَهَا عَلَى أَنَّ الْحَيَوَانَ أُنْثَى، وَالْغَنَمُ اسْمٌ لِلْجَمَاعَةِ لَا لِلْوَاحِدَةِ.",
+      "usage_note_ar": "الْمَعْنَى الْمَطْبُوعُ هُنَا «أُنْثَى الْخَرُوفِ»، وَلَكِنَّ «شَاةً» عِنْدَ الْإِطْلَاقِ تُقَالُ لِلذَّكَرِ وَالْأُنْثَى مِنَ الْغَنَمِ، بِخِلَافِ «نَعْجَةٍ». فِي «رَعَتِ الشَّاةُ» «الشَّاةُ» فَاعِلٌ، وَفِي «رَأَى الطِّفْلُ شَاةً» «شَاةً» مَفْعُولٌ بِهِ. وَ«كَبْشٌ» يُقَابِلُ «نَعْجَةً» فِي تَعْيِينِ الْجِنْسِ، وَلَا يُضَادُّ «شَاةً» فِي الْمَعْنَى الْأَعَمِّ.",
       "collocations": [
         "شَاةٌ مِنَ الضَّأْنِ",
-        "قَطِيعٌ مِنَ الشِّيَاهِ"
+        "قَطِيعٌ مِنَ الشِّيَاهِ",
+        "شَاةٌ مِنَ الْغَنَمِ"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَعْجَةٌ: فِي مَعْنَى أُنْثَى الضَّأْنِ فَقَطْ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "النَّعْجَةُ؛ أُنْثَى الضَّأْنِ، وَهُوَ الْمَعْنَى الْمَقْصُودُ فِي هَذِهِ الصَّفْحَةِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1563,10 +1570,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّاةُ",
-        "https://www.islamweb.net/ar/library/content/122/4487/شوه"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّاةُ",
+        "https://www.islamweb.net/ar/library/content/122/4487/شوه",
+        "https://download.almohsinlibrary.com/ARAB/ARAB161.pdf#page=132",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/آذان+الشاة"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 186,
+        "pdf_page": 190,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 186,
+        "pdf_page": 190,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_035",
