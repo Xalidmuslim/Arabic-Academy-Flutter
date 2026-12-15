@@ -764,25 +764,32 @@
       "arabic": "شُغْلٌ",
       "meaning_ar": "أَمْرٌ أَوْ عَمَلٌ يَسْتَغْرِقُ وَقْتَ الْإِنْسَانِ أَوْ يَصْرِفُهُ عَنْ غَيْرِهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ش غ ل». وَيُجْمَعُ عَلَى «أَشْغَالٍ» إِذَا أُرِيدَتِ الْأَعْمَالُ الْمُخْتَلِفَةُ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» بِضَمِّ الشِّينِ وَسُكُونِ الْغَيْنِ، وَجَمْعُهُ «أَشْغَالٌ»."
       ],
       "examples_ar": [
+        "تَأَخَّرَ الْمُوَظَّفُ عَنِ الشُّغْلِ سَاعَةً كَامِلَةً.",
+        "لَدَيَّ كَثِيرٌ مِنَ الْأَشْغَالِ.",
         "عِنْدِي شُغْلٌ كَثِيرٌ هَذَا الصَّبَاحَ."
       ],
-      "usage_note_ar": "«عِنْدِي» خَبَرٌ مُقَدَّمٌ وَ«شُغْلٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَالشُّغْلُ قَدْ يَدُلُّ عَلَى الْعَمَلِ نَفْسِهِ، أَمَّا الِانْشِغَالُ فَيَدُلُّ عَلَى حَالِ الْمَشْغُولِ.",
+      "usage_note_ar": "فِي الْأَوَّلِ «سَاعَةً» ظَرْفُ زَمَانٍ، وَ«كَامِلَةً» نَعْتٌ مَنْصُوبٌ. وَفِي الثَّانِي «كَثِيرٌ» مُبْتَدَأٌ مُؤَخَّرٌ. «الشُّغْلُ» عَمَلٌ فِي هَذَا الْعُنْوَانِ، أَمَّا «الشَّغْلُ» بِفَتْحِ الشِّينِ فَلَهُ عُنْوَانُ الْمَصْدَرِ فِي الْمَطْبُوعِ.",
       "collocations": [
         "شُغْلٌ شَاقٌّ",
-        "الْفَرَاغُ قَبْلَ الشُّغْلِ"
+        "الْفَرَاغُ قَبْلَ الشُّغْلِ",
+        "أَشْغَالٌ كَثِيرَةٌ"
       ],
       "synonyms": [
-        "عَمَلٌ: فِيمَا يُؤَدِّيهِ الْإِنْسَانُ."
+        "عَمَلٌ: فِي مَعْنَى الْمُهِمَّةِ."
       ],
       "antonyms": [
-        "فَرَاغٌ: فِي وَصْفِ الْوَقْتِ وَعَدَمِ الِانْشِغَالِ."
+        "فَرَاغٌ: حِينَ يُقَابَلُ الِانْشِغَالُ بِخُلُوِّ الْوَقْتِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَمَلٌ أَوْ أَمْرٌ يَصْرِفُ إِلَيْهِ الْمَرْءُ وَقْتَهُ وَجُهْدَهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -821,7 +828,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شغل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 192,
+        "pdf_page": 196,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شُغْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 192,
+        "pdf_page": 196,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u04_029",

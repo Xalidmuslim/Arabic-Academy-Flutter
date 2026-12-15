@@ -4131,18 +4131,35 @@
       "arabic": "شَغَّلَ",
       "meaning_ar": "جَعَلَ الْجِهَازَ أَوِ الْآلَةَ تَبْدَأُ الْعَمَلَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُشَغِّلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ»: «شَغَّلَ، يُشَغِّلُ، تَشْغِيلًا، شَغِّلْ». يَتَعَدَّى بِنَفْسِهِ، وَاسْمُ الْفَاعِلِ «مُشَغِّلٌ» وَاسْمُ الْمَفْعُولِ «مُشَغَّلٌ»."
       ],
       "collocations": [
-        "شَغَّلَ الْجِهَازَ"
+        "شَغَّلَ الْجِهَازَ",
+        "شَغَّلَ الْمُحَرِّكَ",
+        "تَشْغِيلُ الطُّلَّابِ"
       ],
       "examples_ar": [
-        "شَغَّلْتُ الْحَاسُوبَ."
+        "شَغَّلْتُ السَّيَّارَةَ، وَشَغَّلْتُ الْأَجْهِزَةَ.",
+        "شَغَّلَتِ الشَّرِكَةُ أَرْبَعِينَ مُهَنْدِسًا.",
+        "شَغَّلَ الْمُدِيرُ الْعُمَّالَ سَاعَاتٍ إِضَافِيَّةً بِأَجْرٍ.",
+        "هُنَاكَ بَرْنَامَجٌ لِتَشْغِيلِ الطُّلَّابِ فِي أَثْنَاءِ الْعُطْلَةِ.",
+        "شَغَّلْتُ الْحَاسُوبَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "أَدَارَ: لِلْآلَةِ.",
+        "وَظَّفَ: فِي سِيَاقِ التَّوْظِيفِ.",
+        "كَلَّفَ بِالْعَمَلِ: فِي سِيَاقِ إِسْنَادِ مُهِمَّةٍ."
+      ],
+      "antonyms": [
+        "أَوْقَفَ: لِلْآلَةِ.",
+        "أَطْفَأَ: لِجِهَازٍ يُطْفَأُ."
+      ],
+      "additional_meanings_ar": [
+        "أَدَارَ الْآلَةَ أَوْ جَعَلَ جِهَازًا يَعْمَلُ.",
+        "وَظَّفَ شَخْصًا أَوْ وَجَدَ لَهُ عَمَلًا.",
+        "كَلَّفَ شَخْصًا بِالْعَمَلِ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ تَاءُ الْمُتَكَلِّمِ فَاعِلٌ، وَ«السَّيَّارَةَ» وَ«الْأَجْهِزَةَ» مَفْعُولَانِ فِي جُمْلَتَيْنِ. وَفِي الثَّانِي «أَرْبَعِينَ» مَفْعُولٌ بِهِ، وَ«مُهَنْدِسًا» تَمْيِيزٌ. وَفِي الثَّالِثِ «سَاعَاتٍ» ظَرْفُ زَمَانٍ مَنْصُوبٌ بِالْكَسْرَةِ نِيَابَةً عَنِ الْفَتْحَةِ، وَ«إِضَافِيَّةً» نَعْتٌ. وَفِي الرَّابِعِ «بَرْنَامَجٌ» مُبْتَدَأٌ مُؤَخَّرٌ. يُفَرَّقُ بَيْنَ «شَغَّلَ الْعَامِلَ» وَ«شَغَلَ الْعَامِلُ الْوَظِيفَةَ».",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -4166,7 +4183,39 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شغل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 192,
+        "pdf_page": 196,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَغَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 192,
+        "pdf_page": 196,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u16_036",
