@@ -1755,29 +1755,33 @@
       "arabic": "شَحِيحٌ",
       "meaning_ar": "شَدِيدُ الْبُخْلِ، حَرِيصٌ عَلَى مَا يَمْلِكُ فَلَا يَجُودُ بِهِ.",
       "grammar": [
-        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ش ح ح»، وَهِيَ مِنْ «شَحَّ». مُؤَنَّثُهَا «شَحِيحَةٌ»، وَمِنْ جُمُوعِهَا «أَشِحَّةٌ» وَ«شِحَاحٌ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ش ح ح»، مُؤَنَّثُهَا «شَحِيحَةٌ»، وَمُثَنَّاهَا لِلْمُذَكَّرِ «شَحِيحَانِ» وَ«شَحِيحَيْنِ». جَمْعَاهَا الْمَطْبُوعَانِ «أَشِحَّةٌ» وَ«أَشِحَّاءُ»، وَ«شِحَاحٌ» ثَابِتَةٌ فِي «الْوَسِيطِ»."
       ],
       "examples_ar": [
+        "يَنْبَغِي أَنْ يَكُونَ الْغَنِيُّ كَرِيمًا لَا شَحِيحًا.",
+        "أَشِحَّةً عَلَيْكُمْ فَإِذَا جَاءَ الْخَوْفُ رَأَيْتَهُمْ يَنْظُرُونَ إِلَيْكَ",
         "كَانَ الرَّجُلُ شَحِيحًا بِمَالِهِ."
       ],
-      "usage_note_ar": "«الرَّجُلُ» اسْمُ «كَانَ»، وَ«شَحِيحًا» خَبَرُهَا، وَالْبَاءُ لِمَا بَخِلَ بِهِ. وَ«رَجُلٌ شَحِيحٌ» يُوصَفُ بِالْبُخْلِ، وَ«مَاءٌ شَحِيحٌ» يُوصَفُ بِالْقِلَّةِ.",
+      "usage_note_ar": "فِي الْأَوَّلِ «الْغَنِيُّ» اسْمُ «يَكُونَ»، وَ«كَرِيمًا» خَبَرُهُ، وَ«لَا» عَاطِفَةٌ، وَ«شَحِيحًا» مَعْطُوفٌ مَنْصُوبٌ. وَفِي الشَّاهِدِ «أَشِحَّةً» حَالٌ فِي أَحَدِ أَوْجُهِ الْإِعْرَابِ الَّتِي ذَكَرَهَا الطَّبَرِيُّ، وَ«يَنْظُرُونَ» فِي سِيَاقِ رُؤْيَةٍ بَصَرِيَّةٍ. وَفِي «كَانَ الرَّجُلُ شَحِيحًا بِمَالِهِ» «شَحِيحًا» خَبَرٌ مَنْصُوبٌ. وَشُحُّ الْمَاءِ قِلَّةٌ، وَلَيْسَ فِيهِ وَصْفٌ بِالْبُخْلِ الْبَشَرِيِّ.",
       "collocations": [
         "شَحِيحٌ بِمَالِهِ",
         "مَاءٌ شَحِيحٌ"
       ],
       "synonyms": [
         "بَخِيلٌ: فِي وَصْفِ الشَّخْصِ.",
-        "قَلِيلٌ: فِي وَصْفِ الْمَوَارِدِ."
+        "قَلِيلٌ وَنَادِرٌ: فِي سِيَاقِ الْمَاءِ."
       ],
       "antonyms": [
-        "كَرِيمٌ: فِي وَصْفِ الشَّخْصِ.",
-        "وَفِيرٌ: فِي وَصْفِ الْمَوَارِدِ."
+        "كَرِيمٌ وَجَوَادٌ: مُقَابِلَا الْبَخِيلِ فِي الْمَطْبُوعِ.",
+        "وَفِيرٌ: فِي مُقَابَلَةِ قِلَّةِ الْمَاءِ."
       ],
       "additional_meanings_ar": [
         "قَلِيلٌ إِذَا وُصِفَ بِهِ الْمَاءُ أَوْ نَحْوُهُ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1814,9 +1818,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شحح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شحح",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura33-aya19.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "شَحِيحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "33:19"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_035",
