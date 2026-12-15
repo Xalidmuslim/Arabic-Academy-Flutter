@@ -6124,18 +6124,26 @@
       "id": "l1u2_012",
       "arabic": "عَمٌّ",
       "meaning_ar": "أَخُو الْأَبِ.",
-      "synonyms": [],
+      "synonyms": [
+        "أَخُو الْأَبِ"
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْمَامٌ"
+        "اِسْمٌ مُذَكَّرٌ مُضَعَّفٌ عَلَى «فَعْلٍ» مِنْ «ع م م»، وَالْجَمْعُ «أَعْمَامٌ» وَالْمُؤَنَّثُ «عَمَّةٌ»."
       ],
       "collocations": [
-        "عَمِّي الْكَبِيرُ"
+        "عَمِّي الْكَبِيرُ",
+        "عَمُّ الْوَلَدِ",
+        "بَيْتُ الْعَمِّ"
       ],
       "examples_ar": [
-        "عَمِّي يَسْكُنُ فِي مَدِينَةٍ أُخْرَى."
+        "أَبُو طَالِبٍ عَمُّ الرَّسُولِ ﷺ.",
+        "لِي عَمٌّ وَعَمَّةٌ.",
+        "رَبَّاهُ عَمُّهُ بَعْدَ وَفَاةِ وَالِدِهِ.",
+        "لَيْسَ عَلَى الْأَعْمَى حَرَجٌ وَلَا عَلَى الْأَعْرَجِ حَرَجٌ وَلَا عَلَى الْمَرِيضِ حَرَجٌ وَلَا عَلَى أَنْفُسِكُمْ أَنْ تَأْكُلُوا مِنْ بُيُوتِكُمْ أَوْ بُيُوتِ آبَائِكُمْ أَوْ بُيُوتِ أُمَّهَاتِكُمْ أَوْ بُيُوتِ إِخْوَانِكُمْ أَوْ بُيُوتِ أَخَوَاتِكُمْ أَوْ بُيُوتِ أَعْمَامِكُمْ أَوْ بُيُوتِ عَمَّاتِكُمْ",
+        "عَمِّي يَسْكُنُ فِي مَدِينَةٍ أُخْرَى."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ الْخَالِ الَّذِي هُوَ أَخُو الْأُمِّ.",
+      "usage_note_ar": "«أَبُو طَالِبٍ» مُبْتَدَأٌ وَ«عَمُّ» خَبَرٌ. وَفِي «رَبَّاهُ عَمُّهُ» الْهَاءُ الْمُلْحَقَةُ بِالْفِعْلِ مَفْعُولٌ بِهِ وَ«عَمُّ» فَاعِلٌ. وَ«أَعْمَامِكُمْ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ. وَالْعَمُّ أَخُو الْأَبِ وَالْخَالُ أَخُو الْأُمِّ، وَلَيْسَا ضِدَّيْنِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -6166,8 +6174,41 @@
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=53"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=53",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمم",
+        "https://quran.com/24/61"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:61"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u2_013",
@@ -11856,26 +11897,31 @@
     {
       "id": "l1u4_006",
       "arabic": "عَمَلٌ",
-      "meaning_ar": "نَشَاطٌ يَقُومُ بِهِ الْإِنْسَانُ لِيُحَقِّقَ هَدَفًا أَوْ يَكْسِبَ رِزْقًا.",
+      "meaning_ar": "نَشَاطٌ يَقُومُ بِهِ الْإِنْسَانُ لِيُحَقِّقَ هَدَفًا أَوْ يَكْسِبَ رِزْقًا.",
       "grammar": [
-        "مَصْدَرُ «عَمِلَ يَعْمَلُ» عَلَى وَزْنِ «فَعَلٍ»، مِنَ الْجَذْرِ «ع م ل». وَيُجْمَعُ عَلَى «أَعْمَالٍ» عِنْدَ إِرَادَةِ أَفْعَالٍ أَوْ مَهَامَّ مُتَعَدِّدَةٍ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ع م ل»، وَجَمْعُهُ «أَعْمَالٌ». وَيَرِدُ مَصْدَرًا لِـ«عَمِلَ»."
       ],
       "collocations": [
-        "وَقْتُ الْعَمَلِ"
+        "وَقْتُ الْعَمَلِ",
+        "عَمَلٌ صَعْبٌ",
+        "بَحَثَ عَنْ عَمَلٍ"
       ],
       "examples_ar": [
+        "مَا عَمَلُكَ؟",
+        "قَامَ بِعَمَلٍ صَعْبٍ.",
         "أُحِبُّ عَمَلِي فِي الْمَدْرَسَةِ.",
         "أَتْمَمْتُ الْعَمَلَ قَبْلَ غُرُوبِ الشَّمْسِ."
       ],
       "synonyms": [
-        "مِهْنَةٌ: إِذَا أُرِيدَ بِالْعَمَلِ مَا يُمَارِسُهُ الشَّخْصُ بِانْتِظَامٍ لِكَسْبِ رِزْقِهِ.",
-        "فِعْلٌ: فِي مَعْنَى مَا يَقُومُ بِهِ الْإِنْسَانُ."
+        "مِهْنَةٌ: فِي الْوَظِيفَةِ.",
+        "شُغْلٌ: فِي مَعْنَى مَا يَقُومُ بِهِ الْمَرْءُ."
       ],
       "antonyms": [
-        "بَطَالَةٌ: فِي سِيَاقِ وُجُودِ وَظِيفَةٍ أَوْ عَدَمِهَا، لَا فِي كُلِّ مَعَانِي الْعَمَلِ."
+        "بَطَالَةٌ: فِي سِيَاقِ غِيَابِ الْوَظِيفَةِ."
       ],
-      "usage_note_ar": "«أُحِبُّ عَمَلِي» فِيهِ «عَمَلٌ» اسْمٌ، أَمَّا فِي «عَمِلَ خَالِدٌ» فَـ«عَمِلَ» فِعْلٌ مَاضٍ. تَخْتَلِفُ حَرَكَةُ الْمِيمِ فِيهِمَا.",
+      "usage_note_ar": "«مَا» اسْمُ اسْتِفْهَامٍ، وَ«عَمَلُكَ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي «قَامَ بِعَمَلٍ صَعْبٍ» الْبَاءُ تَجُرُّ «عَمَلٍ» وَ«صَعْبٍ» نَعْتٌ. وَالسِّيَاقُ يُفَرِّقُ بَيْنَ الْمِهْنَةِ وَالْمَهَمَّةِ الْوَاحِدَةِ.",
       "additional_meanings_ar": [
+        "مِهْنَةٌ أَوْ شُغْلٌ يَقُومُ بِهِ الْمَرْءُ.",
         "مِهْنَةٌ أَوْ وَظِيفَةٌ يُوَاظِبُ عَلَيْهَا الْإِنْسَانُ."
       ],
       "book_reference": {
@@ -11918,7 +11964,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=212",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u4_007",
@@ -12336,26 +12411,35 @@
     {
       "id": "l1u4_015",
       "arabic": "عَمِلَ",
-      "meaning_ar": "قَامَ بِمَهَمَّةٍ أَوْ مَارَسَ مِهْنَةً.",
+      "meaning_ar": "قَامَ بِمَهَمَّةٍ أَوْ مَارَسَ مِهْنَةً.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، جَذْرُهُ «ع م ل»، وَوَزْنُ الْمَاضِي «فَعِلَ». الْمُضَارِعُ «يَعْمَلُ»، وَالْمَصْدَرُ «عَمَلٌ»، وَالْأَمْرُ «اِعْمَلْ». اِسْمُ الْفَاعِلِ «عَامِلٌ»، وَاسْمُ الْمَفْعُولِ «مَعْمُولٌ».",
-        "يُسْتَعْمَلُ دُونَ مَفْعُولٍ فِي مِثْلِ «عَمِلَ فِي الْمُسْتَشْفَى»، وَيَتَعَدَّى إِلَى مَفْعُولٍ بِهِ فِي مِثْلِ «عَمِلَ خَيْرًا»."
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ع م ل» عَلَى «فَعِلَ يَفْعَلُ». الْمُضَارِعُ «يَعْمَلُ»، وَالْمَصْدَرُ «عَمَلٌ»، وَالْأَمْرُ «اِعْمَلْ»، وَاسْمُ الْفَاعِلِ «عَامِلٌ»، وَاسْمُ الْمَفْعُولِ «مَعْمُولٌ». يَرِدُ مُتَعَدِّيًا أَوْ لَازِمًا بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
-        "عَمِلَ فِي شَرِكَةٍ"
+        "عَمِلَ فِي شَرِكَةٍ",
+        "عَمِلَ فِي الْمُسْتَشْفَى",
+        "عَمِلَ خَيْرًا"
       ],
       "examples_ar": [
+        "كَمْ سَاعَةً تَعْمَلُ فِي الْيَوْمِ؟",
+        "مَاذَا تَعْمَلُ الْآنَ؟",
+        "تَعْمَلُ الْأُمُّ مِنْ أَجْلِ أَوْلَادِهَا.",
+        "لِمِثْلِ هَذَا فَلْيَعْمَلِ الْعَامِلُونَ",
         "أَعْمَلُ فِي الْمُسْتَشْفَى.",
         "يَعْمَلُ أَخِي لَيْلًا.",
         "عَمِلَتْ مَرْيَمُ خَيْرًا."
       ],
       "synonyms": [
-        "قَامَ بِـ: عِنْدَ ذِكْرِ الْمَهَمَّةِ.",
-        "زَاوَلَ: عِنْدَ ذِكْرِ الْمِهْنَةِ."
+        "قَامَ بِـ",
+        "أَدَّى: فِي سِيَاقِ الْمَهَمَّةِ."
       ],
-      "antonyms": [],
-      "usage_note_ar": "فِي «عَمِلَ فِي الْمُسْتَشْفَى» يُذْكَرُ مَكَانُ الْعَمَلِ، وَفِي «عَمِلَ خَيْرًا» يُذْكَرُ مَا فَعَلَهُ. «عَمِلَ بِالنَّصِيحَةِ» يَعْنِي أَخَذَ بِهَا.",
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "تَوَقَّفَ عَنِ الْعَمَلِ: فِي مُقَابَلَةِ الِاسْتِمْرَارِ."
+      ],
+      "usage_note_ar": "«سَاعَةً» تَمْيِيزٌ لِـ«كَمْ»، وَ«فِي الْيَوْمِ» يُعَيِّنُ الْمُدَّةَ. وَ«مَاذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْآنَ» ظَرْفٌ. وَ«الْأُمُّ» فَاعِلٌ. وَ«الْعَامِلُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "قَامَ بِمَهَمَّةٍ أَوْ أَدَّى عَمَلًا."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -12395,8 +12479,44 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل",
+        "https://quran.com/37/61"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمِلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:61",
+        "continued_printed_page": 238,
+        "continued_pdf_page": 243
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_016",
@@ -28632,20 +28752,25 @@
     {
       "id": "l1u11_005",
       "arabic": "عُمْرَةٌ",
-      "meaning_ar": "عِبَادَةٌ يَذْهَبُ فِيهَا الْمُسْلِمُ إِلَى مَكَّةَ لِيَطُوفَ وَيَسْعَى وَيَتَحَلَّلَ.",
+      "meaning_ar": "عِبَادَةٌ يَذْهَبُ فِيهَا الْمُسْلِمُ إِلَى مَكَّةَ لِيَطُوفَ وَيَسْعَى وَيَتَحَلَّلَ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فُعْلَةٍ»، مِنْ «ع م ر». الْجَمْعُ «عُمَرٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ع م ر». وَمِنْ جَمْعِهِ فِي الْمَطْبُوعِ «عُمَرٌ»."
       ],
       "collocations": [
-        "أَدَاءُ الْعُمْرَةِ"
+        "أَدَاءُ الْعُمْرَةِ",
+        "الْحَجُّ وَالْعُمْرَةُ"
       ],
       "examples_ar": [
+        "أَدَّيْتُ الْعُمْرَةَ فِي شَهْرِ رَمَضَانَ.",
+        "وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ",
         "سَافَرَ أَبِي لِأَدَاءِ الْعُمْرَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْعُمْرَةُ» اسْمُ عِبَادَةٍ، وَ«الْعُمْرُ» مُدَّةُ حَيَاةِ الْإِنْسَانِ، فَلَا يَدُلُّ اللَّفْظَانِ عَلَى شَيْءٍ وَاحِدٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "تَاءُ «أَدَّيْتُ» فَاعِلٌ وَ«الْعُمْرَةَ» مَفْعُولٌ بِهِ. وَ«الْعُمْرَةَ» فِي الشَّاهِدِ مَعْطُوفَةٌ عَلَى «الْحَجَّ». وَالْعُمْرَةُ نُسُكٌ، وَ«عُمْرٌ» اسْمٌ لِمُدَّةِ الْحَيَاةِ.",
+      "additional_meanings_ar": [
+        "نُسُكٌ يُؤَدِّيهِ الْمُسْلِمُ فِي مَكَّةَ."
+      ],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -28680,8 +28805,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=94"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=94",
+        "https://quran.com/2/196"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُمْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:196"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u11_006",
@@ -48466,19 +48621,28 @@
       "arabic": "عِمَارَةٌ",
       "meaning_ar": "مَبْنًى كَبِيرٌ تَكُونُ فِيهِ شُقَقٌ أَوْ مَكَاتِبُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عِمَارَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ع م ر». فِي مَعْنَى الْمَبْنَى يُجْمَعُ عَلَى «عَمَائِرُ» وَ«عِمَارَاتٌ»."
       ],
       "collocations": [
-        "عِمَارَةٌ سَكَنِيَّةٌ"
+        "عِمَارَةٌ سَكَنِيَّةٌ",
+        "طَوَابِقُ الْعِمَارَةِ"
       ],
       "examples_ar": [
-        "أَسْكُنُ فِي عِمَارَةٍ مِنْ سِتَّةِ أَدْوَارٍ."
+        "شَقَّتِي فِي هَذِهِ الْعِمَارَةِ.",
+        "هَذِهِ أَطْوَلُ عِمَارَةٍ فِي الْمَدِينَةِ.",
+        "أَسْكُنُ فِي عِمَارَةٍ مِنْ سِتَّةِ أَدْوَارٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَبْنًى: فِي وَصْفِ الْبِنَاءِ الْمُتَعَدِّدِ الطَّوَابِقِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَبْنًى ذُو طَوَابِقَ."
+      ],
+      "usage_note_ar": "«شَقَّتِي» مُبْتَدَأٌ وَ«فِي هَذِهِ الْعِمَارَةِ» خَبَرٌ. وَ«أَطْوَلُ» خَبَرٌ وَهُوَ مُضَافٌ إِلَى «عِمَارَةٍ». وَفِي هَذَا السِّيَاقِ تَدُلُّ «عِمَارَةٌ» عَلَى مَبْنًى، لَا عَلَى فَنِّ تَصْمِيمِ الْمَبَانِي.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -48501,7 +48665,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِمَارَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u04_013",

@@ -59,7 +59,12 @@ void main() {
         expect(ref['pdf_glossary_page'], 201);
         expect(ref['pdf_lesson_page'], isNull);
         expect(card.grammar, isNotEmpty);
-        expect(card.examples, hasLength(2));
+        if (id == 'bayna_textbook_v3u16_041') {
+          expect(card.examples, hasLength(4));
+          expect(card.examples.first, 'يُرَفْرِفُ الْعَلَمُ فَوْقَ مَقَرِّ الْحُكُومَةِ.');
+        } else {
+          expect(card.examples, hasLength(2));
+        }
       }
       expect(words.any((word) => word.id == 'l1u2_033'), isTrue);
       for (final (id, pos) in const [

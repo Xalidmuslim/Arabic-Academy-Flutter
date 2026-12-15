@@ -3187,14 +3187,11 @@
         "فِي النَّحْوِ: اسْمٌ يُعَيِّنُ مُسَمَّاهُ، مِثْلُ «مَكَّةَ» وَ«زَيْدٍ»."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «ع ل م» عَلَى «فَعَلٍ».",
-        "الْمُثَنَّى «عَلَمَانِ» وَ«عَلَمَيْنِ»، وَجَمْعُ التَّكْسِيرِ «أَعْلَامٌ». وَيَرِدُ مُضَافًا فِي «عَلَمُ الْبَلَدِ» وَمَعَ «مِنْ» فِي «عَلَمٌ مِنْ أَعْلَامِ الْأَدَبِ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ع ل م». الْجَمْعُ فِي الْمَطْبُوعِ «أَعْلَامٌ»."
       ],
       "synonyms": [
-        "رَايَةٌ: لِمَا يُرْفَعُ.",
-        "مَعْلَمٌ: فِيمَا يُهْتَدَى بِهِ.",
-        "شَخْصِيَّةٌ بَارِزَةٌ: لِلشَّخْصِ الْمَشْهُورِ.",
-        "اِسْمٌ خَاصٌّ: تَقْرِيبٌ لِمَعْنَاهُ النَّحْوِيِّ."
+        "رَايَةٌ",
+        "لِوَاءٌ: فِي سِيَاقِ الرَّايَاتِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -3203,10 +3200,12 @@
         "اِسْمُ عَلَمٍ"
       ],
       "examples_ar": [
+        "يُرَفْرِفُ الْعَلَمُ فَوْقَ مَقَرِّ الْحُكُومَةِ.",
+        "مَا أَلْوَانُ عَلَمِ بِلَادِكَ؟",
         "رَفَعَ التِّلْمِيذُ عَلَمَ الْبَلَدِ.",
         "«مَكَّةُ» عَلَمٌ عَلَى مَدِينَةٍ."
       ],
-      "usage_note_ar": "«عَلَمٌ» بِفَتْحِ الْعَيْنِ وَاللَّامِ، وَ«عِلْمٌ» لِلْمَعْرِفَةِ. «عَلَمَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«الْبَلَدِ» مُضَافٌ إِلَيْهِ. وَ«مَكَّةُ» مَا يُتَحَدَّثُ عَنْهُ فِي الثَّانِي، وَ«عَلَمٌ» خَبَرٌ مَرْفُوعٌ.",
+      "usage_note_ar": "«الْعَلَمُ» فَاعِلٌ، وَ«فَوْقَ» ظَرْفُ مَكَانٍ. وَ«أَلْوَانُ» مُبْتَدَأٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ إِلَى «عَلَمِ». وَ«عَلَمٌ» بِفَتْحِ الْعَيْنِ وَاللَّامِ لِلرَّايَةِ هُنَا، وَ«عِلْمٌ» لِلْمَعْرِفَةِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -3227,8 +3226,10 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3243,7 +3244,30 @@
         "printed_headword": "عَلَمٌ",
         "attribution_note": "Index noun with two fatḥas, not the knowledge noun or the verb in the lesson."
       },
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u16_048",

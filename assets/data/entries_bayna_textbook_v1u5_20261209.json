@@ -523,22 +523,27 @@
       "arabic": "عَلَى",
       "meaning_ar": "حَرْفُ جَرٍّ يَدُلُّ فِي أَصْلِ اسْتِعْمَالِهِ عَلَى أَنَّ شَيْئًا فَوْقَ شَيْءٍ، مِثْلُ وَضْعِ الطَّعَامِ عَلَى الْمَائِدَةِ.",
       "grammar": [
-        "حَرْفُ جَرٍّ مَبْنِيٌّ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ، يَجُرُّ الِاسْمَ بَعْدَهُ. فِي «الطَّعَامُ عَلَى الْمَائِدَةِ» كَلِمَةُ «الْمَائِدَةِ» اِسْمٌ مَجْرُورٌ بِالْكَسْرَةِ، وَشِبْهُ الْجُمْلَةِ فِي مَوْضِعِ الْخَبَرِ.",
-        "إِذَا اتَّصَلَ بِهِ ضَمِيرٌ صَارَتِ الْأَلِفُ يَاءً، مِثْلُ «عَلَيْهِ» وَ«عَلَيْكَ»."
+        "حَرْفُ جَرٍّ مَبْنِيٌّ عَلَى السُّكُونِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. وَتَظْهَرُ الْيَاءُ فِي «عَلَيْهِ» وَ«عَلَيْكَ» عِنْدَ اتِّصَالِهِ بِالضَّمِيرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "فَوْقَ: فِي الِاسْتِعْلَاءِ الْحِسِّيِّ فَقَطْ."
+      ],
+      "antonyms": [
+        "تَحْتَ: فِي مُقَابَلَةِ الْمَكَانِ فَقَطْ."
+      ],
       "collocations": [
         "عَلَى الْمَائِدَةِ",
         "عَلَى الرَّفِّ",
-        "عَلَيْهِ وَاجِبٌ"
+        "عَلَيْهِ وَاجِبٌ",
+        "عَلَى الدَّرَجِ"
       ],
       "examples_ar": [
+        "الْكِتَابُ عَلَى الدَّرَجِ.",
         "وَضَعْتُ الْكِتَابَ عَلَى الرَّفِّ.",
         "عَلَى كُلِّ طَالِبٍ وَاجِبٌ.",
         "شَكَرْتُ الْمُضِيفَ عَلَى كَرَمِهِ."
       ],
-      "usage_note_ar": "تَدُلُّ «عَلَى» فِي «عَلَى الرَّفِّ» عَلَى مَكَانٍ، وَفِي «شَكَرْتُهُ عَلَى كَرَمِهِ» عَلَى سَبَبِ الشُّكْرِ؛ فَلَيْسَ كُلُّ اسْتِعْمَالٍ لَهَا دَالًّا عَلَى الْمَكَانِ.",
+      "usage_note_ar": "«الْكِتَابُ» مُبْتَدَأٌ، وَشِبْهُ الْجُمْلَةِ «عَلَى الدَّرَجِ» فِي مَحَلِّ رَفْعٍ خَبَرٌ. وَ«الدَّرَجِ» مَجْرُورٌ. وَ«فَوْقَ» ظَرْفٌ يُقَارِبُهُ فِي الِاسْتِعْلَاءِ الْحِسِّيِّ، وَلَا يَحِلُّ مَحَلَّهُ فِي كُلِّ اسْتِعْمَالٍ.",
       "additional_meanings_ar": [
         "تَدُلُّ عَلَى الْإِلْزَامِ فِي نَحْوِ «عَلَى الطَّالِبِ وَاجِبٌ».",
         "تَدُلُّ عَلَى السَّبَبِ فِي نَحْوِ «شَكَرْتُهُ عَلَى مُسَاعَدَتِهِ»."
@@ -577,9 +582,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136",
         "https://www.masaha.org/book/view/2503/page/498",
-        "https://www.masaha.org/book/view/2503/page/499"
+        "https://www.masaha.org/book/view/2503/page/499",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 237,
+        "pdf_page": 242,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u5_039",
