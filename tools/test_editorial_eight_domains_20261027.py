@@ -108,6 +108,10 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
                 source = entry["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (279, 284, "left"))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبد", "https://sunnah.com/bukhari:2363", "https://www.ncbi.nlm.nih.gov/books/NBK500014/"])
+            elif entry["id"] == "editorial_health_anatomy_20261027_063":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (286, 291, "left"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلي', 'https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكُلْيَةُ', 'https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

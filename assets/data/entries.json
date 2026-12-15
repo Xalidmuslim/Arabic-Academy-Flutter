@@ -719,19 +719,24 @@
       "meaning_ar": "لَفْظٌ لَهُ مَعْنًى نَسْتَعْمِلُهُ فِي الْكَلَامِ.",
       "antonyms": [],
       "synonyms": [
-        "لَفْظٌ"
+        "لَفْظَةٌ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "خُطْبَةٌ: فِي سِيَاقِ الْإِلْقَاءِ."
       ],
       "collocations": [
-        "كَلِمَةٌ جَدِيدَةٌ"
+        "كَلِمَةٌ جَدِيدَةٌ",
+        "أَلْقَى كَلِمَةً"
       ],
       "examples_ar": [
+        "يُلْقِي الْمُدِيرُ كَلِمَةً كُلَّ أُسْبُوعٍ.",
         "مَا مَعْنَى هَذِهِ الْكَلِمَةِ؟"
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كَلِمَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِلَةٍ»؛ وَمِنْ جَمْعِهِ «كَلِمَاتٌ»."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَلِمَةً» مَفْعُولٌ بِهِ لِـ«يُلْقِي» وَالْمُرَادُ بِهَا خُطْبَةٌ، لَا لَفْظَةٌ وَاحِدَةٌ.",
+      "additional_meanings_ar": [
+        "لَفْظَةٌ وَاحِدَةٌ ذَاتُ مَعْنًى؛ وَتُسْتَعْمَلُ أَيْضًا لِخُطْبَةٍ أَوْ حَدِيثٍ قَصِيرٍ."
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -740,7 +745,37 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 31,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَلِمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلم"
+      ]
     },
     {
       "id": "demo10",
@@ -11241,16 +11276,23 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ اِسْتِفْهَامٍ"
+        "لَفْظٌ مَبْنِيٌّ عَلَى السُّكُونِ؛ لِـ«كَمْ» الِاسْتِفْهَامِيَّةِ تَمْيِيزٌ مُفْرَدٌ مَنْصُوبٌ فِي نَحْوِ «كَمْ طَالِبًا؟»، وَيَرِدُ بَيَانُ الْخَبَرِيَّةِ مَعَ «مِنْ»."
       ],
       "collocations": [
-        "كَمْ غُرْفَةً؟"
+        "كَمْ غُرْفَةً؟",
+        "كَمْ طَالِبًا؟"
       ],
       "examples_ar": [
-        "كَمْ غُرْفَةً فِي الشَّقَّةِ؟"
+        "كَمْ طَالِبًا فِي الصَّفِّ؟",
+        "كَمْ صَفْحَةً فِي هَذَا الْمُعْجَمِ؟",
+        "كَمْ مِنْ بَلَدٍ زُرْتُ.",
+        "كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ وَاللَّهُ مَعَ الصَّابِرِينَ",
+        "كَمْ غُرْفَةً فِي الشَّقَّةِ؟"
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«طَالِبًا» وَ«صَفْحَةً» تَمْيِيزَانِ فِي السُّؤَالَيْنِ. وَ«مِنْ فِئَةٍ» بَيَانُ الْمَعْدُودِ فِي الشَّاهِدِ الْخَبَرِيِّ.",
+      "additional_meanings_ar": [
+        "اسْمٌ يُسْتَعْمَلُ لِلسُّؤَالِ عَنِ الْعَدَدِ، وَيُسْتَعْمَلُ خَبَرِيًّا لِلدَّلَالَةِ عَلَى كَثْرَتِهِ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -11283,8 +11325,40 @@
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80",
+        "https://quran.com/2/249"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَمْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:249"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u3_044",
@@ -20584,20 +20658,26 @@
       "arabic": "كُلِّيَّةٌ",
       "meaning_ar": "وَحْدَةٌ تَعْلِيمِيَّةٌ فِي الْجَامِعَةِ، تَضُمُّ قِسْمًا أَوْ أَقْسَامًا فِي مَجَالٍ أَوْ مَجَالَاتٍ مُتَقَارِبَةٍ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «كُلِّيَّاتٌ». فِي «كُلِّيَّةُ الطِّبِّ» تَأْتِي «كُلِّيَّةُ» مُضَافَةً، وَ«الطِّبِّ» مُضَافًا إِلَيْهِ."
+        "اِسْمٌ مُؤَنَّثٌ بِيَاءٍ مُشَدَّدَةٍ، وَالْجَمْعُ «كُلِّيَّاتٌ»."
       ],
       "collocations": [
-        "كُلِّيَّةُ الطِّبِّ"
+        "كُلِّيَّةُ الطِّبِّ",
+        "كُلِّيَّةُ الْعُلُومِ"
       ],
       "examples_ar": [
+        "يَدْرُسُ صَدِيقِي فِي كُلِّيَّةِ الْعُلُومِ.",
+        "تَتَأَلَّفُ جَامِعَتُنَا مِنْ خَمْسِ كُلِّيَّاتٍ.",
+        "هَلْ فِي بَلَدِكَ كُلِّيَّةٌ لِلْعُلُومِ الْإِسْلَامِيَّةِ؟",
         "تَدْرُسُ سَلْمَى فِي كُلِّيَّةِ التَّرْبِيَةِ.",
         "تَضُمُّ الْجَامِعَةُ كُلِّيَّاتٍ مُتَعَدِّدَةً.",
         "زُرْنَا كُلِّيَّةَ الطِّبِّ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«كُلِّيَّةٌ» لِلْجُزْءِ مِنَ الْجَامِعَةِ، بِتَشْدِيدِ اللَّامِ وَالْيَاءِ. وَ«كُلْيَةٌ» بِسُكُونِ اللَّامِ اسْمُ عُضْوٍ فِي الْجِسْمِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كُلِّيَّةِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ إِلَى «الْعُلُومِ». وَ«كُلِّيَّاتٍ» مُضَافٌ إِلَيْهِ بَعْدَ «خَمْسِ».",
+      "additional_meanings_ar": [
+        "وَحْدَةٌ عِلْمِيَّةٌ مِنَ الْجَامِعَةِ، تَضُمُّ فَرْعًا أَوْ فُرُوعًا مِنَ الدِّرَاسَةِ."
+      ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20630,8 +20710,40 @@
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=188",
-        "https://uqu.edu.sa/App/Browser/CatSite/2"
-      ]
+        "https://uqu.edu.sa/App/Browser/CatSite/2",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلل"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كُلِّيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u7_015",
@@ -38936,20 +39048,24 @@
     {
       "id": "l1u15_013",
       "arabic": "كُلْيَةٌ",
-      "meaning_ar": "عُضْوٌ فِي الْجِسْمِ يُنَقِّي الدَّمَ وَيُسَاعِدُ عَلَى إِخْرَاجِ الْفَضَلَاتِ.",
+      "meaning_ar": "عُضْوٌ فِي الْجِسْمِ يُنَقِّي الدَّمَ وَيُسَاعِدُ عَلَى إِخْرَاجِ الْفَضَلَاتِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ؛ الْمُثَنَّى «كُلْيَتَانِ» وَ«كُلْيَتَيْنِ»، وَالْجَمْعُ «كُلًى»."
+        "اِسْمٌ؛ وَهُوَ مُؤَنَّثٌ بِسُكُونِ اللَّامِ، وَمِنْ جَمْعِهِ «كُلًى». وَالثِّنْتَانِ «كُلْيَتَانِ»."
       ],
       "collocations": [
-        "فَحْصُ الْكُلْيَةِ"
+        "فَحْصُ الْكُلْيَةِ",
+        "وَظِيفَةُ الْكُلْيَةِ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ الْكُلْيَتَيْنِ."
+        "يَشْكُو مِنِ الْتِهَابٍ فِي الْكُلَى.",
+        "فَحَصَ الطَّبِيبُ الْكُلْيَتَيْنِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«كُلْيَةٌ» بِسُكُونِ اللَّامِ عُضْوٌ فِي الْجِسْمِ، وَ«كُلِّيَّةٌ» بِتَشْدِيدِ اللَّامِ وَالْيَاءِ وَحْدَةٌ تَعْلِيمِيَّةٌ فِي الْجَامِعَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكُلَى» مَجْرُورٌ بِحَرْفِ الْجَرِّ فِي الْمِثَالِ، وَعَلَامَةُ جَرِّهِ كَسْرَةٌ مُقَدَّرَةٌ عَلَى الْأَلِفِ.",
+      "additional_meanings_ar": [
+        "عُضْوٌ يُرَشِّحُ الدَّمَ وَيُسْهِمُ فِي تَكْوِينِ الْبَوْلِ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -38984,8 +39100,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلي",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكُلْيَةُ",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كُلْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u15_014",

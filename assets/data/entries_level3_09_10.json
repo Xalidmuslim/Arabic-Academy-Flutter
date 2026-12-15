@@ -2822,21 +2822,26 @@
     {
       "id": "l3u10_011",
       "arabic": "كَلْبٌ",
-      "meaning_ar": "حَيَوَانٌ يَرْبِيهِ النَّاسُ لِلْحِرَاسَةِ أَوْ غَيْرِهَا.",
+      "meaning_ar": "حَيَوَانٌ يَرْبِيهِ النَّاسُ لِلْحِرَاسَةِ أَوْ غَيْرِهَا.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ك ل ب»، وَجَمْعُهُ «كِلَابٌ»، وَالْأُنْثَى «كَلْبَةٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، وَمِنْ جَمْعِهِ «كِلَابٌ»."
       ],
       "collocations": [
         "كَلْبُ الْحِرَاسَةِ",
         "كَلْبُ صَيْدٍ"
       ],
       "examples_ar": [
+        "يَخَافُ اللُّصُوصُ الْكِلَابَ.",
+        "يَحْرُسُ الْكَلْبُ الْأَغْنَامَ.",
+        "فَمَثَلُهُ كَمَثَلِ الْكَلْبِ إِنْ تَحْمِلْ عَلَيْهِ يَلْهَثْ",
         "يَقِفُ الْكَلْبُ قُرْبَ الْبَيْتِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْكَلْبُ» فَاعِلٌ، وَ«قُرْبَ» ظَرْفٌ مُضَافٌ إِلَى «الْبَيْتِ». وَ«كَلْبُ صَيْدٍ» يُبَيِّنُ الْغَرَضَ مِنْ تَرْبِيَتِهِ، وَلَا يَدُلُّ عَلَى جِنْسٍ آخَرَ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكَلْبُ» فَاعِلٌ وَ«الْأَغْنَامَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْحِرَاسَةِ. وَ«الْكَلْبِ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "حَيَوَانٌ ثَدْيِيٌّ، وَمِنْ أَنْوَاعِهِ مَا يُرَبَّى لِلْحِرَاسَةِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2878,8 +2883,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلب"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلب",
+        "https://quran.com/7/176"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَلْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:176"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u10_012",

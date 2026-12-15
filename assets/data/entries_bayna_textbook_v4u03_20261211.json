@@ -2226,22 +2226,27 @@
       "arabic": "كِلَا",
       "meaning_ar": "اِسْمٌ يَدُلُّ عَلَى اثْنَيْنِ مَعًا، لَا عَلَى وَاحِدٍ مِنْهُمَا فَقَطْ.",
       "grammar": [
-        "اِسْمٌ مُلَازِمٌ لِلْإِضَافَةِ إِلَى مَا يَدُلُّ عَلَى اثْنَيْنِ. يُقَابِلُهُ لِلْمُؤَنَّثِ «كِلْتَا». إِذَا أُضِيفَ إِلَى اسْمٍ ظَاهِرٍ لَزِمَ الْأَلِفَ وَأُعْرِبَ بِالْحَرَكَاتِ الْمُقَدَّرَةِ، وَمَعَ الضَّمِيرِ يُعْرَبُ إِعْرَابَ الْمُثَنَّى: «كِلَاهُمَا» رَفْعًا وَ«كِلَيْهِمَا» نَصْبًا وَجَرًّا."
+        "اِسْمٌ مَقْصُورٌ؛ يُعْرَبُ إِعْرَابَ الْمُثَنَّى عِنْدَ إِضَافَتِهِ إِلَى الضَّمِيرِ، وَتَلْزَمُهُ الْأَلِفُ عِنْدَ إِضَافَتِهِ إِلَى الِاسْمِ الظَّاهِرِ."
       ],
-      "synonyms": [
-        "الِاثْنَانِ مَعًا: تَقْرِيبٌ لِلْمَعْنَى، لَا مُرَادِفٌ يَحُلُّ مَحَلَّهُ فِي كُلِّ تَرْكِيبٍ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "كِلَا الطَّرَفَيْنِ",
-        "كِلَا الْخِيَارَيْنِ"
+        "كِلَا الْخِيَارَيْنِ",
+        "كِلَا الْمُدَرِّسَيْنِ"
       ],
       "examples_ar": [
+        "حَضَرَ الْأُسْتَاذَانِ كِلَاهُمَا.",
+        "وَصَلَ كِلَا الْمُدَرِّسَيْنِ.",
+        "اشْتَرَيْنَا الْحَقِيبَتَيْنِ كِلْتَيْهِمَا.",
+        "كِلْتَا الْجَنَّتَيْنِ آتَتْ أُكُلَهَا",
         "وَافَقْتُ عَلَى كِلَا الْخِيَارَيْنِ.",
         "شَكَرْتُ كِلَيْهِمَا بَعْدَ اللِّقَاءِ."
       ],
-      "usage_note_ar": "«كِلَا» مَجْرُورٌ بِـ«عَلَى» وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الْمُقَدَّرَةُ عَلَى الْأَلِفِ، وَ«الْخِيَارَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«كِلَيْهِمَا» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ وَهُوَ مُضَافٌ، وَالضَّمِيرُ فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ. لَا تَخْلِطْ بَيْنَ «كِلَا» وَ«كَلَّا» الْحَرْفِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كِلَاهُمَا» تَوْكِيدٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«كِلْتَيْهِمَا» تَوْكِيدٌ مَنْصُوبٌ بِالْيَاءِ. وَ«كِلْتَا» فِي الشَّاهِدِ مُبْتَدَأٌ بِضَمَّةٍ مُقَدَّرَةٍ.",
+      "additional_meanings_ar": [
+        "لَفْظٌ يَدُلُّ عَلَى شُمُولِ اثْنَيْنِ مُذَكَّرَيْنِ، وَ«كِلْتَا» لِلْمُؤَنَّثَتَيْنِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2277,13 +2282,43 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/المعرب_والمبني"
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/المعرب_والمبني",
+        "https://quran.com/18/33",
+        "https://ablibrary.net/book_content/b/11520/359?lang=ar"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كِلَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:33"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u03_056",

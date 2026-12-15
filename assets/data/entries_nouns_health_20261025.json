@@ -2562,24 +2562,59 @@
     {
       "id": "ind_noun_health_20261025_077",
       "arabic": "كُلْيَةٌ",
-      "meaning_ar": "عُضْوٌ يُسَاعِدُ عَلَى تَصْفِيَةِ الدَّمِ وَإِخْرَاجِ الْفَضَلَاتِ فِي الْبَوْلِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عُضْوٌ يُسَاعِدُ عَلَى تَصْفِيَةِ الدَّمِ وَإِخْرَاجِ الْفَضَلَاتِ فِي الْبَوْلِ.",
+      "additional_meanings_ar": [
+        "عُضْوٌ يُرَشِّحُ الدَّمَ وَيُسْهِمُ فِي تَكْوِينِ الْبَوْلِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كُلًى"
+        "اِسْمٌ؛ وَهُوَ مُؤَنَّثٌ بِسُكُونِ اللَّامِ، وَمِنْ جَمْعِهِ «كُلًى». وَالثِّنْتَانِ «كُلْيَتَانِ»."
       ],
       "collocations": [
-        "وَظَائِفُ الْكُلْيَةِ"
+        "وَظَائِفُ الْكُلْيَةِ",
+        "وَظِيفَةُ الْكُلْيَةِ"
       ],
       "examples_ar": [
-        "دَرَسَ الطَّالِبُ عَمَلَ الْكُلْيَتَيْنِ."
+        "يَشْكُو مِنِ الْتِهَابٍ فِي الْكُلَى.",
+        "دَرَسَ الطَّالِبُ عَمَلَ الْكُلْيَتَيْنِ."
       ],
-      "usage_note_ar": "لِلْإِنْسَانِ كُلْيَتَانِ فِي الْعَادَةِ.",
+      "usage_note_ar": "«الْكُلَى» مَجْرُورٌ بِحَرْفِ الْجَرِّ فِي الْمِثَالِ، وَعَلَامَةُ جَرِّهِ كَسْرَةٌ مُقَدَّرَةٌ عَلَى الْأَلِفِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلي",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكُلْيَةُ",
+        "https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كُلْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 286,
+        "pdf_page": 291,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_078",
