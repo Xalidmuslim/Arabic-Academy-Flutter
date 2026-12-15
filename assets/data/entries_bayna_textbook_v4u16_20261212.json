@@ -590,7 +590,7 @@
       "arabic": "سُهُولَةٌ",
       "meaning_ar": "يُسْرٌ فِي فِعْلِ شَيْءٍ أَوْ فَهْمِهِ، وَقِلَّةُ الْمَشَقَّةِ فِيهِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «سَهُلَ يَسْهُلُ»، وَجَذْرُهُ «س ه ل». وَيَرِدُ مُضَافًا إِلَى الْعَمَلِ الَّذِي لَا يَشُقُّ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى وَزْنِ «فُعُولَةٍ» مِنْ «سَهُلَ يَسْهُلُ» وَجَذْرُهُ «س ه ل». وَيَرِدُ مُضَافًا إِلَى مَا يَتَّصِفُ بِالْيُسْرِ."
       ],
       "synonyms": [
         "يُسْرٌ"
@@ -606,8 +606,10 @@
       "examples_ar": [
         "أَعْجَبَتْنِي سُهُولَةُ شَرْحِ الْمُعَلِّمِ."
       ],
-      "usage_note_ar": "«سُهُولَةُ» فَاعِلٌ فِي الْمِثَالِ، وَ«شَرْحِ» مُضَافٌ إِلَيْهِ، وَهُوَ مُضَافٌ إِلَى «الْمُعَلِّمِ». وَفِي الدَّرْسِ «نَقْلِهَا» مُضَافٌ إِلَيْهِ، وَالضَّمِيرُ لِلطَّاقَةِ الْكَهْرَبَائِيَّةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «سَهُلَ» وَلَمْ يَذْكُرْ مِثَالًا. فِي الْمِثَالِ التَّعْلِيمِيِّ «سُهُولَةُ» فَاعِلٌ وَالْيَاءُ مَفْعُولٌ بِهِ، وَ«شَرْحِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْمُعَلِّمِ». وَفِي الدَّرْسِ «نَقْلِهَا» مُضَافٌ إِلَيْهِ وَالضَّمِيرُ لِلطَّاقَةِ الْكَهْرَبَائِيَّةِ. «سُهُولَةٌ» مَصْدَرٌ، لَا «سُهُولٌ» جَمْعُ الْأَرْضِ الْمُنْبَسِطَةِ.",
+      "additional_meanings_ar": [
+        "يُسْرٌ وَقِلَّةُ مَشَقَّةٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -647,8 +649,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "printed_headword": "سُهُولَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَهُلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "left",
+        "print_segment": "left_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "preserved_editorial_example_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_033",
