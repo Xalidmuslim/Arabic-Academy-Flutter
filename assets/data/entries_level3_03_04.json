@@ -3551,20 +3551,32 @@
     {
       "id": "l3u04_025",
       "arabic": "فَرْضٌ",
-      "meaning_ar": "مَا أَوْجَبَهُ اللَّهُ عَلَى الْمُكَلَّفِينَ.",
+      "meaning_ar": "مَا أَوْجَبَهُ اللَّهُ عَلَى الْمُكَلَّفِينَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فُرُوضٌ"
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فَعْلٍ» مِنْ «ف ر ض»، وَالْجَمْعُ «فُرُوضٌ». وَ«فَرِيضَةٌ» تَجِيءُ فِي مَعْنَى الْوَاجِبِ الشَّرْعِيِّ أَوِ النَّصِيبِ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
-        "فَرْضٌ وَاجِبٌ"
+        "فَرْضٌ وَاجِبٌ",
+        "فَرْضٌ شَرْعِيٌّ",
+        "الْفُرُوضُ الْمَنْزِلِيَّةُ"
       ],
       "examples_ar": [
-        "الصَّلَاةُ مِنَ الْفُرُوضِ."
+        "الصِّيَامُ فَرْضٌ عَلَى الْمُسْلِمِ.",
+        "لِلزَّوْجَةِ فَرْضٌ فِيمَا تَرَكَ زَوْجُهَا.",
+        "يُصَحِّحُ الْمُعَلِّمُ الْفُرُوضَ الْمَنْزِلِيَّةَ.",
+        "الصَّلَاةُ مِنَ الْفُرُوضِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "وَاجِبٌ: فِي مَعْنَى مَا يَلْزَمُ.",
+        "نَصِيبٌ مُقَدَّرٌ: فِي سِيَاقِ التَّرِكَةِ."
+      ],
+      "antonyms": [
+        "نَافِلَةٌ: فِي مُقَابَلَةِ الْعِبَادَةِ الْمَفْرُوضَةِ فَقَطْ."
+      ],
+      "usage_note_ar": "«فَرْضٌ» خَبَرٌ فِي «الصِّيَامُ فَرْضٌ»، وَمُبْتَدَأٌ مُؤَخَّرٌ فِي «لِلزَّوْجَةِ فَرْضٌ». وَ«الْفُرُوضَ» مَفْعُولٌ بِهِ، وَ«الْمَنْزِلِيَّةَ» نَعْتُهُ. وَلَا يَذْكُرُ مِثَالُ النَّصِيبِ مِقْدَارَهُ أَوْ شُرُوطَهُ.",
+      "additional_meanings_ar": [
+        "مَا وَجَبَ فِعْلُهُ؛ وَيُقَالُ أَيْضًا لِلنَّصِيبِ الْمُقَدَّرِ، وَلِوَاجِبٍ دِرَاسِيٍّ فِي سِيَاقِ التَّعْلِيمِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3588,7 +3600,38 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرض"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرْضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u04_026",

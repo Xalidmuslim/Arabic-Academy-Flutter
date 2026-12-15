@@ -1198,6 +1198,11 @@ class VerbLexiconTests(unittest.TestCase):
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (255, 260, "right"))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح', 'https://quran.com/30/4'])
+            elif e["id"] == "editorial_verbs_home_20261025_070":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (256, 261, "right"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
+                                                "https://quran.com/20/94"])
             elif e["id"] == "editorial_verbs_home_20261025_047":
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (253, 258, "right"))

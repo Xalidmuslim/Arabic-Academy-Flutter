@@ -1888,26 +1888,64 @@
     {
       "id": "semantic_polysemy_20261025_042",
       "arabic": "فَرْعٌ",
-      "meaning_ar": "جُزْءٌ يَخْرُجُ مِنْ جِذْعِ الشَّجَرَةِ.",
+      "meaning_ar": "جُزْءٌ يَخْرُجُ مِنْ جِذْعِ الشَّجَرَةِ.",
       "additional_meanings_ar": [
-        "قِسْمٌ مِنْ مُؤَسَّسَةٍ أَوْ مَجَالٍ كَبِيرٍ."
+        "جُزْءٌ مُتَشَعِّبٌ مِنْ أَصْلٍ، وَقِسْمٌ تَابِعٌ لِمُؤَسَّسَةٍ.",
+        "قِسْمٌ مِنْ مُؤَسَّسَةٍ أَوْ مَجَالٍ كَبِيرٍ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فُرُوعٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ر ع»، وَالْجَمْعُ «فُرُوعٌ»."
       ],
       "collocations": [
-        "فَرْعُ الْمَكْتَبَةِ"
+        "فَرْعُ الْمَكْتَبَةِ",
+        "فَرْعُ الشَّرِكَةِ",
+        "فَرْعُ الشَّجَرَةِ"
       ],
       "examples_ar": [
+        "لِلشَّرِكَةِ فَرْعٌ فِي كُلِّ مَدِينَةٍ.",
         "اِفْتَتَحَتِ الْمَكْتَبَةُ فَرْعًا جَدِيدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "فَرْعُ الشَّجَرَةِ جُزْءٌ نَبَاتِيٌّ، وَفَرْعُ الْمُؤَسَّسَةِ مَكَانٌ تَابِعٌ لَهَا.",
+      "synonyms": [
+        "غُصْنٌ: فِي الشَّجَرَةِ.",
+        "قِسْمٌ: فِي سِيَاقِ الْمُؤَسَّسَةِ."
+      ],
+      "antonyms": [
+        "أَصْلٌ: فِي مُقَابَلَةِ الْفَرْعِ."
+      ],
+      "usage_note_ar": "«لِلشَّرِكَةِ» خَبَرٌ مُقَدَّمٌ وَ«فَرْعٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفَرْعُ الشَّجَرَةِ جُزْءٌ حِسِّيٌّ، أَمَّا فَرْعُ الشَّرِكَةِ فَقِسْمٌ تَابِعٌ لَهَا.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرع"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرْعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_043",
@@ -2968,26 +3006,68 @@
     {
       "id": "semantic_polysemy_20261025_069",
       "arabic": "فَرْضٌ",
-      "meaning_ar": "عَمَلٌ أَوْجَبَهُ الشَّرْعُ عَلَى الْمُكَلَّفِ.",
+      "meaning_ar": "عَمَلٌ أَوْجَبَهُ الشَّرْعُ عَلَى الْمُكَلَّفِ.",
       "additional_meanings_ar": [
-        "فِكْرَةٌ نَفْتَرِضُ صِحَّتَهَا مُؤَقَّتًا لِبِنَاءِ بَحْثٍ أَوْ نَتِيجَةٍ."
+        "مَا وَجَبَ فِعْلُهُ؛ وَيُقَالُ أَيْضًا لِلنَّصِيبِ الْمُقَدَّرِ، وَلِوَاجِبٍ دِرَاسِيٍّ فِي سِيَاقِ التَّعْلِيمِ.",
+        "فِكْرَةٌ نَفْتَرِضُ صِحَّتَهَا مُؤَقَّتًا لِبِنَاءِ بَحْثٍ أَوْ نَتِيجَةٍ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فُرُوضٌ"
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فَعْلٍ» مِنْ «ف ر ض»، وَالْجَمْعُ «فُرُوضٌ». وَ«فَرِيضَةٌ» تَجِيءُ فِي مَعْنَى الْوَاجِبِ الشَّرْعِيِّ أَوِ النَّصِيبِ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
-        "فَرْضُ الْبَحْثِ"
+        "فَرْضُ الْبَحْثِ",
+        "فَرْضٌ شَرْعِيٌّ",
+        "الْفُرُوضُ الْمَنْزِلِيَّةُ"
       ],
       "examples_ar": [
-        "وَضَعَ الْبَاحِثُ فَرْضًا ثُمَّ اخْتَبَرَهُ."
+        "الصِّيَامُ فَرْضٌ عَلَى الْمُسْلِمِ.",
+        "لِلزَّوْجَةِ فَرْضٌ فِيمَا تَرَكَ زَوْجُهَا.",
+        "يُصَحِّحُ الْمُعَلِّمُ الْفُرُوضَ الْمَنْزِلِيَّةَ.",
+        "وَضَعَ الْبَاحِثُ فَرْضًا ثُمَّ اخْتَبَرَهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "الْفَرْضُ الشَّرْعِيُّ وَاجِبٌ، أَمَّا الْفَرْضُ الْعِلْمِيُّ فَهُوَ فِكْرَةٌ قَابِلَةٌ لِلِاخْتِبَارِ.",
+      "synonyms": [
+        "وَاجِبٌ: فِي مَعْنَى مَا يَلْزَمُ.",
+        "نَصِيبٌ مُقَدَّرٌ: فِي سِيَاقِ التَّرِكَةِ."
+      ],
+      "antonyms": [
+        "نَافِلَةٌ: فِي مُقَابَلَةِ الْعِبَادَةِ الْمَفْرُوضَةِ فَقَطْ."
+      ],
+      "usage_note_ar": "«فَرْضٌ» خَبَرٌ فِي «الصِّيَامُ فَرْضٌ»، وَمُبْتَدَأٌ مُؤَخَّرٌ فِي «لِلزَّوْجَةِ فَرْضٌ». وَ«الْفُرُوضَ» مَفْعُولٌ بِهِ، وَ«الْمَنْزِلِيَّةَ» نَعْتُهُ. وَلَا يَذْكُرُ مِثَالُ النَّصِيبِ مِقْدَارَهُ أَوْ شُرُوطَهُ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرض"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرْضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_070",

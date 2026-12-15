@@ -3048,24 +3048,72 @@
       "arabic": "فَرَّقَ",
       "meaning_ar": "جَعَلَ الْأَشْيَاءَ الْمُجْتَمِعَةَ مُنْفَصِلَةً بَعْضَهَا عَنْ بَعْضٍ.",
       "additional_meanings_ar": [
-        "مَيَّزَ بَيْنَ شَيْئَيْنِ لِإِظْهَارِ أَوْجُهِ الِاخْتِلَافِ بَيْنَهُمَا."
+        "وَزَّعَ شَيْئًا أَوْ شَتَّتَهُ، وَ«فَرَّقَ بَيْنَ» يُرَادُ بِهِ الْفَصْلُ أَوِ التَّمْيِيزُ بِحَسَبِ السِّيَاقِ.",
+        "مَيَّزَ بَيْنَ شَيْئَيْنِ لِإِظْهَارِ أَوْجُهِ الِاخْتِلَافِ بَيْنَهُمَا."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُفَرِّقُ"
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُفَرِّقُ»، وَالْمَصْدَرُ «تَفْرِيقٌ»، وَالْأَمْرُ «فَرِّقْ»، وَاسْمُ الْفَاعِلِ «مُفَرِّقٌ» وَاسْمُ الْمَفْعُولِ «مُفَرَّقٌ»."
       ],
       "collocations": [
-        "فَرَّقَ الْأَوْرَاقَ"
+        "فَرَّقَ الْأَوْرَاقَ",
+        "فَرَّقَ بَيْنَ شَيْئَيْنِ",
+        "فَرَّقَ الْجَوَائِزَ"
       ],
       "examples_ar": [
-        "فَرَّقَ الْمُعَلِّمُ الْأَوْرَاقَ عَلَى الطُّلَّابِ."
+        "فُرِّقَتِ الْجَوَائِزُ عَلَى الْمُمْتَازِينَ.",
+        "فَرَّقَتِ الْحَرْبُ بَيْنَ الْأُمِّ وَوَلَدِهَا.",
+        "لَا يُفَرِّقُ الْإِسْلَامُ بَيْنَ النَّاسِ إِلَّا بِالتَّقْوَى.",
+        "إِنِّي خَشِيتُ أَنْ تَقُولَ فَرَّقْتَ بَيْنَ بَنِي إِسْرَائِيلَ",
+        "فَرَّقَ الْمُعَلِّمُ الْأَوْرَاقَ عَلَى الطُّلَّابِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلتَّمْيِيزِ بَيْنَ الْأَشْيَاءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«فُرِّقَتْ» مَبْنِيٌّ لِلْمَجْهُولِ فِي مِثَالِ التَّوْزِيعِ، وَ«الْجَوَائِزُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ. وَ«الْحَرْبُ» فَاعِلٌ وَ«بَيْنَ» ظَرْفٌ مُضَافٌ. وَ«فَرَّقْتَ» فِي الْآيَةِ بِتَاءِ الْمُخَاطَبِ، وَ«بَنِي» مُضَافٌ إِلَيْهِ. وَالتَّمْيِيزُ بَيْنَ شَيْئَيْنِ لَا يَقْتَضِي تَشْتِيتَهُمَا.",
+      "synonyms": [
+        "وَزَّعَ: فِي الْجَوَائِزِ.",
+        "فَصَلَ: فِي الِافْتِرَاقِ.",
+        "مَيَّزَ: فِي الْمُقَارَنَةِ."
+      ],
+      "antonyms": [
+        "جَمَعَ: فِي مُقَابَلَةِ التَّشْتِيتِ.",
+        "سَاوَى بَيْنَ: فِي مُقَابَلَةِ التَّمْيِيزِ فِي الْمُعَامَلَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق",
+        "https://quran.com/20/94"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:94"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_071",

@@ -1492,25 +1492,36 @@
       "arabic": "فَرْقٌ",
       "meaning_ar": "وَجْهُ الِاخْتِلَافِ بَيْنَ شَيْئَيْنِ أَوْ أَكْثَرَ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ر ق». وَمِنْ جُمُوعِهِ «فُرُوقٌ». وَيَرِدُ مَصْدَرًا لِـ«فَرَقَ»."
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فَعْلٍ» مِنْ «ف ر ق». وَجَمْعُهُ فِي مَعْنَى الِاخْتِلَافِ «فُرُوقٌ»."
       ],
       "examples_ar": [
+        "يُوجَدُ فَرْقٌ بَيْنَ الْأَخَوَيْنِ.",
+        "بَيْنَ الرَّجُلَيْنِ فُرُوقٌ كَثِيرَةٌ.",
+        "مَا الْفَرْقُ بَيْنَ الْكِتَابَيْنِ؟",
         "لَا فَرْقَ بَيْنَ النُّسْخَتَيْنِ فِي الْمَعْنَى."
       ],
-      "usage_note_ar": "«لَا» نَافِيَةٌ لِلْجِنْسِ، وَ«فَرْقَ» اسْمُهَا مَبْنِيٌّ عَلَى الْفَتْحِ. وَشِبْهُ الْجُمْلَةِ «بَيْنَ النُّسْخَتَيْنِ» فِي مَحَلِّ رَفْعٍ خَبَرُهَا. وَ«فَرْقٌ» غَيْرُ «فِرْقَةٍ» لِجَمَاعَةٍ مِنَ النَّاسِ.",
+      "usage_note_ar": "«فَرْقٌ» فَاعِلٌ فِي «يُوجَدُ فَرْقٌ». وَفِي «بَيْنَ الرَّجُلَيْنِ» الظَّرْفُ وَمُضَافُهُ إِلَيْهِ فِي مَوْضِعِ الْخَبَرِ الْمُقَدَّمِ، وَ«فُرُوقٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«فَرْقٌ» بِفَتْحِ الْفَاءِ لِلِاخْتِلَافِ، وَ«فِرَقٌ» بِكَسْرِهَا جَمْعُ «فِرْقَةٍ».",
       "collocations": [
         "فَرْقٌ بَيْنَ مَعْنَيَيْنِ",
-        "لَا فَرْقَ بَيْنَهُمَا"
+        "لَا فَرْقَ بَيْنَهُمَا",
+        "الْفَرْقُ بَيْنَ شَيْئَيْنِ",
+        "فُرُوقٌ كَثِيرَةٌ"
       ],
       "synonyms": [
-        "اِخْتِلَافٌ"
+        "اخْتِلَافٌ",
+        "تَبَايُنٌ"
       ],
       "antonyms": [
-        "تَطَابُقٌ: عِنْدَ انْعِدَامِ الْفَرْقِ."
+        "تَطَابُقٌ: فِي مُقَابَلَةِ وُجُودِ الِاخْتِلَافِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اخْتِلَافٌ بَيْنَ شَيْئَيْنِ أَوْ أَكْثَرَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1549,7 +1560,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرق"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرْقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u09_041",

@@ -1403,25 +1403,30 @@
       "arabic": "فَرَضَ",
       "meaning_ar": "جَعَلَ أَمْرًا لَازِمًا عَلَى غَيْرِهِ، أَوْ أَلْزَمَهُ بِقَبُولِهِ.",
       "grammar": [
-        "فِعْلٌ مَاضٍ ثُلَاثِيٌّ مُجَرَّدٌ مِنْ «ف ر ض»، مِنْ بَابِ «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَفْرِضُ»، وَالْمَصْدَرُ «فَرْضٌ»، وَالْأَمْرُ «اِفْرِضْ»، وَاسْمُ الْفَاعِلِ «فَارِضٌ»، وَاسْمُ الْمَفْعُولِ «مَفْرُوضٌ». وَيَتَعَدَّى إِلَى الْمَفْرُوضِ بِنَفْسِهِ وَإِلَى مَنْ يُلْزَمُ بِهِ بِـ«عَلَى»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْرِضُ»، وَالْمَصْدَرُ «فَرْضٌ»، وَالْأَمْرُ «افْرِضْ»، وَاسْمُ الْفَاعِلِ «فَارِضٌ» وَاسْمُ الْمَفْعُولِ «مَفْرُوضٌ»."
       ],
       "synonyms": [
-        "أَلْزَمَ: فِي الْإِيجَابِ.",
-        "اِفْتَرَضَ: فِي التَّقْدِيرِ الْمُؤَقَّتِ."
+        "أَوْجَبَ",
+        "أَلْزَمَ: فِي مَعْنَى فَرْضِ الْوَاجِبِ.",
+        "قَدَّرَ: فِي مَعْنَى النَّصِيبِ."
       ],
       "antonyms": [
-        "أَعْفَى مِنْ: فِي مُقَابَلَةِ إِلْزَامِ شَخْصٍ بِأَمْرٍ، لَا فِي مَعْنَى الِافْتِرَاضِ."
+        "أَسْقَطَ الْوُجُوبَ: فِي مُقَابَلَةِ الْإِيجَابِ."
       ],
       "collocations": [
         "فَرَضَ قَيْدًا عَلَى",
-        "فَرَضَ رَسْمًا"
+        "فَرَضَ رَسْمًا",
+        "فَرَضَ عَلَيْهِ وَاجِبًا"
       ],
       "examples_ar": [
+        "فَرَضَ اللَّهُ عَلَيْنَا فُرُوضًا يَجِبُ الْقِيَامُ بِهَا.",
+        "لَمْ يَفْرِضْ عَلَيْهِمْ رَبُّهُمْ مِنَ الْأُمُورِ إِلَّا الْيَسِيرَ السَّهْلَ.",
         "فَرَضَ الْمَجْلِسُ رَسْمًا عَلَى الْخِدْمَةِ.",
         "اِفْرِضْ أَنَّ الْمَوْعِدَ تَغَيَّرَ."
       ],
-      "usage_note_ar": "فِي «فَرَضَ رَسْمًا عَلَى الْخِدْمَةِ» يَتَعَلَّقُ الْفِعْلُ بِالْإِلْزَامِ، وَفِي «اِفْرِضْ أَنَّ الْمَوْعِدَ تَغَيَّرَ» يَتَعَلَّقُ بِالتَّقْدِيرِ لِأَجْلِ النَّظَرِ. يَبْدَأُ بِالْفَاءِ لَا بِالْقَافِ.",
+      "usage_note_ar": "«اللَّهُ» فَاعِلٌ وَ«فُرُوضًا» مَفْعُولٌ بِهِ، وَ«عَلَيْنَا» يُبَيِّنُ مَنْ يُطْلَبُ مِنْهُ الْقِيَامُ بِهَا. وَفِي الْمِثَالِ الثَّانِي «يَفْرِضْ» مَجْزُومٌ بِـ«لَمْ»، وَ«رَبُّهُمْ» فَاعِلٌ.",
       "additional_meanings_ar": [
+        "أَوْجَبَ شَيْئًا أَوْ جَعَلَهُ لَازِمًا، وَيَرِدُ بِمَعْنَى عَيَّنَ نَصِيبًا أَوْ قَدَّرَهُ.",
         "قَدَّرَ أَمْرًا لِيَبْنِيَ عَلَيْهِ نَظَرًا أَوْ حِسَابًا."
       ],
       "book_reference": {
@@ -1462,7 +1467,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرض",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لزم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَرَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 256,
+        "pdf_page": 261,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u09_050",
