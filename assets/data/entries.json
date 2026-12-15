@@ -30444,21 +30444,26 @@
       "arabic": "شَمْسٌ",
       "meaning_ar": "نَجْمٌ يُضِيءُ الْأَرْضَ وَيَمْنَحُهَا الْحَرَارَةَ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ» مِنْ «ش م س». جَمْعُهُ «شُمُوسٌ»."
+        "اِسْمٌ مُؤَنَّثٌ سَمَاعًا عَلَى «فَعْلٍ» مِنْ «ش م س»، وَجَمْعُهُ الْمَطْبُوعُ «شُمُوسٌ». وَيُقَالُ «الشَّمْسُ مُشْرِقَةٌ»، وَالنِّسْبَةُ إِلَيْهَا «شَمْسِيٌّ»."
       ],
       "collocations": [
         "ضَوْءُ الشَّمْسِ",
         "غُرُوبُ الشَّمْسِ",
-        "شُرُوقُ الشَّمْسِ"
+        "شُرُوقُ الشَّمْسِ",
+        "أَشِعَّةُ الشَّمْسِ"
       ],
       "examples_ar": [
+        "تُشْرِقُ الشَّمْسُ فِي الصَّبَاحِ، وَتَغْرُبُ فِي الْمَسَاءِ.",
+        "وَسَخَّرَ لَكُمُ الشَّمْسَ وَالْقَمَرَ دَائِبَيْنِ وَسَخَّرَ لَكُمُ اللَّيْلَ وَالنَّهَارَ",
         "الشَّمْسُ مُشْرِقَةٌ.",
         "عُدْنَا قَبْلَ غُرُوبِ الشَّمْسِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "يُقَالُ «الشَّمْسُ مُشْرِقَةٌ» بِصِفَةٍ مُؤَنَّثَةٍ. لَا تُعَدُّ «نَجْمٌ» مُرَادِفًا خَاصًّا، وَلَا «قَمَرٌ» ضِدًّا. وَ«غُرُوبِ الشَّمْسِ» إِضَافَةٌ بَعْدَ «قَبْلَ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الشَّمْسُ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَفَاعِلُ «تَغْرُبُ» ضَمِيرٌ مُسْتَتِرٌ يَعُودُ عَلَيْهَا. وَفِي الشَّاهِدِ «الشَّمْسَ» مَفْعُولٌ بِهِ، وَ«الْقَمَرَ» مَعْطُوفٌ عَلَيْهِ، وَ«دَائِبَيْنِ» حَالٌ مِنْهُمَا، مَنْصُوبَةٌ بِالْيَاءِ. وَ«الْقَمَرُ» جُرْمٌ آخَرُ وَلَيْسَ ضِدًّا لَفْظِيًّا لِلشَّمْسِ.",
+      "additional_meanings_ar": [
+        "النَّجْمُ الَّذِي تُضِيءُ أَشِعَّتُهُ الْأَرْضَ فِي النَّهَارِ وَتُسْتَفَادُ مِنْهَا الطَّاقَةُ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -30498,7 +30503,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=87",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمس",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura14-aya33.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَمْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "14:33"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -49436,35 +49472,48 @@
     {
       "id": "l2u05_019",
       "arabic": "شَهَادَةٌ",
-      "meaning_ar": "وَثِيقَةٌ تَدُلُّ عَلَى إِكْمَالِ دِرَاسَةٍ أَوِ النَّجَاحِ فِيهَا.",
+      "meaning_ar": "وَثِيقَةٌ تَدُلُّ عَلَى إِكْمَالِ دِرَاسَةٍ أَوِ النَّجَاحِ فِيهَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ش ه د». جَمْعُ الْمُؤَنَّثِ السَّالِمُ «شَهَادَاتٌ». وَهِيَ فِي مَعْنَى إِخْبَارِ الشَّاهِدِ مَصْدَرُ «شَهِدَ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ش ه د». وَفِي مَعْنَى الْإِدْلَاءِ يَكُونُ مَصْدَرًا، وَمُثَنَّاهُ «شَهَادَتَانِ، شَهَادَتَيْنِ»، وَجَمْعُ الْوَثَائِقِ وَالشَّهَادَاتِ الْمُتَعَدِّدَةِ «شَهَادَاتٌ»."
       ],
       "collocations": [
         "شَهَادَةٌ جَامِعِيَّةٌ",
         "شَهَادَةُ التَّخَرُّجِ",
-        "أَدَّى الشَّهَادَةَ"
+        "أَدَّى الشَّهَادَةَ",
+        "الشَّهَادَةُ الْجَامِعِيَّةُ",
+        "شَهَادَةُ حُسْنِ السِّيرَةِ",
+        "شَهَادَةٌ دِرَاسِيَّةٌ"
       ],
       "examples_ar": [
+        "كَانَتْ شَهَادَتِي أَمَامَ الْقَاضِي صَادِقَةً.",
+        "الشَّهَادَةُ فِي سَبِيلِ اللَّهِ أَسْمَى مَا يَطْلُبُهُ الْمُسْلِمُ.",
+        "عَالِمُ الْغَيْبِ وَالشَّهَادَةِ",
         "حَصَلَتْ أُخْتِي عَلَى شَهَادَةٍ جَامِعِيَّةٍ.",
         "أَرْفَقَتِ الْمُتَقَدِّمَةُ شَهَادَةَ التَّخَرُّجِ بِطَلَبِ التَّوْظِيفِ.",
         "أَدَّى الشَّاهِدُ شَهَادَتَهُ أَمَامَ الْقَاضِي."
       ],
       "synonyms": [
-        "وَثِيقَةُ تَخَرُّجٍ: عِنْدَمَا تَدُلُّ الشَّهَادَةُ عَلَى التَّخَرُّجِ.",
-        "إِفَادَةُ شَاهِدٍ: فِي سِيَاقِ الْقَضَاءِ."
+        "إِدْلَاءٌ بِمَا عَلِمَهُ الشَّاهِدُ: فِي سِيَاقِ الْقَضَاءِ.",
+        "وَثِيقَةٌ مُثْبِتَةٌ: فِي سِيَاقِ الدِّرَاسَةِ وَالتَّوْثِيقِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "الْغَيْبُ: فِي مُقَابَلَةِ عَالَمِ الشَّهَادَةِ فَقَطْ."
+      ],
       "additional_meanings_ar": [
+        "إِخْبَارٌ بِمَا رَآهُ الشَّاهِدُ أَوْ عَلِمَهُ.",
+        "الْمَوْتُ فِي سَبِيلِ اللَّهِ، وَهُوَ مَعْنًى دِينِيٌّ فِي الْمَطْبُوعِ.",
+        "الْعَالَمُ الْمَشْهُودُ، فِي مُقَابِلِ الْغَيْبِ.",
+        "وَثِيقَةٌ تُثْبِتُ نَجَاحًا دِرَاسِيًّا أَوْ صِفَةً أَوْ أَمْرًا آخَرَ.",
         "إِخْبَارٌ عَمَّا عَلِمَهُ الشَّاهِدُ، كَإِخْبَارِهِ أَمَامَ الْقَاضِي بِمَا رَآهُ أَوْ سَمِعَهُ."
       ],
-      "usage_note_ar": "«شَهَادَاتِي» فِي تَعْرِيفِ الْمُتَقَدِّمِ لِلْعَمَلِ هِيَ وَثَائِقُهُ، لَا أَقْوَالُهُ أَمَامَ قَاضٍ. وَفِي «شَهَادَاتِي» أُضِيفَ الْجَمْعُ إِلَى يَاءِ الْمُتَكَلِّمِ.",
+      "usage_note_ar": "«شَهَادَتِي» اِسْمُ «كَانَ» مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«صَادِقَةً» خَبَرُهَا. وَ«أَسْمَى» خَبَرٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَالْجُمْلَةُ مَثَلٌ لُغَوِيٌّ مَطْبُوعٌ لَا حُكْمٌ عَلَى حَالَةٍ بِعَيْنِهَا. وَ«الشَّهَادَةِ» مَعْطُوفَةٌ عَلَى «الْغَيْبِ» فِي التَّرْكِيبِ الْقُرْآنِيِّ الَّذِي يَرِدُ فِي أَكْثَرَ مِنْ مَوْضِعٍ. وَفِي سِيَاقِ الْجَامِعَةِ الْمَقْصُودُ وَثِيقَةٌ، لَا كَلَامُ شَاهِدٍ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=163",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شهد",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=164"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=164",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura59-aya22.html"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -49503,6 +49552,38 @@
           "printed_lesson_page": 135,
           "pdf_lesson_page": 163
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَهَادَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "59:22"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_expression_attested_59_22_among_others",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

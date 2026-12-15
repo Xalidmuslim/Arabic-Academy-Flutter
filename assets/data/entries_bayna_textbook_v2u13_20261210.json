@@ -339,25 +339,35 @@
       "arabic": "شَمِلَ",
       "meaning_ar": "ضَمَّ الشَّيْءَ وَأَحَاطَ بِهِ أَوْ تَنَاوَلَهُ فِي جُمْلَةِ مَا تَنَاوَلَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ش م ل»، مَاضِيهِ «شَمِلَ» وَمُضَارِعُهُ «يَشْمَلُ»، وَالْمَصْدَرُ «شُمُولٌ»، وَالْأَمْرُ «اِشْمَلْ»، وَاسْمُ الْفَاعِلِ «شَامِلٌ»، وَاسْمُ الْمَفْعُولِ «مَشْمُولٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ش م ل» عَلَى «فَعِلَ يَفْعَلُ»: «شَمِلَ يَشْمَلُ». وَالْمَطْبُوعُ يَذْكُرُ «شُمُولًا»، وَهُوَ مُثْبَتٌ فِي «مُعْجَمِ اللُّغَةِ الْعَرَبِيَّةِ الْمُعَاصِرَةِ»، وَذَكَرَ «الْوَسِيطُ» «شَمَلًا» فِي مَعْنَى عَمَّ. وَالْأَمْرُ «اِشْمَلْ»، وَاسْمُ الْفَاعِلِ «شَامِلٌ» وَالْمَفْعُولِ «مَشْمُولٌ»."
       ],
       "synonyms": [
-        "ضَمَّ: فِي مَعْنَى شُمُولِ مُحْتَوًى."
+        "عَمَّ: فِي تَنَاوُلِ جَمَاعَةٍ.",
+        "ضَمَّ وَاحْتَوَى: عِنْدَ تَنَاوُلِ بَعْضِ الْأَجْزَاءِ أَوْ أَفْرَادِ الْمَجْمُوعَةِ."
       ],
       "antonyms": [
-        "اِسْتَثْنَى: فِي سِيَاقِ الشُّمُولِ وَالِاسْتِثْنَاءِ."
+        "اِسْتَثْنَى: فِي سِيَاقِ إِخْرَاجِ عُنْصُرٍ مِمَّا يَشْمَلُهُ الْحُكْمُ."
       ],
       "collocations": [
         "شَمِلَ الْفُصُولَ كُلَّهَا",
-        "شَمِلَ الْمَوْضُوعَ"
+        "شَمِلَ الْمَوْضُوعَ",
+        "شَمِلَ الْقَرَارُ فِئَاتٍ عِدَّةً"
       ],
       "examples_ar": [
+        "شَمِلَ الْإِسْلَامُ شُعُوبًا وَأَوْطَانًا كَثِيرَةً.",
+        "شَمِلَتْ رَحْمَةُ اللَّهِ جَمِيعَ خَلْقِهِ.",
+        "صَدَرَ قَرَارٌ بِشُمُولِ جَمِيعِ كِبَارِ السِّنِّ بِالرِّعَايَةِ الصِّحِّيَّةِ.",
         "شَمِلَ التَّقْرِيرُ جَمِيعَ الْفُصُولِ."
       ],
-      "usage_note_ar": "«جَمِيعَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. نَقُولُ «شَمِلَ التَّقْرِيرُ الْفُصُولَ» بِلَا حَرْفِ جَرٍّ، وَ«اِشْتَمَلَ التَّقْرِيرُ عَلَى الْفُصُولِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«شُعُوبًا» مَفْعُولٌ بِهِ وَ«أَوْطَانًا» مَعْطُوفٌ عَلَيْهِ، وَ«كَثِيرَةً» نَعْتٌ يَلِي الْمَعْطُوفَ. وَفِي الثَّانِي «رَحْمَةُ» فَاعِلٌ وَ«جَمِيعَ» مَفْعُولٌ بِهِ. وَفِي الثَّالِثِ «قَرَارٌ» فَاعِلُ «صَدَرَ»، وَ«شُمُولِ» اِسْمٌ مَجْرُورٌ، وَلَيْسَ فِعْلًا فِي الْمِثَالِ. وَهُوَ مِثَالٌ لُغَوِيٌّ، لَا خَبَرٌ عَنْ قَرَارٍ صِحِّيٍّ بَعَيْنِهِ.",
+      "additional_meanings_ar": [
+        "عَمَّ شَيْئًا أَوْ قَوْمًا، أَوِ احْتَوَاهُ وَضَمَّهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -412,9 +422,33 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمل",
         "https://lisan.digital/ar/kok/شمل/sozluk/kamus",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
+        "https://www.almougem.com/search.php?query=شملات"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَمِلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u13_024",
