@@ -1437,27 +1437,34 @@
       "id": "bayna_textbook_v2u01_039",
       "arabic": "ظَهَرَ",
       "meaning_ar": "بَرَزَ بَعْدَ خَفَاءٍ، أَوِ اتَّضَحَ بَعْدَ أَنْ لَمْ يَكُنْ وَاضِحًا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بَانَ وَبَرَزَ، أَوِ اتَّضَحَ بَعْدَ خَفَاءٍ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «ظ ه ر»: ظَهَرَ، يَظْهَرُ، ظُهُورٌ، اِظْهَرْ، ظَاهِرٌ."
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «ظ ه ر»، عَلَى «فَعَلَ يَفْعَلُ»: «ظَهَرَ، يَظْهَرُ، ظُهُورٌ، اِظْهَرْ»، وَاسْمُ الْفَاعِلِ «ظَاهِرٌ»."
       ],
       "synonyms": [
+        "بَانَ",
         "بَرَزَ: فِي الرُّؤْيَةِ.",
-        "اتَّضَحَ، تَبَيَّنَ: فِي انْكِشَافِ أَمْرٍ."
+        "اِتَّضَحَ، تَبَيَّنَ: فِي انْكِشَافِ أَمْرٍ."
       ],
       "antonyms": [
-        "اخْتَفَى: فِي مُقَابَلَةِ الْبُرُوزِ لِلْعَيْنِ.",
-        "خَفِيَ: فِي مُقَابَلَةِ الِاتِّضَاحِ."
+        "اِخْتَفَى: فِي مُقَابَلَةِ الْبُرُوزِ لِلْعَيْنِ.",
+        "خَفِيَ: فِي مُقَابَلَةِ الِاتِّضَاحِ.",
+        "بَطَنَ: فِي الْمُقَابَلَةِ بَيْنَ الظَّاهِرِ وَالْبَاطِنِ."
       ],
       "collocations": [
         "ظَهَرَ الشَّيْءُ",
-        "ظَهَرَ أَنَّ الْخَبَرَ صَحِيحٌ"
+        "ظَهَرَ أَنَّ الْخَبَرَ صَحِيحٌ",
+        "ظَهَرَ الْقَمَرُ"
       ],
       "examples_ar": [
+        "زَالَ السَّحَابُ فَظَهَرَ الْقَمَرُ.",
+        "وَلَا تَقْرَبُوا الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ",
         "ظَهَرَ الْقَمَرُ مِنْ خَلْفِ السَّحَابِ.",
         "ظَهَرَ أَنَّ الْمَوْعِدَ قَدْ تَغَيَّرَ."
       ],
-      "usage_note_ar": "فِي «ظَهَرَ أَنَّ الْخَبَرَ صَحِيحٌ» الْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنَّ» وَجُمْلَتِهَا فَاعِلٌ. وَ«أَظْهَرَ» فِعْلٌ آخَرُ يَدُلُّ عَلَى جَعْلِ الشَّيْءِ ظَاهِرًا.",
+      "usage_note_ar": "«السَّحَابُ» فَاعِلُ «زَالَ» التَّامَّةِ وَ«الْقَمَرُ» فَاعِلُ «ظَهَرَ». وَفِي الشَّاهِدِ «مَا» اسْمٌ مَوْصُولٌ وَ«ظَهَرَ مِنْهَا» صِلَتُهُ؛ وَ«مَا بَطَنَ» مَعْطُوفٌ عَلَيْهِ. وَفِي «ظَهَرَ أَنَّ الْمَوْعِدَ قَدْ تَغَيَّرَ» فَاعِلُ «ظَهَرَ» الْمَصْدَرُ الْمُؤَوَّلُ. وَالْفِعْلُ «أَظْهَرَ» مُتَعَدٍّ، خِلَافَ «ظَهَرَ» فِي هَذَا الْمَعْنَى.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1494,9 +1501,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظهر",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بين"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بين",
+        "https://quran.com/6/151"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "ظَهَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:151",
+        "example_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u01_040",

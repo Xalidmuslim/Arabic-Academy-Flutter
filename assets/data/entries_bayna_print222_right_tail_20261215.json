@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print222_20261215_313",
+      "arabic": "ظَنٌّ",
+      "meaning_ar": "تَرْجِيحُ أَمْرٍ مِنْ غَيْرِ جَزْمٍ بِهِ.",
+      "additional_meanings_ar": [
+        "وَقَدْ يَرِدُ بِمَعْنَى الْيَقِينِ بِحَسَبِ السِّيَاقِ، كَمَا يَرِدُ فِعْلُهُ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ظ ن ن» بَعْدَ الْإِدْغَامِ. وَمِنْ جَمْعِهِ «ظُنُونٌ» عَلَى «فُعُولٍ»."
+      ],
+      "synonyms": [
+        "حُسْبَانٌ: فِي مَعْنَى التَّرْجِيحِ.",
+        "يَقِينٌ: عِنْدَمَا يَدُلُّ السِّيَاقُ عَلَى الْجَزْمِ."
+      ],
+      "antonyms": [
+        "يَقِينٌ: فِي مُقَابَلَةِ الظَّنِّ الَّذِي لَا يَبْلُغُ دَرَجَةَ الْجَزْمِ."
+      ],
+      "collocations": [
+        "حُسْنُ الظَّنِّ",
+        "سُوءُ الظَّنِّ"
+      ],
+      "examples_ar": [
+        "هَذَا ظَنٌّ لَا يَقِينٌ."
+      ],
+      "usage_note_ar": "«ظَنٌّ» خَبَرٌ مَرْفُوعٌ، وَ«لَا» عَاطِفَةٌ وَ«يَقِينٌ» مَعْطُوفٌ مَرْفُوعٌ. وَ«ظَنٌّ» بِالتَّنْوِينِ اسْمٌ، لَا الْفِعْلُ الْمَاضِي «ظَنَّ» الْمَبْنِيُّ عَلَى الْفَتْحِ. وَسِيَاقُ الِاسْتِعْمَالِ هُوَ الَّذِي يُعَيِّنُ أَيَّ الْمَعْنَيَيْنِ يُرَادُ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "ظَنٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ظَنَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظنن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page222_right_tail_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_tail",
+  "printed_page": 222,
+  "pdf_page": 227
+}

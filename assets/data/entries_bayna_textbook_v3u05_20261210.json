@@ -668,7 +668,7 @@
       "examples_ar": [
         "يَدْرُسُ الْبَاحِثُ ظَوَاهِرَ طَبِيعِيَّةً."
       ],
-      "usage_note_ar": "«الْبَاحِثُ» فَاعِلٌ وَ«ظَوَاهِرَ» مَفْعُولٌ بِهِ، وَ«طَبِيعِيَّةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَ«ظَوَاهِرُ الطَّبِيعَةِ» حَوَادِثُ تُلَاحَظُ، وَلَيْسَتْ بِالضَّرُورَةِ أُمُورًا غَرِيبَةً.",
+      "usage_note_ar": "«الْبَاحِثُ» فَاعِلٌ وَ«ظَوَاهِرَ» مَفْعُولٌ بِهِ وَ«طَبِيعِيَّةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَ«ظَوَاهِرُ الطَّبِيعَةِ» حَوَادِثُ تُلَاحَظُ، وَلَيْسَتْ بِالضَّرُورَةِ أُمُورًا غَرِيبَةً.",
       "collocations": [
         "ظَوَاهِرُ طَبِيعِيَّةٌ",
         "ظَوَاهِرُ اجْتِمَاعِيَّةٌ"
@@ -677,9 +677,11 @@
         "أَحْدَاثٌ مَلْحُوظَةٌ: فِي سِيَاقِ الْحَوَادِثِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «ظَاهِرَةٍ»، وَمِنْهَا مَا يَبْرُزُ فَيُمْكِنُ رَصْدُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -734,7 +736,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظهر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=134"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "ظَوَاهِرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ظَاهِرَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 222,
+        "pdf_page": 227,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u05_024",
