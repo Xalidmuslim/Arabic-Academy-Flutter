@@ -258,24 +258,60 @@
     {
       "id": "ind_noun_environment_20261026_008",
       "arabic": "عَاصِفَةٌ",
-      "meaning_ar": "اضْطِرَابٌ شَدِيدٌ فِي الْجَوِّ تَصْحَبُهُ رِيَاحٌ قَوِيَّةٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اضْطِرَابٌ شَدِيدٌ فِي الْجَوِّ تَصْحَبُهُ رِيَاحٌ قَوِيَّةٌ.",
+      "additional_meanings_ar": [
+        "رِيحٌ شَدِيدَةٌ أَوِ اضْطِرَابٌ جَوِّيٌّ تَصْحَبُهُ رِيَاحٌ قَوِيَّةٌ، وَقَدْ يَصْحَبُهُ مَطَرٌ أَوْ رَعْدٌ أَوْ ثَلْجٌ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَوَاصِفُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ع ص ف»، وَجَمْعُ التَّكْسِيرِ «عَوَاصِفُ» عَلَى «فَوَاعِلَ»."
       ],
       "collocations": [
-        "عَاصِفَةٌ رَمْلِيَّةٌ"
+        "عَاصِفَةٌ رَمْلِيَّةٌ",
+        "عَاصِفَةٌ رَعْدِيَّةٌ",
+        "عَاصِفَةٌ ثَلْجِيَّةٌ"
       ],
       "examples_ar": [
-        "بَقِيَ السَّائِقُ فِي الْمَنْزِلِ أَثْنَاءَ الْعَاصِفَةِ."
+        "هَبَّتْ عَاصِفَةٌ رَعْدِيَّةٌ عَلَى الْوَادِي فَاقْتَلَعَتْ بَعْضَ الْأَشْجَارِ.",
+        "بَقِيَ السَّائِقُ فِي الْمَنْزِلِ أَثْنَاءَ الْعَاصِفَةِ."
       ],
-      "usage_note_ar": "تَتَنَوَّعُ بِحَسَبِ مَا يَصْحَبُ الرِّيَاحَ.",
-      "synonyms": [],
+      "usage_note_ar": "«عَاصِفَةٌ» فَاعِلٌ مَرْفُوعٌ وَ«رَعْدِيَّةٌ» نَعْتٌ مَرْفُوعٌ. وَ«بَعْضَ» مَفْعُولٌ بِهِ لِـ«اقْتَلَعَتْ»، وَ«الْأَشْجَارِ» مُضَافٌ إِلَيْهِ. وَاقْتِلَاعُ الشَّجَرِ أَثَرٌ قَدْ يَقَعُ لَا شَرْطٌ فِي مَعْنَى «عَاصِفَةٍ».",
+      "synonyms": [
+        "زَوْبَعَةٌ: فِي السِّيَاقِ الَّذِي يَدُلُّ عَلَى رِيحٍ مُسْتَدِيرَةٍ، لَا كُلِّ عَاصِفَةٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصف"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 224,
+        "pdf_page": 229,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "عَاصِفَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 224,
+        "pdf_page": 229,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_009",

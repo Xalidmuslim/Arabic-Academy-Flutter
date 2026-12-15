@@ -638,24 +638,30 @@
       "arabic": "عَارِفٌ",
       "meaning_ar": "مَنْ لَهُ مَعْرِفَةٌ بِشَيْءٍ أَوْ دِرَايَةٌ بِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَرَفَ يَعْرِفُ»، وَجَذْرُهُ «ع ر ف». الْمُؤَنَّثُ «عَارِفَةٌ»، وَمِنْ جَمْعِهِ «عَارِفُونَ». يَرِدُ مَعَهُ الْجَارُّ وَالْمَجْرُورُ «بِالشَّيْءِ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَرَفَ يَعْرِفُ»، وَجَذْرُهُ «ع ر ف». الْمُؤَنَّثُ «عَارِفَةٌ»، وَالْجَمْعُ «عَارِفُونَ، عَارِفِينَ». وَيُقَالُ «عَارِفٌ بِالْأَمْرِ»."
       ],
       "examples_ar": [
+        "أَرَاكَ عَارِفًا بِمَا حَدَثَ أَمْسِ.",
         "اسْتَشَرْتُ صَدِيقًا عَارِفًا بِالْمِنْطَقَةِ."
       ],
-      "usage_note_ar": "«صَدِيقًا» مَفْعُولٌ بِهِ وَ«عَارِفًا» نَعْتٌ مَنْصُوبٌ. وَذِكْرُ الْبَاءِ يُبَيِّنُ مَوْضُوعَ الْمَعْرِفَةِ.",
+      "usage_note_ar": "«أَرَاكَ» مِنْ «رَأَى» الْقَلْبِيَّةِ فِي مَعْنَى الِاعْتِقَادِ، وَالْكَافُ مَفْعُولٌ أَوَّلُ، وَ«عَارِفًا» مَفْعُولٌ ثَانٍ. وَ«بِمَا حَدَثَ» مُتَعَلِّقٌ بِـ«عَارِفًا»، وَ«أَمْسِ» ظَرْفُ زَمَانٍ. وَالْوَصْفُ بِالْمَعْرِفَةِ هُنَا مُقَيَّدٌ بِالشَّيْءِ الَّذِي يَدُلُّ عَلَيْهِ السِّيَاقُ.",
       "collocations": [
-        "عَارِفٌ بِالْأَمْرِ"
+        "عَارِفٌ بِالْأَمْرِ",
+        "عَارِفٌ بِأَحْوَالِ الْبِلَادِ"
       ],
       "synonyms": [
-        "عَالِمٌ بِـ: فِي سِيَاقِ الْمَعْرِفَةِ بِشَيْءٍ."
+        "عَالِمٌ: فِي سِيَاقِ الدِّرَايَةِ.",
+        "مُدْرِكٌ: فِي سِيَاقِ فَهْمِ الْأَمْرِ."
       ],
       "antonyms": [
-        "جَاهِلٌ بِـ: فِي مُقَابَلَةِ الْمَعْرِفَةِ."
+        "جَاهِلٌ: إِذَا كَانَ الْمَقْصُودُ عَدَمَ الدِّرَايَةِ بِالشَّيْءِ نَفْسِهِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ لَهُ عِلْمٌ بِشَيْءٍ أَوْ دِرَايَةٌ بِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -694,7 +700,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 224,
+        "pdf_page": 229,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "عَارِفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 224,
+        "pdf_page": 229,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_029",
