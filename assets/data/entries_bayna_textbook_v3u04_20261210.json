@@ -1038,26 +1038,33 @@
       "arabic": "عَصَى",
       "meaning_ar": "خَالَفَ أَمْرَ مَنْ طَلَبَ مِنْهُ الطَّاعَةَ وَلَمْ يَمْتَثِلْ لَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ مِنْ «ع ص ي»: عَصَى يَعْصِي عِصْيَانًا وَمَعْصِيَةً. وَالْأَمْرُ الصَّرْفِيُّ «اعْصِ»، وَاسْمُ الْفَاعِلِ «عَاصٍ»."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مُتَعَدٍّ مِنْ «ع ص ي»، عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْصِي»، وَالْمَصْدَرُ «عِصْيَانٌ»، وَمِنْهُ «مَعْصِيَةٌ». وَالْأَمْرُ «اِعْصِ»، وَاسْمُ الْفَاعِلِ «عَاصٍ»، وَاسْمُ الْمَفْعُولِ «مَعْصِيٌّ»."
       ],
       "examples_ar": [
+        "يَعْصِي الْكَافِرُ أَمْرَ رَبِّهِ.",
+        "وَعَصَى آدَمُ رَبَّهُ فَغَوَى",
         "عَصَى الْفَتَى أَمْرَ مُعَلِّمِهِ."
       ],
-      "usage_note_ar": "«الْفَتَى» فَاعِلٌ وَ«أَمْرَ» مَفْعُولٌ بِهِ. وَيُقَالُ «عَصَى مُعَلِّمَهُ» أَوْ «عَصَى أَمْرَهُ». وَتُحْذَفُ يَاءُ «يَعْصِي» عِنْدَ الْجَزْمِ: «لَمْ يَعْصِ».",
+      "usage_note_ar": "«الْكَافِرُ» فَاعِلٌ وَ«أَمْرَ» مَفْعُولٌ بِهِ. وَ«آدَمُ» فَاعِلٌ وَ«رَبَّ» مَفْعُولٌ بِهِ فِي الشَّاهِدِ. وَفِي وَصْلِ «عَصَى» بِـ«آدَمُ» تَبْقَى أَلِفُ الْفِعْلِ فِي الرَّسْمِ. وَ«عَصَى» فِعْلٌ وَ«الْعَصَا» اسْمٌ لِلْعُودِ.",
       "collocations": [
-        "عَصَى أَمْرًا"
+        "عَصَى أَمْرًا",
+        "عَصَى الْأَمْرَ",
+        "عِصْيَانُ الْأَمْرِ"
       ],
       "synonyms": [
-        "خَالَفَ أَمْرًا",
-        "لَمْ يَمْتَثِلْ: فِي سِيَاقِ الْأَمْرِ."
+        "خَالَفَ: فِي سِيَاقِ الْأَمْرِ."
       ],
       "antonyms": [
         "أَطَاعَ",
-        "امْتَثَلَ: فِي سِيَاقِ الْأَمْرِ."
+        "اِمْتَثَلَ: فِي مُقَابَلَةِ مُخَالَفَةِ الْأَمْرِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "خَالَفَ الْأَمْرَ وَلَمْ يُطِعْ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1094,9 +1101,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=88",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصي",
+        "https://quran.com/20/121"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَصَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:121"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u04_034",

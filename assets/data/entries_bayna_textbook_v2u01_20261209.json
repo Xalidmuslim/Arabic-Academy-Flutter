@@ -1738,21 +1738,25 @@
       "id": "bayna_textbook_v2u01_043",
       "arabic": "عَصِيرٌ",
       "meaning_ar": "شَرَابٌ يُسْتَخْرَجُ مِنَ الثَّمَرِ وَنَحْوِهِ بِالْعَصْرِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سَائِلٌ يُسْتَخْرَجُ مِنَ الثِّمَارِ بِالْعَصْرِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ع ص ر»؛ وَعِنْدَ تَعَدُّدِ الْأَنْوَاعِ يُقَالُ «عَصَائِرُ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ع ص ر». وَيُقَالُ «عَصِيرُ التُّفَّاحِ» بِالْإِضَافَةِ. وَيُسْتَعْمَلُ الْجَمْعُ «عَصَائِرُ» فِي تَعْدَادِ الْأَنْوَاعِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "عَصِيرُ الْفَوَاكِهِ",
-        "عَصِيرُ الْبُرْتُقَالِ"
+        "عَصِيرُ الْبُرْتُقَالِ",
+        "كَأْسُ عَصِيرٍ"
       ],
       "examples_ar": [
+        "اِشْرَبْ عَصِيرَ الْفَوَاكِهِ صَبَاحًا.",
         "شَرِبْتُ عَصِيرَ الْبُرْتُقَالِ.",
         "وَضَعَ الْبَائِعُ ثَلَاثَةَ أَنْوَاعٍ مِنَ الْعَصِيرِ فِي الثَّلَّاجَةِ."
       ],
-      "usage_note_ar": "«عَصِيرٌ» نَاتِجُ الْعَصْرِ، وَ«عَصْرٌ» مَصْدَرُ الْفِعْلِ. وَ«شَرَابٌ» أَعَمُّ مِنْ «عَصِيرٍ».",
+      "usage_note_ar": "«عَصِيرَ» مَفْعُولٌ بِهِ وَ«الْفَوَاكِهِ» مُضَافٌ إِلَيْهِ، وَ«صَبَاحًا» ظَرْفُ زَمَانٍ. وَ«الْعَصِيرُ» النَّاتِجُ السَّائِلُ، وَ«الْعَصْرُ» عَمَلِيَّةُ اسْتِخْرَاجِهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1792,7 +1796,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=36",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=38"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَصِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَصَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u01_045",

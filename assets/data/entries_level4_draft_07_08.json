@@ -2153,20 +2153,32 @@
     {
       "id": "l4draft08_010",
       "arabic": "عَصْرٌ",
-      "meaning_ar": "فَتْرَةٌ مِنَ الزَّمَنِ تَتَمَيَّزُ بِأَحْدَاثٍ أَوْ صِفَاتٍ.",
+      "meaning_ar": "فَتْرَةٌ مِنَ الزَّمَنِ تَتَمَيَّزُ بِأَحْدَاثٍ أَوْ صِفَاتٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عُصُورٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ع ص ر». وَفِي مَعْنَى الزَّمَنِ جَاءَ «عُصُورٌ» وَ«أَعْصُرٌ» فِي الْمَطْبُوعِ. وَيُطْلَقُ عَلَى الْوَقْتِ وَالصَّلَاةِ فِي سِيَاقِهَا."
       ],
       "collocations": [
-        "الْعَصْرُ الْعَبَّاسِيُّ"
+        "الْعَصْرُ الْعَبَّاسِيُّ",
+        "الْعَصْرُ الْحَدِيثُ",
+        "صَلَاةُ الْعَصْرِ"
       ],
       "examples_ar": [
+        "مَكَثَ فِي الْقَرْيَةِ عَصْرًا، ثُمَّ غَادَرَهَا بَعْدَ مَا كَبِرَ.",
+        "وَالْعَصْرِ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+        "صَلَّيْتُ صَلَاةَ الْعَصْرِ جَمَاعَةً.",
         "اشْتَهَرَتْ كُتُبٌ فِي ذَلِكَ الْعَصْرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَهْرٌ: فِي مَعْنَى الزَّمَنِ الطَّوِيلِ.",
+        "حِقْبَةٌ: فِي الْمَعْنَى التَّارِيخِيِّ.",
+        "صَلَاةُ الْعَصْرِ: إِذَا أُرِيدَتِ الصَّلَاةُ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "دَهْرٌ أَوْ فَتْرَةٌ مِنَ الزَّمَنِ.",
+        "الْعَصْرُ: وَقْتٌ فِي آخِرِ النَّهَارِ قَبْلَ الْمَغْرِبِ."
+      ],
+      "usage_note_ar": "«عَصْرًا» ظَرْفُ زَمَانٍ، وَ«الْعَصْرِ» فِي أَوَّلِ الشَّاهِدِ مَجْرُورٌ بِوَاوِ الْقَسَمِ. وَ«جَمَاعَةً» حَالٌ فِي مِثَالِ الصَّلَاةِ. وَ«عُصُورٌ» جَمْعٌ لِلْعَصْرِ الزَّمَنِيِّ، لَا لِمَصْدَرِ «عَصَرَ» فِي الضَّغْطِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2190,7 +2202,41 @@
           "attribution_note": "Level-four independent teaching dictionary draft; not checked against publisher's printed unit vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصر",
+        "https://quran.com/103/1-2"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_two_full_verses",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَصْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "103:1–2",
+        "continued_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft08_011",

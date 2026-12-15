@@ -1918,23 +1918,57 @@
       "id": "ind_noun_health_20261025_066",
       "arabic": "عَصَبٌ",
       "meaning_ar": "حُزْمَةٌ مِنَ الْأَلْيَافِ تَنْقُلُ الْإِشَارَاتِ بَيْنَ أَجْزَاءِ الْجِسْمِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حُزْمَةٌ مِنَ الْأَلْيَافِ تَنْقُلُ الْإِشَارَاتِ الْحِسِّيَّةَ أَوِ الْحَرَكِيَّةَ.",
+        "«حَرْبُ الْأَعْصَابِ» تَعْبِيرٌ عَنِ الضَّغْطِ النَّفْسِيِّ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْصَابٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ع ص ب»، وَجَمْعُهُ «أَعْصَابٌ». وَمِنْهُ النِّسْبَةُ «عَصَبِيٌّ»."
       ],
       "collocations": [
-        "عَصَبٌ حِسِّيٌّ"
+        "عَصَبٌ حِسِّيٌّ",
+        "بَارِدُ الْأَعْصَابِ",
+        "ثَائِرُ الْأَعْصَابِ",
+        "حَرْبُ الْأَعْصَابِ"
       ],
       "examples_ar": [
-        "شَرَحَ الطَّبِيبُ وَظِيفَةَ الْعَصَبِ."
+        "شَرَحَ الطَّبِيبُ وَظِيفَةَ الْعَصَبِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا فِي تَعْبِيرَاتِ التَّوَتُّرِ.",
+      "usage_note_ar": "«الْعَصَبِ» فِي «وَظِيفَةَ الْعَصَبِ» مُضَافٌ إِلَيْهِ. وَ«الْأَعْصَابِ» مُضَافٌ إِلَيْهِ فِي التَّعَابِيرِ الثَّلَاثَةِ. وَ«بَارِدُ الْأَعْصَابِ» يَصِفُ هُدُوءَ الشَّخْصِ، لَا دَرَجَةَ حَرَارَةِ أَعْصَابِهِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصب"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَصَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_067",

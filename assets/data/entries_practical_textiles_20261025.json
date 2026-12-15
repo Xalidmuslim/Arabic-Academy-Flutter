@@ -1988,26 +1988,61 @@
     {
       "id": "editorial_textiles_20261025_063",
       "arabic": "عَصَرَ",
-      "meaning_ar": "ضَغَطَ شَيْئًا بِقُوَّةٍ لِيُخْرِجَ مَا فِيهِ مِنْ مَاءٍ أَوْ عَصِيرٍ.",
+      "meaning_ar": "ضَغَطَ شَيْئًا بِقُوَّةٍ لِيُخْرِجَ مَا فِيهِ مِنْ مَاءٍ أَوْ عَصِيرٍ.",
       "additional_meanings_ar": [
-        "اِسْتَخْرَجَ سَائِلًا مِنْ ثَمَرٍ بِالضَّغْطِ."
+        "ضَغَطَ عَلَى شَيْءٍ فَأَخْرَجَ مَا فِيهِ مِنْ سَائِلٍ.",
+        "اِسْتَخْرَجَ سَائِلًا مِنْ ثَمَرٍ بِالضَّغْطِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَعْصِرُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ع ص ر» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْصِرُ»، وَالْمَصْدَرُ «عَصْرٌ»، وَالْأَمْرُ «اِعْصِرْ»، وَاسْمُ الْفَاعِلِ «عَاصِرٌ»، وَاسْمُ الْمَفْعُولِ «مَعْصُورٌ»."
       ],
       "collocations": [
-        "عَصَرَ الثَّوْبَ"
+        "عَصَرَ الثَّوْبَ",
+        "عَصَرَ التُّفَّاحَ",
+        "عَصَرَ الْقُمَاشَ بَعْدَ غَسْلِهِ"
       ],
       "examples_ar": [
+        "عَصَرَ لِي أَخِي تُفَّاحَتَيْنِ.",
         "عَصَرَتِ الْقُمَاشَ بَعْدَ غَسْلِهِ."
       ],
-      "usage_note_ar": "يَسْتَعْمِلُ الْفِعْلَ أَيْضًا مَعَ الثِّمَارِ وَالزُّيُوتِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أَخِي» فَاعِلٌ وَ«تُفَّاحَتَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِلتَّثْنِيَةِ. وَ«الْقُمَاشَ» مَفْعُولٌ بِهِ فِي الْمِثَالِ الْآخَرِ. وَ«الْعَصْرُ» هُنَا اسْمٌ لِعَمَلِيَّةِ الضَّغْطِ، لَا لِلزَّمَنِ.",
+      "synonyms": [
+        "ضَغَطَ لِاسْتِخْرَاجِ السَّائِلِ"
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصر"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَصَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 233,
+        "pdf_page": 238,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_textiles_20261025_064",

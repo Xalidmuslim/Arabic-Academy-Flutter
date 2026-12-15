@@ -1115,6 +1115,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         if root == "عشب":
                             sources.append("https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العشب")
                         self.assertEqual(entry["sources"], sources)
+                    elif entry["id"] == "ind_noun_health_20261025_066":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]),
+                                         (233, 238, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عصب"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
