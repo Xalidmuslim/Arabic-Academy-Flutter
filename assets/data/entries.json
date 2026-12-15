@@ -13826,18 +13826,25 @@
       "arabic": "عَشَاءٌ",
       "meaning_ar": "وَجْبَةٌ نَأْكُلُهَا فِي الْمَسَاءِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مَمْدُودٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ع ش و». يُقَالُ «تَعَشَّى» لِمَنْ تَنَاوَلَهُ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَجْبَةُ الْمَسَاءِ"
+      ],
       "antonyms": [],
       "collocations": [
-        "وَجْبَةُ الْعَشَاءِ"
+        "وَجْبَةُ الْعَشَاءِ",
+        "تَنَاوَلَ الْعَشَاءَ",
+        "قَدَّمَ الْعَشَاءَ"
       ],
       "examples_ar": [
+        "أَتَنَاوَلُ الْعَشَاءَ بَعْدَ صَلَاةِ الْعِشَاءِ.",
         "تَنَاوَلْنَا الْعَشَاءَ فِي الْبَيْتِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْعَشَاءَ» مَفْعُولٌ بِهِ وَهُوَ الطَّعَامُ، وَ«الْعِشَاءِ» فِي «صَلَاةِ الْعِشَاءِ» مُضَافٌ إِلَيْهِ وَهُوَ اسْمُ الصَّلَاةِ. فَالْفَتْحَةُ وَالْكَسْرَةُ تُفَرِّقَانِ بَيْنَ الْمَعْنَيَيْنِ.",
+      "additional_meanings_ar": [
+        "وَجْبَةُ الْمَسَاءِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -13868,8 +13875,37 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عشو",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/العَشَاءُ?exact_search=true"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَشَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_006",
@@ -17835,24 +17871,31 @@
     {
       "id": "l1u6_025",
       "arabic": "عِشَاءٌ",
-      "meaning_ar": "وَقْتٌ مِنَ اللَّيْلِ، وَيَأْتِي بَعْدَ غِيَابِ الشَّفَقِ.",
+      "meaning_ar": "وَقْتٌ مِنَ اللَّيْلِ، وَيَأْتِي بَعْدَ غِيَابِ الشَّفَقِ.",
       "grammar": [
-        "اِسْمٌ عَلَى وَزْنِ «فِعَالٍ»، مِنَ الْجَذْرِ «ع ش و». يُسْتَعْمَلُ اسْمًا لِلْوَقْتِ وَلِلصَّلَاةِ فِي سِيَاقِهَا."
+        "اِسْمٌ مَمْدُودٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ع ش و». وَيَرِدُ اسْمًا لِلْوَقْتِ وَلِلصَّلَاةِ الْمَعْرُوفَةِ."
       ],
       "collocations": [
-        "صَلَاةُ الْعِشَاءِ"
+        "صَلَاةُ الْعِشَاءِ",
+        "وَقْتُ الْعِشَاءِ"
       ],
       "examples_ar": [
+        "وَجَاءُوا أَبَاهُمْ عِشَاءً يَبْكُونَ",
+        "صَلَّيْتُ الْعِشَاءَ، ثُمَّ تَنَاوَلْتُ الْعَشَاءَ.",
+        "وَمِنْ بَعْدِ صَلَاةِ الْعِشَاءِ",
         "أُصَلِّي الْعِشَاءَ قَبْلَ النَّوْمِ.",
         "حَانَ وَقْتُ الْعِشَاءِ.",
         "تَنَاوَلْنَا الْعَشَاءَ بَعْدَ صَلَاةِ الْعِشَاءِ."
       ],
       "synonyms": [
+        "أَوَّلُ اللَّيْلِ: فِي مَعْنَى الْوَقْتِ.",
         "صَلَاةُ الْعِشَاءِ: إِذَا أُرِيدَتِ الصَّلَاةُ، لَا الْوَقْتُ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْعِشَاءُ» بِكَسْرِ الْعَيْنِ يَدُلُّ عَلَى الْوَقْتِ أَوِ الصَّلَاةِ، وَ«الْعَشَاءُ» بِفَتْحِهَا طَعَامُ الْمَسَاءِ. يَظْهَرُ الْفَرْقُ فِي «تَنَاوَلْنَا الْعَشَاءَ بَعْدَ صَلَاةِ الْعِشَاءِ».",
+      "usage_note_ar": "«عِشَاءً» ظَرْفُ زَمَانٍ مَنْصُوبٌ فِي الشَّاهِدِ الْأَوَّلِ. وَ«الْعِشَاءَ» مَفْعُولٌ بِهِ لِـ«صَلَّيْتُ»، وَ«الْعَشَاءَ» مَفْعُولٌ بِهِ لِـ«تَنَاوَلْتُ». وَفِي «صَلَاةِ الْعِشَاءِ» الْكَلِمَةُ مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [
+        "أَوَّلُ ظَلَامِ اللَّيْلِ.",
+        "وَيُطْلَقُ عَلَى آخِرِ صَلَوَاتِ الْيَوْمِ، وَهِيَ الَّتِي تَلِي صَلَاةَ الْمَغْرِبِ.",
         "صَلَاةٌ مَفْرُوضَةٌ يُقَالُ لَهَا «صَلَاةُ الْعِشَاءِ»."
       ],
       "source_group": "book1_chapter6_secondary",
@@ -17888,8 +17931,45 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/صلاة-الظهر",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العشاء"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العشاء",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عشو",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/صلاة%20العشاء",
+        "https://quran.com/12/16",
+        "https://quran.com/24/58"
+      ],
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِشَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:16",
+        "reference_second_quran": "24:58"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u6_026",
@@ -44848,7 +44928,7 @@
         "printed_page": 231,
         "pdf_page": 236,
         "print_column": "left",
-        "print_segment": "right",
+        "print_segment": "left",
         "source": "المعجم العربي بين يديك",
         "printed_headword": "عَرُوسٌ",
         "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
@@ -44859,7 +44939,7 @@
         "printed_page": 231,
         "pdf_page": 236,
         "print_column": "left",
-        "print_segment": "right",
+        "print_segment": "left",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
         "checked_on": "2026-12-15",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",

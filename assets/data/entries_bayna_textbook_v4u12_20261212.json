@@ -2644,24 +2644,27 @@
       "arabic": "عِشْرَةٌ",
       "meaning_ar": "مُخَالَطَةُ الشَّخْصِ وَمُصَاحَبَتُهُ فِي الْحَيَاةِ.",
       "grammar": [
-        "اِسْمُ مَعْنًى مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ع ش ر»، وَيُسْتَعْمَلُ مُفْرَدًا فِي مَعْنَى الْمُعَاشَرَةِ الْمُطْلَقَةِ. وَمِنَ الْمَادَّةِ «عَاشَرَ يُعَاشِرُ مُعَاشَرَةً»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ع ش ر». وَمِنْ فِعْلِ الْمُصَاحَبَةِ «عَاشَرَ يُعَاشِرُ»، وَمَصْدَرُ الْفِعْلِ «مُعَاشَرَةٌ»."
       ],
       "synonyms": [
+        "مُصَاحَبَةٌ",
         "مُعَاشَرَةٌ",
-        "صُحْبَةٌ: فِيمَا يَتَّصِلُ بِالْمُخَالَطَةِ."
+        "مُخَالَطَةٌ: فِيمَا يَصْحَبُ الْمُعَامَلَةَ."
       ],
-      "antonyms": [
-        "قَطِيعَةٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا انْقَطَعَتِ الصُّحْبَةُ."
-      ],
+      "antonyms": [],
       "collocations": [
         "حُسْنُ الْعِشْرَةِ",
-        "طِيبُ الْعِشْرَةِ"
+        "طِيبُ الْعِشْرَةِ",
+        "سُوءُ الْعِشْرَةِ"
       ],
       "examples_ar": [
+        "لَا أَنْسَى عِشْرَةَ أُولَئِكَ الطَّيِّبِينَ.",
         "عُرِفَتْ مَرْيَمُ بِحُسْنِ الْعِشْرَةِ."
       ],
-      "usage_note_ar": "«عِشْرَةٌ» بِكَسْرِ الْعَيْنِ وَسُكُونِ الشِّينِ غَيْرُ «عَشَرَةٍ» بِفَتْحِهِمَا لِلْعَدَدِ. فِي الدَّرْسِ «عِشْرَتُهُ» فَاعِلٌ مُؤَخَّرٌ، وَفِي «عَلَى عِشْرَتِهِ» مَجْرُورَةٌ بِـ«عَلَى». وَ«مَرْيَمُ» فِي الْمِثَالِ نَائِبُ فَاعِلٍ، وَ«الْعِشْرَةِ» مُضَافٌ إِلَيْهِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عِشْرَةَ» مَفْعُولٌ بِهِ وَ«أُولَئِكَ» مُضَافٌ إِلَيْهِ فِي الْمَحَلِّ، وَ«الطَّيِّبِينَ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَفِي «حُسْنِ الْعِشْرَةِ» الْعِشْرَةُ مُضَافٌ إِلَيْهِ. وَالْكَسْرَةُ تُفَرِّقُ بَيْنَهَا وَبَيْنَ «عَشَرَةٍ» الْعَدَدِيَّةِ.",
+      "additional_meanings_ar": [
+        "مُصَاحَبَةُ الشَّخْصِ وَمُخَالَطَتُهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -2701,8 +2704,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِشْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u12_044",

@@ -1106,6 +1106,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://sunnah.com/bukhari:5757",
                             "https://sunnah.com/bukhari:5771",
                         ])
+                    elif entry["id"] in {"ind_noun_environment_20261026_122", "ind_noun_environment_20261026_126"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]),
+                                         (232, 237, "left"))
+                        root = {"ind_noun_environment_20261026_122": "عشش", "ind_noun_environment_20261026_126": "عشب"}[entry["id"]]
+                        sources = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root]
+                        if root == "عشب":
+                            sources.append("https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العشب")
+                        self.assertEqual(entry["sources"], sources)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

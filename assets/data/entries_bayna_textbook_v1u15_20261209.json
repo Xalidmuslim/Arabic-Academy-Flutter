@@ -1351,21 +1351,27 @@
       "id": "bayna_textbook_v1u15_040",
       "arabic": "عِشْرُونَ",
       "meaning_ar": "عَدَدٌ مِنْ أَلْفَاظِ الْعُقُودِ يُسَاوِي عَشْرَتَيْنِ، أَيْ ٢٠.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَدَدٌ مِنْ أَلْفَاظِ الْعُقُودِ يُسَاوِي عَشْرَتَيْنِ، وَرَمْزُهُ ٢٠."
+      ],
       "grammar": [
-        "مُلْحَقٌ بِجَمْعِ الْمُذَكَّرِ السَّالِمِ فِي الْإِعْرَابِ؛ «عِشْرُونَ» فِي الرَّفْعِ وَ«عِشْرِينَ» فِي النَّصْبِ وَالْجَرِّ. وَالتَّمْيِيزُ مُفْرَدٌ مَنْصُوبٌ."
+        "اِسْمُ عَدَدٍ مِنْ «ع ش ر». يُعْرَبُ إِعْرَابَ الْمُلْحَقِ بِجَمْعِ الْمُذَكَّرِ السَّالِمِ: «عِشْرُونَ» رَفْعًا، وَ«عِشْرِينَ» نَصْبًا وَجَرًّا. وَتَمْيِيزُهُ مُفْرَدٌ مَنْصُوبٌ، وَلَفْظُهُ لَا يَتَغَيَّرُ بِتَذْكِيرِ التَّمْيِيزِ أَوْ تَأْنِيثِهِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "عِشْرُونَ قَلَمًا",
-        "عِشْرِينَ دَقِيقَةً"
+        "عِشْرِينَ دَقِيقَةً",
+        "عِشْرُونَ طَالِبًا",
+        "عِشْرُونَ طَالِبَةً"
       ],
       "examples_ar": [
+        "اِشْتَرَيْتُ الثَّوْبَ بِعِشْرِينَ رِيَالًا.",
+        "إِنْ يَكُنْ مِنْكُمْ عِشْرُونَ صَابِرُونَ يَغْلِبُوا مِائَتَيْنِ",
         "بَقِيَ فِي الصُّنْدُوقِ عِشْرُونَ قَلَمًا.",
         "انْتَظَرْتُ عِشْرِينَ دَقِيقَةً."
       ],
-      "usage_note_ar": "يُقَالُ «عِشْرُونَ قَلَمًا» وَ«عِشْرُونَ صَفْحَةً»: الْعَدَدُ نَفْسُهُ مَعَ الْمُذَكَّرِ وَالْمُؤَنَّثِ.",
+      "usage_note_ar": "«عِشْرِينَ» مَجْرُورَةٌ بِالْبَاءِ وَ«رِيَالًا» تَمْيِيزٌ. وَفِي الشَّاهِدِ «عِشْرُونَ» مَرْفُوعٌ، وَ«صَابِرُونَ» نَعْتٌ. وَفِي «انْتَظَرْتُ عِشْرِينَ دَقِيقَةً» «عِشْرِينَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَ«دَقِيقَةً» تَمْيِيزٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1401,9 +1407,43 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=193",
-        "https://books.rafed.net/view/1870/page/412"
+        "https://books.rafed.net/view/1870/page/412",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عشر",
+        "https://quran.com/8/65"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِشْرُونَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:65",
+        "continued_printed_page": 233,
+        "continued_pdf_page": 238
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 232,
+        "pdf_page": 237,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u15_042",
