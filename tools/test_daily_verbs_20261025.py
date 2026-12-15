@@ -721,7 +721,10 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=22",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root,
+                    *(["https://quran.com/48/6"] if pos == 38 else []),
                 ])
+                if pos == 38:
+                    self.assertEqual(e["source_provenance"]["printed_page"], 247)
             elif e["id"] == "editorial_verbs_learning_20261025_068":
                 ref, = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
@@ -1197,6 +1200,16 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
                                                 "https://quran.com/18/86",
                                                 "https://quran.ksu.edu.sa/tafseer/baghawy/sura18-aya86.html"])
+            elif e["id"] in {"editorial_verbs_home_20261025_016", "editorial_verbs_social_20261025_010",
+                              "editorial_verbs_nature_20261025_032"}:
+                p = e["source_provenance"]
+                expected = {"editorial_verbs_home_20261025_016": ("right", "غفو", None),
+                            "editorial_verbs_social_20261025_010": ("right", "غفر", "https://quran.com/38/25"),
+                            "editorial_verbs_nature_20261025_032": ("left", "غلي", "https://quran.com/44/45")}
+                column, root, addition = expected[e["id"]]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (248, 253, column))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root]
+                                                + ([addition] if addition else []))
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

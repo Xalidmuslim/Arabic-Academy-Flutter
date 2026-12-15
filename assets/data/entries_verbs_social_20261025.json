@@ -378,23 +378,65 @@
       "id": "editorial_verbs_social_20261025_010",
       "arabic": "غَفَرَ",
       "meaning_ar": "تَجَاوَزَ عَنْ ذَنْبٍ أَوْ خَطَإٍ وَلَمْ يُعَاقِبْ صَاحِبَهُ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَفَا عَنِ الذَّنْبِ وَسَتَرَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَغْفِرُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «غ ف ر»؛ الْمُضَارِعُ «يَغْفِرُ»، وَالْمَصْدَرُ «غُفْرَانٌ» وَ«مَغْفِرَةٌ»، وَالْأَمْرُ «اِغْفِرْ»، وَاسْمُ الْفَاعِلِ «غَافِرٌ»، وَاسْمُ الْمَفْعُولِ «مَغْفُورٌ». وَيَرِدُ «غَفَرَ لَهُ ذَنْبَهُ»."
       ],
       "collocations": [
-        "غَفَرَ الذَّنْبَ"
+        "غَفَرَ الذَّنْبَ",
+        "غَفَرَ لَهُ ذَنْبَهُ"
       ],
       "examples_ar": [
-        "سَأَلَ الْعَبْدُ رَبَّهُ أَنْ يَغْفِرَ لَهُ."
+        "تُبْ إِلَى اللَّهِ يَغْفِرْ ذُنُوبَكَ.",
+        "فَغَفَرْنَا لَهُ ذَلِكَ",
+        "سَأَلَ الْعَبْدُ رَبَّهُ أَنْ يَغْفِرَ لَهُ."
       ],
-      "usage_note_ar": "تَرِدُ فِي سِيَاقِ الْمَغْفِرَةِ وَالتَّجَاوُزِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«يَغْفِرْ» مَجْزُومٌ فِي جَوَابِ الطَّلَبِ، وَ«ذُنُوبَكَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «ذَلِكَ» مَفْعُولٌ بِهِ وَ«لَهُ» يُبَيِّنُ مَنْ شَمِلَتْهُ الْمَغْفِرَةُ.",
+      "synonyms": [
+        "عَفَا عَنْهُ",
+        "سَامَحَ: فِي سِيَاقِ تَجَاوُزِ الْخَطَأِ."
+      ],
+      "antonyms": [
+        "عَاقَبَ: فِي مُقَابَلَةِ التَّجَاوُزِ عَنِ الذَّنْبِ فِي السِّيَاقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفر",
+        "https://quran.com/38/25"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَفَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "38:25"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_011",
@@ -1848,25 +1890,30 @@
       "id": "editorial_verbs_social_20261025_044",
       "arabic": "غَضِبَ",
       "meaning_ar": "شَعَرَ بِانْفِعَالٍ شَدِيدٍ عِنْدَ وُقُوعِ أَمْرٍ يُؤْذِيهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سَخِطَ وَاشْتَدَّ انْفِعَالُهُ مِنْ أَمْرٍ أَوْ عَلَى شَخْصٍ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «غ ض ب». الْمُضَارِعُ «يَغْضَبُ»، وَالْمَصْدَرُ «غَضَبٌ»، وَالْأَمْرُ «اِغْضَبْ». وَيُقَالُ «غَضِبَ عَلَيْهِ» لِمَنْ تَوَجَّهَ إِلَيْهِ الْغَضَبُ، وَ«غَضِبَ مِنْهُ» لِلسَّبَبِ."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «غ ض ب»؛ الْمُضَارِعُ «يَغْضَبُ»، وَالْمَصْدَرُ «غَضَبٌ»، وَالْأَمْرُ «اِغْضَبْ»، وَاسْمُ الْفَاعِلِ «غَاضِبٌ». وَيَرِدُ مَعَ «عَلَى» وَ«مِنْ» بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
         "غَضِبَ مِنَ الْخَطَإِ",
         "غَضِبَ عَلَيْهِ",
-        "غَضِبَ مِنَ التَّصَرُّفِ"
+        "غَضِبَ مِنَ التَّصَرُّفِ",
+        "غَضِبَ مِنَ التَّأْخِيرِ"
       ],
       "examples_ar": [
+        "تَأَخَّرَ الطُّلَّابُ فَغَضِبَ الْمُدَرِّسُ.",
+        "وَغَضِبَ اللَّهُ عَلَيْهِمْ وَلَعَنَهُمْ",
         "غَضِبَ الْمُدِيرُ مِنَ الْإِهْمَالِ."
       ],
-      "usage_note_ar": "«غَضِبَ» لَازِمٌ وَيَتَّصِلُ بِمُتَعَلَّقِهِ بِحَرْفِ جَرٍّ. وَ«أَغْضَبَ» مُتَعَدٍّ، مَعْنَاهُ جَعَلَ غَيْرَهُ يَغْضَبُ. «الْمُدِيرُ» فَاعِلٌ وَ«مِنَ الْإِهْمَالِ» لِبَيَانِ سَبَبِ الْغَضَبِ.",
+      "usage_note_ar": "«الطُّلَّابُ» فَاعِلُ «تَأَخَّرَ»، وَ«الْمُدَرِّسُ» فَاعِلُ «غَضِبَ». وَفِي الشَّاهِدِ «عَلَيْهِمْ» مُتَعَلِّقٌ بِالْفِعْلِ. وَيُسْتَعْمَلُ «غَضِبَ مِنَ التَّأْخِيرِ» لِلسَّبَبِ، وَ«غَضِبَ عَلَى فُلَانٍ» لِمَنْ تَوَجَّهَ إِلَيْهِ الْغَضَبُ.",
       "synonyms": [
-        "سَخِطَ: فِي شِدَّةِ الْغَضَبِ."
+        "سَخِطَ"
       ],
       "antonyms": [
         "رَضِيَ: فِي مُقَابَلَةِ السَّخَطِ.",
-        "هَدَأَ: فِي مُقَابَلَةِ الِانْفِعَالِ."
+        "سُرَّ: مُقَابَلَةٌ فِي صُورَةِ الْمَطْبُوعِ."
       ],
       "book_references": [
         {
@@ -1888,10 +1935,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=22",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غضب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غضب",
+        "https://quran.com/48/6"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَضِبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "48:6"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_045",

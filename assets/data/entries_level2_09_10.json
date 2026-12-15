@@ -4380,18 +4380,28 @@
       "arabic": "غَطَّى",
       "meaning_ar": "جَعَلَ شَيْئًا فَوْقَ شَيْءٍ آخَرَ لِيَسْتُرَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُغَطِّي"
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُغَطِّي»، وَالْمَصْدَرُ «تَغْطِيَةٌ»، وَالْأَمْرُ «غَطِّ»، وَاسْمُ الْفَاعِلِ «مُغَطٍّ»، وَاسْمُ الْمَفْعُولِ «مُغَطًّى»."
       ],
       "collocations": [
-        "غَطَّى الطَّعَامَ"
+        "غَطَّى الطَّعَامَ",
+        "غَطَّى بِالْبَطَّانِيَّةِ",
+        "غَطَّى الْإِنَاءَ"
       ],
       "examples_ar": [
-        "غَطَّيْنَا الطَّعَامَ لِحِمَايَتِهِ."
+        "غَطَّتِ الْأُمُّ وَلَدَهَا بِالْبَطَّانِيَّةِ.",
+        "غَطَّيْنَا الطَّعَامَ لِحِمَايَتِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "سَتَرَ",
+        "حَجَبَ: فِي سِيَاقِ الْحَجْبِ عَنِ النَّظَرِ."
+      ],
+      "antonyms": [
+        "كَشَفَ"
+      ],
+      "usage_note_ar": "«الْأُمُّ» فَاعِلٌ، وَ«وَلَدَهَا» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِالْبَطَّانِيَّةِ» تُبَيِّنُ مَا سُتِرَ بِهِ. وَ«غَطَّى» بِالْأَلِفِ الْمَقْصُورَةِ مُتَعَدٍّ، وَ«تَغَطَّى» يَدُلُّ عَلَى التَّسَتُّرِ.",
+      "additional_meanings_ar": [
+        "سَتَرَ شَيْئًا بِأَنْ جَعَلَ فَوْقَهُ مَا يَحْجُبُهُ أَوْ يَحْفَظُهُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -4415,7 +4425,37 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غطو",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/غَطَّى?exact_search=true"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَطَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     }
   ]
 }

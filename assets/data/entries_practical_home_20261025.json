@@ -702,23 +702,62 @@
       "id": "editorial_home_20261025_026",
       "arabic": "غِطَاءٌ",
       "meaning_ar": "شَيْءٌ يُوضَعُ فَوْقَ شَيْءٍ آخَرَ لِسَتْرِهِ أَوْ حِمَايَتِهِ أَوْ إِغْلَاقِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يُوضَعُ فَوْقَ الشَّيْءِ لِسَتْرِهِ أَوْ حِمَايَتِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» بَعْدَ الْإِعْلَالِ، وَيُبْحَثُ عَنْهُ فِي مَادَّةِ «غ ط و / ي». وَالْجَمْعُ «أَغْطِيَةٌ»."
       ],
       "collocations": [
-        "غِطَاءُ الْقِدْرِ"
+        "غِطَاءُ الْقِدْرِ",
+        "غِطَاءُ الرَّأْسِ",
+        "غِطَاءُ الطَّعَامِ"
       ],
       "examples_ar": [
+        "لَبِسَتِ الْفَتَاةُ غِطَاءَ الرَّأْسِ.",
+        "وَضَعَتِ الْخَادِمَةُ الْغِطَاءَ فَوْقَ الطَّعَامِ.",
         "وَضَعَ الْغِطَاءَ عَلَى الْقِدْرِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
-      "synonyms": [],
+      "usage_note_ar": "«غِطَاءَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الرَّأْسِ». وَ«الْغِطَاءَ» مَفْعُولُ «وَضَعَتْ»، وَ«فَوْقَ» ظَرْفٌ. وَغِطَاءُ الرَّأْسِ لِلسَّتْرِ، وَغِطَاءُ الْإِنَاءِ لِلْحِفْظِ أَوِ الْإِغْلَاقِ.",
+      "synonyms": [
+        "سِتْرٌ: فِي سِيَاقِ السَّتْرِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غطو",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الغطاءُ?exact_search=true"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غِطَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_027",

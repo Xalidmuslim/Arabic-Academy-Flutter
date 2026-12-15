@@ -1530,29 +1530,37 @@
       "arabic": "غَفَلَ",
       "meaning_ar": "سَهَا عَنْ شَيْءٍ فَلَمْ يَنْتَبِهْ إِلَيْهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعُلُ» مِنْ «غ ف ل». الْمُضَارِعُ «يَغْفُلُ»، وَالْمَصْدَرُ «غُفُولٌ» وَ«غَفْلَةٌ»، وَالْأَمْرُ «اُغْفُلْ» فِي التَّصْرِيفِ، وَاسْمُ الْفَاعِلِ «غَافِلٌ». يَرِدُ مَعَ «عَنْ»، وَيَتَعَدَّى بِنَفْسِهِ فِي مَعْنَى الْإِهْمَالِ."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ؛ «غَفَلَ يَغْفُلُ غُفُولًا وَغَفْلَةً»، وَالْأَمْرُ «اُغْفُلْ»، وَاسْمُ الْفَاعِلِ «غَافِلٌ». وَالتَّعْدِيَةُ إِلَى الْمَغْفُولِ عَنْهُ بِـ«عَنْ»."
       ],
       "examples_ar": [
+        "غَفَلَ الرَّاعِي عَنِ الْغَنَمِ فَأَكَلَ الذِّئْبُ بَعْضَهَا.",
+        "وَدَّ الَّذِينَ كَفَرُوا لَوْ تَغْفُلُونَ عَنْ أَسْلِحَتِكُمْ وَأَمْتِعَتِكُمْ",
+        "وَدَخَلَ الْمَدِينَةَ عَلَى حِينِ غَفْلَةٍ مِنْ أَهْلِهَا",
         "غَفَلَ الْقَارِئُ عَنْ سَطْرٍ فِي أَسْفَلِ الصَّفْحَةِ."
       ],
-      "usage_note_ar": "«الْقَارِئُ» فَاعِلٌ، وَ«سَطْرٍ» مَجْرُورٌ بِـ«عَنْ». وَالْغَفْلَةُ تَرْكُ الِانْتِبَاهِ، أَمَّا النِّسْيَانُ فَذَهَابُ مَا كَانَ فِي الذِّهْنِ.",
+      "usage_note_ar": "«الرَّاعِي» فَاعِلٌ، وَ«عَنِ الْغَنَمِ» مَا غَفَلَ عَنْهُ. وَ«تَغْفُلُونَ» فِعْلٌ مُضَارِعٌ مِنْ نَفْسِ الْفِعْلِ، وَ«غَفْلَةٍ» مَصْدَرٌ فِي الشَّاهِدِ الثَّانِي. وَالْغَفْلَةُ لَا تَقْتَضِي تَعَمُّدَ التَّرْكِ.",
       "collocations": [
         "غَفَلَ عَنِ الْخَطَرِ",
-        "غَفَلَ عَنْ تَفْصِيلٍ"
+        "غَفَلَ عَنْ تَفْصِيلٍ",
+        "غَفَلَ عَنْ وَاجِبِهِ"
       ],
       "synonyms": [
-        "سَهَا عَنْهُ: فِي عَدَمِ الِانْتِبَاهِ.",
-        "أَهْمَلَهُ: فِي التَّرْكِ."
+        "سَهَا عَنْهُ",
+        "لَمْ يَنْتَبِهْ لَهُ"
       ],
       "antonyms": [
-        "اِنْتَبَهَ إِلَيْهِ: فِي عَدَمِ السَّهْوِ.",
-        "رَاعَاهُ: فِي مُقَابَلَةِ الْإِهْمَالِ."
+        "انْتَبَهَ",
+        "تَنَبَّهَ"
       ],
       "additional_meanings_ar": [
+        "سَهَا عَنْ شَيْءٍ فَلَمْ يَنْتَبِهْ لَهُ أَوْ لَمْ يُوَلِّهِ الِاهْتِمَامَ.",
         "تَرَكَ شَيْئًا إِهْمَالًا دُونَ أَنْ يَنْسَاهُ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt_nominal_derivative",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1589,9 +1597,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل",
+        "https://quran.com/4/102",
+        "https://quran.com/28/15"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَفَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:102",
+        "second_quran_reference": "28:15"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_041",

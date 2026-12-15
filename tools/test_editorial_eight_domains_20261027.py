@@ -89,6 +89,13 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
                     "https://medlineplus.gov/spleendiseases.html",
                     unicodedata.normalize("NFC", "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الطِّحَالُ"),
                 ])
+            elif entry["id"] == "editorial_health_anatomy_20261027_090":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (247, 252, "left"))
+                self.assertEqual(entry["arabic"], unicodedata.normalize("NFC", "غُضْرُوفٌ"))
+                self.assertEqual(p["corrected_legacy_headword"], unicodedata.normalize("NFC", "غَضْرُوفٌ"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/الغضروف",
+                                                    "https://ziydia.com/book/503/page/5954"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

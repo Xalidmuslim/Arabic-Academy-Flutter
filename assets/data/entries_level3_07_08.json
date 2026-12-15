@@ -1635,20 +1635,31 @@
     {
       "id": "l3u07_029",
       "arabic": "غَفَا",
-      "meaning_ar": "نَامَ نَوْمًا خَفِيفًا لِمُدَّةٍ قَصِيرَةٍ.",
+      "meaning_ar": "نَامَ نَوْمًا خَفِيفًا لِمُدَّةٍ قَصِيرَةٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَغْفُو"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ لَازِمٌ؛ الْمُضَارِعُ «يَغْفُو»، وَالْمَصْدَرُ «غَفْوٌ» وَ«غُفُوٌّ»، وَالْأَمْرُ «اُغْفُ»، وَاسْمُ الْفَاعِلِ «غَافٍ»."
       ],
       "collocations": [
-        "غَفَا عَلَى الْكُرْسِيِّ"
+        "غَفَا عَلَى الْكُرْسِيِّ",
+        "غَفَا قَلِيلًا",
+        "غَفَا فِي مَقْعَدِهِ"
       ],
       "examples_ar": [
-        "غَفَا الرَّجُلُ بَعْدَ الْعَمَلِ."
+        "غَفَا الطَّالِبُ أَثْنَاءَ شَرْحِ الْمُدَرِّسِ.",
+        "غَفَا الرَّجُلُ بَعْدَ الْعَمَلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَغْفَى",
+        "نَعَسَ: إِذَا دَخَلَ فِي نَوْمٍ خَفِيفٍ."
+      ],
+      "antonyms": [
+        "صَحَا",
+        "اسْتَيْقَظَ"
+      ],
+      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ مَرْفُوعٌ، وَ«أَثْنَاءَ» ظَرْفٌ وَهُوَ مُضَافٌ. وَ«غَفَا» لِنَوْمٍ خَفِيفٍ، وَ«نَامَ» أَعَمُّ، وَ«غَفَلَ» لِعَدَمِ الِانْتِبَاهِ وَقَدْ يَكُونُ الْمَرْءُ يَقِظًا.",
+      "additional_meanings_ar": [
+        "نَامَ نَوْمًا خَفِيفًا وَقَصِيرًا."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1672,7 +1683,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَفَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l3u07_030",
@@ -3481,23 +3521,29 @@
       "arabic": "غَفْلَةٌ",
       "meaning_ar": "عَدَمُ الِانْتِبَاهِ إِلَى شَيْءٍ فِي وَقْتٍ يَنْبَغِي فِيهِ التَّنَبُّهُ لَهُ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «غ ف ل»، لِـ«غَفَلَ عَنْهُ». وَيُجْمَعُ عَلَى «غَفْلَاتٍ» إِذَا عُدَّتِ الْوَقَائِعُ."
+        "مَصْدَرٌ عَلَى «فَعْلَةٍ» مِنْ «غَفَلَ يَغْفُلُ»، يُسْتَعْمَلُ اسْمًا لِحَالِ غِيَابِ الِانْتِبَاهِ."
       ],
       "collocations": [
         "لَحْظَةُ غَفْلَةٍ",
-        "اِنْتَهَزَ غَفْلَتَهُ"
+        "اِنْتَهَزَ غَفْلَتَهُ",
+        "حِينُ غَفْلَةٍ",
+        "غَفْلَةٌ عَنِ الْأَمْرِ"
       ],
       "examples_ar": [
+        "مَرَّ بِهِ فِي حِينِ غَفْلَةٍ مِنْهُ.",
         "نَسِيَ الْمَوْعِدَ فِي لَحْظَةِ غَفْلَةٍ."
       ],
       "synonyms": [
-        "سَهْوٌ: فِي عَدَمِ الِانْتِبَاهِ."
+        "سَهْوٌ: فِي مَعْنَى عَدَمِ الِانْتِبَاهِ."
       ],
       "antonyms": [
-        "يَقَظَةٌ: فِي الِانْتِبَاهِ وَالتَّحَفُّظِ."
+        "اِنْتِبَاهٌ",
+        "تَنَبُّهٌ"
       ],
-      "usage_note_ar": "فِي «نَسِيَ الْمَوْعِدَ فِي لَحْظَةِ غَفْلَةٍ» فَاعِلُ «نَسِيَ» ضَمِيرٌ مُسْتَتِرٌ، وَ«الْمَوْعِدَ» مَفْعُولٌ بِهِ، وَ«غَفْلَةٍ» مُضَافٌ إِلَيْهِ. وَقَدْ تُؤَدِّي الْغَفْلَةُ إِلَى النِّسْيَانِ، وَلَيْسَتْ هِيَ النِّسْيَانَ فِي كُلِّ سِيَاقٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«غَفْلَةِ» مُضَافٌ إِلَيْهِ فِي «حِينِ غَفْلَةٍ»، وَهُوَ نَكِرَةٌ. وَ«الْغَفْلَةُ» عَدَمُ انْتِبَاهٍ، وَ«الْغَفْوَةُ» نَوْمَةٌ خَفِيفَةٌ.",
+      "additional_meanings_ar": [
+        "عَدَمُ الِانْتِبَاهِ أَوِ السَّهْوُ. اُنْظُرْ: «غَفَلَ»."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3540,7 +3586,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل"
-      ]
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَفْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَفَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_027",

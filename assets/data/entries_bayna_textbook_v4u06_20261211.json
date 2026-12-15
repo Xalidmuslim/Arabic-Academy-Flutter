@@ -923,28 +923,31 @@
       "arabic": "غَلَبَ",
       "meaning_ar": "تَفَوَّقَ عَلَى خَصْمٍ وَقَهَرَهُ.",
       "additional_meanings_ar": [
+        "انْتَصَرَ عَلَى خَصْمٍ أَوْ قَهَرَهُ.",
         "غَلَبَ عَلَى الشَّيْءِ: سَادَ فِيهِ أَوْ كَانَ فِيهِ أَكْثَرَ ظُهُورًا."
       ],
       "grammar": [
-        "فِعْلٌ صَحِيحٌ سَالِمٌ مِنْ «غ ل ب» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَغْلِبُ»، وَالْمَصْدَرُ «غَلَبَةٌ»، وَالْأَمْرُ «اِغْلِبْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «غَالِبٌ» وَ«مَغْلُوبٌ». يَتَعَدَّى بِنَفْسِهِ فِي «غَلَبَ خَصْمَهُ»، وَيَرِدُ مَعَ «عَلَى» فِي مَعْنَى السِّيَادَةِ أَوِ الشُّيُوعِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «غ ل ب»؛ الْمُضَارِعُ «يَغْلِبُ»، وَالْمَصْدَرُ «غَلْبٌ» وَ«غَلَبَةٌ»، وَالْأَمْرُ «اِغْلِبْ»، وَاسْمُ الْفَاعِلِ «غَالِبٌ»، وَاسْمُ الْمَفْعُولِ «مَغْلُوبٌ»."
       ],
       "synonyms": [
-        "قَهَرَ: فِي الْغَلَبَةِ عَلَى الْخَصْمِ.",
-        "سَادَ: فِي مَعْنَى الشُّيُوعِ."
+        "قَهَرَ",
+        "انْتَصَرَ عَلَى",
+        "هَزَمَ: فِي الْمُنَافَسَةِ وَنَحْوِهَا."
       ],
       "antonyms": [
-        "انْهَزَمَ: فِي الْمُنَافَسَةِ، مَعَ اخْتِلَافِ التَّرْكِيبِ.",
-        "نَدَرَ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُرَادُ الشُّيُوعُ."
+        "خَسِرَ: فِي مُقَابَلَةِ الِانْتِصَارِ."
       ],
       "collocations": [
         "غَلَبَ خَصْمَهُ",
         "غَلَبَ عَلَى الْقَرْيَةِ طَابِعٌ زِرَاعِيٌّ"
       ],
       "examples_ar": [
+        "كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ",
+        "وَاللَّهُ غَالِبٌ عَلَى أَمْرِهِ",
         "غَلَبَ الْفَرِيقُ خَصْمَهُ.",
         "يَغْلِبُ عَلَى الْقَرْيَةِ طَابِعٌ زِرَاعِيٌّ."
       ],
-      "usage_note_ar": "«خَصْمَهُ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، أَمَّا فِي الثَّانِي فَـ«طَابِعٌ» فَاعِلٌ مُؤَخَّرٌ وَ«زِرَاعِيٌّ» نَعْتُهُ. لَيْسَ فِي غَلَبَةِ الطَّابِعِ الزِّرَاعِيِّ خَصْمٌ، بَلِ الْمَعْنَى أَنَّهُ السَّائِدُ.",
+      "usage_note_ar": "«فِئَةً» فِي «غَلَبَتْ فِئَةً» مَفْعُولٌ بِهِ وَ«كَثِيرَةً» نَعْتُهُ. وَفِي الشَّاهِدِ الثَّانِي «غَالِبٌ» خَبَرٌ، وَهُوَ اسْمُ فَاعِلٍ، لَا الْفِعْلُ «غَلَبَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -980,13 +983,42 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلب",
+        "https://quran.com/2/249",
+        "https://quran.com/12/21"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_quran_excerpt",
+        "printed_quran_excerpt_nominal_derivative",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَلَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:249",
+        "second_quran_reference": "12:21"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 248,
+        "pdf_page": 253,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u06_027",

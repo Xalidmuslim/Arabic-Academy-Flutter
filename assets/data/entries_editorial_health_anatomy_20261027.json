@@ -2044,25 +2044,61 @@
     },
     {
       "id": "editorial_health_anatomy_20261027_090",
-      "arabic": "غَضْرُوفٌ",
-      "meaning_ar": "نَسِيجٌ ضَامٌّ مَرِنٌ يُخَفِّفُ الِاحْتِكَاكَ وَيَدْعَمُ أَجْزَاءَ الْجِسْمِ.",
-      "additional_meanings_ar": [],
+      "arabic": "غُضْرُوفٌ",
+      "meaning_ar": "نَسِيجٌ ضَامٌّ مَرِنٌ يُخَفِّفُ الِاحْتِكَاكَ وَيَدْعَمُ أَجْزَاءَ الْجِسْمِ.",
+      "additional_meanings_ar": [
+        "نَسِيجٌ ضَامٌّ مَرِنٌ يَدْعَمُ أَجْزَاءً مِنَ الْجِسْمِ، وَهُوَ أَقَلُّ صَلَابَةً مِنَ الْعَظْمِ فِي الْوَصْفِ الْعَامِّ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ؛ مُذَكَّرٌ عَلَى «فُعْلُولٍ» مِنْ «غ ض ر ف»، وَالْجَمْعُ الْمَطْبُوعُ «غَضَارِيفُ»."
       ],
       "collocations": [
-        "غَضْرُوفُ الْمِفْصَلِ"
+        "غَضْرُوفُ الْمِفْصَلِ",
+        "غُضْرُوفُ الْأَنْفِ",
+        "غَضَارِيفُ الْحَنْجَرَةِ"
       ],
       "examples_ar": [
-        "يُغَطِّي الْغَضْرُوفُ نِهَايَاتِ بَعْضِ الْعِظَامِ."
+        "تَدْعَمُ الْغَضَارِيفُ أَجْزَاءً مِنَ الْحَنْجَرَةِ.",
+        "يُغَطِّي الْغَضْرُوفُ نِهَايَاتِ بَعْضِ الْعِظَامِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَنْوَاعُهُ بِالْمَوْضِعِ.",
+      "usage_note_ar": "«غُضْرُوفُ» مُضَافٌ فِي «غُضْرُوفُ الْأَنْفِ»، وَ«الْأَنْفِ» مُضَافٌ إِلَيْهِ. وَالْمَطْبُوعُ يُمَثِّلُ بِغُضْرُوفِ الْأَنْفِ أَوِ الْحَنْجَرَةِ، وَلَا يَحْصُرُ الْغَضَارِيفَ فِيهِمَا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الغضروف",
+        "https://ziydia.com/book/503/page/5954"
+      ],
       "source_group": "independently_written_arabic_health_anatomy_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غُضْرُوفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "corrected_legacy_headword": "غَضْرُوفٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 247,
+        "pdf_page": 252,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_health_anatomy_20261027_091",
