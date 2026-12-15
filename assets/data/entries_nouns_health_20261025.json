@@ -566,24 +566,61 @@
     {
       "id": "ind_noun_health_20261025_023",
       "arabic": "قَطْرَةٌ",
-      "meaning_ar": "كَمِّيَّةٌ صَغِيرَةٌ مِنْ سَائِلٍ تُسْتَعْمَلُ أَحْيَانًا كَدَوَاءٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "كَمِّيَّةٌ صَغِيرَةٌ مِنْ سَائِلٍ تُسْتَعْمَلُ أَحْيَانًا كَدَوَاءٍ.",
+      "additional_meanings_ar": [
+        "جُزْءٌ صَغِيرٌ مِنْ سَائِلٍ. وَفِي سِيَاقِ الدَّوَاءِ تُطْلَقُ عَلَى مُسْتَحْضَرٍ سَائِلٍ يُعْطَى بِالتَّقْطِيرِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قَطَرَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»، وَجَمْعُهُ «قَطَرَاتٌ»."
       ],
       "collocations": [
-        "قَطْرَةُ عَيْنٍ"
+        "قَطْرَةُ عَيْنٍ",
+        "قَطْرَةُ مَاءٍ"
       ],
       "examples_ar": [
+        "تَسِيلُ قَطَرَاتٌ مِنَ الْعَيْنِ عِنْدَ الْبُكَاءِ.",
+        "يَسْتَعْمِلُ أَبِي قَطْرَةً لِلْعَيْنِ.",
         "سَأَلَ الْمَرِيضُ عَنْ طَرِيقَةِ اسْتِعْمَالِ الْقَطْرَةِ."
       ],
-      "usage_note_ar": "قَدْ تَكُونُ لِلْعَيْنِ أَوِ الْأُذُنِ أَوِ الْأَنْفِ.",
-      "synonyms": [],
+      "usage_note_ar": "«قَطَرَاتٌ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«قَطْرَةً» مَفْعُولٌ بِهِ فِي الثَّانِي. وَالْمَعْنَى الطِّبِّيُّ لَا يُعَيِّنُ دوَاءً أَوْ جُرْعَةً.",
+      "synonyms": [
+        "نُقْطَةٌ: فِي سِيَاقِ الْجُزْءِ الصَّغِيرِ مِنَ السَّائِلِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطر"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 273,
+        "pdf_page": 278,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَطْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 273,
+        "pdf_page": 278,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_024",

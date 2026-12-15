@@ -121,6 +121,7 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                 ]
                 if e["id"].endswith("_001"):
                     sources.append("https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/القطن")
+                    sources.append("https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطن")
                 else:
                     sources.extend([
                         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكتان",

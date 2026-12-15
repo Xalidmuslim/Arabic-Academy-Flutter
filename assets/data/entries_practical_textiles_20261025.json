@@ -5,23 +5,26 @@
     {
       "id": "editorial_textiles_20261025_001",
       "arabic": "قُطْنٌ",
-      "meaning_ar": "أَلْيَافٌ نَبَاتِيَّةٌ لَيِّنَةٌ تُؤْخَذُ مِنْ ثِمَارِ نَبَاتِ الْقُطْنِ وَتُصْنَعُ مِنْهَا أَقْمِشَةٌ.",
+      "meaning_ar": "أَلْيَافٌ نَبَاتِيَّةٌ لَيِّنَةٌ تُؤْخَذُ مِنْ ثِمَارِ نَبَاتِ الْقُطْنِ وَتُصْنَعُ مِنْهَا أَقْمِشَةٌ.",
       "additional_meanings_ar": [
+        "نَبَاتٌ لِيفِيٌّ؛ وَيُطْلَقُ اسْمُهُ عَلَى الْأَلْيَافِ الَّتِي تُؤْخَذُ مِنْهُ.",
         "نَبَاتٌ زِرَاعِيٌّ يُنْتِجُ ثِمَارًا تُحِيطُ الْأَلْيَافُ بِبُذُورِهَا."
       ],
       "grammar": [
-        "اِسْمُ مَادَّةٍ",
-        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ق ط ن». وَالنِّسْبَةُ «قُطْنِيٌّ» وَمُؤَنَّثُهَا «قُطْنِيَّةٌ»."
+        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فُعْلٍ». وَ«قُطْنِيٌّ» لِمَا يُنْسَبُ إِلَيْهِ."
       ],
       "collocations": [
         "قُمَاشٌ قُطْنِيٌّ",
         "أَلْيَافُ الْقُطْنِ",
-        "زِرَاعَةُ الْقُطْنِ"
+        "زِرَاعَةُ الْقُطْنِ",
+        "ثَوْبٌ قُطْنِيٌّ"
       ],
       "examples_ar": [
+        "أَرْتَدِي ثَوْبًا مِنَ الْقُطْنِ الْأَبْيَضِ.",
+        "تُصَدِّرُ بِلَادِي الْقُطْنَ إِلَى دُوَلِ الْعَالَمِ.",
         "صُنِعَ الْقَمِيصُ مِنَ الْقُطْنِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا فِي صِنَاعَةِ الْقُطْنِ الطِّبِّيِّ. يُرَادُ بِهِ النَّبَاتُ فِي «زِرَاعَةِ الْقُطْنِ»، وَالْأَلْيَافُ فِي الدَّرْسِ وَفِي مِثَالِ الْقَمِيصِ. وَ«الْقَمِيصُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ بَعْدَ «صُنِعَ»، وَ«الْقُطْنِ» مَجْرُورٌ بِـ«مِنْ». وَالْكَتَّانُ نَبَاتٌ وَمَادَّةٌ مُخْتَلِفَانِ، فَلَا يُعَدُّ مُرَادِفًا أَوْ ضِدًّا لِلْقُطْنِ.",
+      "usage_note_ar": "«ثَوْبًا» مَفْعُولٌ بِهِ وَ«مِنَ الْقُطْنِ» لِبَيَانِ الْمَادَّةِ. وَ«بِلَادِي» فَاعِلٌ وَ«الْقُطْنَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّصْدِيرِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -44,10 +47,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/القطن"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/القطن",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطن"
       ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 273,
+        "pdf_page": 278,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُطْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 273,
+        "pdf_page": 278,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_textiles_20261025_002",

@@ -238,7 +238,8 @@ class VerbLexiconTests(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 16))
                 self.assertEqual((ref["printed_glossary_position"], ref["printed_lesson_page"], ref["pdf_lesson_page"]), (43, 407, 201))
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/قفز", e["sources"])
-                self.assertIn("السِّعْرُ", e["additional_meanings_ar"][0])
+                self.assertIn("وَثَبَ", e["additional_meanings_ar"][0])
+                self.assertIn("السِّعْرُ", e["additional_meanings_ar"][1])
             elif e["id"] == "editorial_verbs_nature_20261025_056":
                 self.assertEqual(e["source_provenance"]["printed_page"], 59)
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خفض", e["sources"])

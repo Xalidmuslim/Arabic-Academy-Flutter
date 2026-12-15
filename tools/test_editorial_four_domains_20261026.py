@@ -273,6 +273,11 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 source = entry["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (267, 272, "left"))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر", "https://quran.com/34/13"])
+            elif entry["id"] in {"editorial_agriculture_20261026_072", "editorial_agriculture_20261026_117"}:
+                source = entry["source_provenance"]
+                root, column = ("قطع", "left") if entry["id"].endswith("_072") else ("قطن", "right")
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (273, 278, column))
+                self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
