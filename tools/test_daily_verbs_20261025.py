@@ -587,6 +587,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كره",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
+                    "https://quran.com/61/8",
                 ])
                 self.assertEqual(
                     tuple(v4[k] for k in ("book", "part", "chapter", "source_type",
@@ -1273,6 +1274,11 @@ class VerbLexiconTests(unittest.TestCase):
                 source = e["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (281, 286, "right"))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب', 'https://quran.com/2/183'])
+            elif e["id"] in {"editorial_verbs_learning_20261025_015", "editorial_verbs_nature_20261025_084"}:
+                p = e["source_provenance"]
+                root, column = ("كرر", "right") if e["id"].endswith("_015") else ("كسر", "left")
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (283, 288, column))
+                self.assertEqual(e["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

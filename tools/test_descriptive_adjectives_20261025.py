@@ -368,6 +368,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كرم",
+                    "https://quran.com/82/6",
                 ])
             elif entry["id"] == "ind_adjective_character_20261025_092":
                 ref, = entry["book_references"]

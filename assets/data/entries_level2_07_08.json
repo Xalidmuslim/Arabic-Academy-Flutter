@@ -4044,20 +4044,30 @@
     {
       "id": "l2u08_024",
       "arabic": "كَرَّمَ",
-      "meaning_ar": "أَظْهَرَ احْتِرَامَهُ لِشَخْصٍ وَشَكَرَهُ أَوْ قَدَّمَ لَهُ جَائِزَةً.",
+      "meaning_ar": "أَظْهَرَ احْتِرَامَهُ لِشَخْصٍ وَشَكَرَهُ أَوْ قَدَّمَ لَهُ جَائِزَةً.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُكَرِّمُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ»؛ «كَرَّمَ يُكَرِّمُ تَكْرِيمًا»، وَالْأَمْرُ «كَرِّمْ»."
       ],
       "collocations": [
-        "كَرَّمَ الْفَائِزَ"
+        "كَرَّمَ الْفَائِزَ",
+        "كَرَّمَ الْمُتَفَوِّقِينَ"
       ],
       "examples_ar": [
-        "كَرَّمَ الْمُدِيرُ الْفَائِزِينَ."
+        "كَرَّمَتِ الْجَامِعَةُ الطُّلَّابَ الْمُتَفَوِّقِينَ.",
+        "وَلَقَدْ كَرَّمْنَا بَنِي آدَمَ",
+        "كَرَّمَ الْمُدِيرُ الْفَائِزِينَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَكْرَمَ",
+        "قَدَّرَ: فِي إِظْهَارِ التَّقْدِيرِ."
+      ],
+      "antonyms": [
+        "أَهَانَ"
+      ],
+      "usage_note_ar": "«الطُّلَّابَ» مَفْعُولٌ بِهِ، وَ«الْمُتَفَوِّقِينَ» نَعْتٌ مَنْصُوبٌ بِالْيَاءِ. وَ«بَنِي» مَفْعُولٌ بِهِ فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "أَظْهَرَ التَّقْدِيرَ وَالتَّعْظِيمَ لِشَخْصٍ، أَوْ مَنَحَهُ تَكْرِيمًا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -4081,7 +4091,39 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كرم",
+        "https://quran.com/17/70"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَرَّمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:70"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u08_025",

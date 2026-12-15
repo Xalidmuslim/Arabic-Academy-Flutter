@@ -2287,22 +2287,26 @@
       "id": "editorial_verbs_social_20261025_049",
       "arabic": "كَرِهَ",
       "meaning_ar": "نَفَرَ مِنْ شَيْءٍ وَلَمْ يَرْغَبْ فِيهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَبْغَضَ الشَّيْءَ أَوْ نَفَرَ مِنْهُ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ك ر ه» عَلَى «فَعِلَ يَفْعَلُ»: الْمَاضِي «كَرِهَ»، وَالْمُضَارِعُ «يَكْرَهُ»، وَالْمَصْدَرُ «كُرْهٌ» أَوْ «كَرَاهَةٌ». وَالْأَمْرُ «اكْرَهْ»، وَاسْمُ الْفَاعِلِ «كَارِهٌ»، وَاسْمُ الْمَفْعُولِ «مَكْرُوهٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ «كَرِهَ»، وَالْمُضَارِعُ «يَكْرَهُ»، وَمِنْ مَصَادِرِهِ «كَرَاهِيَةٌ»، وَاسْمُ الْفَاعِلِ «كَارِهٌ»."
       ],
       "collocations": [
         "كَرِهَ الظُّلْمَ",
         "كَرِهَ أَنْ يَتَأَخَّرَ",
-        "كَرِهَ أَثَرَ الشَّيْءِ"
+        "كَرِهَ أَثَرَ الشَّيْءِ",
+        "كَرِهَ الْبَاطِلَ"
       ],
       "examples_ar": [
-        "كَرِهَ الطِّفْلُ الصَّوْتَ الْمُزْعِجَ."
+        "كَرِهَ الرَّجُلُ الْبَاطِلَ وَأَحَبَّ الْحَقَّ.",
+        "يُرِيدُونَ لِيُطْفِئُوا نُورَ اللَّهِ بِأَفْوَاهِهِمْ وَاللَّهُ مُتِمُّ نُورِهِ وَلَوْ كَرِهَ الْكَافِرُونَ",
+        "كَرِهَ الطِّفْلُ الصَّوْتَ الْمُزْعِجَ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ وَ«الصَّوْتَ» مَفْعُولٌ بِهِ وَ«الْمُزْعِجَ» نَعْتٌ. وَفِي «كَرِهَ أَنْ يَتَأَخَّرَ» الْمَصْدَرُ الْمُؤَوَّلُ مَفْعُولٌ بِهِ. وَ«أَكْرَهَهُ عَلَى» تَعْنِي أَجْبَرَهُ، وَلَا تَعْنِي كَرِهَهُ. فِي «مَنْ يَكْرَهُ الْعَوْلَمَةَ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ يَعُودُ عَلَى «مَنْ»، وَ«الْعَوْلَمَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ.",
+      "usage_note_ar": "«الْبَاطِلَ» مَفْعُولٌ بِهِ. وَ«الْكَافِرُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ فِي الشَّاهِدِ.",
       "synonyms": [
-        "نَفَرَ مِنْ: فِي سِيَاقِ عَدَمِ الرَّغْبَةِ.",
-        "أَبْغَضَ: فِي سِيَاقِ النُّفُورِ الشَّدِيدِ."
+        "أَبْغَضَ"
       ],
       "antonyms": [
         "أَحَبَّ"
@@ -2344,10 +2348,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كره",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
+        "https://quran.com/61/8"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَرِهَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "61:8"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_050",
@@ -4074,27 +4108,31 @@
       "arabic": "كَسَبَ",
       "meaning_ar": "حَصَلَ عَلَى مَالٍ أَوْ مَنْفَعَةٍ بِعَمَلِهِ أَوْ سَعْيِهِ.",
       "additional_meanings_ar": [
+        "حَصَلَ عَلَى مَالٍ أَوْ رِبْحٍ؛ وَيَرِدُ أَيْضًا فِي سِيَاقِ مَا يُحَصِّلُهُ الْمَرْءُ بِعَمَلِهِ.",
         "عَمِلَ عَمَلًا فَتَرَتَّبَتْ عَلَيْهِ نَتِيجَتُهُ، خَيْرًا كَانَتْ أَوْ شَرًّا."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ عَلَى «فَعَلَ يَفْعِلُ» مِنْ «ك س ب». الْمُضَارِعُ «يَكْسِبُ»، وَالْمَصْدَرُ «كَسْبٌ»، وَالْأَمْرُ «اِكْسِبْ»، وَاسْمُ الْفَاعِلِ «كَاسِبٌ»، وَاسْمُ الْمَفْعُولِ «مَكْسُوبٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ «كَسَبَ»، وَالْمُضَارِعُ «يَكْسِبُ»، وَالْمَصْدَرُ «كَسْبٌ»، وَالْأَمْرُ «اكْسِبْ»."
       ],
       "collocations": [
         "كَسَبَ رِزْقًا",
         "كَسَبَ الْأَجْرَ",
-        "كَسَبَ خِبْرَةً"
+        "كَسَبَ خِبْرَةً",
+        "كَسَبَ مَالًا"
       ],
       "examples_ar": [
+        "يَكْسِبُ التَّاجِرُ مَالًا كَثِيرًا.",
+        "لَمْ يَكْسِبْ فِي هَذِهِ الدُّنْيَا دِينَارًا وَلَا دِرْهَمًا.",
+        "كُلُّ امْرِئٍ بِمَا كَسَبَ رَهِينٌ",
         "كَسَبَ الْعَامِلُ أَجْرَهُ مِنْ عَمَلِهِ."
       ],
-      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«أَجْرَهُ» مَفْعُولٌ بِهِ. وَ«كَسَبَ أَجْرًا» فِيهِ تَحْصِيلُ مَنْفَعَةٍ، أَمَّا «مَا كَسَبَ» فِي سِيَاقِ الْجَزَاءِ فَيَشْمَلُ مَا عَمِلَهُ مِنْ خَيْرٍ أَوْ شَرٍّ.",
+      "usage_note_ar": "«مَالًا» مَفْعُولٌ بِهِ فِي الْمِثَالِ الْأَوَّلِ، وَ«دِينَارًا» مَفْعُولٌ بِهِ فِي الثَّانِي. وَالشَّاهِدُ الْقُرْآنِيُّ أَعَمُّ مِنَ الرِّبْحِ الْمَالِيِّ.",
       "synonyms": [
-        "اِكْتَسَبَ: فِي تَحْصِيلِ الشَّيْءِ.",
-        "عَمِلَ: فِي سِيَاقِ الْمُحَاسَبَةِ عَلَى الْعَمَلِ."
+        "رَبِحَ: فِي سِيَاقِ الْمَالِ.",
+        "حَصَّلَ"
       ],
       "antonyms": [
-        "خَسِرَ: فِي الْمَالِ.",
-        "فَقَدَ: فِي مُقَابَلَةِ التَّحْصِيلِ."
+        "خَسِرَ: فِي سِيَاقِ الْمَالِ."
       ],
       "book_references": [
         {
@@ -4116,10 +4154,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب",
+        "https://quran.com/52/21"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَسَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "52:21"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_084",

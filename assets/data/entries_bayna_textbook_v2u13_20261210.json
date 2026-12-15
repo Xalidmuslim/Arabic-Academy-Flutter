@@ -683,22 +683,25 @@
       "arabic": "كُرَةٌ أَرْضِيَّةٌ",
       "meaning_ar": "تَعْبِيرٌ عَنْ كَوْكَبِ الْأَرْضِ مَعَ الْإِشَارَةِ إِلَى شَكْلِهِ الشَّبِيهِ بِالْكُرَةِ.",
       "grammar": [
-        "تَرْكِيبٌ وَصْفِيٌّ: «كُرَةٌ» اِسْمٌ مُؤَنَّثٌ، وَ«أَرْضِيَّةٌ» نَعْتٌ مُؤَنَّثٌ مَنْسُوبٌ إِلَى «أَرْضٍ»."
+        "تَرْكِيبٌ وَصْفِيٌّ، «كُرَةٌ» مَوْصُوفٌ وَ«أَرْضِيَّةٌ» صِفَةُ نِسْبَةٍ إِلَى الْأَرْضِ."
       ],
-      "synonyms": [
-        "كَوْكَبُ الْأَرْضِ: حِينَ يُقْصَدُ الْكَوْكَبُ نَفْسُهُ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "سَطْحُ الْكُرَةِ الْأَرْضِيَّةِ"
+        "سَطْحُ الْكُرَةِ الْأَرْضِيَّةِ",
+        "رَسْمُ الْكُرَةِ الْأَرْضِيَّةِ"
       ],
       "examples_ar": [
+        "ارْسُمِ الْكُرَةَ الْأَرْضِيَّةَ وَحَدِّدْ مَوْقِعَ بَلَدِكَ مِنْهَا.",
         "تُمَثِّلُ الْخَرِيطَةُ جُزْءًا مِنْ سَطْحِ الْكُرَةِ الْأَرْضِيَّةِ."
       ],
-      "usage_note_ar": "تَتْبَعُ «أَرْضِيَّةٌ» مَوْصُوفَهَا فِي التَّعْرِيفِ وَالْإِعْرَابِ. وَ«الْأَرْضِيَّةِ» فِي الْمِثَالِ نَعْتٌ مَجْرُورٌ، وَلَيْسَ مَعْنَاهَا «سَطْحَ الْغُرْفَةِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكُرَةَ» مَفْعُولٌ بِهِ وَ«الْأَرْضِيَّةَ» نَعْتٌ. وَيُسْمَّى نَمُوذَجُ الْأَرْضِ فِي الدَّرْسِ «كُرَةً أَرْضِيَّةً» أَيْضًا.",
+      "additional_meanings_ar": [
+        "الْأَرْضُ بِيَابِسِهَا وَمَائِهَا، وَشَكْلُهَا قَرِيبٌ مِنَ الْكُرَةِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -736,9 +739,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أرض",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكرة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكرة",
+        "https://oceanservice.noaa.gov/facts/earth-round.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كُرَةٌ أَرْضِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u13_033",

@@ -1192,20 +1192,28 @@
     {
       "id": "l3u15_021",
       "arabic": "كَسْبٌ",
-      "meaning_ar": "مَا يَحْصُلُ عَلَيْهِ الشَّخْصُ مِنْ عَمَلٍ أَوْ تِجَارَةٍ.",
+      "meaning_ar": "مَا يَحْصُلُ عَلَيْهِ الشَّخْصُ مِنْ عَمَلٍ أَوْ تِجَارَةٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «كَسَبَ يَكْسِبُ»."
       ],
       "collocations": [
-        "الْكَسْبُ الْحَلَالُ"
+        "الْكَسْبُ الْحَلَالُ",
+        "كَسْبُ الْمَالِ"
       ],
       "examples_ar": [
-        "يَحْرِصُ الرَّجُلُ عَلَى الْكَسْبِ الْحَلَالِ."
+        "يَسْعَى إِلَى كَسْبِ الْمَالِ بِالْعَمَلِ.",
+        "يَحْرِصُ الرَّجُلُ عَلَى الْكَسْبِ الْحَلَالِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "تَحْصِيلٌ"
+      ],
+      "antonyms": [
+        "خُسْرَانٌ: فِي سِيَاقِ الْمَالِ."
+      ],
+      "additional_meanings_ar": [
+        "تَحْصِيلُ مَالٍ أَوْ مَنْفَعَةٍ أَوْ غَيْرِهِمَا؛ وَهُوَ مَصْدَرُ «كَسَبَ»."
+      ],
+      "usage_note_ar": "«كَسْبِ» مُضَافٌ إِلَيْهِ، وَ«الْمَالِ» مُضَافٌ إِلَيْهِ ثَانٍ. وَالْمَطْبُوعُ يُحِيلُ إِلَى الْفِعْلِ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1229,7 +1237,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسب"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَسْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "كَسَبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 283,
+        "pdf_page": 288,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u15_022",
