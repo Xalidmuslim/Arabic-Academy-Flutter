@@ -1663,21 +1663,24 @@
       "arabic": "قَبَّلَ",
       "meaning_ar": "وَضَعَ شَفَتَيْهِ عَلَى شَخْصٍ أَوْ شَيْءٍ فَأَعْطَاهُ قُبْلَةً.",
       "grammar": [
-        "فِعْلٌ مِنْ «ق ب ل» عَلَى «فَعَّلَ»، مُضَعَّفُ الْعَيْنِ فِي هَذِهِ الصِّيغَةِ. الْمَاضِي «قَبَّلَ»، وَالْمُضَارِعُ «يُقَبِّلُ»، وَالْأَمْرُ «قَبِّلْ»، وَالْمَصْدَرُ «تَقْبِيلٌ». يَتَعَدَّى بِنَفْسِهِ. اسْمُ الْفَاعِلِ «مُقَبِّلٌ» وَاسْمُ الْمَفْعُولِ «مُقَبَّلٌ»."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ»؛ «قَبَّلَ»، وَالْمُضَارِعُ «يُقَبِّلُ»، وَالْمَصْدَرُ «تَقْبِيلٌ»، وَالْأَمْرُ «قَبِّلْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُقَبِّلٌ» وَ«مُقَبَّلٌ»."
       ],
-      "synonyms": [
-        "لَثِمَ: فِي مَعْنَى التَّقْبِيلِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "قَبَّلَ جَبِينَ الطِّفْلِ",
-        "قَبَّلَ رَأْسَهُ"
+        "قَبَّلَ رَأْسَهُ",
+        "قَبَّلَ الطِّفْلَ"
       ],
       "examples_ar": [
+        "تُقَبِّلُ الْأُمُّ طِفْلَهَا.",
+        "قَبَّلَ الْحَاجُّ الْحَجَرَ الْأَسْوَدَ.",
         "قَبَّلَتِ الْأُمُّ جَبِينَ طِفْلِهَا."
       ],
-      "usage_note_ar": "«يُقَبِّلُ» بِضَمِّ حَرْفِ الْمُضَارَعَةِ وَتَشْدِيدِ الْبَاءِ، وَ«يَقْبَلُ» بِفَتْحِ الْيَاءِ وَلَا شَدَّةَ فِيهِ. وَ«الْقُبْلَةُ» بِالضَّمِّ مِنَ التَّقْبِيلِ، وَ«الْقِبْلَةُ» بِالْكَسْرِ جِهَةُ الصَّلَاةِ. «الْأُمُّ» فَاعِلٌ فِي الْمِثَالِ وَ«جَبِينَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي الدَّرْسِ الْهَاءُ فِي «أُقَبِّلُهُ» مَفْعُولٌ بِهِ. لَا ضِدَّ لَفْظِيًّا مُطَّرِدًا لِهَذَا الْمَعْنَى.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«طِفْلَهَا» وَ«الْحَجَرَ» مَفْعُولَانِ بِهِ فِي مِثَالَيْنِ، وَ«الْأَسْوَدَ» نَعْتٌ. وَالْبَاءُ الْمُشَدَّدَةُ تُفَرِّقُ «قَبَّلَ» عَنْ «قَبِلَ» بِمَعْنَى وَافَقَ.",
+      "additional_meanings_ar": [
+        "مَسَّ شَيْئًا بِشَفَتَيْهِ مَسَّ الْقُبْلَةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1713,12 +1716,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/قَبَّلَ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/قَبَّلَ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَبَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u11_037",

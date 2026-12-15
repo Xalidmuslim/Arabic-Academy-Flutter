@@ -1505,23 +1505,26 @@
       "arabic": "قَبْرٌ",
       "meaning_ar": "مَوْضِعُ دَفْنِ الْمَيِّتِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ق ب ر». الْمُثَنَّى «قَبْرَانِ» وَ«قَبْرَيْنِ»، وَجَمْعُ التَّكْسِيرِ «قُبُورٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، وَجَمْعُهُ «قُبُورٌ». وَ«مَقَابِرُ» جَمْعُ «مَقْبَرَةٍ» لِمَوْضِعٍ يَضُمُّ قُبُورًا."
       ],
       "synonyms": [
-        "مَدْفَنٌ: إِذَا دَلَّ عَلَى مَوْضِعِ دَفْنِ مَيِّتٍ بِعَيْنِهِ.",
-        "رَمْسٌ: مِنْ أَسْمَاءِ الْقَبْرِ فِي اللُّغَةِ."
+        "مَدْفَنٌ: فِي سِيَاقِ الْقَبْرِ الْوَاحِدِ."
       ],
       "antonyms": [],
       "collocations": [
         "قَبْرُ الْمَيِّتِ",
-        "زِيَارَةُ الْقُبُورِ"
+        "زِيَارَةُ الْقُبُورِ",
+        "قَبْرٌ وَاحِدٌ"
       ],
       "examples_ar": [
+        "دُفِنَ جَدِّي فِي هَذَا الْقَبْرِ.",
         "دُفِنَ الْمَيِّتُ فِي قَبْرٍ.",
         "وَقَعَ الْقَبْرُ فِي طَرَفِ الْمَقْبَرَةِ."
       ],
-      "usage_note_ar": "«الْمَيِّتُ» نَائِبُ فَاعِلٍ، وَ«قَبْرٍ» مَجْرُورٌ بِـ«فِي». وَ«الْقَبْرُ» فَاعِلٌ فِي الثَّانِي. «الْمَقْبَرَةُ» مَكَانُ الدَّفْنِ الَّذِي قَدْ يَضُمُّ قُبُورًا عِدَّةً؛ فَلَيْسَتْ مُرَادِفَةً لِقَبْرٍ وَاحِدٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«جَدِّي» نَائِبُ فَاعِلٍ لِـ«دُفِنَ»، وَ«الْقَبْرِ» تَابِعٌ مَجْرُورٌ لِاسْمِ الْإِشَارَةِ. وَقَدْ جَاءَ «مَقَابِرُ» فِي سَطْرِ الْجَمْعِ فِي الْكِتَابِ، وَلَا يُجْعَلُ جَمْعًا مُبَاشِرًا لِـ«قَبْرٍ» هُنَا.",
+      "additional_meanings_ar": [
+        "مَوْضِعٌ يُدْفَنُ فِيهِ الْمَيِّتُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1557,9 +1560,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَبْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_plural_note": "يُورِدُ الْمَطْبُوعُ «قُبُورٌ وَمَقَابِرُ»؛ وَفُصِلَ جَمْعُ «قَبْرٍ» عَنْ جَمْعِ «مَقْبَرَةٍ»."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_034",

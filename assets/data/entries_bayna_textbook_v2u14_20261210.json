@@ -1207,31 +1207,37 @@
       "arabic": "قَبَضَ",
       "meaning_ar": "أَمْسَكَ الشَّيْءَ بِيَدِهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ق ب ض». الْمُضَارِعُ «يَقْبِضُ»، وَالْمَصْدَرُ «قَبْضٌ»، وَالْأَمْرُ «اِقْبِضْ»، وَاسْمُ الْفَاعِلِ «قَابِضٌ»، وَاسْمُ الْمَفْعُولِ «مَقْبُوضٌ».",
-        "يَتَعَدَّى بِنَفْسِهِ أَوْ بِـ«عَلَى» فِي الْإِمْسَاكِ، وَبِـ«عَلَى» فِي سِيَاقِ التَّوْقِيفِ."
+        "فِعْلٌ ثُلَاثِيٌّ؛ «قَبَضَ»، وَالْمُضَارِعُ «يَقْبِضُ»، وَالْمَصْدَرُ «قَبْضٌ»، وَالْأَمْرُ «اقْبِضْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «قَابِضٌ» وَ«مَقْبُوضٌ»."
       ],
       "synonyms": [
-        "أَمْسَكَ: فِي مَعْنَى الْقَبْضِ بِالْيَدِ.",
-        "أَوْقَفَ: فِي سِيَاقٍ قَانُونِيٍّ."
+        "أَمْسَكَ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "تَسَلَّمَ: فِي مَعْنَى تَلَقِّي الْمَالِ."
       ],
       "antonyms": [
-        "تَرَكَ الشَّيْءَ مِنْ يَدِهِ: فِي مَعْنَى الْإِمْسَاكِ.",
-        "أَطْلَقَ سَرَاحَهُ: فِي سِيَاقِ التَّوْقِيفِ."
+        "أَطْلَقَ: فِي سِيَاقِ الْإِمْسَاكِ بِشَخْصٍ.",
+        "دَفَعَ: مِنْ جِهَةِ الطَّرَفِ الْآخَرِ فِي الْمُعَامَلَةِ."
       ],
       "collocations": [
-        "قَبَضَ عَلَى شَخْصٍ"
+        "قَبَضَ عَلَى شَخْصٍ",
+        "قَبَضَ عَلَى",
+        "قَبَضَ رَاتِبَهُ"
       ],
       "examples_ar": [
+        "قَبَضَ الشُّرْطِيُّ عَلَى اللِّصِّ.",
+        "يَقْبِضُ الْمُوَظَّفُ رَاتِبَهُ كُلَّ شَهْرٍ.",
         "قَبَضَ الطِّفْلُ عَلَى الْكُرَةِ.",
         "قُبِضَ عَلَى الْمُتَّهَمِ."
       ],
-      "usage_note_ar": "«قَبَضَ عَلَى» قَدْ تَدُلُّ عَلَى الْإِمْسَاكِ كَمَا فِي الْمِثَالِ الْأَوَّلِ، أَوْ عَلَى التَّوْقِيفِ كَمَا فِي الثَّانِي. «الْكُرَةِ» وَ«الْمُتَّهَمِ» مَجْرُورَانِ بِـ«عَلَى»، وَ«قُبِضَ» مَبْنِيٌّ لِلْمَجْهُولِ.",
+      "usage_note_ar": "تَعَدَّى إِلَى «اللِّصِّ» بِـ«عَلَى» فِي مَعْنَى الْإِمْسَاكِ، وَإِلَى «رَاتِبَهُ» بِنَفْسِهِ فِي مَعْنَى التَّسَلُّمِ. وَ«كُلَّ» ظَرْفُ زَمَانٍ فِي الْمِثَالِ الثَّانِي.",
       "additional_meanings_ar": [
+        "أَمْسَكَ شَخْصًا أَوْ شَيْئًا، أَوْ تَسَلَّمَ مَالًا أَوْ نَحْوَهُ.",
         "أَوْقَفَتِ الْجِهَةُ الْمُخْتَصَّةُ شَخْصًا؛ يُقَالُ «قَبَضَتْ عَلَيْهِ»."
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1270,7 +1276,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبض"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَبَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u14_047",

@@ -1068,21 +1068,29 @@
     {
       "id": "l2u11_014",
       "arabic": "قِبْلَةٌ",
-      "meaning_ar": "الِاتِّجَاهُ الَّذِي يَسْتَقْبِلُهُ الْمُسْلِمُ فِي الصَّلَاةِ.",
+      "meaning_ar": "الِاتِّجَاهُ الَّذِي يَسْتَقْبِلُهُ الْمُسْلِمُ فِي الصَّلَاةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق ب ل» عَلَى «فِعْلَةٍ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ»، وَجَمْعُهُ «قِبْلَاتٌ». وَلَيْسَتْ «قُبْلَةً» بِضَمِّ الْقَافِ."
       ],
       "collocations": [
         "اتِّجَاهُ الْقِبْلَةِ",
-        "اِسْتَقْبَلَ الْقِبْلَةَ"
+        "اِسْتَقْبَلَ الْقِبْلَةَ",
+        "اسْتِقْبَالُ الْقِبْلَةِ"
       ],
       "examples_ar": [
-        "نَتَوَجَّهُ إِلَى الْقِبْلَةِ عِنْدَ الصَّلَاةِ."
+        "وَاجْعَلُوا بُيُوتَكُمْ قِبْلَةً",
+        "يَتَّجِهُ الْمُسْلِمُ إِلَى الْقِبْلَةِ فِي صَلَاتِهِ.",
+        "فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا",
+        "نَتَوَجَّهُ إِلَى الْقِبْلَةِ عِنْدَ الصَّلَاةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جِهَةٌ: فِي الْمَعْنَى الْأَعَمِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«قِبْلَةٌ» بِكَسْرِ الْقَافِ هِيَ الْجِهَةُ فِي الصَّلَاةِ، وَ«قُبْلَةٌ» بِضَمِّهَا مَا يُعْطِيهِ الْمُقَبِّلُ. وَلَا يُخْلَطُ بَيْنَ اللَّفْظَيْنِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قِبْلَةً» مَفْعُولٌ ثَانٍ لِـ«اجْعَلُوا»، وَفِي «إِلَى الْقِبْلَةِ» جَاءَتْ مَجْرُورَةً بِحَرْفِ الْجَرِّ. وَإِطْلَاقُهَا عَلَى الْكَعْبَةِ مِنْ تَعْيِينِ وِجْهَةِ الصَّلَاةِ.",
+      "additional_meanings_ar": [
+        "الْجِهَةُ الَّتِي يَتَوَجَّهُ إِلَيْهَا الْإِنْسَانُ؛ وَفِي الصَّلَاةِ جِهَةُ الْكَعْبَةِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1124,8 +1132,44 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
+        "https://quran.com/10/87",
+        "https://quran.com/2/144"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِبْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "10:87",
+        "quran_references": [
+          "10:87",
+          "2:144"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u11_015",

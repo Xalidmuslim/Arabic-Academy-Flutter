@@ -443,24 +443,57 @@
     {
       "id": "editorial_architecture_20261026_015",
       "arabic": "قُبَّةٌ",
-      "meaning_ar": "سَقْفٌ مُنْحَنٍ يَتَّخِذُ شَكْلًا قَرِيبًا مِنْ نِصْفِ الْكُرَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَقْفٌ مُنْحَنٍ يَتَّخِذُ شَكْلًا قَرِيبًا مِنْ نِصْفِ الْكُرَةِ.",
+      "additional_meanings_ar": [
+        "بِنَاءٌ أَوْ سَقْفٌ مُسْتَدِيرٌ مُقَوَّسٌ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قِبَابٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مَعَ إِدْغَامِ الْبَاءَيْنِ. وَمِنْ جَمْعِهِ «قُبَبٌ» وَ«قِبَابٌ»."
       ],
       "collocations": [
-        "قُبَّةُ الْمَبْنَى"
+        "قُبَّةُ الْمَبْنَى",
+        "قُبَّةٌ مُقَوَّسَةٌ"
       ],
       "examples_ar": [
-        "تَأَمَّلَ الزَّائِرُ زَخَارِفَ الْقُبَّةِ."
+        "كَمْ قُبَّةً فِي الْمَسْجِدِ النَّبَوِيِّ؟",
+        "تَأَمَّلَ الزَّائِرُ زَخَارِفَ الْقُبَّةِ."
       ],
-      "usage_note_ar": "تَظْهَرُ فِي الْعِمَارَةِ الْقَدِيمَةِ وَالْحَدِيثَةِ.",
+      "usage_note_ar": "«قُبَّةً» تَمْيِيزٌ مَنْصُوبٌ بَعْدَ «كَمْ» الِاسْتِفْهَامِيَّةِ، وَ«النَّبَوِيِّ» نَعْتٌ مَجْرُورٌ لِلْمَسْجِدِ. وَالسَّقْفُ أَعَمُّ مِنَ الْقُبَّةِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبب"
+      ],
       "source_group": "independently_written_arabic_architecture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُبَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 266,
+        "pdf_page": 271,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_architecture_20261026_016",
