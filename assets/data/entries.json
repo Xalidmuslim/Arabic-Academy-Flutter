@@ -13969,20 +13969,28 @@
     {
       "id": "l1u5_004",
       "arabic": "غَدَاءٌ",
-      "meaning_ar": "وَجْبَةٌ نَأْكُلُهَا فِي وَسَطِ النَّهَارِ غَالِبًا.",
+      "meaning_ar": "وَجْبَةٌ نَأْكُلُهَا فِي وَسَطِ النَّهَارِ غَالِبًا.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» بَعْدَ الْإِعْلَالِ، وَمِنْ «غ د و». وَالْجَمْعُ «أَغْدِيَةٌ» إِذَا عُدَّتِ الْوَجَبَاتُ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَجْبَةُ الظُّهْرِ: تَعْبِيرٌ وَصْفِيٌّ فِي الِاسْتِعْمَالِ الْمُعَاصِرِ."
+      ],
       "antonyms": [],
       "collocations": [
-        "وَقْتُ الْغَدَاءِ"
+        "وَقْتُ الْغَدَاءِ",
+        "وَجْبَةُ الْغَدَاءِ",
+        "تَنَاوَلَ غَدَاءَهُ"
       ],
       "examples_ar": [
-        "نَأْكُلُ الْغَدَاءَ بَعْدَ الظُّهْرِ."
+        "يَتَنَاوَلُ الْمُوَظَّفُ غَدَاءَهُ فِي مَكَانِ عَمَلِهِ.",
+        "فَلَمَّا جَاوَزَا قَالَ لِفَتَاهُ آتِنَا غَدَاءَنَا",
+        "نَأْكُلُ الْغَدَاءَ بَعْدَ الظُّهْرِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«غَدَاءَهُ» مَفْعُولٌ بِهِ لِـ«يَتَنَاوَلُ». وَ«آتِنَا» فِعْلُ أَمْرٍ فِيهِ «نَا» مَفْعُولٌ أَوَّلٌ، وَ«غَدَاءَنَا» مَفْعُولٌ ثَانٍ. وَ«الْغَدَاءُ» وَجْبَةٌ، وَ«الْغِذَاءُ» بِالذَّالِ أَعَمُّ وَيَدُلُّ عَلَى مَا يُتَغَذَّى بِهِ.",
+      "additional_meanings_ar": [
+        "وَجْبَةُ الطَّعَامِ فِي وَسَطِ النَّهَارِ غَالِبًا."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -14013,8 +14021,40 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غدو",
+        "https://quran.com/18/62",
+        "https://www.arabdict.com/ar/عربي-عربي/غَدَاءٌ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَدَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:62"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_005",
@@ -25331,20 +25371,30 @@
     {
       "id": "l1u9_036",
       "arabic": "غَامِقٌ",
-      "meaning_ar": "لَوْنٌ قَوِيٌّ قَلِيلُ الضَّوْءِ وَقَرِيبٌ مِنَ الْأَسْوَدِ.",
+      "meaning_ar": "لَوْنٌ قَوِيٌّ قَلِيلُ الضَّوْءِ وَقَرِيبٌ مِنَ الْأَسْوَدِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ غَامِقَةٌ"
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «غ م ق» فِي وَصْفِ اللَّوْنِ، وَالْمُؤَنَّثُ «غَامِقَةٌ»."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "دَاكِنٌ: فِي وَصْفِ اللَّوْنِ."
+      ],
+      "antonyms": [
+        "فَاتِحٌ: فِي وَصْفِ اللَّوْنِ."
+      ],
       "collocations": [
-        "أَزْرَقُ غَامِقٌ"
+        "أَزْرَقُ غَامِقٌ",
+        "لَوْنٌ غَامِقٌ",
+        "دَرَجَةٌ غَامِقَةٌ"
       ],
       "examples_ar": [
+        "هَلْ تُحِبُّ اللَّوْنَ الْغَامِقَ أَوِ اللَّوْنَ الْفَاتِحَ؟",
+        "سَيَّارَتُهُ سَوْدَاءُ، لَوْنُهَا غَامِقٌ.",
         "هَذَا لَوْنٌ غَامِقٌ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْغَامِقَ» نَعْتٌ مَنْصُوبٌ لِـ«اللَّوْنَ»، وَ«الْفَاتِحَ» نَعْتٌ لِلَّوْنِ الْمَعْطُوفِ. وَ«غَامِقٌ» خَبَرُ «لَوْنُهَا»، فَجَاءَ بِالتَّذْكِيرِ لِأَنَّ الْمَوْصُوفَ اللَّوْنُ لَا السَّيَّارَةُ. وَالْغَامِقُ لَا يَلْزَمُ أَنْ يَكُونَ أَسْوَدَ.",
+      "additional_meanings_ar": [
+        "لَوْنٌ دَاكِنٌ يَمِيلُ إِلَى السَّوَادِ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -25366,7 +25416,38 @@
           "order_note": "curated text and independent glossary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غمق"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَامِقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "example_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u10_001",
@@ -27105,22 +27186,32 @@
     {
       "id": "l1u10_022",
       "arabic": "غَدًا",
-      "meaning_ar": "الْيَوْمُ الَّذِي يَأْتِي بَعْدَ الْيَوْمِ الْحَالِيِّ.",
+      "meaning_ar": "الْيَوْمُ الَّذِي يَأْتِي بَعْدَ الْيَوْمِ الْحَالِيِّ.",
       "grammar": [
-        "ظَرْفُ زَمَانٍ مَنْصُوبٌ مِنَ الِاسْمِ «غَدٌ». وَتَتَغَيَّرُ حَرَكَتُهُ بِتَغَيُّرِ مَوْقِعِهِ، نَحْوُ «إِلَى غَدٍ»."
+        "اِسْمُ زَمَانٍ مِنْ «غ د و» حُذِفَتْ لَامُهُ، فَيُقَالُ: «غَدٌ» رَفْعًا، وَ«غَدٍ» جَرًّا، وَ«غَدًا» نَصْبًا. وَيَكْثُرُ نَصْبُهُ عَلَى الظَّرْفِيَّةِ."
       ],
       "collocations": [
-        "غَدًا صَبَاحًا"
+        "غَدًا صَبَاحًا",
+        "فِي الْغَدِ",
+        "سَأَعُودُ غَدًا"
       ],
       "examples_ar": [
-        "سَنَذْهَبُ إِلَى السُّوقِ غَدًا."
+        "لَا أَسْتَطِيعُ الْحُضُورَ الْيَوْمَ، وَسَأَحْضُرُ فِي الْغَدِ.",
+        "سَأُسَافِرُ غَدًا إِلَى مَكَّةَ.",
+        "وَلَا تَقُولَنَّ لِشَيْءٍ إِنِّي فَاعِلٌ ذَلِكَ غَدًا",
+        "أَرْسِلْهُ مَعَنَا غَدًا يَرْتَعْ وَيَلْعَبْ وَإِنَّا لَهُ لَحَافِظُونَ",
+        "سَنَذْهَبُ إِلَى السُّوقِ غَدًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "الْيَوْمُ التَّالِي: فِي سِيَاقِ الْيَوْمِ الْحَالِيِّ."
+      ],
       "antonyms": [
-        "أَمْسِ: مُقَابِلٌ زَمَنِيٌّ."
+        "أَمْسِ: مُقَابَلَةٌ زَمَنِيَّةٌ بِالنِّسْبَةِ إِلَى الْيَوْمِ."
       ],
-      "usage_note_ar": "«غَدًا» الْيَوْمُ التَّالِي مُبَاشَرَةً، وَ«بَعْدَ غَدٍ» الْيَوْمُ الَّذِي يَلِيهِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْغَدِ» مَجْرُورٌ بِـ«فِي». وَ«غَدًا» فِي أَمْثِلَةِ السَّفَرِ وَالْإِرْسَالِ ظَرْفُ زَمَانٍ. وَ«غَدًا» اِسْمٌ مَنْصُوبٌ، لَا الْفِعْلُ «غَدَا» بِغَيْرِ تَنْوِينٍ.",
+      "additional_meanings_ar": [
+        "الْيَوْمُ التَّالِي لِلْيَوْمِ الْحَالِيِّ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -27153,8 +27244,43 @@
         "https://www.isalkini.com/6855/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=66"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=66",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غدو",
+        "https://quran.com/18/23",
+        "https://quran.com/12/12"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:23",
+        "second_quran_reference": "12:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u10_023",
@@ -32389,24 +32515,31 @@
       "arabic": "غَالٍ",
       "meaning_ar": "مَا كَانَ ثَمَنُهُ مُرْتَفِعًا.",
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «غ ل و»، وَهِيَ اسْمٌ مَنْقُوصٌ. الْمُؤَنَّثُ «غَالِيَةٌ»، وَفِي النَّصْبِ مَعَ التَّنْكِيرِ «غَالِيًا»."
+        "اِسْمُ فَاعِلٍ مِنْ «غَلَا يَغْلُو»، عَلَى «فَاعِلٍ» بَعْدَ الْإِعْلَالِ. وَهُوَ اسْمٌ مَنْقُوصٌ: «غَالٍ» رَفْعًا وَجَرًّا فِي التَّنْكِيرِ، وَ«غَالِيًا» نَصْبًا، وَ«الْغَالِي» مَعَ «أَلْ». وَالْمُؤَنَّثُ «غَالِيَةٌ»."
       ],
       "collocations": [
-        "كِتَابٌ غَالٍ"
+        "كِتَابٌ غَالٍ",
+        "ثَمَنٌ غَالٍ",
+        "سِلْعَةٌ غَالِيَةٌ"
       ],
       "examples_ar": [
+        "هَذَا الْقَمِيصُ بِمِئَةِ دِينَارٍ، فَهُوَ غَالٍ، وَذَاكَ الْقَمِيصُ بِعِشْرِينَ دِينَارًا، فَهُوَ رَخِيصٌ.",
+        "أَلَا إِنَّ سِلْعَةَ اللَّهِ غَالِيَةٌ، أَلَا إِنَّ سِلْعَةَ اللَّهِ الْجَنَّةُ.",
         "هَذَا الْكِتَابُ غَالٍ.",
         "السَّفَرُ بِالطَّائِرَةِ غَالٍ هَذَا الْأُسْبُوعَ."
       ],
       "synonyms": [
-        "مُرْتَفِعُ الثَّمَنِ",
-        "بَاهِظٌ: لِشِدَّةِ غَلَاءِ الثَّمَنِ."
+        "مُرْتَفِعُ السِّعْرِ: فِي سِيَاقِ الثَّمَنِ.",
+        "نَفِيسٌ: فِي مَعْنَى عُلُوِّ الْقَدْرِ."
       ],
       "antonyms": [
-        "رَخِيصٌ"
+        "رَخِيصٌ: فِي سِيَاقِ الثَّمَنِ."
       ],
-      "usage_note_ar": "«غَالٍ» فِي الدَّرْسِ وَصْفٌ لِلسِّعْرِ؛ وَفِي «صَدِيقٌ غَالٍ» يَدُلُّ عَلَى عِزَّةِ الْمَكَانَةِ، لَا الثَّمَنِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«غَالٍ» وَ«رَخِيصٌ» خَبَرَانِ مَرْفُوعَانِ فِي جُمْلَتَيْهِمَا. وَ«غَالِيَةٌ» خَبَرُ «إِنَّ» فِي الشَّاهِدِ، وَالْغَلَاءُ فِيهِ عُلُوُّ الْقَدْرِ، لَا ثَمَنُ سِلْعَةٍ فِي السُّوقِ. وَ«غَالَ» بِفَتْحِ اللَّامِ فِعْلٌ مُخْتَلِفٌ.",
+      "additional_meanings_ar": [
+        "مُرْتَفِعُ الثَّمَنِ.",
+        "عَالِي الْقَدْرِ أَوْ نَفِيسٌ فِي السِّيَاقِ الْمَجَازِيِّ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -32446,8 +32579,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=214",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلو"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلو",
+        "https://projecthadith.org/read/tirmidhi/2450"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt_verified",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَالٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "جامع الترمذي 2450"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u12_027",

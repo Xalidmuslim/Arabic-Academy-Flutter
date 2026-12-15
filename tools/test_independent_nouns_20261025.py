@@ -1161,6 +1161,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]),
                                          (242, 247, "right"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب"])
+                    elif entry["id"] in {"ind_noun_health_20261025_044", "ind_noun_health_20261025_080"}:
+                        p = entry["source_provenance"]
+                        expected = {"ind_noun_health_20261025_044": ("right", "غثو"),
+                                    "ind_noun_health_20261025_080": ("left", "غدد")}
+                        column, root = expected[entry["id"]]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (244, 249, column))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

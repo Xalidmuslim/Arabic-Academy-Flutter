@@ -338,7 +338,7 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
-                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غذي",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غذو",
                 ])
             elif entry["id"] in {"editorial_daily_society_20261025_042", "editorial_daily_food_20261025_020", "editorial_daily_food_20261025_019", "editorial_daily_society_20261025_050"}:
                 self.assertIn(ref["source_url"], entry["sources"])

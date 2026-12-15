@@ -3324,20 +3324,28 @@
     {
       "id": "l2u10_017",
       "arabic": "غُبَارٌ",
-      "meaning_ar": "حَبَّاتٌ صَغِيرَةٌ جِدًّا مِنَ التُّرَابِ تَنْتَشِرُ فِي الْهَوَاءِ.",
+      "meaning_ar": "حَبَّاتٌ صَغِيرَةٌ جِدًّا مِنَ التُّرَابِ تَنْتَشِرُ فِي الْهَوَاءِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «غ ب ر». وَهُوَ فِي الْأَصْلِ اِسْمُ مَادَّةٍ، لَا دَلَالَةَ فِيهِ عَلَى حَبَّةٍ وَاحِدَةٍ."
       ],
       "collocations": [
-        "إِزَالَةُ الْغُبَارِ"
+        "إِزَالَةُ الْغُبَارِ",
+        "تَطَايَرَ الْغُبَارُ",
+        "أَثَارَ الْغُبَارَ"
       ],
       "examples_ar": [
+        "نَزَلَ الْمَطَرُ فَزَالَ الْغُبَارُ.",
+        "أَثَارَتِ الْخُيُولُ الْغُبَارَ حَتَّى كِدْنَا لَا نَرَاهَا.",
         "مَسَحْتُ الْغُبَارَ عَنِ الْمَكْتَبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَجَاجٌ: فِي سِيَاقِ الْغُبَارِ الثَّائِرِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْغُبَارُ» فَاعِلُ «زَالَ»، وَ«الْغُبَارَ» مَفْعُولُ «أَثَارَتْ». وَفِي «لَا نَرَاهَا» يَعُودُ الضَّمِيرُ عَلَى الْخُيُولِ. وَ«التُّرَابُ» أَعَمُّ، وَالْغُبَارُ مَا دَقَّ وَتَطَايَرَ فِي هَذَا السِّيَاقِ.",
+      "additional_meanings_ar": [
+        "دَقَائِقُ مِنْ تُرَابٍ أَوْ غَيْرِهِ تَثُورُ وَتَحْمِلُهَا الرِّيحُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3361,7 +3369,37 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غبر"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غُبَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u10_018",

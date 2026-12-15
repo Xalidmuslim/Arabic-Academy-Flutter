@@ -2163,20 +2163,27 @@
     {
       "id": "editorial_daily_food_20261025_066",
       "arabic": "غِذَاءٌ",
-      "meaning_ar": "مَادَّةٌ يَتَنَاوَلُهَا الْكَائِنُ الْحَيُّ لِلْحُصُولِ عَلَى الطَّاقَةِ وَالْمُغَذِّيَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَادَّةٌ يَتَنَاوَلُهَا الْكَائِنُ الْحَيُّ لِلْحُصُولِ عَلَى الطَّاقَةِ وَالْمُغَذِّيَاتِ.",
+      "additional_meanings_ar": [
+        "مَا يَتَغَذَّى بِهِ الْجِسْمُ مِنْ طَعَامٍ أَوْ شَرَابٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» بَعْدَ الْإِعْلَالِ، وَالْجَذْرُ «غ ذ و». وَالْجَمْعُ «أَغْذِيَةٌ»."
       ],
       "collocations": [
         "غِذَاءٌ مُتَنَوِّعٌ",
-        "غِذَاءٌ كَافٍ"
+        "غِذَاءٌ كَافٍ",
+        "غِذَاءٌ صِحِّيٌّ",
+        "غِذَاءٌ مُتَوَازِنٌ"
       ],
       "examples_ar": [
+        "يَنْصَحُ الْأَطِبَّاءُ بِالْغِذَاءِ الصِّحِّيِّ الْمُتَوَازِنِ.",
         "يَحْتَاجُ الْجِسْمُ إِلَى غِذَاءٍ مُتَوَازِنٍ."
       ],
-      "usage_note_ar": "«الْغِذَاءُ» بِالذَّالِ مَا يَقْتَاتُ بِهِ الْجِسْمُ، وَ«الْغَدَاءُ» بِالدَّالِ وَجْبَةٌ. وَ«طَعَامٌ» قَرِيبٌ مِنْهُ عِنْدَ إِرَادَةِ مَا يُؤْكَلُ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْغِذَاءِ» مَجْرُورٌ بِالْبَاءِ، وَ«الصِّحِّيِّ» وَ«الْمُتَوَازِنِ» نَعْتَانِ مَجْرُورَانِ لَهُ. وَالْغِذَاءُ يَشْمَلُ الطَّعَامَ وَالشَّرَابَ، وَ«الْغَدَاءُ» بِالدَّالِ الْمُهْمَلَةِ وَجْبَةٌ لَهَا وَقْتُهَا.",
+      "synonyms": [
+        "قُوتٌ: فِي مَعْنَى مَا يَقُومُ بِهِ الْجِسْمُ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -2198,10 +2205,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غذي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غذو"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غِذَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_067",

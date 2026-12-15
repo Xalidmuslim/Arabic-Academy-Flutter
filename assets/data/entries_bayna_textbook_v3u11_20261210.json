@@ -2133,25 +2133,33 @@
       "arabic": "غَاظَ",
       "meaning_ar": "جَعَلَ غَيْرَهُ يَشْعُرُ بِالْغَيْظِ، أَيْ بِغَضَبٍ شَدِيدٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مُتَعَدٍّ مِنْ «غ ي ظ» عَلَى «فَعَلَ يَفْعِلُ» فِي الْأَصْلِ. الْمَصْدَرُ «غَيْظٌ»، وَالْأَمْرُ «غِظْ»، وَاسْمُ الْفَاعِلِ «غَائِظٌ»، وَاسْمُ الْمَفْعُولِ «مَغِيظٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ أَجْوَفُ يَائِيٌّ؛ «غَاظَ يَغِيظُ غَيْظًا»، وَالْأَمْرُ «غِظْ»، وَاسْمُ الْفَاعِلِ «غَائِظٌ»، وَاسْمُ الْمَفْعُولِ «مَغِيظٌ»."
       ],
       "examples_ar": [
+        "لِيَغِيظَ بِهِمُ الْكُفَّارَ",
+        "عَضُّوا عَلَيْكُمُ الْأَنَامِلَ مِنَ الْغَيْظِ",
         "غَاظَ التَّأْخِيرُ الْمُسَافِرِينَ."
       ],
-      "usage_note_ar": "«التَّأْخِيرُ» فَاعِلٌ، وَ«الْمُسَافِرِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ. وَ«غَاظَهُ الْأَمْرُ» يَجْعَلُ الْأَمْرَ فَاعِلًا، أَمَّا «اغْتَاظَ الرَّجُلُ» فَيَجْعَلُ مَنْ شَعَرَ بِالْغَيْظِ فَاعِلًا.",
+      "usage_note_ar": "«الْكُفَّارَ» مَفْعُولٌ بِهِ لِـ«يَغِيظَ». وَ«الْغَيْظِ» فِي الشَّاهِدِ الثَّانِي مَصْدَرٌ مَجْرُورٌ، لَا فِعْلٌ. وَفِي رَأْسِ الْمَطْبُوعِ «اشْتَدَّ غَضَبُهُ»، وَهُوَ مَعْنَى «اغْتَاظَ» اللَّازِمِ، أَمَّا «غَاظَهُ» فَمَعْنَاهُ أَغْضَبَهُ كَمَا يَدُلُّ الشَّاهِدُ وَالْمَعَاجِمُ.",
       "collocations": [
         "غَاظَهُ التَّأْخِيرُ",
-        "غَاظَهُ الْكَلَامُ"
+        "غَاظَهُ الْكَلَامُ",
+        "غَاظَهُ التَّصَرُّفُ"
       ],
       "synonyms": [
-        "أَغْضَبَهُ"
+        "أَغْضَبَ",
+        "غَيَّظَ"
       ],
       "antonyms": [
-        "أَرْضَاهُ: فِي مُقَابَلَةِ إِغْضَابِهِ."
+        "هَدَّأَ: فِي مُقَابَلَةِ إِثَارَةِ الْغَضَبِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَغْضَبَ شَخْصًا وَأَثَارَ غَيْظَهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "printed_quran_excerpt_nominal_derivative",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2188,9 +2196,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيظ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيظ",
+        "https://quran.com/48/29",
+        "https://quran.com/3/119",
+        "https://www.islamweb.net/ar/library/content/122/6062/غيظ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَاظَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "48:29",
+        "second_quran_reference": "3:119",
+        "printed_gloss_discrepancy": "اشْتَدَّ غَضَبُهُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u11_040",

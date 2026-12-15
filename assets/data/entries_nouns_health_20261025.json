@@ -1155,18 +1155,23 @@
     {
       "id": "ind_noun_health_20261025_044",
       "arabic": "غَثَيَانٌ",
-      "meaning_ar": "إِحْسَاسٌ غَيْرُ مُرِيحٍ فِي الْمَعِدَةِ يَجْعَلُ الشَّخْصَ يُرِيدُ التَّقَيُّؤَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِحْسَاسٌ غَيْرُ مُرِيحٍ فِي الْمَعِدَةِ يَجْعَلُ الشَّخْصَ يُرِيدُ التَّقَيُّؤَ.",
+      "additional_meanings_ar": [
+        "اِضْطِرَابٌ وَشُعُورٌ بِالرَّغْبَةِ فِي التَّقَيُّؤِ، دُونَ أَنْ يَلْزَمَ حُدُوثُهُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرٌ عَلَى «فَعَلَانٍ» مِنْ «غَثِيَ»."
       ],
       "collocations": [
-        "غَثَيَانٌ صَبَاحِيٌّ"
+        "غَثَيَانٌ صَبَاحِيٌّ",
+        "شَعَرَ بِالْغَثَيَانِ",
+        "أَصَابَهُ الْغَثَيَانُ"
       ],
       "examples_ar": [
+        "أَصَابَهُ مَنْظَرُ الْأَوْسَاخِ بِالْغَثَيَانِ.",
         "شَعَرَ الْمُسَافِرُ بِالْغَثَيَانِ فِي الْحَافِلَةِ."
       ],
-      "usage_note_ar": "لَا يَسْتَلْزِمُ الْغَثَيَانُ حُدُوثَ الْقَيْءِ.",
+      "usage_note_ar": "«مَنْظَرُ» فَاعِلُ «أَصَابَ»، وَالْهَاءُ مَفْعُولٌ بِهِ. وَ«بِالْغَثَيَانِ» مَا أَصَابَهُ. وَالْغَثَيَانُ شُعُورٌ، وَالتَّقَيُّؤُ خُرُوجُ مَا فِي الْمَعِدَةِ؛ فَقَدْ يَحْصُلُ الْأَوَّلُ بِدُونِ الثَّانِي.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -1185,9 +1190,38 @@
           "attribution_note": "Headword and in-context sense verified visually against the second-edition textbook. Dictionary exposition is independently edited."
         }
       ],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غثو"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَثَيَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_045",
@@ -2446,24 +2480,58 @@
     {
       "id": "ind_noun_health_20261025_080",
       "arabic": "غُدَّةٌ",
-      "meaning_ar": "عُضْوٌ أَوْ تَجَمُّعُ خَلَايَا يُنْتِجُ مَوَادَّ تُفْرَزُ فِي الْجِسْمِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عُضْوٌ أَوْ تَجَمُّعُ خَلَايَا يُنْتِجُ مَوَادَّ تُفْرَزُ فِي الْجِسْمِ.",
+      "additional_meanings_ar": [
+        "عُضْوٌ أَوْ مَجْمُوعَةُ خَلَايَا تُفْرِزُ مَادَّةً فِي الْجِسْمِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ غُدَدٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «غ د د» بَعْدَ الْإِدْغَامِ. وَمِنْ جُمْلَةِ صِيَغِ جَمْعِهِ «غُدَدٌ»، وَهُوَ الْجَمْعُ الْمَطْبُوعُ."
       ],
       "collocations": [
-        "غُدَّةٌ صَمَّاءُ"
+        "غُدَّةٌ صَمَّاءُ",
+        "غُدَّةٌ لُعَابِيَّةٌ",
+        "الْغُدَّةُ النَّكَفِيَّةُ"
       ],
       "examples_ar": [
-        "شَرَحَ الْمُعَلِّمُ عَمَلَ الْغُدَدِ."
+        "عِنْدَ الْمَرِيضِ تَضَخُّمٌ فِي الْغُدَدِ.",
+        "شَرَحَ الْمُعَلِّمُ عَمَلَ الْغُدَدِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَنْوَاعُ الْغُدَدِ فِي مَوَاضِعِ الْإِفْرَازِ.",
+      "usage_note_ar": "«عِنْدَ الْمَرِيضِ» خَبَرٌ مُقَدَّمٌ، وَ«تَضَخُّمٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَالصُّورَةُ تُمَثِّلُ «الْغُدَّةَ النَّكَفِيَّةَ»، وَهِيَ مِثَالٌ لِلْغُدَّةِ اللُّعَابِيَّةِ. وَالْغُدَّةُ لَيْسَتْ كُلُّهَا مِنْ نَوْعٍ وَاحِدٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غدد"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غُدَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 244,
+        "pdf_page": 249,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_081",

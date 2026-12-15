@@ -1968,25 +1968,30 @@
       "arabic": "غَاوٍ",
       "meaning_ar": "ضَالٌّ عَنْ سَبِيلِ الرَّشَادِ، مُسْتَمِرٌّ فِي غَيِّهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مَنْقُوصٌ عَلَى «فَاعِلٍ» مِنْ «غَوَى يَغْوِي»، مِنْ «غ و ي». مُؤَنَّثُهُ «غَاوِيَةٌ»، وَمِنْ جُمُوعِهِ «غُوَاةٌ» وَ«غَاوُونَ»."
+        "اِسْمُ فَاعِلٍ مَنْقُوصٌ مِنْ «غَوَى». الْمُفْرَدُ «غَاوٍ» رَفْعًا وَجَرًّا، وَ«غَاوِيًا» نَصْبًا، وَالْمُعَرَّفُ «الْغَاوِي». وَالْمُؤَنَّثُ «غَاوِيَةٌ»، وَمِنْ جَمْعِهِ «غَاوُونَ»."
       ],
       "examples_ar": [
+        "نَصَحَ الْمُعَلِّمُ الْغَاوِيَ بِالرُّجُوعِ عَنِ الْخَطَأِ.",
         "نَصَحَ الشَّيْخُ رَجُلًا غَاوِيًا."
       ],
-      "usage_note_ar": "«رَجُلًا» مَفْعُولٌ بِهِ، وَ«غَاوِيًا» نَعْتٌ مَنْصُوبٌ. وَيُقَالُ «رَجُلٌ غَاوٍ» بِحَذْفِ الْيَاءِ فِي الرَّفْعِ، وَ«الْغَاوِي» وَ«غَاوِيًا» بِإِثْبَاتِهَا. وَ«الْغَاوِي» غَيْرُ «الْمُغْوِي» الَّذِي يُضِلُّ غَيْرَهُ.",
+      "usage_note_ar": "«الْغَاوِيَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ الظَّاهِرَةِ. وَ«غَاوٍ» اِسْمُ فَاعِلٍ مِنْ «غَوَى»، وَلَا يُخْلَطُ بِـ«مُغْوٍ» مِنْ «أَغْوَى».",
       "collocations": [
         "رَجُلٌ غَاوٍ",
-        "الْغَاوُونَ"
+        "الْغَاوُونَ",
+        "الْغَاوِي وَالرَّاشِدُ"
       ],
       "synonyms": [
-        "ضَالٌّ"
+        "ضَالٌّ: فِي سِيَاقِ الْبُعْدِ عَنِ الرَّشَادِ."
       ],
       "antonyms": [
-        "مُهْتَدٍ"
+        "رَاشِدٌ: فِي مُقَابَلَةِ الْغَيِّ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ غَوَى، أَيْ بَعُدَ عَنِ الرَّشَادِ. اُنْظُرْ: «غَوَى»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2026,7 +2031,31 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غوي",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya224.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَاوٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَوَى"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_044",

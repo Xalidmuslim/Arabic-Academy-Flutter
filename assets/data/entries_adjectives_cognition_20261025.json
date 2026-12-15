@@ -54,24 +54,64 @@
     {
       "id": "ind_adjective_cognition_20261025_002",
       "arabic": "غَامِضٌ",
-      "meaning_ar": "يَصْعُبُ فَهْمُهُ لِأَنَّ مَعْنَاهُ غَيْرُ ظَاهِرٍ أَوْ نَاقِصُ الْبَيَانِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَصْعُبُ فَهْمُهُ لِأَنَّ مَعْنَاهُ غَيْرُ ظَاهِرٍ أَوْ نَاقِصُ الْبَيَانِ.",
+      "additional_meanings_ar": [
+        "مُبْهَمٌ غَيْرُ وَاضِحٍ، يَصْعُبُ فَهْمُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ غَامِضَةٌ"
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «غ م ض». وَالْمُؤَنَّثُ «غَامِضَةٌ»، وَمِنْ جَمْعِ الْمُذَكَّرِ «غَامِضُونَ»."
       ],
       "collocations": [
-        "تَعْبِيرٌ غَامِضٌ"
+        "تَعْبِيرٌ غَامِضٌ",
+        "سُؤَالٌ غَامِضٌ",
+        "مَعْنًى غَامِضٌ"
       ],
       "examples_ar": [
-        "لَمْ يَفْهَمِ الطَّالِبُ السُّؤَالَ الْغَامِضَ."
+        "هَذَا السُّؤَالُ غَامِضٌ، لَا أَعْرِفُ جَوَابَهُ.",
+        "لَمْ يَفْهَمِ الطَّالِبُ السُّؤَالَ الْغَامِضَ."
       ],
-      "usage_note_ar": "يَتَطَلَّبُ تَوْضِيحًا أَوْ سِيَاقًا لِإِزَالَةِ الْإِبْهَامِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«غَامِضٌ» خَبَرٌ مَرْفُوعٌ. وَ«جَوَابَهُ» مَفْعُولٌ بِهِ لِـ«أَعْرِفُ». وَقَدْ يَكُونُ السُّؤَالُ صَعْبًا مَعَ وُضُوحِهِ؛ فَلَيْسَ كُلُّ صَعْبٍ غَامِضًا.",
+      "synonyms": [
+        "مُبْهَمٌ",
+        "غَيْرُ وَاضِحٍ"
+      ],
+      "antonyms": [
+        "وَاضِحٌ",
+        "جَلِيٌّ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غمض"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَامِضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_003",

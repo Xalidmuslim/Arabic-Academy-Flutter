@@ -1492,28 +1492,29 @@
       "arabic": "غَالِبٌ",
       "meaning_ar": "مُنْتَصِرٌ عَلَى غَيْرِهِ.",
       "additional_meanings_ar": [
+        "مَنْ غَلَبَ غَيْرَهُ. اُنْظُرْ: «غَلَبَ».",
         "كَثِيرُ الْوُقُوعِ أَوِ الْحُضُورِ، نَحْوُ «الرَّأْيُ الْغَالِبُ»."
       ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» لِـ«غَلَبَ»، مِنْ «غ ل ب». وَمُؤَنَّثُهُ «غَالِبَةٌ»، وَيُجْمَعُ لِلْعَاقِلِ عَلَى «غَالِبُونَ» وَ«غَالِبَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «غَلَبَ». وَالْمُؤَنَّثُ «غَالِبَةٌ»، وَجَمْعُ الْمُذَكَّرِ «غَالِبُونَ»."
       ],
       "synonyms": [
-        "مُنْتَصِرٌ: فِي الْغَلَبَةِ عَلَى خَصْمٍ.",
-        "سَائِدٌ: إِذَا كَانَ الْمُرَادُ مَا يَغْلِبُ فِي الْوُقُوعِ."
+        "مُنْتَصِرٌ: فِي الْمُنَافَسَةِ."
       ],
       "antonyms": [
-        "مَغْلُوبٌ: فِي مُوَاجَهَةِ خَصْمٍ.",
-        "نَادِرًا: يُقَابِلُ «فِي الْغَالِبِ» عِنْدَ الْحَدِيثِ عَنْ تَكَرُّرِ الْوُقُوعِ."
+        "مَغْلُوبٌ: فِي الْمُنَافَسَةِ."
       ],
       "collocations": [
         "فِي الْغَالِبِ",
-        "الرَّأْيُ الْغَالِبُ"
+        "الرَّأْيُ الْغَالِبُ",
+        "الْفَرِيقُ الْغَالِبُ"
       ],
       "examples_ar": [
+        "الْغَالِبُ فِي الْمُبَارَاةِ مَعْرُوفٌ.",
         "يَذْهَبُ الطَّالِبُ فِي الْغَالِبِ إِلَى الْمَدْرَسَةِ مَاشِيًا.",
         "كُرِّمَ الْفَرِيقُ الْغَالِبُ بَعْدَ الْمُبَارَاةِ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ «فِي الْغَالِبِ» أَيْ «عَادَةً» أَوْ «فِي أَكْثَرِ الْأَحْوَالِ». وَلَا يَتَعَلَّقُ هَذَا التَّرْكِيبُ بِالِانْتِصَارِ عَلَى خَصْمٍ.",
+      "usage_note_ar": "«الْغَالِبُ» مُبْتَدَأٌ وَ«مَعْرُوفٌ» خَبَرُهُ. وَالْغَالِبُ فِي الْمُبَارَاةِ هُوَ الْمُنْتَصِرُ؛ أَمَّا «فِي الْغَالِبِ» فَتَعْبِيرٌ لِمَا يَحْدُثُ فِي أَكْثَرِ الْأَحْوَالِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1551,7 +1552,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=131",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَالِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَلَبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 243,
+        "pdf_page": 248,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u05_046",
