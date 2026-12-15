@@ -2633,24 +2633,62 @@
     {
       "id": "ind_noun_commerce_20261026_100",
       "arabic": "صَفْقَةٌ",
-      "meaning_ar": "اتِّفَاقٌ تِجَارِيٌّ عَلَى بَيْعِ شَيْءٍ أَوْ شِرَائِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اتِّفَاقٌ تِجَارِيٌّ عَلَى بَيْعِ شَيْءٍ أَوْ شِرَائِهِ.",
+      "additional_meanings_ar": [
+        "اِتِّفَاقٌ أَوْ عَقْدٌ يُبْرَمُ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ، كَعَقْدِ الْبَيْعِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ صَفَقَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ص ف ق». وَالْجَمْعُ «صَفَقَاتٌ»."
       ],
       "collocations": [
-        "صَفْقَةٌ نَاجِحَةٌ"
+        "صَفْقَةٌ نَاجِحَةٌ",
+        "أَبْرَمَ صَفْقَةً",
+        "صَفْقَةٌ تِجَارِيَّةٌ"
       ],
       "examples_ar": [
-        "أَبْرَمَ التَّاجِرُ صَفْقَةً جَدِيدَةً."
+        "أَبْرَمَتِ الشَّرِكَتَانِ صَفْقَةً لِتَوْرِيدِ الْمُعَدَّاتِ.",
+        "أَبْرَمَ التَّاجِرُ صَفْقَةً جَدِيدَةً."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْعَقَارَاتِ وَالتِّجَارَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الشَّرِكَتَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«صَفْقَةً» مَفْعُولٌ بِهِ فِي الْمِثَالَيْنِ. وَكِبَرُ الْكَمِّيَّةِ وَصْفٌ لِبَعْضِ الصَّفَقَاتِ، وَلَا يُشْتَرَطُ فِي مَعْنَى اللَّفْظِ.",
+      "synonyms": [
+        "عَقْدٌ: فِي السِّيَاقِ التِّجَارِيِّ.",
+        "اِتِّفَاقٌ: وَهُوَ أَعَمُّ مِنْهَا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفق"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 203,
+        "pdf_page": 207,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَفْقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "example_scope_note": "printed_international_trade_example_not_reused_as_verified_historical_claim"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 203,
+        "pdf_page": 207,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_commerce_20261026_101",

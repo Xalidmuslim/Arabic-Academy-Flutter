@@ -389,24 +389,62 @@
     {
       "id": "ind_noun_environment_20261026_014",
       "arabic": "صَقِيعٌ",
-      "meaning_ar": "طَبَقَةٌ مِنْ بَلُّورَاتِ الْجَلِيدِ تَتَكَوَّنُ عَلَى الْأَسْطُحِ الْبَارِدَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "طَبَقَةٌ مِنْ بَلُّورَاتِ الْجَلِيدِ تَتَكَوَّنُ عَلَى الْأَسْطُحِ الْبَارِدَةِ.",
+      "additional_meanings_ar": [
+        "بَرْدٌ شَدِيدٌ قُرْبَ سَطْحِ الْأَرْضِ، وَقَدْ يَنْشَأُ عَنْهُ تَرَسُّبُ بَلُّورَاتِ الْجَلِيدِ عَلَى السُّطُوحِ.",
+        "وَيُطْلَقُ اللَّفْظُ عَلَى الْبَلُّورَاتِ نَفْسِهَا فِي سِيَاقِ «غَطَّى الصَّقِيعُ الْعُشْبَ»."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ص ق ع»، يَرِدُ لِظَاهِرَةٍ جَوِّيَّةٍ."
       ],
       "collocations": [
-        "صَقِيعُ الشِّتَاءِ"
+        "صَقِيعُ الشِّتَاءِ",
+        "شِدَّةُ الصَّقِيعِ",
+        "بَلُّورَاتُ الصَّقِيعِ"
       ],
       "examples_ar": [
-        "غَطَّى الصَّقِيعُ الْعُشْبَ فِي الصَّبَاحِ."
+        "لَمْ يَسْتَطِعِ الطُّلَّابُ الذَّهَابَ إِلَى الْمَدْرَسَةِ لِشِدَّةِ الصَّقِيعِ.",
+        "غَطَّى الصَّقِيعُ الْعُشْبَ فِي الصَّبَاحِ."
       ],
-      "usage_note_ar": "يَتَكَوَّنُ عِنْدَ انْخِفَاضِ الْحَرَارَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«يَسْتَطِعِ» مَجْزُومٌ بِـ«لَمْ»، وَالْكَسْرَةُ لِلْوَصْلِ. وَ«الذَّهَابَ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ الثَّانِي «الْعُشْبَ» مَفْعُولٌ بِهِ. وَلَا يُشْتَرَطُ أَنْ تَتَجَمَّدَ طَبَقَةُ مَاءٍ سَائِلٍ سَابِقَةٌ؛ فَقَدْ تَتَرَسَّبُ بَلُّورَاتٌ مُبَاشَرَةً مِنْ بُخَارِ الْمَاءِ.",
+      "synonyms": [
+        "زَمْهَرِيرٌ: فِي مَعْنَى شِدَّةِ الْبَرْدِ، لَا فِي الدَّلَالَةِ عَلَى الْبَلُّورَاتِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صقع",
+        "https://forecast.weather.gov/glossary.php?word=frost"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 203,
+        "pdf_page": 207,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَقِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 203,
+        "pdf_page": 207,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_015",
