@@ -2037,26 +2037,29 @@
       "arabic": "عُدْوَانٌ",
       "meaning_ar": "تَجَاوُزُ الْحَدِّ وَالِاعْتِدَاءُ عَلَى النَّاسِ أَوْ حُقُوقِهِمْ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلَانٍ» مِنْ «ع د و». وَيَرِدُ مَعَ «عَلَى» لِبَيَانِ مَنْ وَقَعَ عَلَيْهِ الِاعْتِدَاءُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلَانٍ» مِنْ «عَدَا عَلَيْهِ» مِنْ «ع د و». وَمَصْدَرُ الْجَرْيِ «عَدْوٌ» فِي اسْتِعْمَالٍ آخَرَ."
       ],
       "examples_ar": [
+        "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ",
         "رَفَضَ النَّاسُ الْعُدْوَانَ عَلَى جَارِهِمْ."
       ],
-      "usage_note_ar": "«النَّاسُ» فَاعِلٌ، وَ«الْعُدْوَانَ» مَفْعُولٌ بِهِ، وَ«جَارِ» مَجْرُورٌ بِـ«عَلَى». وَالْعَدَاوَةُ تَدُلُّ عَلَى حَالٍ بَيْنَ طَرَفَيْنِ، وَالْعُدْوَانُ فِعْلٌ فِيهِ تَجَاوُزٌ.",
+      "usage_note_ar": "«عَلَى الْبِرِّ» مُتَعَلِّقٌ بِـ«تَعَاوَنُوا»، وَ«التَّقْوَى» مَعْطُوفَةٌ عَلَى «الْبِرِّ». وَ«الْعُدْوَانِ» مَعْطُوفٌ عَلَى «الْإِثْمِ» فَهُوَ مَجْرُورٌ. وَفِي مِثَالِ الْجَارِ «الْعُدْوَانَ» مَفْعُولٌ بِهِ.",
       "collocations": [
         "عُدْوَانٌ عَلَى الْغَيْرِ",
-        "رَدُّ الْعُدْوَانِ"
+        "رَدُّ الْعُدْوَانِ",
+        "الْعُدْوَانُ عَلَى الْغَيْرِ"
       ],
       "synonyms": [
         "اِعْتِدَاءٌ",
-        "بَغْيٌ: فِي تَجَاوُزِ الْحَقِّ."
+        "تَجَاوُزُ الْحَدِّ"
       ],
       "antonyms": [
-        "إِنْصَافٌ: فِي مُقَابَلَةِ التَّعَدِّي عَلَى الْحُقُوقِ."
+        "إِنْصَافٌ: فِي سِيَاقِ مُقَابَلَةِ الظُّلْمِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2093,35 +2096,65 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=109",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدو",
+        "https://quran.com/5/2"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُدْوَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:2"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_045",
       "arabic": "عَدُوٌّ",
       "meaning_ar": "مَنْ يُعَادِي غَيْرَهُ أَوْ يُعَامِلُهُ بِعَدَاوَةٍ.",
       "grammar": [
-        "اِسْمٌ وَصِفَةٌ عَلَى «فَعُولٍ» مِنْ «ع د و»، وَجَمْعُهُ «أَعْدَاءٌ». وَيُقَالُ «عَدُوٌّ لِفُلَانٍ» وَ«عَدُوُّ فُلَانٍ»."
+        "اِسْمٌ وَصِفَةٌ مِنْ «ع د و»، وَمِنْ جَمْعِهِ «أَعْدَاءٌ». وَيَرِدُ لِلْمُذَكَّرِ وَالْمُؤَنَّثِ، وَيُقَالُ أَيْضًا «عَدُوَّةٌ»."
       ],
       "examples_ar": [
+        "تُرْهِبُونَ بِهِ عَدُوَّ اللَّهِ وَعَدُوَّكُمْ",
+        "اعْتَذَرَ إِلَيْهِ فَزَالَتِ الْعَدَاوَةُ بَيْنَهُمَا.",
         "كَانَ الْمُخَادِعُ عَدُوًّا لِجَارِهِ."
       ],
-      "usage_note_ar": "«الْمُخَادِعُ» اسْمُ «كَانَ»، وَ«عَدُوًّا» خَبَرُهَا. وَ«عَدُوٌّ» بِتَشْدِيدِ الْوَاوِ غَيْرُ «عَدْوٍ» بِسُكُونِ الدَّالِ؛ فَالثَّانِي مِنَ الْجَرْيِ.",
+      "usage_note_ar": "«عَدُوَّ» فِي الشَّاهِدِ مَفْعُولٌ بِهِ مَنْصُوبٌ لِـ«تُرْهِبُونَ»، وَالثَّانِي مَعْطُوفٌ عَلَيْهِ. وَفِي الْمِثَالِ الْمُحَرَّرِ «الْعَدَاوَةُ» فَاعِلٌ مَرْفُوعٌ، وَفِي مِثَالِ الْجَارِ «عَدُوًّا» خَبَرُ «كَانَ». وَ«عَدُوٌّ» لَا يَعْنِي كُلَّ خَصْمٍ فِي خِلَافٍ عَابِرٍ.",
       "collocations": [
         "عَدُوٌّ لِفُلَانٍ",
-        "أَعْدَاءٌ وَأَصْدِقَاءُ"
+        "أَعْدَاءٌ وَأَصْدِقَاءُ",
+        "عَدُوُّ الصَّدِيقِ",
+        "بَيْنَهُمَا عَدَاوَةٌ"
       ],
       "synonyms": [
-        "خَصْمٌ: فِي الْخُصُومَةِ، وَلَيْسَ كُلُّ خَصْمٍ عَدُوًّا."
+        "خَصْمٌ: إِذَا كَانَتْ بَيْنَهُمَا عَدَاوَةٌ."
       ],
       "antonyms": [
-        "صَدِيقٌ",
-        "حَلِيفٌ: فِي سِيَاقِ التَّحَالُفِ."
+        "صَدِيقٌ: فِي مُقَابَلَةِ الْعَدَاوَةِ بِالصَّدَاقَةِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2158,9 +2191,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=109",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدو",
+        "https://quran.com/8/60"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَدُوٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:60"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 229,
+        "pdf_page": 234,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_046",
