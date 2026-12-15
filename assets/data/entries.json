@@ -1078,22 +1078,64 @@
     {
       "id": "demo17",
       "arabic": "صَغِيرٌ",
-      "meaning_ar": "قَلِيلُ الْحَجْمِ أَوِ السِّنِّ.",
+      "meaning_ar": "قَلِيلُ الْحَجْمِ أَوِ السِّنِّ.",
       "antonyms": [
         "كَبِيرٌ"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حَدِيثُ السِّنِّ: فِي وَصْفِ الْعُمْرِ.",
+        "ضَئِيلٌ: حَيْثُ يُرَادُ قِلَّةُ الْحَجْمِ أَوِ الْقَدْرِ."
+      ],
       "collocations": [
-        "طِفْلٌ صَغِيرٌ"
+        "طِفْلٌ صَغِيرٌ",
+        "حَجْمٌ صَغِيرٌ"
       ],
       "examples_ar": [
+        "يُحِبُّ الطِّفْلُ الصَّغِيرُ أَخَاهُ الْكَبِيرَ؛ لِأَنَّهُ يُلَاعِبُهُ.",
+        "وَكُلُّ صَغِيرٍ وَكَبِيرٍ مُسْتَطَرٌ",
         "هَذَا بَيْتٌ صَغِيرٌ."
       ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ صَغِيرَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ص غ ر». وَالْمُؤَنَّثُ «صَغِيرَةٌ»، وَالْجَمْعُ الْمَطْبُوعُ «صِغَارٌ»."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": []
+      "usage_note_ar": "«الصَّغِيرُ» نَعْتٌ مَرْفُوعٌ، وَ«أَخَاهُ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْأَلِفِ، وَ«الْكَبِيرَ» نَعْتٌ مَنْصُوبٌ. وَفِي الشَّاهِدِ «كُلُّ» مُبْتَدَأٌ وَ«مُسْتَطَرٌ» خَبَرُهُ. وَفِي «هَذَا بَيْتٌ صَغِيرٌ» «صَغِيرٌ» نَعْتٌ لِـ«بَيْتٌ».",
+      "additional_meanings_ar": [
+        "قَلِيلُ الْحَجْمِ أَوِ السِّنِّ بِالنِّسْبَةِ إِلَى غَيْرِهِ.",
+        "وَيَرِدُ فِي الْمَعَانِي، نَحْوَ «خَطَأٌ صَغِيرٌ»."
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَغِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "54:53"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صغر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura54-aya53.html"
+      ]
     },
     {
       "id": "demo18",
@@ -1451,21 +1493,26 @@
         "سَهْلٌ"
       ],
       "synonyms": [
-        "عَسِيرٌ"
+        "عَسِيرٌ",
+        "شَاقٌّ"
       ],
       "collocations": [
         "دَرْسٌ صَعْبٌ",
-        "قَرَارٌ صَعْبٌ"
+        "قَرَارٌ صَعْبٌ",
+        "سُؤَالٌ صَعْبٌ"
       ],
       "examples_ar": [
+        "الْأَسْئِلَةُ كُلُّهَا سَهْلَةٌ، مَا عَدَا السُّؤَالَ الْأَخِيرَ، فَهُوَ صَعْبٌ.",
         "هَذَا الدَّرْسُ صَعْبٌ.",
         "اتَّخَذَ الشَّابُّ قَرَارًا صَعْبًا."
       ],
       "grammar": [
-        "صِفَةٌ عَلَى «فَعْلٍ» مِنْ «ص ع ب»، تُشْتَقُّ مِنْ «صَعُبَ يَصْعُبُ». الْمُؤَنَّثُ «صَعْبَةٌ»، وَالْمُثَنَّى «صَعْبَانِ» وَ«صَعْبَيْنِ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «صِعَابٌ»."
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعْلٍ» مِنْ «ص ع ب». وَالْمُؤَنَّثُ «صَعْبَةٌ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «صِعَابٌ»."
       ],
-      "usage_note_ar": "«صَعْبٌ» خَبَرُ الْمُبْتَدَأِ فِي الْمِثَالِ الْأَوَّلِ، وَ«صَعْبًا» نَعْتٌ مَنْصُوبٌ لِـ«قَرَارًا» فِي الثَّانِي. قَدْ تَكُونُ الصُّعُوبَةُ فِي الْمُفَاضَلَةِ بَيْنَ الْخِيَارَاتِ، لَا فِي عَمَلِ الْجَسَدِ وَحْدَهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كُلُّهَا» تَوْكِيدٌ لِـ«الْأَسْئِلَةُ»، وَ«سَهْلَةٌ» خَبَرٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعٍ غَيْرِ عَاقِلٍ. وَ«السُّؤَالَ» مَنْصُوبٌ بَعْدَ «مَا عَدَا»، وَ«صَعْبٌ» خَبَرُ «هُوَ». وَفِي «قَرَارًا صَعْبًا» «صَعْبًا» نَعْتٌ مَنْصُوبٌ.",
+      "additional_meanings_ar": [
+        "شَاقٌّ يَحْتَاجُ إِلَى جُهْدٍ فِي فِعْلِهِ أَوْ فَهْمِهِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1487,6 +1534,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صعب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَعْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -18367,24 +18442,33 @@
     {
       "id": "l1u7_013",
       "arabic": "صَفٌّ",
-      "meaning_ar": "مَكَانٌ يَجْلِسُ فِيهِ الطُّلَّابُ لِلدِّرَاسَةِ.",
+      "meaning_ar": "مَكَانٌ يَجْلِسُ فِيهِ الطُّلَّابُ لِلدِّرَاسَةِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنَ الْجَذْرِ «ص ف ف». الْجَمْعُ «صُفُوفٌ»، وَفِي «صَفٌّ دِرَاسِيٌّ» الثَّانِي نَعْتٌ لِلْأَوَّلِ."
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ص ف ف»، عَلَى «فَعْلٍ» قَبْلَ الْإِدْغَامِ؛ جَمْعُهُ «صُفُوفٌ». وَ«صَفَّ» بِالْفَتْحَةِ فِعْلٌ."
       ],
       "collocations": [
-        "صَفُّ اللُّغَةِ"
+        "صَفُّ اللُّغَةِ",
+        "صَفٌّ دِرَاسِيٌّ",
+        "صَفٌّ مِنَ الْأَشْجَارِ"
       ],
       "examples_ar": [
+        "دَخَلَ التَّلَامِيذُ الصَّفَّ، وَدَخَلَ الْمُدَرِّسُ بَعْدَهُمْ.",
+        "فِي مَدْخَلِ الْجَامِعَةِ صَفٌّ طَوِيلٌ مِنْ أَشْجَارِ الزِّينَةِ.",
+        "إِنَّ اللَّهَ يُحِبُّ الَّذِينَ يُقَاتِلُونَ فِي سَبِيلِهِ صَفًّا كَأَنَّهُمْ بُنْيَانٌ مَرْصُوصٌ",
         "دَخَلَ الطَّالِبُ إِلَى الصَّفِّ.",
         "تَدْرُسُ سَلْمَى فِي الصَّفِّ الْخَامِسِ.",
         "جَلَسَ الطُّلَّابُ فِي صَفٍّ دِرَاسِيٍّ وَاسِعٍ."
       ],
       "synonyms": [
-        "غُرْفَةُ الدَّرْسِ: عِنْدَ إِرَادَةِ الْمَكَانِ."
+        "حُجْرَةُ دِرَاسَةٍ: لِلْمَكَانِ.",
+        "سَطْرٌ: فِي بَعْضِ سِيَاقِ الْجَدَاوِلِ، لَا فِي كُلِّ صَفٍّ."
       ],
       "antonyms": [],
-      "usage_note_ar": "قَدْ يَدُلُّ «الصَّفُّ» عَلَى الْغُرْفَةِ فِي «دَخَلْنَا الصَّفَّ»، وَعَلَى مَرْحَلَةٍ فِي «الصَّفِّ الْخَامِسِ». وَصَفُّ الْأَشْيَاءِ بَعْضُهَا إِلَى جَانِبِ بَعْضٍ اسْتِعْمَالٌ آخَرُ.",
+      "usage_note_ar": "«الصَّفَّ» مَنْصُوبٌ بَعْدَ «دَخَلَ»، وَ«بَعْدَ» ظَرْفٌ. وَ«صَفٌّ» فِي الْمِثَالِ الثَّانِي مُبْتَدَأٌ مُؤَخَّرٌ، وَ«طَوِيلٌ» نَعْتٌ. وَفِي الْآيَةِ «صَفًّا» حَالٌ بِمَعْنَى «مُصْطَفِّينَ»، وَ«مَرْصُوصٌ» نَعْتٌ لِـ«بُنْيَانٌ».",
       "additional_meanings_ar": [
+        "غُرْفَةٌ يَتَلَقَّى فِيهَا التَّلَامِيذُ الدَّرْسَ.",
+        "مَجْمُوعَةُ أَشْخَاصٍ أَوْ أَشْيَاءَ انْتَظَمَتْ فِي خَطٍّ وَاحِدٍ.",
+        "وَفِي التَّعْلِيمِ اسْمٌ لِمَرْحَلَةٍ دِرَاسِيَّةٍ، نَحْوَ «الصَّفُّ الْخَامِسُ».",
         "مَجْمُوعَةُ طُلَّابٍ يَدْرُسُونَ مَعًا، أَوْ مَرْحَلَةٌ دِرَاسِيَّةٌ مُحَدَّدَةٌ فِي سُلَّمِ التَّعْلِيمِ."
       ],
       "source_group": "book1_chapter7_secondary",
@@ -18419,7 +18503,43 @@
         "https://www.isalkini.com/6849/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفف",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura61-aya4.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَفٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "61:4",
+        "example_continuation_pdf_page": 206,
+        "example_continuation_printed_page": 202,
+        "example_continuation_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -24195,20 +24315,29 @@
     {
       "id": "l1u10_006",
       "arabic": "صِفْرٌ",
-      "meaning_ar": "عَدَدٌ يَدُلُّ عَلَى عَدَمِ وُجُودِ شَيْءٍ مَعْدُودٍ.",
+      "meaning_ar": "عَدَدٌ يَدُلُّ عَلَى عَدَمِ وُجُودِ شَيْءٍ مَعْدُودٍ.",
       "grammar": [
-        "اِسْمُ عَدَدٍ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ»، مِنْ «ص ف ر». رَمْزُهُ «٠»، وَجَمْعُهُ «أَصْفَارٌ» عِنْدَ الْحَدِيثِ عَنِ الرُّمُوزِ الْمَكْتُوبَةِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ص ف ر». وَالْجَمْعُ الْمَطْبُوعُ «أَصْفَارٌ»، وَيُسْتَعْمَلُ خُصُوصًا لِلرُّمُوزِ الْمَكْتُوبَةِ."
       ],
       "collocations": [
-        "تَحْتَ الصِّفْرِ"
+        "تَحْتَ الصِّفْرِ",
+        "صِفْرُ الدَّرَجَاتِ",
+        "صِفْرُ الْيَدَيْنِ"
       ],
       "examples_ar": [
-        "دَرَجَةُ الْحَرَارَةِ تَحْتَ الصِّفْرِ."
+        "جَاءَ صِفْرَ الْيَدَيْنِ.",
+        "الصِّفْرُ عَدَدٌ يَسْبِقُ الْوَاحِدَ فِي تَرْتِيبِ الْأَعْدَادِ غَيْرِ السَّالِبَةِ.",
+        "دَرَجَةُ الْحَرَارَةِ تَحْتَ الصِّفْرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خَالِيَ الْيَدَيْنِ: بَدِيلٌ لِلتَّرْكِيبِ «صِفْرَ الْيَدَيْنِ»."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«صِفْرٌ» بِكَسْرِ الصَّادِ هُوَ الْعَدَدُ. وَ«صَفَرٌ» بِفَتْحِ الصَّادِ وَالْفَاءِ اسْمُ شَهْرٍ هِجْرِيٍّ. فِي الدَّرْسِ «الصِّفْرِ» مَعْطُوفٌ عَلَى «الرِّيَاضِيَّاتِ» وَمَجْرُورٌ مِثْلَهَا. وَفِي مِثَالِ الْبِطَاقَةِ «دَرَجَةُ» مُبْتَدَأٌ، وَ«تَحْتَ» ظَرْفٌ فِي مَوْضِعِ الْخَبَرِ، وَ«الصِّفْرِ» مُضَافٌ إِلَيْهِ. وَلَا ضِدَّ لَفْظِيًّا لِهَذَا الْعَدَدِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«صِفْرَ» حَالٌ مَنْصُوبَةٌ وَهُوَ مُضَافٌ، وَ«الْيَدَيْنِ» مُضَافٌ إِلَيْهِ بِالْيَاءِ. وَ«عَدَدٌ» خَبَرُ «الصِّفْرُ»، وَ«الْوَاحِدَ» مَفْعُولٌ بِهِ. وَ«الصِّفْرِ» مَجْرُورٌ بَعْدَ «تَحْتَ». وَنَسَبَ الْمَطْبُوعُ اخْتِرَاعَ الصِّفْرِ إِلَى الْخُوَارِزْمِيِّ؛ بَلْ وَصَفَ الْخُوَارِزْمِيُّ نِظَامَ الْحِسَابِ الْهِنْدِيِّ، وَكَانَ الصِّفْرُ مَعْرُوفًا قَبْلَهُ. وَلَا يُخْلَطُ بِـ«صَفَرٍ» اسْمِ الشَّهْرِ.",
+      "additional_meanings_ar": [
+        "عَدَدٌ يَدُلُّ عَلَى انْعِدَامِ الْكَمِّيَّةِ الْمَعْدُودَةِ، وَرَمْزُهُ «٠».",
+        "وَيُقَالُ «صِفْرَ الْيَدَيْنِ» لِمَنْ لَيْسَ فِي يَدِهِ شَيْءٌ أَوْ لَمْ يَحْصُلْ عَلَى مَا أَرَادَ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -24260,7 +24389,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الصفر"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الصفر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفر",
+        "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/",
+        "https://academic.oup.com/princeton-scholarship-online/book/15483/chapter-abstract/260370970"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صِفْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "example_scope_note": "historical_invention_claim_visually_checked_but_not_adopted; replaced_by_neutral_mathematical_example"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

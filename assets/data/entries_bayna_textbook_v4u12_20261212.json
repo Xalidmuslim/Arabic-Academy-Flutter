@@ -2056,27 +2056,30 @@
       "arabic": "صَعُبَ",
       "meaning_ar": "لَمْ يَسْهُلِ الْأَمْرُ أَوْ شَقَّ فِعْلُهُ.",
       "additional_meanings_ar": [
+        "كَانَ شَاقًّا غَيْرَ سَهْلٍ.",
         "«صَعُبَتِ الدَّابَّةُ»: اسْتَعْصَتْ وَلَمْ تَنْقَدْ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ص ع ب» عَلَى «فَعُلَ يَفْعُلُ». الْمَاضِي «صَعُبَ»، وَالْمُضَارِعُ «يَصْعُبُ»، وَالْمَصْدَرُ «صُعُوبَةٌ»، وَالصِّفَةُ الْمُشَبَّهَةُ «صَعْبٌ». وَيَرِدُ مَعَ «عَلَى» لِمَنْ يَجِدُ الصُّعُوبَةَ."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ص ع ب» عَلَى «فَعُلَ يَفْعُلُ»: الْمَاضِي «صَعُبَ»، وَالْمُضَارِعُ «يَصْعُبُ»، وَالْمَصْدَرُ «صُعُوبَةٌ». وَيَجِيءُ مَعَ «عَلَى» لِمَنْ يَجِدُ الصُّعُوبَةَ."
       ],
       "synonyms": [
-        "شَقَّ: فِي صُعُوبَةِ الْأَمْرِ.",
-        "اسْتَعْصَى: فِي عَدَمِ انْقِيَادِ الدَّابَّةِ."
+        "عَسُرَ",
+        "شَقَّ عَلَيْهِ"
       ],
       "antonyms": [
-        "سَهُلَ: فِي الْأَمْرِ.",
-        "ذَلَّ: بِمَعْنَى انْقَادَ فِي حَالِ الدَّابَّةِ."
+        "سَهُلَ",
+        "يَسُرَ"
       ],
       "collocations": [
         "صَعُبَ عَلَيْهِ الْأَمْرُ",
         "يَصْعُبُ فَهْمُهُ"
       ],
       "examples_ar": [
+        "صَعُبَ عَلَيَّ صُعُودُ السُّلَّمِ.",
+        "يَصْعُبُ عَلَى الْأَطْفَالِ تَحَمُّلُ الْجُوعِ وَالْعَطَشِ.",
         "صَعُبَ عَلَى الطَّالِبِ فَهْمُ السُّؤَالِ."
       ],
-      "usage_note_ar": "«هَضْمُهُ» فِي الدَّرْسِ فَاعِلٌ مَرْفُوعٌ، وَكَذَلِكَ «فَهْمُ» فِي الْمِثَالِ، وَ«السُّؤَالِ» مُضَافٌ إِلَيْهِ. وَ«صَعَّبَ الْأَمْرَ» يَعْنِي جَعَلَهُ صَعْبًا، أَمَّا «صَعُبَ الْأَمْرُ» فَالْأَمْرُ فِيهِ فَاعِلٌ.",
+      "usage_note_ar": "«صُعُودُ» وَ«تَحَمُّلُ» وَ«فَهْمُ» فَوَاعِلُ مُؤَخَّرَةٌ، وَكُلُّ وَاحِدَةٍ مِنْهَا مُضَافَةٌ. وَ«الْعَطَشِ» مَعْطُوفٌ عَلَى «الْجُوعِ». وَالْفِعْلُ «صَعُبَ» لَيْسَ الصِّفَةَ «صَعْبٌ»، وَلَا «صَعَّبَ» الَّذِي يَدُلُّ عَلَى جَعْلِ الشَّيْءِ صَعْبًا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -2112,12 +2115,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَعُبَ?exact_search=true"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/صَعُبَ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صعب"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَعُبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u12_038",

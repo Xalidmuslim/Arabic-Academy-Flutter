@@ -1810,26 +1810,27 @@
       "arabic": "صِغَارٌ",
       "meaning_ar": "صِغَارُ السِّنِّ، وَهُمْ مَنْ لَمْ يَبْلُغُوا سِنًّا مُتَقَدِّمَةً بِالنِّسْبَةِ إِلَى غَيْرِهِمْ.",
       "additional_meanings_ar": [
+        "جَمْعُ «صَغِيرٍ»؛ اُنْظُرْ «صَغِيرٌ».",
+        "يُسْتَعْمَلُ فِي السِّنِّ أَوِ الْحَجْمِ بِحَسَبِ الْمَوْصُوفِ.",
         "وَيُوصَفُ بِهِ مَا قَلَّ حَجْمُهُ."
       ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» مِنْ «ص غ ر». مُفْرَدُهُ «صَغِيرٌ»، وَصِفَةُ الْمُفْرَدِ الْمُؤَنَّثِ «صَغِيرَةٌ». وَ«صِغَارُ الشَّبَابِ» إِضَافَةٌ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» مِنْ «ص غ ر»."
       ],
-      "synonyms": [
-        "صَغِيرُو السِّنِّ: فِي وَصْفِ الْعُمْرِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "كِبَارٌ: فِي السِّنِّ أَوِ الْحَجْمِ، بِحَسَبِ الْمَوْصُوفِ."
+        "كِبَارٌ"
       ],
       "collocations": [
         "صِغَارُ الشَّبَابِ",
-        "الصِّغَارُ وَالْكِبَارُ"
+        "الصِّغَارُ وَالْكِبَارُ",
+        "صِغَارُ السِّنِّ"
       ],
       "examples_ar": [
         "شَارَكَ صِغَارُ الشَّبَابِ فِي اللِّقَاءِ.",
         "رَأَيْتُ طُيُورًا صِغَارًا."
       ],
-      "usage_note_ar": "«صِغَارُ» فِي الْأَوَّلِ فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ، وَ«الشَّبَابِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «صِغَارًا» نَعْتٌ مَنْصُوبٌ لِـ«طُيُورًا». لَا يُقْصَدُ بِصِغَارِ الشَّبَابِ جَمِيعُ الْأَطْفَالِ.",
+      "usage_note_ar": "«صِغَارُ» فَاعِلٌ مُضَافٌ إِلَى «الشَّبَابِ»، وَ«صِغَارًا» نَعْتٌ مَنْصُوبٌ لِـ«طُيُورًا». وَالْكَسْرَةُ تُفَرِّقُ هَذَا الْجَمْعَ مِنَ الْمَصْدَرِ «صَغَارٌ» بِالْفَتْحِ، وَهُوَ الذُّلُّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1869,9 +1870,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صِغَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَغِيرٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u01_044",

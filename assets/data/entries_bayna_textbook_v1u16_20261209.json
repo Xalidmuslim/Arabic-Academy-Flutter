@@ -1107,21 +1107,24 @@
       "id": "bayna_textbook_v1u16_027",
       "arabic": "صَفَرٌ",
       "meaning_ar": "الشَّهْرُ الثَّانِي مِنَ السَّنَةِ الْهِجْرِيَّةِ، يَلِي الْمُحَرَّمَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الشَّهْرُ الثَّانِي فِي التَّقْوِيمِ الْهِجْرِيِّ الْقَمَرِيِّ، بَعْدَ مُحَرَّمٍ وَقَبْلَ رَبِيعٍ الْأَوَّلِ."
+      ],
       "grammar": [
-        "عَلَمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَلٍ» مِنْ «ص ف ر». يُنَوَّنُ فِي نَحْوِ «فِي صَفَرٍ»."
+        "عَلَمُ شَهْرٍ مُذَكَّرٌ عَلَى «فَعَلٍ». وَيَرِدُ مُنَوَّنًا: «صَفَرٌ» وَ«صَفَرًا» وَ«صَفَرٍ» بِحَسَبِ الْمَوْقِعِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "شَهْرُ صَفَرٍ",
-        "بَعْدَ صَفَرٍ"
+        "بَعْدَ صَفَرٍ",
+        "أَوَّلُ صَفَرٍ"
       ],
       "examples_ar": [
         "بَدَأَ شَهْرُ صَفَرٍ.",
         "وُلِدَ أَخِي فِي صَفَرٍ."
       ],
-      "usage_note_ar": "يُقَالُ «صَفَرٌ» بِفَتْحِ الصَّادِ وَالْفَاءِ لِاسْمِ الشَّهْرِ، وَ«صِفْرٌ» بِكَسْرِ الصَّادِ وَسُكُونِ الْفَاءِ لِلْعَدَدِ.",
+      "usage_note_ar": "«شَهْرُ» فَاعِلٌ مُضَافٌ فِي «بَدَأَ شَهْرُ صَفَرٍ»، وَ«صَفَرٍ» مُضَافٌ إِلَيْهِ. وَفِي «وُلِدَ أَخِي فِي صَفَرٍ» الْفِعْلُ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«أَخِي» نَائِبُ فَاعِلٍ. وَلَا تُبْدَلُ فَتْحَةُ الصَّادِ كَسْرَةً؛ «صِفْرٌ» عَدَدٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1157,9 +1160,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=219",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفر",
+        "https://elibrary.moe.edu.kw/api/File/download/book/3617#page=76"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَفَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_028",

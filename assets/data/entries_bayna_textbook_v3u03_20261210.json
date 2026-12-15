@@ -358,28 +358,31 @@
       "arabic": "صُعُوبَةٌ",
       "meaning_ar": "مَشَقَّةٌ فِي فَهْمِ أَمْرٍ أَوْ إِنْجَازِهِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «صَعُبَ يَصْعُبُ»، وَجَذْرُهُ «ص ع ب». وَيُجْمَعُ عَلَى «صُعُوبَاتٍ» فِي سِيَاقِ الْعَقَبَاتِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «ص ع ب». وَتُجْمَعُ عَلَى «صُعُوبَاتٍ» إِذَا أُرِيدَتْ عَقَبَاتٌ مُتَعَدِّدَةٌ."
       ],
       "examples_ar": [
         "وَجَدَ الطَّالِبُ صُعُوبَةً فِي فَهْمِ السُّؤَالِ."
       ],
-      "usage_note_ar": "«صُعُوبَةً» مَفْعُولٌ بِهِ، وَ«فَهْمِ» مَجْرُورٌ بِـ«فِي»، وَ«السُّؤَالِ» مُضَافٌ إِلَيْهِ. قَدْ تَدُلُّ الصُّعُوبَةُ عَلَى وَصْفِ الْعَمَلِ أَوْ عَلَى عَقَبَةٍ مُعَيَّنَةٍ فِيهِ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى الْفِعْلِ. وَفِي «وَجَدَ الطَّالِبُ صُعُوبَةً فِي فَهْمِ السُّؤَالِ» «صُعُوبَةً» مَفْعُولٌ بِهِ، وَ«فَهْمِ» اِسْمٌ مَجْرُورٌ مُضَافٌ.",
       "collocations": [
         "صُعُوبَةُ الْفَهْمِ",
-        "وَاجَهَ صُعُوبَاتٍ"
+        "وَاجَهَ صُعُوبَاتٍ",
+        "صُعُوبَةٌ فِي الْفَهْمِ"
       ],
       "synonyms": [
-        "مَشَقَّةٌ: فِي الْفِعْلِ الشَّاقِّ.",
-        "عَقَبَةٌ: فِي مَعْنَى الْعَائِقِ."
+        "عُسْرٌ: فِي وَصْفِ الْحَالِ.",
+        "عَقَبَةٌ: فِي وَصْفِ عَائِقٍ مُعَيَّنٍ."
       ],
       "antonyms": [
-        "سُهُولَةٌ: فِي وَصْفِ الْعَمَلِ أَوِ الْفَهْمِ."
+        "سُهُولَةٌ"
       ],
       "additional_meanings_ar": [
+        "حَالُ مَا يَشُقُّ فَهْمُهُ أَوْ عَمَلُهُ؛ وَهِيَ مَصْدَرُ «صَعُبَ».",
+        "وَتُسَمَّى الْعَقَبَةُ «صُعُوبَةً» فِي سِيَاقِ مَا يُوَاجِهُهُ الْمَرْءُ.",
         "عَقَبَةٌ تُؤَخِّرُ إِنْجَازَ الْعَمَلِ أَوْ تَمْنَعُهُ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -418,7 +421,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صعب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صُعُوبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَعُبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 202,
+        "pdf_page": 206,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_026",
