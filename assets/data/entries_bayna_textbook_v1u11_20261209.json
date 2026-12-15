@@ -415,24 +415,28 @@
       "id": "bayna_textbook_v1u11_023",
       "arabic": "سَوْدَاءُ",
       "meaning_ar": "صِفَةٌ لِمَا لَوْنُهُ كَلَوْنِ الْفَحْمِ، وَهِيَ مُؤَنَّثُ «أَسْوَدَ».",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "صِفَةُ لَوْنٍ مُؤَنَّثَةٌ عَلَى وَزْنِ «فَعْلَاءَ»، مِنْ «س و د». الْمُذَكَّرُ «أَسْوَدُ»، وَالْجَمْعُ «سُودٌ».",
-        "مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+      "additional_meanings_ar": [
+        "مُؤَنَّثُ «أَسْوَدَ»؛ وَصْفٌ لِمَا لَهُ لَوْنٌ كَلَوْنِ الْفَحْمِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "صِفَةُ لَوْنٍ مُؤَنَّثَةٌ عَلَى «فَعْلَاءَ» مِنْ «س و د»، وَالْمُذَكَّرُ «أَسْوَدُ»، وَالْمُثَنَّى «سَوْدَاوَانِ» وَ«سَوْدَاوَيْنِ»، وَالْجَمْعُ «سُودٌ». مَمْنُوعَةٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ."
+      ],
+      "synonyms": [
+        "حَالِكَةٌ: وَصْفٌ قَرِيبٌ إِذَا أُرِيدَ شِدَّةُ السَّوَادِ، لَا لِكُلِّ لَوْنٍ دَاكِنٍ."
+      ],
       "antonyms": [
         "بَيْضَاءُ: فِي تَقَابُلِ اللَّوْنَيْنِ."
       ],
       "collocations": [
         "حَقِيبَةٌ سَوْدَاءُ",
-        "سَحَابَةٌ سَوْدَاءُ"
+        "سَحَابَةٌ سَوْدَاءُ",
+        "سَيَّارَةٌ سَوْدَاءُ"
       ],
       "examples_ar": [
         "حَمَلَ الْمُسَافِرُ حَقِيبَةً سَوْدَاءَ.",
         "وَضَعْتُ الْكِتَابَ فِي الْحَقِيبَةِ السَّوْدَاءِ."
       ],
-      "usage_note_ar": "«السَّوَادُ» اسْمُ اللَّوْنِ، وَ«سَوْدَاءُ» صِفَةٌ لِلْمُؤَنَّثِ، نَحْوُ «سَيَّارَةٌ سَوْدَاءُ».",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «أَسْوَدَ» دُونَ مِثَالٍ. وَفِي «حَمَلَ الْمُسَافِرُ حَقِيبَةً سَوْدَاءَ» «الْمُسَافِرُ» فَاعِلٌ، وَ«حَقِيبَةً» مَفْعُولٌ بِهِ، وَ«سَوْدَاءَ» نَعْتٌ مَنْصُوبٌ بِلَا تَنْوِينٍ. وَفِي «فِي الْحَقِيبَةِ السَّوْدَاءِ» يُجَرُّ النَّعْتُ بِالْكَسْرَةِ لِدُخُولِ «أَلْ». «السَّوَادُ» اسْمُ اللَّوْنِ وَلَيْسَ صِفَةً لِلْمُؤَنَّثِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -470,7 +474,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سود"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 184,
+        "pdf_page": 188,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَوْدَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "أَسْوَدُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 184,
+        "pdf_page": 188,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "preserved_editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u11_024",
