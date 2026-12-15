@@ -1455,26 +1455,67 @@
     {
       "id": "editorial_crafts_20261025_056",
       "arabic": "صَانَ",
-      "meaning_ar": "حَافَظَ عَلَى شَيْءٍ مِنَ الضَّيَاعِ وَالضَّرَرِ أَوْ أَصْلَحَهُ لِيَبْقَى صَالِحًا.",
+      "meaning_ar": "حَافَظَ عَلَى شَيْءٍ مِنَ الضَّيَاعِ وَالضَّرَرِ أَوْ أَصْلَحَهُ لِيَبْقَى صَالِحًا.",
       "additional_meanings_ar": [
-        "حَفِظَ الْكَرَامَةَ أَوِ الْوَعْدَ مِنَ الِانْتِقَاصِ وَالنَّقْضِ."
+        "حَفِظَ الشَّيْءَ وَرَعَاهُ لِئَلَّا يُصِيبَهُ ضَرَرٌ.",
+        "حَافَظَ عَلَى الْكَرَامَةِ أَوِ الْعِرْضِ فِي الِاسْتِعْمَالِ الْمَعْنَوِيِّ.",
+        "حَفِظَ الْكَرَامَةَ أَوِ الْوَعْدَ مِنَ الِانْتِقَاصِ وَالنَّقْضِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَصُونُ"
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مُتَعَدٍّ: الْمَاضِي «صَانَ»، وَالْمُضَارِعُ «يَصُونُ»، وَالْمَصْدَرُ «صَوْنٌ» وَ«صِيَانَةٌ»، وَالْأَمْرُ «صُنْ». وَاسْمُ الْفَاعِلِ «صَائِنٌ»، وَالْمَفْعُولِ «مَصُونٌ»."
       ],
       "collocations": [
-        "صَانَ الْجِهَازَ"
+        "صَانَ الْجِهَازَ",
+        "صَانَ عِرْضَهُ",
+        "صِيَانَةُ السَّيَّارَةِ"
       ],
       "examples_ar": [
-        "صَانَ الْفَنِّيُّ الْجِهَازَ بَعْدَ الْعُطْلِ."
+        "صُنْ سَيَّارَتَكَ قَبْلَ السَّفَرِ.",
+        "الْمُسْلِمُ يَصُونُ عِرْضَهُ.",
+        "صَانَ الْفَنِّيُّ الْجِهَازَ بَعْدَ الْعُطْلِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى حِفْظِ الْكَرَامَةِ وَالْعَهْدِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«صُنْ» أَمْرٌ حُذِفَ حَرْفُ الْعِلَّةِ مِنْ وَسَطِهِ فِي صِيغَةِ الْأَمْرِ، وَ«سَيَّارَتَكَ» مَفْعُولٌ بِهِ. وَفِي الثَّانِي «الْمُسْلِمُ» مُبْتَدَأٌ وَجُمْلَةُ «يَصُونُ» خَبَرٌ، وَ«عِرْضَهُ» مَفْعُولٌ بِهِ. وَالْمَعْنَى الثَّانِي مُتَعَلِّقٌ بِالْكَرَامَةِ، لَا بِإِصْلَاحِ آلَةٍ.",
+      "synonyms": [
+        "حَفِظَ وَرَعَى: فِي الْحِفَاظِ عَلَى الشَّيْءِ.",
+        "حَمَى: فِي سِيَاقِ دَفْعِ الضَّرَرِ."
+      ],
+      "antonyms": [
+        "أَهْمَلَ: فِي مُقَابَلَةِ الْعِنَايَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صون"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 198,
+        "pdf_page": 202,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَانَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 198,
+        "pdf_page": 202,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_crafts_20261025_057",

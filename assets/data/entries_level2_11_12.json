@@ -1906,20 +1906,27 @@
     {
       "id": "l2u11_026",
       "arabic": "صَبْرٌ",
-      "meaning_ar": "تَحَمُّلُ الْمَشَقَّةِ وَالثَّبَاتُ عَلَى الْحَقِّ.",
+      "meaning_ar": "تَحَمُّلُ الْمَشَقَّةِ وَالثَّبَاتُ عَلَى الْحَقِّ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «صَبَرَ يَصْبِرُ». وَيُقَالُ «صَبْرٌ عَلَى» لِلشِّدَّةِ وَ«صَبْرٌ عَنْ» لِمَا يَحْبِسُ الْمَرْءُ نَفْسَهُ عَنْهُ."
       ],
       "collocations": [
-        "الصَّبْرُ عَلَى الشَّدَائِدِ"
+        "الصَّبْرُ عَلَى الشَّدَائِدِ",
+        "الصَّبْرُ عَلَى الْمَشَقَّةِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ الْإِنْسَانُ إِلَى الصَّبْرِ."
+        "يَحْتَاجُ الْإِنْسَانُ إِلَى الصَّبْرِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَجَلُّدٌ: فِي تَحَمُّلِ الْبَلَاءِ."
+      ],
+      "antonyms": [
+        "جَزَعٌ: فِي مُقَابَلَةِ الثَّبَاتِ عَلَى الشِّدَّةِ."
+      ],
+      "usage_note_ar": "فِي «الصَّبْرُ عَلَى الْمَشَقَّةِ خُلُقٌ» «الصَّبْرُ» مُبْتَدَأٌ وَ«خُلُقٌ» خَبَرٌ. وَفِي «صَبَرَ الْمَرِيضُ صَبْرًا» يَأْتِي الْمَصْدَرُ مَفْعُولًا مُطْلَقًا. وَهُوَ مَصْدَرٌ بِسُكُونِ الْبَاءِ، لَا الصِّيغَةُ الْفِعْلِيَّةُ «صَبَرَ».",
+      "additional_meanings_ar": [
+        "تَحَمُّلُ الْمَشَقَّةِ وَالثَّبَاتُ مِنْ غَيْرِ جَزَعٍ؛ اُنْظُرْ «صَبَرَ»."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1967,7 +1974,36 @@
           "attribution_note": "Glossary position and matching sense of existing article visually collated; original candidate reference and all content retained."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صبر"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 198,
+        "pdf_page": 202,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَبْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَبَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 198,
+        "pdf_page": 202,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u11_027",
@@ -2098,25 +2134,31 @@
     {
       "id": "l2u11_029",
       "arabic": "صَامَ",
-      "meaning_ar": "تَرَكَ الْمُفْطِرَاتِ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ بِنِيَّةٍ.",
+      "meaning_ar": "تَرَكَ الْمُفْطِرَاتِ مِنَ الْفَجْرِ إِلَى الْمَغْرِبِ بِنِيَّةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «ص و م»: صَامَ، يَصُومُ، صَوْمٌ وَصِيَامٌ، صُمْ. اِسْمُ الْفَاعِلِ «صَائِمٌ».",
-        "يُسْتَعْمَلُ لَازِمًا، وَيُنْصَبُ الزَّمَنُ فِي «صَامَ يَوْمًا» عَلَى الظَّرْفِيَّةِ."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ: «صَامَ، يَصُومُ، صَوْمًا وَصِيَامًا، صُمْ». وَاسْمُ الْفَاعِلِ «صَائِمٌ». وَيُقَالُ «صَامَ عَنْ كَذَا» فِي مَعْنَى الِامْتِنَاعِ."
       ],
       "collocations": [
-        "صَامَ رَمَضَانَ"
+        "صَامَ رَمَضَانَ",
+        "صَامَ عَنِ الْكَلَامِ"
       ],
       "examples_ar": [
-        "صَامَ الرَّجُلُ يَوْمًا."
+        "إِنِّي نَذَرْتُ لِلرَّحْمَنِ صَوْمًا فَلَنْ أُكَلِّمَ الْيَوْمَ إِنْسِيًّا",
+        "وَأَنْ تَصُومُوا خَيْرٌ لَكُمْ",
+        "صَامَ الرَّجُلُ يَوْمًا."
       ],
       "synonyms": [
-        "أَمْسَكَ عَنِ الْمُفْطِرَاتِ: فِي سِيَاقِ الصَّوْمِ."
+        "أَمْسَكَ وَامْتَنَعَ: فِي الْمَعْنَى الْعَامِّ.",
+        "صَمَتَ: فِي سِيَاقِ الِامْتِنَاعِ عَنِ الْكَلَامِ."
       ],
       "antonyms": [
-        "أَفْطَرَ: فِي مُقَابَلَةِ الصَّوْمِ بِالْإِفْطَارِ."
+        "أَفْطَرَ: فِي سِيَاقِ الصَّوْمِ الشَّرْعِيِّ."
       ],
-      "usage_note_ar": "يُقَالُ «صَامَ فِي رَمَضَانَ»، وَ«صَامَ يَوْمًا». وَصِيغَةُ الْأَمْرِ «صُمْ» بِحَذْفِ الْوَاوِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«صَوْمًا» مَفْعُولٌ بِهِ لِـ«نَذَرْتُ»، وَ«إِنْسِيًّا» مَفْعُولُ «أُكَلِّمَ». وَالشَّاهِدُ الْأَوَّلُ فِي سِيَاقِ الِامْتِنَاعِ عَنِ الْكَلَامِ. وَفِي الثَّانِي «تَصُومُوا» مَنْصُوبٌ بِحَذْفِ النُّونِ، وَالْمَصْدَرُ الْمُؤَوَّلُ مُبْتَدَأٌ وَ«خَيْرٌ» خَبَرُهُ. وَلَا يُسَاوَى بَيْنَ الْمَعْنَيَيْنِ.",
+      "additional_meanings_ar": [
+        "أَمْسَكَ وَامْتَنَعَ عَنْ شَيْءٍ.",
+        "فِي الِاسْتِعْمَالِ الشَّرْعِيِّ: أَمْسَكَ عَنِ الْمُفْطِرَاتِ مِنْ طُلُوعِ الْفَجْرِ إِلَى غُرُوبِ الشَّمْسِ بِنِيَّةٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2159,7 +2201,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=164",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوم",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=158"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=158",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya26.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya184.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 198,
+        "pdf_page": 202,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَامَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:26",
+        "additional_quran_references": [
+          "2:184"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 198,
+        "pdf_page": 202,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_quran_excerpt_related_noun_19_26",
+        "printed_quran_excerpt_2_184",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

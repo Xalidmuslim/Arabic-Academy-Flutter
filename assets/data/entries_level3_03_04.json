@@ -2980,20 +2980,26 @@
     {
       "id": "l3u04_018",
       "arabic": "صَحَابِيٌّ",
-      "meaning_ar": "مَنْ لَقِيَ النَّبِيَّ ﷺ مُؤْمِنًا بِهِ وَمَاتَ عَلَى الْإِسْلَامِ.",
+      "meaning_ar": "مَنْ لَقِيَ النَّبِيَّ ﷺ مُؤْمِنًا بِهِ وَمَاتَ عَلَى الْإِسْلَامِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ صَحَابَةٌ"
+        "اِسْمُ نِسْبَةٍ بِالْيَاءِ الْمُشَدَّدَةِ، مُؤَنَّثُهُ «صَحَابِيَّةٌ»، وَالْجَمْعُ الَّذِي ذَكَرَهُ الْمَطْبُوعُ «صَحَابَةٌ»."
       ],
       "collocations": [
-        "صَحَابِيٌّ جَلِيلٌ"
+        "صَحَابِيٌّ جَلِيلٌ",
+        "صَحَابِيٌّ مِنَ الْأَنْصَارِ"
       ],
       "examples_ar": [
-        "نَقَلَ الصَّحَابَةُ أَحَادِيثَ كَثِيرَةً."
+        "مِنْ أَشْهَرِ رُوَاةِ الْحَدِيثِ الصَّحَابِيُّ أَبُو هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ، وَهُنَاكَ صَحَابَةٌ كَثِيرُونَ مِنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ رَوَوْا عَنْهُ ﷺ.",
+        "نَقَلَ الصَّحَابَةُ أَحَادِيثَ كَثِيرَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَاحِدٌ مِنْ أَصْحَابِ النَّبِيِّ ﷺ: تَفْسِيرٌ لِلْوَصْفِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِنْ أَشْهَرِ رُوَاةِ الْحَدِيثِ» خَبَرٌ مُقَدَّمٌ، وَ«الصَّحَابِيُّ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«أَبُو» تَابِعٌ مَرْفُوعٌ بِالْوَاوِ. وَ«صَحَابَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«كَثِيرُونَ» نَعْتٌ. وَالتَّعْرِيفُ اصْطِلَاحِيٌّ، وَلَا تَشْتَرِطُ فِيهِ صِيَاغَةُ ابْنِ حَجَرٍ أَنْ يَكُونَ الصَّحَابِيُّ رَاوِيًا لِلْحَدِيثِ.",
+      "additional_meanings_ar": [
+        "مَنْ لَقِيَ النَّبِيَّ مُحَمَّدًا ﷺ مُؤْمِنًا بِهِ، وَمَاتَ عَلَى الْإِسْلَامِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3035,7 +3041,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحب",
+        "https://www.arabic-keyboard.info/books/ar/read-book/الإصابة-في-تمييز-الصحابة"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَحَابِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

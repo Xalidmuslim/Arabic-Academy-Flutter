@@ -1377,18 +1377,26 @@
       "arabic": "صُحْبَةٌ",
       "meaning_ar": "عَلَاقَةُ مُرَافَقَةٍ وَمُصَادَقَةٍ بَيْنَ أَشْخَاصٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ فِي لَفْظِهِ، عَلَى «فُعْلَةٍ» بِضَمِّ الصَّادِ وَسُكُونِ الْحَاءِ. وَيُقَالُ «فِي صُحْبَتِهِ»."
       ],
       "collocations": [
-        "الصُّحْبَةُ الصَّالِحَةُ"
+        "الصُّحْبَةُ الصَّالِحَةُ",
+        "فِي صُحْبَةِ صَدِيقٍ"
       ],
       "examples_ar": [
         "اخْتَرْ صُحْبَةً صَالِحَةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مُرَافَقَةٌ: فِي السَّيْرِ وَالسَّفَرِ.",
+        "مُعَاشَرَةٌ: عِنْدَ الْمُلَازَمَةِ."
+      ],
+      "antonyms": [
+        "مُفَارَقَةٌ: فِي مُقَابَلَةِ اسْتِمْرَارِ الْمُرَافَقَةِ."
+      ],
+      "additional_meanings_ar": [
+        "مُرَافَقَةٌ أَوْ مُعَاشَرَةٌ؛ وَهِيَ مَصْدَرُ «صَحِبَ»."
+      ],
+      "usage_note_ar": "فِي «سَافَرَ فِي صُحْبَةِ صَدِيقٍ» «صُحْبَةِ» مَجْرُورَةٌ بِـ«فِي» وَمُضَافَةٌ. وَفِي هَذِهِ الْإِحَالَةِ الْمَطْبُوعَةِ الْمَقْصُودُ الْمَصْدَرُ، لَا جَمْعُ «صَاحِبٍ» وَلَا لَفْظُ «الصَّحَابَةِ» الِاصْطِلَاحِيُّ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1412,7 +1420,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صُحْبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَحِبَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 199,
+        "pdf_page": 203,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u15_026",
