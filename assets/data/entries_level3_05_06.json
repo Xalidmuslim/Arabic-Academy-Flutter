@@ -3351,20 +3351,29 @@
     {
       "id": "l3u06_031",
       "arabic": "طَوَّرَ",
-      "meaning_ar": "حَسَّنَ شَيْئًا وَجَعَلَهُ أَكْثَرَ تَقَدُّمًا.",
+      "meaning_ar": "حَسَّنَ شَيْئًا وَجَعَلَهُ أَكْثَرَ تَقَدُّمًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُطَوِّرُ"
+        "فِعْلٌ مُتَعَدٍّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ مِنْ «ط و ر»: «طَوَّرَ، يُطَوِّرُ، تَطْوِيرًا، طَوِّرْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُطَوِّرٌ» وَ«مُطَوَّرٌ»."
       ],
       "collocations": [
-        "طَوَّرَ الْمَشْرُوعَ"
+        "طَوَّرَ الْمَشْرُوعَ",
+        "طَوَّرَ بَرْنَامَجًا",
+        "طَوَّرَ الْأَجْهِزَةَ"
       ],
       "examples_ar": [
-        "طَوَّرَ الْعُلَمَاءُ بَرْنَامَجًا جَدِيدًا."
+        "طَوَّرَ الْمُهَنْدِسُونَ الشَّرِكَةَ عَنْ طَرِيقِ الِاسْتِعَاضَةِ بِالْأَجْهِزَةِ الْحَدِيثَةِ.",
+        "هَذَا الْمَصْنَعُ يَحْتَاجُ إِلَى تَطْوِيرٍ؛ وَعَلَى أَصْحَابِهِ أَنْ يُطَوِّرُوهُ.",
+        "طَوَّرَ الْعُلَمَاءُ بَرْنَامَجًا جَدِيدًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حَسَّنَ: فِي نَقْلِ شَيْءٍ إِلَى حَالٍ أَفْضَلَ.",
+        "حَدَّثَ: فِي سِيَاقِ الْأَجْهِزَةِ وَالنُّظُمِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمُهَنْدِسُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«الشَّرِكَةَ» مَفْعُولٌ بِهِ. وَ«يُطَوِّرُوهُ» مُضَارِعٌ مَنْصُوبٌ بِحَذْفِ النُّونِ بَعْدَ «أَنْ»، وَالْهَاءُ مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْعُلَمَاءِ «بَرْنَامَجًا» مَفْعُولٌ بِهِ وَ«جَدِيدًا» نَعْتٌ. وَ«طَوَّرَ» مُتَعَدٍّ، وَ«تَطَوَّرَ» لَازِمٌ.",
+      "additional_meanings_ar": [
+        "غَيَّرَ شَيْئًا أَوْ حَسَّنَهُ حَتَّى يَنْتَقِلَ إِلَى حَالٍ أَفْضَلَ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3388,7 +3397,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طور"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 219,
+        "pdf_page": 223,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَوَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 219,
+        "pdf_page": 223,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     }
   ]
 }
