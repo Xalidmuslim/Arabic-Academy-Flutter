@@ -177,6 +177,13 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://www.islamweb.net/ar/library/content/122/3814/?idfrom=&idto=&start=",
                     "https://library.ksaa.gov.sa/links/epubs/muejam_sahih_allahn.pdf#page=163",
                 ])
+            elif e["id"] == "editorial_textiles_20261025_002":
+                pr = e["source_provenance"]
+                self.assertEqual((pr["printed_page"], pr["pdf_page"], pr["quran_reference"]), (206, 210, "16:80"))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوف",
+                    "https://quran.ksu.edu.sa/tafseer/baghawy/sura16-aya80.html",
+                ])
             else:
                 self.assertEqual(e["sources"], [])
             self.assertEqual(e["editorial_level_hint"], 2)

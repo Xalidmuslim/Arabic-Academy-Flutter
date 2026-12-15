@@ -3622,30 +3622,35 @@
     {
       "id": "l2u16_027",
       "arabic": "صِيَانَةٌ",
-      "meaning_ar": "فَحْصُ الْجِهَازِ وَإِصْلَاحُهُ لِيَسْتَمِرَّ فِي الْعَمَلِ.",
+      "meaning_ar": "فَحْصُ الْجِهَازِ وَإِصْلَاحُهُ لِيَسْتَمِرَّ فِي الْعَمَلِ.",
       "grammar": [
-        "اِسْمٌ",
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «صَانَ يَصُونُ»، وَالْجَذْرُ «ص و ن». وَ«صَوْنٌ» مَصْدَرٌ آخَرُ لِلْفِعْلِ."
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «ص و ن». فِعْلُهُ «صَانَ يَصُونُ»، وَمِنْ مَصَادِرِهِ أَيْضًا «صَوْنٌ»."
       ],
       "collocations": [
         "صِيَانَةُ الْأَجْهِزَةِ",
         "صِيَانَةُ النَّفْسِ",
-        "صِيَانَةُ الْحُقُوقِ"
+        "صِيَانَةُ الْحُقُوقِ",
+        "صِيَانَةُ الْآلَاتِ"
       ],
       "examples_ar": [
+        "مِنَ الْأَفْضَلِ أَنْ تَكُونَ صِيَانَةُ الْآلَاتِ دَوْرِيَّةً سَوَاءٌ خَرِبَتْ أَمْ لَمْ تَخْرَبْ.",
+        "عَلَى الْمُسْلِمَةِ صِيَانَةُ نَفْسِهَا عَنِ الشُّبُهَاتِ.",
         "تَحْتَاجُ الْآلَاتُ إِلَى صِيَانَةٍ."
       ],
       "synonyms": [
-        "صَوْنٌ وَحِمَايَةٌ: فِي سِيَاقِ حِفْظِ النَّفْسِ أَوِ الْحُقُوقِ."
+        "حِفْظٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "عِنَايَةٌ دَوْرِيَّةٌ: فِي بَعْضِ الِاسْتِعْمَالِ التِّقْنِيِّ."
       ],
       "antonyms": [
-        "إِهْمَالٌ: فِي سِيَاقِ تَرْكِ تَعَهُّدِ الْآلَاتِ.",
-        "إِضَاعَةٌ: فِي مُقَابَلَةِ حِفْظِ الْحُقُوقِ."
+        "إِهْمَالٌ: مُقَابِلُ الْعِنَايَةِ."
       ],
       "additional_meanings_ar": [
+        "حِفْظُ الشَّيْءِ مِمَّا يُفْسِدُهُ.",
+        "وَتُطْلَقُ عَلَى فَحْصِ الْآلَاتِ وَالْأَجْهِزَةِ وَالْعِنَايَةِ بِهَا لِتَبْقَى صَالِحَةً لِلِاسْتِعْمَالِ.",
+        "وَمِنَ الْمَجَازِ صِيَانَةُ النَّفْسِ عَمَّا يُسِيءُ إِلَيْهَا.",
         "حِفْظُ الشَّيْءِ مِمَّا يُفْسِدُهُ أَوْ حِمَايَةُ شَخْصٍ مِنَ الضَّرَرِ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ «صِيَانَةً» مَعْطُوفَةٌ عَلَى «تَكْرِيمًا» وَتَدُلُّ عَلَى السَّبَبِ، وَلَا تَعْنِي إِصْلَاحَ آلَةٍ. وَفِي مِثَالِ الْبِطَاقَةِ «الْآلَاتُ» فَاعِلٌ مَرْفُوعٌ، وَ«صِيَانَةٍ» مَجْرُورَةٌ بِـ«إِلَى».",
+      "usage_note_ar": "«صِيَانَةُ» اسْمُ «تَكُونَ» وَ«دَوْرِيَّةً» خَبَرُهَا. وَفِي الثَّانِي «صِيَانَةُ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي «تَحْتَاجُ الْآلَاتُ إِلَى صِيَانَةٍ» الْمَصْدَرُ مَجْرُورٌ بِـ«إِلَى». وَالْإِصْلَاحُ قَدْ يَكُونُ بَعْدَ الْعَطَلِ، وَالصِّيَانَةُ قَدْ تَسْبِقُهُ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3688,6 +3693,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صون"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صِيَانَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

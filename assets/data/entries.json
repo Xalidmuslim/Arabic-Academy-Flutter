@@ -20349,12 +20349,14 @@
       "arabic": "صَيْدَلِيٌّ",
       "meaning_ar": "مُخْتَصٌّ بِالْأَدْوِيَةِ وَخَصَائِصِهَا، يُعِدُّهَا أَوْ يَصْرِفُهَا.",
       "grammar": [
-        "اِسْمٌ مَنْسُوبٌ إِلَى «صَيْدَلٍ» مِنَ الْجَذْرِ «ص ي د ل». الْمُؤَنَّثُ «صَيْدَلِيَّةٌ»، وَمِنْ جُمُوعِهِ «صَيَادِلَةٌ»."
+        "اِسْمُ نِسْبَةٍ إِلَى «صَيْدَلَةٍ». وَالْمُؤَنَّثُ «صَيْدَلِيَّةٌ»، وَالْجَمْعُ «صَيَادِلَةٌ». وَ«صَيْدَلَانِيٌّ» صِيغَةٌ أُخْرَى مُثْبَتَةٌ مَعَهُ فِي الْمَطْبُوعِ."
       ],
       "collocations": [
-        "صَيْدَلِيٌّ مَاهِرٌ"
+        "صَيْدَلِيٌّ مَاهِرٌ",
+        "صَيْدَلِيٌّ فِي الْمُسْتَشْفَى"
       ],
       "examples_ar": [
+        "بَعْدَ أَنْ تَخَرَّجَ أَحْمَدُ فِي كُلِّيَّةِ الصَّيْدَلَةِ، عَمِلَ صَيْدَلِيًّا فِي مُسْتَشْفًى كَبِيرٍ.",
         "سَيَعْمَلُ أَخِي صَيْدَلِيًّا.",
         "شَرَحَ الصَّيْدَلِيُّ لِلْمَرِيضِ طَرِيقَةَ اسْتِعْمَالِ الدَّوَاءِ."
       ],
@@ -20362,8 +20364,10 @@
         "صَيْدَلَانِيٌّ"
       ],
       "antonyms": [],
-      "usage_note_ar": "«صَيْدَلِيَّةٌ» قَدْ تَدُلُّ عَلَى الْمَرْأَةِ الَّتِي تَعْمَلُ فِي الصَّيْدَلَةِ، وَقَدْ تَدُلُّ عَلَى الْمَكَانِ. يُمَيِّزُ السِّيَاقُ بَيْنَهُمَا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أَحْمَدُ» فَاعِلُ «تَخَرَّجَ»، وَ«صَيْدَلِيًّا» حَالٌ فِي «عَمِلَ صَيْدَلِيًّا». وَفِي «سَيَعْمَلُ أَخِي صَيْدَلِيًّا» «أَخِي» فَاعِلٌ، وَفِي «شَرَحَ الصَّيْدَلِيُّ لِلْمَرِيضِ» «الصَّيْدَلِيُّ» فَاعِلٌ. وَقَدْ تَدُلُّ «صَيْدَلِيَّةٌ» عَلَى الْمَرْأَةِ الصَّيْدَلِيَّةِ أَوْ عَلَى الْمَكَانِ، وَالْقَرِينَةُ تُفَرِّقُ.",
+      "additional_meanings_ar": [
+        "مُخْتَصٌّ فِي الصَّيْدَلَةِ، يَعْمَلُ فِي مَجَالِ تَجْهِيزِ الْأَدْوِيَةِ أَوْ صَرْفِهَا أَوْ غَيْرِ ذَلِكَ مِنْ شُؤُونِهَا."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20396,19 +20400,54 @@
         "https://www.isalkini.com/6851/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=214",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيدل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيدل",
+        "https://sina.birzeit.edu/qabas/lemma/202007308"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَيْدَلِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_variant_headwords": [
+          "صَيْدَلِيٌّ",
+          "صَيْدَلَانِيٌّ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
       "id": "l1u8_006",
       "arabic": "صَيْدَلِيَّةٌ",
-      "meaning_ar": "مَكَانٌ تُبَاعُ فِيهِ الْأَدْوِيَةُ وَيَعْمَلُ فِيهِ الصَّيْدَلِيُّ.",
+      "meaning_ar": "مَكَانٌ تُبَاعُ فِيهِ الْأَدْوِيَةُ وَيَعْمَلُ فِيهِ الصَّيْدَلِيُّ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ لِلْمَكَانِ، مَصُوغٌ مِنَ «صَيْدَلِيٍّ». الْجَمْعُ «صَيْدَلِيَّاتٌ»، وَالنَّسَبُ إِلَى الْمِهْنَةِ «صَيْدَلِيٌّ»."
+        "اِسْمٌ مُؤَنَّثٌ بِالتَّاءِ مِنْ «ص ي د ل»، وَمِنْ جَمْعِهِ «صَيْدَلِيَّاتٌ» لِلْأَمَاكِنِ."
       ],
       "collocations": [
         "صَيْدَلِيَّةٌ قَرِيبَةٌ",
-        "صَيْدَلِيَّةٌ عِنْدَ الزَّاوِيَةِ"
+        "صَيْدَلِيَّةٌ عِنْدَ الزَّاوِيَةِ",
+        "صَيْدَلِيَّةُ الْمُسْتَشْفَى",
+        "مِنَ الصَّيْدَلِيَّةِ"
       ],
       "examples_ar": [
         "اِشْتَرَيْتُ الدَّوَاءَ مِنَ الصَّيْدَلِيَّةِ.",
@@ -20416,8 +20455,11 @@
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الصَّيْدَلِيُّ» هُوَ الشَّخْصُ، وَ«الصَّيْدَلِيَّةُ» اسْمُ الْمَكَانِ فِي هَذَا الدَّرْسِ. وَ«الصَّيْدَلَةُ» اسْمُ الْمِهْنَةِ أَوِ الْعِلْمِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الصَّيْدَلِيَّةِ» مَجْرُورَةٌ بِـ«مِنْ» فِي مِثَالِ الِاشْتِرَاءِ، وَهِيَ فَاعِلٌ مَرْفُوعٌ فِي «تَقَعُ الصَّيْدَلِيَّةُ قُرْبَ الْمُسْتَشْفَى». وَيَسْتَمِرُّ تَعْرِيفُ الْمَطْبُوعِ فِي أَعْلَى الْعَمُودِ الْأَيْسَرِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُعَدٌّ لِلْعَمَلِ الصَّيْدَلِيِّ، كَتَجْهِيزِ الْأَدْوِيَةِ أَوْ صَرْفِهَا.",
+        "وَيَشْتَرِكُ الْمَكَانُ فِي اللَّفْظِ مَعَ «صَيْدَلِيَّةٍ» لِلْمَرْأَةِ الَّتِي تَعْمَلُ فِي الصَّيْدَلَةِ."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -20458,6 +20500,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيدل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَيْدَلِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "definition_continuation_print_column": "left",
+        "definition_continuation_printed_page": 206,
+        "definition_continuation_pdf_page": 210
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -20856,23 +20928,24 @@
     {
       "id": "l1u8_016",
       "arabic": "صَيْدَلَةٌ",
-      "meaning_ar": "عِلْمٌ يَهْتَمُّ بِالْأَدْوِيَةِ وَطُرُقِ إِعْدَادِهَا وَاسْتِعْمَالِهَا.",
+      "meaning_ar": "عِلْمٌ يَهْتَمُّ بِالْأَدْوِيَةِ وَطُرُقِ إِعْدَادِهَا وَاسْتِعْمَالِهَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَهُوَ مَصْدَرُ «صَيْدَلَ» عَلَى وَزْنِ «فَعْلَلَةٍ»، مِنَ الْجَذْرِ الرُّبَاعِيِّ «ص ي د ل»."
+        "اِسْمٌ مُؤَنَّثٌ رُبَاعِيٌّ مِنْ «ص ي د ل» عَلَى «فَعْلَلَةٍ». وَالنِّسْبَةُ «صَيْدَلِيٌّ»."
       ],
       "collocations": [
-        "كُلِّيَّةُ الصَّيْدَلَةِ"
+        "كُلِّيَّةُ الصَّيْدَلَةِ",
+        "عِلْمُ الصَّيْدَلَةِ"
       ],
       "examples_ar": [
+        "يَدْرُسُ أَحْمَدُ عِلْمَ الصَّيْدَلَةِ فِي كُلِّيَّةِ الصَّيْدَلَةِ.",
         "تَدْرُسُ أُخْتِي الصَّيْدَلَةَ.",
         "تَعْمَلُ سَلْمَى فِي مِهْنَةِ الصَّيْدَلَةِ."
       ],
-      "synonyms": [
-        "عِلْمُ الصَّيْدَلَةِ: عِنْدَ الدَّلَالَةِ عَلَى الْعِلْمِ، لَا عَلَى الْمِهْنَةِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«صَيْدَلَةٌ» تَدُلُّ عَلَى الْمِهْنَةِ أَوِ الْعِلْمِ، وَ«صَيْدَلِيَّةٌ» تَدُلُّ عَلَى مَكَانِ صَرْفِ الدَّوَاءِ.",
+      "usage_note_ar": "«أَحْمَدُ» فَاعِلٌ، وَ«عِلْمَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«الصَّيْدَلَةَ» مَفْعُولٌ بِهِ فِي «تَدْرُسُ أُخْتِي الصَّيْدَلَةَ»، وَهِيَ مُضَافٌ إِلَيْهِ فِي «مِهْنَةِ الصَّيْدَلَةِ». وَالصَّيْدَلِيَّةُ اسْمٌ لِلْمَكَانِ، لَا لِلْعِلْمِ.",
       "additional_meanings_ar": [
+        "عِلْمٌ وَمِهْنَةٌ يَخْتَصَّانِ بِالْأَدْوِيَةِ، مِنْ حَيْثُ تَرْكِيبُهَا وَخَوَاصُّهَا وَتَجْهِيزُهَا وَاسْتِعْمَالُهَا.",
         "مِهْنَةُ الصَّيْدَلِيِّ الَّذِي يُعِدُّ الْأَدْوِيَةَ أَوْ يَصْرِفُهَا."
       ],
       "source_group": "book1_chapter8_secondary",
@@ -20908,6 +20981,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=214",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيدل"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَيْدَلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -24719,24 +24820,26 @@
     {
       "id": "l1u10_008",
       "arabic": "صَيْفٌ",
-      "meaning_ar": "فَصْلٌ مِنْ فُصُولِ السَّنَةِ يَكُونُ الْجَوُّ فِيهِ حَارًّا غَالِبًا.",
+      "meaning_ar": "فَصْلٌ مِنْ فُصُولِ السَّنَةِ يَكُونُ الْجَوُّ فِيهِ حَارًّا غَالِبًا.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنْ «ص ي ف». وَالنِّسْبَةُ «صَيْفِيٌّ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ص ي ف». وَالنِّسْبَةُ «صَيْفِيٌّ»."
       ],
       "collocations": [
-        "فَصْلُ الصَّيْفِ"
+        "فَصْلُ الصَّيْفِ",
+        "عُطْلَةُ الصَّيْفِ"
       ],
       "examples_ar": [
-        "الْجَوُّ حَارٌّ فِي الصَّيْفِ."
+        "إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ",
+        "الْجَوُّ حَارٌّ فِي الصَّيْفِ."
       ],
-      "synonyms": [
-        "فَصْلُ الصَّيْفِ"
-      ],
+      "synonyms": [],
       "antonyms": [
-        "شِتَاءٌ: مُقَابِلٌ مَوْسِمِيٌّ."
+        "شِتَاءٌ: تَقَابُلٌ فَصْلِيٌّ مَأْلُوفٌ، لَا حَصْرٌ لِفُصُولِ السَّنَةِ فِي فَصْلَيْنِ."
       ],
-      "usage_note_ar": "«الصَّيْفُ» اسْمُ الْفَصْلِ، وَ«الْحَرُّ» وَصْفٌ لِارْتِفَاعِ الْحَرَارَةِ، وَقَدْ يَكُونُ فِي فَصْلٍ آخَرَ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«إِيلَافِهِمْ» مَجْرُورٌ تَبَعًا لِـ«إِيلَافِ» فِي الْآيَةِ السَّابِقَةِ، وَ«الصَّيْفِ» مَعْطُوفٌ عَلَى «الشِّتَاءِ». وَفِي «الْجَوُّ حَارٌّ فِي الصَّيْفِ» «حَارٌّ» خَبَرٌ. وَالصَّيْفُ بِالصَّادِ فَصْلٌ، لَا «السَّيْفُ» بِالسِّينِ.",
+      "additional_meanings_ar": [
+        "فَصْلٌ مِنْ فُصُولِ السَّنَةِ يَلِي الرَّبِيعَ وَيَسْبِقُ الْخَرِيفَ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -24769,8 +24872,38 @@
         "https://www.isalkini.com/6855/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الصَّيْفُ",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الصَّيْفُ",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=55",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صيف",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura106-aya2.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صَيْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "106:2"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -41516,20 +41649,23 @@
       "arabic": "صَيْدٌ",
       "meaning_ar": "الْبَحْثُ عَنْ حَيَوَانٍ وَالْإِمْسَاكُ بِهِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ص ي د». وَفِعْلُهُ «صَادَ يَصِيدُ»."
       ],
       "collocations": [
-        "صَيْدُ السَّمَكِ"
+        "صَيْدُ السَّمَكِ"
       ],
       "examples_ar": [
-        "يُحِبُّ جَدِّي صَيْدَ السَّمَكِ."
+        "يُحِبُّ جَدِّي صَيْدَ السَّمَكِ."
       ],
       "synonyms": [
-        "اِصْطِيَادٌ: فِي مَعْنَى عَمَلِ الصَّائِدِ."
+        "اِصْطِيَادٌ: فِي الدَّلَالَةِ عَلَى الْفِعْلِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«صَيْدُ السَّمَكِ» هُنَا اِصْطِيَادُهُ، وَ«الصَّيْدُ» قَدْ يُرَادُ بِهِ أَيْضًا مَا صِيدَ.",
+      "additional_meanings_ar": [
+        "مَصْدَرُ «صَادَ»؛ وَهُوَ أَخْذُ مَا يُصَادُ مِنْ حَيَوَانِ الْبَرِّ أَوِ الْبَحْرِ.",
+        "وَقَدْ يُطْلَقُ عَلَى الْمَصِيدِ نَفْسِهِ."
+      ],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «صَادَ». وَفِي «يُحِبُّ جَدِّي صَيْدَ السَّمَكِ» «جَدِّي» فَاعِلٌ، وَ«صَيْدَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«الصَّيْدَلَةُ» لَفْظٌ آخَرُ مِنْ «ص ي د ل».",
       "sources": [
         "https://arabvocab.com/book/2",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -41563,6 +41699,33 @@
           "printed_lesson_page": 29,
           "pdf_lesson_page": 57
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَيْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "صَادَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {

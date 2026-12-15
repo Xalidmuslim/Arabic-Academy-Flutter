@@ -52,24 +52,63 @@
     {
       "id": "editorial_textiles_20261025_002",
       "arabic": "صُوفٌ",
-      "meaning_ar": "أَلْيَافٌ تَنْبُتُ عَلَى أَجْسَامِ بَعْضِ الْحَيَوَانَاتِ وَتُغْزَلُ لِصِنَاعَةِ الْمَلَابِسِ الدَّافِئَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَلْيَافٌ تَنْبُتُ عَلَى أَجْسَامِ بَعْضِ الْحَيَوَانَاتِ وَتُغْزَلُ لِصِنَاعَةِ الْمَلَابِسِ الدَّافِئَةِ.",
+      "additional_meanings_ar": [
+        "مَا يَنْبُتُ عَلَى جِسْمِ الضَّأْنِ، وَيُتَّخَذُ مِنْهُ نَسِيجٌ وَغَيْرُهُ.",
+        "وَيُطْلَقُ عَلَى مَا سُمِّيَ صُوفًا مِنْ أَلْيَافِ بَعْضِ الْحَيَوَانَاتِ الْأُخْرَى."
+      ],
       "grammar": [
-        "اِسْمُ مَادَّةٍ"
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ص و ف»، وَالْجَمْعُ الْمَطْبُوعُ «أَصْوَافٌ» لِلْأَنْوَاعِ وَنَحْوِهَا."
       ],
       "collocations": [
-        "مِعْطَفٌ صُوفِيٌّ"
+        "مِعْطَفٌ صُوفِيٌّ",
+        "ثَوْبٌ مِنْ صُوفٍ",
+        "خَيْطُ الصُّوفِ"
       ],
       "examples_ar": [
-        "نَسَجَتِ الْجَدَّةُ وَشَاحًا مِنَ الصُّوفِ."
+        "نَلْبَسُ فِي الشِّتَاءِ أَثْوَابًا مِنْ صُوفٍ.",
+        "وَاللَّهُ جَعَلَ لَكُمْ مِنْ بُيُوتِكُمْ سَكَنًا وَجَعَلَ لَكُمْ مِنْ جُلُودِ الْأَنْعَامِ بُيُوتًا تَسْتَخِفُّونَهَا يَوْمَ ظَعْنِكُمْ وَيَوْمَ إِقَامَتِكُمْ وَمِنْ أَصْوَافِهَا وَأَوْبَارِهَا وَأَشْعَارِهَا أَثَاثًا وَمَتَاعًا إِلَى حِينٍ",
+        "نَسَجَتِ الْجَدَّةُ وَشَاحًا مِنَ الصُّوفِ."
       ],
-      "usage_note_ar": "يُؤْخَذُ غَالِبًا مِنَ الْغَنَمِ وَيَحْتَفِظُ بِالْحَرَارَةِ.",
+      "usage_note_ar": "«أَثْوَابًا» مَفْعُولٌ بِهِ، وَ«صُوفٍ» مَجْرُورٌ. وَفِي الشَّاهِدِ «أَصْوَافِهَا» مَجْرُورٌ بِـ«مِنْ»، وَ«أَوْبَارِهَا وَأَشْعَارِهَا» مَعْطُوفَانِ عَلَيْهِ. وَفِي الْمِثَالِ الْآخَرِ «وِشَاحًا» مَفْعُولٌ بِهِ. وَلَا تَتَطَابَقُ «أَصْوَافٌ» وَ«أَوْبَارٌ» وَ«أَشْعَارٌ».",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوف",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura16-aya80.html"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صُوفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:80"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 206,
+        "pdf_page": 210,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_003",
