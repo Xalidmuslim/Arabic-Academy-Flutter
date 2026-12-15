@@ -1202,25 +1202,31 @@
       "arabic": "شَاكِرٌ",
       "meaning_ar": "مُظْهِرٌ لِلِامْتِنَانِ، مُعْتَرِفٌ بِالنِّعْمَةِ أَوِ الْمَعْرُوفِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «شَكَرَ يَشْكُرُ»، مِنْ «ش ك ر». الْمُؤَنَّثُ «شَاكِرَةٌ»، وَالْجَمْعُ «شَاكِرُونَ» وَ«شَاكِرَاتٌ»."
+        "اِسْمُ فَاعِلٍ مِنْ «شَكَرَ يَشْكُرُ» عَلَى «فَاعِلٍ» مِنْ «ش ك ر». مُؤَنَّثُهُ «شَاكِرَةٌ»، وَمُثَنَّاهُ «شَاكِرَانِ» وَ«شَاكِرَيْنِ»، وَالْجَمْعُ السَّالِمُ «شَاكِرُونَ» وَ«شَاكِرَاتٌ»."
       ],
       "examples_ar": [
+        "قُلْتُ لِأُسْتَاذِي: إِنِّي شَاكِرٌ لَكَ مَا عَلَّمْتَنِي طَوَالَ هَذِهِ السِّنِينَ.",
+        "إِنَّا هَدَيْنَاهُ السَّبِيلَ إِمَّا شَاكِرًا وَإِمَّا كَفُورًا",
         "أَنَا شَاكِرٌ لَكَ عَلَى مُسَاعَدَتِكَ."
       ],
-      "usage_note_ar": "«أَنَا» مُبْتَدَأٌ وَ«شَاكِرٌ» خَبَرٌ. وَ«لَكَ» تُعَيِّنُ مَنْ يُوَجَّهُ إِلَيْهِ الشُّكْرُ، وَ«عَلَى مُسَاعَدَتِكَ» تُبَيِّنُ سَبَبَهُ.",
+      "usage_note_ar": "فِي الْأَوَّلِ «شَاكِرٌ» خَبَرُ «إِنَّ»، وَ«لَكَ» جَارٌّ وَمَجْرُورٌ، وَ«مَا» مَوْصُولَةٌ فِي مَوْضِعِ مَفْعُولِ اسْمِ الْفَاعِلِ، وَ«طَوَالَ» ظَرْفُ زَمَانٍ. وَفِي الشَّاهِدِ «السَّبِيلَ» مَفْعُولٌ بِهِ ثَانٍ، وَ«شَاكِرًا» وَ«كَفُورًا» حَالَانِ فِي أَحَدِ أَوْجُهِ الْإِعْرَابِ. وَفِي «أَنَا شَاكِرٌ لَكَ عَلَى مُسَاعَدَتِكَ» «شَاكِرٌ» خَبَرٌ، وَ«عَلَى مُسَاعَدَتِكَ» تُبَيِّنُ سَبَبَ الشُّكْرِ. وَ«كَفُورٌ» صِيغَةُ مُبَالَغَةٍ.",
       "collocations": [
         "شَاكِرٌ لِمَنْ أَحْسَنَ إِلَيْهِ",
-        "شَاكِرٌ لِمُسَاعِدِهِ"
+        "شَاكِرٌ لِمُسَاعِدِهِ",
+        "شَاكِرٌ لَكَ"
       ],
       "synonyms": [
-        "مُمْتَنٌّ: فِي الِاعْتِرَافِ بِالْمَعْرُوفِ."
+        "مُمْتَنٌّ: فِي الدَّلَالَةِ عَلَى الِاعْتِرَافِ بِالْجَمِيلِ."
       ],
       "antonyms": [
-        "جَاحِدٌ: فِي مُقَابَلَةِ الِاعْتِرَافِ بِالْمَعْرُوفِ."
+        "جَاحِدٌ لِلنِّعْمَةِ: فِي مُقَابَلَةِ عَدَمِ الِاعْتِرَافِ بِهَا.",
+        "كَفُورٌ: فِي التَّقَابُلِ الْوَارِدِ فِي الشَّاهِدِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1257,9 +1263,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura76-aya3.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "شَاكِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "76:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_032",

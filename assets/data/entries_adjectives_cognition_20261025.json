@@ -187,22 +187,24 @@
       "meaning_ar": "يَتَنَاوَلُ جَمِيعَ الْجَوَانِبِ الرَّئِيسِيَّةِ لِمَوْضُوعٍ أَوْ عَمَلٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "صِفَةٌ: اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «ش م ل»، وَالْمُؤَنَّثُ «شَامِلَةٌ». وَجَمْعُ الصِّفَةِ لِلْمُؤَنَّثِ «شَامِلَاتٌ»."
+        "صِفَةٌ وَاِسْمُ فَاعِلٍ مِنْ «شَمَلَ» عَلَى «فَاعِلٍ»، وَجَذْرُهُ «ش م ل». الْمُؤَنَّثُ «شَامِلَةٌ»، وَفِي الرَّفْعِ «شَامِلَانِ» وَ«شَامِلَتَانِ»، وَالْجَمْعُ السَّالِمُ «شَامِلُونَ» وَ«شَامِلَاتٌ»."
       ],
       "collocations": [
         "تَقْرِيرٌ شَامِلٌ",
         "بَحْثٌ شَامِلٌ لِجَوَانِبِ الْمَوْضُوعِ"
       ],
       "examples_ar": [
+        "عِنْدَمَا دَخَلَ الرَّسُولُ ﷺ مَكَّةَ، عَفَا عَنِ الْمُشْرِكِينَ عَفْوًا شَامِلًا.",
         "أَعَدَّ الْفَرِيقُ تَقْرِيرًا شَامِلًا."
       ],
-      "usage_note_ar": "«تَقْرِيرًا» مَفْعُولٌ بِهِ وَ«شَامِلًا» نَعْتٌ مَنْصُوبٌ. وَتُبَيِّنُ اللَّامُ فِي «شَامِلٌ لِجَوَانِبِ الْمَوْضُوعِ» نِطَاقَ الشُّمُولِ.",
+      "usage_note_ar": "فِي الْمِثَالِ «الرَّسُولُ» فَاعِلٌ، وَ«الْمُشْرِكِينَ» مَجْرُورٌ بِـ«عَنْ» وَعَلَامَةُ جَرِّهِ الْيَاءُ، وَ«عَفْوًا» مَفْعُولٌ مُطْلَقٌ وَ«شَامِلًا» نَعْتُهُ. وَفِي «أَعَدَّ الْفَرِيقُ تَقْرِيرًا شَامِلًا» «تَقْرِيرًا» مَفْعُولٌ بِهِ وَ«شَامِلًا» نَعْتٌ. يُعْرَفُ نِطَاقُ الشُّمُولِ مِنَ السِّيَاقِ؛ فَالشُّمُولُ لَا يَعْنِي أَنَّ الشَّيْءَ بِلَا حُدُودٍ.",
       "synonyms": [
-        "جَامِعٌ: فِي تَنَاوُلِ الْجَوَانِبِ.",
-        "مُحِيطٌ بِـ: فِي تَنَاوُلِ مَا يَدْخُلُ فِي مَوْضُوعٍ."
+        "عَامٌّ: فِيمَا يَتَنَاوَلُ الْأَفْرَادَ.",
+        "جَامِعٌ: فِيمَا يَضُمُّ الْأَجْزَاءَ."
       ],
       "antonyms": [
-        "جُزْئِيٌّ: إِذَا اقْتَصَرَ عَلَى بَعْضِ الْجَوَانِبِ."
+        "جُزْئِيٌّ: فِيمَا يَتَنَاوَلُ بَعْضَ الْأَجْزَاءِ.",
+        "مَحْدُودٌ: مُقَابِلٌ سِيَاقِيٌّ فِي النِّطَاقِ."
       ],
       "book_references": [
         {
@@ -227,7 +229,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شمل"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "شَامِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example_historical_report",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_cognition_20261025_007",
