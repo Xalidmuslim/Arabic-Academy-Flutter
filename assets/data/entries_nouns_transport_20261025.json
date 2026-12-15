@@ -2729,24 +2729,58 @@
     {
       "id": "ind_noun_transport_20261026_098",
       "arabic": "طَائِرَةٌ",
-      "meaning_ar": "مَرْكَبَةٌ تَطِيرُ فِي الْجَوِّ وَتَنْقُلُ النَّاسَ أَوِ الْبَضَائِعَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَرْكَبَةٌ تَطِيرُ فِي الْجَوِّ وَتَنْقُلُ النَّاسَ أَوِ الْبَضَائِعَ.",
+      "additional_meanings_ar": [
+        "مَرْكَبَةٌ جَوِّيَّةٌ تَنْقُلُ الرُّكَّابَ أَوِ الْبَضَائِعَ وَنَحْوَهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ طَائِرَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ بِالتَّاءِ مِنْ «ط ي ر» عَلَى «فَاعِلَةٍ»، وَجَمْعُهُ «طَائِرَاتٌ»."
       ],
       "collocations": [
-        "طَائِرَةُ رُكَّابٍ"
+        "طَائِرَةُ رُكَّابٍ",
+        "طَائِرَةُ شَحْنٍ",
+        "إِقْلَاعُ الطَّائِرَةِ"
       ],
       "examples_ar": [
-        "أَقْلَعَتِ الطَّائِرَةُ فِي الْمَوْعِدِ."
+        "السَّفَرُ بِالطَّائِرَةِ أَسْرَعُ مِنَ السَّفَرِ بِالسَّفِينَةِ أَوِ السَّيَّارَةِ.",
+        "أَقْلَعَتِ الطَّائِرَةُ فِي الْمَوْعِدِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِمَا يَطِيرُ فِي الْجَوِّ.",
+      "usage_note_ar": "«السَّفَرُ» مُبْتَدَأٌ وَ«أَسْرَعُ» خَبَرٌ. وَفِي «أَقْلَعَتِ الطَّائِرَةُ» وَ«هَبَطَتِ الطَّائِرَةُ» «الطَّائِرَةُ» فَاعِلٌ، وَفِي «أَرْكَبُ الطَّائِرَةَ» مَفْعُولٌ بِهِ. وَالْمُقَارَنَةُ فِي مِثَالِ الْمَطْبُوعِ فِي سُرْعَةِ السَّيْرِ عَامَّةً، لَا فِي زَمَنِ كُلِّ رِحْلَةٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 212,
+        "pdf_page": 216,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَائِرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 212,
+        "pdf_page": 216,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_transport_20261026_099",

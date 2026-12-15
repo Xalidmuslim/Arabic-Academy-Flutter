@@ -2283,18 +2283,26 @@
       "arabic": "طَائِرٌ",
       "meaning_ar": "حَيَوَانٌ لَهُ رِيشٌ وَجَنَاحَانِ وَمِنْقَارٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ طُيُورٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «طَارَ يَطِيرُ» مِنْ «ط ي ر»، وَيُسْتَعْمَلُ اسْمًا لِلْحَيَوَانِ. وَمِنْ جَمْعِهِ «طُيُورٌ»، وَ«طَيْرٌ» فِي مَعْنَى الْجَمْعِ."
       ],
       "collocations": [
-        "الطُّيُورُ الْبَرِّيَّةُ"
+        "الطُّيُورُ الْبَرِّيَّةُ",
+        "طَائِرٌ جَارِحٌ",
+        "أَعْشَاشُ الطُّيُورِ"
       ],
       "examples_ar": [
-        "تَبْنِي الطُّيُورُ أَعْشَاشَهَا."
+        "النَّسْرُ وَالصَّقْرُ مِنَ الطُّيُورِ الْجَارِحَةِ.",
+        "وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ وَلَا طَائِرٍ يَطِيرُ بِجَنَاحَيْهِ إِلَّا أُمَمٌ أَمْثَالُكُمْ مَا فَرَّطْنَا فِي الْكِتَابِ مِنْ شَيْءٍ",
+        "وَحُشِرَ لِسُلَيْمَانَ جُنُودُهُ مِنَ الْجِنِّ وَالْإِنْسِ وَالطَّيْرِ فَهُمْ يُوزَعُونَ",
+        "تَبْنِي الطُّيُورُ أَعْشَاشَهَا."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«النَّسْرُ» مُبْتَدَأٌ وَ«الصَّقْرُ» مَعْطُوفٌ عَلَيْهِ. وَفِي الْآيَةِ الْأُولَى «طَائِرٍ» مَعْطُوفٌ عَلَى «دَابَّةٍ»، وَفِي الثَّانِيَةِ «جُنُودُهُ» نَائِبُ فَاعِلٍ وَ«الطَّيْرِ» مَعْطُوفٌ مَجْرُورٌ. وَفِي «تَبْنِي الطُّيُورُ أَعْشَاشَهَا» «الطُّيُورُ» فَاعِلٌ. وَلَا يَلْزَمُ مِنْ كَوْنِ الْحَيَوَانِ طَائِرًا أَنْ يَسْتَطِيعَ الطَّيَرَانَ.",
+      "additional_meanings_ar": [
+        "حَيَوَانٌ ذُو رِيشٍ وَجَنَاحَيْنِ، وَأَكْثَرُ الطُّيُورِ قَادِرٌ عَلَى الطَّيَرَانِ.",
+        "وَيَرِدُ «طَائِرٌ» اسْمَ فَاعِلٍ بِمَعْنَى «مَا يَطِيرُ» حَسَبَ السِّيَاقِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2318,7 +2326,42 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya38.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya17.html",
+        "https://academy.allaboutbirds.org/feathers-article/"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 212,
+        "pdf_page": 216,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "طَائِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:38; 27:17"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 212,
+        "pdf_page": 216,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u10_008",
