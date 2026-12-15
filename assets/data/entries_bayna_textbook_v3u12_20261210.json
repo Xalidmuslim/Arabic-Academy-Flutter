@@ -988,26 +988,28 @@
       "arabic": "شِجَارٌ",
       "meaning_ar": "نِزَاعٌ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ، قَدْ يَكُونُ بِالْكَلَامِ أَوْ بِالْأَفْعَالِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ش ج ر»، لِـ«شَاجَرَ يُشَاجِرُ». وَمِنْ مَصَادِرِهِ أَيْضًا «مُشَاجَرَةٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ش ج ر»، وَهُوَ مَصْدَرُ «شَاجَرَ» فِي مَعْنَى نَازَعَ، إِلَى جَانِبِ «مُشَاجَرَةٍ». لَا يُنْقَلُ إِلَيْهِ جَمْعُ «شُجُرٍ» الَّذِي ذَكَرَهُ «الْوَسِيطُ» لِمَعَانٍ تُرَاثِيَّةٍ أُخْرَى."
       ],
       "examples_ar": [
+        "حَدَثَ شِجَارٌ بَيْنَ فَرِيقَيْنِ لِكُرَةِ الْقَدَمِ.",
         "وَقَعَ شِجَارٌ بَيْنَ الْجَارَيْنِ."
       ],
-      "usage_note_ar": "«شِجَارٌ» فَاعِلٌ مَرْفُوعٌ، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ إِلَى «الْجَارَيْنِ»، وَ«الْجَارَيْنِ» مُثَنًّى مَجْرُورٌ بِالْيَاءِ. وَقَدْ يَكُونُ الْخِلَافُ مُجَرَّدَ تَبَايُنٍ فِي الرَّأْيِ، أَمَّا الشِّجَارُ فَفِيهِ مُنَازَعَةٌ ظَاهِرَةٌ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «شِجَارٌ» فَاعِلٌ مَرْفُوعٌ، وَ«بَيْنَ» ظَرْفٌ، وَ«فَرِيقَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَفِي «وَقَعَ شِجَارٌ بَيْنَ الْجَارَيْنِ» «شِجَارٌ» فَاعِلٌ أَيْضًا. لَا يَلْزَمُ أَنْ يَكُونَ الشِّجَارُ ضَرْبًا، وَ«اخْتِلَافُ الرَّأْيِ» أَعَمُّ؛ فَقَدْ يَقَعُ بِدُونِ خِصَامٍ.",
       "collocations": [
         "شِجَارٌ بَيْنَ طَرَفَيْنِ",
-        "شِجَارٌ حَادٌّ"
+        "شِجَارٌ حَادٌّ",
+        "شِجَارٌ بَيْنَ فَرِيقَيْنِ"
       ],
       "synonyms": [
-        "مُشَاجَرَةٌ",
-        "خِصَامٌ: فِي سِيَاقِ النِّزَاعِ."
+        "خِصَامٌ وَمُشَاجَرَةٌ: فِي سِيَاقِ النِّزَاعِ."
       ],
       "antonyms": [
-        "وِفَاقٌ: فِي سِيَاقِ الْعَلَاقَةِ بَيْنَ الطَّرَفَيْنِ."
+        "وِفَاقٌ: مُقَابِلٌ فِي حَالِ الْعَلَاقَةِ، وَالصُّلْحُ يُنْهِي الشِّجَارَ وَلَيْسَ ضِدًّا لَهُ فِي كُلِّ سِيَاقٍ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1045,9 +1047,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شجر",
-        "https://sina.birzeit.edu/qabas/lemma/2022090600"
+        "https://sina.birzeit.edu/qabas/lemma/2022090600",
+        "https://usul.ai/ar/t/dictionary-of-linguistic-correctness/469",
+        "https://www.islamarchive.cc/maagem?search=شجَر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 188,
+        "pdf_page": 192,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شِجَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 188,
+        "pdf_page": 192,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u12_032",
