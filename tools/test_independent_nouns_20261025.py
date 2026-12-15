@@ -1032,6 +1032,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_commerce_20261026_100":
                         self.assertEqual(entry["source_provenance"]["printed_page"], 203)
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/صفق"])
+                    elif entry["id"] == "ind_noun_environment_20261026_012":
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 208)
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبب",
+                            "https://www.weather.gov/otx/full_weather_glossary",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

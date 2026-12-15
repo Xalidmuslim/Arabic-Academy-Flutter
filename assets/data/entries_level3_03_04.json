@@ -2737,28 +2737,31 @@
     {
       "id": "l3u04_013",
       "arabic": "ضَبْطٌ",
-      "meaning_ar": "حِفْظُ الشَّيْءِ بِدِقَّةٍ وَالْقُدْرَةُ عَلَى نَقْلِهِ صَحِيحًا.",
+      "meaning_ar": "حِفْظُ الشَّيْءِ بِدِقَّةٍ وَالْقُدْرَةُ عَلَى نَقْلِهِ صَحِيحًا.",
       "grammar": [
-        "مَصْدَرُ «ضَبَطَ يَضْبِطُ» عَلَى «فَعْلٍ» مِنْ «ض ب ط». وَ«النَّفْسِ» مُضَافٌ إِلَيْهِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ض ب ط». وَفِعْلُهُ «ضَبَطَ يَضْبِطُ»."
       ],
       "collocations": [
         "ضَبْطُ الرَّاوِي",
         "ضَبْطُ النَّفْسِ",
-        "ضَبْطُ النَّفْسِ عِنْدَ الْغَضَبِ"
+        "ضَبْطُ النَّفْسِ عِنْدَ الْغَضَبِ",
+        "ضَبْطُ الْحَرَكَاتِ"
       ],
       "examples_ar": [
+        "ضَبْطُ الْحَرَكَاتِ يُسَاعِدُ عَلَى فَهْمِ النَّصِّ.",
         "يَحْتَاجُ نَقْلُ الْحَدِيثِ إِلَى الضَّبْطِ.",
         "يُعِينُ ضَبْطُ النَّفْسِ عَلَى حُسْنِ التَّصَرُّفِ."
       ],
       "synonyms": [
-        "التَّحَكُّمُ فِي النَّفْسِ: فِي مَعْنَى كَفِّ الِانْدِفَاعِ.",
-        "الْإِتْقَانُ: فِي وَصْفِ دِقَّةِ حِفْظِ الشَّيْءِ وَنَقْلِهِ."
+        "إِحْكَامٌ: فِي مَعْنَى الْإِتْقَانِ."
       ],
       "antonyms": [
-        "الِانْفِلَاتُ: مُقَابِلٌ سِيَاقِيٌّ لِضَبْطِ النَّفْسِ، لَا لِضَبْطِ الرَّاوِي."
+        "إِهْمَالٌ: فِي سِيَاقِ التَّقْيِيدِ وَالْحِفْظِ."
       ],
-      "usage_note_ar": "«نَقْلُ» فَاعِلٌ وَ«الْحَدِيثِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «ضَبْطُ» فَاعِلٌ، وَ«حُسْنِ» مَجْرُورٌ بِـ«عَلَى». لَا يُخْلَطُ ضَبْطُ النَّفْسِ بِضَبْطِ الرَّاوِي.",
+      "usage_note_ar": "«ضَبْطُ» مُبْتَدَأٌ مُضَافٌ، وَ«الْحَرَكَاتِ» مُضَافٌ إِلَيْهِ. وَجُمْلَةُ «يُسَاعِدُ» خَبَرٌ. وَسُكُونُ الْبَاءِ يُمَيِّزُ الْمَصْدَرَ «ضَبْطٌ» مِنَ الْفِعْلِ «ضَبَطَ».",
       "additional_meanings_ar": [
+        "إِحْكَامٌ وَإِتْقَانٌ؛ مَصْدَرُ «ضَبَطَ».",
+        "وَيُقَالُ «ضَبْطُ النَّفْسِ» لِلْحَدِّ مِنَ انْدِفَاعِهَا، وَ«ضَبْطُ النَّصِّ» لِتَقْيِيدِ حَرَكَاتِهِ وَنَحْوِهَا.",
         "ضَبْطُ النَّفْسِ: كَفُّهَا عَنِ الِانْدِفَاعِ وَالتَّحَكُّمُ فِي التَّصَرُّفِ، خُصُوصًا عِنْدَ الْغَضَبِ."
       ],
       "book_reference": {
@@ -2805,9 +2808,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَبْطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَبَطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u04_014",

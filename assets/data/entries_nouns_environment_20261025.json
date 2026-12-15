@@ -345,24 +345,61 @@
     {
       "id": "ind_noun_environment_20261026_012",
       "arabic": "ضَبَابٌ",
-      "meaning_ar": "قَطَرَاتُ مَاءٍ صَغِيرَةٌ مُعَلَّقَةٌ قُرْبَ سَطْحِ الْأَرْضِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَطَرَاتُ مَاءٍ صَغِيرَةٌ مُعَلَّقَةٌ قُرْبَ سَطْحِ الْأَرْضِ.",
+      "additional_meanings_ar": [
+        "قَطَرَاتُ مَاءٍ دَقِيقَةٌ تَبْقَى مُعَلَّقَةً فِي الْهَوَاءِ قُرْبَ سَطْحِ الْأَرْضِ فَتُضْعِفُ الرُّؤْيَةَ.",
+        "وَيُقَالُ مَجَازًا «ضَبَابِيَّةٌ» عِنْدَ انْعِدَامِ الْوُضُوحِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ جِنْسٍ عَلَى «فَعَالٍ». وَيَذْكُرُ الْمَطْبُوعُ «ضَبَابَةً» لِلْوَاحِدَةِ."
       ],
       "collocations": [
-        "ضَبَابٌ كَثِيفٌ"
+        "ضَبَابٌ كَثِيفٌ",
+        "تَلَبَّدَ الْهَوَاءُ بِالضَّبَابِ"
       ],
       "examples_ar": [
-        "قَلَّتِ الرُّؤْيَةُ عَلَى الطَّرِيقِ بِسَبَبِ الضَّبَابِ."
+        "مَنَعَ الضَّبَابُ الْكَثِيفُ السَّيَّارَاتِ عَنِ السَّيْرِ.",
+        "قَلَّتِ الرُّؤْيَةُ عَلَى الطَّرِيقِ بِسَبَبِ الضَّبَابِ."
       ],
-      "usage_note_ar": "يُؤَثِّرُ فِي مَدَى الرُّؤْيَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الضَّبَابُ» فَاعِلٌ وَ«الْكَثِيفُ» نَعْتُهُ، وَ«السَّيَّارَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَتَشْبِيهُ الْمَطْبُوعِ بِالدُّخَانِ فِي الْمَظْهَرِ لَا فِي التَّرْكِيبِ. وَالضَّبَابُ غَيْرُ الصَّقِيعِ الَّذِي يَتَرَسَّبُ عَلَى السُّطُوحِ.",
+      "synonyms": [
+        "غِشَاوَةٌ: وَصْفٌ عَامٌّ لِحَجْبِ الرُّؤْيَةِ، وَلَا يُعَيِّنُ سَبَبَهَا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبب",
+        "https://www.weather.gov/otx/full_weather_glossary"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَبَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_013",

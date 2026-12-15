@@ -2195,20 +2195,31 @@
     {
       "id": "l2u07_036",
       "arabic": "ضَبَطَ",
-      "meaning_ar": "جَعَلَ الْكَلِمَةَ صَحِيحَةَ الشَّكْلِ وَالْحَرَكَاتِ.",
+      "meaning_ar": "جَعَلَ الْكَلِمَةَ صَحِيحَةَ الشَّكْلِ وَالْحَرَكَاتِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَضْبِطُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ض ب ط»: «ضَبَطَ»، وَالْمُضَارِعُ «يَضْبِطُ»، وَالْمَصْدَرُ «ضَبْطٌ»، وَالْأَمْرُ «اِضْبِطْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «ضَابِطٌ» وَ«مَضْبُوطٌ»."
       ],
       "collocations": [
-        "ضَبَطَ الْحُرُوفَ"
+        "ضَبَطَ الْحُرُوفَ",
+        "ضَبَطَ نَفْسَهُ",
+        "ضَبَطَ حَرَكَاتِ النَّصِّ"
       ],
       "examples_ar": [
+        "عَلَيْكَ بِضَبْطِ النَّفْسِ وَالصَّبْرِ فِي كُلِّ حِينٍ.",
         "ضَبَطْتُ الْكَلِمَةَ بِالْحَرَكَاتِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَحْكَمَ: فِي مَعْنَى الْإِتْقَانِ.",
+        "تَحَكَّمَ فِي: فِي بَعْضِ سِيَاقِ ضَبْطِ النَّفْسِ."
+      ],
+      "antonyms": [
+        "أَهْمَلَ: فِي سِيَاقِ الْحِفْظِ وَالْإِتْقَانِ."
+      ],
+      "usage_note_ar": "«ضَبْطِ» مَجْرُورٌ بِالْبَاءِ، وَ«النَّفْسِ» مُضَافٌ إِلَيْهِ، وَ«الصَّبْرِ» مَعْطُوفٌ عَلَى «ضَبْطِ». وَالْمِثَالُ الْمَطْبُوعُ يَسْتَعْمِلُ الْمَصْدَرَ، لَا صِيغَةَ الْفِعْلِ. وَ«ضَبْطُ النَّفْسِ» غَيْرُ ضَبْطِ حَرَكَاتِ النَّصِّ.",
+      "additional_meanings_ar": [
+        "أَحْكَمَ الشَّيْءَ وَأَتْقَنَهُ أَوْ قَيَّدَهُ وَحَفِظَهُ.",
+        "وَيُقَالُ «ضَبَطَ نَفْسَهُ»: مَلَكَهَا وَمَنَعَهَا مِنَ الِانْدِفَاعِ. وَ«ضَبَطَ النَّصَّ»: قَيَّدَ حُرُوفَهُ وَحَرَكَاتِهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2232,7 +2243,36 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضبط"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَبَطَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 208,
+        "pdf_page": 212,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example_related_masdar",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u07_037",
