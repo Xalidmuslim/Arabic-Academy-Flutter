@@ -1168,23 +1168,30 @@
       "arabic": "طَلْقٌ",
       "meaning_ar": "فِي «الْهَوَاءِ الطَّلْقِ»: الْهَوَاءُ خَارِجَ الْمَبَانِي وَالْأَمَاكِنِ الْمُغْلَقَةِ.",
       "grammar": [
-        "صِفَةٌ عَلَى «فَعْلٍ» مِنْ «ط ل ق»، تُسْتَعْمَلُ فِي هَذَا الدَّرْسِ نَعْتًا لِـ«الْهَوَاءِ»."
+        "صِفَةٌ عَلَى «فَعْلٍ» مِنْ «ط ل ق». وَيَرِدُ اللَّفْظُ مُضَافًا فِي «طَلْقُ اللِّسَانِ»، وَنَعْتًا فِي «الْهَوَاءُ الطَّلْقُ»."
       ],
       "synonyms": [
-        "فِي الْعَرَاءِ: قَرِيبٌ مِنْ «فِي الْهَوَاءِ الطَّلْقِ» فِي سِيَاقِ الْمَكَانِ الْمَكْشُوفِ."
+        "فَصِيحُ اللِّسَانِ: فِي سِيَاقِ الْكَلَامِ.",
+        "مَفْتُوحٌ: فِي نَحْوِ «هَوَاءُ الْمَكَانِ الْمَفْتُوحِ»."
       ],
       "antonyms": [
-        "دَاخِلَ مَكَانٍ مُغْلَقٍ: مُقَابِلٌ لِلتَّرْكِيبِ «فِي الْهَوَاءِ الطَّلْقِ»، لَا لِلْكَلِمَةِ فِي جَمِيعِ اسْتِعْمَالَاتِهَا."
+        "عَيِيُّ اللِّسَانِ: فِي مُقَابَلَةِ الطَّلَاقَةِ فِي الْكَلَامِ."
       ],
       "collocations": [
         "الْهَوَاءُ الطَّلْقُ",
-        "فِي الْهَوَاءِ الطَّلْقِ"
+        "فِي الْهَوَاءِ الطَّلْقِ",
+        "طَلْقُ اللِّسَانِ"
       ],
       "examples_ar": [
+        "خَطِيبُ الْمَسْجِدِ طَلْقُ اللِّسَانِ.",
+        "خَرَجْنَا إِلَى الْبَرِّ حَيْثُ الْهَوَاءُ الطَّلْقُ.",
         "تَدَرَّبَ اللَّاعِبُونَ فِي الْهَوَاءِ الطَّلْقِ."
       ],
-      "usage_note_ar": "«الطَّلْقِ» نَعْتٌ مَجْرُورٌ تَابِعٌ لِـ«الْهَوَاءِ». يُفْهَمُ مِنَ التَّرْكِيبِ أَنَّ النَّشَاطَ خَارِجَ الْمَكَانِ الْمُغْلَقِ. وَلَا يُرَادُ بِهِ هُنَا إِطْلَاقُ الرَّصَاصِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«خَطِيبُ» مُبْتَدَأٌ مُضَافٌ وَ«طَلْقُ» خَبَرٌ مُضَافٌ. وَ«حَيْثُ» ظَرْفٌ مُضَافٌ إِلَى جُمْلَةٍ اسْمِيَّةٍ؛ «الْهَوَاءُ» مُبْتَدَأٌ وَ«الطَّلْقُ» نَعْتٌ، وَخَبَرُ الْمُبْتَدَأِ مَحْذُوفٌ يُفْهَمُ مِنَ السِّيَاقِ. وَفِي مِثَالِ اللَّاعِبِينَ «الطَّلْقِ» نَعْتٌ مَجْرُورٌ. وَ«الْهَوَاءُ الطَّلْقُ» يَدُلُّ عَلَى الْمَكَانِ الْمَفْتُوحِ، لَا عَلَى خُلُوِّ الْهَوَاءِ مِنْ كُلِّ تَلَوُّثٍ.",
+      "additional_meanings_ar": [
+        "فَصِيحُ اللِّسَانِ مُنْطَلِقٌ فِي كَلَامِهِ.",
+        "وَ«الْهَوَاءُ الطَّلْقُ» هُوَ الْهَوَاءُ خَارِجَ الْمَبَانِي وَالْأَمَاكِنِ الْمُغْلَقَةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1224,8 +1231,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "طَلْقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u05_034",

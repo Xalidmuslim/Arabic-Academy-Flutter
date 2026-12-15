@@ -1143,6 +1143,11 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرف",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya146.html",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_040":
+                source = e["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]),
+                                 (217, 221, "left"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلع"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
