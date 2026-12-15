@@ -855,6 +855,8 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق",
                     "https://sunnah.com/bukhari:887",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya27.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura80-aya26.html",
                 ])
             elif e["id"] == "editorial_verbs_home_20261025_084":
                 ref, = e["book_references"]

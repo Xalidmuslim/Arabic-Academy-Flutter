@@ -857,24 +857,31 @@
       "arabic": "شَقِيٌّ",
       "meaning_ar": "مَنْ يَعِيشُ فِي شَقَاءٍ وَتَعَبٍ، وَلَا يَجِدُ سَعَادَةً فِي حَالِهِ.",
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ش ق ي». الْفِعْلُ «شَقِيَ يَشْقَى». الْمُؤَنَّثُ «شَقِيَّةٌ»، وَمِنْ جُمُوعِ الْمُذَكَّرِ «أَشْقِيَاءُ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «شَقِيَ» وَجَذْرُهُ «ش ق ي»، مُؤَنَّثُهَا «شَقِيَّةٌ»، وَجَمْعُ الْمُذَكَّرِ الْمَطْبُوعُ «أَشْقِيَاءُ»."
       ],
       "synonyms": [
-        "تَعِيسٌ: فِي انْعِدَامِ السَّعَادَةِ."
+        "تَعِيسٌ: فِي مَعْنَى سُوءِ الْحَالِ."
       ],
       "antonyms": [
-        "سَعِيدٌ: فِي وَصْفِ حَالِ الْإِنْسَانِ."
+        "سَعِيدٌ: ضِدُّهُ فِي الشَّاهِدِ."
       ],
       "collocations": [
-        "عَاشَ شَقِيًّا"
+        "عَاشَ شَقِيًّا",
+        "شَقِيٌّ وَسَعِيدٌ"
       ],
       "examples_ar": [
+        "وَلَمْ أَكُنْ بِدُعَائِكَ رَبِّ شَقِيًّا",
+        "فَمِنْهُمْ شَقِيٌّ وَسَعِيدٌ",
         "بَقِيَ الْبَطَلُ شَقِيًّا فِي آخِرِ الْقِصَّةِ."
       ],
-      "usage_note_ar": "«بَقِيَ» فِعْلٌ نَاقِصٌ هُنَا، وَ«الْبَطَلُ» اسْمُهُ، وَ«شَقِيًّا» خَبَرُهُ. وَالْمُرَادُ هُنَا سُوءُ حَالِهِ، لَا أَنَّهُ كَثِيرُ الْمَشَاغَبَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«شَقِيًّا» خَبَرُ «أَكُنْ» مَنْصُوبٌ، وَ«رَبِّ» نِدَاءٌ بَيْنَ الْجَارِّ وَالْمَجْرُورِ وَالْخَبَرِ. وَفَسَّرَ الطَّبَرِيُّ هَذَا الْمَوْضِعَ بِعَدَمِ خَيْبَةِ الدُّعَاءِ. وَفِي الثَّانِي «مِنْهُمْ» خَبَرٌ مُقَدَّمٌ، وَ«شَقِيٌّ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«سَعِيدٌ» مَعْطُوفٌ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "مَنْ كَانَ فِي شَقَاءٍ وَسُوءِ حَالٍ؛ وَهُوَ خِلَافُ «سَعِيدٍ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt_19_4",
+        "printed_quran_excerpt_11_105",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -912,9 +919,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقي",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura19-aya4.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya105.html",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=شقي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "شَقِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:4",
+        "additional_quran_references": [
+          "11:105"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u14_038",

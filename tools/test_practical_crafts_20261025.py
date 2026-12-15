@@ -95,6 +95,10 @@ class PracticalCraftCorpusTests(unittest.TestCase):
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["example_continuation_printed_page"]),
                                  (184, 188, 185))
                 self.assertEqual(item["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوي"])
+            elif item["id"] == "editorial_crafts_20261025_071":
+                p = item["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"]), (193, 197))
+                self.assertEqual(item["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق"])
             else:
                 self.assertEqual(item["sources"], [], item["arabic"])
             self.assertEqual(item["editorial_level_hint"], 4)

@@ -7434,19 +7434,25 @@
       "id": "l1u3_005",
       "arabic": "شَقَّةٌ",
       "meaning_ar": "جُزْءٌ مِنْ مَبْنًى فِيهِ غُرَفٌ يَسْكُنُ فِيهَا شَخْصٌ أَوْ أُسْرَةٌ.",
-      "synonyms": [],
+      "synonyms": [
+        "وَحْدَةٌ سَكَنِيَّةٌ: تَعْبِيرٌ وَصْفِيٌّ، وَقَدْ يَشْمَلُ غَيْرَ الشَّقَّةِ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ شُقَقٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مَعَ إِدْغَامِ الْقَافَيْنِ، وَالْجَمْعُ الْمَطْبُوعُ «شُقَقٌ». وَمُثَنَّاهُ «شَقَّتَانِ» وَ«شَقَّتَيْنِ»."
       ],
       "collocations": [
-        "شَقَّةٌ لِلْإِيجَارِ"
+        "شَقَّةٌ لِلْإِيجَارِ",
+        "شَقَّةٌ سَكَنِيَّةٌ"
       ],
       "examples_ar": [
-        "أُرِيدُ شَقَّةً فِي الدَّوْرِ الثَّانِي."
+        "تَكْثُرُ الشُّقَقُ السَّكَنِيَّةُ فِي الْبِنَايَاتِ الْكَبِيرَةِ دَاخِلَ الْمُدُنِ.",
+        "أُرِيدُ شَقَّةً فِي الدَّوْرِ الثَّانِي."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الشُّقَقُ» فَاعِلٌ مَرْفُوعٌ، وَ«السَّكَنِيَّةُ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَ«دَاخِلَ الْمُدُنِ» ظَرْفُ مَكَانٍ مُضَافٌ. لَيْسَتْ كُلُّ وَحْدَةٍ سَكَنِيَّةٍ شَقَّةً؛ فَقَدْ تَكُونُ بَيْتًا مُسْتَقِلًّا. وَسُكْنَى الْعَائِلَةِ فِي التَّعْرِيفِ الْمَطْبُوعِ وَصْفٌ شَائِعٌ، وَلَيْسَتْ شَرْطًا لِلتَّسْمِيَةِ.",
+      "additional_meanings_ar": [
+        "وَحْدَةٌ سَكَنِيَّةٌ فِي بِنَايَةٍ، تَضُمُّ مَرَافِقَ لِلسُّكْنَى."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -7478,7 +7484,35 @@
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "شَقَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -35956,20 +35990,27 @@
     {
       "id": "l1u15_038",
       "arabic": "شَفَى",
-      "meaning_ar": "أَزَالَ الْمَرَضَ وَأَعَادَ الصِّحَّةَ.",
+      "meaning_ar": "أَزَالَ الْمَرَضَ وَأَعَادَ الصِّحَّةَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَشْفِي"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ مِنْ «ش ف ي»: «شَفَى، يَشْفِي، شِفَاءً». وَالْأَمْرُ «اِشْفِ»، وَاسْمُ الْفَاعِلِ «شَافٍ»، وَالْمَفْعُولِ «مَشْفِيٌّ». وَيُقَالُ «شَفَاهُ مِنَ الْمَرَضِ»."
       ],
       "collocations": [
-        "شَفَاهُ اللَّهُ"
+        "شَفَاهُ اللَّهُ",
+        "شَفَاهُ اللَّهُ مِنَ الْمَرَضِ"
       ],
       "examples_ar": [
-        "شَفَى اللَّهُ الْمَرِيضَ."
+        "شَفَاكَ اللَّهُ مِنْ كُلِّ مَا تَشْكُو مِنْهُ.",
+        "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+        "شَفَى اللَّهُ الْمَرِيضَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أَبْرَأَهُ وَعَافَاهُ: فِي زَوَالِ الْمَرَضِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الدُّعَاءِ الْكَافُ مَفْعُولٌ بِهِ، وَلَفْظُ الْجَلَالَةِ فَاعِلٌ. وَفِي الشَّاهِدِ تَاءُ «مَرِضْتُ» لِلْمُتَكَلِّمِ، وَ«هُوَ» مُبْتَدَأٌ، وَالْجُمْلَةُ بَعْدَهُ خَبَرٌ. وَتُثْبَتُ يَاءُ الْمُتَكَلِّمِ فِي نَظِيرِهَا فِي الِاسْتِعْمَالِ الْعَادِيِّ «يَشْفِينِي»، وَيُحَافَظُ فِي الْآيَةِ عَلَى رَسْمِهَا. «شَفَى» يُفِيدُ زَوَالَ الْمَرَضِ، وَ«عَالَجَ» لَا يَقْتَضِي ذَلِكَ.",
+      "additional_meanings_ar": [
+        "أَزَالَ الْمَرَضَ عَنِ الْمَرِيضِ أَوْ رَدَّ إِلَيْهِ عَافِيَتَهُ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -35991,7 +36032,39 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://tafsir.app/lisan/شفي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya80.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شَفَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:80"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u16_001",
