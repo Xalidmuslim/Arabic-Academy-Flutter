@@ -2717,18 +2717,24 @@
       "arabic": "قِطٌّ",
       "meaning_ar": "حَيَوَانٌ أَلِيفٌ صَغِيرٌ لَهُ فَرَاءٌ وَيَعِيشُ فِي بُيُوتٍ كَثِيرَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قِطَطٌ"
+        "اِسْمٌ مُذَكَّرٌ بِكَسْرِ الْقَافِ وَتَشْدِيدِ الطَّاءِ، وَالْمُؤَنَّثُ «قِطَّةٌ»، وَالْجَمْعُ «قِطَطٌ»."
       ],
       "collocations": [
-        "قِطٌّ صَغِيرٌ"
+        "قِطٌّ صَغِيرٌ",
+        "قِطٌّ أَلِيفٌ"
       ],
       "examples_ar": [
-        "شَرِبَ الْقِطُّ الْمَاءَ."
+        "قَضَى الْقِطُّ عَلَى الْفِئْرَانِ.",
+        "شَرِبَ الْقِطُّ الْمَاءَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "هِرٌّ"
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْقِطُّ» فَاعِلٌ مَرْفُوعٌ، وَ«عَلَى الْفِئْرَانِ» مُتَعَلِّقٌ بِـ«قَضَى». وَلَا يُخْلَطُ الِاسْمُ بِـ«قَطْ» أَوْ «قَطُّ».",
+      "additional_meanings_ar": [
+        "هُرٌّ، وَهُوَ الْحَيَوَانُ الْمَعْرُوفُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2752,7 +2758,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطط"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِطٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u10_011",

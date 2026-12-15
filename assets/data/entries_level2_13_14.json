@@ -3046,24 +3046,29 @@
       "arabic": "قَضِيَّةٌ",
       "meaning_ar": "أَمْرٌ يُعْرَضُ عَلَى الْمَحْكَمَةِ لِلْفَصْلِ فِيهِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق ض ي»، وَجَمْعُ تَكْسِيرِهِ «قَضَايَا». وَالْحَرَكَاتُ مُقَدَّرَةٌ عَلَى الْأَلِفِ فِي «قَضَايَا»."
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «قَضَايَا». وَالْقَضِيَّةُ الْقَضَائِيَّةُ أَخَصُّ مِنَ الْقَضِيَّةِ فِي الْمَعْنَى الْعَامِّ."
       ],
       "collocations": [
         "قَضِيَّةٌ قَانُونِيَّةٌ",
-        "قَضَايَا الْأَحْوَالِ الشَّخْصِيَّةِ"
+        "قَضَايَا الْأَحْوَالِ الشَّخْصِيَّةِ",
+        "قَضِيَّةٌ قَضَائِيَّةٌ"
       ],
       "examples_ar": [
-        "نَظَرَ الْقَاضِي فِي الْقَضِيَّةِ."
+        "اسْتَمَعَ الْقَاضِي إِلَى جَمِيعِ الشُّهُودِ قَبْلَ أَنْ يَحْكُمَ فِي الْقَضِيَّةِ.",
+        "خَسِرَتِ الشَّرِكَةُ الْقَضِيَّةَ الَّتِي رَفَعَهَا الْعُمَّالُ ضِدَّهَا.",
+        "قَضِيَّةُ فِلَسْطِينَ مِنْ أَهَمِّ قَضَايَا الْمُسْلِمِينَ.",
+        "نَظَرَ الْقَاضِي فِي الْقَضِيَّةِ."
       ],
       "synonyms": [
         "دَعْوَى: فِي سِيَاقِ الْمَحْكَمَةِ.",
-        "مَسْأَلَةٌ: فِي الْأُمُورِ الْمَطْرُوحَةِ لِلنِّقَاشِ."
+        "مَسْأَلَةٌ: فِي الْمَعْنَى الْعَامِّ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "مَسْأَلَةٌ تُعْرَضُ عَلَى الْقَضَاءِ، أَوْ مَوْضُوعٌ يُهْتَمُّ بِهِ وَيَسْتَدْعِي النَّظَرَ.",
         "مَسْأَلَةٌ تَشْغَلُ النَّاسَ أَوْ تُطْرَحُ لِلْمُنَاقَشَةِ."
       ],
-      "usage_note_ar": "«الْقَاضِي» فَاعِلٌ وَ«الْقَضِيَّةِ» مَجْرُورَةٌ بِـ«فِي». وَ«قَضَايَا» جَمْعُ «قَضِيَّةٍ»، لَا جَمْعُ «قَاضٍ». وَتُطْلَقُ الْقَضِيَّةُ عَلَى مَسْأَلَةٍ لِلنِّقَاشِ وَإِنْ لَمْ تُعْرَضْ عَلَى قَاضٍ.",
+      "usage_note_ar": "«الشُّهُودِ» مُضَافٌ إِلَيْهِ، وَ«فِي الْقَضِيَّةِ» يُبَيِّنُ مَا يَقَعُ فِيهِ الْحُكْمُ. وَالْقَضِيَّةُ فِي مِثَالِ «قَضَايَا الْمُسْلِمِينَ» مَوْضُوعُ اهْتِمَامٍ عَامٍّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
@@ -3114,7 +3119,36 @@
         "https://arabvocab.com/book/2",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=68"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَضِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u14_015",

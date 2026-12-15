@@ -1774,16 +1774,22 @@
       ],
       "synonyms": [],
       "collocations": [
-        "طَرِيقٌ قَصِيرٌ"
+        "طَرِيقٌ قَصِيرٌ",
+        "وَقْتٌ قَصِيرٌ"
       ],
       "examples_ar": [
-        "الطَّرِيقُ قَصِيرٌ."
+        "أَنْجَزَ الْعَمَلَ فِي وَقْتٍ قَصِيرٍ.",
+        "أَحْمَدُ طَوِيلٌ وَأَخُوهُ قَصِيرٌ.",
+        "يَلْبَسُ أَحْمَدُ ثَوْبًا قَصِيرًا.",
+        "الطَّرِيقُ قَصِيرٌ."
       ],
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ق ص ر». الْمُؤَنَّثُ «قَصِيرَةٌ»، وَمِنْ جُمُوعِهِ «قِصَارٌ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ»، وَالْمُؤَنَّثُ «قَصِيرَةٌ»، وَمِنْ جَمْعِهِ «قِصَارٌ»."
       ],
-      "usage_note_ar": "«قَصِيرٌ» يَدُلُّ عَلَى قِلَّةِ الطُّولِ، مِثْلَ «رَجُلٌ قَصِيرٌ». وَ«صَغِيرٌ» قَدْ يَدُلُّ عَلَى قِلَّةِ الْعُمْرِ أَوِ الْحَجْمِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَصِيرٍ» نَعْتٌ مَجْرُورٌ لِلْوَقْتِ، وَ«قَصِيرًا» نَعْتٌ مَنْصُوبٌ لِلثَّوْبِ. وَيَشْمَلُ اللَّفْظُ الْمُدَّةَ وَالطُّولَ الْحِسِّيَّ.",
+      "additional_meanings_ar": [
+        "مَحْدُودُ الطُّولِ أَوِ الْمُدَّةِ، خِلَافُ الطَّوِيلِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1805,7 +1811,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=111",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصر"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَصِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "demo26",
@@ -28820,21 +28855,33 @@
       "arabic": "قَضَى",
       "meaning_ar": "أَمْضَى وَقْتًا أَوْ أَنْهَى أَمْرًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ، مِنْ «ق ض ي»: قَضَى، يَقْضِي، قَضَاءٌ، اِقْضِ؛ قَاضٍ، مَقْضِيٌّ. يَتَعَدَّى إِلَى الْمَفْعُولِ نَحْوَ «قَضَى الْعُطْلَةَ»."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ؛ «قَضَى يَقْضِي قَضَاءً»، وَالْأَمْرُ «اقْضِ»، وَاسْمُ الْفَاعِلِ «قَاضٍ»، وَاسْمُ الْمَفْعُولِ «مَقْضِيٌّ»."
       ],
       "collocations": [
-        "قَضَى الْعُطْلَةَ"
+        "قَضَى الْعُطْلَةَ",
+        "قَضَى الدَّيْنَ"
       ],
       "examples_ar": [
+        "وَقَضَى رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا",
+        "قَضَى الصَّلَاةَ فِي وَقْتِهَا.",
+        "قَضَى الْقَاضِي بِمَا أَنْزَلَ اللَّهُ.",
+        "قَضَى الْعُطْلَةَ خَارِجَ بِلَادِهِ.",
+        "قَضَى حَاجَتَهُ.",
+        "قَضَى الدَّيْنَ دُونَ تَأْخِيرٍ.",
+        "فَوَكَزَهُ مُوسَى فَقَضَى عَلَيْهِ",
         "سَنَقْضِي الْعُطْلَةَ فِي تُونِسَ."
       ],
       "synonyms": [
-        "أَمْضَى: إِذَا كَانَ الْمَفْعُولُ وَقْتًا.",
-        "أَتَمَّ: فِي مَعْنَى إِنْهَاءِ أَمْرٍ."
+        "أَمَرَ: فِي الشَّاهِدِ الْأَوَّلِ.",
+        "حَكَمَ: فِي الْقَضَاءِ.",
+        "أَدَّى: فِي الصَّلَاةِ وَالدَّيْنِ حَسَبَ السِّيَاقِ.",
+        "أَمْضَى: فِي الْمُدَّةِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«قَضَى الْعُطْلَةَ» أَمْضَى وَقْتَهَا، وَ«قَضَى الْأَمْرَ» أَتَمَّهُ. وَالْفِعْلُ فِي «قَضَى عَلَى الْمَرَضِ» مُقَيَّدٌ بِحَرْفِ الْجَرِّ، وَمَعْنَاهُ أَزَالَهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "تَعَدَّى إِلَى «الصَّلَاةَ» وَ«الْعُطْلَةَ» وَ«حَاجَتَهُ» وَ«الدَّيْنَ» بِنَفْسِهِ. وَ«قَضَى بِـ» فِي الْحُكْمِ وَ«قَضَى عَلَى» فِي الْمَعْنَى الْأَخِيرِ. وَقَضَاءُ الصَّلَاةِ فِي مِثَالِ الْمَطْبُوعِ أَدَاؤُهَا لُغَةً، لَا تَعْرِيفُ الْقَضَاءِ الْفِقْهِيِّ.",
+      "additional_meanings_ar": [
+        "أَمَرَ أَوْ حَكَمَ، وَيَأْتِي لِأَدَاءِ عَمَلٍ أَوْ قَضَاءِ حَاجَةٍ أَوْ أَدَاءِ دَيْنٍ أَوْ إِمْضَاءِ مُدَّةٍ. وَ«قَضَى عَلَيْهِ» قَدْ يَدُلُّ عَلَى إِهْلَاكِهِ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -28878,8 +28925,48 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قضي",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=53",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=54",
+        "https://quran.com/17/23",
+        "https://quran.com/28/15"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَضَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:23",
+        "quran_references": [
+          "17:23",
+          "28:15"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u10_033",
@@ -30144,20 +30231,24 @@
     {
       "id": "l1u11_011",
       "arabic": "قِطَارٌ",
-      "meaning_ar": "وَسِيلَةُ نَقْلٍ تَسِيرُ عَلَى سِكَّةٍ خَاصَّةٍ وَتَحْمِلُ الرُّكَّابَ.",
+      "meaning_ar": "وَسِيلَةُ نَقْلٍ تَسِيرُ عَلَى سِكَّةٍ خَاصَّةٍ وَتَحْمِلُ الرُّكَّابَ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعَالٍ»، مِنْ «ق ط ر». وَمِنْ جُمُوعِهِ «قِطَارَاتٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ»، وَجَمْعُهُ «قِطَارَاتٌ»."
       ],
       "collocations": [
-        "مَحَطَّةُ الْقِطَارِ"
+        "مَحَطَّةُ الْقِطَارِ"
       ],
       "examples_ar": [
+        "تَوَقَّفَ الْقِطَارُ فِي الْمَحَطَّةِ.",
+        "يَحْمِلُ الْقِطَارُ النَّاسَ وَالْبَضَائِعَ.",
         "أَذْهَبُ إِلَى الْمَدِينَةِ بِالْقِطَارِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْقِطَارُ» يَسِيرُ عَلَى سِكَّةٍ حَدِيدِيَّةٍ، وَقَدْ يَنْقُلُ الرُّكَّابَ أَوِ الْبَضَائِعَ. وَ«عَرَبَةُ الْقِطَارِ» جُزْءٌ مِنْهُ، لَا الْقِطَارُ كُلُّهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْقِطَارُ» فَاعِلٌ فِي الْمِثَالَيْنِ، وَ«النَّاسَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَالْقَاطِرَةُ لَا تَدُلُّ عَلَى مَجْمُوعِ الْعَرَبَاتِ.",
+      "additional_meanings_ar": [
+        "مَرْكَبَةٌ أَوْ عَرَبَاتٌ مُتَّصِلَةٌ تَسِيرُ عَلَى السِّكَّةِ الْحَدِيدِيَّةِ."
+      ],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -30192,7 +30283,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطر",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِطَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 272,
+        "pdf_page": 277,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u11_012",
