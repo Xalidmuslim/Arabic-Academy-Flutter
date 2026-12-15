@@ -2178,24 +2178,62 @@
     {
       "id": "editorial_time_20261026_080",
       "arabic": "غِيَابٌ",
-      "meaning_ar": "عَدَمُ وُجُودِ الشَّخْصِ فِي الْمَكَانِ الَّذِي يُتَوَقَّعُ حُضُورُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَدَمُ وُجُودِ الشَّخْصِ فِي الْمَكَانِ الَّذِي يُتَوَقَّعُ حُضُورُهُ.",
+      "additional_meanings_ar": [
+        "عَدَمُ الْحُضُورِ. اُنْظُرْ: «غَابَ»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ غِيَابَاتٌ"
+        "مَصْدَرٌ عَلَى «فِعَالٍ» بَعْدَ الْإِعْلَالِ مِنْ «غَابَ يَغِيبُ»."
       ],
       "collocations": [
-        "سَبَبُ الْغِيَابِ"
+        "سَبَبُ الْغِيَابِ",
+        "غِيَابُ الطَّالِبِ"
       ],
       "examples_ar": [
-        "اعْتَذَرَ الْمُوَظَّفُ عَنْ غِيَابِهِ."
+        "طَالَ غِيَابُ الطَّالِبِ.",
+        "اعْتَذَرَ الْمُوَظَّفُ عَنْ غِيَابِهِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِعَدَمِ الْعِلْمِ بِالشَّيْءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«غِيَابُ» فَاعِلٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ. وَ«الْغِيَابُ» هُنَا عَدَمُ الْحُضُورِ، وَ«الْغِيبَةُ» فِي سِيَاقٍ آخَرَ ذِكْرُ الْغَائِبِ بِمَا يَكْرَهُ.",
+      "synonyms": [
+        "عَدَمُ الْحُضُورِ"
+      ],
+      "antonyms": [
+        "حُضُورٌ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غِيَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَابَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_081",

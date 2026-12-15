@@ -4006,20 +4006,28 @@
     {
       "id": "ind_noun_health_20261025_133",
       "arabic": "غَيْبُوبَةٌ",
-      "meaning_ar": "حَالَةٌ مِنْ فَقْدِ الْوَعْيِ لَا يَسْتَجِيبُ فِيهَا الشَّخْصُ اسْتِجَابَةً مُعْتَادَةً.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَالَةٌ مِنْ فَقْدِ الْوَعْيِ لَا يَسْتَجِيبُ فِيهَا الشَّخْصُ اسْتِجَابَةً مُعْتَادَةً.",
+      "additional_meanings_ar": [
+        "حَالَةٌ مِنْ فَقْدِ الْوَعْيِ يَتَعَذَّرُ فِيهَا إِيقَاظُ الشَّخْصِ كَمَا يُوقَظُ النَّائِمُ. اُنْظُرْ: «غَابَ»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ غَيْبُوبَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ عَلَى «فَيْعُولَةٍ» مِنْ «غ ي ب»."
       ],
       "collocations": [
-        "حَالَةُ غَيْبُوبَةٍ"
+        "حَالَةُ غَيْبُوبَةٍ",
+        "دَخَلَ فِي غَيْبُوبَةٍ"
       ],
       "examples_ar": [
+        "دَخَلَ الْمَرِيضُ فِي غَيْبُوبَةٍ.",
         "رَاقَبَ الْفَرِيقُ الْمَرِيضَ فِي الْغَيْبُوبَةِ."
       ],
-      "usage_note_ar": "هِيَ حَالَةٌ مُخْتَلِفَةٌ عَنِ النَّوْمِ الْمُعْتَادِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«غَيْبُوبَةٍ» مَجْرُورَةٌ بِـ«فِي». وَالْغَيْبُوبَةُ غَيْرُ النَّوْمِ وَغَيْرُ مُجَرَّدِ غِيَابِ شَخْصٍ عَنِ الْمَكَانِ؛ وَفِي التَّعْبِيرِ الطِّبِّيِّ لَهَا مَعْنًى أَخَصُّ مِنْ كُلِّ فَقْدٍ عَابِرٍ لِلْوَعْيِ.",
+      "synonyms": [
+        "فَقْدُ وَعْيٍ عَمِيقٌ: تَعْبِيرٌ وَصْفِيٌّ."
+      ],
+      "antonyms": [
+        "إِفَاقَةٌ: مُقَابَلَةٌ فِي السِّيَاقِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -4036,9 +4044,40 @@
           "attribution_note": "Headword and in-context sense verified visually against the second-edition textbook. Dictionary exposition is independently edited."
         }
       ],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب",
+        "https://my.clevelandclinic.org/health/diseases/6007-coma-persistent-vegetative-state"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَيْبُوبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَابَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_134",

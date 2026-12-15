@@ -1023,26 +1023,31 @@
       "id": "bayna_textbook_v2u02_039",
       "arabic": "غَيَّرَ",
       "meaning_ar": "جَعَلَ الشَّيْءَ عَلَى غَيْرِ حَالِهِ، أَوِ اسْتَبْدَلَ بِهِ غَيْرَهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بَدَّلَ شَيْئًا أَوْ جَعَلَهُ عَلَى غَيْرِ حَالِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ مِنْ «غ ي ر»: غَيَّرَ، يُغَيِّرُ، تَغْيِيرٌ، غَيِّرْ. وَاسْمُ الْفَاعِلِ مُغَيِّرٌ، وَاسْمُ الْمَفْعُولِ مُغَيَّرٌ.",
-        "يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ: «غَيَّرَ أُسْلُوبَهُ»."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُغَيِّرُ»، وَالْمَصْدَرُ «تَغْيِيرٌ»، وَالْأَمْرُ «غَيِّرْ»، وَاسْمُ الْفَاعِلِ «مُغَيِّرٌ»، وَاسْمُ الْمَفْعُولِ «مُغَيَّرٌ»."
       ],
       "synonyms": [
-        "بَدَّلَ: إِذَا جَعَلَ شَيْئًا مَكَانَ آخَرَ أَوْ أَحْدَثَ تَغْيِيرًا."
+        "بَدَّلَ: فِي وَضْعِ شَيْءٍ مَكَانَ شَيْءٍ.",
+        "عَدَّلَ: فِي تَغْيِيرِ الصِّفَةِ."
       ],
       "antonyms": [
-        "أَبْقَى الشَّيْءَ عَلَى حَالِهِ: فِي مُقَابَلَةِ تَغْيِيرِهِ."
+        "أَبْقَى الشَّيْءَ عَلَى حَالِهِ"
       ],
       "collocations": [
         "غَيَّرَ أُسْلُوبَهُ",
-        "غَيَّرَ مَلَابِسَهُ"
+        "غَيَّرَ مَلَابِسَهُ",
+        "غَيَّرَ الْخُطَّةَ"
       ],
       "examples_ar": [
+        "غَيَّرَ اللَّاعِبُ مَلَابِسَهُ بَعْدَ التَّمْرِينَاتِ الرِّيَاضِيَّةِ.",
+        "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّى يُغَيِّرُوا مَا بِأَنْفُسِهِمْ",
         "غَيَّرَ الطَّالِبُ طَرِيقَةَ دِرَاسَتِهِ.",
         "غَيَّرْتُ مَلَابِسِي قَبْلَ الْخُرُوجِ."
       ],
-      "usage_note_ar": "«غَيَّرَ» فِعْلٌ مُتَعَدٍّ، وَ«تَغَيَّرَ» يَصِفُ مَا حَدَثَ لِلشَّيْءِ نَفْسِهِ. وَ«غَيْرُ» اسْمٌ لَا فِعْلٌ.",
+      "usage_note_ar": "«اللَّاعِبُ» فَاعِلٌ وَ«مَلَابِسَهُ» مَفْعُولٌ بِهِ. وَ«يُغَيِّرُوا» بَعْدَ «حَتَّى» مَنْصُوبٌ بِحَذْفِ النُّونِ. وَفِي مِثَالِ الْمَلَابِسِ الْمُرَادُ الِاسْتِبْدَالُ، وَالتَّغْيِيرُ قَدْ يَكُونُ فِي الشَّيْءِ نَفْسِهِ دُونَ اسْتِبْدَالِهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1078,9 +1083,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غير"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غير",
+        "https://quran.com/13/11"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَيَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "13:11"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u02_040",

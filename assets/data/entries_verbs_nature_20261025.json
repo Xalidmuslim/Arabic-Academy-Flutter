@@ -3221,29 +3221,31 @@
     {
       "id": "editorial_verbs_nature_20261025_075",
       "arabic": "غَمَرَ",
-      "meaning_ar": "غَطَّى شَيْئًا بِالْمَاءِ أَوْ بِمَادَّةٍ أُخْرَى حَتَّى اسْتَوْعَبَهُ.",
+      "meaning_ar": "غَطَّى شَيْئًا بِالْمَاءِ أَوْ بِمَادَّةٍ أُخْرَى حَتَّى اسْتَوْعَبَهُ.",
       "additional_meanings_ar": [
+        "غَطَّى شَيْئًا بِمَاءٍ أَوْ نَحْوِهِ حَتَّى عَلَاهُ.",
         "شَمِلَ شَخْصًا بِحَنَانٍ أَوْ فَضْلٍ كَثِيرٍ، أَوْ غَلَبَ شُعُورٌ عَلَى نَفْسِهِ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «غ م ر» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَغْمُرُ»، وَالْمَصْدَرُ «غَمْرٌ»، وَالْأَمْرُ «اُغْمُرْ»، وَاسْمُ الْفَاعِلِ «غَامِرٌ»، وَاسْمُ الْمَفْعُولِ «مَغْمُورٌ». يَتَعَدَّى إِلَى الْمَفْعُولِ بِنَفْسِهِ، وَتَدْخُلُ الْبَاءُ عَلَى مَا يَغْمُرُ بِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَغْمُرُ»، وَالْمَصْدَرُ «غَمْرٌ»، وَالْأَمْرُ «اُغْمُرْ»، وَاسْمُ الْفَاعِلِ «غَامِرٌ»، وَاسْمُ الْمَفْعُولِ «مَغْمُورٌ»."
       ],
       "collocations": [
         "غَمَرَتِ الْمِيَاهُ الْأَرْضَ",
         "غَمَرَهُ بِحَنَانِهِ",
-        "غَمَرَهُ الْفَرَحُ"
+        "غَمَرَهُ الْفَرَحُ",
+        "غَمَرَ الْمَاءُ الْأَرْضَ"
       ],
       "examples_ar": [
-        "غَمَرَ الْمَاءُ الطَّرِيقَ بَعْدَ الْمَطَرِ."
+        "فَاضَ النَّهْرُ فَغَمَرَ الْمَاءُ الْمَزَارِعَ.",
+        "غَمَرَ الْمَاءُ الطَّرِيقَ بَعْدَ الْمَطَرِ."
       ],
-      "usage_note_ar": "«الْمَاءُ» فَاعِلٌ، وَ«الطَّرِيقَ» مَفْعُولٌ بِهِ. وَفِي «غَمَرَهُ الْفَرَحُ» الْفَرَحُ هُوَ الْفَاعِلُ، وَالتَّغْطِيَةُ صُورَةٌ لِغَلَبَةِ الشُّعُورِ. وَلَا يُخْلَطُ «غَمَرَ» الْمُتَعَدِّي بِـ«غَمُرَ الْمَاءُ» أَيْ كَثُرَ.",
+      "usage_note_ar": "«النَّهْرُ» فَاعِلُ «فَاضَ»، وَ«الْمَاءُ» فَاعِلُ «غَمَرَ»، وَ«الْمَزَارِعَ» مَفْعُولٌ بِهِ. وَالْغَمْرُ تَغْطِيَةٌ تَشْمَلُ الْمَكَانَ، لَا مُجَرَّدُ بَلَلِ سَطْحِهِ.",
       "synonyms": [
-        "غَطَّى: فِي الْمَعْنَى الْحِسِّيِّ.",
-        "شَمِلَهُ بِالْعَطْفِ: فِي سِيَاقِ الْحَنَانِ."
+        "غَطَّى",
+        "عَلَا: فِي سِيَاقِ الْمَاءِ."
       ],
       "antonyms": [
-        "كَشَفَ: فِي مُقَابَلَةِ التَّغْطِيَةِ.",
-        "جَفَاهُ: فِي مُقَابَلَةِ الْعَطْفِ."
+        "اِنْحَسَرَ عَنْهُ: مُقَابَلَةٌ فِي سِيَاقِ الْمَاءِ."
       ],
       "book_references": [
         {
@@ -3268,7 +3270,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غمر"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 249,
+        "pdf_page": 254,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَمَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 249,
+        "pdf_page": 254,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_nature_20261025_076",

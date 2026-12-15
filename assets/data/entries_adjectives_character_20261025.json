@@ -1440,24 +1440,66 @@
     {
       "id": "ind_adjective_character_20261025_045",
       "arabic": "غَلِيظٌ",
-      "meaning_ar": "شَدِيدٌ فِي طَبْعِهِ أَوْ كَلَامِهِ وَقَلِيلُ اللِّينِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَدِيدٌ فِي طَبْعِهِ أَوْ كَلَامِهِ وَقَلِيلُ اللِّينِ.",
+      "additional_meanings_ar": [
+        "سَمِيكٌ فِي وَصْفِ الْأَجْسَامِ، وَشَدِيدٌ قَلِيلُ اللِّينِ فِي وَصْفِ الطَّبْعِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ غَلِيظَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «غَلُظَ». وَالْمُؤَنَّثُ «غَلِيظَةٌ» وَمِنْ جُمْلَةِ صِيَغِ جَمْعِهِ «غِلَاظٌ»."
       ],
       "collocations": [
-        "أُسْلُوبٌ غَلِيظٌ"
+        "أُسْلُوبٌ غَلِيظٌ",
+        "حَبْلٌ غَلِيظٌ",
+        "غَلِيظُ الْقَلْبِ"
       ],
       "examples_ar": [
+        "وَلَوْ كُنْتَ فَظًّا غَلِيظَ الْقَلْبِ لَانْفَضُّوا مِنْ حَوْلِكَ",
         "لَمْ يُعْجِبِ الْحَاضِرِينَ الْكَلَامُ الْغَلِيظُ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِمَا زَادَ سُمْكُهُ أَوْ كَثُفَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«فَظًّا» خَبَرُ «كُنْتَ»، وَ«غَلِيظَ» خَبَرٌ ثَانٍ عَلَى وَجْهٍ، وَهُوَ مُضَافٌ إِلَى «الْقَلْبِ». وَالشَّاهِدُ فِي غِلْظَةِ الطَّبْعِ، لَا فِي سُمْكِ قَلْبٍ حِسِّيٍّ. وَ«رَقِيقٌ» ضِدُّهُ فِي السُّمْكِ وَ«لَيِّنٌ» فِي الْخُلُقِ.",
+      "synonyms": [
+        "سَمِيكٌ: فِي وَصْفِ الْجِسْمِ.",
+        "خَشِنٌ: فِي الطَّبْعِ أَوِ الْقَوْلِ."
+      ],
+      "antonyms": [
+        "رَقِيقٌ: فِي السُّمْكِ.",
+        "لَيِّنٌ: فِي الْخُلُقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غلظ",
+        "https://quran.com/3/159"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 249,
+        "pdf_page": 254,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَلِيظٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:159"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 249,
+        "pdf_page": 254,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_046",

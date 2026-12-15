@@ -1965,28 +1965,29 @@
       "arabic": "غَيْبٌ",
       "meaning_ar": "غِيَابُ الشَّخْصِ وَعَدَمُ حُضُورِهِ، وَهُوَ الْمَعْنَى فِي سِيَاقِ حِفْظِ الْأَمَانَةِ بِغَيْبَةِ صَاحِبِهَا.",
       "additional_meanings_ar": [
+        "غِيَابٌ وَمَا غَابَ عَنِ النَّظَرِ أَوِ الْعِلْمِ، بِحَسَبِ السِّيَاقِ. اُنْظُرْ: «غَابَ».",
         "مَا خَفِيَ عَنِ الْإِنْسَانِ وَلَمْ يُشَاهِدْهُ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «غ ي ب»، وَهُوَ مِنْ مَصَادِرِ «غَابَ». وَمِنْ جَمْعِهِ فِي مَعْنَى الْأُمُورِ الْخَافِيَةِ «غُيُوبٌ»."
+        "مَصْدَرٌ وَاسْمٌ عَلَى «فَعْلٍ» مِنْ «غ ي ب»."
       ],
       "synonyms": [
-        "غِيَابٌ: فِي مَعْنَى عَدَمِ الْحُضُورِ.",
-        "مَا خَفِيَ: فِي مَعْنَى مَا لَمْ يُشَاهَدْ."
+        "غِيَابٌ: فِي سِيَاقِ غِيَابِ شَخْصٍ."
       ],
       "antonyms": [
-        "حُضُورٌ: فِي مُقَابَلَةِ الْغِيَابِ.",
-        "شَهَادَةٌ: فِي التَّقَابُلِ بَيْنَ الْغَيْبِ وَالشَّهَادَةِ، لَا بِمَعْنَى الْإِدْلَاءِ بِالشَّهَادَةِ."
+        "حُضُورٌ: فِي سِيَاقِ غِيَابِ شَخْصٍ."
       ],
       "collocations": [
         "عَنْ ظَهْرِ الْغَيْبِ",
-        "عِلْمُ الْغَيْبِ"
+        "عِلْمُ الْغَيْبِ",
+        "فِي الْغَيْبِ"
       ],
       "examples_ar": [
+        "حَفِظَ الْأَمَانَةَ فِي الْغَيْبِ.",
         "دَعَوْتُ لِصَدِيقِي عَنْ ظَهْرِ الْغَيْبِ.",
         "لَا يَعْلَمُ الْغَيْبَ إِلَّا اللَّهُ."
       ],
-      "usage_note_ar": "«الْغَيْبِ» مُضَافٌ إِلَيْهِ فِي الْأَوَّلِ، وَ«الْغَيْبَ» مَفْعُولٌ بِهِ فِي الثَّانِي. «الْغَيْبُ» غَيْرُ «الْغِيبَةِ»، وَهِيَ ذِكْرُ الْغَائِبِ بِمَا يَكْرَهُ.",
+      "usage_note_ar": "«الْغَيْبِ» مَجْرُورٌ بِـ«فِي» فِي الْمِثَالِ. وَ«بِالْغَيْبِ» قَدْ يَدُلُّ عَلَى غِيَابِ الشَّخْصِ، وَ«عِلْمُ الْغَيْبِ» اسْتِعْمَالٌ آخَرُ لِمَا غَابَ عَنِ الْعِلْمِ الْمُعْتَادِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2027,9 +2028,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَيْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "غَابَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u03_048",

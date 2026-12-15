@@ -1364,28 +1364,30 @@
       "arabic": "غَنِيٌّ",
       "meaning_ar": "كَثِيرُ الْمَالِ.",
       "additional_meanings_ar": [
+        "كَثِيرُ الْمَالِ، وَيَرِدُ أَيْضًا فِي مَعْنَى الْمُسْتَغْنِي عَنْ شَيْءٍ.",
         "فِي «غَنِيٌّ عَنْ شَيْءٍ»: لَا يَحْتَاجُ إِلَيْهِ."
       ],
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «غ ن ي»: غَنِيَ يَغْنَى. الْمُؤَنَّثُ «غَنِيَّةٌ»، وَالْمُثَنَّى «غَنِيَّانِ» وَ«غَنِيَّيْنِ»، وَالْجَمْعُ «أَغْنِيَاءُ»."
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» بَعْدَ الْإِدْغَامِ مِنْ «غ ن ي». وَالْمُؤَنَّثُ «غَنِيَّةٌ»، وَالْجَمْعُ «أَغْنِيَاءُ»."
       ],
       "synonyms": [
-        "ثَرِيٌّ: فِي كَثْرَةِ الْمَالِ.",
-        "مُسْتَغْنٍ عَنْهُ: فِي مَعْنَى عَدَمِ الِاحْتِيَاجِ إِلَيْهِ."
+        "مُوسِرٌ: فِي الْمَعْنَى الْمَالِيِّ.",
+        "مُسْتَغْنٍ: فِي عَدَمِ الِاحْتِيَاجِ."
       ],
       "antonyms": [
-        "فَقِيرٌ: فِي الْمَالِ.",
-        "مُحْتَاجٌ إِلَيْهِ: فِي مُقَابَلَةِ الِاسْتِغْنَاءِ عَنْهُ."
+        "فَقِيرٌ: فِي السِّيَاقِ الْمَالِيِّ."
       ],
       "collocations": [
         "رَجُلٌ غَنِيٌّ",
-        "غَنِيٌّ عَنِ الْمُسَاعَدَةِ"
+        "غَنِيٌّ عَنِ الْمُسَاعَدَةِ",
+        "غَنِيٌّ بِالْمَالِ"
       ],
       "examples_ar": [
+        "وَمَنْ كَانَ غَنِيًّا فَلْيَسْتَعْفِفْ",
         "يَتَصَدَّقُ رَجُلٌ غَنِيٌّ مِنْ مَالِهِ.",
         "هُوَ غَنِيٌّ عَنِ الْمُسَاعَدَةِ."
       ],
-      "usage_note_ar": "«غَنِيٌّ» فِي الْأَوَّلِ نَعْتٌ مَرْفُوعٌ، وَفِي الثَّانِي خَبَرٌ مَرْفُوعٌ، وَ«الْمُسَاعَدَةِ» مَجْرُورَةٌ بِـ«عَنْ». وَفِي الدَّرْسِ «الْغَنِيِّ» مُضَافٌ إِلَيْهِ، وَهُوَ مُقَابِلٌ لِـ«الْفَقِيرِ».",
+      "usage_note_ar": "«غَنِيًّا» خَبَرُ «كَانَ» مَنْصُوبٌ، وَ«فَلْيَسْتَعْفِفْ» جَوَابُ الشَّرْطِ، وَاللَّامُ لِلْأَمْرِ. وَ«غَنِيٌّ عَنْ كَذَا» لَا يَلْزَمُ مِنْهُ كَثْرَةُ الْمَالِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1421,13 +1423,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غني"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غني",
+        "https://quran.com/4/6"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَنِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:6"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u05_036",

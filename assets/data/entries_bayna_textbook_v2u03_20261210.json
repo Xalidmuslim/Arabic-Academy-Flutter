@@ -1877,24 +1877,30 @@
       "id": "bayna_textbook_v2u03_049",
       "arabic": "غَيْرُ",
       "meaning_ar": "مُخَالِفٌ لِمَا يُضَافُ إِلَيْهِ، أَوْ مُنْتَفٍ عَنْهُ الْوَصْفُ الْمَذْكُورُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اسْمٌ يَدُلُّ عَلَى مَا سِوَى الْمُضَافِ إِلَيْهِ أَوْ عَلَى نَفْيِ صِفَتِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُعْرَبٌ عَلَى وَزْنِ «فَعْلٍ» مِنْ «غ ي ر». يُضَافُ، وَيَكُونُ مَا بَعْدَهُ مَجْرُورًا. وَيَتَغَيَّرُ إِعْرَابُ «غَيْر» بِحَسَبِ مَوْقِعِهَا."
+        "اِسْمٌ مُلَازِمٌ لِلْإِضَافَةِ فِي الْمَعْنَى، مُعْرَبٌ بِحَسَبِ مَوْقِعِهِ. وَمَا بَعْدَهُ مُضَافٌ إِلَيْهِ، وَلَيْسَ حَرْفًا كَـ«إِلَّا»."
       ],
       "synonyms": [
-        "سِوَى: فِي مَعْنَى غَيْرِ الشَّيْءِ الْمَذْكُورِ، لَا فِي كُلِّ نَفْيٍ لِصِفَةٍ.",
-        "لَيْسَ مُتَّصِفًا بِـ: فِي نَفْيِ صِفَةٍ."
+        "سِوَى: فِي الِاسْتِثْنَاءِ.",
+        "مُخَالِفٌ: فِي مَعْنَى الْمُبَايَنَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "غَيْرُ مُنَاسِبٍ",
-        "غَيْرُهُ"
+        "غَيْرُهُ",
+        "غَيْرُ مُعْتَادٍ",
+        "غَيْرَ فُلَانٍ"
       ],
       "examples_ar": [
+        "جَاءَ الطُّلَّابُ غَيْرَ عَلِيٍّ.",
+        "غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
         "هَذَا الْمَوْعِدُ غَيْرُ مُنَاسِبٍ.",
         "اخْتَرْتُ طَرِيقًا غَيْرَ الطَّرِيقِ الْمُعْتَادِ."
       ],
-      "usage_note_ar": "فِي «غَيْرُ مُنَاسِبٍ» يُنْفَى وَصْفُ الْمُنَاسَبَةِ. وَفِي «غَيْرُ هَذَا الطَّرِيقِ» يُقْصَدُ طَرِيقٌ آخَرُ. وَلَا تَضَعْ حَرَكَةً وَاحِدَةً عَلَى رَاءِ «غَيْر» فِي كُلِّ اسْتِعْمَالٍ.",
+      "usage_note_ar": "«غَيْرَ» فِي مِثَالِ الطُّلَّابِ مَنْصُوبٌ عَلَى الِاسْتِثْنَاءِ، وَ«عَلِيٍّ» مُضَافٌ إِلَيْهِ. وَ«غَيْرِ» فِي الشَّاهِدِ الْقُرْآنِيِّ مَجْرُورٌ، وَمِنْ إِعْرَابِهِ أَنْ يَكُونَ نَعْتًا أَوْ بَدَلًا بِحَسَبِ التَّوْجِيهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1930,9 +1936,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غير"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غير",
+        "https://quran.com/1/7",
+        "https://beta.tafsir.app/aldur-almasoon/1/7"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَيْرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "1:7"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 250,
+        "pdf_page": 255,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u03_050",

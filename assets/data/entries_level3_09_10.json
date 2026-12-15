@@ -2902,20 +2902,28 @@
     {
       "id": "l3u10_014",
       "arabic": "غَنَمٌ",
-      "meaning_ar": "حَيَوَانَاتٌ أَلِيفَةٌ تُرَبَّى لِلَّحْمِ وَاللَّبَنِ وَالصُّوفِ.",
+      "meaning_ar": "حَيَوَانَاتٌ أَلِيفَةٌ تُرَبَّى لِلَّحْمِ وَاللَّبَنِ وَالصُّوفِ.",
       "grammar": [
-        "اِسْمُ جَمْعٍ"
+        "اِسْمُ جَمْعٍ عَلَى «فَعَلٍ» مِنْ «غ ن م»، لَا وَاحِدَ لَهُ مِنْ لَفْظِهِ، وَيُقَالُ لِلْوَاحِدِ «شَاةٌ» فِي الْعُمُومِ. وَجَمْعُ «غَنَمٍ» فِي الْمَطْبُوعِ «أَغْنَامٌ»."
       ],
       "collocations": [
-        "قَطِيعُ الْغَنَمِ"
+        "قَطِيعُ الْغَنَمِ",
+        "قَطِيعُ غَنَمٍ",
+        "رَعَى الْغَنَمَ"
       ],
       "examples_ar": [
-        "يَرْعَى الرَّاعِي الْغَنَمَ."
+        "رَعَى رَسُولُ اللَّهِ ﷺ الْغَنَمَ لِقُرَيْشٍ.",
+        "وَمِنَ الْبَقَرِ وَالْغَنَمِ حَرَّمْنَا عَلَيْهِمْ شُحُومَهُمَا",
+        "يَرْعَى الرَّاعِي الْغَنَمَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "الضَّأْنُ وَالْمَعْزُ: تَعْبِيرٌ وَصْفِيٌّ جَامِعٌ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«رَسُولُ» فَاعِلٌ فِي الْمِثَالِ وَهُوَ مُضَافٌ، وَ«الْغَنَمَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «الْغَنَمِ» مَعْطُوفٌ عَلَى «الْبَقَرِ». وَالْغَنَمُ تَشْمَلُ الذُّكُورَ وَالْإِنَاثَ، وَهِيَ غَيْرُ فِعْلِ «غَنِمَ». وَمِثَالُ الرَّعْيِ صِيَاغَةُ الْمَطْبُوعِ؛ أَمَّا لَفْظُ خَبَرِ الْبُخَارِيِّ فَفِيهِ «لِأَهْلِ مَكَّةَ».",
+      "additional_meanings_ar": [
+        "اسْمٌ لِلضَّأْنِ وَالْمَعْزِ، وَيُطْلَقُ عَلَى الْقَطِيعِ مِنْهُمَا."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2939,7 +2947,42 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غنم",
+        "https://quran.com/6/146",
+        "https://sunnah.com/bukhari:2262"
+      ],
+      "example_evidence": [
+        "printed_source_example_continues_next_page",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 249,
+        "pdf_page": 254,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "غَنَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:146",
+        "example_continuation_printed_page": 250,
+        "example_continuation_pdf_page": 255
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 249,
+        "pdf_page": 254,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u10_015",

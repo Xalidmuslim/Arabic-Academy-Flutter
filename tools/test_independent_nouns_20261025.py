@@ -1156,6 +1156,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]),
                                          (239, 244, "left"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنون"])
+                    elif entry["id"] == "ind_noun_health_20261025_133":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (250, 255, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيب",
+                            "https://my.clevelandclinic.org/health/diseases/6007-coma-persistent-vegetative-state",
+                        ])
                     elif entry["id"] == "ind_noun_environment_20261026_127":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]),
