@@ -767,15 +767,16 @@
       "arabic": "سُوءٌ",
       "meaning_ar": "خِلَافُ الْحُسْنِ فِي فِعْلٍ أَوْ حَالٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «س و ء»، لِـ«سَاءَ يَسُوءُ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى وَزْنِ «فُعْلٍ» مِنْ «س و ء» لِـ«سَاءَ يَسُوءُ». وَيَرِدُ فِي الْإِضَافَةِ، نَحْوَ «سُوءُ التَّنْظِيمِ»."
       ],
       "examples_ar": [
         "تَأَخَّرَ الْعَمَلُ بِسَبَبِ سُوءِ التَّنْظِيمِ."
       ],
-      "usage_note_ar": "«الْعَمَلُ» فَاعِلٌ، وَ«سُوءِ» مُضَافٌ إِلَيْهِ بَعْدَ «سَبَبِ» وَهُوَ مُضَافٌ إِلَى «التَّنْظِيمِ». وَقَدْ يَدُلُّ السُّوءُ عَلَى ضَعْفِ الْجَوْدَةِ، لَا عَلَى شَرٍّ أَخْلَاقِيٍّ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «سَاءَ» وَلَمْ يَذْكُرْ مِثَالًا. فِي الْمِثَالِ التَّعْلِيمِيِّ «تَأَخَّرَ الْعَمَلُ بِسَبَبِ سُوءِ التَّنْظِيمِ» «الْعَمَلُ» فَاعِلٌ، وَ«سَبَبِ» مَجْرُورٌ بِالْبَاءِ، وَ«سُوءِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «التَّنْظِيمِ». وَتُفْرَدُ «سَوْءٌ» بِفَتْحِ السِّينِ فِي الْمَطْبُوعِ لِلتَّرْكِيبِ الْوَصْفِيِّ «رَجُلُ سَوْءٍ».",
       "collocations": [
         "سُوءُ التَّنْظِيمِ",
-        "سُوءُ التَّصَرُّفِ"
+        "سُوءُ التَّصَرُّفِ",
+        "سُوءُ الْحَالِ"
       ],
       "synonyms": [
         "رَدَاءَةٌ: فِي سِيَاقِ ضَعْفِ الْجَوْدَةِ.",
@@ -784,9 +785,11 @@
       "antonyms": [
         "حُسْنٌ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "خِلَافُ الْحُسْنِ فِي حَالٍ أَوْ فِعْلٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -823,9 +826,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوأ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوء"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "سُوءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سَاءَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "preserved_editorial_example_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u06_035",
