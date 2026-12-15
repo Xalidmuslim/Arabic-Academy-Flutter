@@ -1943,20 +1943,27 @@
       "arabic": "فُلَانٌ",
       "meaning_ar": "لَفْظٌ يُذْكَرُ بَدَلَ اسْمِ رَجُلٍ حِينَ لَا يُرَادُ التَّصْرِيحُ بِاسْمِهِ.",
       "grammar": [
-        "كِنَايَةٌ عَنِ الْعَلَمِ لِلْمُذَكَّرِ الْعَاقِلِ. مُؤَنَّثُهَا «فُلَانَةُ»، وَهِيَ مَمْنُوعَةٌ مِنَ الصَّرْفِ. يُقَالُ أَيْضًا «أَبُو فُلَانٍ» وَ«أُمُّ فُلَانٍ»."
+        "اِسْمُ كِنَايَةٍ يُعْرَبُ بِحَسَبِ مَوْقِعِهِ، وَالْمُؤَنَّثُ «فُلَانَةٌ». وَيَرِدُ لِمَنْ لَا يُذْكَرُ اسْمُهُ وَلَوْ كَانَ مَعْرُوفًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "شَخْصٌ غَيْرُ مُسَمًّى: شَرْحٌ لِلْكِنَايَةِ."
+      ],
       "antonyms": [],
       "collocations": [
         "أُمُّ فُلَانٍ",
-        "قَالَ فُلَانٌ"
+        "قَالَ فُلَانٌ",
+        "ذَهَبَ إِلَى فُلَانٍ"
       ],
       "examples_ar": [
+        "ذَهَبْنَا لِزِيَارَةِ فُلَانٍ.",
+        "يَا لَيْتَنِي لَمْ أَتَّخِذْ فُلَانًا خَلِيلًا",
         "قَالَ فُلَانٌ إِنَّهُ سَيَحْضُرُ.",
         "سَلَّمْتُ عَلَى فُلَانٍ."
       ],
-      "usage_note_ar": "«فُلَانٌ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«فُلَانٍ» مَجْرُورٌ بِـ«عَلَى» فِي الثَّانِي. وَفِي «يَا أُمَّ فُلَانٍ» «أُمَّ» مُنَادًى مُضَافٌ مَنْصُوبٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فُلَانٍ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ. وَفِي الشَّاهِدِ «فُلَانًا» مَفْعُولٌ أَوَّلُ لِـ«أَتَّخِذْ»، وَ«خَلِيلًا» مَفْعُولٌ ثَانٍ. وَحَذْفُ الِاسْمِ فِي اللَّفْظِ لَا يَعْنِي أَنَّ الشَّخْصَ مَجْهُولٌ لِلْمُتَكَلِّمِ.",
+      "additional_meanings_ar": [
+        "لَفْظٌ يُكْنَى بِهِ عَنْ رَجُلٍ أَوْ شَخْصٍ مِنْ غَيْرِ ذِكْرِ اسْمِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1992,13 +1999,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلان"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلان",
+        "https://quran.com/25/28"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فُلَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "25:28"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_049",

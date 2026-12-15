@@ -33755,20 +33755,26 @@
       "arabic": "فُنْدُقٌ",
       "meaning_ar": "مَبْنًى فِيهِ غُرَفٌ يَسْكُنُ فِيهَا الْمُسَافِرُونَ مُقَابِلَ مَالٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فُعْلُلٍ». الْجَمْعُ «فَنَادِقُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلُلٍ» مِنْ حَيْثُ الصِّيغَةُ؛ وَمِنْ جَمْعِهِ «فَنَادِقُ»."
       ],
       "collocations": [
-        "غُرْفَةُ الْفُنْدُقِ"
+        "غُرْفَةُ الْفُنْدُقِ",
+        "غُرْفَةٌ فِي فُنْدُقٍ",
+        "نَزَلَ فِي فُنْدُقٍ"
       ],
       "examples_ar": [
+        "فِي مَدِينَتِنَا فَنَادِقُ مَشْهُورَةٌ.",
+        "نَزَلْنَا فِي فُنْدُقٍ جَمِيلٍ قُرْبَ الْمَسْجِدِ الْحَرَامِ.",
         "سَأُقِيمُ فِي فُنْدُقٍ قَرِيبٍ."
       ],
       "synonyms": [
         "نُزُلٌ: فِي مَعْنَى مَكَانِ إِقَامَةِ الْمُسَافِرِينَ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْفُنْدُقُ» مَكَانٌ لِإِقَامَةِ النُّزَلَاءِ، وَ«غُرْفَةُ الْفُنْدُقِ» جُزْءٌ مِنْهُ، لَا الْمَبْنَى كُلُّهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فَنَادِقُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مَشْهُورَةٌ» نَعْتٌ. وَ«فُنْدُقٍ» مَجْرُورٌ بِـ«فِي»، وَ«جَمِيلٍ» نَعْتُهُ. وَالْفُنْدُقُ مَكَانُ إِقَامَةٍ، لَا اسْمٌ لِكُلِّ مَبْنًى لِلسَّكَنِ.",
+      "additional_meanings_ar": [
+        "مَبْنًى يُهَيِّئُ غُرَفًا مُفْرَشَةً لِإِقَامَةِ الْمُسَافِرِينَ وَغَيْرِهِمْ بِأَجْرٍ."
+      ],
       "source_group": "book1_chapter13_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -33802,8 +33808,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=134",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزل",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=135"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فندق"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فُنْدُقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u13_008",
@@ -55769,21 +55804,29 @@
     {
       "id": "l2u06_008",
       "arabic": "فَلَّاحٌ",
-      "meaning_ar": "شَخْصٌ يَزْرَعُ الْأَرْضَ وَيَعْتَنِي بِالنَّبَاتَاتِ.",
+      "meaning_ar": "شَخْصٌ يَزْرَعُ الْأَرْضَ وَيَعْتَنِي بِالنَّبَاتَاتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فَلَّاحُونَ"
+        "اِسْمُ مِهْنَةٍ عَلَى «فَعَّالٍ» مِنْ «ف ل ح»؛ الْمُؤَنَّثُ «فَلَّاحَةٌ»، وَالْجَمْعُ «فَلَّاحُونَ» وَ«فَلَّاحَاتٌ»."
       ],
       "collocations": [
-        "فَلَّاحُ الْقَرْيَةِ"
+        "فَلَّاحُ الْقَرْيَةِ",
+        "فَلَّاحٌ يَزْرَعُ أَرْضَهُ"
       ],
       "examples_ar": [
-        "يَزْرَعُ الْفَلَّاحُ الْقَمْحَ."
+        "زَرَعَ الْفَلَّاحُ أَرْضَهُ.",
+        "يَزْرَعُ الْفَلَّاحُ الْقَمْحَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُزَارِعٌ"
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مُزَارِعٌ يَفْلَحُ الْأَرْضَ وَيَزْرَعُهَا."
+      ],
+      "usage_note_ar": "«الْفَلَّاحُ» فَاعِلٌ وَ«أَرْضَهُ» مَفْعُولٌ بِهِ. وَشَدُّ اللَّامِ يَدُلُّ هُنَا عَلَى اسْمِ الْمِهْنَةِ، لَا مَصْدَرِ النَّجَاحِ «فَلَاحٌ».",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلح"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -55806,7 +55849,34 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَلَّاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u06_009",

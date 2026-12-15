@@ -86,6 +86,7 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=135",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلك",
+                    "https://quran.com/21/33",
                 ])
             elif e["id"] == "editorial_astronomy_20261025_005":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + 'نجم', e["sources"])

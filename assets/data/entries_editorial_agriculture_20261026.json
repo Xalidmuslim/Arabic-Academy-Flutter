@@ -86,23 +86,58 @@
       "id": "editorial_agriculture_20261026_003",
       "arabic": "فَلَّاحٌ",
       "meaning_ar": "شَخْصٌ يَعْمَلُ بِفَلْحِ الْأَرْضِ وَزِرَاعَتِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُزَارِعٌ يَفْلَحُ الْأَرْضَ وَيَزْرَعُهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فَلَّاحُونَ"
+        "اِسْمُ مِهْنَةٍ عَلَى «فَعَّالٍ» مِنْ «ف ل ح»؛ الْمُؤَنَّثُ «فَلَّاحَةٌ»، وَالْجَمْعُ «فَلَّاحُونَ» وَ«فَلَّاحَاتٌ»."
       ],
       "collocations": [
-        "فَلَّاحُ الْقَرْيَةِ"
+        "فَلَّاحُ الْقَرْيَةِ",
+        "فَلَّاحٌ يَزْرَعُ أَرْضَهُ"
       ],
       "examples_ar": [
-        "خَرَجَ الْفَلَّاحُ لِلْحَقْلِ صَبَاحًا."
+        "زَرَعَ الْفَلَّاحُ أَرْضَهُ.",
+        "خَرَجَ الْفَلَّاحُ لِلْحَقْلِ صَبَاحًا."
       ],
-      "usage_note_ar": "الْمُؤَنَّثُ فَلَّاحَةٌ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْفَلَّاحُ» فَاعِلٌ وَ«أَرْضَهُ» مَفْعُولٌ بِهِ. وَشَدُّ اللَّامِ يَدُلُّ هُنَا عَلَى اسْمِ الْمِهْنَةِ، لَا مَصْدَرِ النَّجَاحِ «فَلَاحٌ».",
+      "synonyms": [
+        "مُزَارِعٌ"
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فلح"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَلَّاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_004",

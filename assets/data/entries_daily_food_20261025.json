@@ -1206,24 +1206,59 @@
     {
       "id": "editorial_daily_food_20261025_038",
       "arabic": "فِنْجَانٌ",
-      "meaning_ar": "إِنَاءٌ صَغِيرٌ يُقَدَّمُ فِيهِ الشَّايُ أَوِ الْقَهْوَةُ وَغَيْرُهُمَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ صَغِيرٌ يُقَدَّمُ فِيهِ الشَّايُ أَوِ الْقَهْوَةُ وَغَيْرُهُمَا.",
+      "additional_meanings_ar": [
+        "قَدَحٌ صَغِيرٌ يُشْرَبُ فِيهِ الشَّايُ أَوِ الْقَهْوَةُ وَنَحْوُهُمَا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ، وَجَمْعُهُ «فَنَاجِينُ». وَيَرِدُ فِي الْمَعَاجِمِ بِكَسْرِ الْفَاءِ."
       ],
       "collocations": [
-        "فِنْجَانُ الْقَهْوَةِ"
+        "فِنْجَانُ الْقَهْوَةِ",
+        "فِنْجَانُ قَهْوَةٍ"
       ],
       "examples_ar": [
+        "تَنَاوَلْتُ فِنْجَانًا مِنَ الْقَهْوَةِ.",
         "شَرِبَ فِنْجَانًا مِنَ الْقَهْوَةِ."
       ],
-      "usage_note_ar": "يَكُونُ صَغِيرَ الْحَجْمِ فِي الِاسْتِعْمَالِ الشَّائِعِ.",
-      "synonyms": [],
+      "usage_note_ar": "«فِنْجَانًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْقَهْوَةِ» يُبَيِّنُ الشَّرَابَ. وَفِي «تَنَاوَلْتُ فِنْجَانًا مِنَ الْقَهْوَةِ» يُرَادُ مَا فِي الْفِنْجَانِ، لَا الْوِعَاءُ نَفْسُهُ.",
+      "synonyms": [
+        "قَدَحٌ صَغِيرٌ: شَرْحٌ مُقَيَّدٌ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فنجان"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِنْجَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 260,
+        "pdf_page": 265,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_039",
