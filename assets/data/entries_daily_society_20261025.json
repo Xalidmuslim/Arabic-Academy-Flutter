@@ -208,23 +208,63 @@
       "id": "editorial_daily_society_20261025_008",
       "arabic": "ضَيْفٌ",
       "meaning_ar": "شَخْصٌ يَزُورُ بَيْتًا أَوْ مَكَانًا وَيُسْتَقْبَلُ فِيهِ لِمُدَّةٍ مُحَدَّدَةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يَزُورُ غَيْرَهُ أَوْ يَنْزِلُ عِنْدَهُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ض ي ف». وَيُقَالُ «ضَيْفَةٌ» لِلتَّأْنِيثِ. وَمِنْ جُمُوعِهِ «ضُيُوفٌ» وَ«أَضْيَافٌ». وَيَرِدُ لَفْظُ «ضَيْفٍ» لِلْجَمْعِ فِي بَعْضِ السِّيَاقِ."
       ],
       "collocations": [
-        "ضَيْفٌ كَرِيمٌ"
+        "ضَيْفٌ كَرِيمٌ",
+        "إِكْرَامُ الضَّيْفِ",
+        "اِسْتِقْبَالُ الضُّيُوفِ"
       ],
       "examples_ar": [
+        "اِشْتَهَرَ الْعَرَبُ بِإِكْرَامِ الضَّيْفِ.",
+        "هَلْ أَتَاكَ حَدِيثُ ضَيْفِ إِبْرَاهِيمَ الْمُكْرَمِينَ",
         "اِسْتَقْبَلَتِ الْأُسْرَةُ الضَّيْفَ بِالتَّرْحِيبِ."
       ],
-      "usage_note_ar": "يَرْتَبِطُ الِاسْمُ بِالزِّيَارَةِ وَالضِّيَافَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الضَّيْفِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الْكِتَابِ. وَفِي الْآيَةِ «حَدِيثُ» فَاعِلٌ، وَ«ضَيْفِ» مُضَافٌ إِلَيْهِ يَدُلُّ عَلَى جَمْعٍ، وَ«الْمُكْرَمِينَ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَفِي مِثَالِ الْأُسْرَةِ «الضَّيْفَ» مَفْعُولٌ بِهِ، وَفِي «جَاءَ ضَيْفٌ» فَاعِلٌ. وَالْمُضِيفُ هُوَ الْمُسْتَقْبِلُ، لَا ضِدٌّ لِكُلِّ اسْتِعْمَالٍ لِلضَّيْفِ.",
+      "synonyms": [
+        "زَائِرٌ: فِي سِيَاقِ الِاسْتِقْبَالِ، وَهُوَ أَعَمُّ مِنْهُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضيف",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura51-aya24.html"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 211,
+        "pdf_page": 215,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَيْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "51:24"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 211,
+        "pdf_page": 215,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_009",

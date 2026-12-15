@@ -1852,27 +1852,33 @@
       "arabic": "ضَيَّعَ",
       "meaning_ar": "تَسَبَّبَ فِي فَقْدِ شَيْءٍ أَوْ فَوَاتِ فُرْصَةٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ يُفَعِّلُ» مِنْ «ض ي ع». الْمَصْدَرُ «تَضْيِيعٌ»، وَالْأَمْرُ «ضَيِّعْ»، وَاسْمُ الْفَاعِلِ «مُضَيِّعٌ»، وَاسْمُ الْمَفْعُولِ «مُضَيَّعٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ عَلَى «فَعَّلَ» مِنْ «ض ي ع»: «ضَيَّعَ، يُضَيِّعُ، تَضْيِيعًا، ضَيِّعْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُضَيِّعٌ» وَ«مُضَيَّعٌ»."
       ],
       "examples_ar": [
+        "إِذَا ضُيِّعَتِ الْأَمَانَةُ فَانْتَظِرُوا السَّاعَةَ",
         "ضَيَّعَ الطَّالِبُ فُرْصَةَ الْمُرَاجَعَةِ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«فُرْصَةَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي «ضَاعَ الْمِفْتَاحُ» الْمِفْتَاحُ فَاعِلٌ، وَفِي «ضَيَّعَ مُحَمَّدٌ الْمِفْتَاحَ» صَارَ مَفْعُولًا بِهِ.",
+      "usage_note_ar": "فِي الْمَطْبُوعِ «فَانْتَظِرُوا» لِلْجَمْعِ، وَفِي «صَحِيحِ الْبُخَارِيِّ» «فَانْتَظِرِ السَّاعَةَ» لِلْمُفْرَدِ. وَ«الْأَمَانَةُ» نَائِبُ فَاعِلٍ، وَ«السَّاعَةَ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْفُرْصَةِ «الطَّالِبُ» فَاعِلٌ وَ«فُرْصَةَ» مَفْعُولٌ بِهِ. وَ«ضَاعَ» لَازِمٌ بَيْنَمَا «ضَيَّعَ» مُتَعَدٍّ.",
       "collocations": [
         "ضَيَّعَ الْفُرْصَةَ",
-        "ضَيَّعَ الْوَقْتَ"
+        "ضَيَّعَ الْوَقْتَ",
+        "ضَيَّعَ فُرْصَةً"
       ],
       "synonyms": [
-        "فَوَّتَ: فِي الْفُرْصَةِ.",
-        "أَهْدَرَ: فِي الْوَقْتِ وَالْمَوَارِدِ."
+        "أَهْمَلَ: فِي صِيَانَةِ الْأَمَانَةِ.",
+        "فَوَّتَ: فِي الْفُرْصَةِ."
       ],
       "antonyms": [
-        "اِغْتَنَمَ: فِي الْفُرْصَةِ.",
-        "حَافَظَ عَلَى: فِي مُقَابَلَةِ التَّفْرِيطِ."
+        "حَفِظَ: فِي الْأَمَانَةِ.",
+        "اِغْتَنَمَ: فِي الْفُرْصَةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَسَبَّبَ فِي ضَيَاعِ الشَّيْءِ أَوْ أَهْمَلَ حِفْظَهُ.",
+        "وَيُقَالُ «ضَيَّعَ فُرْصَةً» إِذَا تَرَكَهَا تَفُوتُهُ، وَ«ضَيَّعَ الْأَمَانَةَ» إِذَا لَمْ يَقُمْ بِحِفْظِهَا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_hadith_variant_distinguished_from_primary",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1909,9 +1915,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضيع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضيع",
+        "https://sunnah.com/bukhari:59"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 211,
+        "pdf_page": 215,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "ضَيَّعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَاعَ",
+        "hadith_text_discrepancy": "فَانْتَظِرُوا فِي الْمَطْبُوعِ؛ فَانْتَظِرِ السَّاعَةَ فِي صَحِيحِ الْبُخَارِيِّ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 211,
+        "pdf_page": 215,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u11_036",
