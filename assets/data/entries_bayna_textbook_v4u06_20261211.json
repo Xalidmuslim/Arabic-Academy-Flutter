@@ -817,24 +817,32 @@
       "arabic": "صَوَابٌ",
       "meaning_ar": "مَا وَافَقَ الصِّحَّةَ وَلَمْ يَكُنْ خَطَأً فِي رَأْيٍ أَوْ قَوْلٍ أَوْ عَمَلٍ.",
       "grammar": [
-        "اِسْمُ مَعْنًى مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ص و ب». وَيَرِدُ مَعَ «أَلْ» فِي نَحْوِ «مِنَ الصَّوَابِ». وَالصِّفَةُ «صَائِبٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ص و ب»، وَهُوَ مَصْدَرٌ فِي مَعْنَى الصِّحَّةِ."
       ],
       "synonyms": [
-        "صِحَّةٌ: فِي الْحُكْمِ عَلَى الرَّأْيِ أَوِ الْجَوَابِ."
+        "صِحَّةٌ: فِي صَوَابِ الْجَوَابِ وَالرَّأْيِ.",
+        "رُشْدٌ: فِي سِيَاقِ فَقْدِ التَّمَالُكِ."
       ],
       "antonyms": [
-        "خَطَأٌ."
+        "خَطَأٌ: فِي تَقْيِيمِ الْقَوْلِ وَالْفِعْلِ."
       ],
       "collocations": [
         "قَرِيبٌ مِنَ الصَّوَابِ",
-        "جَانَبَ الصَّوَابَ"
+        "جَانَبَ الصَّوَابَ",
+        "فَقَدَ صَوَابَهُ"
       ],
       "examples_ar": [
+        "كَانَ الرَّسُولُ ﷺ يَمْزَحُ، وَكَانَ لَا يَقُولُ إِلَّا صَوَابًا.",
+        "يَوْمَ يَقُومُ الرُّوحُ وَالْمَلَائِكَةُ صَفًّا لَا يَتَكَلَّمُونَ إِلَّا مَنْ أَذِنَ لَهُ الرَّحْمَنُ وَقَالَ صَوَابًا",
+        "فَقَدَ الرَّجُلُ صَوَابَهُ بَعْدَ أَنْ فَقَدَ نُقُودَهُ.",
         "كَانَ جَوَابُ الطَّالِبِ قَرِيبًا مِنَ الصَّوَابِ.",
         "جَانَبَ الرَّأْيُ الصَّوَابَ."
       ],
-      "usage_note_ar": "«الصَّوَابِ» مَجْرُورٌ بِـ«مِنَ» فِي الْأَوَّلِ، وَ«الصَّوَابَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَصْفُ الْجَوَابِ بِأَنَّهُ «قَرِيبٌ مِنَ الصَّوَابِ» لَا يَعْنِي أَنَّهُ صَائِبٌ فِي كُلِّ تَفْصِيلٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«صَوَابًا» مَفْعُولٌ بِهِ لِـ«يَقُولُ» أَوْ «قَالَ» فِي الْمِثَالَيْنِ، وَ«صَفًّا» حَالٌ. وَ«صَوَابَهُ» مَفْعُولٌ بِهِ وَمَعْنَاهُ هُنَا تَمَالُكُهُ. وَالْمِثَالُ الْأَوَّلُ صِيَاغَةُ الْمُعْجَمِ، وَلَفْظُ التِّرْمِذِيِّ «إِنِّي لَا أَقُولُ إِلَّا حَقًّا».",
+      "additional_meanings_ar": [
+        "مَا وَافَقَ الْحَقَّ أَوِ الصِّحَّةَ، خِلَافُ الْخَطَأِ.",
+        "وَيَأْتِي بِمَعْنَى التَّمَالُكِ وَالرُّشْدِ فِي نَحْوِ «فَقَدَ صَوَابَهُ»."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -870,13 +878,45 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura78-aya38.html",
+        "https://dorar.net/hadith/sharh/65529"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 205,
+        "pdf_page": 209,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَوَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "78:38",
+        "example_continuation_pdf_page": 209,
+        "example_continuation_printed_page": 205,
+        "example_continuation_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 205,
+        "pdf_page": 209,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u06_026",
