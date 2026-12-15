@@ -2751,24 +2751,26 @@
     {
       "id": "l3u08_016",
       "arabic": "عَجِيبٌ",
-      "meaning_ar": "مَا يُثِيرُ الدَّهْشَةَ بِسَبَبِ غَرَابَتِهِ.",
+      "meaning_ar": "مَا يُثِيرُ الدَّهْشَةَ بِسَبَبِ غَرَابَتِهِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ عَجِيبَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ع ج ب». الْمُؤَنَّثُ «عَجِيبَةٌ»."
       ],
       "collocations": [
         "خَبَرٌ عَجِيبٌ",
         "أَمْرٌ عَجِيبٌ"
       ],
       "examples_ar": [
+        "بَلْ عَجِبُوا أَنْ جَاءَهُمْ مُنْذِرٌ مِنْهُمْ فَقَالَ الْكَافِرُونَ هَذَا شَيْءٌ عَجِيبٌ",
         "سَمِعْتُ خَبَرًا عَجِيبًا."
       ],
       "synonyms": [
+        "غَرِيبٌ: فِيمَا لَمْ يُؤْلَفْ.",
         "مُدْهِشٌ: فِيمَا يُثِيرُ الدَّهْشَةَ."
       ],
       "antonyms": [
-        "مَأْلُوفٌ: مُقَابِلٌ فِي سِيَاقِ الْغَرَابَةِ."
+        "مَأْلُوفٌ: فِي مُقَابَلَةِ الْغَرَابَةِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«هَذَا» مُبْتَدَأٌ وَ«شَيْءٌ» خَبَرٌ وَ«عَجِيبٌ» نَعْتٌ مَرْفُوعٌ. وَفِي مِثَالِ الْخَبَرِ «خَبَرًا» مَفْعُولٌ بِهِ وَ«عَجِيبًا» نَعْتُهُ. وَلَا يَلْزَمُ أَنْ يَكُونَ مَا يُثِيرُ الْعَجَبَ حَسَنًا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2811,8 +2813,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=52",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجب"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجب",
+        "https://quran.com/50/2"
+      ],
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَجِيبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "50:2"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_017",

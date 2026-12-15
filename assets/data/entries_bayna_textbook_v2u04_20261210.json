@@ -1237,23 +1237,31 @@
       "id": "bayna_textbook_v2u04_035",
       "arabic": "عِدَّةٌ",
       "meaning_ar": "عَدَدٌ غَيْرُ مُعَيَّنٍ مِنَ الْأَشْيَاءِ أَوِ الْأَشْخَاصِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَدَدٌ أَوْ مِقْدَارٌ يُحْسَبُ وَيُعَدُّ. وَفِي «عِدَّةُ كُتُبٍ» يُرَادُ عَدَدٌ غَيْرُ مُعَيَّنٍ.",
+        "وَعِدَّةُ الْمُطَلَّقَةِ أَوِ الْمُتَوَفَّى عَنْهَا زَوْجُهَا: مُدَّةُ انْتِظَارٍ مُعَيَّنَةٌ فِي الِاسْتِعْمَالِ الشَّرْعِيِّ."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ع د د»، وَيَرِدُ مُضَافًا، نَحْوُ «عِدَّةُ كُتُبٍ»، فَيُجَرُّ مَا بَعْدَهُ بِالْإِضَافَةِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» بِالْإِدْغَامِ مِنْ «ع د د». وَيَخْتَلِفُ بِكَسْرِ الْعَيْنِ عَنْ «عُدَّةٍ» بِضَمِّهَا."
       ],
       "synonyms": [
+        "عَدَدٌ: فِي مَعْنَى الْمِقْدَارِ الْمَحْسُوبِ.",
         "بِضْعَةٌ: إِذَا دَلَّ السِّيَاقُ عَلَى عَدَدٍ قَلِيلٍ غَيْرِ مُعَيَّنٍ."
       ],
       "antonyms": [],
       "collocations": [
         "عِدَّةُ أَيَّامٍ",
-        "عِدَّةُ كُتُبٍ"
+        "عِدَّةُ كُتُبٍ",
+        "عِدَّةُ الشُّهُورِ",
+        "عِدَّةُ الْمُطَلَّقَةِ"
       ],
       "examples_ar": [
+        "إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ",
+        "فَمَا لَكُمْ عَلَيْهِنَّ مِنْ عِدَّةٍ تَعْتَدُّونَهَا",
         "قَرَأْتُ عِدَّةَ كُتُبٍ فِي الْعُطْلَةِ.",
         "بَقِيَ الضَّيْفُ عِدَّةَ أَيَّامٍ."
       ],
-      "usage_note_ar": "«عِدَّةُ كُتُبٍ» لَا تُبَيِّنُ الْعَدَدَ بِالدِّقَّةِ. وَ«عُدَّةٌ» بِضَمِّ الْعَيْنِ لِلْأَدَوَاتِ الَّتِي يُسْتَعَانُ بِهَا.",
+      "usage_note_ar": "«عِدَّةَ» فِي الشَّاهِدِ الْأَوَّلِ اسْمُ «إِنَّ» مَنْصُوبٌ، وَالْخَبَرُ فِي تَتِمَّةِ الْآيَةِ. وَفِي الثَّانِي «مِنْ» زَائِدَةٌ بَعْدَ النَّفْيِ لِلتَّوْكِيدِ، وَ«عِدَّةٍ» مَجْرُورَةٌ لَفْظًا وَمَرْفُوعَةٌ مَحَلًّا عَلَى الِابْتِدَاءِ. وَ«عِدَّةَ» فِي مِثَالِ الْقِرَاءَةِ مَفْعُولٌ بِهِ، وَفِي مِثَالِ الضَّيْفِ ظَرْفُ زَمَانٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1284,9 +1292,49 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد",
+        "https://quran.com/9/36",
+        "https://quran.com/33/49"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_quran_excerpt_continues_on_next_page",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِدَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": [
+          "9:36",
+          "33:49"
+        ],
+        "print_continuation": {
+          "printed_page": 229,
+          "pdf_page": 234,
+          "print_column": "right"
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u04_038",

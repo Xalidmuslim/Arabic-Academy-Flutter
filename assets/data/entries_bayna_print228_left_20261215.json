@@ -1,0 +1,112 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print228_20261215_376",
+      "arabic": "عَجْوَةٌ",
+      "meaning_ar": "نَوْعٌ مِنَ التَّمْرِ، وَمِنْهُ عَجْوَةُ الْمَدِينَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ع ج و»."
+      ],
+      "usage_note_ar": "«الصَّائِمُ» فَاعِلٌ، وَ«عَجْوَةِ» اِسْمٌ مَجْرُورٌ بِـ«عَلَى» وَمُضَافٌ إِلَى «الْمَدِينَةِ». وَ«التَّمْرُ» اسْمٌ أَعَمُّ مِنْ «عَجْوَةٍ»، فَلَا يُجْعَلُ مُرَادِفًا تَامًّا لَهَا.",
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "عَجْوَةُ الْمَدِينَةِ",
+        "تَمْرُ الْعَجْوَةِ"
+      ],
+      "examples_ar": [
+        "أَفْطَرَ الصَّائِمُ عَلَى عَجْوَةِ الْمَدِينَةِ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَجْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجو"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page228_left_editorial"
+    },
+    {
+      "id": "bayna_print228_20261215_377",
+      "arabic": "عُجُولٌ",
+      "meaning_ar": "جَمْعُ «عِجْلٍ»، وَهُوَ وَلَدُ الْبَقَرَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «ع ج ل». الْمُفْرَدُ «عِجْلٌ»."
+      ],
+      "usage_note_ar": "«الْعُجُولُ» فَاعِلٌ مَرْفُوعٌ، وَأُنِّثَ الْفِعْلُ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«عُجُولٌ» بِضَمِّ الْعَيْنِ جَمْعٌ، وَ«عَجُولٌ» بِفَتْحِهَا صِفَةٌ لِمَنْ يُكْثِرُ مِنَ الْعَجَلَةِ.",
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "عُجُولُ الْبَقَرِ",
+        "عُجُولٌ صَغِيرَةٌ"
+      ],
+      "examples_ar": [
+        "رَعَتِ الْعُجُولُ فِي الْحَقْلِ."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُجُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عِجْلٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجل"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page228_left_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left",
+  "printed_page": 228,
+  "pdf_page": 233
+}

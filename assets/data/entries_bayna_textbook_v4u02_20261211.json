@@ -1530,24 +1530,30 @@
       "arabic": "عَجُوزٌ",
       "meaning_ar": "امْرَأَةٌ كَبِيرَةٌ فِي السِّنِّ. وَقَدْ يُوصَفُ بِهِ الرَّجُلُ الْمُسِنُّ أَيْضًا.",
       "grammar": [
-        "لَفْظٌ عَلَى «فَعُولٍ» مِنْ «ع ج ز»، يُسْتَعْمَلُ وَصْفًا أَوْ اسْمًا. يُقَالُ «امْرَأَةٌ عَجُوزٌ» بِغَيْرِ تَاءٍ، وَجَمْعُهُ «عَجَائِزُ»."
+        "وَصْفٌ عَلَى «فَعُولٍ» مِنْ «ع ج ز»، وَمِنْ جَمْعِهِ «عَجَائِزُ». وَجَاءَ بِغَيْرِ تَاءٍ فِي وَصْفِ الْمَرْأَةِ فِي الشَّاهِدِ."
       ],
       "synonyms": [
-        "مُسِنَّةٌ: فِي وَصْفِ الْمَرْأَةِ الْكَبِيرَةِ فِي السِّنِّ."
+        "مُسِنَّةٌ: لِلْمَرْأَةِ.",
+        "مُسِنٌّ: لِلرَّجُلِ."
       ],
       "antonyms": [
-        "شَابَّةٌ: فِي مُقَابَلَةِ كِبَرِ السِّنِّ بِالشَّبَابِ."
+        "شَابَّةٌ: لِلْمَرْأَةِ.",
+        "شَابٌّ: لِلرَّجُلِ."
       ],
       "collocations": [
         "امْرَأَةٌ عَجُوزٌ",
-        "مُسَاعَدَةُ الْعَجَائِزِ"
+        "مُسَاعَدَةُ الْعَجَائِزِ",
+        "نِسَاءٌ عَجَائِزُ"
       ],
       "examples_ar": [
+        "أَأَلِدُ وَأَنَا عَجُوزٌ وَهَذَا بَعْلِي شَيْخًا",
         "جَلَسَتِ امْرَأَةٌ عَجُوزٌ قُرْبَ الْبَابِ.",
         "زَارَ الطَّبِيبُ عَجُوزًا فِي بَيْتِهَا."
       ],
-      "usage_note_ar": "فِي الْأَوَّلِ «عَجُوزٌ» نَعْتٌ مَرْفُوعٌ لِـ«امْرَأَةٌ». وَفِي الثَّانِي «عَجُوزًا» مَفْعُولٌ بِهِ. الْوَصْفُ بِكِبَرِ السِّنِّ لَا يَدُلُّ بِذَاتِهِ عَلَى الْعَجْزِ عَنْ فِعْلٍ مُعَيَّنٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عَجُوزٌ» خَبَرُ «أَنَا» مَرْفُوعٌ، وَالْجُمْلَةُ حَالٌ. وَ«شَيْخًا» حَالٌ مَنْصُوبَةٌ. وَفِي مِثَالِ الْجُلُوسِ «امْرَأَةٌ» فَاعِلٌ وَ«عَجُوزٌ» نَعْتُهَا، وَفِي مِثَالِ الطَّبِيبِ «عَجُوزًا» مَفْعُولٌ بِهِ.",
+      "additional_meanings_ar": [
+        "امْرَأَةٌ كَبِيرَةٌ فِي السِّنِّ، وَقَدْ يُوصَفُ بِهِ الرَّجُلُ الْمُسِنُّ أَيْضًا."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1583,13 +1589,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجز"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجز",
+        "https://quran.com/11/72"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَجُوزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "11:72"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_043",

@@ -834,7 +834,9 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد",
+                    "https://quran.com/19/94",
                 ])
+                self.assertEqual((e["source_provenance"]["printed_page"], e["source_provenance"]["pdf_page"]), (228, 233))
             elif e["id"] == "editorial_verbs_nature_20261025_025":
                 ref, = e["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
