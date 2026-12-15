@@ -1427,26 +1427,65 @@
     {
       "id": "editorial_verbs_social_20261025_035",
       "arabic": "قَدَّرَ",
-      "meaning_ar": "أَدْرَكَ قِيمَةَ شَيْءٍ أَوْ أَهَمِّيَّةَ عَمَلٍ وَأَظْهَرَ ذَلِكَ.",
+      "meaning_ar": "أَدْرَكَ قِيمَةَ شَيْءٍ أَوْ أَهَمِّيَّةَ عَمَلٍ وَأَظْهَرَ ذَلِكَ.",
       "additional_meanings_ar": [
-        "حَسَبَ مِقْدَارًا أَوْ مَسَافَةً أَوْ وَقْتًا حِسَابًا تَقْرِيبِيًّا."
+        "حَدَّدَ مِقْدَارَ شَيْءٍ تَحْدِيدًا تَقْرِيبِيًّا أَوْ حَسَبَهُ. وَيَأْتِي بِمَعْنَى احْتَرَمَ.",
+        "حَسَبَ مِقْدَارًا أَوْ مَسَافَةً أَوْ وَقْتًا حِسَابًا تَقْرِيبِيًّا."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُقَدِّرُ"
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ»؛ «قَدَّرَ»، وَالْمُضَارِعُ «يُقَدِّرُ»، وَالْمَصْدَرُ «تَقْدِيرٌ»، وَالْأَمْرُ «قَدِّرْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُقَدِّرٌ» وَ«مُقَدَّرٌ»."
       ],
       "collocations": [
-        "قَدَّرَ الْجُهْدَ"
+        "قَدَّرَ الْجُهْدَ",
+        "قَدَّرَ الثَّمَنَ"
       ],
       "examples_ar": [
-        "قَدَّرَ الْمُدِيرُ جُهُودَ الْعَامِلِينَ."
+        "بِكَمْ دِينَارٍ يُقَدَّرُ ثَمَنُ الْبَيْتِ؟",
+        "قَدِّرْ مَنْ هُوَ أَكْبَرُ مِنْكَ.",
+        "قَدَّرَ الْمُدِيرُ جُهُودَ الْعَامِلِينَ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِحِسَابِ مِقْدَارٍ تَقْرِيبِيٍّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«ثَمَنُ» نَائِبُ فَاعِلٍ فِي «يُقَدَّرُ»، وَ«مَنْ» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ فِي مِثَالِ الِاحْتِرَامِ.",
+      "synonyms": [
+        "حَسَبَ: فِي تَقْدِيرِ الْمِقْدَارِ.",
+        "احْتَرَمَ: فِي تَقْدِيرِ الشَّخْصِ."
+      ],
+      "antonyms": [
+        "ازْدَرَى: فِي مَعْنَى الِاحْتِرَامِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_036",

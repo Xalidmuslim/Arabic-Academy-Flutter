@@ -1,0 +1,276 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print267_left_20261215_809",
+      "arabic": "قَدَّ",
+      "meaning_ar": "شَقَّ شَيْئًا طُولًا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مُتَعَدٍّ؛ «قَدَّ يَقُدُّ قَدًّا»، وَاسْمُ الْفَاعِلِ «قَادٌّ»، وَاسْمُ الْمَفْعُولِ «مَقْدُودٌ»."
+      ],
+      "usage_note_ar": "«الْمِسْمَارُ» فَاعِلٌ وَ«ثَوْبِي» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ فِعْلُ الشَّقِّ مُسْنَدٌ إِلَى ضَمِيرِ الْمُؤَنَّثِ. وَ«قَدَّ» بِالشَّدَّةِ غَيْرُ الْحَرْفِ «قَدْ».",
+      "synonyms": [
+        "شَقَّ طُولًا"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "قَدَّ الثَّوْبَ"
+      ],
+      "examples_ar": [
+        "قَدَّ الْمِسْمَارُ ثَوْبِي.",
+        "وَقَدَّتْ قَمِيصَهُ مِنْ دُبُرٍ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:25"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدد",
+        "https://quran.com/12/25"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page267_left_editorial"
+    },
+    {
+      "id": "bayna_print267_left_20261215_810",
+      "arabic": "قُدَامَى",
+      "meaning_ar": "جَمْعُ «قَدِيمٍ»؛ يُقَالُ لِأَشْخَاصٍ تَقَدَّمَ زَمَنُهُمْ أَوْ عَهْدُهُمْ بِشَيْءٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَالَى»، مَقْصُورٌ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ."
+      ],
+      "usage_note_ar": "«قُدَامَى» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ فِي الْمِثَالِ مَعَ «أَلْ». وَ«قُدَامَى الطُّلَّابِ» طُلَّابٌ سَبَقَ عَهْدُهُمْ بِالدِّرَاسَةِ، لَا طُلَّابٌ كِبَارُ السِّنِّ بِالضَّرُورَةِ.",
+      "synonyms": [],
+      "antonyms": [
+        "جُدُدٌ: فِي تَرْتِيبِ أَفْوَاجِ الطُّلَّابِ."
+      ],
+      "collocations": [
+        "قُدَامَى الطُّلَّابِ"
+      ],
+      "examples_ar": [
+        "تَحَدَّثْتُ مَعَ الطُّلَّابِ الْقُدَامَى."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُدَامَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "قَدِيمٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page267_left_editorial"
+    },
+    {
+      "id": "bayna_print267_left_20261215_811",
+      "arabic": "قَدَحٌ",
+      "meaning_ar": "إِنَاءٌ يُشْرَبُ مِنْهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ق د ح»، وَجَمْعُهُ «أَقْدَاحٌ»."
+      ],
+      "usage_note_ar": "«قَدَحًا» مَفْعُولٌ بِهِ، وَالْمُرَادُ فِي الْمِثَالِ مِقْدَارُ مَا فِي الْإِنَاءِ. وَ«الْبَارِدِ» نَعْتٌ لِلْمَاءِ.",
+      "synonyms": [
+        "كُوبٌ: فِي مَعْنَى إِنَاءِ الشَّرَابِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "قَدَحٌ مِنَ الْمَاءِ"
+      ],
+      "examples_ar": [
+        "تَنَاوَلْتُ قَدَحًا مِنَ الْمَاءِ الْبَارِدِ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدَحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدح"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page267_left_editorial"
+    },
+    {
+      "id": "bayna_print267_left_20261215_812",
+      "arabic": "قَدَرٌ",
+      "meaning_ar": "مَا قَدَّرَهُ اللَّهُ مِنَ الْأُمُورِ؛ وَيَأْتِي فِي سِيَاقِ الْقَضَاءِ وَالتَّقْدِيرِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ»، مِنْ «ق د ر». وَضَبْطُ الدَّالِ بِالْفَتْحِ فِي الْمَطْبُوعِ."
+      ],
+      "usage_note_ar": "«بِقَدَرٍ» جَارٌّ وَمَجْرُورٌ فِي الشَّاهِدِ. وَ«قَدْرٌ» بِالسُّكُونِ يَأْتِي لِلْمَكَانَةِ وَالنَّصِيبِ، وَ«قِدْرٌ» بِكَسْرِ الْقَافِ إِنَاءُ الطَّبْخِ.",
+      "synonyms": [
+        "قَضَاءٌ: فِي سِيَاقِ الْمَطْبُوعِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "قَدَرُ اللَّهِ"
+      ],
+      "examples_ar": [
+        "إِنَّا كُلَّ شَيْءٍ خَلَقْنَاهُ بِقَدَرٍ"
+      ],
+      "example_evidence": [
+        "printed_quran_full_verse"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "54:49"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
+        "https://quran.com/54/49"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page267_left_editorial"
+    },
+    {
+      "id": "bayna_print267_left_20261215_813",
+      "arabic": "قَدَّسَ",
+      "meaning_ar": "عَظَّمَ؛ وَفِي سِيَاقِ التَّقْدِيسِ لِلَّهِ نَزَّهَهُ عَمَّا لَا يَلِيقُ بِهِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ مَزِيدٌ عَلَى «فَعَّلَ»؛ «قَدَّسَ يُقَدِّسُ تَقْدِيسًا»، وَالْأَمْرُ «قَدِّسْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُقَدِّسٌ» وَ«مُقَدَّسٌ»."
+      ],
+      "usage_note_ar": "«نُقَدِّسُ» مُضَارِعٌ مَعْطُوفٌ عَلَى «نُسَبِّحُ»، وَ«لَكَ» جَارٌّ وَمَجْرُورٌ فِي الشَّاهِدِ. وَقَدْ يَتَعَدَّى الْفِعْلُ بِنَفْسِهِ فِي سِيَاقٍ آخَرَ.",
+      "synonyms": [
+        "عَظَّمَ",
+        "نَزَّهَ: فِي سِيَاقِ التَّقْدِيسِ لِلَّهِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "تَقْدِيسٌ وَتَنْزِيهٌ"
+      ],
+      "examples_ar": [
+        "وَنَحْنُ نُسَبِّحُ بِحَمْدِكَ وَنُقَدِّسُ لَكَ"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدَّسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدس",
+        "https://quran.com/2/30"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page267_left_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left",
+  "printed_page": 267,
+  "pdf_page": 272
+}

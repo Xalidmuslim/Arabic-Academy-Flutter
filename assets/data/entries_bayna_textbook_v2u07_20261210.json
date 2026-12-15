@@ -1032,22 +1032,24 @@
       "arabic": "قَبِيلَةٌ",
       "meaning_ar": "جَمَاعَةٌ مِنَ النَّاسِ تَجْمَعُهُمْ رَابِطَةُ نَسَبٍ أَوْ اِنْتِمَاءٍ قَبَلِيٍّ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ق ب ل». جَمْعُ التَّكْسِيرِ «قَبَائِلُ» عَلَى «فَعَائِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ»، وَجَمْعُهُ «قَبَائِلُ» عَلَى «فَعَائِلَ»."
       ],
-      "synonyms": [
-        "عَشِيرَةٌ: قَرِيبَةٌ فِي الدَّلَالَةِ، وَقَدْ تَكُونُ أَخَصَّ مِنَ الْقَبِيلَةِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "قَبِيلَةٌ عَرَبِيَّةٌ",
         "قَبَائِلُ مُتَفَرِّقَةٌ"
       ],
       "examples_ar": [
+        "كَانَتْ قُرَيْشٌ مِنْ أَشْهَرِ الْقَبَائِلِ الْعَرَبِيَّةِ فِي الْجَاهِلِيَّةِ.",
+        "وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا",
         "تَسْكُنُ هَذِهِ الْقَبِيلَةُ فِي وَادٍ وَاسِعٍ.",
         "تَحَدَّثَ الْبَاحِثُ عَنْ قَبَائِلَ مُخْتَلِفَةٍ."
       ],
-      "usage_note_ar": "تُجَرُّ «قَبَائِلُ» بِالْفَتْحَةِ إِذَا كَانَتْ نَكِرَةً غَيْرَ مُضَافَةٍ، نَحْوَ «مَرَرْتُ بِقَبَائِلَ»، وَبِالْكَسْرَةِ مَعَ «أَلْ» أَوِ الْإِضَافَةِ، نَحْوَ «مَرَرْتُ بِقَبَائِلِ الْمِنْطَقَةِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قُرَيْشٌ» اسْمُ «كَانَتْ». وَفِي الشَّاهِدِ «شُعُوبًا» وَ«قَبَائِلَ» فِي مَوْضِعِ الْمَفْعُولِ الثَّانِي، وَتُذْكَرُ الْقَبَائِلُ فِيهِ إِلَى جَانِبِ الشُّعُوبِ وَلَا تَتَطَابَقُ الْكَلِمَتَانِ.",
+      "additional_meanings_ar": [
+        "جَمَاعَةٌ مِنَ النَّاسِ تَجْمَعُهُمْ رَابِطَةُ النَّسَبِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1096,9 +1098,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
+        "https://quran.com/49/13"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَبِيلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "49:13"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u07_044",

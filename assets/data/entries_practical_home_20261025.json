@@ -547,24 +547,61 @@
     {
       "id": "editorial_home_20261025_019",
       "arabic": "قِدْرٌ",
-      "meaning_ar": "إِنَاءٌ عَمِيقٌ يُوضَعُ عَلَى النَّارِ أَوِ الْمَوْقِدِ لِطَبْخِ الطَّعَامِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ عَمِيقٌ يُوضَعُ عَلَى النَّارِ أَوِ الْمَوْقِدِ لِطَبْخِ الطَّعَامِ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ يُطْبَخُ فِيهِ الطَّعَامُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلٍ»، وَجَمْعُهُ «قُدُورٌ»."
       ],
       "collocations": [
-        "قِدْرُ الطَّعَامِ"
+        "قِدْرُ الطَّعَامِ",
+        "قِدْرُ الطَّبْخِ"
       ],
       "examples_ar": [
+        "أَدْخَلْتُ الْقِدْرَ فِي الْفُرْنِ.",
+        "وَقُدُورٍ رَاسِيَاتٍ",
         "وَضَعَتِ الْخُضْرَوَاتِ فِي الْقِدْرِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
+      "usage_note_ar": "«الْقِدْرَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْفُرْنِ. وَفِي الشَّاهِدِ «قُدُورٍ» مَعْطُوفَةٌ عَلَى مَجْرُورٍ قَبْلَ الِاقْتِبَاسِ، وَ«رَاسِيَاتٍ» نَعْتٌ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
+        "https://quran.com/34/13"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِدْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "34:13"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_020",

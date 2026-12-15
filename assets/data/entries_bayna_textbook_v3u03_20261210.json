@@ -822,24 +822,32 @@
       "arabic": "قُدْرَةٌ",
       "meaning_ar": "اسْتِطَاعَةُ فِعْلِ شَيْءٍ أَوِ التَّمَكُّنُ مِنْهُ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «قَدَرَ»، وَجَذْرُهُ «ق د ر». وَمِنْ جَمْعِهِ «قُدْرَاتٌ» فِي سِيَاقِ الْمَلَكَاتِ وَالطَّاقَاتِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ»، وَجَمْعُهُ «قُدُرَاتٌ». وَيَرِدُ مَعَ «عَلَى» لِذِكْرِ مَا يُسْتَطَاعُ."
       ],
       "examples_ar": [
+        "هَلْ لَدَيْكَ قُدْرَةٌ عَلَى إِنْجَازِ هَذَا الْعَمَلِ؟",
+        "كُلُّ شَيْءٍ يَجْرِي بِقُدْرَةِ اللَّهِ.",
         "لِلطَّالِبِ قُدْرَةٌ عَلَى حَلِّ الْمُشْكِلَاتِ."
       ],
-      "usage_note_ar": "«لِلطَّالِبِ» خَبَرٌ مُقَدَّمٌ، وَ«قُدْرَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«عَلَى» تَدْخُلُ عَلَى مَا يَقْدِرُ الشَّخْصُ عَلَيْهِ. لَا تُخْلَطُ «الْقُدْرَةُ» بِـ«الْقَدْرِ» الَّذِي يَدُلُّ فِي سِيَاقٍ آخَرَ عَلَى الْمِقْدَارِ.",
+      "usage_note_ar": "«قُدْرَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ بَعْدَ «لَدَيْكَ»، وَ«إِنْجَازِ» مَجْرُورٌ بِـ«عَلَى». وَ«بِقُدْرَةِ» جَارٌّ وَمَجْرُورٌ فِي الْمِثَالِ الثَّانِي.",
       "collocations": [
-        "الْقُدْرَةُ عَلَى الْعَمَلِ"
+        "الْقُدْرَةُ عَلَى الْعَمَلِ",
+        "قُدْرَةٌ عَلَى الْإِنْجَازِ"
       ],
       "synonyms": [
-        "اسْتِطَاعَةٌ: فِي مَعْنَى التَّمَكُّنِ مِنَ الْفِعْلِ."
+        "اسْتِطَاعَةٌ",
+        "قُوَّةٌ: فِي سِيَاقِ التَّمَكُّنِ."
       ],
       "antonyms": [
-        "عَجْزٌ: فِي مُقَابَلَةِ الِاسْتِطَاعَةِ."
+        "عَجْزٌ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اسْتِطَاعَةٌ أَوْ قُوَّةٌ تُمَكِّنُ مِنْ إِنْجَازِ عَمَلٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -878,7 +886,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُدْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_033",

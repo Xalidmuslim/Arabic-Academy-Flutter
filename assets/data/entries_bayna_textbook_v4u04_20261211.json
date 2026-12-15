@@ -1594,10 +1594,10 @@
       "arabic": "الْقُدْسُ",
       "meaning_ar": "اِسْمُ مَدِينَةٍ فِي فِلَسْطِينَ، فِيهَا الْمَسْجِدُ الْأَقْصَى.",
       "grammar": [
-        "عَلَمٌ عَلَى مَدِينَةٍ بِصِيغَةِ «فُعْلٍ» مِنْ «ق د س»، وَتَلْزَمُهُ «أَلْ» فِي هَذَا الِاسْمِ. لَا جَمْعَ لَهُ هُنَا. يُؤَنَّثُ الضَّمِيرُ الْعَائِدُ عَلَيْهِ حِينَ يُرَادُ بِهِ الْمَدِينَةُ."
+        "عَلَمُ مَكَانٍ مُعَرَّفٌ بِـ«أَلْ» فِي هَذَا الِاسْتِعْمَالِ، وَيُقَالُ فِي الْجَرِّ «فِي الْقُدْسِ»."
       ],
       "synonyms": [
-        "بَيْتُ الْمَقْدِسِ: مِنْ أَسْمَاءِ الْمَدِينَةِ، وَقَدْ يُقْصَدُ بِهِ مَوْضِعٌ مِنْهَا فِي بَعْضِ السِّيَاقَاتِ."
+        "بَيْتُ الْمَقْدِسِ: اسْمٌ لِلْمَدِينَةِ فِي الْمَطْبُوعِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -1605,11 +1605,14 @@
         "الْقُدْسُ الشَّرْقِيَّةُ"
       ],
       "examples_ar": [
+        "أُسْرِيَ بِالرَّسُولِ ﷺ مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى فِي الْقُدْسِ.",
         "فِي الْقُدْسِ الْمَسْجِدُ الْأَقْصَى.",
         "قَرَأْتُ عَنْ تَارِيخِ مَدِينَةِ الْقُدْسِ."
       ],
-      "usage_note_ar": "«الْقُدْسِ» فِي الْمِثَالِ الْأَوَّلِ مَجْرُورٌ بِـ«فِي»، وَفِي الثَّانِي مُضَافٌ إِلَيْهِ. اِسْمُ الْمَدِينَةِ أَعَمُّ مِنِ اسْمِ الْمَسْجِدِ الَّذِي فِيهَا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحَرَامِ» نَعْتٌ لِلْمَسْجِدِ الْأَوَّلِ، وَ«الْأَقْصَى» نَعْتٌ لِلثَّانِي، وَ«فِي الْقُدْسِ» تَحْدِيدٌ لِمَوْضِعِهِ فِي مِثَالِ الْكِتَابِ.",
+      "additional_meanings_ar": [
+        "اسْمُ الْمَدِينَةِ الْمَعْرُوفَةِ بِبَيْتِ الْمَقْدِسِ. وَفِيهَا الْمَسْجِدُ الْأَقْصَى."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1650,9 +1653,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "الْقُدْسُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u04_036",

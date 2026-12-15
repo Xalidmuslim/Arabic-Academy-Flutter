@@ -1021,25 +1021,32 @@
       "arabic": "قَدَرَ",
       "meaning_ar": "اِسْتَطَاعَ فِعْلَ الشَّيْءِ وَتَمَكَّنَ مِنْهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ق د ر»: قَدَرَ، يَقْدِرُ، اِقْدِرْ، قُدْرَةٌ. وَذَكَرَ الْوَسِيطُ فِي الْمُضَارِعِ «يَقْدُرُ» أَيْضًا. اِسْمُ الْفَاعِلِ «قَادِرٌ». وَيَتَعَدَّى فِي هَذَا الْمَعْنَى بِـ«عَلَى»."
+        "فِعْلٌ ثُلَاثِيٌّ؛ «قَدَرَ»، وَالْمُضَارِعُ «يَقْدِرُ»، وَالْمَصْدَرُ «قُدْرَةٌ» فِي هَذَا الْمَعْنَى، وَاسْمُ الْفَاعِلِ «قَادِرٌ». وَيَجِيءُ مَعَ «عَلَى»."
       ],
       "examples_ar": [
+        "هَلْ تَقْدِرُ عَلَى حَمْلِ هَذِهِ الْحَقِيبَةِ؟",
+        "مَنْ يَقْدِرُ عَلَى حَلِّ هَذِهِ الْمُشْكِلَةِ؟",
         "قَدَرَ الطَّالِبُ عَلَى حَلِّ الْمَسْأَلَةِ وَحْدَهُ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«حَلِّ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ، وَ«وَحْدَهُ» حَالٌ مَنْصُوبَةٌ. وَ«قَدَّرَ» بِالشَّدَّةِ فِعْلٌ آخَرُ، مِنْ مَعَانِيهِ تَعْيِينُ الْمِقْدَارِ.",
+      "usage_note_ar": "«حَمْلِ» مَجْرُورٌ بِـ«عَلَى»، وَ«هَذِهِ» فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ. وَ«قَدَرَ عَلَى» هُنَا اسْتِطَاعَ، لَا «قَدَّرَ ثَمَنًا».",
       "collocations": [
-        "قَدَرَ عَلَى حَلِّ الْمَسْأَلَةِ"
+        "قَدَرَ عَلَى حَلِّ الْمَسْأَلَةِ",
+        "قَدَرَ عَلَى الْحَمْلِ"
       ],
       "synonyms": [
-        "اِسْتَطَاعَ: فِي مَعْنَى الْقُدْرَةِ، وَهُوَ يَتَعَدَّى مُبَاشَرَةً.",
-        "تَمَكَّنَ مِنْ: فِي سِيَاقِ الِاسْتِطَاعَةِ."
+        "اسْتَطَاعَ",
+        "تَمَكَّنَ"
       ],
       "antonyms": [
-        "عَجَزَ عَنْ: فِي مُقَابَلَةِ الِاسْتِطَاعَةِ."
+        "عَجَزَ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اسْتَطَاعَ الشَّيْءَ وَتَمَكَّنَ مِنْ فِعْلِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1074,7 +1081,30 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
         "https://islamweb.net/ar/library/content/122/6512/قدر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 267,
+        "pdf_page": 272,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u02_029",
