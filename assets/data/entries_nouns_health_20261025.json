@@ -1685,20 +1685,28 @@
     {
       "id": "ind_noun_health_20261025_058",
       "arabic": "شِرْيَانٌ",
-      "meaning_ar": "وِعَاءٌ دَمَوِيٌّ يَحْمِلُ الدَّمَ مِنَ الْقَلْبِ إِلَى أَعْضَاءِ الْجِسْمِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وِعَاءٌ دَمَوِيٌّ يَحْمِلُ الدَّمَ مِنَ الْقَلْبِ إِلَى أَعْضَاءِ الْجِسْمِ.",
+      "additional_meanings_ar": [
+        "مَا تَعْتَمِدُ عَلَيْهِ حَيَاةُ شَيْءٍ أَوْ يَقُومُ عَلَيْهِ أَمْرُهُ، عَلَى سَبِيلِ الْمَجَازِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ شَرَايِينُ"
+        "اِسْمٌ مُذَكَّرٌ، يَرِدُ فِي مَادَّةِ «ش ر ي» فِي «الْوَسِيطِ». يُوَجَّهُ عَلَى «فِعْلَانٍ» فِي أَحَدِ التَّحْلِيلَاتِ، وَ«لِسَانُ الْعَرَبِ» يَذْكُرُ تَفْصِيلًا فِي الْوَزْنِ وَالْمَادَّةِ. مُثَنَّاهُ «شِرْيَانَانِ» وَ«شِرْيَانَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «شَرَايِينُ»."
       ],
       "collocations": [
         "شِرْيَانٌ رَئِيسِيٌّ",
-        "شِرْيَانٌ دَمَوِيٌّ"
+        "شِرْيَانٌ دَمَوِيٌّ",
+        "شِرْيَانُ الْحَيَاةِ"
       ],
       "examples_ar": [
-        "شَرَحَ الطَّبِيبُ وَظِيفَةَ الشَّرَايِينِ."
+        "إِذَا قُطِعَ الشِّرْيَانُ؛ سَالَ الدَّمُ.",
+        "الْمَاءُ شِرْيَانُ الْحَيَاةِ.",
+        "شَرَحَ الطَّبِيبُ وَظِيفَةَ الشَّرَايِينِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ الْوَرِيدِ فِي اتِّجَاهِ جَرَيَانِ الدَّمِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «قُطِعَ» مَبْنِيٌّ لِلْمَجْهُولِ وَ«الشِّرْيَانُ» نَائِبُ فَاعِلٍ، وَ«الدَّمُ» فَاعِلُ «سَالَ». وَفِي الثَّانِي «الْمَاءُ» مُبْتَدَأٌ وَ«شِرْيَانُ» خَبَرٌ مُضَافٌ وَ«الْحَيَاةِ» مُضَافٌ إِلَيْهِ، وَالْعِبَارَةُ مَجَازٌ. وَفِي «شَرَحَ الطَّبِيبُ وَظِيفَةَ الشَّرَايِينِ» «وَظِيفَةَ» مَفْعُولٌ بِهِ مُضَافٌ. يَتَمَيَّزُ الشِّرْيَانُ عَنِ الْوَرِيدِ بِاتِّجَاهِ جَرَيَانِ الدَّمِ بِالنِّسْبَةِ إِلَى الْقَلْبِ، لَا بِحُكْمٍ عَامٍّ عَلَى كَمِّيَّةِ الْأُكْسُجِينِ؛ وَالْوَرِيدُ نَوْعٌ آخَرُ وَلَيْسَ ضِدًّا لَفْظِيًّا.",
+      "synonyms": [
+        "عِرْقٌ نَابِضٌ: وَصْفٌ لِمَعْنَاهُ التَّشْرِيحِيِّ، وَ«عِرْقٌ» أَعَمُّ إِذَا أُطْلِقَ.",
+        "أَسَاسٌ حَيَوِيٌّ: تَقْرِيبٌ لِلِاسْتِعْمَالِ الْمَجَازِيِّ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -1717,10 +1725,40 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-217/aorta-in-arabic"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-217/aorta-in-arabic",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شري",
+        "https://islamweb.net/ar/library/content/122/4233/شرن"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 191,
+        "pdf_page": 195,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شِرْيَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 191,
+        "pdf_page": 195,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_health_20261025_059",
