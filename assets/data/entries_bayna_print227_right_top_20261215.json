@@ -1,0 +1,74 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print227_20261215_354",
+      "arabic": "عَبَّرَ",
+      "meaning_ar": "بَيَّنَ مَا فِي نَفْسِهِ بِالْكَلَامِ أَوِ الْكِتَابَةِ.",
+      "additional_meanings_ar": [
+        "وَعَبَّرَ الرُّؤْيَا: فَسَّرَهَا."
+      ],
+      "grammar": [
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «ع ب ر». الْمُضَارِعُ «يُعَبِّرُ»، وَالْمَصْدَرُ «تَعْبِيرٌ»، وَالْأَمْرُ «عَبِّرْ». اسْمُ الْفَاعِلِ «مُعَبِّرٌ»، وَاسْمُ الْمَفْعُولِ «مُعَبَّرٌ». يَرِدُ مَعَ «عَنْ» لِبَيَانِ مَا فِي النَّفْسِ، وَيَتَعَدَّى بِنَفْسِهِ فِي تَفْسِيرِ الرُّؤْيَا."
+      ],
+      "synonyms": [
+        "أَفْصَحَ عَنْ: فِي مَعْنَى إِبَانَةِ مَا فِي النَّفْسِ.",
+        "فَسَّرَ: فِي سِيَاقِ الرُّؤْيَا."
+      ],
+      "antonyms": [
+        "كَتَمَ: فِي مُقَابَلَةِ إِظْهَارِ مَا فِي النَّفْسِ."
+      ],
+      "collocations": [
+        "عَبَّرَ عَنْ شُعُورِهِ",
+        "عَبَّرَ الرُّؤْيَا"
+      ],
+      "examples_ar": [
+        "عَبِّرْ عَنْ شُعُورِكَ بِالنَّجَاحِ.",
+        "هَلْ تُعَبِّرُ الرُّؤْيَا؟",
+        "يَا أَيُّهَا الْمَلَأُ أَفْتُونِي فِي رُؤْيَايَ إِنْ كُنْتُمْ لِلرُّؤْيَا تَعْبُرُونَ"
+      ],
+      "usage_note_ar": "«عَبِّرْ» فِعْلُ أَمْرٍ، وَ«عَنْ شُعُورِكَ» يُبَيِّنُ مَا يُعَبَّرُ عَنْهُ. وَفِي السُّؤَالِ «الرُّؤْيَا» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ الْمُقَدَّرَةِ. وَ«تَعْبُرُونَ» فِي الشَّاهِدِ مِنْ «عَبَرَ يَعْبُرُ» دُونَ تَشْدِيدٍ، وَلَيْسَتْ مِنْ «عَبَّرَ يُعَبِّرُ»، مَعَ أَنَّ الْمَعْجَمَ يُثْبِتُ الْفِعْلَيْنِ فِي تَفْسِيرِ الرُّؤْيَا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "عَبَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:43"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt_form_i_parallel"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبر",
+        "https://quran.com/12/43"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page227_right_top_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_top",
+  "printed_page": 227,
+  "pdf_page": 232
+}

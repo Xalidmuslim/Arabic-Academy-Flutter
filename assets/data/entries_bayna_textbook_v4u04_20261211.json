@@ -1312,26 +1312,31 @@
       "arabic": "عَبْرَ",
       "meaning_ar": "خِلَالَ مُدَّةٍ أَوْ عَلَى مَدَاهَا، نَحْوَ «عَبْرَ الْعُصُورِ».",
       "additional_meanings_ar": [
+        "خِلَالَ مُدَّةٍ أَوْ عَلَى مَدَاهَا، أَوْ عَنْ طَرِيقِ وَسِيلَةٍ.",
+        "وَيَرِدُ فِي مَعْنَى الْمُرُورِ بِمَكَانٍ أَوْ اِجْتِيَازِهِ.",
         "عَنْ طَرِيقِ مَكَانٍ يُمَرُّ بِهِ، نَحْوَ «عَبْرَ الْجِسْرِ»."
       ],
       "grammar": [
-        "أَصْلُهُ مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «ع ب ر»، وَيُسْتَعْمَلُ هُنَا اِسْمًا مَنْصُوبًا عَلَى الظَّرْفِيَّةِ. وَهُوَ مُضَافٌ إِلَى مَا بَعْدَهُ فِي هَذَا التَّرْكِيبِ."
+        "اِسْمٌ يُسْتَعْمَلُ مَنْصُوبًا عَلَى الظَّرْفِيَّةِ وَيُضَافُ إِلَى مَا بَعْدَهُ. وَالْجَذْرُ «ع ب ر»."
       ],
       "synonyms": [
-        "خِلَالَ، عَلَى مَدَى: فِي الدَّلَالَةِ عَلَى الزَّمَنِ.",
-        "عَنْ طَرِيقِ: فِي الدَّلَالَةِ عَلَى الْمَمَرِّ."
+        "خِلَالَ: فِي الزَّمَانِ وَالْمَكَانِ.",
+        "عَنْ طَرِيقِ: فِي الدَّلَالَةِ عَلَى الْوَسِيلَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "عَبْرَ الْعُصُورِ",
         "عَبْرَ الْقَرْنِ",
-        "عَبْرَ الْجِسْرِ"
+        "عَبْرَ الْجِسْرِ",
+        "عَبْرَ الْبَرِيدِ الْإِلِكْتُرُونِيِّ"
       ],
       "examples_ar": [
+        "جَاءَتْنِي رِسَالَةٌ عَبْرَ الْبَرِيدِ الْإِلِكْتُرُونِيِّ.",
+        "سَافَرْنَا عَبْرَ الْجِبَالِ.",
         "تَغَيَّرَتِ الْمَدِينَةُ عَبْرَ الْعُصُورِ.",
         "مَرَرْنَا عَبْرَ الْجِسْرِ."
       ],
-      "usage_note_ar": "«عَبْرَ» مَنْصُوبٌ عَلَى الظَّرْفِيَّةِ وَهُوَ مُضَافٌ فِي الْمِثَالَيْنِ؛ وَكُلٌّ مِنْ «الْعُصُورِ» وَ«الْجِسْرِ» مُضَافٌ إِلَيْهِ. سُكُونُ الْبَاءِ يُمَيِّزُهُ مِنْ «عَبَرَ» الْفِعْلِ الْمَاضِي.",
+      "usage_note_ar": "«رِسَالَةٌ» فَاعِلٌ، وَيَاءُ الْمُتَكَلِّمِ مَفْعُولٌ بِهِ. وَ«عَبْرَ» مَنْصُوبَةٌ وَهِيَ مُضَافَةٌ إِلَى «الْبَرِيدِ»، وَ«الْإِلِكْتُرُونِيِّ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الْجِبَالِ تَدُلُّ «عَبْرَ» عَلَى الطَّرِيقِ الَّذِي مَرَّ بِهِ الْمُسَافِرُونَ. وَ«الْعُصُورِ» وَ«الْجِسْرِ» كِلَاهُمَا مُضَافٌ إِلَيْهِ فِي الْمِثَالَيْنِ الْآخَرَيْنِ. وَهِيَ هُنَا اِسْمٌ، لَا الْفِعْلُ «عَبَرَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1372,9 +1377,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "عَبْرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 227,
+        "pdf_page": 232,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u04_032",
