@@ -985,21 +985,31 @@
     {
       "id": "l2u13_016",
       "arabic": "صِنَاعَةٌ",
-      "meaning_ar": "تَحْوِيلُ الْمَوَادِّ إِلَى مُنْتَجَاتٍ مُفِيدَةٍ.",
+      "meaning_ar": "تَحْوِيلُ الْمَوَادِّ إِلَى مُنْتَجَاتٍ مُفِيدَةٍ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مِنْ «ص ن ع»، عَلَى وَزْنِ «فِعَالَةٍ»، وَجَمْعُهُ «صِنَاعَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ص ن ع». وَمِنْ جَمْعِهِ «صِنَاعَاتٌ»، وَمُثَنَّاهُ «صِنَاعَتَانِ، صِنَاعَتَيْنِ»."
       ],
       "collocations": [
         "الصِّنَاعَةُ الْمَحَلِّيَّةُ",
-        "تَطَوُّرُ الصِّنَاعَةِ"
+        "تَطَوُّرُ الصِّنَاعَةِ",
+        "صِنَاعَةُ السَّجَّادِ",
+        "صِنَاعَةٌ يَدَوِيَّةٌ"
       ],
       "examples_ar": [
-        "تُسَاعِدُ الصِّنَاعَةُ عَلَى تَوْفِيرِ الْعَمَلِ."
+        "صِنَاعَةُ السَّجَّادِ مِنَ الْحِرَفِ الْيَدَوِيَّةِ فِي إِيرَانَ.",
+        "تَعْمَلُ الْمُؤَسَّسَةُ فِي صِنَاعَةِ الْوَرَقِ.",
+        "تُسَاعِدُ الصِّنَاعَةُ عَلَى تَوْفِيرِ الْعَمَلِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حِرْفَةٌ: فِي الْعَمَلِ الْيَدَوِيِّ وَمَا يُتْقَنُ.",
+        "إِنْتَاجٌ: أَعَمُّ إِذْ لَا يَقْتَصِرُ عَلَى الصِّنَاعَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«الصِّنَاعَةُ» قَدْ تَدُلُّ عَلَى قِطَاعِ الْإِنْتَاجِ، وَ«الصِّنَاعَاتُ» عَلَى أَنْوَاعِهِ الْمُخْتَلِفَةِ. وَالزِّرَاعَةُ قِطَاعٌ آخَرُ، وَلَيْسَتْ ضِدًّا لِلصِّنَاعَةِ.",
+      "additional_meanings_ar": [
+        "حِرْفَةٌ أَوْ عَمَلُ إِنْتَاجِ شَيْءٍ بِالْيَدِ أَوْ بِالْآلَةِ.",
+        "وَيُطْلَقُ عَلَى قِطَاعٍ إِنْتَاجِيٍّ، كَصِنَاعَةِ الْغِذَاءِ."
+      ],
+      "usage_note_ar": "«صِنَاعَةُ» مُبْتَدَأٌ مُضَافٌ، وَ«السَّجَّادِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «صِنَاعَةِ» مَجْرُورَةٌ بِـ«فِي». وَالصِّفَةُ «صِنَاعِيٌّ» لِمَا يُنْسَبُ إِلَيْهَا، وَ«صَنْعَةٌ» تَدُلُّ عَلَى الْحِرْفَةِ خُصُوصًا فِي بَعْضِ السِّيَاقَاتِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1042,6 +1052,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنع"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 204,
+        "pdf_page": 208,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "صِنَاعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "example_scope_note": "printed_heavy_light_industry_classification_not_asserted_as_universal"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 204,
+        "pdf_page": 208,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
