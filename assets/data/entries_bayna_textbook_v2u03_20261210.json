@@ -819,9 +819,11 @@
       "id": "bayna_textbook_v2u03_029",
       "arabic": "سَهِرَ",
       "meaning_ar": "بَقِيَ مُسْتَيْقِظًا فِي اللَّيْلِ كُلِّهِ أَوْ فِي بَعْضِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بَقِيَ مُسْتَيْقِظًا فِي اللَّيْلِ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «س ه ر» عَلَى وَزْنِ «فَعِلَ يَفْعَلُ». الْمُضَارِعُ «يَسْهَرُ»، وَالْمَصْدَرُ «سَهَرٌ»، وَالْأَمْرُ «اِسْهَرْ»، وَاسْمُ الْفَاعِلِ «سَاهِرٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «س ه ر»، عَلَى وَزْنِ «فَعِلَ يَفْعَلُ»: «سَهِرَ يَسْهَرُ سَهَرًا». وَالْأَمْرُ «اِسْهَرْ»، وَاسْمُ الْفَاعِلِ «سَاهِرٌ»."
       ],
       "synonyms": [
         "بَقِيَ مُسْتَيْقِظًا لَيْلًا."
@@ -831,13 +833,15 @@
       ],
       "collocations": [
         "سَهِرَ حَتَّى الْفَجْرِ",
-        "سَهِرَ خَارِجَ الْبَيْتِ"
+        "سَهِرَ خَارِجَ الْبَيْتِ",
+        "سَهِرَ بِجَانِبِ الْمَرِيضِ"
       ],
       "examples_ar": [
+        "كَانَ الطِّفْلُ مَرِيضًا، فَسَهِرَتْ أُمُّهُ بِجَانِبِهِ.",
         "سَهِرَ الطَّالِبُ لَيْلًا لِيُتِمَّ وَاجِبَهُ.",
         "لَا تَسْهَرْ طَوِيلًا قَبْلَ السَّفَرِ."
       ],
-      "usage_note_ar": "«سَهِرَ» لَيْسَ مُرَادِفًا تَامًّا لِـ«أَرِقَ». قَدْ يَسْهَرُ الْمَرْءُ بِاخْتِيَارِهِ، أَمَّا الْأَرَقُ فَفِيهِ تَعَذُّرُ النَّوْمِ.",
+      "usage_note_ar": "فِي الْمَطْبُوعِ «الطِّفْلُ» اسْمُ «كَانَ»، وَ«مَرِيضًا» خَبَرُهَا، وَ«أُمُّهُ» فَاعِلُ «سَهِرَتْ»، وَالْهَاءُ فِي «بِجَانِبِهِ» تَعُودُ إِلَى الطِّفْلِ. وَفِي «سَهِرَ الطَّالِبُ لَيْلًا لِيُتِمَّ وَاجِبَهُ» «لَيْلًا» ظَرْفٌ، وَ«يُتِمَّ» مَنْصُوبٌ بَعْدَ لَامِ التَّعْلِيلِ. وَفِي «لَا تَسْهَرْ طَوِيلًا قَبْلَ السَّفَرِ» «تَسْهَرْ» مَجْزُومٌ بِـ«لَا» النَّاهِيَةِ، وَ«طَوِيلًا» صِفَةٌ لِظَرْفٍ مَحْذُوفٍ، أَيْ وَقْتًا طَوِيلًا. لَا يَلْزَمُ مِنَ السَّهَرِ تَعَذُّرُ النَّوْمِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -875,7 +879,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=87",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سهر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "سَهِرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v2u03_035",
