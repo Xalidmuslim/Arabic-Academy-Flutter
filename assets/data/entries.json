@@ -33542,20 +33542,27 @@
     {
       "id": "l1u14_004",
       "arabic": "طَوَافٌ",
-      "meaning_ar": "الدَّوَرَانُ حَوْلَ الْكَعْبَةِ سَبْعَ مَرَّاتٍ فِي نُسُكٍ.",
+      "meaning_ar": "الدَّوَرَانُ حَوْلَ الْكَعْبَةِ سَبْعَ مَرَّاتٍ فِي نُسُكٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ط و ف»: «طَافَ يَطُوفُ طَوَافًا». وَوَرَدَ لِلْفِعْلِ أَيْضًا «طَوْفٌ» وَ«طَوَفَانٌ»."
       ],
       "collocations": [
-        "طَوَافُ الْعُمْرَةِ"
+        "طَوَافُ الْعُمْرَةِ",
+        "الطَّوَافُ حَوْلَ الْكَعْبَةِ",
+        "أَدَاءُ الطَّوَافِ"
       ],
       "examples_ar": [
-        "أَدَّيْنَا الطَّوَافَ حَوْلَ الْكَعْبَةِ."
+        "فَرَغَ الْحَاجُّ مِنَ الطَّوَافِ.",
+        "أَدَّيْنَا الطَّوَافَ حَوْلَ الْكَعْبَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَوَرَانٌ: فِيمَا يُرَادُ بِهِ الْمَعْنَى الْعَامُّ، لَا النُّسُكُ بِعَيْنِهِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحَاجُّ» فَاعِلٌ مَرْفُوعٌ وَ«الطَّوَافِ» مَجْرُورٌ بِـ«مِنْ». وَفِي «أَدَّيْنَا الطَّوَافَ» «الطَّوَافَ» مَفْعُولٌ بِهِ وَ«حَوْلَ» ظَرْفٌ مُضَافٌ. وَسَبْعَةُ أَشْوَاطٍ تُذْكَرُ فِي وَصْفِ النُّسُكِ، وَلَيْسَتْ قَيْدًا لِكُلِّ اسْتِعْمَالٍ لُغَوِيٍّ لِـ«طَوَافٍ».",
+      "additional_meanings_ar": [
+        "الدَّوَرَانُ حَوْلَ شَيْءٍ، وَمِنْهُ الطَّوَافُ حَوْلَ الْكَعْبَةِ فِي النُّسُكِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -33577,7 +33584,37 @@
           "order_note": "curated pilgrimage vocabulary list"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طوف"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "printed_headword": "طَوَافٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "طَافَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l1u14_005",
