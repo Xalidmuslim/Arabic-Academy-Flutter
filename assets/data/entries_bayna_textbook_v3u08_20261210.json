@@ -2341,26 +2341,27 @@
       "arabic": "كِرَامٌ",
       "meaning_ar": "أَشْخَاصٌ يَتَّصِفُونَ بِالسَّخَاءِ أَوْ بِشَرَفِ الْخُلُقِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» لِـ«كَرِيمٍ» مِنْ «ك ر م»، وَالْمُؤَنَّثُ الْمُفْرَدُ «كَرِيمَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ»، وَالْمُفْرَدُ «كَرِيمٌ»."
       ],
       "examples_ar": [
+        "رَحَّبْنَا بِضُيُوفٍ كِرَامٍ.",
         "اسْتَقْبَلَنَا قَوْمٌ كِرَامٌ."
       ],
-      "usage_note_ar": "«نَا» مَفْعُولٌ بِهِ، وَ«قَوْمٌ» فَاعِلٌ، وَ«كِرَامٌ» نَعْتٌ مَرْفُوعٌ. وَقَدْ يَدُلُّ الْكَرَمُ عَلَى بَذْلِ الْمَالِ أَوْ عَلَى نُبْلِ الْخُلُقِ، فَيُعْرَفُ الْمُرَادُ مِنَ السِّيَاقِ.",
+      "usage_note_ar": "«كِرَامٍ» نَعْتٌ مَجْرُورٌ لِـ«ضُيُوفٍ» فِي الْمِثَالِ. وَالْمَطْبُوعُ يُحِيلُ إِلَى الْمُفْرَدِ.",
       "collocations": [
-        "قَوْمٌ كِرَامٌ"
+        "قَوْمٌ كِرَامٌ",
+        "ضُيُوفٌ كِرَامٌ"
       ],
-      "synonyms": [
-        "أَجْوَادٌ: فِيمَنْ يُكْثِرُونَ الْعَطَاءَ.",
-        "نُبَلَاءُ: فِي سِيَاقِ شَرَفِ الْخُلُقِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "بُخَلَاءُ: فِي الْعَطَاءِ.",
-        "لِئَامٌ: فِي مُقَابَلَةِ كَرَمِ الْخُلُقِ."
+        "بُخَلَاءُ: فِي سِيَاقِ السَّخَاءِ فَقَطْ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «كَرِيمٍ»؛ لِمَنْ عُرِفُوا بِالسَّخَاءِ أَوْ بِكَرَمِ الْخُلُقِ وَالْمَنْزِلَةِ، حَسَبَ السِّيَاقِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2399,7 +2400,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كرم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كِرَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "كَرِيمٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_051",

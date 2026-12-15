@@ -2136,24 +2136,27 @@
       "arabic": "كَذِبٌ",
       "meaning_ar": "الْإِخْبَارُ بِمَا يُخَالِفُ الْوَاقِعَ عَلَى أَنَّهُ حَقِيقَةٌ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعِلٍ» مِنْ «ك ذ ب» لِـ«كَذَبَ / يَكْذِبُ». وَ«كَذْبٌ» مَصْدَرٌ آخَرُ لِلْفِعْلِ نَفْسِهِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعِلٍ» مِنْ «كَذَبَ يَكْذِبُ»."
       ],
-      "synonyms": [
-        "قَوْلُ خِلَافِ الْوَاقِعِ: عِنْدَ الْإِخْبَارِ عَنْهُ عَلَى أَنَّهُ حَقِيقَةٌ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "صِدْقٌ: فِي مُوَافَقَةِ الْخَبَرِ لِلْوَاقِعِ."
+        "صِدْقٌ"
       ],
       "collocations": [
         "الْكَذِبُ فِي الْمِزَاحِ",
-        "الْبُعْدُ عَنِ الْكَذِبِ"
+        "الْبُعْدُ عَنِ الْكَذِبِ",
+        "مَعْرُوفٌ بِالْكَذِبِ"
       ],
       "examples_ar": [
+        "هَذَا شَخْصٌ مَعْرُوفٌ بِالْكَذِبِ.",
+        "وَإِنْ يَكُ كَاذِبًا فَعَلَيْهِ كَذِبُهُ",
         "يُفْسِدُ الْكَذِبُ الثِّقَةَ بَيْنَ النَّاسِ.",
         "ابْتَعِدْ عَنِ الْكَذِبِ."
       ],
-      "usage_note_ar": "«الْكَذِبُ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«الْكَذِبِ» مَجْرُورٌ بِـ«عَنْ» فِي الثَّانِي. وَالذَّالُ مَكْسُورَةٌ فِي هَذَا الْمَصْدَرِ، مَفْتُوحَةٌ فِي الْفِعْلِ «كَذَبَ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكَذِبِ» مَجْرُورٌ بِالْبَاءِ فِي الْمِثَالِ. وَ«كَاذِبًا» خَبَرُ «يَكُ» فِي الشَّاهِدِ، وَ«كَذِبُهُ» مُبْتَدَأٌ مُؤَخَّرٌ.",
+      "additional_meanings_ar": [
+        "قَوْلٌ مُخَالِفٌ لِلْحَقِيقَةِ؛ وَهُوَ مَصْدَرُ «كَذَبَ»."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2189,13 +2192,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب",
+        "https://quran.com/40/28"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَذِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "40:28"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_052",

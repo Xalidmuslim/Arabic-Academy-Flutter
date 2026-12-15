@@ -276,25 +276,28 @@
     {
       "id": "l3u09_005",
       "arabic": "كَرَامَةٌ",
-      "meaning_ar": "قِيمَةٌ لِلْإِنْسَانِ تَجْعَلُهُ مُسْتَحِقًّا لِلِاحْتِرَامِ.",
+      "meaning_ar": "قِيمَةٌ لِلْإِنْسَانِ تَجْعَلُهُ مُسْتَحِقًّا لِلِاحْتِرَامِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ك ر م»، وَهُوَ مِنْ مَصَادِرِ «كَرُمَ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ»؛ وَيَرِدُ مُضَافًا فِي «كَرَامَةُ الْإِنْسَانِ»."
       ],
       "collocations": [
         "كَرَامَةُ الْإِنْسَانِ",
         "صِيَانَةُ الْكَرَامَةِ"
       ],
       "examples_ar": [
-        "يَجِبُ احْتِرَامُ كَرَامَةِ كُلِّ إِنْسَانٍ."
+        "يَجِبُ أَنْ نُحَافِظَ عَلَى كَرَامَةِ الْإِنْسَانِ.",
+        "يَجِبُ احْتِرَامُ كَرَامَةِ كُلِّ إِنْسَانٍ."
       ],
       "synonyms": [
-        "عِزَّةٌ: فِي سِيَاقِ صَوْنِ قَدْرِ الْإِنْسَانِ."
+        "عِزَّةٌ: فِي سِيَاقِ صَوْنِ الْإِنْسَانِ."
       ],
       "antonyms": [
-        "مَهَانَةٌ: مُقَابِلَ الْعِزَّةِ وَصَوْنِ الْقَدْرِ."
+        "مَذَلَّةٌ: فِي مُقَابَلَةِ الْعِزَّةِ."
       ],
-      "usage_note_ar": "«كَرَامَةِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ الْأَوَّلِ، وَ«كَرَامَةٍ» مَجْرُورٌ بِالْبَاءِ فِي الثَّانِي. «الْكَرَامَةُ» هُنَا حُرْمَةُ الْإِنْسَانِ وَقَدْرُهُ؛ أَمَّا «الْكَرَمُ» فَيَدُلُّ فِي سِيَاقِ الْعَطَاءِ عَلَى السَّخَاءِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَرَامَةِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ إِلَى «الْإِنْسَانِ». وَالْكَرَامَةُ بِهَذَا الْمَعْنَى غَيْرُ التَّكَبُّرِ.",
+      "additional_meanings_ar": [
+        "عِزَّةٌ وَحُرْمَةٌ تَقْتَضِي احْتِرَامَ الْإِنْسَانِ وَعَدَمَ إِهَانَتِهِ فِي سِيَاقِ الْمَطْبُوعِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -337,7 +340,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كرم"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَرَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u09_006",

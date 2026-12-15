@@ -1226,26 +1226,31 @@
       "arabic": "كَذَبَ",
       "meaning_ar": "أَخْبَرَ عَنْ شَيْءٍ بِخِلَافِ مَا هُوَ عَلَيْهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ك ذ ب» عَلَى «فَعَلَ يَفْعِلُ»: كَذَبَ يَكْذِبُ كَذِبًا، وَالْأَمْرُ الصَّرْفِيُّ «اكْذِبْ»، وَاسْمُ الْفَاعِلِ «كَاذِبٌ». وَيَرِدُ لَازِمًا، وَيُقَالُ «كَذَبَ عَلَى فُلَانٍ»."
+        "فِعْلٌ ثُلَاثِيٌّ؛ «كَذَبَ يَكْذِبُ كَذِبًا»، وَالْأَمْرُ «اكْذِبْ»، وَاسْمُ الْفَاعِلِ «كَاذِبٌ»."
       ],
       "examples_ar": [
+        "لَمْ يَكْذِبْ فِي حَيَاتِهِ مَرَّةً وَاحِدَةً.",
+        "الْمُسْلِمُ لَا يَكْذِبُ.",
+        "إِنْ يَقُولُونَ إِلَّا كَذِبًا",
         "كَذَبَ الشَّاهِدُ فِي كَلَامِهِ."
       ],
-      "usage_note_ar": "«الشَّاهِدُ» فَاعِلٌ وَ«فِي كَلَامِهِ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِالْفِعْلِ. وَ«كَذَبَ» قَالَ غَيْرَ الْحَقِّ، أَمَّا «كَذَّبَ فُلَانًا» فَنَسَبَهُ إِلَى الْكَذِبِ.",
+      "usage_note_ar": "«يَكْذِبْ» مَجْزُومٌ بِـ«لَمْ». وَفِي الشَّاهِدِ «إِنْ» نَافِيَةٌ، وَ«إِلَّا» لِلْحَصْرِ.",
       "collocations": [
         "كَذَبَ فِي خَبَرِهِ",
         "كَذَبَ عَلَى غَيْرِهِ"
       ],
-      "synonyms": [
-        "قَالَ غَيْرَ الْحَقِّ: فِي الْإِخْبَارِ.",
-        "افْتَرَى عَلَى: إِذَا اخْتَلَقَ خَبَرًا عَنْ غَيْرِهِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "صَدَقَ: فِي الْإِخْبَارِ."
+        "صَدَقَ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَخْبَرَ بِخِلَافِ الْحَقِيقَةِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1282,21 +1287,48 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب",
+        "https://quran.com/18/5"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَذَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:5"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u04_036",
       "arabic": "كَذَّابٌ",
       "meaning_ar": "مَنْ يَكْثُرُ مِنْ قَوْلِ الْكَذِبِ.",
       "grammar": [
-        "صِيغَةُ مُبَالَغَةٍ مِنْ «كَذَبَ» عَلَى «فَعَّالٍ»، مِنْ «ك ذ ب». الْمُؤَنَّثُ «كَذَّابَةٌ»، وَمِنْ جُمُوعِهِ «كَذَّابُونَ»."
+        "صِيغَةُ مُبَالَغَةٍ عَلَى «فَعَّالٍ» مِنْ «كَذَبَ»، وَالْمُؤَنَّثُ «كَذَّابَةٌ»."
       ],
       "examples_ar": [
+        "لَا أَحَدَ يُصَدِّقُكَ أَيُّهَا الْكَذَّابُ.",
+        "سَيَعْلَمُونَ غَدًا مَنِ الْكَذَّابُ الْأَشِرُ",
         "لَا يُوثَقُ بِخَبَرِ كَذَّابٍ."
       ],
-      "usage_note_ar": "«خَبَرِ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ، وَ«كَذَّابٍ» مُضَافٌ إِلَيْهِ. وَ«كَذَّابٌ» أَبْلَغُ مِنْ «كَاذِبٍ»؛ لِأَنَّهُ يَدُلُّ عَلَى كَثْرَةِ الْكَذِبِ.",
+      "usage_note_ar": "«الْكَذَّابُ» نَعْتٌ أَوْ عَطْفُ بَيَانٍ فِي النِّدَاءِ. وَهُوَ فِي الشَّاهِدِ خَبَرٌ لِـ«مَنْ» الِاسْتِفْهَامِيَّةِ.",
       "collocations": [
         "رَجُلٌ كَذَّابٌ"
       ],
@@ -1304,11 +1336,15 @@
         "كَثِيرُ الْكَذِبِ"
       ],
       "antonyms": [
-        "صِدِّيقٌ: فِي مُقَابَلَةِ كَثْرَةِ الصِّدْقِ وَكَثْرَةِ الْكَذِبِ."
+        "صَدُوقٌ: فِي مُقَابَلَةِ الْمُبَالَغَةِ فِي الْكَذِبِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يَكْثُرُ مِنْهُ الْكَذِبُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1345,9 +1381,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب",
+        "https://quran.com/54/26"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَذَّابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "54:26"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u04_038",

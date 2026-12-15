@@ -3040,23 +3040,60 @@
       "id": "ind_noun_community_20261026_105",
       "arabic": "كَرَامَةٌ",
       "meaning_ar": "قِيمَةٌ لِلْإِنْسَانِ تَقْتَضِي احْتِرَامَهُ وَعَدَمَ إِهَانَتِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عِزَّةٌ وَحُرْمَةٌ تَقْتَضِي احْتِرَامَ الْإِنْسَانِ وَعَدَمَ إِهَانَتِهِ فِي سِيَاقِ الْمَطْبُوعِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ»؛ وَيَرِدُ مُضَافًا فِي «كَرَامَةُ الْإِنْسَانِ»."
       ],
       "collocations": [
-        "حِفْظُ الْكَرَامَةِ"
+        "حِفْظُ الْكَرَامَةِ",
+        "كَرَامَةُ الْإِنْسَانِ"
       ],
       "examples_ar": [
-        "عَامَلَ الْمُوَظَّفُ النَّاسَ بِكَرَامَةٍ."
+        "يَجِبُ أَنْ نُحَافِظَ عَلَى كَرَامَةِ الْإِنْسَانِ.",
+        "عَامَلَ الْمُوَظَّفُ النَّاسَ بِكَرَامَةٍ."
       ],
-      "usage_note_ar": "تَرْتَبِطُ بِالِاحْتِرَامِ وَالْحُقُوقِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«كَرَامَةِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ إِلَى «الْإِنْسَانِ». وَالْكَرَامَةُ بِهَذَا الْمَعْنَى غَيْرُ التَّكَبُّرِ.",
+      "synonyms": [
+        "عِزَّةٌ: فِي سِيَاقِ صَوْنِ الْإِنْسَانِ."
+      ],
+      "antonyms": [
+        "مَذَلَّةٌ: فِي مُقَابَلَةِ الْعِزَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كرم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَرَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 282,
+        "pdf_page": 287,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_106",
