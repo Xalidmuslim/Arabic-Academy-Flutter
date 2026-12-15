@@ -2757,25 +2757,26 @@
       "arabic": "كَبْشٌ",
       "meaning_ar": "ذَكَرُ الضَّأْنِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ك ب ش»، وَجَمْعُ التَّكْسِيرِ «كِبَاشٌ» وَ«أَكْبُشٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»؛ وَمِنْ جَمْعِهِ «أَكْبَاشٌ» وَ«كِبَاشٌ»."
       ],
       "examples_ar": [
+        "نَطَحَ الْكَبْشُ النَّعْجَةَ.",
+        "اشْتَرَى وَالِدِي كَبْشًا كَبِيرًا لِلْأُضْحِيَّةِ.",
         "يَرْعَى الْكَبْشُ مَعَ الْقَطِيعِ."
       ],
-      "usage_note_ar": "«الْكَبْشُ» فَاعِلٌ مَرْفُوعٌ، وَ«مَعَ» ظَرْفٌ مُضَافٌ. وَالْكَبْشُ ذَكَرُ الضَّأْنِ، أَمَّا ذَكَرُ الْمَاعِزِ فَهُوَ التَّيْسُ.",
+      "usage_note_ar": "«الْكَبْشُ» فَاعِلٌ وَ«النَّعْجَةَ» مَفْعُولٌ بِهِ. وَالنَّعْجَةُ أُنْثَى الضَّأْنِ، لَا ضِدٌّ دَلَالِيٌّ لِاسْمِ الذَّكَرِ.",
       "collocations": [
         "كَبْشٌ عَظِيمٌ",
-        "قَطِيعُ الضَّأْنِ"
+        "قَطِيعُ الضَّأْنِ",
+        "كَبْشٌ كَبِيرٌ"
       ],
-      "synonyms": [
-        "ذَكَرُ الضَّأْنِ"
-      ],
-      "antonyms": [
-        "نَعْجَةٌ: مُقَابِلٌ مِنْ جِهَةِ الْجِنْسِ."
-      ],
+      "synonyms": [],
+      "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2814,7 +2815,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبش"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 280,
+        "pdf_page": 285,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَبْشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 280,
+        "pdf_page": 285,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_055",
