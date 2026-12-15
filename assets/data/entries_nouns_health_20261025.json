@@ -2891,24 +2891,64 @@
     {
       "id": "ind_noun_health_20261025_094",
       "arabic": "عِلَاجٌ",
-      "meaning_ar": "وَسَائِلُ طِبِّيَّةٌ تُسْتَعْمَلُ لِتَخْفِيفِ الْمَرَضِ أَوْ مُعَالَجَتِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَسَائِلُ طِبِّيَّةٌ تُسْتَعْمَلُ لِتَخْفِيفِ الْمَرَضِ أَوْ مُعَالَجَتِهِ.",
+      "additional_meanings_ar": [
+        "مَا يُسْتَعْمَلُ لِمُعَالَجَةِ مَرَضٍ أَوْ تَخْفِيفِهِ.",
+        "وَيَرِدُ مَجَازًا بِمَعْنَى حَلٍّ لِمُشْكِلَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عِلَاجَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» لِـ«عَالَجَ»، وَجَذْرُهُ «ع ل ج». وَيُسْتَعْمَلُ اسْمًا لِمَا يُعَالَجُ بِهِ، وَيُجْمَعُ عَلَى «عِلَاجَاتٍ» فِي تَعْدَادِ الْأَنْوَاعِ."
       ],
       "collocations": [
-        "خُطَّةُ عِلَاجٍ"
+        "خُطَّةُ عِلَاجٍ",
+        "خُطَّةُ الْعِلَاجِ",
+        "عِلَاجُ الْمُشْكِلَةِ"
       ],
       "examples_ar": [
-        "نَاقَشَ الطَّبِيبُ خُطَّةَ الْعِلَاجِ."
+        "وَصَفَ لِي الطَّبِيبُ عِلَاجًا نَافِعًا.",
+        "هَذِهِ مُشْكِلَةٌ لَا عِلَاجَ لَهَا.",
+        "نَاقَشَ الطَّبِيبُ خُطَّةَ الْعِلَاجِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ طُرُقُ الْعِلَاجِ بِاخْتِلَافِ الْحَالَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ، وَ«عِلَاجًا» مَفْعُولٌ بِهِ، وَ«نَافِعًا» نَعْتٌ. وَفِي «لَا عِلَاجَ لَهَا» «عِلَاجَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَهُوَ فِي الْمِثَالِ حَلٌّ لِمُشْكِلَةٍ لَا دَوَاءٌ.",
+      "synonyms": [
+        "دَوَاءٌ: إِذَا كَانَ الْمُرَادُ الْعِلَاجَ الدَّوَائِيَّ.",
+        "حَلٌّ: فِي سِيَاقِ الْمُشْكِلَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علج"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِلَاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_095",

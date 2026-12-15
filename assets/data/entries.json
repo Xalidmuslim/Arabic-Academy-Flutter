@@ -39636,19 +39636,30 @@
       "arabic": "عِلَاجٌ",
       "meaning_ar": "وَسِيلَةٌ أَوْ عَمَلٌ يُسْتَعْمَلُ لِتَخْفِيفِ الْمَرَضِ أَوْ إِزَالَتِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عِلَاجَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» لِـ«عَالَجَ»، وَجَذْرُهُ «ع ل ج». وَيُسْتَعْمَلُ اسْمًا لِمَا يُعَالَجُ بِهِ، وَيُجْمَعُ عَلَى «عِلَاجَاتٍ» فِي تَعْدَادِ الْأَنْوَاعِ."
       ],
       "collocations": [
-        "خُطَّةُ الْعِلَاجِ"
+        "خُطَّةُ الْعِلَاجِ",
+        "عِلَاجُ الْمُشْكِلَةِ"
       ],
       "examples_ar": [
-        "حَدَّدَ الطَّبِيبُ الْعِلَاجَ الْمُنَاسِبَ."
+        "وَصَفَ لِي الطَّبِيبُ عِلَاجًا نَافِعًا.",
+        "هَذِهِ مُشْكِلَةٌ لَا عِلَاجَ لَهَا.",
+        "حَدَّدَ الطَّبِيبُ الْعِلَاجَ الْمُنَاسِبَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَوَاءٌ: إِذَا كَانَ الْمُرَادُ الْعِلَاجَ الدَّوَائِيَّ.",
+        "حَلٌّ: فِي سِيَاقِ الْمُشْكِلَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَا يُسْتَعْمَلُ لِمُعَالَجَةِ مَرَضٍ أَوْ تَخْفِيفِهِ.",
+        "وَيَرِدُ مَجَازًا بِمَعْنَى حَلٍّ لِمُشْكِلَةٍ."
+      ],
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ، وَ«عِلَاجًا» مَفْعُولٌ بِهِ، وَ«نَافِعًا» نَعْتٌ. وَفِي «لَا عِلَاجَ لَهَا» «عِلَاجَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَهُوَ فِي الْمِثَالِ حَلٌّ لِمُشْكِلَةٍ لَا دَوَاءٌ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علج"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -39671,7 +39682,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِلَاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u01_009",
@@ -45342,26 +45381,33 @@
       "arabic": "عَلَاقَةٌ",
       "meaning_ar": "صِلَةٌ تَرْبِطُ بَيْنَ شَخْصَيْنِ أَوْ أَكْثَرَ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعَالَةٍ» مِنْ «ع ل ق»، وَالْجَمْعُ «عَلَاقَاتٌ». يُسْتَعْمَلُ مَعَ «بَيْنَ» لِلطَّرَفَيْنِ، وَمَعَ «مَعَ» لِلطَّرَفِ الْآخَرِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ع ل ق». وَفِي الْمَطْبُوعِ «عَلَائِقُ» جَمْعُ تَكْسِيرٍ وَ«عَلَاقَاتٌ» جَمْعٌ بِالْأَلِفِ وَالتَّاءِ."
       ],
       "collocations": [
         "عَلَاقَةٌ طَيِّبَةٌ",
-        "عَلَاقَةُ الْأَبْنَاءِ بِالْآبَاءِ"
+        "عَلَاقَةُ الْأَبْنَاءِ بِالْآبَاءِ",
+        "عَلَاقَةٌ بَيْنَ شَيْئَيْنِ",
+        "قَطَعَ عَلَاقَتَهُ بِـ"
       ],
       "examples_ar": [
+        "بَيْنَ الرَّجُلَيْنِ عَلَاقَاتٌ مُمَيَّزَةٌ.",
+        "قَطَعَ عَلَاقَتَهُ بِصَدِيقِهِ الْقَدِيمِ.",
         "بَيْنَ الْجَارَيْنِ عَلَاقَةٌ طَيِّبَةٌ.",
         "تَقْوَى الْعَلَاقَةُ بَيْنَ أَفْرَادِ الْأُسْرَةِ بِالْحِوَارِ.",
         "دَرَسَتِ الطَّالِبَةُ الْعَلَاقَةَ بَيْنَ النَّوْمِ وَالتَّرْكِيزِ."
       ],
       "synonyms": [
-        "صِلَةٌ: فِي ارْتِبَاطِ شَخْصَيْنِ أَوْ شَيْئَيْنِ.",
-        "رَابِطَةٌ: فِيمَا يَجْمَعُ بَيْنَ أَطْرَافٍ."
+        "صِلَةٌ",
+        "رَابِطَةٌ"
       ],
-      "antonyms": [],
+      "antonyms": [
+        "قَطِيعَةٌ: فِي سِيَاقِ انْقِطَاعِ التَّوَاصُلِ بَيْنَ النَّاسِ."
+      ],
       "additional_meanings_ar": [
+        "رَابِطَةٌ أَوْ صِلَةٌ بَيْنَ شَخْصَيْنِ أَوْ شَيْئَيْنِ.",
         "صِلَةٌ بَيْنَ شَيْئَيْنِ أَوْ أَمْرَيْنِ."
       ],
-      "usage_note_ar": "قَدْ تَكُونُ الْعَلَاقَةُ بَيْنَ أَشْخَاصٍ، أَوْ بَيْنَ أَشْيَاءَ وَأَحْوَالٍ. وَ«لَا عَلَاقَةَ لَهُ بِالْأَمْرِ» تَنْفِي الصِّلَةَ، لَا تَدُلُّ عَلَى قَطْعِ صِلَةٍ سَابِقَةٍ.",
+      "usage_note_ar": "«بَيْنَ» ظَرْفٌ وَهُوَ مُضَافٌ إِلَى «الرَّجُلَيْنِ»، وَ«عَلَاقَاتٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«مُمَيَّزَةٌ» صِفَتُهُ. وَ«عَلَاقَتَ» فِي الْمِثَالِ الثَّانِي مَفْعُولٌ بِهِ. وَيُذْكَرُ طَرَفُ الصِّلَةِ بِـ«بِـ» أَوْ «مَعَ»، أَوْ يُذْكَرُ الطَّرَفَانِ بَعْدَ «بَيْنَ».",
       "sources": [
         "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -45395,7 +45441,37 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 91
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَاقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u03_013",

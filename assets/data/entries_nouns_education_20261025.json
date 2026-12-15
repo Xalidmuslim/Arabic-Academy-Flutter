@@ -3008,23 +3008,64 @@
       "id": "ind_noun_education_20261025_097",
       "arabic": "عَلَاقَةٌ",
       "meaning_ar": "ارْتِبَاطٌ أَوْ صِلَةٌ بَيْنَ شَيْئَيْنِ أَوْ أَكْثَرَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "رَابِطَةٌ أَوْ صِلَةٌ بَيْنَ شَخْصَيْنِ أَوْ شَيْئَيْنِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَلَاقَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ع ل ق». وَفِي الْمَطْبُوعِ «عَلَائِقُ» جَمْعُ تَكْسِيرٍ وَ«عَلَاقَاتٌ» جَمْعٌ بِالْأَلِفِ وَالتَّاءِ."
       ],
       "collocations": [
-        "عَلَاقَةٌ بَيْنَ مُتَغَيِّرَيْنِ"
+        "عَلَاقَةٌ بَيْنَ مُتَغَيِّرَيْنِ",
+        "عَلَاقَةٌ بَيْنَ شَيْئَيْنِ",
+        "قَطَعَ عَلَاقَتَهُ بِـ"
       ],
       "examples_ar": [
+        "بَيْنَ الرَّجُلَيْنِ عَلَاقَاتٌ مُمَيَّزَةٌ.",
+        "قَطَعَ عَلَاقَتَهُ بِصَدِيقِهِ الْقَدِيمِ.",
         "دَرَسَ الْبَاحِثُ الْعَلَاقَةَ بَيْنَ الْقِيَمِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلرَّوَابِطِ الِاجْتِمَاعِيَّةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«بَيْنَ» ظَرْفٌ وَهُوَ مُضَافٌ إِلَى «الرَّجُلَيْنِ»، وَ«عَلَاقَاتٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«مُمَيَّزَةٌ» صِفَتُهُ. وَ«عَلَاقَتَ» فِي الْمِثَالِ الثَّانِي مَفْعُولٌ بِهِ. وَيُذْكَرُ طَرَفُ الصِّلَةِ بِـ«بِـ» أَوْ «مَعَ»، أَوْ يُذْكَرُ الطَّرَفَانِ بَعْدَ «بَيْنَ».",
+      "synonyms": [
+        "صِلَةٌ",
+        "رَابِطَةٌ"
+      ],
+      "antonyms": [
+        "قَطِيعَةٌ: فِي سِيَاقِ انْقِطَاعِ التَّوَاصُلِ بَيْنَ النَّاسِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علق"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَاقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_098",

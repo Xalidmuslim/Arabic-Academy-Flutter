@@ -1129,6 +1129,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عظم",
                             "https://quran.com/6/146",
                         ])
+                    elif entry["id"] in {"ind_noun_health_20261025_094", "ind_noun_education_20261025_097"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_segment"]),
+                                         (236, 241, "right_top"))
+                        roots = {"ind_noun_health_20261025_094": "علج", "ind_noun_education_20261025_097": "علق"}
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + roots[entry["id"]]])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
