@@ -558,28 +558,72 @@
     {
       "id": "lexical_enrichment_021",
       "arabic": "فَسَادٌ",
-      "meaning_ar": "اسْتِخْدَامُ السُّلْطَةِ أَوِ الْمَالِ بِطَرِيقَةٍ غَيْرِ مَشْرُوعَةٍ لِلْمَنْفَعَةِ.",
+      "meaning_ar": "اسْتِخْدَامُ السُّلْطَةِ أَوِ الْمَالِ بِطَرِيقَةٍ غَيْرِ مَشْرُوعَةٍ لِلْمَنْفَعَةِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ"
+        "مَصْدَرٌ عَلَى «فَعَالٍ» مِنْ «فَسَدَ»؛ وَهُوَ مُذَكَّرٌ."
       ],
       "collocations": [
-        "فَسَادٌ إِدَارِيٌّ"
+        "فَسَادٌ إِدَارِيٌّ",
+        "فَسَادُ الطَّعَامِ",
+        "ظُهُورُ الْفَسَادِ"
       ],
       "examples_ar": [
-        "حَقَّقَ الْفَرِيقُ فِي حَالَاتِ الْفَسَادِ الْإِدَارِيِّ."
+        "كَيْفَ تَأْكُلُ لَحْمًا أَصَابَهُ الْفَسَادُ؟",
+        "عَمَّ الْفَسَادُ كَثِيرًا مِنَ الْبِلَادِ.",
+        "ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ",
+        "وَيَسْعَوْنَ فِي الْأَرْضِ فَسَادًا",
+        "حَقَّقَ الْفَرِيقُ فِي حَالَاتِ الْفَسَادِ الْإِدَارِيِّ."
       ],
       "synonyms": [
-        "اِنْحِرَافٌ"
+        "تَلَفٌ: فِي الطَّعَامِ.",
+        "خَلَلٌ: فِي الِاضْطِرَابِ وَعَدَمِ الصَّلَاحِ."
       ],
       "antonyms": [
-        "نَزَاهَةٌ"
+        "صَلَاحٌ"
       ],
       "additional_meanings_ar": [
-        "تَلَفُ طَعَامٍ أَوْ شَيْءٍ حَتَّى يَصِيرَ غَيْرَ صَالِحٍ."
+        "تَلَفٌ يُذْهِبُ صَلَاحَ الشَّيْءِ، أَوْ خَلَلٌ وَانْحِرَافٌ فِي الْأَحْوَالِ وَالْأَعْمَالِ.",
+        "تَلَفُ طَعَامٍ أَوْ شَيْءٍ حَتَّى يَصِيرَ غَيْرَ صَالِحٍ."
       ],
-      "usage_note_ar": "«الْفَسَادُ الْإِدَارِيُّ» سُوءُ اسْتِخْدَامِ السُّلْطَةِ، وَ«فَسَادُ الطَّعَامِ» تَلَفُهُ.",
+      "usage_note_ar": "«لَحْمًا» مَفْعُولٌ بِهِ لِـ«تَأْكُلُ»، وَ«الْفَسَادُ» فَاعِلُ «أَصَابَ» وَالْهَاءُ مَفْعُولُهُ. وَ«كَثِيرًا» مَفْعُولٌ بِهِ لِـ«عَمَّ». وَ«الْفَسَادُ» فَاعِلُ «ظَهَرَ»، وَ«فَسَادًا» مَنْصُوبٌ فِي الشَّاهِدِ الثَّانِي. وَفَسَادُ الطَّعَامِ تَلَفُهُ، لَا مَعْنَى الِانْحِرَافِ الْأَخْلَاقِيِّ.",
       "book_references": [],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسد",
+        "https://quran.com/30/41",
+        "https://quran.com/5/64"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَسَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "30:41",
+        "second_quran_reference": "5:64"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "lexical_enrichment_022",

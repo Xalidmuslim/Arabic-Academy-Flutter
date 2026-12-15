@@ -49,24 +49,63 @@
     {
       "id": "editorial_astronomy_20261026_003",
       "arabic": "فَضَاءٌ",
-      "meaning_ar": "الِامْتِدَادُ الْوَاسِعُ الَّذِي تُوجَدُ فِيهِ الْأَجْرَامُ وَتَنْتَقِلُ فِيهِ الْإِشَارَاتُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "الِامْتِدَادُ الْوَاسِعُ الَّذِي تُوجَدُ فِيهِ الْأَجْرَامُ وَتَنْتَقِلُ فِيهِ الْإِشَارَاتُ.",
+      "additional_meanings_ar": [
+        "حَيِّزٌ مُتَّسِعٌ، وَيُرَادُ بِـ«الْفَضَاءِ الْخَارِجِيِّ» الْحَيِّزُ خَارِجَ الْغِلَافِ الْجَوِّيِّ لِلْأَرْضِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» بَعْدَ الْإِعْلَالِ، وَمِنْ جَمْعِهِ «أَفْضِيَةٌ»."
       ],
       "collocations": [
-        "اسْتِكْشَافُ الْفَضَاءِ"
+        "اسْتِكْشَافُ الْفَضَاءِ",
+        "الْفَضَاءُ الْخَارِجِيُّ",
+        "أَقْمَارٌ صِنَاعِيَّةٌ فِي الْفَضَاءِ"
       ],
       "examples_ar": [
+        "تَدُورُ الْأَقْمَارُ الصِّنَاعِيَّةُ فِي الْفَضَاءِ.",
+        "طَارَ الْعُصْفُورُ فِي الْفَضَاءِ.",
         "أُرْسِلَتْ مَرْكَبَةٌ لِدِرَاسَةِ الْفَضَاءِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْمَكَانِ الْخَالِي وَالسَّاحَةِ الْوَاسِعَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْأَقْمَارُ» فَاعِلٌ، وَ«الصِّنَاعِيَّةُ» نَعْتٌ. وَ«الْعُصْفُورُ» فَاعِلٌ، وَالْفَضَاءُ فِي مِثَالِهِ الْجَوُّ الْمَفْتُوحُ، لَا الْفَضَاءُ الْخَارِجِيُّ. فَلَا يُحْمَلُ اللَّفْظُ عَلَى الْمَعْنَى الْفَلَكِيِّ فِي كُلِّ سِيَاقٍ.",
+      "synonyms": [
+        "حَيِّزٌ وَاسِعٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "جَوٌّ مَفْتُوحٌ: فِي مِثَالِ الطَّائِرِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فضو"
+      ],
       "source_group": "independently_written_arabic_astronomy_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَضَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261026_004",

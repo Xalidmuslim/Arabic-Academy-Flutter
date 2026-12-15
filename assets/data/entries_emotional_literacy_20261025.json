@@ -485,23 +485,69 @@
       "id": "editorial_emotional_20261025_012",
       "arabic": "فَزَعٌ",
       "meaning_ar": "خَوْفٌ شَدِيدٌ يَحْدُثُ بَغْتَةً بِسَبَبِ خَطَرٍ أَوْ صَوْتٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "خَوْفٌ وَاضْطِرَابٌ شَدِيدٌ قَدْ يَحْدُثُ بِسَبَبِ أَمْرٍ مُفَاجِئٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فَعَلٍ» مِنْ «فَزِعَ يَفْزَعُ»، وَيُسْتَعْمَلُ اسْمًا لِلْخَوْفِ وَالذُّعْرِ."
       ],
       "collocations": [
-        "الْفَزَعُ مِنَ الصَّوْتِ"
+        "الْفَزَعُ مِنَ الصَّوْتِ",
+        "الْفَزَعُ الْأَكْبَرُ",
+        "مَلَأَهُ الْفَزَعُ"
       ],
       "examples_ar": [
-        "اسْتَيْقَظَ الطِّفْلُ فِي فَزَعٍ."
+        "فِي الظَّلَامِ أَشْعُرُ بِالْفَزَعِ.",
+        "مَلَأَ قَلْبَهُ الْفَزَعُ عِنْدَمَا شَاهَدَ صُوَرَ الْقَتْلَى.",
+        "لَا يَحْزُنُهُمُ الْفَزَعُ الْأَكْبَرُ",
+        "اسْتَيْقَظَ الطِّفْلُ فِي فَزَعٍ."
       ],
-      "usage_note_ar": "يَدُلُّ غَالِبًا عَلَى خَوْفٍ سَرِيعٍ مُفَاجِئٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْفَزَعِ» مَجْرُورٌ بِالْبَاءِ، وَ«الْفَزَعُ» فَاعِلُ «مَلَأَ»، وَ«قَلْبَهُ» مَفْعُولٌ بِهِ. وَفِي الْآيَةِ «الْفَزَعُ» فَاعِلُ «يَحْزُنُ»، وَ«الْأَكْبَرُ» نَعْتُهُ.",
+      "synonyms": [
+        "ذُعْرٌ",
+        "خَوْفٌ شَدِيدٌ"
+      ],
+      "antonyms": [
+        "طُمَأْنِينَةٌ",
+        "أَمْنٌ: فِي مُقَابَلَةِ الْخَوْفِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فزع",
+        "https://quran.com/21/103"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَزَعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "21:103"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_emotional_20261025_013",

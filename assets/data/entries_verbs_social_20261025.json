@@ -2919,24 +2919,68 @@
     {
       "id": "editorial_verbs_social_20261025_061",
       "arabic": "فَضَّلَ",
-      "meaning_ar": "اِخْتَارَ شَيْئًا لِأَنَّهُ أَحَبُّ إِلَيْهِ أَوْ أَنْفَعُ مِنْ غَيْرِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اِخْتَارَ شَيْئًا لِأَنَّهُ أَحَبُّ إِلَيْهِ أَوْ أَنْفَعُ مِنْ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "عَدَّ شَيْئًا أَفْضَلَ مِنْ غَيْرِهِ أَوِ اخْتَارَهُ دُونَهُ، وَقَدْ يَدُلُّ عَلَى تَفَاوُتِ الْفَضْلِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُفَضِّلُ"
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُفَضِّلُ»، وَالْمَصْدَرُ «تَفْضِيلٌ»، وَالْأَمْرُ «فَضِّلْ»، وَاسْمُ الْفَاعِلِ «مُفَضِّلٌ» وَاسْمُ الْمَفْعُولِ «مُفَضَّلٌ»."
       ],
       "collocations": [
-        "فَضَّلَ الْقِرَاءَةَ"
+        "فَضَّلَ الْقِرَاءَةَ",
+        "فَضَّلَ شَيْئًا عَلَى آخَرَ"
       ],
       "examples_ar": [
-        "فَضَّلَتِ الطَّالِبَةُ الْقِرَاءَةَ عَلَى اللَّعِبِ."
+        "فَضَّلَ دِرَاسَةَ الْعُلُومِ عَلَى دِرَاسَةِ الْآدَابِ.",
+        "مَاذَا تُفَضِّلُ مِنَ الْكُتُبِ؟",
+        "تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَى بَعْضٍ",
+        "فَضَّلَتِ الطَّالِبَةُ الْقِرَاءَةَ عَلَى اللَّعِبِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِعَلَى عِنْدَ الْمُقَارَنَةِ بَيْنَ خِيَارَيْنِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«دِرَاسَةَ» مَفْعُولٌ بِهِ، وَ«عَلَى دِرَاسَةِ» يُبَيِّنُ مَا فُضِّلَ عَلَيْهِ. وَ«مَاذَا» فِي مَوْضِعِ الْمَفْعُولِ بِهِ، وَ«بَعْضَهُمْ» مَفْعُولٌ بِهِ فِي الْآيَةِ.",
+      "synonyms": [
+        "رَجَّحَ",
+        "آثَرَ: فِي سِيَاقِ الِاخْتِيَارِ."
+      ],
+      "antonyms": [
+        "سَاوَى بَيْنَ: فِي مُقَابَلَةِ تَرْجِيحِ شَيْءٍ عَلَى غَيْرِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فضل",
+        "https://quran.com/2/253"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَضَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:253"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_062",

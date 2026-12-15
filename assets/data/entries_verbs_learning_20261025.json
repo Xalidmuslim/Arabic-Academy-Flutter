@@ -614,24 +614,70 @@
     {
       "id": "editorial_verbs_learning_20261025_020",
       "arabic": "فَسَّرَ",
-      "meaning_ar": "أَوْضَحَ مَعْنَى نَصٍّ أَوْ سَبَبَ حُدُوثِ ظَاهِرَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَوْضَحَ مَعْنَى نَصٍّ أَوْ سَبَبَ حُدُوثِ ظَاهِرَةٍ.",
+      "additional_meanings_ar": [
+        "وَضَّحَ الْمَعْنَى وَبَيَّنَهُ، وَ«تَفْسِيرُ الْقُرْآنِ» عِلْمٌ يُعْنَى بِبَيَانِ مَعَانِي آيَاتِهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُفَسِّرُ"
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُفَسِّرُ»، وَالْمَصْدَرُ «تَفْسِيرٌ»، وَالْأَمْرُ «فَسِّرْ»، وَاسْمُ الْفَاعِلِ «مُفَسِّرٌ» وَاسْمُ الْمَفْعُولِ «مُفَسَّرٌ»."
       ],
       "collocations": [
-        "فَسَّرَ الْعِبَارَةَ"
+        "فَسَّرَ الْعِبَارَةَ",
+        "فَسَّرَ الْكَلَامَ",
+        "تَفْسِيرُ الْقُرْآنِ"
       ],
       "examples_ar": [
-        "فَسَّرَ الْمُعَلِّمُ الْجُمْلَةَ لِلطُّلَّابِ."
+        "هَلْ فِي بَيْتِكَ كِتَابٌ فِي تَفْسِيرِ الْقُرْآنِ؟",
+        "فَسِّرْ كَلَامَكَ.",
+        "وَلَا يَأْتُونَكَ بِمَثَلٍ إِلَّا جِئْنَاكَ بِالْحَقِّ وَأَحْسَنَ تَفْسِيرًا",
+        "فَسَّرَ الْمُعَلِّمُ الْجُمْلَةَ لِلطُّلَّابِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ طَرِيقَةُ التَّفْسِيرِ بِحَسَبِ الْمَوْضُوعِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«كِتَابٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«فِي بَيْتِكَ» خَبَرٌ مُقَدَّمٌ. وَ«كَلَامَكَ» مَفْعُولٌ بِهِ لِفِعْلِ الْأَمْرِ. وَ«تَفْسِيرًا» فِي الْآيَةِ تَمْيِيزٌ لِـ«أَحْسَنَ». وَوُرُودُ الْمَصْدَرِ فِي الشَّاهِدِ لَا يَعْنِي أَنَّ فِيهِ الْفِعْلَ نَفْسَهُ.",
+      "synonyms": [
+        "شَرَحَ",
+        "وَضَّحَ",
+        "بَيَّنَ"
+      ],
+      "antonyms": [
+        "أَبْهَمَ: فِي مُقَابَلَةِ الْبَيَانِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسر",
+        "https://quran.com/25/33"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَسَّرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "25:33"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_021",
@@ -2124,26 +2170,67 @@
     {
       "id": "editorial_verbs_learning_20261025_051",
       "arabic": "فَصَّلَ",
-      "meaning_ar": "ذَكَرَ جُزْئِيَّاتِ الْمَوْضُوعِ بَعْدَ أَنْ كَانَ مَذْكُورًا بِإِجْمَالٍ.",
+      "meaning_ar": "ذَكَرَ جُزْئِيَّاتِ الْمَوْضُوعِ بَعْدَ أَنْ كَانَ مَذْكُورًا بِإِجْمَالٍ.",
       "additional_meanings_ar": [
-        "قَصَّ قُمَاشًا وَهَيَّأَ أَجْزَاءَهُ لِصُنْعِ مَلْبَسٍ."
+        "بَيَّنَ الْأَمْرَ وَشَرَحَ أَجْزَاءَهُ وَجُزْئِيَّاتِهِ.",
+        "قَصَّ قُمَاشًا وَهَيَّأَ أَجْزَاءَهُ لِصُنْعِ مَلْبَسٍ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُفَصِّلُ"
+        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ؛ الْمُضَارِعُ «يُفَصِّلُ»، وَالْمَصْدَرُ «تَفْصِيلٌ»، وَالْأَمْرُ «فَصِّلْ»، وَاسْمُ الْفَاعِلِ «مُفَصِّلٌ» وَاسْمُ الْمَفْعُولِ «مُفَصَّلٌ»."
       ],
       "collocations": [
-        "فَصَّلَ الْخُطَّةَ"
+        "فَصَّلَ الْخُطَّةَ",
+        "فَصَّلَ الْمَسْأَلَةَ"
       ],
       "examples_ar": [
-        "فَصَّلَ الْبَاحِثُ خُطُوَاتِ الْعَمَلِ."
+        "فَصَّلَ الْمُحَاضِرُ الْحَدِيثَ فِي الْمَسْأَلَةِ.",
+        "وَكُلَّ شَيْءٍ فَصَّلْنَاهُ تَفْصِيلًا",
+        "فَصَّلَ الْبَاحِثُ خُطُوَاتِ الْعَمَلِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِقَصِّ الْمَلَابِسِ عَلَى الْمَقَاسِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُحَاضِرُ» فَاعِلٌ وَ«الْحَدِيثَ» مَفْعُولٌ بِهِ. وَ«كُلَّ» فِي الشَّاهِدِ مَنْصُوبٌ عَلَى الِاشْتِغَالِ وَهُوَ مُضَافٌ، وَ«تَفْصِيلًا» مَفْعُولٌ مُطْلَقٌ. وَ«فَصَّلَ» بِالتَّضْعِيفِ لِلْبَيَانِ هُنَا، وَ«فَصَلَ» بِالتَّخْفِيفِ لِلْفَصْلِ أَوِ الْقَطْعِ فِي سِيَاقِهِ.",
+      "synonyms": [
+        "بَيَّنَ",
+        "شَرَحَ بِإِسْهَابٍ: إِذَا بَانَتْ جُزْئِيَّاتُ الْمَوْضُوعِ."
+      ],
+      "antonyms": [
+        "أَجْمَلَ: فِي مُقَابَلَةِ التَّفْصِيلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+        "https://quran.com/17/12"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَصَّلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_052",

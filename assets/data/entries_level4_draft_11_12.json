@@ -1602,26 +1602,33 @@
       "arabic": "فَسَادٌ",
       "meaning_ar": "خُرُوجُ الشَّيْءِ عَنِ الصَّلَاحِ وَاخْتِلَالُ حَالِهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ، وَمَصْدَرُ «فَسَدَ» عَلَى «فَعَالٍ» مِنْ «ف س د»."
+        "مَصْدَرٌ عَلَى «فَعَالٍ» مِنْ «فَسَدَ»؛ وَهُوَ مُذَكَّرٌ."
       ],
       "collocations": [
         "مُكَافَحَةُ الْفَسَادِ",
         "فَسَادُ الْبِيئَةِ",
-        "فَسَادُ الطَّعَامِ"
+        "فَسَادُ الطَّعَامِ",
+        "ظُهُورُ الْفَسَادِ"
       ],
       "examples_ar": [
-        "تَضُرُّ أَعْمَالُ الْفَسَادِ بِالثِّقَةِ."
+        "كَيْفَ تَأْكُلُ لَحْمًا أَصَابَهُ الْفَسَادُ؟",
+        "عَمَّ الْفَسَادُ كَثِيرًا مِنَ الْبِلَادِ.",
+        "ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ",
+        "وَيَسْعَوْنَ فِي الْأَرْضِ فَسَادًا",
+        "تَضُرُّ أَعْمَالُ الْفَسَادِ بِالثِّقَةِ."
       ],
       "synonyms": [
-        "اخْتِلَالٌ: فِيمَا فَقَدَ صَلَاحَهُ أَوِ انْتِظَامَهُ."
+        "تَلَفٌ: فِي الطَّعَامِ.",
+        "خَلَلٌ: فِي الِاضْطِرَابِ وَعَدَمِ الصَّلَاحِ."
       ],
       "antonyms": [
-        "صَلَاحٌ: فِي مُقَابَلَةِ اخْتِلَالِ حَالِ الشَّيْءِ."
+        "صَلَاحٌ"
       ],
       "additional_meanings_ar": [
+        "تَلَفٌ يُذْهِبُ صَلَاحَ الشَّيْءِ، أَوْ خَلَلٌ وَانْحِرَافٌ فِي الْأَحْوَالِ وَالْأَعْمَالِ.",
         "اسْتِخْدَامُ السُّلْطَةِ أَوِ الْمَالِ بِغَيْرِ حَقٍّ طَلَبًا لِمَنْفَعَةٍ."
       ],
-      "usage_note_ar": "«فَسَادُ الطَّعَامِ» لَا يَدُلُّ عَلَى سُوءِ اسْتِعْمَالِ السُّلْطَةِ. وَفِي مِثَالِ الْفَسَادِ الْإِدَارِيِّ «أَعْمَالُ» فَاعِلٌ، وَ«الْفَسَادِ» مُضَافٌ إِلَيْهِ، وَ«الثِّقَةِ» مَجْرُورَةٌ بِالْبَاءِ.",
+      "usage_note_ar": "«لَحْمًا» مَفْعُولٌ بِهِ لِـ«تَأْكُلُ»، وَ«الْفَسَادُ» فَاعِلُ «أَصَابَ» وَالْهَاءُ مَفْعُولُهُ. وَ«كَثِيرًا» مَفْعُولٌ بِهِ لِـ«عَمَّ». وَ«الْفَسَادُ» فَاعِلُ «ظَهَرَ»، وَ«فَسَادًا» مَنْصُوبٌ فِي الشَّاهِدِ الثَّانِي. وَفَسَادُ الطَّعَامِ تَلَفُهُ، لَا مَعْنَى الِانْحِرَافِ الْأَخْلَاقِيِّ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -1664,11 +1671,42 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسد",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح",
+        "https://quran.com/30/41",
+        "https://quran.com/5/64"
       ],
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَسَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "30:41",
+        "second_quran_reference": "5:64"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 257,
+        "pdf_page": 262,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u12_012",

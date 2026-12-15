@@ -1326,14 +1326,15 @@
       "arabic": "فَضَلَاتٌ",
       "meaning_ar": "مَا يَفْضُلُ مِنَ الشَّيْءِ بَعْدَ انْتِفَاعٍ بِبَعْضِهِ؛ وَمِنْ ذَلِكَ بَقَايَا الطَّعَامِ.",
       "additional_meanings_ar": [
+        "بَقَايَا الشَّيْءِ بَعْدَ اسْتِعْمَالِهِ أَوِ اسْتِهْلَاكِ بَعْضِهِ.",
         "وَيُقَالُ «فَضَلَاتُ الْجِسْمِ» لِمَا يَطْرَحُهُ الْجِسْمُ مِمَّا لَا يَحْتَاجُ إِلَيْهِ."
       ],
       "grammar": [
-        "جَمْعٌ بِالْأَلِفِ وَالتَّاءِ لِـ«فَضْلَةٍ»، وَجَذْرُهُ «ف ض ل». وَمُثَنَّى الْمُفْرَدِ «فَضْلَتَانِ» وَ«فَضْلَتَيْنِ»، وَمِنْ جُمُوعِهِ أَيْضًا «فِضَالٌ». يُرْفَعُ «فَضَلَاتٌ» بِالضَّمَّةِ وَيُنْصَبُ وَيُجَرُّ بِالْكَسْرَةِ."
+        "جَمْعُ مُؤَنَّثٍ سَالِمٌ مِنْ «فَضْلَةٍ»، مِنْ مَادَّةِ «ف ض ل». وَيَجِيءُ بِفَتْحِ الضَّادِ فِي الْجَمْعِ: «فَضَلَاتٌ»."
       ],
       "synonyms": [
-        "بَقَايَا: فِيمَا بَقِيَ بَعْدَ اسْتِعْمَالِ بَعْضِهِ.",
-        "مُخَلَّفَاتٌ: فِيمَا يُطْرَحُ، لَا فِي كُلِّ بَقِيَّةٍ."
+        "بَقَايَا: فِي الطَّعَامِ.",
+        "مُخَلَّفَاتٌ: فِيمَا يُطْرَحُ بَعْدَ الِاسْتِعْمَالِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -1341,9 +1342,11 @@
         "فَضَلَاتُ الْجِسْمِ"
       ],
       "examples_ar": [
+        "لَا تَرْمِ فَضَلَاتِ الطَّعَامِ.",
+        "يَأْكُلُ الْكَلْبُ فَضَلَاتِ الطَّعَامِ.",
         "جَمَعَ الْعَامِلُ فَضَلَاتِ الطَّعَامِ بَعْدَ الْوَجْبَةِ."
       ],
-      "usage_note_ar": "«الْفَضَلَاتُ» بَقَايَا أَوْ مَا يُطْرَحُ، وَ«الْفَضَائِلُ» جَمْعُ «فَضِيلَةٍ». فِي نَصِّ الدَّرْسِ «فَضَلَاتُ» مَعْطُوفَةٌ مَرْفُوعَةٌ عَلَى «الْقُمَامَةُ»، وَفِي مِثَالِ الْبِطَاقَةِ «فَضَلَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِاسْمِ الْبَقَايَا أَوْ مَا يَطْرَحُهُ الْجِسْمُ.",
+      "usage_note_ar": "«فَضَلَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ فِي الْمِثَالَيْنِ وَهُوَ مُضَافٌ. وَفَضَلَاتُ الطَّعَامِ بَقَايَاهُ، وَ«الْفَضَلَاتُ» فِي سِيَاقِ الْجِسْمِ قَدْ تَدُلُّ عَلَى مَا يَطْرَحُهُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1379,12 +1382,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الفضلة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الفضلة",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فضل"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَضَلَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "فَضْلَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_029",

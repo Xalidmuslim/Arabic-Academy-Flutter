@@ -754,24 +754,33 @@
       "arabic": "فِطْرَةٌ",
       "meaning_ar": "الطَّبْعُ الَّذِي يُولَدُ عَلَيْهِ الْإِنْسَانُ، وَمَا يُهَيَّأُ لَهُ مِنْ أَصْلِ خِلْقَتِهِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ف ط ر»، وَمِنْ جُمُوعِهِ «فِطَرٌ» وَ«فِطْرَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ف ط ر»، وَمِنْ جَمْعِهِ «فِطَرٌ»."
       ],
       "examples_ar": [
+        "لَا يَسْتَطِيعُ الْإِنْسَانُ تَبْدِيلَ فِطْرَةِ اللَّهِ.",
+        "كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ.",
+        "فِطْرَتَ اللَّهِ الَّتِي فَطَرَ النَّاسَ عَلَيْهَا",
         "يَمِيلُ الطِّفْلُ بِفِطْرَتِهِ إِلَى الْمَعْرِفَةِ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«بِفِطْرَتِهِ» جَارٌّ وَمَجْرُورٌ، وَالْهَاءُ مُضَافٌ إِلَيْهِ. وَالْفِطْرَةُ تَدُلُّ عَلَى مَا هُوَ أَصْلِيٌّ، لَا عَلَى عَادَةٍ اكْتَسَبَهَا الْإِنْسَانُ بِالتَّكْرَارِ.",
+      "usage_note_ar": "«تَبْدِيلَ» مَفْعُولٌ بِهِ لِـ«يَسْتَطِيعُ». وَ«كُلُّ» مُبْتَدَأٌ مُضَافٌ، وَجُمْلَةُ «يُولَدُ» خَبَرٌ. وَفِي الْآيَةِ «فِطْرَتَ» مَنْصُوبَةٌ، وَ«النَّاسَ» فِيهَا مَفْعُولٌ بِهِ لِـ«فَطَرَ».",
       "collocations": [
         "سَلَامَةُ الْفِطْرَةِ",
-        "مُوَافَقَةُ الْفِطْرَةِ"
+        "مُوَافَقَةُ الْفِطْرَةِ",
+        "فِطْرَةُ الْإِنْسَانِ"
       ],
       "synonyms": [
         "جِبِلَّةٌ",
-        "سَجِيَّةٌ: فِيمَا كَانَ مَطْبُوعًا عَلَيْهِ."
+        "خِلْقَةٌ"
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الْخِلْقَةُ أَوِ الْجِبِلَّةُ الَّتِي يُولَدُ الْإِنْسَانُ عَلَيْهَا."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_hadith_excerpt",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -808,9 +817,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فطر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فطر",
+        "https://quran.com/30/30",
+        "https://sunna.alifta.gov.sa/BookToc/ViewMatnPage?MainID=2261"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِطْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "30:30",
+        "hadith_reference": "صحيح البخاري 1385"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 258,
+        "pdf_page": 263,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u07_029",

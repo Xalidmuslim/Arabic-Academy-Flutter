@@ -1198,6 +1198,18 @@ class VerbLexiconTests(unittest.TestCase):
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (255, 260, "right"))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح', 'https://quran.com/30/4'])
+            elif e["id"] == "editorial_verbs_learning_20261025_020":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (257, 262, "left"))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/فسر', 'https://quran.com/25/33'])
+            elif e["id"] == "editorial_verbs_learning_20261025_051":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (257, 262, "left"))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل', 'https://quran.com/17/12'])
+            elif e["id"] == "editorial_verbs_social_20261025_061":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (258, 263, "right"))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/فضل', 'https://quran.com/2/253'])
             elif e["id"] == "editorial_verbs_home_20261025_070":
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (256, 261, "right"))
