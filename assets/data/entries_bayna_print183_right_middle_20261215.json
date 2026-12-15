@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print183_20261215_006",
+      "arabic": "سِنَةٌ",
+      "meaning_ar": "نُعَاسٌ خَفِيفٌ فِي أَوَّلِ النَّوْمِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ، وَمَصْدَرٌ لِـ«وَسِنَ يَوْسَنُ» مِنْ «و س ن». وَوَزْنُ «سِنَةٍ» بَعْدَ حَذْفِ فَاءِ الْكَلِمَةِ «عِلَةٌ». وَمُثَنَّاهُ «سِنَتَانِ» وَ«سِنَتَيْنِ» إِذَا أُرِيدَتْ مَرَّتَانِ."
+      ],
+      "synonyms": [
+        "نُعَاسٌ: فِي أَوَّلِ النَّوْمِ.",
+        "غَفْوَةٌ: تَقْرِيبٌ عِنْدَ إِطْلَاقِهَا عَلَى بَدْءِ النَّوْمِ، لَا عَلَى النَّوْمِ التَّامِّ."
+      ],
+      "antonyms": [
+        "يَقَظَةٌ: مُقَابِلٌ فِي سِيَاقِ انْتِفَاءِ النُّعَاسِ."
+      ],
+      "collocations": [
+        "أَخَذَتْهُ سِنَةٌ"
+      ],
+      "examples_ar": [
+        "أَخَذَتِ الطَّالِبَ سِنَةٌ فِي أَثْنَاءِ الدَّرْسِ.",
+        "لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ"
+      ],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «الطَّالِبَ» مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«سِنَةٌ» فَاعِلٌ مُؤَخَّرٌ، وَكُسِرَتِ التَّاءُ لِالْتِقَاءِ السَّاكِنَيْنِ. وَفِي الشَّاهِدِ الْهَاءُ مَفْعُولٌ بِهِ، وَ«سِنَةٌ» فَاعِلٌ، وَ«نَوْمٌ» مَعْطُوفٌ عَلَيْهَا. النُّونُ مُخَفَّفَةٌ؛ فَلَا تُخْلَطُ «سِنَةٌ» بِـ«سُنَّةٍ» أَوْ «سَنَةٍ».",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سِنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:255"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya255.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page183_right_middle_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_middle",
+  "printed_page": 178,
+  "pdf_page": 182
+}
