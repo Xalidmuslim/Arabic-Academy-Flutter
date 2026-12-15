@@ -3180,18 +3180,27 @@
       "arabic": "شَاهِدٌ",
       "meaning_ar": "شَخْصٌ رَأَى حَادِثًا أَوْ عَرَفَ أَمْرًا وَيُخْبِرُ عَنْهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ شُهُودٌ"
+        "اِسْمُ فَاعِلٍ مِنْ «شَهِدَ» عَلَى «فَاعِلٍ» مِنْ «ش ه د». مُؤَنَّثُهُ «شَاهِدَةٌ»، وَمُثَنَّاهُ «شَاهِدَانِ» وَ«شَاهِدَيْنِ». وَمِنْ جُمُوعِهِ الْمَطْبُوعَةِ «شُهُودٌ» وَ«شَوَاهِدُ» وَ«أَشْهَادٌ»."
       ],
       "collocations": [
-        "شَاهِدُ الْحَادِثِ"
+        "شَاهِدُ الْحَادِثِ",
+        "شَاهِدُ عِيَانٍ",
+        "شَاهِدٌ شِعْرِيٌّ"
       ],
       "examples_ar": [
-        "سَمِعَ الْقَاضِي كَلَامَ الشَّاهِدِ."
+        "وَشَهِدَ شَاهِدٌ مِنْ أَهْلِهَا",
+        "فِي فِعْلِهِ شَاهِدٌ عَلَى إِدَانَتِهِ.",
+        "سَمِعَ الْقَاضِي كَلَامَ الشَّاهِدِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُؤَدِّي الشَّهَادَةِ: فِي مَعْنَى الشَّخْصِ.",
+        "دَلِيلٌ وَقَرِينَةٌ: فِيمَا يُسْتَدَلُّ بِهِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "دَلِيلٌ أَوْ قَرِينَةٌ يُسْتَدَلُّ بِهَا عَلَى شَيْءٍ."
+      ],
+      "usage_note_ar": "فِي الْآيَةِ «شَاهِدٌ» فَاعِلٌ لِـ«شَهِدَ»، وَ«مِنْ أَهْلِهَا» جَارٌّ وَمَجْرُورٌ فِي مَوْضِعِ نَعْتٍ. وَفِي الْمِثَالِ الثَّانِي «فِي فِعْلِهِ» خَبَرٌ مُقَدَّمٌ، وَ«شَاهِدٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي «سَمِعَ الْقَاضِي كَلَامَ الشَّاهِدِ» «كَلَامَ» مَفْعُولٌ بِهِ، وَ«الشَّاهِدِ» مُضَافٌ إِلَيْهِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِمُؤَدِّي الشَّهَادَةِ أَوِ الدَّلِيلِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3215,7 +3224,39 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شهد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura12-aya26.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَاهِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:26"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u14_019",

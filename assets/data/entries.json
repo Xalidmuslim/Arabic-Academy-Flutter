@@ -9311,18 +9311,22 @@
       "id": "l1u3_033",
       "arabic": "شَاهَدَ",
       "meaning_ar": "نَظَرَ إِلَى شَيْءٍ وَرَآهُ بِعَيْنَيْهِ.",
-      "synonyms": [],
+      "synonyms": [
+        "رَأَى وَأَبْصَرَ: فِي الرُّؤْيَةِ بِالْعَيْنِ."
+      ],
       "antonyms": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُشَاهِدُ؛ الْمَصْدَرُ مُشَاهَدَةٌ"
+        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ يُفَاعِلُ» مِنْ «ش ه د»: «شَاهَدَ يُشَاهِدُ مُشَاهَدَةً»، وَالْأَمْرُ «شَاهِدْ»، وَاسْمُ الْفَاعِلِ «مُشَاهِدٌ»، وَاسْمُ الْمَفْعُولِ «مُشَاهَدٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ."
       ],
       "collocations": [
-        "شَاهَدَ الشَّقَّةَ"
+        "شَاهَدَ الشَّقَّةَ",
+        "شَاهَدَ الْمَشْهَدَ"
       ],
       "examples_ar": [
-        "أُرِيدُ مُشَاهَدَةَ الشَّقَّةِ."
+        "شَاهَدْتُ اللِّصَّ يَدْخُلُ الْبَيْتَ؛ فَاتَّصَلْتُ بِالشُّرْطَةِ.",
+        "أُرِيدُ مُشَاهَدَةَ الشَّقَّةِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الْمِثَالِ «اللِّصَّ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يَدْخُلُ الْبَيْتَ» فِي مَحَلِّ نَصْبٍ حَالٌ مِنْهُ، وَ«بِالشُّرْطَةِ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِـ«اتَّصَلْتُ». وَفِي «أُرِيدُ مُشَاهَدَةَ الشَّقَّةِ» «مُشَاهَدَةَ» مَفْعُولٌ بِهِ مُضَافٌ. لَا تُخْلَطْ «شَاهَدَ» بِـ«شَاهِدٍ» أَوْ بِـ«شَهِدَ» فِي الدَّلَالَةِ عَلَى أَدَاءِ الشَّهَادَةِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذَا الْمَعْنَى.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -9362,7 +9366,35 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=108"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=108",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شهد"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَاهَدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -13782,20 +13814,25 @@
     {
       "id": "l1u5_016",
       "arabic": "شَايٌ",
-      "meaning_ar": "شَرَابٌ نُعِدُّهُ بِنَقْعِ أَوْرَاقِ الشَّايِ فِي الْمَاءِ السَّاخِنِ.",
+      "meaning_ar": "شَرَابٌ نُعِدُّهُ بِنَقْعِ أَوْرَاقِ الشَّايِ فِي الْمَاءِ السَّاخِنِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ، يَدُلُّ عَلَى النَّبَاتِ أَوْ مَا يُحَضَّرُ مِنْهُ، وَلَا يُطْلَبُ لَهُ جَمْعٌ عِنْدَ الدَّلَالَةِ عَلَى الْمَادَّةِ. يُقَالُ «كُوبَا شَايٍ» أَوْ «أَنْوَاعُ الشَّايِ» لِلْعَدِّ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "كَأْسُ شَايٍ"
+        "كَأْسُ شَايٍ",
+        "كُوبُ شَايٍ",
+        "أَوْرَاقُ الشَّايِ"
       ],
       "examples_ar": [
-        "أَشْرَبُ الشَّايَ بَعْدَ الْفُطُورِ."
+        "يَتَنَاوَلُ بَعْضُ النَّاسِ الشَّايَ، وَيَتَنَاوَلُ بَعْضُهُمُ الْقَهْوَةَ.",
+        "أَشْرَبُ الشَّايَ بَعْدَ الْفُطُورِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الْمِثَالِ «بَعْضُ» فَاعِلٌ مُضَافٌ إِلَى «النَّاسِ»، وَ«الشَّايَ» مَفْعُولٌ بِهِ. وَفِي الْجُمْلَةِ الثَّانِيَةِ «بَعْضُهُمُ» فَاعِلٌ وَ«الْقَهْوَةَ» مَفْعُولٌ بِهِ. وَفِي «أَشْرَبُ الشَّايَ بَعْدَ الْفُطُورِ» «الشَّايَ» مَفْعُولٌ بِهِ وَ«بَعْدَ» ظَرْفٌ. وَ«الْقَهْوَةُ» اسْمُ مَشْرُوبٍ آخَرَ لَا مُرَادِفٌ وَلَا ضِدٌّ.",
+      "additional_meanings_ar": [
+        "أَوْرَاقُ نَبَاتِ الشَّايِ الَّتِي يُحَضَّرُ مِنْهَا الْمَشْرُوبُ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -13826,7 +13863,35 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/أوراق%20شاي%20العود"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَايٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
