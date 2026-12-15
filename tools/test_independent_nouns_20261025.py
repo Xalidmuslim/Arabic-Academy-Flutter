@@ -1073,6 +1073,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya12.html",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura38-aya76.html",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_030":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["quran_reference"]),
+                                         (221, 225, "28:24"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلل",
+                            "https://quran.com/28/24",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

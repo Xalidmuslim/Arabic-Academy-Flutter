@@ -2041,12 +2041,13 @@
       "arabic": "ظَلَامٌ",
       "meaning_ar": "ذَهَابُ الضَّوْءِ أَوْ قِلَّتُهُ حَتَّى تَصْعُبَ الرُّؤْيَةُ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ظ ل م». وَيُسْتَعْمَلُ غَالِبًا مُفْرَدًا فِي الْمَعْنَى الْعَامِّ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ظ ل م»، وَيُسْتَعْمَلُ غَالِبًا مُفْرَدًا فِي الْمَعْنَى الْعَامِّ."
       ],
       "examples_ar": [
+        "هَذِهِ الْقَرْيَةُ تَعِيشُ فِي ظَلَامٍ فَلَا كَهْرَبَاءَ فِيهَا.",
         "أَضَاءَ الْمِصْبَاحُ فَزَالَ الظَّلَامُ."
       ],
-      "usage_note_ar": "«الْمِصْبَاحُ» فَاعِلُ «أَضَاءَ»، وَ«الظَّلَامُ» فَاعِلُ «زَالَ» التَّامَّةِ. وَ«الظَّلَامُ» غَيْرُ «الظُّلْمِ» بِضَمِّ الظَّاءِ، فَهُوَ مُجَاوَزَةُ الْحَقِّ.",
+      "usage_note_ar": "«هَذِهِ» مُبْتَدَأٌ، وَ«الْقَرْيَةُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَجُمْلَةُ «تَعِيشُ» خَبَرٌ. وَ«ظَلَامٍ» مَجْرُورٌ بِـ«فِي»، وَ«كَهْرَبَاءَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ. وَ«الظَّلَامُ» فَاعِلُ «زَالَ» التَّامَّةِ فِي مِثَالِ الْمِصْبَاحِ. وَ«الظَّلَامُ» غَيْرُ «الظُّلْمِ» بِمَعْنَى مُجَاوَزَةِ الْحَقِّ.",
       "collocations": [
         "ظَلَامُ اللَّيْلِ",
         "ظَلَامٌ دَامِسٌ"
@@ -2058,9 +2059,12 @@
         "نُورٌ",
         "ضَوْءٌ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ذَهَابُ النُّورِ أَوْ نُقْصَانُهُ حَتَّى تَصْعُبَ الرُّؤْيَةُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2099,7 +2103,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 221,
+        "pdf_page": 225,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "ظَلَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 221,
+        "pdf_page": 225,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_038",

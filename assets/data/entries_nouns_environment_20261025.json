@@ -1032,24 +1032,66 @@
     {
       "id": "ind_noun_environment_20261026_030",
       "arabic": "ظِلٌّ",
-      "meaning_ar": "مَنْطِقَةٌ يَقِلُّ فِيهَا الضَّوْءُ لِأَنَّ جِسْمًا حَجَبَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَنْطِقَةٌ يَقِلُّ فِيهَا الضَّوْءُ لِأَنَّ جِسْمًا حَجَبَهُ.",
+      "additional_meanings_ar": [
+        "مَوْضِعٌ يَقِلُّ فِيهِ الضَّوْءُ بِسَبَبِ حَاجِزٍ يَمْنَعُ الْأَشِعَّةَ مِنَ الْوُصُولِ إِلَيْهِ.",
+        "وَيُقَالُ مَجَازًا لِلْحِمَايَةِ وَالرِّعَايَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ظِلَالٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ظ ل ل» عَلَى «فِعْلٍ» بَعْدَ الْإِدْغَامِ. وَمِنْ جُمُوعِهِ «ظِلَالٌ» وَ«أَظْلَالٌ» وَ«ظُلُولٌ»."
       ],
       "collocations": [
-        "ظِلُّ الشَّجَرَةِ"
+        "ظِلُّ الشَّجَرَةِ",
+        "فِي ظِلِّ الرِّعَايَةِ"
       ],
       "examples_ar": [
-        "جَلَسَ الْمُسَافِرُ فِي ظِلِّ الشَّجَرَةِ."
+        "اِجْلِسْ فِي الظِّلِّ؛ فَإِنَّ الشَّمْسَ حَارَّةٌ.",
+        "فَسَقَى لَهُمَا ثُمَّ تَوَلَّى إِلَى الظِّلِّ",
+        "يَعِيشُ الصَّبِيُّ فِي ظِلِّ عَمِّهِ.",
+        "جَلَسَ الْمُسَافِرُ فِي ظِلِّ الشَّجَرَةِ."
       ],
-      "usage_note_ar": "يَتَغَيَّرُ مَوْقِعُهُ بِحَسَبِ مَوْضِعِ الضَّوْءِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الظِّلِّ» مَجْرُورٌ فِي مِثَالِ الْجُلُوسِ وَفِي الشَّاهِدِ الْقُرْآنِيِّ، وَ«الشَّمْسَ» اسْمُ «إِنَّ» وَ«حَارَّةٌ» خَبَرُهَا. وَ«الصَّبِيُّ» وَ«الْمُسَافِرُ» فَاعِلَانِ فِي مِثَالَيْهِمَا. وَ«فِي ظِلِّ عَمِّهِ» أَيْ فِي حِمَايَتِهِ، لَا فِي مَكَانٍ لَا تَبْلُغُهُ أَشِعَّةُ الشَّمْسِ. وَمُقَابِلُ «فِي الظِّلِّ» فِي سِيَاقِ الْجُلُوسِ «فِي الشَّمْسِ»، وَلَا يَشْمَلُ الْمَعْنَى الْمَجَازِيَّ.",
+      "synonyms": [
+        "كَنَفٌ: فِي مَعْنَى الْحِمَايَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ظلل",
+        "https://quran.com/28/24"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 221,
+        "pdf_page": 225,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "ظِلٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "28:24"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 221,
+        "pdf_page": 225,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_031",
