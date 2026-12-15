@@ -1114,23 +1114,31 @@
       "arabic": "عَمَلِيَّةٌ",
       "meaning_ar": "مَجْمُوعَةُ أَعْمَالٍ مُتَتَابِعَةٍ تُؤَدَّى لِبُلُوغِ نَتِيجَةٍ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مِنْ «ع م ل»، وَجَمْعُهُ «عَمَلِيَّاتٌ». تَرِدُ الْكَلِمَةُ مُضَافَةً لِبَيَانِ نَوْعِ الْعَمَلِيَّةِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَلِيَّةٍ» مِنْ «ع م ل». وَجَمْعُهُ «عَمَلِيَّاتٌ»."
       ],
       "synonyms": [
-        "إِجْرَاءٌ: فِي سِيَاقِ عَمَلٍ مُنَظَّمٍ، لَا فِي كُلِّ اسْتِعْمَالَاتِ الْكَلِمَةِ."
+        "إِجْرَاءٌ: فِي سِيَاقِ الْخُطْوَاتِ الْمُرَتَّبَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "عَمَلِيَّةُ التَّنْمِيَةِ",
-        "عَمَلِيَّةُ الْفَرْزِ"
+        "عَمَلِيَّةُ الْفَرْزِ",
+        "عَمَلِيَّةٌ جِرَاحِيَّةٌ",
+        "عَمَلِيَّةُ الْإِنْتَاجِ"
       ],
       "examples_ar": [
+        "أَجْرَى لَهُ الطَّبِيبُ عَمَلِيَّةً جِرَاحِيَّةً نَاجِحَةً.",
+        "قَامَ الْعَدُوُّ بِعَمَلِيَّةِ اقْتِحَامٍ لِلْمَدِينَةِ.",
         "بَدَأَتْ عَمَلِيَّةُ فَرْزِ الْكُتُبِ صَبَاحًا."
       ],
-      "usage_note_ar": "«عَمَلِيَّةُ» فَاعِلٌ وَهِيَ مُضَافَةٌ، وَ«فَرْزِ» مُضَافٌ إِلَيْهِ، وَ«الْكُتُبِ» مُضَافٌ إِلَيْهِ فِي إِضَافَةٍ ثَانِيَةٍ. وَ«صَبَاحًا» ظَرْفُ زَمَانٍ مَنْصُوبٌ. وَالْعَمَلِيَّةُ لَيْسَتْ خُطْوَةً وَاحِدَةً بِالضَّرُورَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ وَ«عَمَلِيَّةً» مَفْعُولٌ بِهِ، وَ«جِرَاحِيَّةً» وَ«نَاجِحَةً» نَعْتَانِ. وَفِي مِثَالِ الِاقْتِحَامِ الْبَاءُ تَجُرُّ «عَمَلِيَّةِ». وَتُعَيِّنُ الْإِضَافَةُ أَوِ الصِّفَةُ نَوْعَ الْعَمَلِيَّةِ.",
+      "additional_meanings_ar": [
+        "مَجْمُوعَةُ أَعْمَالٍ مُتَرَابِطَةٍ تُؤَدِّي إِلَى نَتِيجَةٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1169,7 +1177,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمَلِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u14_043",

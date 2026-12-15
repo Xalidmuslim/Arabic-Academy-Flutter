@@ -14760,18 +14760,25 @@
       "arabic": "عِنَبٌ",
       "meaning_ar": "ثِمَارٌ صَغِيرَةٌ تَنْبُتُ فِي عَنَاقِيدَ وَتُؤْكَلُ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ؛ الْمُفْرَدُ عِنَبَةٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فِعَلٍ» مِنْ «ع ن ب»، وَالْوَاحِدَةُ «عِنَبَةٌ»، وَالْجَمْعُ «أَعْنَابٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "عِنَبٌ أَخْضَرُ"
+        "عِنَبٌ أَخْضَرُ",
+        "عُنْقُودُ عِنَبٍ",
+        "عَصِيرُ الْعِنَبِ"
       ],
       "examples_ar": [
+        "أَعْطِنِي كِيلًا مِنَ الْعِنَبِ.",
+        "اِشْرَبْ كُوبًا مِنْ عَصِيرِ الْعِنَبِ.",
+        "أَوْ تَكُونَ لَكَ جَنَّةٌ مِنْ نَخِيلٍ وَعِنَبٍ فَتُفَجِّرَ الْأَنْهَارَ خِلَالَهَا تَفْجِيرًا",
         "أَكَلْتُ عِنَبًا حُلْوًا."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كِيلًا» مَفْعُولٌ ثَانٍ لِـ«أَعْطِ»، وَالْيَاءُ مَفْعُولُهُ الْأَوَّلُ. وَ«كُوبًا» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «عِنَبٍ» مَعْطُوفٌ مَجْرُورٌ عَلَى «نَخِيلٍ». وَالْعِنَبُ اسْمٌ لِلثَّمَرَاتِ، وَالْعُنْقُودُ اسْمٌ لِمَجْمُوعَتِهَا الْمُتَّصِلَةِ.",
+      "additional_meanings_ar": [
+        "ثَمَرٌ صَغِيرٌ عَادَةً يَتَجَمَّعُ فِي عَنَاقِيدَ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -14802,8 +14809,40 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عنب",
+        "https://quran.com/17/91"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِنَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:91"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_016",
@@ -39537,30 +39576,33 @@
     {
       "id": "l2u01_001",
       "arabic": "عِنَايَةٌ",
-      "meaning_ar": "اِهْتِمَامٌ بِالشَّخْصِ أَوِ الشَّيْءِ وَالْعَمَلُ عَلَى حِفْظِهِ وَحِمَايَتِهِ.",
+      "meaning_ar": "اِهْتِمَامٌ بِالشَّخْصِ أَوِ الشَّيْءِ وَالْعَمَلُ عَلَى حِفْظِهِ وَحِمَايَتِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عِنَايَاتٌ",
-        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «ع ن ي» عَلَى «فِعَالَةٍ»، وَيَتَعَلَّقُ بِهِ جَارٌّ وَمَجْرُورٌ بِالْبَاءِ: الْعِنَايَةُ بِالْعُلُومِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «عَنِيَ بِـ»، وَجَذْرُهُ «ع ن ي»."
       ],
       "collocations": [
         "الْعِنَايَةُ بِالصِّحَّةِ",
         "الْعِنَايَةُ بِالْعُلُومِ",
-        "عِنَايَةٌ فَائِقَةٌ"
+        "عِنَايَةٌ فَائِقَةٌ",
+        "عِنَايَةٌ بِالطِّفْلِ",
+        "عِنَايَةٌ صِحِّيَّةٌ"
       ],
       "examples_ar": [
-        "تَحْتَاجُ الصِّحَّةُ إِلَى عِنَايَةٍ مُسْتَمِرَّةٍ."
+        "تَبْذُلُ الْأُمُّ عِنَايَةً كَبِيرَةً فِي تَرْبِيَةِ أَوْلَادِهَا.",
+        "تَحْتَاجُ الصِّحَّةُ إِلَى عِنَايَةٍ مُسْتَمِرَّةٍ."
       ],
       "synonyms": [
-        "اهْتِمَامٌ: فِي شَأْنِ الْعُلُومِ.",
-        "رِعَايَةٌ: فِي حِفْظِ الشَّخْصِ وَحِمَايَتِهِ."
+        "اهْتِمَامٌ",
+        "رِعَايَةٌ: فِيمَا يَتَضَمَّنُ الْقِيَامَ بِالْحَاجَةِ."
       ],
       "antonyms": [
-        "إِهْمَالٌ: فِي تَرْكِ الِاهْتِمَامِ أَوِ الرِّعَايَةِ."
+        "إِهْمَالٌ"
       ],
       "additional_meanings_ar": [
+        "اهْتِمَامٌ بِشَيْءٍ أَوْ رِعَايَةٌ لَهُ.",
         "اهْتِمَامٌ بِمَجَالٍ مِنْ مَجَالَاتِ الْمَعْرِفَةِ أَوِ الْعَمَلِ."
       ],
-      "usage_note_ar": "فِي «ظَهَرَتِ الْعِنَايَةُ» هِيَ فَاعِلٌ مَرْفُوعٌ، وَفِي مِثَالِ الْبِطَاقَةِ «عِنَايَةٍ» مَجْرُورَةٌ بِـ«إِلَى» وَ«مُسْتَمِرَّةٍ» نَعْتُهَا. تَشْتَرِكُ «الْعِنَايَةُ» مَعَ «الرِّعَايَةِ» فِي سِيَاقِ الْحِفْظِ، وَلَكِنَّ «الْعِنَايَةَ بِالْعُلُومِ» اهْتِمَامٌ بِهَا.",
+      "usage_note_ar": "«الْأُمُّ» فَاعِلٌ وَ«عِنَايَةً» مَفْعُولٌ بِهِ، وَ«كَبِيرَةً» نَعْتٌ. وَ«فِي تَرْبِيَةِ» يُبَيِّنُ مَجَالَ الْعِنَايَةِ. وَ«الْعَنَاءُ» مَشَقَّةٌ، وَلَا يَحِلُّ مَحَلَّ «الْعِنَايَةِ».",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
@@ -39603,7 +39645,34 @@
           "printed_lesson_page": 333,
           "pdf_lesson_page": 117
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِنَايَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u01_002",

@@ -1393,23 +1393,29 @@
       "id": "bayna_textbook_v2u05_041",
       "arabic": "عَمِيدٌ",
       "meaning_ar": "مَنْ يَتَوَلَّى إِدَارَةَ كُلِّيَّةٍ جَامِعِيَّةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يُدِيرُ كُلِّيَّةً جَامِعِيَّةً.",
+        "رُتْبَةٌ عَسْكَرِيَّةٌ."
+      ],
       "grammar": [
-        "اِسْمُ وَظِيفَةٍ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ع م د»، وَمُؤَنَّثُهُ «عَمِيدَةٌ»، وَمِنْ جُمُوعِهِ «عُمَدَاءُ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ع م د». الْمُؤَنَّثُ «عَمِيدَةٌ» وَالْجَمْعُ «عُمَدَاءُ»."
       ],
       "synonyms": [
-        "رَئِيسُ الْكُلِّيَّةِ: شَرْحٌ لِلْوَظِيفَةِ فِي السِّيَاقِ الْجَامِعِيِّ."
+        "مُدِيرُ الْكُلِّيَّةِ: فِي الْمَعْنَى الْجَامِعِيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "عَمِيدُ الْكُلِّيَّةِ",
-        "عَمِيدُ كُلِّيَّةِ الْآدَابِ"
+        "عَمِيدُ كُلِّيَّةِ الْآدَابِ",
+        "رُتْبَةُ عَمِيدٍ"
       ],
       "examples_ar": [
+        "اِجْتَمَعَ عُمَدَاءُ الْكُلِّيَّاتِ بِمُدِيرِ الْجَامِعَةِ.",
+        "تَمَّتْ تَرْقِيَةُ أَخِي إِلَى رُتْبَةِ عَمِيدٍ.",
         "اِجْتَمَعَ عَمِيدُ الْكُلِّيَّةِ بِالطُّلَّابِ.",
         "تَوَلَّتْ عَمِيدَةُ الْكُلِّيَّةِ إِدَارَةَ الِاجْتِمَاعِ."
       ],
-      "usage_note_ar": "عَمِيدُ الْكُلِّيَّةِ يُدِيرُ كُلِّيَّةً، وَرَئِيسُ الْجَامِعَةِ يُدِيرُ الْجَامِعَةَ. وَ«عَمِيدٌ» اسْمُ رُتْبَةٍ فِي السِّيَاقِ الْعَسْكَرِيِّ.",
+      "usage_note_ar": "«عُمَدَاءُ» فَاعِلٌ مُضَافٌ إِلَى «الْكُلِّيَّاتِ». وَ«عَمِيدٍ» مَجْرُورٌ بِالْإِضَافَةِ فِي «رُتْبَةِ عَمِيدٍ». وَالْعَمِيدُ فِي الْجَامِعَةِ مَنْصِبٌ، وَفِي السِّيَاقِ الْعَسْكَرِيِّ رُتْبَةٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1449,7 +1455,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=127",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=134"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u05_042",

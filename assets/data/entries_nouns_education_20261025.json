@@ -2798,26 +2798,31 @@
     {
       "id": "ind_noun_education_20261025_089",
       "arabic": "عَمُودٌ",
-      "meaning_ar": "جُزْءٌ رَأْسِيٌّ مِنْ جَدْوَلٍ يُجْمَعُ فِيهِ نَوْعٌ مِنَ الْبَيَانَاتِ.",
+      "meaning_ar": "جُزْءٌ رَأْسِيٌّ مِنْ جَدْوَلٍ يُجْمَعُ فِيهِ نَوْعٌ مِنَ الْبَيَانَاتِ.",
       "additional_meanings_ar": [
+        "قَضِيبٌ طَوِيلٌ يُقَامُ وَقَدْ يُسْتَعْمَلُ لِلْحَمْلِ أَوِ الدَّعْمِ.",
         "دِعَامَةٌ قَائِمَةٌ تُسْنِدُ بِنَاءً أَوْ جُزْءًا مِنْهُ.",
         "مَا يَقُومُ عَلَيْهِ أَمْرٌ أَوْ يَعْتَمِدُ عَلَيْهِ، عَلَى سَبِيلِ الْمَجَازِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعُولٍ» مِنْ «ع م د»، وَمِنْ جُمُوعِهِ «أَعْمِدَةٌ» وَ«عُمُدٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعُولٍ» مِنْ «ع م د»، وَجَمْعُهُ الْمَطْبُوعُ «أَعْمِدَةٌ»."
       ],
       "collocations": [
         "عَمُودُ الْأَسْمَاءِ",
         "عَمُودُ الْجَدْوَلِ",
-        "عَمُودُ الدِّينِ"
+        "عَمُودُ الدِّينِ",
+        "عَمُودُ الْكَهْرَبَاءِ",
+        "عَمُودُ الْمَبْنَى"
       ],
       "examples_ar": [
+        "تَسَلَّقَ الْعَامِلُ عَمُودَ الْكَهْرَبَاءِ.",
+        "تَمْتَدُّ أَعْمِدَةُ الْكَهْرَبَاءِ فِي جَمِيعِ أَنْحَاءِ الْمَدِينَةِ.",
         "أَضَافَ الْبَاحِثُ عَمُودًا لِلنَّتَائِجِ.",
         "حَمَلَ الْعَمُودُ جُزْءًا مِنَ السَّقْفِ."
       ],
-      "usage_note_ar": "«عَمُودُ الْجَدْوَلِ» جُزْءٌ رَأْسِيٌّ، وَ«عَمُودُ الدِّينِ» تَشْبِيهٌ بِمَا يُسْنِدُ الْبِنَاءَ. وَ«صَفٌّ» مُقَابِلٌ فِي تَنْظِيمِ الْجَدْوَلِ وَلَيْسَ ضِدًّا عَامًّا.",
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«عَمُودَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّسَلُّقِ. وَ«أَعْمِدَةُ» فَاعِلُ «تَمْتَدُّ»؛ وَالتَّأْنِيثُ الْمُفْرَدُ هُنَا لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«عَمُودُ الْكَهْرَبَاءِ» دِعَامَةٌ، وَلَا يَدُلُّ اللَّفْظُ عَلَى السِّلْكِ.",
       "synonyms": [
-        "دِعَامَةٌ: فِي الْبِنَاءِ وَفِيمَا يَقُومُ عَلَيْهِ أَمْرٌ."
+        "دِعَامَةٌ: إِذَا أُرِيدَ وَظِيفَةُ الْحَمْلِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -2844,7 +2849,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعم"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_090",

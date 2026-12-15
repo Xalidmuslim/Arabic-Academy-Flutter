@@ -2071,18 +2071,25 @@
       "arabic": "عَمِيلٌ",
       "meaning_ar": "شَخْصٌ يَشْتَرِي سِلْعَةً أَوْ يَسْتَفِيدُ مِنْ خِدْمَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عُمَلَاءُ"
+        "اِسْمٌ عَلَى «فَعِيلٍ» مِنْ «ع م ل»، وَالْمُؤَنَّثُ «عَمِيلَةٌ»، وَجَمْعُ التَّكْسِيرِ «عُمَلَاءُ»."
       ],
       "collocations": [
-        "رِضَا الْعَمِيلِ"
+        "رِضَا الْعَمِيلِ",
+        "عَمِيلٌ دَائِمٌ",
+        "عَمِيلُ الْمَتْجَرِ"
       ],
       "examples_ar": [
+        "أَشْتَرِي حَاجَاتِي مِنْ هَذَا الْمَحَلِّ دَائِمًا، فَأَنَا عَمِيلٌ لَهُ.",
         "اسْتَمَعَ الْفَرِيقُ إِلَى اقْتِرَاحِ الْعَمِيلِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "زَبُونٌ: فِي سِيَاقِ الْمَتْجَرِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَنْ يَرْتَادُ مَتْجَرًا أَوْ مَحَلًّا وَيَتَعَامَلُ مَعَهُ عَادَةً."
+      ],
+      "usage_note_ar": "«حَاجَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَ«دَائِمًا» ظَرْفٌ، وَ«عَمِيلٌ» خَبَرُ «أَنَا». وَالْعَمِيلُ فِي الْمِثَالِ مُتَعَامِلٌ مَعَ الْمَحَلِّ، لَا عَامِلٌ يَعْمَلُ فِيهِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -2106,7 +2113,36 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَمِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 238,
+        "pdf_page": 243,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u14_020",
