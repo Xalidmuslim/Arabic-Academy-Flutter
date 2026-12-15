@@ -1510,28 +1510,31 @@
       "arabic": "عَاقِلٌ",
       "meaning_ar": "مَنْ يُمَيِّزُ بَيْنَ الْأُمُورِ بِعَقْلِهِ وَيَتَصَرَّفُ بِحُسْنِ تَقْدِيرٍ.",
       "additional_meanings_ar": [
+        "مَنْ يُدْرِكُ الْأُمُورَ وَيُمَيِّزُ بَيْنَهَا وَيُحْسِنُ تَقْدِيرَهَا.",
         "فِي النَّحْوِ يُقَالُ «الْعَاقِلُ» لِمَنْ يُعَامَلُ فِي اللُّغَةِ مُعَامَلَةَ ذَوِي الْعُقُولِ."
       ],
       "grammar": [
-        "اسْمُ فَاعِلٍ مِنْ «عَقَلَ» عَلَى «فَاعِلٍ»، مِنْ «ع ق ل». الْمُؤَنَّثُ «عَاقِلَةٌ»، وَمِنْ جُموعِهِ «عَاقِلُونَ» وَ«عُقَلَاءُ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَقَلَ يَعْقِلُ». جَذْرُهُ «ع ق ل»، وَمُؤَنَّثُهُ «عَاقِلَةٌ»، وَمِنْ جَمْعِهِ «عُقَلَاءُ» وَ«عَاقِلُونَ»."
       ],
       "synonyms": [
-        "رَزِينٌ: فِيمَنْ يَتَصَرَّفُ بِاتِّزَانٍ.",
-        "ذُو عَقْلٍ: فِي الدَّلَالَةِ الْعَامَّةِ."
+        "رَزِينٌ: فِي سِيَاقِ حُسْنِ التَّصَرُّفِ.",
+        "رَشِيدٌ: عِنْدَ الدَّلَالَةِ عَلَى حُسْنِ التَّقْدِيرِ."
       ],
       "antonyms": [
-        "أَحْمَقُ: فِي مُقَابَلَةِ حُسْنِ التَّقْدِيرِ.",
-        "غَيْرُ عَاقِلٍ: فِي التَّصْنِيفِ النَّحْوِيِّ."
+        "أَحْمَقُ: فِي مُقَابَلَةِ حُسْنِ التَّقْدِيرِ بِسُوئِهِ."
       ],
       "collocations": [
         "إِنْسَانٌ عَاقِلٌ",
-        "تَصَرُّفُ الْعَاقِلِ"
+        "تَصَرُّفُ الْعَاقِلِ",
+        "شَخْصٌ عَاقِلٌ",
+        "تَصَرُّفٌ عَاقِلٌ"
       ],
       "examples_ar": [
+        "الْعَاقِلُ لَا يَرْمِي بِنَفْسِهِ إِلَى التَّهْلُكَةِ.",
         "يَتَثَبَّتُ الْعَاقِلُ قَبْلَ أَنْ يَحْكُمَ.",
         "اِسْتَشَرْتُ صَدِيقًا عَاقِلًا قَبْلَ السَّفَرِ."
       ],
-      "usage_note_ar": "«الْعَاقِلُ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«عَاقِلًا» نَعْتٌ مَنْصُوبٌ فِي الثَّانِي. لَا يَلْزَمُ مِنْ وَصْفِ شَخْصٍ بِالْعَقْلِ أَنْ يَكُونَ عَالِمًا بِكُلِّ مَا يَعْرِضُ لَهُ.",
+      "usage_note_ar": "«الْعَاقِلُ» مُبْتَدَأٌ، وَجُمْلَةُ «لَا يَرْمِي» خَبَرُهُ، وَ«لَا» نَافِيَةٌ فَلَا تَجْزِمُ. وَ«التَّهْلُكَةِ» مَجْرُورَةٌ بِـ«إِلَى». وَ«عَاقِلٌ» فِي وَصْفِ الْإِدْرَاكِ لَا يَلْزَمُ أَنْ يَدُلَّ عَلَى الصَّوَابِ فِي كُلِّ تَصَرُّفٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1571,9 +1574,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "عَاقِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u03_041",

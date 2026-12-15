@@ -4399,18 +4399,29 @@
       "arabic": "عَاقَبَ",
       "meaning_ar": "أَوْقَعَ جَزَاءً عَلَى شَخْصٍ بِسَبَبِ خَطَإٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُعَاقِبُ"
+        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «ع ق ب». الْمُضَارِعُ «يُعَاقِبُ»، وَالْمَصْدَرُ «عِقَابٌ» وَ«مُعَاقَبَةٌ»، وَالْأَمْرُ «عَاقِبْ»، وَاسْمُ الْفَاعِلِ «مُعَاقِبٌ»، وَاسْمُ الْمَفْعُولِ «مُعَاقَبٌ». يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ وَإِلَى السَّبَبِ بِـ«عَلَى»."
       ],
       "collocations": [
-        "عَاقَبَ الْمُخَالِفَ"
+        "عَاقَبَ الْمُخَالِفَ",
+        "عَاقَبَهُ عَلَى الْإِهْمَالِ",
+        "عِقَابٌ وَمُعَاقَبَةٌ"
       ],
       "examples_ar": [
+        "عَاقَبَتِ الشَّرِكَةُ الْعَامِلَ عَلَى إِهْمَالِهِ فِي الْعَمَلِ.",
+        "وَإِنْ عَاقَبْتُمْ فَعَاقِبُوا بِمِثْلِ مَا عُوقِبْتُمْ بِهِ وَلَئِنْ صَبَرْتُمْ لَهُوَ خَيْرٌ لِلصَّابِرِينَ",
         "عَاقَبَ الْمَسْؤُولُ الْمُخَالِفَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "جَازَى: إِذَا كَانَ الْجَزَاءُ عَلَى ذَنْبٍ أَوْ خَطَإٍ."
+      ],
+      "antonyms": [
+        "عَفَا عَنْهُ: عِنْدَ تَرْكِ الْعُقُوبَةِ.",
+        "كَافَأَ: فِي مُقَابَلَةِ الْعِقَابِ بِجَزَاءِ الْإِحْسَانِ."
+      ],
+      "additional_meanings_ar": [
+        "أَوْقَعَ بِشَخْصٍ عُقُوبَةً أَوْ جَازَاهُ عَلَى فِعْلِهِ."
+      ],
+      "usage_note_ar": "«الشَّرِكَةُ» فَاعِلٌ، وَ«الْعَامِلَ» مَفْعُولٌ بِهِ، وَ«عَلَى إِهْمَالِهِ» لِبَيَانِ سَبَبِ الْعُقُوبَةِ. وَفِي الشَّاهِدِ «إِنْ» شَرْطِيَّةٌ، وَ«فَعَاقِبُوا» جَوَابُ الشَّرْطِ، وَ«عُوقِبْتُمْ» مَبْنِيٌّ لِلْمَجْهُولِ. وَيَذْكُرُ آخِرُ الشَّاهِدِ أَفْضَلِيَّةَ الصَّبْرِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -4434,7 +4445,39 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقب",
+        "https://quran.com/16/126"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "عَاقَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:126"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u14_036",
