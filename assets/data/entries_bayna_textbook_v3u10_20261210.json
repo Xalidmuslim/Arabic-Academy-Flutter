@@ -1698,15 +1698,17 @@
       "arabic": "عَاجِزٌ",
       "meaning_ar": "غَيْرُ قَادِرٍ عَلَى فِعْلِ شَيْءٍ أَوْ إِتْمَامِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَجَزَ يَعْجِزُ»، جَذْرُهُ «ع ج ز». مُؤَنَّثُهُ «عَاجِزَةٌ»، وَمِنْ جَمْعِهِ «عَاجِزُونَ» وَ«عَجَزَةٌ»، وَلِلْمُؤَنَّثِ «عَاجِزَاتٌ». وَيُسْتَعْمَلُ مَعَ «عَنْ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَجَزَ يَعْجِزُ»، جَذْرُهُ «ع ج ز». مُؤَنَّثُهُ «عَاجِزَةٌ»، وَمِنْ جَمْعِهِ «عَجَزَةٌ» وَ«عَاجِزُونَ»، وَلِلْمُؤَنَّثِ «عَاجِزَاتٌ»."
       ],
       "examples_ar": [
+        "بَعْدَ الْحَادِثِ، أَصْبَحَ الشَّابُّ عَاجِزًا.",
         "كَانَ الْمَرِيضُ عَاجِزًا عَنِ الْمَشْيِ."
       ],
-      "usage_note_ar": "«الْمَرِيضُ» اسْمُ «كَانَ»، وَ«عَاجِزًا» خَبَرُهَا مَنْصُوبٌ، وَ«عَنِ الْمَشْيِ» تُبَيِّنُ مَا لَا يَقْدِرُ عَلَيْهِ. وَالْعَاجِزُ عَنْ فِعْلٍ مُعَيَّنٍ لَيْسَ بِالضَّرُورَةِ عَاجِزًا عَنْ سَائِرِ الْأَفْعَالِ.",
+      "usage_note_ar": "«الشَّابُّ» اسْمُ «أَصْبَحَ» وَ«عَاجِزًا» خَبَرُهُ مَنْصُوبٌ. وَفِي الْمِثَالِ الْآخَرِ «الْمَرِيضُ» اسْمُ «كَانَ» وَ«عَاجِزًا» خَبَرُهَا. وَيُذْكَرُ مَا لَا يَقْدِرُ عَلَيْهِ بَعْدَ «عَنْ»، وَلَيْسَ عَجْزُهُ عَنْ فِعْلٍ وَاحِدٍ عَجْزًا عَنْ سَائِرِ الْأَفْعَالِ.",
       "collocations": [
         "عَاجِزٌ عَنِ الْمَشْيِ",
-        "حَيَوَانَاتٌ عَاجِزَةٌ"
+        "حَيَوَانَاتٌ عَاجِزَةٌ",
+        "عَاجِزٌ عَنِ الْعَمَلِ"
       ],
       "synonyms": [
         "غَيْرُ قَادِرٍ"
@@ -1714,9 +1716,12 @@
       "antonyms": [
         "قَادِرٌ: فِي الْفِعْلِ نَفْسِهِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ لَا يَقْدِرُ عَلَى الْقِيَامِ بِشَيْءٍ أَوْ إِتْمَامِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1755,7 +1760,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجز"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "عَاجِزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_037",

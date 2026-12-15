@@ -240,24 +240,72 @@
     {
       "id": "ind_adjective_context_20261025_008",
       "arabic": "عَاجِلٌ",
-      "meaning_ar": "يَحْتَاجُ إِلَى التَّصَرُّفِ أَوِ الْإِنْجَازِ دُونَ تَأْخِيرٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَحْتَاجُ إِلَى التَّصَرُّفِ أَوِ الْإِنْجَازِ دُونَ تَأْخِيرٍ.",
+      "additional_meanings_ar": [
+        "مَا لَا يَحْتَمِلُ التَّأْخِيرَ.",
+        "وَيُقَالُ لِمَا يَحْصُلُ قَرِيبًا فِي الْوَقْتِ.",
+        "وَ«الْعَاجِلَةُ» بِاعْتِبَارِهَا اسْمًا: الدُّنْيَا فِي مُقَابَلَةِ الْآخِرَةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ عَاجِلَةٌ"
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «ع ج ل»، مُؤَنَّثُهَا «عَاجِلَةٌ». وَيَنْتَقِلُ الْمُؤَنَّثُ إِلَى الِاسْمِيَّةِ فِي إِطْلَاقِهِ عَلَى الدُّنْيَا."
       ],
       "collocations": [
-        "طَلَبٌ عَاجِلٌ"
+        "طَلَبٌ عَاجِلٌ",
+        "فِي الْقَرِيبِ الْعَاجِلِ"
       ],
       "examples_ar": [
-        "تَلَقَّى الْمُوَظَّفُ رِسَالَةً عَاجِلَةً."
+        "أَحْضِرْ هَذَا الدَّوَاءَ عَاجِلًا.",
+        "إِنَّ هَؤُلَاءِ يُحِبُّونَ الْعَاجِلَةَ وَيَذَرُونَ وَرَاءَهُمْ يَوْمًا ثَقِيلًا",
+        "سَنُعْلِنُ النَّتِيجَةَ فِي الْقَرِيبِ الْعَاجِلِ.",
+        "تَلَقَّى الْمُوَظَّفُ رِسَالَةً عَاجِلَةً."
       ],
-      "usage_note_ar": "يَرِدُ لِلْأَخْبَارِ وَالطَّلَبَاتِ وَالْحَاجَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«عَاجِلًا» فِي مِثَالِ الدَّوَاءِ بِمَعْنَى سَرِيعًا، وَ«الدَّوَاءَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا». وَ«الْعَاجِلَةَ» مَفْعُولٌ بِهِ فِي الشَّاهِدِ، وَالْمَعْنَى الدُّنْيَا، وَمُقَابِلُهَا الْآخِرَةُ. وَ«الْعَاجِلِ» نَعْتٌ مَجْرُورٌ فِي مِثَالِ الْقَرِيبِ، وَ«عَاجِلَةً» نَعْتٌ لِلرِّسَالَةِ.",
+      "synonyms": [
+        "فَوْرِيٌّ: فِيمَا يَجِبُ إِنْجَازُهُ دُونَ إِبْطَاءٍ.",
+        "قَرِيبٌ: فِي وَصْفِ الْوَقْتِ.",
+        "الدُّنْيَا: فِي مَعْنَى الْعَاجِلَةِ."
+      ],
+      "antonyms": [
+        "آجِلٌ: إِذَا قُوبِلَ وَقْتُ الْحُصُولِ الْقَرِيبُ بِالْمُتَأَخِّرِ.",
+        "مُؤَجَّلٌ: فِي أَمْرٍ أُخِّرَ إِنْجَازُهُ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجل",
+        "https://quran.com/76/27"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "عَاجِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "76:27"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse_related_feminine_noun",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_context_20261025_009",

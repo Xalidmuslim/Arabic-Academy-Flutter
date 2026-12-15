@@ -1379,7 +1379,7 @@
       "arabic": "عَابِدٌ",
       "meaning_ar": "مَنْ يَعْبُدُ، وَيُوصَفُ بِهِ مَنْ يُكْثِرُ مِنَ الْعِبَادَةِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَبَدَ يَعْبُدُ»، وَجَذْرُهُ «ع ب د». مُؤَنَّثُهُ «عَابِدَةٌ»، وَالْمُثَنَّى «عَابِدَانِ» وَ«عَابِدَيْنِ»، وَالْجَمْعُ «عَابِدُونَ» وَ«عَابِدَاتٌ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «عُبَّادٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَبَدَ يَعْبُدُ»، وَجَذْرُهُ «ع ب د». مُؤَنَّثُهُ «عَابِدَةٌ»، وَالْمُثَنَّى «عَابِدَانِ، عَابِدَيْنِ»، وَالْجَمْعُ «عَابِدُونَ» وَ«عَابِدَاتٌ»، وَمِنْ جَمْعِ التَّكْسِيرِ «عُبَّادٌ»."
       ],
       "synonyms": [
         "مُتَعَبِّدٌ: إِذَا أُرِيدَ الْمُوَاظِبُ عَلَى الْعِبَادَةِ."
@@ -1390,10 +1390,13 @@
         "عَابِدُ اللَّهِ"
       ],
       "examples_ar": [
+        "وَلَا أَنَا عَابِدٌ مَا عَبَدْتُمْ",
         "لَقِيَ سَلْمَانُ رَجُلًا عَابِدًا."
       ],
-      "usage_note_ar": "«عَابِدٌ» لَيْسَ هُوَ «مَعْبُودٌ»؛ فَالْأَوَّلُ يَقُومُ بِالْعِبَادَةِ، وَالثَّانِي تُوَجَّهُ إِلَيْهِ. وَهَذَا تَقَابُلُ دَوْرَيْنِ لَا تَضَادٌّ لَفْظِيٌّ. «عَابِدٍ» فِي الدَّرْسِ مَجْرُورٌ بِـ«عَلَى»، وَ«عَابِدًا» فِي الْمِثَالِ نَعْتٌ مَنْصُوبٌ تَابِعٌ لِـ«رَجُلًا».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أَنَا» مُبْتَدَأٌ وَ«عَابِدٌ» خَبَرُهُ، وَ«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ لِاسْمِ الْفَاعِلِ. وَ«عَابِدًا» فِي مِثَالِ سَلْمَانَ نَعْتٌ مَنْصُوبٌ لِـ«رَجُلًا». وَالْعَابِدُ يَقُومُ بِالْعِبَادَةِ، وَالْمَعْبُودُ مَا تُوَجَّهُ إِلَيْهِ؛ فَهُوَ تَقَابُلُ دَوْرَيْنِ لَا تَضَادٌّ لَفْظِيٌّ.",
+      "additional_meanings_ar": [
+        "مَنْ يَقُومُ بِالْعِبَادَةِ، وَقَدْ يُرَادُ مَنْ يُوَاظِبُ عَلَيْهَا."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1429,12 +1432,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد",
+        "https://quran.com/109/4"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "عَابِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "109:4"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u11_032",

@@ -1992,20 +1992,30 @@
     {
       "id": "l4draft04_007",
       "arabic": "عَائِدٌ",
-      "meaning_ar": "مَا يَرْجِعُ إِلَى الشَّخْصِ مِنْ مَالٍ أَوْ مَنْفَعَةٍ بَعْدَ عَمَلٍ.",
+      "meaning_ar": "مَا يَرْجِعُ إِلَى الشَّخْصِ مِنْ مَالٍ أَوْ مَنْفَعَةٍ بَعْدَ عَمَلٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَوَائِدُ"
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَادَ يَعُودُ»، جَذْرُهُ «ع و د». وَفِي وَصْفِ الرُّجُوعِ الْمُؤَنَّثُ «عَائِدَةٌ»، وَالْجَمْعُ «عَائِدُونَ، عَائِدِينَ». وَفِي الْمَعْنَى الْمَالِيِّ «عَوَائِدُ»، وَيَرِدُ أَيْضًا لَفْظُ «عَائِدَاتٌ»."
       ],
       "collocations": [
-        "الْعَائِدُ عَلَى الِاسْتِثْمَارِ"
+        "الْعَائِدُ عَلَى الِاسْتِثْمَارِ",
+        "عَائِدُ الِاسْتِثْمَارِ",
+        "عَائِدٌ مِنَ السَّفَرِ"
       ],
       "examples_ar": [
+        "زَادَتْ عَائِدَاتُ الشَّرِكَةِ مِنْ هَذَا الْمَشْرُوعِ.",
+        "هَذَا الْحَاجُّ عَائِدٌ مِنْ مَكَّةَ.",
         "قَاسَ الْمُحَاسِبُ الْعَائِدَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَرْدُودٌ: فِي الِاسْتِثْمَارِ.",
+        "رَاجِعٌ: فِي وَصْفِ مَنْ يَعُودُ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَا يَحْصُلُ عَلَيْهِ شَخْصٌ أَوْ مُؤَسَّسَةٌ مِنْ مَالٍ أَوْ مَنْفَعَةٍ نَتِيجَةَ عَمَلٍ أَوِ اسْتِثْمَارٍ.",
+        "وَيُقَالُ لِلشَّخْصِ الرَّاجِعِ مِنْ مَكَانٍ أَوْ إِلَيْهِ."
+      ],
+      "usage_note_ar": "«عَائِدَاتُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ. وَفِي مِثَالِ الْحَاجِّ «هَذَا» مُبْتَدَأٌ، وَ«الْحَاجُّ» عَطْفُ بَيَانٍ أَوْ بَدَلٌ، وَ«عَائِدٌ» خَبَرٌ. وَ«مَكَّةَ» مَجْرُورَةٌ بِالْفَتْحَةِ لِأَنَّهَا مَمْنُوعَةٌ مِنَ الصَّرْفِ. وَ«الْعَائِدَ» فِي مِثَالِ الْمُحَاسِبِ مَفْعُولٌ بِهِ. وَ«الرِّبْحُ الصَّافِي» أَخَصُّ مِنَ الْعَائِدِ الْمَالِيِّ فِي بَعْضِ الِاسْتِعْمَالَاتِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2029,7 +2039,37 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عود"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "عَائِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l4draft04_008",

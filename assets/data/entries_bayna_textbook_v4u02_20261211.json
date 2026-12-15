@@ -1436,13 +1436,13 @@
       "arabic": "عَابِثٌ",
       "meaning_ar": "مَنْ يَتَصَرَّفُ مِنْ غَيْرِ قَصْدٍ جَادٍّ، أَوْ مَا لَا يَتَحَقَّقُ بِهِ غَرَضٌ نَافِعٌ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَبِثَ / يَعْبَثُ» مِنْ «ع ب ث». الْمُؤَنَّثُ «عَابِثَةٌ»، وَالْجَمْعُ «عَابِثُونَ / عَابِثِينَ» لِلْمُذَكَّرِ وَ«عَابِثَاتٌ» لِلْمُؤَنَّثِ. وَيُقَالُ «عَبِثَ بِالشَّيْءِ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَبِثَ يَعْبَثُ»، وَالْجَذْرُ «ع ب ث». وَالْمُؤَنَّثُ «عَابِثَةٌ»، وَالْجَمْعُ «عَابِثُونَ، عَابِثِينَ» وَ«عَابِثَاتٌ»."
       ],
       "synonyms": [
-        "لَاهٍ: فِي وَصْفِ الشَّخْصِ غَيْرِ الْجَادِّ، مَعَ اخْتِلَافِ الدَّلَالَةِ."
+        "لَاهٍ: فِي وَصْفِ الشَّخْصِ غَيْرِ الْجَادِّ."
       ],
       "antonyms": [
-        "جَادٌّ: فِي مُقَابَلَةِ الشَّخْصِ الْعَابِثِ.",
+        "جَادٌّ: فِي وَصْفِ الشَّخْصِ.",
         "هَادِفٌ: فِي مُقَابَلَةِ الْعَمَلِ الَّذِي لَا غَايَةَ نَافِعَةَ لَهُ."
       ],
       "collocations": [
@@ -1450,11 +1450,14 @@
         "تَصَرُّفٌ عَابِثٌ"
       ],
       "examples_ar": [
+        "أَضَاعَ الْفَتَى الْعَابِثُ وَقْتَهُ.",
         "لَا تُضَيِّعْ وَقْتَكَ فِي لَهْوٍ عَابِثٍ.",
         "هَذَا تَصَرُّفٌ عَابِثٌ."
       ],
-      "usage_note_ar": "«عَابِثٍ» فِي الْأَوَّلِ نَعْتٌ مَجْرُورٌ لِـ«لَهْوٍ». وَفِي الثَّانِي «عَابِثٌ» نَعْتٌ مَرْفُوعٌ لِـ«تَصَرُّفٌ». وَفِي الدَّرْسِ وَرَدَتِ الصِّفَةُ لِلْمَجْتَمَعِ وَلِلَّهْوِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْفَتَى» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الْعَابِثُ» نَعْتٌ مَرْفُوعٌ. وَ«عَابِثٍ» فِي مِثَالِ اللَّهْوِ نَعْتٌ مَجْرُورٌ؛ وَفِي مِثَالِ التَّصَرُّفِ نَعْتٌ مَرْفُوعٌ. وَيُقَالُ «عَبِثَ بِالشَّيْءِ» فِي سِيَاقِ اللَّعِبِ بِهِ أَوِ التَّصَرُّفِ فِيهِ بِغَيْرِ جِدٍّ.",
+      "additional_meanings_ar": [
+        "مَنْ يَلْهُو أَوْ يَتَصَرَّفُ مِنْ غَيْرِ جِدٍّ وَلَا غَرَضٍ نَافِعٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1494,9 +1497,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "عَابِثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_042",

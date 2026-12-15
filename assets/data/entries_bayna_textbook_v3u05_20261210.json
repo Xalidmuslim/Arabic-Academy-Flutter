@@ -767,15 +767,17 @@
       "arabic": "عَابِرٌ",
       "meaning_ar": "مُؤَقَّتٌ لَا يَدُومُ طَوِيلًا.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَبَرَ يَعْبُرُ»، وَجَذْرُهُ «ع ب ر». الْمُؤَنَّثُ «عَابِرَةٌ»، وَالْجَمْعُ لِلْعَاقِلِ «عَابِرُونَ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «عَبَرَ يَعْبُرُ»، جَذْرُهُ «ع ب ر». الْمُؤَنَّثُ «عَابِرَةٌ»، وَالْجَمْعُ لِلْعَاقِلِ «عَابِرُونَ، عَابِرِينَ»."
       ],
       "examples_ar": [
+        "عَلَى عَابِرِي الطُّرُقِ السَّرِيعَةِ الِانْتِبَاهُ لِلْإِشَارَاتِ.",
         "لَمْ يَكُنْ ذَلِكَ إِلَّا اهْتِمَامًا عَابِرًا."
       ],
-      "usage_note_ar": "«ذَلِكَ» اسْمُ «يَكُنْ»، وَ«اهْتِمَامًا» خَبَرُ «يَكُنْ»، وَ«عَابِرًا» نَعْتٌ. وَعَابِرُ السَّبِيلِ مَارٌّ فِيهِ، أَمَّا الِاهْتِمَامُ الْعَابِرُ فَهُوَ قَصِيرُ الْمُدَّةِ.",
+      "usage_note_ar": "«عَابِرِي» مَجْرُورٌ بِـ«عَلَى» بِالْيَاءِ لِأَنَّهُ جَمْعُ مُذَكَّرٍ سَالِمٌ، وَحُذِفَتِ النُّونُ لِلْإِضَافَةِ. وَ«السَّرِيعَةِ» نَعْتٌ لِـ«الطُّرُقِ»، وَ«الِانْتِبَاهُ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي مِثَالِ الِاهْتِمَامِ «عَابِرًا» نَعْتٌ مَنْصُوبٌ لِـ«اهْتِمَامًا»، وَالْمَعْنَى هُنَا قِصَرُ الْمُدَّةِ لَا الْمُرُورُ فِي طَرِيقٍ.",
       "collocations": [
         "اهْتِمَامٌ عَابِرٌ",
-        "عَابِرُ سَبِيلٍ"
+        "عَابِرُ سَبِيلٍ",
+        "اِهْتِمَامٌ عَابِرٌ"
       ],
       "synonyms": [
         "مُؤَقَّتٌ: فِي وَصْفِ الْمُدَّةِ.",
@@ -785,10 +787,12 @@
         "دَائِمٌ: فِي مُقَابَلَةِ قِصَرِ الْمُدَّةِ."
       ],
       "additional_meanings_ar": [
+        "مَنْ يَجْتَازُ طَرِيقًا أَوْ يَمُرُّ بِمَوْضِعٍ.",
         "مَارٌّ فِي طَرِيقٍ أَوْ مُجْتَازُ مَوْضِعٍ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -827,7 +831,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "printed_headword": "عَابِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 223,
+        "pdf_page": 228,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u05_025",
