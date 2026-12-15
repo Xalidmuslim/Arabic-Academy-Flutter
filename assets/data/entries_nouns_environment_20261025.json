@@ -1342,24 +1342,61 @@
     {
       "id": "ind_noun_environment_20261026_037",
       "arabic": "قَارَّةٌ",
-      "meaning_ar": "مَسَاحَةٌ وَاسِعَةٌ مِنَ الْيَابِسَةِ تَضُمُّ بِلَادًا مُتَعَدِّدَةً.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَسَاحَةٌ وَاسِعَةٌ مِنَ الْيَابِسَةِ تَضُمُّ بِلَادًا مُتَعَدِّدَةً.",
+      "additional_meanings_ar": [
+        "كُتْلَةٌ كَبِيرَةٌ مِنَ الْيَابِسَةِ تُعَدُّ قِسْمًا كَبِيرًا مِنْ أَقْسَامِ سَطْحِ الْأَرْضِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قَارَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «قَارَّاتٌ» بِالْأَلِفِ وَالتَّاءِ. وَمِنْ وَصْفِهِ فِي الْعَرَبِيَّةِ «قَارَّةٌ وَاسِعَةٌ»."
       ],
       "collocations": [
-        "قَارَّةُ آسِيَا"
+        "قَارَّةُ آسِيَا",
+        "قَارَّاتُ الْعَالَمِ"
       ],
       "examples_ar": [
-        "تَعَلَّمَ الطَّالِبُ أَسْمَاءَ الْقَارَّاتِ."
+        "فِي أَيِّ قَارَّةٍ بِلَادُكَ؟",
+        "مَا أَكْبَرُ قَارَّاتِ الْعَالَمِ مَسَاحَةً؟",
+        "تَعَلَّمَ الطَّالِبُ أَسْمَاءَ الْقَارَّاتِ."
       ],
-      "usage_note_ar": "مُصْطَلَحٌ جُغْرَافِيٌّ لِتَقْسِيمِ الْيَابِسَةِ.",
+      "usage_note_ar": "«قَارَّةٍ» مَجْرُورَةٌ بِالْإِضَافَةِ إِلَى «أَيِّ»، وَ«قَارَّاتِ» مُضَافٌ إِلَيْهِ بَعْدَ «أَكْبَرُ». وَالْعَدُّ بِخَمْسٍ فِي الْمَطْبُوعِ تَقْسِيمٌ تَعْلِيمِيٌّ، وَهُنَاكَ تَقْسِيمٌ آخَرُ يَعُدُّ سَبْعَ قَارَّاتٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر",
+        "https://education.nationalgeographic.org/resource/Continent/"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَارَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_sense_scope_note": "يَسْتَعْمِلُ الْمَطْبُوعُ تَقْسِيمًا مِنْ خَمْسِ قَارَّاتٍ؛ لَمْ يُجْعَلْ هَذَا الْعَدَدُ قَيْدًا فِي التَّعْرِيفِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_038",

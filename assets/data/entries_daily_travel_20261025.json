@@ -1147,24 +1147,61 @@
     {
       "id": "editorial_daily_travel_20261025_037",
       "arabic": "قَارِبٌ",
-      "meaning_ar": "وَسِيلَةُ نَقْلٍ مَائِيَّةٌ صَغِيرَةٌ تُسْتَعْمَلُ لِلصَّيْدِ أَوِ التَّنَقُّلِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَسِيلَةُ نَقْلٍ مَائِيَّةٌ صَغِيرَةٌ تُسْتَعْمَلُ لِلصَّيْدِ أَوِ التَّنَقُّلِ.",
+      "additional_meanings_ar": [
+        "مَرْكَبٌ صَغِيرٌ يَسِيرُ فِي الْمَاءِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ»، وَجَمْعُهُ «قَوَارِبُ» عَلَى «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
-        "قَارِبُ صَيْدٍ"
+        "قَارِبُ صَيْدٍ",
+        "سِبَاقُ الْقَوَارِبِ"
       ],
       "examples_ar": [
-        "تَحَرَّكَ الْقَارِبُ بِهُدُوءٍ فِي الْبُحَيْرَةِ."
+        "يَسِيرُ الْقَارِبُ فِي الْمَاءِ بِسُرْعَةٍ.",
+        "شَاهَدْتُ سِبَاقَ الْقَوَارِبِ.",
+        "تَحَرَّكَ الْقَارِبُ بِهُدُوءٍ فِي الْبُحَيْرَةِ."
       ],
-      "usage_note_ar": "يَكُونُ بِمُحَرِّكٍ أَوْ بِمَجَادِيفَ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْقَارِبُ» فَاعِلُ «يَسِيرُ»، وَ«سِبَاقَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«الْقَوَارِبِ» مُضَافٌ إِلَيْهِ بِالْكَسْرَةِ مَعَ «أَلْ».",
+      "synonyms": [
+        "زَوْرَقٌ"
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَارِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_travel_20261025_038",

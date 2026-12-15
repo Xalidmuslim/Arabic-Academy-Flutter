@@ -1727,25 +1727,29 @@
       "id": "bayna_textbook_v3u15_028",
       "arabic": "قَاذُورَاتٌ",
       "meaning_ar": "أَوْسَاخٌ وَأَشْيَاءُ مُسْتَقْذَرَةٌ تَتَأَذَّى النَّفْسُ مِنْهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَوْسَاخٌ وَأَشْيَاءُ مُسْتَقْذَرَةٌ تُطْرَحُ."
+      ],
       "grammar": [
-        "جَمْعُ مُؤَنَّثٍ سَالِمٌ مِنْ «قَاذُورَةٍ»، وَجَذْرُهُ «ق ذ ر». وَزْنُ الْمُفْرَدِ «فَاعُولَةٌ»، وَالْمُثَنَّى «قَاذُورَتَانِ» وَ«قَاذُورَتَيْنِ».",
-        "يُنْصَبُ الْجَمْعُ بِالْكَسْرَةِ نِيَابَةً عَنِ الْفَتْحَةِ، كَمَا فِي «أَزَالَ قَاذُورَاتٍ»."
+        "جَمْعُ «قَاذُورَةٍ» بِالْأَلِفِ وَالتَّاءِ؛ يُنْصَبُ بِالْكَسْرَةِ نِيَابَةً عَنِ الْفَتْحَةِ."
       ],
       "synonyms": [
-        "أَوْسَاخٌ: قَرِيبٌ فِي مَعْنَى مَا يُسْتَقْذَرُ حِسًّا.",
-        "نُفَايَاتٌ: قَرِيبٌ إِذَا كَانَ الْمَطْرُوحُ مُسْتَقْذَرًا."
+        "أَوْسَاخٌ",
+        "نُفَايَاتٌ: فِي سِيَاقِ مَا يُطْرَحُ."
       ],
       "antonyms": [],
       "collocations": [
         "إِزَالَةُ الْقَاذُورَاتِ",
-        "تَرَاكُمُ الْقَاذُورَاتِ"
+        "تَرَاكُمُ الْقَاذُورَاتِ",
+        "جَمْعُ الْقَاذُورَاتِ"
       ],
       "examples_ar": [
+        "يَجْمَعُ الْكَنَّاسُ الْقَاذُورَاتِ مِنَ الشَّارِعِ كُلَّ مَسَاءٍ.",
+        "رَائِحَةُ الْقَاذُورَاتِ كَرِيهَةٌ.",
         "أَزَالَ عُمَّالُ النَّظَافَةِ قَاذُورَاتٍ تَرَاكَمَتْ فِي الْمَمَرِّ.",
         "لَا تَرْمِ الْقَاذُورَاتِ قُرْبَ مَصْدَرِ الْمَاءِ."
       ],
-      "usage_note_ar": "الْقَاذُورَاتُ فِي الدَّرْسِ مَا يُسْتَقْذَرُ مِنَ الْأَوْسَاخِ. وَ«النُّفَايَاتُ» مَا يُطْرَحُ بَعْدَ الِانْتِفَاعِ؛ فَقَدْ تَكُونُ وَرَقًا أَوْ عُبُوَّاتٍ نَظِيفَةً، فَلَا يَتَطَابَقُ اللَّفْظَانِ دَائِمًا.",
+      "usage_note_ar": "«الْقَاذُورَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ فِي الْمِثَالِ الْأَوَّلِ، وَمُضَافٌ إِلَيْهِ فِي الثَّانِي. «الْمُخَلَّفَاتُ» أَعَمُّ، فَقَدْ تَكُونُ قَابِلَةً لِلِاسْتِفَادَةِ مِنْهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1781,7 +1785,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=149",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قذر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَاذُورَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u15_031",

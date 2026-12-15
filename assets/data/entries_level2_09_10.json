@@ -235,20 +235,24 @@
       "arabic": "قَارَّةٌ",
       "meaning_ar": "كُتْلَةٌ كَبِيرَةٌ مِنَ الْيَابِسَةِ تُعَدُّ وَحْدَةً جُغْرَافِيَّةً.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» بَعْدَ الْإِدْغَامِ مِنْ «ق ر ر». الْمُفْرَدُ «قَارَّةٌ»، وَالْجَمْعُ «قَارَّاتٌ»، وَالنَّصْبُ فِي الْجَمْعِ بِالْكَسْرَةِ."
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «قَارَّاتٌ» بِالْأَلِفِ وَالتَّاءِ. وَمِنْ وَصْفِهِ فِي الْعَرَبِيَّةِ «قَارَّةٌ وَاسِعَةٌ»."
       ],
       "collocations": [
         "قَارَّةُ آسِيَا",
         "قَارَّاتُ الْعَالَمِ"
       ],
       "examples_ar": [
+        "فِي أَيِّ قَارَّةٍ بِلَادُكَ؟",
+        "مَا أَكْبَرُ قَارَّاتِ الْعَالَمِ مَسَاحَةً؟",
         "تَقَعُ مِصْرُ فِي قَارَّةِ أَفْرِيقِيَا.",
         "رَسَمَتِ الطَّالِبَةُ خَرِيطَةً لِقَارَّةِ أَفْرِيقِيَا."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "لَا تَتَطَابَقُ «قَارَّةٌ» وَ«دَوْلَةٌ»: فَالْقَارَّةُ وَحْدَةٌ جُغْرَافِيَّةٌ، وَالدَّوْلَةُ وَحْدَةٌ سِيَاسِيَّةٌ. وَلَا يَلْزَمُ أَنْ تَضُمَّ كُلُّ قَارَّةٍ عِدَّةَ دُوَلٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَارَّةٍ» مَجْرُورَةٌ بِالْإِضَافَةِ إِلَى «أَيِّ»، وَ«قَارَّاتِ» مُضَافٌ إِلَيْهِ بَعْدَ «أَكْبَرُ». وَالْعَدُّ بِخَمْسٍ فِي الْمَطْبُوعِ تَقْسِيمٌ تَعْلِيمِيٌّ، وَهُنَاكَ تَقْسِيمٌ آخَرُ يَعُدُّ سَبْعَ قَارَّاتٍ.",
+      "additional_meanings_ar": [
+        "كُتْلَةٌ كَبِيرَةٌ مِنَ الْيَابِسَةِ تُعَدُّ قِسْمًا كَبِيرًا مِنْ أَقْسَامِ سَطْحِ الْأَرْضِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -290,8 +294,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر",
+        "https://education.nationalgeographic.org/resource/Continent/"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَارَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_sense_scope_note": "يَسْتَعْمِلُ الْمَطْبُوعُ تَقْسِيمًا مِنْ خَمْسِ قَارَّاتٍ؛ لَمْ يُجْعَلْ هَذَا الْعَدَدُ قَيْدًا فِي التَّعْرِيفِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u09_004",

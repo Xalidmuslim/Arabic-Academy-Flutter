@@ -561,23 +561,28 @@
     {
       "id": "l3u01_010",
       "arabic": "قَارِئٌ",
-      "meaning_ar": "شَخْصٌ يَقْرَأُ نَصًّا، وَيُطْلَقُ عَلَى مَنْ يَتْلُو الْقُرْآنَ.",
+      "meaning_ar": "شَخْصٌ يَقْرَأُ نَصًّا، وَيُطْلَقُ عَلَى مَنْ يَتْلُو الْقُرْآنَ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَرَأَ يَقْرَأُ»، وَجَذْرُهُ «ق ر أ». الْمُؤَنَّثُ «قَارِئَةٌ»، وَمِنَ الْجُمُوعِ «قُرَّاءٌ» وَ«قَارِئُونَ» وَ«قَارِئَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَرَأَ». الْمُؤَنَّثُ «قَارِئَةٌ»، وَمِنْ جَمْعِهِ «قُرَّاءٌ» وَ«قَارِئُونَ»."
       ],
       "collocations": [
         "قَارِئُ الْقُرْآنِ",
-        "قُرَّاءُ الْقُرْآنِ"
+        "قُرَّاءُ الْقُرْآنِ",
+        "قَارِئُ الصُّحُفِ"
       ],
       "examples_ar": [
+        "كَثُرَ قُرَّاءُ الصُّحُفِ هَذِهِ الْأَيَّامَ.",
+        "إِذَا أَمَّنَ الْقَارِئُ فَأَمِّنُوا",
         "يَتْلُو الْقَارِئُ الْآيَاتِ."
       ],
       "synonyms": [
-        "تَالٍ: فِي مَعْنَى مَنْ يَتْلُو الْقُرْآنَ."
+        "تَالٍ: فِي سِيَاقِ تِلَاوَةِ الْقُرْآنِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْقَارِئُ» فَاعِلٌ وَ«الْآيَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَ«الْقَارِئُ» غَيْرُ «الْحَافِظِ»؛ فَالْقِرَاءَةُ قَدْ تَكُونُ مِنَ الْمَصْحَفِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قُرَّاءُ» فَاعِلُ «كَثُرَ» وَ«الصُّحُفِ» مُضَافٌ إِلَيْهِ. وَفِي الشَّاهِدِ «الْقَارِئُ» فَاعِلُ «أَمَّنَ». وَبَيْنَ «الْقَارِئِ» وَ«الْمُقْرِئِ» فَرْقٌ؛ فَالْمُقْرِئُ يُقْرِئُ غَيْرَهُ.",
+      "additional_meanings_ar": [
+        "مَنْ يُمَارِسُ الْقِرَاءَةَ، وَمَنْ يَتْلُو الْقُرْآنَ فِي سِيَاقٍ خَاصٍّ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
@@ -615,8 +620,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرأ",
-        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
-      ]
+        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+        "https://sunnah.com/nasai:926"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَارِئٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "Sunan an-Nasa’i 926 (excerpt)"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u01_011",

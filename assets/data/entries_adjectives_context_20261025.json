@@ -131,23 +131,65 @@
       "id": "ind_adjective_context_20261025_004",
       "arabic": "قَادِمٌ",
       "meaning_ar": "سَيَحْدُثُ أَوْ يَصِلُ بَعْدَ الْوَقْتِ الْحَاضِرِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "آتٍ إِلَى مَوْضِعٍ. وَيَكُونُ عَائِدًا إِذَا كَانَ قَدْ سَبَقَ لَهُ الْوُجُودُ فِي ذَلِكَ الْمَوْضِعِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ قَادِمَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ «فَاعِلٍ» مِنْ «قَدِمَ» بِمَعْنَى أَتَى؛ الْمُؤَنَّثُ «قَادِمَةٌ»، وَالْجَمْعُ «قَادِمُونَ» وَ«قَادِمَاتٌ»."
       ],
       "collocations": [
-        "أُسْبُوعٌ قَادِمٌ"
+        "أُسْبُوعٌ قَادِمٌ",
+        "قَادِمٌ إِلَى الْمَدِينَةِ"
       ],
       "examples_ar": [
-        "تَسْتَعِدُّ الْأُسْرَةُ لِلرِّحْلَةِ الْقَادِمَةِ."
+        "أَنَا قَادِمٌ مِنَ الْبَيْتِ مُبَاشَرَةً.",
+        "يَجْلِسُ الْقَادِمُونَ مِنَ السَّفَرِ فِي صَالَةٍ خَاصَّةٍ بِهِمْ.",
+        "مِنْ أَيْنَ أَنْتَ قَادِمٌ؟",
+        "تَسْتَعِدُّ الْأُسْرَةُ لِلرِّحْلَةِ الْقَادِمَةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلزَّمَنِ وَلِلشَّخْصِ الْوَاصِلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«قَادِمٌ» خَبَرٌ فِي «أَنَا قَادِمٌ»، وَ«الْقَادِمُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَ«مِنَ الْبَيْتِ» تُبَيِّنُ مَبْدَأَ الْمَجِيءِ لَا مَقْصِدَهُ.",
+      "synonyms": [
+        "آتٍ",
+        "عَائِدٌ: إِذَا كَانَ قُدُومُهُ رُجُوعًا."
+      ],
+      "antonyms": [
+        "ذَاهِبٌ: فِي مُقَابَلَةِ الْمَجِيءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَادِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 264,
+        "pdf_page": 269,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_005",
