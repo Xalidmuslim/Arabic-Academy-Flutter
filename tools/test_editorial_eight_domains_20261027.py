@@ -6,6 +6,7 @@ book glossary. Tests check integration, not full linguistic correctness.
 import json
 import re
 import unittest
+import unicodedata
 
 from validate_dictionary import ROOT, load_corpus
 
@@ -79,6 +80,14 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
                     'https://quran.com/al-ahzab/11',
                     'https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes',
                     'https://islamweb.net/ar/library/content/122/3553/زلل',
+                ])
+            elif entry["id"] == "editorial_health_anatomy_20261027_050":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (214, 218, "left"))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طحل",
+                    "https://medlineplus.gov/spleendiseases.html",
+                    unicodedata.normalize("NFC", "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الطِّحَالُ"),
                 ])
             else:
                 self.assertEqual(entry["sources"], [], word)

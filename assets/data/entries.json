@@ -2251,17 +2251,22 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعِيلٍ» مِنَ الْجَذْرِ «ط ب ب». الْمُؤَنَّثُ «طَبِيبَةٌ»، وَمِنْ جُمُوعِهِ «أَطِبَّاءُ» وَ«أَطِبَّةٌ»."
+        "اِسْمٌ عَلَى «فَعِيلٍ» مِنْ «ط ب ب». وَمُؤَنَّثُهُ «طَبِيبَةٌ»، وَمِنْ جَمْعِهِ «أَطِبَّاءُ»."
       ],
       "collocations": [
-        "طَبِيبُ الْأَطْفَالِ"
+        "طَبِيبُ الْأَطْفَالِ",
+        "طَبِيبُ الْأَسْنَانِ",
+        "الطَّبِيبُ الْمُعَالِجُ"
       ],
       "examples_ar": [
+        "زَارَ الطِّفْلُ طَبِيبَ الْأَسْنَانِ.",
         "ذَهَبَ الْمَرِيضُ إِلَى الطَّبِيبِ.",
         "تَعْمَلُ سَلْمَى طَبِيبَةً فِي مُسْتَشْفًى."
       ],
-      "usage_note_ar": "«أَطِبَّاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ، فَنَقُولُ «تَحَدَّثْتُ إِلَى أَطِبَّاءَ» وَ«تَحَدَّثْتُ إِلَى الْأَطِبَّاءِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«طَبِيبَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْأَسْنَانِ». وَفِي «إِلَى الطَّبِيبِ» الْكَلِمَةُ مَجْرُورَةٌ، وَفِي «تَعْمَلُ سَلْمَى طَبِيبَةً» «طَبِيبَةً» حَالٌ. وَ«مُعَالِجٌ» أَعَمُّ لِأَنَّهُ لَا يَدُلُّ دَائِمًا عَلَى الْمِهْنَةِ الطِّبِّيَّةِ.",
+      "additional_meanings_ar": [
+        "مَنْ يَتَخَصَّصُ فِي الطِّبِّ وَيُزَاوِلُ تَشْخِيصَ الْمَرَضِ وَمُعَالَجَةَ الْمَرْضَى."
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -2299,6 +2304,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=212",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "طَبِيبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 214,
+        "pdf_page": 218,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
