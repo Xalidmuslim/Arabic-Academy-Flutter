@@ -1783,28 +1783,29 @@
       "arabic": "كُفْرٌ",
       "meaning_ar": "فِي سِيَاقِ الدِّينِ: نَقِيضُ الْإِيمَانِ.",
       "additional_meanings_ar": [
+        "عَدَمُ الْإِيمَانِ فِي السِّيَاقِ الدِّينِيِّ الْمَطْبُوعِ؛ وَيَرِدُ الْفِعْلُ أَيْضًا فِي سِيَاقِ جُحُودِ النِّعْمَةِ.",
         "فِي «كُفْرِ النِّعْمَةِ»: جُحُودُهَا وَتَرْكُ شُكْرِهَا."
       ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «ك ف ر»: «كَفَرَ، يَكْفُرُ، كُفْرًا». وَمِنْ مَصَادِرِهِ «كُفْرَانٌ» وَ«كُفُورٌ». وَلَيْسَ «كُفَّارٌ» جَمْعًا لِهَذَا الْمَصْدَرِ؛ بَلْ هُوَ جَمْعُ «كَافِرٍ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «كَفَرَ يَكْفُرُ»."
       ],
-      "synonyms": [
-        "جُحُودٌ: لِنُكْرَانِ النِّعْمَةِ، أَوْ لِنُكْرَانِ مَا يَعْلَمُهُ الْمَرْءُ فِي سِيَاقٍ دِينِيٍّ، لَا لِكُلِّ صُوَرِ الْكُفْرِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "إِيمَانٌ: فِي سِيَاقِ الدِّينِ.",
-        "شُكْرٌ: فِي مُقَابَلَةِ كُفْرِ النِّعْمَةِ."
+        "إِيمَانٌ: فِي السِّيَاقِ الدِّينِيِّ."
       ],
       "collocations": [
         "الْكُفْرُ بِاللَّهِ",
         "كُفْرُ النِّعْمَةِ",
-        "كُفْرَانُ النِّعْمَةِ"
+        "كُفْرَانُ النِّعْمَةِ",
+        "الْكُفْرُ بِالنِّعْمَةِ"
       ],
       "examples_ar": [
+        "ابْتَعِدْ عَنْ أَهْلِ الْكُفْرِ.",
+        "وَلَا يَرْضَى لِعِبَادِهِ الْكُفْرَ",
         "فَرَّقَ الدَّرْسُ بَيْنَ الْإِيمَانِ وَالْكُفْرِ.",
         "شُكْرُ النِّعْمَةِ ضِدُّ كُفْرِهَا."
       ],
-      "usage_note_ar": "«الْإِيمَانِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَيْنَ»، وَ«الْكُفْرِ» مَعْطُوفٌ عَلَيْهِ. وَ«كُفْرِهَا» مُضَافٌ إِلَيْهِ بَعْدَ «ضِدُّ» فِي الثَّانِي. تُعَيِّنُ الْإِضَافَةُ إِلَى «النِّعْمَةِ» الْمَعْنَى الثَّانِيَ.",
+      "usage_note_ar": "«الْكُفْرِ» مُضَافٌ إِلَيْهِ فِي «أَهْلِ الْكُفْرِ»، وَ«الْكُفْرَ» مَفْعُولٌ بِهِ فِي الشَّاهِدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1841,13 +1842,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفر",
-        "https://www.islamweb.org/ar/library/content/122/7224/index.php"
+        "https://www.islamweb.org/ar/library/content/122/7224/index.php",
+        "https://quran.com/39/7"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 285,
+        "pdf_page": 290,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كُفْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "39:7"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 285,
+        "pdf_page": 290,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_038",

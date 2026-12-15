@@ -2187,27 +2187,30 @@
       "id": "bayna_textbook_v2u01_051",
       "arabic": "كَفَى",
       "meaning_ar": "سَدَّ الْحَاجَةَ وَأَغْنَى عَنْ شَيْءٍ زَائِدٍ، حَسَبَ السِّيَاقِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَغْنَى وَسَدَّ الْحَاجَةَ؛ وَيَأْتِي بِمَعْنَى دَفَعَ الشَّرَّ أَوْ أَعْفَى مِنْ مَشَقَّةٍ فِي نَحْوِ أَمْثِلَةِ الْمَطْبُوعِ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مِنْ «ك ف ي»: الْمَاضِي كَفَى، وَالْمُضَارِعُ يَكْفِي، وَالْمَصْدَرُ كِفَايَةٌ، وَالْأَمْرُ اِكْفِ، وَاسْمُ الْفَاعِلِ كَافٍ.",
-        "يُسْتَعْمَلُ لَازِمًا فِي نَحْوِ «هَذَا يَكْفِي»، وَمُتَعَدِّيًا فِي نَحْوِ «يَكْفِينِي هَذَا»."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ؛ «كَفَى يَكْفِي كِفَايَةً». وَهُوَ فِي الْمِثَالِ الثَّانِي مُتَعَدٍّ إِلَى مَفْعُولَيْنِ."
       ],
       "synonyms": [
-        "سَدَّ الْحَاجَةَ",
-        "أَغْنَى: فِي مَعْنَى الِاسْتِغْنَاءِ عَنِ الزِّيَادَةِ."
+        "أَغْنَى: فِي سِيَاقِ سَدِّ الْحَاجَةِ.",
+        "دَفَعَ: فِي سِيَاقِ الشَّرِّ."
       ],
-      "antonyms": [
-        "قَصُرَ عَنِ الْحَاجَةِ: فِي مُقَابَلَةِ الْكِفَايَةِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "هَذَا يَكْفِي",
-        "لَمْ يَكْفِ الْوَقْتُ"
+        "لَمْ يَكْفِ الْوَقْتُ",
+        "كَفَاهُ الشَّرَّ"
       ],
       "examples_ar": [
+        "كَفَاهُ الْمَالُ الَّذِي وَرِثَهُ عَنْ وَالِدِهِ.",
+        "كَفَاهُ اللَّهُ شَرَّهُ.",
+        "وَرَدَّ اللَّهُ الَّذِينَ كَفَرُوا بِغَيْظِهِمْ لَمْ يَنَالُوا خَيْرًا وَكَفَى اللَّهُ الْمُؤْمِنِينَ الْقِتَالَ وَكَانَ اللَّهُ قَوِيًّا عَزِيزًا",
         "يَكْفِينِي كِتَابٌ وَاحِدٌ لِلْبَدْءِ.",
         "لَمْ يَكْفِ الْوَقْتُ لِإِنْهَاءِ الْعَمَلِ."
       ],
-      "usage_note_ar": "«كَفَى» غَيْرُ «كَافَأَ». وَتُحْذَفُ يَاءُ الْمُضَارِعِ فِي الْجَزْمِ: «لَمْ يَكْفِ».",
+      "usage_note_ar": "«اللَّهُ» فَاعِلٌ، وَالْهَاءُ مَفْعُولٌ أَوَّلُ، وَ«شَرَّهُ» مَفْعُولٌ ثَانٍ. وَالْفِعْلُ «كَفَى» غَيْرُ «كَفَّ» الْمُضَعَّفِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2244,9 +2247,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=39",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفي",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=40"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=40",
+        "https://quran.com/33/25"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 285,
+        "pdf_page": 290,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَفَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "33:25"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 285,
+        "pdf_page": 290,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u01_054",

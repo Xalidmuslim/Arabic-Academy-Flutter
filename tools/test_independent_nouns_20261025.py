@@ -1284,6 +1284,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         source = entry["source_provenance"]
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (284, 289, "right"))
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسف', 'https://science.nasa.gov/eclipses/'])
+                    elif entry["id"] in {"ind_noun_education_20261025_116", "ind_noun_commerce_20261026_072"}:
+                        p = entry["source_provenance"]
+                        root = "كفأ" if entry["id"].endswith("_116") else "كفل"
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (285, 290, "right"))
+                        self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -62,6 +62,11 @@ void main() {
         if (id == 'bayna_textbook_v3u16_041') {
           expect(card.examples, hasLength(4));
           expect(card.examples.first, 'يُرَفْرِفُ الْعَلَمُ فَوْقَ مَقَرِّ الْحُكُومَةِ.');
+        } else if (id == 'bayna_textbook_v3u16_048') {
+          expect(card.examples, hasLength(3));
+          expect(card.examples.first, contains('الْكَأْسَ'));
+          expect(card.examples[1], contains('الطِّفْلُ'));
+          expect(card.examples.last, contains('عَنِ الْأَذَى'));
         } else {
           expect(card.examples, hasLength(2));
         }

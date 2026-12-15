@@ -3379,29 +3379,25 @@
       "arabic": "كَفٌّ",
       "meaning_ar": "جُزْءُ الْيَدِ الَّذِي يَلِي الرُّسْغَ إِلَى أَطْرَافِ الْأَصَابِعِ.",
       "additional_meanings_ar": [
+        "الْجُزْءُ مِنَ الْيَدِ الَّذِي يَشْمَلُ رَاحَتَهَا وَأَصَابِعَهَا فِي التَّعْرِيفِ الْمَطْبُوعِ.",
         "الِامْتِنَاعُ عَنِ الشَّيْءِ أَوْ مَنْعُ غَيْرِكَ مِنْهُ؛ وَهُوَ مَصْدَرٌ آخَرُ يُوَافِقُ اسْمَ الْيَدِ فِي اللَّفْظِ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ لِجُزْءِ الْيَدِ، عَلَى «فَعْلٍ» مِنْ «ك ف ف». الْمُثَنَّى «كَفَّانِ» وَ«كَفَّيْنِ»، وَجَمْعُ التَّكْسِيرِ «أَكُفٌّ» وَ«كُفُوفٌ».",
-        "وَ«كَفٌّ» مَصْدَرُ «كَفَّ يَكُفُّ كَفًّا»؛ يُقَالُ «الْكَفُّ عَنِ الْأَذَى» وَ«كَفُّ النَّاسِ عَنِ الْأَذَى» فِي مَعْنَى مَنْعِهِمْ مِنْهُ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ» مَعَ إِدْغَامِ الْفَاءَيْنِ؛ وَمِنْ جَمْعِهِ «كُفُوفٌ» وَ«أَكُفٌّ»."
       ],
-      "synonyms": [
-        "اِمْتِنَاعٌ: فِي مَعْنَى تَرْكِ الْفِعْلِ.",
-        "مَنْعٌ: فِي مَعْنَى صَرْفِ غَيْرِكَ عَنِ الْفِعْلِ."
-      ],
-      "antonyms": [
-        "اِسْتِمْرَارٌ فِيهِ: فِي مُقَابِلِ تَرْكِ الْفِعْلِ."
-      ],
+      "synonyms": [],
+      "antonyms": [],
       "collocations": [
         "بَسَطَ كَفَّهُ",
         "كَفُّ الْيَدِ",
         "الْكَفُّ عَنِ الْأَذَى"
       ],
       "examples_ar": [
+        "حَمَلَ الْكَأْسَ عَلَى كَفِّهِ.",
         "بَسَطَ الطِّفْلُ كَفَّهُ.",
         "الْكَفُّ عَنِ الْأَذَى وَاجِبٌ."
       ],
-      "usage_note_ar": "لَفْظٌ وَاحِدٌ يَدُلُّ عَلَى جُزْءٍ مِنَ الْيَدِ أَوْ عَلَى الِامْتِنَاعِ وَالْمَنْعِ. «كَفَّ» فِي الْأَوَّلِ مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى الْهَاءِ، وَ«الْكَفُّ» فِي الثَّانِي مُبْتَدَأٌ وَ«وَاجِبٌ» خَبَرُهُ، وَ«عَنِ الْأَذَى» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِالْمَصْدَرِ.",
+      "usage_note_ar": "«كَفِّ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ إِلَى الضَّمِيرِ. وَهُوَ هُنَا اسْمٌ لِجُزْءٍ مِنَ الْيَدِ. أَمَّا «الْكَفُّ» فِي مِثَالِ «الْكَفُّ عَنِ الْأَذَى وَاجِبٌ» فَمَصْدَرٌ وَمُبْتَدَأٌ، لَا اسْمٌ لِلْيَدِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -3422,8 +3418,9 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفف"
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3438,7 +3435,30 @@
         "printed_headword": "كَفٌّ",
         "attribution_note": "Index noun alone does not distinguish its homonyms. A finite verb in the lesson does not establish a noun occurrence."
       },
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 285,
+        "pdf_page": 290,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَفٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 285,
+        "pdf_page": 290,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u16_059",
