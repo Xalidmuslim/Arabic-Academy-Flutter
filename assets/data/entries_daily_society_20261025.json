@@ -1961,19 +1961,29 @@
       "id": "editorial_daily_society_20261025_056",
       "arabic": "طَلَبٌ",
       "meaning_ar": "إِظْهَارُ الرَّغْبَةِ فِي الْحُصُولِ عَلَى شَيْءٍ أَوْ إِنْجَازِ عَمَلٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سُؤَالُ شَيْءٍ أَوِ السَّعْيُ إِلَى تَحْصِيلِهِ.",
+        "وَيُقَالُ «طَلَبٌ» لِالْتِمَاسٍ يَرْفَعُهُ الشَّخْصُ شَفَهًا أَوْ كِتَابَةً لِيَنَالَ حَاجَةً."
+      ],
       "grammar": [
-        "مَصْدَرُ «طَلَبَ يَطْلُبُ» مِنْ «ط ل ب» عَلَى وَزْنِ «فَعَلٍ». وَجَمْعُ اسْمِ الطَّلَبِ «طَلَبَاتٌ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ط ل ب»: «طَلَبَ يَطْلُبُ طَلَبًا». وَيُجْمَعُ بِالْأَلِفِ وَالتَّاءِ عَلَى «طَلَبَاتٍ» حِينَ يُرَادُ بِهِ أَفْرَادُ الِالْتِمَاسَاتِ."
       ],
       "collocations": [
-        "طَلَبُ خِدْمَةٍ"
+        "طَلَبُ خِدْمَةٍ",
+        "طَلَبُ الْقَبُولِ",
+        "طَلَبَاتُ التَّسْجِيلِ",
+        "طَلَبُ الْعِلْمِ"
       ],
       "examples_ar": [
+        "كَتَبْتُ طَلَبًا لِلْمُدِيرِ؛ لِيَسْمَحَ لِي بِالسَّفَرِ.",
+        "قَدَّمَ الطُّلَّابُ طَلَبَاتٍ لِلْقَبُولِ فِي الْجَامِعَةِ.",
+        "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ.",
         "قَدَّمَ طَلَبًا إِلَى الْمَكْتَبِ."
       ],
-      "usage_note_ar": "«طَلَبٌ» مَصْدَرٌ مُنَوَّنٌ، وَ«طَلَبَ» فِعْلٌ مَاضٍ. الدَّرْسُ يَسْتَعْمِلُ الْفِعْلَ، وَالْقَائِمَةُ تَذْكُرُ الْمَصْدَرَ.",
+      "usage_note_ar": "«طَلَبًا» مَفْعُولٌ بِهِ، وَالْفِعْلُ «يَسْمَحَ» مَنْصُوبٌ بِأَنْ مُضْمَرَةٍ بَعْدَ لَامِ التَّعْلِيلِ. وَ«طَلَبَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَفِي الْجُمْلَةِ الْمَرْوِيَّةِ «طَلَبُ» مُبْتَدَأٌ مُضَافٌ وَ«فَرِيضَةٌ» خَبَرٌ. وَهُنَا الْمُرَادُ السَّعْيُ إِلَى الْعِلْمِ لَا تَقْدِيمُ طَلَبٍ مَكْتُوبٍ.",
       "synonyms": [
-        "سُؤَالٌ: فِي مَعْنَى طَلَبِ شَيْءٍ مِنْ شَخْصٍ."
+        "اِلْتِمَاسٌ: فِي سِيَاقِ سُؤَالِ حَاجَةٍ.",
+        "سَعْيٌ: فِي سِيَاقِ طَلَبِ الْعِلْمِ وَنَحْوِهِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -1996,10 +2006,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلب",
+        "https://sunnah.com/ibnmajah:224"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَلَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "Ibn Majah 224; opening phrase, as printed"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_daily_society_20261025_057",

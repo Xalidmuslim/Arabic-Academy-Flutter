@@ -15243,18 +15243,28 @@
       "arabic": "طَلَبَ",
       "meaning_ar": "سَأَلَ شَخْصًا أَنْ يُعْطِيَهُ شَيْئًا أَوْ يَفْعَلَ شَيْئًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَطْلُبُ"
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ مِنْ «ط ل ب»: «طَلَبَ، يَطْلُبُ، طَلَبًا، اُطْلُبْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «طَالِبٌ» وَ«مَطْلُوبٌ». وَيُقَالُ «طَلَبَ الشَّيْءَ مِنْ فُلَانٍ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَأَلَ: فِي سِيَاقِ الْحَاجَةِ.",
+        "اِلْتَمَسَ: فِي مَعْنَى السُّؤَالِ أَوِ السَّعْيِ إِلَى شَيْءٍ."
+      ],
       "antonyms": [],
       "collocations": [
-        "طَلَبَ الطَّعَامَ"
+        "طَلَبَ الطَّعَامَ",
+        "طَلَبَ الْعِلْمَ",
+        "طَلَبَ مِنْهُ الْمُسَاعَدَةَ"
       ],
       "examples_ar": [
-        "طَلَبْتُ السَّمَكَ فِي الْمَطْعَمِ."
+        "طَلَبَ التِّلْمِيذُ الْعِلْمَ صَغِيرًا.",
+        "طَلَبْتُ مِنْ وَالِدِي بَعْضَ الْمَالِ.",
+        "طَلَبْتُ السَّمَكَ فِي الْمَطْعَمِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«التِّلْمِيذُ» فَاعِلٌ وَ«الْعِلْمَ» مَفْعُولٌ بِهِ، وَ«صَغِيرًا» حَالٌ مِنَ التِّلْمِيذِ لَا مِنَ الْعِلْمِ. وَفِي الثَّانِي التَّاءُ فَاعِلٌ، وَ«بَعْضَ» مَفْعُولٌ بِهِ مُضَافٌ. وَالطَّلَبُ لَا يَعْنِي حُصُولَ الْمَطْلُوبِ وَلَا قَبُولَ الطَّلَبِ.",
+      "additional_meanings_ar": [
+        "سَأَلَ أَنْ يُعْطَى شَيْئًا أَوْ أَنْ يُفْعَلَ شَيْءٌ.",
+        "وَيُقَالُ «طَلَبَ الْعِلْمَ» إِذَا سَعَى إِلَى تَحْصِيلِهِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -15286,7 +15296,36 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلب"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَلَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -45453,29 +45492,35 @@
     {
       "id": "l2u03_025",
       "arabic": "طَلَاقٌ",
-      "meaning_ar": "إِنْهَاءُ عَلَاقَةِ الزَّوَاجِ بِحُكْمِ الشَّرْعِ أَوِ النِّظَامِ.",
+      "meaning_ar": "إِنْهَاءُ عَلَاقَةِ الزَّوَاجِ بِحُكْمِ الشَّرْعِ أَوِ النِّظَامِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَالٍ» مِنْ «ط ل ق». وَمِنْ تَرَاكِيبِهِ «وَقَعَ الطَّلَاقُ» وَ«طَلَاقُ الزَّوْجَةِ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ط ل ق»، وَيُسْتَعْمَلُ اسْمًا لِلْفِعْلِ الْمُتَعَلِّقِ بِإِنْهَاءِ الزَّوَاجِ. وَمِنْ مُشْتَقَّاتِ هَذَا الْمَعْنَى «طَلَّقَ، يُطَلِّقُ، تَطْلِيقًا»."
       ],
       "collocations": [
-        "وُقُوعُ الطَّلَاقِ"
+        "وُقُوعُ الطَّلَاقِ",
+        "عَقْدُ الزَّوَاجِ"
       ],
       "examples_ar": [
-        "يَبْحَثُ الزَّوْجَانِ عَنْ حَلٍّ قَبْلَ الطَّلَاقِ."
+        "حَدَثَ الطَّلَاقُ بَيْنَ الزَّوْجَيْنِ الشَّابَّيْنِ.",
+        "﴿الطَّلَاقُ مَرَّتَانِ فَإِمْسَاكٌ بِمَعْرُوفٍ أَوْ تَسْرِيحٌ بِإِحْسَانٍ﴾",
+        "يَبْحَثُ الزَّوْجَانِ عَنْ حَلٍّ قَبْلَ الطَّلَاقِ."
       ],
       "synonyms": [
-        "فِرَاقٌ: إِذَا دَلَّ السِّيَاقُ عَلَى إِنْهَاءِ الزَّوَاجِ؛ وَقَدْ يَكُونُ الْفِرَاقُ مِنْ غَيْرِ طَلَاقٍ."
+        "حَلُّ عَقْدِ الزَّوَاجِ: شَرْحٌ لِلْمَعْنَى الْعَامِّ."
       ],
       "antonyms": [
-        "زَوَاجٌ: مُقَابِلٌ سِيَاقِيٌّ مِنْ جِهَةِ إِنْشَاءِ عِلَاقَةِ الزَّوَاجِ وَإِنْهَائِهَا."
+        "زَوَاجٌ أَوْ نِكَاحٌ: فِي مُقَابَلَةِ إِنْشَاءِ عَقْدِ الزَّوَاجِ بِإِنْهَائِهِ."
       ],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "لَا يَدُلُّ «الطَّلَاقُ» عَلَى مُجَرَّدِ خِلَافٍ بَيْنَ الزَّوْجَيْنِ، وَلَا عَلَى سَفَرِ أَحَدِهِمَا وَابْتِعَادِهِ عَنِ الْآخَرِ.",
+      "additional_meanings_ar": [
+        "إِنْهَاءُ عَقْدِ الزَّوَاجِ؛ وَفِي الِاسْتِعْمَالِ الْفِقْهِيِّ يُرَادُ بِهِ رَفْعُ قَيْدِ النِّكَاحِ."
+      ],
+      "usage_note_ar": "«الطَّلَاقُ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«الشَّابَّيْنِ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَ«الطَّلَاقُ» فِي الْآيَةِ مُبْتَدَأٌ وَ«مَرَّتَانِ» خَبَرٌ مَرْفُوعٌ بِالْأَلِفِ. وَ«طَلَاقٌ» اسْمٌ، وَ«طَلَّقَ» فِعْلٌ، وَالشَّدَّةُ مِنْ بِنْيَةِ الْفِعْلِ. وَتَحْدِيدُ أَحْكَامِ حَالَةٍ بِعَيْنِهَا لَيْسَ مُرَادَ هَذَا التَّعْرِيفِ الْمَعْجَمِيِّ.",
       "sources": [
         "https://repository.uinjkt.ac.id/dspace/bitstream/123456789/65822/1/Thesis-Muh.%20Muhollis.pdf",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلق",
+        "https://quran.com/2/229"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -45504,6 +45549,35 @@
           "printed_lesson_page": 55,
           "pdf_lesson_page": 83
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَلَاقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:229"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 217,
+        "pdf_page": 221,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
