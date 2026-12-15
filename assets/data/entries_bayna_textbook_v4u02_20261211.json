@@ -2039,22 +2039,27 @@
       "arabic": "قَوْمٌ",
       "meaning_ar": "جَمَاعَةٌ مِنَ النَّاسِ. وَقَدْ يُرَادُ بِهِ الرِّجَالُ خُصُوصًا عِنْدَ مُقَابَلَتِهِ بِالنِّسَاءِ.",
       "grammar": [
-        "اسْمُ جَمْعٍ عَلَى «فَعْلٍ» مِنْ «ق و م»، لَا وَاحِدَ لَهُ مِنْ لَفْظِهِ، وَجَمْعُهُ «أَقْوَامٌ». يُضَافُ إِلَى مَنْ يَنْتَسِبُونَ إِلَيْهِ."
+        "اِسْمُ جَمْعٍ عَلَى «فَعْلٍ»؛ وَالجَمْعُ «أَقْوَامٌ»."
       ],
       "synonyms": [
-        "جَمَاعَةٌ: فِي مَعْنَى جَمْعٍ مِنَ النَّاسِ."
+        "جَمَاعَةٌ: فِي السِّيَاقِ الْعَامِّ."
       ],
       "antonyms": [],
       "collocations": [
         "قَوْمُهُ",
-        "قَوْمٌ مِنَ النَّاسِ"
+        "قَوْمٌ مِنَ النَّاسِ",
+        "قَوْمُ لُوطٍ"
       ],
       "examples_ar": [
+        "أَنَا مِنْ قَوْمٍ عُرِفُوا بِالْأَخْلَاقِ وَالْقِيَمِ.",
+        "قَالُوا لَا تَخَفْ إِنَّا أُرْسِلْنَا إِلَى قَوْمِ لُوطٍ",
         "جَاءَ قَوْمٌ مِنَ الْقَرْيَةِ.",
         "تَحَدَّثْتُ إِلَى قَوْمٍ مِنْ أَهْلِهَا."
       ],
-      "usage_note_ar": "«قَوْمٌ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«قَوْمٍ» مَجْرُورٌ بِـ«إِلَى» فِي الثَّانِي. وَفِي آيَةِ الدَّرْسِ ذُكِرَتِ النِّسَاءُ بَعْدَهُ تَخْصِيصًا فِي السِّيَاقِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَوْمٍ» مَجْرُورٌ بِـ«مِنْ» فِي الْمِثَالِ، وَ«عُرِفُوا» جُمْلَةٌ صِفَةٌ لَهُ. وَ«لُوطٍ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "جَمَاعَةٌ مِنَ النَّاسِ تَجْمَعُهُمْ رَابِطَةٌ، كَالْقَرَابَةِ أَوِ اللُّغَةِ أَوِ الثَّقَافَةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2091,13 +2096,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya11.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura49-aya11.html",
+        "https://quran.com/11/70"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 276,
+        "pdf_page": 281,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَوْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "11:70"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 276,
+        "pdf_page": 281,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_051",

@@ -15450,9 +15450,9 @@
     {
       "id": "l1u5_017",
       "arabic": "قَهْوَةٌ",
-      "meaning_ar": "شَرَابٌ يُصْنَعُ مِنْ حُبُوبِ الْبُنِّ الْمَطْحُونَةِ.",
+      "meaning_ar": "شَرَابٌ يُصْنَعُ مِنْ حُبُوبِ الْبُنِّ الْمَطْحُونَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ». وَتُسْتَعْمَلُ الْكَلِمَةُ هُنَا اسْمًا لِلشَّرَابِ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -15460,10 +15460,13 @@
         "فِنْجَانُ قَهْوَةٍ"
       ],
       "examples_ar": [
-        "يُحِبُّ أَبِي الْقَهْوَةَ فِي الصَّبَاحِ."
+        "تَنَاوَلْتُ فِنْجَانًا مِنَ الْقَهْوَةِ.",
+        "يُحِبُّ أَبِي الْقَهْوَةَ فِي الصَّبَاحِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فِنْجَانًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْقَهْوَةِ» بَيَانٌ لِلشَّرَابِ. وَ«الْبُنُّ» اسْمٌ لِلْحَبِّ الَّذِي تُصْنَعُ مِنْهُ.",
+      "additional_meanings_ar": [
+        "شَرَابٌ يُصْنَعُ مِنَ الْبُنِّ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -15494,8 +15497,36 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قهو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 276,
+        "pdf_page": 281,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَهْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 276,
+        "pdf_page": 281,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_018",

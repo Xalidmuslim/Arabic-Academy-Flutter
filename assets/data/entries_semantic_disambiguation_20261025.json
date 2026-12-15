@@ -1756,29 +1756,30 @@
     {
       "id": "semantic_polysemy_20261025_037",
       "arabic": "قُوَّةٌ",
-      "meaning_ar": "قُدْرَةٌ عَلَى الْحَمْلِ أَوِ الدَّفْعِ أَوْ مُقَاوَمَةِ الْمَشَقَّةِ.",
+      "meaning_ar": "قُدْرَةٌ عَلَى الْحَمْلِ أَوِ الدَّفْعِ أَوْ مُقَاوَمَةِ الْمَشَقَّةِ.",
       "additional_meanings_ar": [
+        "قُدْرَةٌ عَلَى الْفِعْلِ أَوِ التَّأْثِيرِ؛ وَتُقَابِلُ الضَّعْفَ فِي سِيَاقِ الْجِسْمِ.",
         "سُلْطَةٌ أَوْ نُفُوذٌ تَمْلِكُهُ جِهَةٌ عَلَى غَيْرِهَا."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق و ي»، وَجَمْعُهُ «قُوًى»."
+        "اِسْمٌ مُؤَنَّثٌ، وَمِنْ جَمْعِهِ «قُوًى» وَ«قُوَّاتٌ» بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
         "قُوَّةُ الْحُجَّةِ",
         "قُوَّةُ الْجِسْمِ"
       ],
       "examples_ar": [
+        "ثُمَّ جَعَلَ مِنْ بَعْدِ قُوَّةٍ ضَعْفًا وَشَيْبَةً",
         "أَقْنَعَ الْبَاحِثُ الْحَاضِرِينَ بِقُوَّةِ حُجَّتِهِ.",
         "تَزِيدُ الرِّيَاضَةُ مِنْ قُوَّةِ الْجِسْمِ."
       ],
       "synonyms": [
-        "قُدْرَةٌ: فِي مَعْنَى الطَّاقَةِ عَلَى الْعَمَلِ.",
-        "نُفُوذٌ: فِي مَعْنَى السُّلْطَةِ."
+        "قُدْرَةٌ: فِي سِيَاقِ الِاسْتِطَاعَةِ."
       ],
       "antonyms": [
-        "ضَعْفٌ: فِي وَصْفِ الْجِسْمِ أَوِ الْحُجَّةِ."
+        "ضَعْفٌ: فِي سِيَاقِ الْقُوَّةِ وَالضَّعْفِ."
       ],
-      "usage_note_ar": "الْقُوَّةُ قَدْ تَكُونُ جَسَدِيَّةً أَوْ سُلْطَةً أَوْ قُدْرَةً عَلَى الْإِقْنَاعِ.",
+      "usage_note_ar": "«قُوَّةٍ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدِ» فِي الشَّاهِدِ. وَالْقُوَّةُ الْبَدَنِيَّةُ غَيْرُ الْقُوَّةِ فِي الِاصْطِلَاحِ الْفِيزْيَائِيِّ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1799,10 +1800,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=57",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/قوي"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/قوي",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوي",
+        "https://quran.com/30/54"
       ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 276,
+        "pdf_page": 281,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُوَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "30:54"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 276,
+        "pdf_page": 281,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_038",
