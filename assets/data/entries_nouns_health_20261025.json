@@ -3203,24 +3203,67 @@
     {
       "id": "ind_noun_health_20261025_103",
       "arabic": "عَلَامَةٌ",
-      "meaning_ar": "أَمْرٌ مَلْحُوظٌ يَدُلُّ عَلَى حَالَةٍ أَوْ شَيْءٍ آخَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَمْرٌ مَلْحُوظٌ يَدُلُّ عَلَى حَالَةٍ أَوْ شَيْءٍ آخَرَ.",
+      "additional_meanings_ar": [
+        "رَمْزٌ أَوْ أَمَارَةٌ يُسْتَدَلُّ بِهَا عَلَى شَيْءٍ.",
+        "وَتُطْلَقُ عَلَى الدَّرَجَةِ الَّتِي يَحْصُلُ عَلَيْهَا الطَّالِبُ فِي الِامْتِحَانِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَلَامَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ع ل م»، وَالْجَمْعُ «عَلَامَاتٌ»."
       ],
       "collocations": [
-        "عَلَامَةٌ سَرِيرِيَّةٌ"
+        "عَلَامَةٌ سَرِيرِيَّةٌ",
+        "عَلَامَةٌ تِجَارِيَّةٌ",
+        "عَلَامَةٌ كَامِلَةٌ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ عَلَامَاتِ الْمَرَضِ."
+        "هُنَاكَ عَلَامَةٌ عَلَى جَبْهَةِ الطِّفْلِ.",
+        "لِكُلِّ شَرِكَةٍ عَلَامَةٌ تِجَارِيَّةٌ.",
+        "حَصَلَ الطَّالِبُ عَلَى عَلَامَةٍ كَامِلَةٍ فِي الِاخْتِبَارِ.",
+        "فَحَصَ الطَّبِيبُ عَلَامَاتِ الْمَرَضِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ مَعْنَاهَا بِحَسَبِ الطِّبِّ أَوِ الدِّرَاسَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«عَلَامَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ بَعْدَ «هُنَاكَ» أَوْ بَعْدَ «لِكُلِّ شَرِكَةٍ» فِي الْمِثَالَيْنِ. وَ«كَامِلَةٍ» نَعْتٌ مَجْرُورٌ لِـ«عَلَامَةٍ» بَعْدَ «عَلَى». وَ«عَلَامَةٌ» فِي الِاخْتِبَارِ دَرَجَةٌ، لَا رَمْزٌ تِجَارِيٌّ.",
+      "synonyms": [
+        "أَمَارَةٌ: فِيمَا يُسْتَدَلُّ بِهِ.",
+        "رَمْزٌ: فِي سِيَاقِ الدَّلَالَةِ.",
+        "دَرَجَةٌ: فِي الِاخْتِبَارِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_104",

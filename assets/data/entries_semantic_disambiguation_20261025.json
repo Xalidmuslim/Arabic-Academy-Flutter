@@ -2851,26 +2851,72 @@
     {
       "id": "semantic_polysemy_20261025_068",
       "arabic": "عِلَّةٌ",
-      "meaning_ar": "سَبَبٌ يَتَرَتَّبُ عَلَيْهِ حُكْمٌ أَوْ نَتِيجَةٌ.",
+      "meaning_ar": "سَبَبٌ يَتَرَتَّبُ عَلَيْهِ حُكْمٌ أَوْ نَتِيجَةٌ.",
       "additional_meanings_ar": [
+        "مَرَضٌ أَوْ سَبَبٌ؛ وَيُفْرَقُ بَيْنَهُمَا بِالسِّيَاقِ.",
         "مَرَضٌ أَوْ ضَعْفٌ يُصِيبُ الْجِسْمَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عِلَلٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» بَعْدَ الْإِدْغَامِ مِنْ «ع ل ل». الْجَمْعُ «عِلَلٌ» وَ«عِلَّاتٌ» فِي الْمَطْبُوعِ."
       ],
       "collocations": [
-        "عِلَّةُ الْحُكْمِ"
+        "عِلَّةُ الْحُكْمِ",
+        "عِلَّةُ الْمَرَضِ",
+        "عِلَّةٌ ضَعِيفَةٌ",
+        "عِلَّةُ الْفِعْلِ"
       ],
       "examples_ar": [
-        "بَحَثَ الْفَقِيهُ عَنْ عِلَّةِ الْحُكْمِ."
+        "شَفَاهُ اللَّهُ مِنْ تِلْكَ الْعِلَّةِ.",
+        "اللَّهُمَّ اشْفِنِي مِنْ جَمِيعِ عِلَلِي.",
+        "دَافَعَ الْمُتَّهَمُ عَنْ نَفْسِهِ بِعِلَلٍ ضَعِيفَةٍ.",
+        "وَرَاءَ كُلِّ عَمَلٍ عِلَّةٌ مِنَ الْعِلَلِ.",
+        "بَحَثَ الْفَقِيهُ عَنْ عِلَّةِ الْحُكْمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "الْعِلَّةُ فِي الطِّبِّ قَدْ تَعْنِي الْمَرَضَ، وَفِي الْفِقْهِ سَبَبًا لِحُكْمٍ.",
+      "synonyms": [
+        "مَرَضٌ: فِي الدَّلَالَةِ الطِّبِّيَّةِ.",
+        "سَبَبٌ: فِي مَعْنَى التَّعْلِيلِ."
+      ],
+      "antonyms": [
+        "صِحَّةٌ: فِي مُقَابَلَةِ الْمَرَضِ."
+      ],
+      "usage_note_ar": "«تِلْكَ» اسْمُ إِشَارَةٍ فِي مَحَلِّ جَرٍّ بِـ«مِنْ». وَفِي «جَمِيعِ عِلَلِي» «عِلَلِ» مُضَافٌ إِلَيْهِ. وَ«ضَعِيفَةٍ» نَعْتٌ لِـ«عِلَلٍ»، وَهُنَا الْمُرَادُ الْأَسْبَابُ أَوِ الْحُجَجُ لَا الْأَمْرَاضُ. وَ«عِلَّةٌ» فِي «وَرَاءَ كُلِّ عَمَلٍ عِلَّةٌ» مُبْتَدَأٌ مُؤَخَّرٌ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علل"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِلَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_069",

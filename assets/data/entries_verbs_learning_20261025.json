@@ -132,24 +132,71 @@
     {
       "id": "editorial_verbs_learning_20261025_005",
       "arabic": "عَلَّمَ",
-      "meaning_ar": "نَقَلَ مَعْرِفَةً أَوْ مَهَارَةً إِلَى غَيْرِهِ بِالشَّرْحِ وَالتَّدْرِيبِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَقَلَ مَعْرِفَةً أَوْ مَهَارَةً إِلَى غَيْرِهِ بِالشَّرْحِ وَالتَّدْرِيبِ.",
+      "additional_meanings_ar": [
+        "دَرَّسَ وَأَكْسَبَ غَيْرَهُ مَعْرِفَةً أَوْ مَهَارَةً."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُعَلِّمُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «ع ل م». الْمُضَارِعُ «يُعَلِّمُ»، وَالْمَصْدَرُ «تَعْلِيمٌ»، وَالْأَمْرُ «عَلِّمْ»، وَاسْمُ الْفَاعِلِ «مُعَلِّمٌ» وَاسْمُ الْمَفْعُولِ «مُعَلَّمٌ». وَقَدْ يَنْصِبُ مَفْعُولَيْنِ."
       ],
       "collocations": [
-        "عَلَّمَ الطِّفْلَ"
+        "عَلَّمَ الطِّفْلَ",
+        "عَلَّمَ الْقِرَاءَةَ",
+        "تَعْلِيمُ الصِّغَارِ"
       ],
       "examples_ar": [
-        "عَلَّمَ الْمُدَرِّسُ الطُّلَّابَ قَاعِدَةً جَدِيدَةً."
+        "عَلَّمْتُ ابْنِي الْقِرَاءَةَ وَهُوَ صَغِيرٌ.",
+        "التَّعْلِيمُ فِي الصِّغَرِ كَالنَّقْشِ عَلَى الْحَجَرِ.",
+        "قَالُوا سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا إِنَّكَ أَنْتَ الْعَلِيمُ الْحَكِيمُ",
+        "الَّذِي عَلَّمَ بِالْقَلَمِ عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ",
+        "عَلَّمَ الْمُدَرِّسُ الطُّلَّابَ قَاعِدَةً جَدِيدَةً."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى الْمُتَعَلِّمِ وَمَا يَتَعَلَّمُهُ.",
-      "synonyms": [],
+      "usage_note_ar": "«ابْنِي» مَفْعُولٌ أَوَّلٌ وَ«الْقِرَاءَةَ» مَفْعُولٌ ثَانٍ. وَفِي «عَلَّمَ الْإِنْسَانَ مَا لَمْ يَعْلَمْ» «الْإِنْسَانَ» مَفْعُولٌ أَوَّلٌ وَ«مَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ ثَانٍ. وَ«التَّعْلِيمُ» مُبْتَدَأٌ فِي الْمَثَلِ، وَهُوَ مَصْدَرٌ لَا فِعْلٌ.",
+      "synonyms": [
+        "دَرَّسَ: فِي سِيَاقِ الدِّرَاسَةِ.",
+        "أَرْشَدَ: إِذَا دَلَّ السِّيَاقُ عَلَى التَّوْجِيهِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
+        "https://quran.com/2/32",
+        "https://quran.com/96/4-5"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example_nominal_derivative",
+        "printed_quran_full_verse",
+        "printed_quran_two_full_verses",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَّمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:32",
+        "reference_second_quran": "96:4–5"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_006",

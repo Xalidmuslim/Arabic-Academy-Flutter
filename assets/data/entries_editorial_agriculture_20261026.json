@@ -1585,24 +1585,60 @@
     {
       "id": "editorial_agriculture_20261026_068",
       "arabic": "عَلَفٌ",
-      "meaning_ar": "مَوَادُّ نَبَاتِيَّةٌ أَوْ مُرَكَّبَةٌ تُقَدَّمُ لِتَغْذِيَةِ الْحَيَوَانَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَوَادُّ نَبَاتِيَّةٌ أَوْ مُرَكَّبَةٌ تُقَدَّمُ لِتَغْذِيَةِ الْحَيَوَانَاتِ.",
+      "additional_meanings_ar": [
+        "مَا يُقَدَّمُ لِلْحَيَوَانِ مِنْ طَعَامٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَعْلَافٌ"
+        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ع ل ف»، وَفِي الْمَطْبُوعِ «أَعْلَافٌ» جَمْعًا."
       ],
       "collocations": [
-        "عَلَفُ الْأَبْقَارِ"
+        "عَلَفُ الْأَبْقَارِ",
+        "أَعْلَافٌ حَيَوَانِيَّةٌ",
+        "عَلَفُ الْمَاشِيَةِ"
       ],
       "examples_ar": [
-        "وَزَّعَ الْمُزَارِعُ الْعَلَفَ فِي الْحَظِيرَةِ."
+        "يَضَعُ الْفَلَّاحُ الْعَلَفَ لِلْحَيَوَانَاتِ فِي الْحَظِيرَةِ.",
+        "وَزَّعَ الْمُزَارِعُ الْعَلَفَ فِي الْحَظِيرَةِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ مَكَوِّنَاتُهُ بِحَسَبِ نَوْعِ الْحَيَوَانِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْفَلَّاحُ» فَاعِلٌ وَ«الْعَلَفَ» مَفْعُولٌ بِهِ. وَ«لِلْحَيَوَانَاتِ» يُبَيِّنُ الْمَقْصُودَ بِهِ. وَ«عَلَفٌ» هُنَا اسْمٌ لِلطَّعَامِ، لَا مَصْدَرٌ لِفِعْلِ تَقْدِيمِهِ.",
+      "synonyms": [
+        "طَعَامُ الْحَيَوَانِ"
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علف"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_069",

@@ -1273,24 +1273,62 @@
     {
       "id": "editorial_daily_food_20261025_041",
       "arabic": "عُلْبَةٌ",
-      "meaning_ar": "وِعَاءٌ صَغِيرٌ مُغْلَقٌ يُسْتَعْمَلُ لِحِفْظِ الطَّعَامِ أَوْ غَيْرِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وِعَاءٌ صَغِيرٌ مُغْلَقٌ يُسْتَعْمَلُ لِحِفْظِ الطَّعَامِ أَوْ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "وِعَاءٌ يُحْفَظُ فِيهِ شَيْءٌ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ع ل ب». وَجَمْعُ التَّكْسِيرِ الْمَطْبُوعُ «عُلَبٌ»."
       ],
       "collocations": [
-        "عُلْبَةُ الطَّعَامِ"
+        "عُلْبَةُ الطَّعَامِ",
+        "عُلْبَةُ عَصِيرٍ",
+        "عُلْبَةُ مِلْحٍ"
       ],
       "examples_ar": [
+        "شَرِبْتُ عُلْبَةً مِنَ الْعَصِيرِ الْبَارِدِ.",
+        "أُرِيدُ عُلْبَةَ مِلْحٍ.",
         "فَتَحَ عُلْبَةَ الْفُولِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ مَوَادُّهَا وَأَشْكَالُهَا بِحَسَبِ الْمُحْتَوَى.",
-      "synonyms": [],
+      "usage_note_ar": "«عُلْبَةً» مَفْعُولٌ بِهِ لِـ«شَرِبْتُ»، وَالْمُرَادُ مَا فِيهَا. وَفِي «عُلْبَةَ مِلْحٍ» «عُلْبَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَقَوْلُهُمْ «شَرِبَ عُلْبَةً» لَا يَعْنِي شُرْبَ الْوِعَاءِ نَفْسِهِ.",
+      "synonyms": [
+        "وِعَاءٌ: فِي الْمَعْنَى الْعَامِّ، وَهُوَ أَوْسَعُ مِنَ الْعُلْبَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علب"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُلْبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_042",

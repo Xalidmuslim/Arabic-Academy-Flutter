@@ -1174,6 +1174,19 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://sunnah.com/muslim:2992",
                     "https://www.islamweb.net/ar/library/content/123/3320/فصل-العين",
                 ])
+            elif e["id"] in {"editorial_verbs_home_20261025_058", "editorial_verbs_learning_20261025_005"}:
+                source = e["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_segment"]),
+                                 (236, 241, "left"))
+                expected = {
+                    "editorial_verbs_home_20261025_058": ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/علق"],
+                    "editorial_verbs_learning_20261025_005": [
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم",
+                        "https://quran.com/2/32",
+                        "https://quran.com/96/4-5",
+                    ],
+                }
+                self.assertEqual(e["sources"], expected[e["id"]])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

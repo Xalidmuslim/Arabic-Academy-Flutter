@@ -2160,26 +2160,67 @@
     {
       "id": "editorial_verbs_home_20261025_058",
       "arabic": "عَلَّقَ",
-      "meaning_ar": "جَعَلَ شَيْئًا يَتَدَلَّى مِنْ مَوْضِعٍ مُرْتَفِعٍ أَوْ مُثَبَّتٍ.",
+      "meaning_ar": "جَعَلَ شَيْئًا يَتَدَلَّى مِنْ مَوْضِعٍ مُرْتَفِعٍ أَوْ مُثَبَّتٍ.",
       "additional_meanings_ar": [
-        "أَبْدَى رَأْيًا أَوْ مَلْحُوظَةً عَلَى خَبَرٍ أَوْ نَصٍّ أَوْ عَمَلٍ."
+        "جَعَلَ الشَّيْءَ مَعْلُوقًا بِغَيْرِهِ.",
+        "عَلَّقَ عَلَى كَلَامٍ: بَيَّنَ رَأْيَهُ فِيهِ وَذَكَرَ مَحَاسِنَهُ أَوْ مَسَاوِئَهُ.",
+        "أَبْدَى رَأْيًا أَوْ مَلْحُوظَةً عَلَى خَبَرٍ أَوْ نَصٍّ أَوْ عَمَلٍ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُعَلِّقُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «ع ل ق». الْمُضَارِعُ «يُعَلِّقُ»، وَالْمَصْدَرُ «تَعْلِيقٌ»، وَالْأَمْرُ «عَلِّقْ»، وَاسْمُ الْفَاعِلِ «مُعَلِّقٌ»، وَاسْمُ الْمَفْعُولِ «مُعَلَّقٌ»."
       ],
       "collocations": [
-        "عَلَّقَ الصُّورَةَ"
+        "عَلَّقَ الصُّورَةَ",
+        "عَلَّقَ الثَّوْبَ عَلَى الْحَبْلِ",
+        "عَلَّقَ عَلَى الْكَلَامِ"
       ],
       "examples_ar": [
-        "عَلَّقَتِ الْأُمُّ السِّتَارَةَ عَلَى النَّافِذَةِ."
+        "عَلَّقَ الْوَلَدُ ثَوْبَهُ عَلَى الْحَبْلِ.",
+        "عَلَّقَ الْمُدِيرُ عَلَى كَلَامِ الْمُجْتَمِعِينَ، وَكَانَ تَعْلِيقُهُ طَيِّبًا.",
+        "عَلَّقَتِ الْأُمُّ السِّتَارَةَ عَلَى النَّافِذَةِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِإِبْدَاءِ رَأْيٍ فِي كَلَامٍ أَوْ حَدَثٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْوَلَدُ» فَاعِلٌ وَ«ثَوْبَ» مَفْعُولٌ بِهِ، وَ«عَلَى الْحَبْلِ» لِلْمَكَانِ. وَفِي الْمِثَالِ الثَّانِي «عَلَى كَلَامِ» يُعَيِّنُ مَا تَنَاوَلَهُ التَّعْلِيقُ، وَ«تَعْلِيقُهُ» اسْمُ «كَانَ». وَوُجُودُ «عَلَى» وَحْدَهَا لَا يَحْسِمُ الْمَعْنَى إِلَّا بِالسِّيَاقِ.",
+      "synonyms": [
+        "أَنَاطَ: فِي سِيَاقِ تَعْلِيقِ الشَّيْءِ.",
+        "عَقَّبَ عَلَى: فِي سِيَاقِ إِبْدَاءِ الرَّأْيِ."
+      ],
+      "antonyms": [
+        "أَنْزَلَ: فِي مُقَابَلَةِ التَّعْلِيقِ الْحِسِّيِّ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_059",

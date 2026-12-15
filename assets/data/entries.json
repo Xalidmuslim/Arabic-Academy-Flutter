@@ -3941,22 +3941,32 @@
       "arabic": "عَلَامَةٌ",
       "meaning_ar": "شَيْءٌ نَعْرِفُ بِهِ أَمْرًا أَوْ نُمَيِّزُ بِهِ شَيْئًا.",
       "synonyms": [
-        "إِشَارَةٌ"
+        "أَمَارَةٌ: فِيمَا يُسْتَدَلُّ بِهِ.",
+        "رَمْزٌ: فِي سِيَاقِ الدَّلَالَةِ.",
+        "دَرَجَةٌ: فِي الِاخْتِبَارِ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَلَامَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «ع ل م»، وَالْجَمْعُ «عَلَامَاتٌ»."
       ],
       "collocations": [
         "عَلَامَةُ السُّؤَالِ",
         "عَلَامَةٌ عَلَى تَغَيُّرٍ",
-        "عَلَامَاتُ التَّرْقِيمِ"
+        "عَلَامَاتُ التَّرْقِيمِ",
+        "عَلَامَةٌ تِجَارِيَّةٌ",
+        "عَلَامَةٌ كَامِلَةٌ"
       ],
       "examples_ar": [
+        "هُنَاكَ عَلَامَةٌ عَلَى جَبْهَةِ الطِّفْلِ.",
+        "لِكُلِّ شَرِكَةٍ عَلَامَةٌ تِجَارِيَّةٌ.",
+        "حَصَلَ الطَّالِبُ عَلَى عَلَامَةٍ كَامِلَةٍ فِي الِاخْتِبَارِ.",
         "ضَعْ عَلَامَةَ السُّؤَالِ."
       ],
-      "usage_note_ar": "قَدْ تَعْنِي دَرَجَةَ الطَّالِبِ فِي الِامْتِحَانِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عَلَامَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ بَعْدَ «هُنَاكَ» أَوْ بَعْدَ «لِكُلِّ شَرِكَةٍ» فِي الْمِثَالَيْنِ. وَ«كَامِلَةٍ» نَعْتٌ مَجْرُورٌ لِـ«عَلَامَةٍ» بَعْدَ «عَلَى». وَ«عَلَامَةٌ» فِي الِاخْتِبَارِ دَرَجَةٌ، لَا رَمْزٌ تِجَارِيٌّ.",
+      "additional_meanings_ar": [
+        "رَمْزٌ أَوْ أَمَارَةٌ يُسْتَدَلُّ بِهَا عَلَى شَيْءٍ.",
+        "وَتُطْلَقُ عَلَى الدَّرَجَةِ الَّتِي يَحْصُلُ عَلَيْهَا الطَّالِبُ فِي الِامْتِحَانِ."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
@@ -3994,7 +4004,36 @@
           "printed_lesson_page": 15,
           "pdf_lesson_page": 43
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَلَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "level1_topic1_032",
@@ -18914,27 +18953,33 @@
     {
       "id": "l1u7_009",
       "arabic": "عِلْمٌ",
-      "meaning_ar": "مَعْرِفَةٌ نَحْصُلُ عَلَيْهَا بِالتَّعَلُّمِ وَالْبَحْثِ.",
+      "meaning_ar": "مَعْرِفَةٌ نَحْصُلُ عَلَيْهَا بِالتَّعَلُّمِ وَالْبَحْثِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ»، مِنَ الْجَذْرِ «ع ل م». جَمْعُ التَّكْسِيرِ «عُلُومٌ» عَلَى وَزْنِ «فُعُولٍ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ع ل م». وَيُسْتَعْمَلُ مَصْدَرًا لِـ«عَلِمَ»، وَجَمْعُهُ «عُلُومٌ» فِي مَعْنَى فُرُوعِ الْمَعْرِفَةِ."
       ],
       "collocations": [
-        "طَلَبُ الْعِلْمِ"
+        "طَلَبُ الْعِلْمِ",
+        "عِلْمُ الطِّبِّ",
+        "عُلُومٌ عَدِيدَةٌ"
       ],
       "examples_ar": [
+        "يَدْرُسُ الطُّلَّابُ فِي الْجَامِعَةِ عُلُومًا عَدِيدَةً، كَعِلْمِ الطِّبِّ، وَعِلْمِ الْهَنْدَسَةِ، وَعِلْمِ الِاقْتِصَادِ.",
+        "الْعِلْمُ نُورٌ، وَالْجَهْلُ ظَلَامٌ.",
         "يَطْلُبُ الطَّالِبُ الْعِلْمَ.",
         "الْكِيمِيَاءُ عِلْمٌ مِنَ الْعُلُومِ الطَّبِيعِيَّةِ.",
         "أَحْضَرَتْ مَرْيَمُ كِتَابَ الْعُلُومِ."
       ],
       "synonyms": [
-        "مَعْرِفَةٌ: فِي الدَّلَالَةِ الْعَامَّةِ.",
-        "مَادَّةُ الْعُلُومِ: عِنْدَ الْحَدِيثِ عَنِ الْمُقَرَّرِ الْمَدْرَسِيِّ."
+        "مَعْرِفَةٌ: فِي مُقَابَلَةِ عَدَمِ الْمَعْرِفَةِ.",
+        "فَنٌّ: فِي سِيَاقِ فُرُوعِ الدِّرَاسَةِ."
       ],
       "antonyms": [
-        "جَهْلٌ: فِي مَعْنَى عَدَمِ الْمَعْرِفَةِ، لَا فِي اسْمِ الْمَادَّةِ الدِّرَاسِيَّةِ."
+        "جَهْلٌ: فِي مُقَابَلَةِ الْمَعْرِفَةِ."
       ],
-      "usage_note_ar": "«الْعِلْمُ» فِي «طَلَبُ الْعِلْمِ» بِمَعْنَى الْمَعْرِفَةِ، وَ«الْعُلُومُ» فِي جَدْوَلِ الدَّرْسِ اسْمٌ لِمَادَّةٍ دِرَاسِيَّةٍ مُعَيَّنَةٍ، لَا لِكُلِّ مَا يُدْرَسُ.",
+      "usage_note_ar": "«الطُّلَّابُ» فَاعِلٌ وَ«عُلُومًا» مَفْعُولٌ بِهِ وَ«عَدِيدَةً» نَعْتٌ. وَفِي «الْعِلْمُ نُورٌ» الْأَوَّلُ مُبْتَدَأٌ وَالثَّانِي خَبَرٌ. وَهُنَا الْمُرَادُ الْمَعْرِفَةُ، لَا فَرْعٌ دِرَاسِيٌّ بِعَيْنِهِ.",
       "additional_meanings_ar": [
+        "مَجْمُوعَةُ مَسَائِلَ وَمَعَارِفَ تَتَّصِلُ بِمَوْضُوعٍ مُعَيَّنٍ.",
+        "الْمَعْرِفَةُ فِي مُقَابَلَةِ الْجَهْلِ.",
         "فَرْعٌ مُنَظَّمٌ مِنَ الْمَعْرِفَةِ يُدْرَسُ وَيُبْحَثُ فِيهِ.",
         "«الْعُلُومُ» فِي هَذَا الدَّرْسِ اسْمُ مَادَّةٍ مَدْرَسِيَّةٍ تَتَنَاوَلُ ظَوَاهِرَ الطَّبِيعَةِ وَالْكَائِنَاتِ الْحَيَّةَ."
       ],
@@ -18989,7 +19034,37 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العلوم-الإنسانية",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِلْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u7_010",
@@ -23077,20 +23152,28 @@
     {
       "id": "l1u9_007",
       "arabic": "عُلْبَةٌ",
-      "meaning_ar": "وِعَاءٌ نَحْفَظُ فِيهِ الْأَشْيَاءَ أَوِ الطَّعَامَ.",
+      "meaning_ar": "وِعَاءٌ نَحْفَظُ فِيهِ الْأَشْيَاءَ أَوِ الطَّعَامَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عُلَبٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مِنْ «ع ل ب». وَجَمْعُ التَّكْسِيرِ الْمَطْبُوعُ «عُلَبٌ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وِعَاءٌ: فِي الْمَعْنَى الْعَامِّ، وَهُوَ أَوْسَعُ مِنَ الْعُلْبَةِ."
+      ],
       "antonyms": [],
       "collocations": [
-        "عُلْبَةُ الْمِلْحِ"
+        "عُلْبَةُ الْمِلْحِ",
+        "عُلْبَةُ عَصِيرٍ",
+        "عُلْبَةُ مِلْحٍ"
       ],
       "examples_ar": [
+        "شَرِبْتُ عُلْبَةً مِنَ الْعَصِيرِ الْبَارِدِ.",
+        "أُرِيدُ عُلْبَةَ مِلْحٍ.",
         "أَعْطِنِي عُلْبَةَ مِلْحٍ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«عُلْبَةً» مَفْعُولٌ بِهِ لِـ«شَرِبْتُ»، وَالْمُرَادُ مَا فِيهَا. وَفِي «عُلْبَةَ مِلْحٍ» «عُلْبَةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَقَوْلُهُمْ «شَرِبَ عُلْبَةً» لَا يَعْنِي شُرْبَ الْوِعَاءِ نَفْسِهِ.",
+      "additional_meanings_ar": [
+        "وِعَاءٌ يُحْفَظُ فِيهِ شَيْءٌ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -23112,7 +23195,37 @@
           "order_note": "curated text and independent glossary order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علب"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عُلْبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 236,
+        "pdf_page": 241,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u9_008",
