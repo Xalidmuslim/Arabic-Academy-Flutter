@@ -1016,9 +1016,11 @@
       "id": "bayna_textbook_v1u16_025",
       "arabic": "شَوَّالٌ",
       "meaning_ar": "الشَّهْرُ الْعَاشِرُ مِنَ السَّنَةِ الْهِجْرِيَّةِ، يَأْتِي بَعْدَ رَمَضَانَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الشَّهْرُ الْعَاشِرُ مِنَ السَّنَةِ الْهِجْرِيَّةِ، بَعْدَ رَمَضَانَ وَقَبْلَ ذِي الْقَعْدَةِ."
+      ],
       "grammar": [
-        "عَلَمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَعَّالٍ» مِنْ «ش و ل». يُنَوَّنُ فِي نَحْوِ «مِنْ شَوَّالٍ»."
+        "عَلَمٌ مُذَكَّرٌ عَلَى «فَعَّالٍ» مِنْ «ش و ل»، وَهُوَ مَصْرُوفٌ: «شَوَّالٌ» فِي الرَّفْعِ وَ«مِنْ شَوَّالٍ» فِي الْجَرِّ. وَهُوَ خِلَافُ «رَمَضَانَ» فِي هَذَا الْحُكْمِ الْإِعْرَابِيِّ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1027,10 +1029,11 @@
         "أَوَّلُ شَوَّالٍ"
       ],
       "examples_ar": [
+        "يَحِلُّ عِيدُ الْفِطْرِ فِي الْيَوْمِ الْأَوَّلِ مِنْ شَوَّالٍ.",
         "يَحِلُّ شَوَّالٌ بَعْدَ رَمَضَانَ.",
         "قَرَأْتُ اسْمَ شَوَّالٍ فِي التَّقْوِيمِ."
       ],
-      "usage_note_ar": "يُضْبَطُ بِتَشْدِيدِ الْوَاوِ. وَفِي أَوَّلِهِ عِيدُ الْفِطْرِ، وَلَا يَدُلُّ اسْمُ الشَّهْرِ عَلَى الْعِيدِ وَحْدَهُ.",
+      "usage_note_ar": "«عِيدُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الْفِطْرِ». وَ«الْأَوَّلِ» نَعْتٌ مَجْرُورٌ، وَ«شَوَّالٍ» مَجْرُورٌ بِالْكَسْرَةِ. وَتَرْتِيبُ الشَّهْرِ ثَابِتٌ فِي التَّقْوِيمِ الْهِجْرِيِّ، وَلَا يَلْزَمُ أَنْ يُوَافِقَ تَارِيخًا مِيلَادِيًّا ثَابِتًا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1070,7 +1073,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=212",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=222"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 195,
+        "pdf_page": 199,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَوَّالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 195,
+        "pdf_page": 199,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_027",

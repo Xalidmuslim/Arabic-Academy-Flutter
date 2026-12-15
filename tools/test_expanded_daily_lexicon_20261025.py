@@ -298,8 +298,9 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual(entry["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
-                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّوْكَةُ?exact_search=true",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الشَّوْكَةُ?exact_search=true",
                     "https://lisan.digital/ar/kok/شوك/sozluk/lisan",
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/معنى-شيك",
                 ])
             elif entry["id"] == "editorial_daily_society_20261025_009":
                 self.assertEqual(entry["sources"], [

@@ -172,7 +172,7 @@ void main() {
         if (pos == 10) expect(word.additionalMeanings, isNotEmpty);
         if (pos == 19) expect(word.isInChapter(2, 1), isTrue);
         if (pos == 37) {
-          expect(word.meaning, contains('الطَّعَامِ'));
+          expect(word.meaning, contains('الطَّعَامِ'));
           expect(word.additionalMeanings, contains(contains('النَّبَاتِ')));
         }
         if (pos == 22) {
