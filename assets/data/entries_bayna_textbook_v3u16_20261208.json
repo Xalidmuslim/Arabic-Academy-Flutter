@@ -2200,15 +2200,17 @@
       "id": "bayna_textbook_v3u16_046",
       "arabic": "كَافٍ",
       "meaning_ar": "بَالِغٌ حَدَّ الْحَاجَةِ، بِحَيْثُ لَا يَلْزَمُ أَنْ يُزَادَ عَلَيْهِ لِهَذَا الْغَرَضِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يَسُدُّ الْحَاجَةَ وَلَا يُحْتَاجُ مَعَهُ إِلَى الْمَزِيدِ فِي ذَلِكَ السِّيَاقِ."
+      ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ»، مِنْ «كَفَى يَكْفِي»، جَذْرُهُ «ك ف ي»، وَمُؤَنَّثُهُ «كَافِيَةٌ». وَهُوَ مَنْقُوصٌ: «قَدْرٌ كَافٍ»، وَ«قَدْرًا كَافِيًا»، وَ«الْقَدْرُ الْكَافِي»."
+        "اِسْمُ فَاعِلٍ مَنْقُوصٌ مِنْ «كَفَى». تُحْذَفُ يَاؤُهُ فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً غَيْرَ مُضَافٍ: «كَافٍ»، وَتَثْبُتُ فِي «كَافِيًا» وَ«الْكَافِي»."
       ],
       "synonyms": [
-        "وَافٍ: إِذَا بَلَغَ الْقَدْرُ مَا يَفِي بِالْحَاجَةِ."
+        "وَافٍ: فِي سِيَاقِ سَدِّ الْحَاجَةِ."
       ],
       "antonyms": [
-        "غَيْرُ كَافٍ: إِذَا قَصَرَ الْقَدْرُ عَنِ الْحَاجَةِ."
+        "غَيْرُ كَافٍ"
       ],
       "collocations": [
         "مِقْدَارٌ كَافٍ",
@@ -2217,10 +2219,12 @@
         "نَوْمٌ كَافٍ"
       ],
       "examples_ar": [
+        "هَذَا الطَّعَامُ كَافٍ لِعَشَرَةِ أَشْخَاصٍ.",
+        "أَلَيْسَ اللَّهُ بِكَافٍ عَبْدَهُ وَيُخَوِّفُونَكَ بِالَّذِينَ مِنْ دُونِهِ",
         "لَدَيْنَا وَقْتٌ كَافٍ لِإِنْهَاءِ الْعَمَلِ.",
         "تَرَكْنَا مَسَافَةً كَافِيَةً بَيْنَ الْمَقْعَدَيْنِ."
       ],
-      "usage_note_ar": "تُحْذَفُ يَاءُ «كَافٍ» فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً غَيْرَ مُضَافَةٍ، وَتَثْبُتُ فِي «كَافِيًا» وَ«الْكَافِي». فِي «وَقْتٌ كَافٍ» وَ«مَسَافَةً كَافِيَةً» هُوَ نَعْتٌ يَتْبَعُ مَوْصُوفَهُ. وَلَا يَلْزَمُ مِنَ الْكِفَايَةِ أَنْ يَكُونَ الْقَدْرُ كَثِيرًا.",
+      "usage_note_ar": "«كَافٍ» خَبَرٌ فِي الْمِثَالِ. وَ«بِكَافٍ» خَبَرُ «لَيْسَ» فِي الشَّاهِدِ، مَجْرُورٌ لَفْظًا بِالْبَاءِ، وَ«عَبْدَهُ» مَفْعُولٌ بِهِ لِاسْمِ الْفَاعِلِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2272,9 +2276,40 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفي",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/كَفَى",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155",
+        "https://quran.com/39/36"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَافٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "39:36"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u16_047",

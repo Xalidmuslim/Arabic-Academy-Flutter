@@ -1764,25 +1764,29 @@
       "arabic": "كَارِهٌ",
       "meaning_ar": "مَنْ يَنْفِرُ مِنْ شَيْءٍ وَلَا يُحِبُّهُ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ مِنْ كَرِهَ يَكْرَهُ؛ الْجَذْرُ ك ر ه، وَالْوَزْنُ فَاعِلٌ.",
-        "الْمُؤَنَّثُ كَارِهَةٌ، وَالْجَمْعُ كَارِهُونَ وَكَارِهَاتٌ. يَرِدُ مَعَ اللَّامِ، نَحْوَ «كَارِهٌ لِهَذَا»، كَمَا يَرِدُ مَجَرَّدًا مِنْهَا إِذَا عُلِمَ الْمَقْصُودُ."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «كَرِهَ»؛ وَالْمُؤَنَّثُ «كَارِهَةٌ»، وَمِنْ جَمْعِهِ «كَارِهُونَ»."
       ],
       "examples_ar": [
+        "قَامَ بِالْعَمَلِ كَارِهًا.",
+        "وَلَا يُنْفِقُونَ إِلَّا وَهُمْ كَارِهُونَ",
         "هُوَ كَارِهٌ لِلضَّوْضَاءِ.",
         "وَافَقَ عَلَى السَّفَرِ وَهُوَ كَارِهٌ."
       ],
       "collocations": [
         "كَارِهٌ لِلظُّلْمِ",
-        "وَافَقَ وَهُوَ كَارِهٌ"
+        "وَافَقَ وَهُوَ كَارِهٌ",
+        "فَعَلَهُ كَارِهًا"
       ],
       "synonyms": [
-        "نَافِرٌ مِنْ: فِي مَعْنَى النُّفُورِ."
+        "غَيْرُ رَاغِبٍ"
       ],
       "antonyms": [
-        "مُحِبٌّ لِـ: فِي مَعْنَى الْمَحَبَّةِ."
+        "رَاغِبٌ"
       ],
-      "usage_note_ar": "الْكَارِهُ هُوَ الَّذِي يَكْرَهُ، وَالْمَكْرُوهُ هُوَ مَا يَقَعُ عَلَيْهِ الْكُرْهُ، وَالْمُكْرَهُ مَنْ يُجْبَرُ. «كَارِهٌ» خَبَرٌ مَرْفُوعٌ فِي الْمِثَالَيْنِ، وَجُمْلَةُ «وَهُوَ كَارِهٌ» فِي الثَّانِي فِي مَحَلِّ نَصْبٍ حَالٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَارِهًا» حَالٌ فِي الْمِثَالِ. وَفِي الشَّاهِدِ «هُمْ كَارِهُونَ» جُمْلَةٌ فِي مَحَلِّ حَالٍ.",
+      "additional_meanings_ar": [
+        "غَيْرُ رَاغِبٍ فِي شَيْءٍ أَوْ فِي فِعْلِهِ؛ وَقَدْ يَفْعَلُهُ وَهُوَ غَيْرُ رَاضٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -1818,13 +1822,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كره"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كره",
+        "https://quran.com/9/54"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَارِهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:54"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u09_041",

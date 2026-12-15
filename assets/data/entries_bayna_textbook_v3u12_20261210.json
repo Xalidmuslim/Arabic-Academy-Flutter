@@ -1633,29 +1633,30 @@
       "arabic": "كَابَرَ",
       "meaning_ar": "عَانَدَ فِي أَمْرٍ فَلَمْ يُقِرَّ بِالْحَقِّ فِيهِ مَعَ ظُهُورِهِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ يُفَاعِلُ»، مِنْ «ك ب ر». الْمَصْدَرُ «مُكَابَرَةٌ»، وَالْأَمْرُ «كَابِرْ» فِي التَّصْرِيفِ، وَاسْمُ الْفَاعِلِ «مُكَابِرٌ». يَرِدُ بِلَا مَفْعُولٍ أَوْ مَعَ «فِي»، وَيَتَعَدَّى فِي «كَابَرَهُ عَلَى حَقِّهِ»."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ»؛ «كَابَرَ يُكَابِرُ مُكَابَرَةً»، وَالْأَمْرُ «كَابِرْ». وَيَرِدُ مَعَ «فِي»."
       ],
       "examples_ar": [
+        "كَانَ يُكَابِرُ فِي الْحَقَائِقِ الْمُتَّفَقِ عَلَيْهَا.",
         "كَابَرَ الْمُتَحَدِّثُ فِي هَذِهِ الْمَسْأَلَةِ بَعْدَ ظُهُورِ الدَّلِيلِ."
       ],
-      "usage_note_ar": "«الْمُتَحَدِّثُ» فَاعِلٌ، وَ«هَذِهِ» فِي مَحَلِّ جَرٍّ بِـ«فِي»، وَ«الْمَسْأَلَةِ» بَدَلٌ مَجْرُورٌ. وَلَيْسَ كُلُّ خِلَافٍ فِي الرَّأْيِ مُكَابَرَةً؛ فَقَدْ يَخْتَلِفُ شَخْصَانِ قَبْلَ أَنْ يَتَّضِحَ الدَّلِيلُ.",
+      "usage_note_ar": "«يُكَابِرُ» جُزْءٌ مِنْ جُمْلَةِ خَبَرِ «كَانَ»، وَ«الْمُتَّفَقِ عَلَيْهَا» نَعْتٌ لِلْحَقَائِقِ.",
       "collocations": [
         "كَابَرَ فِي الْأَمْرِ",
         "كَابَرَ فِي الْحَقِّ"
       ],
       "synonyms": [
-        "عَانَدَ: فِي رَفْضِ الْحَقِّ.",
-        "جَاحَدَهُ: فِي إِنْكَارِ حَقِّهِ."
+        "عَانَدَ"
       ],
       "antonyms": [
-        "أَقَرَّ بِالْحَقِّ",
-        "اِعْتَرَفَ بِخَطَئِهِ: فِي سِيَاقِ الْخَطَإِ."
+        "أَقَرَّ: فِي سِيَاقِ الِاعْتِرَافِ بِحَقِيقَةٍ."
       ],
       "additional_meanings_ar": [
+        "عَانَدَ فِي أَمْرٍ ظَاهِرٍ، أَوْ أَصَرَّ عَلَى دَفْعِ مَا يَتَبَيَّنُ لَهُ.",
         "جَاحَدَ شَخْصًا وَغَالَبَهُ عَلَى حَقِّهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1694,7 +1695,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَابَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_042",

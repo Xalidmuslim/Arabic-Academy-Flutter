@@ -298,6 +298,11 @@ void main() {
           expect(card.examples, anyElement(contains('الْعِطْرِ')));
           expect(card.examples, anyElement(contains('الْخُبْزِ')));
         }
+        if (id == 'bayna_textbook_v3u14_061') {
+          expect(card.examples, anyElement(contains('وَسَطِ الشَّارِعِ')));
+          expect(card.examples, anyElement(contains('الْكَائِنَاتِ الْحَيَّةِ')));
+          expect(card.examples, anyElement(contains('الْمِجْهَرِ')));
+        }
         if (id == 'bayna_textbook_v3u14_036') {
           expect(card.examples, anyElement(contains('الْمِجْهَرِ')));
           expect(card.examples, anyElement(contains('الْحَدِيقَةِ')));
@@ -316,7 +321,8 @@ void main() {
                     id == 'bayna_textbook_v3u14_047' ||
                     id == 'bayna_textbook_v3u14_045' ||
                     id == 'bayna_textbook_v3u14_049' ||
-                    id == 'bayna_textbook_v3u14_052'
+                    id == 'bayna_textbook_v3u14_052' ||
+                    id == 'bayna_textbook_v3u14_061'
                 ? 4
                 : id == 'ind_noun_health_20261025_139' ||
                       id == 'bayna_textbook_v3u14_015' ||

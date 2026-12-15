@@ -2597,20 +2597,29 @@
     {
       "id": "l2u08_003",
       "arabic": "كَأْسٌ",
-      "meaning_ar": "إِنَاءٌ لِلشُّرْبِ، وَقَدْ يُقَدَّمُ شَكْلٌ مِنْهُ جَائِزَةً.",
+      "meaning_ar": "إِنَاءٌ لِلشُّرْبِ، وَقَدْ يُقَدَّمُ شَكْلٌ مِنْهُ جَائِزَةً.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كُؤُوسٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ»؛ وَمِنْ جَمْعِهِ «كُؤُوسٌ» وَ«أَكْؤُسٌ»."
       ],
       "collocations": [
-        "كَأْسُ الْبُطُولَةِ"
+        "كَأْسُ الْبُطُولَةِ",
+        "كَأْسٌ مِنَ الْمَاءِ",
+        "كَأْسُ الْعَالَمِ"
       ],
       "examples_ar": [
+        "صُبَّ الْمَاءَ فِي الْكَأْسِ.",
+        "يُطَافُ عَلَيْهِمْ بِكَأْسٍ مِنْ مَعِينٍ",
+        "مَا الْفَرِيقُ الَّذِي حَصَلَ عَلَى كَأْسِ الْعَالَمِ؟",
         "رَفَعَ الْفَرِيقُ كَأْسَ الْبُطُولَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "كُوبٌ: فِي سِيَاقِ إِنَاءِ الشُّرْبِ فَقَطْ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْكَأْسِ» مَجْرُورٌ بِـ«فِي». وَ«كَأْسِ الْعَالَمِ» فِي سِيَاقِ الرِّيَاضَةِ، لَا فِي سِيَاقِ الشُّرْبِ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ لِلشُّرْبِ؛ وَتُطْلَقُ «الْكَأْسُ» أَيْضًا عَلَى جَائِزَةٍ رِيَاضِيَّةٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2634,7 +2643,40 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كأس",
+        "https://quran.com/37/45"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَأْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:45"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u08_004",

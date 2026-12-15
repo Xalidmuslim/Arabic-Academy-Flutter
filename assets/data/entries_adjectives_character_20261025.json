@@ -289,10 +289,12 @@
     {
       "id": "ind_adjective_character_20261025_009",
       "arabic": "كَاذِبٌ",
-      "meaning_ar": "يَقُولُ مَا يُخَالِفُ الْحَقِيقَةَ وَهُوَ يَعْلَمُ أَنَّهُ غَيْرُ صَحِيحٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَقُولُ مَا يُخَالِفُ الْحَقِيقَةَ وَهُوَ يَعْلَمُ أَنَّهُ غَيْرُ صَحِيحٍ.",
+      "additional_meanings_ar": [
+        "مَنْ يَقُولُ مَا لَا يُطَابِقُ الْحَقِيقَةَ؛ وَقَدْ يُوصَفُ بِهِ الْخَبَرُ أَيْضًا."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ كَاذِبَةٌ"
+        "صِفَةٌ وَاسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «كَذَبَ»؛ وَالْمُؤَنَّثُ «كَاذِبَةٌ»، وَمِنْ جَمْعِهِ «كَاذِبُونَ»."
       ],
       "collocations": [
         "خَبَرٌ كَاذِبٌ",
@@ -300,11 +302,15 @@
         "رَجُلٌ كَاذِبٌ"
       ],
       "examples_ar": [
-        "انْكَشَفَ ادِّعَاءُ الرَّجُلِ الْكَاذِبِ."
+        "لَا أَحَدَ يُصَدِّقُ هَذَا الْكَاذِبَ.",
+        "إِنَّ اللَّهَ لَا يَهْدِي مَنْ هُوَ كَاذِبٌ كَفَّارٌ",
+        "انْكَشَفَ ادِّعَاءُ الرَّجُلِ الْكَاذِبِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنِ الْخَطَإِ غَيْرِ الْمَقْصُودِ.",
+      "usage_note_ar": "«هَذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْكَاذِبَ» يَجُوزُ فِيهِ الْبَدَلُ أَوْ عَطْفُ الْبَيَانِ. وَ«كَاذِبٌ» خَبَرُ «هُوَ» فِي الشَّاهِدِ.",
       "synonyms": [],
-      "antonyms": [],
+      "antonyms": [
+        "صَادِقٌ"
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -325,10 +331,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب",
+        "https://quran.com/39/3"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَاذِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "39:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_010",

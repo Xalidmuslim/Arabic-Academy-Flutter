@@ -1910,27 +1910,29 @@
       "id": "bayna_textbook_v3u15_032",
       "arabic": "كَآبَةٌ",
       "meaning_ar": "حُزْنٌ وَانْكِسَارٌ يَجِدُهُمَا الْمَرْءُ فِي نَفْسِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حُزْنٌ شَدِيدٌ أَوْ هَمٌّ يَظْهَرُ أَثَرُهُ فِي حَالِ الْمَرْءِ."
+      ],
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ»، مِنَ الْفِعْلِ الْمَهْمُوزِ «كَئِبَ يَكْأَبُ»، وَجَذْرُهُ «ك أ ب». وَمِنْ صِفَاتِ مَنْ يَجِدُهَا «كَئِيبٌ» وَ«كَئِيبَةٌ».",
-        "تُرْسَمُ هَمْزَتُهَا مَعَ الْأَلِفِ الَّتِي بَعْدَهَا بِالْمَدَّةِ: «آ». يُسْتَعْمَلُ لَفْظُهَا هُنَا مَصْدَرًا لَا يُرَادُ بِهِ الْعَدَدُ."
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «كَئِبَ»، وَمِنْ صِفَاتِهِ «كَئِيبٌ». وَضَبْطُ الْهَمْزَةِ هُنَا «آ»."
       ],
       "synonyms": [
-        "حُزْنٌ: أَعَمُّ مِنْهَا.",
-        "غَمٌّ: قَرِيبٌ فِي مَعْنَى الْحُزْنِ الَّذِي يَضِيقُ بِهِ الصَّدْرُ."
+        "حُزْنٌ شَدِيدٌ"
       ],
       "antonyms": [
-        "بَهْجَةٌ: فِي مُقَابَلَةِ الْحُزْنِ وَانْكِسَارِ النَّفْسِ."
+        "بَهْجَةٌ: فِي سِيَاقِ الْحَالِ النَّفْسِيَّةِ."
       ],
       "collocations": [
         "مَلَامِحُ الْكَآبَةِ",
-        "تَسْتَوْلِي عَلَيْهِ الْكَآبَةُ"
+        "تَسْتَوْلِي عَلَيْهِ الْكَآبَةُ",
+        "حَلَّتْ بِهِ كَآبَةٌ"
       ],
       "examples_ar": [
+        "حَلَّتْ بِهَا الْكَآبَةُ بَعْدَ وَفَاةِ زَوْجِهَا.",
         "بَدَتْ عَلَى وَجْهِهِ مَلَامِحُ الْكَآبَةِ.",
         "شَعَرَتْ بِالْكَآبَةِ بَعْدَ سَفَرِ صَدِيقَتِهَا."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ هِيَ حَالَةٌ مِنَ الْحُزْنِ بَعْدَ الْإِحْبَاطِ، وَلَا يَلْزَمُ مِنْ وَصْفِ شَخْصٍ بِالْكَآبَةِ تَشْخِيصُ مَرَضٍ. وَ«اِكْتِئَابٌ» مَصْدَرُ «اِكْتَأَبَ»، لَا جَمْعُ «كَآبَةٍ».",
+      "usage_note_ar": "«الْكَآبَةُ» فَاعِلٌ فِي الْمِثَالِ. وَهَذَا تَعْرِيفٌ لُغَوِيٌّ، لَا تَشْخِيصٌ طِبِّيٌّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1964,9 +1966,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=149",
-        "https://www.islamweb.net/ar/library/content/122/6993/?idfrom=6981&idto=7385"
+        "https://www.islamweb.net/ar/library/content/122/6993/?idfrom=6981&idto=7385",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كأب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَآبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u15_033",

@@ -330,6 +330,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كذب",
+                    "https://quran.com/39/3",
                 ])
             elif entry["id"] in {"ind_adjective_character_20261025_013", "ind_adjective_cognition_20261025_063"}:
                 pos, printed, pdf, root = (46, 207, 23, "خلص") if entry["id"].endswith("_013") else (50, 206, 22, "نظر")

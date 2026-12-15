@@ -435,23 +435,28 @@
       "arabic": "كَاتِبٌ",
       "meaning_ar": "شَخْصٌ يَكْتُبُ نُصُوصًا أَوْ كُتُبًا أَوْ رَسَائِلَ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «كَتَبَ يَكْتُبُ» وَجَذْرُهُ «ك ت ب». الْمُؤَنَّثُ «كَاتِبَةٌ»، وَمِنْ جُمُوعِهِ «كُتَّابٌ» وَ«كَتَبَةٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «كَتَبَ»؛ وَالْمُؤَنَّثُ «كَاتِبَةٌ»، وَمِنْ جَمْعِهِ «كُتَّابٌ» وَ«كَاتِبُونَ»."
       ],
       "collocations": [
         "كَاتِبُ الْقِصَّةِ",
         "كُتَّابُ الْقِصَصِ",
-        "كَاتِبٌ بَلِيغٌ"
+        "كَاتِبٌ بَلِيغٌ",
+        "كَاتِبُ الرِّسَالَةِ"
       ],
       "examples_ar": [
+        "أَنَا كَاتِبُ هَذِهِ الرِّسَالَةِ.",
+        "مَنْ أَشْهَرُ كَاتِبٍ فِي بَلَدِكَ؟",
         "الْكَاتِبُ مَشْهُورٌ بِقِصَصِهِ.",
         "قَرَأْتُ قِصَصًا لِكُتَّابٍ مُخْتَلِفِينَ."
       ],
       "synonyms": [
-        "مُؤَلِّفٌ: فِيمَنْ يُنْشِئُ كِتَابًا أَوْ نَصًّا، لَا فِي كُلِّ مَنْ يَكْتُبُ."
+        "مُؤَلِّفٌ: فِي سِيَاقِ التَّأْلِيفِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«كُتَّابٌ» جَمْعُ «كَاتِبٍ»، وَ«كُتُبٌ» جَمْعُ «كِتَابٍ». وَ«مُخْتَلِفِينَ» فِي الْمِثَالِ نَعْتٌ مَجْرُورٌ بِالْيَاءِ. «الْكَاتِبُ» مُبْتَدَأٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«كُتَّابٍ» مَجْرُورٌ بِاللَّامِ فِي الثَّانِي. وَفِي الدَّرْسِ «كَاتِبٌ» مَعْطُوفٌ مَرْفُوعٌ، وَ«بَلِيغٌ» نَعْتُهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَاتِبُ» خَبَرٌ وَهُوَ مُضَافٌ فِي الْمِثَالِ الْأَوَّلِ. وَفِي سِيَاقِ مِهْنَةِ التَّأْلِيفِ لَا يَدُلُّ اللَّفْظُ عَلَى مُجَرَّدِ خَطِّ الْحُرُوفِ.",
+      "additional_meanings_ar": [
+        "مَنْ يَكْتُبُ شَيْئًا، وَيُطْلَقُ فِي سِيَاقِ الْكُتُبِ وَالنُّصُوصِ عَلَى الْمُؤَلِّفِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -511,7 +516,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَاتِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u05_009",

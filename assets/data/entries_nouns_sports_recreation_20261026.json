@@ -538,24 +538,66 @@
     {
       "id": "editorial_sports_20261026_020",
       "arabic": "كَأْسٌ",
-      "meaning_ar": "إِنَاءٌ أَوْ جَائِزَةٌ تُقَدَّمُ لِلْفَائِزِ فِي الْمُنَافَسَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ أَوْ جَائِزَةٌ تُقَدَّمُ لِلْفَائِزِ فِي الْمُنَافَسَةِ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ لِلشُّرْبِ؛ وَتُطْلَقُ «الْكَأْسُ» أَيْضًا عَلَى جَائِزَةٍ رِيَاضِيَّةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كُؤُوسٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلٍ»؛ وَمِنْ جَمْعِهِ «كُؤُوسٌ» وَ«أَكْؤُسٌ»."
       ],
       "collocations": [
-        "رَفْعُ الْكَأْسِ"
+        "رَفْعُ الْكَأْسِ",
+        "كَأْسٌ مِنَ الْمَاءِ",
+        "كَأْسُ الْعَالَمِ"
       ],
       "examples_ar": [
+        "صُبَّ الْمَاءَ فِي الْكَأْسِ.",
+        "يُطَافُ عَلَيْهِمْ بِكَأْسٍ مِنْ مَعِينٍ",
+        "مَا الْفَرِيقُ الَّذِي حَصَلَ عَلَى كَأْسِ الْعَالَمِ؟",
         "رَفَعَ الْقَائِدُ كَأْسَ الْبُطُولَةِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِإِنَاءِ الشُّرْبِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْكَأْسِ» مَجْرُورٌ بِـ«فِي». وَ«كَأْسِ الْعَالَمِ» فِي سِيَاقِ الرِّيَاضَةِ، لَا فِي سِيَاقِ الشُّرْبِ.",
+      "synonyms": [
+        "كُوبٌ: فِي سِيَاقِ إِنَاءِ الشُّرْبِ فَقَطْ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كأس",
+        "https://quran.com/37/45"
+      ],
       "source_group": "independently_written_arabic_sports_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَأْسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:45"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_sports_20261026_021",

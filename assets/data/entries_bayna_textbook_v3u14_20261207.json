@@ -2710,29 +2710,29 @@
       "arabic": "كَائِنٌ",
       "meaning_ar": "مَوْجُودٌ. وَالْكَائِنُ الْحَيُّ مَوْجُودٌ لَهُ حَيَاةٌ، كَالنَّبَاتِ وَالْحَيَوَانِ.",
       "additional_meanings_ar": [
+        "مَوْجُودٌ؛ وَيُطْلَقُ أَيْضًا عَلَى مَخْلُوقٍ، كَمَا فِي «كَائِنٍ حَيٍّ».",
         "حَاصِلٌ أَوْ وَاقِعٌ، وَيَرِدُ وَصْفًا لِلْأَمْرِ أَوِ الْحَدَثِ."
       ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «كَانَ يَكُونُ» التَّامَّةِ، وَجَذْرُهُ «ك و ن». وَزْنُهُ «فَاعِلٌ»، وَأُبْدِلَتْ وَاوُهُ هَمْزَةً بَعْدَ أَلِفِ اسْمِ الْفَاعِلِ.",
-        "الْمُؤَنَّثُ «كَائِنَةٌ»، وَالْمُثَنَّى «كَائِنَانِ» وَ«كَائِنَيْنِ». وَيُقَالُ فِي جَمْعِ الْأَحْيَاءِ «كَائِنَاتٌ حَيَّةٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «كَانَ». الْمُؤَنَّثُ «كَائِنَةٌ»، وَمِنْ جَمْعِهِ «كَائِنَاتٌ»."
       ],
       "synonyms": [
-        "مَوْجُودٌ: فِي مَعْنَى ثُبُوتِ الْوُجُودِ.",
-        "حَاصِلٌ، وَوَاقِعٌ: فِي وَصْفِ حُدُوثِ أَمْرٍ."
+        "مَوْجُودٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "مَخْلُوقٌ: فِي سِيَاقِ الْكَائِنَاتِ الْحَيَّةِ."
       ],
-      "antonyms": [
-        "مَعْدُومٌ: فِي مُقَابَلَةِ الْمَوْجُودِ، لَا فِي مَعْنَى الْكَائِنِ الْحَيِّ عَلَى وَجْهِ الْخُصُوصِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "كَائِنٌ حَيٌّ",
         "كَائِنَاتٌ بَحْرِيَّةٌ",
         "كَائِنَاتٌ دَقِيقَةٌ"
       ],
       "examples_ar": [
+        "الْبَيْتُ كَائِنٌ فِي وَسَطِ الشَّارِعِ.",
+        "الْحَيَوَانُ أَحَدُ الْكَائِنَاتِ الْحَيَّةِ.",
         "النَّبَاتُ كَائِنٌ حَيٌّ يَحْتَاجُ إِلَى الْمَاءِ.",
         "رَاقَبَ الْبَاحِثُ كَائِنَاتٍ دَقِيقَةً تَحْتَ الْمِجْهَرِ."
       ],
-      "usage_note_ar": "لَفْظُ «كَائِنٍ» مُفْرَدًا لَا يَدُلُّ حَتْمًا عَلَى الْحَيَاةِ؛ وَصْفُهُ بِـ«حَيٍّ» أَوْ سِيَاقُ الْكَلَامِ يُعَيِّنُ الْمَعْنَى. وَ«الْكَائِنَةُ» قَدْ تَعْنِي الْحَادِثَةَ، وَجَمْعُهَا حِينَئِذٍ «كَوَائِنُ».",
+      "usage_note_ar": "«كَائِنٌ» خَبَرٌ فِي الْمِثَالِ الْأَوَّلِ. وَفِي الثَّانِي «أَحَدُ» خَبَرٌ وَ«الْكَائِنَاتِ» مُضَافٌ إِلَيْهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2768,7 +2768,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=128",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَائِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u14_071",

@@ -1092,22 +1092,35 @@
       "arabic": "كَادَ",
       "meaning_ar": "يَدُلُّ عَلَى اقْتِرَابِ حُدُوثِ الْفِعْلِ بَعْدَهُ.",
       "grammar": [
-        "فِعْلٌ نَاقِصٌ مِنْ أَفْعَالِ الْمُقَارَبَةِ، جَذْرُهُ «ك و د». الْمَاضِي «كَادَ»، وَالْمُضَارِعُ «يَكَادُ». يَرْفَعُ الِاسْمَ وَيَنْصِبُ الْخَبَرَ، وَخَبَرُهُ جُمْلَةٌ فِعْلِيَّةٌ فِعْلُهَا مُضَارِعٌ."
+        "«كَادَ يَكَادُ» مِنْ أَفْعَالِ الْمُقَارَبَةِ، جِذْرُهُ «ك و د». وَ«كَادَ يَكِيدُ كَيْدًا» ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ، جِذْرُهُ «ك ي د»، وَيَرِدُ مَعَ اللَّامِ."
       ],
       "examples_ar": [
+        "كَادَ لِعَدُوِّهِ حَتَّى انْتَصَرَ عَلَيْهِ.",
+        "إِنَّهُمْ يَكِيدُونَ كَيْدًا وَأَكِيدُ كَيْدًا",
+        "كَادَ الرَّجُلُ يَغْرَقُ لِأَنَّهُ لَا يَعْرِفُ السِّبَاحَةَ.",
+        "يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ",
         "كَادَ الْمَطَرُ يَتَوَقَّفُ."
       ],
-      "usage_note_ar": "«الْمَطَرُ» اِسْمُ «كَادَ» مَرْفُوعٌ، وَجُمْلَةُ «يَتَوَقَّفُ» فِي مَحَلِّ نَصْبٍ خَبَرُهَا. وَيَغْلِبُ أَلَّا يَسْبِقَ الْمُضَارِعَ حَرْفُ «أَنْ». وَلَا يُخْلَطُ هَذَا الْفِعْلُ بِـ«كَادَ يَكِيدُ».",
+      "usage_note_ar": "«الرَّجُلُ» اسْمُ «كَادَ»، وَجُمْلَةُ «يَغْرَقُ» خَبَرُهَا. وَفِي «كَادَ لِعَدُوِّهِ» يَدُلُّ الْفِعْلُ عَلَى الْكَيْدِ، لَا عَلَى مُقَارَبَةِ حُصُولِ شَيْءٍ، وَاللَّامُ لِمَنْ وُجِّهَ إِلَيْهِ الْكَيْدُ.",
       "collocations": [
-        "كَادَ الْفِعْلُ يَقَعُ"
+        "كَادَ الْفِعْلُ يَقَعُ",
+        "كَادَ يَغْرَقُ",
+        "كَادَ لِعَدُوِّهِ"
       ],
       "synonyms": [
-        "أَوْشَكَ: فِي الدَّلَالَةِ عَلَى قُرْبِ الْحُدُوثِ."
+        "أَوْشَكَ: فِي الْمُقَارَبَةِ.",
+        "مَكَرَ: فِي الْكَيْدِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "فِعْلُ مُقَارَبَةٍ بِمَعْنَى أَوْشَكَ؛ وَيُفْصَلُ عَنْ «كَادَ يَكِيدُ» بِمَعْنَى مَكَرَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_two_full_verses",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1145,9 +1158,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كود",
-        "https://www.islamweb.net/ar/library/content/122/7355/?idfrom=&idto=&start="
+        "https://www.islamweb.net/ar/library/content/122/7355/?idfrom=&idto=&start=",
+        "https://quran.com/2/20",
+        "https://quran.com/86/15",
+        "https://quran.com/86/16",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَادَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:20",
+        "secondary_quran_reference": "86:15–16",
+        "homograph_distinction_note": "ضَمَّ الْمَطْبُوعُ الْفِعْلَيْنِ فِي مَدْخَلٍ وَاحِدٍ. جِذْرُ «كَادَ يَكَادُ» لِلْمُقَارَبَةِ غَيْرُ جِذْرِ «كَادَ يَكِيدُ» لِلْكَيْدِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u01_028",

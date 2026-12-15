@@ -497,20 +497,26 @@
     {
       "id": "l3u07_008",
       "arabic": "كَابُوسٌ",
-      "meaning_ar": "حُلْمٌ مُخِيفٌ يُزْعِجُ الْإِنْسَانَ أَثْنَاءَ النَّوْمِ.",
+      "meaning_ar": "حُلْمٌ مُخِيفٌ يُزْعِجُ الْإِنْسَانَ أَثْنَاءَ النَّوْمِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كَوَابِيسُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعُولٍ»؛ وَجَمْعُهُ «كَوَابِيسُ»."
       ],
       "collocations": [
-        "كَابُوسٌ مُزْعِجٌ"
+        "كَابُوسٌ مُزْعِجٌ",
+        "رَأَى كَابُوسًا"
       ],
       "examples_ar": [
-        "اسْتَيْقَظَ الطِّفْلُ بَعْدَ كَابُوسٍ."
+        "رَأَى الطِّفْلُ كَابُوسًا فِي نَوْمِهِ فَأَخَذَ يَصْرُخُ.",
+        "اسْتَيْقَظَ الطِّفْلُ بَعْدَ كَابُوسٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حُلْمٌ مُزْعِجٌ"
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَابُوسًا» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يَصْرُخُ» خَبَرُ «أَخَذَ» الدَّالَّةِ عَلَى الشُّرُوعِ.",
+      "additional_meanings_ar": [
+        "حُلْمٌ مُخِيفٌ يَرَاهُ النَّائِمُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -534,7 +540,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كبس"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَابُوسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 278,
+        "pdf_page": 283,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u07_009",
