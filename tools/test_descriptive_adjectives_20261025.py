@@ -484,6 +484,9 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرو",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طري",
+                    "https://islamweb.net/ar/library/index.php?ID=5070&bk_no=122&idfrom=5062&idto=5062&page=bookcontents_ver3",
+                    "https://quran.com/16/14",
                 ])
             elif entry["id"] == "ind_adjective_material_20261025_087":
                 ref, = entry["book_references"]
