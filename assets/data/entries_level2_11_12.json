@@ -3240,20 +3240,27 @@
     {
       "id": "l2u12_005",
       "arabic": "طُمُوحٌ",
-      "meaning_ar": "رَغْبَةٌ قَوِيَّةٌ فِي الْوُصُولِ إِلَى هَدَفٍ كَبِيرٍ.",
+      "meaning_ar": "رَغْبَةٌ قَوِيَّةٌ فِي الْوُصُولِ إِلَى هَدَفٍ كَبِيرٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «ط م ح»: «طَمَحَ يَطْمَحُ طُمُوحًا». وَيُقَالُ «طُمُوحَاتٌ» عِنْدَ تَعَدُّدِ الْغَايَاتِ."
       ],
       "collocations": [
-        "طُمُوحٌ عَالٍ"
+        "طُمُوحٌ عَالٍ",
+        "طُمُوحٌ كَبِيرٌ",
+        "طُمُوحَاتٌ مُتَعَدِّدَةٌ"
       ],
       "examples_ar": [
-        "لَدَى الشَّابِّ طُمُوحٌ لِلتَّعَلُّمِ."
+        "لِلْبَاحِثَةِ طُمُوحٌ إِلَى إِتْمَامِ دِرَاسَتِهَا.",
+        "لَدَى الشَّابِّ طُمُوحٌ لِلتَّعَلُّمِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "تَطَلُّعٌ: فِيمَا يَتَعَلَّقُ بِغَايَةٍ بَعِيدَةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لِلْبَاحِثَةِ» خَبَرٌ مُقَدَّمٌ وَ«طُمُوحٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«إِتْمَامِ» مَجْرُورٌ مُضَافٌ. وَفِي مِثَالِ الشَّابِّ «طُمُوحٌ» مُبْتَدَأٌ مُؤَخَّرٌ أَيْضًا. وَ«طُمُوحٌ» بِضَمِّ الطَّاءِ مَصْدَرٌ، وَ«طَمُوحٌ» بِفَتْحِهَا وَصْفٌ لِمَنْ يَتَطَلَّعُ إِلَى غَايَةٍ.",
+      "additional_meanings_ar": [
+        "رَغْبَةٌ قَوِيَّةٌ فِي بُلُوغِ غَايَةٍ بَعِيدَةٍ أَوْ تَحْقِيقِ هَدَفٍ كَبِيرٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3277,7 +3284,37 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طمح"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طُمُوحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "طَمَحَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l2u12_006",

@@ -1,0 +1,183 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print218_20261215_277",
+      "arabic": "طَمِعَ",
+      "meaning_ar": "رَغِبَ فِي شَيْءٍ وَرَجَا الْحُصُولَ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "وَيُذَمُّ حِينَ يَدُلُّ عَلَى الْحِرْصِ عَلَى مَا لَيْسَ لِلْمَرْءِ حَقٌّ فِيهِ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مِنْ «ط م ع»: «طَمِعَ، يَطْمَعُ، طَمَعًا، اِطْمَعْ». وَمِنْ مَصَادِرِهِ فِي هَذَا الْبَابِ «طَمَاعٌ» وَ«طَمَاعِيَةٌ». وَاسْمُ الْفَاعِلِ «طَامِعٌ». وَيُقَالُ «طَمِعَ فِي الشَّيْءِ» وَ«طَمِعَ أَنْ يَنَالَهُ»."
+      ],
+      "synonyms": [
+        "رَجَا: فِي مَعْنَى تَوَقُّعِ الْمَرْغُوبِ.",
+        "حَرَصَ عَلَى: فِي سِيَاقِ الْإِلْحَاحِ فِي طَلَبِ الْمَزِيدِ."
+      ],
+      "antonyms": [
+        "قَنِعَ بِـ: فِي مُقَابَلَةِ الْحِرْصِ عَلَى مَا فَوْقَ حَقِّهِ.",
+        "يَئِسَ مِنْ: فِي مُقَابَلَةِ الرَّجَاءِ."
+      ],
+      "collocations": [
+        "طَمِعَ فِي الْمَزِيدِ",
+        "يَطْمَعُ فِي الْمَغْفِرَةِ"
+      ],
+      "examples_ar": [
+        "أَخَذَ الطِّفْلُ عَشَرَةَ رِيَالَاتٍ، وَطَمِعَ فِي أَخْذِ نَصِيبِ أَخِيهِ أَيْضًا.",
+        "﴿أَيَطْمَعُ كُلُّ امْرِئٍ مِنْهُمْ أَنْ يُدْخَلَ جَنَّةَ نَعِيمٍ﴾"
+      ],
+      "usage_note_ar": "«عَشَرَةَ» مَفْعُولٌ بِهِ مُضَافٌ وَ«رِيَالَاتٍ» تَمْيِيزُهُ الْمَجْرُورُ بِالْإِضَافَةِ. وَفِي الْآيَةِ «كُلُّ» فَاعِلٌ وَ«يُدْخَلَ» مُضَارِعٌ مَنْصُوبٌ مَبْنِيٌّ لِلْمَفْعُولِ. وَقَدْ يَدُلُّ اللَّفْظُ عَلَى رَجَاءٍ مَحْمُودٍ، كَرَجَاءِ الْمَغْفِرَةِ فِي سُورَةِ الشُّعَرَاءِ؛ فَلَيْسَ الذَّمُّ لَازِمًا فِي كُلِّ سِيَاقٍ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَمِعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "70:38"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طمع",
+        "https://quran.com/70/38",
+        "https://quran.com/26/82"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page218_right_tail_editorial"
+    },
+    {
+      "id": "bayna_print218_20261215_278",
+      "arabic": "طَنَّ",
+      "meaning_ar": "صَوَّتَ صَوْتًا مُتَرَدِّدًا أَوْ مُتَّصِلًا يُشْبِهُ رَنِينَ الْجَرَسِ أَوْ صَوْتَ الذُّبَابِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ لَازِمٌ مِنْ «ط ن ن»: «طَنَّ، يَطِنُّ، طَنِينًا». وَمِنْ مَصَادِرِهِ «طَنٌّ»، وَاسْمُ الْفَاعِلِ «طَانٌّ»."
+      ],
+      "synonyms": [
+        "رَنَّ: فِي الصَّوْتِ الْمُتَرَدِّدِ."
+      ],
+      "antonyms": [
+        "سَكَتَ: فِي مُقَابَلَةِ صُدُورِ الصَّوْتِ."
+      ],
+      "collocations": [
+        "طَنَّ الذُّبَابُ",
+        "طَنِينُ الْجَرَسِ"
+      ],
+      "examples_ar": [
+        "أَتَسْمَعُ طَنِينَ الذُّبَابِ؟",
+        "طَنَّ الْجَرَسُ فَسَمِعْنَاهُ."
+      ],
+      "usage_note_ar": "«طَنِينَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الذُّبَابِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «الْجَرَسُ» فَاعِلٌ، وَالْهَاءُ فِي «سَمِعْنَاهُ» مَفْعُولٌ بِهِ. وَ«طَنَّ» بِالطَّاءِ لِلصَّوْتِ، غَيْرُ «ظَنَّ» بِالظَّاءِ لِلتَّرْجِيحِ أَوِ الِاعْتِقَادِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَنَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طنن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page218_right_tail_editorial"
+    },
+    {
+      "id": "bayna_print218_20261215_279",
+      "arabic": "طُنُبٌ",
+      "meaning_ar": "حَبْلٌ يُشَدُّ بِهِ طَرَفُ الْخَيْمَةِ لِتَثْبُتَ فِي مَكَانِهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعُلٍ» مِنْ «ط ن ب». وَيَرِدُ أَيْضًا «طُنْبٌ» بِسُكُونِ النُّونِ. وَجَمْعُ التَّكْسِيرِ «أَطْنَابٌ»."
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "طُنُبُ الْخَيْمَةِ",
+        "أَطْنَابُ الْخَيْمَةِ"
+      ],
+      "examples_ar": [
+        "نَحْتَاجُ إِلَى سِتَّةِ أَطْنَابٍ؛ لِنَصْبِ الْخَيْمَةِ."
+      ],
+      "usage_note_ar": "«سِتَّةِ» مَجْرُورَةٌ بِـ«إِلَى» وَهِيَ مُضَافَةٌ، وَ«أَطْنَابٍ» تَمْيِيزُ الْعَدَدِ مَجْرُورٌ بِالْإِضَافَةِ. وَالتَّاءُ فِي «سِتَّةٍ» لِمُخَالَفَةِ الْمَعْدُودِ الْمُذَكَّرِ. وَالطُّنُبُ حَبْلٌ لَهُ وَظِيفَةٌ خَاصَّةٌ، وَلَا يُسَمَّى كُلُّ حَبْلٍ طُنُبًا.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طُنُبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_vowel_scope": "initial_damma_visible_inner_vowel_unmarked_editorial_primary_from_grammar_sources",
+        "editorial_alternative_vowel": "طُنْبٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 218,
+        "pdf_page": 222,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طنب",
+        "https://www.islamweb.net/ar/library/content/122/5158/طنب"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page218_right_tail_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_tail",
+  "printed_page": 218,
+  "pdf_page": 222
+}
