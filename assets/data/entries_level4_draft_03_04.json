@@ -2403,20 +2403,28 @@
     {
       "id": "l4draft04_013",
       "arabic": "قَرْضٌ",
-      "meaning_ar": "مَالٌ يَأْخُذُهُ شَخْصٌ عَلَى أَنْ يَرُدَّ بَدَلَهُ.",
+      "meaning_ar": "مَالٌ يَأْخُذُهُ شَخْصٌ عَلَى أَنْ يَرُدَّ بَدَلَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قُرُوضٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ق ر ض»، وَجَمْعُهُ «قُرُوضٌ». وَيَرِدُ مَعَ «أَقْرَضَ» فِي سِيَاقِ الْمَالِ."
       ],
       "collocations": [
-        "طَلَبُ قَرْضٍ"
+        "طَلَبُ قَرْضٍ",
+        "قَرْضٌ حَسَنٌ"
       ],
       "examples_ar": [
+        "أَخَذَ التَّاجِرُ قَرْضًا كَبِيرًا مِنَ الْمَصْرِفِ وَلَمْ يُسَدِّدْهُ إِلَى الْآنِ.",
+        "هَذَا قَرْضٌ لِوَجْهِ اللَّهِ.",
+        "وَأَقْرَضْتُمُ اللَّهَ قَرْضًا حَسَنًا",
         "حَصَلَ الْمَشْرُوعُ عَلَى قَرْضٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَلَفٌ: فِي الْمُعَامَلَةِ الْمَالِيَّةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَالٌ يُعْطَى عَلَى أَنْ يُرَدَّ مِثْلُهُ. وَيُفَرِّقُ الْمَطْبُوعُ بَيْنَ قَرْضٍ مُرْتَبِطٍ بِفَائِدَةٍ وَقَرْضٍ دُونَهَا."
+      ],
+      "usage_note_ar": "«قَرْضًا» مَفْعُولٌ بِهِ فِي مِثَالِ الْأَخْذِ؛ وَ«حَسَنًا» نَعْتٌ لَهُ فِي الشَّاهِدِ. وَالْقَرْضُ الْحَسَنُ فِي السِّيَاقِ الْقُرْآنِيِّ تَعْبِيرٌ عَنِ الْإِنْفَاقِ لِلَّهِ، لَا مُعَامَلَةٌ مَالِيَّةٌ مَعَ الْخَالِقِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2440,7 +2448,40 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرض",
+        "https://quran.com/5/12"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 269,
+        "pdf_page": 274,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَرْضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 269,
+        "pdf_page": 274,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft04_014",
