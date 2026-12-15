@@ -1227,11 +1227,11 @@
       "arabic": "قِيَامَةٌ",
       "meaning_ar": "يَرِدُ اللَّفْظُ فِي «يَوْمِ الْقِيَامَةِ» وَهُوَ الْيَوْمُ الَّذِي يُبْعَثُ فِيهِ النَّاسُ لِلْحِسَابِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق و م»، عَلَى «فِعَالَةٍ» بَعْدَ الْإِعْلَالِ. يَكْثُرُ وُرُودُهُ مُعَرَّفًا فِي إِضَافَةِ «يَوْمِ الْقِيَامَةِ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ»؛ وَهُوَ غَيْرُ «قِيَامٍ» فِي مَعْنَى الْوُقُوفِ."
       ],
       "synonyms": [
-        "الْيَوْمُ الْآخِرُ: فِي الدَّلَالَةِ عَلَى «يَوْمِ الْقِيَامَةِ».",
-        "يَوْمُ الْبَعْثِ: فِي هَذَا السِّيَاقِ."
+        "الْبَعْثُ",
+        "النُّشُورُ"
       ],
       "antonyms": [],
       "collocations": [
@@ -1240,11 +1240,14 @@
         "ذِكْرُ يَوْمِ الْقِيَامَةِ"
       ],
       "examples_ar": [
+        "وَكُلُّهُمْ آتِيهِ يَوْمَ الْقِيَامَةِ فَرْدًا",
         "تَنَاوَلَ الدَّرْسُ مَعْنَى يَوْمِ الْقِيَامَةِ.",
         "وَرَدَ ذِكْرُ الْقِيَامَةِ فِي هَذَا الْبَابِ."
       ],
-      "usage_note_ar": "«قِيَامَةٌ» فِي هَذَا السِّيَاقِ غَيْرُ «قِيَامٍ» الَّذِي قَدْ يَدُلُّ عَلَى الْوُقُوفِ. وَ«الْقِيَامَةِ» مُضَافٌ إِلَيْهِ فِي «يَوْمِ الْقِيَامَةِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«يَوْمَ» ظَرْفُ زَمَانٍ، وَ«الْقِيَامَةِ» مُضَافٌ إِلَيْهِ، وَ«فَرْدًا» حَالٌ فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "الْبَعْثُ وَالنُّشُورُ فِي الِاسْتِعْمَالِ الدِّينِيِّ؛ وَيَرِدُ التَّرْكِيبُ «يَوْمُ الْقِيَامَةِ»."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -1298,9 +1301,39 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بعث",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=28"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=28",
+        "https://quran.com/19/95"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِيَامَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:95"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u11_054",

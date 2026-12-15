@@ -1138,24 +1138,31 @@
       "arabic": "قَوِيَ",
       "meaning_ar": "صَارَ قَوِيًّا أَوِ ازْدَادَ قُوَّةً.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ نَاقِصٌ يَائِيٌّ مِنْ «ق و ي»، عَلَى «فَعِلَ يَفْعَلُ»: «قَوِيَ يَقْوَى»، وَأَمْرُهُ «اِقْوَ»، وَمَصْدَرُهُ «قُوَّةٌ». وَ«قَوِيٌّ» صِفَةٌ مُشَبَّهَةٌ."
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ لَازِمٌ؛ «قَوِيَ يَقْوَى قُوَّةً». وَيَرِدُ مَعَ «عَلَى»."
       ],
       "synonyms": [
-        "اِشْتَدَّ: عِنْدَ ازْدِيَادِ الْقُوَّةِ."
+        "قَدَرَ",
+        "اسْتَطَاعَ"
       ],
       "antonyms": [
-        "ضَعُفَ: فِي مُقَابَلَةِ ازْدِيَادِ الْقُوَّةِ."
+        "عَجَزَ: فِي سِيَاقِ الِاسْتِطَاعَةِ.",
+        "ضَعُفَ: فِي سِيَاقِ الْقُوَّةِ."
       ],
       "collocations": [
         "قَوِيَ الْجِسْمُ",
-        "قَوِيَتِ الْحُجَّةُ"
+        "قَوِيَتِ الْحُجَّةُ",
+        "قَوِيَ عَلَى الْعَمَلِ"
       ],
       "examples_ar": [
+        "هَلْ تَقْوَى عَلَى هَذَا الْعَمَلِ؟",
+        "جَعَلَهُ الْمَرَضُ لَا يَقْوَى عَلَى الْعَمَلِ.",
         "قَوِيَ جِسْمُهُ بَعْدَ الْعِلَاجِ.",
         "قَوِيَتْ حُجَّتُهُ بَعْدَ أَنْ قَدَّمَ الدَّلِيلَ."
       ],
-      "usage_note_ar": "«قَوِيَ الْجِسْمُ» فِعْلٌ لَا يَحْتَاجُ إِلَى مَفْعُولٍ بِهِ، وَ«قَوَّى التَّدْرِيبُ الْجِسْمَ» فِعْلٌ مُتَعَدٍّ بِالشَّدَّةِ. وَ«جِسْمٌ قَوِيٌّ» وَصْفٌ لَا فِعْلٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«تَقْوَى» فِعْلٌ مُضَارِعٌ، وَ«عَلَى هَذَا الْعَمَلِ» يُبَيِّنُ الْمَقْدُورَ عَلَيْهِ. وَ«قَوِيَ» فِعْلٌ، لَا الصِّفَةُ «قَوِيٌّ».",
+      "additional_meanings_ar": [
+        "صَارَ قَوِيًّا، أَوْ قَدَرَ عَلَى فِعْلِ شَيْءٍ وَاسْتَطَاعَهُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1193,7 +1200,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=187",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَوِيَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u07_045",

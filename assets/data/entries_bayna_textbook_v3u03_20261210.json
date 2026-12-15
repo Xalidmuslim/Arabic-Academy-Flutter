@@ -979,29 +979,30 @@
       "arabic": "قَيْدٌ",
       "meaning_ar": "شَرْطٌ أَوْ ضَابِطٌ يُحَدِّدُ حُدُودَ الْعَمَلِ أَوْ حُرِّيَّةَ التَّصَرُّفِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ق ي د»، وَجَمْعُهُ «قُيُودٌ». وَيُقَالُ «قَيَّدَ يُقَيِّدُ» لِجَعْلِ قَيْدٍ أَوْ لِإِثْبَاتِ بَيَانَاتٍ فِي سِجِلٍّ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»؛ وَالْجَمْعُ «قُيُودٌ»."
       ],
       "examples_ar": [
+        "وَضَعَ الْفَلَّاحُ الْقَيْدَ فِي رِجْلِ الثَّوْرِ.",
         "سَمَحَتِ الْمَدْرَسَةُ بِالْمُشَارَكَةِ دُونَ قَيْدٍ."
       ],
-      "usage_note_ar": "«الْمَدْرَسَةُ» فَاعِلٌ وَ«دُونَ» ظَرْفٌ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«قَيْدٍ» مُضَافٌ إِلَيْهِ. وَ«قَيْدُ الِاسْمِ» فِي السِّجِلِّ تَسْجِيلُهُ لَا تَقْيِيدُ حُرِّيَّتِهِ.",
+      "usage_note_ar": "«الْقَيْدَ» مَفْعُولٌ بِهِ. وَ«الرِّجْلِ» لِلْجَارِحَةِ، غَيْرُ «الرَّجُلِ» لِلْإِنْسَانِ.",
       "collocations": [
         "دُونَ قَيْدٍ",
-        "قَيْدُ الِاسْمِ فِي السِّجِلِّ"
+        "قَيْدُ الِاسْمِ فِي السِّجِلِّ",
+        "قَيْدُ الرِّجْلِ"
       ],
       "synonyms": [
-        "ضَابِطٌ: فِي سِيَاقِ الشَّرْطِ الَّذِي يُحَدِّدُ التَّصَرُّفَ.",
-        "تَسْجِيلٌ: فِي سِيَاقِ إِثْبَاتِ الْبَيَانَاتِ."
+        "وِثَاقٌ: فِي سِيَاقِ الرَّبْطِ."
       ],
-      "antonyms": [
-        "إِطْلَاقٌ: مُقَابِلٌ سِيَاقِيٌّ لِوَضْعِ الْقُيُودِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "مَا تُشَدُّ بِهِ الرِّجْلُ وَنَحْوُهَا. وَيُسْتَعْمَلُ أَيْضًا فِي مَعْنَى الشَّرْطِ أَوِ الْمَانِعِ فِي بَعْضِ السِّيَاقَاتِ.",
         "مَا تُشَدُّ بِهِ يَدٌ أَوْ قَدَمٌ.",
         "إِثْبَاتُ اسْمٍ أَوْ بَيَانَاتٍ فِي سِجِلٍّ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1040,7 +1041,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَيْدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_035",

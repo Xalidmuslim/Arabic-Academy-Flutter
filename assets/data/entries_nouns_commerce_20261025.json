@@ -934,23 +934,27 @@
     {
       "id": "ind_noun_commerce_20261026_036",
       "arabic": "قِيمَةٌ",
-      "meaning_ar": "مِقْدَارُ مَا يَسْتَحِقُّهُ شَيْءٌ مِنْ مَالٍ أَوْ أَهَمِّيَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مِقْدَارُ مَا يَسْتَحِقُّهُ شَيْءٌ مِنْ مَالٍ أَوْ أَهَمِّيَّةٍ.",
+      "additional_meanings_ar": [
+        "مِقْدَارُ مَا يَسْوَى بِهِ الشَّيْءُ، وَتُسْتَعْمَلُ فِي مَعْنَى الثَّمَنِ فِي السِّيَاقِ الْمَطْبُوعِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ق و م»، وَالْجَمْعُ «قِيَمٌ». يُضَافُ إِلَى مَا تُقَدَّرُ قِيمَتُهُ، مِثْلَ «قِيمَةُ الْجَائِزَةِ»."
+        "اِسْمٌ مُؤَنَّثٌ؛ وَجَمْعُهُ «قِيَمٌ»."
       ],
       "collocations": [
         "قِيمَةُ الْبِضَاعَةِ",
         "قِيمَةُ الْجَائِزَةِ"
       ],
       "examples_ar": [
+        "مَا قِيمَةُ هَذَا الثَّوْبِ؟",
+        "أَعْطَيْتُ الْبَائِعَ قِيمَةَ الْبِضَاعَةِ نَقْدًا.",
         "قَدَّرَ الْمُحَاسِبُ قِيمَةَ الْمَخْزُونِ.",
         "تَخْتَلِفُ قِيمَةُ الْجَائِزَةِ بِحَسَبِ الْمُسَابَقَةِ."
       ],
-      "usage_note_ar": "«قِيمَةُ الْجَائِزَةِ» قَدْ تَعْنِي مِقْدَارَهَا مِنَ الْمَالِ. وَ«قِيمَةُ الْعَمَلِ» قَدْ تَعْنِي أَهَمِّيَّتَهُ وَلَوْ لَمْ يَبِعْهُ أَحَدٌ.",
+      "usage_note_ar": "«قِيمَةُ» مُبْتَدَأٌ فِي السُّؤَالِ، وَ«قِيمَةَ» مَفْعُولٌ ثَانٍ لِـ«أَعْطَيْتُ». وَالثَّمَنُ فِي الْبَيْعِ اسْتِعْمَالٌ خَاصٌّ.",
       "synonyms": [
-        "قَدْرٌ: فِيمَا يُقَدَّرُ مِنْ مَالٍ أَوْ أَهَمِّيَّةٍ.",
-        "ثَمَنٌ: فِي سِيَاقِ الْبَيْعِ، لَا فِي كُلِّ اسْتِعْمَالَاتِ «الْقِيمَةِ»."
+        "ثَمَنٌ",
+        "سِعْرٌ: فِي سِيَاقِ الْبَيْعِ فَقَطْ."
       ],
       "antonyms": [],
       "book_references": [
@@ -977,7 +981,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=202"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِيمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_037",

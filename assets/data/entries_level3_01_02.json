@@ -3378,24 +3378,25 @@
     {
       "id": "l3u02_017",
       "arabic": "قَيْلُولَةٌ",
-      "meaning_ar": "نَوْمٌ قَصِيرٌ أَوْ رَاحَةٌ فِي وَسَطِ النَّهَارِ.",
+      "meaning_ar": "نَوْمٌ قَصِيرٌ أَوْ رَاحَةٌ فِي وَسَطِ النَّهَارِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ عَلَى «فَعْلُولَةٍ» مِنْ «ق ي ل»: قَالَ يَقِيلُ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلُولَةٍ»، وَهُوَ مِنْ مَصَادِرِ «قَالَ يَقِيلُ» فِي سِيَاقِ الِاسْتِرَاحَةِ."
       ],
       "collocations": [
         "قَيْلُولَةٌ قَصِيرَةٌ",
-        "قَيْلُولَةُ الظَّهِيرَةِ"
+        "قَيْلُولَةُ الظَّهِيرَةِ",
+        "وَقْتُ الْقَيْلُولَةِ"
       ],
       "examples_ar": [
-        "آخُذُ قَيْلُولَةً بَعْدَ الظُّهْرِ."
+        "كَانَ أَبِي يَنَامُ قَلِيلًا وَقْتَ الْقَيْلُولَةِ.",
+        "آخُذُ قَيْلُولَةً بَعْدَ الظُّهْرِ."
       ],
-      "synonyms": [
-        "نَوْمُ الظَّهِيرَةِ: إِذَا حَصَلَ نَوْمٌ.",
-        "رَاحَةُ الظَّهِيرَةِ: إِذَا لَمْ يَحْصُلْ نَوْمٌ."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "فِي «آخُذُ قَيْلُولَةً» فَاعِلُ «آخُذُ» ضَمِيرٌ مُسْتَتِرٌ، وَ«قَيْلُولَةً» مَفْعُولٌ بِهِ. وَتَدُلُّ «قَيْلُولَةٌ» عَلَى رَاحَةٍ وَقْتَ الظَّهِيرَةِ، فَلَا تُسْتَعْمَلُ لِكُلِّ نَوْمٍ قَصِيرٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قَلِيلًا» لِبَيَانِ قَدْرِ النَّوْمِ، وَ«وَقْتَ» ظَرْفٌ. وَ«يَقِيلُ» بِالْيَاءِ لَا «يَقُولُ» بِالْوَاوِ.",
+      "additional_meanings_ar": [
+        "نَوْمٌ أَوْ اسْتِرَاحَةٌ وَقْتَ الظَّهِيرَةِ، قَبْلَ الظُّهْرِ أَوْ بَعْدَهُ فِي وَصْفِ الْمَطْبُوعِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3439,7 +3440,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيل",
         "https://www.islamweb.net/ar/library/content/122/6978/%D9%82%D9%8A%D9%84"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَيْلُولَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u02_018",

@@ -335,24 +335,63 @@
     {
       "id": "l4independent_20261025_b_009",
       "arabic": "قَيَّدَ",
-      "meaning_ar": "وَضَعَ حَدًّا أَوْ شَرْطًا يَمْنَعُ الْحُرِّيَّةَ الْكَامِلَةَ.",
+      "meaning_ar": "وَضَعَ حَدًّا أَوْ شَرْطًا يَمْنَعُ الْحُرِّيَّةَ الْكَامِلَةَ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُقَيِّدُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ»؛ «قَيَّدَ يُقَيِّدُ تَقْيِيدًا»، وَالْأَمْرُ «قَيِّدْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُقَيِّدٌ» وَ«مُقَيَّدٌ»."
       ],
       "collocations": [
-        "قَيَّدَ الِاسْتِخْدَامَ"
+        "قَيَّدَ الِاسْتِخْدَامَ",
+        "قَيَّدَ اسْمَهُ"
       ],
       "examples_ar": [
-        "قَيَّدَ النِّظَامُ الدُّخُولَ إِلَى الْمَلَفِّ."
+        "قَيَّدَ اسْمَهُ فِي قَائِمَةِ الْمُنْتَظِرِينَ.",
+        "قَيَّدَ النِّظَامُ الدُّخُولَ إِلَى الْمَلَفِّ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "رَبَطَ: فِي مَعْنَى إِثْبَاتِ الْقَيْدِ.",
+        "سَجَّلَ: فِي مَعْنَى الْكِتَابَةِ."
+      ],
+      "antonyms": [
+        "أَطْلَقَ: فِي مُقَابَلَةِ الرَّبْطِ.",
+        "شَطَبَ: فِي سِيَاقِ الْقَائِمَةِ."
+      ],
+      "additional_meanings_ar": [
+        "رَبَطَ بِقَيْدٍ أَوْ حَدَّ مِنَ الْحَرَكَةِ؛ وَقَدْ يَدُلُّ عَلَى كِتَابَةِ اسْمٍ أَوْ بَيَانٍ فِي سِجِلٍّ."
+      ],
+      "usage_note_ar": "«اسْمَهُ» مَفْعُولٌ بِهِ، وَ«فِي قَائِمَةِ» يُبَيِّنُ مَوْضِعَ التَّسْجِيلِ. وَمُقَابِلُ الرَّبْطِ غَيْرُ مُقَابِلِ التَّسْجِيلِ.",
       "book_references": [],
       "editorial_level_hint": 4,
       "source_group": "independent_advanced_lexicon_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيد"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَيَّدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l4independent_20261025_b_010",

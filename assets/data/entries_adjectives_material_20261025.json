@@ -620,24 +620,66 @@
     {
       "id": "ind_adjective_material_20261025_019",
       "arabic": "قَوِيٌّ",
-      "meaning_ar": "يَمْلِكُ قُدْرَةً كَبِيرَةً عَلَى الْحَمْلِ أَوِ التَّأْثِيرِ أَوِ الْمُقَاوَمَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَمْلِكُ قُدْرَةً كَبِيرَةً عَلَى الْحَمْلِ أَوِ التَّأْثِيرِ أَوِ الْمُقَاوَمَةِ.",
+      "additional_meanings_ar": [
+        "مُتَّصِفٌ بِالْقُوَّةِ؛ فَيُقَالُ لِلْقَادِرِ أَوْ الشَّدِيدِ أَوْ الصُّلْبِ بِحَسَبِ السِّيَاقِ. وَ«الْقَوِيُّ» مِنْ أَسْمَاءِ اللَّهِ فِي الشَّاهِدِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ قَوِيَّةٌ"
+        "صِفَةٌ؛ الْمُؤَنَّثُ «قَوِيَّةٌ»، وَمِنْ جَمْعِهَا «أَقْوِيَاءُ»."
       ],
       "collocations": [
-        "جِدَارٌ قَوِيٌّ"
+        "جِدَارٌ قَوِيٌّ",
+        "جِسْمٌ قَوِيٌّ"
       ],
       "examples_ar": [
-        "بَنَى الْعَامِلُ جِدَارًا قَوِيًّا."
+        "اللَّهُ لَطِيفٌ بِعِبَادِهِ يَرْزُقُ مَنْ يَشَاءُ وَهُوَ الْقَوِيُّ الْعَزِيزُ",
+        "بَنَى الْعَامِلُ جِدَارًا قَوِيًّا."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْجِسْمِ وَالْحُجَّةِ وَالْمَشَاعِرِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْقَوِيُّ» نَعْتٌ فِي سِيَاقِ الْمُؤْمِنِ، وَخَبَرٌ لِـ«هُوَ» فِي الْآيَةِ. وَلَا يُخْلَطُ الْوَصْفُ بِالْفِعْلِ «قَوِيَ».",
+      "synonyms": [
+        "شَدِيدٌ: فِي وَصْفِ الْقُوَّةِ.",
+        "صُلْبٌ: فِي وَصْفِ الْمَادَّةِ."
+      ],
+      "antonyms": [
+        "ضَعِيفٌ: فِي وَصْفِ الْمَخْلُوقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوي",
+        "https://quran.com/42/19",
+        "https://sunnah.com/muslim:2664"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَوِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "42:19",
+        "hadith_variant_note": "اخْتَصَرَ الْمَطْبُوعُ الشَّاهِدَ؛ وَفِي صَحِيحِ مُسْلِمٍ بَيْنَ «الْقَوِيُّ» وَ«أَحَبُّ» كَلَامٌ، وَلِذَلِكَ لَمْ يُنْسَبِ الِاخْتِصَارُ إِلَى لَفْظِهِ حَرْفِيًّا."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_020",

@@ -1821,28 +1821,25 @@
       "arabic": "قُيُودٌ",
       "meaning_ar": "حُدُودٌ وَشُرُوطٌ تُضَيِّقُ حُرِّيَّةَ التَّصَرُّفِ.",
       "additional_meanings_ar": [
+        "جَمْعُ «قَيْدٍ»؛ وَالسِّيَاقُ يُحَدِّدُ مَا إِذَا كَانَتْ قُيُودًا مَادِّيَّةً أَوْ مَوَانِعَ وَشُرُوطًا.",
         "مَا يُوثَقُ بِهِ شَخْصٌ أَوْ دَابَّةٌ، كَالسَّلَاسِلِ وَالْأَغْلَالِ."
       ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «قَيْدٍ»، وَالْمُفْرَدُ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ق ي د». وَالْمُثَنَّى «قَيْدَانِ» وَ«قَيْدَيْنِ»، وَمِنْ جُمُوعِهِ أَيْضًا «أَقْيَادٌ».",
-        "يُوصَفُ هَذَا الْجَمْعُ بِالْمُفْرَدَةِ الْمُؤَنَّثَةِ فِي نَحْوِ «قُيُودٌ صَارِمَةٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ»؛ وَالْمُفْرَدُ «قَيْدٌ»."
       ],
-      "synonyms": [
-        "ضَوَابِطُ: قَرِيبٌ فِي سِيَاقِ تَنْظِيمِ التَّصَرُّفِ.",
-        "أَغْلَالٌ: فِي مَعْنَى مَا يُوثَقُ بِهِ."
-      ],
-      "antonyms": [
-        "حُرِّيَّةُ التَّصَرُّفِ: تُقَابِلُ وُجُودَ الْقُيُودِ فِي الْمَعْنَى الْمَجَازِيِّ."
-      ],
+      "synonyms": [],
+      "antonyms": [],
       "collocations": [
         "قُيُودُ السَّفَرِ",
-        "فَكُّ الْقُيُودِ"
+        "فَكُّ الْقُيُودِ",
+        "قُيُودٌ عَلَى التَّنَقُّلِ"
       ],
       "examples_ar": [
+        "تَحَرَّرَ مِنَ الْقُيُودِ.",
         "وَضَعَتِ الْإِدَارَةُ قُيُودًا عَلَى الدُّخُولِ.",
         "فَكَّ الْحَارِسُ الْقُيُودَ عَنْ يَدَيِ السَّجِينِ."
       ],
-      "usage_note_ar": "الْمَقْصُودُ بِقُيُودِ الْآبَاءِ فِي الدَّرْسِ حُدُودُ التَّصَرُّفِ، لَا الْأَغْلَالُ. وَلَيْسَ «قُيُودٌ» جَمْعَ «قَائِدٍ».",
+      "usage_note_ar": "«الْقُيُودِ» مَجْرُورٌ بِـ«مِنْ» فِي الْمِثَالِ. وَالْمَطْبُوعُ يُحِيلُ إِلَى الْمُفْرَدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1878,7 +1875,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=148",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُيُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "قَيْدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u15_032",

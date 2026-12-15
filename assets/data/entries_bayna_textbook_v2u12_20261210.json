@@ -1387,27 +1387,31 @@
       "arabic": "قِيَادَةٌ",
       "meaning_ar": "تَوَلِّي أَمْرِ جَمَاعَةٍ وَتَوْجِيهُهَا، أَوْ تَوْجِيهُ سَيْرِ عَمَلٍ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِـ«قَادَ يَقُودُ»، مِنْ «ق و د»، عَلَى وَزْنِ «فِعَالَةٍ» قَبْلَ الْإِعْلَالِ. قُلِبَتِ الْوَاوُ يَاءً فِي الْمَصْدَرِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «قَادَ يَقُودُ»."
       ],
       "synonyms": [
-        "تَوْجِيهٌ: فِي سِيَاقِ إِدَارَةِ جَمَاعَةٍ."
+        "رِئَاسَةٌ: فِي سِيَاقِ تَوَلِّي أَمْرِ الْجَمَاعَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "قِيَادَةُ الْفَرِيقِ",
-        "قِيَادَةُ السَّيَّارَةِ"
+        "قِيَادَةُ السَّيَّارَةِ",
+        "قِيَادَةُ الْبِلَادِ"
       ],
       "examples_ar": [
+        "تَوَلَّى قِيَادَةَ الْبِلَادِ رَئِيسٌ جَدِيدٌ.",
         "تَوَلَّتْ مَرْيَمُ قِيَادَةَ فَرِيقِ الْعَمَلِ.",
         "تَعَلَّمَ خَالِدٌ قِيَادَةَ السَّيَّارَةِ."
       ],
-      "usage_note_ar": "«قِيَادَةَ» مَفْعُولٌ بِهِ فِي الْمِثَالَيْنِ، وَمَا بَعْدَهَا مُضَافٌ إِلَيْهِ. وَالْمُضَارِعُ «يَقُودُ» بِالْوَاوِ، أَمَّا الْمَصْدَرُ «قِيَادَةٌ» فَبِالْيَاءِ.",
+      "usage_note_ar": "«قِيَادَةَ» مَفْعُولٌ بِهِ لِـ«تَوَلَّى»، وَ«رَئِيسٌ» فَاعِلٌ مُؤَخَّرٌ. وَيَرِدُ اللَّفْظُ فِي سِيَاقَاتٍ أُخْرَى، كَقِيَادَةِ السَّيَّارَةِ.",
       "additional_meanings_ar": [
+        "تَوَلِّي أَمْرِ جَمَاعَةٍ أَوْ تَوْجِيهُهَا؛ وَيَدُلُّ اللَّفْظُ عَلَى الرِّئَاسَةِ فِي الْمِثَالِ الْمَطْبُوعِ.",
         "تَسْيِيرُ مَرْكَبَةٍ وَالتَّحَكُّمُ فِي حَرَكَتِهَا."
       ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1446,7 +1450,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قود"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِيَادَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u12_040",

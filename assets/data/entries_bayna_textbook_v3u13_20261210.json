@@ -2574,29 +2574,29 @@
       "arabic": "قِيَامٌ",
       "meaning_ar": "وُقُوفٌ بَعْدَ قُعُودٍ أَوْ حَالُ مَنْ هُوَ قَائِمٌ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ق و م»، لِـ«قَامَ يَقُومُ». انْقَلَبَتِ الْوَاوُ يَاءً فِي «قِيَامٍ». يُقَالُ «الْقِيَامُ بِالْوَاجِبِ»."
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «قَامَ يَقُومُ»، وَجَذْرُهُ «ق و م»."
       ],
       "examples_ar": [
+        "أَرَادَ الطِّفْلُ الْقِيَامَ مِنْ مَقْعَدِهِ.",
         "الْقِيَامُ بِالْوَاجِبِ يَحْتَاجُ إِلَى صَبْرٍ."
       ],
-      "usage_note_ar": "«الْقِيَامُ» مُبْتَدَأٌ، وَجُمْلَةُ «يَحْتَاجُ إِلَى صَبْرٍ» خَبَرُهُ، وَ«الْوَاجِبِ» مَجْرُورٌ بِالْبَاءِ. وَالْقِيَامُ بِعَمَلٍ أَدَاؤُهُ، لَا الْوُقُوفُ فَقَطْ.",
+      "usage_note_ar": "«الْقِيَامَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْوُقُوفِ. وَالْمَدْخَلُ الْمَطْبُوعُ إِحَالَةٌ إِلَى الْفِعْلِ.",
       "collocations": [
         "الْقِيَامُ مِنَ الْمَقْعَدِ",
-        "الْقِيَامُ بِالْوَاجِبِ"
+        "الْقِيَامُ بِالْوَاجِبِ",
+        "الْقِيَامُ بِالْعَمَلِ"
       ],
-      "synonyms": [
-        "وُقُوفٌ: فِي الْمَعْنَى الْحِسِّيِّ.",
-        "أَدَاءٌ: فِي الْوَاجِبِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "قُعُودٌ: فِي مُقَابَلَةِ الْوُقُوفِ.",
-        "تَرْكٌ: فِي مُقَابَلَةِ أَدَاءِ الْوَاجِبِ."
+        "جُلُوسٌ: فِي مُقَابَلَةِ الْوُقُوفِ فَقَطْ."
       ],
       "additional_meanings_ar": [
+        "مَصْدَرُ «قَامَ»؛ وَالسِّيَاقُ يُمَيِّزُ الْوُقُوفَ مِنَ النُّهُوضِ بِعَمَلٍ وَغَيْرِهِمَا.",
         "أَدَاءُ عَمَلٍ أَوْ تَوَلِّي وَاجِبٍ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2635,7 +2635,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِيَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "قَامَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 277,
+        "pdf_page": 282,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_052",
