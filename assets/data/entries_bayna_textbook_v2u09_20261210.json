@@ -1311,22 +1311,25 @@
       "arabic": "عَرَبَةٌ",
       "meaning_ar": "مَرْكَبَةٌ عَلَى عَجَلَاتٍ، تُسْتَعْمَلُ لِنَقْلِ النَّاسِ أَوِ الْمَتَاعِ، وَقَدْ تُجَرُّ أَوْ تُدْفَعُ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ». الْمُفْرَدُ «عَرَبَةٌ»، وَالْمُثَنَّى «عَرَبَتَانِ» فِي الرَّفْعِ، وَالْجَمْعُ «عَرَبَاتٌ». يُنْصَبُ الْجَمْعُ بِالْكَسْرَةِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَلَةٍ» مِنْ «ع ر ب». الْجَمْعُ «عَرَبَاتٌ»."
       ],
       "synonyms": [
-        "مَرْكَبَةٌ: لَفْظٌ أَعَمُّ يَشْمَلُ الْعَرَبَةَ وَغَيْرَهَا."
+        "مَرْكَبَةٌ: فِي سِيَاقِ وَسَائِلِ النَّقْلِ، وَهُوَ أَعَمُّ."
       ],
       "antonyms": [],
       "collocations": [
         "عَرَبَةُ نَقْلٍ",
-        "عَرَبَاتُ الْقِطَارِ"
+        "عَرَبَاتُ الْقِطَارِ",
+        "عَرَبَةُ النَّقْلِ",
+        "عَرَبَاتُ السُّوقِ"
       ],
       "examples_ar": [
         "دَفَعَ الْعَامِلُ عَرَبَةَ النَّقْلِ إِلَى الْمَخْزَنِ.",
         "شَاهَدْنَا عَرَبَاتٍ صَغِيرَةً فِي السُّوقِ."
       ],
-      "usage_note_ar": "تُسَمَّى الْوَحْدَةُ مِنَ الْقِطَارِ «عَرَبَةً» أَيْضًا. وَفِي «عَرَبَاتٍ صَغِيرَةً» نُصِبَ جَمْعُ الْمُؤَنَّثِ بِالْكَسْرَةِ، وَنُصِبَ نَعْتُهُ الْمُفْرَدُ بِالْفَتْحَةِ.",
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«عَرَبَةَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي مِثَالِ السُّوقِ «عَرَبَاتٍ» مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَ«عَرَبَةٌ» غَيْرُ «عَجَلَةٍ» الَّتِي تَدُورُ تَحْتَهَا.",
       "additional_meanings_ar": [
+        "مَرْكَبَةٌ ذَاتُ عَجَلَاتٍ، وَمِنْ أَنْوَاعِهَا مَا يَدْفَعُهُ الْإِنْسَانُ أَوْ يَجُرُّهُ الْحَيَوَانُ.",
         "وَاحِدَةٌ مِنَ الْوَحَدَاتِ الْمُتَّصِلَةِ الَّتِي يَتَأَلَّفُ مِنْهَا الْقِطَارُ."
       ],
       "book_reference": {
@@ -1366,7 +1369,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 230,
+        "pdf_page": 235,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 230,
+        "pdf_page": 235,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u09_047",
