@@ -1845,24 +1845,65 @@
     {
       "id": "editorial_crafts_20261025_064",
       "arabic": "فَحَصَ",
-      "meaning_ar": "نَظَرَ فِي شَيْءٍ بِدِقَّةٍ وَاخْتَبَرَ حَالَتَهُ لِيَعْرِفَ صِحَّتَهُ أَوْ سَلَامَتَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَظَرَ فِي شَيْءٍ بِدِقَّةٍ وَاخْتَبَرَ حَالَتَهُ لِيَعْرِفَ صِحَّتَهُ أَوْ سَلَامَتَهُ.",
+      "additional_meanings_ar": [
+        "كَشَفَ عَلَى شَيْءٍ أَوْ شَخْصٍ لِيَعْرِفَ حَالَهُ، أَوِ اخْتَبَرَ شَيْئًا وَتَحَقَّقَ مِنْهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَفْحَصُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْحَصُ»، وَالْمَصْدَرُ «فَحْصٌ»، وَالْأَمْرُ «افْحَصْ»، وَاسْمُ الْفَاعِلِ «فَاحِصٌ» وَاسْمُ الْمَفْعُولِ «مَفْحُوصٌ»."
       ],
       "collocations": [
-        "فَحَصَ الْجِهَازَ"
+        "فَحَصَ الْجِهَازَ",
+        "فَحَصَ الْمَرِيضَ",
+        "فَحَصَ الْمُحَرِّكَ"
       ],
       "examples_ar": [
-        "فَحَصَ الْفَنِّيُّ الْأَسْلَاكَ قَبْلَ التَّشْغِيلِ."
+        "فَحَصَ الطَّبِيبُ أُذُنَ الْمَرِيضِ.",
+        "فَحَصَ الْمُدَرِّسُ أَوْرَاقَ الِاخْتِبَارَاتِ.",
+        "فَحَصَ الْمُهَنْدِسُ مُحَرِّكَ السَّيَّارَةِ.",
+        "فَحَصَ الْفَنِّيُّ الْأَسْلَاكَ قَبْلَ التَّشْغِيلِ."
       ],
-      "usage_note_ar": "يَشْمَلُ الْفَحْصُ الْمُلَاحَظَةَ وَالْقِيَاسَ عِنْدَ الْحَاجَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أُذُنَ» وَ«أَوْرَاقَ» وَ«مُحَرِّكَ» مَفَاعِيلُ بِهَا مَنْصُوبَةٌ فِي الْأَمْثِلَةِ. وَ«فَحَصَ الطَّبِيبُ» لِلْكَشْفِ الطِّبِّيِّ، وَ«فَحَصَ الْمُهَنْدِسُ» لِلتَّحَقُّقِ مِنْ حَالِ الْمُحَرِّكِ.",
+      "synonyms": [
+        "كَشَفَ عَلَى: فِي السِّيَاقِ الطِّبِّيِّ.",
+        "اخْتَبَرَ: لِمَعْرِفَةِ الْحَالِ أَوِ الْأَدَاءِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فحص"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَحَصَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_crafts_20261025_065",

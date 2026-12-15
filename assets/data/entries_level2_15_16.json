@@ -2469,20 +2469,27 @@
     {
       "id": "l2u16_006",
       "arabic": "فَحْمٌ",
-      "meaning_ar": "مَادَّةٌ سَوْدَاءُ تُسْتَعْمَلُ وَقُودًا لِإِنْتَاجِ الْحَرَارَةِ.",
+      "meaning_ar": "مَادَّةٌ سَوْدَاءُ تُسْتَعْمَلُ وَقُودًا لِإِنْتَاجِ الْحَرَارَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ جِنْسٍ عَلَى «فَعْلٍ» مِنْ «ف ح م». يَذْكُرُ الْمَطْبُوعُ «فَحْمَةٌ» لِلْقِطْعَةِ الْوَاحِدَةِ، وَمِنْ جُمْلَةِ صِيَغِ الْجَمْعِ «فُحُومٌ»."
       ],
       "collocations": [
-        "مِنْجَمُ الْفَحْمِ"
+        "مِنْجَمُ الْفَحْمِ",
+        "فَحْمُ الْخَشَبِ"
       ],
       "examples_ar": [
+        "ضَعْ فَحْمًا فِي الْمِدْفَأَةِ.",
+        "شَوَيْتُ اللَّحْمَ عَلَى الْفَحْمِ.",
         "يُسْتَخْدَمُ الْفَحْمُ فِي بَعْضِ الْمَصَانِعِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فَحْمٌ خَشَبِيٌّ: فِي مِثَالَيِ الْمَطْبُوعِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَادَّةٌ سَوْدَاءُ؛ وَفِي مِثَالَيِ الْمَطْبُوعِ يُرَادُ فَحْمُ الْخَشَبِ النَّاتِجُ عَنْ تَفْحِيمِهِ."
+      ],
+      "usage_note_ar": "«فَحْمًا» مَفْعُولٌ بِهِ لِـ«ضَعْ»، وَ«اللَّحْمَ» مَفْعُولٌ بِهِ لِـ«شَوَيْتُ». وَالْفَحْمُ الْخَشَبِيُّ غَيْرُ الْفَحْمِ الْحَجَرِيِّ الَّذِي يَتَكَوَّنُ طَبِيعِيًّا.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2506,7 +2513,37 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فحم"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَحْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u16_007",

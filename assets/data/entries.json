@@ -38499,22 +38499,29 @@
     {
       "id": "l1u15_033",
       "arabic": "فَحَصَ",
-      "meaning_ar": "نَظَرَ إِلَى الشَّيْءِ بِدِقَّةٍ لِيَعْرِفَ حَالَتَهُ.",
+      "meaning_ar": "نَظَرَ إِلَى الشَّيْءِ بِدِقَّةٍ لِيَعْرِفَ حَالَتَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ف ح ص»: فَحَصَ، يَفْحَصُ، فَحْصٌ، اِفْحَصْ. اِسْمُ الْفَاعِلِ «فَاحِصٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْحَصُ»، وَالْمَصْدَرُ «فَحْصٌ»، وَالْأَمْرُ «افْحَصْ»، وَاسْمُ الْفَاعِلِ «فَاحِصٌ» وَاسْمُ الْمَفْعُولِ «مَفْحُوصٌ»."
       ],
       "collocations": [
-        "فَحَصَ الْمَرِيضَ"
+        "فَحَصَ الْمَرِيضَ",
+        "فَحَصَ الْمُحَرِّكَ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ قَلْبِي."
+        "فَحَصَ الطَّبِيبُ أُذُنَ الْمَرِيضِ.",
+        "فَحَصَ الْمُدَرِّسُ أَوْرَاقَ الِاخْتِبَارَاتِ.",
+        "فَحَصَ الْمُهَنْدِسُ مُحَرِّكَ السَّيَّارَةِ.",
+        "فَحَصَ الطَّبِيبُ قَلْبِي."
       ],
       "synonyms": [
-        "عَايَنَ: فِي سِيَاقِ الْفَحْصِ الطِّبِّيِّ."
+        "كَشَفَ عَلَى: فِي السِّيَاقِ الطِّبِّيِّ.",
+        "اخْتَبَرَ: لِمَعْرِفَةِ الْحَالِ أَوِ الْأَدَاءِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "يُقَالُ «فَحَصَ الطَّبِيبُ الصَّدْرَ». وَالْفَحْصُ مُعَايَنَةٌ، وَلَا يَعْنِي بِمُفْرَدِهِ الْعِلَاجَ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أُذُنَ» وَ«أَوْرَاقَ» وَ«مُحَرِّكَ» مَفَاعِيلُ بِهَا مَنْصُوبَةٌ فِي الْأَمْثِلَةِ. وَ«فَحَصَ الطَّبِيبُ» لِلْكَشْفِ الطِّبِّيِّ، وَ«فَحَصَ الْمُهَنْدِسُ» لِلتَّحَقُّقِ مِنْ حَالِ الْمُحَرِّكِ.",
+      "additional_meanings_ar": [
+        "كَشَفَ عَلَى شَيْءٍ أَوْ شَخْصٍ لِيَعْرِفَ حَالَهُ، أَوِ اخْتَبَرَ شَيْئًا وَتَحَقَّقَ مِنْهُ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -38549,7 +38556,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فحص",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=191"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَحَصَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u15_034",

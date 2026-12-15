@@ -2477,26 +2477,33 @@
       "arabic": "فَخُورٌ",
       "meaning_ar": "كَثِيرُ الْفَخْرِ بِمَا يَعُدُّهُ مَزِيَّةً لَهُ.",
       "grammar": [
-        "صِفَةُ مُبَالَغَةٍ عَلَى «فَعُولٍ» مِنْ «ف خ ر»، لِـ«فَخَرَ يَفْخَرُ». وَيُقَالُ «فَخُورٌ بِـ» لِبَيَانِ سَبَبِ الْفَخْرِ."
+        "صِفَةُ مُبَالَغَةٍ عَلَى «فَعُولٍ» مِنْ «ف خ ر». وَيَجِيءُ بَعْدَهَا حَرْفُ الْبَاءِ لِمَا يُفْتَخَرُ بِهِ."
       ],
       "examples_ar": [
+        "كَانَ فَخُورًا دَائِمًا بِإِنْجَازَاتِ بِلَادِهِ فِي الْمَجَالِ الْعِلْمِيِّ.",
+        "إِنَّ اللَّهَ لَا يُحِبُّ كُلَّ مُخْتَالٍ فَخُورٍ",
         "كَانَ الْأَبُ فَخُورًا بِنَجَاحِ ابْنِهِ."
       ],
-      "usage_note_ar": "«الْأَبُ» اسْمُ «كَانَ»، وَ«فَخُورًا» خَبَرُهَا، وَ«نَجَاحِ» مَجْرُورٌ بِالْبَاءِ. وَالْفَخْرُ فِي الْمِثَالِ اعْتِزَازٌ، وَفِي وَصْفِ «مُخْتَالٍ فَخُورٍ» مَذْمُومٌ.",
+      "usage_note_ar": "«فَخُورًا» خَبَرُ «كَانَ»، وَ«بِإِنْجَازَاتِ» يُبَيِّنُ سَبَبَ الِاعْتِزَازِ. وَ«فَخُورٍ» فِي الْآيَةِ نَعْتٌ مَجْرُورٌ لِـ«مُخْتَالٍ»، وَهُنَا الْفَخْرُ مَقْرُونٌ بِالِاخْتِيَالِ الْمَذْمُومِ.",
       "collocations": [
         "فَخُورٌ بِنَجَاحِهِ",
-        "مُخْتَالٌ فَخُورٌ"
+        "مُخْتَالٌ فَخُورٌ",
+        "فَخُورٌ بِإِنْجَازِهِ"
       ],
       "synonyms": [
-        "مُعْتَزٌّ: فِي سِيَاقِ الْفَرَحِ بِالْإِنْجَازِ.",
-        "مُتَبَاهٍ: فِي سِيَاقِ التَّفَاخُرِ."
+        "مُعْتَزٌّ: فِي الِاعْتِزَازِ غَيْرِ الْمَذْمُومِ.",
+        "مُتَبَاهٍ: فِي سِيَاقِ الْفَخْرِ الْمَذْمُومِ."
       ],
       "antonyms": [
         "مُتَوَاضِعٌ: فِي مُقَابَلَةِ التَّبَاهِي."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُعْتَزٌّ بِشَيْءٍ أَوْ كَثِيرُ الْفَخْرِ، وَقَدْ يَدُلُّ عَلَى التَّبَاهِي الْمَذْمُومِ بِحَسَبِ السِّيَاقِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2533,9 +2540,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فخر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فخر",
+        "https://quran.com/31/18"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَخُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "31:18"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_051",

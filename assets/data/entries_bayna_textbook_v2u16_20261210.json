@@ -1325,20 +1325,25 @@
       "arabic": "فَحْمٌ حَجَرِيٌّ",
       "meaning_ar": "مَادَّةٌ صُلْبَةٌ دَاكِنَةٌ تَكَوَّنَتْ فِي بَاطِنِ الْأَرْضِ مِنْ بَقَايَا نَبَاتِيَّةٍ قَدِيمَةٍ، وَتُسْتَعْمَلُ وَقُودًا.",
       "grammar": [
-        "تَرْكِيبٌ وَصْفِيٌّ؛ «فَحْمٌ» اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ف ح م»، وَ«حَجَرِيٌّ» نَعْتٌ مَنْسُوبٌ إِلَى «حَجَرٍ»."
+        "تَرْكِيبٌ وَصْفِيٌّ: «فَحْمٌ» اسْمٌ مُذَكَّرٌ، وَ«حَجَرِيٌّ» صِفَةُ نِسْبَةٍ إِلَى «حَجَرٍ». وَجَمْعُ الْأَنْوَاعِ «فُحُومٌ حَجَرِيَّةٌ»."
       ],
       "examples_ar": [
+        "يُسْتَخْرَجُ الْفَحْمُ الْحَجَرِيُّ مِنْ بَاطِنِ الْأَرْضِ.",
         "الْفَحْمُ الْحَجَرِيُّ مِنْ مَصَادِرِ الطَّاقَةِ."
       ],
-      "usage_note_ar": "«الْفَحْمُ» مُبْتَدَأٌ، وَ«الْحَجَرِيُّ» نَعْتٌ مَرْفُوعٌ، وَشِبْهُ الْجُمْلَةِ فِي مَحَلِّ رَفْعٍ خَبَرٌ. وَالْفَحْمُ الْحَجَرِيُّ غَيْرُ الْفَحْمِ النَّبَاتِيِّ الْمُسْتَحْصَلِ مِنَ الْخَشَبِ.",
+      "usage_note_ar": "«الْفَحْمُ» نَائِبُ فَاعِلٍ، وَ«الْحَجَرِيُّ» نَعْتُهُ، وَ«بَاطِنِ» مَجْرُورٌ بِـ«مِنْ». وَوَصَفَهُ الْمَطْبُوعُ بِالْمَعْدِنِ؛ وَالتَّعْبِيرُ الْجِيُولُوجِيُّ الْأَدَقُّ أَنَّهُ صَخْرٌ رُسُوبِيٌّ، لَا مَعْدِنٌ وَاحِدٌ.",
       "collocations": [
-        "مَنْجَمُ فَحْمٍ حَجَرِيٍّ"
+        "مَنْجَمُ فَحْمٍ حَجَرِيٍّ",
+        "اسْتِخْرَاجُ الْفَحْمِ الْحَجَرِيِّ"
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صَخْرٌ رُسُوبِيٌّ قَابِلٌ لِلِاحْتِرَاقِ، تَكَوَّنَ مِنْ بَقَايَا نَبَاتِيَّةٍ مَدْفُونَةٍ خِلَالَ زَمَنٍ طَوِيلٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1375,9 +1380,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=205",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الفحم+الحجري"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الفحم+الحجري",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فحم",
+        "https://www.usgs.gov/faqs/what-coal"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَحْمٌ حَجَرِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 254,
+        "pdf_page": 259,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_047",
