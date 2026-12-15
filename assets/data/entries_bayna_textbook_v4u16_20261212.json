@@ -774,10 +774,10 @@
       "arabic": "شِرَاعِيٌّ",
       "meaning_ar": "مَنْسُوبٌ إِلَى الشِّرَاعِ. وَالسَّفِينَةُ الشِّرَاعِيَّةُ الَّتِي تَسِيرُ بِقُوَّةِ الرِّيَاحِ فِي أَشْرِعَتِهَا.",
       "grammar": [
-        "صِفَةُ نَسَبٍ مِنْ «شِرَاعٍ»، عَلَى «فِعَالِيٍّ»، مِنْ «ش ر ع». الْمُؤَنَّثُ «شِرَاعِيَّةٌ»."
+        "صِفَةُ نِسْبَةٍ إِلَى «شِرَاعٍ» مِنْ «ش ر ع»، وَمُؤَنَّثُهَا «شِرَاعِيَّةٌ». وَفِي التَّثْنِيَةِ «شِرَاعِيَّانِ» وَ«شِرَاعِيَّتَانِ» فِي الرَّفْعِ. وَيُوصَفُ جَمْعُ غَيْرِ الْعَاقِلِ بِالْمُفْرَدِ الْمُؤَنَّثِ فَيُقَالُ «سُفُنٌ شِرَاعِيَّةٌ»."
       ],
       "synonyms": [
-        "عَامِلٌ بِالشِّرَاعِ: فِي وَصْفِ سَيْرِ السُّفُنِ."
+        "ذُو شِرَاعٍ: فِي وَصْفِ الْقَارِبِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -785,9 +785,10 @@
         "سَفِينَةٌ شِرَاعِيَّةٌ"
       ],
       "examples_ar": [
+        "كَانَتِ السُّفُنُ فِي الْمَاضِي تَسِيرُ بِقُوَّةِ دَفْعِ الْهَوَاءِ بِالْأَشْرِعَةِ؛ لِذَا سُمِّيَتِ السُّفُنُ الشِّرَاعِيَّةَ.",
         "أَبْحَرَ قَارِبٌ شِرَاعِيٌّ قُرْبَ السَّاحِلِ."
       ],
-      "usage_note_ar": "«قَارِبٌ» فَاعِلٌ مَرْفُوعٌ وَ«شِرَاعِيٌّ» نَعْتُهُ. فِي الدَّرْسِ يَأْتِي الْمُؤَنَّثُ «الشِّرَاعِيَّةِ» نَعْتًا مَجْرُورًا لِـ«السُّفُنِ». وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِالنِّسْبَةِ إِلَى الشِّرَاعِ.",
+      "usage_note_ar": "فِي الْمَطْبُوعِ «السُّفُنُ» اسْمُ «كَانَ» فِي الْجُمْلَةِ الْأُولَى، وَجُمْلَةُ «تَسِيرُ» خَبَرُهَا. وَفِي الثَّانِيَةِ «سُمِّيَتِ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«السُّفُنُ» نَائِبُ فَاعِلٍ، وَ«الشِّرَاعِيَّةَ» مَفْعُولٌ بِهِ ثَانٍ. وَفِي «أَبْحَرَ قَارِبٌ شِرَاعِيٌّ» «شِرَاعِيٌّ» نَعْتٌ مَرْفُوعٌ. وَوَصْفُ الْقَارِبِ بِأَنَّهُ يُسَيَّرُ بِمُحَرِّكٍ لَا يُضَادُّ «شِرَاعِيًّا» لَفْظًا؛ فَقَدْ يَجْمَعُ قَارِبٌ بَيْنَ الشِّرَاعِ وَالْمُحَرِّكِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -828,8 +829,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شِرَاعِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_035",

@@ -275,7 +275,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرط",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=207",
+                        "https://sunnah.com/bukhari:2731",
                     ])
+                    p = entry["source_provenance"]
+                    self.assertEqual((p["printed_page"], p["pdf_page"]), (190, 194))
                 elif entry["id"] == "ind_noun_commerce_20261026_036":
                     ref, = entry["book_references"]
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
@@ -1012,6 +1015,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (188, 192, "left"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/شتل"])
+                    elif entry["id"] == "ind_noun_transport_20261026_125":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (190, 194, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرع"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

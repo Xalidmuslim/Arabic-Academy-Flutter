@@ -3431,24 +3431,57 @@
     {
       "id": "ind_noun_transport_20261026_125",
       "arabic": "شِرَاعٌ",
-      "meaning_ar": "قِطْعَةُ قُمَاشٍ كَبِيرَةٌ تَدْفَعُهَا الرِّيَاحُ لِتَحْرِيكِ السَّفِينَةِ.",
+      "meaning_ar": "قِطْعَةُ قُمَاشٍ كَبِيرَةٌ تَدْفَعُهَا الرِّيَاحُ لِتَحْرِيكِ السَّفِينَةِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَشْرِعَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ش ر ع». مُثَنَّاهُ «شِرَاعَانِ» وَ«شِرَاعَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «أَشْرِعَةٌ»، وَفِي «الْوَسِيطِ» أَيْضًا «شُرُعٌ». النِّسْبَةُ «شِرَاعِيٌّ»."
       ],
       "collocations": [
-        "شِرَاعُ الْقَارِبِ"
+        "شِرَاعُ الْقَارِبِ",
+        "شِرَاعُ السَّفِينَةِ"
       ],
       "examples_ar": [
-        "رَفَعَ الْبَحَّارُ الشِّرَاعَ."
+        "شِرَاعُ السَّفِينَةِ مَصْنُوعٌ مِنَ الْقُمَاشِ الْمَتِينِ.",
+        "رَفَعَ الْبَحَّارُ الشِّرَاعَ."
       ],
-      "usage_note_ar": "يَرْتَبِطُ بِالْمِلَاحَةِ بِقُوَّةِ الرِّيَاحِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي الْمَطْبُوعِ «شِرَاعُ» مُبْتَدَأٌ مُضَافٌ، وَ«مَصْنُوعٌ» خَبَرٌ، وَ«الْمَتِينِ» نَعْتٌ مَجْرُورٌ. وَفِي «رَفَعَ الْبَحَّارُ الشِّرَاعَ» «الشِّرَاعَ» مَفْعُولٌ بِهِ. الْمَطْبُوعُ يَذْكُرُ الْقُمَاشَ وَغَيْرَهُ؛ فَالْقُمَاشُ مِثَالٌ لِلْمَادَّةِ لَا شَرْطٌ. وَالشِّرَاعُ غَيْرُ الصَّارِيَةِ الَّتِي يُثَبَّتُ فِيهَا، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لَهُ.",
+      "synonyms": [
+        "قِلْعٌ: فِي مَعْنَى شِرَاعِ السَّفِينَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرع"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شِرَاعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_transport_20261026_126",

@@ -14803,17 +14803,22 @@
       "arabic": "شَرِبَ",
       "meaning_ar": "أَدْخَلَ سَائِلًا إِلَى فَمِهِ وَبَلَعَهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَشْرَبُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ عَلَى «فَعِلَ يَفْعَلُ» مِنْ «ش ر ب»: «شَرِبَ يَشْرَبُ شُرْبًا». الْأَمْرُ «اِشْرَبْ»، وَاسْمُ الْفَاعِلِ «شَارِبٌ»، وَاسْمُ الْمَفْعُولِ «مَشْرُوبٌ». يُقَالُ «شَرِبَ الْمَاءَ» وَ«شَرِبَ مِنَ الْعَيْنِ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "جَرَعَ: فِي تَنَاوُلِ السَّائِلِ، وَقَدْ يَخْتَصُّ بِمِقْدَارٍ مِنْهُ."
+      ],
       "antonyms": [],
       "collocations": [
-        "شَرِبَ الْمَاءَ"
+        "شَرِبَ الْمَاءَ",
+        "شَرِبَ الدَّوَاءَ"
       ],
       "examples_ar": [
+        "شَرِبَ الْمَرِيضُ الدَّوَاءَ.",
+        "عَيْنًا يَشْرَبُ بِهَا عِبَادُ اللَّهِ يُفَجِّرُونَهَا تَفْجِيرًا",
         "شَرِبْتُ كَأْسًا مِنَ الْمَاءِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الْأَوَّلِ «الْمَرِيضُ» فَاعِلٌ وَ«الدَّوَاءَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «عَيْنًا» مَنْصُوبَةٌ فِي سِيَاقِ الْآيَاتِ، وَ«عِبَادُ» فَاعِلُ «يَشْرَبُ» وَ«تَفْجِيرًا» مَفْعُولٌ مُطْلَقٌ. وَيُوَجَّهُ «يَشْرَبُ بِهَا» بِمَعْنَى «يَرْوَى بِهَا» أَوْ «يَشْرَبُهَا» كَمَا ذَكَرَ الطَّبَرِيُّ، فَلَا تُسْتَبْدَلُ بَاءُ الشَّاهِدِ بِحَرْفٍ آخَرَ. وَفِي «شَرِبْتُ كَأْسًا مِنَ الْمَاءِ» «كَأْسًا» مَفْعُولٌ بِهِ يُرَادُ بِهِ مَا فِيهِ. وَ«أَكَلَ» مُقَابِلٌ عِنْدَ التَّفْرِيقِ بَيْنَ الْجَامِدِ وَالسَّائِلِ لَا ضِدٌّ لِلْفِعْلِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -14846,7 +14851,38 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=135"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=135",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura76-aya6.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شَرِبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "76:6"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -50095,21 +50131,35 @@
     {
       "id": "l2u05_034",
       "arabic": "شَرَحَ",
-      "meaning_ar": "بَيَّنَ مَعْنَى شَيْءٍ وَجَعَلَهُ سَهْلَ الْفَهْمِ.",
+      "meaning_ar": "بَيَّنَ مَعْنَى شَيْءٍ وَجَعَلَهُ سَهْلَ الْفَهْمِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَشْرَحُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ عَلَى «فَعَلَ يَفْعَلُ» مِنْ «ش ر ح»: «شَرَحَ يَشْرَحُ شَرْحًا». الْأَمْرُ «اِشْرَحْ»، وَاسْمُ الْفَاعِلِ «شَارِحٌ»، وَاسْمُ الْمَفْعُولِ «مَشْرُوحٌ». يُقَالُ «شَرَحَ الدَّرْسَ لِلطَّالِبِ» وَ«شَرَحَ لَهُ صَدْرَهُ»."
       ],
       "collocations": [
-        "شَرَحَ الدَّرْسَ"
+        "شَرَحَ الدَّرْسَ",
+        "شَرَحَ الصَّدْرَ"
       ],
       "examples_ar": [
-        "شَرَحَ الْمُعَلِّمُ الْقَاعِدَةَ."
+        "الْمُدَرِّسُ يَشْرَحُ الدَّرْسَ.",
+        "قَالَ رَبِّ اشْرَحْ لِي صَدْرِي",
+        "شَرَحَ الْمُعَلِّمُ الْقَاعِدَةَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "بَيَّنَ وَفَسَّرَ: فِي إِيضَاحِ الْمَعْنَى.",
+        "وَسَّعَ: فِي تَعْبِيرِ «شَرَحَ الصَّدْرَ»."
+      ],
+      "antonyms": [
+        "أَبْهَمَ: فِي مُقَابَلَةِ تَبْيِينِ الْمَعْنَى.",
+        "ضَيَّقَ: مُقَابِلٌ سِيَاقِيٌّ فِي وَصْفِ الصَّدْرِ."
+      ],
+      "additional_meanings_ar": [
+        "وَسَّعَ الصَّدْرَ وَأَذْهَبَ مَا فِيهِ مِنْ ضِيقٍ فِي تَعْبِيرِ «شَرَحَ الصَّدْرَ»."
+      ],
+      "usage_note_ar": "فِي الْمَطْبُوعِ الْأَوَّلِ «الْمُدَرِّسُ» مُبْتَدَأٌ وَجُمْلَةُ «يَشْرَحُ» خَبَرٌ، وَ«الدَّرْسَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «رَبِّ» نِدَاءٌ حُذِفَ مِنْهُ حَرْفُ النِّدَاءِ «يَا» وَمُنَادًى مُضَافٌ إِلَى يَاءِ الْمُتَكَلِّمِ الْمَحْذُوفَةِ، وَ«اشْرَحْ» أَمْرٌ فِي صِيغَةِ دُعَاءٍ، وَ«صَدْرِي» مَفْعُولٌ بِهِ. وَفِي «شَرَحَ الْمُعَلِّمُ الْقَاعِدَةَ» «الْمُعَلِّمُ» فَاعِلٌ وَ«الْقَاعِدَةَ» مَفْعُولٌ بِهِ. وَ«اِنْشَرَحَ الصَّدْرُ» يَصِفُ مَا حَصَلَ لِلصَّدْرِ، لَا مَنْ جَعَلَهُ كَذَلِكَ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرح",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura20-aya25.html"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -50132,6 +50182,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شَرَحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:25"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 190,
+        "pdf_page": 194,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
