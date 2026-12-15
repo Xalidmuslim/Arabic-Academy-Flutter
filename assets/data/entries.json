@@ -21867,20 +21867,25 @@
     {
       "id": "l1u9_017",
       "arabic": "سُوقٌ",
-      "meaning_ar": "مَكَانٌ فِيهِ مَحَلَّاتٌ لِبَيْعِ السِّلَعِ وَشِرَائِهَا.",
+      "meaning_ar": "مَكَانٌ فِيهِ مَحَلَّاتٌ لِبَيْعِ السِّلَعِ وَشِرَائِهَا.",
       "grammar": [
-        "اِسْمٌ مِنْ «س و ق»، يُذَكَّرُ وَيُؤَنَّثُ، وَجَمْعُهُ «أَسْوَاقٌ»."
+        "اِسْمٌ عَلَى «فُعْلٍ» مِنْ «س و ق»، يُذَكَّرُ وَيُؤَنَّثُ. وَمُثَنَّاهُ «سُوقَانِ» وَ«سُوقَيْنِ»، وَجَمْعُهُ «أَسْوَاقٌ» عَلَى وَزْنِ «أَفْعَالٍ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "السُّوقُ الْكَبِيرُ"
+        "السُّوقُ الْكَبِيرُ",
+        "سُوقُ الْخُضْرَوَاتِ"
       ],
       "examples_ar": [
-        "ذَهَبْنَا إِلَى السُّوقِ."
+        "ذَهَبَ الْخَادِمُ إِلَى السُّوقِ وَاشْتَرَى لَوَازِمَ الْبَيْتِ.",
+        "وَقَالُوا مَالِ هَذَا الرَّسُولِ يَأْكُلُ الطَّعَامَ وَيَمْشِي فِي الْأَسْوَاقِ",
+        "ذَهَبْنَا إِلَى السُّوقِ."
       ],
-      "usage_note_ar": "«السُّوقُ» مَكَانُ الْبَيْعِ وَالشِّرَاءِ، وَ«الْمَحَلُّ» مَتْجَرٌ وَاحِدٌ قَدْ يَكُونُ فِي السُّوقِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الْأَوَّلِ «الْخَادِمُ» فَاعِلٌ، وَ«السُّوقِ» مَجْرُورَةٌ بِـ«إِلَى»، وَ«لَوَازِمَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي الشَّاهِدِ «الطَّعَامَ» مَفْعُولٌ بِهِ وَ«الْأَسْوَاقِ» مَجْرُورَةٌ بِـ«فِي». وَفِي «ذَهَبْنَا إِلَى السُّوقِ» «نَا» فَاعِلٌ. وَ«الْمَحَلُّ» مَتْجَرٌ وَاحِدٌ قَدْ يَكُونُ فِي السُّوقِ، فَلَيْسَ مُرَادِفًا تَامًّا لَهَا. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِمَكَانِ الْبَيْعِ وَالشِّرَاءِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ تُبَاعُ فِيهِ السِّلَعُ وَتُشْتَرَى."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -21921,7 +21926,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/السوق",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=58"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=58",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوق",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya7.html"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 184,
+        "pdf_page": 188,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "سُوقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "25:7"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 184,
+        "pdf_page": 188,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
