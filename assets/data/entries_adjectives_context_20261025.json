@@ -965,21 +965,29 @@
       "id": "ind_adjective_context_20261025_033",
       "arabic": "عَامٌّ",
       "meaning_ar": "يَشْمَلُ نَاسًا كَثِيرِينَ أَوْ يَنْطَبِقُ عَلَى جَمِيعِ أَفْرَادِ فِئَةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يَشْمَلُ الْجَمِيعَ أَوْ جَمَاعَةً وَاسِعَةً وَلَا يَخْتَصُّ بِفَرْدٍ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ عَامَّةٌ"
+        "صِفَةٌ عَلَى «فَاعِلٍ» مِنْ «ع م م» بَعْدَ الْإِدْغَامِ. الْمُؤَنَّثُ: «عَامَّةٌ». وَالشَّدَّةُ عَلَى الْمِيمِ تُمَيِّزُهَا مِنْ «عَامٌ» بِمَعْنَى سَنَةٍ."
       ],
       "collocations": [
         "مَكَانٌ عَامٌّ",
-        "مَعْلُومَاتٌ عَامَّةٌ"
+        "مَعْلُومَاتٌ عَامَّةٌ",
+        "أَسْئِلَةٌ عَامَّةٌ"
       ],
       "examples_ar": [
+        "هَذَا الْمَرْفِقُ عَامٌّ وَلَيْسَ خَاصًّا.",
         "اِجْتَمَعَ النَّاسُ فِي مَكَانٍ عَامٍّ.",
         "أَجَابَ الطَّالِبُ عَنْ أَسْئِلَةٍ عَامَّةٍ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْحُكْمِ وَالْمَكَانِ وَالْمَصْلَحَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«هَذَا» مُبْتَدَأٌ وَ«الْمَرْفِقُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«عَامٌّ» خَبَرٌ. وَ«خَاصًّا» خَبَرُ «لَيْسَ» مَنْصُوبٌ. وَ«عَامٍّ» فِي مِثَالِ الْمَكَانِ نَعْتٌ مَجْرُورٌ، وَ«عَامَّةٍ» فِي مِثَالِ الْأَسْئِلَةِ نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ.",
+      "synonyms": [
+        "شَامِلٌ: فِي سِيَاقِ شُمُولِ الْأَفْرَادِ."
+      ],
+      "antonyms": [
+        "خَاصٌّ"
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1018,7 +1026,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=206"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "عَامٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_context_20261025_034",
@@ -4706,24 +4742,62 @@
     {
       "id": "ind_adjective_context_20261025_165",
       "arabic": "عَالَمِيٌّ",
-      "meaning_ar": "يَشْمَلُ أَنْحَاءً كَثِيرَةً مِنَ الْعَالَمِ أَوْ يَتَعَلَّقُ بِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَشْمَلُ أَنْحَاءً كَثِيرَةً مِنَ الْعَالَمِ أَوْ يَتَعَلَّقُ بِهَا.",
+      "additional_meanings_ar": [
+        "مَنْسُوبٌ إِلَى الْعَالَمِ أَوْ يَتَجَاوَزُ نِطَاقَ بَلَدٍ أَوْ مَوْضِعٍ وَاحِدٍ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ عَالَمِيَّةٌ"
+        "صِفَةٌ مَنْسُوبَةٌ إِلَى «عَالَمٍ» بِفَتْحِ اللَّامِ، جَذْرُهَا «ع ل م». وَالْمُؤَنَّثُ «عَالَمِيَّةٌ»."
       ],
       "collocations": [
-        "سُوقٌ عَالَمِيٌّ"
+        "سُوقٌ عَالَمِيٌّ",
+        "مُنَظَّمَةٌ عَالَمِيَّةٌ",
+        "أَسْوَاقٌ عَالَمِيَّةٌ"
       ],
       "examples_ar": [
-        "وَصَلَ الْمُنْتَجُ إِلَى أَسْوَاقٍ عَالَمِيَّةٍ."
+        "الْأُمَمُ الْمُتَّحِدَةُ مُنَظَّمَةٌ عَالَمِيَّةٌ.",
+        "وَصَلَ الْمُنْتَجُ إِلَى أَسْوَاقٍ عَالَمِيَّةٍ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الِاقْتِصَادِ وَالثَّقَافَةِ وَالْعُلُومِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْأُمَمُ» مُبْتَدَأٌ وَ«الْمُتَّحِدَةُ» نَعْتٌ، وَ«مُنَظَّمَةٌ» خَبَرٌ وَ«عَالَمِيَّةٌ» نَعْتٌ لَهُ. وَ«عَالَمِيَّةٍ» فِي مِثَالِ الْأَسْوَاقِ نَعْتٌ مَجْرُورٌ، مُفْرَدٌ مُؤَنَّثٌ مَعَ جَمْعِ غَيْرِ الْعَاقِلِ.",
+      "synonyms": [
+        "دُوَلِيٌّ: فِي سِيَاقِ مَا يَصِلُ بَيْنَ عِدَّةِ دُوَلٍ."
+      ],
+      "antonyms": [
+        "مَحَلِّيٌّ: فِي مُقَابَلَةِ الِامْتِدَادِ الْوَاسِعِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علم"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "left",
+        "print_segment": "left",
+        "printed_headword": "عَالَمِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 225,
+        "pdf_page": 230,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_adjective_context_20261025_166",
