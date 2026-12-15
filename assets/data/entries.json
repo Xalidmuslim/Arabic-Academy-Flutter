@@ -44791,21 +44791,31 @@
     {
       "id": "l2u03_007",
       "arabic": "عَرُوسٌ",
-      "meaning_ar": "اِمْرَأَةٌ تَتَزَوَّجُ أَوْ تَزَوَّجَتْ حَدِيثًا.",
+      "meaning_ar": "اِمْرَأَةٌ تَتَزَوَّجُ أَوْ تَزَوَّجَتْ حَدِيثًا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ عَرَائِسُ"
+        "اِسْمٌ عَلَى «فَعُولٍ» مِنْ «ع ر س» يُطْلَقُ عَلَى الذَّكَرِ وَالْأُنْثَى. وَفِي التَّثْنِيَةِ «عَرُوسَانِ» رَفْعًا، وَ«عَرُوسَيْنِ» نَصْبًا وَجَرًّا. وَمِنْ جُمُوعِ الْمَرْأَةِ «عَرَائِسُ»."
       ],
       "collocations": [
-        "الْعَرُوسُ الْجَدِيدَةُ"
+        "الْعَرُوسُ الْجَدِيدَةُ",
+        "بَيْتُ الْعَرُوسَيْنِ",
+        "زَفَافُ الْعَرُوسَيْنِ"
       ],
       "examples_ar": [
+        "بَعْدَ الْحَفْلِ ذَهَبَ الْعَرُوسَانِ لِبَيْتِهِمَا.",
         "فَرِحَتِ الْعَرُوسُ بِيَوْمِ زَوَاجِهَا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَرِيسٌ: لِلرَّجُلِ فِي سِيَاقِ الزَّفَافِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "كُلٌّ مِنَ الرَّجُلِ وَالْمَرْأَةِ عِنْدَ الزَّوَاجِ."
+      ],
+      "usage_note_ar": "«بَعْدَ» ظَرْفُ زَمَانٍ، وَ«الْعَرُوسَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ. وَالضَّمِيرُ «هُمَا» فِي «لِبَيْتِهِمَا» يَعُودُ عَلَيْهِمَا. وَ«عَرُوسٌ» اسْمٌ لِلشَّخْصِ، وَ«عُرْسٌ» اسْمٌ لِلزَّوَاجِ أَوِ احْتِفَالِهِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرس",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/العروس"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -44828,7 +44838,34 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "left",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرُوسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "left",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u03_008",

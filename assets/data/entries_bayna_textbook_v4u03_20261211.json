@@ -1861,6 +1861,8 @@
       "arabic": "عَرِيضٌ",
       "meaning_ar": "وَاسِعُ الْعَرْضِ، أَيْ ذُو امْتِدَادٍ كَبِيرٍ مِنْ جَانِبٍ إِلَى جَانِبٍ.",
       "additional_meanings_ar": [
+        "وَاسِعُ الْعَرْضِ.",
+        "وَيُقَالُ «دُعَاءٌ عَرِيضٌ» أَيْ دُعَاءٌ كَثِيرٌ.",
         "وَاسِعُ النِّطَاقِ أَوْ كَثِيرٌ، كَـ«فَسَادٍ عَرِيضٍ»."
       ],
       "grammar": [
@@ -1868,21 +1870,26 @@
       ],
       "synonyms": [
         "وَاسِعٌ: فِي الْعَرْضِ الْحِسِّيِّ.",
+        "كَثِيرٌ: فِي سِيَاقِ الدُّعَاءِ.",
         "وَاسِعُ النِّطَاقِ: فِي امْتِدَادِ الْأَثَرِ."
       ],
       "antonyms": [
         "ضَيِّقٌ: فِي الْعَرْضِ.",
+        "قَلِيلٌ: حَيْثُ الْمَقْصُودُ الْكَثْرَةُ.",
         "مَحْدُودٌ: فِي نِطَاقِ الْأَثَرِ."
       ],
       "collocations": [
         "طَرِيقٌ عَرِيضٌ",
-        "فَسَادٌ عَرِيضٌ"
+        "فَسَادٌ عَرِيضٌ",
+        "دُعَاءٌ عَرِيضٌ"
       ],
       "examples_ar": [
+        "تَجَنَّبِ السَّيْرَ فِي الشَّوَارِعِ الضَّيِّقَةِ، وَسِرْ فِي الطُّرُقِ الْعَرِيضَةِ.",
+        "وَإِذَا مَسَّهُ الشَّرُّ فَذُو دُعَاءٍ عَرِيضٍ",
         "مَرَرْنَا بِطَرِيقٍ عَرِيضٍ.",
         "يُسَبِّبُ الظُّلْمُ فَسَادًا عَرِيضًا."
       ],
-      "usage_note_ar": "«عَرِيضٍ» نَعْتٌ مَجْرُورٌ فِي الْأَوَّلِ وَ«عَرِيضًا» نَعْتٌ مَنْصُوبٌ فِي الثَّانِي. «الطَّوِيلُ» لَيْسَ ضِدَّ «الْعَرِيضِ»؛ فَالطُّولُ وَالْعَرْضُ بُعْدَانِ يُمْكِنُ اجْتِمَاعُهُمَا.",
+      "usage_note_ar": "«الضَّيِّقَةِ» وَ«الْعَرِيضَةِ» نَعْتَانِ مَجْرُورَانِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «عَرِيضٍ» نَعْتٌ مَجْرُورٌ لِـ«دُعَاءٍ»، أَيْ كَثِيرٌ. وَفِي مِثَالِ الْفَسَادِ «عَرِيضًا» نَعْتٌ مَنْصُوبٌ. وَ«طَوِيلٌ» لَيْسَ ضِدَّ «عَرِيضٍ»؛ لِأَنَّ الطُّولَ وَالْعَرْضَ بُعْدَانِ مُخْتَلِفَانِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1918,13 +1925,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض",
+        "https://quran.com/41/51"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "left",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرِيضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "41:51"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 231,
+        "pdf_page": 236,
+        "print_column": "left",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u03_045",
