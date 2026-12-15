@@ -1018,25 +1018,31 @@
       "arabic": "عِقَابٌ",
       "meaning_ar": "جَزَاءٌ سَيِّئٌ يَتَرَتَّبُ عَلَى ذَنْبٍ أَوْ مُخَالَفَةٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ لِـ«عَاقَبَ يُعَاقِبُ»، عَلَى وَزْنِ «فِعَالٍ» مِنْ «ع ق ب». وَمِنْ مَصَادِرِ الْفِعْلِ أَيْضًا «مُعَاقَبَةٌ»."
+        "مَصْدَرٌ عَلَى «فِعَالٍ» لِـ«عَاقَبَ»، وَجَذْرُهُ «ع ق ب». وَيَجِيءُ «عُقَابٌ» بِضَمِّ الْعَيْنِ اسْمًا لِطَائِرٍ، لَا بِمَعْنَى الْعِقَابِ."
       ],
       "synonyms": [
-        "مُعَاقَبَةٌ: فِي فِعْلِ مَنْ يُوقِعُ الْعِقَابَ.",
-        "عُقُوبَةٌ: إِذَا أُرِيدَ الْجَزَاءُ الَّذِي يَلْحَقُ الْمُخَالِفَ."
+        "عُقُوبَةٌ"
       ],
       "antonyms": [
-        "ثَوَابٌ: فِي مُقَابَلَةِ الْجَزَاءِ عَلَى السَّيِّئَةِ بِالْجَزَاءِ عَلَى الْحَسَنَةِ."
+        "ثَوَابٌ: فِي تَقَابُلِ نَوْعَيِ الْجَزَاءِ.",
+        "عَفْوٌ: فِي مُقَابَلَةِ إِيقَاعِ الْعُقُوبَةِ."
       ],
       "collocations": [
-        "اسْتَحَقَّ الْعِقَابَ"
+        "اسْتَحَقَّ الْعِقَابَ",
+        "سَرِيعُ الْعِقَابِ",
+        "عِقَابٌ عَلَى الْمُخَالَفَةِ"
       ],
       "examples_ar": [
+        "إِنَّ رَبَّكَ سَرِيعُ الْعِقَابِ",
         "حَذَّرَ الْمُعَلِّمُ الطُّلَّابَ مِنَ الْعِقَابِ عَلَى الْغِشِّ."
       ],
-      "usage_note_ar": "«الطُّلَّابَ» مَفْعُولٌ بِهِ، وَ«الْعِقَابِ» مَجْرُورٌ بِـ«مِنْ»، وَ«الْغِشِّ» مَجْرُورٌ بِـ«عَلَى». لَا تَخْلِطْ بَيْنَ «عِقَابٍ» بِكَسْرِ الْعَيْنِ وَ«عُقَابٍ» بِضَمِّهَا؛ فَالثَّانِي طَائِرٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«رَبَّكَ» اسْمُ «إِنَّ»، وَ«سَرِيعُ» خَبَرُهَا وَهُوَ مُضَافٌ إِلَى «الْعِقَابِ». وَ«جَزَاءٌ» أَعَمُّ مِنْ «عِقَابٍ»؛ لِأَنَّ الْجَزَاءَ قَدْ يَكُونُ ثَوَابًا أَوْ عُقُوبَةً.",
+      "additional_meanings_ar": [
+        "جَزَاءٌ عَلَى ذَنْبٍ أَوْ مُخَالَفَةٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1074,9 +1080,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=153",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقب",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوب",
+        "https://quran.com/6/165"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عِقَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:165"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u14_041",

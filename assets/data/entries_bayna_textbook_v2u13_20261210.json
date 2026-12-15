@@ -576,29 +576,39 @@
       "arabic": "عَظِيمٌ",
       "meaning_ar": "جَلِيلُ الْقَدْرِ أَوْ كَبِيرُ الْأَهَمِّيَّةِ.",
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «عَظُمَ يَعْظُمُ»، مِنْ «ع ظ م». مُؤَنَّثُهَا «عَظِيمَةٌ»، وَمِنْ جَمْعِهِ «عِظَامٌ»."
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ع ظ م». الْمُؤَنَّثُ «عَظِيمَةٌ»، وَفِي الْمَطْبُوعِ «عُظَمَاءُ» وَ«عِظَامٌ»."
       ],
       "synonyms": [
-        "جَلِيلٌ: فِي عُلُوِّ الْقَدْرِ.",
-        "كَبِيرٌ: فِي الْحَجْمِ."
+        "كَبِيرٌ: فِي الْحَجْمِ.",
+        "جَلِيلٌ: فِي الْقَدْرِ.",
+        "شَدِيدٌ: فِي وَصْفِ الْعَذَابِ."
       ],
       "antonyms": [
-        "حَقِيرٌ: فِي الْقَدْرِ.",
-        "صَغِيرٌ: فِي الْحَجْمِ."
+        "صَغِيرٌ: فِي الْحَجْمِ.",
+        "ضَئِيلٌ: فِي الْقَدْرِ.",
+        "خَفِيفٌ: فِي مُقَابَلَةِ الشِّدَّةِ."
       ],
       "collocations": [
         "عَمَلٌ عَظِيمٌ",
-        "بِنَاءٌ عَظِيمٌ"
+        "بِنَاءٌ عَظِيمٌ",
+        "قَصْرٌ عَظِيمٌ",
+        "عَذَابٌ عَظِيمٌ"
       ],
       "examples_ar": [
+        "يَسْكُنُ الْمَلِكُ فِي قَصْرٍ عَظِيمٍ.",
+        "وَلَهُمْ عَذَابٌ عَظِيمٌ",
         "قَامَتْ بِعَمَلٍ عَظِيمٍ."
       ],
-      "usage_note_ar": "«عَظِيمٍ» نَعْتٌ مَجْرُورٌ فِي الْمِثَالِ. وَقَدْ يُرَادُ بِهِ الْقَدْرُ دُونَ الْحَجْمِ، كَمَا فِي «عَمَلٌ عَظِيمٌ».",
+      "usage_note_ar": "«عَظِيمٍ» نَعْتٌ مَجْرُورٌ لِـ«قَصْرٍ»، وَ«عَظِيمٌ» نَعْتٌ مَرْفُوعٌ لِـ«عَذَابٌ» فِي الشَّاهِدِ. وَحَجْمُ الْقَصْرِ لَيْسَ نَفْسَ شِدَّةِ الْعَذَابِ، فَيُعْرَفُ الْمَعْنَى بِالْمَوْصُوفِ.",
       "additional_meanings_ar": [
+        "كَبِيرٌ ضَخْمٌ، أَوْ جَلِيلُ الْقَدْرِ، بِحَسَبِ السِّيَاقِ.",
+        "وَيَأْتِي بِمَعْنَى شَدِيدٍ، نَحْوَ «عَذَابٌ عَظِيمٌ».",
         "كَبِيرُ الْحَجْمِ أَوْ ضَخْمُهُ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt_multiple_exact_matches",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -635,9 +645,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=136",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عظم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عظم",
+        "https://quran.com/2/7",
+        "https://quran.com/3/176"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَظِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "parallel_quran_references": [
+          "2:7",
+          "3:176"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 234,
+        "pdf_page": 239,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u13_032",
