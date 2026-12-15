@@ -1070,25 +1070,32 @@
       "id": "bayna_textbook_v1u15_032",
       "arabic": "شَدِيدٌ",
       "meaning_ar": "قَوِيٌّ أَوْ بَالِغٌ فِي صِفَتِهِ وَأَثَرِهِ، نَحْوُ الْأَلَمِ الشَّدِيدِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بَالِغُ الْإِيلَامِ إِذَا وُصِفَ بِهِ وَجَعٌ أَوْ عَذَابٌ."
+      ],
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنَ «ش د د». الْمُؤَنَّثُ «شَدِيدَةٌ»، وَجَمْعُ التَّكْسِيرِ «شِدَادٌ» وَ«أَشِدَّاءُ» بِحَسَبِ الْمَوْصُوفِ."
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ش د د». الْمُؤَنَّثُ «شَدِيدَةٌ» وَمُثَنَّاهُ «شَدِيدَانِ» وَ«شَدِيدَيْنِ». الْجَمْعَانِ الْمَطْبُوعَانِ «أَشِدَّاءُ» وَ«شِدَادٌ»."
       ],
       "synonyms": [
-        "قَوِيٌّ: فِي شِدَّةِ الْأَثَرِ."
+        "قَوِيٌّ: فِي وَصْفِ الْقُوَّةِ.",
+        "بَالِغٌ وَأَلِيمٌ: فِي وَصْفِ الْأَلَمِ وَنَحْوِهِ."
       ],
       "antonyms": [
-        "خَفِيفٌ: فِي وَصْفِ الْأَلَمِ وَنَحْوِهِ."
+        "ضَعِيفٌ: فِي مُقَابَلَةِ الْقُوَّةِ.",
+        "خَفِيفٌ: فِي مُقَابَلَةِ شِدَّةِ الْوَجَعِ."
       ],
       "collocations": [
         "أَلَمٌ شَدِيدٌ",
-        "صُدَاعٌ شَدِيدٌ"
+        "صُدَاعٌ شَدِيدٌ",
+        "رِيحٌ شَدِيدَةٌ"
       ],
       "examples_ar": [
+        "أَلَمْ تَعْلَمْ أَنَّ عَذَابَ اللَّهِ شَدِيدٌ؟",
+        "إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ",
         "شَعَرَ الرَّجُلُ بِأَلَمٍ شَدِيدٍ.",
         "هَبَّتْ رِيحٌ شَدِيدَةٌ."
       ],
-      "usage_note_ar": "فِي «شَعَرْتُ بِأَلَمٍ شَدِيدٍ» كَلِمَةُ «شَدِيدٍ» نَعْتٌ مَجْرُورٌ تَبَعًا لِـ«أَلَمٍ». وَفِي وَصْفِ الْمُؤَنَّثِ نَقُولُ «رِيحٌ شَدِيدَةٌ».",
+      "usage_note_ar": "فِي الْأَوَّلِ «تَعْلَمْ» مَجْزُومٌ بِـ«لَمْ»، وَ«عَذَابَ» اسْمُ «أَنَّ» مُضَافٌ، وَ«شَدِيدٌ» خَبَرُهَا. وَفِي الشَّاهِدِ «بَطْشَ» اسْمُ «إِنَّ»، وَاللَّامُ لِلتَّوْكِيدِ، وَ«شَدِيدٌ» خَبَرٌ. وَفِي «بِأَلَمٍ شَدِيدٍ» الصِّفَةُ مَجْرُورَةٌ، وَفِي «رِيحٌ شَدِيدَةٌ» مُؤَنَّثَةٌ مَرْفُوعَةٌ. قُوَّةُ الشَّيْءِ وَشِدَّةُ أَلَمِهِ مَعْنَيَانِ يُعْرَفُ الْمَقْصُودُ مِنْهُمَا بِالسِّيَاقِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1125,9 +1132,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=186",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شدد",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura85-aya12.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَدِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "85:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u15_033",

@@ -1,0 +1,230 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print189_20261215_016",
+      "arabic": "شَذَّ",
+      "meaning_ar": "خَالَفَ الْجَمَاعَةَ أَوِ اِنْفَرَدَ عَنْهَا.",
+      "additional_meanings_ar": [
+        "خَالَفَ الْقَاعِدَةَ أَوْ خَرَجَ عَنِ الْقِيَاسِ فِي اللُّغَةِ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ لَازِمٌ مِنْ «ش ذ ذ»: «شَذَّ يَشُذُّ شُذُوذًا» فِي الْمَطْبُوعِ؛ وَ«يَشِذُّ» ثَابِتَةٌ فِي «الْوَسِيطِ» أَيْضًا. يُقَالُ «شَذَذْتُ»، وَالْأَمْرُ عَلَى الْقِيَاسِ «اُشْذُذْ» أَوْ «اِشْذِذْ» بِفَكِّ الْإِدْغَامِ تَبَعًا لِلْمُضَارِعِ. اسْمُ الْفَاعِلِ «شَاذٌّ». وَيُقَالُ «شَذَّ عَنِ الْجَمَاعَةِ» وَ«شَذَّ عَنِ الْقِيَاسِ»."
+      ],
+      "synonyms": [
+        "اِنْفَرَدَ: فِي سِيَاقِ الْجَمَاعَةِ.",
+        "خَرَجَ عَنِ الْقِيَاسِ: فِي سِيَاقِ اللُّغَةِ."
+      ],
+      "antonyms": [
+        "وَافَقَ الْجَمَاعَةَ: فِي مُقَابَلَةِ الْمُخَالَفَةِ.",
+        "وَافَقَ الْقِيَاسَ: فِي سِيَاقِ الْقَاعِدَةِ اللُّغَوِيَّةِ."
+      ],
+      "collocations": [
+        "شَذَّ عَنِ الْجَمَاعَةِ",
+        "شَذَّ عَنِ الْقِيَاسِ"
+      ],
+      "examples_ar": [
+        "لَا تَشُذَّ وَالْزَمْ أَصْحَابَكَ.",
+        "وَمَنْ شَذَّ شَذَّ فِي النَّارِ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «لَا» نَاهِيَةٌ، وَ«تَشُذَّ» مَجْزُومٌ، وَفُتِحَ آخِرُهُ مَعَ الْإِدْغَامِ، وَ«أَصْحَابَكَ» مَفْعُولٌ بِهِ لِـ«الْزَمْ». وَفِي النَّقْلِ الثَّانِي «مَنْ» شَرْطِيَّةٌ وَثَانِي «شَذَّ» جَوَابُهَا. نُقِلَ لَفْظُ الْمَطْبُوعِ بِـ«فِي»، وَفِي التِّرْمِذِيِّ «إِلَى النَّارِ» وَقَالَ عَنْ رِوَايَتِهِ إِنَّهَا غَرِيبَةٌ مِنْ هَذَا الْوَجْهِ. لَا نَنْسُبُ لَفْظَ الْمَطْبُوعِ إِلَيْهِ حَرْفِيًّا، وَلَا نَحْمِلُ عَلَيْهِ الِاسْتِعْمَالَ اللُّغَوِيَّ لِمُخَالَفَةِ الْقِيَاسِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "شَذَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_report_variant_with_attribution_caveat"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شذذ",
+        "https://sunnah.com/tirmidhi:2167",
+        "https://dorar.net/hadith/sharh/126566"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page189_left_bottom_editorial"
+    },
+    {
+      "id": "bayna_print189_20261215_017",
+      "arabic": "شُذَّاذٌ",
+      "meaning_ar": "جَمْعُ «شَاذٍّ»؛ اُنْظُرْ «شَاذٌّ».",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَّالٍ» مِنْ «ش ذ ذ»، وَمُفْرَدُهُ «شَاذٌّ». وَمِنَ الْجُمُوعِ الْأُخْرَى «شَوَاذُّ»."
+      ],
+      "synonyms": [
+        "مُنْفَرِدُونَ: فِي سِيَاقِ الْخُرُوجِ عَنِ الْجَمَاعَةِ، لَا فِي كُلِّ سِيَاقٍ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "شُذَّاذُ آفَاقٍ"
+      ],
+      "examples_ar": [
+        "ذَكَرَ الْمُعْجَمُ «شُذَّاذًا» وَ«شَوَاذَّ» فِي جُمُوعِ «شَاذٍّ»."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ «الْمُعْجَمُ» فَاعِلٌ، وَ«شُذَّاذًا» مَفْعُولٌ بِهِ، وَ«شَوَاذَّ» مَعْطُوفٌ مَنْصُوبٌ مَمْنُوعٌ مِنَ الصَّرْفِ. وَ«شُذَّاذُ آفَاقٍ» تَعْبِيرٌ خَاصٌّ مَذْكُورٌ فِي «الْوَسِيطِ»، لَا يُحْمَلُ عَلَيْهِ كُلُّ اسْتِعْمَالٍ لِلْجَمْعِ. لَا ضِدَّ وَاحِدَ لِجَمِيعِ مَعَانِيهِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "شُذَّاذٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "شَاذٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شذذ"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page189_left_bottom_editorial"
+    },
+    {
+      "id": "bayna_print189_20261215_019",
+      "arabic": "شِرَاءٌ",
+      "meaning_ar": "أَخْذُ شَيْءٍ بِعِوَضٍ أَوْ ثَمَنٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ش ر ي»، وَيُقَالُ «اِشْتَرَى يَشْتَرِي شِرَاءً وَاشْتِرَاءً». لَا يُحْتَاجُ إِلَى جَمْعِهِ فِي الدَّلَالَةِ عَلَى الْعَمَلِيَّةِ فِي الْمِثَالِ."
+      ],
+      "synonyms": [
+        "اِشْتِرَاءٌ: مَصْدَرٌ آخَرُ لِلْفِعْلِ نَفْسِهِ."
+      ],
+      "antonyms": [
+        "بَيْعٌ: فِي مُقَابَلَةِ الْأَخْذِ بِالثَّمَنِ مِنْ جِهَةِ الطَّرَفِ الْآخَرِ."
+      ],
+      "collocations": [
+        "عَمَلِيَّةُ الشِّرَاءِ"
+      ],
+      "examples_ar": [
+        "تَتِمُّ عَمَلِيَّةُ الشِّرَاءِ وَالْبَيْعِ وَفْقَ الشَّرِيعَةِ الْإِسْلَامِيَّةِ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ «عَمَلِيَّةُ» فَاعِلٌ مُضَافٌ، وَ«الشِّرَاءِ» مُضَافٌ إِلَيْهِ، وَ«الْبَيْعِ» مَعْطُوفٌ، وَ«وَفْقَ» ظَرْفٌ مُضَافٌ. وَ«الْإِسْلَامِيَّةِ» نَعْتٌ مَجْرُورٌ. «الشِّرَاءُ» مِنْ جِهَةِ الْمُشْتَرِي وَ«الْبَيْعُ» مِنْ جِهَةِ الْبَائِعِ؛ فَقَدْ يَصِفُ اللَّفْظَانِ مُعَامَلَةً وَاحِدَةً مِنْ جِهَتَيْنِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "شِرَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شري"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page189_left_bottom_editorial"
+    },
+    {
+      "id": "bayna_print189_20261215_020",
+      "arabic": "شَرَائِعُ",
+      "meaning_ar": "جَمْعُ «شَرِيعَةٍ»؛ اُنْظُرْ «شَرِيعَةٌ».",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» مِنْ «ش ر ع»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ. وَاحِدَتُهُ «شَرِيعَةٌ»."
+      ],
+      "synonyms": [
+        "أَحْكَامٌ: قَرِيبَةٌ فِي السِّيَاقِ الشَّرْعِيِّ، وَلَا تُسَاوِي مَجْمُوعَ الْعَقَائِدِ وَالْأَحْكَامِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "شَرَائِعُ الْأُمَمِ"
+      ],
+      "examples_ar": [
+        "تَخْتَلِفُ شَرَائِعُ الْأُمَمِ فِي بَعْضِ الْأَحْكَامِ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ «شَرَائِعُ» فَاعِلٌ مُضَافٌ، وَ«الْأُمَمِ» مُضَافٌ إِلَيْهِ، وَ«بَعْضِ» مَجْرُورٌ وَهُوَ مُضَافٌ. يُقَالُ «فِي شَرَائِعَ» بِالْفَتْحَةِ إِذَا خَلَتِ الصِّيغَةُ مِنْ «أَلْ» وَالْإِضَافَةِ، وَ«فِي شَرَائِعِ الْأُمَمِ» بِالْكَسْرَةِ مَعَ الْإِضَافَةِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذَا الْجَمْعِ.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "printed_headword": "شَرَائِعُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "شَرِيعَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 189,
+        "pdf_page": 193,
+        "print_column": "left",
+        "print_segment": "left_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرع"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page189_left_bottom_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left_bottom",
+  "printed_page": 178,
+  "pdf_page": 182
+}
