@@ -1140,21 +1140,33 @@
       "arabic": "ضَاعَفَ",
       "meaning_ar": "جَعَلَ الشَّيْءَ ضِعْفَ مَا كَانَ عَلَيْهِ أَوْ زَادَهُ أَضْعَافًا.",
       "grammar": [
-        "فِعْلٌ مُتَعَدٍّ عَلَى «فَاعَلَ» مِنْ «ض ع ف»: ضَاعَفَ، يُضَاعِفُ، ضَاعِفْ، مُضَاعَفَةٌ. اِسْمُ الْفَاعِلِ «مُضَاعِفٌ»، وَاسْمُ الْمَفْعُولِ «مُضَاعَفٌ»."
+        "فِعْلٌ مُتَعَدٍّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «ض ع ف»: «ضَاعَفَ، يُضَاعِفُ، مُضَاعَفَةً، ضَاعِفْ». وَاسْمُ الْمَفْعُولِ «مُضَاعَفٌ»."
       ],
       "examples_ar": [
+        "ضَاعَفَ الْعَامِلُ جُهُودَهُ.",
+        "وَاللَّهُ يُضَاعِفُ لِمَنْ يَشَاءُ",
         "ضَاعَفَ الْمَكْتَبُ عَدَدَ النُّسَخِ الْمُتَاحَةِ."
       ],
-      "usage_note_ar": "«الْمَكْتَبُ» فَاعِلٌ، وَ«عَدَدَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«ضَاعَفَ» مُتَعَدٍّ، وَ«تَضَاعَفَ» يَدُلُّ عَلَى حُدُوثِ الزِّيَادَةِ فِي الشَّيْءِ نَفْسِهِ. وَلَا تَدُلُّ كُلُّ زِيَادَةٍ عَلَى مُضَاعَفَةٍ.",
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«جُهُودَهُ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ «اللَّهُ» مُبْتَدَأٌ وَجُمْلَةُ «يُضَاعِفُ» خَبَرٌ، وَ«لِمَنْ» جَارٌّ وَمَجْرُورٌ. وَلَا تَلْزَمُ الزِّيَادَةُ إِلَى مِثْلَيْنِ فَقَطْ فِي كُلِّ سِيَاقٍ.",
       "collocations": [
         "ضَاعَفَ الْعَدَدَ",
-        "ضَاعَفَ الْجُهُودَ"
+        "ضَاعَفَ الْجُهُودَ",
+        "مُضَاعَفَةُ الْعَدَدِ"
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "زَادَ: أَعَمُّ مِنْهُ.",
+        "ضَعَّفَ: فِي الِاسْتِعْمَالِ الدَّالِّ عَلَى التَّضْعِيفِ الْعَدَدِيِّ، لَا عَلَى إِذْهَابِ الْقُوَّةِ."
+      ],
+      "antonyms": [
+        "قَلَّلَ: فِي مُقَابَلَةِ الزِّيَادَةِ."
+      ],
+      "additional_meanings_ar": [
+        "جَعَلَ الشَّيْءَ مِثْلَيْ مَا كَانَ عَلَيْهِ، أَوْ زَادَهُ أَضْعَافًا بِحَسَبِ السِّيَاقِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1186,9 +1198,34 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضعف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضعف",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya261.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 207,
+        "pdf_page": 211,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَاعَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:261"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 207,
+        "pdf_page": 211,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u16_040",

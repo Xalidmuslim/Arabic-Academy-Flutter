@@ -1122,26 +1122,30 @@
       "arabic": "ضَالٌّ",
       "meaning_ar": "تَائِهٌ عَنِ الطَّرِيقِ أَوْ مُبْتَعِدٌ عَنِ الْهُدَى.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «ضَلَّ يَضِلُّ»، مِنْ «ض ل ل»، مَعَ إِدْغَامِ اللَّامَيْنِ. مُؤَنَّثُهُ «ضَالَّةٌ»، وَمِنْ جُمُوعِهِ «ضَالُّونَ»."
+        "اِسْمُ فَاعِلٍ مُضَعَّفٌ مِنْ «ضَلَّ» عَلَى «فَاعِلٍ» قَبْلَ الْإِدْغَامِ، وَمُؤَنَّثُهُ «ضَالَّةٌ»، وَمِنْ جَمْعِهِ «ضَالُّونَ، ضَالِّينَ»."
       ],
       "examples_ar": [
+        "سَاعَدَ الْمُرْشِدُ مُسَافِرًا ضَالًّا.",
         "دَلَّ الْمُرْشِدُ مُسَافِرًا ضَالًّا عَلَى الطَّرِيقِ."
       ],
-      "usage_note_ar": "«الْمُرْشِدُ» فَاعِلٌ، وَ«مُسَافِرًا» مَفْعُولٌ بِهِ، وَ«ضَالًّا» نَعْتٌ. وَ«ضَالٌّ» اِسْمُ فَاعِلٍ، أَمَّا «مُضِلٌّ» فَهُوَ مَنْ يَصْرِفُ غَيْرَهُ عَنِ الطَّرِيقِ أَوِ الْهُدَى.",
+      "usage_note_ar": "«مُسَافِرًا» مَفْعُولٌ بِهِ، وَ«ضَالًّا» نَعْتٌ مَنْصُوبٌ. وَالشَّدَّةُ فِي اللَّامِ أَصْلِيَّةٌ. وَيُعَيِّنُ السِّيَاقُ إِنْ كَانَ الضَّلَالُ عَنِ الطَّرِيقِ الْحِسِّيِّ أَوْ عَنِ الْهُدَى.",
       "collocations": [
         "مُسَافِرٌ ضَالٌّ",
-        "ضَالٌّ عَنِ الْهُدَى"
+        "ضَالٌّ عَنِ الْهُدَى",
+        "ضَالٌّ عَنِ الطَّرِيقِ"
       ],
       "synonyms": [
-        "تَائِهٌ: فِي الطَّرِيقِ.",
-        "غَاوٍ: فِي سِيَاقِ مُجَانَبَةِ الْهُدَى."
+        "تَائِهٌ: فِي الطَّرِيقِ."
       ],
       "antonyms": [
-        "مُهْتَدٍ"
+        "مُهْتَدٍ: فِي مُقَابَلَةِ الضَّلَالِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ تَاهَ عَنِ الطَّرِيقِ أَوْ حَادَ عَنِ الْهُدَى؛ اُنْظُرْ «ضَلَّ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1180,7 +1184,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضلل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 207,
+        "pdf_page": 211,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَالٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "ضَلَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 207,
+        "pdf_page": 211,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u09_034",
