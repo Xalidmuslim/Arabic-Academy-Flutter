@@ -1302,18 +1302,26 @@
       "arabic": "كَثِيرٌ",
       "meaning_ar": "مَا كَانَ عَدَدُهُ أَوْ مِقْدَارُهُ كَبِيرًا.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ كَثِيرَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «كَثِيرَةٌ»."
       ],
       "collocations": [
         "عَدَدٌ كَثِيرٌ"
       ],
       "examples_ar": [
+        "زَارَ مَعْرِضَ الْكِتَابِ عَدَدٌ كَثِيرٌ مِنَ الزُّوَّارِ.",
+        "إِذْ يُرِيكَهُمُ اللَّهُ فِي مَنَامِكَ قَلِيلًا وَلَوْ أَرَاكَهُمْ كَثِيرًا لَفَشِلْتُمْ",
         "هُنَاكَ أَشْخَاصٌ كَثِيرُونَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "وَفِيرٌ"
+      ],
+      "antonyms": [
+        "قَلِيلٌ"
+      ],
+      "usage_note_ar": "«عَدَدٌ» فَاعِلٌ مُؤَخَّرٌ، وَ«كَثِيرٌ» نَعْتٌ. وَ«كَثِيرًا» مَفْعُولٌ ثَانٍ لِـ«أَرَاكَهُمْ» فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "وَفِيرٌ، أَوْ مَا زَادَ عَدَدُهُ أَوْ قَدْرُهُ؛ خِلَافُ الْقَلِيلِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1337,7 +1345,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كثر",
+        "https://quran.com/8/43"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 281,
+        "pdf_page": 286,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَثِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:43"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 281,
+        "pdf_page": 286,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u03_023",

@@ -2399,18 +2399,28 @@
       "arabic": "كَتَبَ",
       "meaning_ar": "رَسَمَ الْحُرُوفَ وَالْكَلِمَاتِ بِالْقَلَمِ أَوِ الْحَاسُوبِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَكْتُبُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ «كَتَبَ»، وَالْمُضَارِعُ «يَكْتُبُ»، وَالْمَصْدَرُ «كِتَابَةٌ»، وَالْأَمْرُ «اكْتُبْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «كَاتِبٌ» وَ«مَكْتُوبٌ»."
       ],
       "collocations": [
-        "كَتَبَ جُمْلَةً"
+        "كَتَبَ جُمْلَةً",
+        "كَتَبَ رِسَالَةً"
       ],
       "examples_ar": [
+        "كَتَبَ عُلَمَاءُ الْإِسْلَامِ كَثِيرًا مِنَ الْكُتُبِ.",
+        "اكْتُبْ مَوْضُوعًا عَنْ بَلَدِكَ.",
+        "يَا أَيُّهَا الَّذِينَ آمَنُوا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِينَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ",
         "كَتَبْتُ جُمْلَةً جَدِيدَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خَطَّ: فِي الْكِتَابَةِ بِالْيَدِ.",
+        "أَلَّفَ: فِي سِيَاقِ تَأْلِيفِ الْكُتُبِ.",
+        "فَرَضَ: فِي سِيَاقِ التَّكْلِيفِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَوْضُوعًا» مَفْعُولٌ بِهِ لِفِعْلِ الْأَمْرِ «اكْتُبْ». وَفِي الشَّاهِدِ «كُتِبَ» مَبْنِيٌّ لِلْمَجْهُولِ وَ«الصِّيَامُ» نَائِبُ فَاعِلٍ.",
+      "additional_meanings_ar": [
+        "خَطَّ الْكَلَامَ أَوْ نَسَخَهُ؛ وَيَأْتِي بِمَعْنَى أَلَّفَ، وَبِمَعْنَى فَرَضَ فِي نَحْوِ «كُتِبَ عَلَيْكُمُ الصِّيَامُ»."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2434,7 +2444,40 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب",
+        "https://quran.com/2/183"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 281,
+        "pdf_page": 286,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَتَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:183"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 281,
+        "pdf_page": 286,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u08_001",

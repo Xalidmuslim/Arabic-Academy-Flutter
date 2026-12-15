@@ -1269,6 +1269,10 @@ class VerbLexiconTests(unittest.TestCase):
                 source = e["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (274, 279, "left"))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلق'])
+            elif e["id"] == "editorial_verbs_learning_20261025_002":
+                source = e["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (281, 286, "right"))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب', 'https://quran.com/2/183'])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

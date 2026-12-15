@@ -1557,24 +1557,29 @@
       "arabic": "كَثْرَةٌ",
       "meaning_ar": "كِبَرُ الْعَدَدِ أَوْ وُفُورُ الْمِقْدَارِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ك ث ر»: كَثُرَ يَكْثُرُ كَثْرَةً."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «كَثُرَ»."
       ],
       "synonyms": [
-        "وَفْرَةٌ: فِي مَعْنَى وُفُورِ الشَّيْءِ، لَا فِي كُلِّ اسْتِعْمَالٍ لِلْعَدَدِ."
+        "وَفْرَةٌ"
       ],
       "antonyms": [
-        "قِلَّةٌ: فِي الْعَدَدِ وَالْمِقْدَارِ."
+        "قِلَّةٌ"
       ],
       "collocations": [
         "كَثْرَةُ الطُّلَّابِ",
-        "كَثْرَةُ الْمَوَارِدِ"
+        "كَثْرَةُ الْمَوَارِدِ",
+        "كَثْرَةُ الْإِنْتَاجِ"
       ],
       "examples_ar": [
+        "يَنْهَضُ اقْتِصَادُ الْبِلَادِ بِكَثْرَةِ الْإِنْتَاجِ الزِّرَاعِيِّ وَالصِّنَاعِيِّ.",
+        "وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ",
         "ظَهَرَتْ كَثْرَةُ الطُّلَّابِ فِي الْمَلْعَبِ.",
         "تَخْتَلِفُ الْمُخَصَّصَاتُ كَثْرَةً وَقِلَّةً."
       ],
-      "usage_note_ar": "«كَثْرَةُ» فِي الْأَوَّلِ فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الطُّلَّابِ» مُضَافٌ إِلَيْهِ. وَفِي الثَّانِي «كَثْرَةً» تَمْيِيزٌ مَنْصُوبٌ يُبَيِّنُ وَجْهَ الِاخْتِلَافِ، وَ«قِلَّةً» مَعْطُوفَةٌ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَثْرَةِ» مَجْرُورٌ بِالْبَاءِ فِي مِثَالِ الْإِنْتَاجِ، وَ«كَثْرَتُكُمْ» فَاعِلٌ لِـ«أَعْجَبَتْ» فِي الشَّاهِدِ.",
+      "additional_meanings_ar": [
+        "وَفْرَةٌ وَزِيَادَةٌ فِي الْعَدَدِ أَوِ الْقَدْرِ؛ خِلَافُ الْقِلَّةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1610,13 +1615,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=119",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كثر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كثر",
+        "https://quran.com/9/25"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 281,
+        "pdf_page": 286,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَثْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:25"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 281,
+        "pdf_page": 286,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u05_040",
