@@ -1240,26 +1240,32 @@
       "arabic": "صَمَتَ",
       "meaning_ar": "سَكَتَ وَلَمْ يَنْطِقْ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ص م ت»، عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَصْمُتُ»، وَالْمَصْدَرُ «صَمْتٌ» وَ«صُمُوتٌ» وَ«صُمَاتٌ»، وَالْأَمْرُ «اُصْمُتْ»، وَاسْمُ الْفَاعِلِ «صَامِتٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ص م ت»: «صَمَتَ، يَصْمُتُ، صَمْتًا وَصُمُوتًا، اُصْمُتْ». وَاسْمُ الْفَاعِلِ «صَامِتٌ»."
       ],
       "examples_ar": [
+        "عِنْدَمَا يَبْدَأُ الْإِمَامُ فِي خُطْبَةِ الْجُمُعَةِ، يَصْمُتُ الْمُصَلُّونَ.",
+        "الصَّمْتُ خَيْرٌ مِنَ الْكَلَامِ الْقَبِيحِ.",
         "صَمَتَ الطِّفْلُ حِينَ بَدَأَ الْمُعَلِّمُ يَتَكَلَّمُ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«حِينَ» ظَرْفُ زَمَانٍ مُضَافٌ إِلَى الْجُمْلَةِ بَعْدَهُ. وَضَمَّةُ هَمْزَةِ الْوَصْلِ فِي بَدْءِ «اُصْمُتْ» تُوَافِقُ ضَمَّةَ عَيْنِ الْمُضَارِعِ.",
+      "usage_note_ar": "«الْإِمَامُ» فَاعِلُ «يَبْدَأُ»، وَ«الْمُصَلُّونَ» فَاعِلُ «يَصْمُتُ» مَرْفُوعٌ بِالْوَاوِ. وَ«خَيْرٌ» خَبَرٌ، وَ«الْقَبِيحِ» نَعْتٌ مَجْرُورٌ. وَصَمْتُ الْمُتَكَلِّمِ لَا يَدُلُّ عَلَى ذَهَابِ السَّمْعِ.",
       "collocations": [
         "صَمَتَ طَوِيلًا",
-        "صَمَتَ عَنِ الْجَوَابِ"
+        "صَمَتَ عَنِ الْجَوَابِ",
+        "صَمَتَ عَنِ الْكَلَامِ"
       ],
       "synonyms": [
         "سَكَتَ"
       ],
       "antonyms": [
-        "نَطَقَ",
         "تَكَلَّمَ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سَكَتَ وَلَمْ يَتَكَلَّمْ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1298,7 +1304,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صمت"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 204,
+        "pdf_page": 208,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "صَمَتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 204,
+        "pdf_page": 208,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_037",
