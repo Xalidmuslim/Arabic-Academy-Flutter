@@ -31343,20 +31343,33 @@
     {
       "id": "l1u12_020",
       "arabic": "عَرَضَ",
-      "meaning_ar": "جَعَلَ شَيْئًا أَمَامَ النَّاسِ لِيَرَوْهُ.",
+      "meaning_ar": "جَعَلَ شَيْئًا أَمَامَ النَّاسِ لِيَرَوْهُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَعْرِضُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ع ر ض». الْمُضَارِعُ «يَعْرِضُ»، وَالْمَصْدَرُ «عَرْضٌ»، وَالْأَمْرُ «اِعْرِضْ». اسْمُ الْفَاعِلِ «عَارِضٌ» وَاسْمُ الْمَفْعُولِ «مَعْرُوضٌ». يَرِدُ لَازِمًا مَعَ «لِـ» لِلظُّهُورِ، وَمُتَعَدِّيًا لِلْإِظْهَارِ."
       ],
       "collocations": [
-        "عَرَضَ الصُّوَرَ"
+        "عَرَضَ الصُّوَرَ",
+        "عَرَضَ لَهُ أَمْرٌ",
+        "عَرَضَ سِلْعَةً لِلْبَيْعِ"
       ],
       "examples_ar": [
-        "عَرَضَ الْمُعَلِّمُ صُورًا."
+        "بَيْنَمَا كُنَّا نَسِيرُ فِي الْغَابَةِ عَرَضَ لَنَا أَسَدٌ كَبِيرٌ.",
+        "عَرَضْتُ سَيَّارَتِي لِلْبَيْعِ.",
+        "عَرَضَ الْمُعَلِّمُ صُورًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "ظَهَرَ: فِي «عَرَضَ لَهُ».",
+        "أَبْرَزَ: فِي مَعْنَى إِظْهَارِ الشَّيْءِ."
+      ],
+      "antonyms": [
+        "اخْتَفَى: فِي مُقَابَلَةِ الظُّهُورِ.",
+        "أَخْفَى: فِي مُقَابَلَةِ الْإِظْهَارِ."
+      ],
+      "usage_note_ar": "«أَسَدٌ» فَاعِلُ «عَرَضَ» فِي الْمِثَالِ الْأَوَّلِ، وَ«لَنَا» يَدُلُّ عَلَى مَنْ ظَهَرَ لَهُ. وَفِي الْمِثَالِ الثَّانِي «سَيَّارَتِي» مَفْعُولٌ بِهِ. وَ«صُوَرًا» مَفْعُولٌ بِهِ فِي مِثَالِ الْمُعَلِّمِ. وَالْعَرْضُ لِلْبَيْعِ لَا يَدُلُّ عَلَى أَنَّ الْبَيْعَ قَدْ تَمَّ.",
+      "additional_meanings_ar": [
+        "أَظْهَرَ الشَّيْءَ أَوْ أَبْرَزَهُ لِلنَّاظِرِ.",
+        "وَعَرَضَ لَهُ الشَّيْءُ: ظَهَرَ لَهُ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -31388,7 +31401,37 @@
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 230,
+        "pdf_page": 235,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرَضَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 230,
+        "pdf_page": 235,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u12_021",

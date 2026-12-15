@@ -1065,22 +1065,29 @@
       "id": "bayna_textbook_v1u12_024",
       "arabic": "عَرَبِيٌّ",
       "meaning_ar": "صِفَةٌ لِمَا يُنْسَبُ إِلَى الْعَرَبِ أَوْ إِلَى لُغَتِهِمْ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "صِفَةُ نِسْبَةٍ مِنْ «عَرَبٍ» مِنْ «ع ر ب». الْمُؤَنَّثُ «عَرَبِيَّةٌ». وَيُقَالُ فِي وَصْفِ النَّاسِ «عَرَبِيُّونَ» وَ«عَرَبِيَّاتٌ»."
+      "additional_meanings_ar": [
+        "وَاحِدٌ مِنَ الْعَرَبِ، أَوْ مَا يُنْسَبُ إِلَيْهِمْ أَوْ إِلَى لُغَتِهِمْ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "اِسْمُ نَسَبٍ وَصِفَةٌ مِنْ «ع ر ب». الْمُؤَنَّثُ «عَرَبِيَّةٌ». وَيَرِدُ «عَرَبٌ» اسْمَ جَمْعٍ لِلْقَوْمِ، وَ«عَرَبِيُّونَ» جَمْعًا سَالِمًا."
+      ],
+      "synonyms": [
+        "مَنْسُوبٌ إِلَى الْعَرَبِ: فِي وَصْفِ النِّسْبَةِ."
+      ],
       "antonyms": [],
       "collocations": [
         "طَعَامٌ عَرَبِيٌّ",
         "خَطٌّ عَرَبِيٌّ",
-        "صَحِيفَةٌ عَرَبِيَّةٌ"
+        "صَحِيفَةٌ عَرَبِيَّةٌ",
+        "لُغَةٌ عَرَبِيَّةٌ"
       ],
       "examples_ar": [
+        "إِنَّا أَنْزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَعَلَّكُمْ تَعْقِلُونَ",
+        "تَعَلَّمَ الطَّالِبُ اللُّغَةَ الْعَرَبِيَّةَ.",
         "قَدَّمَ الْمَطْعَمُ طَعَامًا عَرَبِيًّا.",
         "كَتَبَ الطَّالِبُ عُنْوَانًا بِخَطٍّ عَرَبِيٍّ."
       ],
-      "usage_note_ar": "فِي «طَعَامٍ عَرَبِيٍّ» النِّسْبَةُ إِلَى ثَقَافَةِ الْعَرَبِ، وَفِي «خَطٍّ عَرَبِيٍّ» النِّسْبَةُ إِلَى كِتَابَةِ لُغَتِهِمْ.",
+      "usage_note_ar": "«قُرْآنًا» حَالٌ مَنْصُوبَةٌ وَ«عَرَبِيًّا» نَعْتُهَا. وَفِي مِثَالِ الطَّعَامِ «عَرَبِيًّا» نَعْتٌ مَنْصُوبٌ لِـ«طَعَامًا»، وَفِي مِثَالِ الْخَطِّ «عَرَبِيٍّ» نَعْتٌ مَجْرُورٌ. وَالنِّسْبَةُ إِلَى اللُّغَةِ لَا تَسْتَلْزِمُ النِّسْبَةَ إِلَى شَعْبٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -1117,9 +1124,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرب",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=113"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=113",
+        "https://quran.com/12/2"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 230,
+        "pdf_page": 235,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَرَبِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:2"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 230,
+        "pdf_page": 235,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v1u12_025",
