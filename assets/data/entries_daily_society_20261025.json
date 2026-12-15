@@ -1688,19 +1688,26 @@
       "id": "editorial_daily_society_20261025_050",
       "arabic": "فَاتُورَةٌ",
       "meaning_ar": "وَثِيقَةٌ تَذْكُرُ سِلَعًا أَوْ خِدْمَاتٍ وَمَبَالِغَ مَطْلُوبَةً لِدَفْعِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "وَثِيقَةٌ تُبَيِّنُ الْمُشْتَرَيَاتِ أَوِ الْخَدَمَاتِ وَمَا يُطْلَبُ دَفْعُهُ عَنْهَا."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «فَوَاتِيرُ» مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "اِسْمٌ مُؤَنَّثٌ مُعَرَّبٌ؛ جَمْعُهُ «فَوَاتِيرُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
         "فَاتُورَةُ الشِّرَاءِ",
-        "فَاتُورَةُ الْكَهْرَبَاءِ"
+        "فَاتُورَةُ الْكَهْرَبَاءِ",
+        "فَاتُورَةُ الْمُشْتَرَيَاتِ",
+        "فَاتُورَةُ خِدْمَةٍ"
       ],
       "examples_ar": [
+        "تَسْتَطِيعُ اسْتِبْدَالَ الْبِضَاعَةِ، إِذَا كَانَتْ مَعَكَ الْفَاتُورَةُ.",
         "اِحْتَفَظَ بِالْفَاتُورَةِ بَعْدَ الدَّفْعِ."
       ],
-      "usage_note_ar": "فِي الْمِثَالِ «الْفَاتُورَةِ» مَجْرُورَةٌ بِالْبَاءِ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ. وَالْفَاتُورَةُ تُبَيِّنُ مَا يَجِبُ دَفْعُهُ، وَ«إِيصَالُ الدَّفْعِ» يُثْبِتُ أَنَّ الدَّفْعَ حَصَلَ. وَفِي «انْخَفَضَتِ الْفَاتُورَةُ» الْمُرَادُ نُقْصَانُ الْمَبْلَغِ الْمَطْلُوبِ.",
-      "synonyms": [],
+      "usage_note_ar": "«اسْتِبْدَالَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«مَعَكَ» خَبَرُ «كَانَ» مُقَدَّمٌ، وَ«الْفَاتُورَةُ» اسْمُهَا مُؤَخَّرٌ. وَالْفَاتُورَةُ تُفَصِّلُ الْمَبْلَغَ، وَأَمَّا إِيصَالُ الدَّفْعِ فَيُثْبِتُ دَفْعَهُ؛ وَمِثَالُ الِاسْتِبْدَالِ لَا يَقْصِدُ بَيَانَ شُرُوطِ كُلِّ مَتْجَرٍ.",
+      "synonyms": [
+        "كَشْفُ حِسَابٍ: فِي بَعْضِ سِيَاقَاتِ الْمُحَاسَبَةِ، لَا فِي كُلِّ اسْتِعْمَالٍ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -1722,10 +1729,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=192",
-        "https://sina.birzeit.edu/qabas/lemma/2021568200"
+        "https://sina.birzeit.edu/qabas/lemma/2021568200",
+        "https://thahabi.org/book/9275/read/141"
       ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 251,
+        "pdf_page": 256,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَاتُورَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 251,
+        "pdf_page": 256,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_society_20261025_051",

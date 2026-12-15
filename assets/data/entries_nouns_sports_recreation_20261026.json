@@ -3862,24 +3862,62 @@
     {
       "id": "editorial_sports_20261026_166",
       "arabic": "فَارِسٌ",
-      "meaning_ar": "شَخْصٌ يَرْكَبُ الْخَيْلَ وَيُحْسِنُ التَّعَامُلَ مَعَهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَخْصٌ يَرْكَبُ الْخَيْلَ وَيُحْسِنُ التَّعَامُلَ مَعَهَا.",
+      "additional_meanings_ar": [
+        "مَاهِرٌ فِي رُكُوبِ الْخَيْلِ؛ وَفِي التَّارِيخِ يُقَالُ أَيْضًا لِمُحَارِبٍ يَرْكَبُ الْخَيْلَ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فُرْسَانٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ف ر س»؛ الْمُؤَنَّثُ «فَارِسَةٌ»، وَمِنْ جَمْعِهِ «فَوَارِسُ» وَ«فُرْسَانٌ»."
       ],
       "collocations": [
         "فَارِسٌ مَاهِرٌ"
       ],
       "examples_ar": [
+        "قَفَزَ الْفَارِسُ فَوْقَ حِصَانِهِ بِمَهَارَةٍ.",
+        "كَانَتِ الْجُيُوشُ فِي الْمَاضِي تَعْتَمِدُ عَلَى الْفُرْسَانِ.",
         "قَفَزَ الْفَارِسُ بِالْحِصَانِ فَوْقَ الْحَاجِزِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْمُحَارِبِ الرَّاكِبِ قَدِيمًا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْفَارِسُ» فَاعِلُ «قَفَزَ»، وَ«فَوْقَ» ظَرْفٌ. وَفِي «كَانَتِ الْجُيُوشُ» «الْجُيُوشُ» اسْمُ «كَانَ»، وَجُمْلَةُ «تَعْتَمِدُ» خَبَرُهَا. وَ«فَارِسٌ» الرَّاكِبُ غَيْرُ «فَارِسَ» اسْمِ الْبِلَادِ فِي «بِلَادُ فَارِسَ».",
+      "synonyms": [
+        "رَاكِبٌ مَاهِرٌ: فِي الْمَعْنَى الْأَوَّلِ."
+      ],
+      "antonyms": [
+        "رَاجِلٌ: فِي الْمُقَابَلَةِ التَّارِيخِيَّةِ بَيْنَ رَاكِبِ الْخَيْلِ وَالْمَاشِي، لَا فِي وَصْفِ الْمَهَارَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرس"
+      ],
       "source_group": "independently_written_arabic_sports_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 252,
+        "pdf_page": 257,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَارِسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 252,
+        "pdf_page": 257,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_sports_20261026_167",

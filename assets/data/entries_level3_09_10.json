@@ -602,20 +602,30 @@
     {
       "id": "l3u09_011",
       "arabic": "فِئَةٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ أَوِ الْأَشْيَاءِ يَجْمَعُهَا وَصْفٌ مُشْتَرَكٌ.",
+      "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ أَوِ الْأَشْيَاءِ يَجْمَعُهَا وَصْفٌ مُشْتَرَكٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فِئَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَةٍ» بَعْدَ حَذْفِ لَامِ الْكَلِمَةِ. يَذْكُرُ «الْوَسِيطُ» «فِئَاتٌ» وَ«فِئُونَ» فِي مَادَّةِ «فَأَيَ»، وَيَنْقُلُ «لِسَانُ الْعَرَبِ» الْخِلَافَ فِي أَصْلِ الْحَرْفِ الْمَحْذُوفِ: يَاءٌ أَوْ وَاوٌ."
       ],
       "collocations": [
-        "فِئَاتُ الْمُجْتَمَعِ"
+        "فِئَاتُ الْمُجْتَمَعِ",
+        "فِئَةٌ مِنَ الْعُمَّالِ",
+        "فِئَةٌ عُمْرِيَّةٌ"
       ],
       "examples_ar": [
-        "تُقَدَّمُ الْخِدْمَاتُ لِفِئَاتٍ مُخْتَلِفَةٍ."
+        "اخْتَارَ الْمُدِيرُ فِئَةً مِنَ الْعُمَّالِ لِإِنْجَازِ الْعَمَلِ.",
+        "كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللَّهِ وَاللَّهُ مَعَ الصَّابِرِينَ",
+        "تُقَدَّمُ الْخِدْمَاتُ لِفِئَاتٍ مُخْتَلِفَةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فِرْقَةٌ: فِي مَعْنَى الْجَمَاعَةِ.",
+        "جَمَاعَةٌ: فِي مَعْنَى مَجْمُوعَةٍ مِنَ النَّاسِ.",
+        "صِنْفٌ: فِي سِيَاقِ التَّصْنِيفِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فِئَةً» فِي الْمِثَالِ مَفْعُولٌ بِهِ لِـ«اخْتَارَ». وَ«فِئَةٍ» الْأُولَى فِي الْآيَةِ مَجْرُورَةٌ بِـ«مِنْ» بَعْدَ «كَمْ» الْخَبَرِيَّةِ، وَالثَّانِيَةُ مَفْعُولٌ بِهِ لِـ«غَلَبَتْ». وَفِي التَّصْنِيفِ تَدُلُّ «فِئَةٌ» عَلَى قِسْمٍ لَا عَلَى اجْتِمَاعِ النَّاسِ فِي مَكَانٍ.",
+      "additional_meanings_ar": [
+        "جَمَاعَةٌ مِنَ النَّاسِ، وَتُطْلَقُ عَلَى صِنْفٍ يَضُمُّهُ وَصْفٌ مُشْتَرَكٌ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -639,7 +649,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فأي",
+        "https://quran.com/2/249",
+        "https://islamweb.net/ar/library/content/122/6078/فأي"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 251,
+        "pdf_page": 256,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فِئَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:249"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 251,
+        "pdf_page": 256,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u09_012",

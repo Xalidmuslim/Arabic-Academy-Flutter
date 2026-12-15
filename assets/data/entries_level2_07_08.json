@@ -2629,18 +2629,31 @@
       "arabic": "فَائِزٌ",
       "meaning_ar": "شَخْصٌ نَجَحَ فِي مُسَابَقَةٍ أَوْ حَصَلَ عَلَى جَائِزَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ فَائِزُونَ"
+        "اِسْمُ فَاعِلٍ مِنْ «فَازَ يَفُوزُ» عَلَى «فَاعِلٍ» بَعْدَ الْإِعْلَالِ؛ الْمُؤَنَّثُ «فَائِزَةٌ»، وَالْجَمْعُ «فَائِزُونَ» وَ«فَائِزَاتٌ»."
       ],
       "collocations": [
-        "الْفَائِزُ الْأَوَّلُ"
+        "الْفَائِزُ الْأَوَّلُ",
+        "الْفَائِزُ بِالْجَائِزَةِ",
+        "فَائِزٌ فِي الْمُسَابَقَةِ"
       ],
       "examples_ar": [
-        "كَرَّمَتِ الْمَدْرَسَةُ الْفَائِزَ."
+        "نَالَ الْفَائِزُ جَائِزَةً قَيِّمَةً.",
+        "جَعَلَكَ اللَّهُ مِنَ الْفَائِزِينَ فِي الدَّارَيْنِ.",
+        "مَنِ الْفَائِزُ فِي مُسَابَقَةِ حِفْظِ الْقُرْآنِ الْكَرِيمِ؟",
+        "إِنِّي جَزَيْتُهُمُ الْيَوْمَ بِمَا صَبَرُوا أَنَّهُمْ هُمُ الْفَائِزُونَ",
+        "كَرَّمَتِ الْمَدْرَسَةُ الْفَائِزَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "ظَافِرٌ",
+        "مُنْتَصِرٌ: فِي مُنَافَسَةٍ أَوْ مَوَاجَهَةٍ."
+      ],
+      "antonyms": [
+        "خَاسِرٌ: فِي الْمُنَافَسَةِ."
+      ],
+      "usage_note_ar": "«الْفَائِزُ» فَاعِلُ «نَالَ» وَ«جَائِزَةً» مَفْعُولٌ بِهِ. وَفِي الدُّعَاءِ «اللَّهُ» فَاعِلٌ وَالْكَافُ مَفْعُولٌ بِهِ، وَ«مِنَ الْفَائِزِينَ» فِي مَوْضِعِ الْمَفْعُولِ الثَّانِي. وَفِي السُّؤَالِ «الْفَائِزُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَفِي الْآيَةِ «الْفَائِزُونَ» مَرْفُوعٌ.",
+      "additional_meanings_ar": [
+        "مَنْ ظَفِرَ بِمَطْلُوبٍ أَوْ نَجَحَ فِي مُسَابَقَةٍ، وَيَخْتَلِفُ مَطْلُوبُ الْفَوْزِ بِاخْتِلَافِ السِّيَاقِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2664,7 +2677,42 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوز",
+        "https://quran.com/23/111"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 251,
+        "pdf_page": 256,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَائِزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "23:111",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 251,
+        "pdf_page": 256,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u08_007",

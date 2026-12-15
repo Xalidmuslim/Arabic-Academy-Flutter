@@ -551,25 +551,29 @@
       "arabic": "فَاقَ",
       "meaning_ar": "تَجَاوَزَ غَيْرَهُ فِي الْقَدْرِ أَوِ الْمَنْزِلَةِ أَوِ الْأَثَرِ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ مِنْ «ف و ق». الْمُضَارِعُ «يَفُوقُ»، وَمَصْدَرُ التَّفَوُّقِ هُنَا «فَوْقٌ» وَ«فَوَاقٌ»، وَالْأَمْرُ «فُقْ»، وَاسْمُ الْفَاعِلِ «فَائِقٌ». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ، وَتُبَيِّنُ «فِي» وَجْهَ التَّفَوُّقِ."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ؛ «فَاقَ يَفُوقُ فَوْقًا وَفَوَاقًا»، وَالْأَمْرُ «فُقْ»، وَاسْمُ الْفَاعِلِ «فَائِقٌ». وَيَتَعَدَّى إِلَى مَنْ سَبَقَهُ."
       ],
       "synonyms": [
-        "تَجَاوَزَ: فِي الْقَدْرِ.",
-        "تَفَوَّقَ عَلَى: فِي الْمَنْزِلَةِ."
+        "تَفَوَّقَ عَلَى",
+        "سَبَقَ: فِي الْأَدَاءِ أَوِ الْمَنْزِلَةِ."
       ],
       "antonyms": [
-        "قَصُرَ عَنْهُ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُقَارَنُ قَدْرُ شَيْئَيْنِ."
+        "تَخَلَّفَ عَنْ: فِي مُقَابَلَةِ السَّبْقِ."
       ],
       "collocations": [
         "فَاقَ التَّوَقُّعَاتِ",
-        "فَاقَهُ فِي الْعِلْمِ"
+        "فَاقَهُ فِي الْعِلْمِ",
+        "فَاقَ زُمَلَاءَهُ"
       ],
       "examples_ar": [
+        "فَاقَ زُمَلَاءَهُ فِي الِاخْتِبَارَاتِ.",
         "فَاقَ أَثَرُ الْمَشْرُوعِ التَّوَقُّعَاتِ.",
         "يَفُوقُ هَذَا الْكِتَابُ غَيْرَهُ فِي وُضُوحِهِ."
       ],
-      "usage_note_ar": "«أَثَرُ» فَاعِلٌ مُضَافٌ فِي الْأَوَّلِ، وَ«التَّوَقُّعَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَ«غَيْرَهُ» مَفْعُولٌ بِهِ فِي الثَّانِي. لَا تُخْلَطُ صِيغَةُ «فَاقَ» بِـ«أَفَاقَ» الَّذِي يَدُلُّ عَلَى الرُّجُوعِ إِلَى الْوَعْيِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "الْفَاعِلُ فِي الْمِثَالِ ضَمِيرٌ مُسْتَتِرٌ، وَ«زُمَلَاءَهُ» مَفْعُولٌ بِهِ. وَ«فَاقَ زُمَلَاءَهُ» غَيْرُ «أَفَاقَ» بِالْهَمْزَةِ فِي مَعْنَى اسْتَرْدَّ وَعْيَهُ.",
+      "additional_meanings_ar": [
+        "سَبَقَ غَيْرَهُ وَعَلَا عَلَيْهِ فِي صِفَةٍ أَوْ عَمَلٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -609,9 +613,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 252,
+        "pdf_page": 257,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَاقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 252,
+        "pdf_page": 257,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u07_020",

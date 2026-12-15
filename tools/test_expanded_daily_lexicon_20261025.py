@@ -500,6 +500,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
             elif entry["id"] == "editorial_daily_food_20261025_035":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 199)
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحن"])
+            elif entry["id"] == "editorial_daily_society_20261025_050":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (251, 256, "left"))
+                self.assertEqual(entry["sources"], ['https://thahabi.org/book/9275/read/141'])
             elif entry["id"] == "editorial_daily_society_20261025_052":
                 source = entry["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"]), (210, 214))
