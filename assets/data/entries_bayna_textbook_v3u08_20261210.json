@@ -1588,23 +1588,29 @@
       "arabic": "طُرَفٌ",
       "meaning_ar": "حِكَايَاتٌ أَوْ أَقْوَالٌ لَطِيفَةٌ تُثِيرُ الضَّحِكَ أَوِ الْعَجَبَ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلٍ» مِنْ «ط ر ف»، وَالْمُفْرَدُ «طُرْفَةٌ». وَهُوَ غَيْرُ «أَطْرَافٍ» الَّذِي وَاحِدُهُ «طَرَفٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلٍ» مِنْ «ط ر ف»، وَمُفْرَدُهُ «طُرْفَةٌ»."
       ],
       "examples_ar": [
+        "رَوَتِ الْجَدَّةُ طُرَفًا عَنِ الْحَيَاةِ فِي الْقَرْيَةِ.",
         "رَوَى الْمُعَلِّمُ طُرَفًا قَصِيرَةً."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«طُرَفًا» مَفْعُولٌ بِهِ، وَ«قَصِيرَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَطُرَفُ الْحَدِيثِ غَيْرُ أَطْرَافِهِ.",
+      "usage_note_ar": "«الْجَدَّةُ» فَاعِلٌ مَرْفُوعٌ، وَ«طُرَفًا» مَفْعُولٌ بِهِ. وَهَذَا الْجَمْعُ بِضَمِّ الطَّاءِ وَفَتْحِ الرَّاءِ، وَلَا يُخْلَطُ بِـ«طَرَفٍ» بِفَتْحِهِمَا لِمَعْنَى الْجَانِبِ.",
       "collocations": [
         "طُرَفٌ قَصِيرَةٌ",
-        "نَوَادِرُ وَطُرَفٌ"
+        "نَوَادِرُ وَطُرَفٌ",
+        "طُرَفٌ لَطِيفَةٌ",
+        "طُرَفٌ أَدَبِيَّةٌ"
       ],
       "synonyms": [
-        "نَوَادِرُ: فِي مَعْنَى الْحِكَايَاتِ اللَّطِيفَةِ."
+        "نُكَتٌ: إِذَا كَانَ الْمُرَادُ أَقْوَالًا أَوْ حِكَايَاتٍ مُضْحِكَةً."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "وَيَشْمَلُ الْمَعْنَى الْمَعْجَمِيُّ مَا يُسْتَحْدَثُ وَيُسْتَحْسَنُ مِنَ الْأَشْيَاءِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1641,9 +1647,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرف",
+        "https://lisan.digital/ar/kok/طرف/sozluk/lisan"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 215,
+        "pdf_page": 219,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طُرَفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "طُرْفَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 215,
+        "pdf_page": 219,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_039",

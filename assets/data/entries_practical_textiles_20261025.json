@@ -1459,24 +1459,60 @@
     {
       "id": "editorial_textiles_20261025_047",
       "arabic": "طَرَّزَ",
-      "meaning_ar": "زَيَّنَ الْقُمَاشَ بِأَشْكَالٍ وَرُسُومٍ تُصْنَعُ بِالْخُيُوطِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "زَيَّنَ الْقُمَاشَ بِأَشْكَالٍ وَرُسُومٍ تُصْنَعُ بِالْخُيُوطِ.",
+      "additional_meanings_ar": [
+        "زَيَّنَ قُمَاشًا أَوْ ثَوْبًا بِرُسُومٍ وَأَشْكَالٍ تُصْنَعُ بِالْخُيُوطِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُطَرِّزُ"
+        "فِعْلٌ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ مِنْ «ط ر ز»، مُتَعَدٍّ: «طَرَّزَ، يُطَرِّزُ، تَطْرِيزًا، طَرِّزْ». وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُطَرِّزٌ» وَ«مُطَرَّزٌ»."
       ],
       "collocations": [
-        "طَرَّزَ الثَّوْبَ"
+        "طَرَّزَ الثَّوْبَ",
+        "قُمَاشٌ مُطَرَّزٌ"
       ],
       "examples_ar": [
-        "طَرَّزَتْ حَافَّةَ الثَّوْبِ بِخَيْطٍ مُلَوَّنٍ."
+        "مَنْ طَرَّزَ هَذَا الثَّوْبَ الْجَمِيلَ؟",
+        "طَرَّزَتْ حَافَّةَ الثَّوْبِ بِخَيْطٍ مُلَوَّنٍ."
       ],
-      "usage_note_ar": "يُمْكِنُ تَنْفِيذُ التَّطْرِيزِ بِالْيَدِ أَوْ بِالْآلَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَنْ» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعٍ مُبْتَدَأً، وَجُمْلَةُ «طَرَّزَ» خَبَرُهُ، وَفَاعِلُهُ ضَمِيرٌ يَعُودُ عَلَى «مَنْ». وَ«الثَّوْبَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا»، وَ«الْجَمِيلَ» نَعْتٌ لَهُ. وَالتَّطْرِيزُ تَزْيِينٌ، وَأَمَّا الْخِيَاطَةُ فَقَدْ تَكُونُ لِوَصْلِ أَجْزَاءِ الثَّوْبِ بِلَا زِينَةٍ.",
+      "synonyms": [
+        "وَشَّى: فِي سِيَاقِ تَزْيِينِ الثَّوْبِ بِالنَّقْشِ.",
+        "زَخْرَفَ: فِي سِيَاقِ الزِّينَةِ، وَهُوَ أَعَمُّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرز"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 215,
+        "pdf_page": 219,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "printed_headword": "طَرَّزَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 215,
+        "pdf_page": 219,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "editorial_textiles_20261025_048",
