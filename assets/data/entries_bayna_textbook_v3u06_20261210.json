@@ -676,25 +676,34 @@
       "arabic": "سَنَحَ",
       "meaning_ar": "عَرَضَ أَوْ تَيَسَّرَ فِي وَقْتٍ مُنَاسِبٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «س ن ح» عَلَى «فَعَلَ يَفْعَلُ»: سَنَحَ يَسْنَحُ سُنُوحًا. وَاسْمُ الْفَاعِلِ «سَانِحٌ». وَيَرِدُ مَعَ «لِـ» لِلدَّلَالَةِ عَلَى مَنْ تَيَسَّرَ لَهُ الْأَمْرُ."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «س ن ح» عَلَى وَزْنِ «فَعَلَ يَفْعَلُ»: «سَنَحَ يَسْنَحُ سُنُوحًا». وَالْأَمْرُ «اِسْنَحْ» عَلَى الْقِيَاسِ، وَاسْمُ الْفَاعِلِ «سَانِحٌ». وَيَرِدُ مَعَ «لِـ» لِلشَّخْصِ الَّذِي تَيَسَّرَ لَهُ الْأَمْرُ أَوْ خَطَرَ لَهُ."
       ],
       "examples_ar": [
+        "سَنَحَتْ لِي فُرْصَةٌ لِلِقَاءِ الْوَزِيرِ، فَحَدَّثْتُهُ عَنْ مُشْكِلَاتِ التَّعْلِيمِ.",
+        "سَنَحَتْ لِي فِكْرَةٌ الْآنَ وَسَأُنَفِّذُهَا إِنْ شَاءَ اللَّهُ.",
         "سَنَحَتْ لَهُ فُرْصَةٌ لِلسَّفَرِ."
       ],
-      "usage_note_ar": "«فُرْصَةٌ» فَاعِلٌ مُؤَخَّرٌ، وَ«لَهُ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِالْفِعْلِ. وَ«سَنَحَتِ الْفُرْصَةُ» تَيَسَّرَتْ، وَلَا يَلْزَمُ أَنْ يَكُونَ الشَّخْصُ قَدِ اغْتَنَمَهَا.",
+      "usage_note_ar": "فِي الْأَوَّلِ «فُرْصَةٌ» فَاعِلٌ مُؤَخَّرٌ، وَ«الْوَزِيرِ» مُضَافٌ إِلَيْهِ، وَالْهَاءُ فِي «حَدَّثْتُهُ» مَفْعُولٌ بِهِ. وَفِي الثَّانِي «فِكْرَةٌ» فَاعِلٌ، وَ«الْآنَ» ظَرْفُ زَمَانٍ، وَ«هَا» فِي «أُنَفِّذُهَا» مَفْعُولٌ بِهِ، وَ«اللَّهُ» فَاعِلُ «شَاءَ». وَفِي الْمِثَالِ التَّعْلِيمِيِّ «لِلسَّفَرِ» مُتَعَلِّقٌ بِصِفَةٍ لِـ«فُرْصَةٌ». لَا يَلْزَمُ مِنْ سُنُوحِ الْفُرْصَةِ اغْتِنَامُهَا، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِوُرُودِ الْفِكْرَةِ.",
       "collocations": [
-        "سَنَحَتْ لَهُ فُرْصَةٌ"
+        "سَنَحَتْ لَهُ فُرْصَةٌ",
+        "سَنَحَ لَهُ رَأْيٌ"
       ],
       "synonyms": [
-        "تَيَسَّرَ",
-        "عَرَضَ: فِي وُرُودِ فُرْصَةٍ."
+        "تَيَسَّرَ: فِي تَوَافُرِ الْفُرْصَةِ.",
+        "عَرَضَ: فِي وُرُودِ فُرْصَةٍ أَوْ فِكْرَةٍ.",
+        "خَطَرَ: فِي وُرُودِ الْفِكْرَةِ عَلَى الْبَالِ."
       ],
       "antonyms": [
         "تَعَذَّرَ: فِي مُقَابَلَةِ التَّيَسُّرِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَيَسَّرَ وَأُتِيحَ مِنْ غَيْرِ عُسْرٍ.",
+        "طَرَأَ فَجْأَةً عَلَى الْبَالِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -728,7 +737,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سنح"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "سَنَحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u06_032",

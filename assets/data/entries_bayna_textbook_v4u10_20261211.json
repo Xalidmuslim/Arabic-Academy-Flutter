@@ -802,7 +802,7 @@
       "arabic": "سُنَنٌ",
       "meaning_ar": "طَرَائِقُ يُسَارُ عَلَيْهَا أَوْ سِيَرٌ يُقْتَدَى بِهَا. وَ«سُنَنُ الْفِطْرَةِ» فِي الدَّرْسِ هِيَ الْخِصَالُ الَّتِي ذَكَرَهَا الْحَدِيثُ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعَلٍ»، مُفْرَدُهُ الْمُؤَنَّثُ «سُنَّةٌ» وَمُثَنَّاهُ «سُنَّتَانِ» وَ«سُنَّتَيْنِ». وَجَذْرُ الْمُفْرَدِ «س ن ن»."
+        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «فُعَلٍ» مِنْ «س ن ن». وَمُفْرَدُهُ «سُنَّةٌ» وَهِيَ مُؤَنَّثَةٌ، وَمُثَنَّى الْمُفْرَدِ «سُنَّتَانِ» وَ«سُنَّتَيْنِ»."
       ],
       "synonyms": [
         "طَرَائِقُ: فِي الْمَعْنَى الْعَامِّ.",
@@ -816,8 +816,10 @@
       "examples_ar": [
         "ذَكَرَ الْمُعَلِّمُ سُنَنَ الْفِطْرَةِ فِي دَرْسِ النَّظَافَةِ."
       ],
-      "usage_note_ar": "«سُنَنٌ» بِضَمِّ السِّينِ جَمْعُ «سُنَّةٍ»، لَا جَمْعُ «سَنَةٍ» بِفَتْحِهَا. وَفِي «بِسُنَنِ الْفِطْرَةِ» جُرَّتْ «سُنَنِ» بِالْبَاءِ، وَفِي الْمِثَالِ «سُنَنَ» مَفْعُولٌ بِهِ، وَفِي الْحَالَيْنِ «الْفِطْرَةِ» مُضَافٌ إِلَيْهِ. وَلَا يُجْعَلُ التَّقَابُلُ بَيْنَ السُّنَّةِ وَالْبِدْعَةِ ضِدًّا لِكُلِّ مَعْنًى لِهَذَا الْجَمْعِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «سُنَّةٍ» وَلَمْ يَذْكُرْ مِثَالًا. «سُنَنٌ» بِضَمِّ السِّينِ وَفَتْحِ النُّونِ غَيْرُ «سِنِينَ» جَمْعِ «سَنَةٍ». فِي مِثَالِ «ذَكَرَ الْمُعَلِّمُ سُنَنَ الْفِطْرَةِ» «الْمُعَلِّمُ» فَاعِلٌ، وَ«سُنَنَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ، وَ«الْفِطْرَةِ» مُضَافٌ إِلَيْهِ. وَفِي «فِي دَرْسِ النَّظَافَةِ» «دَرْسِ» مَجْرُورٌ بِـ«فِي». لَا يُطْلَقُ التَّقَابُلُ بَيْنَ السُّنَنِ وَالْبِدَعِ عَلَى كُلِّ مَعْنَى لِلسُّنَّةِ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «سُنَّةٍ»: طَرَائِقُ يُعْمَلُ بِهَا."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -858,8 +860,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "سُنَنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "سُنَّةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 183,
+        "pdf_page": 187,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "preserved_editorial_example_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_022",
