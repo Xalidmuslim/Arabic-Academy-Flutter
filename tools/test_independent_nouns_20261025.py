@@ -1266,6 +1266,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         root, column = ("قطر", "right") if entry["id"] == "ind_noun_health_20261025_023" else ("قطع", "left")
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (273, 278, column))
                         self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
+                    elif entry["id"] == "ind_noun_health_20261025_057":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (274, 279, "right"))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلب', 'https://quran.com/26/89'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

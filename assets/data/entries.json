@@ -38310,21 +38310,29 @@
     {
       "id": "l1u15_012",
       "arabic": "قَلْبٌ",
-      "meaning_ar": "عُضْوٌ فِي الصَّدْرِ يَدْفَعُ الدَّمَ إِلَى أَجْزَاءِ الْجِسْمِ.",
+      "meaning_ar": "عُضْوٌ فِي الصَّدْرِ يَدْفَعُ الدَّمَ إِلَى أَجْزَاءِ الْجِسْمِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «ق ل ب» عَلَى وَزْنِ «فَعْلٍ». الْجَمْعُ «قُلُوبٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، وَمِنْ جَمْعِهِ «قُلُوبٌ». وَضَبْطُهُ بِسُكُونِ اللَّامِ."
       ],
       "collocations": [
         "نَبْضُ الْقَلْبِ",
-        "طُمَأْنِينَةُ الْقُلُوبِ"
+        "طُمَأْنِينَةُ الْقُلُوبِ",
+        "قَلْبُ الْمَدِينَةِ"
       ],
       "examples_ar": [
-        "فَحَصَ الطَّبِيبُ الْقَلْبَ."
+        "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ",
+        "يَقَعُ السُّوقُ فِي قَلْبِ الْمَدِينَةِ.",
+        "فَحَصَ الطَّبِيبُ الْقَلْبَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ، وَ«الْقَلْبَ» مَفْعُولٌ بِهِ. وَذِكْرُ الْقَلْبِ فِي سِيَاقِ الْفَحْصِ غَيْرُ ذِكْرِهِ فِي سِيَاقِ الطُّمَأْنِينَةِ أَوْ فِي «قَلْبِ الْمَدِينَةِ».",
+      "synonyms": [
+        "وَسَطٌ: فِي «قَلْبِ الْمَدِينَةِ»."
+      ],
+      "antonyms": [
+        "طَرَفٌ: فِي مُقَابَلَةِ الْوَسَطِ فَقَطْ."
+      ],
+      "usage_note_ar": "«قَلْبِ» مَجْرُورٌ بِـ«فِي» فِي مَعْنَى الْوَسَطِ، وَ«سَلِيمٍ» نَعْتٌ لِـ«قَلْبٍ» فِي الشَّاهِدِ. وَالسَّلَامَةُ فِي سِيَاقِ الْآيَةِ لَا تُفَسَّرُ بِصِحَّةِ الْعُضْوِ فَقَطْ.",
       "additional_meanings_ar": [
+        "الْعُضْوُ الَّذِي يَضُخُّ الدَّمَ فِي الْجِسْمِ، وَيَرِدُ لِوَسَطِ الشَّيْءِ أَوْ فِي سِيَاقِ الْحَيَاةِ الْبَاطِنَةِ.",
         "فِي الْكَلَامِ عَلَى الْمَشَاعِرِ: مَوْضِعُ الطُّمَأْنِينَةِ وَالْخَوْفِ وَنَحْوِهِمَا.",
         "وَسَطُ الشَّيْءِ، نَحْوُ «قَلْبُ الْمَدِينَةِ»."
       ],
@@ -38379,8 +38387,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=192",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=28"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=28",
+        "https://quran.com/26/89"
+      ],
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَلْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:89",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u15_013",

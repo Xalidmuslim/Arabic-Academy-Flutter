@@ -216,24 +216,60 @@
     {
       "id": "editorial_home_20261025_009",
       "arabic": "قُفْلٌ",
-      "meaning_ar": "جِهَازٌ يُثَبَّتُ عَلَى بَابٍ أَوْ صُنْدُوقٍ لِمَنْعِ فَتْحِهِ دُونَ إِذْنٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جِهَازٌ يُثَبَّتُ عَلَى بَابٍ أَوْ صُنْدُوقٍ لِمَنْعِ فَتْحِهِ دُونَ إِذْنٍ.",
+      "additional_meanings_ar": [
+        "أَدَاةٌ يُغْلَقُ بِهَا بَابٌ أَوْ نَحْوُهُ، وَيُفْتَحُ النَّوْعُ الْمَأْلُوفُ مِنْهَا بِمِفْتَاحٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ»، وَمِنْ جَمْعِهِ «أَقْفَالٌ»."
       ],
       "collocations": [
         "قُفْلُ الْبَابِ"
       ],
       "examples_ar": [
+        "اشْتَرَيْتُ قُفْلًا جَدِيدًا لِبَابِ بَيْتِي.",
+        "أَفَلَا يَتَدَبَّرُونَ الْقُرْآنَ أَمْ عَلَى قُلُوبٍ أَقْفَالُهَا",
         "أَغْلَقَ الْبَابَ بِالْقُفْلِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
+      "usage_note_ar": "«قُفْلًا» مَفْعُولٌ بِهِ وَ«جَدِيدًا» نَعْتٌ. وَ«أَقْفَالُهَا» مُبْتَدَأٌ مُؤَخَّرٌ فِي الشَّاهِدِ، وَالْأَقْفَالُ فِيهِ فِي سِيَاقِ الْقُلُوبِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قفل",
+        "https://quran.com/47/24"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُفْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "47:24"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_010",

@@ -1772,24 +1772,66 @@
     {
       "id": "ind_noun_health_20261025_057",
       "arabic": "قَلْبٌ",
-      "meaning_ar": "عُضْوٌ عَضَلِيٌّ يَضُخُّ الدَّمَ فِي الْجِسْمِ بِاسْتِمْرَارٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عُضْوٌ عَضَلِيٌّ يَضُخُّ الدَّمَ فِي الْجِسْمِ بِاسْتِمْرَارٍ.",
+      "additional_meanings_ar": [
+        "الْعُضْوُ الَّذِي يَضُخُّ الدَّمَ فِي الْجِسْمِ، وَيَرِدُ لِوَسَطِ الشَّيْءِ أَوْ فِي سِيَاقِ الْحَيَاةِ الْبَاطِنَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قُلُوبٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»، وَمِنْ جَمْعِهِ «قُلُوبٌ». وَضَبْطُهُ بِسُكُونِ اللَّامِ."
       ],
       "collocations": [
-        "نَبْضُ الْقَلْبِ"
+        "نَبْضُ الْقَلْبِ",
+        "قَلْبُ الْمَدِينَةِ"
       ],
       "examples_ar": [
-        "اسْتَمَعَ الطَّبِيبُ إِلَى صَوْتِ الْقَلْبِ."
+        "إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ",
+        "يَقَعُ السُّوقُ فِي قَلْبِ الْمَدِينَةِ.",
+        "اسْتَمَعَ الطَّبِيبُ إِلَى صَوْتِ الْقَلْبِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا فِي الْعَاطِفَةِ وَالْمَعَانِي الْمَجَازِيَّةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«قَلْبِ» مَجْرُورٌ بِـ«فِي» فِي مَعْنَى الْوَسَطِ، وَ«سَلِيمٍ» نَعْتٌ لِـ«قَلْبٍ» فِي الشَّاهِدِ. وَالسَّلَامَةُ فِي سِيَاقِ الْآيَةِ لَا تُفَسَّرُ بِصِحَّةِ الْعُضْوِ فَقَطْ.",
+      "synonyms": [
+        "وَسَطٌ: فِي «قَلْبِ الْمَدِينَةِ»."
+      ],
+      "antonyms": [
+        "طَرَفٌ: فِي مُقَابَلَةِ الْوَسَطِ فَقَطْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلب",
+        "https://quran.com/26/89"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَلْبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:89",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_058",

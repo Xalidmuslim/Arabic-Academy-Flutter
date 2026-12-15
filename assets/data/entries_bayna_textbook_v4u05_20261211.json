@@ -1462,28 +1462,29 @@
       "arabic": "قِلَّةٌ",
       "meaning_ar": "صِغَرُ الْعَدَدِ أَوِ الْمِقْدَارِ.",
       "additional_meanings_ar": [
+        "نَقْصٌ فِي الْعَدَدِ أَوِ الْقَدْرِ؛ خِلَافُ الْكَثْرَةِ.",
         "جَمَاعَةٌ قَلِيلَةُ الْعَدَدِ فِي سِيَاقٍ نَحْوِ «قِلَّةٌ مِنَ النَّاسِ»."
       ],
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «ق ل ل»، وَفِعْلُهُ «قَلَّ يَقِلُّ». وَيَرِدُ دَالًّا عَلَى جَمَاعَةٍ بِقَرِينَةِ السِّيَاقِ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مَعَ إِدْغَامِ اللَّامَيْنِ، مِنْ «قَلَّ»."
       ],
       "synonyms": [
-        "ضَآلَةٌ: فِي الْعَدَدِ أَوِ الْمِقْدَارِ.",
-        "أَقَلِّيَّةٌ: فِي مُقَابَلَةِ فِئَةٍ أَكْثَرَ عَدَدًا، لَا فِي كُلِّ سِيَاقٍ."
+        "نَقْصٌ: فِي الْعَدَدِ أَوِ الْقَدْرِ."
       ],
       "antonyms": [
-        "كَثْرَةٌ: فِي الْعَدَدِ أَوِ الْمِقْدَارِ.",
-        "أَكْثَرِيَّةٌ: فِي الْمُقَابَلَةِ بَيْنَ فِئَتَيْنِ."
+        "كَثْرَةٌ"
       ],
       "collocations": [
         "قِلَّةُ الْمَوَارِدِ",
-        "قِلَّةٌ مِنَ النَّاسِ"
+        "قِلَّةٌ مِنَ النَّاسِ",
+        "قِلَّةُ السُّكَّانِ"
       ],
       "examples_ar": [
+        "تَشْكُو بِلَادُنَا مِنْ قِلَّةِ السُّكَّانِ.",
         "أَخَّرَتْ قِلَّةُ الْمَوَارِدِ الْعَمَلَ.",
         "حَضَرَتْ قِلَّةٌ مِنَ الطُّلَّابِ."
       ],
-      "usage_note_ar": "«قِلَّةُ» فِي الْأَوَّلِ فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ إِلَى «الْمَوَارِدِ»، وَ«قِلَّةٌ» فِي الثَّانِي فَاعِلٌ أَيْضًا. «الْقِلَّةُ» بِكَسْرِ الْقَافِ ضِدُّ الْكَثْرَةِ؛ وَلَا تُخْلَطُ بِـ«الْقُلَّةِ» الَّتِي تُطْلَقُ عَلَى إِنَاءٍ.",
+      "usage_note_ar": "«قِلَّةِ» مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ إِلَى «السُّكَّانِ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1523,9 +1524,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِلَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u05_037",

@@ -1772,24 +1772,27 @@
       "id": "ind_adjective_character_20261025_054",
       "arabic": "قَلِقٌ",
       "meaning_ar": "يَشْعُرُ بِالِاضْطِرَابِ بِسَبَبِ أَمْرٍ يُخْشَى حُدُوثُهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَخْصٌ يَشْعُرُ بِالضِّيقِ أَوِ الِاضْطِرَابِ."
+      ],
       "grammar": [
-        "صِفَةٌ مُشَبَّهَةٌ عَلَى وَزْنِ «فَعِلٍ» مِنَ «قَلِقَ يَقْلَقُ»، وَجَذْرُهَا «ق ل ق». الْمُؤَنَّثُ «قَلِقَةٌ». وَيَرِدُ مَا يُخْشَى عَلَيْهِ بَعْدَ «عَلَى»."
+        "صِفَةٌ عَلَى «فَعِلٍ»، وَالْمُؤَنَّثُ «قَلِقَةٌ»، وَمِنْ جَمْعِهِ «قَلِقُونَ»."
       ],
       "collocations": [
-        "أَبٌ قَلِقٌ"
+        "أَبٌ قَلِقٌ",
+        "قَلِقٌ عَلَى أَهْلِهِ"
       ],
       "examples_ar": [
+        "لِمَاذَا أَرَاكَ قَلِقًا؟",
         "بَقِيَ الْأَبُ قَلِقًا عَلَى ابْنِهِ الْمُسَافِرِ.",
         "كَانَ الطَّالِبُ قَلِقًا قَبْلَ الِامْتِحَانِ."
       ],
-      "usage_note_ar": "«قَلِقٌ» بِكَسْرِ اللَّامِ صِفَةٌ لِمَنْ يَشْعُرُ بِالِاضْطِرَابِ. وَ«قَلَقٌ» بِفَتْحِهَا اسْمٌ لِلشُّعُورِ نَفْسِهِ. وَقَدْ يَكُونُ الْقَلَقُ عَابِرًا.",
+      "usage_note_ar": "«قَلِقًا» مَفْعُولٌ ثَانٍ لِـ«أَرَاكَ» فِي دَلَالَةِ الظَّنِّ، أَوْ حَالٌ فِي الرُّؤْيَةِ الْبَصَرِيَّةِ.",
       "synonyms": [
-        "مُضْطَرِبٌ: فِيمَنْ لَا تَطْمَئِنُّ نَفْسُهُ."
+        "مُضْطَرِبٌ"
       ],
       "antonyms": [
-        "مُطْمَئِنٌّ",
-        "هَادِئُ الْبَالِ"
+        "مُطْمَئِنٌّ"
       ],
       "book_references": [
         {
@@ -1814,7 +1817,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلق"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَلِقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 274,
+        "pdf_page": 279,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_055",
