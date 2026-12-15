@@ -1555,10 +1555,11 @@
       "id": "bayna_textbook_v2u03_043",
       "arabic": "عَجَزَ",
       "meaning_ar": "لَمْ يَقْدِرْ عَلَى فِعْلِ شَيْءٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "لَمْ يَقْدِرْ عَلَى فِعْلِ شَيْءٍ، وَقَدْ يَكُونُ ذَلِكَ بَعْدَ قُدْرَةٍ سَابِقَةٍ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «ع ج ز» عَلَى وَزْنِ «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْجِزُ»، وَالْمَصْدَرُ «عَجْزٌ»، وَالْأَمْرُ «اِعْجِزْ»، وَاسْمُ الْفَاعِلِ «عَاجِزٌ».",
-        "يَرِدُ مَعَ «عَنْ» لِبَيَانِ مَا لَمْ يَقْدِرْ عَلَيْهِ الْفَاعِلُ."
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «ع ج ز». الْمُضَارِعُ «يَعْجِزُ»، وَالْمَصْدَرُ «عَجْزٌ»، وَالْأَمْرُ «اِعْجِزْ»، وَاسْمُ الْفَاعِلِ «عَاجِزٌ». يَرِدُ مَعَ «عَنْ» لِبَيَانِ مَا لَمْ يَقْدِرْ عَلَيْهِ."
       ],
       "synonyms": [
         "لَمْ يَسْتَطِعْ",
@@ -1573,10 +1574,11 @@
         "عَجَزَ عَنِ الرَّدِّ"
       ],
       "examples_ar": [
+        "عَجَزَ الرَّجُلُ عَنِ الْعَمَلِ بَعْدَ أَنْ كَبِرَتْ سِنُّهُ.",
         "عَجَزَ الطَّالِبُ عَنْ إِكْمَالِ الْمَسْأَلَةِ.",
         "قَدْ يَعْجِزُ الْمَرِيضُ عَنْ حَمْلِ الْحَقِيبَةِ."
       ],
-      "usage_note_ar": "«عَجَزَ عَنِ الْعَمَلِ» يَدُلُّ عَلَى عَدَمِ الْقُدْرَةِ، لَا عَلَى أَنَّهُ أَبَى أَنْ يَعْمَلَ. وَ«أَعْجَزَهُ الْأَمْرُ» يَجْعَلُ الْأَمْرَ سَبَبًا لِعَجْزِهِ.",
+      "usage_note_ar": "«الرَّجُلُ» فَاعِلٌ مَرْفُوعٌ، وَ«عَنِ الْعَمَلِ» يُبَيِّنُ مَحَلَّ الْعَجْزِ. وَ«سِنُّهُ» فَاعِلُ «كَبِرَتْ». وَفِي مِثَالَيِ الطَّالِبِ وَالْمَرِيضِ يَرِدُ الْفِعْلُ مَعَ «عَنْ». وَلَا تَشْتَرِطُ كُلُّ حَالَةِ عَجْزٍ أَنْ يَكُونَ الشَّخْصُ قَادِرًا مِنْ قَبْلُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1614,7 +1616,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجز"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَجَزَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u03_046",

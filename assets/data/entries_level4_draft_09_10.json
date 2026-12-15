@@ -1384,20 +1384,31 @@
     {
       "id": "l4u10_006",
       "arabic": "عَجْزٌ",
-      "meaning_ar": "نَقْصٌ يَحْدُثُ عِنْدَمَا تَزِيدُ النَّفَقَاتُ عَلَى الْمَوَارِدِ.",
+      "meaning_ar": "نَقْصٌ يَحْدُثُ عِنْدَمَا تَزِيدُ النَّفَقَاتُ عَلَى الْمَوَارِدِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «عَجَزَ يَعْجِزُ». الْجَذْرُ «ع ج ز»."
       ],
       "collocations": [
-        "عَجْزُ الْمِيزَانِيَّةِ"
+        "عَجْزُ الْمِيزَانِيَّةِ",
+        "عَجْزٌ عَنِ الْعَمَلِ"
       ],
       "examples_ar": [
-        "ظَهَرَ عَجْزٌ فِي الْمِيزَانِيَّةِ."
+        "شَعَرَ بِالْعَجْزِ عَنْ إِتْمَامِ الْعَمَلِ.",
+        "ظَهَرَ عَجْزٌ فِي الْمِيزَانِيَّةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "عَدَمُ الْقُدْرَةِ: فِي مَعْنَى عَجْزِ الشَّخْصِ.",
+        "نَقْصٌ: فِي سِيَاقِ الْمِيزَانِيَّةِ."
+      ],
+      "antonyms": [
+        "قُدْرَةٌ: فِي مَعْنَى الِاسْتِطَاعَةِ.",
+        "فَائِضٌ: فِي سِيَاقِ الْمِيزَانِيَّةِ."
+      ],
+      "additional_meanings_ar": [
+        "عَدَمُ الْقُدْرَةِ عَلَى إِنْجَازِ أَمْرٍ.",
+        "وَيُقَالُ «عَجْزُ الْمِيزَانِيَّةِ» إِذَا زَادَتِ النَّفَقَاتُ عَلَى الْمَوَارِدِ."
+      ],
+      "usage_note_ar": "«الْعَجْزِ» مَجْرُورٌ بِالْبَاءِ، وَ«عَنْ إِتْمَامِ الْعَمَلِ» يُبَيِّنُ مَا لَمْ يَقْدِرْ عَلَيْهِ. وَفِي مِثَالِ الْمِيزَانِيَّةِ الْعَجْزُ نَقْصٌ فِي الْمَوَارِدِ عَنِ النَّفَقَاتِ، لَا عَدَمُ قُدْرَةِ شَخْصٍ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1421,7 +1432,37 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجز"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "عَجْزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "عَجَزَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 228,
+        "pdf_page": 233,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u10_007",
