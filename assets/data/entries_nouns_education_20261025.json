@@ -4546,24 +4546,67 @@
     {
       "id": "ind_noun_education_20261025_153",
       "arabic": "ضَمِيرٌ",
-      "meaning_ar": "لَفْظٌ يَدُلُّ عَلَى مُتَكَلِّمٍ أَوْ مُخَاطَبٍ أَوْ غَائِبٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَفْظٌ يَدُلُّ عَلَى مُتَكَلِّمٍ أَوْ مُخَاطَبٍ أَوْ غَائِبٍ.",
+      "additional_meanings_ar": [
+        "مَا يُخْفِيهِ الْمَرْءُ فِي نَفْسِهِ.",
+        "شُعُورٌ دَاخِلِيٌّ يَهْدِي الْمَرْءَ إِلَى تَمْيِيزِ الصَّوَابِ مِنَ الْخَطَأِ فِي السُّلُوكِ.",
+        "فِي النَّحْوِ: لَفْظٌ يَدُلُّ عَلَى مُتَكَلِّمٍ أَوْ مُخَاطَبٍ أَوْ غَائِبٍ، نَحْوُ «أَنَا» وَ«أَنْتَ» وَ«هُوَ»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ ضَمَائِرُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ض م ر»، وَجَمْعُهُ «ضَمَائِرُ». وَالضَّمِيرُ النَّحْوِيُّ يَكُونُ مُتَّصِلًا أَوْ مُنْفَصِلًا، وَمِنْهُ الْمُسْتَتِرُ، وَهُوَ مَبْنِيٌّ."
       ],
       "collocations": [
-        "ضَمِيرٌ مُتَّصِلٌ"
+        "ضَمِيرٌ مُتَّصِلٌ",
+        "ضَمِيرٌ حَيٌّ",
+        "ضَمِيرُ الْمُخَاطَبِ",
+        "ضَمِيرٌ مُنْفَصِلٌ"
       ],
       "examples_ar": [
-        "تَعَلَّمَتِ الطَّالِبَةُ الضَّمَائِرَ."
+        "هَذَا رَجُلٌ مُخْلِصٌ، وَضَمِيرُهُ حَيٌّ.",
+        "أَنْتَ طَالِبٌ.",
+        "أَخْفَى فِي ضَمِيرِهِ مَا لَمْ يَبُحْ بِهِ.",
+        "تَعَلَّمَتِ الطَّالِبَةُ الضَّمَائِرَ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى الْوَازِعِ الدَّاخِلِيِّ.",
-      "synonyms": [],
+      "usage_note_ar": "«ضَمِيرُهُ» مُبْتَدَأٌ، وَ«حَيٌّ» خَبَرُهُ. وَ«أَنْتَ» ضَمِيرُ مُخَاطَبٍ مُنْفَصِلٌ فِي مَحَلِّ رَفْعٍ مُبْتَدَأً. وَفِي «تَعَلَّمَتِ الطَّالِبَةُ الضَّمَائِرَ» «الضَّمَائِرَ» مَفْعُولٌ بِهِ. وَ«ضَمِيرِهِ» فِي الْمِثَالِ الْأَخِيرِ مَجْرُورٌ بِـ«فِي». وَالضَّمِيرُ الْأَخْلَاقِيُّ غَيْرُ الضَّمِيرِ النَّحْوِيِّ.",
+      "synonyms": [
+        "مُضْمَرٌ: فِي الِاصْطِلَاحِ النَّحْوِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمر"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 210,
+        "pdf_page": 214,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "ضَمِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 210,
+        "pdf_page": 214,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_education_20261025_154",
