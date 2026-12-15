@@ -637,6 +637,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                             "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شلل",
+                            "https://www.canada.ca/en/environment-climate-change/corporate/international-affairs/partnerships-countries-regions/north-america/canada-united-states-niagara-river-treaty.html",
                         ])
                     elif entry["id"] in {"ind_noun_environment_20261026_070", "ind_noun_transport_20261026_116"}:
                         ref, = entry["book_references"]

@@ -1568,18 +1568,25 @@
       "id": "ind_noun_environment_20261026_055",
       "arabic": "شَلَّالٌ",
       "meaning_ar": "مَاءٌ يَسْقُطُ مِنْ مَوْضِعٍ عَالٍ إِلَى مَوْضِعٍ أَخْفَضَ مِنْهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَاءٌ يَنْحَدِرُ مِنْ مَوْضِعٍ عَالٍ إِلَى مَوْضِعٍ أَخْفَضَ مِنْهُ بِقُوَّةٍ، أَوْ مَوْضِعُ هَذَا الِانْحِدَارِ."
+      ],
       "grammar": [
-        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَّالٍ»، وَجَمْعُهُ «شَلَّالَاتٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَّالٍ»، مُثَنَّاهُ «شَلَّالَانِ» وَ«شَلَّالَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «شَلَّالَاتٌ»."
       ],
       "collocations": [
-        "شَلَّالٌ عَالٍ"
+        "شَلَّالٌ عَالٍ",
+        "شَلَّالٌ مَائِيٌّ",
+        "شَلَّالَاتُ نِيَاجْرَا"
       ],
       "examples_ar": [
-        "شَاهَدَ السُّيَّاحُ شَلَّالًا بَيْنَ الصُّخُورِ."
+        "شَلَّالَاتُ نِيَاجْرَا فِي أَمْرِيكَا مِنْ أَشْهَرِ شَلَّالَاتِ الْعَالَمِ.",
+        "شَاهَدَ السُّيَّاحُ شَلَّالًا بَيْنَ الصُّخُورِ."
       ],
-      "usage_note_ar": "يَتَكَوَّنُ عِنْدَ اخْتِلَافِ ارْتِفَاعِ الْمَجْرَى. «الشَّلَّالَاتِ» مَجْرُورَةٌ بِـ«فِي» فِي الدَّرْسِ، وَهِيَ جَمْعُ «شَلَّالٍ». لَا يُرَادُ كُلُّ مَجْرَى مَاءٍ، بَلِ الْمَاءُ السَّاقِطُ مِنْ عُلُوٍّ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِهِ.",
-      "synonyms": [],
+      "usage_note_ar": "«شَلَّالَاتُ» مُبْتَدَأٌ وَهُوَ مُضَافٌ إِلَى «نِيَاجْرَا»، وَ«مِنْ أَشْهَرِ شَلَّالَاتِ الْعَالَمِ» فِي مَوْضِعِ الْخَبَرِ. وَ«فِي أَمْرِيكَا» لَفْظُ الْمِثَالِ الْمَطْبُوعِ؛ وَالتَّحْدِيدُ الْجُغْرَافِيُّ أَنَّهَا فِي أَمْرِيكَا الشَّمَالِيَّةِ عَلَى الْحُدُودِ بَيْنَ كَنَدَا وَالْوِلَايَاتِ الْمُتَّحِدَةِ. لَا يُخْلَطُ «شَلَّالٌ» بِـ«شَلَلٍ».",
+      "synonyms": [
+        "مَسْقَطُ مَاءٍ: تَعْبِيرٌ وَصْفِيٌّ يُقَارِبُ مَعْنَاهُ."
+      ],
       "antonyms": [],
       "book_references": [
         {
@@ -1601,10 +1608,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شلل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شلل",
+        "https://www.canada.ca/en/environment-climate-change/corporate/international-affairs/partnerships-countries-regions/north-america/canada-united-states-niagara-river-treaty.html"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شَلَّالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 194,
+        "pdf_page": 198,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_056",
