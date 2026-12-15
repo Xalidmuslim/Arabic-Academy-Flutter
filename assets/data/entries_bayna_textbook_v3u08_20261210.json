@@ -2149,25 +2149,35 @@
       "arabic": "قَائِلٌ",
       "meaning_ar": "مَنْ يَقُولُ كَلَامًا أَوْ يَنْطِقُ بِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَالَ يَقُولُ»، مِنْ «ق و ل». أُبْدِلَتِ الْوَاوُ هَمْزَةً فِي «قَائِلٍ». الْمُؤَنَّثُ «قَائِلَةٌ»، وَالْجَمْعُ «قَائِلُونَ» وَ«قَائِلَاتٌ»."
+        "اِسْمُ فَاعِلٍ مِنْ «قَالَ يَقُولُ» عَلَى «فَاعِلٍ»، وَالْمُؤَنَّثُ «قَائِلَةٌ»، وَالْجَمْعُ «قَائِلُونَ» وَ«قَائِلَاتٌ». أُبْدِلَتْ وَاوُ الْعَيْنِ هَمْزَةً."
       ],
       "examples_ar": [
+        "صَدَقَ الْقَائِلُ: اللَّهُ وَاحِدٌ.",
+        "أَيُّهَا الْقَائِلُ، اتَّقِ اللَّهَ فِيمَا تَقُولُ.",
+        "قَالَ قَائِلٌ مِنْهُمْ إِنِّي كَانَ لِي قَرِينٌ",
         "عَرَفْتُ قَائِلَ الْبَيْتِ."
       ],
-      "usage_note_ar": "التَّاءُ فِي «عَرَفْتُ» فَاعِلٌ، وَ«قَائِلَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الْبَيْتِ». وَ«قَائِلٌ» فِي الْكَلَامِ مِنْ «قَالَ يَقُولُ»، وَلَا يُخْلَطُ بِـ«قَائِلٍ» مِنْ «قَالَ يَقِيلُ» فِي الْقَيْلُولَةِ.",
+      "usage_note_ar": "«الْقَائِلُ» فَاعِلٌ فِي الْمِثَالِ الْأَوَّلِ، وَنَعْتٌ لِـ«أَيُّ» فِي النِّدَاءِ. وَ«قَائِلٌ» فَاعِلٌ نَكِرَةٌ فِي الشَّاهِدِ.",
       "collocations": [
         "قَائِلُ الْبَيْتِ",
-        "قَائِلُ الْكَلَامِ"
+        "قَائِلُ الْكَلَامِ",
+        "قَائِلُ الْعِبَارَةِ"
       ],
       "synonyms": [
-        "مُتَكَلِّمٌ: فِي سِيَاقِ النُّطْقِ."
+        "مُتَكَلِّمٌ",
+        "مُتَحَدِّثٌ"
       ],
       "antonyms": [
-        "صَامِتٌ: فِي مُقَابَلَةِ التَّكَلُّمِ فِي مَوْقِفٍ."
+        "سَاكِتٌ: فِي حَالِ التَّكَلُّمِ، لَا فِي نِسْبَةِ قَوْلٍ مَاضٍ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يَتَكَلَّمُ أَوْ يَصْدُرُ عَنْهُ قَوْلٌ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2204,33 +2214,68 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول",
+        "https://quran.com/37/51"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَائِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:51"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_046",
       "arabic": "قَادِرٌ",
       "meaning_ar": "مُسْتَطِيعٌ أَنْ يَفْعَلَ شَيْئًا.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَدَرَ يَقْدِرُ»، مِنْ «ق د ر». الْمُؤَنَّثُ «قَادِرَةٌ»، وَالْجَمْعُ «قَادِرُونَ» وَ«قَادِرَاتٌ». وَيَأْتِي مَعَ «عَلَى» لِذِكْرِ الْمَقْدُورِ عَلَيْهِ."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ»، وَالْمُؤَنَّثُ «قَادِرَةٌ»، وَالْجَمْعُ «قَادِرُونَ» وَ«قَادِرَاتٌ». الْمُتَعَلَّقُ الْمَشْهُورُ «عَلَى»."
       ],
       "examples_ar": [
+        "أَصْبَحَ بَعْدَ مَرَضِهِ غَيْرَ قَادِرٍ عَلَى الْقِيَامِ بِعَمَلِهِ.",
+        "نَبْحَثُ عَنْ شَرِكَةٍ قَادِرَةٍ عَلَى إِنْجَازِ الْمَشْرُوعِ.",
+        "إِنَّهُ عَلَى رَجْعِهِ لَقَادِرٌ",
         "هِيَ قَادِرَةٌ عَلَى إِتْمَامِ الْعَمَلِ."
       ],
-      "usage_note_ar": "«هِيَ» مُبْتَدَأٌ وَ«قَادِرَةٌ» خَبَرٌ. وَ«إِتْمَامِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ إِلَى «الْعَمَلِ». وَالْقُدْرَةُ عَلَى الْفِعْلِ لَا تَدُلُّ عَلَى أَنَّهُ قَدْ حَصَلَ.",
+      "usage_note_ar": "فِي «غَيْرَ قَادِرٍ» «غَيْرَ» خَبَرُ «أَصْبَحَ» وَ«قَادِرٍ» مُضَافٌ إِلَيْهِ. وَ«قَادِرَةٍ» نَعْتٌ مَجْرُورٌ لِـ«شَرِكَةٍ» فِي الْمِثَالِ الثَّانِي.",
       "collocations": [
-        "قَادِرٌ عَلَى الْعَمَلِ"
+        "قَادِرٌ عَلَى الْعَمَلِ",
+        "قَادِرٌ عَلَى الْإِنْجَازِ"
       ],
       "synonyms": [
         "مُسْتَطِيعٌ"
       ],
       "antonyms": [
-        "عَاجِزٌ"
+        "عَاجِزٌ",
+        "غَيْرُ قَادِرٍ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُسْتَطِيعٌ لِفِعْلِ شَيْءٍ أَوْ إِنْجَازِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2262,9 +2307,34 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدر",
+        "https://quran.com/86/8"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَادِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "86:8"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_049",

@@ -38827,23 +38827,30 @@
     {
       "id": "l1u15_030",
       "arabic": "قَابَلَ",
-      "meaning_ar": "لَقِيَ شَخْصًا وَتَكَلَّمَ مَعَهُ.",
+      "meaning_ar": "لَقِيَ شَخْصًا وَتَكَلَّمَ مَعَهُ.",
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِالْأَلِفِ عَلَى وَزْنِ «فَاعَلَ» مِنْ «ق ب ل»: قَابَلَ، يُقَابِلُ، مُقَابَلَةٌ، قَابِلْ؛ مُقَابِلٌ.",
-        "مُتَعَدٍّ فِي مَعْنَى لِقَاءِ شَخْصٍ: «قَابَلَ الطَّبِيبَ»."
+        "فِعْلٌ مَزِيدٌ عَلَى «فَاعَلَ»؛ «قَابَلَ»، وَالْمُضَارِعُ «يُقَابِلُ»، وَالْمَصْدَرُ «مُقَابَلَةٌ»، وَالْأَمْرُ «قَابِلْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «مُقَابِلٌ» وَ«مُقَابَلٌ». يَتَعَدَّى إِلَى مَفْعُولٍ."
       ],
       "collocations": [
-        "قَابَلَ الطَّبِيبَ"
+        "قَابَلَ الطَّبِيبَ",
+        "قَابَلَ صَدِيقَهُ"
       ],
       "examples_ar": [
-        "قَابَلْتُ الطَّبِيبَ صَبَاحًا."
+        "مَتَى تُقَابِلُ أَصْدِقَاءَكَ؟",
+        "قَابَلْنَا أُسْتَاذَنَا أَمْسِ فِي الْمَسْجِدِ.",
+        "قَابَلْتُ الطَّبِيبَ صَبَاحًا."
       ],
       "synonyms": [
-        "لَقِيَ: فِي سِيَاقِ اللِّقَاءِ."
+        "لَقِيَ",
+        "الْتَقَى بِـ"
       ],
-      "antonyms": [],
-      "usage_note_ar": "«قَابَلْتُ الطَّبِيبَ» أَيْ لَقِيتُهُ. وَلَا يَلْزَمُ أَنْ تَعْنِيَ «أَجْرَيْتُ مُقَابَلَةً صَحَفِيَّةً مَعَهُ».",
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "فَارَقَ: فِي سِيَاقِ اللِّقَاءِ ثُمَّ الِافْتِرَاقِ."
+      ],
+      "usage_note_ar": "«أَصْدِقَاءَكَ» مَفْعُولٌ بِهِ لِـ«تُقَابِلُ»، وَ«أُسْتَاذَنَا» مَفْعُولٌ بِهِ لِـ«قَابَلْنَا». وَالْمَاضِي «قَابَلَ» بِالْأَلِفِ غَيْرُ «قَبِلَ» بِمَعْنَى وَافَقَ.",
+      "additional_meanings_ar": [
+        "لَقِيَ شَخْصًا وَاجْتَمَعَ بِهِ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -38879,7 +38886,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=188",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=189"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَابَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u15_031",
@@ -56439,21 +56474,29 @@
     {
       "id": "l2u06_016",
       "arabic": "قَائِدٌ",
-      "meaning_ar": "شَخْصٌ يُوَجِّهُ مَجْمُوعَةً وَيَتَحَمَّلُ مَسْؤُولِيَّتَهَا.",
+      "meaning_ar": "شَخْصٌ يُوَجِّهُ مَجْمُوعَةً وَيَتَحَمَّلُ مَسْؤُولِيَّتَهَا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قَادَةٌ"
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَادَ يَقُودُ»، قُلِبَتْ عَيْنُهُ هَمْزَةً. الْمُؤَنَّثُ «قَائِدَةٌ»، وَفِي الْمَطْبُوعِ «قُوَّادٌ» وَ«قَادَةٌ»."
       ],
       "collocations": [
         "قَائِدُ الْفَرِيقِ"
       ],
       "examples_ar": [
-        "يَتَّخِذُ الْقَائِدُ الْقَرَارَ."
+        "اجْتَمَعَ قُوَّادُ الْجَيْشِ لِوَضْعِ خُطَّةٍ دِفَاعِيَّةٍ.",
+        "هَبَطَ قَائِدُ الطَّائِرَةِ بِسَلَامٍ.",
+        "يَتَّخِذُ الْقَائِدُ الْقَرَارَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "طَيَّارٌ: فِي سِيَاقِ قِيَادَةِ الطَّائِرَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَنْ يَتَوَلَّى قِيَادَةَ جَمَاعَةٍ أَوْ وَسِيلَةِ نَقْلٍ، كَقَائِدِ الْجَيْشِ أَوِ الطَّائِرَةِ."
+      ],
+      "usage_note_ar": "«قُوَّادُ» فَاعِلُ «اجْتَمَعَ» وَ«الْجَيْشِ» مُضَافٌ إِلَيْهِ. وَ«قَائِدُ» فَاعِلُ «هَبَطَ»، وَإِضَافَتُهُ إِلَى الطَّائِرَةِ تُعَيِّنُ مَا يَقُودُهُ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قود"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -56476,7 +56519,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَائِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u06_017",

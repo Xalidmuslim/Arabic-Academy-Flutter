@@ -2511,24 +2511,70 @@
     {
       "id": "ind_adjective_material_20261025_090",
       "arabic": "قَابِلٌ",
-      "meaning_ar": "يَصْلُحُ لِفِعْلٍ أَوْ عَمَلِيَّةٍ مَا وَيُمْكِنُ أَنْ يَتَأَثَّرَ بِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَصْلُحُ لِفِعْلٍ أَوْ عَمَلِيَّةٍ مَا وَيُمْكِنُ أَنْ يَتَأَثَّرَ بِهَا.",
+      "additional_meanings_ar": [
+        "الْقَادِمُ فِي وَصْفِ الزَّمَنِ؛ وَمَنْ يَقْبَلُ الْأَمْرَ فِي مُقَابَلَةِ الرَّافِضِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ قَابِلَةٌ"
+        "صِفَةٌ، وَصِيغَتُهَا اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ»، وَالْمُؤَنَّثُ «قَابِلَةٌ». وَيَرِدُ فِي «الْعَامِ الْقَابِلِ» نَعْتًا لِلزَّمَنِ، وَفِي «قَابِلُ التَّوْبِ» مُضَافًا."
       ],
       "collocations": [
-        "مَادَّةٌ قَابِلَةٌ لِلْمَدِّ"
+        "مَادَّةٌ قَابِلَةٌ لِلْمَدِّ",
+        "الْعَامُ الْقَابِلُ"
       ],
       "examples_ar": [
-        "هَذِهِ الْمَادَّةُ قَابِلَةٌ لِلتَّشْكِيلِ."
+        "سَأَلْتَحِقُ بِالْجَامِعَةِ فِي الْعَامِ الْقَابِلِ إِنْ شَاءَ اللَّهُ.",
+        "أَنَا قَابِلٌ كُلَّ شُرُوطِكَ.",
+        "غَافِرِ الذَّنْبِ وَقَابِلِ التَّوْبِ",
+        "هَذِهِ الْمَادَّةُ قَابِلَةٌ لِلتَّشْكِيلِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِاللَّامِ لِذِكْرِ الْعَمَلِيَّةِ الْمُمْكِنَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْقَابِلِ» نَعْتٌ مَجْرُورٌ لِلْعَامِ، وَ«قَابِلٌ» خَبَرُ «أَنَا» فِي الْمِثَالِ الثَّانِي. وَ«قَابِلٌ لِـ» فِي نَحْوِ «قَابِلٌ لِلْكَسْرِ» اسْتِعْمَالٌ آخَرُ يَدُلُّ عَلَى الْإِمْكَانِ.",
+      "synonyms": [
+        "قَادِمٌ: فِي الزَّمَنِ.",
+        "مُوَافِقٌ: عِنْدَ قَبُولِ الشُّرُوطِ."
+      ],
+      "antonyms": [
+        "مَاضٍ: فِي وَصْفِ الزَّمَنِ.",
+        "رَافِضٌ: فِي سِيَاقِ قَبُولِ الْأَمْرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
+        "https://quran.com/40/3"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "الْقَابِلُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "40:3",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_091",

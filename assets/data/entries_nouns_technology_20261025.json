@@ -1520,23 +1520,60 @@
       "id": "ind_noun_technology_20261026_061",
       "arabic": "قَائِمَةٌ",
       "meaning_ar": "مَجْمُوعَةُ خِيَارَاتٍ أَوْ عَنَاصِرَ مَعْرُوضَةٍ بِتَرْتِيبٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سِجِلٌّ مُرَتَّبٌ لِأَسْمَاءٍ أَوْ أَشْيَاءَ، فِي وَرَقَةٍ أَوْ فِي وَسِيطٍ رَقْمِيٍّ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قَوَائِمُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ»، وَجَمْعُهُ «قَوَائِمُ» عَلَى «فَوَاعِلَ»، مَمْنُوعٌ مِنَ الصَّرْفِ."
       ],
       "collocations": [
-        "قَائِمَةُ الْإِعْدَادَاتِ"
+        "قَائِمَةُ الْإِعْدَادَاتِ",
+        "قَائِمَةُ الطُّلَّابِ"
       ],
       "examples_ar": [
+        "وُضِعَتْ قَائِمَةُ الطُّلَّابِ النَّاجِحِينَ عَلَى اللَّوْحَةِ.",
+        "سَجَّلَ الْأَبُ لَوَازِمَ الْبَيْتِ الْمَطْلُوبَةَ فِي قَائِمَةٍ، حَتَّى لَا يَنْسَى شَيْئًا.",
         "فَتَحَ الْمُسْتَخْدِمُ قَائِمَةَ الْخِيَارَاتِ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ فِي الْوَاجِهَاتِ وَالنُّصُوصِ.",
-      "synonyms": [],
+      "usage_note_ar": "«قَائِمَةُ» نَائِبُ فَاعِلٍ لِـ«وُضِعَتْ»؛ وَ«النَّاجِحِينَ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَفِي الْمِثَالِ الثَّانِي «لَوَازِمَ» مَفْعُولٌ بِهِ.",
+      "synonyms": [
+        "سِجِلٌّ: لِقَائِمَةِ الْأَسْمَاءِ أَوِ الْبَيَانَاتِ، وَالسِّجِلُّ أَعَمُّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَائِمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_technology_20261026_062",

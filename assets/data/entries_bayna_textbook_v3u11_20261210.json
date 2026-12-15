@@ -2331,21 +2331,26 @@
       "arabic": "قَاتِلٌ",
       "meaning_ar": "مَنْ تَسَبَّبَ فِي مَوْتِ غَيْرِهِ بِالْقَتْلِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَتَلَ يَقْتُلُ»، وَجَذْرُهُ «ق ت ل». مُؤَنَّثُهُ «قَاتِلَةٌ»، وَمِنْ جَمْعِهِ «قَاتِلُونَ» وَ«قَتَلَةٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «قَتَلَ»، وَالْمُؤَنَّثُ «قَاتِلَةٌ»، وَمِنْ جَمْعِهِ «قَتَلَةٌ»."
       ],
       "examples_ar": [
+        "قَبَضَتِ الشُّرْطَةُ عَلَى قَاتِلِ الْمَرْأَةِ الْعَجُوزِ.",
         "ذَكَرَ الرَّاوِي الْقَاتِلَ فِي الْقِصَّةِ."
       ],
-      "usage_note_ar": "«الرَّاوِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«الْقَاتِلَ» مَفْعُولٌ بِهِ. وَ«مَقْتُولٌ» اسْمُ الْمَفْعُولِ، فَيُسَمِّي مَنْ وَقَعَ عَلَيْهِ الْفِعْلُ، وَلَيْسَ ضِدًّا لُغَوِيًّا.",
+      "usage_note_ar": "«قَاتِلِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ، وَ«الْعَجُوزِ» نَعْتٌ مَجْرُورٌ. وَ«قَاتِلٌ» غَيْرُ «مُقَاتِلٍ»؛ فَالْمُقَاتِلُ يُشَارِكُ فِي الْقِتَالِ، وَلَا يَلْزَمُ أَنْ يَكُونَ قَدْ قَتَلَ.",
       "collocations": [
         "الْقَاتِلُ وَالْمَقْتُولُ",
-        "قَاتِلٌ فِي قِصَّةٍ"
+        "قَاتِلٌ فِي قِصَّةٍ",
+        "قَاتِلٌ عَمْدًا"
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ صَدَرَ عَنْهُ قَتْلٌ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2384,7 +2389,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قتل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَاتِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 263,
+        "pdf_page": 268,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_042",
