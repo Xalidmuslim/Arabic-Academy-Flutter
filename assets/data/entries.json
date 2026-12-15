@@ -10865,20 +10865,28 @@
     {
       "id": "l1u4_003",
       "arabic": "سَيَّارَةٌ",
-      "meaning_ar": "وَسِيلَةُ نَقْلٍ تَسِيرُ عَلَى الطَّرِيقِ بِأَرْبَعِ عَجَلَاتٍ غَالِبًا.",
+      "meaning_ar": "وَسِيلَةُ نَقْلٍ تَسِيرُ عَلَى الطَّرِيقِ بِأَرْبَعِ عَجَلَاتٍ غَالِبًا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ سَيَّارَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ «فَعَّالَةٍ» مِنْ «س ي ر». مُثَنَّاهُ «سَيَّارَتَانِ» وَ«سَيَّارَتَيْنِ»، وَجَمْعُهُ السَّالِمُ «سَيَّارَاتٌ»."
       ],
       "collocations": [
-        "سَيَّارَةٌ جَدِيدَةٌ"
+        "سَيَّارَةٌ جَدِيدَةٌ",
+        "قَادَ سَيَّارَةً"
       ],
       "examples_ar": [
-        "يَذْهَبُ أَبِي بِالسَّيَّارَةِ."
+        "تَمْتَلِئُ شَوَارِعُ الْمُدُنِ بِالسَّيَّارَاتِ، فَتَزْدَحِمُ الشَّوَارِعُ.",
+        "نَزَلَتِ السَّيَّارَةُ عِنْدَ الْبِئْرِ.",
+        "يَذْهَبُ أَبِي بِالسَّيَّارَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَرَبَةٌ آلِيَّةٌ: تَعْبِيرٌ وَصْفِيٌّ فِي مَعْنَى وَسِيلَةِ النَّقْلِ، وَهُوَ أَعَمُّ مِنْهَا.",
+        "قَافِلَةٌ: فِي الْمَعْنَى الْقَدِيمِ فَقَطْ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «شَوَارِعُ» فَاعِلٌ وَ«الْمُدُنِ» مُضَافٌ إِلَيْهِ، وَ«بِالسَّيَّارَاتِ» جَارٌّ وَمَجْرُورٌ، وَ«الشَّوَارِعُ» فَاعِلُ «تَزْدَحِمُ». وَفِي مِثَالِ الْقَافِلَةِ «السَّيَّارَةُ» فَاعِلٌ وَ«عِنْدَ» ظَرْفٌ مُضَافٌ. وَفِي «يَذْهَبُ أَبِي بِالسَّيَّارَةِ» «أَبِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَالْبَاءُ لِلِاسْتِعَانَةِ. لَا ضِدَّ لَفْظِيًّا خَاصًّا لِوَسِيلَةِ النَّقْلِ أَوِ الْقَافِلَةِ.",
+      "additional_meanings_ar": [
+        "قَافِلَةٌ مِنَ الْمُسَافِرِينَ؛ وَهُوَ مَعْنًى قَدِيمٌ يُثْبِتُهُ «الْمُعْجَمُ الْوَسِيطُ»، وَلَيْسَ هُوَ الْمَعْنَى الْمَطْبُوعَ هُنَا."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -10910,7 +10918,36 @@
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سير"
+      ],
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 185,
+        "pdf_page": 189,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "printed_headword": "سَيَّارَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 185,
+        "pdf_page": 189,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
