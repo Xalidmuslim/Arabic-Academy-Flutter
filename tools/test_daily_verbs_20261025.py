@@ -1123,6 +1123,13 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سحب",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura54-aya48.html",
                 ])
+            elif e["id"] == "editorial_verbs_social_20261025_037":
+                self.assertEqual(e["source_provenance"]["printed_page"], 193)
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكك",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya62.html",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura40-aya34.html",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

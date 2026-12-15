@@ -858,26 +858,27 @@
       "arabic": "شَكٌّ",
       "meaning_ar": "تَرَدُّدٌ فِي صِحَّةِ أَمْرٍ مِنْ غَيْرِ جَزْمٍ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ مِنْ «ش ك ك»: شَكَّ يَشُكُّ شَكًّا. وَيُقَالُ «شَكٌّ فِي صِحَّةِ الْخَبَرِ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مَعَ إِدْغَامِ الْكَافَيْنِ. وَيَجُوزُ «شُكُوكٌ» عِنْدَ تَعَدُّدِ مَوَاضِعِ الشَّكِّ."
       ],
       "examples_ar": [
         "بَقِيَ فِي نَفْسِهِ شَكٌّ فِي صِحَّةِ الْخَبَرِ."
       ],
-      "usage_note_ar": "«شَكٌّ» فَاعِلٌ مُؤَخَّرٌ، وَ«فِي صِحَّةِ الْخَبَرِ» تُبَيِّنُ مَوْضِعَ الشَّكِّ. وَالشَّكُّ غَيْرُ الْيَقِينِ، وَقَدْ يَرْجَحُ أَحَدُ الِاحْتِمَالَيْنِ فَيُسَمَّى ظَنًّا.",
+      "usage_note_ar": "فِي «لَا شَكَّ فِي ذَلِكَ» «شَكَّ» اِسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَلَا يُقْرَأُ فِعْلًا فِي هَذَا التَّرْكِيبِ. وَفِي «زَالَ الشَّكُّ» هُوَ فَاعِلٌ مَرْفُوعٌ. وَالشَّكُّ غَيْرُ النَّفْيِ؛ فَقَدْ يَتَرَدَّدُ الْمَرْءُ وَلَا يُنْكِرُ.",
       "collocations": [
         "لَا شَكَّ فِي ذَلِكَ",
         "شَكٌّ فِي الْخَبَرِ"
       ],
       "synonyms": [
-        "تَرَدُّدٌ: فِي التَّصْدِيقِ."
+        "رَيْبٌ: حِينَ يُرَادُ الِارْتِيَابُ فِي الْأَمْرِ."
       ],
       "antonyms": [
-        "يَقِينٌ",
-        "جَزْمٌ: فِي سِيَاقِ صِحَّةِ الشَّيْءِ."
+        "يَقِينٌ: فِي مُقَابَلَةِ التَّرَدُّدِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَرَدُّدٌ مِنْ غَيْرِ جَزْمٍ؛ وَهُوَ مَصْدَرُ «شَكَّ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -916,7 +917,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=88",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شكك"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "printed_headword": "شَكٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "شَكَّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 193,
+        "pdf_page": 197,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u04_031",
