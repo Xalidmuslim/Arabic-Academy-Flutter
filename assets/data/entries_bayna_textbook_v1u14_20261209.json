@@ -2140,23 +2140,26 @@
       "id": "bayna_textbook_v1u14_045",
       "arabic": "قَصْرًا",
       "meaning_ar": "فِي سِيَاقِ الصَّلَاةِ: أَدَاءُ الصَّلَاةِ الرُّبَاعِيَّةِ رَكْعَتَيْنِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَصْدَرٌ مَنْصُوبٌ مِنْ «قَصَرَ»؛ وَفِي سِيَاقِ الصَّلَاةِ يُرَادُ بِهِ عَدَمُ الْإِتْمَامِ الْمَذْكُورُ فِي الْمَادَّةِ."
+      ],
       "grammar": [
-        "«قَصْرًا» مَصْدَرٌ مَنْصُوبٌ مِنَ «قَصَرَ» عَلَى وَزْنِ «فَعْلٍ». فِي نَحْوِ «صَلَّى قَصْرًا» يُبَيِّنُ كَيْفِيَّةَ الصَّلَاةِ."
+        "مَصْدَرٌ عَلَى «فَعْلٍ». وَجَاءَ رَأْسُ الْمَادَّةِ فِي الْمَطْبُوعِ بِتَنْوِينِ النَّصْبِ «قَصْرًا»."
       ],
       "synonyms": [],
       "antonyms": [
-        "إِتْمَامُ الصَّلَاةِ: فِي مُقَابَلَةِ الْقَصْرِ فِي هَذَا السِّيَاقِ."
+        "إِتْمَامًا: فِي سِيَاقِ الصَّلَاةِ."
       ],
       "collocations": [
         "قَصْرُ الصَّلَاةِ",
         "صَلَّى قَصْرًا"
       ],
       "examples_ar": [
+        "قَصَرَ الْمُسَافِرُ الصَّلَاةَ قَصْرًا.",
         "شَرَحَ الْمُعَلِّمُ مَعْنَى الْقَصْرِ فِي الصَّلَاةِ.",
         "سَأَلْتُ عَنِ الْفَرْقِ بَيْنَ قَوْلِهِمْ «جَمْعًا» وَقَوْلِهِمْ «قَصْرًا»."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ «الْقَصْرُ» بِعَدَدِ الرَّكَعَاتِ، وَ«الْجَمْعُ» بِوَقْتِ الصَّلَاتَيْنِ. وَ«قَصْرٌ» بِمَعْنَى الْبِنَاءِ لَفْظٌ مُوَافِقٌ فِي الصُّورَةِ، مُخْتَلِفٌ فِي الْمَعْنَى.",
+      "usage_note_ar": "«قَصْرًا» فِي الْمِثَالِ مَفْعُولٌ مُطْلَقٌ مَنْصُوبٌ. وَهِيَ إِحَالَةٌ فِي الْمَطْبُوعِ إِلَى الْفِعْلِ «قَصَرَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -2194,7 +2197,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 271,
+        "pdf_page": 276,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَصْرًا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "قَصَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 271,
+        "pdf_page": 276,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u14_048",

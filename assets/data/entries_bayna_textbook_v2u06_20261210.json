@@ -1670,23 +1670,26 @@
       "arabic": "قَصْعَةٌ",
       "meaning_ar": "إِنَاءٌ يُوضَعُ فِيهِ الطَّعَامُ وَيُؤْكَلُ مِنْهُ، وَكَانَ يُصْنَعُ مِنَ الْخَشَبِ فِي الْغَالِبِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ق ص ع». جَمْعُهُ «قِصَاعٌ» وَ«قِصَعٌ» وَ«قَصَعَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»، وَمِنْ جَمْعِهِ «قِصَاعٌ»."
       ],
       "synonyms": [
-        "جَفْنَةٌ: فِي سِيَاقِ إِنَاءِ الطَّعَامِ الْكَبِيرِ.",
-        "وِعَاءُ طَعَامٍ: شَرْحٌ أَعَمُّ لِلْقَصْعَةِ."
+        "جَفْنَةٌ: فِي سِيَاقِ الْإِنَاءِ الْوَاسِعِ."
       ],
       "antonyms": [],
       "collocations": [
         "قَصْعَةُ الطَّعَامِ",
-        "قَصْعَةٌ خَشَبِيَّةٌ"
+        "قَصْعَةٌ خَشَبِيَّةٌ",
+        "قَصْعَةُ طَعَامٍ"
       ],
       "examples_ar": [
+        "كَانَ النَّاسُ يَتَنَاوَلُونَ الطَّعَامَ فِي قَصْعَةٍ وَاحِدَةٍ.",
         "قَدَّمَتِ الْأُسْرَةُ الطَّعَامَ فِي قَصْعَةٍ خَشَبِيَّةٍ.",
         "وَضَعَ الطَّبَّاخُ قِصَاعًا مِنَ الطَّعَامِ عَلَى الْمَائِدَةِ."
       ],
-      "usage_note_ar": "«إِنَاءٌ» لَفْظٌ عَامٌّ، وَ«قَصْعَةٌ» إِنَاءٌ يُسْتَعْمَلُ لِلطَّعَامِ، وَقَدْ يُجْعَلُ فِيهِ الْمَاءُ كَمَا فِي الدَّرْسِ. فَلَيْسَ كُلُّ إِنَاءٍ قَصْعَةً.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الطَّعَامَ» مَفْعُولٌ بِهِ لِـ«يَتَنَاوَلُونَ»، وَ«وَاحِدَةٍ» نَعْتٌ مَجْرُورٌ لِـ«قَصْعَةٍ».",
+      "additional_meanings_ar": [
+        "إِنَاءٌ وَاسِعٌ يُوضَعُ فِيهِ الطَّعَامُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1724,7 +1727,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=161",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 271,
+        "pdf_page": 276,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَصْعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 271,
+        "pdf_page": 276,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u06_059",

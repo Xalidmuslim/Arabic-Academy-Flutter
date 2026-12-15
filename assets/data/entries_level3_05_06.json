@@ -49,20 +49,26 @@
       "arabic": "قِصَّةٌ",
       "meaning_ar": "حِكَايَةٌ تُرْوَى فِيهَا أَحْدَاثٌ تَقَعُ لِأَشْخَاصٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قِصَصٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مَعَ إِدْغَامِ الصَّادَيْنِ. وَمِنْ جَمْعِهِ «قِصَصٌ»، وَفِي الْمَطْبُوعِ صِلَةٌ بِـ«قَصَصٍ» فِي السَّرْدِ."
       ],
       "collocations": [
-        "قِصَّةٌ قَصِيرَةٌ"
+        "قِصَّةٌ قَصِيرَةٌ"
       ],
       "examples_ar": [
-        "قَرَأَ الطِّفْلُ قِصَّةً مُفِيدَةً."
+        "أُحِبُّ قِرَاءَةَ قِصَصِ السَّلَفِ الصَّالِحِ.",
+        "فِي الْقُرْآنِ كَثِيرٌ مِنَ الْقَصَصِ.",
+        "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ",
+        "قَرَأَ الطِّفْلُ قِصَّةً مُفِيدَةً."
       ],
       "synonyms": [
-        "حِكَايَةٌ"
+        "حِكَايَةٌ",
+        "خَبَرٌ: إِذَا رُوِيَ."
       ],
       "antonyms": [],
-      "usage_note_ar": " قَدْ تَكُونُ الْقِصَّةُ عَنْ حَادِثَةٍ وَاقِعَةٍ، فَلَا يَدُلُّ اللَّفْظُ وَحْدَهُ عَلَى الْخَيَالِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قِصَصِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ الْقِرَاءَةِ. وَ«أَحْسَنَ الْقَصَصِ» فِي الشَّاهِدِ بِفَتْحِ الْقَافِ دُونَ إِلْزَامِهِ بِصِيغَةِ الْجَمْعِ «قِصَصٌ».",
+      "additional_meanings_ar": [
+        "حِكَايَةٌ أَوْ خَبَرٌ يُرْوَى."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -104,8 +110,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصص"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصص",
+        "https://quran.com/12/3"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 271,
+        "pdf_page": 276,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قِصَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 271,
+        "pdf_page": 276,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u05_003",
