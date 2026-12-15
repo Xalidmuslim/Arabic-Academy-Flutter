@@ -1906,26 +1906,72 @@
     {
       "id": "editorial_verbs_home_20261025_047",
       "arabic": "فَتَحَ",
-      "meaning_ar": "أَزَالَ مَا يَسُدُّ مَدْخَلًا أَوْ مَنْفَذًا حَتَّى يُمْكِنَ الْعُبُورُ.",
+      "meaning_ar": "أَزَالَ مَا يَسُدُّ مَدْخَلًا أَوْ مَنْفَذًا حَتَّى يُمْكِنَ الْعُبُورُ.",
       "additional_meanings_ar": [
-        "بَدَأَ عَمَلًا أَوْ مَشْرُوعًا وَجَعَلَهُ مُتَاحًا لِلنَّاسِ."
+        "أَزَالَ الْإِغْلَاقَ، أَوْ أَعْلَنَ بِدَايَةَ عَمَلٍ، أَوْ دَخَلَ بَلَدًا بِالْقُوَّةِ فِي السِّيَاقِ التَّارِيخِيِّ.",
+        "بَدَأَ عَمَلًا أَوْ مَشْرُوعًا وَجَعَلَهُ مُتَاحًا لِلنَّاسِ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَفْتَحُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ الْمُضَارِعُ «يَفْتَحُ»، وَالْمَصْدَرُ «فَتْحٌ»، وَالْأَمْرُ «افْتَحْ»، وَاسْمُ الْفَاعِلِ «فَاتِحٌ»، وَاسْمُ الْمَفْعُولِ «مَفْتُوحٌ»."
       ],
       "collocations": [
-        "فَتَحَ النَّافِذَةَ"
+        "فَتَحَ النَّافِذَةَ",
+        "فَتَحَ الْبَابَ",
+        "فَتَحَ الِاجْتِمَاعَ"
       ],
       "examples_ar": [
+        "افْتَحْ بَابَ الْغُرْفَةِ.",
+        "فَتَحَ الرَّئِيسُ الِاجْتِمَاعَ.",
+        "مَنِ الْقَائِدُ الَّذِي فَتَحَ تِلْكَ الْبِلَادَ؟",
+        "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا",
         "فَتَحَ الْأَبُ الْبَابَ بِهُدُوءٍ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْأَبْوَابِ وَالْأَجْهِزَةِ وَالْأَعْمَالِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«بَابَ» مَفْعُولٌ بِهِ لِفِعْلِ الْأَمْرِ. وَ«الرَّئِيسُ» فَاعِلٌ وَ«الِاجْتِمَاعَ» مَفْعُولٌ فِي مِثَالِ الِابْتِدَاءِ. وَ«فَتْحًا» فِي الْآيَةِ مَفْعُولٌ مُطْلَقٌ وَ«مُبِينًا» نَعْتُهُ. وَلَا يَلْزَمُ مِنْ لَفْظِ «الْفَتْحِ» فِي كُلِّ سِيَاقٍ أَنْ يَكُونَ دُخُولًا بِالْقُوَّةِ.",
+      "synonyms": [
+        "افْتَتَحَ: فِي بِدَايَةِ الِاجْتِمَاعِ."
+      ],
+      "antonyms": [
+        "أَغْلَقَ: فِي الْبَابِ.",
+        "اخْتَتَمَ: فِي الِاجْتِمَاعِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتح",
+        "https://quran.com/48/1"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَتَحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "48:1"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_048",

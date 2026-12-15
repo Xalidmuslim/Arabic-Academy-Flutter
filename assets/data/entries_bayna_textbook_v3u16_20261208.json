@@ -1926,26 +1926,30 @@
       "id": "bayna_textbook_v3u16_043",
       "arabic": "فَجْأَةٌ",
       "meaning_ar": "حُدُوثُ أَمْرٍ مِنْ غَيْرِ أَنْ يُتَوَقَّعَ. وَتَرِدُ «فَجْأَةً» لِبَيَانِ أَنَّ الْأَمْرَ وَقَعَ بَغْتَةً.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حُدُوثُ الشَّيْءِ عَلَى غَيْرِ تَوَقُّعٍ، وَتَأْتِي مَنْصُوبَةً «فَجْأَةً» بِمَعْنَى «بَغْتَةً»."
+      ],
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»، مِنْ «فَجَأَ»، وَجَذْرُهُ «ف ج أ». يَرِدُ مَنْصُوبًا فِي مِثْلِ «تَوَقَّفَ فَجْأَةً»، وَمُضَافًا إِلَيْهِ فِي مِثْلِ «مَوْتِ الْفَجْأَةِ»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «فَجَأَ»؛ جَاءَ الْعُنْوَانُ مَنْصُوبًا «فَجْأَةً» فِي الْمَطْبُوعِ، وَالْمَدْخَلُ الِاسْمِيُّ «فَجْأَةٌ» فِي التَّطْبِيقِ."
       ],
       "synonyms": [
-        "بَغْتَةً: فِي صِيغَةِ النَّصْبِ الدَّالَّةِ عَلَى وُقُوعِ شَيْءٍ غَيْرِ مُتَوَقَّعٍ.",
-        "فُجَاءَةٌ: وَجْهٌ آخَرُ فِي هَذَا الْمَعْنَى."
+        "بَغْتَةً: فِي الِاسْتِعْمَالِ الْمَنْصُوبِ.",
+        "دُونَ تَوَقُّعٍ"
       ],
       "antonyms": [
-        "عَلَى نَحْوٍ مُتَوَقَّعٍ: مُقَابِلٌ مَعْنَوِيٌّ عِنْدَ الْحَدِيثِ عَنْ تَوَقُّعِ الْحُدُوثِ."
+        "تَدْرِيجِيًّا: فِي مُقَابَلَةِ الْحُدُوثِ الدُّفْعِيِّ فَقَطْ، لَا مُقَابَلَةَ عَدَمِ التَّوَقُّعِ."
       ],
       "collocations": [
         "حَدَثَ فَجْأَةً",
         "اِنْقَطَعَ الصَّوْتُ فَجْأَةً"
       ],
       "examples_ar": [
+        "هَبَطَتْ أَسْعَارُ السِّلَعِ فَجْأَةً.",
+        "زَارَ الْوَزِيرُ الشَّرِكَةَ فَجْأَةً.",
         "اِنْطَفَأَ الْمِصْبَاحُ فَجْأَةً.",
         "سَكَتَ الْجَمِيعُ فَجْأَةً."
       ],
-      "usage_note_ar": "«فَجْأَةً» لَا تَعْنِي «سَرِيعًا» فِي كُلِّ سِيَاقٍ؛ فَقَدْ يَكُونُ الْحُدُوثُ سَرِيعًا مَعَ تَوَقُّعِهِ. وَفِي الدَّرْسِ وَرَدَتِ الْكَلِمَةُ مَنْصُوبَةً، وَأَمَّا الْفِهْرِسُ فَأَوْرَدَهَا مَرْفُوعَةً.",
+      "usage_note_ar": "«أَسْعَارُ» فَاعِلٌ مُضَافٌ، وَ«الْوَزِيرُ» فَاعِلُ «زَارَ»، وَ«الشَّرِكَةَ» مَفْعُولٌ بِهِ. وَ«فَجْأَةً» مَصْدَرٌ مَنْصُوبٌ يُبَيِّنُ كَيْفِيَّةَ حُدُوثِ الْفِعْلِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1982,7 +1986,37 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فجأ",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بغت"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَجْأَةً",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_form_note": "printed_accusative_adverbial_retained_without_changing_canonical_headword"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u16_044",

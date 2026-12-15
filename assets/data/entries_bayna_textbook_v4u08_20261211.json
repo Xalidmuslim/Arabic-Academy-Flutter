@@ -1010,23 +1010,28 @@
       "arabic": "فَتْوَى",
       "meaning_ar": "جَوَابٌ يُبَيِّنُ فِيهِ الْمُفْتِي حُكْمًا شَرْعِيًّا فِي مَسْأَلَةٍ سُئِلَ عَنْهَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ عَلَى «فَعْلَى»، فِي مَادَّةِ «ف ت و». وَجَمْعُهُ «فَتَاوَى»، وَمِنْ صِيَغِ الْجَمْعِ «فَتَاوٍ»، وَتَظْهَرُ يَاؤُهَا فِي «الْفَتَاوِي»."
+        "اِسْمٌ مُؤَنَّثٌ مَقْصُورٌ عَلَى «فَعْلَى» مِنْ «ف ت و»، وَجَمْعُهُ «فَتَاوَى»، وَمِنْ أَسْمَاءِ الْبَيَانِ نَفْسِهِ «فُتْيَا»."
       ],
       "collocations": [
         "إِصْدَارُ فَتْوًى",
         "طَلَبُ فَتْوًى",
-        "فَتَاوَى الْحَجِّ"
+        "فَتَاوَى الْحَجِّ",
+        "إِصْدَارُ فَتْوَى",
+        "طَلَبُ فَتْوَى"
       ],
       "examples_ar": [
+        "هَذَا الْكِتَابُ يَضُمُّ فَتَاوَى الشَّيْخِ ابْنِ بَازٍ رَحِمَهُ اللَّهُ.",
         "سَأَلَ الرَّجُلُ عَنْ فَتْوًى فِي مَسْأَلَةٍ.",
         "نَشَرَ الْمُفْتِي فَتَاوَى مُخْتَصَرَةً."
       ],
       "synonyms": [
-        "جَوَابٌ شَرْعِيٌّ عَنْ مَسْأَلَةٍ: تَفْسِيرٌ لِمَعْنَى الْفَتْوَى."
+        "فُتْيَا"
       ],
       "antonyms": [],
-      "usage_note_ar": "«فَتْوًى» مَجْرُورَةٌ بِـ«عَنْ» بِكَسْرَةٍ مُقَدَّرَةٍ، وَ«فَتَاوَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«مُخْتَصَرَةً» نَعْتُهُ، وَهُوَ مُفْرَدٌ مُؤَنَّثٌ مَعَ جَمْعِ غَيْرِ الْعَاقِلِ. الْفَتْوَى هِيَ الْجَوَابُ، وَالِاسْتِفْتَاءُ طَلَبُهُ، وَالْإِفْتَاءُ بَيَانُهُ. وَلَا تُسَاوِي الْفَتْوَى حُكْمَ الْقَاضِي فِي نِزَاعٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فَتَاوَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ وَهُوَ مُضَافٌ، وَ«الشَّيْخِ» مُضَافٌ إِلَيْهِ. وَ«الْإِفْتَاءُ» فِعْلُ إِصْدَارِ الْفَتْوَى وَيَأْتِي مَصْدَرًا، أَمَّا «الْفَتْوَى» فَهِيَ الْبَيَانُ الصَّادِرُ.",
+      "additional_meanings_ar": [
+        "بَيَانُ حُكْمٍ أَوْ رَأْيٍ شَرْعِيٍّ فِي مَسْأَلَةٍ، يَصْدُرُ عَنِ الْمُفْتِي."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1067,9 +1072,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَتْوَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u08_033",

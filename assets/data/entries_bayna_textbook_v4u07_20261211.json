@@ -646,26 +646,31 @@
       "arabic": "فَتْحٌ",
       "meaning_ar": "جَعْلُ الشَّيْءِ مَفْتُوحًا بَعْدَ أَنْ كَانَ مُغْلَقًا.",
       "additional_meanings_ar": [
+        "ضِدُّ الْإِغْلَاقِ؛ وَفِي سِيَاقٍ تَارِيخِيٍّ النَّصْرُ وَدُخُولُ بَلَدٍ بِالْقُوَّةِ.",
         "فِي سِيَاقِ التَّارِيخِ: دُخُولُ بَلَدٍ وَسَيْطَرَةُ قُوَّةٍ جَدِيدَةٍ عَلَيْهِ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «فَتَحَ يَفْتَحُ»، مِنْ «ف ت ح». وَجَمْعُهُ فِي سِيَاقِ التَّارِيخِ «فُتُوحٌ» وَ«فُتُوحَاتٌ»."
+        "مَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «فَتَحَ يَفْتَحُ»، وَيُجْمَعُ عَلَى «فُتُوحٍ» فِي الِاسْتِعْمَالِ التَّارِيخِيِّ."
       ],
       "synonyms": [
-        "اسْتِيلَاءٌ عَلَى بَلَدٍ: فِي بَعْضِ السِّيَاقَاتِ التَّارِيخِيَّةِ."
+        "فَكُّ الْإِغْلَاقِ: فِي الْبَابِ وَنَحْوِهِ.",
+        "نَصْرٌ: فِي السِّيَاقِ التَّارِيخِيِّ."
       ],
       "antonyms": [
-        "إِغْلَاقٌ: فِي فَتْحِ مَا يُغْلَقُ."
+        "إِغْلَاقٌ: فِي الْمَعْنَى الْحِسِّيِّ."
       ],
       "collocations": [
         "فَتْحُ الْبَابِ",
-        "الْفَتْحُ الْإِسْلَامِيُّ"
+        "الْفَتْحُ الْإِسْلَامِيُّ",
+        "فَتْحُ مَكَّةَ"
       ],
       "examples_ar": [
+        "تَمَّ فَتْحُ بَوَّابَةِ الْجَامِعَةِ مُنْذُ الصَّبَاحِ الْبَاكِرِ.",
+        "كَانَ فَتْحُ مَكَّةَ نَصْرًا عَظِيمًا لِلْمُسْلِمِينَ.",
         "سَمِعْتُ صَوْتَ فَتْحِ الْبَابِ.",
         "دَرَسَ الطَّالِبُ تَارِيخَ الْفُتُوحِ."
       ],
-      "usage_note_ar": "«فَتْحِ» مُضَافٌ إِلَيْهِ بَعْدَ «صَوْتَ» فِي الْأَوَّلِ، وَهُوَ مُضَافٌ إِلَى «الْبَابِ». وَ«الْفُتُوحِ» مُضَافٌ إِلَيْهِ بَعْدَ «تَارِيخَ» فِي الثَّانِي. الْفَتْحُ فِي عِبَارَةِ الدَّرْسِ تَارِيخِيٌّ، لَا فَتْحُ بَابٍ.",
+      "usage_note_ar": "«فَتْحُ» فَاعِلُ «تَمَّ» وَهُوَ مُضَافٌ. وَفِي «كَانَ فَتْحُ مَكَّةَ» «فَتْحُ» اسْمُ «كَانَ»، وَ«مَكَّةَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِهِ مِنَ الصَّرْفِ، وَ«نَصْرًا» خَبَرُهَا. وَ«فَتْحُ الْبَابِ» مَصْدَرٌ وَلَيْسَ حَدَثًا تَارِيخِيًّا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -705,9 +710,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَتْحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u07_021",

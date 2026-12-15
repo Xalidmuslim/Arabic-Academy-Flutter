@@ -1049,21 +1049,25 @@
     {
       "id": "editorial_time_20261026_036",
       "arabic": "فَتْرَةٌ",
-      "meaning_ar": "جُزْءٌ مِنَ الزَّمَنِ يُفْصَلُ عَمَّا قَبْلَهُ وَبَعْدَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ مِنَ الزَّمَنِ يُفْصَلُ عَمَّا قَبْلَهُ وَبَعْدَهُ.",
+      "additional_meanings_ar": [
+        "مُدَّةٌ مِنَ الزَّمَنِ. وَقَدْ تُخَصُّ بِمُدَّةِ تَوَقُّفٍ أَوْ فُتُورٍ بِحَسَبِ السِّيَاقِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»، مِنْ «ف ت ر». وَجَمْعُهُ «فَتَرَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ف ت ر»، وَجَمْعُهُ «فَتَرَاتٌ»."
       ],
       "collocations": [
         "فَتْرَةُ رَاحَةٍ",
-        "فَتْرَةٌ دِرَاسِيَّةٌ"
+        "فَتْرَةٌ دِرَاسِيَّةٌ",
+        "فَتْرَةٌ زَمَنِيَّةٌ"
       ],
       "examples_ar": [
-        "أَخَذَ الْمُوَظَّفُ فَتْرَةَ رَاحَةٍ."
+        "اسْتَمَرَّ الِاجْتِمَاعُ فَتْرَةً طَوِيلَةً.",
+        "أَخَذَ الْمُوَظَّفُ فَتْرَةَ رَاحَةٍ."
       ],
-      "usage_note_ar": "«فَتْرَةٌ قَصِيرَةٌ» تَدُلُّ عَلَى مُدَّةٍ، وَ«فُتُورٌ» يَدُلُّ عَلَى ضَعْفِ النَّشَاطِ أَوِ الْهِمَّةِ. فَلَا تُسْتَعْمَلُ الْكَلِمَتَانِ عَلَى أَنَّهُمَا مُتَرَادِفَتَانِ.",
+      "usage_note_ar": "«الِاجْتِمَاعُ» فَاعِلٌ، وَ«فَتْرَةً» ظَرْفُ زَمَانٍ، وَ«طَوِيلَةً» نَعْتٌ لَهُ. وَ«فَتْرَةٌ» اسْمُ مُدَّةٍ فِي الْمِثَالِ؛ لَا يَلْزَمُ أَنْ تَكُونَ مُدَّةَ انْقِطَاعٍ.",
       "synonyms": [
-        "مُدَّةٌ: فِي مَعْنَى قِطْعَةٍ مِنَ الزَّمَنِ."
+        "مُدَّةٌ"
       ],
       "antonyms": [],
       "book_references": [
@@ -1086,7 +1090,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتر"
       ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "فَتْرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 253,
+        "pdf_page": 258,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_037",
