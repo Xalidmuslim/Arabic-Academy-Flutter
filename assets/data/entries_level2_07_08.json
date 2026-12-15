@@ -3636,20 +3636,28 @@
     {
       "id": "l2u08_019",
       "arabic": "قُدْوَةٌ",
-      "meaning_ar": "شَخْصٌ يَتَّبِعُ غَيْرُهُ سُلُوكَهُ الْحَسَنَ.",
+      "meaning_ar": "شَخْصٌ يَتَّبِعُ غَيْرُهُ سُلُوكَهُ الْحَسَنَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ قُدْوَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ»، وَمِنْ جَمْعِهِ «قُدْوَاتٌ». وَيَجُوزُ وَصْفُ الرَّجُلِ وَالْمَرْأَةِ بِأَنَّهُمَا قُدْوَةٌ."
       ],
       "collocations": [
-        "قُدْوَةٌ حَسَنَةٌ"
+        "قُدْوَةٌ حَسَنَةٌ",
+        "قُدْوَةٌ فِي الْعَمَلِ"
       ],
       "examples_ar": [
-        "الْمُعَلِّمُ قُدْوَةٌ لِلطُّلَّابِ."
+        "قُدْوَتُنَا هُوَ رَسُولُ اللَّهِ ﷺ.",
+        "جَعَلَ الِابْنُ أَبَاهُ قُدْوَةً لَهُ فِي حَيَاتِهِ.",
+        "الْمُعَلِّمُ قُدْوَةٌ لِلطُّلَّابِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "أُسْوَةٌ",
+        "مَثَلٌ يُحْتَذَى"
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قُدْوَتُنَا» مُبْتَدَأٌ، وَ«قُدْوَةً» فِي الْمِثَالِ الثَّانِي مَفْعُولٌ ثَانٍ لِـ«جَعَلَ». وَ«أَبَاهُ» مَفْعُولٌ أَوَّلُ مَنْصُوبٌ بِالْأَلِفِ.",
+      "additional_meanings_ar": [
+        "مَنْ يُقْتَدَى بِهِ فِي السُّلُوكِ وَالْعَمَلِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3673,7 +3681,37 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 268,
+        "pdf_page": 273,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قُدْوَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 268,
+        "pdf_page": 273,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u08_020",

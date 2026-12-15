@@ -1576,7 +1576,7 @@
       "arabic": "قَدُّومٌ",
       "meaning_ar": "أَدَاةٌ مِنْ أَدَوَاتِ النِّجَارَةِ تُسْتَعْمَلُ فِي نَحْتِ الْخَشَبِ.",
       "grammar": [
-        "اِسْمُ آلَةٍ مُؤَنَّثٌ مِنْ «ق د م». جَاءَ فِي الدَّرْسِ عَلَى «فَعُّولٍ»: «قَدُّومٌ». وَجَاءَ فِي الْمَعْجَمِ بِالتَّخْفِيفِ عَلَى «فَعُولٍ»: «قَدُومٌ». وَمِنْ جُمُوعِهِ «قَدَائِمُ»."
+        "اِسْمُ آلَةٍ جَاءَ فِي الْمَطْبُوعِ بِفَتْحِ الْقَافِ وَتَشْدِيدِ الدَّالِ: «قَدُّومٌ». وَرُوِيَ «قَدُومٌ» أَيْضًا بِالتَّخْفِيفِ لِلْآلَةِ. وَمِنْ جَمْعِهِ «قَدَائِمُ» وَ«قُدُمٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1585,11 +1585,14 @@
         "مَقْبَضُ الْقَدُّومِ"
       ],
       "examples_ar": [
+        "يَسْتَخْدِمُ النَّجَّارُ الْقَدُّومَ فِي عَمَلِهِ.",
         "نَحَتَ النَّجَّارُ حَافَّةَ الْخَشَبَةِ بِالْقَدُّومِ.",
         "كَانَ لِلْقَدُّومِ مَقْبَضٌ خَشَبِيٌّ."
       ],
-      "usage_note_ar": "«قَدُّومٌ» بِفَتْحِ الْقَافِ وَتَشْدِيدِ الدَّالِ هِيَ الْآلَةُ فِي الدَّرْسِ، وَرُوِيَتْ لِلْآلَةِ أَيْضًا بِدَالٍ غَيْرِ مُشَدَّدَةٍ. أَمَّا «قُدُومٌ» بِضَمِّ الْقَافِ فَمَصْدَرٌ يَدُلُّ عَلَى الْمَجِيءِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«النَّجَّارُ» فَاعِلٌ وَ«الْقَدُّومَ» مَفْعُولٌ بِهِ. وَ«قُدُومٌ» بِضَمِّ الْقَافِ مَصْدَرُ «قَدِمَ» فِي مَعْنَى الْمَجِيءِ، وَلَا يَدُلُّ عَلَى آلَةٍ.",
+      "additional_meanings_ar": [
+        "آلَةٌ يَسْتَعْمِلُهَا النَّجَّارُ فِي قَطْعِ الْخَشَبِ وَنَحْتِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1628,9 +1631,39 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/القادوم",
         "https://islamweb.net/ar/library/content/122/6516/قدم",
-        "https://www.taghrib.org/ar/library/print/4807/7853"
+        "https://www.taghrib.org/ar/library/print/4807/7853",
+        "https://www.islamweb.net/ar/library/content/122/6516/قدم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 268,
+        "pdf_page": 273,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَدُّومٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_vocalization_alternate_note": "شَدَّدَ الْمَطْبُوعُ الدَّالَ فِي اسْمِ الْآلَةِ؛ وَذَكَرَ «لِسَانُ الْعَرَبِ» التَّخْفِيفَ وَالتَّشْدِيدَ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 268,
+        "pdf_page": 273,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u06_050",

@@ -388,6 +388,11 @@ void main() {
           expect(card.examples.any((example) => example.contains('الشَّايِ')), isTrue);
           expect(card.examples.any((example) => example.contains('الْحَلِيبَ')), isTrue);
           expect(card.examples.any((example) => example.contains('الْمَكْسُورِ')), isTrue);
+        } else if (id == 'bayna_textbook_v3u14_058') {
+          expect(card.examples, hasLength(5));
+          expect(card.examples.any((example) => example.contains('بِنَجَاحِ')), isTrue);
+          expect(card.examples.any((example) => example.contains('بَعْدَ نُزُولِ الْمَطَرِ')), isTrue);
+          expect(card.examples.any((example) => example.contains('كَيْ تَقَرَّ عَيْنُهَا')), isTrue);
         } else {
           expect(card.examples, hasLength(2));
         }

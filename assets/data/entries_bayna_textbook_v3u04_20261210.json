@@ -1135,26 +1135,29 @@
       "arabic": "قَذَفَ",
       "meaning_ar": "رَمَى شَيْئًا أَوْ دَفَعَهُ إِلَى مَوْضِعٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ق ذ ف» عَلَى «فَعَلَ يَفْعِلُ»: قَذَفَ يَقْذِفُ قَذْفًا، وَالْأَمْرُ «اقْذِفْ». اِسْمُ الْفَاعِلِ «قَاذِفٌ»، وَاسْمُ الْمَفْعُولِ «مَقْذُوفٌ». وَالْمُضَارِعُ الْمَبْنِيُّ لِلْمَجْهُولِ «يُقْذَفُ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ «قَذَفَ يَقْذِفُ قَذْفًا»، وَالْأَمْرُ «اقْذِفْ»، وَاسْمَا الْفَاعِلِ وَالْمَفْعُولِ «قَاذِفٌ» وَ«مَقْذُوفٌ»."
       ],
       "examples_ar": [
+        "قَذَفَ اللَّاعِبُ الْكُرَةَ بَعِيدًا.",
         "قَذَفَ الْبَحْرُ خَشَبًا إِلَى الشَّاطِئِ."
       ],
-      "usage_note_ar": "«الْبَحْرُ» فَاعِلٌ وَ«خَشَبًا» مَفْعُولٌ بِهِ. وَ«يَقْذِفُ» مَبْنِيٌّ لِلْمَعْلُومِ، أَمَّا «يُقْذَفُ» فَمَبْنِيٌّ لِلْمَجْهُولِ. وَفِي «قَذَفَهُ بِالْكَذِبِ» الْمَعْنَى لَيْسَ حِسِّيًّا.",
+      "usage_note_ar": "«اللَّاعِبُ» فَاعِلٌ وَ«الْكُرَةَ» مَفْعُولٌ بِهِ. وَ«بَعِيدًا» يَدُلُّ عَلَى بُعْدِ مَوْضِعِ الرَّمْيِ، لَا عَلَى نَوْعِ الْكُرَةِ.",
       "collocations": [
         "قَذَفَهُ الْمَوْجُ إِلَى الشَّاطِئِ",
-        "قَذَفَهُ بِالْكَذِبِ"
+        "قَذَفَهُ بِالْكَذِبِ",
+        "قَذَفَ الْكُرَةَ"
       ],
       "synonyms": [
-        "رَمَى: فِي مَعْنَى الْإِلْقَاءِ.",
-        "اتَّهَمَ: فِي نِسْبَةِ أَمْرٍ مَكْرُوهٍ إِلَى شَخْصٍ."
+        "رَمَى: فِي السِّيَاقِ الْحِسِّيِّ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "رَمَى الشَّيْءَ بِقُوَّةٍ.",
         "نَسَبَ إِلَى شَخْصٍ أَمْرًا مَكْرُوهًا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1193,7 +1196,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قذف"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 268,
+        "pdf_page": 273,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "قَذَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 268,
+        "pdf_page": 273,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u04_035",
