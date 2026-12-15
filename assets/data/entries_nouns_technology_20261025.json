@@ -147,23 +147,29 @@
     {
       "id": "ind_noun_technology_20261026_006",
       "arabic": "شَاشَةٌ",
-      "meaning_ar": "سَطْحٌ إِلِكْتُرُونِيٌّ تَظْهَرُ عَلَيْهِ الصُّوَرُ وَالنُّصُوصُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَطْحٌ إِلِكْتُرُونِيٌّ تَظْهَرُ عَلَيْهِ الصُّوَرُ وَالنُّصُوصُ.",
+      "additional_meanings_ar": [
+        "قِطْعَةٌ مِنَ الشَّاشِ الْقُطْنِيِّ تُرْبَطُ عَلَى الْجُرْحِ."
+      ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ فِي هَذَا الِاسْتِعْمَالِ. الْمُفْرَدُ «شَاشَةٌ»، وَالْجَمْعُ «شَاشَاتٌ». فِي النَّصْبِ نَقُولُ «اشْتَرَى شَاشَاتٍ» بِالْكَسْرَةِ."
+        "اِسْمٌ مُؤَنَّثٌ، مُثَنَّاهُ «شَاشَتَانِ» وَ«شَاشَتَيْنِ»، وَجَمْعُهُ «شَاشَاتٌ». أَصْلُ الدَّلَالَةِ مُتَّصِلٌ بِـ«الشَّاشِ» وَهُوَ نَسِيجٌ رَقِيقٌ؛ وَلَا يُجْزَمُ هُنَا بِأَصْلِ تَعْرِيبِ اللَّفْظِ."
       ],
       "collocations": [
         "شَاشَةٌ وَاضِحَةٌ",
         "شَاشَةُ الْحَاسُوبِ",
-        "شَاشَةٌ لَمْسِيَّةٌ"
+        "شَاشَةٌ لَمْسِيَّةٌ",
+        "شَاشَةُ التِّلْفَازِ",
+        "شَاشَةٌ قُطْنِيَّةٌ"
       ],
       "examples_ar": [
+        "رَبَطَ الْمُمَرِّضُ شَاشَةً قُطْنِيَّةً عَلَى الْجُرْحِ.",
         "ضَبَطَ الْمُسْتَخْدِمُ سُطُوعَ الشَّاشَةِ.",
         "ظَهَرَتِ الرِّسَالَةُ عَلَى شَاشَةِ الْحَاسُوبِ."
       ],
-      "usage_note_ar": "فِي «شَاشَةِ الْحَاسُوبِ» تُضَافُ الشَّاشَةُ إِلَى الْجِهَازِ الَّذِي تَتْبَعُهُ. وَالْحَاسُوبُ لَيْسَ مُرَادِفًا لِلشَّاشَةِ؛ فَهِيَ جُزْءٌ مِنْهُ أَوْ جِهَازٌ يُوصَلُ بِهِ.",
+      "usage_note_ar": "فِي الْمَدْخَلِ الْمَطْبُوعِ مَعْنَيَانِ، وَلَا مِثَالَ مُسْتَقِلًّا. فِي «رَبَطَ الْمُمَرِّضُ شَاشَةً» «الْمُمَرِّضُ» فَاعِلٌ وَ«شَاشَةً» مَفْعُولٌ بِهِ، وَ«قُطْنِيَّةً» نَعْتٌ. وَفِي «ضَبَطَ الْمُسْتَخْدِمُ سُطُوعَ الشَّاشَةِ» «سُطُوعَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي «ظَهَرَتِ الرِّسَالَةُ عَلَى شَاشَةِ الْحَاسُوبِ» «الرِّسَالَةُ» فَاعِلٌ وَ«شَاشَةِ» مَجْرُورَةٌ مُضَافَةٌ. «الضِّمَادُ» أَعَمُّ مِنْ قِطْعَةِ الشَّاشِ، وَ«الْحَاسُوبُ» لَيْسَ اسْمًا لِشَاشَتِهِ. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِكِلَا الْمَعْنَيَيْنِ.",
       "synonyms": [
-        "شَاشَةُ عَرْضٍ: تَسْمِيَةٌ أَدَقُّ إِذَا أُرِيدَ سَطْحُ عَرْضِ الصُّوَرِ."
+        "قِطْعَةُ شَاشٍ: فِي مَعْنَى الْقُمَاشِ لِلْجُرْحِ.",
+        "شَاشَةُ عَرْضٍ: فِي مَعْنَى السَّطْحِ الَّذِي تُعْرَضُ عَلَيْهِ الصُّوَرُ."
       ],
       "antonyms": [],
       "book_references": [
@@ -190,7 +196,35 @@
         "https://library.ksaa.gov.sa/links/epubs/alttawor_book.pdf#page=332"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "printed_headword": "شَاشَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 187,
+        "pdf_page": 191,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "ind_noun_technology_20261026_007",
