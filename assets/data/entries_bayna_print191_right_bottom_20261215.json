@@ -1,0 +1,72 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print191_20261215_005",
+      "arabic": "شَرِيطٌ",
+      "meaning_ar": "سَيْرٌ مُسْتَطِيلٌ ضَيِّقٌ مِنْ قُمَاشٍ أَوْ نَحْوِهِ، أَوْ حَبْلٌ مَفْتُولٌ.",
+      "additional_meanings_ar": [
+        "وَسِيطٌ مُمْتَدٌّ ضَيِّقٌ يُسْتَعْمَلُ فِي التَّسْجِيلِ الصَّوْتِيِّ أَوِ الْمَرْئِيِّ.",
+        "يَرِدُ فِي الْمَطْبُوعِ «شَرِيطُ السِّكَكِ الْحَدِيدِيَّةِ» لِلْجُزْءِ الْفُولَاذِيِّ الْمُمْتَدِّ مِنْهَا."
+      ],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ش ر ط». مُثَنَّاهُ «شَرِيطَانِ» وَ«شَرِيطَيْنِ»، وَالْجَمْعُ الْمَطْبُوعُ «أَشْرِطَةٌ»، وَفِي «الْوَسِيطِ» أَيْضًا «شُرُطٌ»."
+      ],
+      "synonyms": [
+        "سَيْرٌ: فِي مَعْنَى الْقِطْعَةِ الطَّوِيلَةِ الضَّيِّقَةِ.",
+        "شَرِيطُ تَسْجِيلٍ: فِي مَعْنَى الْوَسِيطِ الصَّوْتِيِّ.",
+        "قَضِيبٌ حَدِيدِيٌّ: تَعْبِيرٌ أَدَقُّ فِي سِيَاقِ سِكَّةِ الْقِطَارِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "شَرِيطٌ قُمَاشِيٌّ",
+        "شَرِيطُ التَّسْجِيلِ"
+      ],
+      "examples_ar": [
+        "رَبَطَ الشُّرْطِيُّ يَدَ اللِّصِّ بِشَرِيطٍ مِنَ الْقُمَاشِ الْمَتِينِ.",
+        "يُصْنَعُ شَرِيطُ الْفِيدْيُو وَالتَّسْجِيلِ مِنَ الْبِلَاسْتِيكِ.",
+        "يُصْنَعُ شَرِيطُ السِّكَكِ الْحَدِيدِيَّةِ مِنَ الْفُولَاذِ."
+      ],
+      "usage_note_ar": "فِي الْأَوَّلِ «الشُّرْطِيُّ» فَاعِلٌ وَ«يَدَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْمَتِينِ» نَعْتٌ لِلْقُمَاشِ. وَفِي الثَّانِي وَالثَّالِثِ «يُصْنَعُ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«شَرِيطُ» نَائِبُ فَاعِلٍ مُضَافٌ. وَ«الْحَدِيدِيَّةِ» نَعْتٌ لِلسِّكَكِ. تُفْهَمُ مَادَّةُ الشَّرِيطِ وَوَظِيفَتُهُ مِنَ السِّيَاقِ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذِهِ الْمَعَانِي.",
+      "source_provenance": {
+        "source": "المعجم العربي بين يديك",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 191,
+        "pdf_page": 195,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "printed_headword": "شَرِيطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 191,
+        "pdf_page": 195,
+        "print_column": "right",
+        "print_segment": "right_bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-15",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرط"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page191_right_bottom_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_bottom",
+  "printed_page": 178,
+  "pdf_page": 182
+}
