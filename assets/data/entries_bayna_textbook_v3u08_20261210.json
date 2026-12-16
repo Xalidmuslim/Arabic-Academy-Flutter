@@ -2622,24 +2622,34 @@
       "arabic": "مَدَائِحُ",
       "meaning_ar": "أَقْوَالٌ أَوْ قَصَائِدُ يُثْنَى بِهَا عَلَى شَخْصٍ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ» لِـ«مَدِيحٍ» وَ«مَدِيحَةٍ»، مِنْ «م د ح». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَنَّهُ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَعَائِلَ». يُرَدُّ فِي الْمَطْبُوعِ وَ«الْوَسِيطِ» إِلَى «مَدِيحٍ». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ، فَيُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ تُعَرِّفْهُ «أَلْ»."
       ],
       "examples_ar": [
+        "قَالَ الشَّاعِرُ قَصِيدَةً فِي مَدِيحِ الْأَمِيرِ.",
+        "الْمُتَنَبِّي مِنْ شُعَرَاءِ الْمَدِيحِ.",
+        "جَمَعَ الشَّاعِرُ كُلَّ مَدَائِحِهِ فِي دِيوَانٍ وَاحِدٍ.",
         "سَمِعْنَا مَدَائِحَ كَثِيرَةً."
       ],
-      "usage_note_ar": "«نَا» فَاعِلٌ، وَ«مَدَائِحَ» مَفْعُولٌ بِهِ بِلَا تَنْوِينٍ، وَ«كَثِيرَةً» نَعْتٌ. وَالْمَدْحُ هُوَ الْفِعْلُ أَوِ الْمَعْنَى الْعَامُّ، وَالْمَدَائِحُ مَا يُقَالُ أَوْ يُنْظَمُ فِيهِ.",
+      "usage_note_ar": "«قَصِيدَةً» مَفْعُولٌ بِهِ وَ«مَدِيحِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ. وَ«مِنْ شُعَرَاءِ الْمَدِيحِ» خَبَرٌ لِـ«الْمُتَنَبِّي». وَ«كُلَّ» مَفْعُولٌ بِهِ وَ«مَدَائِحِهِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ لِأَنَّهُ مُضَافٌ، وَفِي مِثَالِ السَّمَاعِ «مَدَائِحَ» مَفْعُولٌ بِهِ لَا يُنَوَّنُ.",
       "collocations": [
-        "مَدَائِحُ الشُّعَرَاءِ"
+        "مَدَائِحُ الشُّعَرَاءِ",
+        "مَدَائِحُ الشَّاعِرِ",
+        "شِعْرُ الْمَدِيحِ"
       ],
       "synonyms": [
-        "قَصَائِدُ ثَنَاءٍ: فِي مَعْنَى الْمَدِيحِ الشِّعْرِيِّ."
+        "أَقْوَالُ الثَّنَاءِ"
       ],
       "antonyms": [
-        "قَصَائِدُ هِجَاءٍ: فِي مُقَابَلَةِ الْمَدَائِحِ الشِّعْرِيَّةِ."
+        "أَهَاجٍ: فِي مُقَابَلَةِ الْمَدْحِ بِالْهِجَاءِ الشِّعْرِيِّ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَقْوَالٌ أَوْ قَصَائِدُ فِيهَا ثَنَاءٌ عَلَى شَخْصٍ أَوْ وَصْفٌ لِمَحَاسِنِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2678,7 +2688,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدح"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَدَائِحُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_055",

@@ -1737,23 +1737,26 @@
       "id": "bayna_textbook_v2u04_044",
       "arabic": "مَدَارِسُ",
       "meaning_ar": "مُؤَسَّسَاتٌ يُدَرَّسُ فِيهَا الطُّلَّابُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «مَدْرَسَةٍ»، وَهِيَ مَكَانُ التَّعْلِيمِ وَالدِّرَاسَةِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «مَفَاعِلَ» لِـ«مَدْرَسَةٍ» مِنْ «د ر س». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ»، مِنْ «د ر س». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ، فَيُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ تُعَرِّفْهُ «أَلْ»."
       ],
       "synonyms": [
-        "مُؤَسَّسَاتٌ تَعْلِيمِيَّةٌ: تَعْبِيرٌ أَعَمُّ، لَا يَخْتَصُّ بِالْمَدَارِسِ."
+        "مُؤَسَّسَاتٌ تَعْلِيمِيَّةٌ: وَهُوَ وَصْفٌ أَعَمُّ مِنْ «مَدَارِسَ»."
       ],
       "antonyms": [],
       "collocations": [
         "مَدَارِسُ الْمَدِينَةِ",
-        "مَدَارِسُ جَدِيدَةٌ"
+        "مَدَارِسُ جَدِيدَةٌ",
+        "مَدَارِسُ الْحَيِّ"
       ],
       "examples_ar": [
         "اُفْتُتِحَتْ مَدَارِسُ جَدِيدَةٌ فِي الْمَدِينَةِ.",
         "زَارَ الْمُفَتِّشُ مَدَارِسَ الْحَيِّ."
       ],
-      "usage_note_ar": "«مَدَارِسُ الْمَدِينَةِ» أَمَاكِنُ التَّعَلُّمِ. وَفِي «مَدَارِسُ النَّحْوِ» تَدُلُّ الْكَلِمَةُ عَلَى مَنَاهِجَ وَاتِّجَاهَاتٍ، لَا عَلَى مَبَانٍ.",
+      "usage_note_ar": "«مَدَارِسُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ فِي «افْتُتِحَتْ»، وَ«جَدِيدَةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَ«مَدَارِسَ» مَفْعُولٌ بِهِ فِي مِثَالِ الزِّيَارَةِ، وَ«الْحَيِّ» مُضَافٌ إِلَيْهِ. وَيَدُلُّ الْجَمْعُ هُنَا عَلَى مُؤَسَّسَاتِ التَّعْلِيمِ، لَا عَلَى مَذَاهِبَ فِكْرِيَّةٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1787,7 +1790,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=121"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَدَارِسُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَدْرَسَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u04_045",

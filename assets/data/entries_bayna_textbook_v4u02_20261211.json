@@ -2496,22 +2496,28 @@
       "arabic": "مُدَاعَبَةٌ",
       "meaning_ar": "مَازَحَةُ شَخْصٍ بِكَلَامٍ لَطِيفٍ أَوْ بِتَصَرُّفٍ يُدْخِلُ عَلَيْهِ السُّرُورَ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «د ع ب»، لِـ«دَاعَبَ / يُدَاعِبُ». يُضَافُ إِلَى مَنْ يُدَاعَبُ، كَـ«مُدَاعَبَةِ الطِّفْلِ»."
+        "مَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «دَاعَبَ يُدَاعِبُ» مِنْ «د ع ب». الْعَيْنُ مَفْتُوحَةٌ فِي الْمَصْدَرِ."
       ],
       "synonyms": [
-        "مُمَازَحَةٌ: فِي الْكَلَامِ الْمَرِحِ."
+        "مُمَازَحَةٌ: فِي الْكَلَامِ.",
+        "مُلَاعَبَةٌ: فِي سِيَاقِ اللَّعِبِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "جِدٌّ: مُقَابِلٌ سِيَاقِيٌّ لِلْمِزَاحِ."
+      ],
       "collocations": [
         "مُدَاعَبَةٌ لَطِيفَةٌ",
         "الْمُزَاحُ وَالْمُدَاعَبَةُ"
       ],
       "examples_ar": [
+        "إِنِّي وَإِنْ دَاعَبْتُكُمْ فَلَا أَقُولُ إِلَّا حَقًّا.",
         "فَرِحَ الطِّفْلُ بِمُدَاعَبَةٍ لَطِيفَةٍ.",
         "جَاءَتِ الْمُدَاعَبَةُ فِي وَقْتِهَا."
       ],
-      "usage_note_ar": "«مُدَاعَبَةٍ» مَجْرُورَةٌ بِالْبَاءِ، وَ«لَطِيفَةٍ» نَعْتٌ لَهَا فِي الْأَوَّلِ. وَ«الْمُدَاعَبَةُ» فَاعِلٌ مَرْفُوعٌ فِي الثَّانِي. لَا تُخْلَطُ «مُدَاعَبَةٌ» بِـ«تَدَاعُبٍ» فِي تَبَادُلِ الْمِزَاحِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي لَفْظِ الْمَطْبُوعِ التَّاءُ فِي «دَاعَبْتُكُمْ» فَاعِلٌ وَ«كُمْ» مَفْعُولٌ بِهِ. وَالْفَاءُ رَابِطَةٌ لِجَوَابِ الشَّرْطِ، وَ«حَقًّا» مَفْعُولٌ بِهِ لِـ«أَقُولُ». وَلَفْظُ التِّرْمِذِيِّ أَقْصَرُ: «إِنِّي لَا أَقُولُ إِلَّا حَقًّا». وَفِي مِثَالِ الطِّفْلِ «بِمُدَاعَبَةٍ» جَارٌّ وَمَجْرُورٌ، وَ«لَطِيفَةٍ» نَعْتٌ. وَفِي الْمِثَالِ الْآخَرِ «الْمُدَاعَبَةُ» فَاعِلٌ مَرْفُوعٌ.",
+      "additional_meanings_ar": [
+        "مُمَازَحَةٌ أَوْ مُلَاعَبَةٌ بِرِفْقٍ وَأُنْسٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2548,13 +2554,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعب",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزح",
+        "https://mc.dlib.nyu.edu/files/books/aub_aco003003/aub_aco003003_lo.pdf#page=18",
+        "https://sunnah.com/tirmidhi:1990"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_hadith_witness_not_tirmidhi_wording",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُدَاعَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_060",

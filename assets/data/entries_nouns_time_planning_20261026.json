@@ -1098,24 +1098,62 @@
     {
       "id": "editorial_time_20261026_035",
       "arabic": "مُدَّةٌ",
-      "meaning_ar": "مِقْدَارٌ مِنَ الزَّمَنِ يَمْتَدُّ بَيْنَ بِدَايَةٍ وَنِهَايَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مِقْدَارٌ مِنَ الزَّمَنِ يَمْتَدُّ بَيْنَ بِدَايَةٍ وَنِهَايَةٍ.",
+      "additional_meanings_ar": [
+        "مِقْدَارٌ مُتَّصِلٌ مِنَ الزَّمَنِ، قَصِيرًا كَانَ أَوْ طَوِيلًا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدَدٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» مَعَ إِدْغَامِ الدَّالَيْنِ، مِنْ «م د د». وَالْجَمْعُ «مُدَدٌ» عَلَى «فُعَلٍ»."
       ],
       "collocations": [
-        "مُدَّةُ الْعَقْدِ"
+        "مُدَّةُ الْعَقْدِ",
+        "مُدَّةُ زِيَارَةٍ"
       ],
       "examples_ar": [
-        "حَدَّدَ الْمُدِيرُ مُدَّةَ الْمَشْرُوعِ."
+        "اسْتَمَرَّ الِاجْتِمَاعُ مُدَّةَ سَاعَتَيْنِ.",
+        "كَانَتْ مُدَّةُ زِيَارَةِ الضَّيْفِ قَصِيرَةً.",
+        "حَدَّدَ الْمُدِيرُ مُدَّةَ الْمَشْرُوعِ."
       ],
-      "usage_note_ar": "تَرِدُ فِي الْعَمَلِ وَالدِّرَاسَةِ وَالسَّفَرِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الِاجْتِمَاعُ» فَاعِلٌ، وَ«مُدَّةَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَمُضَافٌ، وَ«سَاعَتَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَفِي مِثَالِ الزِّيَارَةِ «مُدَّةُ» اسْمُ «كَانَتْ» وَ«قَصِيرَةً» خَبَرُهَا. وَتَأْتِي «مُدَّةٌ» فَاعِلًا مَعَ «اخْتَلَفَتْ» وَ«انْتَهَتْ»، وَمَفْعُولًا بِهِ مَعَ «حَدَّدَ»، وَظَرْفًا مَعَ «اسْتَمَرَّ». وَ«مَدَّةٌ» بِالْفَتْحِ اسْمٌ لِعَلَامَةِ الْمَدِّ.",
+      "synonyms": [
+        "فَتْرَةٌ زَمَنِيَّةٌ",
+        "زَمَنٌ مُحَدَّدٌ: إِذَا ذُكِرَ مِقْدَارُهُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُدَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_036",

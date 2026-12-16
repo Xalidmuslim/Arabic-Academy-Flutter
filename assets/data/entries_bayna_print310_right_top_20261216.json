@@ -1,0 +1,67 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print310_right_top_20261216_1210",
+      "arabic": "مُدٌّ",
+      "meaning_ar": "مِكْيَالٌ تَقْلِيدِيٌّ لِقِيَاسِ الْحَجْمِ، وَهُوَ رُبُعُ الصَّاعِ فِي الْمِكْيَالِ الشَّرْعِيِّ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مَعَ إِدْغَامِ الدَّالَيْنِ، وَجَمْعُهُ فِي الْمَطْبُوعِ «أَمْدَادٌ» عَلَى «أَفْعَالٍ». وَيَذْكُرُ «الْوَسِيطُ» «مِدَادٌ» وَ«مِدَدٌ» أَيْضًا. الْجَذْرُ «م د د»."
+      ],
+      "usage_note_ar": "«كُلَّ» مَفْعُولٌ أَوَّلُ لِـ«يُعْطِي» وَهُوَ مُضَافٌ، وَ«عَشَرَةَ» مَفْعُولٌ ثَانٍ وَهُوَ مُضَافٌ إِلَى «أَمْدَادٍ». وَفِي الشَّاهِدِ «الصَّاعِ» وَ«الْمُدِّ» مَجْرُورَانِ بِالْبَاءِ. وَ«مُدٌّ» بِضَمِّ الْمِيمِ مِكْيَالٌ، لَا «مَدٌّ» بِفَتْحِهَا. وَلَا يُجْعَلُ وَزْنُ الْمُدِّ ثَابِتًا لِجَمِيعِ الْمَوَادِّ؛ فَهُوَ مِكْيَالُ حَجْمٍ.",
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "مُدٌّ مِنْ قَمْحٍ",
+        "أَرْبَعَةُ أَمْدَادٍ"
+      ],
+      "examples_ar": [
+        "كَانَ يُعْطِي كُلَّ فَقِيرٍ عَشَرَةَ أَمْدَادٍ مِنَ الْقَمْحِ.",
+        "كَانَ يَغْتَسِلُ بِالصَّاعِ وَيَتَوَضَّأُ بِالْمُدِّ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُدٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "سنن أبي داود 92"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد",
+        "https://sunnah.com/abudawud:92",
+        "https://ablibrary.net/book_content/b/4870/308?lang=ar",
+        "https://khzanah.com/books/7012/text/ar/1"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page310_right_top_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_top",
+  "printed_page": 310,
+  "pdf_page": 313
+}
