@@ -2073,21 +2073,23 @@
       "meaning_ar": "أَمَاكِنُ تُنْتَجُ فِيهَا السِّلَعُ وَالْمُنْتَجَاتُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «مَفَاعِلَ» لِـ«مَصْنَعٍ» مِنْ «ص ن ع». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «ص ن ع»، وَمُفْرَدُهُ «مَصْنَعٌ». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ، وَيُوصَفُ الْجَمْعُ بِالْمُفْرَدِ الْمُؤَنَّثِ لِأَنَّهُ لِغَيْرِ الْعَاقِلِ."
       ],
       "synonyms": [
-        "مَعَامِلُ: فِي سِيَاقِ الْإِنْتَاجِ، لَا إِذَا أُرِيدَتِ الْمُخْتَبَرَاتُ."
+        "مَعَامِلُ: إِذَا أُرِيدَتْ مَوَاقِعُ الْإِنْتَاجِ الصِّنَاعِيِّ."
       ],
       "antonyms": [],
       "collocations": [
         "مَصَانِعُ الْمَدِينَةِ",
-        "مَصَانِعُ صَغِيرَةٌ"
+        "مَصَانِعُ صَغِيرَةٌ",
+        "مَصَانِعُ الْأَثَاثِ"
       ],
       "examples_ar": [
+        "مَرَرْتُ بِمَصَانِعَ صَغِيرَةٍ.",
         "تُوَفِّرُ الْمَصَانِعُ فُرَصَ عَمَلٍ.",
         "تُوجَدُ مَصَانِعُ صَغِيرَةٌ خَارِجَ الْمَدِينَةِ."
       ],
-      "usage_note_ar": "«الْمَصْنَعُ» مَكَانُ الْإِنْتَاجِ، وَ«الْمُتْجَرُ» مَكَانُ الْبَيْعِ. قَدْ تَبَاعُ السِّلْعَةُ فِي مَكَانٍ غَيْرِ الَّذِي صُنِعَتْ فِيهِ.",
+      "usage_note_ar": "«الْمَصَانِعُ» فَاعِلٌ مَرْفُوعٌ فِي «تُوَفِّرُ»، وَ«فُرَصَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «عَمَلٍ». وَفِي «تُوجَدُ مَصَانِعُ» الْفِعْلُ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَصَانِعُ» نَائِبُ فَاعِلٍ، وَ«صَغِيرَةٌ» نَعْتٌ. وَفِي «مَرَرْتُ بِمَصَانِعَ صَغِيرَةٍ» تُجَرُّ «مَصَانِعَ» بِالْفَتْحَةِ وَالنَّعْتُ بِالْكَسْرَةِ. وَ«مَعَامِلُ» لَا تُسَاوِيهَا فِي سِيَاقِ الْمُخْتَبَرَاتِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2125,7 +2127,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "mid",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَصَانِعُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَصْنَعٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u04_049",
