@@ -580,24 +580,61 @@
     {
       "id": "editorial_crafts_20261025_024",
       "arabic": "مِزْلَاجٌ",
-      "meaning_ar": "قِطْعَةٌ تَنْزَلِقُ فِي الْبَابِ أَوِ النَّافِذَةِ لِإِغْلَاقِهِمَا مِنْ غَيْرِ مِفْتَاحٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قِطْعَةٌ تَنْزَلِقُ فِي الْبَابِ أَوِ النَّافِذَةِ لِإِغْلَاقِهِمَا مِنْ غَيْرِ مِفْتَاحٍ.",
+      "additional_meanings_ar": [
+        "أَدَاةُ إِغْلَاقٍ لَهَا قَضِيبٌ أَوْ لِسَانٌ يَتَحَرَّكُ لِتَثْبِيتِ الْبَابِ أَوِ النَّافِذَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَزَالِيجُ"
+        "اِسْمُ آلَةٍ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ز ل ج». جَمْعُهُ «مَزَالِيجُ» عَلَى «مَفَاعِيلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "مِزْلَاجُ الْبَابِ"
+        "مِزْلَاجُ الْبَابِ",
+        "مِزْلَاجُ النَّافِذَةِ"
       ],
       "examples_ar": [
+        "أَقْفَلَ الْبَابَ بِالْمِزْلَاجِ.",
         "أَغْلَقَ الْحَارِسُ الْبَابَ بِالْمِزْلَاجِ."
       ],
-      "usage_note_ar": "يُخْتَلَفُ عَنِ الْقُفْلِ الَّذِي يَحْتَاجُ إِلَى مِفْتَاحٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْبَابَ» مَفْعُولٌ بِهِ فِي الْمِثَالَيْنِ، وَالْبَاءُ فِي «بِالْمِزْلَاجِ» لِلِاسْتِعَانَةِ، وَ«الْحَارِسُ» فَاعِلٌ فِي الْمِثَالِ الثَّانِي. لَيْسَ اسْمًا لِلْمِفْتَاحِ، وَلَا لِكُلِّ قُفْلٍ.",
+      "synonyms": [
+        "تِرْبَاسٌ: فِي اسْتِعْمَالِ أَدَاةِ إِغْلَاقِ الْبَابِ بِقَضِيبٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زلج",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/Bolt",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترباس"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِزْلَاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_crafts_20261025_025",

@@ -100,7 +100,9 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     f"https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page={pdf}",
                     f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}",
-                ])
+                ] + (["https://quran.ksu.edu.sa/tafseer/tabary/sura34-aya19.html"] if pdf == 114 else []))
+                if pdf == 114:
+                    self.assertEqual(e["source_provenance"]["printed_page"], 316)
             elif e["id"] == "editorial_textiles_20261025_039":
                 self.assertEqual(e["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
