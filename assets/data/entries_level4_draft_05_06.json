@@ -2567,20 +2567,30 @@
     {
       "id": "l4draft06_013",
       "arabic": "مُدَّعٍ",
-      "meaning_ar": "شَخْصٌ يُقَدِّمُ طَلَبًا إِلَى الْقَضَاءِ لِلْمُطَالَبَةِ بِحَقٍّ.",
+      "meaning_ar": "شَخْصٌ يُقَدِّمُ طَلَبًا إِلَى الْقَضَاءِ لِلْمُطَالَبَةِ بِحَقٍّ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدَّعُونَ"
+        "اسْمُ فَاعِلٍ مِنْ «اِدَّعَى يَدَّعِي اِدِّعَاءً»، عَلَى «مُفْتَعِلٍ» قَبْلَ الْإِعْلَالِ وَالْإِدْغَامِ، مِنْ «د ع و». وَهُوَ اسْمٌ مَنْقُوصٌ: «جَاءَ مُدَّعٍ»، «مَرَرْتُ بِمُدَّعٍ»، «رَأَيْتُ مُدَّعِيًا». وَمَعَ «أَلْ» «الْمُدَّعِي»، وَالْمُؤَنَّثُ «مُدَّعِيَةٌ»، وَالْجَمْعُ «مُدَّعُونَ» وَ«مُدَّعِينَ»."
       ],
       "collocations": [
-        "أَقْوَالُ الْمُدَّعِي"
+        "أَقْوَالُ الْمُدَّعِي",
+        "الْمُدَّعِي فِي الْقَضِيَّةِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْمُدَّعِي أَدِلَّتَهُ."
+        "شَرَحَ الْمُدَّعِي لِلْقَاضِي مَا حَلَّ بِهِ مِنْ ضَرَرٍ.",
+        "قَدَّمَ الْمُدَّعِي أَدِلَّتَهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "رَافِعُ الدَّعْوَى: فِي الْقَضَاءِ.",
+        "زَاعِمٌ: فِي مَعْنَى مَنْ يَقُولُ بِثُبُوتِ أَمْرٍ."
+      ],
+      "antonyms": [
+        "الْمُدَّعَى عَلَيْهِ: الطَّرَفُ الْمُقَابِلُ فِي الدَّعْوَى، لَا ضِدٌّ لِكُلِّ مَعَانِي الْكَلِمَةِ."
+      ],
+      "additional_meanings_ar": [
+        "شَخْصٌ يَرْفَعُ دَعْوَى عِنْدَ الْقَاضِي لِلْمُطَالَبَةِ بِحَقٍّ أَوْ لِنِسْبَةِ أَمْرٍ إِلَى غَيْرِهِ.",
+        "وَفِي غَيْرِ الْقَضَاءِ: شَخْصٌ يَزْعُمُ أَمْرًا أَوْ يَنْسُبُهُ إِلَى نَفْسِهِ."
+      ],
+      "usage_note_ar": "«الْمُدَّعِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ. وَ«مَا» مَفْعُولٌ بِهِ فِي الْمِثَالِ الْمَطْبُوعِ؛ وَ«أَدِلَّتَهُ» وَ«مُسْتَنَدَاتِهِ» مَفْعُولَانِ بِهِمَا فِي مِثَالَيْهِمَا. وَ«الْمُدَّعَى عَلَيْهِ» طَرَفُ الدَّعْوَى الْآخَرُ، لَا صِفَةٌ لِمَنْ ثَبَتَ عَلَيْهِ الْحُكْمُ. وَلَا يَدُلُّ وَصْفُ شَخْصٍ بِأَنَّهُ مُدَّعٍ عَلَى صِدْقِ دَعْوَاهُ أَوْ كَذِبِهَا.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2604,7 +2614,36 @@
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دعو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُدَّعٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l4draft06_014",

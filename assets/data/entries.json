@@ -493,19 +493,25 @@
       "meaning_ar": "شَخْصٌ يَشْرَحُ الدُّرُوسَ وَيُعَلِّمُ الطُّلَّابَ.",
       "antonyms": [],
       "synonyms": [
-        "مُعَلِّمٌ"
+        "مُعَلِّمٌ",
+        "أُسْتَاذٌ: فِي سِيَاقِ التَّعْلِيمِ، لَا بِمَعْنَى الرُّتْبَةِ الْجَامِعِيَّةِ دَائِمًا."
       ],
       "collocations": [
-        "مُدَرِّسُ الْعَرَبِيَّةِ"
+        "مُدَرِّسُ الْعَرَبِيَّةِ",
+        "مُدَرِّسُ الْعُلُومِ"
       ],
       "examples_ar": [
+        "وَالِدِي مُدَرِّسٌ فِي الْجَامِعَةِ.",
+        "مُدَرِّسُ الْعُلُومِ فِي الْمُخْتَبَرِ.",
         "الْمُدَرِّسُ يَشْرَحُ الدَّرْسَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدَرِّسُونَ؛ الْمُؤَنَّثُ مُدَرِّسَةٌ"
+        "اسْمُ فَاعِلٍ عَلَى «مُفَعِّلٍ» مِنْ «دَرَّسَ يُدَرِّسُ تَدْرِيسًا». الْجَذْرُ «د ر س». الْمُؤَنَّثُ «مُدَرِّسَةٌ»، وَالْجَمْعُ «مُدَرِّسُونَ» وَ«مُدَرِّسَاتٌ»."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مُدَرِّسٌ» خَبَرٌ فِي مِثَالِ الْوَالِدِ، وَ«مُدَرِّسُ الْعُلُومِ» تَرْكِيبٌ إِضَافِيٌّ. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «الدَّرْسَ» وَ«الْمَسْأَلَةَ» مَفْعُولَانِ بِهِمَا فِي جُمْلَتَيْهِمَا. يُقَالُ «يُدَرِّسُ» لِمَنْ يُعَلِّمُ، وَ«يَدْرُسُ» لِمَنْ يَتَلَقَّى الدَّرْسَ أَوْ يَبْحَثُ فِي مَوْضُوعٍ.",
+      "additional_meanings_ar": [
+        "مُعَلِّمٌ يَقُومُ بِتَدْرِيسِ مَادَّةٍ أَوْ دُرُوسٍ لِلطَّلَبَةِ."
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -533,8 +539,37 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُدَرِّسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "demo7",
@@ -12174,22 +12209,29 @@
     {
       "id": "l1u4_002",
       "arabic": "مَدْرَسَةٌ",
-      "meaning_ar": "مَكَانٌ يَتَعَلَّمُ فِيهِ الْأَطْفَالُ وَالطُّلَّابُ.",
+      "meaning_ar": "مَكَانٌ يَتَعَلَّمُ فِيهِ الْأَطْفَالُ وَالطُّلَّابُ.",
       "grammar": [
-        "اِسْمُ مَكَانٍ مُؤَنَّثٌ عَلَى وَزْنِ «مَفْعَلَةٍ»، مِنَ الْجَذْرِ «د ر س». الْجَمْعُ «مَدَارِسُ»."
+        "اسْمُ مَكَانٍ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «د ر س». جَمْعُهُ «مَدَارِسُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ مَا لَمْ يُضَفْ أَوْ تُعَرِّفْهُ «أَلْ»."
       ],
       "collocations": [
-        "مَدْرَسَةٌ قَرِيبَةٌ"
+        "مَدْرَسَةٌ قَرِيبَةٌ",
+        "مَدْرَسَةٌ اِبْتِدَائِيَّةٌ",
+        "مَدْرَسَةٌ ثَانَوِيَّةٌ",
+        "اِلْتَحَقَ بِالْمَدْرَسَةِ"
       ],
       "examples_ar": [
+        "يَلْتَحِقُ الْأَطْفَالُ بِالْمَدْرَسَةِ الِابْتِدَائِيَّةِ فِي السَّادِسَةِ مِنْ أَعْمَارِهِمْ.",
+        "مَا أَقْدَمُ مَدْرَسَةٍ ثَانَوِيَّةٍ فِي هَذِهِ الْمَدِينَةِ؟",
         "أَذْهَبُ إِلَى الْمَدْرَسَةِ صَبَاحًا.",
         "الْمَدْرَسَةُ قَرِيبَةٌ مِنَ الْبَيْتِ.",
         "زَارَ الْمُعَلِّمُ ثَلَاثَ مَدَارِسَ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«مَدْرَسَةٌ» بِفَتْحِ الْمِيمِ وَسُكُونِ الدَّالِ مَكَانُ التَّعَلُّمِ، وَ«مُدَرِّسَةٌ» بِضَمِّ الْمِيمِ وَتَشْدِيدِ الرَّاءِ الْمَكْسُورَةِ امْرَأَةٌ تُدَرِّسُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْأَطْفَالُ» فَاعِلٌ وَ«الِابْتِدَائِيَّةِ» نَعْتٌ مَجْرُورٌ. وَفِي السُّؤَالِ «أَقْدَمُ» اسْمُ تَفْضِيلٍ مُضَافٌ، وَ«مَدْرَسَةٍ» مُضَافٌ إِلَيْهِ وَ«ثَانَوِيَّةٍ» نَعْتُهَا. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «صَبَاحًا» ظَرْفُ زَمَانٍ، وَ«قَرِيبَةٌ» خَبَرٌ، وَ«ثَلَاثَ» مَفْعُولٌ بِهِ مُضَافٌ وَ«مَدَارِسَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ. وَ«مُدَرِّسَةٌ» امْرَأَةٌ تُدَرِّسُ؛ أَمَّا «مَدْرَسَةٌ» فَهِيَ الْمَكَانُ أَوِ الْمُؤَسَّسَةُ.",
+      "additional_meanings_ar": [
+        "مُؤَسَّسَةٌ يُنَظَّمُ فِيهَا التَّعْلِيمُ وَالدِّرَاسَةُ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -12240,7 +12282,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=190",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَدْرَسَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 310,
+        "pdf_page": 313,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u4_003",

@@ -38,6 +38,11 @@ class EditorialGrammarTagTests(unittest.TestCase):
                         prefix = unicodedata.normalize("NFC", "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»")
                         self.assertTrue(actual.startswith(prefix), actual)
                         continue
+                    if item["id"] == "editorial_law_civics_20261027_046":
+                        proven = item["source_provenance"]
+                        self.assertEqual((proven["printed_page"], proven["pdf_page"]), (310, 313))
+                        self.assertTrue(actual.startswith(unicodedata.normalize("NFC", "اسْمُ فَاعِلٍ مِنْ")), actual)
+                        continue
                     self.assertTrue(
                         actual == normalized_expected
                         or actual.startswith(normalized_expected + "؛"),
