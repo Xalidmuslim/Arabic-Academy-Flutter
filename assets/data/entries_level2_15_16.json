@@ -1719,20 +1719,32 @@
     {
       "id": "l2u15_029",
       "arabic": "لَوَّثَ",
-      "meaning_ar": "أَدْخَلَ الْأَوْسَاخَ أَوِ الْمَوَادَّ الضَّارَّةَ فِي شَيْءٍ.",
+      "meaning_ar": "أَدْخَلَ الْأَوْسَاخَ أَوِ الْمَوَادَّ الضَّارَّةَ فِي شَيْءٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُلَوِّثُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ»؛ «لَوَّثَ يُلَوِّثُ تَلْوِيثًا»، وَالْأَمْرُ «لَوِّثْ»، وَالْمَفْعُولُ «مُلَوَّثٌ»."
       ],
       "collocations": [
-        "لَوَّثَ الْمَاءَ"
+        "لَوَّثَ الْمَاءَ",
+        "لَوَّثَ الثَّوْبَ بِالْحِبْرِ"
       ],
       "examples_ar": [
-        "لَوَّثَتِ النُّفَايَاتُ النَّهْرَ."
+        "لَوَّثَ الطِّفْلُ ثَوْبَهُ بِالْحِبْرِ.",
+        "تُلَوِّثُ الْمَرْكَبَاتُ جَوَّ الْمَدِينَةِ.",
+        "إِلْقَاءُ مُخَلَّفَاتِ الْمَصَانِعِ فِي الْبَحْرِ يُلَوِّثُ مِيَاهَهُ.",
+        "لَوَّثَتِ النُّفَايَاتُ النَّهْرَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "لَطَّخَ: فِي سِيَاقِ الْبُقْعَةِ.",
+        "أَفْسَدَ نَقَاءَ: فِي سِيَاقِ الْمَاءِ وَالْهَوَاءِ."
+      ],
+      "antonyms": [
+        "نَظَّفَ: فِي سِيَاقِ الثَّوْبِ.",
+        "نَقَّى: فِي سِيَاقِ الْمَاءِ."
+      ],
+      "additional_meanings_ar": [
+        "لَطَّخَ شَيْئًا أَوْ أَدْخَلَ فِيهِ مَا يُفْسِدُ نَقَاءَهُ."
+      ],
+      "usage_note_ar": "«ثَوْبَهُ» مَفْعُولٌ بِهِ وَ«بِالْحِبْرِ» لِلْمَادَّةِ. وَ«جَوَّ» مَفْعُولٌ بِهِ لِـ«تُلَوِّثُ». وَالتَّلْطِيخُ يَدُلُّ عَلَى أَثَرٍ ظَاهِرٍ، بِخِلَافِ بَعْضِ أَنْوَاعِ تَلْوِيثِ الْهَوَاءِ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1756,7 +1768,39 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوث"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَوَّثَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u15_030",

@@ -2401,24 +2401,28 @@
       "arabic": "لَهْوٌ",
       "meaning_ar": "مَا يَتَسَلَّى بِهِ الْإِنْسَانُ؛ وَقَدْ يُطْلَقُ عَلَى مَا يُشْغِلُهُ عَمَّا هُوَ أَهَمُّ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ل ه و» لِـ«لَهَا / يَلْهُو»، وَيُسْتَعْمَلُ اسْمًا لِمَا يُلْهَى بِهِ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» لِـ«لَهَا يَلْهُو». وَهُوَ إِحَالَةٌ إِلَى الْفِعْلِ فِي الْمَطْبُوعِ."
       ],
       "synonyms": [
-        "تَسْلِيَةٌ: فِي التَّرْوِيحِ عَنِ النَّفْسِ."
+        "تَسْلِيَةٌ: فِي سِيَاقِ التَّرْوِيحِ."
       ],
       "antonyms": [
-        "جِدٌّ: مُقَابِلٌ فِي سِيَاقِ مُوَازَنَةِ اللَّهْوِ بِالْعَمَلِ الْجَادِّ."
+        "جِدٌّ: فِي مُقَابَلَةِ اللَّهْوِ."
       ],
       "collocations": [
         "لَهْوٌ مُبَاحٌ",
-        "لَهْوٌ عَابِثٌ"
+        "لَهْوٌ عَابِثٌ",
+        "وَقْتُ اللَّهْوِ"
       ],
       "examples_ar": [
+        "فِي يَوْمِنَا وَقْتٌ لِلْجِدِّ وَوَقْتٌ لِلَّهْوِ.",
         "قَضَى الْأَطْفَالُ وَقْتًا فِي لَهْوٍ مُبَاحٍ.",
         "لَا يَصْرِفُهُ اللَّهْوُ عَنْ عَمَلِهِ."
       ],
-      "usage_note_ar": "«لَهْوٍ» وَ«مُبَاحٍ» مَجْرُورَانِ فِي الْأَوَّلِ؛ الثَّانِي نَعْتٌ لِلْأَوَّلِ. وَ«اللَّهْوُ» فَاعِلٌ مَرْفُوعٌ فِي الثَّانِي. وَمِثْلُ الدَّرْسِ يُمَيِّزُ بَيْنَ اللَّهْوِ الْمُبَاحِ وَاللَّهْوِ الْعَابِثِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«وَقْتٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«لِلَّهْوِ» يُبَيِّنُ الْمَخْصُوصَ بِهِ الْوَقْتُ. وَالْمَعْنَى لَا يَنْحَصِرُ فِي اللَّعِبِ الْبَدَنِيِّ.",
+      "additional_meanings_ar": [
+        "مَا يُتَسَلَّى بِهِ، أَوْ مَا يَشْغَلُ عَنْ أَمْرٍ آخَرَ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2458,9 +2462,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَهْوٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "لَهَا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_056",

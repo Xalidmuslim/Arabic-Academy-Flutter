@@ -2041,25 +2041,32 @@
       "arabic": "لَهَثَ",
       "meaning_ar": "تَسَارَعَ نَفَسُهُ وَاشْتَدَّ؛ وَيُقَالُ لِلْكَلْبِ إِذَا أَخْرَجَ لِسَانَهُ مِنْ حَرٍّ أَوْ عَطَشٍ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ل ه ث». الْمُضَارِعُ «يَلْهَثُ»، وَالْمَصْدَرُ «لَهْثٌ» وَ«لُهَاثٌ»، وَالْأَمْرُ «اِلْهَثْ»، وَاسْمُ الْفَاعِلِ «لَاهِثٌ». وَجَاءَ أَيْضًا «لَهِثَ» بِكَسْرِ الْهَاءِ."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ؛ «لَهَثَ يَلْهَثُ لَهْثًا»، وَالْأَمْرُ «الْهَثْ»، وَالْفَاعِلُ «لَاهِثٌ»."
       ],
       "examples_ar": [
+        "يَلْهَثُ الْعَدَّاءُ بَعْدَ السِّبَاقِ.",
+        "كَمَثَلِ الْكَلْبِ إِنْ تَحْمِلْ عَلَيْهِ يَلْهَثْ أَوْ تَتْرُكْهُ يَلْهَثْ",
         "لَهَثَ الْعَدَّاءُ بَعْدَ السِّبَاقِ."
       ],
-      "usage_note_ar": "«الْعَدَّاءُ» فَاعِلٌ مَرْفُوعٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ مُضَافٌ. وَقَدْ يَكُونُ اللَّهَثُ مِنَ التَّعَبِ، فَلَا يَدُلُّ دَائِمًا عَلَى الْعَطَشِ.",
+      "usage_note_ar": "«الْعَدَّاءُ» فَاعِلٌ، وَ«بَعْدَ السِّبَاقِ» ظَرْفٌ مُضَافٌ. وَفِي الشَّاهِدِ الْفِعْلُ «يَلْهَثْ» مَجْزُومٌ فِي جَوَابِ الشَّرْطِ.",
       "collocations": [
         "يَلْهَثُ مِنَ التَّعَبِ",
-        "يَلْهَثُ مِنَ الْعَطَشِ"
+        "يَلْهَثُ مِنَ الْعَطَشِ",
+        "لَهَثَ بَعْدَ الْجَرْيِ"
       ],
       "synonyms": [
-        "تَنَفَّسَ بِسُرْعَةٍ"
+        "تَسَارَعَ نَفَسُهُ: فِي سِيَاقِ الْجُهْدِ."
       ],
       "antonyms": [
-        "هَدَأَ نَفَسُهُ: فِي مُقَابَلَةِ تَسَارُعِ النَّفَسِ."
+        "هَدَأَ نَفَسُهُ: فِي مُقَابَلَةِ اللُّهَاثِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَسَارَعَ نَفَسُهُ وَاشْتَدَّ مِنْ عَطَشٍ أَوْ جُهْدٍ وَنَحْوِهِمَا؛ وَيُقَالُ لِلْكَلْبِ إِذَا أَخْرَجَ لِسَانَهُ مَعَ تَسَارُعِ النَّفَسِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2098,9 +2105,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لهث",
         "https://islamweb.net/ar/library/content/122/7631/لهث",
-        "https://lisan.digital/ar/kok/لهث/sozluk/tehzib"
+        "https://lisan.digital/ar/kok/لهث/sozluk/tehzib",
+        "https://quran.com/7/176"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَهَثَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:176"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_044",

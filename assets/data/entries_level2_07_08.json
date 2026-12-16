@@ -111,24 +111,28 @@
     {
       "id": "l2u07_002",
       "arabic": "لَهْجَةٌ",
-      "meaning_ar": "طَرِيقَةٌ خَاصَّةٌ فِي نُطْقِ لُغَةٍ وَاسْتِعْمَالِ كَلِمَاتِهَا.",
+      "meaning_ar": "طَرِيقَةٌ خَاصَّةٌ فِي نُطْقِ لُغَةٍ وَاسْتِعْمَالِ كَلِمَاتِهَا.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ل ه ج». الْجَمْعُ «لَهَجَاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»؛ جَمْعُهُ «لَهَجَاتٌ»."
       ],
       "collocations": [
         "لَهْجَةٌ مَحَلِّيَّةٌ",
         "اِخْتِلَافُ اللَّهَجَاتِ"
       ],
       "examples_ar": [
+        "نَتَكَلَّمُ لُغَةً وَاحِدَةً، وَلَكِنْ لِكُلٍّ مِنَّا لَهْجَتُهُ الْخَاصَّةُ.",
+        "لِلُّغَةِ الْعَرَبِيَّةِ الْفَصِيحَةِ لَهَجَاتٌ كَثِيرَةٌ.",
         "تَخْتَلِفُ اللَّهَجَاتُ بَيْنَ الْبِلَادِ.",
         "تَخْتَلِفُ لَهَجَاتُ الْمَنْطِقَةِ فِي نُطْقِ بَعْضِ الْحُرُوفِ."
       ],
       "synonyms": [
-        "لِسَانٌ مَحَلِّيٌّ: تَعْبِيرٌ قَرِيبٌ فِي سِيَاقِ الْمَحَلِّيَّةِ، وَلَا يَخْتَصُّ بِاللَّهْجَةِ دُونَ اللُّغَةِ."
+        "طَرِيقَةُ النُّطْقِ: فِي لَهْجَةِ الشَّخْصِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "لَا تَقْتَصِرُ اللَّهْجَةُ عَلَى نُطْقِ الْحُرُوفِ؛ فَقَدْ تَخْتَلِفُ عَنْ لَهْجَةٍ أُخْرَى فِي الْمُفْرَدَاتِ وَالتَّرَاكِيبِ أَيْضًا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لَهْجَتُهُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«لِكُلٍّ مِنَّا» خَبَرٌ مُقَدَّمٌ. وَالْمِثَالُ الثَّانِي لِلتَّنَوُّعِ اللُّغَوِيِّ، لَا لِلْحُكْمِ عَلَى كُلِّ لَهْجَةٍ بِأَنَّهَا فُصْحَى.",
+      "additional_meanings_ar": [
+        "صُورَةٌ مِنَ اللُّغَةِ، تَتَمَيَّزُ بِسِمَاتٍ فِي النُّطْقِ أَوِ الْأَلْفَاظِ أَوِ التَّرَاكِيبِ. وَيَرِدُ اللَّفْظُ أَيْضًا لِطَرِيقَةِ الْمُتَكَلِّمِ فِي النُّطْقِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -172,7 +176,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=187",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لهج",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَهْجَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u07_003",

@@ -630,9 +630,11 @@
       "id": "bayna_textbook_v1u9_031",
       "arabic": "لَوْ سَمَحْتَ",
       "meaning_ar": "عِبَارَةٌ يُلَطِّفُ بِهَا الْمُتَكَلِّمُ طَلَبَهُ مِنْ مُخَاطَبِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عِبَارَةُ تَلَطُّفٍ تُقَالُ عِنْدَ طَلَبِ شَيْءٍ أَوِ اسْتِئْذَانِ الْمُخَاطَبِ."
+      ],
       "grammar": [
-        "«لَوْ» حَرْفٌ شَرْطِيٌّ غَيْرُ جَازِمٍ، وَ«سَمَحْتَ» فِعْلٌ مَاضٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَالتَّاءُ فَاعِلٌ. يَدُلُّ الطَّلَبُ عَلَى الْجَوَابِ الْمَحْذُوفِ."
+        "«لَوْ» حَرْفُ شَرْطٍ، وَ«سَمَحْتَ» فِعْلٌ مَاضٍ مَبْنِيٌّ عَلَى السُّكُونِ لِاتِّصَالِهِ بِتَاءِ الْفَاعِلِ."
       ],
       "synonyms": [
         "مِنْ فَضْلِكَ"
@@ -640,13 +642,17 @@
       "antonyms": [],
       "collocations": [
         "لَوْ سَمَحْتِ",
-        "لَوْ سَمَحْتُمْ"
+        "لَوْ سَمَحْتُمْ",
+        "لَوْ سَمَحْتَ، أَيْنَ الْمَكْتَبُ؟"
       ],
       "examples_ar": [
+        "لَوْ سَمَحْتَ، أَيْنَ مَكْتَبُ مُدِيرِ الشَّرِكَةِ؟",
+        "أَعْطِنِي كُوبَ قَهْوَةٍ لَوْ سَمَحْتَ.",
+        "لَوْ سَمَحْتَ، بِكَمْ هَذَا الْقَلَمُ؟",
         "أُرِيدُ دَفْتَرًا، لَوْ سَمَحْتَ.",
         "هَلْ تُعِيدِينَ السُّؤَالَ، لَوْ سَمَحْتِ؟"
       ],
-      "usage_note_ar": "تَتَغَيَّرُ تَاءُ الْخِطَابِ حَسَبَ الْمُخَاطَبِ؛ فَتَقُولُ لِلْمُؤَنَّثِ «لَوْ سَمَحْتِ». وَ«مِنْ فَضْلِكَ» مُقَابِلٌ فِي تَلْطِيفِ الطَّلَبِ، لَا فِي جَمِيعِ اسْتِعْمَالَاتِ «سَمَحَ».",
+      "usage_note_ar": "تَجِيءُ قَبْلَ السُّؤَالِ أَوْ بَعْدَ الطَّلَبِ. وَيُقَالُ لِلْمُؤَنَّثَةِ «لَوْ سَمَحْتِ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -686,7 +692,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=39",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=272"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَوْ سَمَحْتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 295,
+        "pdf_page": 298,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u9_033",
