@@ -2546,25 +2546,33 @@
       "id": "bayna_textbook_v2u01_061",
       "arabic": "مَشْغُولٌ",
       "meaning_ar": "يَحُولُ عَمَلٌ أَوْ أَمْرٌ بَيْنَهُ وَبَيْنَ التَّفَرُّغِ لِغَيْرِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "غَيْرُ مُتَفَرِّغٍ؛ وَيُوصَفُ الْمَكَانُ بِهِ إِذَا كَانَ فِيهِ مَنْ يَشْغَلُهُ.",
+        "مَكَانٌ غَيْرُ خَالٍ لِوُجُودِ مَنْ يَشْغَلُهُ."
+      ],
       "grammar": [
-        "اسْمُ مَفْعُولٍ عَلَى وَزْنِ «مَفْعُولٍ» مِنْ «شَغَلَ يَشْغَلُ»، وَالْجَذْرُ «ش غ ل». الْمُؤَنَّثُ «مَشْغُولَةٌ»، وَجَمْعُ الْمُذَكَّرِ الْعَاقِلِ «مَشْغُولُونَ»."
+        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «شَغَلَ يَشْغَلُ»، وَالْجَذْرُ «ش غ ل». الْمُؤَنَّثُ «مَشْغُولَةٌ» وَالْجَمْعُ لِلْعُقَلَاءِ «مَشْغُولُونَ»."
       ],
       "synonyms": [
-        "مُنْشَغِلٌ"
+        "مُنْشَغِلٌ: لِلشَّخْصِ.",
+        "مَأْهُولٌ: فِي سِيَاقِ وُجُودِ النَّاسِ فِي الْمَكَانِ، لَا فِي كُلِّ اسْتِعْمَالٍ."
       ],
       "antonyms": [
-        "مُتَفَرِّغٌ: فِي مُقَابَلَةِ الِانْشِغَالِ بِعَمَلٍ."
+        "مُتَفَرِّغٌ: لِلشَّخْصِ.",
+        "فَارِغٌ، خَالٍ: لِلْمَكَانِ."
       ],
       "collocations": [
         "مَشْغُولٌ بِالْعَمَلِ",
-        "مَشْغُولٌ دَائِمًا"
+        "مَشْغُولٌ دَائِمًا",
+        "غُرْفَةٌ مَشْغُولَةٌ"
       ],
       "examples_ar": [
+        "وَجَدَ الْغُرْفَةَ مَشْغُولَةً بِالنَّاسِ.",
+        "أَنَا مَشْغُولٌ هَذِهِ اللَّيْلَةَ.",
         "مَرْيَمُ مَشْغُولَةٌ بِإِعْدَادِ الدَّرْسِ.",
         "لَا أَسْتَطِيعُ الْحُضُورَ الْآنَ؛ فَأَنَا مَشْغُولٌ."
       ],
-      "usage_note_ar": "«مَشْغُولٌ بِالْعَمَلِ» وَصْفٌ لِشَخْصٍ، وَ«الْخَطُّ مَشْغُولٌ» وَصْفٌ لِخَطِّ هَاتِفٍ غَيْرِ مُتَاحٍ فِي تِلْكَ اللَّحْظَةِ.",
+      "usage_note_ar": "«الْغُرْفَةَ» مَفْعُولٌ أَوَّلُ وَ«مَشْغُولَةً» ثَانٍ فِي مَعْنَى وَجَدَهَا كَذَلِكَ، وَ«بِالنَّاسِ» يُبَيِّنُ مَا شَغَلَهَا. وَ«مَشْغُولٌ» خَبَرٌ فِي جُمْلَةِ الْمُتَكَلِّمِ، وَ«هَذِهِ اللَّيْلَةَ» ظَرْفُ زَمَانٍ. وَفِي مِثَالِ مَرْيَمَ «مَشْغُولَةٌ» خَبَرٌ مُؤَنَّثٌ وَ«بِإِعْدَادِ» يَدُلُّ عَلَى مَا شَغَلَهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2603,7 +2611,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شغل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=37"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَشْغُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u01_062",

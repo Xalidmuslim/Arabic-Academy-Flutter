@@ -3778,23 +3778,69 @@
       "id": "ind_adjective_context_20261025_102",
       "arabic": "مَشْرُوعٌ",
       "meaning_ar": "مَسْمُوحٌ بِهِ وَفْقَ حُكْمٍ أَوْ نِظَامٍ مُعْتَبَرٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَائِزٌ أَوْ مَسْمُوحٌ بِهِ؛ وَيُسْتَعْمَلُ اسْمًا لِعَمَلٍ مُعَدٍّ لِلتَّنْفِيذِ.",
+        "عَمَلٌ مُعَدٌّ لِلدِّرَاسَةِ أَوِ التَّنْفِيذِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَشْرُوعَةٌ"
+        "صِفَةٌ عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «شَرَعَ»، وَالْجَذْرُ «ش ر ع». الْمُؤَنَّثُ «مَشْرُوعَةٌ»، وَفِي مَعْنَى الْعَمَلِ الْمُعَدِّ يُجْمَعُ عَلَى «مَشَارِيعَ» وَ«مَشْرُوعَاتٍ»."
       ],
       "collocations": [
-        "عَمَلٌ مَشْرُوعٌ"
+        "عَمَلٌ مَشْرُوعٌ",
+        "أَسْلُوبٌ مَشْرُوعٌ",
+        "مَشْرُوعٌ زِرَاعِيٌّ"
       ],
       "examples_ar": [
-        "سَأَلَ الْمُوَظَّفُ عَنْ طَرِيقَةٍ مَشْرُوعَةٍ."
+        "لَجَأَ إِلَى أَسَالِيبَ مَشْرُوعَةٍ، لِتَحْقِيقِ أَهْدَافِهِ.",
+        "مَتَى يُصْبِحُ التَّعْبِيرُ عَنِ الرَّأْيِ مَشْرُوعًا؟",
+        "أَنْشَأَ مَشْرُوعًا زِرَاعِيًّا، لِمُسَاعَدَةِ أَهْلِ الْقَرْيَةِ.",
+        "سَأَلَ الْمُوَظَّفُ عَنْ طَرِيقَةٍ مَشْرُوعَةٍ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ اسْمِ الْمَشْرُوعِ بِمَعْنَى الْعَمَلِ الْمُنَظَّمِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مَشْرُوعَةٍ» نَعْتٌ مَجْرُورٌ فِي «أَسَالِيبَ مَشْرُوعَةٍ»، وَجُرَّ «أَسَالِيبَ» بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ. وَ«مَشْرُوعًا» فِي سُؤَالِ التَّعْبِيرِ خَبَرُ «يُصْبِحُ»، وَفِي مِثَالِ الزِّرَاعَةِ وَمِثَالِ الشَّرِكَةِ مَفْعُولٌ بِهِ. وَفِي مِثَالِ الطَّرِيقَةِ «مَشْرُوعَةٍ» نَعْتٌ مَجْرُورٌ. وَ«مَشْرُوطٌ» مَا يَتَوَقَّفُ عَلَى شَرْطٍ، لَا مَا أُبِيحَ بِحُكْمٍ أَوْ نِظَامٍ.",
+      "synonyms": [
+        "جَائِزٌ، مُبَاحٌ: فِي مَعْنَى الْإِذْنِ.",
+        "عَمَلٌ مُخَطَّطٌ لَهُ: فِي الْمَعْنَى الِاسْمِيِّ."
+      ],
+      "antonyms": [
+        "مَمْنُوعٌ: فِي مُقَابَلَةِ الْجَوَازِ.",
+        "مُحَرَّمٌ: فِي سِيَاقِ الْأَحْكَامِ الشَّرْعِيَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرع",
+        "https://almustashar.ksaa.gov.sa/bank/56"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَشْرُوعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_103",
