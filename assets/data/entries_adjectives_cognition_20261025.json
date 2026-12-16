@@ -2335,24 +2335,62 @@
     {
       "id": "ind_adjective_cognition_20261025_074",
       "arabic": "مُسْتَحِيلٌ",
-      "meaning_ar": "لَا يُمْكِنُ وُقُوعُهُ أَوْ تَحَقُّقُهُ بِحَسَبِ الشُّرُوطِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَا يُمْكِنُ وُقُوعُهُ أَوْ تَحَقُّقُهُ بِحَسَبِ الشُّرُوطِ.",
+      "additional_meanings_ar": [
+        "مَا لَا يُمْكِنُ وُقُوعُهُ أَوْ تَحَقُّقُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُسْتَحِيلَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ مِنْ «اِسْتَحَالَ يَسْتَحِيلُ»، مِنْ «ح و ل»، عَلَى «مُسْتَفْعِلٍ» قَبْلَ الْإِعْلَالِ. الْمُؤَنَّثُ «مُسْتَحِيلَةٌ»، وَ«مُسْتَحِيلَاتٌ» جَمْعٌ لِلْأُمُورِ الَّتِي لَا تُمْكِنُ."
       ],
       "collocations": [
-        "أَمْرٌ مُسْتَحِيلٌ"
+        "أَمْرٌ مُسْتَحِيلٌ",
+        "مِنَ الْمُسْتَحِيلِ أَنْ"
       ],
       "examples_ar": [
-        "كَانَ الْمَطْلَبُ مُسْتَحِيلًا فِي تِلْكَ الظُّرُوفِ."
+        "مِنَ الْمُسْتَحِيلِ أَنْ يَحْدُثَ ذَلِكَ.",
+        "كَانَ الْمَطْلَبُ مُسْتَحِيلًا فِي تِلْكَ الظُّرُوفِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ الِاسْتِحَالَةُ بِمَا يَجْعَلُ الْأَمْرَ غَيْرَ مُمْكِنٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مِنَ الْمُسْتَحِيلِ» خَبَرٌ مُقَدَّمٌ، وَالْمَصْدَرُ الْمُؤَوَّلُ «أَنْ يَحْدُثَ ذَلِكَ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«مُسْتَحِيلًا» خَبَرُ «كَانَ» فِي مِثَالِ الْمَطْلَبِ. وَالصَّعْبُ قَدْ يَقَعُ مَعَ الْمَشَقَّةِ، أَمَّا الْمُسْتَحِيلُ فَلَا يَقَعُ فِي حُدُودِ مَا فُرِضَ مِنَ الشُّرُوطِ. وَ«اسْتَحَالَ الشَّيْءُ إِلَى كَذَا» لِلتَّحَوُّلِ، وَهُوَ اسْتِعْمَالٌ آخَرُ.",
+      "synonyms": [
+        "مُحَالٌ، غَيْرُ مُمْكِنٍ."
+      ],
+      "antonyms": [
+        "مُمْكِنٌ: فِي تَقَابُلِ الْإِمْكَانِ وَالِاسْتِحَالَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حول",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 317,
+        "pdf_page": 320,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسْتَحِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 317,
+        "pdf_page": 320,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_075",

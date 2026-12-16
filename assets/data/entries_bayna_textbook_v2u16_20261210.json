@@ -1513,22 +1513,32 @@
       "arabic": "مُسْتَجِيبٌ",
       "meaning_ar": "مَنْ يُجِيبُ دَعْوَةً أَوْ يُلَبِّي طَلَبًا أَوْ يَعْمَلُ بِمَا يُطْلَبُ مِنْهُ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنَ الْفِعْلِ الْأَجْوَفِ عَلَى بَابِ «اِسْتَفْعَلَ»: «اِسْتَجَابَ يَسْتَجِيبُ»، وَجَذْرُهُ «ج و ب». الْمُؤَنَّثُ «مُسْتَجِيبَةٌ»، وَالْجَمْعَانِ «مُسْتَجِيبُونَ» وَ«مُسْتَجِيبَاتٌ»."
+        "اسْمُ فَاعِلٍ مِنْ «اِسْتَجَابَ يَسْتَجِيبُ»، مِنْ «ج و ب»، عَلَى «مُسْتَفْعِلٍ» قَبْلَ الْإِعْلَالِ. الْمُؤَنَّثُ «مُسْتَجِيبَةٌ»، وَالْجَمْعُ «مُسْتَجِيبُونَ» وَ«مُسْتَجِيبَاتٌ»."
       ],
       "examples_ar": [
+        "نَادَيْتُ وَلَكِنْ لَا مُسْتَجِيبَ لِدَعْوَتِي.",
         "كَانَ الطَّالِبُ مُسْتَجِيبًا لِتَوْجِيهَاتِ مُعَلِّمِهِ."
       ],
-      "usage_note_ar": "«مُسْتَجِيبًا» خَبَرُ «كَانَ» مَنْصُوبٌ، وَ«تَوْجِيهَاتِ» مَجْرُورَةٌ بِاللَّامِ وَهِيَ مُضَافَةٌ. وَفِي «لَا مُسْتَجِيبَ» بُنِيَ اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ.",
+      "usage_note_ar": "«مُسْتَجِيبَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ. وَ«لِدَعْوَتِي» يُبَيِّنُ مَا يُسْتَجَابُ لَهُ. وَ«مُسْتَجِيبًا» خَبَرُ «كَانَ». وَقَدْ تَكُونُ الِاسْتِجَابَةُ بِالْقَوْلِ أَوْ بِالْعَمَلِ، فَلَا تُحْصَرُ فِي إِجَابَةِ السُّؤَالِ.",
       "collocations": [
-        "مُسْتَجِيبٌ لِلطَّلَبِ"
+        "مُسْتَجِيبٌ لِلطَّلَبِ",
+        "مُسْتَجِيبٌ لِلنِّدَاءِ",
+        "مُسْتَجِيبٌ لِلتَّوْجِيهَاتِ"
       ],
       "synonyms": [
-        "مُلَبٍّ: حِينَ يُرَادُ قَبُولُ الطَّلَبِ وَالْعَمَلُ بِهِ."
+        "مُجِيبٌ: فِي النِّدَاءِ وَالدُّعَاءِ.",
+        "مُلَبٍّ: فِي الطَّلَبِ وَالدَّعْوَةِ.",
+        "مُمْتَثِلٌ: إِذَا عَمِلَ بِمُقْتَضَى أَمْرٍ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "مُمْتَنِعٌ عَنِ الِاسْتِجَابَةِ: مُقَابَلَةٌ إِذَا كَانَ عَدَمُ الِاسْتِجَابَةِ اخْتِيَارًا."
+      ],
+      "additional_meanings_ar": [
+        "مَنْ يُجِيبُ النِّدَاءَ أَوْ يُلَبِّي طَلَبًا أَوْ يَعْمَلُ بِمُقْتَضَاهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1565,9 +1575,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=192",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/استجاب"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/استجاب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جوب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبي",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 317,
+        "pdf_page": 320,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسْتَجِيبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 317,
+        "pdf_page": 320,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_049",
