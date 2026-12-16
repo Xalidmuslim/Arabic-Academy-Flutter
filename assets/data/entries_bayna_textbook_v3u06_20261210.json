@@ -1104,26 +1104,30 @@
       "arabic": "مَرْمُوقٌ",
       "meaning_ar": "ذُو مَنْزِلَةٍ عَالِيَةٍ أَوْ مَوْضِعُ تَقْدِيرٍ عِنْدَ النَّاسِ.",
       "grammar": [
-        "صِفَةٌ عَلَى «مَفْعُولٍ» مِنْ «ر م ق». الْمُؤَنَّثُ «مَرْمُوقَةٌ»، وَالْجَمْعُ السَّالِمُ لِلْمُذَكَّرِ «مَرْمُوقُونَ»."
+        "اسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «رَمَقَ يَرْمُقُ»، وَالْجَذْرُ «ر م ق». الْمُؤَنَّثُ «مَرْمُوقَةٌ». وَاشْتَهَرَ الْوَصْفُ فِي الدَّلَالَةِ عَلَى الرِّفْعَةِ."
       ],
       "examples_ar": [
+        "بَلَغَتْ مَكَانَةً مَرْمُوقَةً بِحُسْنِ خُلُقِهَا وَعِلْمِهَا.",
         "يَشْغَلُ الْبَاحِثُ مَنْصِبًا مَرْمُوقًا."
       ],
-      "usage_note_ar": "«الْبَاحِثُ» فَاعِلٌ وَ«مَنْصِبًا» مَفْعُولٌ بِهِ وَ«مَرْمُوقًا» نَعْتٌ. وَفِي وَصْفِ الْمَكَانَةِ فَالْمَعْنَى لَيْسَ مُجَرَّدَ النَّظَرِ، بَلِ التَّقْدِيرُ وَالرِّفْعَةُ.",
+      "usage_note_ar": "«مَكَانَةً» مَفْعُولٌ بِهِ وَ«مَرْمُوقَةً» نَعْتٌ مَنْصُوبٌ. وَ«عِلْمِهَا» مَعْطُوفٌ عَلَى «حُسْنِ» فِي الْمِثَالِ. وَ«مَرْمُوقًا» نَعْتٌ لِـ«مَنْصِبًا» فِي الْمِثَالِ الْآخَرِ. وَقَدْ يَكُونُ الشَّخْصُ مَشْهُورًا وَلَيْسَ مَرْمُوقًا؛ فَالتَّقْدِيرُ غَيْرُ الشُّهْرَةِ الْمُجَرَّدَةِ.",
       "collocations": [
         "مَكَانَةٌ مَرْمُوقَةٌ",
         "مَنْصِبٌ مَرْمُوقٌ"
       ],
       "synonyms": [
-        "رَفِيعٌ: فِي وَصْفِ الْمَنْصِبِ.",
-        "مُقَدَّرٌ: فِي وَصْفِ الشَّخْصِ."
+        "رَفِيعٌ: فِي وَصْفِ الْمَكَانَةِ.",
+        "مُحْتَرَمٌ: فِي التَّقْدِيرِ الِاجْتِمَاعِيِّ."
       ],
       "antonyms": [
-        "وَضِيعٌ: فِي مُقَابَلَةِ رِفْعَةِ الْمَنْزِلَةِ."
+        "وَضِيعٌ: فِي مُقَابَلَةِ الْمَكَانَةِ الرَّفِيعَةِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "ذُو مَنْزِلَةٍ عَالِيَةٍ أَوْ مَوْضِعِ تَقْدِيرٍ عِنْدَ النَّاسِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1160,9 +1164,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رمق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رمق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرْمُوقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u06_042",

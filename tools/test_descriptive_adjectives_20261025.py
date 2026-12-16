@@ -384,6 +384,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرن",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلب",
                 ])
             elif entry["id"] == "ind_adjective_context_20261025_164":
                 ref, = entry["book_references"]
