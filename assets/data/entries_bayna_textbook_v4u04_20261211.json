@@ -1882,23 +1882,28 @@
       "arabic": "مُبَارَكٌ",
       "meaning_ar": "مَا جُعِلَتْ فِيهِ الْبَرَكَةُ وَكَثُرَ خَيْرُهُ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مُفَاعَلٍ» مِنْ «بَارَكَ يُبَارِكُ»، مِنْ «ب ر ك». الْمُؤَنَّثُ «مُبَارَكَةٌ»، وَالْمُثَنَّى «مُبَارَكَانِ» وَ«مُبَارَكَتَانِ» فِي الرَّفْعِ، وَالْجَمْعُ السَّالِمُ «مُبَارَكُونَ» وَ«مُبَارَكَاتٌ» حَسَبَ الْمَوْصُوفِ."
+        "اِسْمُ مَفْعُولٍ عَلَى «مُفَاعَلٍ» مِنْ «بَارَكَ يُبَارِكُ»؛ وَالْمُؤَنَّثُ «مُبَارَكَةٌ». وَ«مُبَارِكٌ» بِكَسْرِ الرَّاءِ اسْمُ فَاعِلٍ."
       ],
-      "synonyms": [
-        "كَثِيرُ الْخَيْرِ: تَقْرِيبٌ لِلْمَعْنَى، لَا بَدِيلٌ لِلَفْظِ فِي كُلِّ سِيَاقٍ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "مَكَانٌ مُبَارَكٌ",
         "لَيْلَةٌ مُبَارَكَةٌ",
-        "الْمَسْجِدُ الْأَقْصَى الْمُبَارَكُ"
+        "الْمَسْجِدُ الْأَقْصَى الْمُبَارَكُ",
+        "عِيدٌ مُبَارَكٌ"
       ],
       "examples_ar": [
+        "أَحْمَدُ رَجُلٌ مُبَارَكٌ يُحْسِنُ إِلَى النَّاسِ.",
+        "وَهَذَا كِتَابٌ أَنْزَلْنَاهُ مُبَارَكٌ",
+        "الْعِيدُ مُبَارَكٌ.",
         "وَصَفَ النَّصُّ الْبَيْتَ بِأَنَّهُ بَيْتٌ مُبَارَكٌ.",
         "نَدْعُو اللَّهَ أَنْ يَجْعَلَهَا لَيْلَةً مُبَارَكَةً."
       ],
-      "usage_note_ar": "«مُبَارَكٌ» نَعْتٌ مَرْفُوعٌ لِـ«بَيْتٌ»، وَ«مُبَارَكَةً» نَعْتٌ مَنْصُوبٌ لِـ«لَيْلَةً»، وَهِيَ الْمَفْعُولُ الثَّانِي لِـ«يَجْعَلَ». فَتْحُ الرَّاءِ فِي «مُبَارَكٍ» لِاسْمِ الْمَفْعُولِ، وَكَسْرُهَا فِي «مُبَارِكٍ» لِاسْمِ الْفَاعِلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مُبَارَكٌ» نَعْتٌ فِي «رَجُلٌ مُبَارَكٌ»، وَخَبَرٌ فِي «الْعِيدُ مُبَارَكٌ». وَالْجُمْلَةُ الثَّانِيَةُ تُسْتَعْمَلُ لِلتَّهْنِئَةِ، فَلَا يُخْلَطُ الِاسْتِعْمَالَانِ.",
+      "additional_meanings_ar": [
+        "مَا فِيهِ خَيْرٌ وَبَرَكَةٌ.",
+        "يُسْتَعْمَلُ فِي التَّهْنِئَةِ عِنْدَ الْعِيدِ وَنَحْوِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -1936,13 +1941,43 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/برك",
         "https://quran.ksu.edu.sa/tafseer/qortobi/sura3-aya96.html",
-        "https://www.islamweb.net/ar/library/content/122/468/برك"
+        "https://www.islamweb.net/ar/library/content/122/468/برك",
+        "https://quran.com/6/92",
+        "https://quran.com/6/155"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 300,
+        "pdf_page": 303,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُبَارَكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:92",
+        "parallel_quran_reference": "6:155"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 300,
+        "pdf_page": 303,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_039",

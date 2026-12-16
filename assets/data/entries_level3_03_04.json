@@ -3834,20 +3834,29 @@
     {
       "id": "l3u04_028",
       "arabic": "مُبَاحٌ",
-      "meaning_ar": "عَمَلٌ لَا يَتَعَلَّقُ بِفِعْلِهِ أَوْ تَرْكِهِ ثَوَابٌ أَوْ عِقَابٌ مِنْ حَيْثُ هُوَ.",
+      "meaning_ar": "عَمَلٌ لَا يَتَعَلَّقُ بِفِعْلِهِ أَوْ تَرْكِهِ ثَوَابٌ أَوْ عِقَابٌ مِنْ حَيْثُ هُوَ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُبَاحَةٌ"
+        "اِسْمُ مَفْعُولٍ مِنْ «أَبَاحَ يُبِيحُ»؛ وَالْمُؤَنَّثُ «مُبَاحَةٌ»، وَيُقَالُ «أَمْرٌ مُبَاحٌ»."
       ],
       "collocations": [
-        "عَمَلٌ مُبَاحٌ"
+        "عَمَلٌ مُبَاحٌ",
+        "أَمْرٌ مُبَاحٌ"
       ],
       "examples_ar": [
+        "الْكَلَامُ فِي أَثْنَاءِ الْأَكْلِ مُبَاحٌ.",
         "هَذَا الْأَمْرُ مُبَاحٌ فِي الْأَصْلِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "جَائِزٌ",
+        "مَسْمُوحٌ بِهِ"
+      ],
+      "antonyms": [
+        "مَمْنُوعٌ: فِي مُقَابَلَةِ السَّمَاحِ."
+      ],
+      "usage_note_ar": "«الْكَلَامُ» مُبْتَدَأٌ وَ«مُبَاحٌ» خَبَرٌ. وَالْإِبَاحَةُ تَرْفَعُ الْمَنْعَ، وَلَا تَدُلُّ بِمُجَرَّدِهَا عَلَى وُجُوبِ الْفِعْلِ.",
+      "additional_meanings_ar": [
+        "جَائِزٌ لَا مَنْعَ مِنْهُ فِي السِّيَاقِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3890,7 +3899,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بوح"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 300,
+        "pdf_page": 303,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُبَاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 300,
+        "pdf_page": 303,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u04_029",

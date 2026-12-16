@@ -2139,23 +2139,37 @@
       "arabic": "مَالِكٌ",
       "meaning_ar": "مَنْ يَمْلِكُ شَيْئًا وَيَكُونُ ذَلِكَ الشَّيْءُ فِي مِلْكِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «مَلَكَ يَمْلِكُ»، مِنْ «م ل ك». مُؤَنَّثُهُ «مَالِكَةٌ»، وَمِنْ جُمْعِهِ «مَالِكُونَ» وَ«مُلَّاكٌ»، وَلِلْمُؤَنَّثِ «مَالِكَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «مَلَكَ يَمْلِكُ»؛ الْمُؤَنَّثُ «مَالِكَةٌ»، وَفِي الْمَطْبُوعِ «مُلَّاكٌ» لِلْجَمْعِ فِي مِلْكِيَّةِ الْأَشْيَاءِ. وَيَرِدُ «مَالِكٌ» عَلَمًا فِي السِّيَاقِ الثَّانِي."
       ],
       "examples_ar": [
+        "مَالِكِ يَوْمِ الدِّينِ",
+        "وَنَادَوْا يَا مَالِكُ لِيَقْضِ عَلَيْنَا رَبُّكَ قَالَ إِنَّكُمْ",
+        "مَنْ مَالِكُ هَذَا الْبَيْتِ؟",
+        "اجْتَمَعَ مُلَّاكُ السُّفُنِ؛ لِمُنَاقَشَةِ مُشْكِلَاتِ الْمِلَاحَةِ.",
         "حَضَرَ مَالِكُ الْمَنْزِلِ."
       ],
-      "usage_note_ar": "«مَالِكُ» فَاعِلٌ مُضَافٌ إِلَى «الْمَنْزِلِ». وَ«الْمَالِكُ» بِالْأَلِفِ مَنْ لَهُ الْمِلْكُ، وَ«الْمَلِكُ» بِكَسْرِ اللَّامِ وَمِنْ غَيْرِ أَلِفٍ مَنْ يَحْكُمُ مَمْلَكَةً.",
+      "usage_note_ar": "«مَالِكُ» فِي «يَا مَالِكُ» مُنَادًى عَلَمٌ مَبْنِيٌّ عَلَى الضَّمِّ. وَ«مُلَّاكُ» فَاعِلٌ مُضَافٌ فِي «اجْتَمَعَ مُلَّاكُ السُّفُنِ». وَلَا يُحْمَلُ الْعَلَمُ عَلَى مِلْكِيَّةِ الْأَشْيَاءِ.",
       "collocations": [
         "مَالِكُ الْمَنْزِلِ",
-        "مَالِكُ السَّيَّارَةِ"
+        "مَالِكُ السَّيَّارَةِ",
+        "مَالِكُ الْبَيْتِ",
+        "مُلَّاكُ السُّفُنِ"
       ],
       "synonyms": [
-        "صَاحِبُ الشَّيْءِ: إِذَا أُرِيدَ بِالصَّاحِبِ مَنْ يَمْلِكُهُ."
+        "صَاحِبٌ: عِنْدَ إِرَادَةِ مِلْكِيَّةِ الشَّيْءِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يَمْلِكُ شَيْئًا.",
+        "«الْمَالِكُ» مِنْ أَسْمَاءِ اللَّهِ الْحُسْنَى، كَمَا وَرَدَ فِي الْمَطْبُوعِ.",
+        "«مَالِكٌ» اسْمُ خَازِنِ النَّارِ فِي شَاهِدِ الزُّخْرُفِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_full_verse",
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2192,9 +2206,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملك"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملك",
+        "https://quran.com/1/4",
+        "https://quran.com/43/77"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 300,
+        "pdf_page": 303,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَالِكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "1:4",
+        "quran_references": [
+          "1:4",
+          "43:77"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 300,
+        "pdf_page": 303,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_049",
