@@ -2755,26 +2755,64 @@
     {
       "id": "semantic_polysemy_20261025_059",
       "arabic": "مَجْلِسٌ",
-      "meaning_ar": "مَكَانٌ يَجْلِسُ فِيهِ النَّاسُ وَيَجْتَمِعُونَ.",
+      "meaning_ar": "مَكَانٌ يَجْلِسُ فِيهِ النَّاسُ وَيَجْتَمِعُونَ.",
       "additional_meanings_ar": [
-        "هَيْئَةٌ مِنْ أَشْخَاصٍ مُكَلَّفَةٍ بِالتَّشَاوُرِ أَوِ الْقَرَارِ."
+        "مَكَانُ الْجُلُوسِ.",
+        "هَيْئَةٌ مُنَظَّمَةٌ تُسْنَدُ إِلَيْهَا أَعْمَالٌ أَوْ قَرَارَاتٌ مُحَدَّدَةٌ.",
+        "هَيْئَةٌ مِنْ أَشْخَاصٍ مُكَلَّفَةٍ بِالتَّشَاوُرِ أَوِ الْقَرَارِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَجَالِسُ"
+        "اِسْمُ مَكَانٍ عَلَى «مَفْعِلٍ» مِنْ «جَلَسَ يَجْلِسُ»، وَجَمْعُهُ «مَجَالِسُ» عَلَى «مَفَاعِلَ». وَيَرِدُ اسْمًا لِهَيْئَةٍ أَيْضًا."
       ],
       "collocations": [
-        "مَجْلِسُ الْإِدَارَةِ"
+        "مَجْلِسُ الْإِدَارَةِ",
+        "مَجْلِسُ الْوُزَرَاءِ"
       ],
       "examples_ar": [
-        "اتَّخَذَ مَجْلِسُ الْإِدَارَةِ قَرَارًا جَدِيدًا."
+        "كَانَ مَجْلِسُ آبَائِي تَحْتَ هَذِهِ الشَّجَرَةِ.",
+        "يَجْتَمِعُ مَجْلِسُ الْوُزَرَاءِ غَدًا.",
+        "اتَّخَذَ مَجْلِسُ الْإِدَارَةِ قَرَارًا جَدِيدًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَكَانُ الْجُلُوسِ: فِي الْمَعْنَى الْمَكَانِيِّ.",
+        "هَيْئَةٌ: فِي الْمَعْنَى التَّنْظِيمِيِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "مَجْلِسُ الضُّيُوفِ مَكَانٌ لِلْجُلُوسِ، وَمَجْلِسُ الْإِدَارَةِ هَيْئَةٌ تُقَرِّرُ.",
+      "usage_note_ar": "«مَجْلِسُ» اسْمُ «كَانَ» مَرْفُوعٌ وَمُضَافٌ، وَ«آبَائِي» مُضَافٌ إِلَيْهِ. وَ«تَحْتَ هَذِهِ الشَّجَرَةِ» ظَرْفٌ مُتَعَلِّقٌ بِخَبَرِهَا. وَفِي الْمِثَالِ الثَّانِي «مَجْلِسُ» فَاعِلٌ مَرْفُوعٌ، وَ«غَدًا» ظَرْفُ زَمَانٍ. الْمَجْلِسُ قَدْ يَكُونُ مَكَانًا أَوْ هَيْئَةً، وَأَمَّا الِاجْتِمَاعُ فَهُوَ حَدَثٌ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجْلِسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_060",

@@ -2688,23 +2688,64 @@
       "id": "ind_adjective_cognition_20261025_089",
       "arabic": "مَجْهُولٌ",
       "meaning_ar": "لَا يُعْرَفُ مَا هُوَ أَوْ مَنْ صَاحِبُهُ أَوْ مَا قِيمَتُهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "غَيْرُ مَعْرُوفٍ، مِثْلُ شَخْصٍ لَا تُعْرَفُ هُوِيَّتُهُ أَوْ مَصْدَرٍ لَا يُعْرَفُ أَصْلُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَجْهُولَةٌ"
+        "صِفَةٌ وَهِيَ اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «جَهِلَ يَجْهَلُ»، وَالْمُؤَنَّثُ «مَجْهُولَةٌ». وَ«جَاهِلٌ» اِسْمُ فَاعِلٍ وَلَيْسَ هُوَ «مَجْهُولٌ»."
       ],
       "collocations": [
-        "مَصْدَرٌ مَجْهُولٌ"
+        "مَصْدَرٌ مَجْهُولٌ",
+        "مَجْهُولُ الْهُوِيَّةِ",
+        "مَجْهُولُ الْمَصْدَرِ"
       ],
       "examples_ar": [
+        "قَبَضَتِ الشُّرْطَةُ عَلَى رَجُلٍ مَجْهُولِ الْهُوِيَّةِ.",
+        "غَدَا الْعَالِمُ مَجْهُولًا، بَعْدَ أَنْ كَانَ مِلْءَ الْأَسْمَاعِ وَالْأَبْصَارِ.",
         "لَمْ يَسْتَعْمِلِ الْبَاحِثُ مَصْدَرًا مَجْهُولًا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِصِيغَةِ الْفِعْلِ الْمَبْنِيِّ لِلْمَجْهُولِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الشُّرْطَةُ» فَاعِلٌ مَرْفُوعٌ، وَ«رَجُلٍ» مَجْرُورٌ بِـ«عَلَى»، وَ«مَجْهُولِ» نَعْتٌ مَجْرُورٌ وَمُضَافٌ. وَ«مَجْهُولًا» خَبَرُ «غَدَا» مَنْصُوبٌ. وَ«مِلْءَ» خَبَرُ «كَانَ» مَنْصُوبٌ وَمُضَافٌ. وَفِي النَّحْوِ يُقَالُ «مَبْنِيٌّ لِلْمَجْهُولِ» عِنْدَمَا لَا يُذْكَرُ الْفَاعِلُ فِي التَّرْكِيبِ، وَلَوْ كَانَ مَعْرُوفًا.",
+      "synonyms": [
+        "غَيْرُ مَعْرُوفٍ"
+      ],
+      "antonyms": [
+        "مَعْلُومٌ",
+        "مَعْرُوفٌ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهل"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجْهُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_090",

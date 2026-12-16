@@ -1678,25 +1678,33 @@
       "arabic": "مُحَارَبَةٌ",
       "meaning_ar": "مُقَاوَمَةُ شَيْءٍ وَالسَّعْيُ إِلَى إِزَالَتِهِ أَوِ الْحَدِّ مِنْهُ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِلْفِعْلِ «حَارَبَ يُحَارِبُ»، عَلَى «مُفَاعَلَةٍ» مِنْ «ح ر ب»."
+        "مَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «حَارَبَ يُحَارِبُ»، وَمِنْ مَصَادِرِهِ أَيْضًا «حِرَابٌ». وَالْفِعْلُ مُتَعَدٍّ."
       ],
       "synonyms": [
-        "مُكَافَحَةٌ: فِي وَصْفِ مُقَاوَمَةِ ظَاهِرَةٍ.",
-        "مُقَاتَلَةٌ: فِي الْمَعْنَى الْحَرْبِيِّ."
+        "مُقَاتَلَةٌ: فِي الْمَعْنَى الْحَرْبِيِّ.",
+        "مُقَاوَمَةٌ: فِي السِّيَاقِ الْمَجَازِيِّ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "مُسَالَمَةٌ: فِي مُقَابَلَةِ الدُّخُولِ فِي الْحَرْبِ."
+      ],
       "collocations": [
-        "مُحَارَبَةُ الْأُمِّيَّةِ"
+        "مُحَارَبَةُ الْأُمِّيَّةِ",
+        "مُحَارَبَةُ الْعَدُوِّ",
+        "مُحَارَبَةُ الْفَسَادِ"
       ],
       "examples_ar": [
+        "خَرَجَ الْجَيْشُ لِمُحَارَبَةِ الْعَدُوِّ.",
         "تُسْهِمُ الْمَكْتَبَاتُ فِي مُحَارَبَةِ الْأُمِّيَّةِ."
       ],
-      "usage_note_ar": "«مُحَارَبَةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«الْأُمِّيَّةِ» مُضَافٌ إِلَيْهِ. وَمُحَارَبَةُ ظَاهِرَةٍ كَالْأُمِّيَّةِ تَعْبِيرٌ مَجَازِيٌّ، لَا قِتَالَ فِيهِ.",
+      "usage_note_ar": "«الْجَيْشُ» فَاعِلٌ مَرْفُوعٌ، وَاللَّامُ فِي «لِمُحَارَبَةِ» لِلتَّعْلِيلِ، وَ«الْعَدُوِّ» مُضَافٌ إِلَيْهِ فِي اللَّفْظِ وَمَفْعُولُ الْمَصْدَرِ فِي الْمَعْنَى. وَقَدْ تَرِدُ «مُحَارَبَةُ الْفَسَادِ» عَلَى سَبِيلِ التَّوَسُّعِ دُونَ قِتَالٍ.",
       "additional_meanings_ar": [
+        "مُقَاتَلَةٌ وَدُخُولٌ فِي حَرْبٍ مَعَ طَرَفٍ آخَرَ.",
+        "وَتُسْتَعْمَلُ مَجَازًا بِمَعْنَى مُقَاوَمَةِ شَيْءٍ ضَارٍّ مِثْلَ الْفَسَادِ.",
         "دُخُولٌ فِي قِتَالٍ مَعَ طَرَفٍ آخَرَ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1735,7 +1743,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحَارَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u12_043",

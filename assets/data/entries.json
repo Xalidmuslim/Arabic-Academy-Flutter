@@ -33275,20 +33275,26 @@
     {
       "id": "l1u12_005",
       "arabic": "مَجَلَّةٌ",
-      "meaning_ar": "مَطْبُوعٌ يَصْدُرُ دَوْرِيًّا وَفِيهِ مَقَالَاتٌ وَصُوَرٌ.",
+      "meaning_ar": "مَطْبُوعٌ يَصْدُرُ دَوْرِيًّا وَفِيهِ مَقَالَاتٌ وَصُوَرٌ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «مَجَلَّاتٌ». تُنْصَبُ «مَجَلَّاتٌ» بِالْكَسْرَةِ، نَحْوُ «قَرَأْتُ مَجَلَّاتٍ مُفِيدَةً»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ج ل ل»، وَجَمْعُهُ «مَجَلَّاتٌ». وَاللَّامُ مُشَدَّدَةٌ."
       ],
       "collocations": [
-        "مَجَلَّةٌ عِلْمِيَّةٌ"
+        "مَجَلَّةٌ عِلْمِيَّةٌ",
+        "عَدَدُ الْمَجَلَّةِ"
       ],
       "examples_ar": [
-        "أَقْرَأُ مَجَلَّةً عِلْمِيَّةً."
+        "أُفَضِّلُ قِرَاءَةَ الْمَجَلَّاتِ الْعَرَبِيَّةِ.",
+        "أَقْرَأُ مَجَلَّةً عِلْمِيَّةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَوْرِيَّةٌ: فِي مَعْنَى إِصْدَارٍ يَتَكَرَّرُ فِي مَوَاعِيدَ مُعَيَّنَةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«الْمَجَلَّةُ» إِصْدَارٌ دَوْرِيٌّ، وَ«الْعَدَدُ» إِصْدَارٌ وَاحِدٌ مِنْهَا، نَحْوُ «الْعَدَدُ الْأَخِيرُ مِنَ الْمَجَلَّةِ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«قِرَاءَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الْمَجَلَّاتِ» مُضَافٌ إِلَيْهِ، وَ«الْعَرَبِيَّةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَالصَّحِيفَةُ الدَّوْرِيَّةُ وَصْفٌ عَامٌّ، وَلَا تَتَطَابَقُ «الْمَجَلَّةُ» وَ«الْجَرِيدَةُ الْيَوْمِيَّةُ».",
+      "additional_meanings_ar": [
+        "مَطْبُوعٌ دَوْرِيٌّ عَامٌّ أَوْ مُتَخَصِّصٌ يَصْدُرُ أُسْبُوعِيًّا أَوْ شَهْرِيًّا أَوْ فَصْلِيًّا أَوْ فِي مَوَاعِيدَ أُخْرَى مُنْتَظِمَةٍ."
+      ],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -33323,7 +33329,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=104",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=105"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجَلَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u12_006",

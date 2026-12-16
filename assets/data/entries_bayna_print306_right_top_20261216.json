@@ -1,0 +1,64 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print306_right_top_20261216_1182",
+      "arabic": "مَجْنُونٌ",
+      "meaning_ar": "وَصْفٌ يُسْتَعْمَلُ فِي اللُّغَةِ لِمَنْ ذَهَبَ عَقْلُهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنَ الْجَذْرِ «ج ن ن»، وَيُقَالُ «جُنَّ فَهُوَ مَجْنُونٌ». وَالْمُؤَنَّثُ «مَجْنُونَةٌ»، وَفِي الْمَطْبُوعِ جَمْعُ التَّكْسِيرِ «مَجَانِينُ»."
+      ],
+      "usage_note_ar": "فِي الْآيَةِ «مَا» نَافِيَةٌ، وَ«صَاحِبُكُمْ» مَرْفُوعٌ، وَ«بِمَجْنُونٍ» مَجْرُورٌ لَفْظًا بِالْبَاءِ الزَّائِدَةِ لِتَوْكِيدِ النَّفْيِ. وَعَلَى إِعْمَالِ «مَا» فَمَحَلُّ الْخَبَرِ النَّصْبُ، وَعَلَى إِهْمَالِهَا فَمَحَلُّهُ الرَّفْعُ. وَالْوَصْفُ اللُّغَوِيُّ لَيْسَ تَشْخِيصًا طِبِّيًّا.",
+      "synonyms": [],
+      "antonyms": [
+        "عَاقِلٌ: فِي مُقَابَلَةِ ذَهَابِ الْعَقْلِ فِي الِاسْتِعْمَالِ اللُّغَوِيِّ."
+      ],
+      "collocations": ["لَيْسَ بِمَجْنُونٍ"],
+      "examples_ar": [
+        "وَمَا صَاحِبُكُمْ بِمَجْنُونٍ"
+      ],
+      "example_evidence": [
+        "printed_quran_full_verse"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجْنُونٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "81:22",
+        "printed_example_review_status": "quran_example_retained_legacy_nonmedical_generalization_not_reused"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنن",
+        "https://quran.com/81/22",
+        "https://quran.com/ar/81:22/tafsirs/arabic-tanweer-tafseer"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page306_right_top_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right_top",
+  "printed_page": 306,
+  "pdf_page": 309
+}

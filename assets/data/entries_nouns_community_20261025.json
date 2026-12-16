@@ -3559,24 +3559,64 @@
     {
       "id": "ind_noun_community_20261026_115",
       "arabic": "مَجْلِسٌ",
-      "meaning_ar": "مَكَانٌ أَوْ هَيْئَةٌ يَجْتَمِعُ فِيهَا أَشْخَاصٌ لِلنِّقَاشِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ أَوْ هَيْئَةٌ يَجْتَمِعُ فِيهَا أَشْخَاصٌ لِلنِّقَاشِ.",
+      "additional_meanings_ar": [
+        "مَكَانُ الْجُلُوسِ.",
+        "هَيْئَةٌ مُنَظَّمَةٌ تُسْنَدُ إِلَيْهَا أَعْمَالٌ أَوْ قَرَارَاتٌ مُحَدَّدَةٌ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَجَالِسُ"
+        "اِسْمُ مَكَانٍ عَلَى «مَفْعِلٍ» مِنْ «جَلَسَ يَجْلِسُ»، وَجَمْعُهُ «مَجَالِسُ» عَلَى «مَفَاعِلَ». وَيَرِدُ اسْمًا لِهَيْئَةٍ أَيْضًا."
       ],
       "collocations": [
-        "مَجْلِسُ الْحَيِّ"
+        "مَجْلِسُ الْحَيِّ",
+        "مَجْلِسُ الْوُزَرَاءِ",
+        "مَجْلِسُ الْإِدَارَةِ"
       ],
       "examples_ar": [
+        "كَانَ مَجْلِسُ آبَائِي تَحْتَ هَذِهِ الشَّجَرَةِ.",
+        "يَجْتَمِعُ مَجْلِسُ الْوُزَرَاءِ غَدًا.",
         "عَقَدَ الْمَجْلِسُ اجْتِمَاعًا مَفْتُوحًا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِمَكَانِ الْجُلُوسِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَجْلِسُ» اسْمُ «كَانَ» مَرْفُوعٌ وَمُضَافٌ، وَ«آبَائِي» مُضَافٌ إِلَيْهِ. وَ«تَحْتَ هَذِهِ الشَّجَرَةِ» ظَرْفٌ مُتَعَلِّقٌ بِخَبَرِهَا. وَفِي الْمِثَالِ الثَّانِي «مَجْلِسُ» فَاعِلٌ مَرْفُوعٌ، وَ«غَدًا» ظَرْفُ زَمَانٍ. الْمَجْلِسُ قَدْ يَكُونُ مَكَانًا أَوْ هَيْئَةً، وَأَمَّا الِاجْتِمَاعُ فَهُوَ حَدَثٌ.",
+      "synonyms": [
+        "مَكَانُ الْجُلُوسِ: فِي الْمَعْنَى الْمَكَانِيِّ.",
+        "هَيْئَةٌ: فِي الْمَعْنَى التَّنْظِيمِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجْلِسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_116",
@@ -4059,24 +4099,60 @@
     {
       "id": "ind_noun_community_20261026_131",
       "arabic": "مَجَلَّةٌ",
-      "meaning_ar": "إِصْدَارٌ دَوْرِيٌّ يَضُمُّ مَقَالَاتٍ وَصُوَرًا عَنْ مَوْضُوعَاتٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِصْدَارٌ دَوْرِيٌّ يَضُمُّ مَقَالَاتٍ وَصُوَرًا عَنْ مَوْضُوعَاتٍ.",
+      "additional_meanings_ar": [
+        "مَطْبُوعٌ دَوْرِيٌّ عَامٌّ أَوْ مُتَخَصِّصٌ يَصْدُرُ أُسْبُوعِيًّا أَوْ شَهْرِيًّا أَوْ فَصْلِيًّا أَوْ فِي مَوَاعِيدَ أُخْرَى مُنْتَظِمَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَجَلَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ج ل ل»، وَجَمْعُهُ «مَجَلَّاتٌ». وَاللَّامُ مُشَدَّدَةٌ."
       ],
       "collocations": [
-        "مَجَلَّةٌ ثَقَافِيَّةٌ"
+        "مَجَلَّةٌ ثَقَافِيَّةٌ",
+        "مَجَلَّةٌ عِلْمِيَّةٌ",
+        "عَدَدُ الْمَجَلَّةِ"
       ],
       "examples_ar": [
-        "اشْتَرَى الطَّالِبُ مَجَلَّةً لِلْقِرَاءَةِ."
+        "أُفَضِّلُ قِرَاءَةَ الْمَجَلَّاتِ الْعَرَبِيَّةِ.",
+        "اشْتَرَى الطَّالِبُ مَجَلَّةً لِلْقِرَاءَةِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنِ الصَّحِيفَةِ فِي دَوْرِيَّتِهَا غَالِبًا.",
-      "synonyms": [],
+      "usage_note_ar": "«قِرَاءَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ، وَ«الْمَجَلَّاتِ» مُضَافٌ إِلَيْهِ، وَ«الْعَرَبِيَّةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَالصَّحِيفَةُ الدَّوْرِيَّةُ وَصْفٌ عَامٌّ، وَلَا تَتَطَابَقُ «الْمَجَلَّةُ» وَ«الْجَرِيدَةُ الْيَوْمِيَّةُ».",
+      "synonyms": [
+        "دَوْرِيَّةٌ: فِي مَعْنَى إِصْدَارٍ يَتَكَرَّرُ فِي مَوَاعِيدَ مُعَيَّنَةٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجَلَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_132",
