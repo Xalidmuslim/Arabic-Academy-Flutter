@@ -668,26 +668,33 @@
       "arabic": "مَاتَ",
       "meaning_ar": "انْتَهَتْ حَيَاتُهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «م و ت»، أَجْوَفُ وَاوِيٌّ: مَاتَ، يَمُوتُ، مُتْ، مَوْتٌ.",
-        "مِنْ أَوْصَافِ مَنْ مَاتَ «مَيِّتٌ» وَ«مَيْتٌ». وَ«أَمَاتَ» فِعْلٌ مُتَعَدٍّ يَدُلُّ عَلَى التَّسَبُّبِ فِي الْمَوْتِ."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ لَازِمٌ؛ «مَاتَ يَمُوتُ مَوْتًا»، وَالْأَمْرُ «مُتْ» فِي التَّصْرِيفِ، وَمِنَ الصِّفَاتِ «مَيِّتٌ»."
       ],
       "examples_ar": [
+        "مَاتَ جَدِّي بَعْدَ أَنْ بَلَغَ الثَّمَانِينَ مِنْ عُمُرِهِ.",
+        "أَفَإِنْ مَاتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلَى أَعْقَابِكُمْ",
         "مَاتَتِ الشَّجَرَةُ بَعْدَ جَفَافٍ طَوِيلٍ."
       ],
-      "usage_note_ar": "«الشَّجَرَةُ» فَاعِلٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مُضَافٌ إِلَى «جَفَافٍ»، وَ«طَوِيلٍ» نَعْتُهُ الْمَجْرُورُ. وَالْكَسْرَةُ فِي «مَاتَتِ الشَّجَرَةُ» لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ.",
+      "usage_note_ar": "«جَدِّي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الثَّمَانِينَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ. وَ«قُتِلَ» فِي الشَّاهِدِ مَبْنِيٌّ لِلْمَجْهُولِ، فَلَا يُسَوَّى بِـ«مَاتَ» فِي بَيَانِ السَّبَبِ.",
       "collocations": [
         "مَاتَ الْحَيَوَانُ",
-        "مَاتَ مِنَ الْعَطَشِ"
+        "مَاتَ مِنَ الْعَطَشِ",
+        "مَاتَ بَعْدَ مَرَضٍ"
       ],
       "synonyms": [
-        "تُوُفِّيَ: فِي مَوْتِ الْإِنْسَانِ."
+        "تُوُفِّيَ: فِي سِيَاقِ مَوْتِ الْإِنْسَانِ.",
+        "فَارَقَ الْحَيَاةَ"
       ],
       "antonyms": [
-        "حَيِيَ: فِي مُقَابَلَةِ فُقْدَانِ الْحَيَاةِ."
+        "عَاشَ: فِي مُقَابَلَةِ الْحَيَاةِ وَالْمَوْتِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "فَارَقَ الْحَيَاةَ وَانْتَهَتْ حَيَاتُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -725,9 +732,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=170",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موت",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيي",
+        "https://quran.com/3/144"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَاتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:144"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u15_044",

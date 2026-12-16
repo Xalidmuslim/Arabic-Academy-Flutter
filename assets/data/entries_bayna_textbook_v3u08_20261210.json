@@ -2520,25 +2520,33 @@
       "arabic": "مُؤْمِنٌ",
       "meaning_ar": "مَنْ آمَنَ؛ وَفِي الِاسْتِعْمَالِ الدِّينِيِّ مَنْ يُؤْمِنُ بِاللَّهِ وَمَا جَاءَ فِي الدِّينِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «آمَنَ يُؤْمِنُ»، مِنْ «أ م ن». الْمُؤَنَّثُ «مُؤْمِنَةٌ» وَالْجَمْعُ «مُؤْمِنُونَ» وَ«مُؤْمِنَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «آمَنَ يُؤْمِنُ»؛ الْمُؤَنَّثُ «مُؤْمِنَةٌ»، وَالْجَمْعُ «مُؤْمِنُونَ» وَ«مُؤْمِنَاتٌ»."
       ],
       "examples_ar": [
+        "جَزَاءُ الْمُؤْمِنِ بِاللَّهِ الْجَنَّةُ.",
+        "يَزْدَادُ عَدَدُ الْمُؤْمِنِينَ كُلَّ يَوْمٍ.",
+        "وَلَعَبْدٌ مُؤْمِنٌ خَيْرٌ مِنْ مُشْرِكٍ",
+        "هُوَ الَّذِي خَلَقَكُمْ فَمِنْكُمْ كَافِرٌ وَمِنْكُمْ مُؤْمِنٌ وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ",
         "حَرَصَ الْمُؤْمِنُ عَلَى فِعْلِ الْخَيْرِ."
       ],
-      "usage_note_ar": "«الْمُؤْمِنُ» فَاعِلٌ مَرْفُوعٌ، وَ«فِعْلِ» مَجْرُورٌ بِـ«عَلَى». وَ«أَمِيرُ الْمُؤْمِنِينَ» لَقَبٌ مُرَكَّبٌ بِالْإِضَافَةِ؛ فَـ«الْمُؤْمِنِينَ» مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ جَمْعُ مُذَكَّرٍ سَالِمٌ.",
+      "usage_note_ar": "«جَزَاءُ» مُبْتَدَأٌ وَ«الْجَنَّةُ» خَبَرٌ. وَ«مُؤْمِنٌ» فِي «لَعَبْدٌ مُؤْمِنٌ» نَعْتٌ. وَ«مُسْلِمٌ» يَقْرُبُ مِنْهُ فِي الِاسْتِعْمَالِ الْعَامِّ، وَقَدْ يُفَرَّقُ بَيْنَهُمَا عِنْدَ اقْتِرَانِهِمَا.",
       "collocations": [
         "أَمِيرُ الْمُؤْمِنِينَ",
         "مُؤْمِنٌ بِاللَّهِ"
       ],
       "synonyms": [
-        "مُصَدِّقٌ: فِي مَعْنَى التَّصْدِيقِ فَقَطْ."
+        "مُسْلِمٌ: فِي الِاسْتِعْمَالِ الْعَامِّ لَا فِي كُلِّ سِيَاقٍ."
       ],
       "antonyms": [
-        "كَافِرٌ: فِي مُقَابَلَةِ الْإِيمَانِ فِي الِاسْتِعْمَالِ الدِّينِيِّ."
+        "كَافِرٌ: فِي التَّقَابُلِ الدِّينِيِّ فِي الشَّاهِدِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2575,9 +2583,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أمن",
+        "https://quran.com/2/221",
+        "https://quran.com/64/2"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُؤْمِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:221",
+        "quran_references": [
+          "2:221",
+          "64:2"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_053",

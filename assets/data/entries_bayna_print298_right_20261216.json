@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print298_right_20261216_1107",
+      "arabic": "مَؤُونَةٌ",
+      "meaning_ar": "قُوتٌ يُتَزَوَّدُ بِهِ أَوْ يُدَّخَرُ.",
+      "additional_meanings_ar": [
+        "ذَخِيرَةٌ وَعَتَادٌ وَلَوَازِمُ يَحْمِلُهَا الْجَيْشُ لِلْقِتَالِ، فِي تَرْكِيبِ «الْمُؤَنِ الْحَرْبِيَّةِ»."
+      ],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ؛ جَمْعُهُ فِي الْمَطْبُوعِ «مُؤَنٌ»، وَفِي «الْمُعْجَمِ الْوَسِيطِ» أَيْضًا «مَؤُونَاتٌ». أَوْرَدَ «الْوَسِيطُ» اللَّفْظَ فِي «مون» وَ«مأن»."
+      ],
+      "usage_note_ar": "«مَؤُونَةُ» مُبْتَدَأٌ مُضَافٌ، وَ«مُعْظَمِ» مُضَافٌ إِلَيْهِ. وَ«الْمُؤَنَ» مَفْعُولٌ بِهِ، وَ«الْحَرْبِيَّةَ» نَعْتُهُ الْمَنْصُوبُ.",
+      "synonyms": [
+        "قُوتٌ: فِي مَعْنَى الطَّعَامِ.",
+        "عَتَادٌ: فِي السِّيَاقِ الْحَرْبِيِّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَؤُونَةُ الْبَيْتِ",
+        "مُؤَنُ السَّفَرِ"
+      ],
+      "examples_ar": [
+        "مَؤُونَةُ مُعْظَمِ سُكَّانِ الْقَرْيَةِ مِنَ الذُّرَةِ.",
+        "يَحْمِلُ الْجَيْشُ مَعَهُ الْمُؤَنَ الْحَرْبِيَّةَ الَّتِي يَحْتَاجُ إِلَيْهَا فِي الْقِتَالِ.",
+        "حَمَلَ الْمُسَافِرُونَ مَعَهُمْ مُؤَنَ الطَّرِيقِ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَؤُونَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَؤُونةُ?exact_search=true",
+        "https://ablibrary.net/book_content/b/3501/396?lang=ar"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page298_right_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "right",
+  "printed_page": 298,
+  "pdf_page": 301
+}

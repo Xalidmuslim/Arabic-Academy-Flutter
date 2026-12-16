@@ -1751,20 +1751,27 @@
     {
       "id": "l3u14_001",
       "arabic": "مَاءٌ",
-      "meaning_ar": "سَائِلٌ شَفَّافٌ نَشْرَبُهُ وَنَسْتَعْمِلُهُ لِلنَّظَافَةِ وَالزِّرَاعَةِ.",
+      "meaning_ar": "سَائِلٌ شَفَّافٌ نَشْرَبُهُ وَنَسْتَعْمِلُهُ لِلنَّظَافَةِ وَالزِّرَاعَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مِيَاهٌ"
+        "اِسْمُ جِنْسٍ مُذَكَّرٌ؛ وَمِنْ جَمْعِهِ «مِيَاهٌ»، وَيُضَافُ إِلَى مَصْدَرِهِ فِي «مَاءُ النَّهْرِ»."
       ],
       "collocations": [
-        "الْمَاءُ الْعَذْبُ"
+        "الْمَاءُ الْعَذْبُ",
+        "مَاءٌ عَذْبٌ",
+        "مِيَاهُ الْبِحَارِ"
       ],
       "examples_ar": [
+        "مِيَاهُ الْأَنْهَارِ عَذْبَةٌ، وَمِيَاهُ الْبِحَارِ مَالِحَةٌ.",
+        "نُكْثِرُ مِنْ شُرْبِ الْمَاءِ فِي الصَّيْفِ.",
+        "وَجَعَلْنَا مِنَ الْمَاءِ كُلَّ شَيْءٍ حَيٍّ",
         "يَحْتَاجُ الْإِنْسَانُ إِلَى الْمَاءِ لِيَعِيشَ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِيَاهُ» مُبْتَدَأٌ مُضَافٌ، وَ«عَذْبَةٌ» خَبَرٌ مُؤَنَّثٌ مُفْرَدٌ عَنْ جَمْعِ غَيْرِ الْعَاقِلِ. وَ«مِنَ الْمَاءِ» فِي الشَّاهِدِ غَيْرُ مَا يَدُلُّ عَلَيْهِ «مَاءٌ عَذْبٌ» فِي مِثَالِ الشُّرْبِ.",
+      "additional_meanings_ar": [
+        "سَائِلٌ تَحْتَاجُ إِلَيْهِ الْكَائِنَاتُ الْحَيَّةُ، وَيُسْتَعْمَلُ لِلشُّرْبِ وَالتَّنْظِيفِ وَغَيْرِهِمَا."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1788,7 +1795,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موه",
+        "https://quran.com/21/30"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "21:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u14_002",

@@ -2998,23 +2998,24 @@
       "arabic": "مُؤْنِسٌ",
       "meaning_ar": "مَنْ يَجْلِبُ الْأُنْسَ إِلَى غَيْرِهِ وَيَذْهَبُ بِوَحْشَتِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «آنَسَ يُؤْنِسُ»، وَجَذْرُهُ «أ ن س». الْمُؤَنَّثُ «مُؤْنِسَةٌ»، وَالْمُثَنَّى «مُؤْنِسَانِ» وَ«مُؤْنِسَيْنِ»، وَالْجَمْعُ «مُؤْنِسُونَ» وَ«مُؤْنِسَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «آنَسَ يُؤْنِسُ»؛ الْمُؤَنَّثُ «مُؤْنِسَةٌ»."
       ],
       "synonyms": [
-        "مُسَلٍّ: إِذَا كَانَ الْأُنْسُ بِالْحَدِيثِ الْمُمْتِعِ."
+        "مُسَلٍّ: إِذَا كَانَ يُذْهِبُ الْوَحْشَةَ بِالْحَدِيثِ."
       ],
-      "antonyms": [
-        "مُزْعِجٌ: مُقَابِلٌ سِيَاقِيٌّ صَرِيحٌ فِي الدَّرْسِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "مُؤْنِسٌ لِجَلِيسِهِ",
         "حَدِيثٌ مُؤْنِسٌ"
       ],
       "examples_ar": [
+        "كَانَ كِتَابُ اللَّهِ مُؤْنِسِي فِي أَثْنَاءِ مَرَضِي.",
         "رَافَقَنَا صَدِيقٌ مُؤْنِسٌ فِي السَّفَرِ."
       ],
-      "usage_note_ar": "«مُؤْنِسٌ» يُحْدِثُ الْأُنْسَ، وَ«مُسْتَأْنِسٌ» يَشْعُرُ بِهِ. «مُؤْنِسٌ» فِي الدَّرْسِ خَبَرٌ مَرْفُوعٌ، وَ«لِجَلِيسِهِ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِهِ. وَفِي الْمِثَالِ «صَدِيقٌ» فَاعِلٌ وَ«مُؤْنِسٌ» نَعْتٌ مَرْفُوعٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كِتَابُ» اسْمُ «كَانَ» مَرْفُوعٌ، وَ«مُؤْنِسِي» خَبَرُهَا مَنْصُوبٌ بِحَرَكَةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ. وَهُنَا الْمُؤْنِسُ لَيْسَ شَخْصًا.",
+      "additional_meanings_ar": [
+        "مَنْ يُذْهِبُ الْوَحْشَةَ عَنْ غَيْرِهِ بِصُحْبَةٍ أَوْ حَدِيثٍ؛ وَقَدْ يُوصَفُ بِهِ مَا يَجْلِبُ الْأُنْسَ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -3054,8 +3055,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُؤْنِسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u12_049",

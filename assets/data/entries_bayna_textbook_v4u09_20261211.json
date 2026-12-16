@@ -2056,28 +2056,30 @@
       "arabic": "مُؤَيِّدٌ",
       "meaning_ar": "مَنْ يَدْعَمُ شَخْصًا أَوْ أَمْرًا وَيُقَوِّيهِ.",
       "additional_meanings_ar": [
+        "مَنْ يَدْعَمُ شَخْصًا أَوْ يَنْصُرُ رَأْيًا أَوْ قَرَارًا.",
         "مَنْ يُوَافِقُ عَلَى رَأْيٍ أَوْ مُقْتَرَحٍ، أَوْ مَا يَدُلُّ عَلَى هَذِهِ الْمُوَافَقَةِ."
       ],
       "grammar": [
-        "اسْمُ فَاعِلٍ مِنْ أَيَّدَ يُؤَيِّدُ تَأْيِيدًا؛ الْجَذْرُ أ ي د، وَالْوَزْنُ مُفَعِّلٌ.",
-        "الْمُؤَنَّثُ مُؤَيِّدَةٌ، وَلِلْعَاقِلِ مُؤَيِّدُونَ وَمُؤَيِّدَاتٌ."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفَعِّلٍ» مِنْ «أَيَّدَ يُؤَيِّدُ»؛ الْمُؤَنَّثُ «مُؤَيِّدَةٌ»، وَجَمْعُ الْمُذَكَّرِ «مُؤَيِّدُونَ»."
       ],
       "examples_ar": [
+        "زَادَ عَدَدُ الْمُؤَيِّدِينَ لِفَضِّ الشَّرِكَةِ.",
         "هُوَ مُؤَيِّدٌ لِهَذَا الْمُقْتَرَحِ.",
         "اتَّخَذَتِ الْجَمْعِيَّةُ مَوَاقِفَ مُؤَيِّدَةً لِلْمَشْرُوعِ."
       ],
       "collocations": [
         "مُؤَيِّدٌ لِلْمَشْرُوعِ",
-        "مَوَاقِفُ مُؤَيِّدَةٌ"
+        "مَوَاقِفُ مُؤَيِّدَةٌ",
+        "مُؤَيِّدُ الْقَرَارِ"
       ],
       "synonyms": [
-        "دَاعِمٌ: فِي تَقْدِيمِ الْمُسَانَدَةِ.",
-        "مُوَافِقٌ عَلَى: فِي قَبُولِ الْمُقْتَرَحِ."
+        "دَاعِمٌ",
+        "مُنَاصِرٌ: فِي سِيَاقِ النُّصْرَةِ."
       ],
       "antonyms": [
-        "رَافِضٌ، وَمُعَارِضٌ: فِي الْمَوْقِفِ مِنْ رَأْيٍ أَوْ مُقْتَرَحٍ."
+        "مُعَارِضٌ: فِي الرَّأْيِ أَوِ الْقَرَارِ."
       ],
-      "usage_note_ar": "الْمُؤَيِّدُ يَدْعَمُ غَيْرَهُ، أَمَّا الْمُؤَيَّدُ فَيَتَلَقَّى الدَّعْمَ. فِي الْمِثَالِ الْأَوَّلِ «مُؤَيِّدٌ» خَبَرٌ مَرْفُوعٌ. وَفِي الثَّانِي «مَوَاقِفَ» مَفْعُولٌ بِهِ، وَ«مُؤَيِّدَةً» نَعْتٌ مَنْصُوبٌ مُؤَنَّثٌ مُفْرَدٌ لِجَمْعٍ غَيْرِ عَاقِلٍ.",
+      "usage_note_ar": "«عَدَدُ» فَاعِلٌ، وَ«الْمُؤَيِّدِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«مُؤَيَّدٌ» بِفَتْحِ الْيَاءِ الْمُشَدَّدَةِ مَنْ يَتَلَقَّى الدَّعْمَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -2117,9 +2119,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُؤَيِّدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 298,
+        "pdf_page": 301,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u09_046",
