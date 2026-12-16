@@ -3313,20 +3313,32 @@
     {
       "id": "l4draft04_026",
       "arabic": "مُعَالَجَةٌ",
-      "meaning_ar": "الْقِيَامُ بِخُطُوَاتٍ لِإِزَالَةِ مُشْكِلَةٍ أَوْ تَنْقِيَةِ مَادَّةٍ.",
+      "meaning_ar": "الْقِيَامُ بِخُطُوَاتٍ لِإِزَالَةِ مُشْكِلَةٍ أَوْ تَنْقِيَةِ مَادَّةٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «عَالَجَ يُعَالِجُ» مِنْ «ع ل ج»، وَالْفِعْلُ مُتَعَدٍّ."
       ],
       "collocations": [
-        "مُعَالَجَةُ النُّفَايَاتِ"
+        "مُعَالَجَةُ النُّفَايَاتِ",
+        "مُعَالَجَةُ الْمَرِيضِ",
+        "مُعَالَجَةُ الْخَطَأِ",
+        "مُعَالَجَةُ الْمِيَاهِ"
       ],
       "examples_ar": [
-        "تَحْتَاجُ الْمُخَلَّفَاتُ إِلَى مُعَالَجَةٍ."
+        "أَشْرَفَ طَبِيبٌ مَاهِرٌ عَلَى مُعَالَجَةِ الْمَرِيضِ.",
+        "يَنْبَغِي مُعَالَجَةُ الْخَطَأِ بِاللِّينِ لَا بِالشِّدَّةِ.",
+        "تَحْتَاجُ الْمُخَلَّفَاتُ إِلَى مُعَالَجَةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُدَاوَاةٌ: فِي الطِّبِّ.",
+        "إِصْلَاحٌ: فِي تَدَارُكِ الْخَطَأِ.",
+        "تَنْقِيَةٌ: فِي سِيَاقِ إِزَالَةِ الشَّوَائِبِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مُدَاوَاةُ مَرِيضٍ أَوْ عِلَّةٍ.",
+        "إِصْلَاحُ خَطَأٍ أَوْ التَّعَامُلُ مَعَ مُشْكِلَةٍ لِتَدَارُكِهَا."
+      ],
+      "usage_note_ar": "«طَبِيبٌ» فَاعِلٌ وَ«مَاهِرٌ» نَعْتٌ، وَ«مُعَالَجَةِ» مَجْرُورٌ بِـ«عَلَى» وَمُضَافٌ إِلَى «الْمَرِيضِ». وَفِي «يَنْبَغِي مُعَالَجَةُ الْخَطَأِ» «مُعَالَجَةُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْخَطَأِ» مُضَافٌ إِلَيْهِ، وَالْبَاءُ فِي «بِاللِّينِ» لِبَيَانِ الْأُسْلُوبِ. وَفِي مِثَالِ الْمُخَلَّفَاتِ «الْمُخَلَّفَاتُ» فَاعِلٌ وَ«مُعَالَجَةٍ» مَجْرُورٌ بِـ«إِلَى». وَمُعَالَجَةُ الْمَرَضِ عَمَلٌ يُرَادُ بِهِ تَحْسِينُ الْحَالِ، فَلَا تَدُلُّ عَلَى حُصُولِ الشِّفَاءِ بِنَفْسِهَا.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3350,7 +3362,37 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علج"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعَالَجَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft04_027",

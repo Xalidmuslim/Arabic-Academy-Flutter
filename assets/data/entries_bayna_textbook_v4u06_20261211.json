@@ -1317,23 +1317,26 @@
       "arabic": "مُعَاشَرَةٌ",
       "meaning_ar": "مُخَالَطَةُ النَّاسِ وَمُصَاحَبَتُهُمْ وَالتَّعَامُلُ مَعَهُمْ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «عَاشَرَ يُعَاشِرُ»، وَجَذْرُهُ «ع ش ر». قَدْ يَعْمَلُ الْمَصْدَرُ عَمَلَ فِعْلِهِ فَيَنْصِبُ الْمَفْعُولَ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «عَاشَرَ يُعَاشِرُ»، وَالْجَذْرُ «ع ش ر»."
       ],
       "synonyms": [
-        "مُخَالَطَةٌ: فِي التَّعَامُلِ مَعَ النَّاسِ."
+        "مُخَالَطَةٌ",
+        "مُصَاحَبَةٌ"
       ],
       "antonyms": [
-        "اعْتِزَالٌ: مُقَابِلٌ سِيَاقِيٌّ لِمُخَالَطَةِ النَّاسِ."
+        "مُجَانَبَةٌ: فِي سِيَاقِ اجْتِنَابِ الْمُخَالَطَةِ."
       ],
       "collocations": [
         "مُعَاشَرَةُ النَّاسِ",
-        "حُسْنُ الْمُعَاشَرَةِ"
+        "حُسْنُ الْمُعَاشَرَةِ",
+        "طَيِّبُ الْمُعَاشَرَةِ"
       ],
       "examples_ar": [
+        "كَانَ رَجُلًا طَيِّبَ الْمُعَاشَرَةِ.",
         "تُعَلِّمُ مُعَاشَرَةُ النَّاسِ الْمَرْءَ الصَّبْرَ.",
         "اِسْتَفَادَ مِنْ مُعَاشَرَتِهِ أُنَاسًا ذَوِي خِبْرَةٍ."
       ],
-      "usage_note_ar": "«مُعَاشَرَةُ» فَاعِلٌ فِي الْأَوَّلِ وَهِيَ مُضَافَةٌ إِلَى «النَّاسِ». وَفِي الثَّانِي «مُعَاشَرَةِ» مَجْرُورَةٌ بِـ«مِنْ»، وَ«أُنَاسًا» مَفْعُولٌ بِهِ لِلْمَصْدَرِ. قَدْ تُفْهَمُ مِنَ اللَّفْظِ دَلَالَةٌ أَخَصُّ فِي سِيَاقِ الزَّوَاجِ؛ وَهِيَ غَيْرُ مُرَادَةٍ هُنَا.",
+      "usage_note_ar": "فِي «كَانَ رَجُلًا طَيِّبَ الْمُعَاشَرَةِ» اسْمُ «كَانَ» ضَمِيرٌ مُسْتَتِرٌ، وَ«رَجُلًا» خَبَرُهَا، وَ«طَيِّبَ» نَعْتٌ مَنْصُوبٌ وَمُضَافٌ. وَفِي مِثَالِ الصَّبْرِ «مُعَاشَرَةُ» فَاعِلٌ، وَ«الْمَرْءَ» مَفْعُولٌ بِهِ أَوَّلٌ وَ«الصَّبْرَ» ثَانٍ. وَفِي مِثَالِ الِاسْتِفَادَةِ «أُنَاسًا» مَفْعُولٌ بِهِ لِلْمَصْدَرِ «مُعَاشَرَةِ»، وَ«ذَوِي» نَعْتٌ مَنْصُوبٌ بِالْيَاءِ. وَالْمُعَاشَرَةُ تَدُلُّ عَلَى مُخَالَطَةٍ، لَا عَلَى مُجَرَّدِ لِقَاءٍ عَابِرٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1370,13 +1373,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عشر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عشر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنب"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعَاشَرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u06_034",
