@@ -24,3 +24,21 @@ class Print303(unittest.TestCase):
         joined = card('entries_adjectives_material_20261025.json', 'ind_adjective_material_20261025_096')
         self.assertIn(n('مُنْفَصِلٌ: فِي الِاتِّصَالِ الْمَادِّيِّ.'), joined['antonyms'])
         self.assertEqual(joined['source_provenance']['printed_page'], 303)
+
+    def test_right_rest_inventory_and_source_boundaries(self):
+        f = 'entries_bayna_print303_right_rest_20261216.json'
+        self.assertIn(f'assets/data/{f}', read('corpus_manifest.json')['files'])
+        group = read(f)
+        self.assertEqual((group['printed_page'], group['pdf_page'], group['original_scan_sha256']),
+                         (303, 306, SCAN))
+        self.assertEqual([x['arabic'] for x in group['entries']],
+                         list(map(n, 'مُتْعِبٌ مُتَعَطِّشٌ مُتَفَوِّقٌ'.split())))
+        active = card('entries_bayna_textbook_v4u14_20261212.json', 'bayna_textbook_v4u14_026')
+        passive = card('entries_adjectives_context_20261025.json', 'ind_adjective_context_20261025_143')
+        self.assertNotEqual(n(active['arabic']), n(passive['arabic']))
+        self.assertEqual(active['source_provenance']['quran_reference'], '4:93')
+        self.assertEqual(active['example_evidence'][1], 'printed_quran_excerpt')
+        self.assertTrue(active['examples_ar'][1].endswith(n('خَالِدًا')))
+        transitive = card('entries_bayna_textbook_v4u01_20261210.json', 'bayna_textbook_v4u01_057')
+        self.assertTrue(any(n('النَّحْوِ') in n(x) for x in transitive['additional_meanings_ar']))
+        self.assertTrue(transitive['book_references'])

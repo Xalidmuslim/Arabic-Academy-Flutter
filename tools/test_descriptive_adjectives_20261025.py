@@ -419,6 +419,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد",
+                    normalize("NFC", "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تَعَبَّد?perfect_search=true"),
                 ])
             elif entry["id"] == "ind_adjective_cognition_20261025_085":
                 ref, = entry["book_references"]
@@ -765,6 +766,11 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 if affluent:
                     sources.append("https://quran.com/17/16")
                 self.assertEqual(entry["sources"], sources)
+            elif entry["id"] == "ind_adjective_context_20261025_068":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]),
+                                 (303, 306, "right"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدد"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

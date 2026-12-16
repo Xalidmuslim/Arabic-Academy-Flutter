@@ -1025,25 +1025,30 @@
       "arabic": "مُتَفَاوِتٌ",
       "meaning_ar": "مُخْتَلِفٌ فِي الْقَدْرِ أَوِ الدَّرَجَةِ، فَلَا يَتَسَاوَى بَعْضُهُ مَعَ بَعْضٍ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَفَاوَتَ يَتَفَاوَتُ»، وَجَذْرُهُ «ف و ت». مُؤَنَّثُهُ «مُتَفَاوِتَةٌ»، وَيُثَنَّى «مُتَفَاوِتَانِ» وَ«مُتَفَاوِتَيْنِ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَفَاوَتَ يَتَفَاوَتُ»؛ وَالْمُؤَنَّثُ «مُتَفَاوِتَةٌ»، وَالْمَصْدَرُ «تَفَاوُتٌ»."
       ],
       "synonyms": [
-        "غَيْرُ مُتَسَاوٍ: فِي الْمِقْدَارِ.",
+        "مُخْتَلِفٌ: فِي مِقْدَارٍ أَوْ دَرَجَةٍ.",
+        "غَيْرُ مُتَسَاوٍ: فِي الْقَدْرِ الْمُقَارَنِ.",
         "مُتَبَايِنٌ: عِنْدَ وُضُوحِ الْفَرْقِ."
       ],
       "antonyms": [
-        "مُتَسَاوٍ: فِي الْقَدْرِ."
+        "مُتَسَاوٍ: فِي الْمِقْدَارِ نَفْسِهِ."
       ],
       "collocations": [
         "دَخْلٌ مُتَفَاوِتٌ",
-        "دَرَجَاتٌ مُتَفَاوِتَةٌ"
+        "دَرَجَاتٌ مُتَفَاوِتَةٌ",
+        "أَسْعَارٌ مُتَفَاوِتَةٌ"
       ],
       "examples_ar": [
+        "السَّاعَتَانِ مُتَفَاوِتَتَانِ فِي السِّعْرِ.",
         "الدَّخْلُ مُتَفَاوِتٌ بَيْنَ الْعَامِلِينَ.",
         "حَصَلَ الطُّلَّابُ عَلَى دَرَجَاتٍ مُتَفَاوِتَةٍ."
       ],
-      "usage_note_ar": "«مُتَفَاوِتٌ» خَبَرٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«الْعَامِلِينَ» مُضَافٌ إِلَيْهِ. وَ«مُتَفَاوِتَةٍ» نَعْتٌ مَجْرُورٌ مُفْرَدٌ مُؤَنَّثٌ فِي الثَّانِي لِأَنَّ «دَرَجَاتٍ» جَمْعُ غَيْرِ عَاقِلٍ. لَا يَقْتَضِي التَّفَاوُتُ أَنْ تَكُونَ جَمِيعُ الدَّرَجَاتِ مُنْخَفِضَةً.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«السَّاعَتَانِ» مُبْتَدَأٌ وَ«مُتَفَاوِتَتَانِ» خَبَرٌ؛ وَكِلَاهُمَا مَرْفُوعٌ بِالْأَلِفِ. وَ«فِي السِّعْرِ» يُبَيِّنُ وَجْهَ التَّفَاوُتِ. وَيَصِحُّ أَنْ يَخْتَلِفَ شَيْئَانِ فِي اللَّوْنِ وَيَتَسَاوَيَا فِي السِّعْرِ.",
+      "additional_meanings_ar": [
+        "مُخْتَلِفٌ فِي مِقْدَارٍ أَوْ دَرَجَةٍ عِنْدَ الْمُقَارَنَةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1083,9 +1088,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَفَاوِتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u06_028",

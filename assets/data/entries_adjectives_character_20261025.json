@@ -1796,26 +1796,29 @@
     {
       "id": "ind_adjective_character_20261025_050",
       "arabic": "مُتَفَائِلٌ",
-      "meaning_ar": "يَتَوَقَّعُ أَنْ تَكُونَ النَّتَائِجُ حَسَنَةً وَيَرْجُو الْخَيْرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَتَوَقَّعُ أَنْ تَكُونَ النَّتَائِجُ حَسَنَةً وَيَرْجُو الْخَيْرَ.",
+      "additional_meanings_ar": [
+        "مَنْ يَرْجُو حُصُولَ الْخَيْرِ وَيَتَوَقَّعُ نَتِيجَةً حَسَنَةً."
+      ],
       "grammar": [
-        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَفَاءَلَ يَتَفَاءَلُ»، وَالْجَذْرُ «ف أ ل». الْمُؤَنَّثُ «مُتَفَائِلَةٌ»، وَالْجَمْعُ «مُتَفَائِلُونَ» وَ«مُتَفَائِلَاتٌ».",
-        "يُقَالُ «مُتَفَائِلٌ بِالنَّتِيجَةِ»، وَفِي «كُنْ مُتَفَائِلًا» هُوَ خَبَرُ «كُنْ» مَنْصُوبٌ."
+        "صِفَةٌ، وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَفَاءَلَ يَتَفَاءَلُ»؛ وَالْمُؤَنَّثُ «مُتَفَائِلَةٌ»، وَالْمَصْدَرُ «تَفَاؤُلٌ»."
       ],
       "collocations": [
         "طَالِبٌ مُتَفَائِلٌ",
         "مُتَفَائِلٌ بِالنَّتِيجَةِ"
       ],
       "examples_ar": [
+        "الْمُؤْمِنُ مُتَفَائِلٌ دَائِمًا.",
         "بَقِيَ الطَّالِبُ مُتَفَائِلًا بَعْدَ الِاخْتِبَارِ.",
         "بَقِيَتِ الطَّالِبَةُ مُتَفَائِلَةً بِنَتِيجَةِ الْمُقَابَلَةِ."
       ],
-      "usage_note_ar": "التَّفَاؤُلُ تَوَقُّعُ الْخَيْرِ، لَا الْيَقِينُ بِوُقُوعِهِ. وَهَمْزَةُ «مُتَفَائِلٍ» عَلَى نَبْرَةٍ لِكَسْرِهَا، بِخِلَافِ «تَفَاؤُلٍ».",
+      "usage_note_ar": "«الْمُؤْمِنُ» مُبْتَدَأٌ وَ«مُتَفَائِلٌ» خَبَرٌ، وَ«دَائِمًا» ظَرْفُ زَمَانٍ. وَكُتِبَتِ الْهَمْزَةُ فِي «مُتَفَائِلٌ» عَلَى نَبْرَةٍ لِكَسْرِهَا، وَفِي «تَفَاؤُلٌ» عَلَى وَاوٍ لِضَمِّهَا.",
       "synonyms": [
+        "مُسْتَبْشِرٌ: فِي تَوَقُّعِ الْخَيْرِ.",
         "رَاجٍ لِلْخَيْرِ: فِي تَوَقُّعِ النَّتِيجَةِ الْحَسَنَةِ."
       ],
       "antonyms": [
-        "مُتَشَائِمٌ: فِيمَنْ يَتَوَقَّعُ نَتِيجَةً سَيِّئَةً."
+        "مُتَشَائِمٌ"
       ],
       "book_references": [
         {
@@ -1841,7 +1844,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شأم"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَفَائِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_051",
@@ -2992,20 +3023,24 @@
     {
       "id": "ind_adjective_character_20261025_086",
       "arabic": "مُتَعَبِّدٌ",
-      "meaning_ar": "يُكْثِرُ مِنَ الْعِبَادَةِ وَيَهْتَمُّ بِأَدَائِهَا وَالْمُوَاظَبَةِ عَلَيْهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُكْثِرُ مِنَ الْعِبَادَةِ وَيَهْتَمُّ بِأَدَائِهَا وَالْمُوَاظَبَةِ عَلَيْهَا.",
+      "additional_meanings_ar": [
+        "مَنْ تَفَرَّغَ لِلْعِبَادَةِ أَوْ أَكْثَرَ مِنْهَا."
+      ],
       "grammar": [
-        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ مِنْ «تَعَبَّدَ يَتَعَبَّدُ» عَلَى «مُتَفَعِّلٍ»، وَجَذْرُهُ «ع ب د». الْمُؤَنَّثُ «مُتَعَبِّدَةٌ»، وَمُثَنَّاهُ «مُتَعَبِّدَانِ» وَ«مُتَعَبِّدَيْنِ»، وَالْجَمْعُ «مُتَعَبِّدُونَ» وَ«مُتَعَبِّدَاتٌ»."
+        "صِفَةٌ، وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَعَبَّدَ يَتَعَبَّدُ»؛ وَالْمُؤَنَّثُ «مُتَعَبِّدَةٌ»، وَالْمَصْدَرُ «تَعَبُّدٌ»."
       ],
       "collocations": [
-        "رَجُلٌ مُتَعَبِّدٌ"
+        "رَجُلٌ مُتَعَبِّدٌ",
+        "مُتَعَبِّدٌ لِلَّهِ"
       ],
       "examples_ar": [
-        "كَانَ الرَّجُلُ الْمُتَعَبِّدُ مُوَاظِبًا عَلَى الصَّلَاةِ."
+        "جَزَاءُ الْمُتَعَبِّدِ الْجَنَّةُ، بِإِذْنِ اللَّهِ.",
+        "كَانَ الرَّجُلُ الْمُتَعَبِّدُ مُوَاظِبًا عَلَى الصَّلَاةِ."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِالِاشْتِغَالِ بِالْعِبَادَةِ وَالطَّاعَةِ. «مُتَعَبِّدٌ» فِي الدَّرْسِ وَصْفٌ لِصَاحِبِ الْعِبَادَةِ. وَفِي مِثَالِ الْبِطَاقَةِ «الرَّجُلُ» اسْمُ «كَانَ»، وَ«الْمُتَعَبِّدُ» نَعْتُهُ، وَ«مُوَاظِبًا» خَبَرُهَا. وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِالْمُوَاظَبَةِ عَلَى الْعِبَادَةِ.",
+      "usage_note_ar": "«جَزَاءُ» مُبْتَدَأٌ وَ«الْمُتَعَبِّدِ» مُضَافٌ إِلَيْهِ، وَ«الْجَنَّةُ» خَبَرٌ. وَ«بِإِذْنِ اللَّهِ» قَيْدٌ فِي الْمِثَالِ. وَ«مُتَعَبِّدٌ» بِكَسْرِ الْبَاءِ صِفَةٌ لِلشَّخْصِ، أَمَّا «مُتَعَبَّدٌ» بِفَتْحِهَا فَيُطْلَقُ عَلَى مَوْضِعِ الْعِبَادَةِ.",
       "synonyms": [
-        "عَابِدٌ: إِذَا أُرِيدَ الْمُوَاظِبُ عَلَى الْعِبَادَةِ."
+        "عَابِدٌ: فِي وَصْفِ مَنْ يُوَاظِبُ عَلَى الْعِبَادَةِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -3028,10 +3063,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عبد",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/تَعَبَّد?perfect_search=true"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَعَبِّدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_087",

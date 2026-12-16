@@ -963,23 +963,30 @@
       "arabic": "مُتَعَمِّدٌ",
       "meaning_ar": "مَنْ يَفْعَلُ الشَّيْءَ عَنْ قَصْدٍ، لَا عَنْ سَهْوٍ أَوْ خَطَإٍ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَعَمَّدَ يَتَعَمَّدُ»، وَالْجَذْرُ «ع م د». الْمُؤَنَّثُ «مُتَعَمِّدَةٌ»، وَالْجَمْعُ «مُتَعَمِّدُونَ» وَ«مُتَعَمِّدَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَعَمَّدَ يَتَعَمَّدُ»؛ وَالْمُؤَنَّثُ «مُتَعَمِّدَةٌ»، وَالْمَصْدَرُ «تَعَمُّدٌ»."
       ],
       "synonyms": [
-        "قَاصِدٌ: إِذَا أُرِيدَ تَعَمُّدُ فِعْلٍ مُعَيَّنٍ."
+        "عَامِدٌ",
+        "قَاصِدٌ: فِي مَعْنَى قَصْدِ الْفِعْلِ."
       ],
       "antonyms": [
-        "مُخْطِئٌ أَوْ سَاهٍ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُنْفَى الْقَصْدُ عَنِ الْفِعْلِ."
+        "مُخْطِئٌ: إِذَا وَقَعَ الْفِعْلُ خَطَأً لَا عَمْدًا.",
+        "سَاهٍ: إِذَا وَقَعَ الْفِعْلُ بِغَيْرِ انْتِبَاهٍ وَلَا قَصْدٍ."
       ],
       "collocations": [
         "شَخْصٌ مُتَعَمِّدٌ",
-        "مُتَعَمِّدٌ فِعْلَهُ"
+        "مُتَعَمِّدٌ فِعْلَهُ",
+        "فَعَلَهُ مُتَعَمِّدًا"
       ],
       "examples_ar": [
+        "مَا جَزَاءُ مَنْ قَتَلَ مُؤْمِنًا مُتَعَمِّدًا؟",
+        "وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ خَالِدًا",
         "لَمْ يَكُنِ الطَّالِبُ مُتَعَمِّدًا تَرْكَ سُؤَالٍ فِي الِامْتِحَانِ."
       ],
-      "usage_note_ar": "«الْمُتَعَمِّدِ» فِي الدَّرْسِ نَعْتٌ مَجْرُورٌ. وَفِي الْمِثَالِ «مُتَعَمِّدًا» خَبَرُ «يَكُنْ» وَ«تَرْكَ» مَفْعُولٌ بِهِ لِاسْمِ الْفَاعِلِ. كَسْرُ الْمِيمِ الثَّانِيَةِ يَدُلُّ عَلَى مَنْ قَصَدَ، وَفَتْحُهَا فِي «مُتَعَمَّدٌ» يَدُلُّ عَلَى الْفِعْلِ الْمَقْصُودِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي السُّؤَالِ «جَزَاءُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مَنْ» اِسْمٌ مَوْصُولٌ فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ. وَ«مُتَعَمِّدًا» حَالٌ مِنْ فَاعِلِ الْقَتْلِ فِي السُّؤَالِ وَفِي الْآيَةِ؛ فَالْقَصْدُ وَصْفٌ لِلْفَاعِلِ، لَا لِلْمَفْعُولِ. وَ«مُتَعَمَّدٌ» بِالْفَتْحِ وَصْفٌ لِمَا فُعِلَ عَنْ قَصْدٍ.",
+      "additional_meanings_ar": [
+        "مَنْ يَفْعَلُ الشَّيْءَ عَنْ قَصْدٍ، لَا عَنْ غَفْلَةٍ أَوْ خَطَإٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -1015,12 +1022,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمد",
+        "https://sina.birzeit.edu/qabas/lemma/2020914100",
+        "https://quran.com/4/93"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَعَمِّدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:93"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u14_027",
