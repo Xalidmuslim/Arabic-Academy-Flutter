@@ -3598,24 +3598,72 @@
     {
       "id": "ind_noun_health_20261025_104",
       "arabic": "مَرَضٌ",
-      "meaning_ar": "اخْتِلَالٌ فِي صِحَّةِ الْجِسْمِ أَوِ النَّفْسِ يُؤَثِّرُ فِي وَظَائِفِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اخْتِلَالٌ فِي صِحَّةِ الْجِسْمِ أَوِ النَّفْسِ يُؤَثِّرُ فِي وَظَائِفِهَا.",
+      "additional_meanings_ar": [
+        "عِلَّةٌ تَطْرَأُ عَلَى كَائِنٍ حَيٍّ فَتُغَيِّرُ حَالَ صِحَّتِهِ.",
+        "عِلَّةٌ تُغَيِّرُ صِحَّةَ الْكَائِنِ الْحَيِّ، وَلَا تُخَصُّ بِالْإِنْسَانِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَمْرَاضٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنَ الْجَذْرِ «م ر ض»، وَهُوَ مَصْدَرُ «مَرِضَ» أَيْضًا. يُجْمَعُ عِنْدَ الدَّلَالَةِ عَلَى الْعِلَلِ عَلَى «أَمْرَاضٍ»، عَلَى وَزْنِ «أَفْعَالٍ»."
       ],
       "collocations": [
-        "مَرَضٌ مُعْدٍ"
+        "مَرَضٌ مُعْدٍ",
+        "مَرَضٌ مُزْمِنٌ",
+        "أُصِيبَ بِمَرَضٍ"
       ],
       "examples_ar": [
-        "شَرَحَ الطَّبِيبُ طَبِيعَةَ الْمَرَضِ."
+        "اِنْتَشَرَتْ فِي هَذَا الْعَصْرِ أَمْرَاضٌ لَمْ يَعْرِفْهَا السَّابِقُونَ.",
+        "الْأَمْرَاضُ أَنْوَاعٌ: بَدَنِيَّةٌ، وَنَفْسِيَّةٌ، وَعَقْلِيَّةٌ.",
+        "شَرَحَ الطَّبِيبُ طَبِيعَةَ الْمَرَضِ."
       ],
-      "usage_note_ar": "يَشْمَلُ أَحْوَالًا مُخْتَلِفَةً تَحْتَاجُ إِلَى تَمْيِيزٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«أَمْرَاضٌ» فَاعِلٌ مُؤَخَّرٌ مَرْفُوعٌ. وَتَاءُ التَّأْنِيثِ فِي «انْتَشَرَتْ» وَضَمِيرُ الْمُؤَنَّثِ فِي «يَعْرِفْهَا» لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي الْمِثَالِ الثَّانِي «الْأَمْرَاضُ» مُبْتَدَأٌ وَ«أَنْوَاعٌ» خَبَرٌ، وَتَرِدُ بَعْدَهُ أَوْصَافٌ مُفْرَدَةٌ مُؤَنَّثَةٌ. وَ«طَبِيعَةَ» مَفْعُولٌ بِهِ، وَ«الْمَرَضِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ شَرْحِ الطَّبِيبِ.",
+      "synonyms": [
+        "عِلَّةٌ: فِي سِيَاقِ الصِّحَّةِ.",
+        "دَاءٌ: لِمَا يُصِيبُ الْجِسْمَ أَوِ النَّفْسَ."
+      ],
+      "antonyms": [
+        "صِحَّةٌ: فِي مُقَابَلَةِ الِاعْتِلَالِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرَضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_example_continuation": {
+          "printed_page": 314,
+          "pdf_page": 317
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_105",

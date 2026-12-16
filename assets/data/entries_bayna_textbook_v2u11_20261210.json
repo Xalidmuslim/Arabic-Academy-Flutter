@@ -1340,22 +1340,36 @@
       "arabic": "مُرْسَلٌ",
       "meaning_ar": "مَا أُرْسِلَ إِلَى جِهَةٍ، أَوْ مَنْ أُرْسِلَ لِأَمْرٍ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ مِنْ «أَرْسَلَ يُرْسِلُ» عَلَى «مُفْعَلٍ»، مِنْ «ر س ل». الْمُؤَنَّثُ «مُرْسَلَةٌ»."
+        "اسْمُ مَفْعُولٍ عَلَى «مُفْعَلٍ» مِنْ «أَرْسَلَ يُرْسِلُ إِرْسَالًا»، وَالْجَذْرُ «ر س ل». الْمُؤَنَّثُ «مُرْسَلَةٌ» وَمِنْ جُمْلَةِ الْجُمُوعِ «مُرْسَلُونَ» وَ«مُرْسَلَاتٌ»."
       ],
       "synonyms": [
-        "مَبْعُوثٌ: فِي الشَّخْصِ الَّذِي يُرْسَلُ."
+        "مَبْعُوثٌ: فِيمَا أُرْسِلَ أَوْ فِيمَنْ أُرْسِلَ.",
+        "رَسُولٌ: فِي سِيَاقِ الرِّسَالَةِ.",
+        "مُطْلَقٌ: فِي سِيَاقِ الْكَلَامِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "مُقَيَّدٌ: فِي سِيَاقِ الْكَلَامِ فَقَطْ."
+      ],
       "collocations": [
         "شَخْصٌ مُرْسَلٌ",
-        "رِسَالَةٌ مُرْسَلَةٌ"
+        "رِسَالَةٌ مُرْسَلَةٌ",
+        "خِطَابٌ مُرْسَلٌ",
+        "كَلَامٌ مُرْسَلٌ",
+        "مُرْسَلٌ إِلَيْهِ"
       ],
       "examples_ar": [
+        "قَالَ الْمَلَأُ الَّذِينَ اسْتَكْبَرُوا مِنْ قَوْمِهِ لِلَّذِينَ اسْتُضْعِفُوا لِمَنْ آمَنَ مِنْهُمْ أَتَعْلَمُونَ أَنَّ صَالِحًا مُرْسَلٌ مِنْ رَبِّهِ قَالُوا إِنَّا بِمَا أُرْسِلَ بِهِ مُؤْمِنُونَ",
+        "أَطْلَقَ كَلَامًا مُرْسَلًا مِنْ غَيْرِ دَلِيلٍ.",
+        "هَذَا الْخِطَابُ مُرْسَلٌ إِلَى أَخِي.",
         "هَذِهِ رِسَالَةٌ مُرْسَلَةٌ إِلَى الْمَدْرَسَةِ.",
         "وَصَلَ شَخْصٌ مُرْسَلٌ مِنَ الْجَمْعِيَّةِ."
       ],
-      "usage_note_ar": "«مُرْسَلٌ» بِفَتْحِ السِّينِ اِسْمُ مَفْعُولٍ، وَ«مُرْسِلٌ» بِكَسْرِهَا اِسْمُ فَاعِلٍ. وَهُمَا يَدُلَّانِ عَلَى جِهَتَيْنِ فِي الْإِرْسَالِ وَلَيْسَا ضِدَّيْنِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مُرْسَلٌ» فِي الْآيَةِ خَبَرُ «أَنَّ» مَرْفُوعٌ. وَ«مُرْسَلًا» نَعْتٌ مَنْصُوبٌ لِـ«كَلَامًا». وَ«مُرْسَلٌ» فِي مِثَالِ الْخِطَابِ خَبَرٌ، وَهُوَ نَعْتٌ فِي مِثَالِ الشَّخْصِ. وَ«مُرْسَلَةٌ» نَعْتٌ لِـ«رِسَالَةٌ». «مُرْسَلٌ» بِفَتْحِ السِّينِ مَنْ وَقَعَ عَلَيْهِ الْإِرْسَالُ، وَ«مُرْسِلٌ» بِكَسْرِهَا مَنْ قَامَ بِهِ.",
+      "additional_meanings_ar": [
+        "رَسُولٌ بُعِثَ لِأَمْرٍ، وَفِي سِيَاقِ الْآيَةِ رَسُولٌ مِنْ رَبِّهِ.",
+        "مُطْلَقٌ غَيْرُ مُقَيَّدٍ؛ يُقَالُ ذَلِكَ فِي وَصْفِ الْكَلَامِ.",
+        "مَبْعُوثٌ إِلَى غَيْرِهِ، كَالرِّسَالَةِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -1386,9 +1400,42 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya75.html",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرْسَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:75"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u11_056",

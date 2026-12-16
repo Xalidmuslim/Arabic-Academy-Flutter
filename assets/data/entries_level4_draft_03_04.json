@@ -3436,18 +3436,32 @@
       "arabic": "مَرْدُودٌ",
       "meaning_ar": "نَتِيجَةٌ أَوْ عَائِدٌ يَنْتُجُ مِنْ عَمَلٍ أَوِ اسْتِثْمَارٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «رَدَّ يَرُدُّ»، وَالْجَذْرُ «ر د د». وَالْمُؤَنَّثُ «مَرْدُودَةٌ». وَيَرِدُ اسْمًا لِلْعَائِدِ فِي الِاسْتِعْمَالِ الْمُعَاصِرِ."
       ],
       "collocations": [
-        "الْمَرْدُودُ الْاقْتِصَادِيُّ"
+        "الْمَرْدُودُ الْاقْتِصَادِيُّ",
+        "كَلَامٌ مَرْدُودٌ",
+        "مَرْدُودُ الِاسْتِثْمَارِ"
       ],
       "examples_ar": [
-        "يَتَأَثَّرُ الْمَرْدُودُ بِالتَّكَالِيفِ."
+        "هَذَا كَلَامٌ مَرْدُودٌ.",
+        "الْبِضَاعَةُ الْفَاسِدَةُ مَرْدُودَةٌ إِلَى صَاحِبِهَا.",
+        "يَتَأَثَّرُ الْمَرْدُودُ بِالتَّكَالِيفِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "مَرْفُوضٌ: فِي الْقَوْلِ أَوِ الطَّلَبِ.",
+        "مُعَادٌ: فِي السِّلْعَةِ.",
+        "عَائِدٌ: فِي الِاسْتِعْمَالِ الِاقْتِصَادِيِّ."
+      ],
+      "antonyms": [
+        "مَقْبُولٌ: فِي مَعْنَى الْقَبُولِ وَالرَّفْضِ."
+      ],
+      "additional_meanings_ar": [
+        "مَا لَمْ يُقْبَلْ، أَوْ مَا أُعِيدَ إِلَى مَصْدَرِهِ.",
+        "مَرْفُوضٌ أَوْ غَيْرُ مَقْبُولٍ، نَحْوَ قَوْلٍ رُفِضَ.",
+        "مُعَادٌ إِلَى صَاحِبِهِ، نَحْوَ سِلْعَةٍ رُدَّتْ."
+      ],
+      "usage_note_ar": "«مَرْدُودٌ» نَعْتٌ مَرْفُوعٌ لِـ«كَلَامٌ»، وَ«مَرْدُودَةٌ» خَبَرٌ مَرْفُوعٌ فِي مِثَالِ الْبِضَاعَةِ. وَ«إِلَى» تَدُلُّ عَلَى مَنْ يُعَادُ إِلَيْهِ الشَّيْءُ. وَ«الْمَرْدُودُ» فَاعِلٌ فِي «يَتَأَثَّرُ الْمَرْدُودُ بِالتَّكَالِيفِ»؛ هَذَا اسْتِعْمَالُ الْعَائِدِ، لَا مِثَالُ الرَّفْضِ فِي الْمَطْبُوعِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3471,7 +3485,38 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ردد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرْدُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft04_030",
