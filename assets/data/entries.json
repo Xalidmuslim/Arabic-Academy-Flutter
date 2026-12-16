@@ -15129,20 +15129,26 @@
     {
       "id": "l1u5_001",
       "arabic": "مَطْعَمٌ",
-      "meaning_ar": "مَكَانٌ يَذْهَبُ إِلَيْهِ النَّاسُ لِيَأْكُلُوا طَعَامًا مُعَدًّا.",
+      "meaning_ar": "مَكَانٌ يَذْهَبُ إِلَيْهِ النَّاسُ لِيَأْكُلُوا طَعَامًا مُعَدًّا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَطَاعِمُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ط ع م»، وَجَمْعُهُ «مَطَاعِمُ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "مَطْعَمٌ قَرِيبٌ"
+        "مَطْعَمٌ قَرِيبٌ",
+        "مَطْعَمُ الْجَامِعَةِ",
+        "تَنَاوَلَ وَجْبَةً فِي الْمَطْعَمِ"
       ],
       "examples_ar": [
+        "أَتَنَاوَلُ وَجَبَاتِي فِي مَطْعَمِ الْجَامِعَةِ.",
+        "هَذَا الْمَطْعَمُ مَشْهُورٌ بِطَعَامِهِ اللَّذِيذِ.",
         "سَنَتَنَاوَلُ الْغَدَاءَ فِي الْمَطْعَمِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«وَجَبَاتِي» مَفْعُولٌ بِهِ، وَ«مَطْعَمِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ إِلَى «الْجَامِعَةِ». وَفِي الْمِثَالِ الثَّانِي «هَذَا» مُبْتَدَأٌ وَ«الْمَطْعَمُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«مَشْهُورٌ» خَبَرٌ وَ«اللَّذِيذِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الْغَدَاءِ «الْغَدَاءَ» مَفْعُولٌ بِهِ. وَالْمَطْعَمُ مَكَانٌ لِتَنَاوُلِ الطَّعَامِ، وَالْمَطْبَخُ مَكَانٌ لِطَبْخِهِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ يُقَدَّمُ فِيهِ الطَّعَامُ، وَيَقْصِدُهُ النَّاسُ لِتَنَاوُلِهِ خَارِجَ الْبَيْتِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -15173,8 +15179,37 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طعم"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 324,
+        "pdf_page": 327,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَطْعَمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 324,
+        "pdf_page": 327,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_002",
@@ -31139,20 +31174,29 @@
     {
       "id": "l1u10_038",
       "arabic": "مَطَرٌ",
-      "meaning_ar": "مَاءٌ يَنْزِلُ مِنَ السَّحَابِ إِلَى الْأَرْضِ.",
+      "meaning_ar": "مَاءٌ يَنْزِلُ مِنَ السَّحَابِ إِلَى الْأَرْضِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَمْطَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «م ط ر»، وَجَمْعُهُ «أَمْطَارٌ» عَلَى «أَفْعَالٍ»."
       ],
       "collocations": [
-        "مَطَرٌ غَزِيرٌ"
+        "مَطَرٌ غَزِيرٌ",
+        "هُطُولُ الْمَطَرِ",
+        "مُعَدَّلُ الْأَمْطَارِ"
       ],
       "examples_ar": [
+        "قَلَّتِ الْأَمْطَارُ فِي فَصْلِ الشِّتَاءِ هَذَا الْعَامَ.",
+        "مُعَدَّلُ الْأَمْطَارِ مُرْتَفِعٌ فِي الْمَنَاطِقِ الْجَبَلِيَّةِ وَالسَّاحِلِيَّةِ، وَمُنْخَفِضٌ فِي الْمَنَاطِقِ الصَّحْرَاوِيَّةِ.",
+        "وَأَمْطَرْنَا عَلَيْهِمْ مَطَرًا فَسَاءَ مَطَرُ الْمُنْذَرِينَ",
         "نَزَلَ الْمَطَرُ الْيَوْمَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "غَيْثٌ: خُصُوصًا إِذَا نَفَعَ وَأَغَاثَ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْأَمْطَارُ» فَاعِلٌ فِي «قَلَّتِ الْأَمْطَارُ»، وَ«فَصْلِ» مَجْرُورٌ وَمُضَافٌ. وَ«مُعَدَّلُ» مُبْتَدَأٌ وَ«مُرْتَفِعٌ» خَبَرٌ، وَ«مُنْخَفِضٌ» مَعْطُوفٌ عَلَيْهِ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «مَطَرًا» مَنْصُوبٌ؛ فَهُوَ مَفْعُولٌ بِهِ إِذَا أُرِيدَ الْمُمْطَرُ، وَمَفْعُولٌ مُطْلَقٌ إِذَا أُرِيدَ الْمَصْدَرُ. وَ«مَطَرُ» فَاعِلُ «سَاءَ»، وَ«الْمُنْذَرِينَ» مُضَافٌ إِلَيْهِ. وَ«الْغَيْثُ» يُسْتَعْمَلُ خُصُوصًا فِيمَا يُغِيثُ مِنَ الْمَطَرِ، أَمَّا الشَّاهِدُ فَسِيَاقُ عُقُوبَةٍ. وَفِي «نَزَلَ الْمَطَرُ الْيَوْمَ» «الْمَطَرُ» فَاعِلٌ وَ«الْيَوْمَ» ظَرْفُ زَمَانٍ.",
+      "additional_meanings_ar": [
+        "مَاءٌ يَهْطِلُ مِنَ السَّحَابِ عَلَى هَيْئَةِ قَطَرَاتٍ، فَمِنْهُ الرَّذَاذُ الْخَفِيفُ وَمِنْهُ الْوَابِلُ الشَّدِيدُ."
+      ],
       "source_group": "book1_chapter10_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -31174,7 +31218,44 @@
           "order_note": "curated text, weather terms and independent unit glossary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مطر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيث",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya173.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya58.html",
+        "https://mc.dlib.nyu.edu/files/books/princeton_aco000112/princeton_aco000112_hi.pdf#page=121",
+        "https://khzanah.com/books/86/text/ar/204"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 324,
+        "pdf_page": 327,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَطَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:173; 27:58"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 324,
+        "pdf_page": 327,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u10_039",

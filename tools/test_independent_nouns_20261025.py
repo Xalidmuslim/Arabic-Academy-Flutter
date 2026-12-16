@@ -1472,6 +1472,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         else:
                             sources = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"]
                         self.assertEqual(entry["sources"], sources)
+                    elif entry["id"] == "ind_noun_environment_20261026_017":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (324, 327, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مطر",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غيث",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya173.html",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura27-aya58.html",
+                            "https://mc.dlib.nyu.edu/files/books/princeton_aco000112/princeton_aco000112_hi.pdf#page=121",
+                            "https://khzanah.com/books/86/text/ar/204",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

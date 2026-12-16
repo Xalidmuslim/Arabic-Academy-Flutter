@@ -83,24 +83,61 @@
     {
       "id": "editorial_crafts_20261025_003",
       "arabic": "مِطْرَقَةٌ",
-      "meaning_ar": "أَدَاةٌ لَهَا رَأْسٌ صُلْبٌ وَمِقْبَضٌ تُسْتَعْمَلُ لِلدَّقِّ وَالطَّرْقِ عَلَى الْأَجْسَامِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَدَاةٌ لَهَا رَأْسٌ صُلْبٌ وَمِقْبَضٌ تُسْتَعْمَلُ لِلدَّقِّ وَالطَّرْقِ عَلَى الْأَجْسَامِ.",
+      "additional_meanings_ar": [
+        "أَدَاةُ طَرْقٍ لَهَا مِقْبَضٌ وَرَأْسٌ صُلْبٌ، وَتُسْتَعْمَلُ لِدَقِّ الْمَسَامِيرِ وَتَسْوِيَةِ الْمَعَادِنِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَطَارِقُ"
+        "اِسْمُ آلَةٍ مُؤَنَّثٌ عَلَى «مِفْعَلَةٍ» مِنْ «ط ر ق»، وَجَمْعُهُ «مَطَارِقُ»."
       ],
       "collocations": [
-        "مِطْرَقَةُ النَّجَّارِ"
+        "مِطْرَقَةُ النَّجَّارِ",
+        "رَأْسُ الْمِطْرَقَةِ",
+        "دَقَّ بِالْمِطْرَقَةِ"
       ],
       "examples_ar": [
-        "دَقَّ الْعَامِلُ الْمِسْمَارَ بِالْمِطْرَقَةِ."
+        "اِسْتَعْمِلِ الْمِطْرَقَةَ لِإِصْلَاحِ هَذَا الْمَعْدِنِ.",
+        "دَقَّ الْعَامِلُ الْمِسْمَارَ بِالْمِطْرَقَةِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَحْجَامُ الْمَطَارِقِ وَأَشْكَالُهَا بِحَسَبِ الْعَمَلِ.",
-      "synonyms": [],
+      "usage_note_ar": "«اسْتَعْمِلْ» فِعْلُ أَمْرٍ وَفَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَتُكْسَرُ اللَّامُ وَصْلًا فِي «اسْتَعْمِلِ الْمِطْرَقَةَ»، وَ«الْمِطْرَقَةَ» مَفْعُولٌ بِهِ، وَاللَّامُ فِي «لِإِصْلَاحِ» لِلتَّعْلِيلِ. وَفِي الْمِثَالِ الثَّانِي «الْعَامِلُ» فَاعِلٌ، وَ«الْمِسْمَارَ» مَفْعُولٌ بِهِ، وَالْبَاءُ لِلِاسْتِعَانَةِ. وَ«مِطْرَقٌ» مُرَادِفٌ هُنَا لِآلَةِ الطَّرْقِ، لَا لِكُلِّ أَدَاةٍ.",
+      "synonyms": [
+        "مِطْرَقٌ: فِي مَعْنَى آلَةِ الطَّرْقِ.",
+        "مِطْرَاقٌ: فِي مَعْنَى آلَةِ الطَّرْقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طرق"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 324,
+        "pdf_page": 327,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِطْرَقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 324,
+        "pdf_page": 327,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_crafts_20261025_004",
