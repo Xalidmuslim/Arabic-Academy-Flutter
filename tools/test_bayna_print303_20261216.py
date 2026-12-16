@@ -42,3 +42,21 @@ class Print303(unittest.TestCase):
         transitive = card('entries_bayna_textbook_v4u01_20261210.json', 'bayna_textbook_v4u01_057')
         self.assertTrue(any(n('النَّحْوِ') in n(x) for x in transitive['additional_meanings_ar']))
         self.assertTrue(transitive['book_references'])
+
+    def test_left_inventory_distinctions_and_verse_attribution(self):
+        f = 'entries_bayna_print303_left_20261216.json'
+        self.assertIn(f'assets/data/{f}', read('corpus_manifest.json')['files'])
+        group = read(f)
+        self.assertEqual((group['printed_page'], group['pdf_page'], group['print_column'],
+                          group['original_scan_sha256']), (303, 306, 'left', SCAN))
+        self.assertEqual([x['arabic'] for x in group['entries']],
+                         list(map(n, 'مُتَّقِدٌ مُتْقِنٌ مُتَّكَأٌ مُتَكَلِّمٌ مُتَلَاحِقٌ'.split())))
+        active = card(f, 'bayna_print303_left_20261216_1157')
+        passive = card('entries_bayna_textbook_v3u02_20261210.json', 'bayna_textbook_v3u02_032')
+        self.assertNotEqual(n(active['arabic']), n(passive['arabic']))
+        praise = card('entries_adjectives_character_20261025.json', 'ind_adjective_character_20261025_002')
+        self.assertEqual(praise['source_provenance']['quran_references'], ['59:23', '40:27'])
+        self.assertEqual(praise['example_evidence'][:2], ['printed_quran_excerpt'] * 2)
+        self.assertTrue(praise['examples_ar'][0].endswith(n('الْمُتَكَبِّرُ')))
+        self.assertTrue(praise['examples_ar'][1].endswith(n('مُتَكَبِّرٍ')))
+        self.assertTrue(praise['book_references'])

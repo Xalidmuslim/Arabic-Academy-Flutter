@@ -384,6 +384,7 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم",
+                    "https://sina.birzeit.edu/qabas/lemma/202003141",
                 ])
             elif entry["id"] == "editorial_daily_society_20261025_035":
                 self.assertEqual(entry["sources"], [

@@ -1180,23 +1180,31 @@
       "arabic": "مُتَكَامِلٌ",
       "meaning_ar": "يُتِمُّ بَعْضُ أَجْزَائِهِ بَعْضًا وَتَعْمَلُ مَعًا فِي نِظَامٍ وَاحِدٍ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَكَامَلَ يَتَكَامَلُ»، وَجَذْرُهُ «ك م ل». الْمُؤَنَّثُ «مُتَكَامِلَةٌ». وَجَمْعُ الْمُذَكَّرِ الْعَاقِلِ «مُتَكَامِلُونَ» وَ«مُتَكَامِلِينَ»، وَجَمْعُ الْمُؤَنَّثِ «مُتَكَامِلَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَكَامَلَ يَتَكَامَلُ»؛ وَالْمُؤَنَّثُ «مُتَكَامِلَةٌ»، وَالْمَصْدَرُ «تَكَامُلٌ»."
       ],
       "synonyms": [
-        "مُتَتَامُّ الْأَجْزَاءِ: فِي وَصْفِ مَا يُتِمُّ بَعْضُهُ بَعْضًا."
+        "تَامٌّ: فِي تَمَامِ الْأَجْزَاءِ.",
+        "مُكْتَمِلٌ: إِذَا تَوَافَرَتِ الْعَنَاصِرُ الْمَطْلُوبَةُ.",
+        "مُتَتَامُّ الْأَجْزَاءِ: فِيمَا يُتِمُّ بَعْضُهُ بَعْضًا."
       ],
       "antonyms": [
-        "مُفَكَّكٌ: مُقَابِلٌ سِيَاقِيٌّ لِتَرَابُطِ الْأَجْزَاءِ."
+        "نَاقِصٌ: فِي مُقَابَلَةِ تَمَامِ الْأَجْزَاءِ.",
+        "مُفَكَّكٌ: فِي مُقَابَلَةِ تَرَابُطِ الْأَجْزَاءِ."
       ],
       "collocations": [
         "نِظَامٌ مُتَكَامِلٌ",
-        "خُطَّةٌ مُتَكَامِلَةٌ"
+        "خُطَّةٌ مُتَكَامِلَةٌ",
+        "مَشْرُوعٌ مُتَكَامِلٌ"
       ],
       "examples_ar": [
+        "أَقَامَتِ الدَّوْلَةُ مَشْرُوعًا مُتَكَامِلًا لِرِعَايَةِ الْأَيْتَامِ وَكِبَارِ السِّنِّ.",
         "أَعَدَّ الْفَرِيقُ خُطَّةً مُتَكَامِلَةً."
       ],
-      "usage_note_ar": "فِي الْمِثَالِ «خُطَّةً» مَفْعُولٌ بِهِ وَ«مُتَكَامِلَةً» نَعْتٌ. وَفِي الدَّرْسِ «مُتَكَامِلًا» مَنْصُوبٌ فِي وَصْفِ الْحَالِ. «كَامِلٌ» يَدُلُّ عَلَى عَدَمِ النَّقْصِ، وَ«مُتَكَامِلٌ» يَدُلُّ عَلَى تَتَامِّ الْأَجْزَاءِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الدَّوْلَةُ» فَاعِلٌ، وَ«مَشْرُوعًا» مَفْعُولٌ بِهِ، وَ«مُتَكَامِلًا» نَعْتٌ مَنْصُوبٌ. وَ«كِبَارِ» مَعْطُوفٌ عَلَى «الْأَيْتَامِ». وَقَدْ يُرَادُ تَمَامُ الْأَجْزَاءِ، أَوْ أَنْ يُكْمِلَ بَعْضُهَا بَعْضًا فِي الْوَظِيفَةِ.",
+      "additional_meanings_ar": [
+        "تَامُّ الْأَجْزَاءِ أَوْ مُكْتَمِلُ الْعَنَاصِرِ الَّتِي يَحْتَاجُ إِلَيْهَا.",
+        "مَا يُتِمُّ بَعْضُ أَجْزَائِهِ بَعْضًا، فَتَعْمَلُ مَعًا فِي نِظَامٍ وَاحِدٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -1236,8 +1244,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَكَامِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u15_028",
