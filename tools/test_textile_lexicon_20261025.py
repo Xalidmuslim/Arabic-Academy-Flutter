@@ -78,7 +78,7 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
                                  (4, 2, 13, "print_textbook_index_position"))
                 self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (pos, 219, 333, 117))
-            else:
+            elif e["id"] != "editorial_textiles_20261025_057":
                 self.assertEqual(e["book_references"], [])
             if e["id"] == "editorial_textiles_20261025_021":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/خيط", e["sources"])
@@ -226,7 +226,22 @@ class PracticalTextilesCorpusTests(unittest.TestCase):
             elif e["id"] == "editorial_textiles_20261025_057":
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (293, 297, "right"))
-                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفف"])
+                base = "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page="
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفف",
+                    "https://usul.ai/ar/t/dictionary-of-linguistic-correctness/950",
+                    base + "201", base + "214", base + "168",
+                ])
+                self.assertEqual(e["book_references"], [e["book_reference"]])
+                ref = e["book_reference"]
+                self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (3, 2, 16))
+                self.assertEqual((ref["index"], ref["printed_glossary_position"]), (96, 52))
+                self.assertEqual((ref["printed_glossary_page"], ref["pdf_glossary_page"]), (385, 201))
+                self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]), (352, 168))
+                self.assertEqual(ref["printed_headword"], "لَفَّ / يَلِفُّ")
+                self.assertIn("يَلُفُّ", " ".join(e["grammar"]))
+                self.assertIn("يَلِفُّ", " ".join(e["grammar"]))
+                self.assertEqual([x["source_url"] for x in e["source_evidence"]], e["sources"])
             elif e["id"] == "editorial_textiles_20261025_082":
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (296, 299, "right"))

@@ -30,15 +30,25 @@ void main() {
           )
           .map((ref) => ref['printed_glossary_position'])
           .toList();
-      const unresolved = {52};
       expect(
         linkedPositions,
-        unorderedEquals(
-          List<int>.generate(
-            65,
-            (i) => i + 1,
-          ).where((position) => !unresolved.contains(position)),
-        ),
+        unorderedEquals(List<int>.generate(65, (i) => i + 1)),
+      );
+      final wrap = unit.singleWhere(
+        (w) => w.id == 'editorial_textiles_20261025_057',
+      );
+      final wrapRef = wrap.bookReferences.singleWhere(
+        (r) =>
+            r['book'] == 3 &&
+            r['chapter'] == 16 &&
+            r['printed_glossary_position'] == 52,
+      );
+      expect(wrapRef['pdf_glossary_page'], 201);
+      expect(wrapRef['pdf_lesson_page'], 168);
+      expect(wrapRef['printed_headword'], 'لَفَّ / يَلِفُّ');
+      expect(
+        wrap.grammar.join(' '),
+        allOf(contains('يَلُفُّ'), contains('يَلِفُّ')),
       );
       for (final (id, pos) in const [
         ('bayna_scan_v1_226', 5),
@@ -61,7 +71,10 @@ void main() {
         expect(card.grammar, isNotEmpty);
         if (id == 'bayna_textbook_v3u16_041') {
           expect(card.examples, hasLength(4));
-          expect(card.examples.first, 'يُرَفْرِفُ الْعَلَمُ فَوْقَ مَقَرِّ الْحُكُومَةِ.');
+          expect(
+            card.examples.first,
+            'يُرَفْرِفُ الْعَلَمُ فَوْقَ مَقَرِّ الْحُكُومَةِ.',
+          );
         } else if (id == 'bayna_textbook_v3u16_048') {
           expect(card.examples, hasLength(3));
           expect(card.examples.first, contains('الْكَأْسَ'));
