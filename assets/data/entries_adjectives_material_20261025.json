@@ -1128,24 +1128,63 @@
     {
       "id": "ind_adjective_material_20261025_035",
       "arabic": "لَامِعٌ",
-      "meaning_ar": "يَعْكِسُ الضَّوْءَ بِوُضُوحٍ فَيَبْدُو بَرَّاقًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَعْكِسُ الضَّوْءَ بِوُضُوحٍ فَيَبْدُو بَرَّاقًا.",
+      "additional_meanings_ar": [
+        "مُضِيءٌ أَوْ بَرَّاقٌ، وَيُقَالُ مَجَازًا عَنْ شَخْصٍ مَشْهُورٍ أَوْ بَارِزٍ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ لَامِعَةٌ"
+        "صِفَةٌ وَاسْمُ فَاعِلٍ عَلَى «فَاعِلٍ»؛ الْمُؤَنَّثُ «لَامِعَةٌ»."
       ],
       "collocations": [
         "سَطْحٌ لَامِعٌ"
       ],
       "examples_ar": [
-        "كَانَ السَّطْحُ اللَّامِعُ يَعْكِسُ الضَّوْءَ."
+        "النَّجْمُ الشَّمَالِيُّ نَجْمٌ لَامِعٌ.",
+        "هُوَ كَاتِبٌ لَامِعٌ.",
+        "كَانَ السَّطْحُ اللَّامِعُ يَعْكِسُ الضَّوْءَ."
       ],
-      "usage_note_ar": "يُقَابِلُ غَيْرَ اللَّامِعِ فِي وَصْفِ التَّشْطِيبِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«لَامِعٌ» نَعْتٌ لِـ«نَجْمٌ». وَفِي سِيَاقِ الْكِتَابَةِ يُرَادُ بُرُوزُ الْكَاتِبِ لَا الضَّوْءُ.",
+      "synonyms": [
+        "بَرَّاقٌ: فِي مَعْنَى الضَّوْءِ.",
+        "بَارِزٌ: فِي سِيَاقِ الشُّهْرَةِ."
+      ],
+      "antonyms": [
+        "خَافِتٌ: فِي مَعْنَى الضَّوْءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لمع"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَامِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_036",

@@ -2471,27 +2471,29 @@
       "arabic": "لَاكَ",
       "meaning_ar": "أَدَارَ الشَّيْءَ فِي فَمِهِ وَمَضَغَهُ.",
       "additional_meanings_ar": [
+        "مَضَغَ الطَّعَامَ. وَفِي «لَاكَ أَعْرَاضَ النَّاسِ» طَعَنَ فِيهِمْ وَعَابَهُمْ.",
         "لَاكَ أَعْرَاضَ النَّاسِ: تَكَلَّمَ فِيهِمْ بِالْعَيْبِ وَالتَّنْقِيصِ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ، أَجْوَفُ وَاوِيٌّ مِنْ «ل و ك». الْمَاضِي «لَاكَ»، وَالْمُضَارِعُ «يَلُوكُ»، وَالْمَصْدَرُ «لَوْكٌ»، وَالْأَمْرُ «لُكْ»، وَاسْمُ الْفَاعِلِ «لَائِكٌ» وَالْمَفْعُولِ «مَلُوكٌ». تَقُولُ: «لُكْتُ اللُّقْمَةَ»."
+        "فِعْلٌ مُتَعَدٍّ أَجْوَفُ وَاوِيٌّ؛ «لَاكَ يَلُوكُ لَوْكًا»، وَالْأَمْرُ «لُكْ»."
       ],
       "synonyms": [
         "مَضَغَ: فِي الطَّعَامِ.",
-        "عَلَكَ: فِي نَحْوِ اللُّبَانِ أَوِ اللِّجَامِ.",
-        "وَقَعَ فِي أَعْرَاضِ النَّاسِ: فِي الْمَعْنَى الْمَجَازِيِّ."
+        "عَابَ: فِي سِيَاقِ الْأَعْرَاضِ."
       ],
       "antonyms": [],
       "collocations": [
         "لَاكَ لُقْمَةً",
         "يَلُوكُ اللُّبَانَ",
-        "يَلُوكُ أَعْرَاضَ النَّاسِ"
+        "يَلُوكُ أَعْرَاضَ النَّاسِ",
+        "لَاكَ الطَّعَامَ"
       ],
       "examples_ar": [
-        "لَاكَ الرَّجُلُ قِطْعَةً مِنَ اللُّبَانِ.",
-        "لَا تَلُكْ أَعْرَاضَ النَّاسِ."
+        "أَلُوكُ الطَّعَامَ قَبْلَ بَلْعِهِ.",
+        "لَا تَلُكْ أَعْرَاضَ النَّاسِ.",
+        "لَاكَ الرَّجُلُ قِطْعَةً مِنَ اللُّبَانِ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ «فَلَاكَهَا بِأَسْنَانِهِ»؛ الْهَاءُ تَعُودُ عَلَى التَّمْرَةِ. وَاللَّوْكُ لَيْسَ ابْتِلَاعًا؛ فَهُوَ تَحْرِيكُ الشَّيْءِ فِي الْفَمِ.",
+      "usage_note_ar": "«الطَّعَامَ» مَفْعُولٌ بِهِ. وَ«تَلُكْ» مَجْزُومٌ بِـ«لَا» النَّاهِيَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2528,36 +2530,69 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوك",
         "https://islamweb.net/ar/library/content/122/7668/لوك"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَاكَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u16_051",
       "arabic": "لَانَ",
       "meaning_ar": "صَارَ لَيِّنًا بَعْدَ أَنْ كَانَ صُلْبًا أَوْ يَابِسًا.",
       "additional_meanings_ar": [
+        "صَارَ لَيِّنًا غَيْرَ صُلْبٍ، أَوْ رَقَّ فِي مُعَامَلَتِهِ.",
         "لَانَ لِفُلَانٍ: رَفَقَ بِهِ وَلَاطَفَهُ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ، أَجْوَفُ يَائِيٌّ مِنْ «ل ي ن». يُقَالُ «لَانَ يَلِينُ لِينًا وَلَيَانًا»، وَالْأَمْرُ «لِنْ»، وَالصِّفَةُ «لَيِّنٌ». يُعَدَّى بِاللَّامِ إِلَى مَنْ يُرْفَقُ بِهِ، وَلَا مَفْعُولَ مُبَاشِرَ لَهُ فِي هَذَا الْمَعْنَى."
+        "فِعْلٌ لَازِمٌ أَجْوَفُ يَائِيٌّ؛ «لَانَ يَلِينُ لِينًا»، وَالْأَمْرُ «لِنْ»."
       ],
       "synonyms": [
-        "صَارَ طَرِيًّا: فِي نَحْوِ الطَّعَامِ.",
-        "رَفَقَ بِهِ: فِي الْمُعَامَلَةِ."
+        "رَقَّ: فِي سِيَاقِ الْقَلْبِ.",
+        "سَهُلَ: فِي سِيَاقِ السُّهُولَةِ."
       ],
       "antonyms": [
-        "صَلُبَ: فِي الْأَجْسَامِ.",
-        "غَلُظَ عَلَيْهِ: فِي الْمُعَامَلَةِ."
+        "صَلُبَ: فِي الْمَادَّةِ.",
+        "قَسَا: فِي الْمُعَامَلَةِ."
       ],
       "collocations": [
         "لَانَ الْعَجِينُ",
         "يَلِينُ مَعَ الْحَرَارَةِ",
-        "لَانَ لَهُ"
+        "لَانَ لَهُ",
+        "لَانَ لَهُ قَلْبُهُ"
       ],
       "examples_ar": [
+        "يَا لَهَا مِنِ امْرَأَةٍ قَاسِيَةٍ، لَا يَلِينُ قَلْبُهَا!",
+        "مَتَى يَلِينُ قَلْبُكَ لِلْفُقَرَاءِ وَالْمَسَاكِينِ؟",
+        "فَبِمَا رَحْمَةٍ مِنَ اللَّهِ لِنْتَ لَهُمْ",
         "لَانَ الشَّمْعُ لَمَّا اقْتَرَبَ مِنَ النَّارِ.",
         "لَانَ الْمُعَلِّمُ لِلطِّفْلِ بَعْدَ أَنْ سَمِعَ عُذْرَهُ."
       ],
-      "usage_note_ar": "فِي «حَتَّى لَانَتْ» التَّمْرَةُ هِيَ الَّتِي صَارَتْ لَيِّنَةً. أَمَّا إِذَا ذَكَرْتَ مَنْ جَعَلَهَا كَذَلِكَ فَتَقُولُ: «أَلَانَهَا» أَوْ «لَيَّنَهَا».",
+      "usage_note_ar": "«قَلْبُهَا» فَاعِلٌ فِي مِثَالِ النَّفْيِ. وَتَاءُ «لِنْتَ» فَاعِلٌ فِي الشَّاهِدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2592,34 +2627,70 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=168",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لين",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/لَانَ"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/لَانَ",
+        "https://quran.com/3/159"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَانَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:159"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u16_053",
       "arabic": "لَبَنٌ",
       "meaning_ar": "سَائِلٌ يُفْرَزُ مِنْ ثَدْيِ الْأُمِّ أَوْ مِنْ ضَرْعِ أُنْثَى الْحَيَوَانِ، وَيَتَغَذَّى بِهِ الصَّغِيرُ.",
       "additional_meanings_ar": [
+        "سَائِلٌ أَبْيَضُ فِي الْغَالِبِ تُفْرِزُهُ إِنَاثُ الثَّدْيِيَّاتِ. وَفِي بَعْضِ الِاسْتِعْمَالَاتِ الْمَحَلِّيَّةِ يُفَرَّقُ بَيْنَ «اللَّبَنِ» وَ«الْحَلِيبِ».",
         "لَبَنُ الشَّجَرَةِ: عُصَارَتُهَا الَّتِي تُشْبِهُ اللَّبَنَ فِي لَوْنِهَا."
       ],
       "grammar": [
-        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فَعَلٍ»، مِنْ «ل ب ن». يُسْتَعْمَلُ لِلْمَادَّةِ، وَيُجْمَعُ عَلَى «أَلْبَانٍ» لِلدَّلَالَةِ عَلَى الْأَجْنَاسِ وَالْأَنْوَاعِ."
+        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فَعَلٍ»؛ وَمِنْ جَمْعِهِ «أَلْبَانٌ» لِلْأَنْوَاعِ."
       ],
       "synonyms": [
-        "حَلِيبٌ: فِي مَعْنَى لَبَنِ الْحَيَوَانِ بَعْدَ حَلْبِهِ."
+        "حَلِيبٌ: فِي سِيَاقِ اللَّبَنِ غَيْرِ الْمُخَثَّرِ."
       ],
       "antonyms": [],
       "collocations": [
         "لَبَنُ الْأُمِّ",
         "لَبَنُ الْبَقَرِ",
-        "أَنْوَاعُ الْأَلْبَانِ"
+        "أَنْوَاعُ الْأَلْبَانِ",
+        "كُوبٌ مِنَ اللَّبَنِ"
       ],
       "examples_ar": [
+        "تَنَاوَلْتُ كُوبًا مِنَ اللَّبَنِ.",
+        "وَأَنْهَارٌ مِنْ لَبَنٍ لَمْ يَتَغَيَّرْ طَعْمُهُ",
         "شَرِبَ الطِّفْلُ كُوبًا مِنَ اللَّبَنِ.",
         "تَبِيعُ الْمَزْرَعَةُ أَنْوَاعًا مِنَ الْأَلْبَانِ."
       ],
-      "usage_note_ar": "«لَبَنُ الْأُمِّ» فِي الدَّرْسِ هُوَ اللَّبَنُ الَّذِي يَرْضَعُهُ طِفْلُهَا. وَلَا تَخْلِطْ بَيْنَ «لَبَنٍ» بِفَتْحِ الْبَاءِ وَ«لَبِنٍ» بِكَسْرِهَا، وَهُوَ الطِّينُ الْمُعَدُّ لِلْبِنَاءِ.",
+      "usage_note_ar": "«كُوبًا» مَفْعُولٌ بِهِ، وَ«مِنَ اللَّبَنِ» بَيَانٌ لِلْمَشْرُوبِ. وَ«طَعْمُهُ» فَاعِلٌ فِي الشَّاهِدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2654,9 +2725,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=169",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبن",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اللَّبَنُ"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اللَّبَنُ",
+        "https://quran.com/47/15"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَبَنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "47:15"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u16_054",

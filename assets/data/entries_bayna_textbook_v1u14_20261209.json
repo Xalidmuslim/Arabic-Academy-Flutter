@@ -2232,24 +2232,28 @@
       "id": "bayna_textbook_v1u14_048",
       "arabic": "لَبَّى",
       "meaning_ar": "قَالَ التَّلْبِيَةَ فِي نُسُكِ الْحَجِّ أَوِ الْعُمْرَةِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اسْتَجَابَ لِدَعْوَةٍ، وَفِي سِيَاقِ الْحَجِّ قَالَ التَّلْبِيَةَ."
+      ],
       "grammar": [
-        "فِعْلٌ مَزِيدٌ بِالتَّضْعِيفِ عَلَى وَزْنِ «فَعَّلَ»: لَبَّى، يُلَبِّي، تَلْبِيَةٌ، لَبِّ. اِسْمُ الْفَاعِلِ «مُلَبٍّ».",
-        "هُوَ نَاقِصٌ يَائِيٌّ، وَيُسْتَعْمَلُ مَعَ الْبَاءِ فِي نَحْوِ «لَبَّى بِالْعُمْرَةِ»."
+        "فِعْلٌ مَزِيدٌ نَاقِصٌ عَلَى «فَعَّلَ»؛ «لَبَّى يُلَبِّي تَلْبِيَةً»، وَالْأَمْرُ «لَبِّ»."
       ],
       "synonyms": [
-        "أَهَلَّ: فِي سِيَاقِ التَّلْبِيَةِ بِالنُّسُكِ."
+        "اسْتَجَابَ: فِي سِيَاقِ الدَّعْوَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "لَبَّى بِالْعُمْرَةِ",
-        "لَبَّى الْمُحْرِمُ"
+        "لَبَّى الْمُحْرِمُ",
+        "لَبَّى الدَّعْوَةَ",
+        "لَبَّى الْحَاجُّ"
       ],
       "examples_ar": [
+        "لَمْ أُلَبِّ دَعْوَةَ صَدِيقِي لِمَرَضِي.",
         "لَبَّى الْمُعْتَمِرُ بِالْعُمْرَةِ.",
         "شَرَحَ الْمُعَلِّمُ مَعْنَى التَّلْبِيَةِ."
       ],
-      "usage_note_ar": "«لَبَّى بِالْعُمْرَةِ» يَتَعَلَّقُ بِالتَّلْبِيَةِ فِي النُّسُكِ، وَ«لَبَّى الطَّلَبَ» يُسْتَعْمَلُ فِي مَعْنَى الِاسْتِجَابَةِ.",
+      "usage_note_ar": "«دَعْوَةَ» مَفْعُولٌ بِهِ؛ وَ«أُلَبِّ» مَجْزُومٌ بِـ«لَمْ» بِحَذْفِ الْيَاءِ. وَالتَّلْبِيَةُ فِي الْحَجِّ اسْتِعْمَالٌ خَاصٌّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -2286,9 +2290,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/معنى%20لبى",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَبَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u14_051",

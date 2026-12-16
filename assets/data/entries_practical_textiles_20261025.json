@@ -2026,23 +2026,28 @@
     {
       "id": "editorial_textiles_20261025_058",
       "arabic": "لَبِسَ",
-      "meaning_ar": "وَضَعَ الثِّيَابَ أَوِ الْحِذَاءَ عَلَى جِسْمِهِ لِيَسْتُرَهُ أَوْ يَحْمِيَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَضَعَ الثِّيَابَ أَوِ الْحِذَاءَ عَلَى جِسْمِهِ لِيَسْتُرَهُ أَوْ يَحْمِيَهُ.",
+      "additional_meanings_ar": [
+        "ارْتَدَى ثَوْبًا أَوْ نَحْوَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ل ب س»: لَبِسَ، يَلْبَسُ، لُبْسٌ، اِلْبَسْ. اِسْمُ الْفَاعِلِ «لَابِسٌ»، وَاسْمُ الْمَفْعُولِ «مَلْبُوسٌ»."
+        "فِعْلٌ مُتَعَدٍّ؛ «لَبِسَ يَلْبَسُ لُبْسًا»، وَالْأَمْرُ «الْبَسْ». وَفَتْحُ الْبَاءِ فِي «لَبَسَ» يَرِدُ فِي مَعْنَى الْخَلْطِ."
       ],
       "collocations": [
-        "لَبِسَ قَمِيصًا"
+        "لَبِسَ قَمِيصًا",
+        "لَبِسَ ثَوْبًا"
       ],
       "examples_ar": [
-        "لَبِسَ الطِّفْلُ مِعْطَفَهُ فِي الشِّتَاءِ."
+        "لَبِسْتُ ثَوْبًا جَدِيدًا.",
+        "مَاذَا يَلْبَسُ الْحَاجُّ وَالْمُعْتَمِرُ؟",
+        "لَبِسَ الطِّفْلُ مِعْطَفَهُ فِي الشِّتَاءِ."
       ],
-      "usage_note_ar": "«لَبِسَ الثَّوْبَ» بِكَسْرِ الْبَاءِ، وَ«لَبَسَ عَلَيْهِ الْأَمْرَ» بِفَتْحِهَا، أَيْ خَلَطَهُ وَأَشْكَلَهُ.",
+      "usage_note_ar": "«ثَوْبًا» مَفْعُولٌ بِهِ، وَ«جَدِيدًا» نَعْتٌ. وَ«الْمُعْتَمِرُ» مَعْطُوفٌ عَلَى فَاعِلٍ فِي السُّؤَالِ.",
       "synonyms": [
-        "اِرْتَدَى: فِي سِيَاقِ الثِّيَابِ."
+        "ارْتَدَى"
       ],
       "antonyms": [
-        "خَلَعَ: فِي سِيَاقِ الثِّيَابِ."
+        "خَلَعَ: فِي اللِّبَاسِ."
       ],
       "book_references": [
         {
@@ -2067,7 +2072,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبس"
       ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَبِسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_textiles_20261025_059",

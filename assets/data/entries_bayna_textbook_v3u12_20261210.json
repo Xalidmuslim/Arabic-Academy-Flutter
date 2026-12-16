@@ -1725,30 +1725,33 @@
       "arabic": "لَاقَى",
       "meaning_ar": "قَابَلَ شَخْصًا أَوْ لَقِيَهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ يَائِيٌّ مَزِيدٌ بِالْأَلِفِ، مِنْ «ل ق ي»، عَلَى «فَاعَلَ» فِي الْأَصْلِ. الْمُضَارِعُ «يُلَاقِي»، وَالْمَصْدَرُ «مُلَاقَاةٌ» وَ«لِقَاءٌ»، وَالْأَمْرُ «لَاقِ»، وَاسْمُ الْفَاعِلِ «مُلَاقٍ»، وَاسْمُ الْمَفْعُولِ «مُلَاقًى». يَتَعَدَّى إِلَى مَفْعُولٍ بِهِ."
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ عَلَى «فَاعَلَ»؛ «لَاقَى يُلَاقِي مُلَاقَاةً»، وَالْأَمْرُ «لَاقِ»."
       ],
       "examples_ar": [
+        "لَاقَيْتُ صَدِيقِي فِي الْحَدِيقَةِ.",
+        "يُلَاقِي أَحْمَدُ أَصْدِقَاءَهُ كُلَّ أُسْبُوعٍ.",
         "لَاقَى الْمُسَافِرُ صُعُوبَةً فِي الطَّرِيقِ."
       ],
-      "usage_note_ar": "«الْمُسَافِرُ» فَاعِلٌ، وَ«صُعُوبَةً» مَفْعُولٌ بِهِ. وَفِي «لَاقَتْ» حُذِفَتِ الْأَلِفُ الْمَقْصُورَةُ قَبْلَ تَاءِ التَّأْنِيثِ السَّاكِنَةِ. وَمُلَاقَاةُ الصُّعُوبَةِ غَيْرُ مُلَاقَاةِ شَخْصٍ.",
+      "usage_note_ar": "«صَدِيقِي» مَفْعُولٌ بِهِ بِحَرَكَةٍ مُقَدَّرَةٍ، وَ«كُلَّ» ظَرْفُ زَمَانٍ فِي الثَّانِي.",
       "collocations": [
         "لَاقَى صَدِيقَهُ",
         "لَاقَى صُعُوبَاتٍ",
-        "لَاقَى قَبُولًا"
+        "لَاقَى قَبُولًا",
+        "لَاقَى صَدِيقًا"
       ],
       "synonyms": [
-        "قَابَلَ: فِي لِقَاءِ شَخْصٍ.",
-        "وَاجَهَ: فِي الصُّعُوبَاتِ."
+        "قَابَلَ: فِي لِقَاءِ الشَّخْصِ.",
+        "وَاجَهَ: فِي لِقَاءِ الصُّعُوبَةِ."
       ],
-      "antonyms": [
-        "فَارَقَ: فِي سِيَاقِ لِقَاءِ شَخْصٍ.",
-        "تَجَنَّبَ: فِي سِيَاقِ تَفَادِي الصُّعُوبَاتِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "قَابَلَ شَخْصًا؛ وَيُسْتَعْمَلُ أَيْضًا فِي مُوَاجَهَةِ أَمْرٍ بِحَسَبِ السِّيَاقِ.",
         "وَاجَهَ أَمْرًا أَوْ لَقِيَ مِنْ غَيْرِهِ مُعَامَلَةً مُعَيَّنَةً."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1787,7 +1790,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لقي"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَاقَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u12_044",

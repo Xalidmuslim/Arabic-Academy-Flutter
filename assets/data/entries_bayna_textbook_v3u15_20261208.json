@@ -2096,29 +2096,30 @@
       "arabic": "لَبِثَ",
       "meaning_ar": "بَقِيَ فِي مَكَانٍ أَوْ عَلَى حَالٍ مُدَّةً.",
       "additional_meanings_ar": [
+        "أَقَامَ وَمَكَثَ زَمَنًا.",
         "فِي «مَا لَبِثَ أَنْ فَعَلَ»: فَعَلَ بَعْدَ مُدَّةٍ قَصِيرَةٍ وَلَمْ يَتَأَخَّرْ."
       ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ل ب ث»، عَلَى «فَعِلَ يَفْعَلُ». الْمُضَارِعُ «يَلْبَثُ»، وَمِنْ مَصَادِرِهِ «لَبْثٌ» وَ«لُبْثٌ» وَ«لَبَثٌ»، وَالْأَمْرُ «اِلْبَثْ».",
-        "اِسْمُ الْفَاعِلِ «لَابِثٌ». يُقَالُ «لَبِثَ فِي الْمَكَانِ» وَ«لَبِثَ بِهِ»، وَتُنْصَبُ الْمُدَّةُ فِي مِثْلِ «لَبِثَ سَاعَةً»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ؛ «لَبِثَ يَلْبَثُ»، وَمِنْ مَصَادِرِهِ «لُبْثٌ» وَ«لَبْثٌ»."
       ],
       "synonyms": [
-        "مَكَثَ وَأَقَامَ: فِي الْبَقَاءِ بِالْمَكَانِ.",
-        "مَا تَأَخَّرَ: فِي تَرْكِيبِ «مَا لَبِثَ أَنْ»."
+        "مَكَثَ",
+        "أَقَامَ"
       ],
       "antonyms": [
-        "غَادَرَ: يُقَابِلُ الْبَقَاءَ بِالْمَكَانِ.",
-        "أَبْطَأَ: يُقَابِلُ الْمُبَادَرَةَ فِي تَرْكِيبِ النَّفْيِ."
+        "غَادَرَ: فِي سِيَاقِ مُغَادَرَةِ الْمَكَانِ."
       ],
       "collocations": [
         "لَبِثَ فِي الْمَكَانِ",
         "مَا لَبِثَ أَنْ عَادَ"
       ],
       "examples_ar": [
+        "لَمْ يَلْبَثْ فِي هَذِهِ الْمَدِينَةِ غَيْرَ أَيَّامٍ قَلِيلَةٍ.",
+        "فَلَبِثَ فِي السِّجْنِ بِضْعَ سِنِينَ",
         "لَبِثَ الْمُسَافِرُ فِي الْمَحَطَّةِ سَاعَةً.",
         "مَا لَبِثَ الْمَطَرُ أَنْ تَوَقَّفَ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ «لَا تَلْبَثُ أَنْ تَشْمَلَ» أَيْ تَشْمَلُ بَعْدَ مُدَّةٍ قَصِيرَةٍ. لَا يَنْفِي التَّرْكِيبُ وُقُوعَ الشُّمُولِ، بَلْ يَنْفِي التَّأَخُّرَ عَنْهُ. وَلَا يُخْلَطُ بِـ«لَبَّثَ» بِالتَّشْدِيدِ.",
+      "usage_note_ar": "«أَيَّامٍ» مُضَافٌ إِلَيْهِ بَعْدَ «غَيْرَ». وَ«بِضْعَ» ظَرْفُ زَمَانٍ مُضَافٌ فِي الشَّاهِدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2152,9 +2153,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=148",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبث"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبث",
+        "https://quran.com/12/42"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَبِثَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:42"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u15_036",

@@ -212,28 +212,29 @@
       "arabic": "لُبٌّ",
       "meaning_ar": "الْعَقْلُ الَّذِي يُدْرِكُ بِهِ الْإِنْسَانُ الْأُمُورَ وَيُمَيِّزُ بَيْنَهَا.",
       "additional_meanings_ar": [
+        "عَقْلٌ فِي سِيَاقِ الْمَطْبُوعِ؛ وَيُسْتَعْمَلُ أَيْضًا لِجَوْهَرِ الشَّيْءِ.",
         "دَاخِلُ الشَّيْءِ وَخَالِصُهُ، كَلُبِّ الثَّمَرَةِ.",
         "الْجَوْهَرُ الْمَقْصُودُ مِنَ الْأَمْرِ، لَا تَفَاصِيلُهُ الثَّانَوِيَّةُ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مُضَعَّفٌ، مِنْ «ل ب ب»، عَلَى «فُعْلٍ» قَبْلَ الْإِدْغَامِ. وَ«أَلْبَابٌ» جَمْعُ تَكْسِيرٍ عَلَى «أَفْعَالٍ» فِي مَعْنَى الْعُقُولِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مَعَ إِدْغَامِ الْبَاءَيْنِ؛ وَمِنْ جَمْعِهِ «أَلْبَابٌ»."
       ],
       "synonyms": [
-        "عَقْلٌ: فِي مَعْنَى الْإِدْرَاكِ وَالتَّمْيِيزِ.",
-        "جَوْهَرٌ: فِي لُبِّ الْمَسْأَلَةِ."
+        "عَقْلٌ: فِي سِيَاقِ الْأَلْبَابِ.",
+        "جَوْهَرٌ: فِي سِيَاقِ لُبِّ الْمَسْأَلَةِ."
       ],
-      "antonyms": [
-        "قِشْرَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِدَاخِلِ الثَّمَرَةِ فَقَطْ."
-      ],
+      "antonyms": [],
       "collocations": [
         "أُولُو الْأَلْبَابِ",
         "لُبُّ الثَّمَرَةِ",
         "لُبُّ الْمَسْأَلَةِ"
       ],
       "examples_ar": [
+        "هَذَا مَنْظَرٌ جَمِيلٌ يَأْخُذُ بِالْأَلْبَابِ.",
+        "فَاتَّقُوا اللَّهَ يَا أُولِي الْأَلْبَابِ",
         "فَهِمَ الطَّالِبُ لُبَّ الْمَسْأَلَةِ بَعْدَ الْمُنَاقَشَةِ."
       ],
-      "usage_note_ar": "«الْأَلْبَابِ» فِي «يَا أُولِي الْأَلْبَابِ» مُضَافٌ إِلَيْهِ، وَالْمَعْنَى أَصْحَابُ الْعُقُولِ. «لُبَّ» فِي الْمِثَالِ مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ. لَا تُجْعَلُ «الْقِشْرَةُ» ضِدًّا لِلْعَقْلِ، وَلَا ضِدَّ لَفْظِيًّا خَاصًّا بِاسْمِ الْعَقْلِ.",
+      "usage_note_ar": "«الْأَلْبَابِ» مُضَافٌ إِلَيْهِ بَعْدَ «أُولِي» فِي الشَّاهِدِ. وَ«لُبُّ الْمَسْأَلَةِ» يَعْنِي جَوْهَرَهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -269,13 +270,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اللُّبُّ?exact_search=true",
-        "https://quran.com/2/179"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/اللُّبُّ?exact_search=true",
+        "https://quran.com/2/179",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبب",
+        "https://quran.com/5/100"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لُبٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:100"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u14_012",

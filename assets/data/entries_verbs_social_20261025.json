@@ -571,23 +571,61 @@
       "id": "editorial_verbs_social_20261025_014",
       "arabic": "لَامَ",
       "meaning_ar": "نَسَبَ إِلَى شَخْصٍ خَطَأً وَعَاتَبَهُ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَاتَبَ شَخْصًا أَوْ عَابَ عَلَيْهِ فِعْلَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلُومُ"
+        "فِعْلٌ مُتَعَدٍّ أَجْوَفُ وَاوِيٌّ؛ «لَامَ»، وَالْمُضَارِعُ «يَلُومُ»، وَالْمَصْدَرُ «لَوْمٌ»، وَالْأَمْرُ «لُمْ»."
       ],
       "collocations": [
-        "لَامَ صَدِيقَهُ"
+        "لَامَ صَدِيقَهُ",
+        "لَامَهُ عَلَى فِعْلِهِ"
       ],
       "examples_ar": [
-        "لَامَ الْمُدِيرُ الْعَامِلَ عَلَى التَّأْخِيرِ."
+        "لَامَتِ الْمُعَلِّمَةُ التِّلْمِيذَةَ الْمُهْمِلَةَ.",
+        "لُمْ نَفْسَكَ قَبْلَ أَنْ تَلُومَ غَيْرَكَ.",
+        "لَامَ الْمُدِيرُ الْعَامِلَ عَلَى التَّأْخِيرِ."
       ],
-      "usage_note_ar": "يَرِدُ مَعَ عَلَى عِنْدَ ذِكْرِ سَبَبِ اللَّوْمِ.",
-      "synonyms": [],
+      "usage_note_ar": "«التِّلْمِيذَةَ» مَفْعُولٌ بِهِ وَ«الْمُهْمِلَةَ» نَعْتٌ. وَيُذْكَرُ سَبَبُ اللَّوْمِ بَعْدَ «عَلَى».",
+      "synonyms": [
+        "عَاتَبَ",
+        "زَجَرَ: إِذَا اشْتَدَّ اللَّوْمُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوم"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَامَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 290,
+        "pdf_page": 295,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_015",
