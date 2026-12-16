@@ -653,6 +653,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (322, 325, "right"))
                 root = "صلح" if entry["id"].endswith("_028") else "صرف"
                 self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
+            elif entry["id"] == "editorial_daily_travel_20261025_012":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (323, 326, "left"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

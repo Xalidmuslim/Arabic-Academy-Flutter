@@ -2975,24 +2975,61 @@
     {
       "id": "ind_noun_transport_20261026_097",
       "arabic": "مَطَارٌ",
-      "meaning_ar": "مَرْفَقٌ تُقْلِعُ مِنْهُ الطَّائِرَاتُ وَتَهْبِطُ فِيهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَرْفَقٌ تُقْلِعُ مِنْهُ الطَّائِرَاتُ وَتَهْبِطُ فِيهِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُعَدٌّ لِإِقْلَاعِ الطَّائِرَاتِ وَهُبُوطِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَطَارَاتٌ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ مِنْ «طَارَ يَطِيرُ» مِنْ «ط ي ر»، وَجَمْعُهُ «مَطَارَاتٌ»."
       ],
       "collocations": [
-        "مَطَارٌ دَوْلِيٌّ"
+        "مَطَارٌ دَوْلِيٌّ",
+        "هَبَطَتْ فِي الْمَطَارِ"
       ],
       "examples_ar": [
-        "وَصَلَ الْمُسَافِرُ إِلَى الْمَطَارِ مُبَكِّرًا."
+        "هَبَطَتِ الطَّائِرَةُ فِي الْمَطَارِ بِسَلَامٍ.",
+        "ذَهَبْتُ إِلَى الْمَطَارِ؛ لِاسْتِقْبَالِ أَخِي.",
+        "هَلْ يُوجَدُ مَطَارٌ دَوْلِيٌّ فِي هَذِهِ الْمَدِينَةِ؟",
+        "وَصَلَ الْمُسَافِرُ إِلَى الْمَطَارِ مُبَكِّرًا."
       ],
-      "usage_note_ar": "يَضُمُّ مَرَافِقَ لِلرُّكَّابِ وَالطَّائِرَاتِ.",
+      "usage_note_ar": "«الطَّائِرَةُ» فَاعِلٌ فِي مِثَالِ الْهُبُوطِ، وَ«بِسَلَامٍ» لِبَيَانِ الْهَيْئَةِ. وَفِي مِثَالِ الِاسْتِقْبَالِ «الْمَطَارِ» مَجْرُورٌ بِـ«إِلَى» وَاللَّامُ لِلتَّعْلِيلِ. وَفِي السُّؤَالِ «مَطَارٌ» نَائِبُ فَاعِلٍ لِـ«يُوجَدُ» وَ«دَوْلِيٌّ» نَعْتٌ. وَفِي مِثَالِ وُصُولِ الْمُسَافِرِ «مُبَكِّرًا» حَالٌ مَنْصُوبَةٌ. وَ«مَدْرَجُ الطَّائِرَاتِ» جُزْءٌ مِنَ الْمَطَارِ فِي هَذَا السِّيَاقِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَطَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_transport_20261026_098",
@@ -3732,25 +3769,64 @@
     },
     {
       "id": "ind_noun_transport_20261026_122",
-      "arabic": "مَضْمَارٌ",
-      "meaning_ar": "مَسَارٌ مُحَدَّدٌ لِلسَّبَاقِ أَوِ التَّدْرِيبِ.",
-      "additional_meanings_ar": [],
+      "arabic": "مِضْمَارٌ",
+      "meaning_ar": "مَسَارٌ مُحَدَّدٌ لِلسَّبَاقِ أَوِ التَّدْرِيبِ.",
+      "additional_meanings_ar": [
+        "مَيْدَانٌ أَوْ مَسَارٌ لِلسِّبَاقِ أَوِ التَّدْرِيبِ.",
+        "مَجَالٌ يُتَنَافَسُ فِيهِ أَوْ يُعْمَلُ فِيهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَضَامِيرُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ض م ر»، بِكَسْرِ الْمِيمِ كَمَا فِي الْمَطْبُوعِ وَ«الْوَسِيطِ» وَ«لِسَانِ الْعَرَبِ». وَمِنْ جَمْعِهِ «مَضَامِيرُ»."
       ],
       "collocations": [
-        "مَضْمَارُ دَرَّاجَاتٍ"
+        "مِضْمَارُ دَرَّاجَاتٍ",
+        "مِضْمَارُ الْخُيُولِ",
+        "مِضْمَارُ الْعِلْمِ"
       ],
       "examples_ar": [
-        "تَدَرَّبَ الرِّيَاضِيُّ عَلَى الْمَضْمَارِ."
+        "سَيُقَامُ سِبَاقٌ لِلْخُيُولِ فِي مِضْمَارِ الْخُيُولِ فِي الْمَدِينَةِ.",
+        "تَدَرَّبَ الرِّيَاضِيُّ عَلَى الْمِضْمَارِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلرَّكْضِ وَالدَّرَّاجَاتِ وَالسِّبَاقِ.",
-      "synonyms": [],
+      "usage_note_ar": "«سَيُقَامُ» مَضَارِعٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«سِبَاقٌ» نَائِبُ فَاعِلٍ، وَ«مِضْمَارِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ. وَفِي مِثَالِ الرِّيَاضِيِّ «الرِّيَاضِيُّ» فَاعِلٌ وَ«الْمِضْمَارِ» مَجْرُورٌ بِـ«عَلَى». وَ«مِضْمَارُ» السِّبَاقِ مَكَانٌ حِسِّيٌّ، وَ«مِضْمَارُ» الْعِلْمِ مَجَالٌ عَلَى سَبِيلِ الْمَجَازِ.",
+      "synonyms": [
+        "مَيْدَانٌ: فِي مَعْنَى مَكَانِ السِّبَاقِ.",
+        "مَجَالٌ: فِي الِاسْتِعْمَالِ الْمَجَازِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمر",
+        "https://lisan.digital/ar/kok/ضمر/sozluk/lisan"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِضْمَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_transport_20261026_123",

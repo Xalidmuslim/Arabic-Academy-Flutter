@@ -1462,6 +1462,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                 "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَصْرَفُ?exact_search=true",
                             ])
                         self.assertEqual(entry["sources"], links)
+                    elif entry["id"] in {"ind_noun_transport_20261026_097", "ind_noun_transport_20261026_122"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (323, 326, "left"))
+                        if entry["id"].endswith("_122"):
+                            self.assertEqual(lemma, "مِضْمَارٌ")
+                            sources = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضمر",
+                                       "https://lisan.digital/ar/kok/ضمر/sozluk/lisan"]
+                        else:
+                            sources = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"]
+                        self.assertEqual(entry["sources"], sources)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

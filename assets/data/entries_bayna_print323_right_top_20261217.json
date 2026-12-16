@@ -1,0 +1,73 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print323_right_top_20261217_1317",
+      "arabic": "مَضْجَعٌ",
+      "meaning_ar": "مَوْضِعٌ يُنَامُ فِيهِ أَوْ يُضْطَجَعُ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "مَوْضِعُ الْمَوْتِ أَوِ الْمَقْتَلِ فِي السِّيَاقِ الْقَدِيمِ."
+      ],
+      "grammar": [
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ضَجَعَ» مِنْ «ض ج ع»، وَجَمْعُهُ «مَضَاجِعُ». وَيَرِدُ فِي سِيَاقِ الْمَوْتِ لِمَوْضِعِ الْمَقْتَلِ، كَمَا فِي الشَّاهِدِ الْمَطْبُوعِ."
+      ],
+      "usage_note_ar": "«مَضْجَعٍ» مَجْرُورٌ بِـ«عَلَى»، وَ«وَثِيرٍ» نَعْتٌ. وَ«اللَّيْلَ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يَتَقَلَّبُ» فِي مَحَلِّ نَصْبٍ حَالٌ. وَفِي الشَّاهِدِ «الَّذِينَ» فَاعِلُ «بَرَزَ»، وَ«الْقَتْلُ» نَائِبُ فَاعِلٍ، وَ«مَضَاجِعِهِمْ» مَجْرُورٌ بِـ«إِلَى» بِالْكَسْرَةِ لِلْإِضَافَةِ. وَمَوْضِعُ النَّوْمِ غَيْرُ مَوْضِعِ الْمَقْتَلِ فِي السِّيَاقِ الثَّانِي.",
+      "synonyms": [
+        "مَرْقَدٌ: فِي مَعْنَى مَكَانِ النَّوْمِ.",
+        "فِرَاشٌ: إِذَا أُرِيدَ مَا يَنَامُ عَلَيْهِ.",
+        "مَوْضِعُ الْمَقْتَلِ: فِي سِيَاقِ الشَّاهِدِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَضْجَعٌ وَثِيرٌ",
+        "فِي مَضْجَعِهِ"
+      ],
+      "examples_ar": [
+        "يَنَامُ الطِّفْلُ عَلَى مَضْجَعٍ وَثِيرٍ.",
+        "قَضَى اللَّيْلَ يَتَقَلَّبُ فِي مَضْجَعِهِ مِنَ الْهُمُومِ.",
+        "لَبَرَزَ الَّذِينَ كُتِبَ عَلَيْهِمُ الْقَتْلُ إِلَى مَضَاجِعِهِمْ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَضْجَعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "3:154"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضجع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya154.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page323_right_top_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "top",
+  "printed_page": 323,
+  "pdf_page": 326
+}

@@ -340,11 +340,15 @@ void main() {
                       id == 'bayna_textbook_v3u14_057' ||
                       id == 'bayna_textbook_v3u14_062' ||
                       id == 'bayna_textbook_v3u14_064' ||
-                      id == 'bayna_textbook_v3u14_065'
+                      id == 'bayna_textbook_v3u14_065' ||
+                      id == 'bayna_textbook_v3u14_066'
                 ? 3
                 : 2,
           ),
         );
+        if (id == 'bayna_textbook_v3u14_066') {
+          expect(card.examples.first, 'التَّدْخِينُ مُضِرٌّ بِصِحَّةِ الْإِنْسَانِ.');
+        }
         if (id == 'bayna_textbook_v3u14_065') {
           expect(card.examples.first, 'سَأَلَهُ الْقَاضِي عَنْ مِصْدَاقِ قَوْلِهِ.');
           expect(card.examples.any((example) => example.contains('النَّتِيجَةُ')), isTrue);
