@@ -1261,28 +1261,35 @@
       "arabic": "مُعْتَقَلٌ",
       "meaning_ar": "شَخْصٌ احْتُجِزَ وَمُنِعَ مِنَ الْمُغَادَرَةِ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ مِنْ «اعْتَقَلَ يَعْتَقِلُ» عَلَى «مُفْتَعَلٍ» مِنْ «ع ق ل». الْمُؤَنَّثُ «مُعْتَقَلَةٌ»، وَالْجَمْعُ «مُعْتَقَلُونَ»."
+        "اِسْمٌ عَلَى «مُفْتَعَلٍ» مِنْ «اِعْتَقَلَ يَعْتَقِلُ» مِنْ «ع ق ل». يَرِدُ اسْمَ مَكَانٍ، وَيَرِدُ لِلشَّخْصِ اسْمَ مَفْعُولٍ بِاللَّفْظِ نَفْسِهِ. وَ«مُعْتَقِلٌ» بِكَسْرِ الْقَافِ اسْمُ فَاعِلٍ."
       ],
       "examples_ar": [
+        "أُخْرِجَ الْمُتَّهَمُ مِنَ الْمُعْتَقَلِ بِضَمَانٍ مَالِيٍّ.",
+        "وُضِعَ كَثِيرٌ مِنَ الْمُعَارِضِينَ فِي الْمُعْتَقَلِ.",
         "سَأَلَ الْمُحَامِي عَنِ الْمُعْتَقَلِ."
       ],
-      "usage_note_ar": "«الْمُحَامِي» فَاعِلٌ وَ«الْمُعْتَقَلِ» مَجْرُورٌ بِـ«عَنْ». وَبِفَتْحِ الْقَافِ يَجُوزُ أَنْ يَدُلَّ اللَّفْظُ عَلَى الشَّخْصِ الْمُحْتَجَزِ أَوْ عَلَى مَكَانِ الِاحْتِجَازِ بِحَسَبِ السِّيَاقِ.",
+      "usage_note_ar": "«الْمُتَّهَمُ» نَائِبُ فَاعِلٍ لِـ«أُخْرِجَ»، وَ«الْمُعْتَقَلِ» مَكَانٌ مَجْرُورٌ بِـ«مِنْ». وَفِي الثَّانِي «كَثِيرٌ» نَائِبُ فَاعِلٍ لِـ«وُضِعَ»، وَ«الْمُعْتَقَلِ» مَجْرُورٌ بِـ«فِي». وَفِي مِثَالِ الْمُحَامِي «الْمُحَامِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَالْمَقْصُودُ بِالْمُعْتَقَلِ فِي ذَلِكَ الْمِثَالِ الشَّخْصُ. وَالْفَرْقُ هُنَا مِنَ السِّيَاقِ لَا مِنَ الضَّبْطِ.",
       "collocations": [
         "مُعْتَقَلُونَ سِيَاسِيُّونَ",
-        "مُعْتَقَلٌ يَضُمُّ مُحْتَجَزِينَ"
+        "مُعْتَقَلٌ يَضُمُّ مُحْتَجَزِينَ",
+        "أُخْرِجَ مِنَ الْمُعْتَقَلِ",
+        "سَأَلَ عَنِ الْمُعْتَقَلِ"
       ],
       "synonyms": [
-        "مُحْتَجَزٌ: فِي وَصْفِ الشَّخْصِ.",
-        "مَكَانُ احْتِجَازٍ: فِي وَصْفِ الْمَكَانِ."
+        "مَحْبَسٌ: فِي وَصْفِ الْمَكَانِ.",
+        "مَحْتَجَزٌ: فِي وَصْفِ الشَّخْصِ."
       ],
       "antonyms": [
-        "طَلِيقٌ: فِي مُقَابَلَةِ الشَّخْصِ الْمُحْتَجَزِ."
+        "مُطْلَقُ السَّرَاحِ: مُقَابِلٌ سِيَاقِيٌّ لِلشَّخْصِ فَقَطْ."
       ],
       "additional_meanings_ar": [
+        "مَكَانٌ يُحْتَجَزُ فِيهِ الْإِنْسَانُ وَيُمْنَعُ مِنَ الْمُغَادَرَةِ، وَهُوَ مَعْنَى الْمَطْبُوعِ.",
         "مَكَانٌ يُحْتَجَزُ فِيهِ أَشْخَاصٌ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1321,7 +1328,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عقل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعْتَقَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_sense": "detention_place_not_person"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }
