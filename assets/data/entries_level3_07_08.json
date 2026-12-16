@@ -1477,26 +1477,30 @@
     {
       "id": "l3u07_023",
       "arabic": "مُرِيحٌ",
-      "meaning_ar": "مَا يُسَاعِدُ الْإِنْسَانَ عَلَى الرَّاحَةِ وَيُبْعِدُ عَنْهُ التَّعَبَ.",
+      "meaning_ar": "مَا يُسَاعِدُ الْإِنْسَانَ عَلَى الرَّاحَةِ وَيُبْعِدُ عَنْهُ التَّعَبَ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مُذَكَّرٌ مِنْ «أَرَاحَ يُرِيحُ إِرَاحَةً»، وَجَذْرُهُ «ر و ح». وَزْنُهُ «مُفْعِلٌ» فِي الْأَصْلِ، وَقَدْ أُعِلَّتْ عَيْنُهُ، وَمُؤَنَّثُهُ «مُرِيحَةٌ»."
+        "اسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» قَبْلَ الْإِعْلَالِ، مِنْ «أَرَاحَ يُرِيحُ إِرَاحَةً»، وَالْجَذْرُ «ر و ح». الْمُؤَنَّثُ «مُرِيحَةٌ»."
       ],
       "collocations": [
         "سَرِيرٌ مُرِيحٌ",
-        "نَوْمٌ مُرِيحٌ"
+        "نَوْمٌ مُرِيحٌ",
+        "كَلَامٌ مُرِيحٌ"
       ],
       "examples_ar": [
-        "يُسَاعِدُ السَّرِيرُ الْمُرِيحُ عَلَى النَّوْمِ."
+        "سَمِعْتُ مِنْهُ كَلَامًا مُرِيحًا.",
+        "يُسَاعِدُ السَّرِيرُ الْمُرِيحُ عَلَى النَّوْمِ."
       ],
       "synonyms": [
-        "بَاعِثٌ عَلَى الرَّاحَةِ"
+        "مُطَمْئِنٌ: فِي وَصْفِ الْكَلَامِ الَّذِي يُزِيلُ الْقَلَقَ."
       ],
       "antonyms": [
-        "مُتْعِبٌ",
-        "مُزْعِجٌ: فِي وَصْفِ مَا يُذْهِبُ الرَّاحَةَ."
+        "مُتْعِبٌ: فِي خِلَافِ الرَّاحَةِ.",
+        "مُقْلِقٌ: فِي وَصْفِ الْكَلَامِ."
       ],
-      "usage_note_ar": "«السَّرِيرُ» فَاعِلٌ وَ«الْمُرِيحُ» نَعْتٌ مَرْفُوعٌ. وَ«مُرِيحٌ» وَصْفٌ لِمَا يَجْلِبُ الرَّاحَةَ، أَمَّا «مُسْتَرِيحٌ» فَوَصْفٌ لِمَنْ وَجَدَ الرَّاحَةَ أَوْ أَخَذَ قِسْطًا مِنْهَا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَلَامًا» مَفْعُولٌ بِهِ وَ«مُرِيحًا» نَعْتٌ مَنْصُوبٌ. وَ«الْمُرِيحُ» نَعْتٌ مَرْفُوعٌ لِـ«السَّرِيرُ». وَالْفَرْقُ أَنَّ الشَّيْءَ «الْمُرِيحَ» يُحْدِثُ الرَّاحَةَ، وَالشَّخْصَ «الْمُرْتَاحَ» يَشْعُرُ بِهَا.",
+      "additional_meanings_ar": [
+        "مَا يُذْهِبُ التَّعَبَ أَوْ يَبْعَثُ الرَّاحَةَ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
@@ -1534,8 +1538,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح",
-        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
-      ]
+        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تعب"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرِيحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u07_024",
@@ -2187,20 +2219,31 @@
     {
       "id": "l3u08_004",
       "arabic": "مُزَاحٌ",
-      "meaning_ar": "كَلَامٌ أَوْ فِعْلٌ لِلْمَرَحِ لَا يُقْصَدُ بِهِ الْجِدُّ.",
+      "meaning_ar": "كَلَامٌ أَوْ فِعْلٌ لِلْمَرَحِ لَا يُقْصَدُ بِهِ الْجِدُّ.",
       "grammar": [
-        "اِسْمٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنَ الْجَذْرِ «م ز ح». وَ«مَزْحٌ» مَصْدَرُ «مَزَحَ». وَضَمَّ الْمَطْبُوعُ الْمِيمَ فِي «مُزَاحٍ»."
       ],
       "collocations": [
-        "الْمُزَاحُ اللَّطِيفُ"
+        "الْمُزَاحُ اللَّطِيفُ",
+        "كَثْرَةُ الْمُزَاحِ",
+        "مُزَاحٌ لَطِيفٌ"
       ],
       "examples_ar": [
-        "أُحِبُّ الْمُزَاحَ الَّذِي لَا يُؤْذِي."
+        "هَذَا رَجُلٌ كَثِيرُ الْمُزَاحِ.",
+        "كَثْرَةُ الْمُزَاحِ تُؤَدِّي إِلَى مُشْكِلَاتٍ أَحْيَانًا.",
+        "أُحِبُّ الْمُزَاحَ الَّذِي لَا يُؤْذِي."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "مُدَاعَبَةٌ: فِي سِيَاقِ الْمَرَحِ.",
+        "مَزْحٌ: فِي خِلَافِ الْجِدِّ."
+      ],
+      "antonyms": [
+        "الْجِدُّ: فِي مُقَابَلَةِ الْمُزَاحِ."
+      ],
+      "usage_note_ar": "«كَثِيرُ» نَعْتٌ لِـ«رَجُلٌ»، وَ«الْمُزَاحِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالَيْنِ الْمَطْبُوعَيْنِ. وَ«كَثْرَةُ» مُبْتَدَأٌ وَجُمْلَةُ «تُؤَدِّي» خَبَرٌ. وَ«الْمُزَاحَ» فِي «أُحِبُّ الْمُزَاحَ» مَفْعُولٌ بِهِ.",
+      "additional_meanings_ar": [
+        "مُدَاعَبَةٌ بِالْقَوْلِ أَوِ الْفِعْلِ، لَا يُقْصَدُ بِهَا الْجِدُّ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2242,8 +2285,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزح"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مزح",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدد"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُزَاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_005",

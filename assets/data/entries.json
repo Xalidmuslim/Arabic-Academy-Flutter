@@ -18539,26 +18539,31 @@
       "arabic": "مَرِيضٌ",
       "meaning_ar": "وَصْفٌ لِمَنْ أَصَابَهُ مَرَضٌ.",
       "grammar": [
-        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «م ر ض». الْمُؤَنَّثُ «مَرِيضَةٌ»، وَمِنْ جُمُوعِ التَّكْسِيرِ «مَرْضَى» عَلَى «فَعْلَى». تُمْنَعُ «مَرْضَى» مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَقْصُورَةِ."
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «م ر ض». الْمُؤَنَّثُ «مَرِيضَةٌ» وَالْجَمْعُ «مَرْضَى»."
       ],
       "collocations": [
         "رَجُلٌ مَرِيضٌ",
-        "رِعَايَةُ الْمَرْضَى"
+        "رِعَايَةُ الْمَرْضَى",
+        "زِيَارَةُ الْمَرِيضِ"
       ],
       "examples_ar": [
+        "تَنَاوَلَ الْمَرِيضُ الدَّوَاءَ.",
+        "شَفَى اللَّهُ الْمَرِيضَ.",
         "الطِّفْلُ مَرِيضٌ الْيَوْمَ.",
         "زَارَ الطَّبِيبُ الْمَرْضَى.",
         "عُدْتُ صَدِيقَتِي الْمَرِيضَةَ.",
         "أَصْبَحَ الْمَرْضَى فِي حَالٍ أَفْضَلَ."
       ],
       "synonyms": [
-        "عَلِيلٌ: فِي الدَّلَالَةِ عَلَى مَنْ أَصَابَتْهُ عِلَّةٌ."
+        "سَقِيمٌ، مُعْتَلٌّ: فِي وَصْفِ مَنْ أَصَابَهُ مَرَضٌ."
       ],
       "antonyms": [
-        "صَحِيحٌ: فِي سَلَامَةِ الْجِسْمِ مِنَ الْمَرَضِ."
+        "صَحِيحٌ، سَلِيمٌ: فِي وَصْفِ الصِّحَّةِ مِنَ الْمَرَضِ."
       ],
-      "usage_note_ar": "«مَرْضَى» جَمْعُ «مَرِيضٍ». وَفِي «أَصْبَحَ الْمَرْضَى فِي حَالٍ أَفْضَلَ» «الْمَرْضَى» اسْمُ «أَصْبَحَ» مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمَرِيضُ» فَاعِلٌ فِي مِثَالِ تَنَاوُلِ الدَّوَاءِ، وَ«الْمَرِيضَ» مَفْعُولٌ بِهِ فِي مِثَالِ الشِّفَاءِ. وَ«مَرِيضٌ» خَبَرٌ فِي مِثَالِ الطِّفْلِ. وَإِعْرَابُ «الْمَرْضَى» مُقَدَّرٌ عَلَى الْأَلِفِ؛ فَهُوَ مَفْعُولٌ بِهِ فِي مِثَالِ الزِّيَارَةِ وَاسْمُ «أَصْبَحَ» فِي الْمِثَالِ الْآخَرِ. وَ«الْمَرِيضَةَ» نَعْتٌ مَنْصُوبٌ لِـ«صَدِيقَتِي».",
+      "additional_meanings_ar": [
+        "مَنْ أَصَابَهُ مَرَضٌ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -18610,8 +18615,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سقم"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرِيضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u6_008",
@@ -37924,20 +37961,25 @@
     {
       "id": "l1u14_007",
       "arabic": "الْمَرْوَةُ",
-      "meaning_ar": "مَوْضِعٌ مُعَيَّنٌ فِي الْمَسْعَى بِمَكَّةَ يَنْتَهِي إِلَيْهِ الشَّوْطُ الْأَوَّلُ.",
+      "meaning_ar": "مَوْضِعٌ مُعَيَّنٌ فِي الْمَسْعَى بِمَكَّةَ يَنْتَهِي إِلَيْهِ الشَّوْطُ الْأَوَّلُ.",
       "grammar": [
-        "عَلَمُ مَكَانٍ مُؤَنَّثٌ فِي هَذَا السِّيَاقِ، وَيُسْتَعْمَلُ مَعَ «الْ»."
+        "عَلَمٌ مُؤَنَّثٌ عَلَى مَوْضِعٍ مُعَيَّنٍ، وَالْجَذْرُ «م ر و». يُسْتَعْمَلُ غَالِبًا مَعَ «أَلْ»: «الْمَرْوَةُ»."
       ],
       "collocations": [
-        "الصَّفَا وَالْمَرْوَةُ"
+        "الصَّفَا وَالْمَرْوَةُ",
+        "السَّعْيُ إِلَى الْمَرْوَةِ"
       ],
       "examples_ar": [
+        "إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ",
         "مَشَيْنَا إِلَى الْمَرْوَةِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْمَرْوَةُ» فِي سِيَاقِ السَّعْيِ عَلَمٌ لِلْمَوْضِعِ، لَا اسْمٌ لِقِطْعَةِ حَجَرٍ عَلَى الْإِطْلَاقِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الصَّفَا» اسْمُ «إِنَّ» مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ وَ«الْمَرْوَةَ» مَعْطُوفٌ عَلَيْهِ مَنْصُوبٌ. وَفِي مِثَالِ السَّعْيِ «الْمَرْوَةِ» مَجْرُورَةٌ بِـ«إِلَى». وَ«الصَّفَا» مَوْضِعٌ آخَرُ، لَا مُرَادِفٌ وَلَا ضِدٌّ.",
+      "additional_meanings_ar": [
+        "الْمَوْضِعُ الْمَعْرُوفُ فِي مَكَّةَ الْمُكَرَّمَةِ بِمُقَابِلِ الصَّفَا.",
+        "جَبَلٌ فِي مَكَّةَ مُقَابِلٌ لِلصَّفَا، وَهُوَ مِنْ مَوَاضِعِ السَّعْيِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -37971,8 +38013,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=160",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرو",
-        "https://saudipedia.com/المشاعر-المقدسة"
-      ]
+        "https://saudipedia.com/المشاعر-المقدسة",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya158.html"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرْوَة",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:158"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u14_008",
@@ -52553,21 +52624,35 @@
     {
       "id": "l2u04_005",
       "arabic": "مُرُورٌ",
-      "meaning_ar": "حَرَكَةُ السَّيَّارَاتِ وَالنَّاسِ عَلَى الطُّرُقِ.",
+      "meaning_ar": "حَرَكَةُ السَّيَّارَاتِ وَالنَّاسِ عَلَى الطُّرُقِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «مَرَّ يَمُرُّ»، وَالْجَذْرُ «م ر ر»."
       ],
       "collocations": [
-        "قَوَاعِدُ الْمُرُورِ"
+        "قَوَاعِدُ الْمُرُورِ",
+        "حَرَكَةُ الْمُرُورِ"
       ],
       "examples_ar": [
+        "تَزْدَحِمُ حَرَكَةُ الْمُرُورِ عِنْدَ الظُّهْرِ.",
+        "الْمُرُورُ مَمْنُوعٌ مِنْ هَذَا الطَّرِيقِ.",
         "يَنْبَغِي احْتِرَامُ قَوَاعِدِ الْمُرُورِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "سَيْرٌ: فِي سِيَاقِ الطَّرِيقِ.",
+        "عُبُورٌ: فِي اجْتِيَازِ مَوْضِعٍ.",
+        "مُضِيٌّ: فِي سِيَاقِ الْوَقْتِ."
+      ],
+      "antonyms": [
+        "تَوَقُّفٌ: فِي مُقَابَلَةِ حَرَكَةِ الْمَرْكَبَاتِ."
+      ],
+      "additional_meanings_ar": [
+        "سَيْرُ النَّاسِ أَوِ الْمَرْكَبَاتِ عَلَى الطَّرِيقِ.",
+        "عُبُورُ الشَّخْصِ مَكَانًا، أَوْ مُضِيُّ الْوَقْتِ بِحَسَبِ السِّيَاقِ."
+      ],
+      "usage_note_ar": "«حَرَكَةُ» فَاعِلٌ وَ«الْمُرُورِ» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ الْأَوَّلِ. وَ«الْمُرُورُ» مُبْتَدَأٌ وَ«مَمْنُوعٌ» خَبَرٌ فِي الثَّانِي. وَ«قَوَاعِدِ» مُضَافٌ إِلَيْهِ بَعْدَ «احْتِرَامُ» فِي الْمِثَالِ الْآخَرِ. وَمُرُورُ الْوَقْتِ مُضِيُّهُ، لَا السَّيْرُ عَلَى الطَّرِيقِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -52590,7 +52675,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u04_006",
@@ -59288,23 +59401,29 @@
     {
       "id": "l2u06_009",
       "arabic": "مُزَارِعٌ",
-      "meaning_ar": "شَخْصٌ يَعْمَلُ فِي الزِّرَاعَةِ وَرِعَايَةِ الْمَحَاصِيلِ.",
+      "meaning_ar": "شَخْصٌ يَعْمَلُ فِي الزِّرَاعَةِ وَرِعَايَةِ الْمَحَاصِيلِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُفَاعِلٍ» مِنْ «زَارَعَ يُزَارِعُ»، وَجَذْرُهُ «ز ر ع». الْمُؤَنَّثُ «مُزَارِعَةٌ»، وَالْجَمْعُ «مُزَارِعُونَ» وَ«مُزَارِعَاتٌ»."
+        "اسْمُ فَاعِلٍ عَلَى «مُفَاعِلٍ» مِنْ «زَارَعَ». وَالْجَذْرُ «ز ر ع». الْمُؤَنَّثُ «مُزَارِعَةٌ»، وَالْجَمْعُ «مُزَارِعُونَ» وَ«مُزَارِعَاتٌ». وَيُسْتَعْمَلُ اسْمًا لِمَنْ يَحْتَرِفُ الزِّرَاعَةَ."
       ],
       "collocations": [
-        "مُزَارِعُ الْخُضْرَوَاتِ"
+        "مُزَارِعُ الْخُضْرَوَاتِ",
+        "مُزَارِعُ الْقَمْحِ",
+        "مَحْصُولُ الْمُزَارِعِ"
       ],
       "examples_ar": [
+        "يَحْرُثُ الْمُزَارِعُ الْأَرْضَ بِالْمِحْرَاثِ.",
+        "يَجْنِي الْمُزَارِعُ مَا يَزْرَعُ.",
         "حَصَدَ الْمُزَارِعُ مَحْصُولَهُ.",
         "يَسْقِي الْمُزَارِعُ الْمَحَاصِيلَ فِي الصَّبَاحِ."
       ],
       "synonyms": [
-        "فَلَّاحٌ: فِي مَنْ يَعْمَلُ فِي فِلَاحَةِ الْأَرْضِ."
+        "فَلَّاحٌ، زَارِعٌ: فِي سِيَاقِ زِرَاعَةِ الْأَرْضِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«مُزَارِعٌ» شَخْصٌ، وَ«مَزَارِعُ» جَمْعُ مَزْرَعَةٍ. تَتَّفِقُ الْحُرُوفُ فِي الصُّورَتَيْنِ بِغَيْرِ شَكْلٍ، وَيَتَغَيَّرُ الْمَعْنَى بِالضَّبْطِ.",
+      "additional_meanings_ar": [
+        "مَنْ يَزْرَعُ الْأَرْضَ وَيَعْمَلُ فِي رِعَايَةِ الْمَحَاصِيلِ."
+      ],
+      "usage_note_ar": "«الْمُزَارِعُ» فَاعِلٌ فِي الْمِثَالَيْنِ، وَ«الْأَرْضَ» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِالْمِحْرَاثِ» لِلِاسْتِعَانَةِ. وَ«مَا» فِي «يَجْنِي الْمُزَارِعُ مَا يَزْرَعُ» مَوْصُولَةٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ. وَ«مَحْصُولَهُ» مَفْعُولٌ بِهِ فِي الْحَصَادِ، وَ«الْمَحَاصِيلَ» مَفْعُولٌ بِهِ فِي السَّقْيِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
@@ -59345,7 +59464,41 @@
           "printed_headword": "مُزارِع",
           "attribution_note": "The index marks damma on mīm and kasra on rāʾ; it means a farmer. Print 245 الْمَزَارِعُ and print 246 مَزْرَعَة refer to farms; not assigned as occurrences of the farmer."
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُزَارِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_example_continuation": {
+          "printed_page": 315,
+          "pdf_page": 318,
+          "column": "left"
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u06_010",

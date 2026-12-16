@@ -1092,26 +1092,67 @@
     {
       "id": "editorial_crafts_20261025_045",
       "arabic": "مُرُونَةٌ",
-      "meaning_ar": "قُدْرَةُ جِسْمٍ عَلَى التَّشَوُّهِ تَحْتَ قُوَّةٍ ثُمَّ الْعَوْدَةِ إِلَى شَكْلِهِ.",
+      "meaning_ar": "قُدْرَةُ جِسْمٍ عَلَى التَّشَوُّهِ تَحْتَ قُوَّةٍ ثُمَّ الْعَوْدَةِ إِلَى شَكْلِهِ.",
       "additional_meanings_ar": [
-        "الْقُدْرَةُ عَلَى تَغْيِيرِ الْخُطَطِ وَالِاسْتِجَابَةِ لِلْمُسْتَجَدَّاتِ."
+        "الْقُدْرَةُ عَلَى تَكْيِيفِ التَّصَرُّفِ مَعَ الظُّرُوفِ الْمُتَغَيِّرَةِ.",
+        "قَابِلِيَّةُ الْمَادَّةِ لِلتَّشَكُّلِ ثُمَّ الْعَوْدَةِ إِلَى شَكْلِهَا بَعْدَ زَوَالِ الْقُوَّةِ فِي الِاسْتِعْمَالِ الْفَنِّيِّ.",
+        "الْقُدْرَةُ عَلَى تَغْيِيرِ الْخُطَطِ وَالِاسْتِجَابَةِ لِلْمُسْتَجَدَّاتِ."
       ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فُعُولَةٍ» مِنْ «م ر ن». وَمِنَ الصِّفَةِ «مَرِنٌ» وَ«مَرِنَةٌ»."
       ],
       "collocations": [
-        "مُرُونَةُ الْمَادَّةِ"
+        "مُرُونَةُ الْمَادَّةِ",
+        "مُرُونَةٌ فِي التَّعَامُلِ"
       ],
       "examples_ar": [
+        "الْمُرُونَةُ صِفَةٌ لَازِمَةٌ لِكُلِّ مَسْؤُولٍ.",
+        "أَرَاكَ قَلِيلَ الْمُرُونَةِ فِي التَّعَامُلِ مَعَ النَّاسِ.",
         "تُسَاعِدُ مُرُونَةُ الْمَادَّةِ عَلَى تَحَمُّلِ الِانْحِنَاءِ."
       ],
-      "usage_note_ar": "تُقَالُ أَيْضًا لِلْقُدْرَةِ عَلَى التَّكَيُّفِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُرُونَةُ» مُبْتَدَأٌ وَ«صِفَةٌ» خَبَرٌ وَ«لَازِمَةٌ» نَعْتٌ. وَ«قَلِيلَ» مَفْعُولٌ ثَانٍ لِـ«أَرَى» بِمَعْنَى أَعْلَمُ، وَهُوَ مُضَافٌ إِلَى «الْمُرُونَةِ». وَ«مُرُونَةُ» فَاعِلٌ مُضَافٌ وَ«الْمَادَّةِ» مُضَافٌ إِلَيْهِ.",
+      "synonyms": [
+        "قَابِلِيَّةُ التَّكَيُّفِ: فِي التَّصَرُّفِ.",
+        "لُيُونَةٌ: تَقْرِيبٌ عِنْدَ وَصْفِ الْمَوَادِّ، وَلَا تَسْتَلْزِمُ الْعَوْدَةَ إِلَى الشَّكْلِ."
+      ],
+      "antonyms": [
+        "تَصَلُّبٌ: فِي سِيَاقِ الْمَوَاقِفِ.",
+        "عَدَمُ الْمُرُونَةِ: فِي وَصْفِ الْمَادَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرن"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرُونَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_crafts_20261025_046",
