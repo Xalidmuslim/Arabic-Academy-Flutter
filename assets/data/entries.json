@@ -5856,17 +5856,23 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ دَوْلَةٍ"
+        "عَلَمٌ مُؤَنَّثٌ لِلدَّوْلَةِ الْمَعْرُوفَةِ، لَا يُجْمَعُ بِـ«أَمْصَارٍ» فِي هَذَا الْمَعْنَى. وَفِي «أَنَا مِنْ مِصْرَ» الْجَرُّ بِالْفَتْحَةِ عَلَى وَجْهِ مَنْعِ الصَّرْفِ."
       ],
       "collocations": [
-        "جُمْهُورِيَّةُ مِصْرَ"
+        "جُمْهُورِيَّةُ مِصْرَ",
+        "جُمْهُورِيَّةُ مِصْرَ الْعَرَبِيَّةُ"
       ],
       "examples_ar": [
+        "يَمُرُّ نَهْرُ النِّيلِ بِجُمْهُورِيَّةِ مِصْرَ الْعَرَبِيَّةِ.",
         "أَنَا مِنْ مِصْرَ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
-      "sources": [],
+      "usage_note_ar": "«نَهْرُ» فَاعِلٌ مَرْفُوعٌ لِـ«يَمُرُّ» وَهُوَ مُضَافٌ، وَ«النِّيلِ» مُضَافٌ إِلَيْهِ. وَ«جُمْهُورِيَّةِ» مَجْرُورَةٌ بِالْبَاءِ وَمُضَافَةٌ، وَ«مِصْرَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ عَلَى هَذَا الضَّبْطِ. وَاسْمُ الْجِنْسِ «مِصْرٌ» يُطْلَقُ عَلَى الْبَلَدِ مِنَ الْأَمْصَارِ وَلَا يُرَادُ بِهِ هَذَا الْعَلَمُ بِالضَّرُورَةِ.",
+      "additional_meanings_ar": [
+        "دَوْلَةٌ عَرَبِيَّةٌ فِي شَمَالِ شَرْقِ أَفْرِيقِيَا، وَعَاصِمَتُهَا الْقَاهِرَةُ."
+      ],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مصر"
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -5875,7 +5881,37 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 56,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِصْرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_on_printed_page": 322,
+        "continued_on_pdf_page": 325,
+        "editorial_split_printed_sense": 2
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "level1_topic1_057",
@@ -56298,28 +56334,40 @@
     {
       "id": "l2u05_006",
       "arabic": "مَصْدَرٌ",
-      "meaning_ar": "مَكَانٌ أَوْ شَيْءٌ نَحْصُلُ مِنْهُ عَلَى مَعْلُومَةٍ أَوْ مَادَّةٍ.",
+      "meaning_ar": "مَكَانٌ أَوْ شَيْءٌ نَحْصُلُ مِنْهُ عَلَى مَعْلُومَةٍ أَوْ مَادَّةٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ص د ر». جَمْعُهُ «مَصَادِرُ» عَلَى «مَفَاعِلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ص د ر»، وَجَمْعُهُ «مَصَادِرُ» عَلَى «مَفَاعِلَ». وَيَرِدُ مَعَ الْإِضَافَةِ فِي نَحْوِ «مَصْدَرُ الشَّيْءِ»."
       ],
       "collocations": [
         "مَصْدَرُ الْمَعْلُومَاتِ",
         "مَصَادِرُ الطَّاقَةِ",
-        "مَصْدَرٌ لِلضَّوْءِ"
+        "مَصْدَرٌ لِلضَّوْءِ",
+        "مَصْدَرُ الْخَبَرِ",
+        "مَصَادِرُ الْكِتَابِ"
       ],
       "examples_ar": [
-        "يَجِبُ التَّأَكُّدُ مِنْ مَصْدَرِ الْخَبَرِ."
+        "بَحَثْتُ عَنْ مَصْدَرِ الْخَبَرِ، وَلَكِنْ لَمْ أَعْثُرْ عَلَيْهِ.",
+        "وَزِيرُ الْإِعْلَامِ هُوَ مَصْدَرُ التَّصْرِيحِ.",
+        "مَصَادِرُ الْكِتَابِ فِي آخِرِهِ.",
+        "يَجِبُ التَّأَكُّدُ مِنْ مَصْدَرِ الْخَبَرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَنْبَعٌ: فِيمَا يَصْدُرُ مِنْ مَوْضِعِهِ.",
+        "مَرْجِعٌ: فِيمَا يُرْجَعُ إِلَيْهِ لِأَخْذِ الْمَعْلُومَةِ."
+      ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "مَوْضِعٌ أَوْ جِهَةٌ يَصْدُرُ عَنْهَا شَيْءٌ أَوْ خَبَرٌ.",
+        "مَرْجِعٌ يُرْجَعُ إِلَيْهِ فِي تَوْثِيقِ الْمَعْلُومَاتِ.",
         "فِي النَّحْوِ وَالصَّرْفِ: اِسْمٌ يَدُلُّ عَلَى الْحَدَثِ دُونَ زَمَنٍ، مِثْلُ «كِتَابَةٍ» مِنْ «كَتَبَ»."
       ],
-      "usage_note_ar": "«التَّأَكُّدُ» فَاعِلٌ لِـ«يَجِبُ»، وَ«مَصْدَرِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَفِي «مِنْ مَصَادِرِ الطَّاقَةِ» جُرَّتْ «مَصَادِرِ» بِالْكَسْرَةِ لِلْإِضَافَةِ. وَمَصْدَرُ الطَّاقَةِ غَيْرُ الْمَصْدَرِ فِي عِلْمِ النَّحْوِ.",
+      "usage_note_ar": "«مَصْدَرِ» فِي أَوَّلِ مِثَالٍ مَجْرُورٌ بِـ«عَنْ» وَمُضَافٌ، وَ«عَلَيْهِ» مُتَعَلِّقٌ بِـ«أَعْثُرْ». وَفِي مِثَالِ الْوَزِيرِ «مَصْدَرُ» خَبَرٌ مَرْفُوعٌ مُضَافٌ إِلَى «التَّصْرِيحِ». وَ«مَصَادِرُ الْكِتَابِ» مُبْتَدَأٌ مُضَافٌ، وَ«فِي آخِرِهِ» خَبَرٌ. وَ«التَّأَكُّدُ» فَاعِلٌ لِـ«يَجِبُ»، وَ«مَصْدَرِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَفِي «مِنْ مَصَادِرِ الطَّاقَةِ» جُرَّتْ «مَصَادِرِ» بِالْكَسْرَةِ لِلْإِضَافَةِ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=205",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَصْدَرُ"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَصْدَرُ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدر",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المصدر"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -56373,7 +56421,36 @@
           "printed_lesson_page": 411,
           "pdf_lesson_page": 205
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَصْدَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u05_007",

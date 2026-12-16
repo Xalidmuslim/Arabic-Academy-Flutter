@@ -1689,27 +1689,29 @@
       "arabic": "مِصْدَاقٌ",
       "meaning_ar": "مَا يَدُلُّ عَلَى أَنَّ قَوْلًا أَوْ خَبَرًا صَادِقٌ.",
       "additional_meanings_ar": [
+        "مَا يُثْبِتُ أَنَّ قَوْلًا أَوْ خَبَرًا صَادِقٌ.",
         "حَقِيقَةُ الْأَمْرِ الَّذِي يُتَحَدَّثُ عَنْهُ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ، جَذْرُهُ «ص د ق»، وَوَزْنُهُ «مِفْعَالٌ»، بِكَسْرِ الْمِيمِ وَسُكُونِ الصَّادِ.",
-        "الْمُثَنَّى «مِصْدَاقَانِ» وَ«مِصْدَاقَيْنِ». وَيَرِدُ مُضَافًا، مِثْلَ «مِصْدَاقُ الْقَوْلِ»، أَوْ مَعَ اللَّامِ، مِثْلَ «مِصْدَاقًا لِقَوْلِهِ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ص د ق». الْمُثَنَّى «مِصْدَاقَانِ» وَ«مِصْدَاقَيْنِ»، وَيُضَافُ إِلَى الْقَوْلِ أَوْ يُذْكَرُ مَعَ اللَّامِ: «مِصْدَاقٌ لَهُ»."
       ],
       "synonyms": [
-        "دَلِيلٌ عَلَى الصِّدْقِ: فِي الْمَعْنَى الْأَوَّلِ.",
-        "حَقِيقَةٌ: فِي الْمَعْنَى الثَّانِي."
+        "بُرْهَانٌ: فِيمَا يُثْبِتُ صِدْقَ قَوْلٍ.",
+        "دَلِيلٌ: فِي سِيَاقِ التَّثَبُّتِ مِنَ الْخَبَرِ."
       ],
       "antonyms": [],
       "collocations": [
         "مِصْدَاقُ الْقَوْلِ",
         "مِصْدَاقُ الْوَعْدِ",
-        "مِصْدَاقًا لِهَذَا الْخَبَرِ"
+        "مِصْدَاقًا لِهَذَا الْخَبَرِ",
+        "مِصْدَاقٌ لِمَا ذُكِرَ"
       ],
       "examples_ar": [
+        "سَأَلَهُ الْقَاضِي عَنْ مِصْدَاقِ قَوْلِهِ.",
         "جَاءَتِ النَّتِيجَةُ مِصْدَاقًا لِمَا تَوَقَّعَهُ الْبَاحِثُ.",
         "وَجَدْنَا فِي الْوَثَائِقِ مِصْدَاقَ مَا ذَكَرَهُ الْمُؤَرِّخُ."
       ],
-      "usage_note_ar": "«الْمِصْدَاقُ» مَا يُثْبِتُ صِدْقَ الْقَوْلِ فِي هَذَا السِّيَاقِ، أَمَّا «التَّصْدِيقُ» فَهُوَ اعْتِرَافُ الْمَرْءِ بِصِدْقِ مَا سَمِعَهُ. وَلَا تُخْلَطُ هَذِهِ الصِّيغَةُ بِـ«صَدَاقٍ» مِنْ غَيْرِ مِيمٍ.",
+      "usage_note_ar": "«الْقَاضِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«مِصْدَاقِ» مَجْرُورٌ بِـ«عَنْ» وَمُضَافٌ. وَفِي مِثَالِ النَّتِيجَةِ «مِصْدَاقًا» حَالٌ، وَفِي مِثَالِ الْوَثَائِقِ «مِصْدَاقَ» مَفْعُولٌ بِهِ. وَالْمِصْدَاقُ دَلِيلُ صِدْقِ الْقَوْلِ، وَلَا يُخْلَطُ بِـ«التَّصْدِيقِ» الَّذِي هُوَ الْإِقْرَارُ بِصِدْقِهِ، وَلَا بِـ«الصَّدَاقِ» الَّذِي هُوَ الْمَهْرُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -1746,7 +1748,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدق",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المِصْداقُ?exact_search=true"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِصْدَاقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u14_053",
