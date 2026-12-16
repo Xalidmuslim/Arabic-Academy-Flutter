@@ -32,3 +32,21 @@ class Print306(unittest.TestCase):
         self.assertEqual(glorious['source_provenance']['quran_references'], ['11:73', '85:21'])
         self.assertEqual(glorious['example_evidence'][:3],
                          ['printed_quran_excerpt', 'printed_source_example', 'printed_quran_full_verse'])
+
+    def test_left_inventory_and_quoted_evidence(self):
+        for part, words in [('top', 'مَحَاسِنُ مَحَاصِيلُ مُحَاكَمَةٌ مَحَالَةٌ'),
+                            ('tail', 'مُحَاوَرَةٌ')]:
+            fname = f'entries_bayna_print306_left_{part}_20261216.json'
+            self.assertIn(f'assets/data/{fname}', read('corpus_manifest.json')['files'])
+            d = read(fname)
+            self.assertEqual((d['printed_page'], d['pdf_page'], d['original_scan_sha256']),
+                             (306, 309, SCAN))
+            self.assertEqual([x['arabic'] for x in d['entries']], list(map(n, words.split())))
+        like = card('entries_bayna_textbook_v3u12_20261210.json', 'bayna_textbook_v3u12_046')
+        self.assertEqual(like['examples_ar'][2], n('وَأَلْقَيْتُ عَلَيْكَ مَحَبَّةً مِنِّي'))
+        self.assertEqual(like['example_evidence'][2], 'printed_quran_excerpt')
+        self.assertEqual(like['source_provenance']['quran_reference'], '20:39')
+        loved = card('entries_bayna_textbook_v2u08_20261210.json', 'bayna_textbook_v2u08_039')
+        self.assertIn(n('مَكْرُوهٌ'), loved['antonyms'])
+        lawyer = card('entries_nouns_community_20261025.json', 'ind_noun_community_20261026_167')
+        self.assertEqual(lawyer['arabic'], n('مُحَامٍ'))

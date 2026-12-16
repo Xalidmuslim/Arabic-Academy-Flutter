@@ -1005,24 +1005,31 @@
       "arabic": "مَحْبُوبٌ",
       "meaning_ar": "مَنْ يُحِبُّهُ النَّاسُ أَوْ مَا يُحِبُّونَهُ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «حَبَّ»، وَيُسْتَعْمَلُ فِي مَعْنَى مَنْ أَحَبَّهُ غَيْرُهُ. الْجَذْرُ «ح ب ب»، وَالْمُؤَنَّثُ «مَحْبُوبَةٌ»."
+        "صِفَةٌ عَلَى «مَفْعُولٍ» مِنْ «ح ب ب»، وَالْمُؤَنَّثُ «مَحْبُوبَةٌ». وَوَزْنُهُ مُخْتَلِفٌ عَنْ وَزْنِ «مُحِبٍّ» الَّذِي يَدُلُّ عَلَى مَنْ يُحِبُّ."
       ],
       "synonyms": [
-        "مَحْظِيٌّ بِالْمَحَبَّةِ: فِي وَصْفِ مَنْ يُحِبُّهُ النَّاسُ."
+        "مُسْتَحَبٌّ: فِي وَصْفِ شَيْءٍ يَسْتَحْسِنُهُ النَّاسُ، لَا فِي الِاصْطِلَاحِ الْفِقْهِيِّ."
       ],
       "antonyms": [
-        "مَكْرُوهٌ: فِيمَنْ يَكْرَهُهُ النَّاسُ، لَا فِي الِاصْطِلَاحِ الْفِقْهِيِّ."
+        "مَكْرُوهٌ",
+        "مَبْغُوضٌ: فِي مُقَابَلَةِ الْمَحَبَّةِ."
       ],
       "collocations": [
         "مَحْبُوبٌ لَدَى زُمَلَائِهِ",
-        "شَخْصٌ مَحْبُوبٌ"
+        "شَخْصٌ مَحْبُوبٌ",
+        "رَجُلٌ مَحْبُوبٌ",
+        "مَحْبُوبٌ عِنْدَ النَّاسِ"
       ],
       "examples_ar": [
+        "شُرْبُ الشَّايِ أَمْرٌ مَحْبُوبٌ عِنْدَ كَثِيرٍ مِنَ النَّاسِ.",
+        "أَحْمَدُ رَجُلٌ مَحْبُوبٌ مِنْ أَهْلِ الْقَرْيَةِ.",
         "يُرِيدُ أَنْ يَكُونَ مَحْبُوبًا لَدَى زُمَلَائِهِ.",
         "كَانَتِ الْمُعَلِّمَةُ مَحْبُوبَةً بَيْنَ تَلَامِيذِهَا."
       ],
-      "usage_note_ar": "«مَحْبُوبٌ» وَصْفٌ لِمَنْ تَقَعُ عَلَيْهِ الْمَحَبَّةُ، وَ«مُحِبٌّ» وَصْفٌ لِمَنْ يُحِبُّ غَيْرَهُ. وَالْمَحْبُوبُ لَدَى زُمَلَائِهِ لَيْسَ مُجَرَّدَ مَشْهُورٍ بَيْنَهُمْ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«شُرْبُ» مُبْتَدَأٌ وَ«أَمْرٌ» خَبَرُهُ، وَ«مَحْبُوبٌ» نَعْتٌ لِـ«أَمْرٌ». وَفِي الْمِثَالِ الثَّانِي «رَجُلٌ» خَبَرٌ وَ«مَحْبُوبٌ» نَعْتُهُ. فَالْمَحْبُوبُ قَدْ يَكُونُ شَخْصًا أَوْ أَمْرًا، وَ«الْمَشْهُورُ» لَيْسَ مُرَادِفًا لَهُ.",
+      "additional_meanings_ar": [
+        "مَا يُحَبُّ وَيَمِيلُ النَّاسُ إِلَيْهِ، أَوْ شَخْصٌ يَلْقَى مَحَبَّةً وَقَبُولًا مِنْ غَيْرِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1061,7 +1068,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حبب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=207"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَحْبُوبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u08_041",

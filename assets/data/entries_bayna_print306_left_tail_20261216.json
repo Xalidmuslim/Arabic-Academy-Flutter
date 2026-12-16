@@ -1,0 +1,65 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print306_left_tail_20261216_1189",
+      "arabic": "مُحَاوَرَةٌ",
+      "meaning_ar": "تَبَادُلُ الْكَلَامِ أَوِ الرَّأْيِ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "مَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «حَاوَرَ يُحَاوِرُ»، وَمِنْ مَصَادِرِهِ أَيْضًا «حِوَارٌ». وَيُقَالُ «حَاوَرَ فُلَانًا فِي مَسْأَلَةٍ»."
+      ],
+      "usage_note_ar": "«هُنَاكَ» ظَرْفٌ مُتَعَلِّقٌ بِالْخَبَرِ الْمُقَدَّمِ، وَ«مُحَاوَرَةٌ» اسْمُ «كَانَتْ» مُؤَخَّرٌ مَرْفُوعٌ. وَ«الْجُمْهُورِ» مَعْطُوفٌ عَلَى «الْمُحَاضِرِ» الْمَجْرُورِ. وَالْجَدَلُ قَدْ يَقْتَضِي اخْتِلَافًا لَا يَلْزَمُ فِي كُلِّ مُحَاوَرَةٍ.",
+      "synonyms": [
+        "حِوَارٌ",
+        "نِقَاشٌ: فِي تَبَادُلِ الْآرَاءِ.",
+        "جَدَلٌ: فِي سِيَاقِ اخْتِلَافِ الرَّأْيِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مُحَاوَرَةٌ بَيْنَ طَرَفَيْنِ",
+        "مُحَاوَرَةٌ حَوْلَ فِكْرَةٍ"
+      ],
+      "examples_ar": [
+        "كَانَتْ هُنَاكَ مُحَاوَرَةٌ بَيْنَ الْمُحَاضِرِ وَالْجُمْهُورِ حَوْلَ فِكْرَتِهِ الْجَدِيدَةِ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحَاوَرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حور"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page306_left_tail_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left_tail",
+  "printed_page": 306,
+  "pdf_page": 309
+}

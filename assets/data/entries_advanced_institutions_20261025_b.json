@@ -137,25 +137,30 @@
     {
       "id": "editorial_institution_20261025_b_007",
       "arabic": "مُحَايِدٌ",
-      "meaning_ar": "شَخْصٌ لَا يَنْحَازُ إِلَى طَرَفٍ عِنْدَ الْحُكْمِ أَوْ النِّزَاعِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَخْصٌ لَا يَنْحَازُ إِلَى طَرَفٍ عِنْدَ الْحُكْمِ أَوْ النِّزَاعِ.",
+      "additional_meanings_ar": [
+        "مَنْ لَا يَنْحَازُ إِلَى طَرَفٍ دُونَ طَرَفٍ فِي خِلَافٍ."
+      ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «حَايَدَ يُحَايِدُ» عَلَى «مُفَاعِلٍ»، وَجَذْرُهُ «ح ي د». الْمُؤَنَّثُ «مُحَايِدَةٌ»، وَالْجَمْعُ «مُحَايِدُونَ» وَ«مُحَايِدَاتٌ»."
+        "صِفَةٌ وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُفَاعِلٍ» مِنْ «حَايَدَ يُحَايِدُ»؛ وَالْمُؤَنَّثُ «مُحَايِدَةٌ»، وَمِنْ مَصَادِرِهِ «مُحَايَدَةٌ» وَ«حِيَادٌ»."
       ],
       "collocations": [
         "طَرَفٌ مُحَايِدٌ",
-        "كَاتِبٌ مُحَايِدٌ"
+        "كَاتِبٌ مُحَايِدٌ",
+        "مَوْقِفٌ مُحَايِدٌ"
       ],
       "examples_ar": [
+        "بَلَدُنَا مُحَايِدٌ، لَا يَتْبَعُ دُوَلَ الشَّرْقِ، وَلَا دُوَلَ الْغَرْبِ.",
         "طَلَبَ الْفَرِيقَانِ حَكَمًا مُحَايِدًا.",
         "دَعَتِ الْجَامِعَةُ كُتَّابًا مُحَايِدِينَ."
       ],
-      "usage_note_ar": "الْحِيَادُ لَا يَمْنَعُ مِنَ الْحُكْمِ بِمَا يَثْبُتُ بِالدَّلِيلِ، وَلَيْسَ هُوَ اللَّامُبَالَاةَ. وَ«مُحَايِدِينَ» نَعْتٌ مَنْصُوبٌ بِالْيَاءِ.",
+      "usage_note_ar": "«بَلَدُنَا» مُبْتَدَأٌ مَرْفُوعٌ، وَ«مُحَايِدٌ» خَبَرٌ مَرْفُوعٌ، وَ«دُوَلَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَمُضَافٌ. وَالْمُحَايِدُ لَا يَنْحَازُ، وَأَمَّا الْمُنْصِفُ فَيُعْطِي كُلَّ ذِي حَقٍّ حَقَّهُ، وَقَدْ يَقْضِي لِأَحَدِ الطَّرَفَيْنِ.",
       "synonyms": [
         "غَيْرُ مُنْحَازٍ"
       ],
       "antonyms": [
-        "مُنْحَازٌ"
+        "مُنْحَازٌ",
+        "مُتَحَيِّزٌ: فِي سِيَاقِ الْمَيْلِ لِطَرَفٍ."
       ],
       "book_references": [
         {
@@ -180,7 +185,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيد"
       ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحَايِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 306,
+        "pdf_page": 309,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_institution_20261025_b_008",
