@@ -1439,6 +1439,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (316, 319, "left"))
                         roots = {'ind_noun_community_20261026_032': ['سعد', 'عون', 'عرقل'], 'ind_noun_community_20261026_102': ['سوي', 'مثل', 'عدل', 'فوت'], 'ind_noun_transport_20261026_132': ['سوف'], 'ind_noun_transport_20261026_009': ['سفر', 'قوم', 'رحل']}
                         self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}" for root in roots[entry['id']]])
+                    elif entry["id"] in {"ind_noun_commerce_20261026_078", "ind_noun_environment_20261026_147"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (318, 321, "right"))
+                        roots = ["هلك", "نتج"] if entry["id"].endswith("_078") else ["نقع"]
+                        self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}" for root in roots])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

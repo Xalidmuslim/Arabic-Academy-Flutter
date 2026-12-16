@@ -2515,23 +2515,65 @@
       "id": "ind_noun_commerce_20261026_078",
       "arabic": "مُسْتَهْلِكٌ",
       "meaning_ar": "شَخْصٌ يَشْتَرِي مُنْتَجًا أَوْ يَسْتَعْمِلُهُ لِحَاجَتِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يَسْتَعْمِلُ سِلْعَةً أَوْ يَنْتَفِعُ بِخِدْمَةٍ لِسَدِّ حَاجَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُسْتَهْلِكُونَ"
+        "اسْمُ فَاعِلٍ عَلَى «مُسْتَفْعِلٍ» مِنْ «اِسْتَهْلَكَ»، وَالْجَذْرُ «ه ل ك». الْمُؤَنَّثُ «مُسْتَهْلِكَةٌ»، وَالْجَمْعُ «مُسْتَهْلِكُونَ» وَ«مُسْتَهْلِكَاتٌ»."
       ],
       "collocations": [
-        "حِمَايَةُ الْمُسْتَهْلِكِ"
+        "حِمَايَةُ الْمُسْتَهْلِكِ",
+        "حُقُوقُ الْمُسْتَهْلِكِ",
+        "سُلُوكُ الْمُسْتَهْلِكِ"
       ],
       "examples_ar": [
+        "يُفَضِّلُ الْمُسْتَهْلِكُ الْبِضَاعَةَ الْجَيِّدَةَ الرَّخِيصَةَ.",
+        "اِشْتَرَى الْمُسْتَهْلِكُونَ كُلَّ الْبِضَاعَةِ.",
         "قَارَنَ الْمُسْتَهْلِكُ بَيْنَ الْأَسْعَارِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي التِّجَارَةِ وَالْقَانُونِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُسْتَهْلِكُ» فَاعِلٌ، وَ«الْبِضَاعَةَ» مَفْعُولٌ بِهِ، وَ«الْجَيِّدَةَ» وَ«الرَّخِيصَةَ» نَعْتَانِ. وَ«الْمُسْتَهْلِكُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«كُلَّ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«مُسْتَهْلَكٌ» بِفَتْحِ اللَّامِ وَصْفٌ لِمَا يُسْتَهْلَكُ، لَا لِلشَّخْصِ. «الْمُسْتَهْلِكُ» فَاعِلٌ، وَ«بَيْنَ» ظَرْفٌ، فِي مِثَالِ مُقَارَنَةِ الْأَسْعَارِ.",
+      "synonyms": [
+        "مُنْتَفِعٌ: فِي سِيَاقِ الِانْتِفَاعِ بِالسِّلْعَةِ أَوِ الْخِدْمَةِ، وَلَيْسَ مُطَابِقًا فِي كُلِّ سِيَاقٍ."
+      ],
+      "antonyms": [
+        "مُنْتِجٌ: دَوْرٌ مُقَابِلٌ فِي سِيَاقِ الْإِنْتَاجِ وَالِاسْتِهْلَاكِ، وَقَدْ يَكُونُ الشَّخْصُ كِلَيْهِمَا."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 318,
+        "pdf_page": 321,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسْتَهْلِكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "contrasting_picture_caption": "مُنْتِجٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 318,
+        "pdf_page": 321,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_079",

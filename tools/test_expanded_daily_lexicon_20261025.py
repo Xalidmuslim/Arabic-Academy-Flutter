@@ -387,10 +387,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://sina.birzeit.edu/qabas/lemma/202003141",
                 ])
             elif entry["id"] == "editorial_daily_society_20261025_035":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 318)
                 self.assertEqual(entry["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج",
                 ])
             elif entry["id"] == "editorial_daily_travel_20261025_020":
                 self.assertEqual(entry["sources"], [
