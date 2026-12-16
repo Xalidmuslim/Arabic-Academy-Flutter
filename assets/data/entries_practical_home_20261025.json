@@ -496,23 +496,61 @@
       "id": "editorial_home_20261025_015",
       "arabic": "مِرْآةٌ",
       "meaning_ar": "سَطْحٌ أَمْلَسُ يَعْكِسُ صُوَرَ الْأَشْيَاءِ الْوَاقِعَةِ أَمَامَهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سَطْحٌ عَاكِسٌ يُظْهِرُ صُورَةَ مَا يَقَعُ أَمَامَهُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمُ آلَةٍ مُؤَنَّثٌ عَلَى «مِفْعَلَةٍ» قَبْلَ الْإِعْلَالِ، مِنْ «رَأَى»، وَجَذْرُهُ «ر أ ي». جَمْعُهُ «مَرَايَا» وَ«مَرَاءٍ»."
       ],
       "collocations": [
-        "مِرْآةُ الْحَمَّامِ"
+        "مِرْآةُ الْحَمَّامِ",
+        "مِرْآةُ السَّيَّارَةِ",
+        "مِرْآةٌ مُحَدَّبَةٌ"
       ],
       "examples_ar": [
+        "فِي مَحَلِّ الْحِلَاقَةِ مِرْآةٌ كَبِيرَةٌ.",
+        "يَنْظُرُ سَائِقُ السَّيَّارَةِ فِي الْمِرْآةِ كَثِيرًا.",
         "نَظَرَ فِي الْمِرْآةِ قَبْلَ الْخُرُوجِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
+      "usage_note_ar": "«مِرْآةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«كَبِيرَةٌ» نَعْتٌ فِي مِثَالِ الْحَلَّاقِ. وَ«سَائِقُ» فَاعِلٌ مُضَافٌ وَ«الْمِرْآةِ» مَجْرُورَةٌ بِـ«فِي». «نَظَرَ» فِعْلٌ مَاضٍ وَفَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَ«الْخُرُوجِ» مُضَافٌ إِلَيْهِ. وَ«مِرْآةٌ» بِالْمَدَّةِ وَكَسْرِ الْمِيمِ غَيْرُ «مَرْأَةٍ» بِفَتْحِ الْمِيمِ وَهَمْزَةٍ دُونَ مَدَّةٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رأي",
+        "https://ablibrary.net/book_content/b/7606/436?lang=ar",
+        "https://www.al-jazirah.com/2019/20190413/cm32.htm"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِرْآةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_016",

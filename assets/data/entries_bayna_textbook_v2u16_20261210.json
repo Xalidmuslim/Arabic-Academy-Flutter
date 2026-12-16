@@ -1414,23 +1414,34 @@
       "arabic": "مِذْيَاعٌ",
       "meaning_ar": "جِهَازٌ يُسْتَقْبَلُ بِهِ الْبَثُّ الْإِذَاعِيُّ الْمَسْمُوعُ.",
       "grammar": [
-        "اِسْمُ آلَةٍ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ذ ي ع». جَمْعُهُ «مَذَايِيعُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
+        "اسْمُ آلَةٍ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ذ ي ع». جَمْعُهُ «مَذَايِيعُ» عَلَى «مَفَاعِيلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ مَا لَمْ يُضَفْ أَوْ تُعَرِّفْهُ «أَلْ». وَيَرِدُ اللَّفْظُ وَصْفًا لِلْإِنْسَانِ أَيْضًا."
       ],
       "examples_ar": [
+        "أَسْتَمِعُ إِلَى أَخْبَارِ الْعَالَمِ مِنَ الْمِذْيَاعِ.",
+        "أُفَضِّلُ سَمَاعَ الْأَخْبَارِ مِنَ الْمِذْيَاعِ، لَا مِنَ التِّلْفَازِ.",
         "سَمِعْنَا نَشْرَةَ الْأَخْبَارِ فِي الْمِذْيَاعِ."
       ],
-      "usage_note_ar": "«نَشْرَةَ» مَفْعُولٌ بِهِ وَهِيَ مُضَافَةٌ، وَ«الْمِذْيَاعِ» مَجْرُورٌ بِـ«فِي». وَ«الْمُذِيعُ» شَخْصٌ يُقَدِّمُ الْبَرَامِجَ، أَمَّا «الْمِذْيَاعُ» فَهُوَ الْجِهَازُ فِي هَذَا السِّيَاقِ.",
+      "usage_note_ar": "«أَخْبَارِ» مَجْرُورَةٌ بِـ«إِلَى» فِي مِثَالِ الِاسْتِمَاعِ. وَ«سَمَاعَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّفْضِيلِ، وَ«نَشْرَةَ» مَفْعُولٌ بِهِ فِي مِثَالِ السَّمَاعِ. وَرَدَ فِي حَدِّ الْكِتَابِ لَفْظُ الْبَثِّ، وَالسَّمَاعُ مِنَ الْجِهَازِ فِي الْمِثَالَيْنِ وَصُورَتُهُ يَدُلَّانِ عَلَى جِهَازِ الِاسْتِقْبَالِ هُنَا. أَمَّا «مُذِيعٌ» فَهُوَ الشَّخْصُ الَّذِي يَقْرَأُ الْأَخْبَارَ.",
       "collocations": [
         "تَشْغِيلُ الْمِذْيَاعِ",
-        "الْبَثُّ الْإِذَاعِيُّ"
+        "الْبَثُّ الْإِذَاعِيُّ",
+        "جِهَازُ الِاسْتِقْبَالِ",
+        "الْأَخْبَارُ مِنَ الْمِذْيَاعِ"
       ],
       "synonyms": [
-        "رَادْيُو: لِلْجِهَازِ."
+        "الرَّادِيُو: لِلْجِهَازِ.",
+        "مُفْشِي السِّرِّ: فِي وَصْفِ الشَّخْصِ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "كَتُومٌ: فِي وَصْفِ مَنْ يَحْفَظُ السِّرَّ، لَا فِي مَعْنَى الْجِهَازِ."
+      ],
+      "additional_meanings_ar": [
+        "وَفِي وَصْفِ شَخْصٍ: مَنْ يُفْشِي مَا يُطْلَبُ مِنْهُ كِتْمَانُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1469,9 +1480,33 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=192",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذيع",
         "https://maknoon.org/ai/view.php?bk=99366&p=832",
-        "https://almougem.com/search.php?mdatabase=lmougem&query=مذياع"
+        "https://almougem.com/search.php?mdatabase=lmougem&query=مذياع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِذْيَاعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u16_048",

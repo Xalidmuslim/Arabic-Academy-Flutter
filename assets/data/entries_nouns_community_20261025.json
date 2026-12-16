@@ -4272,24 +4272,62 @@
     {
       "id": "ind_noun_community_20261026_132",
       "arabic": "مُذِيعٌ",
-      "meaning_ar": "شَخْصٌ يُقَدِّمُ الْأَخْبَارَ أَوِ الْبَرَامِجَ فِي الْإِذَاعَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَخْصٌ يُقَدِّمُ الْأَخْبَارَ أَوِ الْبَرَامِجَ فِي الْإِذَاعَةِ.",
+      "additional_meanings_ar": [
+        "مَنْ يُقَدِّمُ النَّشَرَاتِ وَيَرْبِطُ بَيْنَ الْفَقَرَاتِ فِي الْإِذَاعَةِ أَوِ التِّلْفَازِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُذِيعُونَ"
+        "اسْمُ فَاعِلٍ مِنْ «أَذَاعَ يُذِيعُ إِذَاعَةً». وَزْنُهُ «مُفْعِلٌ» قَبْلَ الْإِعْلَالِ، وَجَذْرُهُ «ذ ي ع». يُقَالُ «مُذِيعَةٌ» لِلْمُؤَنَّثِ، وَ«مُذِيعُونَ» وَ«مُذِيعَاتٌ» فِي الْجَمْعِ."
       ],
       "collocations": [
-        "مُذِيعُ الْأَخْبَارِ"
+        "مُذِيعُ الْأَخْبَارِ",
+        "مُذِيعٌ تِلْفَازِيٌّ",
+        "اخْتِيَارُ الْمُذِيعِينَ"
       ],
       "examples_ar": [
+        "يَقْرَأُ نَشَرَاتِ الْأَخْبَارِ عَدَدٌ مِنَ الْمُذِيعِينَ الْمُمْتَازِينَ.",
+        "تَضَعُ الْإِذَاعَةُ شُرُوطًا لِاخْتِيَارِ الْمُذِيعِينَ.",
         "قَرَأَ الْمُذِيعُ نَشْرَةَ الْأَخْبَارِ."
       ],
-      "usage_note_ar": "الْمُؤَنَّثُ مُذِيعَةٌ.",
-      "synonyms": [],
+      "usage_note_ar": "«نَشَرَاتِ» مَفْعُولٌ بِهِ مُقَدَّمٌ مَنْصُوبٌ بِالْكَسْرَةِ وَ«عَدَدٌ» فَاعِلٌ مُؤَخَّرٌ. وَ«الْمُمْتَازِينَ» نَعْتٌ مَجْرُورٌ بِالْيَاءِ. وَ«الْمُذِيعِينَ» بَعْدَ «اخْتِيَارِ» مُضَافٌ إِلَيْهِ. وَفِي «قَرَأَ الْمُذِيعُ نَشْرَةَ الْأَخْبَارِ» الْمُذِيعُ فَاعِلٌ وَ«نَشْرَةَ» مَفْعُولٌ بِهِ. وَ«مُقَدِّمُ الْبَرَامِجِ» وَصْفٌ أَوْسَعُ، وَ«الْمِذْيَاعُ» هُنَا جِهَازٌ لَا شَخْصٌ.",
+      "synonyms": [
+        "قَارِئُ النَّشْرَةِ: إِذَا كَانَ الْمَقْصُودُ مَنْ يُذِيعُ الْأَخْبَارَ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذيع"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُذِيعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_133",

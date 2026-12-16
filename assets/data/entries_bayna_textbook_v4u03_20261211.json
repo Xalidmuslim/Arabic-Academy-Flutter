@@ -2389,10 +2389,11 @@
       "arabic": "مَرْءٌ",
       "meaning_ar": "الْإِنْسَانُ؛ وَيُسْتَعْمَلُ الِاسْمُ كَثِيرًا لِلتَّعْبِيرِ عَنِ الْإِنْسَانِ فِي كَلَامٍ عَامٍّ.",
       "grammar": [
-        "اِسْمٌ مُفْرَدٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «م ر أ». وَمِنْ صِيَغِهِ فِي التَّنْكِيرِ «اِمْرُؤٌ، اِمْرَأً، اِمْرِئٍ». وَيُقَابِلُهُ فِي التَّأْنِيثِ «اِمْرَأَةٌ». وَمُثَنَّى «مَرْءٍ» فِي الرَّفْعِ «مَرْآنِ»، وَلَا جَمْعَ لَهُ مِنْ لَفْظِهِ."
+        "اِسْمٌ مُفْرَدٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «م ر أ». وَفِي الصِّيغَةِ الْمُبْتَدَأَةِ بِهَمْزَةِ الْوَصْلِ «اِمْرُؤٌ، اِمْرَأً، اِمْرِئٍ». وَالْجَمْعُ فِي مَعْنَى الرَّجُلِ «رِجَالٌ» مِنْ غَيْرِ لَفْظِهِ، وَمِنَ التَّأْنِيثِ «امْرَأَةٌ»."
       ],
       "synonyms": [
-        "إِنْسَانٌ: فِي الِاسْتِعْمَالِ الْعَامِّ."
+        "إِنْسَانٌ، شَخْصٌ: فِي الِاسْتِعْمَالِ الْعَامِّ.",
+        "رَجُلٌ: حِينَ يُرَادُ الذَّكَرُ."
       ],
       "antonyms": [],
       "collocations": [
@@ -2403,8 +2404,10 @@
         "يَتَعَلَّمُ الْمَرْءُ مِنْ خَطَئِهِ.",
         "كَلَّمْتُ امْرَأً صَادِقًا."
       ],
-      "usage_note_ar": "«الْمَرْءُ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ. وَ«امْرَأً» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي الثَّانِي، وَ«صَادِقًا» نَعْتُهُ. فِي صِيغَةِ «اِمْرُؤٌ» تَتْبَعُ حَرَكَةُ الرَّاءِ حَرَكَةَ الْإِعْرَابِ، بِخِلَافِ «مَرْءٍ» الَّذِي تَسْكُنُ رَاؤُهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمَرْءُ» فَاعِلُ «يَتَعَلَّمُ». وَ«امْرَأً» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«صَادِقًا» نَعْتٌ. وَتَلْزَمُ الرَّاءُ السُّكُونَ فِي «الْمَرْءُ، الْمَرْءَ، الْمَرْءِ»، أَمَّا فِي «امْرُؤٌ» فَحَرَكَتُهَا تَتْبَعُ حَرَكَةَ الْهَمْزَةِ الْأَخِيرَةِ. وَفِي التَّثْنِيَةِ تَرِدُ «مَرْآنِ» فِي الرَّفْعِ وَ«مَرْأَيْنِ» فِي النَّصْبِ وَالْجَرِّ. وَهَذَا الْمَدْخَلُ إِحَالَةٌ فِي الْمَطْبُوعِ.",
+      "additional_meanings_ar": [
+        "إِنْسَانٌ يُذْكَرُ عَلَى سَبِيلِ الْعُمُومِ، أَوْ رَجُلٌ بِحَسَبِ السِّيَاقِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2441,13 +2444,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
         "https://ablibrary.net/book_content/b/5405/96?lang=ar",
-        "https://ablibrary.net/book_content/b/5759/199?lang=ar"
+        "https://ablibrary.net/book_content/b/5759/199?lang=ar",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرأ",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَرْءُ",
+        "https://ar.wikisource.org/wiki/لسان_العرب/مرأ"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرْءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "اِمْرُؤٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u03_058",
