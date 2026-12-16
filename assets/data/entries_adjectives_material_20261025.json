@@ -2923,6 +2923,7 @@
       "arabic": "مُتَّصِلٌ",
       "meaning_ar": "يَرْتَبِطُ بِشَيْءٍ آخَرَ مِنْ غَيْرِ انْقِطَاعٍ ظَاهِرٍ.",
       "additional_meanings_ar": [
+        "مُنْضَمٌّ إِلَى شَيْءٍ وَمُتَمَاسِكٌ مَعَهُ.",
         "مُسْتَمِرٌّ فِي الزَّمَنِ مِنْ غَيْرِ تَوَقُّفٍ."
       ],
       "grammar": [
@@ -2931,18 +2932,21 @@
       "collocations": [
         "سِلْكٌ مُتَّصِلٌ",
         "مُتَّصِلٌ بِالشَّبَكَةِ",
-        "سَاعَاتٌ مُتَّصِلَةٌ"
+        "سَاعَاتٌ مُتَّصِلَةٌ",
+        "قَاطِرَةٌ مُتَّصِلَةٌ بِعَرَبَةٍ"
       ],
       "examples_ar": [
+        "الْقَاطِرَةُ مُتَّصِلَةٌ بِالْعَرَبَةِ.",
         "تَأَكَّدَ الْعَامِلُ مِنَ السِّلْكِ الْمُتَّصِلِ.",
         "الطَّابِعَةُ مُتَّصِلَةٌ بِالْحَاسُوبِ."
       ],
-      "usage_note_ar": "«مُتَّصِلٌ بِـ» فِي مَعْنَى الِارْتِبَاطِ يَعْقُبُهُ حَرْفُ الْبَاءِ، وَفِي «سَاعَاتٌ مُتَّصِلَةٌ» الْمَقْصُودُ التَّتَابُعُ بِغَيْرِ انْقِطَاعٍ. وَأُنِّثَ النَّعْتُ مَعَ «سَاعَاتٍ» لِأَنَّهَا جَمْعُ غَيْرِ عَاقِلٍ.",
+      "usage_note_ar": "«الْقَاطِرَةُ» مُبْتَدَأٌ وَ«مُتَّصِلَةٌ» خَبَرٌ؛ وَ«بِالْعَرَبَةِ» مُتَعَلِّقٌ بِالْخَبَرِ. وَكَذَلِكَ «الطَّابِعَةُ مُتَّصِلَةٌ بِالْحَاسُوبِ». أَمَّا فِي «مِنَ السِّلْكِ الْمُتَّصِلِ» فَالصِّفَةُ مَجْرُورَةٌ. وَفِي «سَاعَاتٌ مُتَّصِلَةٌ» يُرَادُ التَّتَابُعُ الزَّمَنِيُّ، لَا الِاتِّصَالُ الْمَادِّيُّ.",
       "synonyms": [
         "مُرْتَبِطٌ: فِي الصِّلَةِ بِشَيْءٍ.",
         "مُتَوَاصِلٌ: إِذَا أُرِيدَ الِاسْتِمْرَارُ فِي الزَّمَنِ."
       ],
       "antonyms": [
+        "مُنْفَصِلٌ: فِي الِاتِّصَالِ الْمَادِّيِّ.",
         "مُنْقَطِعٌ: فِي مُقَابَلَةِ الِاسْتِمْرَارِ أَوِ الصِّلَةِ."
       ],
       "book_references": [
@@ -2966,10 +2970,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=27",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قطع",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/اتصل"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "upper",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَّصِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 303,
+        "pdf_page": 306,
+        "print_column": "right",
+        "print_segment": "upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_097",
