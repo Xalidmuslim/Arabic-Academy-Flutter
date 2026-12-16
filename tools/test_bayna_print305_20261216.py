@@ -23,3 +23,15 @@ class Print305(unittest.TestCase):
         free = card('entries_bayna_textbook_v4u05_20261211.json', 'bayna_textbook_v4u05_042')
         self.assertEqual(free['source_provenance']['printed_heading_forms'], list(map(n, 'مَجَّان مَجَّانًا'.split())))
         self.assertTrue(free['book_references'])
+
+    def test_left_inventory_and_quoted_evidence(self):
+        fname = 'entries_bayna_print305_left_20261216.json'
+        self.assertIn(f'assets/data/{fname}', read('corpus_manifest.json')['files'])
+        d = read(fname)
+        self.assertEqual((d['printed_page'], d['pdf_page'], d['original_scan_sha256']),
+                         (305, 308, SCAN))
+        self.assertEqual([x['arabic'] for x in d['entries']],
+                         list(map(n, 'مَجَانِينُ مُجَاهِدٌ مُجَاوِرٌ مَجْدٌ مَجَّدَ مُجَرَّدٌ مَجْزَرَةٌ'.split())))
+        self.assertIn(n('فَضَّلَ اللَّهُ الْمُجَاهِدِينَ بِأَمْوَالِهِمْ وَأَنْفُسِهِمْ عَلَى الْقَاعِدِينَ'),
+                      d['entries'][1]['examples_ar'])
+        self.assertIn('replaced', d['entries'][-1]['source_provenance']['printed_example_review_status'])

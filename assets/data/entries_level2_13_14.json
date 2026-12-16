@@ -2854,20 +2854,27 @@
       "arabic": "مُجْرِمٌ",
       "meaning_ar": "شَخْصٌ ارْتَكَبَ جَرِيمَةً.",
       "grammar": [
-        "اسْمُ فَاعِلٍ مُذَكَّرٌ مِنْ «أَجْرَمَ يُجْرِمُ»، عَلَى «مُفْعِلٍ» مِنْ «ج ر م». وَالْمُؤَنَّثُ «مُجْرِمَةٌ»، وَمِنْ جُمُوعِهِ «مُجْرِمُونَ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَجْرَمَ يُجْرِمُ»؛ وَالْمُؤَنَّثُ «مُجْرِمَةٌ»، وَالْمَصْدَرُ «إِجْرَامٌ»."
       ],
       "collocations": [
-        "مُجْرِمٌ خَطِيرٌ"
+        "مُجْرِمٌ خَطِيرٌ",
+        "مُجْرِمٌ مُدَانٌ"
       ],
       "examples_ar": [
-        "حَاكَمَتِ الْمَحْكَمَةُ الْمُتَّهَمَ بَعْدَ تَحْقِيقٍ."
+        "وُضِعَ الْمُجْرِمُ فِي السِّجْنِ، عِقَابًا لَهُ.",
+        "حَاكَمَتِ الْمَحْكَمَةُ الْمُتَّهَمَ بَعْدَ تَحْقِيقٍ."
       ],
       "synonyms": [
-        "مُرْتَكِبُ جَرِيمَةٍ: فِي هَذَا الْمَعْنَى."
+        "مُرْتَكِبُ جَرِيمَةٍ",
+        "جَانٍ: فِي سِيَاقِ الْجِنَايَةِ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«مُجْرِمٌ» مَنْ ارْتَكَبَ جَرِيمَةً، وَ«مُتَّهَمٌ» مَنْ نُسِبَتْ إِلَيْهِ وَلَمْ يَثْبُتْ بِمُجَرَّدِ الِاتِّهَامِ أَنَّهُ ارْتَكَبَهَا.",
+      "antonyms": [
+        "بَرِيءٌ: فِي مُقَابَلَةِ ارْتِكَابِ الْجَرِيمَةِ الْمَعْنِيَّةِ."
+      ],
+      "additional_meanings_ar": [
+        "مَنْ ارْتَكَبَ جَرِيمَةً."
+      ],
+      "usage_note_ar": "«وُضِعَ» مَاضٍ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الْمُجْرِمُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ، وَ«عِقَابًا» يُبَيِّنُ سَبَبَ وَضْعِهِ فِي السِّجْنِ. وَ«مُتَّهَمٌ» لَا يَدُلُّ فِي ذَاتِهِ عَلَى أَنَّ الشَّخْصَ ارْتَكَبَ الْجَرِيمَةَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
@@ -2906,7 +2913,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=153",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جرم",
         "https://arabvocab.com/book/2"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُجْرِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u14_011",

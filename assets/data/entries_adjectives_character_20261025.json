@@ -729,24 +729,63 @@
     {
       "id": "ind_adjective_character_20261025_015",
       "arabic": "مُجْتَهِدٌ",
-      "meaning_ar": "يَبْذُلُ جُهْدًا كَبِيرًا فِي الدِّرَاسَةِ أَوِ الْعَمَلِ لِبُلُوغِ هَدَفِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَبْذُلُ جُهْدًا كَبِيرًا فِي الدِّرَاسَةِ أَوِ الْعَمَلِ لِبُلُوغِ هَدَفِهِ.",
+      "additional_meanings_ar": [
+        "مَنْ يَبْذُلُ جُهْدَهُ فِي الدِّرَاسَةِ أَوِ الْعَمَلِ وَيُوَاظِبُ عَلَيْهِ.",
+        "فِي الْفِقْهِ: عَالِمٌ مُؤَهَّلٌ يَبْذُلُ وُسْعَهُ فِي اسْتِنْبَاطِ الْأَحْكَامِ الشَّرْعِيَّةِ مِنْ أَدِلَّتِهَا."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُجْتَهِدَةٌ"
+        "صِفَةٌ وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُفْتَعِلٍ» مِنْ «اجْتَهَدَ يَجْتَهِدُ»؛ وَالْمُؤَنَّثُ «مُجْتَهِدَةٌ»، وَالْمَصْدَرُ «اجْتِهَادٌ»."
       ],
       "collocations": [
-        "طَالِبٌ مُجْتَهِدٌ"
+        "طَالِبٌ مُجْتَهِدٌ",
+        "فَقِيهٌ مُجْتَهِدٌ"
       ],
       "examples_ar": [
-        "أَنْهَى الطَّالِبُ الْمُجْتَهِدُ تَمَارِينَهُ."
+        "الطَّالِبُ الْمُجْتَهِدُ يَتَفَوَّقُ بِإِذْنِ اللَّهِ.",
+        "أَنْهَى الطَّالِبُ الْمُجْتَهِدُ تَمَارِينَهُ."
       ],
-      "usage_note_ar": "يَتَّصِلُ بِالْمُثَابَرَةِ وَالْحِرْصِ عَلَى الْإِنْجَازِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الطَّالِبُ» مُبْتَدَأٌ وَ«الْمُجْتَهِدُ» نَعْتٌ مَرْفُوعٌ، وَجُمْلَةُ «يَتَفَوَّقُ» خَبَرٌ. وَالِاجْتِهَادُ فِي الدِّرَاسَةِ لَا يَعْنِي أَنَّ الطَّالِبَ مُجْتَهِدٌ فِي الِاصْطِلَاحِ الْفِقْهِيِّ.",
+      "synonyms": [
+        "مُجِدٌّ",
+        "دَؤُوبٌ: فِي مَعْنَى الْمُوَاظَبَةِ."
+      ],
+      "antonyms": [
+        "مُهْمِلٌ: فِي سِيَاقِ الدِّرَاسَةِ أَوِ الْعَمَلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جهد"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُجْتَهِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_016",
@@ -853,24 +892,62 @@
     {
       "id": "ind_adjective_character_20261025_019",
       "arabic": "مُجِدٌّ",
-      "meaning_ar": "جَادٌّ فِي عَمَلِهِ وَمُهْتَمٌّ بِأَدَائِهِ عَلَى وَجْهٍ جَيِّدٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جَادٌّ فِي عَمَلِهِ وَمُهْتَمٌّ بِأَدَائِهِ عَلَى وَجْهٍ جَيِّدٍ.",
+      "additional_meanings_ar": [
+        "مَنْ يَجْتَهِدُ فِي عَمَلِهِ وَيَأْخُذُهُ بِجِدٍّ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُجِدَّةٌ"
+        "صِفَةٌ وَهِيَ اِسْمُ فَاعِلٍ عَلَى أَصْلِ «مُفْعِلٍ» مِنْ «أَجَدَّ يُجِدُّ»؛ وَالْمُؤَنَّثُ «مُجِدَّةٌ». وَالدَّالُ مُشَدَّدَةٌ لِإِدْغَامِ دَالَيِ الْجَذْرِ «ج د د»."
       ],
       "collocations": [
-        "تِلْمِيذٌ مُجِدٌّ"
+        "تِلْمِيذٌ مُجِدٌّ",
+        "طَالِبٌ مُجِدٌّ"
       ],
       "examples_ar": [
-        "أَثْنَى الْمُدَرِّسُ عَلَى التِّلْمِيذِ الْمُجِدِّ."
+        "الطَّالِبُ الْمُجِدُّ، يَحْصُلُ عَلَى دَرَجَاتٍ عَالِيَةٍ فِي الِاخْتِبَارَاتِ.",
+        "أَثْنَى الْمُدَرِّسُ عَلَى التِّلْمِيذِ الْمُجِدِّ."
       ],
-      "usage_note_ar": "يَصِفُ الِاجْتِهَادَ فِي الدِّرَاسَةِ وَالْمِهَنِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الطَّالِبُ» مُبْتَدَأٌ وَ«الْمُجِدُّ» نَعْتٌ مَرْفُوعٌ، وَجُمْلَةُ «يَحْصُلُ» خَبَرٌ. وَ«عَالِيَةٍ» نَعْتٌ مَجْرُورٌ مُفْرَدٌ مُؤَنَّثٌ لِـ«دَرَجَاتٍ». وَالْكَسْرَةُ تَحْتَ الْجِيمِ تُفَرِّقُ «مُجِدٌّ» عَنْ «مَجْدٌ» الَّذِي يَدُلُّ عَلَى الشَّرَفِ.",
+      "synonyms": [
+        "مُجْتَهِدٌ",
+        "جَادٌّ: فِي بَذْلِ الْجُهْدِ."
+      ],
+      "antonyms": [
+        "مُهْمِلٌ: فِي الدِّرَاسَةِ أَوِ الْعَمَلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدد"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُجِدٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_020",
