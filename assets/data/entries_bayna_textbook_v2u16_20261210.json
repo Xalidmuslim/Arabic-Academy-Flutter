@@ -1732,23 +1732,31 @@
       "arabic": "مَعْرُوضٌ",
       "meaning_ar": "مَا يُقَدَّمُ لِلْبَيْعِ أَوْ لِلْمُشَاهَدَةِ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «عَرَضَ يَعْرِضُ»، وَجَذْرُهُ «ع ر ض». الْمُؤَنَّثُ «مَعْرُوضَةٌ»، وَجَمْعُ الْمُؤَنَّثِ «مَعْرُوضَاتٌ»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «عَرَضَ يَعْرِضُ» مِنْ «ع ر ض». الْمُؤَنَّثُ «مَعْرُوضَةٌ» وَمِنْ جَمْعِهِ «مَعْرُوضَاتٌ»."
       ],
       "examples_ar": [
+        "أُشَاهِدُ الْمَعْرُوضَاتِ، ثُمَّ أَشْتَرِي بَعْدَ ذَلِكَ.",
+        "كَانَ الْمَعْرُوضُ مِنَ الذَّهَبِ قَلِيلًا فِي السُّوقِ أَمْسِ.",
         "أَصْبَحَ الْمَعْرُوضُ مِنَ السِّلْعَةِ قَلِيلًا."
       ],
-      "usage_note_ar": "«الْمَعْرُوضُ» اِسْمُ «أَصْبَحَ» مَرْفُوعٌ، وَ«قَلِيلًا» خَبَرُهَا مَنْصُوبٌ. وَالْمَعْرُوضُ مِنَ السِّلْعَةِ كَمِّيَّتُهَا الْمُتَاحَةُ لِلْبَيْعِ، أَمَّا الْمَطْلُوبُ مِنْهَا فَكَمِّيَّةٌ يَرْغَبُ النَّاسُ فِي شِرَائِهَا.",
+      "usage_note_ar": "«الْمَعْرُوضَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مُضَافٌ. وَفِي مِثَالِ الذَّهَبِ «الْمَعْرُوضُ» اسْمُ «كَانَ»، وَ«قَلِيلًا» خَبَرُهَا، وَ«أَمْسِ» ظَرْفٌ. وَفِي مِثَالِ السِّلْعَةِ «الْمَعْرُوضُ» اسْمُ «أَصْبَحَ»، وَ«قَلِيلًا» خَبَرُهَا. وَالْمَعْرُوضُ لِلْمُشَاهَدَةِ لَيْسَ بِالضَّرُورَةِ مَطْرُوحًا لِلْبَيْعِ.",
       "collocations": [
         "سِلْعَةٌ مَعْرُوضَةٌ لِلْبَيْعِ",
-        "الْمَعْرُوضُ فِي السُّوقِ"
+        "الْمَعْرُوضُ فِي السُّوقِ",
+        "مَعْرُوضٌ لِلْبَيْعِ",
+        "مَعْرُوضَاتُ السُّوقِ"
       ],
       "synonyms": [
-        "مُتَاحٌ لِلْبَيْعِ: فِي سِيَاقِ السُّوقِ."
+        "مَطْرُوحٌ: فِيمَا يُقَدَّمُ لِلْبَيْعِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يُقَدَّمُ لِلْبَيْعِ أَوْ يُظْهَرُ لِلنَّاسِ لِيُشَاهِدُوهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1787,7 +1795,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْرُوضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }

@@ -922,20 +922,34 @@
     {
       "id": "l3u05_017",
       "arabic": "مَعْرِفَةٌ",
-      "meaning_ar": "مَا يَفْهَمُهُ الْإِنْسَانُ وَيَتَعَلَّمُهُ مِنْ عُلُومٍ وَمَعْلُومَاتٍ.",
+      "meaning_ar": "مَا يَفْهَمُهُ الْإِنْسَانُ وَيَتَعَلَّمُهُ مِنْ عُلُومٍ وَمَعْلُومَاتٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَارِفُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعِلَةٍ» مِنْ «ع ر ف»، وَهُوَ مِنْ مَصَادِرِ «عَرَفَ يَعْرِفُ». وَجَمْعُهُ فِي بَعْضِ الِاسْتِعْمَالَاتِ «مَعَارِفُ»."
       ],
       "collocations": [
-        "زِيَادَةُ الْمَعْرِفَةِ"
+        "زِيَادَةُ الْمَعْرِفَةِ",
+        "طَلَبُ الْمَعْرِفَةِ",
+        "مَعْرِفَةٌ حَمِيمَةٌ"
       ],
       "examples_ar": [
+        "اُطْلُبِ الْمَعْرِفَةَ طُولَ حَيَاتِكَ.",
+        "لِي مَعْرِفَةٌ حَمِيمَةٌ بِعَامِرٍ.",
+        "لَيْسَ لِي مَعْرِفَةٌ بِهَذَا الْمَوْضُوعِ.",
         "تَزِيدُ الْقِرَاءَةُ مِنَ الْمَعْرِفَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "عِلْمٌ: فِي إِدْرَاكِ الْمَوْضُوعِ.",
+        "إِدْرَاكٌ: فِي مَعْنَى الْفَهْمِ.",
+        "أُلْفَةٌ: فِي سِيَاقِ مَعْرِفَةِ شَخْصٍ مَعْرِفَةً حَمِيمَةً."
+      ],
+      "antonyms": [
+        "جَهْلٌ: فِي مُقَابَلَةِ الْعِلْمِ بِالْمَوْضُوعِ."
+      ],
+      "usage_note_ar": "«الْمَعْرِفَةَ» فِي الْأَمْرِ مَفْعُولٌ بِهِ، وَ«طُولَ» ظَرْفُ زَمَانٍ مُضَافٌ. وَفِي مِثَالِ عَامِرٍ «لِي» خَبَرٌ مُقَدَّمٌ وَ«مَعْرِفَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«حَمِيمَةٌ» نَعْتٌ. وَ«مَعْرِفَةٌ» فِي الْمِثَالِ الثَّالِثِ اسْمُ «لَيْسَ» مُؤَخَّرٌ، وَ«لِي» خَبَرُهَا مُقَدَّمٌ. وَفِي مِثَالِ الْقِرَاءَةِ «الْقِرَاءَةُ» فَاعِلٌ وَ«الْمَعْرِفَةِ» مَجْرُورٌ بِـ«مِنْ». وَمَعْرِفَةُ الشَّخْصِ تَدُلُّ عَلَى الْأُلْفَةِ بِهِ، لَا عَلَى عِلْمٍ نَظَرِيٍّ.",
+      "additional_meanings_ar": [
+        "عِلْمٌ بِشَيْءٍ وَإِدْرَاكٌ لَهُ، يُكْتَسَبُ بِالتَّعَلُّمِ أَوِ التَّجْرِبَةِ.",
+        "صِلَةٌ بِشَخْصٍ تَنْشَأُ عَنِ الْمُخَالَطَةِ وَالِاطِّلَاعِ عَلَى حَالِهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
@@ -974,7 +988,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرف",
         "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْرِفَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u05_018",

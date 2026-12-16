@@ -2675,24 +2675,62 @@
     {
       "id": "ind_noun_community_20261026_083",
       "arabic": "مَعْرِضٌ",
-      "meaning_ar": "مَكَانٌ أَوْ فَعَالِيَّةٌ تُعْرَضُ فِيهَا صُوَرٌ أَوْ مُنْتَجَاتٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ أَوْ فَعَالِيَّةٌ تُعْرَضُ فِيهَا صُوَرٌ أَوْ مُنْتَجَاتٌ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ أَوْ نَشَاطٌ تُعْرَضُ فِيهِ أَشْيَاءُ لِيَرَاهَا النَّاسُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَارِضُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «ع ر ض»، وَجَمْعُهُ «مَعَارِضُ»."
       ],
       "collocations": [
-        "مَعْرِضُ كُتُبٍ"
+        "مَعْرِضُ كُتُبٍ",
+        "مَعْرِضُ الْكِتَابِ",
+        "مَعْرِضٌ صِنَاعِيٌّ"
       ],
       "examples_ar": [
+        "زُرْنَا مَعْرِضَ الْكِتَابِ أَمْسِ.",
+        "تُشَارِكُ بِلَادِي فِي الْمَعَارِضِ الزِّرَاعِيَّةِ وَالصِّنَاعِيَّةِ.",
+        "أَقَامَتِ التِّلْمِيذَاتُ مَعْرِضًا جَمِيلًا لِلْهِوَايَاتِ.",
         "حَضَرَتِ الْأُسْرَةُ مَعْرِضَ الْكُتُبِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْفُنُونِ وَالتِّجَارَةِ.",
+      "usage_note_ar": "«مَعْرِضَ» فِي الْمِثَالِ الْأَوَّلِ مَفْعُولٌ بِهِ، وَ«أَمْسِ» ظَرْفٌ مَبْنِيٌّ عَلَى الْكَسْرِ. وَ«بِلَادِي» فَاعِلُ «تُشَارِكُ»، وَ«الزِّرَاعِيَّةِ وَالصِّنَاعِيَّةِ» وَصْفَانِ مَجْرُورَانِ. وَ«التِّلْمِيذَاتُ» فَاعِلٌ، وَ«مَعْرِضًا» مَفْعُولٌ بِهِ وَ«جَمِيلًا» نَعْتٌ. وَفِي مِثَالِ الْأُسْرَةِ «الْأُسْرَةُ» فَاعِلٌ وَ«مَعْرِضَ» مَفْعُولٌ بِهِ وَمُضَافٌ. وَ«مَعْرِضٌ» بِكَسْرِ الرَّاءِ مَكَانُ الْعَرْضِ، وَلَا يُمَاثِلُ «مُعَرَّضًا» لِلْخَطَرِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرض"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْرِضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_084",
