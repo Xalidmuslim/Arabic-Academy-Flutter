@@ -3150,24 +3150,27 @@
       "arabic": "مُصِيبَةٌ",
       "meaning_ar": "مَكْرُوهٌ أَوْ شِدَّةٌ تَنْزِلُ بِالْمَرْءِ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مِنْ «ص و ب»، مِنْ صُورَةِ اسْمِ الْفَاعِلِ الْمُؤَنَّثِ لِـ«أَصَابَ»، ثُمَّ غَلَبَ فِي هَذَا الْمَعْنَى الِاسْمِيِّ. جَمْعُهُ «مَصَائِبُ»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ص و ب»، عَلَى صُورَةِ اسْمِ الْفَاعِلِ الْمُؤَنَّثِ مِنْ «أَصَابَ» بَعْدَ الْإِعْلَالِ، وَجَمْعُهُ الْمَطْبُوعُ «مَصَائِبُ». وَلِلشَّخْصِ الَّذِي نَزَلَ بِهِ الْمَكْرُوهُ «مُصَابٌ»."
       ],
       "synonyms": [
-        "نَازِلَةٌ: فِي الشِّدَّةِ الَّتِي تَنْزِلُ.",
-        "بَلِيَّةٌ: فِي الْمَكْرُوهِ الَّذِي يُبْتَلَى بِهِ الْمَرْءُ."
+        "بَلَاءٌ: عِنْدَ نُزُولِ الشِّدَّةِ.",
+        "نَازِلَةٌ: فِي سِيَاقِ الْحَوَادِثِ الشَّدِيدَةِ."
       ],
-      "antonyms": [
-        "نِعْمَةٌ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُقَابَلُ الْمَكْرُوهُ بِالْخَيْرِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "حَلَّتْ مُصِيبَةٌ",
-        "الصَّبْرُ عَلَى الْمَصَائِبِ"
+        "الصَّبْرُ عَلَى الْمَصَائِبِ",
+        "حَلَّتْ بِهِ مُصِيبَةٌ",
+        "اِحْتَمَلَ الْمُصِيبَةَ"
       ],
       "examples_ar": [
+        "حَلَّتْ بِهِ مُصِيبَةُ الْمَرَضِ.",
+        "اِحْتَمَلَ الْمُصِيبَةَ بِصَبْرٍ وَثَبَاتٍ.",
+        "وَمَا أَصَابَكُمْ مِنْ مُصِيبَةٍ فَبِمَا كَسَبَتْ أَيْدِيكُمْ",
         "حَلَّتْ بِالْقَرْيَةِ مُصِيبَةٌ.",
         "صَبَرَ الْمُسَافِرُ عَلَى الْمُصِيبَةِ."
       ],
-      "usage_note_ar": "«مُصِيبَةٌ» فِي الْأَوَّلِ فَاعِلٌ مُؤَخَّرٌ مَرْفُوعٌ، وَفِي الثَّانِي «الْمُصِيبَةِ» مَجْرُورَةٌ بِـ«عَلَى». لَا يُرَادُ بِهَا هُنَا صِفَةُ مَنْ يُصِيبُ الْهَدَفَ.",
+      "usage_note_ar": "«مُصِيبَةُ» فَاعِلٌ مَرْفُوعٌ مُضَافٌ إِلَى «الْمَرَضِ»، وَ«الْمُصِيبَةَ» مَفْعُولٌ بِهِ لِـ«اِحْتَمَلَ»، وَ«ثَبَاتٍ» مَعْطُوفٌ عَلَى «صَبْرٍ». وَفِي الشَّاهِدِ «مُصِيبَةٍ» مَجْرُورَةٌ لَفْظًا بِـ«مِنْ»، وَ«أَيْدِيكُمْ» فَاعِلُ «كَسَبَتْ». وَفِي الْمِثَالَيْنِ التَّعْلِيمِيَّيْنِ «مُصِيبَةٌ» فَاعِلُ «حَلَّتْ» وَ«الْمُصِيبَةِ» مَجْرُورَةٌ بِـ«عَلَى».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3204,13 +3207,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوب",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura42-aya30.html"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُصِيبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "42:30"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u01_063",

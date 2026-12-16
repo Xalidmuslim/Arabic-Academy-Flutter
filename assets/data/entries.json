@@ -7752,19 +7752,24 @@
     {
       "id": "l1u2_028",
       "arabic": "مُصَلًّى",
-      "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِأَدَاءِ الصَّلَاةِ.",
-      "synonyms": [],
+      "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِأَدَاءِ الصَّلَاةِ.",
+      "synonyms": [
+        "مَوْضِعُ الصَّلَاةِ: فِي مَعْنَى الْمَكَانِ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمُ مَكَانٍ"
+        "اِسْمُ مَكَانٍ مِنْ «صَلَّى يُصَلِّي» عَلَى صُورَةِ «مُفَعَّلٍ» قَبْلَ الْإِعْلَالِ، وَهُوَ اِسْمٌ مَقْصُورٌ. وَمِنْ جَمْعِهِ «مُصَلَّيَاتٌ»."
       ],
       "collocations": [
-        "مُصَلَّى الْمَدْرَسَةِ"
+        "مُصَلَّى الْمَدْرَسَةِ",
+        "مُصَلَّى الْعِيدِ"
       ],
       "examples_ar": [
-        "صَلَّتِ الْأُسْرَةُ فِي الْمُصَلَّى."
+        "تُؤَدَّى الصَّلَاةُ فِي مُصَلَّى الْمَدْرَسَةِ.",
+        "نُؤَدِّي صَلَاةَ الْعِيدِ فِي مُصَلَّى الْعِيدِ.",
+        "صَلَّتِ الْأُسْرَةُ فِي الْمُصَلَّى."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ غُرْفَةً أَوْ سَاحَةً تُؤَدَّى فِيهَا الصَّلَاةُ.",
+      "usage_note_ar": "«تُؤَدَّى» مَضَارِعٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الصَّلَاةُ» نَائِبُ فَاعِلٍ. وَفِي مِثَالِ الْعِيدِ «صَلَاةَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«مُصَلَّى» مَجْرُورٌ بِـ«فِي» بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ فِي الْأَمْثِلَةِ. وَفِي مِثَالِ الْأُسْرَةِ «الْأُسْرَةُ» فَاعِلٌ. وَيُرِيدُ الْمَطْبُوعُ بِالْمُصَلَّى مَكَانَ الصَّلَاةِ غَيْرَ الْمَسْجِدِ الدَّائِمِ، وَلَا يُخْلَطُ بِـ«مُصَلٍّ» الَّذِي يُؤَدِّي الصَّلَاةَ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -7795,8 +7800,37 @@
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلي"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُصَلًّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u2_029",
@@ -54785,19 +54819,32 @@
       "arabic": "مَصْنَعٌ",
       "meaning_ar": "مَكَانٌ تُصْنَعُ فِيهِ الْمُنْتَجَاتُ بِالْآلَاتِ وَالْعَمَلِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَصَانِعُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ص ن ع»، وَجَمْعُهُ «مَصَانِعُ». وَيَرِدُ فِي الِاسْتِعْمَالِ الْقَدِيمِ لِلْحِصْنِ أَوِ الْقَصْرِ فِي تَفْسِيرِ الْمَدْخَلِ الْمَطْبُوعِ."
       ],
       "collocations": [
-        "مَصْنَعُ السَّيَّارَاتِ"
+        "مَصْنَعُ السَّيَّارَاتِ",
+        "مَصْنَعُ الْأَغْذِيَةِ",
+        "مَصَانِعُ كَثِيرَةٌ"
       ],
       "examples_ar": [
-        "يَعْمَلُ عَمِّي فِي مَصْنَعٍ."
+        "أُغْلِقَتْ مَصَانِعُ كَثِيرَةٌ فِي أُورُوبَا وَأَمْرِيكَا بِسَبَبِ الْحُرُوبِ.",
+        "وَتَتَّخِذُونَ مَصَانِعَ لَعَلَّكُمْ تَخْلُدُونَ",
+        "يَعْمَلُ عَمِّي فِي مَصْنَعٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَعْمَلٌ: فِي مَكَانِ صُنْعِ السِّلَعِ.",
+        "حِصْنٌ أَوْ قَصْرٌ: فِي الْمَعْنَى الْقَدِيمِ الْمَطْبُوعِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَكَانٌ تُنْتَجُ فِيهِ الْأَجْهِزَةُ وَالْأَغْذِيَةُ وَغَيْرُهَا مِنَ الْمَصْنُوعَاتِ.",
+        "حِصْنٌ أَوْ قَصْرٌ، فِي الْمَعْنَى الْقَدِيمِ."
+      ],
+      "usage_note_ar": "«أُغْلِقَتْ» مَاضٍ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَصَانِعُ» نَائِبُ فَاعِلٍ، وَ«كَثِيرَةٌ» نَعْتٌ. وَفِي الشَّاهِدِ «مَصَانِعَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِلَا تَنْوِينٍ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «مَصْنَعٍ» مَجْرُورٌ بِـ«فِي». وَالْحِصْنُ وَالْقَصْرُ لَيْسَا مُتَرَادِفَيْنِ لِلْمَصْنَعِ الصِّنَاعِيِّ؛ إِنَّمَا هُمَا فِي سِيَاقِ الْمَعْنَى الْقَدِيمِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya129.html"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -54820,7 +54867,36 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَصْنَعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:129"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u04_033",

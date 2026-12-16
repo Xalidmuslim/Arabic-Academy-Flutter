@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print322_left_top_20261217_1314",
+      "arabic": "مُصَنِّفٌ",
+      "meaning_ar": "مُؤَلِّفُ كِتَابٍ أَوْ وَاضِعُ مُصَنَّفٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفَعِّلٍ» مِنْ «صَنَّفَ يُصَنِّفُ» مِنْ «ص ن ف». وَالْمُؤَنَّثُ «مُصَنِّفَةٌ»، وَالْجَمْعُ «مُصَنِّفُونَ»."
+      ],
+      "usage_note_ar": "«اسْمُ» فِي السُّؤَالِ خَبَرٌ مَرْفُوعٌ مُضَافٌ، وَ«مُصَنِّفِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «كِتَابِ». وَ«لِسَانِ الْعَرَبِ» عُنْوَانٌ. وَالْمُصَنِّفُ بِكَسْرِ النُّونِ الْمُشَدَّدَةِ هُوَ الَّذِي يُصَنِّفُ، وَ«مُصَنَّفٌ» بِفَتْحِهَا مَا صُنِّفَ.",
+      "synonyms": [
+        "مُؤَلِّفٌ: فِي سِيَاقِ وَضْعِ الْكُتُبِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مُصَنِّفُ الْكِتَابِ"
+      ],
+      "examples_ar": [
+        "مَا اسْمُ مُصَنِّفِ كِتَابِ «لِسَانِ الْعَرَبِ»؟"
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُصَنِّفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صنف"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page322_left_top_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "top",
+  "printed_page": 322,
+  "pdf_page": 325
+}

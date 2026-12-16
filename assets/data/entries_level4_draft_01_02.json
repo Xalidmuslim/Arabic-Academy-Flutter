@@ -4152,20 +4152,29 @@
     {
       "id": "l4draft02_038",
       "arabic": "مَصِيرٌ",
-      "meaning_ar": "النَّتِيجَةُ الَّتِي يَصِلُ إِلَيْهَا شَخْصٌ أَوْ أَمْرٌ فِي النِّهَايَةِ.",
+      "meaning_ar": "النَّتِيجَةُ الَّتِي يَصِلُ إِلَيْهَا شَخْصٌ أَوْ أَمْرٌ فِي النِّهَايَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ص ي ر». وَجَمْعُهُ «مَصَائِرُ» فِي هَذِهِ الْمَادَّةِ، وَسَبَقَتْ إِحَالَةُ «مَصَايِرُ» بِالْيَاءِ فِي الصَّفْحَةِ السَّابِقَةِ. وَالصِّيغَتَانِ مَذْكُورَتَانِ فِي «مُعْجَمِ الصَّوَابِ اللُّغَوِيِّ»."
       ],
       "collocations": [
-        "تَحْدِيدُ الْمَصِيرِ"
+        "تَحْدِيدُ الْمَصِيرِ",
+        "مَصِيرُ الْإِنْسَانِ",
+        "تَقْرِيرُ الْمَصِيرِ"
       ],
       "examples_ar": [
-        "تَتَّخِذُ الْأُسْرَةُ قَرَارَاتٍ تُؤَثِّرُ فِي مَصِيرِهَا."
+        "مَا مَصِيرُ الظَّالِمِ؟",
+        "فَإِنَّ مَصِيرَكُمْ إِلَى النَّارِ",
+        "تَتَّخِذُ الْأُسْرَةُ قَرَارَاتٍ تُؤَثِّرُ فِي مَصِيرِهَا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَآلٌ",
+        "نِهَايَةٌ: فِيمَا يَنْتَهِي إِلَيْهِ الْأَمْرُ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَا يَنْتَهِي إِلَيْهِ أَمْرُ شَخْصٍ أَوْ شَيْءٍ."
+      ],
+      "usage_note_ar": "«مَا» اسْمُ اسْتِفْهَامٍ، وَ«مَصِيرُ» مُضَافٌ إِلَى «الظَّالِمِ». وَفِي الشَّاهِدِ «مَصِيرَكُمْ» اسْمُ «إِنَّ» مَنْصُوبٌ وَ«إِلَى النَّارِ» خَبَرُهَا. وَفِي مِثَالِ الْأُسْرَةِ «قَرَارَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ، وَ«تُؤَثِّرُ» جُمْلَةٌ فِي مَوْضِعِ نَعْتٍ. وَالْمَصِيرُ لَا يَقْتَضِي وَحْدَهُ نِهَايَةً سَيِّئَةً.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -4189,7 +4198,43 @@
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صير",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura14-aya30.html",
+        "https://usul.ai/ar/t/dictionary-of-linguistic-correctness/833"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَصِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "14:30",
+        "printed_plural": "مَصَائِرُ",
+        "related_plural_headword": "مَصَايِرُ",
+        "related_plural_printed_page": 321
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft02_039",
