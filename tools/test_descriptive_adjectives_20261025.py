@@ -250,6 +250,7 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=157",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طمأن",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura16-aya112.html",
                 ])
             elif entry["id"] == "ind_adjective_context_20261025_037":
                 ref, = entry["book_references"]
