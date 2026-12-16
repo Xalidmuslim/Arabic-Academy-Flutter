@@ -1,0 +1,220 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print297_left_20261216_1103",
+      "arabic": "مِئْذَنَةٌ",
+      "meaning_ar": "بُرْجٌ لِلْمَسْجِدِ كَانَ الْمُؤَذِّنُ يَصْعَدُهُ لِيَرْفَعَ الْأَذَانَ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مِفْعَلَةٍ»؛ جَمْعُهُ «مَآذِنُ»، وَتُكْتَبُ هَمْزَتُهُ السَّاكِنَةُ عَلَى نَبْرَةٍ بَعْدَ الْكَسْرَةِ."
+      ],
+      "usage_note_ar": "«الْمُؤَذِّنُ» فَاعِلٌ، وَ«الْمِئْذَنَةَ» مَفْعُولٌ بِهِ، وَالْفِعْلُ «يُؤَذِّنَ» مَنْصُوبٌ بَعْدَ لَامِ التَّعْلِيلِ. وَ«مِئْذَنَةٌ» غَيْرُ «مُؤَذِّنٌ»؛ الْأُولَى مَوْضِعٌ وَالثَّانِي شَخْصٌ.",
+      "synonyms": [
+        "مَنَارَةٌ: فِي سِيَاقِ الْمَسْجِدِ فَقَطْ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مِئْذَنَةُ الْمَسْجِدِ"
+      ],
+      "examples_ar": [
+        "صَعِدَ الْمُؤَذِّنُ الْمِئْذَنَةَ لِيُؤَذِّنَ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِئْذَنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أذن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page297_left_editorial"
+    },
+    {
+      "id": "bayna_print297_left_20261216_1104",
+      "arabic": "مَأْذُونٌ",
+      "meaning_ar": "مَنْ يُسْمَحُ لَهُ بِفِعْلِ شَيْءٍ، وَفِي اسْتِعْمَالٍ شَائِعٍ هُوَ الْمُكَلَّفُ بِتَوْثِيقِ عُقُودِ الزَّوَاجِ وَمَا يَتَّصِلُ بِهَا.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «أَذِنَ»؛ الْمُؤَنَّثُ «مَأْذُونَةٌ» وَمِنْ جَمْعِهِ «مَأْذُونُونَ»."
+      ],
+      "usage_note_ar": "«الْمَأْذُونُ» فَاعِلٌ وَ«عَقْدَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي «مَأْذُونٌ لَهُ» مَعْنَى السَّمَاحِ عُمُومًا، أَمَّا فِي الْمِثَالِ فَاسْمُ وَظِيفَةٍ.",
+      "synonyms": [
+        "مُرَخَّصٌ لَهُ: فِي الْمَعْنَى الْعَامِّ، لَا بَدِيلًا عَنِ الْمُسَمَّى الْوَظِيفِيِّ."
+      ],
+      "antonyms": [
+        "غَيْرُ مَأْذُونٍ لَهُ: فِي مُقَابَلَةِ حُصُولِ الْإِذْنِ فَقَطْ."
+      ],
+      "collocations": [
+        "مَأْذُونُ عُقُودِ الزَّوَاجِ"
+      ],
+      "examples_ar": [
+        "وَثَّقَ الْمَأْذُونُ عَقْدَ الزَّوَاجِ."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَأْذُونٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أذن"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page297_left_editorial"
+    },
+    {
+      "id": "bayna_print297_left_20261216_1105",
+      "arabic": "مَأْزِقٌ",
+      "meaning_ar": "مَوْقِفٌ صَعْبٌ يَعْسُرُ التَّخَلُّصُ مِنْهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعِلٍ»؛ جَمْعُهُ «مَآزِقُ» عَلَى «مَفَاعِلَ»."
+      ],
+      "usage_note_ar": "«نَفْسَهُ» مَفْعُولٌ أَوَّلُ لِـ«وَجَدَ» بِمَعْنَى أَلْفَى، وَ«فِي مَأْزِقٍ» فِي مَحَلِّ مَفْعُولٍ ثَانٍ. وَالْمَأْزِقُ أَخَصُّ مِنْ مُطْلَقِ الْمُشْكِلَةِ.",
+      "synonyms": [
+        "وَرْطَةٌ",
+        "مَوْقِفٌ حَرِجٌ"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "وَقَعَ فِي مَأْزِقٍ",
+        "خَرَجَ مِنْ مَأْزِقٍ"
+      ],
+      "examples_ar": [
+        "وَجَدَ الْعَامِلُ نَفْسَهُ فِي مَأْزِقٍ عِنْدَمَا سَأَلَهُ الْمُدِيرُ عَنْ سَبَبِ غِيَابِهِ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَأْزِقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أزق"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page297_left_editorial"
+    },
+    {
+      "id": "bayna_print297_left_20261216_1106",
+      "arabic": "مَأْسَاةٌ",
+      "meaning_ar": "مُصِيبَةٌ كَبِيرَةٌ أَوْ وَاقِعَةٌ شَدِيدَةٌ تُسَبِّبُ حُزْنًا وَمُعَانَاةً.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ؛ جَمْعُهُ «مَآسٍ» فِي الرَّفْعِ وَالْجَرِّ نَكِرَةً، وَ«الْمَآسِي» مَعَ «أَلْ»."
+      ],
+      "usage_note_ar": "«مَأْسَاةَ» مَفْعُولٌ بِهِ، وَ«الْأُسْرَةِ» مُضَافٌ إِلَيْهِ. وَ«مَأْزِقٌ» يُبْرِزُ صُعُوبَةَ الْخُرُوجِ، وَ«مَأْسَاةٌ» تُبْرِزُ شِدَّةَ الْمُصِيبَةِ.",
+      "synonyms": [
+        "فَاجِعَةٌ",
+        "مُصِيبَةٌ كَبِيرَةٌ"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَأْسَاةٌ إِنْسَانِيَّةٌ"
+      ],
+      "examples_ar": [
+        "رَوَى الشَّاهِدُ مَأْسَاةَ الْأُسْرَةِ."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَأْسَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أسي"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page297_left_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left",
+  "printed_page": 297,
+  "pdf_page": 300
+}

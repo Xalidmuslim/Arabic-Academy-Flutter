@@ -1460,12 +1460,14 @@
       "id": "bayna_textbook_v2u04_041",
       "arabic": "مَآذِنُ",
       "meaning_ar": "أَبْرَاجٌ فِي الْمَسَاجِدِ أَوْ بِجَانِبِهَا، يُرْفَعُ مِنْهَا الْأَذَانُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَبْرَاجٌ لِلْمَسَاجِدِ كَانَ الْمُؤَذِّنُ يَصْعَدُهَا لِلْأَذَانِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «مَفَاعِلَ» لِـ«مِئْذَنَةٍ» مِنْ «أ ذ ن». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ»؛ مُفْرَدُهُ «مِئْذَنَةٌ». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا تَجَرَّدَ مِنْ «أَلْ» وَالْإِضَافَةِ."
       ],
       "synonyms": [
-        "مَنَارَاتٌ: فِي سِيَاقِ الْمَسَاجِدِ فَقَطْ."
+        "مَنَائِرُ: فِي سِيَاقِ أَبْرَاجِ الْمَسَاجِدِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -1473,10 +1475,11 @@
         "مَآذِنُ عَالِيَةٌ"
       ],
       "examples_ar": [
+        "رَأَيْتُ مَآذِنَ مَرْفُوعَةً فِي الْمَدِينَةِ.",
         "رَأَيْنَا مَآذِنَ الْمَسَاجِدِ مِنْ بَعِيدٍ.",
         "مَرَرْنَا بِمَآذِنَ قَدِيمَةٍ."
       ],
-      "usage_note_ar": "«مَآذِنُ» جَمْعُ «مِئْذَنَةٍ». وَالْمِئْذَنَةُ بُرْجٌ، أَمَّا الْأَذَانُ فَهُوَ النِّدَاءُ لِلصَّلَاةِ.",
+      "usage_note_ar": "«مَآذِنَ» مَفْعُولٌ بِهِ، وَ«مَرْفُوعَةً» نَعْتٌ. وَهَذِهِ الْمَادَّةُ فِي الْمَطْبُوعِ إِحَالَةٌ إِلَى الْمُفْرَدِ، لَا مِثَالَ فِيهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1514,7 +1517,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أذن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَآذِنُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مِئْذَنَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u04_042",

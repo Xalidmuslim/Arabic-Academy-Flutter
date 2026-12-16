@@ -1887,29 +1887,33 @@
       "arabic": "مُؤْلِمٌ",
       "meaning_ar": "مَا يُسَبِّبُ أَلَمًا فِي الْجَسَدِ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفْعِلٍ»، مِنْ «آلَمَ يُؤْلِمُ»، وَجَذْرُهُ «أ ل م». الْمُؤَنَّثُ «مُؤْلِمَةٌ»، وَجَمْعُ الْمُؤَنَّثِ «مُؤْلِمَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «آلَمَ يُؤْلِمُ»؛ الْمُؤَنَّثُ «مُؤْلِمَةٌ»."
       ],
       "examples_ar": [
+        "حَلَّتْ بِالْفَرِيقِ هَزِيمَةٌ مُؤْلِمَةٌ.",
+        "نَقَلَتِ الْإِذَاعَةُ أَخْبَارًا مُؤْلِمَةً.",
         "سَمِعَ الْوَلَدُ خَبَرًا مُؤْلِمًا."
       ],
-      "usage_note_ar": "«الْوَلَدُ» فَاعِلٌ، وَ«خَبَرًا» مَفْعُولٌ بِهِ، وَ«مُؤْلِمًا» نَعْتٌ مَنْصُوبٌ. وَ«الْمُؤْلِمُ» يُسَبِّبُ الْأَلَمَ، أَمَّا «الْمُتَأَلِّمُ» فَيَشْعُرُ بِهِ.",
+      "usage_note_ar": "«هَزِيمَةٌ» فَاعِلٌ، وَ«مُؤْلِمَةٌ» نَعْتٌ. وَ«أَخْبَارًا» مَفْعُولٌ بِهِ، وَ«مُؤْلِمَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ.",
       "collocations": [
         "جُرْحٌ مُؤْلِمٌ",
         "خَبَرٌ مُؤْلِمٌ"
       ],
       "synonyms": [
-        "مُوجِعٌ",
-        "مُحْزِنٌ: فِي خَبَرٍ يُسَبِّبُ الْحُزْنَ."
+        "مُوجِعٌ: فِي أَلَمِ الْجَسَدِ.",
+        "مُحْزِنٌ: فِي أَلَمِ النَّفْسِ."
       ],
       "antonyms": [
-        "غَيْرُ مُؤْلِمٍ: فِي وَصْفِ إِجْرَاءٍ جَسَدِيٍّ.",
-        "مُفْرِحٌ: فِي سِيَاقِ الْخَبَرِ."
+        "مُفْرِحٌ: فِي مُقَابَلَةِ حُزْنِ الْخَبَرِ."
       ],
       "additional_meanings_ar": [
+        "مَا يُسَبِّبُ أَلَمًا جَسَدِيًّا أَوْ أَسًى نَفْسِيًّا.",
         "مَا يُسَبِّبُ أَلَمًا نَفْسِيًّا، كَخَبَرٍ يُحْزِنُ السَّامِعَ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1948,7 +1952,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ألم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُؤْلِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u12_046",

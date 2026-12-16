@@ -1468,20 +1468,28 @@
     {
       "id": "l4u12_007",
       "arabic": "مُؤَسَّسَةٌ",
-      "meaning_ar": "جِهَةٌ مُنَظَّمَةٌ لَهَا عَمَلٌ وَمَسْؤُولِيَّاتٌ.",
+      "meaning_ar": "جِهَةٌ مُنَظَّمَةٌ لَهَا عَمَلٌ وَمَسْؤُولِيَّاتٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُؤَسَّسَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى صُورَةِ «مُفَعَّلَةٍ»؛ جَمْعُهُ «مُؤَسَّسَاتٌ». وَ«مُؤَسِّسٌ» بِكَسْرِ السِّينِ مَنْ يُنْشِئُهَا."
       ],
       "collocations": [
-        "مُؤَسَّسَةٌ عَامَّةٌ"
+        "مُؤَسَّسَةٌ عَامَّةٌ",
+        "مُؤَسَّسَةٌ تَرْبَوِيَّةٌ",
+        "مُؤَسَّسَاتٌ اقْتِصَادِيَّةٌ"
       ],
       "examples_ar": [
-        "تُقَدِّمُ الْمُؤَسَّسَةُ خَدَمَاتٍ لِلنَّاسِ."
+        "الْجَامِعَةُ مُؤَسَّسَةٌ تَرْبَوِيَّةٌ.",
+        "تُوجَدُ فِي الْعَاصِمَةِ كَثِيرٌ مِنَ الْمُؤَسَّسَاتِ الِاقْتِصَادِيَّةِ.",
+        "تُقَدِّمُ الْمُؤَسَّسَةُ خَدَمَاتٍ لِلنَّاسِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "هَيْئَةٌ: فِي سِيَاقِ الْجِهَةِ الْمُنَظَّمَةِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "جِهَةٌ مُنَظَّمَةٌ يُوَكَّلُ إِلَيْهَا عَمَلٌ أَوْ إِشْرَافٌ عَلَى أَنْشِطَةٍ مُعَيَّنَةٍ."
+      ],
+      "usage_note_ar": "«مُؤَسَّسَةٌ» خَبَرُ «الْجَامِعَةُ»، وَ«تَرْبَوِيَّةٌ» نَعْتٌ. وَ«كَثِيرٌ» فَاعِلٌ مُؤَخَّرٌ فِي الْمِثَالِ الثَّانِي. وَلَا تَتَطَابَقُ «مُؤَسَّسَةٌ» وَ«شَرِكَةٌ» فِي جَمِيعِ السِّيَاقَاتِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -1505,7 +1513,37 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أسس"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُؤَسَّسَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u12_008",

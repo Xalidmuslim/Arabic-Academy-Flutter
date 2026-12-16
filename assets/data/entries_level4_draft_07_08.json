@@ -2406,22 +2406,27 @@
       "arabic": "مُؤَرِّخٌ",
       "meaning_ar": "شَخْصٌ يَدْرُسُ الْأَحْدَاثَ الْمَاضِيَةَ وَيَكْتُبُ عَنْهَا.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «أَرَّخَ يُؤَرِّخُ»، عَلَى «مُفَعِّلٍ» مِنْ «أ ر خ». الْمُؤَنَّثُ «مُؤَرِّخَةٌ»، وَالْجَمْعُ «مُؤَرِّخُونَ» وَ«مُؤَرِّخَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفَعِّلٍ» مِنْ «أَرَّخَ»؛ الْمُؤَنَّثُ «مُؤَرِّخَةٌ»، وَالْجَمْعُ «مُؤَرِّخُونَ» وَ«مُؤَرِّخَاتٌ»."
       ],
       "collocations": [
         "مُؤَرِّخٌ مَعْرُوفٌ",
-        "مُؤَرِّخُ الْمَدِينَةِ"
+        "مُؤَرِّخُ الْمَدِينَةِ",
+        "مُؤَرِّخٌ مُتَخَصِّصٌ"
       ],
       "examples_ar": [
+        "الطَّبَرِيُّ مُؤَرِّخٌ إِسْلَامِيٌّ مَعْرُوفٌ.",
+        "اخْتَلَفَ الْمُؤَرِّخُونَ فِي كَثِيرٍ مِنْ وَقَائِعِ التَّارِيخِ.",
         "وَثَّقَ الْمُؤَرِّخُ أَحْدَاثَ الْمَدِينَةِ.",
         "رَاجَعَ الْمُؤَرِّخُ وَثَائِقَ الْمَدِينَةِ."
       ],
       "synonyms": [
-        "بَاحِثٌ فِي التَّارِيخِ: تَقْرِيبٌ إِذَا كَانَ يَدْرُسُ الْأَحْدَاثَ وَيَكْتُبُ عَنْهَا."
+        "دَارِسُ التَّارِيخِ: تَقْرِيبٌ فِي سِيَاقِ التَّخَصُّصِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«مُؤَرِّخٌ» بِكَسْرِ الرَّاءِ هُوَ الْقَائِمُ بِالْعَمَلِ. وَ«مُؤَرَّخٌ» بِفَتْحِهَا قَدْ يَصِفُ مَا كُتِبَ تَارِيخُهُ، نَحْوَ «خِطَابٌ مُؤَرَّخٌ».",
+      "additional_meanings_ar": [
+        "مَنْ يَدْرُسُ التَّارِيخَ وَيُدَوِّنُ وَقَائِعَهُ أَوْ يُحَلِّلُهَا."
+      ],
+      "usage_note_ar": "«مُؤَرِّخٌ» خَبَرٌ مَرْفُوعٌ، وَ«إِسْلَامِيٌّ» نَعْتٌ. وَ«الْمُؤَرِّخُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَ«مُؤَرَّخٌ» بِالْفَتْحِ يُوصَفُ بِهِ مَا جُعِلَ لَهُ تَارِيخٌ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2464,7 +2469,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=74",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أرخ"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُؤَرِّخٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft08_015",

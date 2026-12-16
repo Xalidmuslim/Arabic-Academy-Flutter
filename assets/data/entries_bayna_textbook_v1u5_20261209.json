@@ -699,21 +699,27 @@
       "arabic": "مِئَةٌ",
       "meaning_ar": "عَدَدٌ يُسَاوِي عَشْرَ عَشَرَاتٍ، وَرَمْزُهُ «١٠٠».",
       "grammar": [
-        "اِسْمُ عَدَدٍ مُؤَنَّثٌ فِي لَفْظِهِ، وَتَمْيِيزُهُ مُفْرَدٌ مَجْرُورٌ بِالْإِضَافَةِ، نَحْوَ «مِئَةُ كِتَابٍ» وَ«مِئَةُ صَفْحَةٍ». مُثَنَّاهُ «مِئَتَانِ» وَ«مِئَتَيْنِ»، وَمِنْ جُمُوعِهِ «مِئَاتٌ»."
+        "اِسْمُ عَدَدٍ؛ يُكْتَبُ «مِئَةٌ» وَ«مِائَةٌ»، وَمُثَنَّاهُ «مِئَتَانِ» وَ«مِئَتَيْنِ»، وَمِنْ جَمْعِهِ «مِئَاتٌ». وَمَعْدُودُهُ مُفْرَدٌ مَجْرُورٌ فِي «مِئَةُ رَجُلٍ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "مِئَةُ يَوْمٍ",
-        "مِئَةُ صَفْحَةٍ"
+        "مِئَةُ صَفْحَةٍ",
+        "مِئَةُ رَجُلٍ",
+        "عِدَّةُ مِئَاتٍ"
       ],
       "examples_ar": [
+        "فِي الْقَاعَةِ مِئَةُ رَجُلٍ.",
+        "فَإِنْ يَكُنْ مِنْكُمْ مِائَةٌ صَابِرَةٌ يَغْلِبُوا مِائَتَيْنِ",
         "فِي الْكِتَابِ مِئَةُ صَفْحَةٍ.",
         "قَرَأْتُ مِئَةَ صَفْحَةٍ.",
         "تَحَدَّثَ الْمُعَلِّمُ إِلَى مِئَةِ طَالِبٍ."
       ],
-      "usage_note_ar": "تُكْتَبُ «مِئَةٌ» بِغَيْرِ أَلِفٍ بَعْدَ الْمِيمِ، وَتَرِدُ بِالرَّسْمِ الْقَدِيمِ «مِائَةٌ». وَالْأَلِفُ فِي الرَّسْمِ الْقَدِيمِ لَا تُنْطَقُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِئَةُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«رَجُلٍ» مُضَافٌ إِلَيْهِ. وَ«مِائَتَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَالْأَلِفُ فِي الرَّسْمِ «مِائَةٌ» لَا تُنْطَقُ.",
+      "additional_meanings_ar": [
+        "عَدَدٌ يُسَاوِي عَشْرَ عَشَرَاتٍ، وَيُرْمَزُ إِلَيْهِ بِـ«١٠٠»."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -748,9 +754,42 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المِئَةُ?exact_search=true",
-        "https://ablibrary.net/book_content/b/11419/511?lang=ar"
+        "https://ablibrary.net/book_content/b/11419/511?lang=ar",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مئي",
+        "https://quran.com/8/66"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِئَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:66"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 297,
+        "pdf_page": 300,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v1u5_049",
