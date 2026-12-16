@@ -44355,21 +44355,30 @@
     {
       "id": "l2u01_005",
       "arabic": "مَعِدَةٌ",
-      "meaning_ar": "عُضْوٌ فِي الْبَطْنِ يَسْتَقْبِلُ الطَّعَامَ وَيُسَاعِدُ عَلَى هَضْمِهِ.",
+      "meaning_ar": "عُضْوٌ فِي الْبَطْنِ يَسْتَقْبِلُ الطَّعَامَ وَيُسَاعِدُ عَلَى هَضْمِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعِدَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِلَةٍ» مِنْ «م ع د»، وَالْجَمْعُ «مَعِدٌ». وَفِي «الْوَسِيطِ» وَجْهَانِ آخَرَانِ: «مَعْدَةٌ» وَ«مِعْدَةٌ»."
       ],
       "collocations": [
-        "أَلَمُ الْمَعِدَةِ"
+        "أَلَمُ الْمَعِدَةِ",
+        "عُصَارَةُ الْمَعِدَةِ"
       ],
       "examples_ar": [
-        "شَعَرَ الرَّجُلُ بِأَلَمٍ فِي مَعِدَتِهِ."
+        "شَعَرْتُ بِأَلَمٍ فِي مَعِدَتِي.",
+        "الْمَعِدَةُ بَيْتُ الدَّاءِ",
+        "شَعَرَ الرَّجُلُ بِأَلَمٍ فِي مَعِدَتِهِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "عُضْوٌ مِنَ الْجِهَازِ الْهَضْمِيِّ يَسْتَقْبِلُ الطَّعَامَ وَالشَّرَابَ وَيَخْلِطُ الطَّعَامَ بِالْعُصَارَةِ الْهَضْمِيَّةِ."
+      ],
+      "usage_note_ar": "التَّاءُ فِي «شَعَرْتُ» فَاعِلٌ، وَ«أَلَمٍ» مَجْرُورٌ بِالْبَاءِ، وَ«مَعِدَتِي» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ إِلَى يَاءِ الْمُتَكَلِّمِ. وَفِي الْمَقُولَةِ «الْمَعِدَةُ» مُبْتَدَأٌ وَ«بَيْتُ» خَبَرٌ وَمُضَافٌ. وَفِي مِثَالِ الرَّجُلِ «الرَّجُلُ» فَاعِلٌ وَ«مَعِدَتِهِ» مَجْرُورٌ بِـ«فِي». وَالْمَعِدَةُ عُضْوٌ بِعَيْنِهِ، فَلَا تُسَاوِي الْبَطْنَ كُلَّهُ. وَالْمَقُولَةُ مَذْكُورَةٌ فِي الْمَطْبُوعِ عَلَى أَنَّهَا حَدِيثٌ، وَلَا تَثْبُتُ حَدِيثًا نَبَوِيًّا، بَلْ نَسَبَهَا ابْنُ الْقَيِّمِ إِلَى الْحَارِثِ بْنِ كَلَدَةَ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/معد",
+        "https://ibnalqayim.net/read/zad-al-maad/2420",
+        "https://www.islamweb.net/ar/fatwa/7372/"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -44392,7 +44401,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_saying_not_authenticated_hadith",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعِدَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u01_006",

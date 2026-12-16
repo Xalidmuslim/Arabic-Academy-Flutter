@@ -2580,24 +2580,64 @@
     {
       "id": "editorial_daily_food_20261025_072",
       "arabic": "مَعْدِنٌ",
-      "meaning_ar": "عُنْصُرٌ أَوْ مَادَّةٌ غَيْرُ عُضْوِيَّةٍ تَدْخُلُ فِي بِنَاءِ الْجِسْمِ أَوْ تَرْكِيبِ الْأَرْضِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عُنْصُرٌ أَوْ مَادَّةٌ غَيْرُ عُضْوِيَّةٍ تَدْخُلُ فِي بِنَاءِ الْجِسْمِ أَوْ تَرْكِيبِ الْأَرْضِ.",
+      "additional_meanings_ar": [
+        "مَادَّةٌ صُلْبَةٌ طَبِيعِيَّةٌ تُسْتَخْرَجُ مِنَ الْأَرْضِ فِي الِاسْتِعْمَالِ الْعَامِّ، وَمِنْ أَمْثِلَةِ الْمَطْبُوعِ الذَّهَبُ وَالرَّصَاصُ وَالْحَدِيدُ.",
+        "أَصْلُ الشَّخْصِ أَوْ طَبْعُهُ فِي الِاسْتِعْمَالِ الْمَجَازِيِّ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «ع د ن»، وَجَمْعُهُ «مَعَادِنُ» عَلَى «مَفَاعِلَ»."
       ],
       "collocations": [
-        "مَعْدِنُ الْحَدِيدِ"
+        "مَعْدِنُ الْحَدِيدِ",
+        "مَعَادِنُ الْأَرْضِ",
+        "طَيِّبُ الْمَعْدِنِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ الْجِسْمُ إِلَى مَعَادِنَ مُعَيَّنَةٍ."
+        "الذَّهَبُ مِنْ أَثْمَنِ الْمَعَادِنِ عَلَى وَجْهِ الْأَرْضِ.",
+        "هَذَا الرَّجُلُ مَعْدِنُهُ طَيِّبٌ.",
+        "يَحْتَاجُ الْجِسْمُ إِلَى مَعَادِنَ مُعَيَّنَةٍ."
       ],
-      "usage_note_ar": "لَهُ مَعْنًى جِيُولُوجِيٌّ وَمَعْنًى غِذَائِيٌّ.",
-      "synonyms": [],
+      "usage_note_ar": "«الذَّهَبُ» مُبْتَدَأٌ، وَ«أَثْمَنِ» مَجْرُورٌ بِـ«مِنْ» وَمُضَافٌ إِلَى «الْمَعَادِنِ»، وَ«وَجْهِ» مُضَافٌ إِلَى «الْأَرْضِ». وَفِي الْمِثَالِ الثَّانِي «مَعْدِنُهُ» مُبْتَدَأٌ وَ«طَيِّبٌ» خَبَرٌ، وَجُمْلَتُهُمَا خَبَرٌ عَنْ «هَذَا الرَّجُلُ». وَفِي مِثَالِ الْجِسْمِ «مَعَادِنَ» مَجْرُورٌ بِالْفَتْحَةِ بَعْدَ «إِلَى»، وَ«مُعَيَّنَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَمَعْدِنُ الرَّجُلِ أَصْلُهُ أَوْ طَبْعُهُ، لَا مَادَّةٌ صُلْبَةٌ. وَفِي الْعُلُومِ يَتَخَصَّصُ الْمَعْنَى بِحَسَبِ الْمَجَالِ؛ فَلَا تُسَاوِي الْمَعَادِنُ فِي الْجِيُولُوجِيَا كُلَّ الْفِلِزَّاتِ.",
+      "synonyms": [
+        "أَصْلٌ: فِي مَعْنَى مَعْدِنِ الشَّخْصِ.",
+        "طَبْعٌ: فِي وَصْفِ خِصَالِ الشَّخْصِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدن"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْدِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_073",

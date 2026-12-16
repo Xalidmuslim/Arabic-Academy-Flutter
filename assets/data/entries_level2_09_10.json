@@ -2959,20 +2959,25 @@
     {
       "id": "l2u10_011",
       "arabic": "مَعْجُونٌ",
-      "meaning_ar": "مَادَّةٌ لَيِّنَةٌ تُسْتَعْمَلُ لِغَرَضٍ مُعَيَّنٍ.",
+      "meaning_ar": "مَادَّةٌ لَيِّنَةٌ تُسْتَعْمَلُ لِغَرَضٍ مُعَيَّنٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى صِيغَةِ «مَفْعُولٍ» مِنْ «عَجَنَ يَعْجِنُ» مِنْ «ع ج ن». وَالْجَمْعُ الْمَطْبُوعُ «مَعَاجِينُ»."
       ],
       "collocations": [
-        "مَعْجُونُ الْأَسْنَانِ"
+        "مَعْجُونُ الْأَسْنَانِ",
+        "مَعْجُونُ الطَّمَاطِمِ"
       ],
       "examples_ar": [
+        "ضَعْ مَعْجُونَ الْأَسْنَانِ فِي الْفُرْشَاةِ.",
+        "مَعْجُونُ الطَّمَاطِمِ أَحْمَرُ اللَّوْنِ.",
         "اسْتَعْمَلْتُ مَعْجُونَ الْأَسْنَانِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«ضَعْ» أَمْرٌ، وَ«مَعْجُونَ» مَفْعُولٌ بِهِ وَمُضَافٌ، وَ«الْفُرْشَاةِ» مَجْرُورٌ بِـ«فِي» فِي النَّصِّ الْمَطْبُوعِ؛ وَيَشِيعُ «عَلَى الْفُرْشَاةِ» عِنْدَ قَصْدِ السَّطْحِ. وَفِي مِثَالِ الطَّمَاطِمِ «مَعْجُونُ» مُبْتَدَأٌ وَ«أَحْمَرُ» خَبَرٌ وَمُضَافٌ إِلَى «اللَّوْنِ». وَفِي مِثَالِ الِاسْتِعْمَالِ «مَعْجُونَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَالْعَجِينُ لَا يَسْتَوْعِبُ كُلَّ مَا يُسَمَّى مَعْجُونًا.",
+      "additional_meanings_ar": [
+        "مَادَّةٌ لَيِّنَةٌ تُشْبِهُ الْعَجِينَ فِي قِوَامِهَا، وَتَخْتَلِفُ أَنْوَاعُهَا بِاخْتِلَافِ الِاسْتِعْمَالِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2996,7 +3001,37 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجن"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْجُونٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u10_012",
