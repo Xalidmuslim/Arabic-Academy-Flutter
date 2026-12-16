@@ -1018,21 +1018,27 @@
       "arabic": "كَمِّيَّةٌ",
       "meaning_ar": "مِقْدَارُ مَا يُوجَدُ مِنْ شَيْءٍ أَوْ مَا يُؤْخَذُ مِنْهُ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ مِنْ «كَمٍّ»، عَلَى صِيغَةِ الْمَصْدَرِ الصِّنَاعِيِّ؛ جَمْعُهُ «كَمِّيَّاتٌ»."
+        "اِسْمٌ مُؤَنَّثٌ بِتَشْدِيدِ الْمِيمِ وَالْيَاءِ؛ وَمِنْ جَمْعِهِ «كَمِّيَّاتٌ»."
       ],
       "synonyms": [
-        "مِقْدَارٌ: فِي بَيَانِ مَبْلَغِ الشَّيْءِ."
+        "قَدْرٌ",
+        "مِقْدَارٌ"
       ],
       "antonyms": [],
       "collocations": [
         "كَمِّيَّةُ الْمَاءِ",
-        "كَمِّيَّاتٌ كَبِيرَةٌ"
+        "كَمِّيَّاتٌ كَبِيرَةٌ",
+        "كَمِّيَّةٌ مِنَ الْمَاءِ"
       ],
       "examples_ar": [
+        "فِي السُّوقِ كَمِّيَّةٌ كَبِيرَةٌ مِنَ الْبَضَائِعِ.",
+        "أَعْطَاهُ كَمِّيَّةً قَلِيلَةً مِنَ الْمَالِ.",
         "قِسْنَا كَمِّيَّةَ الْمَاءِ فِي الْخَزَّانِ."
       ],
-      "usage_note_ar": "«كَمِّيَّةَ» مَفْعُولٌ بِهِ، وَ«الْمَاءِ» مُضَافٌ إِلَيْهِ. وَ«كَبِيرَةٍ» فِي الدَّرْسِ نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. «قِلَّةٌ» لَا تُضَادُّ «كَمِّيَّةً» مُطْلَقًا؛ فَقَدْ تَكُونُ الْكَمِّيَّةُ قَلِيلَةً أَوْ كَثِيرَةً.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَمِّيَّةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«كَبِيرَةٌ» نَعْتٌ. وَ«مِنَ الْبَضَائِعِ» بَيَانٌ لِنَوْعِ الْمَعْدُودِ.",
+      "additional_meanings_ar": [
+        "قَدْرُ شَيْءٍ، وَيُمْكِنُ بَيَانُهُ بِعَدَدٍ أَوْ قِيَاسٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -1072,8 +1078,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 287,
+        "pdf_page": 292,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَمِّيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 287,
+        "pdf_page": 292,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_042",

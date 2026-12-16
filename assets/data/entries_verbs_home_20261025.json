@@ -1515,23 +1515,60 @@
       "id": "editorial_verbs_home_20261025_039",
       "arabic": "كَنَسَ",
       "meaning_ar": "جَمَعَ الْغُبَارَ وَالْأَوْسَاخَ بِمِكْنَسَةٍ مِنْ سَطْحِ الْأَرْضِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَزَالَ الْغُبَارَ أَوِ الْقُمَامَةَ عَنْ مَكَانٍ بِالْمِكْنَسَةِ أَوْ نَحْوِهَا."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَكْنُسُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ «كَنَسَ»، وَالْمُضَارِعُ «يَكْنُسُ»، وَالْمَصْدَرُ «كَنْسٌ»، وَالْأَمْرُ «اكْنُسْ»، وَالْمَفْعُولُ «مَكْنُوسٌ»."
       ],
       "collocations": [
-        "كَنَسَ الْأَرْضَ"
+        "كَنَسَ الْأَرْضَ",
+        "كَنَسَ الْغُرْفَةَ"
       ],
       "examples_ar": [
-        "كَنَسَ الْعَامِلُ الْمَمَرَّ قَبْلَ الْفَتْحِ."
+        "كَنَسَ الْكَنَّاسُ الشَّارِعَ.",
+        "أَكْنُسُ غُرْفَتِي كُلَّ صَبَاحٍ.",
+        "كَنَسَ الْعَامِلُ الْمَمَرَّ قَبْلَ الْفَتْحِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى الْمَكَانِ الَّذِي تُزَالُ أَوْسَاخُهُ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْكَنَّاسُ» فَاعِلٌ وَ«الشَّارِعَ» مَفْعُولٌ بِهِ. وَ«كُلَّ» ظَرْفُ زَمَانٍ فِي الْمِثَالِ الثَّانِي.",
+      "synonyms": [
+        "كَسَحَ: فِي مَعْنَى إِزَالَةِ الْقُمَامَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كنس"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 287,
+        "pdf_page": 292,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَنَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 287,
+        "pdf_page": 292,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_040",

@@ -1279,6 +1279,10 @@ class VerbLexiconTests(unittest.TestCase):
                 root, column = ("كرر", "right") if e["id"].endswith("_015") else ("كسر", "left")
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (283, 288, column))
                 self.assertEqual(e["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
+            elif e["id"] == "editorial_verbs_home_20261025_039":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (287, 292, "left"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/كنس"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
