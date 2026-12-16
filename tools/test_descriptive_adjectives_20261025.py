@@ -474,6 +474,8 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                                              "https://khzanah.com/books/9579?pageIndex=492"])
                 else:
                     expected_sources.append("https://www.arabicacademy.gov.eg/ar/محرك-البحث/اسْتَعْمَلَ?exact_search=true")
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 317)
+                    expected_sources.extend("https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root for root in ("عمل", "خدم", "جدد"))
                 self.assertEqual(entry["sources"], expected_sources)
             elif entry["id"] == "ind_adjective_context_20261025_073":
                 ref, = entry["book_references"]
