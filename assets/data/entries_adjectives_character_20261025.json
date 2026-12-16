@@ -163,24 +163,64 @@
     {
       "id": "ind_adjective_character_20261025_007",
       "arabic": "مُتَحَيِّزٌ",
-      "meaning_ar": "يَمِيلُ إِلَى طَرَفٍ دُونَ آخَرَ بِصُورَةٍ تُؤَثِّرُ فِي عَدَالَةِ حُكْمِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَمِيلُ إِلَى طَرَفٍ دُونَ آخَرَ بِصُورَةٍ تُؤَثِّرُ فِي عَدَالَةِ حُكْمِهِ.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَنْ يَمِيلُ إِلَى طَرَفٍ أَوْ يُؤَيِّدُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتَحَيِّزَةٌ"
+        "صِفَةٌ وَاسْمُ فَاعِلٍ مِنْ «تَحَيَّزَ يَتَحَيَّزُ»؛ وَالْمُؤَنَّثُ «مُتَحَيِّزَةٌ». وَيُقَالُ «تَحَيَّزَ إِلَى» وَ«تَحَيَّزَ لِـ»."
       ],
       "collocations": [
-        "مُقَيِّمٌ مُتَحَيِّزٌ"
+        "مُقَيِّمٌ مُتَحَيِّزٌ",
+        "مُتَحَيِّزٌ لِطَرَفٍ"
       ],
       "examples_ar": [
-        "رَفَضَ الْبَاحِثُ الْحُكْمَ الْمُتَحَيِّزَ."
+        "أَرَاكَ مُتَحَيِّزًا لِأَخِيكَ.",
+        "أَنَا مُتَحَيِّزٌ لِلْحَقِّ.",
+        "رَفَضَ الْبَاحِثُ الْحُكْمَ الْمُتَحَيِّزَ."
       ],
-      "usage_note_ar": "يُقَابِلُ الْمَوْقِفَ الْمُنْصِفَ فِي الْمُقَارَنَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "الْكَافُ فِي «أَرَاكَ» مَفْعُولٌ بِهِ، وَ«مُتَحَيِّزًا» وَصْفٌ مَنْصُوبٌ. وَ«مُتَحَيِّزٌ» خَبَرُ «أَنَا». وَقَدْ يَدُلُّ الْمَيْلُ عَلَى عَدَمِ الْإِنْصَافِ، أَوْ عَلَى تَأْيِيدٍ صَرِيحٍ كَمَا فِي «مُتَحَيِّزٌ لِلْحَقِّ».",
+      "synonyms": [
+        "مَائِلٌ إِلَى",
+        "مُؤَيِّدٌ: فِي سِيَاقِ التَّأْيِيدِ."
+      ],
+      "antonyms": [
+        "مُحَايِدٌ: فِي مُقَابَلَةِ الِانْحِيَازِ إِلَى طَرَفٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حيز"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَحَيِّزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_008",
@@ -3420,24 +3460,65 @@
     {
       "id": "ind_adjective_character_20261025_102",
       "arabic": "مُتْرَفٌ",
-      "meaning_ar": "يَعِيشُ فِي نَعِيمٍ وَرَفَاهِيَةٍ وَيَتَمَتَّعُ بِخَيْرَاتٍ كَثِيرَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَعِيشُ فِي نَعِيمٍ وَرَفَاهِيَةٍ وَيَتَمَتَّعُ بِخَيْرَاتٍ كَثِيرَةٍ.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَنْ أُوسِعَ عَلَيْهِ فِي النِّعْمَةِ وَالرَّفَاهِيَةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتْرَفَةٌ"
+        "صِفَةٌ وَاسْمُ مَفْعُولٍ عَلَى «مُفْعَلٍ» مِنْ «أَتْرَفَ يُتْرِفُ»؛ وَالْمُؤَنَّثُ «مُتْرَفَةٌ»."
       ],
       "collocations": [
         "عَيْشٌ مُتْرَفٌ"
       ],
       "examples_ar": [
-        "عَاشَ الرَّجُلُ عَيْشًا مُتْرَفًا."
+        "لَا يَشْعُرُ هَذَا الْمُتْرَفُ بِآلَامِ الْفُقَرَاءِ.",
+        "وَإِذَا أَرَدْنَا أَنْ نُهْلِكَ قَرْيَةً أَمَرْنَا مُتْرَفِيهَا فَفَسَقُوا فِيهَا فَحَقَّ عَلَيْهَا الْقَوْلُ فَدَمَّرْنَاهَا تَدْمِيرًا",
+        "عَاشَ الرَّجُلُ عَيْشًا مُتْرَفًا."
       ],
-      "usage_note_ar": "هِيَ صِفَةٌ لِكَثْرَةِ النَّعِيمِ وَالْإِسْرَافِ أَحْيَانًا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُتْرَفُ» تَابِعٌ لِـ«هَذَا» فِي مَحَلِّ رَفْعِ الْفَاعِلِ. وَ«مُتْرَفِيهَا» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ، وَحُذِفَتِ النُّونُ لِلْإِضَافَةِ. وَلَا تَتَضَمَّنُ الصِّيغَةُ بِنَفْسِهَا تَعْمِيمَ الْحُكْمِ عَلَى كُلِّ غَنِيٍّ.",
+      "synonyms": [
+        "مُنَعَّمٌ",
+        "مُرَفَّهٌ"
+      ],
+      "antonyms": [
+        "مُعْوِزٌ: فِي مُقَابَلَةِ وَفْرَةِ النِّعْمَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترف",
+        "https://quran.com/17/16"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتْرَفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "17:16"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_103",

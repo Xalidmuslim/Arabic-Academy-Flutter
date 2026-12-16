@@ -2442,24 +2442,63 @@
     {
       "id": "ind_adjective_cognition_20261025_082",
       "arabic": "مُتَاحٌ",
-      "meaning_ar": "يُمْكِنُ الْحُصُولُ عَلَيْهِ أَوِ اسْتِعْمَالُهُ دُونَ مَانِعٍ حَالِيٍّ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُمْكِنُ الْحُصُولُ عَلَيْهِ أَوِ اسْتِعْمَالُهُ دُونَ مَانِعٍ حَالِيٍّ.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَا تَوَفَّرَ وَأَمْكَنَ الِانْتِفَاعُ بِهِ أَوِ الْوُصُولُ إِلَيْهِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتَاحَةٌ"
+        "صِفَةٌ وَاسْمُ مَفْعُولٍ مِنْ «أَتَاحَ يُتِيحُ»؛ وَالْمُؤَنَّثُ «مُتَاحَةٌ»."
       ],
       "collocations": [
-        "مَرْجِعٌ مُتَاحٌ"
+        "مَرْجِعٌ مُتَاحٌ",
+        "فُرْصَةٌ مُتَاحَةٌ"
       ],
       "examples_ar": [
-        "أَصْبَحَتِ الْمَادَّةُ مُتَاحَةً لِلطُّلَّابِ."
+        "أَصْبَحَ دُخُولُ الْجَامِعَةِ مُتَاحًا لِكُلِّ نَاجِحٍ.",
+        "أَصْبَحَتِ الْمَادَّةُ مُتَاحَةً لِلطُّلَّابِ."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِإِمْكَانِ الْوُصُولِ أَوِ الِاسْتِخْدَامِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«دُخُولُ» اسْمُ «أَصْبَحَ»، وَ«مُتَاحًا» خَبَرُهَا، وَ«لِكُلِّ نَاجِحٍ» يُبَيِّنُ مَنْ يُمْكِنُهُ الدُّخُولُ. وَالْمُتَاحُ قَدْ يَتَعَلَّقُ بِالتَّوَفُّرِ، لَا بِحُكْمِ الْإِبَاحَةِ فَقَطْ.",
+      "synonyms": [
+        "مُمْكِنٌ",
+        "مُتَوَفِّرٌ: فِي سِيَاقِ الْمَوَارِدِ."
+      ],
+      "antonyms": [
+        "مَمْنُوعٌ: فِي سِيَاقِ الْإِذْنِ.",
+        "غَيْرُ مُتَوَفِّرٍ: فِي سِيَاقِ الْمَوَارِدِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تيح"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_083",

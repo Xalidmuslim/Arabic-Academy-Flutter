@@ -1765,9 +1765,11 @@
       "id": "bayna_textbook_v1u16_040",
       "arabic": "مَتَاحِفُ",
       "meaning_ar": "أَمَاكِنُ تُحْفَظُ فِيهَا مَقْتَنَيَاتٌ ذَاتُ قِيمَةٍ تَارِيخِيَّةٍ أَوْ فَنِّيَّةٍ أَوْ عِلْمِيَّةٍ وَتُعْرَضُ لِلنَّاسِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «مَتْحَفٍ»، أَيْ أَمَاكِنُ تُحْفَظُ فِيهَا مَجْمُوعَاتٌ وَتُعْرَضُ لِلزُّوَّارِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «مَفَاعِلَ» مِنْ «ت ح ف»، مُفْرَدُهُ «مَتْحَفٌ». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ بِـ«أَلْ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ»؛ وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ. وَالْمَطْبُوعُ يُحِيلُ إِلَى الْمُفْرَدِ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1776,10 +1778,11 @@
         "مَتَاحِفُ الْمَدِينَةِ"
       ],
       "examples_ar": [
+        "زُرْتُ مَتَاحِفَ مُخْتَلِفَةً فِي الْمَدِينَةِ.",
         "زُرْنَا مَتَاحِفَ عَدِيدَةً.",
         "تَنَقَّلْنَا بَيْنَ مَتَاحِفِ الْعَاصِمَةِ."
       ],
-      "usage_note_ar": "«الْمَتَاحِفُ» جَمْعٌ، وَ«الْمَتْحَفُ» مُفْرَدٌ. وَ«الْمَعَارِضُ» لَيْسَتْ مُرَادِفَةً لَهَا؛ فَقَدْ يَكُونُ الْمَعْرِضُ مُؤَقَّتًا وَلَا يَحْفَظُ الْمَقْتَنَيَاتِ.",
+      "usage_note_ar": "«مَتَاحِفَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ دُونَ تَنْوِينٍ، وَ«مُخْتَلِفَةً» نَعْتُهُ. وَالْجَمْعُ هُنَا لِلْأَمَاكِنِ، لَا لِلْمَعْرُوضَاتِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1819,7 +1822,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=232"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَتَاحِفُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَتْحَفٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u16_041",

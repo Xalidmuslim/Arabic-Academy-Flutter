@@ -1345,24 +1345,57 @@
     {
       "id": "editorial_daily_travel_20261025_044",
       "arabic": "مَتْحَفٌ",
-      "meaning_ar": "مَكَانٌ تُحْفَظُ وَتُعْرَضُ فِيهِ أَشْيَاءُ ذَاتُ قِيمَةٍ تَارِيخِيَّةٍ أَوْ فَنِّيَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ تُحْفَظُ وَتُعْرَضُ فِيهِ أَشْيَاءُ ذَاتُ قِيمَةٍ تَارِيخِيَّةٍ أَوْ فَنِّيَّةٍ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ تُحْفَظُ فِيهِ الْآثَارُ أَوِ الْمَجْمُوعَاتُ، وَتُعْرَضُ عَلَى الزُّوَّارِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَكَانٍ عَلَى «مَفْعَلٍ» مِنْ «ت ح ف»، وَجَمْعُهُ «مَتَاحِفُ»."
       ],
       "collocations": [
-        "مَتْحَفٌ وَطَنِيٌّ"
+        "مَتْحَفٌ وَطَنِيٌّ",
+        "مَتْحَفُ الْآثَارِ"
       ],
       "examples_ar": [
+        "شَاهَدْتُ مَتْحَفَ الْحَضَارَةِ الْإِسْلَامِيَّةِ.",
         "دَخَلَ الْأَطْفَالُ الْمَتْحَفَ مَعَ مُرْشِدٍ."
       ],
-      "usage_note_ar": "يَهْدِفُ إِلَى الْحِفَاظِ عَلَى الْمَقْتَنَيَاتِ وَتَعْرِيفِ الزُّوَّارِ بِهَا.",
+      "usage_note_ar": "«مَتْحَفَ» مَفْعُولٌ بِهِ مُضَافٌ وَ«الْحَضَارَةِ» مُضَافٌ إِلَيْهِ. وَ«الْإِسْلَامِيَّةِ» نَعْتٌ لِلْحَضَارَةِ. وَالْمَتْحَفُ أَخَصُّ مِنْ مُجَرَّدِ مَعْرِضٍ مُؤَقَّتٍ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تحف"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَتْحَفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_travel_20261025_045",

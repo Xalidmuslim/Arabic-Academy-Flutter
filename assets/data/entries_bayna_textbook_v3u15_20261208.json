@@ -2192,27 +2192,31 @@
       "id": "bayna_textbook_v3u15_036",
       "arabic": "مَتَاعِبُ",
       "meaning_ar": "صُعُوبَاتٌ وَمَشَقَّاتٌ يَلْقَاهَا الْمَرْءُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَصَاعِبُ أَوْ آلامٌ تُتْعِبُ الْإِنْسَانَ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «ت ع ب»، وَمُفْرَدُهُ «مَتْعَبٌ» أَوْ «مَتْعَبَةٌ». وَالْمُثَنَّى «مَتْعَبَانِ» أَوْ «مَتْعَبَتَانِ» فِي الرَّفْعِ.",
-        "هُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِأَنَّهُ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ: «مِنْ مَتَاعِبَ»، وَيُجَرُّ بِالْكَسْرَةِ مَعَ التَّعْرِيفِ أَوِ الْإِضَافَةِ، نَحْوَ «مِنْ مَتَاعِبِ السَّفَرِ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ»؛ وَمُفْرَدُهُ «مَتْعَبٌ». وَيُمْنَعُ مِنَ الصَّرْفِ إِذَا لَمْ يُعَرَّفْ أَوْ يُضَفْ."
       ],
       "synonyms": [
-        "مَصَاعِبُ: لِمَا يَعْسُرُ تَجَاوُزُهُ.",
-        "مَشَقَّاتٌ: لِمَا يَقْتَضِي جُهْدًا أَوِ احْتِمَالًا."
+        "مَصَاعِبُ",
+        "مَشَقَّاتٌ: فِيمَا يَحْتَاجُ إِلَى جُهْدٍ أَوِ احْتِمَالٍ.",
+        "آلَامٌ: إِذَا دَلَّ السِّيَاقُ عَلَى الْأَذَى."
       ],
       "antonyms": [
-        "يُسْرُ الْأُمُورِ: مُقَابِلٌ مَعْنَوِيٌّ لَا ضِدٌّ مُطْلَقٌ."
+        "رَاحَةٌ: فِي مُقَابَلَةِ التَّعَبِ وَالْمَشَقَّةِ."
       ],
       "collocations": [
         "مَتَاعِبُ الْحَيَاةِ",
         "مَتَاعِبُ السَّفَرِ"
       ],
       "examples_ar": [
+        "كَانَ يَشْكُو مِنْ مَتَاعِبِ الْحَيَاةِ.",
+        "شَعَرَ بِمَتَاعِبَ كَثِيرَةٍ، بَعْدَ أَنْ تَخَلَّى عَنْهُ أَصْدِقَاؤُهُ.",
         "تَغَلَّبَ الْمُسَافِرُ عَلَى مَتَاعِبِ الطَّرِيقِ.",
         "مَرَّتِ الْأُسْرَةُ بِمَتَاعِبَ كَثِيرَةٍ."
       ],
-      "usage_note_ar": "الْمُرَادُ فِي الدَّرْسِ مَشَقَّاتُ الْحَيَاةِ، لَا مُجَرَّدُ الْإِعْيَاءِ. وَ«مَتَاعِبُ» لَيْسَتْ جَمْعَ «مُتْعِبٍ» اسْمِ الْفَاعِلِ.",
+      "usage_note_ar": "«مَتَاعِبِ الْحَيَاةِ» مَجْرُورٌ بِالْكَسْرَةِ لِلْإِضَافَةِ. أَمَّا «بِمَتَاعِبَ كَثِيرَةٍ» فَجُرَّ «مَتَاعِبَ» بِالْفَتْحَةِ، وَجُرَّ نَعْتُهُ بِالْكَسْرَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2246,9 +2250,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=149",
-        "https://www.islamarchive.cc/maagem/?search=تاعَ"
+        "https://www.islamarchive.cc/maagem/?search=تاعَ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تعب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَتَاعِبُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 302,
+        "pdf_page": 305,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u15_038",

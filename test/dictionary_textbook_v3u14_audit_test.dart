@@ -316,7 +316,8 @@ void main() {
         expect(
           card.examples,
           hasLength(
-            id == 'bayna_textbook_v3u14_054'
+            id == 'bayna_textbook_v3u14_054' ||
+                    id == 'bayna_textbook_v3u14_063'
                 ? 5
                 : id == 'bayna_textbook_v3u14_016' ||
                     id == 'bayna_textbook_v3u14_020' ||
@@ -350,6 +351,13 @@ void main() {
           expect(card.examples.first, 'يُصْهَرُ بِهِ مَا فِي بُطُونِهِمْ وَالْجُلُودُ');
         } else if (id == 'bayna_textbook_v3u14_053') {
           expect(card.examples.first, 'سَالَ الْعَرَقُ مِنْ جَبِينِ اللَّاعِبِ.');
+        } else if (id == 'bayna_textbook_v3u14_063') {
+          expect(card.examples, containsAll(<String>[
+            'يَا أَيُّهَا الْمُدَّثِّرُ',
+            'قُمْ فَأَنْذِرْ',
+          ]));
+          expect(card.examples.any((example) => example.contains('بِبِطَانِيَّةٍ')), isTrue);
+          expect(card.examples.any((example) => example.contains('بِمِعْطَفِهَا')), isTrue);
         } else if (id == 'bayna_textbook_v3u14_052') {
           expect(card.examples[0], contains('فَأَهْلَكَهُ الظَّمَأُ'));
           expect(card.examples[1], 'ذَلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأٌ وَلَا نَصَبٌ');

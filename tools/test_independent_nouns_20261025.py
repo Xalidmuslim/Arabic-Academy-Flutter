@@ -1323,6 +1323,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (301, 304, "right"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدأ",
                                                             "https://islamcontent.com/storage/contents/203/ar-sharah-alajarumia.pdf#page=89"])
+                    elif entry["id"] in {"ind_noun_health_20261025_115", "ind_noun_community_20261026_082"}:
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (302, 305, "right"))
+                        root = "تبع" if entry["id"] == "ind_noun_health_20261025_115" else "تحف"
+                        self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

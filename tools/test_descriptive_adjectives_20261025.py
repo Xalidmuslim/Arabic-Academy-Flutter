@@ -751,6 +751,20 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                          "ind_adjective_context_20261025_007": "أخر",
                          "ind_adjective_cognition_20261025_003": "بهم"}
                 self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{roots[entry['id']]}"])
+            elif entry["id"] in {"ind_adjective_cognition_20261025_082", "ind_adjective_context_20261025_028",
+                                  "ind_adjective_character_20261025_007", "ind_adjective_context_20261025_067",
+                                  "ind_adjective_character_20261025_102"}:
+                provenance = entry["source_provenance"]
+                affluent = entry["id"] == "ind_adjective_character_20261025_102"
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]),
+                                 (302, 305, "left" if affluent else "right"))
+                roots = {"ind_adjective_cognition_20261025_082": "تيح", "ind_adjective_context_20261025_028": "تبع",
+                         "ind_adjective_character_20261025_007": "حيز", "ind_adjective_context_20261025_067": "خصص",
+                         "ind_adjective_character_20261025_102": "ترف"}
+                sources = [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{roots[entry['id']]}"]
+                if affluent:
+                    sources.append("https://quran.com/17/16")
+                self.assertEqual(entry["sources"], sources)
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
