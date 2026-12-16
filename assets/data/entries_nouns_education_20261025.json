@@ -2589,24 +2589,59 @@
     {
       "id": "ind_noun_education_20261025_076",
       "arabic": "لَجْنَةٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ الْأَشْخَاصِ تُكَلَّفُ بِمُهِمَّةٍ أَوْ قَرَارٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَجْمُوعَةٌ مِنَ الْأَشْخَاصِ تُكَلَّفُ بِمُهِمَّةٍ أَوْ قَرَارٍ.",
+      "additional_meanings_ar": [
+        "جَمَاعَةٌ تُخْتَارُ لِلنَّظَرِ فِي أَمْرٍ أَوْ لِأَدَاءِ مَهَمَّةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ لِجَانٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»؛ وَمِنْ جَمْعِهِ «لِجَانٌ»."
       ],
       "collocations": [
-        "لَجْنَةُ الِامْتِحَانِ"
+        "لَجْنَةُ الِامْتِحَانِ",
+        "لَجْنَةٌ ثَقَافِيَّةٌ"
       ],
       "examples_ar": [
-        "اجْتَمَعَتِ اللَّجْنَةُ لِتَقْيِيمِ الْأَعْمَالِ."
+        "شَكَّلَتِ الْحُكُومَةُ لِجَانًا مِنْهَا: اللَّجْنَةُ الِاجْتِمَاعِيَّةُ، وَاللَّجْنَةُ الثَّقَافِيَّةُ، وَاللَّجْنَةُ الْعُلْيَا.",
+        "اجْتَمَعَتِ اللَّجْنَةُ لِتَقْيِيمِ الْأَعْمَالِ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ فِي الْمُؤَسَّسَاتِ وَالْإِدَارَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«لِجَانًا» مَفْعُولٌ بِهِ فِي الشَّاهِدِ؛ وَ«اللَّجْنَةُ» اسْمٌ لِلْجَمَاعَةِ، لَا لِلْمَهَمَّةِ الَّتِي تُكَلَّفُ بِهَا.",
+      "synonyms": [
+        "هَيْئَةٌ: إِذَا خُصِّصَتْ لِمَهَمَّةٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لجن"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَجْنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_077",

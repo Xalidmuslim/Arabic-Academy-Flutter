@@ -1071,25 +1071,32 @@
       "arabic": "لَجَأَ",
       "meaning_ar": "قَصَدَ مَكَانًا أَوْ شَخْصًا يَطْلُبُ عِنْدَهُ الْحِمَايَةَ أَوِ الْعَوْنَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مَهْمُوزُ اللَّامِ مِنْ «ل ج أ»: لَجَأَ، يَلْجَأُ، اِلْجَأْ، لُجُوءٌ. اِسْمُ الْفَاعِلِ «لَاجِئٌ». وَيَرِدُ مَعَهُ «إِلَى»."
+        "فِعْلٌ لَازِمٌ مَهْمُوزُ اللَّامِ؛ «لَجَأَ يَلْجَأُ لُجُوءًا»، وَالْأَمْرُ «الْجَأْ»، وَاسْمُ الْفَاعِلِ «لَاجِئٌ»؛ يُعَدَّى بِـ«إِلَى»."
       ],
       "examples_ar": [
+        "لَجَأْتُ إِلَى اللَّهِ.",
+        "لَجَأَ الْمَظْلُومُ إِلَى الْقَاضِي.",
         "لَجَأَ الْمُسَافِرُ إِلَى مَكَانٍ آمِنٍ."
       ],
-      "usage_note_ar": "«الْمُسَافِرُ» فَاعِلٌ، وَ«مَكَانٍ» مَجْرُورٌ بِـ«إِلَى»، وَ«آمِنٍ» نَعْتٌ. وَلَا يَلْزَمُ مِنْ «لَجَأَ إِلَى حَلٍّ» أَنْ يَنْتَقِلَ إِلَى مَكَانٍ.",
+      "usage_note_ar": "«الْمَظْلُومُ» فَاعِلٌ، وَ«الْقَاضِي» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ. وَ«لَجَأَ» غَيْرُ «أَلْجَأَ» بِمَعْنَى اضْطَرَّ.",
       "collocations": [
         "لَجَأَ إِلَى مَلْجَإٍ",
-        "لَجَأَ إِلَى وَسِيلَةٍ"
+        "لَجَأَ إِلَى وَسِيلَةٍ",
+        "لَجَأَ إِلَى الْقَاضِي"
       ],
       "synonyms": [
-        "احْتَمَى بِـ: فِي طَلَبِ الْحِمَايَةِ."
+        "قَصَدَ: فِي سِيَاقِ طَلَبِ الْعَوْنِ.",
+        "احْتَمَى: فِي سِيَاقِ الْمَلَاذِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "تَوَجَّهَ إِلَى مَنْ يَطْلُبُ عَوْنَهُ، أَوْ قَصَدَ مَكَانًا لِيَحْتَمِيَ فِيهِ.",
         "اسْتَعَانَ بِوَسِيلَةٍ أَوْ عَمِلَ بِحَلٍّ لِتَجَاوُزِ صُعُوبَةٍ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1128,7 +1135,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لجأ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَجَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u03_036",

@@ -3019,22 +3019,28 @@
     {
       "id": "l2u08_008",
       "arabic": "لَجْنَةٌ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ لَهُمْ مَهَمَّةٌ مُشْتَرَكَةٌ.",
+      "meaning_ar": "مَجْمُوعَةٌ مِنَ النَّاسِ لَهُمْ مَهَمَّةٌ مُشْتَرَكَةٌ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ل ج ن»، وَجَمْعُ التَّكْسِيرِ «لِجَانٌ» عَلَى «فِعَالٍ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ»؛ وَمِنْ جَمْعِهِ «لِجَانٌ»."
       ],
       "collocations": [
         "لَجْنَةُ التَّحْكِيمِ",
-        "لِجَانُ الِاخْتِيَارِ"
+        "لِجَانُ الِاخْتِيَارِ",
+        "لَجْنَةٌ ثَقَافِيَّةٌ"
       ],
       "examples_ar": [
+        "شَكَّلَتِ الْحُكُومَةُ لِجَانًا مِنْهَا: اللَّجْنَةُ الِاجْتِمَاعِيَّةُ، وَاللَّجْنَةُ الثَّقَافِيَّةُ، وَاللَّجْنَةُ الْعُلْيَا.",
         "اجْتَمَعَتْ لَجْنَةُ التَّحْكِيمِ.",
         "اِجْتَمَعَتْ لَجْنَةُ التَّحْكِيمِ لِاخْتِيَارِ الْفَائِزِينَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "هَيْئَةٌ: إِذَا خُصِّصَتْ لِمَهَمَّةٍ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "اللَّجْنَةُ جَمَاعَةٌ مُكَلَّفَةٌ بِمُهِمَّةٍ، وَلَا تُسَمَّى كُلُّ جَمَاعَةٍ «لَجْنَةً». وَقَدْ يَخْتَلِفُ اخْتِصَاصُ لَجْنَةِ التَّحْكِيمِ عَنِ اخْتِصَاصِ لَجْنَةِ التَّنْظِيمِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لِجَانًا» مَفْعُولٌ بِهِ فِي الشَّاهِدِ؛ وَ«اللَّجْنَةُ» اسْمٌ لِلْجَمَاعَةِ، لَا لِلْمَهَمَّةِ الَّتِي تُكَلَّفُ بِهَا.",
+      "additional_meanings_ar": [
+        "جَمَاعَةٌ تُخْتَارُ لِلنَّظَرِ فِي أَمْرٍ أَوْ لِأَدَاءِ مَهَمَّةٍ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3078,7 +3084,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لجن",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=202"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَجْنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u08_009",

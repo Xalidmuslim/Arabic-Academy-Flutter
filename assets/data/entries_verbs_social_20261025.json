@@ -4885,24 +4885,65 @@
     {
       "id": "editorial_verbs_social_20261025_100",
       "arabic": "لَحِقَ",
-      "meaning_ar": "وَصَلَ إِلَى شَخْصٍ أَوْ شَيْءٍ كَانَ قَدْ تَقَدَّمَ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "وَصَلَ إِلَى شَخْصٍ أَوْ شَيْءٍ كَانَ قَدْ تَقَدَّمَ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "وَصَلَ إِلَى مَنْ أَوْ مَا سَبَقَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلْحَقُ"
+        "فِعْلٌ ثُلَاثِيٌّ؛ الْمَاضِي «لَحِقَ»، وَالْمُضَارِعُ «يَلْحَقُ»، وَالْمَصْدَرُ «لِحَاقٌ»، وَالْأَمْرُ «الْحَقْ». وَيَرِدُ مَعَ الْبَاءِ، نَحْوَ «لَحِقَ بِالْقِطَارِ»."
       ],
       "collocations": [
-        "لَحِقَ بِالْحَافِلَةِ"
+        "لَحِقَ بِالْحَافِلَةِ",
+        "لَحِقَ بِأُسْرَتِهِ"
       ],
       "examples_ar": [
-        "لَحِقَ الطَّالِبُ بِأَصْدِقَائِهِ فِي الطَّرِيقِ."
+        "لَحِقَ الْأَبُ بِأُسْرَتِهِ الْمُسَافِرَةِ.",
+        "كَيْفَ يَلْحَقُ الْخَامِلُ بِالْعَامِلِ؟",
+        "لَحِقْتُ بِالْقِطَارِ فِي الْمَحَطَّةِ الْأَخِيرَةِ.",
+        "لَحِقَ الطَّالِبُ بِأَصْدِقَائِهِ فِي الطَّرِيقِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِالْبَاءِ إِلَى مَنْ أَوْ مَا يَتْبَعُهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْأَبُ» فَاعِلٌ وَ«الْمُسَافِرَةِ» نَعْتٌ. وَ«لَحِقَ بِهِ» غَيْرُ «لَاحَقَهُ»؛ فَالْمُلَاحَقَةُ لَا تَقْتَضِي الْإِدْرَاكَ.",
+      "synonyms": [
+        "أَدْرَكَ: فِي سِيَاقِ اللِّحَاقِ."
+      ],
+      "antonyms": [
+        "فَاتَهُ: مُقَابَلَةٌ سِيَاقِيَّةٌ لِإِدْرَاكِ مَا تَقَدَّمَ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحق"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَحِقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 291,
+        "pdf_page": 296,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_101",
