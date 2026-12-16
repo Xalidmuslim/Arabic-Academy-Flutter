@@ -1407,6 +1407,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_community_20261026_132":
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/ذيع"])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 312)
+                    elif entry["id"] in {"ind_noun_health_20261025_116", "ind_noun_education_20261025_066", "ind_noun_community_20261026_195"}:
+                        roots = {
+                            "ind_noun_health_20261025_116": "رجع",
+                            "ind_noun_education_20261025_066": "رقب",
+                            "ind_noun_community_20261026_195": "رهق",
+                        }
+                        self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{roots[entry['id']]}"])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 312)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -2068,23 +2068,28 @@
       "id": "bayna_textbook_v2u05_054",
       "arabic": "مَرَاحِلُ",
       "meaning_ar": "أَطْوَارٌ مُتَتَابِعَةٌ يَقْطَعُهَا الشَّخْصُ فِي الدِّرَاسَةِ، أَوْ يَمُرُّ بِهَا عَمَلٌ قَبْلَ اكْتِمَالِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَطْوَارٌ مُتَتَابِعَةٌ فِي عَمَلٍ أَوْ دِرَاسَةٍ أَوْ حَيَاةٍ.",
+        "أَجْزَاءٌ مِنْ طَرِيقِ السَّفَرِ، يَمْتَدُّ كُلُّ جُزْءٍ بَيْنَ مَنْزِلَيْنِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» لِـ«مَرْحَلَةٍ» عَلَى «مَفْعَلَةٍ» مِنْ «ر ح ل». هُوَ مِنْ صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ بِلَا «أَلْ» وَلَا إِضَافَةٍ: «فِي مَرَاحِلَ»، وَبِالْكَسْرَةِ مَعَهُمَا: «فِي الْمَرَاحِلِ»، «فِي مَرَاحِلِ التَّعْلِيمِ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» لِـ«مَرْحَلَةٍ» عَلَى «مَفْعَلَةٍ» مِنْ «ر ح ل». هُوَ مِنْ صِيغَةِ مُنْتَهَى الْجُمُوعِ، فَيُجَرُّ بِالْفَتْحَةِ إِلَّا مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
       ],
       "synonyms": [
-        "أَطْوَارٌ: فِي سِيَاقِ التَّدَرُّجِ."
+        "أَطْوَارٌ: فِي التَّدَرُّجِ.",
+        "مُسْتَوَيَاتٌ: فِي سِيَاقِ التَّعْلِيمِ."
       ],
       "antonyms": [],
       "collocations": [
         "مَرَاحِلُ التَّعْلِيمِ",
-        "مَرَاحِلُ الْمَشْرُوعِ"
+        "مَرَاحِلُ الْمَشْرُوعِ",
+        "مَرَاحِلُ السَّفَرِ"
       ],
       "examples_ar": [
         "يَمُرُّ الْمَشْرُوعُ بِمَرَاحِلَ مُتَتَابِعَةٍ.",
         "قَارَنَّا بَيْنَ مَرَاحِلِ التَّعْلِيمِ فِي بَلَدَيْنِ."
       ],
-      "usage_note_ar": "الْمَرْحَلَةُ التَّعْلِيمِيَّةُ قَدْ تَضُمُّ عِدَّةَ سَنَوَاتٍ؛ فَلَيْسَتْ بِالضَّرُورَةِ صَفًّا دِرَاسِيًّا وَاحِدًا.",
+      "usage_note_ar": "«مَرَاحِلَ» بَعْدَ الْبَاءِ مَجْرُورَةٌ بِالْفَتْحَةِ، وَ«مُتَتَابِعَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي «بَيْنَ مَرَاحِلِ التَّعْلِيمِ» هِيَ مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ لِأَنَّهَا مُضَافَةٌ. وَقَدْ تَدُلُّ الْمَرْحَلَةُ فِي السَّفَرِ عَلَى جُزْءٍ مِنَ الطَّرِيقِ، لَا عَلَى مُدَّةٍ وَحْدَهَا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -2122,7 +2127,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرَاحِلُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَرْحَلَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u05_055",

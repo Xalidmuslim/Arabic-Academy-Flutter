@@ -6048,24 +6048,61 @@
     {
       "id": "ind_noun_community_20261026_195",
       "arabic": "مُرَاهَقَةٌ",
-      "meaning_ar": "مَرْحَلَةٌ عُمْرِيَّةٌ تَقَعُ بَيْنَ الطُّفُولَةِ وَالرُّشْدِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَرْحَلَةٌ عُمْرِيَّةٌ تَقَعُ بَيْنَ الطُّفُولَةِ وَالرُّشْدِ.",
+      "additional_meanings_ar": [
+        "مَرْحَلَةٌ عُمْرِيَّةٌ تَأْتِي بَعْدَ الطُّفُولَةِ وَقَبْلَ الرُّشْدِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «رَاهَقَ يُرَاهِقُ»، وَالْجَذْرُ «ر ه ق». وَ«مُرَاهِقٌ» اسْمُ فَاعِلٍ، وَمُؤَنَّثُهُ «مُرَاهِقَةٌ»."
       ],
       "collocations": [
-        "سِنُّ الْمُرَاهَقَةِ"
+        "سِنُّ الْمُرَاهَقَةِ",
+        "مَرْحَلَةُ الْمُرَاهَقَةِ"
       ],
       "examples_ar": [
-        "تَتَغَيَّرُ اهْتِمَامَاتُ الشَّخْصِ فِي الْمُرَاهَقَةِ."
+        "يَجِبُ عَلَى الْآبَاءِ مَعْرِفَةُ الْمُشْكِلَاتِ الْخَاصَّةِ بِمَرْحَلَةِ الْمُرَاهَقَةِ.",
+        "الْمُرَاهَقَةُ إِحْدَى الْمَرَاحِلِ فِي عُمْرِ الْإِنْسَانِ.",
+        "تَتَغَيَّرُ اهْتِمَامَاتُ الشَّخْصِ فِي الْمُرَاهَقَةِ."
       ],
-      "usage_note_ar": "تَتَضَمَّنُ تَغَيُّرَاتٍ بَدَنِيَّةً وَنَفْسِيَّةً.",
-      "synonyms": [],
+      "usage_note_ar": "«مَعْرِفَةُ» فَاعِلُ «يَجِبُ»، وَ«الْخَاصَّةِ» نَعْتٌ مَجْرُورٌ لِلْمُشْكِلَاتِ. وَ«إِحْدَى» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الْمَرَاحِلِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الِاهْتِمَامَاتِ «اهْتِمَامَاتُ» فَاعِلٌ مُضَافٌ وَ«الشَّخْصِ» مُضَافٌ إِلَيْهِ. وَ«مُرَاهَقَةٌ» بِفَتْحِ الْهَاءِ اسْمُ الْمَرْحَلَةِ، وَ«مُرَاهِقَةٌ» بِكَسْرِهَا وَصْفٌ لِفَتَاةٍ. وَالْبُلُوغُ حَدَثٌ نَمَائِيٌّ لَا اسْمٌ لِلْمَرْحَلَةِ كُلِّهَا.",
+      "synonyms": [
+        "سِنُّ الْمُرَاهَقَةِ: تَعْبِيرٌ وَصْفِيٌّ لِلْمَرْحَلَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رهق"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرَاهَقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_196",

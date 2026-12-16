@@ -2258,12 +2258,13 @@
       "arabic": "مَرَاكِزُ",
       "meaning_ar": "أَمَاكِنُ يَتَجَمَّعُ فِيهَا نَشَاطٌ أَوْ يَنْطَلِقُ مِنْهَا.",
       "additional_meanings_ar": [
+        "أَمَاكِنُ يَتَرَكَّزُ فِيهَا نَشَاطٌ أَوْ تُقَدَّمُ فِيهَا خِدْمَةٌ.",
+        "نِقَاطٌ يَتَحَدَّدُ بِهَا وَسَطُ دَوَائِرَ أَوْ أَشْكَالٍ بِحَسَبِ السِّيَاقِ.",
         "مُؤَسَّسَاتٌ أَوْ مَقَارُّ تُخَصَّصُ لِخِدْمَةٍ مُعَيَّنَةٍ.",
         "نِقَاطٌ تَقَعُ فِي وَسَطِ أَشْكَالٍ هَنْدَسِيَّةٍ أَوْ تُحَدَّدُ بِالنِّسْبَةِ إِلَيْهَا."
       ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ مَفَاعِلَ؛ الْمُفْرَدُ مَرْكَزٌ، وَالْجَذْرُ ر ك ز.",
-        "مَمْنُوعٌ مِنَ الصَّرْفِ لِأَنَّهُ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِلَّا مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» لِـ«مَرْكَزٍ» عَلَى «مَفْعَلٍ»، مِنْ «ر ك ز». يُمْنَعُ الْجَمْعُ مِنَ الصَّرْفِ إِلَّا مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
       ],
       "examples_ar": [
         "انْتَشَرَتِ التِّقَانَةُ مِنْ مَرَاكِزَ بَحْثِيَّةٍ.",
@@ -2276,13 +2277,13 @@
         "مَرَاكِزُ الدَّوَائِرِ"
       ],
       "synonyms": [
-        "مَقَارُّ: فِي مَعْنَى أَمَاكِنِ عَمَلِ الْمُؤَسَّسَاتِ.",
-        "مَحَاوِرُ النَّشَاطِ: تَقْرِيبٌ عِنْدَ الْحَدِيثِ عَنْ تَمَرْكُزِ النَّشَاطِ."
+        "مَقَارُّ: فِي سِيَاقِ أَمَاكِنِ عَمَلِ الْمُؤَسَّسَاتِ.",
+        "نِقَاطُ الْوَسَطِ: فِي السِّيَاقِ الْهَنْدَسِيِّ."
       ],
       "antonyms": [
-        "أَطْرَافٌ: مُقَابِلٌ مَكَانِيٌّ عِنْدَ تَمْيِيزِ الْمَرْكَزِ مِنْ حَوَافِّهِ، لَا ضِدٌّ لِمَرَاكِزِ الْخَدَمَاتِ."
+        "أَطْرَافٌ: مُقَابِلٌ مَكَانِيٌّ، لَا ضِدٌّ لِمَرَاكِزِ الْخَدَمَاتِ."
       ],
-      "usage_note_ar": "«مِنْ مَرَاكِزَ» فِي الْمِثَالِ الْأَوَّلِ: «مَرَاكِزَ» مَجْرُورَةٌ بِالْفَتْحَةِ، وَ«بَحْثِيَّةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي الْمِثَالَيْنِ الثَّانِي وَالثَّالِثِ «مَرَاكِزَ» مَفْعُولٌ بِهِ، وَمَا بَعْدَهَا مُضَافٌ إِلَيْهِ. وَفِي «مِنْ مَرَاكِزِهَا» تُجَرُّ بِالْكَسْرَةِ لِلْإِضَافَةِ.",
+      "usage_note_ar": "«مَرَاكِزَ» فِي مِثَالِ التِّقَانَةِ مَجْرُورَةٌ بِـ«مِنْ» وَعَلَامَةُ جَرِّهَا الْفَتْحَةُ، وَ«بَحْثِيَّةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي مِثَالَيِ التَّدْرِيبِ وَالدَّوَائِرِ «مَرَاكِزَ» مَفْعُولٌ بِهِ مُضَافٌ. وَمَرْكَزُ الدَّائِرَةِ نُقْطَةٌ، لَا مَبْنًى أَوْ مُؤَسَّسَةٌ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -2323,10 +2324,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرَاكِزُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَرْكَزٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u09_050",

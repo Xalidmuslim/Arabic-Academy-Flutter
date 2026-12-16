@@ -722,25 +722,59 @@
       "id": "editorial_communication_20261025_027",
       "arabic": "مُرَاسَلَةٌ",
       "meaning_ar": "تَبَادُلُ رَسَائِلَ مَكْتُوبَةٍ بَيْنَ شَخْصَيْنِ أَوْ جِهَتَيْنِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِرْسَالُ الرَّسَائِلِ وَتَبَادُلُهَا بَيْنَ شَخْصَيْنِ أَوْ جِهَتَيْنِ."
+      ],
       "synonyms": [
-        "مُكَاتَبَةٌ"
+        "مُكَاتَبَةٌ: فِي تَبَادُلِ الْكُتُبِ وَالرَّسَائِلِ.",
+        "تَرَاسُلٌ: حِينَ يُرَادُ التَّبَادُلُ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُرَاسَلَاتٌ"
+        "مَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «رَاسَلَ يُرَاسِلُ»، وَالْجَذْرُ «ر س ل». وَيُقَالُ «مُرَاسَلَاتٌ» لِلرَّسَائِلِ الْمُتَبَادَلَةِ أَوْ لِمَا يُعَدُّ مِنْ حَوَادِثِ التَّرَاسُلِ."
       ],
       "collocations": [
-        "مُرَاسَلَةٌ رَسْمِيَّةٌ"
+        "مُرَاسَلَةٌ رَسْمِيَّةٌ",
+        "هِوَايَةُ الْمُرَاسَلَةِ"
       ],
       "examples_ar": [
-        "جَرَتْ مُرَاسَلَاتٌ بَيْنَ الْمُؤَسَّسَتَيْنِ."
+        "قَلَّ الِاهْتِمَامُ بِهِوَايَةِ الْمُرَاسَلَةِ فِي الْفَتْرَةِ الْأَخِيرَةِ.",
+        "جَرَتْ مُرَاسَلَاتٌ بَيْنَ الْمُؤَسَّسَتَيْنِ."
       ],
-      "usage_note_ar": "تَشْمَلُ الْمُرَاسَلَاتُ الرَّسَائِلَ الْوَرَقِيَّةَ وَالْإِلِكْتُرُونِيَّةَ.",
+      "usage_note_ar": "«الِاهْتِمَامُ» فَاعِلٌ لِـ«قَلَّ»، وَ«هِوَايَةِ» مَجْرُورَةٌ بِالْبَاءِ وَهِيَ مُضَافَةٌ إِلَى «الْمُرَاسَلَةِ». وَفِي مِثَالِ الْمُؤَسَّسَتَيْنِ «مُرَاسَلَاتٌ» فَاعِلٌ مَرْفُوعٌ، وَ«الْمُؤَسَّسَتَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«مُرَاسَلَةٌ» تَدُلُّ عَلَى فِعْلِ الْكِتَابَةِ وَالْإِرْسَالِ، أَمَّا «رِسَالَةٌ» فَاسْمٌ لِمَا يُرْسَلُ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسل"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرَاسَلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 312,
+        "pdf_page": 315,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }
