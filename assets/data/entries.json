@@ -13878,18 +13878,24 @@
       "arabic": "لِمَاذَا",
       "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنْ سَبَبِ وُقُوعِ شَيْءٍ.",
       "grammar": [
-        "اِسْمُ اِسْتِفْهَامٍ"
+        "تَرْكِيبٌ مِنْ لَامِ الْجَرِّ وَ«مَاذَا» الِاسْتِفْهَامِيَّةِ."
       ],
       "collocations": [
-        "لِمَاذَا تَأَخَّرْتَ؟"
+        "لِمَاذَا تَأَخَّرْتَ؟",
+        "لِمَاذَا حَدَثَ هَذَا؟"
       ],
       "examples_ar": [
-        "لِمَاذَا تَذْهَبُ مُبَكِّرًا؟"
+        "لِمَاذَا يَتَأَخَّرُ بَعْضُ الطُّلَّابِ عَنِ الدَّرْسِ؟",
+        "لِمَاذَا تَذْهَبُ مُبَكِّرًا؟"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "لِأَيِّ سَبَبٍ"
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «لِمَاذَا يَتَأَخَّرُ بَعْضُ الطُّلَّابِ» «بَعْضُ» فَاعِلٌ مُضَافٌ. وَيُجَابُ عَنِ السَّبَبِ بِـ«لِأَنَّ»، وَعَنِ الْغَايَةِ بِمَا يَدُلُّ عَلَى الْقَصْدِ.",
+      "additional_meanings_ar": [
+        "أَدَاةُ اسْتِفْهَامٍ عَنِ السَّبَبِ أَوِ الْغَايَةِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -13928,7 +13934,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 294,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لِمَاذَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 294,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_027",

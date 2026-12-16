@@ -658,23 +658,28 @@
       "id": "bayna_textbook_v1u11_031",
       "arabic": "لَكِنْ",
       "meaning_ar": "حَرْفٌ يُسْتَعْمَلُ لِذِكْرِ مَا يَدْفَعُ تَوَهُّمًا قَدْ يَنْشَأُ عَنِ الْكَلَامِ السَّابِقِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حَرْفُ اسْتِدْرَاكٍ يُدْفَعُ بِهِ مَا قَدْ يَتَوَهَّمُهُ السَّامِعُ مِنَ الْكَلَامِ السَّابِقِ."
+      ],
       "grammar": [
-        "حَرْفُ اسْتِدْرَاكٍ مَبْنِيٌّ عَلَى السُّكُونِ. لَا يَعْمَلُ فِي الْجُمْلَةِ بَعْدَهُ فِي نَحْوِ «وَلَكِنْ فِي الْمَدِينَةِ جَامِعَاتٌ»."
+        "حَرْفٌ بِسُكُونِ النُّونِ لَا يَعْمَلُ عَمَلَ «لَكِنَّ». وَيَعْطِفُ الْمُفْرَدَ بَعْدَ نَفْيٍ أَوْ نَهْيٍ إِذَا لَمْ تَقْتَرِنْ بِالْوَاوِ."
       ],
       "synonyms": [
-        "غَيْرَ أَنَّ: تُفِيدُ الِاسْتِدْرَاكَ بِتَرْكِيبٍ مُخْتَلِفٍ."
+        "بَلْ: مُقَارَبَةٌ فِي بَعْضِ تَرَاكِيبِ النَّفْيِ وَالنَّهْيِ."
       ],
       "antonyms": [],
       "collocations": [
         "وَلَكِنْ لَا",
-        "وَلَكِنْ فِي الْمَدِينَةِ"
+        "وَلَكِنْ فِي الْمَدِينَةِ",
+        "وَلَكِنْ كَانَ"
       ],
       "examples_ar": [
+        "لَا تَقْرَأِ الصَّحِيفَةَ، لَكِنِ الْكِتَابَ.",
+        "وَلَكِنْ كَانُوا هُمُ الظَّالِمِينَ",
         "الْمَدِينَةُ كَبِيرَةٌ، وَلَكِنْ شَوَارِعُهَا ضَيِّقَةٌ.",
         "الْجَوُّ بَارِدٌ، وَلَكِنْ لَا مَطَرَ الْيَوْمَ."
       ],
-      "usage_note_ar": "«لَكِنْ» السَّاكِنَةُ لَا تَنْصِبُ اسْمًا فِي هَذِهِ الْأَمْثِلَةِ. أَمَّا «لَكِنَّ» الْمُشَدَّدَةُ فَتَنْصِبُ اسْمَهَا، نَحْوُ «لَكِنَّ الْجَوَّ صَافٍ».",
+      "usage_note_ar": "«الْكِتَابَ» مَعْطُوفٌ مَنْصُوبٌ بَعْدَ النَّهْيِ عَلَى «الصَّحِيفَةَ». وَفِي الشَّاهِدِ يَأْتِي بَعْدَهُ كَلَامٌ جَدِيدٌ، وَلَا يَنْصِبُ اسْمًا وَيَرْفَعُ خَبَرًا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -728,9 +733,43 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/لكن",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=39",
-        "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726"
+        "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لكن",
+        "https://quran.com/43/76",
+        "https://islamweb.net/ar/library/content/122/7604/لكن",
+        "https://books.rafed.net/view/1842/page/292"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 294,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَكِنْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "43:76"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 294,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u11_032",

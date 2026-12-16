@@ -901,6 +901,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=161",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لمس",
+                    "https://quran.com/72/8",
                 ])
             elif e["id"] == "editorial_verbs_nature_20261025_076":
                 ref, = e["book_references"]
@@ -1299,6 +1300,10 @@ class VerbLexiconTests(unittest.TestCase):
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (293, 297, "left"))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفظ', 'https://quran.com/50/18'])
+            elif e["id"] == "editorial_verbs_nature_20261025_044":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (294, 297, "left"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لمع"])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
