@@ -1225,20 +1225,27 @@
     {
       "id": "l4draft05_024",
       "arabic": "مُسْتَشْفًى",
-      "meaning_ar": "مَكَانٌ تُقَدَّمُ فِيهِ خَدَمَاتٌ طِبِّيَّةٌ لِلْمَرْضَى.",
+      "meaning_ar": "مَكَانٌ تُقَدَّمُ فِيهِ خَدَمَاتٌ طِبِّيَّةٌ لِلْمَرْضَى.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُسْتَشْفَيَاتٌ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ مَقْصُورٌ مِنْ «اِسْتَشْفَى»، وَجَذْرُهُ «ش ف ي». وَزْنُهُ قَبْلَ الْإِعْلَالِ «مُسْتَفْعَلٌ»، وَجَمْعُهُ «مُسْتَشْفَيَاتٌ»."
       ],
       "collocations": [
-        "مُسْتَشْفًى عَامٌّ"
+        "مُسْتَشْفًى عَامٌّ",
+        "نُقِلَ إِلَى الْمُسْتَشْفَى"
       ],
       "examples_ar": [
+        "يَضُمُّ هَذَا الْمُسْتَشْفَى جَمَاعَةً مِنْ أَفْضَلِ الْأَطِبَّاءِ.",
+        "زُرْتُ صَدِيقِي الْمَرِيضَ بِالْمُسْتَشْفَى.",
         "نُقِلَ الْمَرِيضُ إِلَى الْمُسْتَشْفَى."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَشْفًى"
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُخَصَّصٌ لِعِلَاجِ الْمَرْضَى وَتَقْدِيمِ الرِّعَايَةِ الطِّبِّيَّةِ."
+      ],
+      "usage_note_ar": "«الْمُسْتَشْفَى» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا» مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«جَمَاعَةً» مَفْعُولٌ بِهِ. وَ«صَدِيقِي» مَفْعُولٌ بِهِ، وَ«الْمَرِيضَ» نَعْتٌ. وَفِي مِثَالِ نَقْلِ الْمَرِيضِ «الْمُسْتَشْفَى» مَجْرُورٌ بِـ«إِلَى» بِكَسْرَةٍ مُقَدَّرَةٍ. وَالْعِيَادَةُ لَا تَلْزَمُهَا خَدَمَاتُ الْمُسْتَشْفَى. ",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1262,7 +1269,37 @@
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شفي"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 317,
+        "pdf_page": 320,
+        "print_column": "right",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسْتَشْفًى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 317,
+        "pdf_page": 320,
+        "print_column": "right",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l4draft05_025",
