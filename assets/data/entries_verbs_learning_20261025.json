@@ -2078,23 +2078,71 @@
       "id": "editorial_verbs_learning_20261025_043",
       "arabic": "لَفَظَ",
       "meaning_ar": "أَخْرَجَ صَوْتًا أَوْ كَلِمَةً مِنْ فَمِهِ وَنَطَقَ بِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "نَطَقَ بِصَوْتٍ أَوْ كَلِمَةٍ، أَوْ طَرَحَ مَا فِي فَمِهِ فَأَخْرَجَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلْفِظُ"
+        "فِعْلٌ ثُلَاثِيٌّ؛ الْمُضَارِعُ «يَلْفِظُ»، وَالْمَصْدَرُ «لَفْظٌ»، وَالْأَمْرُ «الْفِظْ»، وَالْمَفْعُولُ «مَلْفُوظٌ». يَرِدُ بِالْبَاءِ مَعَ الْكَلَامِ وَمُتَعَدِّيًا بِنَفْسِهِ."
       ],
       "collocations": [
-        "لَفَظَ الْكَلِمَةَ"
+        "لَفَظَ الْكَلِمَةَ",
+        "لَفَظَ بِالْكَلِمَةِ"
       ],
       "examples_ar": [
-        "لَفَظَ الْمُتَعَلِّمُ الْكَلِمَةَ بِوُضُوحٍ."
+        "لَفَظَ بِالشَّهَادَةِ عِنْدَ الْمَوْتِ.",
+        "كَيْفَ تَلْفِظُ هَذِهِ الْكَلِمَةَ؟",
+        "مَا يَلْفِظُ مِنْ قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+        "لَفَظَ الطَّعَامَ مِنْ فَمِهِ.",
+        "لَفَظَ الْمُتَعَلِّمُ الْكَلِمَةَ بِوُضُوحٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِإِخْرَاجِ شَيْءٍ مِنَ الْفَمِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«هَذِهِ» فِي مَحَلِّ نَصْبٍ مَفْعُولًا بِهِ، وَ«الْكَلِمَةَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَ«مِنْ فَمِهِ» تُبَيِّنُ جِهَةَ إِخْرَاجِ الطَّعَامِ، لَا النُّطْقَ بِهِ.",
+      "synonyms": [
+        "نَطَقَ بِـ: فِي سِيَاقِ الْكَلَامِ.",
+        "طَرَحَ: فِي سِيَاقِ إِخْرَاجِ الشَّيْءِ مِنَ الْفَمِ."
+      ],
+      "antonyms": [
+        "ابْتَلَعَ: فِي تَقَابُلِ إِخْرَاجِ الطَّعَامِ وَابْتِلَاعِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفظ",
+        "https://quran.com/50/18"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَفَظَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "50:18",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_044",

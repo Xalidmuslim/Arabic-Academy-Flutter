@@ -2002,26 +2002,67 @@
     {
       "id": "editorial_textiles_20261025_057",
       "arabic": "لَفَّ",
-      "meaning_ar": "أَدَارَ شَيْئًا حَوْلَ شَيْءٍ آخَرَ أَوْ حَوْلَ نَفْسِهِ لِيُغَطِّيَهُ.",
+      "meaning_ar": "أَدَارَ شَيْئًا حَوْلَ شَيْءٍ آخَرَ أَوْ حَوْلَ نَفْسِهِ لِيُغَطِّيَهُ.",
       "additional_meanings_ar": [
+        "ضَمَّ وَجَمَعَ؛ وَمِنْهُ أَنْ يُدِيرَ شَيْئًا حَوْلَ غَيْرِهِ لِيُغَطِّيَهُ أَوْ يَضُمَّهُ.",
         "دَارَ حَوْلَ مَوْضِعٍ أَوْ شَيْءٍ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَلُفُّ"
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مُتَعَدٍّ؛ «لَفَّ يَلُفُّ لَفًّا» فِي هَذَا الْمَعْنَى، وَالْأَمْرُ «لُفَّ»، وَالْمَفْعُولُ «مَلْفُوفٌ»."
       ],
       "collocations": [
-        "لَفَّ الْوِشَاحَ"
+        "لَفَّ الْوِشَاحَ"
       ],
       "examples_ar": [
-        "لَفَّ الْوِشَاحَ حَوْلَ عُنُقِهِ."
+        "لَفَّتِ الثَّوْبَ حَوْلَ خَصْرِهَا.",
+        "لَفَّ الصُّنْدُوقَ بِالْوَرَقِ الْمُقَوَّى.",
+        "لَفَّ الْوِشَاحَ حَوْلَ عُنُقِهِ."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ أَيْضًا عَلَى الْحَرَكَةِ فِي مَسَارٍ دَائِرِيٍّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الثَّوْبَ» مَفْعُولٌ بِهِ وَ«حَوْلَ» ظَرْفٌ مُضَافٌ. وَيَرِدُ «لَفَّ الشَّيْءَ بِشَيْءٍ» لِذِكْرِ مَادَّةِ اللَّفِّ. وَضَمُّ اللَّامِ فِي الْمُضَارِعِ لِمَعْنَى اللَّفِّ هُنَا.",
+      "synonyms": [
+        "ضَمَّ: فِي سِيَاقِ الْجَمْعِ.",
+        "غَلَّفَ: فِي سِيَاقِ التَّغْطِيَةِ بِغِلَافٍ."
+      ],
+      "antonyms": [
+        "فَكَّ اللَّفَّ: فِي إِزَالَةِ اللِّفَافِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفف"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَفَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf",
+        "print_example_review_note": "ضَمُّ اللَّامِ فِي «يَلُفُّ» لِمَعْنَى الضَّمِّ فِي الْمَطْبُوعِ، وَلَا يُغَيِّرُ مَا رُصِدَ مِنْ كَسْرِهَا فِي فِهْرِسِ الْكِتَابِ الدِّرَاسِيِّ."
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_textiles_20261025_058",

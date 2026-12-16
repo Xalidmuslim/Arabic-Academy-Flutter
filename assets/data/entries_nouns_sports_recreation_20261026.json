@@ -4856,24 +4856,63 @@
     {
       "id": "editorial_sports_20261026_202",
       "arabic": "لُغْزٌ",
-      "meaning_ar": "سُؤَالٌ غَامِضٌ يَحْتَاجُ إِلَى اسْتِدْلَالٍ لِمَعْرِفَةِ الْحَلِّ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سُؤَالٌ غَامِضٌ يَحْتَاجُ إِلَى اسْتِدْلَالٍ لِمَعْرِفَةِ الْحَلِّ.",
+      "additional_meanings_ar": [
+        "كَلَامٌ أَوْ سُؤَالٌ يَخْفَى وَجْهُهُ، فَيَحْتَاجُ إِلَى التَّفْكِيرِ لِمَعْرِفَةِ حَلِّهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَلْغَازٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ»؛ جَمْعُهُ «أَلْغَازٌ»."
       ],
       "collocations": [
-        "لُغْزٌ صَعْبٌ"
+        "لُغْزٌ صَعْبٌ",
+        "حَلُّ اللُّغْزِ"
       ],
       "examples_ar": [
-        "فَكَّرَ الطِّفْلُ فِي حَلِّ اللُّغْزِ."
+        "مَا الشَّيْءُ الَّذِي لَهُ أَسْنَانٌ، لَكِنَّهُ لَا يَأْكُلُ؟ الْجَوَابُ: الْمُشْطُ.",
+        "لَهُ رَأْسٌ، لَكِنَّهُ لَا يُفَكِّرُ. الْجَوَابُ: الْمِسْمَارُ.",
+        "فَكَّرَ الطِّفْلُ فِي حَلِّ اللُّغْزِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْمُتْعَةِ وَتَنْمِيَةِ التَّفْكِيرِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أَسْنَانٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«لَهُ» خَبَرٌ مُقَدَّمٌ. وَ«الْجَوَابُ» يُسَمِّي الشَّيْءَ، وَلَا يَزِيدُ فِي وَصْفِهِ بَعْدَ السُّؤَالِ.",
+      "synonyms": [
+        "أُحْجِيَّةٌ: فِي السُّؤَالِ الَّذِي يُرَادُ حَلُّهُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لغز"
+      ],
       "source_group": "independently_written_arabic_sports_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لُغْزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_sports_20261026_203",

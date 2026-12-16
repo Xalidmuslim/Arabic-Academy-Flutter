@@ -697,24 +697,62 @@
     {
       "id": "ind_adjective_cognition_20261025_025",
       "arabic": "لُغَوِيٌّ",
-      "meaning_ar": "يَتَعَلَّقُ بِاللُّغَةِ وَأَصْوَاتِهَا وَأَلْفَاظِهَا وَتَرَاكِيبِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَتَعَلَّقُ بِاللُّغَةِ وَأَصْوَاتِهَا وَأَلْفَاظِهَا وَتَرَاكِيبِهَا.",
+      "additional_meanings_ar": [
+        "مَنْسُوبٌ إِلَى اللُّغَةِ. وَإِذَا أُطْلِقَ عَلَى شَخْصٍ فَقَدْ يُرَادُ بِهِ الْمُتَخَصِّصُ فِي اللُّغَةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ لُغَوِيَّةٌ"
+        "صِفَةٌ وَاسْمُ نِسْبَةٍ إِلَى «لُغَةٍ»؛ الْمُؤَنَّثُ «لُغَوِيَّةٌ»، وَالْجَمْعُ لِلْأَشْخَاصِ «لُغَوِيُّونَ»."
       ],
       "collocations": [
-        "بَحْثٌ لُغَوِيٌّ"
+        "بَحْثٌ لُغَوِيٌّ"
       ],
       "examples_ar": [
-        "نَشَرَ الْبَاحِثُ مَقَالًا لُغَوِيًّا."
+        "صَدِيقِي مُتَخَصِّصٌ فِي الدِّرَاسَاتِ اللُّغَوِيَّةِ.",
+        "كَانَ ابْنُ جِنِّيٍّ لُغَوِيًّا بَارِعًا.",
+        "نَشَرَ الْبَاحِثُ مَقَالًا لُغَوِيًّا."
       ],
-      "usage_note_ar": "يَشْمَلُ مَجَالَاتٍ كَثِيرَةً مِنْ دِرَاسَةِ اللُّغَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«اللُّغَوِيَّةِ» نَعْتٌ مَجْرُورٌ. وَ«لُغَوِيًّا» خَبَرُ «كَانَ»، وَ«بَارِعًا» نَعْتٌ. وَلَا يَلْزَمُ مِنْ وَصْفِ الدِّرَاسَاتِ بِاللُّغَوِيَّةِ وَصْفُ صَاحِبِهَا بِاللُّغَوِيِّ.",
+      "synonyms": [
+        "مُتَخَصِّصٌ فِي اللُّغَةِ: إِذَا دَلَّ اللَّفْظُ عَلَى شَخْصٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لغو"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لُغَوِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_026",

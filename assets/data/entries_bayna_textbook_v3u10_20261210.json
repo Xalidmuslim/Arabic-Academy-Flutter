@@ -1944,29 +1944,31 @@
       "arabic": "لَعَنَ",
       "meaning_ar": "أَبْعَدَ مِنَ الرَّحْمَةِ؛ يُقَالُ «لَعَنَهُ اللَّهُ».",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ مُتَعَدٍّ عَلَى «فَعَلَ يَفْعَلُ» مِنْ «ل ع ن». الْمَصْدَرُ «لَعْنٌ»، وَالْأَمْرُ «اِلْعَنْ»، وَاسْمُ الْفَاعِلِ «لَاعِنٌ»، وَاسْمُ الْمَفْعُولِ «مَلْعُونٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ؛ «لَعَنَ يَلْعَنُ لَعْنًا»، وَالْفَاعِلُ «لَاعِنٌ» وَالْمَفْعُولُ «مَلْعُونٌ»."
       ],
       "examples_ar": [
+        "لَا يَلْعَنْ الْمُسْلِمُ أَحَدًا.",
+        "كُلَّمَا دَخَلَتْ أُمَّةٌ لَعَنَتْ أُخْتَهَا",
         "نَهَى الْمُعَلِّمُ الطُّلَّابَ عَنْ لَعْنِ غَيْرِهِمْ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«الطُّلَّابَ» مَفْعُولٌ بِهِ، وَ«لَعْنِ» مَجْرُورٌ بِـ«عَنْ» وَهُوَ مُضَافٌ إِلَى «غَيْرِهِمْ». وَلَيْسَ كُلُّ سَبٍّ لَعْنًا؛ فَالدُّعَاءُ بِاللَّعْنِ أَخَصُّ.",
+      "usage_note_ar": "«يَلْعَنْ» مَجْزُومٌ بِـ«لَا» النَّاهِيَةِ، وَ«أَحَدًا» مَفْعُولٌ بِهِ. وَ«أُخْتَهَا» فِي الشَّاهِدِ مَفْعُولٌ بِهِ. وَلَا يَتَضَمَّنُ كُلُّ سَبٍّ الدُّعَاءَ بِاللَّعْنِ.",
       "collocations": [
         "لَعَنَهُ اللَّهُ",
         "لَعْنُ الْغَيْرِ"
       ],
       "synonyms": [
-        "طَرَدَ مِنَ الرَّحْمَةِ: فِي الْمَعْنَى الْأَوَّلِ.",
-        "دَعَا عَلَيْهِ بِاللَّعْنِ: إِذَا كَانَ الْفَاعِلُ بَشَرًا."
+        "أَبْعَدَ مِنَ الرَّحْمَةِ: إِذَا أُسْنِدَ إِلَى اللَّهِ.",
+        "دَعَا عَلَيْهِ بِالطَّرْدِ مِنَ الرَّحْمَةِ: إِذَا أُسْنِدَ إِلَى الْإِنْسَانِ."
       ],
-      "antonyms": [
-        "رَحِمَ: فِي مُقَابَلَةِ الْإِبْعَادِ مِنَ الرَّحْمَةِ.",
-        "دَعَا لَهُ: فِي مُقَابَلَةِ الدُّعَاءِ عَلَيْهِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "دَعَا عَلَى شَخْصٍ بِالطَّرْدِ مِنْ رَحْمَةِ اللَّهِ؛ وَإِذَا أُسْنِدَ إِلَى اللَّهِ فَالْمَعْنَى الطَّرْدُ وَالْإِبْعَادُ مِنْ رَحْمَتِهِ.",
         "دَعَا عَلَى شَخْصٍ بِأَنْ يُبْعَدَ مِنَ الرَّحْمَةِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2003,9 +2005,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعن",
+        "https://quran.com/7/38"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَعَنَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:38",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u10_043",

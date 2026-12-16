@@ -1580,22 +1580,32 @@
       "arabic": "لَعَلَّ",
       "meaning_ar": "حَرْفٌ يَدُلُّ عَلَى تَوَقُّعِ شَيْءٍ مَرْجُوٍّ أَوْ مَخُوفٍ، وَقَدْ يَرِدُ لِبَيَانِ احْتِمَالٍ.",
       "grammar": [
-        "حَرْفٌ نَاسِخٌ مِنْ أَخَوَاتِ «إِنَّ». يَنْصِبُ الِاسْمَ وَيَرْفَعُ الْخَبَرَ. لَا جَذْرَ صَرْفِيًّا لَهُ فِي هَذَا الِاسْتِعْمَالِ."
+        "حَرْفٌ نَاسِخٌ مِنْ أَخَوَاتِ «إِنَّ»؛ يَنْصِبُ اسْمَهُ وَيَرْفَعُ خَبَرَهُ، وَلَا جَذْرَ صَرْفِيًّا لَهُ فِي هَذَا الِاسْتِعْمَالِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "يُرْجَى: لِشَرْحِ مَعْنَى التَّرَجِّي، لَا بَدِيلًا نَحْوِيًّا."
+      ],
       "antonyms": [],
       "collocations": [
         "لَعَلَّ الْأَمْرَ يَسْهُلُ"
       ],
       "examples_ar": [
+        "لَعَلَّ الضَّيْفَ آتٍ.",
+        "لَعَلَّكَ بِخَيْرٍ وَعَافِيَةٍ.",
+        "لَعَلِّي أَبْلُغُ الْأَسْبَابَ",
         "لَعَلَّ الْمُسَافِرَ يَصِلُ قَرِيبًا.",
         "لَعَلَّ الطَّرِيقَ طَوِيلٌ."
       ],
-      "usage_note_ar": "«الْمُسَافِرَ» اسْمُ «لَعَلَّ»، وَجُمْلَةُ «يَصِلُ» خَبَرُهَا. وَفِي الْمِثَالِ الثَّانِي «الطَّرِيقَ» اسْمُهَا وَ«طَوِيلٌ» خَبَرُهَا. وَ«عَسَى» تَقْرُبُ مِنْهَا فِي الرَّجَاءِ، لَكِنَّهَا فِعْلٌ لَا حَرْفٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الضَّيْفَ» اسْمُ «لَعَلَّ»، وَ«آتٍ» خَبَرُهَا مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ. وَفِي الشَّاهِدِ الْيَاءُ اسْمُهَا وَجُمْلَةُ «أَبْلُغُ» خَبَرُهَا.",
+      "additional_meanings_ar": [
+        "حَرْفٌ يَدُلُّ عَلَى تَرَجِّي مَطْلُوبٍ، وَقَدْ يَرِدُ لِتَوَقُّعِ مَحْذُورٍ."
+      ],
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1632,9 +1642,36 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=109",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعل",
+        "https://quran.com/40/36"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَعَلَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "40:36",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_042",

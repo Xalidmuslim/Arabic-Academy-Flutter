@@ -783,19 +783,25 @@
       "meaning_ar": "أَصْوَاتٌ وَكَلِمَاتٌ يَسْتَعْمِلُهَا النَّاسُ لِلتَّفَاهُمِ.",
       "antonyms": [],
       "synonyms": [
-        "لِسَانٌ: فِي مَعْنَى لُغَةِ قَوْمٍ."
+        "لِسَانٌ: فِي مَعْنَى لُغَةِ الْقَوْمِ."
       ],
       "collocations": [
-        "اللُّغَةُ الْعَرَبِيَّةُ"
+        "اللُّغَةُ الْعَرَبِيَّةُ",
+        "اللُّغَةُ الْأُمُّ"
       ],
       "examples_ar": [
+        "كَمْ لُغَةً تَتَحَدَّثُ؟",
+        "مَا لُغَتُكَ الْأُمُّ؟",
+        "لِمَاذَا نَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ؟",
         "أَتَعَلَّمُ اللُّغَةَ الْعَرَبِيَّةَ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «لُغَاتٌ». فِي «بِجَمِيعِ اللُّغَاتِ» جُرَّتْ «اللُّغَاتِ» بِالْإِضَافَةِ."
+        "اِسْمٌ مُؤَنَّثٌ؛ وَمِنْ جَمْعِهِ «لُغَاتٌ»."
       ],
-      "usage_note_ar": "«اللُّغَةُ» وَسِيلَةُ تَوَاصُلٍ، وَ«الْخَطُّ» طَرِيقَةُ كِتَابَةِ حُرُوفِهَا. وَقَدْ تُكْتَبُ اللُّغَةُ بِأَكْثَرَ مِنْ نَوْعٍ مِنَ الْخَطِّ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لُغَةً» فِي السُّؤَالِ تَمْيِيزٌ مَنْصُوبٌ بَعْدَ «كَمْ» الِاسْتِفْهَامِيَّةِ. وَ«الْعَرَبِيَّةَ» نَعْتٌ مَنْصُوبٌ لِـ«اللُّغَةَ» فِي السُّؤَالِ الْآخَرِ.",
+      "additional_meanings_ar": [
+        "نِظَامٌ مِنَ الْأَصْوَاتِ وَالْأَلْفَاظِ تُعَبِّرُ بِهِ جَمَاعَةٌ عَنْ مَقَاصِدِهَا."
+      ],
       "book_reference": {
         "book": 1,
         "chapter": 1,
@@ -839,8 +845,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=106",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=107",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لغو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لُغَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 293,
+        "pdf_page": 297,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "demo11",
