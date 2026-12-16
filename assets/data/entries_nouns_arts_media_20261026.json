@@ -2599,24 +2599,60 @@
     {
       "id": "editorial_arts_20261026_114",
       "arabic": "مَسْرَحِيَّةٌ",
-      "meaning_ar": "عَمَلٌ دِرَامِيٌّ يُمَثَّلُ أَمَامَ الْجُمْهُورِ عَلَى خَشَبَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَمَلٌ دِرَامِيٌّ يُمَثَّلُ أَمَامَ الْجُمْهُورِ عَلَى خَشَبَةٍ.",
+      "additional_meanings_ar": [
+        "قِصَّةٌ أَوْ عَمَلٌ دِرَامِيٌّ يُمَثَّلُ عَلَى الْمَسْرَحِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَسْرَحِيَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ فِي صُورَةِ النَّسَبِ إِلَى «مَسْرَحٍ»، وَجَمْعُهُ «مَسْرَحِيَّاتٌ». أَصْلُ «مَسْرَحٍ» مِنْ «س ر ح»."
       ],
       "collocations": [
-        "مَسْرَحِيَّةٌ قَصِيرَةٌ"
+        "مَسْرَحِيَّةٌ قَصِيرَةٌ",
+        "خَشَبَةُ الْمَسْرَحِ",
+        "عَرْضُ مَسْرَحِيَّةٍ"
       ],
       "examples_ar": [
-        "شَاهَدَ الطُّلَّابُ مَسْرَحِيَّةً تَعْلِيمِيَّةً."
+        "عُرِضَتْ عَلَى الْمَسْرَحِ مَسْرَحِيَّةُ الْبُخَلَاءِ.",
+        "شَاهَدَ الطُّلَّابُ مَسْرَحِيَّةً تَعْلِيمِيَّةً."
       ],
-      "usage_note_ar": "تَعْتَمِدُ عَلَى الْأَدَاءِ الْحَيِّ وَالْحِوَارِ.",
-      "synonyms": [],
+      "usage_note_ar": "«عُرِضَتْ» مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَسْرَحِيَّةُ» نَائِبُ فَاعِلٍ مُضَافٌ، وَ«الْبُخَلَاءِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْمُشَاهَدَةِ تَكُونُ «مَسْرَحِيَّةً» مَفْعُولًا بِهِ وَ«تَعْلِيمِيَّةً» نَعْتًا. وَ«تَمْثِيلِيَّةٌ» تَشْمَلُ مَا يُمَثَّلُ خَارِجَ الْمَسْرَحِ أَيْضًا.",
+      "synonyms": [
+        "تَمْثِيلِيَّةٌ: إِذَا كَانَ الْمُرَادُ عَمَلًا مَسْرَحِيًّا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرح"
+      ],
       "source_group": "independently_written_arabic_arts_glossary",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسْرَحِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_arts_20261026_115",

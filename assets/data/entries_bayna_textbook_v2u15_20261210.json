@@ -828,24 +828,33 @@
       "arabic": "مَسْرُورٌ",
       "meaning_ar": "فَرِحٌ بِشَيْءٍ سَارٍّ حَدَثَ لَهُ أَوْ عَلِمَ بِهِ.",
       "grammar": [
-        "اسْمُ مَفْعُولٍ مِنْ «سَرَّ يَسُرُّ»، عَلَى وَزْنِ «مَفْعُولٍ» مِنْ «س ر ر». الْمُؤَنَّثُ «مَسْرُورَةٌ»، وَالْجَمْعُ «مَسْرُورُونَ» وَ«مَسْرُورَاتٌ»."
+        "اِسْمُ مَفْعُولٍ مُذَكَّرٌ عَلَى «مَفْعُولٍ» مِنْ «سَرَّ يَسُرُّ»، وَالْجَذْرُ «س ر ر». الْمُؤَنَّثُ «مَسْرُورَةٌ» وَمِنْ جَمْعِهِ «مَسْرُورُونَ»."
       ],
       "examples_ar": [
+        "نَحْنُ مَسْرُورُونَ بِنَجَاحِكَ.",
+        "إِنَّهُ كَانَ فِي أَهْلِهِ مَسْرُورًا",
         "أَنَا مَسْرُورٌ بِنَجَاحِ فَرِيقِنَا."
       ],
-      "usage_note_ar": "يُذْكَرُ سَبَبُ السُّرُورِ بِالْبَاءِ. وَفِي الْمِثَالِ «مَسْرُورٌ» خَبَرٌ مَرْفُوعٌ، وَ«نَجَاحِ» مَجْرُورٌ بِالْبَاءِ وَهُوَ مُضَافٌ إِلَى «فَرِيقِنَا».",
+      "usage_note_ar": "«نَحْنُ» مُبْتَدَأٌ وَ«مَسْرُورُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ. وَ«بِنَجَاحِكَ» يُبَيِّنُ سَبَبَ السُّرُورِ، وَكَذَلِكَ «بِنَجَاحِ فَرِيقِنَا». وَ«مَسْرُورًا» فِي الْآيَةِ خَبَرُ «كَانَ» مَنْصُوبٌ. وَ«مَسْرُورٌ» يَدُلُّ عَلَى مَنْ شَعَرَ بِالسُّرُورِ، وَ«سَارٌّ» يَصِفُ مَا جَلَبَ السُّرُورَ.",
       "collocations": [
-        "مَسْرُورٌ بِاللِّقَاءِ"
+        "مَسْرُورٌ بِاللِّقَاءِ",
+        "مَسْرُورٌ بِالنَّجَاحِ"
       ],
       "synonyms": [
-        "فَرِحٌ"
+        "فَرِحٌ",
+        "سَعِيدٌ: فِي مَعْنَى الشُّعُورِ بِالسُّرُورِ."
       ],
       "antonyms": [
-        "حَزِينٌ"
+        "حَزِينٌ",
+        "مَغْمُومٌ: إِذَا غَلَبَ عَلَيْهِ الْغَمُّ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "فَرِحٌ بِمَا سَرَّهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -884,9 +893,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=179",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حزن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura84-aya13.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسْرُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "84:13",
+        "contrasting_picture_caption": "حَزِينٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u15_049",
