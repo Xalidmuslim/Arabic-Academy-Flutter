@@ -775,25 +775,35 @@
       "id": "bayna_textbook_v1u11_032",
       "arabic": "لَيْسَ",
       "meaning_ar": "فِعْلٌ يُسْتَعْمَلُ لِنَفْيِ خَبَرٍ عَنِ اسْمٍ.",
-      "additional_meanings_ar": [],
-      "grammar": [
-        "فِعْلٌ مَاضٍ نَاقِصٌ جَامِدٌ: يَرْفَعُ اسْمَهُ وَيَنْصِبُ خَبَرَهُ. لَهُ صِيَغٌ مَعَ الضَّمَائِرِ، نَحْوُ «لَسْتُ»، وَلَا مُضَارِعَ لَهُ وَلَا أَمْرَ."
+      "additional_meanings_ar": [
+        "فِعْلٌ يُسْتَعْمَلُ لِنَفْيِ نِسْبَةِ الْخَبَرِ إِلَى الِاسْمِ."
       ],
-      "synonyms": [],
+      "grammar": [
+        "فِعْلٌ مَاضٍ نَاقِصٌ جَامِدٌ مِنْ أَخَوَاتِ «كَانَ»؛ يَرْفَعُ الِاسْمَ وَيَنْصِبُ الْخَبَرَ، وَلَا مُضَارِعَ لَهُ وَلَا أَمْرَ."
+      ],
+      "synonyms": [
+        "مَا: فِي بَعْضِ سِيَاقَاتِ النَّفْيِ دُونَ تَطَابُقٍ نَحْوِيٍّ."
+      ],
       "antonyms": [],
       "collocations": [
         "لَيْسَ هُنَاكَ",
         "لَيْسَ مِنَ الضَّرُورِيِّ",
         "لَيْسَ فِي الْفَصْلِ أَحَدٌ",
-        "لَيْسَ الْجَوَابُ بِصَحِيحٍ"
+        "لَيْسَ الْجَوَابُ بِصَحِيحٍ",
+        "لَيْسَ بِبَعِيدٍ",
+        "لَيْسَ فِيهِ شَيْءٌ"
       ],
       "examples_ar": [
+        "لَيْسَ أَحْمَدُ حَاضِرًا فِي الْغُرْفَةِ.",
+        "لَيْسَ فِي الْمِحْفَظَةِ شَيْءٌ.",
+        "أَلَيْسَ الطَّرِيقُ بِبَعِيدٍ؟",
+        "لَيْسَ كَمِثْلِهِ شَيْءٌ وَهُوَ السَّمِيعُ الْبَصِيرُ",
         "لَيْسَ الطَّرِيقُ طَوِيلًا.",
         "لَيْسَ هُنَاكَ مَتْجَرٌ فِي هَذَا الشَّارِعِ.",
         "لَيْسَتِ الْمَكْتَبَةُ بَعِيدَةً.",
         "لَيْسَ فِي الْقَاعَةِ أَحَدٌ."
       ],
-      "usage_note_ar": "فِي «لَيْسَ هُنَاكَ مَتْجَرٌ» «هُنَاكَ» ظَرْفٌ يَتَعَلَّقُ بِخَبَرٍ مُقَدَّمٍ فِي مَحَلِّ نَصْبٍ، وَ«مَتْجَرٌ» اسْمٌ مُؤَخَّرٌ مَرْفُوعٌ.",
+      "usage_note_ar": "«أَحْمَدُ» اسْمُ «لَيْسَ» وَ«حَاضِرًا» خَبَرُهَا. وَفِي «لَيْسَ فِي الْمِحْفَظَةِ شَيْءٌ» الْجَارُّ وَالْمَجْرُورُ خَبَرٌ مُقَدَّمٌ، وَ«شَيْءٌ» اسْمٌ مُؤَخَّرٌ. وَفِي «لَيْسَ الطَّرِيقُ بِبَعِيدٍ» يَرِدُ الْخَبَرُ مَعَ الْبَاءِ، فَيَكُونُ مَجْرُورًا لَفْظًا مَنْصُوبًا مَحَلًّا.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -848,9 +858,44 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=151",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ليس",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=148",
+        "https://quran.com/42/11"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 296,
+        "pdf_page": 299,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَيْسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "42:11"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 296,
+        "pdf_page": 299,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u11_033",

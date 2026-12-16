@@ -71,24 +71,64 @@
     {
       "id": "ind_adjective_material_20261025_002",
       "arabic": "لَيِّنٌ",
-      "meaning_ar": "سَهْلُ الثَّنْيِ أَوِ الضَّغْطِ وَلَيْسَ شَدِيدَ الْقَسَاوَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَهْلُ الثَّنْيِ أَوِ الضَّغْطِ وَلَيْسَ شَدِيدَ الْقَسَاوَةِ.",
+      "additional_meanings_ar": [
+        "طَرِيٌّ أَوْ سَهْلُ الثَّنْيِ وَالضَّغْطِ، خِلَافُ الصُّلْبِ. وَيَرِدُ مَجَازًا لِلرِّفْقِ وَالسُّهُولَةِ فِي الْمُعَامَلَةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ لَيِّنَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ مِنْ «لَانَ يَلِينُ»؛ الْمُؤَنَّثُ «لَيِّنَةٌ»."
       ],
       "collocations": [
-        "قُمَاشٌ لَيِّنٌ"
+        "قُمَاشٌ لَيِّنٌ",
+        "مَطَّاطٌ لَيِّنٌ",
+        "قَوْلٌ لَيِّنٌ"
       ],
       "examples_ar": [
-        "اِخْتَارَتِ الْأُمُّ وِسَادَةً لَيِّنَةً."
+        "الْمَطَّاطُ لَيِّنٌ، أَمَّا الْحَدِيدُ فَقَاسٍ صُلْبٌ.",
+        "اِخْتَارَتِ الْأُمُّ وِسَادَةً لَيِّنَةً."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْكَلَامِ وَالطَّبْعِ الرَّقِيقِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«لَيِّنٌ» خَبَرُ «الْمَطَّاطُ»، وَ«صُلْبٌ» خَبَرٌ آخَرُ لِـ«الْحَدِيدُ» مَعَ «قَاسٍ» فِي الْمِثَالِ. وَ«لَيِّنٌ» نَعْتٌ، أَمَّا «لِينٌ» فَمَصْدَرٌ بِلَا شَدَّةٍ.",
+      "synonyms": [
+        "طَرِيٌّ: فِي مَعْنَى لِينِ الْمَادَّةِ.",
+        "رَفِيقٌ: فِي سِيَاقِ الْمُعَامَلَةِ."
+      ],
+      "antonyms": [
+        "صُلْبٌ: فِي الْمَوَادِّ.",
+        "قَاسٍ: فِي الْمَوَادِّ أَوِ الْمُعَامَلَةِ بِحَسَبِ السِّيَاقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لين"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 296,
+        "pdf_page": 299,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَيِّنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 296,
+        "pdf_page": 299,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_003",

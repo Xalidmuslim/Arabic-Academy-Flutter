@@ -17591,12 +17591,19 @@
       "arabic": "لَيْلٌ",
       "meaning_ar": "مَا بَيْنَ غُرُوبِ الشَّمْسِ وَطُلُوعِهَا فِي الِاسْتِعْمَالِ الْعَامِّ.",
       "grammar": [
-        "اِسْمُ زَمَانٍ مُذَكَّرٌ عَلَى وَزْنِ «فَعْلٍ»، مِنَ الْجَذْرِ «ل ي ل». تُقَالُ «لَيْلَةٌ» لِلْوَاحِدَةِ، وَجَمْعُهَا «لَيَالٍ»."
+        "اِسْمُ زَمَانٍ مُذَكَّرٌ عَلَى «فَعْلٍ»؛ وَاحِدَتُهُ «لَيْلَةٌ»، وَالْجَمْعُ «لَيَالٍ»."
       ],
       "collocations": [
-        "فِي اللَّيْلِ"
+        "فِي اللَّيْلِ",
+        "لَيْلٌ طَوِيلٌ",
+        "لَيَالِي الشِّتَاءِ"
       ],
       "examples_ar": [
+        "وَصَلَ الْمُسَافِرُونَ لَيْلًا.",
+        "لَمْ أَنَمْ لَيْلَةَ أَمْسِ.",
+        "قَضَيْتُ لَيَالِيَ بَيْنَ أَهْلِي.",
+        "وَإِذْ وَاعَدْنَا مُوسَى أَرْبَعِينَ لَيْلَةً",
+        "وَالْفَجْرِ وَلَيَالٍ عَشْرٍ",
         "أَنَامُ فِي اللَّيْلِ.",
         "قَرَأْتُ كِتَابًا لَيْلًا.",
         "مَرَّتْ ثَلَاثُ لَيَالٍ بَارِدَةٍ."
@@ -17605,8 +17612,10 @@
       "antonyms": [
         "نَهَارٌ"
       ],
-      "usage_note_ar": "«لَيْلًا» فِي «قَرَأْتُ كِتَابًا لَيْلًا» ظَرْفُ زَمَانٍ مَنْصُوبٌ. وَإِذَا عَدَدْنَا اللَّيَالِيَ قُلْنَا «لَيْلَةٌ وَاحِدَةٌ» وَ«ثَلَاثُ لَيَالٍ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لَيْلًا» ظَرْفٌ مَنْصُوبٌ، وَ«لَيْلَةَ» ظَرْفٌ مُضَافٌ إِلَى «أَمْسِ». وَ«لَيْلَةً» فِي شَاهِدِ الْبَقَرَةِ تَمْيِيزٌ لِلْعَدَدِ. وَالصُّورَةُ تَقَابِلُ بَيْنَ اللَّيْلِ وَالنَّهَارِ.",
+      "additional_meanings_ar": [
+        "الْوَقْتُ مِنْ غُرُوبِ الشَّمْسِ إِلَى طُلُوعِهَا فِي الِاسْتِعْمَالِ الْعَامِّ، وَقَدْ يَخْتَلِفُ مَبْدَأُ التَّحْدِيدِ وَنِهَايَتُهُ فِي سِيَاقٍ خَاصٍّ."
+      ],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -17639,8 +17648,50 @@
         "https://www.isalkini.com/6846/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الليل"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الليل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ليل",
+        "https://quran.com/2/51",
+        "https://quran.com/89/1-2"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_full_verse_pair",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 296,
+        "pdf_page": 299,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَيْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:51",
+        "quran_references": [
+          "2:51",
+          "89:1",
+          "89:2"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 296,
+        "pdf_page": 299,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u6_002",
