@@ -2282,24 +2282,65 @@
     {
       "id": "editorial_verbs_learning_20261025_049",
       "arabic": "لَخَّصَ",
-      "meaning_ar": "عَبَّرَ عَنْ أَفْكَارِ نَصٍّ طَوِيلٍ بِعِبَارَاتٍ أَقْصَرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "عَبَّرَ عَنْ أَفْكَارِ نَصٍّ طَوِيلٍ بِعِبَارَاتٍ أَقْصَرَ.",
+      "additional_meanings_ar": [
+        "عَبَّرَ عَنِ الْمَعَانِي الرَّئِيسَةِ بِعِبَارَةٍ أَقْصَرَ، مِنْ غَيْرِ إِسْقَاطِ مَا يَقُومُ عَلَيْهِ الْمَعْنَى."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُلَخِّصُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ»؛ الْمُضَارِعُ «يُلَخِّصُ»، وَالْمَصْدَرُ «تَلْخِيصٌ»، وَالْأَمْرُ «لَخِّصْ»، وَالْمَفْعُولُ «مُلَخَّصٌ»."
       ],
       "collocations": [
-        "لَخَّصَ الْفَصْلَ"
+        "لَخَّصَ الْفَصْلَ"
       ],
       "examples_ar": [
-        "لَخَّصَتِ الطَّالِبَةُ الدَّرْسَ فِي صَفْحَةٍ."
+        "لَخَّصَ النَّاقِدُ الْكِتَابَ فِي خَمْسِ صَفَحَاتٍ.",
+        "مِنْ فَضْلِكَ، لَخِّصْ كَلَامَكَ فِي نِقَاطٍ.",
+        "لَخَّصَتِ الطَّالِبَةُ الدَّرْسَ فِي صَفْحَةٍ."
       ],
-      "usage_note_ar": "يَنْبَغِي أَنْ يَحْفَظَ التَّلْخِيصُ الْمَعْنَى الْأَسَاسِيَّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«النَّاقِدُ» فَاعِلٌ، وَ«الْكِتَابَ» مَفْعُولٌ بِهِ، وَ«صَفَحَاتٍ» مُضَافٌ إِلَيْهِ. وَالتَّلْخِيصُ أَخْذٌ لِلْمُهِمِّ، لَا حَذْفٌ عَشْوَائِيٌّ.",
+      "synonyms": [
+        "اخْتَصَرَ",
+        "أَوْجَزَ: فِي الْقَوْلِ."
+      ],
+      "antonyms": [
+        "أَسْهَبَ: فِي طُولِ الْبَيَانِ، لَا فِي كُلِّ سِيَاقٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لخص"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَخَّصَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_050",

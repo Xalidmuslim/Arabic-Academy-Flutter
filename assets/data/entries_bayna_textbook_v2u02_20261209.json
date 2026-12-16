@@ -1722,24 +1722,30 @@
       "id": "bayna_textbook_v2u02_048",
       "arabic": "لَعِبَ",
       "meaning_ar": "مَارَسَ لُعْبَةً أَوْ نَشَاطًا لِلتَّسْلِيَةِ أَوِ الْمُنَافَسَةِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَسَلَّى أَوْ مَارَسَ لُعْبَةً."
+      ],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مِنْ «ل ع ب»: لَعِبَ، يَلْعَبُ، لَعِبٌ وَلِعْبٌ، اِلْعَبْ. وَاسْمُ الْفَاعِلِ «لَاعِبٌ».",
-        "يَرِدُ دُونَ مَفْعُولٍ، وَيُقَالُ «لَعِبَ الْكُرَةَ» وَ«لَعِبَ بِالْكُرَةِ»، وَ«لَعِبَ مَعَ أَخِيهِ»."
+        "فِعْلٌ ثُلَاثِيٌّ؛ «لَعِبَ يَلْعَبُ»، وَالْأَمْرُ «الْعَبْ»، وَاسْمُ الْفَاعِلِ «لَاعِبٌ». وَمِنْ مَصَادِرِهِ «لَعِبٌ» وَ«لِعْبٌ»."
       ],
       "synonyms": [
-        "تَسَلَّى: إِذَا كَانَ الْمَقْصُودُ التَّرْوِيحَ عَنِ النَّفْسِ."
+        "تَسَلَّى: فِي سِيَاقِ التَّرْفِيهِ.",
+        "لَهَا: فِي سِيَاقِ اللَّهْوِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "جَدَّ: فِي تَقَابُلِ اللَّهْوِ وَالْجِدِّ."
+      ],
       "collocations": [
         "لَعِبَ فِي الْحَدِيقَةِ",
         "لَعِبَ مَعَ أَصْدِقَائِهِ"
       ],
       "examples_ar": [
+        "نَلْعَبُ كُرَةَ الْقَدَمِ فِي الْمَلْعَبِ.",
+        "وَلَئِنْ سَأَلْتَهُمْ لَيَقُولُنَّ إِنَّمَا كُنَّا نَخُوضُ وَنَلْعَبُ",
         "لَعِبَ الْأَطْفَالُ فِي السَّاحَةِ.",
         "سَأَلْعَبُ الْكُرَةَ مَعَ أَصْدِقَائِي بَعْدَ الظُّهْرِ."
       ],
-      "usage_note_ar": "«لَعِبَ» بِكَسْرِ الْعَيْنِ يَدُلُّ هُنَا عَلَى مُمَارَسَةِ اللُّعْبَةِ، أَمَّا «لَعَبَ» بِفَتْحِهَا فَيُقَالُ فِي سَيَلَانِ اللُّعَابِ.",
+      "usage_note_ar": "«كُرَةَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي الشَّاهِدِ «نَلْعَبُ» مَعْطُوفٌ عَلَى «نَخُوضُ». وَ«لَعَبَ» بِالْفَتْحِ لِلُّعَابِ فِي مَعْنًى آخَرَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1776,9 +1782,43 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=61",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/لعب",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=68"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=68",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعب",
+        "https://quran.com/9/65"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَعِبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:65",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u02_050",

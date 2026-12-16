@@ -345,26 +345,68 @@
     {
       "id": "semantic_polysemy_20261025_006",
       "arabic": "لِسَانٌ",
-      "meaning_ar": "عُضْوٌ فِي الْفَمِ نَتَكَلَّمُ بِمُسَاعَدَتِهِ وَنَتَذَوَّقُ الطَّعَامَ.",
+      "meaning_ar": "عُضْوٌ فِي الْفَمِ نَتَكَلَّمُ بِمُسَاعَدَتِهِ وَنَتَذَوَّقُ الطَّعَامَ.",
       "additional_meanings_ar": [
-        "اللُّغَةُ الَّتِي يَتَكَلَّمُ بِهَا قَوْمٌ."
+        "عُضْوٌ فِي الْفَمِ يُسَاعِدُ عَلَى الذَّوْقِ وَالْبَلْعِ وَالنُّطْقِ.",
+        "اللُّغَةُ الَّتِي يَتَكَلَّمُ بِهَا قَوْمٌ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَلْسِنَةٌ"
+        "اِسْمٌ عَلَى «فِعَالٍ»؛ يُذَكَّرُ وَيُؤَنَّثُ فِي اللُّغَةِ. وَمِنْ جَمْعِهِ «أَلْسِنَةٌ» وَ«أَلْسُنٌ»."
       ],
       "collocations": [
-        "اللِّسَانُ الْعَرَبِيُّ"
+        "اللِّسَانُ الْعَرَبِيُّ",
+        "لِسَانُ الْقَوْمِ"
       ],
       "examples_ar": [
-        "يَتَعَلَّمُ الطَّالِبُ اللِّسَانَ الْعَرَبِيَّ."
+        "أَخْرَجَ الطِّفْلُ لِسَانَهُ.",
+        "لِكُلِّ شَعْبٍ أَوْ قَوْمٍ لِسَانٌ يَتَكَلَّمُونَ بِهِ.",
+        "بِلِسَانٍ عَرَبِيٍّ مُبِينٍ",
+        "يَتَعَلَّمُ الطَّالِبُ اللِّسَانَ الْعَرَبِيَّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "لُغَةٌ: فِي مَعْنَى لِسَانِ الْقَوْمِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "يَأْتِي اللِّسَانُ بِمَعْنَى اللُّغَةِ فِي تَعَابِيرَ مِثْلَ «اللِّسَانُ الْعَرَبِيُّ».",
+      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ وَ«لِسَانَهُ» مَفْعُولٌ بِهِ. وَ«بِلِسَانٍ عَرَبِيٍّ» يَدُلُّ عَلَى اللُّغَةِ، لَا عَلَى عُضْوِ الْفَمِ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لسن",
+        "https://quran.com/26/195"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لِسَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:195",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_007",

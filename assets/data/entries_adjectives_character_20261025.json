@@ -1376,24 +1376,73 @@
     {
       "id": "ind_adjective_character_20261025_042",
       "arabic": "لَطِيفٌ",
-      "meaning_ar": "حَسَنُ الْمُعَامَلَةِ وَرَقِيقُ الْكَلَامِ وَغَيْرُ فَظٍّ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَسَنُ الْمُعَامَلَةِ وَرَقِيقُ الْكَلَامِ وَغَيْرُ فَظٍّ.",
+      "additional_meanings_ar": [
+        "حَسَنُ الْأَدَبِ وَالْمُعَامَلَةِ.",
+        "«اللَّطِيفُ» مِنْ أَسْمَاءِ اللَّهِ الْحُسْنَى.",
+        "رَقِيقٌ، كَالنَّسِيمِ الْخَفِيفِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ لَطِيفَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «لَطِيفَةٌ»، وَمِنْ جَمْعِهِ فِي وَصْفِ النَّاسِ «لِطَافٌ» وَ«لُطَفَاءُ»."
       ],
       "collocations": [
-        "طِفْلٌ لَطِيفٌ"
+        "طِفْلٌ لَطِيفٌ",
+        "لَطِيفُ الْمَعْشَرِ",
+        "نَسِيمٌ لَطِيفٌ"
       ],
       "examples_ar": [
-        "سَاعَدَتِ الْجَارَةُ اللَّطِيفَةُ الْمُسِنَّةَ."
+        "وَهُوَ اللَّطِيفُ الْخَبِيرُ",
+        "مَرَّ بِوَجْهِي نَسِيمُ هَوَاءٍ لَطِيفٍ.",
+        "لِي صَدِيقٌ لَطِيفُ الْمَعْشَرِ.",
+        "سَاعَدَتِ الْجَارَةُ اللَّطِيفَةُ الْمُسِنَّةَ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِلشَّيْءِ النَّاعِمِ أَوِ الْحَسَنِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«لَطِيفٍ» نَعْتٌ مَجْرُورٌ لِـ«هَوَاءٍ»، وَ«لَطِيفُ الْمَعْشَرِ» نَعْتٌ لِلصَّدِيقِ فِي الْمِثَالِ. وَاسْمُ اللَّهِ «اللَّطِيفُ» لَا يُسَوَّى بِوَصْفِ الْمَخْلُوقِ.",
+      "synonyms": [
+        "رَقِيقٌ: فِي وَصْفِ النَّسِيمِ.",
+        "رَفِيقٌ: فِي حُسْنِ الْمُعَامَلَةِ."
+      ],
+      "antonyms": [
+        "فَظٌّ: فِي مُقَابَلَةِ حُسْنِ الْمُعَامَلَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لطف",
+        "https://quran.com/67/14"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَطِيفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "67:14",
+        "scan_edition_reference": "https://turath.io/book/1046984",
+        "scan_document": "KTB_0126132.pdf"
+      },
+      "visual_verification": {
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "printed_page": 292,
+        "pdf_page": 296,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_043",
