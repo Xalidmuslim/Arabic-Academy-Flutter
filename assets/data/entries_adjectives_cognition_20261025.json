@@ -2058,24 +2058,62 @@
     {
       "id": "ind_adjective_cognition_20261025_066",
       "arabic": "مُحْتَمَلٌ",
-      "meaning_ar": "يُمْكِنُ أَنْ يَحْدُثَ وَلَكِنَّ وُقُوعَهُ لَيْسَ مَضْمُونًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُمْكِنُ أَنْ يَحْدُثَ وَلَكِنَّ وُقُوعَهُ لَيْسَ مَضْمُونًا.",
+      "additional_meanings_ar": [
+        "مَا يُمْكِنُ وُقُوعُهُ مِنْ غَيْرِ جَزْمٍ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُحْتَمَلَةٌ"
+        "صِفَةٌ وَهِيَ اِسْمُ مَفْعُولٍ عَلَى «مُفْتَعَلٍ» مِنْ «احْتَمَلَ يَحْتَمِلُ»، وَالْمُؤَنَّثُ «مُحْتَمَلَةٌ». وَ«مُحْتَمِلٌ» بِكَسْرِ الْمِيمِ الثَّانِيَةِ اسْمُ فَاعِلٍ."
       ],
       "collocations": [
-        "سَبَبٌ مُحْتَمَلٌ"
+        "سَبَبٌ مُحْتَمَلٌ",
+        "أَمْرٌ مُحْتَمَلٌ",
+        "مِنَ الْمُحْتَمَلِ أَنْ يَقَعَ"
       ],
       "examples_ar": [
-        "نَاقَشَ الْبَاحِثُ سَبَبًا مُحْتَمَلًا لِلتَّأْخِيرِ."
+        "مِنَ الْمُحْتَمَلِ أَنْ تَقَعَ حَرْبٌ كَوْنِيَّةٌ ثَالِثَةٌ إِذَا اسْتَمَرَّ الْخِصَامُ بَيْنَ الدُّوَلِ الْكُبْرَى.",
+        "نَاقَشَ الْبَاحِثُ سَبَبًا مُحْتَمَلًا لِلتَّأْخِيرِ."
       ],
-      "usage_note_ar": "تَتَفَاوَتُ دَرَجَةُ الِاحْتِمَالِ بِحَسَبِ الْأَدِلَّةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مِنَ الْمُحْتَمَلِ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِخَبَرٍ مُقَدَّمٍ، وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنْ تَقَعَ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«حَرْبٌ» فَاعِلٌ مَرْفُوعٌ، وَ«كَوْنِيَّةٌ» وَ«ثَالِثَةٌ» نَعْتَانِ. وَالْمُحْتَمَلُ لَيْسَ مَحْتُومًا، وَقَدْ لَا يَقَعُ.",
+      "synonyms": [
+        "مُمْكِنُ الْوُقُوعِ"
+      ],
+      "antonyms": [
+        "مُسْتَحِيلٌ: فِي مُقَابَلَةِ إِمْكَانِ الْوُقُوعِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمل"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحْتَمَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_067",

@@ -1142,23 +1142,65 @@
       "id": "ind_noun_community_20261026_036",
       "arabic": "مُحْتَاجٌ",
       "meaning_ar": "شَخْصٌ يَنْقُصُهُ مَالٌ أَوْ مَا يَلْزَمُهُ لِحَيَاتِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ تَدْعُوهُ حَاجَةٌ إِلَى شَيْءٍ، وَيُقَالُ أَيْضًا لِمَنْ يَحْتَاجُ إِلَى الْعَوْنِ لِفَقْرٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُحْتَاجُونَ"
+        "اِسْمُ فَاعِلٍ مِنْ «احْتَاجَ يَحْتَاجُ»، مِنَ الْجَذْرِ «ح و ج»، وَالْمُؤَنَّثُ «مُحْتَاجَةٌ»، وَالْجَمْعُ «مُحْتَاجُونَ» وَ«مُحْتَاجِينَ». وَيَرِدُ مَعَ «إِلَى» لِذِكْرِ مَا يُحْتَاجُ إِلَيْهِ."
       ],
       "collocations": [
         "مُحْتَاجٌ إِلَى الْمُسَاعَدَةِ"
       ],
       "examples_ar": [
-        "سَاعَدَتِ الْجَمْعِيَّةُ أُسْرَةً مُحْتَاجَةً."
+        "أَنَا مُحْتَاجٌ إِلَى مُسَاعَدَتِكَ.",
+        "الْمَرِيضُ مُحْتَاجٌ إِلَى مُعَامَلَةٍ خَاصَّةٍ.",
+        "تَصَدَّقْ بِمَالِكَ عَلَى الْمُحْتَاجِ.",
+        "سَاعَدَتِ الْجَمْعِيَّةُ أُسْرَةً مُحْتَاجَةً."
       ],
-      "usage_note_ar": "الْمُؤَنَّثُ مُحْتَاجَةٌ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُحْتَاجٌ» خَبَرُ «أَنَا» فِي الْمِثَالِ الْأَوَّلِ، وَخَبَرُ «الْمَرِيضُ» فِي الثَّانِي. وَ«خَاصَّةٍ» نَعْتٌ مَجْرُورٌ لِـ«مُعَامَلَةٍ». وَفِي مِثَالِ الصَّدَقَةِ «تَصَدَّقْ» فِعْلُ أَمْرٍ وَ«الْمُحْتَاجِ» مَجْرُورٌ بِـ«عَلَى». الْفَقْرُ أَحَدُ أَسْبَابِ الْحَاجَةِ وَلَيْسَ مُرَادِفًا لِكُلِّ حَاجَةٍ.",
+      "synonyms": [
+        "مُفْتَقِرٌ إِلَى",
+        "فَقِيرٌ: فِي سِيَاقِ الْحَاجَةِ إِلَى الْمَالِ."
+      ],
+      "antonyms": [
+        "مُسْتَغْنٍ عَنْ",
+        "غَنِيٌّ: فِي سِيَاقِ الْحَاجَةِ إِلَى الْمَالِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوج"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحْتَاجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_037",
