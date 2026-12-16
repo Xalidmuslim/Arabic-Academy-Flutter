@@ -1429,6 +1429,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلأ",
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رتع",
                         ])
+                    elif entry["id"] in ('ind_noun_community_20261026_052', 'ind_noun_commerce_20261026_148'):
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (316, 319, "left"))
+                        roots = {'ind_noun_community_20261026_052': ['سأل'], 'ind_noun_commerce_20261026_148': ['مسح']}
+                        self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}" for root in roots[entry['id']]])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

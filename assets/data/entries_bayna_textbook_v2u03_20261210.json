@@ -2719,25 +2719,31 @@
       "id": "bayna_textbook_v2u03_060",
       "arabic": "مَسَاءٌ",
       "meaning_ar": "وَقْتٌ مِنْ آخِرِ النَّهَارِ وَأَوَّلِ اللَّيْلِ، يُقَابِلُ الصَّبَاحَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "وَقْتٌ يُقَابِلُ الصَّبَاحَ؛ وَقَدْ تَخْتَلِفُ بِدَايَتُهُ وَنِهَايَتُهُ بِاخْتِلَافِ الِاسْتِعْمَالِ.",
+        "مِنْ تَحْدِيدَاتِهِ فِي الْمَطْبُوعِ: مِنْ بَعْدِ الظُّهْرِ إِلَى الْمَغْرِبِ، أَوْ إِلَى مُنْتَصَفِ اللَّيْلِ."
+      ],
       "grammar": [
-        "اِسْمُ زَمَانٍ مُذَكَّرٌ مِنْ «م س و». جَمْعُهُ «أَمْسِيَةٌ»، وَيُسْتَعْمَلُ مَنْصُوبًا عَلَى الظَّرْفِيَّةِ فِي «مَسَاءً»."
+        "اِسْمٌ يَدُلُّ عَلَى وَقْتٍ، مِنْ «م س و»، عَلَى «فَعَالٍ» قَبْلَ الْإِعْلَالِ، وَجَمْعُهُ «أُمْسِيَةٌ» فِي «الْمُعْجَمِ الْوَسِيطِ»."
       ],
-      "synonyms": [
-        "عَشِيٌّ: فِي الْجُزْءِ الْمُتَأَخِّرِ مِنَ النَّهَارِ، لَا فِي كُلِّ اسْتِعْمَالَاتِ الْمَسَاءِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "صَبَاحٌ"
+        "صَبَاحٌ: فِي تَقَابُلِ أَوْقَاتِ الْيَوْمِ.",
+        "صَبَاحُ الْخَيْرِ: التَّحِيَّةُ الْمُقَابِلَةُ."
       ],
       "collocations": [
         "فِي الْمَسَاءِ",
-        "مَسَاءُ الْخَيْرِ"
+        "مَسَاءُ الْخَيْرِ",
+        "مَسَاءَ الْخَمِيسِ",
+        "مَسَاءَ الْخَيْرِ"
       ],
       "examples_ar": [
+        "أَقْضِي مَسَاءَ الْخَمِيسِ فِي الْبَيْتِ.",
+        "مَسَاءَ الْخَيْرِ.",
         "عَادَ الْأَوْلَادُ إِلَى الْبَيْتِ مَسَاءً.",
         "تَجْتَمِعُ الْأُسْرَةُ فِي الْمَسَاءِ."
       ],
-      "usage_note_ar": "لَا يُعَيِّنُ كُلُّ اسْتِعْمَالٍ لِـ«الْمَسَاءِ» بَدَايَةً وَنِهَايَةً بِالسَّاعَةِ. وَيُكْتَبُ تَنْوِينُ النَّصْبِ «مَسَاءً»، مِنْ غَيْرِ أَلِفٍ بَعْدَ الْهَمْزَةِ.",
+      "usage_note_ar": "«مَسَاءَ» فِي مِثَالِ «أَقْضِي» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْخَمِيسِ» مُضَافٌ إِلَيْهِ. وَ«مَسَاءً» فِي مِثَالِ الْأَوْلَادِ ظَرْفٌ مُنَوَّنٌ، وَ«الْمَسَاءِ» فِي مِثَالِ الْأُسْرَةِ مَجْرُورٌ. وَ«مَسَاءَ الْخَيْرِ» تَحِيَّةٌ، وَلَا تَعْنِي أَنَّ حُدُودَ الْمَسَاءِ وَاحِدَةٌ فِي جَمِيعِ السِّيَاقَاتِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2773,9 +2779,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المساء"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المساء",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u03_061",

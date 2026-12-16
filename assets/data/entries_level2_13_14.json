@@ -247,20 +247,28 @@
     {
       "id": "l2u13_005",
       "arabic": "مِسَاحَةٌ",
-      "meaning_ar": "مِقْدَارُ الْأَرْضِ أَوِ السَّطْحِ الَّذِي يَشْغَلُهُ شَيْءٌ.",
+      "meaning_ar": "مِقْدَارُ الْأَرْضِ أَوِ السَّطْحِ الَّذِي يَشْغَلُهُ شَيْءٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مِسَاحَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «م س ح». جَمْعُهُ «مِسَاحَاتٌ». وَلَيْسَ عَلَى وَزْنِ «فَعَّالَةٍ» كَاسْمِ آلَةِ الْمَسْحِ «مَسَّاحَةٌ»."
       ],
       "collocations": [
-        "مِسَاحَةُ الْبَلَدِ"
+        "مِسَاحَةُ الْبَلَدِ",
+        "مِسَاحَةُ الْأَرْضِ",
+        "الْمِتْرُ الْمُرَبَّعُ"
       ],
       "examples_ar": [
+        "السُّعُودِيَّةُ أَكْبَرُ الدُّوَلِ الْعَرَبِيَّةِ فِي آسِيَا مِسَاحَةً.",
+        "مِسَاحَةُ بَيْتِي أَلْفُ مِتْرٍ مُرَبَّعٍ.",
         "مِسَاحَةُ الْجَزِيرَةِ كَبِيرَةٌ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مِقْدَارُ السَّطْحِ: فِي سِيَاقِ الْقِيَاسِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مِقْدَارُ السَّطْحِ الْوَاقِعِ ضِمْنَ حُدُودٍ، وَيُقَاسُ بِوَحْدَاتٍ مُرَبَّعَةٍ."
+      ],
+      "usage_note_ar": "«مِسَاحَةً» فِي مِثَالِ السُّعُودِيَّةِ تَمْيِيزٌ مَنْصُوبٌ بَعْدَ «أَكْبَرُ». وَ«مِسَاحَةُ بَيْتِي» مُبْتَدَأٌ، وَ«أَلْفُ» خَبَرٌ مُضَافٌ، وَ«مِتْرٍ» مُضَافٌ إِلَيْهِ، وَ«مُرَبَّعٍ» نَعْتٌ. لَا تُقَاسُ الْمِسَاحَةُ بِالطُّولِ وَحْدَهُ وَلَا بِجَمْعِ الطُّولِ وَالْعَرْضِ. «مِسَاحَةُ» فِي مِثَالِ الْجَزِيرَةِ مُبْتَدَأٌ مُضَافٌ وَ«كَبِيرَةٌ» خَبَرٌ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -305,7 +313,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسح",
         "https://www.islamarchive.cc/maagem/?search=مَسَاحة",
         "https://mc.dlib.nyu.edu/files/books/auc_aco000915/auc_aco000915_lo.pdf#page=64"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِسَاحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u13_006",

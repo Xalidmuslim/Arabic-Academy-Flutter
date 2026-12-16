@@ -1920,23 +1920,26 @@
       "id": "bayna_textbook_v2u04_046",
       "arabic": "مَسَاجِدُ",
       "meaning_ar": "أَمَاكِنُ خُصِّصَتْ لِلصَّلَاةِ فِي الْإِسْلَامِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «مَسْجِدٍ»، أَيْ أَمَاكِنُ خُصِّصَتْ لِلصَّلَاةِ فِي الْإِسْلَامِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى وَزْنِ «مَفَاعِلَ» لِـ«مَسْجِدٍ» مِنْ «س ج د». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ بِـ«أَلْ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «س ج د». «مَسْجِدٌ» عَلَى «مَفْعِلٍ». الْجَمْعُ مَمْنُوعٌ مِنَ الصَّرْفِ مَا لَمْ يُضَفْ أَوْ تُعَرِّفْهُ «أَلْ»."
       ],
       "synonyms": [
-        "جَوَامِعُ: فِي سِيَاقِ الْمَسَاجِدِ الْجَامِعَةِ، لَا كُلِّ مَسْجِدٍ."
+        "جَوَامِعُ: إِذَا أُرِيدَتْ مَسَاجِدُ الْجُمُعَةِ، لَا جَمِيعُ الْمَسَاجِدِ."
       ],
       "antonyms": [],
       "collocations": [
         "مَسَاجِدُ الْمَدِينَةِ",
-        "مَسَاجِدُ قَدِيمَةٌ"
+        "مَسَاجِدُ قَدِيمَةٌ",
+        "مَسَاجِدُ الْأَحْيَاءِ"
       ],
       "examples_ar": [
         "تَنْتَشِرُ الْمَسَاجِدُ فِي أَحْيَاءِ الْمَدِينَةِ.",
         "زَارَ الطُّلَّابُ مَسَاجِدَ قَدِيمَةً."
       ],
-      "usage_note_ar": "«مَسْجِدٌ» اسْمٌ لِمَكَانِ الصَّلَاةِ. وَ«مِئْذَنَةٌ» بُرْجٌ مُلْحَقٌ بِالْمَسْجِدِ، فَلَا تَدُلُّ عَلَى الْمَسْجِدِ كُلِّهِ.",
+      "usage_note_ar": "«الْمَسَاجِدُ» فَاعِلٌ فِي مِثَالِ انْتِشَارِهَا. وَ«مَسَاجِدَ» مَفْعُولٌ بِهِ وَ«قَدِيمَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«جَوَامِعُ» أَخَصُّ إِذَا أُرِيدَتِ الْمَسَاجِدُ الَّتِي تُقَامُ فِيهَا الْجُمُعَةُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1974,7 +1977,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سجد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسَاجِدُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَسْجِدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u04_047",
