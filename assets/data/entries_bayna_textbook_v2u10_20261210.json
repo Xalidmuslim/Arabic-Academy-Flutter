@@ -1806,23 +1806,30 @@
       "arabic": "مَسْكَنٌ",
       "meaning_ar": "مَكَانٌ يُقِيمُ فِيهِ الْإِنْسَانُ، كَبَيْتٍ أَوْ شَقَّةٍ.",
       "grammar": [
-        "اسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «سَكَنَ يَسْكُنُ»، وَجَذْرُهُ «س ك ن». جَمْعُهُ «مَسَاكِنُ» عَلَى «مَفَاعِلَ»."
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «س ك ن»، وَجَمْعُهُ «مَسَاكِنُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا لَمْ يُضَفْ وَلَمْ يُعَرَّفْ بِـ«أَلْ»."
       ],
       "synonyms": [
-        "سَكَنٌ: فِي الدَّلَالَةِ عَلَى مَكَانِ الْإِقَامَةِ.",
-        "بَيْتٌ: فِي حَالِ الْإِقَامَةِ فِي بَيْتٍ، دُونَ سَائِرِ أَنْوَاعِ الْمَسَاكِنِ."
+        "بَيْتٌ: إِذَا أُرِيدَ الْمَكَانُ الَّذِي يَسْكُنُهُ الْمَرْءُ.",
+        "مَأْوًى: فِي مَعْنَى الْمَكَانِ الَّذِي يَأْوِي إِلَيْهِ، وَلَوْ كَانَ مُؤَقَّتًا."
       ],
       "antonyms": [],
       "collocations": [
         "مَسْكَنٌ نَظِيفٌ",
-        "مَسَاكِنُ الطَّلَبَةِ"
+        "مَسَاكِنُ الطَّلَبَةِ",
+        "مَسَاكِنُ طُلَّابِ الْجَامِعَةِ",
+        "مَسْكَنُ الْأُسْرَةِ"
       ],
       "examples_ar": [
+        "مَسْكَنِي خَلْفَ الْجَامِعِ.",
+        "هَذِهِ مَسَاكِنُ طُلَّابِ الْجَامِعَةِ.",
+        "فَتِلْكَ مَسَاكِنُهُمْ لَمْ تُسْكَنْ مِنْ بَعْدِهِمْ",
         "جَدَّدَتِ الْأُسْرَةُ مَسْكَنَهَا.",
         "أَقَمْنَا فِي مَسَاكِنَ قَرِيبَةٍ مِنَ الْجَامِعَةِ."
       ],
-      "usage_note_ar": "«مَسْكَنٌ» مَكَانُ السَّكَنِ، وَ«مُسَكِّنٌ» قَدْ يَدُلُّ عَلَى دَوَاءٍ يُخَفِّفُ الْأَلَمَ. وَ«مَسَاكِنَ» فِي الْمِثَالِ مَجْرُورٌ بِالْفَتْحَةِ مَا دَامَ غَيْرَ مُضَافٍ وَلَا مُعَرَّفٍ بِـ«أَلْ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَسْكَنِي» مُبْتَدَأٌ وَ«خَلْفَ الْجَامِعِ» ظَرْفٌ يَدُلُّ عَلَى مَوْضِعِهِ. وَ«مَسَاكِنُ» فِي مِثَالِ الطُّلَّابِ خَبَرٌ مُضَافٌ. وَ«تُسْكَنْ» مَضَارِعٌ مَبْنِيٌّ لِلْمَجْهُولِ مَجْزُومٌ بِـ«لَمْ» فِي الشَّاهِدِ. وَهُوَ مُقْتَطَعٌ مِنَ الْآيَةِ؛ فَيَلِيهِ فِي الْمُصْحَفِ اسْتِثْنَاءٌ. وَ«مَسَاكِنَ» فِي مِثَالِ الْإِقَامَةِ مَجْرُورٌ بِالْفَتْحَةِ، وَنَعْتُهُ «قَرِيبَةٍ» مَجْرُورٌ بِالْكَسْرَةِ. وَ«مَسْكَنَهَا» فِي مِثَالِ التَّجْدِيدِ مَفْعُولٌ بِهِ. وَ«مُسَكِّنٌ» مِنَ الدَّوَاءِ لَفْظٌ آخَرُ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ يُقَامُ فِيهِ وَيُتَّخَذُ لِلسَّكَنِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
@@ -1859,9 +1866,42 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سكن",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيت"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بيت",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya58.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "right",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسْكَنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "28:58",
+        "continues_in_left_column": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "right",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u10_047",
