@@ -107,6 +107,7 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكون",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون",
                 ])
             elif e["id"] == "editorial_astronomy_20261025_059":
                 self.assertEqual(e["sources"], [
@@ -166,6 +167,10 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                 source = e["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (284, 289, "right"))
                 self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كسف', 'https://science.nasa.gov/eclipses/'])
+            elif e["id"] == "editorial_astronomy_20261025_004":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (288, 293, "right"))
+                self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كوكب', 'https://quran.com/24/35', 'https://science.nasa.gov/solar-system/planets/what-is-a-planet/'])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             self.assertEqual(e["editorial_level_hint"], 4)

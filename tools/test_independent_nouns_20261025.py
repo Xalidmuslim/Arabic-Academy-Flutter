@@ -1293,6 +1293,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         source = entry["source_provenance"]
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (286, 291, "left"))
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلي', 'https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكُلْيَةُ', 'https://www.niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work'])
+                    elif entry["id"] == "ind_noun_environment_20261026_033":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (288, 293, "right"))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/كوكب', 'https://quran.com/24/35', 'https://science.nasa.gov/solar-system/planets/what-is-a-planet/'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

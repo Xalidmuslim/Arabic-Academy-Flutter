@@ -2378,26 +2378,28 @@
       "arabic": "كَيْفِيَّةٌ",
       "meaning_ar": "الطَّرِيقَةُ الَّتِي يُؤَدَّى بِهَا عَمَلٌ أَوْ يَحْدُثُ بِهَا شَيْءٌ.",
       "additional_meanings_ar": [
+        "طَرِيقَةٌ أَوْ هَيْئَةٌ يَكُونُ عَلَيْهَا الْفِعْلُ أَوِ الشَّيْءُ.",
         "حَالُ الشَّيْءِ وَالصِّفَةُ الَّتِي يَكُونُ عَلَيْهَا."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ صِنَاعِيٌّ مِنْ «كَيْفَ»، بِزِيَادَةِ يَاءِ النَّسَبِ وَتَاءِ الْمَصْدَرِيَّةِ. جَمْعُهُ «كَيْفِيَّاتٌ»، وَيُضَافُ إِلَى الْعَمَلِ أَوِ الشَّيْءِ، نَحْوَ «كَيْفِيَّةُ الْعَمَلِ»."
+        "اِسْمٌ مُؤَنَّثٌ؛ وَمِنْ جَمْعِهِ «كَيْفِيَّاتٌ». وَيُضَافُ إِلَى مَصْدَرِ الْفِعْلِ أَوْ مَا يُرَادُ بَيَانُ طَرِيقَتِهِ."
       ],
       "synonyms": [
-        "طَرِيقَةٌ: فِي أَدَاءِ الْعَمَلِ.",
-        "صِفَةٌ: عِنْدَ وَصْفِ حَالِ الشَّيْءِ."
+        "طَرِيقَةٌ"
       ],
       "antonyms": [],
       "collocations": [
         "كَيْفِيَّةُ الِاسْتِعْمَالِ",
         "كَيْفِيَّةُ التَّسْجِيلِ",
-        "شَرْحُ الْكَيْفِيَّةِ"
+        "شَرْحُ الْكَيْفِيَّةِ",
+        "كَيْفِيَّةُ الْعَمَلِ"
       ],
       "examples_ar": [
+        "مَا الْكَيْفِيَّةُ الَّتِي تَمَّ بِهَا الْعَمَلُ؟",
         "شَرَحَ الْمُعَلِّمُ كَيْفِيَّةَ حَلِّ الْمَسْأَلَةِ.",
         "دَرَسَ الْبَاحِثُونَ كَيْفِيَّاتٍ مُخْتَلِفَةً لِعَرْضِ النَّتَائِجِ."
       ],
-      "usage_note_ar": "«كَيْفَ نَسْتَعْمِلُ هَذَا الْجِهَازَ؟» سُؤَالٌ، وَ«كَيْفِيَّةُ اسْتِعْمَالِ الْجِهَازِ» عُنْوَانٌ لِلْجَوَابِ أَوِ الشَّرْحِ.",
+      "usage_note_ar": "«الْكَيْفِيَّةُ» خَبَرٌ فِي أَحَدِ أَوْجُهِ إِعْرَابِ السُّؤَالِ، وَ«الَّتِي» نَعْتٌ. وَ«بِهَا» تُشِيرُ إِلَى الطَّرِيقَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -2434,7 +2436,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيف",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الكَيْفِيّة"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَيْفِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u16_050",

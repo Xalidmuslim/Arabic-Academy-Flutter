@@ -851,23 +851,24 @@
       "arabic": "كِيمِيَاءُ",
       "meaning_ar": "عِلْمٌ يَدْرُسُ تَرْكِيبَ الْمَادَّةِ وَخَوَاصَّهَا وَالتَّغَيُّرَاتِ الَّتِي تَطْرَأُ عَلَيْهَا.",
       "additional_meanings_ar": [
+        "عِلْمٌ يَبْحَثُ فِي تَرْكِيبِ الْمَادَّةِ وَخَصَائِصِهَا وَتَغَيُّرَاتِهَا.",
         "فِي اسْتِعْمَالِ الْقُدَمَاءِ: صِنَاعَةٌ كَانَ أَصْحَابُهَا يَبْحَثُونَ عَنْ تَحْوِيلِ الْمَعَادِنِ إِلَى ذَهَبٍ وَتَغْيِيرِ خَوَاصِّهَا."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مَمْدُودٌ لِعِلْمٍ. وَيَرِدُ الضَّبْطُ «كِيمِيَاءُ» وَ«كِيمْيَاءُ». النِّسْبَةُ «كِيمِيَائِيٌّ»، وَمُؤَنَّثُهَا «كِيمِيَائِيَّةٌ»."
+        "اِسْمُ عِلْمٍ مَمْدُودٌ؛ وَالنِّسْبَةُ «كِيمِيَائِيٌّ» وَ«كِيمِيَائِيَّةٌ»."
       ],
-      "synonyms": [
-        "عِلْمُ الْكِيمِيَاءِ: تَعْبِيرٌ مُكَافِئٌ لِاسْمِ الْعِلْمِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "الْكِيمِيَاءُ الْعُضْوِيَّةُ",
-        "مُخْتَبَرُ الْكِيمِيَاءِ"
+        "مُخْتَبَرُ الْكِيمِيَاءِ",
+        "قِسْمُ الْكِيمِيَاءِ"
       ],
       "examples_ar": [
+        "يَدْرُسُ أَخِي الْكِيمِيَاءَ فِي كُلِّيَّةِ الْعُلُومِ.",
         "دَرَسَتْ هِنْدٌ الْكِيمِيَاءَ فِي الْجَامِعَةِ."
       ],
-      "usage_note_ar": "«الْكِيمِيَاءِ» فِي الدَّرْسِ مَجْرُورَةٌ عَطْفًا عَلَى «الْفَلَكِ»، وَ«الْكِيمِيَاءَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ. الْمَعْنَى الْعِلْمِيُّ الْحَدِيثُ غَيْرُ مَا أُرِيدَ بِهَا عِنْدَ بَعْضِ الْقُدَمَاءِ. وَلَا ضِدَّ لَفْظِيًّا لِهَذَا الْعِلْمِ أَوْ لِهَذِهِ الصِّنَاعَةِ، وَلَا تَقُومُ الْفِيزِيَاءُ مَقَامَهُ.",
+      "usage_note_ar": "«الْكِيمِيَاءَ» مَفْعُولٌ بِهِ. وَ«كُلِّيَّةِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ إِلَى «الْعُلُومِ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -909,8 +910,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كِيمِيَاءُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u13_032",

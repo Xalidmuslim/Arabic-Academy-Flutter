@@ -175,23 +175,60 @@
       "id": "editorial_astronomy_20261025_004",
       "arabic": "كَوْكَبٌ",
       "meaning_ar": "جِرْمٌ كَبِيرٌ يَدُورُ حَوْلَ نَجْمٍ وَيُضِيءُ بِمَا يَعْكِسُهُ مِنْ ضَوْئِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جِرْمٌ سَمَاوِيٌّ مِثْلُ الْأَرْضِ وَالْمُشْتَرِي فِي الِاصْطِلَاحِ الْفَلَكِيِّ الْحَدِيثِ. وَقَدْ يَرِدُ اللَّفْظُ فِي النُّصُوصِ بِمَعْنًى أَوْسَعَ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ كَوَاكِبُ"
+        "اِسْمٌ مُذَكَّرٌ؛ وَمِنْ جَمْعِهِ «كَوَاكِبُ»."
       ],
       "collocations": [
-        "مَدَارُ الْكَوْكَبِ"
+        "مَدَارُ الْكَوْكَبِ",
+        "كَوَاكِبُ النِّظَامِ الشَّمْسِيِّ"
       ],
       "examples_ar": [
-        "تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ."
+        "الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ",
+        "تَدُورُ الْأَرْضُ حَوْلَ الشَّمْسِ."
       ],
-      "usage_note_ar": "لَا يَتَطَابَقُ مَعَ النَّجْمِ؛ فَالنَّجْمُ يُصْدِرُ ضَوْءَهُ بِنَفْسِهِ.",
+      "usage_note_ar": "«كَوْكَبٌ» خَبَرُ «كَأَنَّ» فِي الشَّاهِدِ. وَتَشْبِيهُ الزُّجَاجَةِ لَا يَقْصِدُ التَّصْنِيفَ الْفَلَكِيَّ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كوكب",
+        "https://quran.com/24/35",
+        "https://science.nasa.gov/solar-system/planets/what-is-a-planet/"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَوْكَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "24:35",
+        "print_definition_review_note": "جَمَعَ الْمَطْبُوعُ الشَّمْسَ وَالْأَرْضَ وَالْقَمَرَ فِي الْمِثَالِ؛ وَفِي التَّصْنِيفِ الْحَدِيثِ الشَّمْسُ نَجْمٌ، وَالْأَرْضُ كَوْكَبٌ، وَالْقَمَرُ تَابِعٌ طَبِيعِيٌّ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261025_005",
@@ -1557,22 +1594,25 @@
     {
       "id": "editorial_astronomy_20261025_043",
       "arabic": "كَوْنٌ",
-      "meaning_ar": "مَجْمُوعُ الْمَادَّةِ وَالطَّاقَةِ وَالزَّمَانِ وَالْمَكَانِ وَمَا فِيهِمَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَجْمُوعُ الْمَادَّةِ وَالطَّاقَةِ وَالزَّمَانِ وَالْمَكَانِ وَمَا فِيهِمَا.",
+      "additional_meanings_ar": [
+        "مَجْمُوعُ مَا يَشْمَلُهُ الْعَالَمُ، وَمِنْهُ الْمَادَّةُ وَالطَّاقَةُ وَالْفَضَاءُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَكْوَانٌ",
-        "اِسْمٌ مُذَكَّرٌ مِنْ «ك و ن» عَلَى «فَعْلٍ»، وَجَمْعُهُ «أَكْوَانٌ» عَلَى «أَفْعَالٍ». وَيَرِدُ أَيْضًا مَصْدَرًا لِـ«كَانَ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ»؛ وَمِنْ جَمْعِهِ «أَكْوَانٌ». وَيَرِدُ «كَوْنٌ» مَصْدَرًا لِـ«كَانَ» فِي سِيَاقٍ آخَرَ."
       ],
       "collocations": [
         "اتِّسَاعُ الْكَوْنِ",
         "أَحْوَالُ الْكَوْنِ"
       ],
       "examples_ar": [
+        "الْأَرْضُ جُزْءٌ مِنَ الْكَوْنِ.",
+        "مَا أَوْسَعَ هَذَا الْكَوْنَ!",
         "يَدْرُسُ الْعُلَمَاءُ تَارِيخَ الْكَوْنِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْعِلْمِ لِلدَّلَالَةِ عَلَى كُلِّ الْوُجُودِ الْفِيزِيَائِيِّ. «الْكَوْنِ» فِي «أَحْوَالِ الْكَوْنِ» وَ«تَارِيخَ الْكَوْنِ» مُضَافٌ إِلَيْهِ. وَ«تَارِيخَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ مَنْصُوبٌ. وَفِي «كَوْنُ الدَّلِيلِ وَاضِحًا» يُرَادُ الْمَصْدَرُ، لَا الْعَالَمُ الْمَادِّيُّ. «الْعَدَمُ» يُقَابِلُ الْوُجُودَ فِي السِّيَاقِ الْفَلْسَفِيِّ، لَا اسْمَ الْعَالَمِ الْمَادِّيِّ.",
+      "usage_note_ar": "«جُزْءٌ» خَبَرٌ. وَ«مَا أَوْسَعَ» صِيغَةُ تَعَجُّبٍ، وَ«هَذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ.",
       "synonyms": [
-        "الْعَالَمُ: إِذَا أُرِيدَ بِهِ مَجْمُوعُ الْمَوْجُودَاتِ، لَا الْأَرْضُ وَحْدَهَا."
+        "الْعَالَمُ: فِي سِيَاقِ مَجْمُوعِ الْمَوْجُودَاتِ."
       ],
       "antonyms": [],
       "book_references": [
@@ -1595,10 +1635,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكون"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الكون",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون"
       ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَوْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261025_044",

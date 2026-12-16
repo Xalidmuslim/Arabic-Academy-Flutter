@@ -13248,18 +13248,23 @@
       "arabic": "كَوَى",
       "meaning_ar": "جَعَلَ الْمَلَابِسَ مُسْتَوِيَةً بِمِكْوَاةٍ سَاخِنَةٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَكْوِي"
+        "فِعْلٌ مُتَعَدٍّ نَاقِصٌ يَائِيٌّ؛ «كَوَى يَكْوِي كَيًّا»، وَالْأَمْرُ «اكْوِ»، وَالْمَفْعُولُ «مَكْوِيٌّ»."
       ],
       "collocations": [
-        "كَوَى الْقَمِيصَ"
+        "كَوَى الْقَمِيصَ",
+        "كَوَى الثَّوْبَ"
       ],
       "examples_ar": [
-        "تَكْوِي أُمِّي الْمَلَابِسَ."
+        "كَوَى الثَّوْبَ بَعْدَ غَسْلِهِ.",
+        "الْكَوَّاءُ يَكْوِي الثِّيَابَ.",
+        "تَكْوِي أُمِّي الْمَلَابِسَ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الثَّوْبَ» مَفْعُولٌ بِهِ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ. وَ«الْمِكْوَاةُ» آلَةُ كَيِّ الْمَلَابِسِ.",
+      "additional_meanings_ar": [
+        "مَرَّرَ الْمِكْوَاةَ عَلَى الثَّوْبِ لِيُسَوِّيَهُ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -13292,8 +13297,37 @@
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=106"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=106",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كوي"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَوَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_019",
@@ -13668,20 +13702,26 @@
     {
       "id": "l1u4_025",
       "arabic": "كَيْفَ",
-      "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنِ الْحَالِ أَوِ الطَّرِيقَةِ.",
+      "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنِ الْحَالِ أَوِ الطَّرِيقَةِ.",
       "grammar": [
-        "اِسْمُ اسْتِفْهَامٍ مَبْنِيٌّ عَلَى الْفَتْحِ. يَكُونُ خَبَرًا مُقَدَّمًا فِي «كَيْفَ الْجَوُّ؟»، وَحَالًا فِي «كَيْفَ ذَهَبْتَ؟»."
+        "«كَيْفَ» الِاسْتِفْهَامِيَّةُ مَبْنِيَّةٌ عَلَى الْفَتْحِ. وَفِي الِاسْتِعْمَالِ الِاسْمِيِّ يُقَالُ «الْكَيْفُ» وَ«الْكَمُّ»."
       ],
       "collocations": [
-        "كَيْفَ حَالُكَ؟"
+        "كَيْفَ حَالُكَ؟",
+        "كَيْفَ حَدَثَ ذَلِكَ؟"
       ],
       "examples_ar": [
+        "كَيْفَ رَجَعْتَ مِنَ الْمَدِينَةِ؟",
+        "كَيْفَ تَفْعَلُ أَفْعَلُ.",
+        "نَهْتَمُّ بِالْكَيْفِ أَكْثَرَ مِنَ الْكَمِّ.",
         "كَيْفَ تَذْهَبُ إِلَى الْعَمَلِ؟"
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "نَسْأَلُ بِـ«كَيْفَ» عَنِ الْحَالِ أَوِ الطَّرِيقَةِ، وَبِـ«أَيْنَ» عَنِ الْمَكَانِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَيْفَ» فِي «كَيْفَ رَجَعْتَ؟» فِي مَحَلِّ نَصْبٍ حَالٌ. وَ«الْكَيْفِ» فِي الْمِثَالِ الثَّالِثِ مَجْرُورٌ بِالْبَاءِ.",
+      "additional_meanings_ar": [
+        "اسْمٌ يُسْأَلُ بِهِ عَنِ الْحَالِ، وَيَرِدُ فِي تَرْكِيبٍ شَرْطِيٍّ. وَ«الْكَيْفُ» اسْمٌ لِلنَّوْعِ أَوِ الصِّفَةِ فِي تَرْكِيبٍ آخَرَ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -13721,8 +13761,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=50",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=52",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيف"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "كَيْفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 288,
+        "pdf_page": 293,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_026",
