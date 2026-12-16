@@ -1756,27 +1756,31 @@
     {
       "id": "editorial_verbs_learning_20261025_036",
       "arabic": "لَاحَظَ",
-      "meaning_ar": "اِنْتَبَهَ إِلَى شَيْءٍ وَأَدْرَكَ وُجُودَهُ أَوْ تَغَيُّرَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اِنْتَبَهَ إِلَى شَيْءٍ وَأَدْرَكَ وُجُودَهُ أَوْ تَغَيُّرَهُ.",
+      "additional_meanings_ar": [
+        "رَاقَبَ شَيْئًا، أَوْ رَآهُ وَتَنَبَّهَ إِلَيْهِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ مَزِيدٌ مِنْ «ل ح ظ» عَلَى «فَاعَلَ». الْمُضَارِعُ «يُلَاحِظُ»، وَالْمَصْدَرُ «مُلَاحَظَةٌ»، وَالْأَمْرُ «لَاحِظْ»، وَاسْمُ الْفَاعِلِ «مُلَاحِظٌ»، وَاسْمُ الْمَفْعُولِ «مُلَاحَظٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ مَزِيدٌ مُتَعَدٍّ عَلَى «فَاعَلَ»؛ «لَاحَظَ»، وَالْمُضَارِعُ «يُلَاحِظُ»، وَالْمَصْدَرُ «مُلَاحَظَةٌ»."
       ],
       "collocations": [
         "لَاحَظَ الْفَرْقَ",
         "لَاحَظَ اخْتِلَافًا",
-        "لَاحَظَ أَنَّ"
+        "لَاحَظَ أَنَّ",
+        "لَاحَظَ تَغَيُّرًا"
       ],
       "examples_ar": [
+        "مَاذَا تُلَاحِظُ عَلَى هَذِهِ الصُّورَةِ؟",
         "لَاحَظَ الْبَاحِثُ تَغَيُّرًا فِي النَّتِيجَةِ.",
         "لَاحَظْتُ أَنَّ النَّافِذَةَ مَفْتُوحَةٌ."
       ],
-      "usage_note_ar": "نَقُولُ «لَاحَظْتُ الْفَرْقَ» مِنْ غَيْرِ حَرْفِ جَرٍّ. وَفِي الْمِثَالِ «أَنَّ» وَاسْمُهَا وَخَبَرُهَا فِي تَأْوِيلِ مَصْدَرٍ يَقُومُ مَقَامَ الْمَفْعُولِ بِهِ.",
+      "usage_note_ar": "«مَاذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ فِي السُّؤَالِ. وَ«رَاقَبَ» قَدْ يَدُلُّ عَلَى مُتَابَعَةٍ أَطْوَلَ مِنْ مُجَرَّدِ التَّنَبُّهِ.",
       "synonyms": [
-        "اِنْتَبَهَ إِلَى: فِي إِدْرَاكِ شَيْءٍ، مَعَ اخْتِلَافِ التَّعْدِيَةِ.",
-        "تَنَبَّهَ لِـ: فِي إِدْرَاكِ مَا لَمْ يَكُنْ ظَاهِرًا عِنْدَ أَوَّلِ النَّظَرِ."
+        "رَاقَبَ: فِي سِيَاقِ الْمُتَابَعَةِ.",
+        "تَنَبَّهَ إِلَى: فِي سِيَاقِ الْمُلَاحَظَةِ."
       ],
       "antonyms": [
-        "غَفَلَ عَنْ: فِي عَدَمِ الِانْتِبَاهِ إِلَى الشَّيْءِ."
+        "غَفَلَ عَنْ: فِي مُقَابَلَةِ التَّنَبُّهِ."
       ],
       "book_references": [
         {
@@ -1802,7 +1806,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفل"
       ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَاحَظَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_037",

@@ -1854,25 +1854,27 @@
       "id": "bayna_textbook_v2u05_050",
       "arabic": "لَا عَجَبَ",
       "meaning_ar": "تَعْبِيرٌ يُقَالُ لِبَيَانِ أَنَّ الشَّيْءَ لَيْسَ مُسْتَغْرَبًا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "لَا غَرَابَةَ فِي حُصُولِ الشَّيْءِ."
+      ],
       "grammar": [
-        "«لَا» نَافِيَةٌ لِلْجِنْسِ، وَ«عَجَبَ» اسْمُهَا مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ، مِنْ «ع ج ب». فِي «لَا عَجَبَ فِي ذَلِكَ» يَتَعَلَّقُ الْجَارُّ وَالْمَجْرُورُ بِخَبَرٍ مَحْذُوفٍ."
+        "تَرْكِيبٌ مِنْ «لَا» النَّافِيَةِ لِلْجِنْسِ وَاسْمِهَا «عَجَبَ»."
       ],
       "synonyms": [
-        "لَيْسَ ذَلِكَ بِمُسْتَغْرَبٍ: فِي التَّعْبِيرِ عَنْ نَفْيِ الدَّهْشَةِ."
+        "لَا غَرَابَةَ"
       ],
-      "antonyms": [
-        "هٰذَا مُسْتَغْرَبٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ إِثْبَاتِ الدَّهْشَةِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "لَا عَجَبَ فِي ذَلِكَ",
-        "لَا عَجَبَ أَنْ يَنْجَحَ"
+        "لَا عَجَبَ أَنْ يَنْجَحَ",
+        "لَا عَجَبَ مِنْ تَفَوُّقِهِ"
       ],
       "examples_ar": [
+        "لَا عَجَبَ مِنْ تَفَوُّقِهِ، فَهُوَ مُجْتَهِدٌ وَذَكِيٌّ.",
         "لَا عَجَبَ فِي ذَلِكَ؛ فَقَدْ بَذَلَتِ الطَّالِبَةُ جُهْدًا كَبِيرًا.",
         "لَا عَجَبَ أَنْ يَنْجَحَ مَنْ يُوَاظِبُ عَلَى الدِّرَاسَةِ."
       ],
-      "usage_note_ar": "الْعَجَبُ دَهْشَةٌ مِمَّا يَرَاهُ الْمَرْءُ غَيْرَ مَأْلُوفٍ. وَ«يَا لَلْعَجَبِ!» تُسْتَعْمَلُ لِإِظْهَارِ الدَّهْشَةِ. وَفِي «لَا عَجَبَ» «لَا» نَافِيَةٌ لِلْجِنْسِ، وَ«عَجَبَ» اسْمُهَا مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ بِلَا تَنْوِينٍ.",
+      "usage_note_ar": "«عَجَبَ» اسْمُ «لَا» مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ. وَ«مِنْ» تُبَيِّنُ الْأَمْرَ الْمُرَادَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1928,7 +1930,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=192"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَا عَجَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u05_052",

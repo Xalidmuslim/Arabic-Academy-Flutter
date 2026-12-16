@@ -1628,27 +1628,27 @@
       "id": "bayna_textbook_v2u02_047",
       "arabic": "لَا مَانِعَ",
       "meaning_ar": "تَعْبِيرٌ يُقَالُ لِلدَّلَالَةِ عَلَى أَنَّهُ لَا يُوجَدُ مَا يَمْنَعُ فِعْلًا مَا، أَوْ لِإِبْدَاءِ الْمُوَافَقَةِ عَلَيْهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "لَيْسَ هُنَاكَ مَا يَحُولُ دُونَ الْأَمْرِ."
+      ],
       "grammar": [
-        "«لَا» نَافِيَةٌ لِلْجِنْسِ، وَ«مَانِعَ» اسْمُهَا مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ. وَ«مَانِعٌ» اسْمُ فَاعِلٍ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «مَنَعَ».",
-        "يَأْتِي بَعْدَهُ «مِنْ» مَعَ مَصْدَرٍ صَرِيحٍ أَوْ مُؤَوَّلٍ، نَحْوَ «مِنَ الدُّخُولِ» وَ«مِنْ أَنْ تَدْخُلَ»."
+        "تَرْكِيبٌ مِنْ «لَا» النَّافِيَةِ لِلْجِنْسِ وَاسْمِهَا «مَانِعَ»."
       ],
       "synonyms": [
-        "لَا حَرَجَ: فِي سِيَاقِ الْإِذْنِ.",
-        "لَا أُعَارِضُ: عِنْدَ التَّعْبِيرِ عَنْ رَأْيِ الْمُتَكَلِّمِ."
+        "لَا عَائِقَ"
       ],
-      "antonyms": [
-        "هُنَاكَ مَا يَمْنَعُ: مُقَابِلٌ عِنْدَ وُجُودِ عَائِقٍ."
-      ],
+      "antonyms": [],
       "collocations": [
         "لَا مَانِعَ مِنَ الدُّخُولِ",
-        "لَا مَانِعَ مِنَ الِانْتِظَارِ"
+        "لَا مَانِعَ مِنَ الِانْتِظَارِ",
+        "لَا مَانِعَ مِنَ الزِّيَارَةِ"
       ],
       "examples_ar": [
+        "لَا مَانِعَ مِنْ زِيَارَتِكَ.",
         "لَا مَانِعَ مِنْ أَنْ تَبْدَأَ الْقِرَاءَةَ الْآنَ.",
         "لَا مَانِعَ مِنْ تَأْجِيلِ اللِّقَاءِ إِلَى الْغَدِ."
       ],
-      "usage_note_ar": "يَدُلُّ نَفْيُ الْمَانِعِ عَلَى جَوَازِ الْفِعْلِ فِي سِيَاقِ الْإِذْنِ، وَلَا يَدُلُّ عَلَى أَنَّ الْفِعْلَ وَاجِبٌ.",
+      "usage_note_ar": "«مَانِعَ» اسْمُ «لَا» مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ. وَ«مِنْ» تُبَيِّنُ الْأَمْرَ الْمُرَادَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1685,9 +1685,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=61",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/منع",
-        "https://lib.rafed.net/view.php?b_id=2733&page=65&type=c_fbook"
+        "https://lib.rafed.net/view.php?b_id=2733&page=65&type=c_fbook",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/منع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَا مَانِعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u02_048",

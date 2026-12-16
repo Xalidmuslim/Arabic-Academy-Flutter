@@ -2431,25 +2431,26 @@
       "arabic": "لِئَامٌ",
       "meaning_ar": "أَشْخَاصٌ يَتَّصِفُونَ بِدَنَاءَةِ الْخُلُقِ أَوْ بِشِدَّةِ الْبُخْلِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ» لِـ«لَئِيمٍ»، مِنْ «ل أ م». وَ«لِئَامٌ» بِكَسْرِ اللَّامِ، وَالْهَمْزَةُ عَلَى نَبْرَةٍ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فِعَالٍ»؛ وَالْمُفْرَدُ «لَئِيمٌ»."
       ],
       "examples_ar": [
+        "ابْتَعَدَ عَنْ أَفْعَالِ اللِّئَامِ.",
         "لَا يَرْتَضِي الْمُرَبِّي أَفْعَالَ اللِّئَامِ."
       ],
-      "usage_note_ar": "«الْمُرَبِّي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«أَفْعَالَ» مَفْعُولٌ بِهِ، وَ«اللِّئَامِ» مُضَافٌ إِلَيْهِ. وَقَدْ يَدُلُّ اللُّؤْمُ عَلَى دَنَاءَةِ الْخُلُقِ وَلَا يَنْحَصِرُ فِي الْبُخْلِ.",
+      "usage_note_ar": "«لِئَامٍ» مُضَافٌ إِلَيْهِ بَعْدَ «أَفْعَالَ». وَالْمَطْبُوعُ يُحِيلُ مِنَ الْجَمْعِ إِلَى الْمُفْرَدِ.",
       "collocations": [
         "أَفْعَالُ اللِّئَامِ"
       ],
-      "synonyms": [
-        "بُخَلَاءُ: إِذَا خَصَّ السِّيَاقُ الْبُخْلَ.",
-        "دَنِيئُو الْخُلُقِ: فِي مَعْنَى اللُّؤْمِ."
-      ],
+      "synonyms": [],
       "antonyms": [
-        "كِرَامٌ"
+        "كِرَامٌ: فِي سِيَاقِ الْكَرَمِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «لَئِيمٍ»؛ وَالسِّيَاقُ يُحَدِّدُ الْخِصْلَةَ الْمَذْمُومَةَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2488,7 +2489,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=175",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لأم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لِئَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "لَئِيمٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u08_052",

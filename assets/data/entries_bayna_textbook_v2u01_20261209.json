@@ -2287,26 +2287,28 @@
       "id": "bayna_textbook_v2u01_054",
       "arabic": "لَا بُدَّ",
       "meaning_ar": "تَرْكِيبٌ يَدُلُّ عَلَى أَنَّ الشَّيْءَ لَازِمٌ، أَوْ أَنَّهُ لَا مَفَرَّ مِنْهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَمْرٌ ضَرُورِيٌّ أَوْ لَازِمٌ، لَا مَفَرَّ مِنْهُ فِي السِّيَاقِ."
+      ],
       "grammar": [
-        "«لَا» نَافِيَةٌ لِلْجِنْسِ، وَ«بُدَّ» اسْمُهَا مَبْنِيٌّ عَلَى الْفَتْحِ. يُقَالُ: «لَا بُدَّ مِنْ كَذَا» وَ«لَا بُدَّ مِنْ أَنْ يَحْدُثَ كَذَا»."
+        "تَرْكِيبٌ مِنْ «لَا» النَّافِيَةِ لِلْجِنْسِ وَاسْمِهَا «بُدَّ». وَيَرِدُ مَعَ «مِنْ» أَوْ قَبْلَ «أَنْ» فِي تَرْكِيبٍ مَصْدَرِيٍّ."
       ],
       "synonyms": [
-        "لَا مَفَرَّ: فِي مَعْنَى عَدَمِ إِمْكَانِ التَّجَنُّبِ.",
-        "يَلْزَمُ: فِي مَعْنَى الضَّرُورَةِ."
+        "لَازِمٌ",
+        "لَا مَفَرَّ: فِي سِيَاقِ عَدَمِ إِمْكَانِ التَّجَنُّبِ."
       ],
-      "antonyms": [
-        "لَا يَلْزَمُ: فِي مُقَابَلَةِ وُجُوبِ الْأَمْرِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "لَا بُدَّ مِنَ الْوَقْتِ",
-        "لَا بُدَّ مِنْ أَنْ نَبْدَأَ"
+        "لَا بُدَّ مِنْ أَنْ نَبْدَأَ",
+        "لَا بُدَّ مِنْ"
       ],
       "examples_ar": [
+        "الْمَوْتُ حَقِيقَةٌ لَا بُدَّ مِنْهَا.",
         "لَا بُدَّ مِنْ وَقْتٍ لِإِنْهَاءِ الْعَمَلِ.",
         "لَا بُدَّ مِنْ أَنْ نُرَاجِعَ النَّصَّ قَبْلَ نَشْرِهِ."
       ],
-      "usage_note_ar": "تُكْتَبُ «لَا بُدَّ» بِكَلِمَتَيْنِ، وَ«بُدَّ» بِضَمِّ الْبَاءِ وَتَشْدِيدِ الدَّالِ. لَا تُؤَدِّي «لَا بَأْسَ» هَذَا الْمَعْنَى.",
+      "usage_note_ar": "«بُدَّ» مَبْنِيٌّ عَلَى الْفَتْحِ فِي مَحَلِّ نَصْبٍ. وَالضَّمِيرُ فِي «مِنْهَا» عَائِدٌ إِلَى «حَقِيقَةٍ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2345,7 +2347,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدد",
         "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "لَا بُدَّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 289,
+        "pdf_page": 294,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u01_058",
