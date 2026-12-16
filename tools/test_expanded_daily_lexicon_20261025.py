@@ -644,6 +644,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب",
                 ])
+            elif entry["id"] == "editorial_daily_education_20261025_049":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (320, 323, "right"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك"])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

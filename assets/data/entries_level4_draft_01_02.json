@@ -3532,18 +3532,31 @@
       "arabic": "مُشَارَكَةٌ",
       "meaning_ar": "إِسْهَامُ شَخْصٍ مَعَ غَيْرِهِ فِي عَمَلٍ أَوْ قَرَارٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «شَارَكَ يُشَارِكُ»، وَالْجَذْرُ «ش ر ك». يُقَالُ «شَارَكَ فُلَانًا فِي الْعَمَلِ» وَ«شَارَكَ فِي الْعَمَلِ»."
       ],
       "collocations": [
-        "الْمُشَارَكَةُ الْمُجْتَمَعِيَّةُ"
+        "الْمُشَارَكَةُ الْمُجْتَمَعِيَّةُ",
+        "مُشَارَكَةٌ فِي النِّقَاشِ",
+        "مُشَارَكَةٌ بَيْنَ الشُّرَكَاءِ"
       ],
       "examples_ar": [
-        "شَجَّعَ الْمَجْلِسُ الْمُشَارَكَةَ."
+        "أَنْشَؤُوا الشَّرِكَةَ مُشَارَكَةً بَيْنَهُمْ.",
+        "لَنْ يَقُومَ هَذَا الْمَشْرُوعُ إِلَّا بِمُشَارَكَةِ جَمِيعِ أَهْلِ الْقَرْيَةِ.",
+        "شَجَّعَ الْمَجْلِسُ الْمُشَارَكَةَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "إِسْهَامٌ: فِي عَمَلٍ أَوْ نَشَاطٍ.",
+        "شَرَاكَةٌ: فِي سِيَاقِ الْمِلْكِيَّةِ وَالْعَمَلِ الْمُشْتَرَكِ."
+      ],
+      "antonyms": [
+        "اِنْفِرَادٌ: فِي مُقَابَلَةِ الْعَمَلِ مَعَ الْغَيْرِ.",
+        "عُزُوفٌ: فِي سِيَاقِ الِامْتِنَاعِ عَنِ الْمُشَارَكَةِ."
+      ],
+      "additional_meanings_ar": [
+        "إِسْهَامُ شَخْصٍ مَعَ غَيْرِهِ فِي عَمَلٍ أَوْ نَشَاطٍ.",
+        "أَنْ يَكُونَ لِكُلِّ شَخْصٍ نَصِيبٌ فِي عَمَلٍ أَوْ شَرِكَةٍ."
+      ],
+      "usage_note_ar": "«الشَّرِكَةَ» مَفْعُولٌ بِهِ، وَ«مُشَارَكَةً» مَصْدَرٌ مَنْصُوبٌ فِي مَعْنَى الْحَالِ يُبَيِّنُ كَيْفِيَّةَ الْإِنْشَاءِ. وَ«يَقُومَ» مَنْصُوبٌ بِـ«لَنْ»، وَ«بِمُشَارَكَةِ» مَجْرُورٌ مُضَافٌ. وَفِي مِثَالِ الْحِوَارِ «مُشَارَكَةُ» فَاعِلٌ، وَفِي مِثَالِ الْمَجْلِسِ «الْمُشَارَكَةَ» مَفْعُولٌ بِهِ. وَالْمُسَاهَمَةُ تَدُلُّ عَلَى نَصِيبٍ أَوْ إِسْهَامٍ، وَلَا تَقْتَضِي كُلُّ مُشَارَكَةٍ مِلْكِيَّةَ نَصِيبٍ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3583,7 +3596,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُشَارَكَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft02_027",

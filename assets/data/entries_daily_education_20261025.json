@@ -1801,23 +1801,66 @@
       "id": "editorial_daily_education_20261025_049",
       "arabic": "مُشَارَكَةٌ",
       "meaning_ar": "إِسْهَامُ شَخْصٍ مَعَ آخَرِينَ فِي عَمَلٍ أَوْ نِقَاشٍ أَوْ نَشَاطٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِسْهَامُ شَخْصٍ مَعَ غَيْرِهِ فِي عَمَلٍ أَوْ نَشَاطٍ.",
+        "أَنْ يَكُونَ لِكُلِّ شَخْصٍ نَصِيبٌ فِي عَمَلٍ أَوْ شَرِكَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «شَارَكَ يُشَارِكُ»، وَالْجَذْرُ «ش ر ك». يُقَالُ «شَارَكَ فُلَانًا فِي الْعَمَلِ» وَ«شَارَكَ فِي الْعَمَلِ»."
       ],
       "collocations": [
-        "مُشَارَكَةٌ صَفِّيَّةٌ"
+        "مُشَارَكَةٌ صَفِّيَّةٌ",
+        "مُشَارَكَةٌ فِي النِّقَاشِ",
+        "مُشَارَكَةٌ بَيْنَ الشُّرَكَاءِ"
       ],
       "examples_ar": [
-        "زَادَتْ مُشَارَكَةُ الطُّلَّابِ فِي الْحِوَارِ."
+        "أَنْشَؤُوا الشَّرِكَةَ مُشَارَكَةً بَيْنَهُمْ.",
+        "لَنْ يَقُومَ هَذَا الْمَشْرُوعُ إِلَّا بِمُشَارَكَةِ جَمِيعِ أَهْلِ الْقَرْيَةِ.",
+        "زَادَتْ مُشَارَكَةُ الطُّلَّابِ فِي الْحِوَارِ."
       ],
-      "usage_note_ar": "يَكُونُ الْإِسْهَامُ بِالْكَلَامِ أَوْ بِالْعَمَلِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الشَّرِكَةَ» مَفْعُولٌ بِهِ، وَ«مُشَارَكَةً» مَصْدَرٌ مَنْصُوبٌ فِي مَعْنَى الْحَالِ يُبَيِّنُ كَيْفِيَّةَ الْإِنْشَاءِ. وَ«يَقُومَ» مَنْصُوبٌ بِـ«لَنْ»، وَ«بِمُشَارَكَةِ» مَجْرُورٌ مُضَافٌ. وَفِي مِثَالِ الْحِوَارِ «مُشَارَكَةُ» فَاعِلٌ، وَفِي مِثَالِ الْمَجْلِسِ «الْمُشَارَكَةَ» مَفْعُولٌ بِهِ. وَالْمُسَاهَمَةُ تَدُلُّ عَلَى نَصِيبٍ أَوْ إِسْهَامٍ، وَلَا تَقْتَضِي كُلُّ مُشَارَكَةٍ مِلْكِيَّةَ نَصِيبٍ.",
+      "synonyms": [
+        "إِسْهَامٌ: فِي عَمَلٍ أَوْ نَشَاطٍ.",
+        "شَرَاكَةٌ: فِي سِيَاقِ الْمِلْكِيَّةِ وَالْعَمَلِ الْمُشْتَرَكِ."
+      ],
+      "antonyms": [
+        "اِنْفِرَادٌ: فِي مُقَابَلَةِ الْعَمَلِ مَعَ الْغَيْرِ.",
+        "عُزُوفٌ: فِي سِيَاقِ الِامْتِنَاعِ عَنِ الْمُشَارَكَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُشَارَكَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_050",
