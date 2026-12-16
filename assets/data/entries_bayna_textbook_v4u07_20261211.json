@@ -908,25 +908,28 @@
       "arabic": "مُسْتَوْدَعٌ",
       "meaning_ar": "مَكَانٌ تُحْفَظُ فِيهِ الْأَشْيَاءُ أَوْ تُودَعُ.",
       "additional_meanings_ar": [
+        "مَكَانٌ تُحْفَظُ فِيهِ الْبَضَائِعُ أَوِ الْأَشْيَاءُ.",
         "مَجَازًا: مَا يَحْفَظُ مَعْرِفَةً أَوْ فِكْرًا لِيَبْقَى وَيُنْتَفَعَ بِهِ."
       ],
       "grammar": [
-        "اِسْمُ مَكَانٍ مُذَكَّرٌ مِنْ «اسْتَوْدَعَ» عَلَى «مُسْتَفْعَلٍ»، مِنْ «و د ع». الْجَمْعُ «مُسْتَوْدَعَاتٌ». وَلَهُ صُورَةُ اسْمِ الْمَفْعُولِ، وَ«مُسْتَوْدِعٌ» بِكَسْرِ الدَّالِ اسْمُ فَاعِلٍ."
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مُسْتَفْعَلٍ» مِنْ «اِسْتَوْدَعَ»، وَالْجَذْرُ «و د ع». جَمْعُهُ «مُسْتَوْدَعَاتٌ»."
       ],
       "synonyms": [
-        "مَخْزَنٌ: فِي حِفْظِ الْأَشْيَاءِ.",
-        "وِعَاءٌ: مَجَازًا فِي حِفْظِ الْمَعْرِفَةِ."
+        "مَخْزَنٌ: فِيمَا تُحْفَظُ فِيهِ الْأَشْيَاءُ."
       ],
       "antonyms": [],
       "collocations": [
         "مُسْتَوْدَعُ الْبَضَائِعِ",
-        "مُسْتَوْدَعُ الْمَعْرِفَةِ"
+        "مُسْتَوْدَعُ الْمَعْرِفَةِ",
+        "أَوْدَعَ الشَّيْءَ فِي الْمُسْتَوْدَعِ"
       ],
       "examples_ar": [
+        "يَضَعُ التَّاجِرُ الْبَضَائِعَ فِي مُسْتَوْدَعَاتٍ كَبِيرَةٍ.",
+        "نَقَلَتِ السَّيَّارَةُ الْبِضَاعَةَ مِنَ الْمُسْتَوْدَعِ إِلَى الْمَتْجَرِ.",
         "وَضَعَ التَّاجِرُ الْبَضَائِعَ فِي الْمُسْتَوْدَعِ.",
         "كَانَتِ الْمَكْتَبَةُ مُسْتَوْدَعَ الْمَعْرِفَةِ."
       ],
-      "usage_note_ar": "«الْمُسْتَوْدَعِ» مَجْرُورٌ بِـ«فِي» فِي الْأَوَّلِ، وَ«مُسْتَوْدَعَ» خَبَرُ «كَانَتْ» مَنْصُوبٌ وَهُوَ مُضَافٌ فِي الثَّانِي. وَالْمَعْنَى الثَّانِي لَا يَقْتَضِي مَكَانًا لِتَخْزِينِ الْبَضَائِعِ.",
+      "usage_note_ar": "«الْبَضَائِعَ» مَفْعُولٌ بِهِ، وَ«مُسْتَوْدَعَاتٍ» مَجْرُورٌ بِـ«فِي»، وَ«كَبِيرَةٍ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَفِي مِثَالِ النَّقْلِ «مِنَ» لِابْتِدَاءِ الْغَايَةِ وَ«إِلَى» لِانْتِهَائِهَا. وَ«مُسْتَوْدَعَ الْمَعْرِفَةِ» خَبَرُ «كَانَتْ» فِي تَعْبِيرٍ مَجَازِيٍّ، لَا مَخْزَنُ بَضَائِعَ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -962,13 +965,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=165",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ودع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ودع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خزن"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 318,
+        "pdf_page": 321,
+        "print_column": "right",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسْتَوْدَعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 318,
+        "pdf_page": 321,
+        "print_column": "right",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u07_026",
