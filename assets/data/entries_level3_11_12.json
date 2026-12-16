@@ -1456,18 +1456,28 @@
       "arabic": "مَعْنًى",
       "meaning_ar": "مَا يُفْهَمُ مِنْ لَفْظٍ أَوْ جُمْلَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَانٍ"
+        "اِسْمٌ مُذَكَّرٌ مَقْصُورٌ مِنْ «ع ن ي». جَمْعُهُ «مَعَانٍ» مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ وَتَظْهَرُ يَاؤُهُ فِي النَّصْبِ وَعِنْدَ الْإِضَافَةِ أَوِ التَّعْرِيفِ."
       ],
       "collocations": [
-        "مَعْنَى الْمَثَلِ"
+        "مَعْنَى الْمَثَلِ",
+        "مَعْنَى الْعِبَارَةِ",
+        "مَعَانِي الْكَلِمَاتِ"
       ],
       "examples_ar": [
-        "شَرَحَ الْمُعَلِّمُ مَعْنَى الْمَثَلِ."
+        "مَا مَعْنَى كَلِمَةِ مُعْجَمٍ؟",
+        "لَمْ أَفْهَمْ مَعْنَى هَذِهِ الْعِبَارَةِ.",
+        "يَضُمُّ هَذَا الْمُعْجَمُ مَعَانِيَ الْكَلِمَاتِ.",
+        "شَرَحَ الْمُعَلِّمُ مَعْنَى الْمَثَلِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "دَلَالَةٌ: فِي مَعْنَى اللَّفْظِ.",
+        "مَقْصُودٌ: إِذَا كَانَ النَّظَرُ إِلَى مُرَادِ الْمُتَكَلِّمِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي السُّؤَالِ «مَا» خَبَرٌ مُقَدَّمٌ وَ«مَعْنَى» مُبْتَدَأٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ. وَفِي «لَمْ أَفْهَمْ» «مَعْنَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ. وَفِي الْمِثَالِ الثَّالِثِ «الْمُعْجَمُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا» الَّذِي فِي مَحَلِّ رَفْعٍ فَاعِلًا، وَ«مَعَانِيَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي مِثَالِ الْمَثَلِ «الْمُعَلِّمُ» فَاعِلٌ وَ«مَعْنَى» مَفْعُولٌ بِهِ مُضَافٌ. وَاللَّفْظُ صُورَةُ الْكَلِمَةِ، وَالْمَعْنَى دَلَالَتُهَا، فَلَا يَتَطَابَقَانِ.",
+      "additional_meanings_ar": [
+        "دَلَالَةُ اللَّفْظِ أَوِ الْعِبَارَةِ وَمَا يُفْهَمُ مِنْهَا."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1491,7 +1501,38 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عني"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْنًى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l3u11_023",

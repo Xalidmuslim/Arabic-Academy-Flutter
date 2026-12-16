@@ -1624,26 +1624,28 @@
       "arabic": "مَعْهَدٌ",
       "meaning_ar": "مُؤَسَّسَةٌ لِلتَّعْلِيمِ أَوِ التَّدْرِيبِ أَوِ الْبَحْثِ.",
       "additional_meanings_ar": [
+        "مَكَانٌ عَهِدَهُ الشَّخْصُ وَأَلِفَهُ، كَمَعْهَدِ صِبَاهُ.",
         "مَوْضِعٌ سَبَقَ أَنْ عَهِدَهُ الْمَرْءُ، فَبَقِيَ فِي ذَاكِرَتِهِ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ع ه د». مُثَنَّاهُ «مَعْهَدَانِ»، وَجَمْعُهُ «مَعَاهِدُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ع ه د». مُثَنَّاهُ «مَعْهَدَانِ»، وَجَمْعُهُ «مَعَاهِدُ» عَلَى «مَفَاعِلَ»."
       ],
       "collocations": [
         "مَعْهَدٌ عِلْمِيٌّ",
         "مَعْهَدٌ لِلتَّدْرِيبِ",
-        "مَعَاهِدُ التَّعْلِيمِ"
+        "مَعَاهِدُ التَّعْلِيمِ",
+        "مَعْهَدُ اللُّغَةِ الْعَرَبِيَّةِ"
       ],
       "examples_ar": [
+        "يَدْرُسُ أَخِي فِي مَعْهَدِ اللُّغَةِ الْعَرَبِيَّةِ.",
         "اِلْتَحَقَ الطَّالِبُ بِمَعْهَدٍ عِلْمِيٍّ.",
         "عَادَ إِلَى مَعْهَدِ صِبَاهُ."
       ],
       "synonyms": [
-        "مُؤَسَّسَةٌ تَعْلِيمِيَّةٌ: فِي مَعْهَدِ التَّعْلِيمِ.",
-        "مَوْضِعٌ مَأْلُوفٌ: قَرِيبٌ فِي الِاسْتِعْمَالِ الْقَدِيمِ."
+        "مُؤَسَّسَةٌ تَعْلِيمِيَّةٌ: فِيمَا خُصِّصَ لِلتَّعْلِيمِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«مَعْهَدٍ» مَجْرُورٌ بِالْبَاءِ وَ«عِلْمِيٍّ» نَعْتُهُ فِي الْأَوَّلِ، وَ«مَعْهَدِ» مَجْرُورٌ بِـ«إِلَى» فِي الثَّانِي وَهُوَ مُضَافٌ. وَلَا يُشْتَرَطُ أَنْ يَكُونَ الْمَعْهَدُ جَامِعَةً.",
+      "usage_note_ar": "«أَخِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«مَعْهَدِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ، وَ«الْعَرَبِيَّةِ» نَعْتٌ لِـ«اللُّغَةِ». وَفِي مِثَالِ الِالْتِحَاقِ «مَعْهَدٍ» مَجْرُورٌ بِالْبَاءِ وَ«عِلْمِيٍّ» نَعْتٌ. وَفِي الْعَوْدَةِ «مَعْهَدِ» مَجْرُورٌ بِـ«إِلَى» وَمُضَافٌ إِلَى «صِبَاهُ». وَقَدْ يَرِدُ «مَعْهَدُ الصِّبَا» لِمَكَانٍ عَهِدَهُ الْمَرْءُ فِي صِبَاهُ، لَا لِمُؤَسَّسَةٍ تَعْلِيمِيَّةٍ ضَرُورَةً.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1683,9 +1685,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْهَدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u08_044",

@@ -1923,24 +1923,64 @@
     {
       "id": "ind_noun_education_20261025_052",
       "arabic": "مِعْيَارٌ",
-      "meaning_ar": "أَصْلٌ أَوْ مِقْيَاسٌ تُقَاسُ بِهِ جَوْدَةُ شَيْءٍ أَوْ صِحَّتُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَصْلٌ أَوْ مِقْيَاسٌ تُقَاسُ بِهِ جَوْدَةُ شَيْءٍ أَوْ صِحَّتُهُ.",
+      "additional_meanings_ar": [
+        "أَدَاةٌ أَوْ مِقْيَاسٌ يُسْتَنَدُ إِلَيْهِ فِي الْقِيَاسِ وَالتَّقْيِيمِ.",
+        "شَرْطٌ أَوْ مُتَطَلَّبٌ يُرَاعَى عِنْدَ الْقَبُولِ أَوِ الِاخْتِيَارِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَايِيرُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ع ي ر»، وَجَمْعُهُ «مَعَايِيرُ» عَلَى «مَفَاعِيلَ»."
       ],
       "collocations": [
-        "مِعْيَارُ التَّقْيِيمِ"
+        "مِعْيَارُ التَّقْيِيمِ",
+        "مَعَايِيرُ الْقَبُولِ",
+        "مَعَايِيرُ الْجَوْدَةِ"
       ],
       "examples_ar": [
-        "حَدَّدَتِ اللَّجْنَةُ مَعَايِيرَ النَّجَاحِ."
+        "تُوجَدُ مَعَايِيرُ لِقَبُولِ الطُّلَّابِ فِي جَمِيعِ الْجَامِعَاتِ.",
+        "تَوَفَّرَتْ جَمِيعُ الْمَعَايِيرِ فِي الْآلَةِ؛ فَاشْتَرَيْنَاهَا.",
+        "حَدَّدَتِ اللَّجْنَةُ مَعَايِيرَ النَّجَاحِ."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِالتَّقْيِيمِ وَالْمُقَارَنَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«تُوجَدُ» فِي الْمِثَالِ الْأَوَّلِ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«مَعَايِيرُ» نَائِبُ فَاعِلٍ، وَ«قَبُولِ» مَجْرُورٌ بِاللَّامِ وَمُضَافٌ. وَفِي الْمِثَالِ الثَّانِي «جَمِيعُ» فَاعِلٌ مُضَافٌ إِلَى «الْمَعَايِيرِ»، وَالْهَاءُ فِي «اشْتَرَيْنَاهَا» مَفْعُولٌ بِهِ تَعُودُ عَلَى الْآلَةِ. وَفِي مِثَالِ النَّجَاحِ «مَعَايِيرَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «النَّجَاحِ». وَالْمِعْيَارُ أَسَاسٌ لِلْحُكْمِ عَلَى الشَّيْءِ، لَا نَتِيجَةُ الْحُكْمِ عَلَيْهِ.",
+      "synonyms": [
+        "مِقْيَاسٌ: فِي مَعْنَى مَا يُقَاسُ بِهِ.",
+        "شَرْطٌ: فِي سِيَاقِ مُتَطَلَّبَاتِ الْقَبُولِ أَوِ الِاخْتِيَارِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عير"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِعْيَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_053",
@@ -5618,24 +5658,65 @@
     {
       "id": "ind_noun_education_20261025_165",
       "arabic": "مَعْنًى",
-      "meaning_ar": "الْمَقْصُودُ الَّذِي يُفْهَمُ مِنْ كَلِمَةٍ أَوْ عِبَارَةٍ أَوْ إِشَارَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "الْمَقْصُودُ الَّذِي يُفْهَمُ مِنْ كَلِمَةٍ أَوْ عِبَارَةٍ أَوْ إِشَارَةٍ.",
+      "additional_meanings_ar": [
+        "دَلَالَةُ اللَّفْظِ أَوِ الْعِبَارَةِ وَمَا يُفْهَمُ مِنْهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَانٍ"
+        "اِسْمٌ مُذَكَّرٌ مَقْصُورٌ مِنْ «ع ن ي». جَمْعُهُ «مَعَانٍ» مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ وَتَظْهَرُ يَاؤُهُ فِي النَّصْبِ وَعِنْدَ الْإِضَافَةِ أَوِ التَّعْرِيفِ."
       ],
       "collocations": [
-        "مَعْنَى الْجُمْلَةِ"
+        "مَعْنَى الْجُمْلَةِ",
+        "مَعْنَى الْعِبَارَةِ",
+        "مَعَانِي الْكَلِمَاتِ"
       ],
       "examples_ar": [
-        "شَرَحَ الْمُدَرِّسُ مَعْنَى الْكَلِمَةِ."
+        "مَا مَعْنَى كَلِمَةِ مُعْجَمٍ؟",
+        "لَمْ أَفْهَمْ مَعْنَى هَذِهِ الْعِبَارَةِ.",
+        "يَضُمُّ هَذَا الْمُعْجَمُ مَعَانِيَ الْكَلِمَاتِ.",
+        "شَرَحَ الْمُدَرِّسُ مَعْنَى الْكَلِمَةِ."
       ],
-      "usage_note_ar": "قَدْ يَحْمِلُ اللَّفْظُ أَكْثَرَ مِنْ مَعْنًى.",
-      "synonyms": [],
+      "usage_note_ar": "فِي السُّؤَالِ «مَا» خَبَرٌ مُقَدَّمٌ وَ«مَعْنَى» مُبْتَدَأٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ. وَفِي «لَمْ أَفْهَمْ» «مَعْنَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ. وَفِي الْمِثَالِ الثَّالِثِ «الْمُعْجَمُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا» الَّذِي فِي مَحَلِّ رَفْعٍ فَاعِلًا، وَ«مَعَانِيَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي مِثَالِ الْكَلِمَةِ «الْمُدَرِّسُ» فَاعِلٌ وَ«مَعْنَى» مَفْعُولٌ بِهِ مُضَافٌ. وَاللَّفْظُ صُورَةُ الْكَلِمَةِ، وَالْمَعْنَى دَلَالَتُهَا، فَلَا يَتَطَابَقَانِ.",
+      "synonyms": [
+        "دَلَالَةٌ: فِي مَعْنَى اللَّفْظِ.",
+        "مَقْصُودٌ: إِذَا كَانَ النَّظَرُ إِلَى مُرَادِ الْمُتَكَلِّمِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عني"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْنًى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "ind_noun_education_20261025_166",
