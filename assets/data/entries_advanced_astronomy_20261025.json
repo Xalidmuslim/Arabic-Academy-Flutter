@@ -999,23 +999,59 @@
       "id": "editorial_astronomy_20261025_027",
       "arabic": "مَسَافَةٌ",
       "meaning_ar": "مِقْدَارُ الْفَصْلِ بَيْنَ نُقْطَتَيْنِ أَوْ جِسْمَيْنِ يُمْكِنُ قِيَاسُهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بُعْدٌ بَيْنَ نُقْطَتَيْنِ أَوْ طُولُ طَرِيقٍ مَقْطُوعٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَسَافَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «س و ف» عَلَى «مَفْعَلَةٍ» قَبْلَ الْإِعْلَالِ. جَمْعُهُ «مَسَافَاتٌ» وَ«مَسَاوِفُ» فِي «الْمُعْجَمِ الْوَسِيطِ»."
       ],
       "collocations": [
-        "مَسَافَةٌ فَلَكِيَّةٌ"
+        "مَسَافَةٌ فَلَكِيَّةٌ",
+        "مَسَافَةٌ طَوِيلَةٌ",
+        "قَطَعَ مَسَافَةً"
       ],
       "examples_ar": [
-        "تَفْصِلُ مَسَافَةٌ كَبِيرَةٌ بَيْنَ النَّجْمَيْنِ."
+        "قَطَعْتُ مَسَافَةً طَوِيلَةً؛ لِأَصِلَ إِلَيْكَ.",
+        "تَفْصِلُ مَسَافَةٌ كَبِيرَةٌ بَيْنَ النَّجْمَيْنِ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ وَحَدَاتٌ خَاصَّةٌ لِقِيَاسِ الْمَسَافَاتِ الْفَلَكِيَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَسَافَةً» مَفْعُولٌ بِهِ وَ«طَوِيلَةً» نَعْتٌ. وَ«لِأَصِلَ» لِلتَّعْلِيلِ، وَالْفِعْلُ مَنْصُوبٌ بِـ«أَنْ» مُضْمَرَةً. وَمَسَافَةُ الطَّرِيقِ قَدْ تَخْتَلِفُ عَنِ الْبُعْدِ الْمُسْتَقِيمِ بَيْنَ مَبْدَئِهِ وَنِهَايَتِهِ. وَ«مَسَافَةٌ» فَاعِلٌ مَرْفُوعٌ فِي مِثَالِ النَّجْمَيْنِ.",
+      "synonyms": [
+        "بُعْدٌ: إِذَا أُرِيدَ الْفَصْلُ بَيْنَ نُقْطَتَيْنِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوف"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسَافَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261025_028",

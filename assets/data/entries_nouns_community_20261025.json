@@ -1095,24 +1095,67 @@
     {
       "id": "ind_noun_community_20261026_032",
       "arabic": "مُسَاعَدَةٌ",
-      "meaning_ar": "مَالٌ أَوْ عَمَلٌ أَوْ مَوَادُّ تُقَدَّمُ لِمَنْ يَحْتَاجُ إِلَيْهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَالٌ أَوْ عَمَلٌ أَوْ مَوَادُّ تُقَدَّمُ لِمَنْ يَحْتَاجُ إِلَيْهَا.",
+      "additional_meanings_ar": [
+        "مُعَاوَنَةُ شَخْصٍ فِي عَمَلٍ، أَوْ مَا يُقَدَّمُ إِلَيْهِ مِنْ عَوْنٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُسَاعَدَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «سَاعَدَ يُسَاعِدُ»، وَالْجَذْرُ «س ع د». وَيُجْمَعُ «مُسَاعَدَاتٌ» إِذَا دَلَّ عَلَى أَنْوَاعِ الْعَوْنِ أَوْ دُفَعَاتِهِ."
       ],
       "collocations": [
-        "طَلَبُ الْمُسَاعَدَةِ"
+        "طَلَبُ الْمُسَاعَدَةِ",
+        "مُسَاعَدَةٌ مَالِيَّةٌ",
+        "مُسَاعَدَةٌ فِي الْعَمَلِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْجَارُ مُسَاعَدَةً لِلْأُسْرَةِ."
+        "أَرْجُو مُسَاعَدَتِي فِي حَمْلِ هَذَا الصُّنْدُوقِ الثَّقِيلِ.",
+        "عَرَضَ عَلَيْهِ مُسَاعَدَةً مَالِيَّةً، فَلَمْ يَقْبَلْهَا.",
+        "قَدَّمَ الْجَارُ مُسَاعَدَةً لِلْأُسْرَةِ."
       ],
-      "usage_note_ar": "تَرِدُ فِي الْحَيَاةِ الْيَوْمِيَّةِ وَالْخِدْمَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُسَاعَدَتِي» مَفْعُولٌ بِهِ، وَالْيَاءُ مُضَافٌ إِلَيْهِ. وَ«الصُّنْدُوقِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مِنْ «هَذَا»، وَ«الثَّقِيلِ» نَعْتٌ. وَ«مَالِيَّةً» نَعْتٌ لِـ«مُسَاعَدَةً». وَالْعَيْنُ مَفْتُوحَةٌ فِي الْمَصْدَرِ، مَكْسُورَةٌ فِي «مُسَاعِدَةٌ» اسْمِ الْفَاعِلِ الْمُؤَنَّثِ. وَ«مُسَاعَدَةً» فِي مِثَالِ الْأُسْرَةِ مَفْعُولٌ بِهِ، وَاللَّامُ لِبَيَانِ مَنْ نَالَ الْعَوْنَ.",
+      "synonyms": [
+        "مُعَاوَنَةٌ: فِي فِعْلِ الْعَوْنِ.",
+        "عَوْنٌ، دَعْمٌ: فِيمَا يُقَدَّمُ مِنْ مَالٍ أَوْ نَحْوِهِ."
+      ],
+      "antonyms": [
+        "عَرْقَلَةٌ: فِي تَضَادِّ التَّسْهِيلِ وَالتَّعْوِيقِ فِي الْعَمَلِ، لَا ضِدٌّ لِكُلِّ عَوْنٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سعد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عون",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عرقل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسَاعَدَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_033",
@@ -3305,24 +3348,67 @@
     {
       "id": "ind_noun_community_20261026_102",
       "arabic": "مُسَاوَاةٌ",
-      "meaning_ar": "مُعَامَلَةُ النَّاسِ عَلَى أَسَاسٍ مُتَكَافِئٍ فِي مَوَاضِعَ مُتَمَاثِلَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُعَامَلَةُ النَّاسِ عَلَى أَسَاسٍ مُتَكَافِئٍ فِي مَوَاضِعَ مُتَمَاثِلَةٍ.",
+      "additional_meanings_ar": [
+        "جَعْلُ شَيْئَيْنِ أَوْ أَكْثَرَ مُتَسَاوِيَيْنِ فِي وَجْهٍ مُحَدَّدٍ، أَوْ مُعَامَلَتُهُمَا بِمِعْيَارٍ وَاحِدٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«سَاوَى يُسَاوِي»، مِنْ «س و ي». أَصْلُ بِنَاءِ الْمَصْدَرِ «مُفَاعَلَةٌ» مَعَ إِعْلَالِ اللَّامِ. وَمِنْ تَرَاكِيبِهِ «الْمُسَاوَاةُ بَيْنَ كَذَا وَكَذَا فِي أَمْرٍ»."
       ],
       "collocations": [
-        "مُسَاوَاةٌ فِي الْفُرَصِ"
+        "مُسَاوَاةٌ فِي الْفُرَصِ",
+        "الْمُسَاوَاةُ فِي الْمُعَامَلَةِ",
+        "الْمُسَاوَاةُ بَيْنَ الْمُتَخَاصِمَيْنِ"
       ],
       "examples_ar": [
-        "نَاقَشَ الْمُعَلِّمُ مَعْنَى الْمُسَاوَاةِ."
+        "يَجِبُ عَلَى الْقَاضِي الْمُسَاوَاةُ بَيْنَ الْمُتَخَاصِمَيْنِ.",
+        "نَاقَشَ الْمُعَلِّمُ مَعْنَى الْمُسَاوَاةِ."
       ],
-      "usage_note_ar": "تَتَعَلَّقُ بِالْحُقُوقِ وَالْفُرَصِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُسَاوَاةُ» فَاعِلٌ مُؤَخَّرٌ لِـ«يَجِبُ»، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ، وَ«الْمُتَخَاصِمَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَمُسَاوَاةُ الْمُتَخَاصِمَيْنِ فِي الْمُعَامَلَةِ لَا تَعْنِي تَسْوِيَةَ دَعْوَيَيْهِمَا فِي الْحُكْمِ. وَ«مَعْنَى» مَفْعُولٌ بِهِ بِفَتْحَةٍ مُقَدَّرَةٍ، وَ«الْمُسَاوَاةِ» مُضَافٌ إِلَيْهِ فِي مِثَالِ النِّقَاشِ.",
+      "synonyms": [
+        "مُمَاثَلَةٌ: فِي وَجْهٍ مُحَدَّدٍ.",
+        "عَدَالَةٌ: فِي الْمُعَامَلَةِ إِذَا كَانَ الْمِعْيَارُ وَاحِدًا فِي أَحْوَالٍ مُتَمَاثِلَةٍ."
+      ],
+      "antonyms": [
+        "تَفَاوُتٌ: فِي مُقَابَلَةِ التَّسَاوِي.",
+        "تَمْيِيزٌ غَيْرُ مُنْصِفٍ: فِي سِيَاقِ الْمُعَامَلَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوي",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوت"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسَاوَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_103",

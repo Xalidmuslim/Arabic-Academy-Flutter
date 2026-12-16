@@ -628,6 +628,11 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (316, 319, "left"))
                 roots = {'editorial_daily_society_20261025_026': ['سأل']}
                 self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}" for root in roots[entry['id']]])
+            elif entry["id"] in ('editorial_daily_travel_20261025_030', 'editorial_daily_travel_20261025_039', 'editorial_daily_society_20261025_081'):
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (316, 319, "left"))
+                roots = {'editorial_daily_travel_20261025_030': ['سوف'], 'editorial_daily_travel_20261025_039': ['سفر', 'قوم', 'رحل'], 'editorial_daily_society_20261025_081': ['سوي', 'مثل', 'عدل', 'فوت']}
+                self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}" for root in roots[entry['id']]])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

@@ -7,20 +7,29 @@
       "arabic": "مُسَاوَاةٌ",
       "meaning_ar": "مُعَامَلَةُ الْأَشْخَاصِ بِعَدْلٍ دُونَ تَفْرِيقٍ ظَالِمٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ لِـ«سَاوَى يُسَاوِي»، مِنْ «س و ي». أَصْلُ بِنَاءِ الْمَصْدَرِ «مُفَاعَلَةٌ» مَعَ إِعْلَالِ اللَّامِ. وَمِنْ تَرَاكِيبِهِ «الْمُسَاوَاةُ بَيْنَ كَذَا وَكَذَا فِي أَمْرٍ»."
       ],
       "collocations": [
-        "الْمُسَاوَاةُ فِي الْحُقُوقِ"
+        "الْمُسَاوَاةُ فِي الْحُقُوقِ",
+        "الْمُسَاوَاةُ فِي الْمُعَامَلَةِ",
+        "الْمُسَاوَاةُ بَيْنَ الْمُتَخَاصِمَيْنِ"
       ],
       "examples_ar": [
-        "يَنْبَغِي الْمُسَاوَاةُ بَيْنَ النَّاسِ فِي الْحُقُوقِ."
+        "يَجِبُ عَلَى الْقَاضِي الْمُسَاوَاةُ بَيْنَ الْمُتَخَاصِمَيْنِ.",
+        "يَنْبَغِي الْمُسَاوَاةُ بَيْنَ النَّاسِ فِي الْحُقُوقِ."
       ],
       "synonyms": [
-        "عَدْلٌ"
+        "مُمَاثَلَةٌ: فِي وَجْهٍ مُحَدَّدٍ.",
+        "عَدَالَةٌ: فِي الْمُعَامَلَةِ إِذَا كَانَ الْمِعْيَارُ وَاحِدًا فِي أَحْوَالٍ مُتَمَاثِلَةٍ."
       ],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "antonyms": [
+        "تَفَاوُتٌ: فِي مُقَابَلَةِ التَّسَاوِي.",
+        "تَمْيِيزٌ غَيْرُ مُنْصِفٍ: فِي سِيَاقِ الْمُعَامَلَةِ."
+      ],
+      "usage_note_ar": "«الْمُسَاوَاةُ» فَاعِلٌ مُؤَخَّرٌ لِـ«يَجِبُ»، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ، وَ«الْمُتَخَاصِمَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَمُسَاوَاةُ الْمُتَخَاصِمَيْنِ فِي الْمُعَامَلَةِ لَا تَعْنِي تَسْوِيَةَ دَعْوَيَيْهِمَا فِي الْحُكْمِ. وَ«الْمُسَاوَاةُ» فَاعِلٌ مَرْفُوعٌ فِي مِثَالِ يَنْبَغِي.",
+      "additional_meanings_ar": [
+        "جَعْلُ شَيْئَيْنِ أَوْ أَكْثَرَ مُتَسَاوِيَيْنِ فِي وَجْهٍ مُحَدَّدٍ، أَوْ مُعَامَلَتُهُمَا بِمِعْيَارٍ وَاحِدٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -44,7 +53,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوي",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فوت"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسَاوَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u09_002",

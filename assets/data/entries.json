@@ -36365,20 +36365,28 @@
       "arabic": "مُسَافِرٌ",
       "meaning_ar": "شَخْصٌ يَنْتَقِلُ مِنْ بَلَدٍ إِلَى بَلَدٍ أَوْ مِنْ مَدِينَةٍ إِلَى أُخْرَى.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُسَافِرُونَ",
-        "«مُسَافِرٌ» اِسْمُ فَاعِلٍ مِنْ «سَافَرَ يُسَافِرُ»، جَذْرُهُ «س ف ر»، وَوَزْنُهُ «مُفَاعِلٌ». مُؤَنَّثُهُ «مُسَافِرَةٌ»، وَجَمْعُ الْمُؤَنَّثِ «مُسَافِرَاتٌ»."
+        "اسْمُ فَاعِلٍ عَلَى «مُفَاعِلٍ» مِنْ «سَافَرَ يُسَافِرُ»، وَالْجَذْرُ «س ف ر». الْمُؤَنَّثُ «مُسَافِرَةٌ»، وَالْجَمْعُ «مُسَافِرُونَ» وَ«مُسَافِرَاتٌ»."
       ],
       "collocations": [
-        "مُسَافِرٌ قَادِمٌ"
+        "مُسَافِرٌ قَادِمٌ",
+        "مُسَافِرٌ إِلَى بَلَدِهِ",
+        "مُسَافِرٌ بِالْقِطَارِ"
       ],
       "examples_ar": [
+        "أَنَا مُسَافِرٌ إِلَى بَلَدِي.",
         "الْمُسَافِرُ فِي الْمَطَارِ.",
         "طَلَبَتِ الْمُسَافِرَةُ مَاءً فِي الطَّائِرَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "رَاحِلٌ: إِذَا أُرِيدَ مَنْ يُغَادِرُ مَكَانَهُ، وَلَيْسَ مُطَابِقًا فِي كُلِّ سِيَاقٍ."
+      ],
+      "antonyms": [
+        "مُقِيمٌ: فِي مُقَابَلَةِ السَّفَرِ وَالْإِقَامَةِ."
+      ],
+      "usage_note_ar": "«أَنَا» مُبْتَدَأٌ وَ«مُسَافِرٌ» خَبَرٌ، وَ«إِلَى» لِلْوِجْهَةِ. وَ«مُقِيمٌ» فِي تَسْمِيَةِ الصُّورَةِ الْمُقَابِلَةِ وَصْفٌ لِمَنْ يَبْقَى فِي مَكَانِ إِقَامَتِهِ، وَهُوَ تَقَابُلُ السَّفَرِ وَالْإِقَامَةِ. وَ«الْمُسَافِرُ» مُبْتَدَأٌ فِي مِثَالِ الْمَطَارِ، وَ«الْمُسَافِرَةُ» فَاعِلٌ فِي مِثَالِ الطَّائِرَةِ.",
+      "additional_meanings_ar": [
+        "شَخْصٌ يَنْتَقِلُ فِي سَفَرٍ مِنْ مَكَانٍ إِلَى آخَرَ."
+      ],
       "source_group": "book1_chapter13_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -36418,8 +36426,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسَافِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "contrasting_picture_caption": "مُقِيمٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u13_011",

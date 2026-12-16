@@ -310,23 +310,64 @@
       "id": "ind_noun_transport_20261026_009",
       "arabic": "مُسَافِرٌ",
       "meaning_ar": "شَخْصٌ يَنْتَقِلُ مِنْ بَلَدٍ أَوْ مَدِينَةٍ إِلَى أُخْرَى.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَخْصٌ يَنْتَقِلُ فِي سَفَرٍ مِنْ مَكَانٍ إِلَى آخَرَ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُسَافِرُونَ"
+        "اسْمُ فَاعِلٍ عَلَى «مُفَاعِلٍ» مِنْ «سَافَرَ يُسَافِرُ»، وَالْجَذْرُ «س ف ر». الْمُؤَنَّثُ «مُسَافِرَةٌ»، وَالْجَمْعُ «مُسَافِرُونَ» وَ«مُسَافِرَاتٌ»."
       ],
       "collocations": [
-        "مُسَافِرٌ وَحِيدٌ"
+        "مُسَافِرٌ وَحِيدٌ",
+        "مُسَافِرٌ إِلَى بَلَدِهِ",
+        "مُسَافِرٌ بِالْقِطَارِ"
       ],
       "examples_ar": [
-        "حَمَلَ الْمُسَافِرُ حَقِيبَتَهُ إِلَى الْمَحَطَّةِ."
+        "أَنَا مُسَافِرٌ إِلَى بَلَدِي.",
+        "حَمَلَ الْمُسَافِرُ حَقِيبَتَهُ إِلَى الْمَحَطَّةِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ فِي السَّفَرِ الْبَرِّيِّ وَالْجَوِّيِّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«أَنَا» مُبْتَدَأٌ وَ«مُسَافِرٌ» خَبَرٌ، وَ«إِلَى» لِلْوِجْهَةِ. وَ«مُقِيمٌ» فِي تَسْمِيَةِ الصُّورَةِ الْمُقَابِلَةِ وَصْفٌ لِمَنْ يَبْقَى فِي مَكَانِ إِقَامَتِهِ، وَهُوَ تَقَابُلُ السَّفَرِ وَالْإِقَامَةِ. وَ«الْمُسَافِرُ» فَاعِلٌ وَ«حَقِيبَتَهُ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمَحَطَّةِ.",
+      "synonyms": [
+        "رَاحِلٌ: إِذَا أُرِيدَ مَنْ يُغَادِرُ مَكَانَهُ، وَلَيْسَ مُطَابِقًا فِي كُلِّ سِيَاقٍ."
+      ],
+      "antonyms": [
+        "مُقِيمٌ: فِي مُقَابَلَةِ السَّفَرِ وَالْإِقَامَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سفر",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رحل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُسَافِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "contrasting_picture_caption": "مُقِيمٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_transport_20261026_010",
@@ -3946,23 +3987,59 @@
       "id": "ind_noun_transport_20261026_132",
       "arabic": "مَسَافَةٌ",
       "meaning_ar": "الْبُعْدُ بَيْنَ نُقْطَتَيْنِ فِي الْمَكَانِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "بُعْدٌ بَيْنَ نُقْطَتَيْنِ أَوْ طُولُ طَرِيقٍ مَقْطُوعٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَسَافَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «س و ف» عَلَى «مَفْعَلَةٍ» قَبْلَ الْإِعْلَالِ. جَمْعُهُ «مَسَافَاتٌ» وَ«مَسَاوِفُ» فِي «الْمُعْجَمِ الْوَسِيطِ»."
       ],
       "collocations": [
-        "مَسَافَةُ السَّفَرِ"
+        "مَسَافَةُ السَّفَرِ",
+        "مَسَافَةٌ طَوِيلَةٌ",
+        "قَطَعَ مَسَافَةً"
       ],
       "examples_ar": [
+        "قَطَعْتُ مَسَافَةً طَوِيلَةً؛ لِأَصِلَ إِلَيْكَ.",
         "قَاسَ الْمُسَافِرُ الْمَسَافَةَ عَلَى الْخَرِيطَةِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْجُغْرَافِيَا وَالْفِيزِيَاءِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَسَافَةً» مَفْعُولٌ بِهِ وَ«طَوِيلَةً» نَعْتٌ. وَ«لِأَصِلَ» لِلتَّعْلِيلِ، وَالْفِعْلُ مَنْصُوبٌ بِـ«أَنْ» مُضْمَرَةً. وَمَسَافَةُ الطَّرِيقِ قَدْ تَخْتَلِفُ عَنِ الْبُعْدِ الْمُسْتَقِيمِ بَيْنَ مَبْدَئِهِ وَنِهَايَتِهِ. وَ«الْمَسَافَةَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْخَرِيطَةِ.",
+      "synonyms": [
+        "بُعْدٌ: إِذَا أُرِيدَ الْفَصْلُ بَيْنَ نُقْطَتَيْنِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوف"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسَافَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 316,
+        "pdf_page": 319,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_transport_20261026_133",
