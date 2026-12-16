@@ -71,24 +71,64 @@
     {
       "id": "ind_noun_commerce_20261026_004",
       "arabic": "مَحَلٌّ",
-      "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِبَيْعِ السِّلَعِ أَوْ تَقْدِيمِ خِدْمَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِبَيْعِ السِّلَعِ أَوْ تَقْدِيمِ خِدْمَةٍ.",
+      "additional_meanings_ar": [
+        "مَوْضِعٌ أَوْ مَكَانٌ يُقَامُ فِيهِ.",
+        "مَكَانُ الْبَيْعِ وَالشِّرَاءِ، وَقَدْ يُطْلَقُ عَلَى مَكَانِ تَقْدِيمِ خِدْمَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَحَلَّاتٌ"
+        "اِسْمُ مَكَانٍ مِنْ «ح ل ل»، وَاللَّامُ مُشَدَّدَةٌ. جَمْعُهُ «مَحَلَّاتٌ» فِي الْمَطْبُوعِ، وَيَذْكُرُ «الْوَسِيطُ» «مَحَالُّ» أَيْضًا."
       ],
       "collocations": [
-        "مَحَلُّ مَلَابِسَ"
+        "مَحَلُّ مَلَابِسَ",
+        "مَحَلُّ الْإِقَامَةِ",
+        "مَحَلٌّ تِجَارِيٌّ"
       ],
       "examples_ar": [
-        "فَتَحَ التَّاجِرُ مَحَلًّا جَدِيدًا."
+        "هَذَا مَحَلُّ إِقَامَتِي.",
+        "فِي السُّوقِ مَحَلَّاتٌ تِجَارِيَّةٌ كَثِيرَةٌ.",
+        "فَتَحَ التَّاجِرُ مَحَلًّا جَدِيدًا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى الْمَوْضِعِ عُمُومًا.",
-      "synonyms": [],
+      "usage_note_ar": "«مَحَلُّ» خَبَرٌ مَرْفُوعٌ وَمُضَافٌ إِلَى «إِقَامَتِي». وَ«فِي السُّوقِ» مُتَعَلِّقٌ بِالْخَبَرِ الْمُقَدَّمِ، وَ«مَحَلَّاتٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«تِجَارِيَّةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَالْمَحَلُّ أَعَمُّ مِنَ الْمَتْجَرِ.",
+      "synonyms": [
+        "مَوْضِعٌ: فِي مَعْنَى الْمَكَانِ.",
+        "مَتْجَرٌ: فِي مَعْنَى مَكَانِ الْبَيْعِ وَالشِّرَاءِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 308,
+        "pdf_page": 311,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَحَلٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 308,
+        "pdf_page": 311,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_005",

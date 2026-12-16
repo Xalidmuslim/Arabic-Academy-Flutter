@@ -338,11 +338,16 @@ void main() {
                       id == 'bayna_textbook_v3u14_032' ||
                       id == 'bayna_textbook_v3u14_053' ||
                       id == 'bayna_textbook_v3u14_057' ||
-                      id == 'bayna_textbook_v3u14_062'
+                      id == 'bayna_textbook_v3u14_062' ||
+                      id == 'bayna_textbook_v3u14_064'
                 ? 3
                 : 2,
           ),
         );
+        if (id == 'bayna_textbook_v3u14_064') {
+          expect(card.examples.first, contains('كَتِفِ وَالِدِهِ'));
+          expect(card.examples.any((example) => example.contains('حَاسُوبًا')), isTrue);
+        }
         if (id == 'bayna_textbook_v3u14_057') {
           expect(card.examples.first, 'تَنَاوَلَ الْمَرِيضُ كَثِيرًا مِنَ الْفِيتَامِينَاتِ.');
         } else if (id == 'bayna_textbook_v3u14_029') {
