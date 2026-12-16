@@ -5,24 +5,60 @@
     {
       "id": "editorial_daily_food_20261025_001",
       "arabic": "مَطْبَخٌ",
-      "meaning_ar": "مَكَانٌ تُجَهَّزُ فِيهِ الْأَطْعِمَةُ وَتُطْبَخُ بِاسْتِعْمَالِ أَدَوَاتٍ مُخَصَّصَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ تُجَهَّزُ فِيهِ الْأَطْعِمَةُ وَتُطْبَخُ بِاسْتِعْمَالِ أَدَوَاتٍ مُخَصَّصَةٍ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ يُطْبَخُ فِيهِ الطَّعَامُ وَيُهَيَّأُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «طَبَخَ يَطْبُخُ» مِنْ «ط ب خ»، وَجَمْعُهُ «مَطَابِخُ»."
       ],
       "collocations": [
-        "أَدَوَاتُ الْمَطْبَخِ"
+        "أَدَوَاتُ الْمَطْبَخِ",
+        "فُرْنٌ فِي الْمَطْبَخِ",
+        "إِعْدَادُ الطَّعَامِ فِي الْمَطْبَخِ"
       ],
       "examples_ar": [
-        "دَخَلَتِ الْأُمُّ الْمَطْبَخَ لِإِعْدَادِ الْغَدَاءِ."
+        "تَقْضِي الزَّوْجَةُ وَقْتًا طَوِيلًا فِي الْمَطْبَخِ.",
+        "فِي الْمَطْبَخِ فُرْنٌ كَبِيرٌ.",
+        "دَخَلَتِ الْأُمُّ الْمَطْبَخَ لِإِعْدَادِ الْغَدَاءِ."
       ],
-      "usage_note_ar": "يَحْتَوِي عَلَى أَجْهِزَةِ الطَّهْيِ وَالْحِفْظِ وَالتَّنْظِيفِ.",
+      "usage_note_ar": "«الزَّوْجَةُ» فَاعِلٌ مَرْفُوعٌ لِـ«تَقْضِي»، وَ«وَقْتًا» مَفْعُولٌ بِهِ وَ«طَوِيلًا» نَعْتٌ. وَفِي مِثَالِ الْفُرْنِ «فِي الْمَطْبَخِ» خَبَرٌ مُقَدَّمٌ وَ«فُرْنٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«كَبِيرٌ» نَعْتٌ. وَفِي مِثَالِ دُخُولِ الْأُمِّ «الْمَطْبَخَ» مَنْصُوبٌ بَعْدَ «دَخَلَتْ»، وَاللَّامُ لِلتَّعْلِيلِ. وَالْمَطْبَخُ بِفَتْحِ الْمِيمِ مَكَانٌ لِإِعْدَادِ الطَّعَامِ، وَالْمِطْبَخُ بِكَسْرِهَا أَدَاةُ الطَّبْخِ فِي «الْوَسِيطِ»، وَالْمَطْعَمُ مَكَانٌ لِتَقْدِيمِهِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبخ"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَطْبَخٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_002",

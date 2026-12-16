@@ -954,20 +954,26 @@
       "arabic": "مَطَّاطٌ",
       "meaning_ar": "مَادَّةٌ مَرِنَةٌ تَتَمَدَّدُ عِنْدَ شَدِّهَا، ثُمَّ تَقْرُبُ مِنْ شَكْلِهَا الْأَوَّلِ بَعْدَ زَوَالِ الشَّدِّ.",
       "grammar": [
-        "اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فَعَّالٍ»، مِنْ «م ط ط». وَصِفَةُ النَّسَبِ «مَطَّاطِيٌّ»، وَمُؤَنَّثُهَا «مَطَّاطِيَّةٌ»."
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فَعَّالٍ» مِنْ «م ط ط»، بِشَدِّ الطَّاءِ الْأُولَى فِي الْمَطْبُوعِ."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "شَرِيطٌ مِنَ الْمَطَّاطِ"
+        "شَرِيطٌ مِنَ الْمَطَّاطِ",
+        "شَرِيطُ الْمَطَّاطِ",
+        "إِطَارٌ مِنَ الْمَطَّاطِ"
       ],
       "examples_ar": [
+        "تُصَدِّرُ بِلَادِي الْمَطَّاطَ إِلَى كُلِّ أَنْحَاءِ الْعَالَمِ.",
         "يَتَمَدَّدُ شَرِيطُ الْمَطَّاطِ عِنْدَ شَدِّهِ."
       ],
-      "usage_note_ar": "«شَرِيطُ» فَاعِلٌ وَ«الْمَطَّاطِ» مُضَافٌ إِلَيْهِ. وَ«مَطَّاطٌ» اسْمُ الْمَادَّةِ، أَمَّا «مَرِنٌ» فَصِفَةٌ أَعَمُّ تَصِفُ مَوَادَّ مُخْتَلِفَةً.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«بِلَادِي» فَاعِلُ «تُصَدِّرُ»، وَ«الْمَطَّاطَ» مَفْعُولٌ بِهِ، وَ«كُلِّ» مَجْرُورٌ بِـ«إِلَى» وَمُضَافٌ. وَفِي مِثَالِ الشَّرِيطِ «شَرِيطُ» فَاعِلٌ، وَ«الْمَطَّاطِ» مُضَافٌ إِلَيْهِ، وَ«عِنْدَ» ظَرْفُ زَمَانٍ. وَالْمَطَّاطُ اسْمٌ لِلْمَادَّةِ، أَمَّا الشَّرِيطُ وَالْإِطَارُ فَشَيْئَانِ يُمْكِنُ صُنْعُهُمَا مِنْهَا.",
+      "additional_meanings_ar": [
+        "مَادَّةٌ مَرِنَةٌ يُصْنَعُ مِنْهَا نَحْوُ إِطَارَاتِ السَّيَّارَاتِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1006,7 +1012,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مطط"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَطَّاطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 323,
+        "pdf_page": 326,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u13_038",
