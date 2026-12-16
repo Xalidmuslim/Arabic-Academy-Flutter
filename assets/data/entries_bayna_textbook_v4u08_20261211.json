@@ -1350,22 +1350,25 @@
       "arabic": "مَبْحَثٌ",
       "meaning_ar": "مَوْضُوعٌ يُبْحَثُ فِيهِ، أَوْ قِسْمٌ مِنْ كِتَابٍ يُفْرَدُ لِدِرَاسَةِ مَوْضُوعٍ مُعَيَّنٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ب ح ث»، وَجَمْعُهُ «مَبَاحِثُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ عَلَى «مَفْعَلٍ» مِنْ «ب ح ث»، وَجَمْعُهُ «مَبَاحِثُ»."
       ],
       "collocations": [
         "مَبْحَثٌ فِي النَّحْوِ",
-        "مَبَاحِثُ إِسْلَامِيَّةٌ"
+        "مَبَاحِثُ إِسْلَامِيَّةٌ",
+        "مَبْحَثٌ فِي الْبِيئَةِ"
       ],
       "examples_ar": [
+        "تَضُمُّ الْمَجَلَّةُ مَبَاحِثَ عَدِيدَةً فِي مَوْضُوعِ الْبِيئَةِ.",
         "خَصَّصَ الْمُؤَلِّفُ مَبْحَثًا لِهَذِهِ الْمَسْأَلَةِ."
       ],
       "synonyms": [
-        "مَوْضُوعُ بَحْثٍ: فِي الْمَسْأَلَةِ الْمَدْرُوسَةِ.",
-        "قِسْمٌ مِنَ الْكِتَابِ: إِذَا كَانَ الْمُرَادُ الْجُزْءَ الْمُخَصَّصَ لِلْمَسْأَلَةِ."
+        "دِرَاسَةٌ: فِي مَعْنَى الْبَحْثِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«مَبْحَثًا» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَفِي الْعُنْوَانِ «مَبَاحِثُ إِسْلَامِيَّةٌ» تَأْتِي الصِّفَةُ مُفْرَدَةً مُؤَنَّثَةً بَعْدَ جَمْعِ غَيْرِ الْعَاقِلِ. وَلَا يُرَادُ هُنَا «جِهَازُ الْمَبَاحِثِ» فِي الِاسْتِعْمَالِ الْإِدَارِيِّ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْمَجَلَّةُ» فَاعِلٌ، وَ«مَبَاحِثَ» مَفْعُولٌ بِهِ دُونَ تَنْوِينٍ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ، وَ«عَدِيدَةً» نَعْتٌ. وَالْمَبْحَثُ قِسْمٌ أَحْيَانًا، لَا بَحْثٌ مُسْتَقِلٌّ بِالضَّرُورَةِ.",
+      "additional_meanings_ar": [
+        "دِرَاسَةٌ لِمَوْضُوعٍ، أَوْ قِسْمٌ مِنْ عَمَلٍ عِلْمِيٍّ يَتَنَاوَلُ مَوْضُوعًا مُحَدَّدًا."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1405,8 +1408,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَبْحَثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u08_041",

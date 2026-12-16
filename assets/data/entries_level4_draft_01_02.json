@@ -2023,29 +2023,32 @@
     {
       "id": "l4draft02_001",
       "arabic": "مَبْدَأٌ",
-      "meaning_ar": "قَاعِدَةٌ أَسَاسِيَّةٌ يَبْنِي عَلَيْهَا الْإِنْسَانُ قَرَارَاتِهِ.",
+      "meaning_ar": "قَاعِدَةٌ أَسَاسِيَّةٌ يَبْنِي عَلَيْهَا الْإِنْسَانُ قَرَارَاتِهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ب د أ»، وَجَمْعُهُ «مَبَادِئُ»."
+        "اِسْمٌ عَلَى «مَفْعَلٍ» مِنْ «ب د أ»، وَجَمْعُهُ «مَبَادِئُ»."
       ],
       "collocations": [
         "مَبْدَأُ الْعَدْلِ",
         "مَبْدَأُ الْمُسَاوَاةِ",
-        "مَبْدَأُ الطَّرِيقِ"
+        "مَبْدَأُ الطَّرِيقِ",
+        "مَبْدَأٌ أَخْلَاقِيٌّ"
       ],
       "examples_ar": [
-        "يَتَمَسَّكُ الْمُعَلِّمُ بِمَبْدَأِ الْإِنْصَافِ."
+        "الصِّدْقُ مَبْدَأٌ مِنْ أَهَمِّ مَبَادِئِ الْإِسْلَامِ.",
+        "لَا يَتَخَلَّى الْمُؤْمِنُ عَنْ مَبَادِئِهِ مَهْمَا أَصَابَهُ.",
+        "يَتَمَسَّكُ الْمُعَلِّمُ بِمَبْدَأِ الْإِنْصَافِ."
       ],
       "synonyms": [
-        "قَاعِدَةٌ: فِي مَعْنَى أَسَاسِ الْعَمَلِ.",
-        "بِدَايَةٌ: فِي مَعْنَى الِابْتِدَاءِ."
+        "أَسَاسٌ: فِي الْمَعْنَى الْعَامِّ.",
+        "قَاعِدَةٌ: فِي الْمَعْنَى الْأَخْلَاقِيِّ."
       ],
-      "antonyms": [
-        "نِهَايَةٌ: فِي مَعْنَى الِابْتِدَاءِ فَقَطْ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "أَسَاسٌ يُبْنَى عَلَيْهِ شَيْءٌ.",
+        "قَاعِدَةٌ أَخْلَاقِيَّةٌ يَسْتَرْشِدُ بِهَا الْإِنْسَانُ فِي سُلُوكِهِ.",
         "أَوَّلُ شَيْءٍ أَوْ مَا يُبْتَدَأُ مِنْهُ."
       ],
-      "usage_note_ar": "«مَبْدَأُ الْمُسَاوَاةِ» قَاعِدَةٌ تُوَجِّهُ الْعَمَلَ، وَ«مَبْدَأُ الطَّرِيقِ» أَوَّلُهُ. وَالْهَمْزَةُ فِي «مَبْدَأٍ» عَلَى أَلِفٍ، وَفِي «مَبَادِئَ» عَلَى نَبْرَةٍ. وَفِي الْمِثَالِ «الْمُعَلِّمُ» فَاعِلٌ وَ«مَبْدَأِ» مَجْرُورٌ بِالْبَاءِ.",
+      "usage_note_ar": "«الصِّدْقُ» مُبْتَدَأٌ وَ«مَبْدَأٌ» خَبَرٌ. وَ«مَبَادِئِهِ» مَجْرُورٌ بِـ«عَنْ» بِالْكَسْرَةِ لِأَنَّهُ مُضَافٌ. وَالْقَاعِدَةُ الْأَخْلَاقِيَّةُ مَعْنًى أَخَصُّ مِنَ الْأَسَاسِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2088,7 +2091,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=22",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدأ"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَبْدَأٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft02_002",

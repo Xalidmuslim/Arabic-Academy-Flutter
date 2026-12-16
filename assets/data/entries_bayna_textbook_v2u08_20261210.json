@@ -816,24 +816,29 @@
       "arabic": "مُبْدِعٌ",
       "meaning_ar": "مَنْ يَأْتِي بِعَمَلٍ أَوْ فِكْرَةٍ جَدِيدَةٍ فِيهَا أَصَالَةٌ وَابْتِكَارٌ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَبْدَعَ يُبْدِعُ»، وَالْجَذْرُ «ب د ع». الْمُؤَنَّثُ «مُبْدِعَةٌ»، وَالْجَمْعُ «مُبْدِعُونَ» وَ«مُبْدِعِينَ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَبْدَعَ يُبْدِعُ»؛ وَالْمُؤَنَّثُ «مُبْدِعَةٌ»."
       ],
       "synonyms": [
-        "مُبْتَكِرٌ: إِذَا كَانَ الْمَقْصُودُ مَنْ يُحْدِثُ شَيْئًا جَدِيدًا."
+        "مُبْتَكِرٌ",
+        "مُخْتَرِعٌ: فِي سِيَاقِ الِاخْتِرَاعِ."
       ],
       "antonyms": [
-        "مُقَلِّدٌ: مُقَابِلٌ سِيَاقِيٌّ لِمَنْ يَعْمَلُ بِأَصَالَةٍ، لَا حُكْمًا عَلَى كُلِّ تَقْلِيدٍ."
+        "مُقَلِّدٌ: فِي سِيَاقِ الْمُقَابَلَةِ بَيْنَ الِابْتِكَارِ وَالتَّقْلِيدِ."
       ],
       "collocations": [
         "فَنَّانٌ مُبْدِعٌ",
-        "تَكْرِيمُ الْمُبْدِعِينَ"
+        "تَكْرِيمُ الْمُبْدِعِينَ",
+        "مُهَنْدِسٌ مُبْدِعٌ"
       ],
       "examples_ar": [
+        "هَذَا الرَّجُلُ مُهَنْدِسٌ مُبْدِعٌ، فَقَدِ اخْتَرَعَ كَثِيرًا مِنَ الْآلَاتِ فِي الطِّبِّ وَالْهَنْدَسَةِ.",
         "كَرَّمَتِ الْمُؤَسَّسَةُ فَنَّانًا مُبْدِعًا.",
         "أَثْنَى الْمُعَلِّمُ عَلَى طَالِبَةٍ مُبْدِعَةٍ."
       ],
-      "usage_note_ar": "تُكْسَرُ الدَّالُ فِي «مُبْدِعٍ» عِنْدَ وَصْفِ الْفَاعِلِ. وَ«مُبْدَعٌ» بِفَتْحِهَا اِسْمُ الْمَفْعُولِ، فَلَا تُسْتَبْدَلُ إِحْدَى الصِّيغَتَيْنِ بِالْأُخْرَى.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مُهَنْدِسٌ» خَبَرٌ، وَ«مُبْدِعٌ» نَعْتٌ، وَ«كَثِيرًا» مَفْعُولٌ بِهِ لِـ«اخْتَرَعَ». وَ«مُخْتَرِعٌ» أَخَصُّ فِي صُنْعِ شَيْءٍ جَدِيدٍ.",
+      "additional_meanings_ar": [
+        "مَنْ يَبْتَكِرُ شَيْئًا جَدِيدًا أَوْ يُحْسِنُ إِخْرَاجَ عَمَلٍ عَلَى وَجْهٍ غَيْرِ مَأْلُوفٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -872,29 +877,61 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=199"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُبْدِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u08_038",
       "arabic": "مَبْلَغٌ",
       "meaning_ar": "قَدْرٌ مُعَيَّنٌ مِنَ الْمَالِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ب ل غ»، وَجَمْعُهُ «مَبَالِغُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ عَلَى «مَفْعَلٍ» مِنْ «ب ل غ»، وَجَمْعُهُ «مَبَالِغُ»."
       ],
       "synonyms": [
-        "قَدْرٌ مِنَ الْمَالِ: شَرْحٌ مُكَافِئٌ فِي السِّيَاقِ الْمَالِيِّ."
+        "مِقْدَارٌ مَالِيٌّ"
       ],
       "antonyms": [],
       "collocations": [
         "مَبْلَغٌ مَالِيٌّ",
-        "دَفَعَ مَبْلَغًا"
+        "دَفَعَ مَبْلَغًا",
+        "مَبْلَغٌ مِنَ الْمَالِ"
       ],
       "examples_ar": [
+        "أَعْطَاهُ مَبْلَغًا كَبِيرًا مِنَ الْمَالِ.",
         "تَسَلَّمَ الْفَائِزُ مَبْلَغًا مِنَ الْمَالِ.",
         "خَصَّصَتِ الْمُؤَسَّسَةُ مَبَالِغَ لِتَمْوِيلِ الْمَشَارِيعِ."
       ],
-      "usage_note_ar": "«مَبْلَغٌ» بِفَتْحِ الْمِيمِ وَسُكُونِ الْبَاءِ قَدْرٌ مِنَ الْمَالِ فِي هَذَا الدَّرْسِ. أَمَّا «مُبَلِّغٌ» فَاسْمُ فَاعِلٍ مِنْ «بَلَّغَ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "الضَّمِيرُ فِي «أَعْطَاهُ» مَفْعُولٌ بِهِ أَوَّلٌ، وَ«مَبْلَغًا» مَفْعُولٌ بِهِ ثَانٍ، وَ«كَبِيرًا» نَعْتُهُ. وَالْمَبْلَغُ قَدْرٌ مُحَدَّدٌ، وَلَا يَدُلُّ بِذَاتِهِ عَلَى كَثْرَةٍ.",
+      "additional_meanings_ar": [
+        "مِقْدَارٌ مُعَيَّنٌ مِنَ الْمَالِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -933,7 +970,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بلغ",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=209"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَبْلَغٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u08_039",

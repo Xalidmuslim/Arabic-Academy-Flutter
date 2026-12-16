@@ -1984,25 +1984,31 @@
       "arabic": "مَبْعَثٌ",
       "meaning_ar": "مَوْضِعُ بَعْثِ الرَّسُولِ وَابْتِدَاءِ رِسَالَتِهِ، نَحْوَ إِطْلَاقِهِ عَلَى مَكَّةَ فِي الدَّرْسِ.",
       "additional_meanings_ar": [
+        "سَبَبٌ يُثِيرُ شُعُورًا أَوْ يَدْفَعُ إِلَى أَمْرٍ.",
+        "الْبَعْثُ وَالْإِرْسَالُ، كَمَبْعَثِ الرَّسُولِ.",
         "الْبَعْثُ نَفْسُهُ فِي نَحْوِ «عِنْدَ مَبْعَثِ النَّبِيِّ»، أَيْ حِينَ بُعِثَ وَابْتَدَأَتْ رِسَالَتُهُ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ب ع ث»: «بَعَثَ يَبْعَثُ». يَأْتِي بِصِيغَةِ اسْمِ الْمَكَانِ أَوِ الزَّمَانِ، وَيَأْتِي مَصْدَرًا مِيمِيًّا، وَيُفَرِّقُ بَيْنَهَا السِّيَاقُ."
+        "اِسْمٌ عَلَى «مَفْعَلٍ» مِنْ «بَعَثَ»؛ وَجَمْعُهُ «مَبَاعِثُ». وَيَرِدُ مَصْدَرًا مِيمِيًّا فِي مَعْنَى الْبَعْثِ."
       ],
       "synonyms": [
-        "مَوْضِعُ الْبِعْثَةِ: فِي الدَّلَالَةِ عَلَى الْمَكَانِ.",
-        "الْبِعْثَةُ: فِي الدَّلَالَةِ عَلَى نَفْسِ الْإِرْسَالِ."
+        "سَبَبٌ: فِي مَعْنَى الدَّاعِي.",
+        "بَعْثٌ: فِي مَعْنَى الْإِرْسَالِ."
       ],
       "antonyms": [],
       "collocations": [
         "مَبْعَثُ النَّبِيِّ",
-        "عِنْدَ مَبْعَثِهِ"
+        "عِنْدَ مَبْعَثِهِ",
+        "مَبْعَثُ سُرُورٍ",
+        "مَبْعَثُ الرَّسُولِ"
       ],
       "examples_ar": [
+        "كَانَ مَبْعَثَ سُرُورِ الرَّجُلِ نَجَاحُ أَوْلَادِهِ.",
+        "مَبْعَثُ الرَّسُولِ ﷺ خَيْرٌ لِلْبَشَرِيَّةِ.",
         "مَكَّةُ مَبْعَثُ النَّبِيِّ مُحَمَّدٍ.",
         "قَرَأْنَا عَنْ أَحْوَالِ مَكَّةَ عِنْدَ مَبْعَثِهِ."
       ],
-      "usage_note_ar": "«مَبْعَثُ» خَبَرٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَ«مَكَّةَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ، وَ«مَبْعَثِهِ» مُضَافٌ إِلَيْهِ بَعْدَ «عِنْدَ» فِي الثَّانِي. الْأَوَّلُ يَدُلُّ عَلَى مَكَانٍ، وَالثَّانِي عَلَى بَدْءِ الْبِعْثَةِ. فَرِّقْ بَيْنَهُ وَبَيْنَ «مَبْعُوثٍ»، وَهُوَ مَنْ أُرْسِلَ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «مَبْعَثَ» خَبَرُ «كَانَ» مُقَدَّمٌ، وَ«نَجَاحُ» اسْمُهَا مُؤَخَّرٌ. وَفِي الثَّانِي «مَبْعَثُ» مُبْتَدَأٌ وَ«خَيْرٌ» خَبَرٌ. وَالْمُرَادُ فِي الثَّانِي إِرْسَالُ الرَّسُولِ، لَا سَبَبُ إِرْسَالِهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2044,9 +2050,36 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَبْعَثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_continuation_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v4u04_040",

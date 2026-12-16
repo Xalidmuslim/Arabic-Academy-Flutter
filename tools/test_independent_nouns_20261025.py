@@ -1318,6 +1318,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (297, 300, "left"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/أسس"])
+                    elif entry["id"] == "ind_noun_education_20261025_134":
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (301, 304, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدأ",
+                                                            "https://islamcontent.com/storage/contents/203/ar-sharah-alajarumia.pdf#page=89"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -4390,24 +4390,58 @@
     {
       "id": "ind_noun_education_20261025_134",
       "arabic": "مُبْتَدَأٌ",
-      "meaning_ar": "اسْمٌ مَرْفُوعٌ تَبْدَأُ بِهِ الْجُمْلَةُ الِاسْمِيَّةُ فِي الْأَصْلِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اسْمٌ مَرْفُوعٌ تَبْدَأُ بِهِ الْجُمْلَةُ الِاسْمِيَّةُ فِي الْأَصْلِ.",
+      "additional_meanings_ar": [
+        "مُصْطَلَحٌ نَحْوِيٌّ لِاسْمٍ مَرْفُوعٍ يُسْنَدُ إِلَيْهِ خَبَرٌ أَوْ لِوَصْفٍ يَرْفَعُ مَا يَسُدُّ مَسَدَّ الْخَبَرِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُبْتَدَآتٌ"
+        "اسْمٌ عَلَى «مُفْتَعَلٍ» مِنْ «ابْتَدَأَ»، وَالْجَمْعُ «مُبْتَدَآتٌ». وَالْمُبْتَدَأُ قَدْ يَتَأَخَّرُ عَنْ خَبَرِهِ."
       ],
       "collocations": [
-        "مُبْتَدَأُ الْجُمْلَةِ"
+        "مُبْتَدَأُ الْجُمْلَةِ",
+        "مُبْتَدَأٌ مُؤَخَّرٌ"
       ],
       "examples_ar": [
-        "حَدَّدَ الطَّالِبُ الْمُبْتَدَأَ وَالْخَبَرَ."
+        "الْمُسْلِمُونَ يُسَاعِدُ بَعْضُهُمْ بَعْضًا.",
+        "حَدَّدَ الطَّالِبُ الْمُبْتَدَأَ وَالْخَبَرَ."
       ],
-      "usage_note_ar": "يَرِدُ فِي تَرْكِيبِ الْجُمْلَةِ الِاسْمِيَّةِ.",
+      "usage_note_ar": "«الْمُسْلِمُونَ» مُبْتَدَأٌ مَرْفُوعٌ بِالْوَاوِ، وَجُمْلَةُ «يُسَاعِدُ بَعْضُهُمْ بَعْضًا» خَبَرٌ. وَ«بَعْضُهُمْ» فَاعِلٌ وَ«بَعْضًا» مَفْعُولٌ بِهِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بدأ",
+        "https://islamcontent.com/storage/contents/203/ar-sharah-alajarumia.pdf#page=89"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُبْتَدَأٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 301,
+        "pdf_page": 304,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_135",
