@@ -3390,22 +3390,24 @@
       "arabic": "مُعِينٌ",
       "meaning_ar": "مَنْ يُسَاعِدُ غَيْرَهُ وَيُقَدِّمُ لَهُ الْعَوْنَ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «أَعَانَ يُعِينُ»، وَالْجَذْرُ «ع و ن». أَصْلُ بِنَائِهِ «مُفْعِلٌ» وَحَدَثَ فِيهِ إِعْلَالٌ. الْمُؤَنَّثُ «مُعِينَةٌ»، وَالْمُثَنَّى «مُعِينَانِ» وَ«مُعِينَيْنِ»، وَالْجَمْعُ «مُعِينُونَ» وَ«مُعِينَاتٌ»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ مِنْ «أَعَانَ يُعِينُ» مِنْ «ع و ن». الْمُؤَنَّثُ «مُعِينَةٌ»."
       ],
       "synonyms": [
         "مُسَاعِدٌ"
       ],
       "antonyms": [
-        "مُعَرْقِلٌ: مُقَابِلٌ سِيَاقِيٌّ فِي إِنْجَازِ الْعَمَلِ."
+        "مُعِيقٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا عَرْقَلَ مَا يُعِينُ عَلَيْهِ غَيْرُهُ."
       ],
       "collocations": [
         "مُعِينٌ لِصَدِيقِهِ",
-        "مُعِينٌ عَلَى الْعَمَلِ"
+        "مُعِينٌ عَلَى الْعَمَلِ",
+        "مُعِينٌ لِصَاحِبِهِ"
       ],
       "examples_ar": [
+        "اللَّهُ هُوَ الْمُعِينُ.",
         "الصَّدِيقُ الْوَفِيُّ مُعِينٌ لِصَاحِبِهِ."
       ],
-      "usage_note_ar": "«مُعِينٌ» مِنَ الْعَوْنِ، وَ«مُعَيَّنٌ» بِتَشْدِيدِ الْيَاءِ مِنَ التَّعْيِينِ. فِي الدَّرْسِ وَالْمِثَالِ تَأْتِي اللَّامُ لِمَنِ اسْتَفَادَ مِنَ الْعَوْنِ. وَفِي الْمِثَالِ «الصَّدِيقُ» مُبْتَدَأٌ، وَ«الْوَفِيُّ» نَعْتٌ، وَ«مُعِينٌ» خَبَرٌ.",
+      "usage_note_ar": "«اللَّهُ» مُبْتَدَأٌ، وَ«هُوَ» ضَمِيرُ فَصْلٍ وَ«الْمُعِينُ» خَبَرٌ، وَيَجُوزُ أَنْ يَكُونَ «هُوَ» مُبْتَدَأً ثَانِيًا. وَفِي مِثَالِ الصَّدِيقِ «الصَّدِيقُ» مُبْتَدَأٌ وَ«الْوَفِيُّ» نَعْتٌ وَ«مُعِينٌ» خَبَرٌ. وَ«مُعِينٌ» بِضَمِّ الْمِيمِ لِلْمُسَاعِدِ، وَ«مَعِينٌ» بِفَتْحِهَا وَصْفٌ لِلْمَاءِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3446,8 +3448,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u12_054",
