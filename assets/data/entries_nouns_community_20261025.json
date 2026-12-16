@@ -626,24 +626,66 @@
     {
       "id": "ind_noun_community_20261026_019",
       "arabic": "مَدِينَةٌ",
-      "meaning_ar": "تَجَمُّعٌ سُكَّانِيٌّ كَبِيرٌ تَتَنَوَّعُ فِيهِ الْخِدْمَاتُ وَالْأَعْمَالُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَجَمُّعٌ سُكَّانِيٌّ كَبِيرٌ تَتَنَوَّعُ فِيهِ الْخِدْمَاتُ وَالْأَعْمَالُ.",
+      "additional_meanings_ar": [
+        "تَجَمُّعٌ عُمْرَانِيٌّ كَبِيرٌ يَضُمُّ سُكَّانًا وَمَسَاكِنَ وَمَرَافِقَ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدُنٌ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» عِنْدَ رَدِّهِ إِلَى «م د ن» كَمَا فِي «الْوَسِيطِ». فِي الْمَطْبُوعِ جَمْعَانِ: «مُدُنٌ» وَ«مَدَائِنُ»، وَيَذْكُرُ «الْوَسِيطُ» «مُدْنٌ» أَيْضًا."
       ],
       "collocations": [
-        "مَدِينَةٌ كَبِيرَةٌ"
+        "مَدِينَةٌ كَبِيرَةٌ",
+        "شَوَارِعُ الْمَدِينَةِ"
       ],
       "examples_ar": [
+        "تُقِيمُ أُسْرَتِي فِي مَدِينَةٍ كَبِيرَةٍ.",
+        "مِنَ الْمُدُنِ الْإِسْلَامِيَّةِ: مَكَّةُ، وَالْقُدْسُ، وَالْقَاهِرَةُ، وَكُوَالَالَمْبُورُ، وَإِسْلَامُ آبَادَ.",
         "تَزْدَحِمُ شَوَارِعُ الْمَدِينَةِ صَبَاحًا."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنِ الْقَرْيَةِ فِي الْحَجْمِ غَالِبًا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«أُسْرَتِي» فَاعِلٌ وَ«مَدِينَةٍ» مَجْرُورَةٌ بِـ«فِي». وَ«مَكَّةُ» مُبْتَدَأٌ مُؤَخَّرٌ وَمَا بَعْدَهَا مَعْطُوفٌ عَلَيْهَا. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «جَمِيلَةٍ» نَعْتٌ، وَ«شَوَارِعُ» فَاعِلٌ وَ«صَبَاحًا» ظَرْفُ زَمَانٍ. وَلَا تَكُونُ كُلُّ مَدِينَةٍ عَاصِمَةً؛ وَالْفَرْقُ بَيْنَ الْمَدِينَةِ وَالْقَرْيَةِ يَتَعَلَّقُ بِالْحَجْمِ وَالْمَرَافِقِ وَالِاسْتِعْمَالِ الْمَحَلِّيِّ.",
+      "synonyms": [
+        "حَاضِرَةٌ: فِي وَصْفِ الْمَدِينَةِ الْكَبِيرَةِ."
+      ],
+      "antonyms": [
+        "قَرْيَةٌ: مُقَابِلٌ سِيَاقِيٌّ فِي تَصْنِيفِ التَّجَمُّعَاتِ السُّكَّانِيَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدن"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 311,
+        "pdf_page": 314,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَدِينَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_page": 312,
+        "print_continuation_pdf_page": 315,
+        "print_continuation_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 311,
+        "pdf_page": 314,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_020",

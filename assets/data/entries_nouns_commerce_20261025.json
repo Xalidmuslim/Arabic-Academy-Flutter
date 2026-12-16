@@ -2879,23 +2879,62 @@
       "id": "ind_noun_commerce_20261026_094",
       "arabic": "مُدِيرٌ",
       "meaning_ar": "شَخْصٌ مَسْؤُولٌ عَنْ تَنْظِيمِ عَمَلِ جِهَةٍ وَمُتَابَعَتِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَخْصٌ يَتَوَلَّى إِدَارَةَ عَمَلٍ أَوْ مُؤَسَّسَةٍ وَيُشْرِفُ عَلَى سَيْرِ الْعَمَلِ فِيهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدِيرُونَ"
+        "اسْمُ فَاعِلٍ مِنْ «أَدَارَ يُدِيرُ إِدَارَةً». الْجَذْرُ «د و ر»، وَأَصْلُ وَزْنِهِ «مُفْعِلٌ» قَبْلَ الْإِعْلَالِ. الْمُؤَنَّثُ «مُدِيرَةٌ» وَالْجَمْعُ «مُدِيرُونَ» وَ«مُدِيرَاتٌ»."
       ],
       "collocations": [
-        "مُدِيرُ الْمَتْجَرِ"
+        "مُدِيرُ الْمَتْجَرِ",
+        "مُدِيرُ الشَّرِكَةِ",
+        "مُدِيرُ الْجَامِعَةِ"
       ],
       "examples_ar": [
-        "اجْتَمَعَ الْمُدِيرُ بِالْمُوَظَّفِينَ."
+        "قَابَلْتُ مُدِيرَ الشَّرِكَةِ أَمْسِ.",
+        "اِلْتَقَى مُدِيرُ الْجَامِعَةِ بِالطُّلَّابِ.",
+        "اجْتَمَعَ الْمُدِيرُ بِالْمُوَظَّفِينَ."
       ],
-      "usage_note_ar": "الْمُؤَنَّثُ مُدِيرَةٌ.",
-      "synonyms": [],
+      "usage_note_ar": "«مُدِيرَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمُقَابَلَةِ، وَ«مُدِيرُ» فَاعِلٌ فِي مِثَالِ الِالْتِقَاءِ بِالطُّلَّابِ. وَفِي مِثَالِ الْعَمِّ «مُدِيرًا» حَالٌ، وَفِي مِثَالِ الِاجْتِمَاعِ «الْمُدِيرُ» فَاعِلٌ. وَقَدْ يَكُونُ الْمُدِيرُ مُوَظَّفًا؛ فَلَيْسَ مُرَادِفًا لِمَالِكِ الْمُؤَسَّسَةِ.",
+      "synonyms": [
+        "مَسْؤُولُ الْإِدَارَةِ",
+        "رَئِيسٌ: إِذَا اتَّحَدَ نَوْعُ الْمَسْؤُولِيَّةِ فِي السِّيَاقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 311,
+        "pdf_page": 314,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُدِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 311,
+        "pdf_page": 314,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_095",
