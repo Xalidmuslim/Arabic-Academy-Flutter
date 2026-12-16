@@ -589,6 +589,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 provenance = entry["source_provenance"]
                 self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (306, 309, "left_top"))
                 self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حضر'])
+            elif entry["id"] == "editorial_daily_travel_20261025_003":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (307, 310, "left"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حطط'])
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

@@ -3134,29 +3134,36 @@
       "arabic": "مُحْسِنٌ",
       "meaning_ar": "مَنْ يَفْعَلُ الْخَيْرَ أَوْ يُحْسِنُ مُعَامَلَةَ غَيْرِهِ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفْعِلٍ» مِنْ «أَحْسَنَ يُحْسِنُ»، وَجَذْرُهُ «ح س ن». الْمُؤَنَّثُ «مُحْسِنَةٌ»، وَالْجَمْعُ «مُحْسِنُونَ» وَ«مُحْسِنَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَحْسَنَ يُحْسِنُ إِحْسَانًا»، وَالْمُؤَنَّثُ «مُحْسِنَةٌ»، وَالْجَمْعُ «مُحْسِنُونَ» وَ«مُحْسِنِينَ»."
       ],
       "examples_ar": [
+        "قَامَ الْمُحْسِنُونَ بِبِنَاءِ دَارٍ لِلْأَيْتَامِ.",
+        "وَزَّعَ الْمُحْسِنُ الْكُتُبَ عَلَى طُلَّابِ الْعِلْمِ.",
+        "وَمِنْ ذُرِّيَّتِهِمَا مُحْسِنٌ وَظَالِمٌ لِنَفْسِهِ مُبِينٌ",
         "أَثْنَى النَّاسُ عَلَى رَجُلٍ مُحْسِنٍ."
       ],
-      "usage_note_ar": "«النَّاسُ» فَاعِلٌ، وَ«رَجُلٍ» مَجْرُورٌ بِـ«عَلَى»، وَ«مُحْسِنٍ» نَعْتٌ. وَمَنْ أَحْسَنَ إِلَى غَيْرِهِ فَعَلَ لَهُ خَيْرًا، أَمَّا مَنْ أَحْسَنَ عَمَلَهُ فَأَتْقَنَهُ.",
+      "usage_note_ar": "«الْمُحْسِنُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«بِنَاءِ» مَجْرُورٌ بِالْبَاءِ وَمُضَافٌ. وَ«الْكُتُبَ» مَفْعُولٌ بِهِ فِي مِثَالِ «وَزَّعَ». وَفِي الْآيَةِ «مُحْسِنٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«ظَالِمٌ» مَعْطُوفٌ عَلَيْهِ.",
       "collocations": [
         "مُحْسِنٌ إِلَى جَارِهِ",
-        "مُحْسِنٌ فِي عَمَلِهِ"
+        "مُحْسِنٌ فِي عَمَلِهِ",
+        "مُحْسِنٌ إِلَى غَيْرِهِ"
       ],
       "synonyms": [
-        "فَاعِلُ خَيْرٍ: فِي الْبِرِّ.",
-        "مُتْقِنٌ: فِي الْعَمَلِ."
+        "فَاعِلُ خَيْرٍ"
       ],
       "antonyms": [
-        "مُسِيءٌ: فِي الْمُعَامَلَةِ.",
-        "مُقَصِّرٌ: فِي الْعَمَلِ."
+        "مُسِيءٌ",
+        "ظَالِمٌ لِنَفْسِهِ: فِي الْمُقَابَلَةِ الْوَارِدَةِ فِي الشَّاهِدِ."
       ],
       "additional_meanings_ar": [
+        "مَنْ يَعْمَلُ الْخَيْرَ وَيُحْسِنُ إِلَى غَيْرِهِ.",
         "مَنْ يُتْقِنُ مَا يَعْمَلُهُ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3193,9 +3200,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسن",
+        "https://quran.com/37/113"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحْسِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:113"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_060",

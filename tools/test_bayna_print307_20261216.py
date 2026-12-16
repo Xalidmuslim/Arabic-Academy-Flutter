@@ -31,3 +31,18 @@ class Print307(unittest.TestCase):
         self.assertEqual(engine['source_provenance']['continuation_column'], 'left')
         self.assertIn(n('تَعَطَّلَ مُحَرِّكُ الطَّائِرَةِ فِي الْمَطَارِ.'), engine['examples_ar'])
         self.assertIn(n('بَاعِثٌ'), engine['synonyms'])
+
+    def test_left_inventory_hadith_quran_and_next_page(self):
+        fname = 'entries_bayna_print307_left_20261216.json'
+        self.assertIn(f'assets/data/{fname}', read('corpus_manifest.json')['files'])
+        d = read(fname)
+        self.assertEqual((d['printed_page'], d['pdf_page'], d['original_scan_sha256']),
+                         (307, 310, SCAN))
+        self.assertEqual([x['arabic'] for x in d['entries']],
+                         list(map(n, 'مَحْرَمٌ مَحْرُومٌ مَحَّصَ مُحْصَنَةٌ مِحْضَنَةٌ'.split())))
+        self.assertEqual(d['entries'][0]['example_evidence'], ['printed_hadith_excerpt'])
+        self.assertEqual(d['entries'][2]['examples_ar'][1], n('وَلِيُمَحِّصَ مَا فِي قُلُوبِكُمْ'))
+        self.assertEqual(d['entries'][3]['examples_ar'][0], n('وَالْمُحْصَنَاتُ مِنَ النِّسَاءِ'))
+        station = card('entries_level2_15_16.json', 'l2u16_028')
+        self.assertEqual(station['source_provenance']['continuation_printed_page'], 308)
+        self.assertEqual(station['source_provenance']['continuation_pdf_page'], 311)
