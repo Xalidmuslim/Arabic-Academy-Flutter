@@ -3279,19 +3279,26 @@
     {
       "id": "l3u12_023",
       "arabic": "مَشُورَةٌ",
-      "meaning_ar": "رَأْيٌ يَطْلُبُهُ الشَّخْصُ مِنْ غَيْرِهِ لِيُسَاعِدَهُ عَلَى قَرَارٍ.",
+      "meaning_ar": "رَأْيٌ يَطْلُبُهُ الشَّخْصُ مِنْ غَيْرِهِ لِيُسَاعِدَهُ عَلَى قَرَارٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ش و ر»، بِفَتْحِ الْمِيمِ وَضَمِّ الشِّينِ فِي الْمَطْبُوعِ. وَزَنَهَا «لِسَانُ الْعَرَبِ» بِـ«مَفْعُلَةٍ»، وَرُوِيَتْ «مَشْوَرَةٌ» أَيْضًا بِسُكُونِ الشِّينِ وَفَتْحِ الْوَاوِ."
       ],
       "collocations": [
-        "طَلَبُ الْمَشُورَةِ"
+        "طَلَبُ الْمَشُورَةِ",
+        "طَلَبَ الْمَشُورَةَ",
+        "أَخَذَ بِمَشُورَتِهِ"
       ],
       "examples_ar": [
-        "طَلَبَ الزَّوْجَانِ الْمَشُورَةَ."
+        "طَلَبَ مَشُورَةَ وَالِدِهِ قَبْلَ الزَّوَاجِ.",
+        "لَا يَتَّخِذُ صَدِيقِي قَرَارًا، إِلَّا بَعْدَ مَشُورَةِ أَصْدِقَائِهِ.",
+        "طَلَبَ الزَّوْجَانِ الْمَشُورَةَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَصِيحَةٌ: لِلرَّأْيِ الْمُقَدَّمِ إِرْشَادًا.",
+        "رَأْيٌ: فِيمَا يُطْلَبُ مِنَ الْمُسْتَشَارِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مَشُورَةَ» مَفْعُولٌ بِهِ مُضَافٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«وَالِدِهِ» مُضَافٌ إِلَيْهِ. وَ«قَرَارًا» مَفْعُولٌ بِهِ فِي الْمِثَالِ الثَّانِي، وَ«مَشُورَةِ» مُضَافٌ إِلَيْهِ لِـ«بَعْدَ». وَ«الزَّوْجَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ فِي الْمِثَالِ التَّعْلِيمِيِّ. وَ«مُشَاوَرَةٌ» مَصْدَرُ «شَاوَرَ»؛ تَدُلُّ عَلَى طَلَبِ الرَّأْيِ وَتَدَاوُلِهِ، فَلَا تُسَاوِي دَائِمًا النَّصِيحَةَ الَّتِي تَنْتُجُ عَنْ ذَلِكَ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -3316,7 +3323,38 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شور",
+        "https://islamweb.net/ar/library/content/122/4472/شور"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَشُورَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u12_024",

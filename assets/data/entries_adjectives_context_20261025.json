@@ -6504,24 +6504,30 @@
     {
       "id": "ind_adjective_context_20261025_192",
       "arabic": "مُصَابٌ",
-      "meaning_ar": "تَعَرَّضَ لِإِصَابَةٍ جِسْمِيَّةٍ أَوْ مَرَضٍ أَوْ ضَرَرٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَعَرَّضَ لِإِصَابَةٍ جِسْمِيَّةٍ أَوْ مَرَضٍ أَوْ ضَرَرٍ.",
+      "additional_meanings_ar": [
+        "مَنْ نَزَلَ بِهِ أَذًى أَوْ مَرَضٌ أَوْ ضَرَرٌ."
+      ],
       "grammar": [
-        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ مِنْ «أَصَابَ» عَلَى «مُفْعَلٍ» بَعْدَ الْإِعْلَالِ، مِنْ «ص و ب». الْمُؤَنَّثُ «مُصَابَةٌ»."
+        "صِفَةٌ عَلَى صُورَةِ اسْمِ الْمَفْعُولِ مِنْ «أَصَابَ يُصِيبُ إِصَابَةً» مِنْ «ص و ب». وَبِنَاؤُهُ «مُفْعَلٌ» قَبْلَ الْإِعْلَالِ، وَالْمُؤَنَّثُ «مُصَابَةٌ»، وَالْجَمْعُ «مُصَابُونَ» فِي الرَّفْعِ وَ«مُصَابِينَ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "collocations": [
         "شَخْصٌ مُصَابٌ",
-        "مُصَابٌ بِمَرَضٍ"
+        "مُصَابٌ بِمَرَضٍ",
+        "عَدَدُ الْمُصَابِينَ"
       ],
       "examples_ar": [
-        "نُقِلَ الرَّجُلُ الْمُصَابُ إِلَى الْمُسْتَشْفَى."
+        "أَحْمَدُ مُصَابٌ بِمَرَضٍ خَطِيرٍ.",
+        "كَانَ عَدَدُ الْمُصَابِينَ فِي الْحَادِثِ قَلِيلًا.",
+        "نُقِلَ الرَّجُلُ الْمُصَابُ إِلَى الْمُسْتَشْفَى."
       ],
-      "usage_note_ar": "يُقَالُ «مُصَابٌ بِمَرَضٍ» أَوْ «مُصَابٌ بِجُرْحٍ»؛ فَالْبَاءُ تُبَيِّنُ نَوْعَ الْإِصَابَةِ. وَفِي الْمِثَالِ «الرَّجُلُ» نَائِبُ فَاعِلٍ، وَ«الْمُصَابُ» نَعْتُهُ الْمَرْفُوعُ.",
+      "usage_note_ar": "«أَحْمَدُ» مُبْتَدَأٌ وَ«مُصَابٌ» خَبَرٌ، وَالْبَاءُ تُبَيِّنُ الْمَرَضَ الَّذِي أَصَابَهُ. وَ«عَدَدُ» اسْمُ «كَانَ»، وَ«الْمُصَابِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ، وَ«قَلِيلًا» خَبَرُهَا. وَفِي «نُقِلَ الرَّجُلُ الْمُصَابُ» «الرَّجُلُ» نَائِبُ فَاعِلٍ وَ«الْمُصَابُ» نَعْتٌ. وَهُنَا الْمُصَابُ هُوَ الشَّخْصُ، لَا الشِّدَّةُ النَّازِلَةُ بِهِ.",
       "synonyms": [
-        "مَرِيضٌ: إِذَا كَانَتِ الْإِصَابَةُ بِمَرَضٍ."
+        "مَجْرُوحٌ: فِي إِصَابَةٍ أَحْدَثَتْ جُرْحًا.",
+        "مَرِيضٌ: فِي سِيَاقِ الْمَرَضِ."
       ],
       "antonyms": [
-        "سَلِيمٌ: أَيْ غَيْرُ مُصَابٍ بِالْمَرَضِ أَوِ الْأَذَى الْمَذْكُورِ."
+        "سَلِيمٌ: فِي مُقَابَلَةِ الْإِصَابَةِ أَوِ الْمَرَضِ."
       ],
       "book_references": [
         {
@@ -6548,8 +6554,33 @@
       "source_group": "independent_adjective_lexicon_unverified",
       "editorial_level_hint": 2,
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُصَابٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_193",

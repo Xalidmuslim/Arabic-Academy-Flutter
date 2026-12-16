@@ -1104,23 +1104,30 @@
       "arabic": "مَشْهُورٌ",
       "meaning_ar": "مَعْرُوفٌ لَدَى عَدَدٍ كَثِيرٍ مِنَ النَّاسِ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «شَهَرَ»، وَالْجَذْرُ «ش ه ر». الْمُؤَنَّثُ «مَشْهُورَةٌ»، وَمِنْ جَمْعِهِ «مَشْهُورُونَ»."
+        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «شَهَرَ يَشْهَرُ» مِنْ «ش ه ر». الْمُؤَنَّثُ «مَشْهُورَةٌ»، وَفِي وَصْفِ الْأَشْخَاصِ «مَشْهُورُونَ»، وَمِنْ جَمْعِهِ الْمَطْبُوعِ «مَشَاهِيرُ»."
       ],
       "synonyms": [
-        "ذَائِعُ الصِّيتِ: إِذَا انْتَشَرَ ذِكْرُ الشَّخْصِ أَوِ الشَّيْءِ."
+        "مَعْرُوفٌ",
+        "شَهِيرٌ"
       ],
       "antonyms": [
-        "مَغْمُورٌ: فِي الْمُقَابَلَةِ بَيْنَ ذُيُوعِ الصِّيتِ وَخَفَائِهِ."
+        "مَجْهُولٌ: فِي مُقَابَلَةِ الشُّهْرَةِ.",
+        "غَيْرُ مَعْرُوفٍ"
       ],
       "collocations": [
         "كَاتِبٌ مَشْهُورٌ",
-        "جَائِزَةٌ مَشْهُورَةٌ"
+        "جَائِزَةٌ مَشْهُورَةٌ",
+        "مَشْهُورٌ بَيْنَ النَّاسِ",
+        "مَشْهُورٌ بِعَمَلِهِ"
       ],
       "examples_ar": [
+        "كَانَ مِنْ مَشَاهِيرِ الْعُلَمَاءِ.",
+        "أَصْبَحَ مَشْهُورًا، بَعْدَ الْعَمَلِ الْعَظِيمِ الَّذِي قَامَ بِهِ.",
+        "«فِقْهُ السُّنَّةِ» كِتَابٌ مَشْهُورٌ بَيْنَ الْمُسْلِمِينَ.",
         "قَرَأْنَا كِتَابًا لِمُؤَلِّفٍ مَشْهُورٍ.",
         "تُعَدُّ هَذِهِ مِنَ الْجَوَائِزِ الْمَشْهُورَةِ."
       ],
-      "usage_note_ar": "تَدُلُّ الشُّهْرَةُ عَلَى ذُيُوعِ الذِّكْرِ، لَا عَلَى الْمَحَبَّةِ أَوِ الْمَدْحِ بِالضَّرُورَةِ. وَفِي «جَوَائِزُ مَشْهُورَةٌ» يَجِيءُ النَّعْتُ مُفْرَدًا مُؤَنَّثًا.",
+      "usage_note_ar": "«مَشَاهِيرِ» مَجْرُورٌ بِـ«مِنْ» بِالْكَسْرَةِ لِأَنَّهُ مُضَافٌ. وَ«مَشْهُورًا» خَبَرُ «أَصْبَحَ»، وَ«بَعْدَ» ظَرْفٌ، وَ«الَّذِي» نَعْتٌ لِلْعَمَلِ. وَ«فِقْهُ السُّنَّةِ» عُنْوَانٌ فِي مَوْضِعِ الْمُبْتَدَأِ، وَ«مَشْهُورٌ» نَعْتٌ لِـ«كِتَابٌ». وَفِي الْمِثَالِ التَّعْلِيمِيِّ يَتْبَعُ «مَشْهُورٍ» «مُؤَلِّفٍ» فِي الْجَرِّ، وَتُؤَنَّثُ «الْمَشْهُورَةِ» مَعَ «الْجَوَائِزِ». وَلَا تَسْتَلْزِمُ الشُّهْرَةُ الْمَدْحَ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1159,7 +1166,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=201",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شهر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَشْهُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u08_042",

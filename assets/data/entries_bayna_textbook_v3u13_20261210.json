@@ -3330,23 +3330,30 @@
       "arabic": "مِشْيَةٌ",
       "meaning_ar": "طَرِيقَةُ مَشْيِ الشَّخْصِ وَهَيْئَتُهُ عِنْدَ الْمَشْيِ.",
       "grammar": [
-        "اِسْمُ هَيْئَةٍ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «مَشَى يَمْشِي»، وَجَذْرُهُ «م ش ي»."
+        "اِسْمُ هَيْئَةٍ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «مَشَى» وَجَذْرُهُ «م ش ي». تُكْسَرُ الْمِيمُ لِلدَّلَالَةِ عَلَى الْهَيْئَةِ. وَالْمَصْدَرُ «مَشْيٌ»."
       ],
       "examples_ar": [
+        "هَذِهِ مِشْيَةٌ يُحِبُّهَا اللَّهُ وَرَسُولُهُ.",
+        "إِيَّاكَ وَمِشْيَةَ الْكِبْرِ وَالتَّعَالِي.",
         "لِلطِّفْلِ مِشْيَةٌ هَادِئَةٌ."
       ],
-      "usage_note_ar": "«لِلطِّفْلِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ مُقَدَّمٌ، وَ«مِشْيَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«هَادِئَةٌ» نَعْتٌ. الْمِشْيَةُ بِالْكَسْرِ هَيْئَةٌ، وَالْمَشْيُ نَفْسُ الْفِعْلِ.",
+      "usage_note_ar": "«مِشْيَةٌ» خَبَرٌ فِي «هَذِهِ مِشْيَةٌ»، وَجُمْلَةُ «يُحِبُّهَا اللَّهُ» نَعْتٌ، وَ«رَسُولُهُ» مَعْطُوفٌ عَلَى اسْمِ الْجَلَالَةِ. وَ«مِشْيَةَ» مَنْصُوبَةٌ فِي أُسْلُوبِ التَّحْذِيرِ «إِيَّاكَ وَمِشْيَةَ». وَفِي الْمِثَالِ التَّعْلِيمِيِّ «مِشْيَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«هَادِئَةٌ» نَعْتٌ. وَالْمَقْصُودُ كَيْفِيَّةُ الْمَشْيِ، لَا عَدَدُ مَرَّاتِهِ.",
       "collocations": [
         "مِشْيَةٌ مُتَّزِنَةٌ",
-        "اِعْتِدَالٌ فِي الْمِشْيَةِ"
+        "اِعْتِدَالٌ فِي الْمِشْيَةِ",
+        "مِشْيَةٌ هَادِئَةٌ",
+        "مِشْيَةُ الْكِبْرِ"
       ],
       "synonyms": [
-        "هَيْئَةُ الْمَشْيِ"
+        "هَيْئَةُ الْمَشْيِ",
+        "طَرِيقَةُ الْمَشْيِ"
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3383,9 +3390,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مشي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مشي",
+        "https://islamweb.net/ar/library/index.php?ID=7874&bk_no=122&idfrom=7862&idto=7862&page=bookcontents"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِشْيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 321,
+        "pdf_page": 324,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_063",

@@ -751,6 +751,8 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/مَشَى?exact_search=true",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مشي",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura25-aya63.html",
                 ])
             elif e["id"] == "editorial_verbs_home_20261025_045":
                 ref, = e["book_references"]
