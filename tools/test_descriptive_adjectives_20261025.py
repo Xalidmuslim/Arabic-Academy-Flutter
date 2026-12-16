@@ -899,6 +899,10 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                          if entry["id"].endswith("_159") else
                          [academy + "قوم", "https://quran.ksu.edu.sa/tafseer/tabary/sura1-aya6.html", academy + "عوج"])
                 self.assertEqual(entry["sources"], roots)
+            elif entry["id"] == "ind_adjective_context_20261025_086":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (320, 323, "right"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرك"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
