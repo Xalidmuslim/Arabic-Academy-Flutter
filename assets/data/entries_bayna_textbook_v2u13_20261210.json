@@ -1042,21 +1042,31 @@
       "arabic": "مَعْدِنِيَّةٌ",
       "meaning_ar": "مُتَعَلِّقَةٌ بِمَا يُسْتَخْرَجُ مِنَ الْأَرْضِ مِنَ الْمَعَادِنِ، أَوْ مَصْنُوعَةٌ مِنْ مَعْدِنٍ.",
       "grammar": [
-        "صِفَةُ نَسَبٍ مُؤَنَّثَةٌ مِنْ «مَعْدِنٍ»، وَالْمُذَكَّرُ «مَعْدِنِيٌّ»، مِنْ «ع د ن»."
+        "صِفَةُ نِسْبَةٍ مُؤَنَّثَةٌ مِنْ «مَعْدِنٌ» مِنْ «ع د ن»، وَالْمُذَكَّرُ «مَعْدِنِيٌّ»."
       ],
       "synonyms": [],
-      "antonyms": [],
+      "antonyms": [
+        "غَيْرُ مَعْدِنِيَّةٍ: فِي تَصْنِيفِ الْمَوَادِّ فَقَطْ."
+      ],
       "collocations": [
         "ثَرْوَةٌ مَعْدِنِيَّةٌ",
-        "قِطْعَةٌ مَعْدِنِيَّةٌ"
+        "قِطْعَةٌ مَعْدِنِيَّةٌ",
+        "أَسْلَاكٌ مَعْدِنِيَّةٌ",
+        "صِنَاعَاتٌ مَعْدِنِيَّةٌ"
       ],
       "examples_ar": [
+        "فِي بِلَادِي صِنَاعَاتٌ مَعْدِنِيَّةٌ.",
+        "هَذِهِ أَسْلَاكٌ مَعْدِنِيَّةٌ.",
         "عَثَرَتْ مَرْيَمُ عَلَى قِطْعَةٍ مَعْدِنِيَّةٍ."
       ],
-      "usage_note_ar": "«مَعْدِنِيَّةٍ» نَعْتٌ مَجْرُورٌ فِي الْمِثَالِ. وَ«ثَرْوَةٌ مَعْدِنِيَّةٌ» لَا تَعْنِي شَيْئًا مَصْنُوعًا مِنْ مَعْدِنٍ كَمَا تَعْنِيهِ «قِطْعَةٌ مَعْدِنِيَّةٌ».",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فِي بِلَادِي» خَبَرٌ مُقَدَّمٌ وَ«صِنَاعَاتٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مَعْدِنِيَّةٌ» نَعْتٌ. وَفِي مِثَالِ الْأَسْلَاكِ «هَذِهِ» مُبْتَدَأٌ وَ«أَسْلَاكٌ» خَبَرٌ وَ«مَعْدِنِيَّةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي مِثَالِ مَرْيَمَ «مَرْيَمُ» فَاعِلٌ وَ«مَعْدِنِيَّةٍ» نَعْتٌ مَجْرُورٌ. وَالصِّنَاعَةُ الْمَعْدِنِيَّةُ تَتَعَلَّقُ بِالْمَعَادِنِ، أَمَّا الْأَسْلَاكُ الْمَعْدِنِيَّةُ فَهِيَ مَصْنُوعَةٌ مِنْهَا.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِمَا صُنِعَ مِنْ مَعْدِنٍ أَوْ تَعَلَّقَ بِالْمَعَادِنِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1095,7 +1105,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=127",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدن"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْدِنِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u13_039",
