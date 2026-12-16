@@ -1779,20 +1779,30 @@
     {
       "id": "l4draft06_003",
       "arabic": "مَادَّةٌ",
-      "meaning_ar": "جُزْءٌ مُرَقَّمٌ مِنْ قَانُونٍ يَتَضَمَّنُ حُكْمًا مُعَيَّنًا.",
+      "meaning_ar": "جُزْءٌ مُرَقَّمٌ مِنْ قَانُونٍ يَتَضَمَّنُ حُكْمًا مُعَيَّنًا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَادُّ"
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «مَوَادُّ»."
       ],
       "collocations": [
-        "مَادَّةٌ قَانُونِيَّةٌ"
+        "مَادَّةٌ قَانُونِيَّةٌ",
+        "مَوَادُّ الْبِنَاءِ",
+        "مَادَّةٌ دِرَاسِيَّةٌ"
       ],
       "examples_ar": [
-        "تُوَضِّحُ الْمَادَّةُ حُقُوقَ الْمُتَعَاقِدَيْنِ."
+        "مِنْ أَيْنَ تَشْتَرِي الْمَوَادَّ الْغِذَائِيَّةَ؟",
+        "تُبَاعُ مَوَادُّ الْبِنَاءِ فِي هَذَا الشَّارِعِ.",
+        "مَا الْمَادَّةُ الدِّرَاسِيَّةُ الَّتِي تُحِبُّهَا؟",
+        "تُوَضِّحُ الْمَادَّةُ حُقُوقَ الْمُتَعَاقِدَيْنِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُقَرَّرٌ دِرَاسِيٌّ: حِينَ يُرَادُ مَا تَقَرَّرَ تَدْرِيسُهُ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَا يَتَكَوَّنُ مِنْهُ شَيْءٌ أَوْ يُسْتَعْمَلُ فِي صُنْعِهِ.",
+        "عِلْمٌ أَوْ مَوْضُوعٌ يَدْرُسُهُ الطُّلَّابُ ضِمْنَ الْمَنْهَجِ."
+      ],
+      "usage_note_ar": "«الْمَوَادَّ» مَفْعُولٌ بِهِ، وَ«الْغِذَائِيَّةَ» نَعْتٌ. وَ«مَوَادُّ» نَائِبُ فَاعِلٍ بَعْدَ «تُبَاعُ». وَ«تُحِبُّهَا» صِلَةُ «الَّتِي» وَالضَّمِيرُ يَعُودُ عَلَى الْمَادَّةِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1816,7 +1826,38 @@
           "attribution_note": "Independently drafted learner explanations; this is NOT the publisher's official unit wordlist"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَادَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft06_004",

@@ -254,6 +254,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
                         "https://cu.edu.eg/ar//Graduate_Programs",
+                        "https://www.arabeast.edu.sa/ar/admission-reg/admission-steps/master",
                     ])
                 elif entry["id"] == "ind_noun_commerce_20261026_075":
                     ref, awards = entry["book_references"]

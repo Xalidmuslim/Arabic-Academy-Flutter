@@ -605,24 +605,64 @@
     {
       "id": "editorial_verbs_learning_20261025_014",
       "arabic": "مَارَسَ",
-      "meaning_ar": "قَامَ بِعَمَلٍ أَوْ نَشَاطٍ قَصْدَ التَّطْبِيقِ أَوِ الِاسْتِمْرَارِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَامَ بِعَمَلٍ أَوْ نَشَاطٍ قَصْدَ التَّطْبِيقِ أَوِ الِاسْتِمْرَارِ.",
+      "additional_meanings_ar": [
+        "زَاوَلَ عَمَلًا أَوْ نَشَاطًا."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُمَارِسُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَاعَلَ»؛ الْمَاضِي «مَارَسَ»، وَالْمُضَارِعُ «يُمَارِسُ»، وَالْمَصْدَرُ «مُمَارَسَةٌ»، وَالْأَمْرُ «مَارِسْ»، وَاسْمُ الْفَاعِلِ «مُمَارِسٌ»."
       ],
       "collocations": [
-        "مَارَسَ الْمِهْنَةَ"
+        "مَارَسَ الْمِهْنَةَ",
+        "مَارَسَ مِهْنَةً",
+        "مَارَسَ الرِّيَاضَةَ"
       ],
       "examples_ar": [
-        "مَارَسَ الرَّجُلُ الْخَطَّ لِسَاعَةٍ."
+        "مَارَسْتُ مِهْنَةَ الطِّبِّ عَشْرَ سَنَوَاتٍ.",
+        "هَلْ تُمَارِسُ رِيَاضَةَ الْمَشْيِ؟",
+        "مَارَسَ الرَّجُلُ الْخَطَّ لِسَاعَةٍ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْعَمَلِ وَالرِّيَاضَةِ وَالْمَهَارَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مِهْنَةَ» مَفْعُولٌ بِهِ، وَ«عَشْرَ سَنَوَاتٍ» ظَرْفُ مُدَّةٍ. وَ«رِيَاضَةَ» مَفْعُولٌ بِهِ فِي السُّؤَالِ. وَتَصِحُّ الْمُمَارَسَةُ دُونَ الِاحْتِرَافِ.",
+      "synonyms": [
+        "زَاوَلَ"
+      ],
+      "antonyms": [
+        "تَرَكَ: فِي سِيَاقِ الْإِقْلَاعِ عَنْ نَشَاطٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرس"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَارَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_015",

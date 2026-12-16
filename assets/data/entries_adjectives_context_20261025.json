@@ -194,21 +194,34 @@
     {
       "id": "ind_adjective_context_20261025_005",
       "arabic": "مَاضٍ",
-      "meaning_ar": "انْتَهَى وَقْتُهُ وَسَبَقَ الزَّمَنَ الْحَاضِرَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "انْتَهَى وَقْتُهُ وَسَبَقَ الزَّمَنَ الْحَاضِرَ.",
+      "additional_meanings_ar": [
+        "صِفَةٌ لِزَمَنٍ انْقَضَى؛ وَ«الْمَاضِي» مَا مَضَى مِنَ الْوَقْتِ.",
+        "حَادٌّ قَاطِعٌ، فِي وَصْفِ السَّيْفِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَاضِيَةٌ"
+        "صِفَةٌ وَاسْمُ فَاعِلٍ مِنْ «مَضَى يَمْضِي»، وَالْمُؤَنَّثُ «مَاضِيَةٌ». وَهُوَ اسْمٌ مَنْقُوصٌ؛ تُحْذَفُ يَاؤُهُ فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً غَيْرَ مُضَافَةٍ."
       ],
       "collocations": [
         "عَامٌ مَاضٍ",
-        "الزَّمَنُ الْمَاضِي"
+        "الزَّمَنُ الْمَاضِي",
+        "الْأُسْبُوعُ الْمَاضِي",
+        "سَيْفٌ مَاضٍ"
       ],
       "examples_ar": [
-        "زَارَ الْمُسَافِرُ الْمَدِينَةَ فِي السَّنَةِ الْمَاضِيَةِ."
+        "سَافَرْتُ فِي الْأُسْبُوعِ الْمَاضِي.",
+        "لَدَيَّ سَيْفٌ مَاضٍ.",
+        "زَارَ الْمُسَافِرُ الْمَدِينَةَ فِي السَّنَةِ الْمَاضِيَةِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِفِعْلِ الْمَاضِي فِي النَّحْوِ. وَيَرِدُ لَفْظُ «الْمَاضِي» بِمَعْنَى مَا سَبَقَ مِنَ الزَّمَنِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمَاضِي» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ فِي «الْأُسْبُوعِ الْمَاضِي». وَ«مَاضٍ» نَعْتٌ مَرْفُوعٌ لِـ«سَيْفٌ»، لَا وَصْفٌ لِزَمَنٍ.",
+      "synonyms": [
+        "مُنْقَضٍ: فِي الزَّمَنِ.",
+        "حَادٌّ: فِي وَصْفِ السَّيْفِ."
+      ],
+      "antonyms": [
+        "آتٍ: فِي مُقَابَلَةِ الزَّمَنِ الْمُنْقَضِي.",
+        "كَالٌّ: فِي مُقَابَلَةِ حِدَّةِ السَّيْفِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -233,7 +246,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَاضٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "ind_adjective_context_20261025_006",

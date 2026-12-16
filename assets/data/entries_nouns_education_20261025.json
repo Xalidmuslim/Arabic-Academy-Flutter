@@ -2402,20 +2402,25 @@
     {
       "id": "ind_noun_education_20261025_071",
       "arabic": "مَاجِسْتِيرٌ",
-      "meaning_ar": "دَرَجَةٌ أَكَادِيمِيَّةٌ تَأْتِي عَادَةً بَعْدَ الدِّرَاسَةِ الْجَامِعِيَّةِ الْأُولَى.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "دَرَجَةٌ أَكَادِيمِيَّةٌ تَأْتِي عَادَةً بَعْدَ الدِّرَاسَةِ الْجَامِعِيَّةِ الْأُولَى.",
+      "additional_meanings_ar": [
+        "دَرَجَةٌ عِلْمِيَّةٌ تَلِي الدَّرَجَةَ الْجَامِعِيَّةَ الْأُولَى فِي أَنْظِمَةٍ جَامِعِيَّةٍ كَثِيرَةٍ."
+      ],
       "grammar": [
-        "اِسْمُ دَرَجَةٍ عِلْمِيَّةٍ مُعَرَّبٌ، لَا جَذْرَ عَرَبِيًّا لَهُ. يُضَافُ إِلَيْهِ «دَرَجَةٌ» أَوْ «شَهَادَةٌ»."
+        "اِسْمٌ مُعَرَّبٌ، وَيُسْتَعْمَلُ مُضَافًا إِلَيْهِ فِي «دَرَجَةِ الْمَاجِسْتِيرِ»."
       ],
       "collocations": [
         "رِسَالَةُ مَاجِسْتِيرٍ",
-        "شَهَادَةُ الْمَاجِسْتِيرِ"
+        "شَهَادَةُ الْمَاجِسْتِيرِ",
+        "دَرَجَةُ الْمَاجِسْتِيرِ"
       ],
       "examples_ar": [
+        "حَصَلْتُ عَلَى دَرَجَةِ الْمَاجِسْتِيرِ فِي الشَّرِيعَةِ الْإِسْلَامِيَّةِ.",
+        "سَجَّلْتُ لِلدُّكْتُورَاهِ بَعْدَ حُصُولِي عَلَى الْمَاجِسْتِيرِ.",
         "نَاقَشَتِ الْبَاحِثَةُ رِسَالَةَ الْمَاجِسْتِيرِ.",
         "حَصَلَتِ الطَّالِبَةُ عَلَى شَهَادَةِ الْمَاجِسْتِيرِ فِي اللُّغَةِ الْعَرَبِيَّةِ."
       ],
-      "usage_note_ar": "«الْمَاجِسْتِيرُ» دَرَجَةٌ مِنَ الدِّرَاسَاتِ الْعُلْيَا. وَفِي تَرْتِيبِ الدَّرْسِ تَأْتِي بَعْدَ الشَّهَادَةِ الْجَامِعِيَّةِ الْأُولَى وَقَبْلَ الدُّكْتُورَاهِ.",
+      "usage_note_ar": "«دَرَجَةِ» مَجْرُورَةٌ بِـ«عَلَى»، وَ«الْمَاجِسْتِيرِ» مُضَافٌ إِلَيْهِ. وَ«بَعْدَ» فِي الْمِثَالِ الثَّانِي ظَرْفٌ مُضَافٌ إِلَى «حُصُولِي».",
       "synonyms": [],
       "antonyms": [],
       "book_references": [
@@ -2438,10 +2443,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
-        "https://cu.edu.eg/ar//Graduate_Programs"
+        "https://cu.edu.eg/ar//Graduate_Programs",
+        "https://www.arabeast.edu.sa/ar/admission-reg/admission-steps/master"
       ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَاجِسْتِيرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_072",

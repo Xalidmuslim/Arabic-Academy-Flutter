@@ -1913,24 +1913,59 @@
     {
       "id": "editorial_agriculture_20261026_073",
       "arabic": "مَاشِيَةٌ",
-      "meaning_ar": "حَيَوَانَاتٌ دَاجِنَةٌ تُرَبَّى لِلْغِذَاءِ أَوِ الْمُنْتَجَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَيَوَانَاتٌ دَاجِنَةٌ تُرَبَّى لِلْغِذَاءِ أَوِ الْمُنْتَجَاتِ.",
+      "additional_meanings_ar": [
+        "مَا يُرَبَّى مِنَ الْإِبِلِ وَالْبَقَرِ وَالْغَنَمِ وَنَحْوِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاشٍ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ»، وَمِنْ جَمْعِهِ «مَوَاشٍ»."
       ],
       "collocations": [
-        "تَرْبِيَةُ الْمَاشِيَةِ"
+        "تَرْبِيَةُ الْمَاشِيَةِ",
+        "تَرْبِيَةُ الْمَوَاشِي"
       ],
       "examples_ar": [
+        "يَرْعَى الرَّاعِي الْمَاشِيَةَ فِي هَذِهِ الْمَزْرَعَةِ.",
         "يَحْتَفِظُ الْمُزَارِعُ بِالْمَاشِيَةِ فِي الْحَظِيرَةِ."
       ],
-      "usage_note_ar": "تَشْمَلُ الْأَبْقَارَ وَالْأَغْنَامَ وَغَيْرَهَا.",
-      "synonyms": [],
+      "usage_note_ar": "«الرَّاعِي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ، وَ«الْمَاشِيَةَ» مَفْعُولٌ بِهِ. وَ«الْأَنْعَامُ» قَرِيبَةٌ مِنْهَا فِي الْأَنْوَاعِ الْمَذْكُورَةِ، لَا فِي كُلِّ سِيَاقٍ.",
+      "synonyms": [
+        "أَنْعَامٌ: فِي سِيَاقِ الْإِبِلِ وَالْبَقَرِ وَالْغَنَمِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مشي"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَاشِيَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 299,
+        "pdf_page": 302,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_074",
