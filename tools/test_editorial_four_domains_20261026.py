@@ -309,6 +309,19 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             elif entry["id"] == "editorial_culinary_20261026_031":
                 self.assertEqual(entry["source_provenance"]["printed_page"], 308)
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبز"])
+            elif entry["id"] == "editorial_culinary_20261026_106":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (314, 317, "right"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرق", "https://sunnah.com/muslim:2625a"])
+            elif entry["id"] == "editorial_agriculture_20261026_069":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["quran_reference"]), (314, 317, "87:4"))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي",
+                    "https://quran.com/87/4",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلأ",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رتع",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

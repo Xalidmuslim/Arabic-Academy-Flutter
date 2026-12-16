@@ -1420,6 +1420,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (313, 316, "left"))
                         roots = ["رحل"] if entry["id"] == "ind_noun_education_20261025_003" else ["مرض", "علل", "صحح"]
                         self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}" for root in roots])
+                    elif entry["id"] == "ind_noun_environment_20261026_125":
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["quran_reference"]), (314, 317, "87:4"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رعي",
+                            "https://quran.com/87/4",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كلأ",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رتع",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

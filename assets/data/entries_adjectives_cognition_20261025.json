@@ -2448,24 +2448,29 @@
       "id": "ind_adjective_cognition_20261025_078",
       "arabic": "مَرْفُوضٌ",
       "meaning_ar": "لَمْ يَحْصُلْ عَلَى الْمُوَافَقَةِ أَوْ لَمْ يُقْبَلْ لِمُخَالَفَةِ شَرْطٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "غَيْرُ مَقْبُولٍ، أَوْ مَا لَمْ يُوَافَقْ عَلَيْهِ.",
+        "مَتْرُوكٌ فِي سِيَاقِ التَّخَلِّي عَنْهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ اسْمُ مَفْعُولٍ مِنْ رَفَضَ يَرْفُضُ، عَلَى وَزْنِ مَفْعُولٍ؛ الْجَذْرُ ر ف ض.",
-        "الْمُؤَنَّثُ مَرْفُوضَةٌ، وَالْمُثَنَّى مَرْفُوضَانِ فِي الرَّفْعِ وَمَرْفُوضَيْنِ فِي النَّصْبِ وَالْجَرِّ."
+        "اسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «رَفَضَ يَرْفُضُ»، وَالْجَذْرُ «ر ف ض». وَهُوَ صِفَةٌ. الْمُؤَنَّثُ «مَرْفُوضَةٌ». وَالْمُثَنَّى «مَرْفُوضَانِ» رَفْعًا وَ«مَرْفُوضَيْنِ» نَصْبًا وَجَرًّا."
       ],
       "collocations": [
         "طَلَبٌ مَرْفُوضٌ",
-        "مُقْتَرَحٌ مَرْفُوضٌ"
+        "مُقْتَرَحٌ مَرْفُوضٌ",
+        "فِكْرَةٌ مَرْفُوضَةٌ"
       ],
       "examples_ar": [
-        "أَعَادَ الْمُوَظَّفُ الطَّلَبَ الْمَرْفُوضَ."
+        "هَذِهِ أَفْكَارٌ مَرْفُوضَةٌ؛ لِأَنَّهَا لَا تَقُومُ عَلَى دَلِيلٍ.",
+        "أَعَادَ الْمُوَظَّفُ الطَّلَبَ الْمَرْفُوضَ."
       ],
-      "usage_note_ar": "يُقَابِلُ الْمَقْبُولَ فِي الْقَرَارَاتِ وَالطَّلَبَاتِ. «مَرْفُوضَانِ» فِي الدَّرْسِ خَبَرٌ مَرْفُوعٌ بِالْأَلِفِ لِأَنَّهُ مُثَنًّى. وَ«الْمَرْفُوضَ» فِي مِثَالِ الْمُوَظَّفِ نَعْتٌ مَنْصُوبٌ لِـ«الطَّلَبَ».",
+      "usage_note_ar": "«أَفْكَارٌ» خَبَرٌ وَ«مَرْفُوضَةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«الْمَرْفُوضَ» نَعْتٌ مَنْصُوبٌ لِـ«الطَّلَبَ». وَفِي مِثَالِ الْمُثَنَّى «مَرْفُوضَانِ» خَبَرٌ مَرْفُوعٌ بِالْأَلِفِ. وَ«رَافِضٌ» يَدُلُّ عَلَى مَنْ قَامَ بِالرَّفْضِ، لَا عَلَى مَا وُقِعَ عَلَيْهِ الرَّفْضُ.",
       "synonyms": [
-        "غَيْرُ مَقْبُولٍ: فِي نَتِيجَةِ النَّظَرِ فِي الطَّلَبِ."
+        "غَيْرُ مَقْبُولٍ: فِي عَدَمِ الْقَبُولِ.",
+        "مَتْرُوكٌ: فِي سِيَاقِ التَّخَلِّي."
       ],
       "antonyms": [
-        "مَقْبُولٌ: فِي الْمُوَافَقَةِ عَلَى الطَّلَبِ."
+        "مَقْبُولٌ: فِي مُقَابَلَةِ الرَّفْضِ."
       ],
       "book_references": [
         {
@@ -2487,10 +2492,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفض"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفض",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرْفُوضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_079",

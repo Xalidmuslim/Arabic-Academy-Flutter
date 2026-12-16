@@ -176,21 +176,32 @@
     },
     {
       "id": "l4u15_005",
-      "arabic": "مَرْفَقٌ",
-      "meaning_ar": "مَكَانٌ أَوْ خِدْمَةٌ تُخَصَّصُ لِحَاجَةِ النَّاسِ.",
+      "arabic": "مِرْفَقٌ",
+      "meaning_ar": "مَكَانٌ أَوْ خِدْمَةٌ تُخَصَّصُ لِحَاجَةِ النَّاسِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَرَافِقُ"
+        "اسْمٌ مُذَكَّرٌ مِنَ الْجَذْرِ «ر ف ق». فِي الْمَطْبُوعِ «مِرْفَقٌ» عَلَى «مِفْعَلٍ». وَيَرِدُ «مَرْفِقٌ»، وَالْجَمْعُ «مَرَافِقُ» عَلَى «مَفَاعِلَ»."
       ],
       "collocations": [
-        "الْمَرَافِقُ الْعَامَّةُ"
+        "الْمَرَافِقُ الْعَامَّةُ",
+        "مِرْفَقُ الذِّرَاعِ",
+        "مَرَافِقُ الدَّوْلَةِ"
       ],
       "examples_ar": [
-        "تَضُمُّ الْمَدِينَةُ مَرَافِقَ كَثِيرَةً."
+        "كُمُّهُ قَصِيرٌ لَا يَصِلُ إِلَى الْمِرْفَقِ.",
+        "فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ",
+        "مَرَافِقُ الدَّوْلَةِ تَجِبُ رِعَايَتُهَا.",
+        "تَضُمُّ الْمَدِينَةُ مَرَافِقَ كَثِيرَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَفْصِلُ الْعَضُدِ وَالسَّاعِدِ: فِي مَعْنَى الْعُضْوِ.",
+        "تَجْهِيزٌ عَامٌّ: فِي سِيَاقِ الْخَدَمَاتِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "الْمَفْصِلُ بَيْنَ الْعَضُدِ وَالسَّاعِدِ.",
+        "مَكَانٌ أَوْ تَجْهِيزٌ يَنْتَفِعُ بِهِ النَّاسُ، كَمَرَافِقِ الْمَدِينَةِ."
+      ],
+      "usage_note_ar": "«كُمُّهُ» مُبْتَدَأٌ وَ«قَصِيرٌ» خَبَرٌ. وَفِي الْآيَةِ «وُجُوهَكُمْ» مَفْعُولٌ بِهِ وَ«أَيْدِيَكُمْ» مَعْطُوفٌ عَلَيْهِ وَ«الْمَرَافِقِ» مَجْرُورٌ بِـ«إِلَى». وَ«مَرَافِقُ» مُبْتَدَأٌ فِي مِثَالِ الدَّوْلَةِ. وَيُفَرَّقُ بِالسِّيَاقِ بَيْنَ الْمَفْصِلِ وَمَوَاضِعِ الِانْتِفَاعِ. وَ«كَثِيرَةً» نَعْتٌ مَنْصُوبٌ لِـ«مَرَافِقَ» فِي مِثَالِ الْمَدِينَةِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -214,7 +225,43 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رفق",
+        "https://quran.com/5/6",
+        "https://ar.wikisource.org/wiki/لسان_العرب/رفق"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِرْفَقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:6",
+        "old_editorial_headword": "مَرْفَقٌ",
+        "headword_change_note": "صُحِّحَ ضَبْطُ الْمَدْخَلِ فِي هَذَا الْمَعْنَى إِلَى «مِرْفَقٍ» وَفْقَ الْمَطْبُوعِ؛ وَيُثْبِتُ «الْوَسِيطُ» «مَرْفِقًا» أَيْضًا."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u15_006",

@@ -2766,24 +2766,71 @@
     {
       "id": "editorial_culinary_20261026_106",
       "arabic": "مَرَقٌ",
-      "meaning_ar": "سَائِلٌ يَنْتُجُ عَنْ طَهْيِ الْخُضَرِ أَوِ اللَّحْمِ فِي الْمَاءِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "سَائِلٌ يَنْتُجُ عَنْ طَهْيِ الْخُضَرِ أَوِ اللَّحْمِ فِي الْمَاءِ.",
+      "additional_meanings_ar": [
+        "مَاءٌ يُطْبَخُ فِيهِ اللَّحْمُ أَوِ الْخُضَارُ فَيَأْخُذُ مِنْ طَعْمِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَرَقَاتٌ"
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنَ الْجَذْرِ «م ر ق». وَتُقَالُ «مَرَقَةٌ» لِلطَّعَامِ الْمَطْبُوخِ فِي الْمَاءِ أَوْ لِمَا يُقَدَّمُ مِنْهُ؛ وَمِنْ جُمْلَةِ جَمْعِهَا «مَرَقَاتٌ»."
       ],
       "collocations": [
-        "مَرَقُ الدَّجَاجِ"
+        "مَرَقُ الدَّجَاجِ",
+        "مَرَقُ اللَّحْمِ",
+        "مَرَقُ الْخُضَارِ"
       ],
       "examples_ar": [
-        "اسْتَعْمَلَ الطَّاهِي الْمَرَقَ لِلْحَسَاءِ."
+        "مِنْ عَادَتِهِ تَنَاوُلُ الْمَرَقِ فِي الْغَدَاءِ.",
+        "مَرَقُ الْخُضَارِ أَفْضَلُ مِنْ مَرَقِ اللَّحْمِ عِنْدَ بَعْضِهِمْ.",
+        "يَا أَبَا ذَرٍّ، إِذَا طَبَخْتَ فَأَكْثِرِ الْمَرَقَ وَتَعَاهَدْ جِيرَانَكَ.",
+        "اسْتَعْمَلَ الطَّاهِي الْمَرَقَ لِلْحَسَاءِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَسَاسًا لِلصَّلْصَاتِ وَالْأَطْبَاقِ.",
-      "synonyms": [],
+      "usage_note_ar": "«تَنَاوُلُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«الْمَرَقِ» مُضَافٌ إِلَيْهِ. وَ«مَرَقُ الْخُضَارِ» مُبْتَدَأٌ وَ«أَفْضَلُ» خَبَرٌ. وَالسَّائِلُ الَّذِي يُطْبَخُ فِيهِ الطَّعَامُ غَيْرُ الطَّعَامِ الْكَامِلِ؛ فَلَيْسَ كُلُّ مَرَقٍ حَسَاءً. وَ«الْمَرَقَ» مَفْعُولٌ بِهِ فِي مِثَالِ الطَّاهِي. النَّصُّ بِهَذَا اللَّفْظِ فِي الْمَطْبُوعِ؛ أَمَّا رِوَايَةُ مُسْلِمٍ فَفِيهَا «إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا».",
+      "synonyms": [
+        "مَاءُ الطَّبْخِ: إِذَا أُرِيدَ السَّائِلُ الْمُنَكَّهُ بِمَا طُبِخَ فِيهِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرق",
+        "https://sunnah.com/muslim:2625a"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_hadith_lexicon_variant",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرَقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_example_continuation": {
+          "printed_page": 314,
+          "pdf_page": 317,
+          "column": "left"
+        },
+        "hadith_variant_note": "النَّصُّ بِهَذَا اللَّفْظِ فِي الْمَطْبُوعِ؛ أَمَّا رِوَايَةُ مُسْلِمٍ فَفِيهَا «إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا»."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 314,
+        "pdf_page": 317,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_culinary_20261026_107",
