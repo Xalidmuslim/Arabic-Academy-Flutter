@@ -4110,24 +4110,62 @@
     {
       "id": "ind_adjective_context_20261025_112",
       "arabic": "مُعَلَّقٌ",
-      "meaning_ar": "تَوَقَّفَ تَنْفِيذُهُ مُؤَقَّتًا وَلَمْ يُحْسَمْ أَمْرُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَوَقَّفَ تَنْفِيذُهُ مُؤَقَّتًا وَلَمْ يُحْسَمْ أَمْرُهُ.",
+      "additional_meanings_ar": [
+        "مَا ثُبِّتَ أَوْ أُمْسِكَ مِنْ أَعْلَاهُ، مِثْلُ الصُّورَةِ عَلَى الْجِدَارِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُعَلَّقَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مُفَعَّلٍ» مِنْ «عَلَّقَ يُعَلِّقُ» مِنْ «ع ل ق»، وَالْمُؤَنَّثُ «مُعَلَّقَةٌ»."
       ],
       "collocations": [
-        "طَلَبٌ مُعَلَّقٌ"
+        "طَلَبٌ مُعَلَّقٌ",
+        "صُورَةٌ مُعَلَّقَةٌ"
       ],
       "examples_ar": [
-        "بَقِيَ الطَّلَبُ مُعَلَّقًا حَتَّى تَكْمِيلِ الْوَثَائِقِ."
+        "الصُّورَةُ مُعَلَّقَةٌ عَلَى الْجِدَارِ.",
+        "بَقِيَ الطَّلَبُ مُعَلَّقًا حَتَّى تَكْمِيلِ الْوَثَائِقِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلشَّيْءِ الْمَرْفُوعِ وَالْمُعَلَّقِ بِحَبْلٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الصُّورَةُ» مُبْتَدَأٌ وَ«مُعَلَّقَةٌ» خَبَرٌ، وَ«الْجِدَارِ» مَجْرُورٌ بِـ«عَلَى». وَفِي مِثَالِ الطَّلَبِ «الطَّلَبُ» اسْمُ «بَقِيَ»، وَ«مُعَلَّقًا» خَبَرُهُ، وَ«تَكْمِيلِ» مَجْرُورٌ بِـ«حَتَّى». وَتَعْلِيقُ الصُّورَةِ حِسِّيٌّ، وَتَعْلِيقُ الطَّلَبِ تَأْجِيلُ النَّظَرِ فِيهِ أَوْ عَدَمُ حَسْمِهِ.",
+      "synonyms": [
+        "مُثَبَّتٌ: فِي وَصْفِ الصُّورَةِ وَنَحْوِهَا.",
+        "مُؤَجَّلٌ: فِي سِيَاقِ الطَّلَبِ الَّذِي لَمْ يُحْسَمْ."
+      ],
+      "antonyms": [
+        "مَحْسُومٌ: فِي سِيَاقِ الطَّلَبِ أَوِ الْقَرَارِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علق"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعَلَّقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_113",

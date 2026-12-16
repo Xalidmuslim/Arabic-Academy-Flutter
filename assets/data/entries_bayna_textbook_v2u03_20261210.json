@@ -2880,27 +2880,31 @@
       "id": "bayna_textbook_v2u03_062",
       "arabic": "مُعْظَمُ",
       "meaning_ar": "الْجُزْءُ الْأَكْبَرُ مِنَ الشَّيْءِ أَوِ الْعَدَدِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَكْثَرُ الشَّيْءِ أَوْ جُزْؤُهُ الْأَكْبَرُ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «مُفْعَلٍ» مِنْ «ع ظ م». يَرِدُ فِي هَذَا الْمَعْنَى مُضَافًا، وَمَا بَعْدَهُ مَجْرُورٌ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مُفْعَلٍ» مِنْ «ع ظ م». وَيَرِدُ فِي هَذَا الْمَعْنَى مُضَافًا، نَحْوَ «مُعْظَمُ الطُّلَّابِ»؛ وَتَتَغَيَّرُ حَرَكَةُ الْمِيمِ الْأَخِيرَةِ بِحَسَبِ الْمَوْقِعِ."
       ],
       "synonyms": [
         "أَكْثَرُ",
+        "أَغْلَبُ",
         "جُلُّ"
       ],
       "antonyms": [
-        "أَقَلُّ: إِذَا كَانَ الْمُرَادُ الْجُزْءَ الْأَصْغَرَ.",
-        "أَقَلِّيَّةٌ: فِي مُقَابَلَةِ الْأَكْثَرِيَّةِ مِنَ النَّاسِ."
+        "أَقَلُّ: فِي مُقَابَلَةِ الْجُزْءِ الْأَكْبَرِ وَالْأَصْغَرِ."
       ],
       "collocations": [
         "مُعْظَمُ الْوَقْتِ",
         "مُعْظَمُ الطُّلَّابِ"
       ],
       "examples_ar": [
+        "وَصَلَ مُعْظَمُ الطُّلَّابِ.",
+        "أَحْضَرْتُ مِنَ السُّوقِ مُعْظَمَ الْأَشْيَاءِ الْمَطْلُوبَةِ.",
         "قَضَى مُعْظَمَ الْوَقْتِ فِي الْمَكْتَبَةِ.",
         "حَضَرَ مُعْظَمُ الطُّلَّابِ مُبَكِّرًا."
       ],
-      "usage_note_ar": "«مُعْظَمُ الْوَقْتِ» لَا يَعْنِي «كُلَّ الْوَقْتِ». وَهُوَ غَيْرُ «مُعَظَّمٌ» بِتَشْدِيدِ الظَّاءِ، أَيْ مَنْ يُجِلُّهُ النَّاسُ.",
+      "usage_note_ar": "فِي «وَصَلَ مُعْظَمُ الطُّلَّابِ» «مُعْظَمُ» فَاعِلٌ مَرْفُوعٌ، وَفِي مِثَالِ السُّوقِ «مُعْظَمَ» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«الْمَطْلُوبَةِ» نَعْتٌ مَجْرُورٌ لِـ«الْأَشْيَاءِ». وَفِي مِثَالَيِ الْوَقْتِ وَالطُّلَّابِ «مُعْظَمَ الْوَقْتِ» مَفْعُولٌ بِهِ، وَ«مُعْظَمُ الطُّلَّابِ» فَاعِلٌ. وَ«مُعْظَمٌ» بِسُكُونِ الْعَيْنِ يَدُلُّ عَلَى الْأَكْثَرِ، وَلَا يُخْلَطُ بِـ«مُعَظَّمٍ» مِنْ «عَظَّمَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2938,7 +2942,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عظم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعْظَمُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 327,
+        "pdf_page": 330,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u03_063",
