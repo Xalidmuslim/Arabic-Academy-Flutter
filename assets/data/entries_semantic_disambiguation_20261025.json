@@ -1708,29 +1708,33 @@
     {
       "id": "semantic_polysemy_20261025_034",
       "arabic": "مَجَالٌ",
-      "meaning_ar": "مَيْدَانٌ مِنَ الْعِلْمِ أَوِ الْعَمَلِ يَهْتَمُّ بِهِ الشَّخْصُ.",
+      "meaning_ar": "مَيْدَانٌ مِنَ الْعِلْمِ أَوِ الْعَمَلِ يَهْتَمُّ بِهِ الشَّخْصُ.",
       "additional_meanings_ar": [
+        "مَيْدَانٌ أَوْ نَطَاقٌ يَخْتَصُّ بِهِ عِلْمٌ أَوْ نَشَاطٌ.",
         "فُرْصَةٌ أَوْ مَسَاحَةٌ مُمْكِنَةٌ لِعَمَلٍ أَوْ تَغْيِيرٍ."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «ج و ل»، وَأَصْلُ وَزْنِهِ «مَفْعَلٌ» قَبْلَ الْإِعْلَالِ، وَجَمْعُهُ «مَجَالَاتٌ».",
-        "يَرِدُ مُضَافًا، نَحْوَ «مَجَالُ الطِّبِّ»، أَوْ مَوْصُوفًا، نَحْوَ «الْمَجَالُ الطِّبِّيُّ»."
+        "اِسْمٌ مِنْ «ج و ل»؛ وَجَمْعُهُ «مَجَالَاتٌ». وَيَرِدُ مُضَافًا، نَحْوَ «مَجَالُ التَّرْبِيَةِ»."
       ],
       "collocations": [
         "مَجَالٌ لِلتَّحْسِينِ",
         "مَجَالُ التَّعْلِيمِ",
-        "الْمَجَالُ الطِّبِّيُّ"
+        "الْمَجَالُ الطِّبِّيُّ",
+        "مَجَالُ التَّرْبِيَةِ",
+        "مَجَالَاتٌ عِلْمِيَّةٌ"
       ],
       "examples_ar": [
+        "تَخَصَّصَ فِي مَجَالِ التَّرْبِيَةِ.",
+        "يَجِبُ الِاهْتِمَامُ بِالْمَجَالَاتِ الْعِلْمِيَّةِ، لِتَنْهَضَ الْأُمَّةُ.",
         "مَا زَالَ هُنَاكَ مَجَالٌ لِلتَّحْسِينِ.",
         "عَمِلَتْ مَرْيَمُ فِي مَجَالِ التَّعْلِيمِ."
       ],
       "synonyms": [
-        "مَيْدَانٌ: فِي حَقْلِ عِلْمٍ أَوْ عَمَلٍ.",
-        "مُتَّسَعٌ: فِيمَا يُمْكِنُ فِيهِ الْعَمَلُ أَوِ التَّحْسِينُ."
+        "مَيْدَانٌ",
+        "حَقْلٌ: فِي التَّخَصُّصِ وَالْبَحْثِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "فِي «مَجَالِ الطِّبِّ» يُرَادُ التَّخَصُّصُ، وَفِي «مَجَالٍ لِلتَّحْسِينِ» تُرَادُ الْفُرْصَةُ.",
+      "usage_note_ar": "«مَجَالِ» مَجْرُورٌ بِـ«فِي»، وَ«التَّرْبِيَةِ» مُضَافٌ إِلَيْهِ. وَ«الِاهْتِمَامُ» فَاعِلُ «يَجِبُ»، وَ«الْعِلْمِيَّةِ» نَعْتٌ مَجْرُورٌ. وَفِي «لِتَنْهَضَ الْأُمَّةُ» اللَّامُ لِلتَّعْلِيلِ وَ«تَنْهَضَ» مَنْصُوبٌ. وَالْمَجَالُ هُنَا نَطَاقُ تَخَصُّصٍ، لَا مِسَاحَةٌ مَكَانِيَّةٌ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1754,7 +1758,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جول"
       ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_035",

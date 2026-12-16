@@ -2381,26 +2381,32 @@
       "id": "bayna_textbook_v2u01_058",
       "arabic": "مِثْلٌ",
       "meaning_ar": "مَا يُشَابِهُ شَيْئًا آخَرَ أَوْ يُمَاثِلُهُ فِي وَجْهٍ مِنَ الْوُجُوهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "شَبِيهٌ أَوْ نَظِيرٌ فِي وَجْهٍ مِنَ الْوُجُوهِ، وَلَا يَلْزَمُ مِنْهُ التَّطَابُقُ فِي كُلِّ شَيْءٍ."
+      ],
       "grammar": [
-        "اِسْمٌ عَلَى وَزْنِ «فِعْلٍ» مِنْ «م ث ل»، وَمِنْ جُمُوعِهِ «أَمْثَالٌ». يَرِدُ مُضَافًا، نَحْوَ «مِثْلُ هَذَا الْكِتَابِ»."
+        "اِسْمٌ عَلَى «فِعْلٍ» مِنْ «م ث ل»، وَمِنْ جَمْعِهِ «أَمْثَالٌ». وَيَكْثُرُ دُخُولُهُ فِي الْإِضَافَةِ."
       ],
       "synonyms": [
-        "شَبِيهٌ: فِيمَا يَتَعَلَّقُ بِالشَّبَهِ.",
-        "نَظِيرٌ: فِيمَا يَتَعَلَّقُ بِالْمُمَاثَلَةِ."
+        "شَبِيهٌ",
+        "نَظِيرٌ"
       ],
       "antonyms": [
-        "مُخْتَلِفٌ: فِي مُقَابَلَةِ الْمُمَاثَلَةِ، لَا فِي كُلِّ سِيَاقٍ."
+        "مُخَالِفٌ: فِي الصِّفَةِ الَّتِي تُعْقَدُ فِيهَا الْمُقَارَنَةُ."
       ],
       "collocations": [
         "مِثْلُ هَذَا",
-        "مِثْلُ مَا سَبَقَ"
+        "مِثْلُ مَا سَبَقَ",
+        "مِثْلُهُ فِي الْخُلُقِ",
+        "أَمْثَالُهُ فِي الْعِلْمِ"
       ],
       "examples_ar": [
+        "الْبِنْتُ مِثْلُ أُمِّهَا فِي الطَّيْبَةِ وَحُسْنِ الْخُلُقِ.",
+        "لَيْسَ كَمِثْلِهِ شَيْءٌ",
         "لَدَيَّ كِتَابٌ مِثْلُ كِتَابِكَ.",
         "فَعَلْتُ مِثْلَ مَا فَعَلَ صَدِيقِي."
       ],
-      "usage_note_ar": "«مِثْلٌ» بِكَسْرِ الْمِيمِ وَسُكُونِ الثَّاءِ لِلشَّبَهِ. وَ«مَثَلٌ» بِفَتْحِهِمَا قَدْ يَكُونُ قَوْلًا سَائِرًا أَوْ مِثَالًا.",
+      "usage_note_ar": "«الْبِنْتُ» مُبْتَدَأٌ وَ«مِثْلُ» خَبَرٌ مُضَافٌ، وَ«أُمِّهَا» مُضَافٌ إِلَيْهِ. وَفِي الْآيَةِ «شَيْءٌ» اسْمُ «لَيْسَ» مُؤَخَّرٌ، وَتَقَدَّمَ مَا فِي مَوْضِعِ خَبَرِهَا. وَ«مِثْلٌ» يُسْتَعْمَلُ فِي التَّشْبِيهِ؛ أَمَّا «مَثَلٌ» فَقَدْ يَدُلُّ عَلَى قَوْلٍ مَأْثُورٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2438,9 +2444,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=30",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=43",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=47"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=47",
+        "https://quran.com/42/11"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِثْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "42:11"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u01_059",

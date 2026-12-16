@@ -1788,23 +1788,31 @@
       "arabic": "مَجَّانًا",
       "meaning_ar": "مِنْ غَيْرِ دَفْعِ ثَمَنٍ أَوْ أُجْرَةٍ.",
       "grammar": [
-        "لَفْظٌ مَنْصُوبٌ يُسْتَعْمَلُ لِبَيَانِ أَنَّ الشَّيْءَ بِلَا مُقَابِلٍ، مِنَ «الْمَجَّانِ». يَقَعُ حَالًا فِي نَحْوِ «يُقَدَّمُ مَجَّانًا». وَالصِّفَةُ «مَجَّانِيٌّ» وَمُؤَنَّثُهَا «مَجَّانِيَّةٌ»."
+        "«مَجَّانًا» صُورَةٌ مَنْصُوبَةٌ مِنَ الِاسْمِ «مَجَّانٌ»، وَتَرِدُ لِبَيَانِ كَيْفِيَّةِ الْأَخْذِ أَوِ الْإِعْطَاءِ. وَيُقَالُ أَيْضًا «بِالْمَجَّانِ»."
       ],
       "synonyms": [
-        "بِلَا مُقَابِلٍ، دُونَ أُجْرَةٍ: فِي سِيَاقِ الْخَدَمَاتِ."
+        "بِلَا مُقَابِلٍ",
+        "بِلَا ثَمَنٍ: فِي الْبَضَائِعِ."
       ],
       "antonyms": [
-        "بِمُقَابِلٍ، بِأُجْرَةٍ: فِي سِيَاقِ الْخَدَمَاتِ."
+        "بِمُقَابِلٍ",
+        "بِأُجْرَةٍ: فِي الْخِدْمَاتِ."
       ],
       "collocations": [
         "يُقَدَّمُ مَجَّانًا",
-        "يَدْخُلُ مَجَّانًا"
+        "يَدْخُلُ مَجَّانًا",
+        "يُوَزَّعُ مَجَّانًا",
+        "يَأْخُذُهُ بِالْمَجَّانِ"
       ],
       "examples_ar": [
+        "خُذْ هَذَا الثَّوْبَ بِالْمَجَّانِ.",
+        "تُوَزَّعُ الْكُتُبُ مَجَّانًا عَلَى طُلَّابِ الْعِلْمِ.",
         "يُقَدَّمُ الطَّعَامُ لِلطَّلَبَةِ مَجَّانًا."
       ],
-      "usage_note_ar": "«الطَّعَامُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ، وَ«مَجَّانًا» حَالٌ بِمَعْنَى «بِلَا مُقَابِلٍ». يُقَالُ: «يُقَدَّمُ مَجَّانًا»، وَيُقَالُ: «تَعْلِيمٌ مَجَّانِيٌّ» حِينَ يُرَادُ النَّعْتُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«خُذْ» فِعْلُ أَمْرٍ وَ«هَذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولًا بِهِ، وَ«الثَّوْبَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَفِي «تُوَزَّعُ الْكُتُبُ» «الْكُتُبُ» نَائِبُ فَاعِلٍ، وَ«مَجَّانًا» تُبَيِّنُ كَيْفِيَّةَ التَّوْزِيعِ. وَ«مَجَّانٌ» بِفَتْحِ الْمِيمِ غَيْرُ «مُجَّانٌ» جَمْعِ «مَاجِنٍ».",
+      "additional_meanings_ar": [
+        "بِلَا ثَمَنٍ وَلَا أُجْرَةٍ وَلَا مُقَابِلٍ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1844,8 +1852,37 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَجَّان",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_heading_forms": [
+          "مَجَّان",
+          "مَجَّانًا"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u05_043",

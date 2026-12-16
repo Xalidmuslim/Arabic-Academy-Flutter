@@ -944,24 +944,33 @@
       "arabic": "مُجَالَسَةٌ",
       "meaning_ar": "جُلُوسُ الشَّخْصِ مَعَ غَيْرِهِ وَمُصَاحَبَتُهُ فِي الْمَجْلِسِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِـ«جَالَسَ يُجَالِسُ» عَلَى «مُفَاعَلَةٍ» مِنْ «ج ل س»."
+        "مَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «جَالَسَ يُجَالِسُ»، وَاسْمُ الْفَاعِلِ «مُجَالِسٌ»، وَيُقَالُ أَيْضًا «جَلِيسٌ» لِمَنْ يُجَالِسُكَ."
       ],
       "examples_ar": [
+        "أُحِبُّ مُجَالَسَةَ الْعُلَمَاءِ.",
+        "اتْرُكْ مُجَالَسَةَ الْأَشْرَارِ.",
         "تُفِيدُ مُجَالَسَةُ أَهْلِ الْعِلْمِ."
       ],
-      "usage_note_ar": "«مُجَالَسَةُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «أَهْلِ». وَتُسْتَعْمَلُ مَجَازًا فِي الْقِرَاءَةِ لِأَنَّ الْقَارِئَ يَطَّلِعُ عَلَى أَفْكَارِ الْمُؤَلِّفِ دُونَ أَنْ يَجْلِسَ مَعَهُ.",
+      "usage_note_ar": "«مُجَالَسَةَ» مَفْعُولٌ بِهِ لِـ«أُحِبُّ» وَ«اتْرُكْ»، وَ«الْعُلَمَاءِ» وَ«الْأَشْرَارِ» مُضَافٌ إِلَيْهِ فِي مِثَالَيْهِمَا. وَالْمُجَالَسَةُ تَدُلُّ عَلَى الِاجْتِمَاعِ فِي مَجْلِسٍ، وَالْمُصَاحَبَةُ أَعَمُّ مِنْ ذَلِكَ.",
       "collocations": [
-        "مُجَالَسَةُ أَهْلِ الْعِلْمِ"
+        "مُجَالَسَةُ أَهْلِ الْعِلْمِ",
+        "مُجَالَسَةُ الْعُلَمَاءِ"
       ],
       "synonyms": [
-        "مُصَاحَبَةٌ: فِي سِيَاقِ الْجُلُوسِ."
+        "الْجُلُوسُ مَعَ",
+        "مُصَاحَبَةٌ: إِذَا كَانَتْ فِي مَجْلِسٍ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "اعْتِزَالٌ: فِي سِيَاقِ اجْتِنَابِ مُجَالَسَةِ النَّاسِ."
+      ],
       "additional_meanings_ar": [
+        "الْجُلُوسُ مَعَ شَخْصٍ أَوْ أَشْخَاصٍ آخَرِينَ.",
         "الْقِرَاءَةُ لِمُؤَلِّفٍ وَمُطَالَعَةُ أَفْكَارِهِ، مَجَازًا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1000,7 +1009,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُجَالَسَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 305,
+        "pdf_page": 308,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u05_028",
