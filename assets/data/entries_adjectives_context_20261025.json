@@ -1339,24 +1339,66 @@
     {
       "id": "ind_adjective_context_20261025_036",
       "arabic": "مُزْدَحِمٌ",
-      "meaning_ar": "يَحْتَوِي عَلَى نَاسٍ أَوْ أَشْيَاءَ كَثِيرَةٍ فِي حَيِّزٍ ضَيِّقٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَحْتَوِي عَلَى نَاسٍ أَوْ أَشْيَاءَ كَثِيرَةٍ فِي حَيِّزٍ ضَيِّقٍ.",
+      "additional_meanings_ar": [
+        "مَمْلُوءٌ بِالنَّاسِ أَوِ الْمَرْكَبَاتِ حَتَّى يَضِيقَ الْمَكَانُ.",
+        "مَمْلُوءٌ بِالْمَوَاعِيدِ فِي وَصْفِ الْجَدْوَلِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُزْدَحِمَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ عَلَى «مُفْتَعِلٍ» قَبْلَ الْإِبْدَالِ مِنْ «اِزْدَحَمَ». الْجَذْرُ «ز ح م»، وَتَاءُ الِافْتِعَالِ أُبْدِلَتْ دَالًا. الْمُؤَنَّثُ «مُزْدَحِمَةٌ»."
       ],
       "collocations": [
-        "شَارِعٌ مُزْدَحِمٌ"
+        "شَارِعٌ مُزْدَحِمٌ",
+        "قَاعَةٌ مُزْدَحِمَةٌ بِالطُّلَّابِ"
       ],
       "examples_ar": [
-        "تَجَنَّبَ السَّائِقُ الطَّرِيقَ الْمُزْدَحِمَ."
+        "الْقَاعَةُ مُزْدَحِمَةٌ بِالطُّلَّابِ.",
+        "لَا تَسِرْ فِي شَارِعِ الْوَادِي، فَهُوَ مُزْدَحِمٌ الْآنَ.",
+        "تَجَنَّبَ السَّائِقُ الطَّرِيقَ الْمُزْدَحِمَ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْأَمَاكِنِ وَالْجَدَاوِلِ الْمُمْتَلِئَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُزْدَحِمَةٌ» خَبَرٌ لِـ«الْقَاعَةُ»، وَالْبَاءُ تَذْكُرُ مَا يَمْلَأُ الْمَكَانَ. وَ«تَسِرْ» مَجْزُومٌ بَعْدَ «لَا» النَّاهِيَةِ. وَ«الْمُزْدَحِمَ» نَعْتٌ مَنْصُوبٌ فِي مِثَالِ السَّائِقِ. وَيَرِدُ لِلْأَمَاكِنِ وَالْجَدَاوِلِ الْمُمْتَلِئَةِ. وَ«مُزَاحِمٌ» وَصْفٌ لِشَخْصٍ يُضَايِقُ غَيْرَهُ، لَا لِلْمَكَانِ الْمَمْلُوءِ.",
+      "synonyms": [
+        "مُكْتَظٌّ، مَمْلُوءٌ: فِي مَعْنَى زِحَامِ الْمَكَانِ."
+      ],
+      "antonyms": [
+        "خَالٍ: إِذَا قُوبِلَ زِحَامُ الْمَكَانِ بِخُلُوِّهِ.",
+        "فَارِغٌ: فِي وَصْفِ الْجَدْوَلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زحم",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كظظ"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُزْدَحِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_037",

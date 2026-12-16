@@ -864,6 +864,13 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 if segment == "right_top":
                     sources += ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/تعريف-المربع"]
                 self.assertEqual(entry["sources"], sources)
+            elif entry["id"] == "ind_adjective_context_20261025_036":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (315, 318, "left"))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زحم",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كظظ",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

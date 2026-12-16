@@ -38259,22 +38259,25 @@
     {
       "id": "l1u14_011",
       "arabic": "مُزْدَلِفَةُ",
-      "meaning_ar": "مَوْضِعٌ بَيْنَ عَرَفَاتٍ وَمِنًى يَنْزِلُ بِهِ الْحُجَّاجُ.",
+      "meaning_ar": "مَوْضِعٌ بَيْنَ عَرَفَاتٍ وَمِنًى يَنْزِلُ بِهِ الْحُجَّاجُ.",
       "grammar": [
-        "عَلَمُ مَكَانٍ مُؤَنَّثٌ مَمْنُوعٌ مِنَ الصَّرْفِ؛ فَيُجَرُّ بِالْفَتْحَةِ فِي «إِلَى مُزْدَلِفَةَ»."
+        "عَلَمٌ مُؤَنَّثٌ مَمْنُوعٌ مِنَ الصَّرْفِ، مِنْ «ز ل ف»، عَلَى صُورَةِ اسْمِ الْفَاعِلِ الْمُؤَنَّثِ مِنْ «اِزْدَلَفَ»."
       ],
       "collocations": [
-        "الْمَبِيتُ بِمُزْدَلِفَةَ"
+        "الْمَبِيتُ بِمُزْدَلِفَةَ",
+        "مَشْعَرُ مُزْدَلِفَةَ"
       ],
       "examples_ar": [
-        "وَصَلَ الْحُجَّاجُ إِلَى مُزْدَلِفَةَ."
+        "وَصَلَ الْحُجَّاجُ إِلَى مُزْدَلِفَةَ."
       ],
       "synonyms": [
-        "جَمْعٌ: اِسْمٌ آخَرُ لِلْمَوْضِعِ."
+        "جَمْعٌ: اسْمٌ آخَرُ لِلْمَوْضِعِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«مُزْدَلِفَةُ» عَلَمٌ لِمَوْضِعٍ بَيْنَ عَرَفَاتٍ وَمِنًى، فَلَا تُسْتَعْمَلُ هُنَا صِفَةً لِشَخْصٍ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحُجَّاجُ» فَاعِلٌ، وَ«مُزْدَلِفَةَ» مَجْرُورَةٌ بِـ«إِلَى» وَعَلَامَةُ الْجَرِّ الْفَتْحَةُ؛ لِلْعَلَمِيَّةِ وَالتَّأْنِيثِ. وَ«جَمْعٌ» اسْمٌ آخَرُ لِلْمَوْضِعِ، لَا جَمْعٌ صَرْفِيٌّ لِلِاسْمِ.",
+      "additional_meanings_ar": [
+        "مَشْعَرٌ بَيْنَ مِنًى وَعَرَفَةَ، يَبِيتُ فِيهِ الْحُجَّاجُ لَيْلَةَ الْعَاشِرِ مِنْ ذِي الْحِجَّةِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -38308,8 +38311,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://saudipedia.com/المشاعر-المقدسة",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زلف"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُزْدَلِفَةُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u14_012",
@@ -43058,23 +43088,29 @@
     {
       "id": "l1u16_010",
       "arabic": "مَزْرَعَةٌ",
-      "meaning_ar": "مَكَانٌ تُزْرَعُ فِيهِ النَّبَاتَاتُ وَقَدْ تُرَبَّى فِيهِ الْحَيَوَانَاتُ.",
+      "meaning_ar": "مَكَانٌ تُزْرَعُ فِيهِ النَّبَاتَاتُ وَقَدْ تُرَبَّى فِيهِ الْحَيَوَانَاتُ.",
       "grammar": [
-        "اِسْمُ مَكَانٍ مُؤَنَّثٌ عَلَى وَزْنِ «مَفْعَلَةٍ» مِنْ «ز ر ع». الْجَمْعُ «مَزَارِعُ»."
+        "اسْمُ مَكَانٍ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «ز ر ع». جَمْعُهُ «مَزَارِعُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ مَا لَمْ يُضَفْ أَوْ تُعَرِّفْهُ «أَلْ»."
       ],
       "collocations": [
-        "مَزْرَعَةُ الْأُسْرَةِ"
+        "مَزْرَعَةُ الْأُسْرَةِ",
+        "مَزْرَعَةُ الْعِنَبِ",
+        "مَزْرَعَةٌ فِي الرِّيفِ"
       ],
       "examples_ar": [
+        "لَدَيْنَا مَزْرَعَةٌ كَبِيرَةٌ فِي الرِّيفِ.",
+        "فِي مَزْرَعَتِنَا أَشْجَارُ لَيْمُونٍ وَبُرْتُقَالٍ.",
         "أُسَاعِدُ وَالِدِي فِي الْمَزْرَعَةِ.",
         "زُرْنَا مَزْرَعَةً تُنْتِجُ الْعِنَبَ."
       ],
       "synonyms": [
-        "ضَيْعَةٌ: فِي مَعْنَى الْمَزْرَعَةِ."
+        "حَقْلٌ: تَقْرِيبٌ إِذَا أُرِيدَتْ قِطْعَةُ الْأَرْضِ الْمَزْرُوعَةُ، لَا جَمِيعُ الْمَرَافِقِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«مَزْرَعَةٌ» لِلْمَكَانِ، وَ«مُزَارِعٌ» لِمَنْ يَعْمَلُ فِي الزِّرَاعَةِ. وَ«الْحَقْلُ» قَدْ يَكُونُ جُزْءًا مِنَ الْمَزْرَعَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لَدَيْنَا» خَبَرٌ مُقَدَّمٌ، وَ«مَزْرَعَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«كَبِيرَةٌ» نَعْتٌ. وَ«أَشْجَارُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ فِي الْمِثَالِ الثَّانِي. «مَزَارِعُ» جَمْعُ الْمَكَانِ، أَمَّا «مُزَارِعٌ» فَالشَّخْصُ الَّذِي يَعْمَلُ فِيهِ. وَ«مَزْرَعَةً» فِي مِثَالِ الزِّيَارَةِ مَفْعُولٌ بِهِ، وَالْجُمْلَةُ «تُنْتِجُ الْعِنَبَ» نَعْتٌ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ تُزْرَعُ فِيهِ النَّبَاتَاتُ أَوْ تُرَبَّى فِيهِ الْحَيَوَانَاتُ."
+      ],
       "source_group": "book1_chapter16_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -43108,11 +43144,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/زرع",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الضَّيْعَةُ?exact_search=true",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الضَّيْعَةُ?exact_search=true",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=217",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=231",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=233"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَزْرَعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 315,
+        "pdf_page": 318,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u16_011",
