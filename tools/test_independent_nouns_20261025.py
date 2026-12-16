@@ -1366,6 +1366,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         provenance = entry["source_provenance"]
                         self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (307, 310, "right_top"))
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوج'])
+                    elif entry["id"] == "ind_noun_transport_20261026_049":
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["continuation_column"]), (307, 310, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرك"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

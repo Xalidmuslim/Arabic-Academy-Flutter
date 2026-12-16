@@ -2581,25 +2581,31 @@
       "id": "ind_adjective_cognition_20261025_083",
       "arabic": "مَحْدُودٌ",
       "meaning_ar": "لَهُ حَدٌّ لَا يَتَجَاوَزُهُ؛ وَقَدْ يُرَادُ بِهِ الْقَلِيلُ بِحَسَبِ السِّيَاقِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "قَلِيلُ الْمِقْدَارِ أَوِ الْأَثَرِ، أَوْ مَا لَهُ حُدُودٌ لَا يَتَجَاوَزُهَا."
+      ],
       "grammar": [
-        "صِفَةٌ عَلَى صِيغَةِ اِسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «حَدَّ يَحُدُّ»، وَجَذْرُهُ «ح د د». الْمُؤَنَّثُ «مَحْدُودَةٌ». وَجَمْعُ الْمُذَكَّرِ لِلْعَاقِلِ «مَحْدُودُونَ»، وَجَمْعُ الْمُؤَنَّثِ «مَحْدُودَاتٌ»."
+        "صِفَةٌ وَهِيَ اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «حَدَّ»، وَالْمُؤَنَّثُ «مَحْدُودَةٌ». وَالْجَذْرُ مُضَعَّفٌ «ح د د»، وَتَظْهَرُ الدَّالَانِ مُنْفَصِلَتَيْنِ فِي هَذِهِ الصِّيغَةِ."
       ],
       "collocations": [
         "عَدَدٌ مَحْدُودٌ",
-        "مَوَارِدُ مَحْدُودَةٌ"
+        "مَوَارِدُ مَحْدُودَةٌ",
+        "تَأْثِيرٌ مَحْدُودٌ",
+        "صَلَاحِيَّاتٌ مَحْدُودَةٌ"
       ],
       "examples_ar": [
+        "أَصْبَحَ تَأْثِيرُ الْبَيْتِ مَحْدُودًا فِي تَرْبِيَةِ الْأَوْلَادِ.",
+        "صَلَاحِيَّاتُ الْمُدِيرِ مَحْدُودَةٌ.",
         "لَدَى الْفَرِيقِ وَقْتٌ مَحْدُودٌ."
       ],
-      "usage_note_ar": "«وَقْتٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مَحْدُودٌ» نَعْتٌ مَرْفُوعٌ. وَقَوْلُنَا «مَوْرِدٌ مَحْدُودٌ» لَا يَقْتَضِي أَنْ يَكُونَ قَلِيلًا الْآنَ؛ بَلْ يَدُلُّ عَلَى أَنَّهُ لَيْسَ بِلَا حَدٍّ.",
+      "usage_note_ar": "«تَأْثِيرُ» اسْمُ «أَصْبَحَ» وَ«مَحْدُودًا» خَبَرُهَا. وَ«صَلَاحِيَّاتُ» مُبْتَدَأٌ مَرْفُوعٌ، وَ«مَحْدُودَةٌ» خَبَرُهُ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَقِلَّةُ الْأَثَرِ غَيْرُ وُجُودِ قَيْدٍ تَنْظِيمِيٍّ عَلَى الصَّلَاحِيَّاتِ.",
       "synonyms": [
-        "مُتَنَاهٍ: فِيمَا لَهُ نِهَايَةٌ.",
-        "قَلِيلٌ: حِينَ يُرَادُ قِلَّةُ الْعَدَدِ أَوِ الْمِقْدَارِ."
+        "قَلِيلٌ: فِي مَعْنَى الْمِقْدَارِ.",
+        "مُقَيَّدٌ: إِذَا ضَبَطَهُ قَيْدٌ."
       ],
       "antonyms": [
-        "غَيْرُ مَحْدُودٍ",
-        "غَيْرُ مُتَنَاهٍ: فِيمَا لَا نِهَايَةَ لَهُ."
+        "وَاسِعٌ: فِي الصَّلَاحِيَّاتِ.",
+        "غَيْرُ مَحْدُودٍ: فِي مُقَابَلَةِ وُجُودِ الْحَدِّ."
       ],
       "book_references": [
         {
@@ -2624,7 +2630,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حدد"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَحْدُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_084",

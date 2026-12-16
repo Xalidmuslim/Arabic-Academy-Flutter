@@ -1165,24 +1165,29 @@
       "arabic": "مُحَجَّبَةٌ",
       "meaning_ar": "صِفَةٌ لِمَرْأَةٍ تَرْتَدِي الْحِجَابَ.",
       "grammar": [
-        "صِفَةٌ مُؤَنَّثَةٌ عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مُفَعَّلَةٍ» مِنْ «حَجَّبَ»، وَجَذْرُهَا «ح ج ب». جَمْعُ النِّسَاءِ «مُحَجَّبَاتٌ»."
+        "صِفَةٌ مُؤَنَّثَةٌ عَلَى «مُفَعَّلَةٍ» مِنْ «حَجَّبَ يُحَجِّبُ تَحْجِيبًا». وَالْجَمْعُ «مُحَجَّبَاتٌ». وَ«مُتَحَجِّبَةٌ» اسْمُ فَاعِلٍ مِنْ «تَحَجَّبَتْ»."
       ],
       "examples_ar": [
+        "الطَّالِبَةُ مُحَجَّبَةٌ.",
         "حَضَرَتْ طَالِبَةٌ مُحَجَّبَةٌ إِلَى الدَّرْسِ."
       ],
-      "usage_note_ar": "«طَالِبَةٌ» فَاعِلٌ وَ«مُحَجَّبَةٌ» نَعْتٌ مَرْفُوعٌ. وَفِي وَصْفِ اللِّبَاسِ يُسْتَعْمَلُ أَيْضًا «مُحْتَجِبَةٌ»، وَلَا يَدُلُّ الْوَصْفُ وَحْدَهُ عَلَى سَتْرِ الْوَجْهِ.",
+      "usage_note_ar": "«مُحَجَّبَةٌ» فِي الْمِثَالِ خَبَرٌ مَرْفُوعٌ لِـ«الطَّالِبَةُ». وَهَذَا وَصْفٌ لِلِّبَاسِ، لَا حُكْمٌ عَلَى امْرَأَةٍ أَوْ تَعْرِيفٌ لِانْتِسَابِهَا. وَلَا يُشْتَرَطُ لِهَذَا الِاسْتِعْمَالِ أَنْ يَكُونَ اللِّبَاسُ عَلَى هَيْئَةِ الصُّورَةِ الْمُرْفَقَةِ فِي الْمَطْبُوعِ.",
       "collocations": [
-        "طَالِبَةٌ مُحَجَّبَةٌ"
+        "طَالِبَةٌ مُحَجَّبَةٌ",
+        "امْرَأَةٌ مُحَجَّبَةٌ"
       ],
       "synonyms": [
-        "مُحْتَجِبَةٌ: فِي سِيَاقِ ارْتِدَاءِ الْحِجَابِ."
+        "مُتَحَجِّبَةٌ: فِي سِيَاقِ لُبْسِ الْحِجَابِ."
       ],
       "antonyms": [
-        "غَيْرُ مُحَجَّبَةٍ: مُقَابِلٌ وَصْفِيٌّ فِي هَذَا السِّيَاقِ."
+        "غَيْرُ مُحَجَّبَةٍ: وَصْفٌ لِعَدَمِ لُبْسِ الْحِجَابِ فَقَطْ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "امْرَأَةٌ تَلْبَسُ الْحِجَابَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1221,7 +1226,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حجب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحَجَّبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "printed_example_review_status": "reviewed_but_replaced_by_editorial_example_to_separate_description_from_generalization"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_037",

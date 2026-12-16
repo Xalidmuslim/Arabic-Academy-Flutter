@@ -3215,21 +3215,30 @@
     {
       "id": "l2u16_015",
       "arabic": "مُحَرِّكٌ",
-      "meaning_ar": "جِهَازٌ يُحَوِّلُ الطَّاقَةَ إِلَى حَرَكَةٍ.",
+      "meaning_ar": "جِهَازٌ يُحَوِّلُ الطَّاقَةَ إِلَى حَرَكَةٍ.",
       "grammar": [
-        "اِسْمٌ عَلَى صُورَةِ اسْمِ الْفَاعِلِ «مُفَعِّلٍ» مِنْ «حَرَّكَ يُحَرِّكُ»، وَجَذْرُهُ «ح ر ك». يُسْتَعْمَلُ اسْمًا لِلْجِهَازِ، وَجَمْعُهُ «مُحَرِّكَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفَعِّلٍ» مِنْ «حَرَّكَ يُحَرِّكُ تَحْرِيكًا»، ثُمَّ اسْتُعْمِلَ اسْمًا لِلْجِهَازِ، وَجَمْعُهُ «مُحَرِّكَاتٌ». وَفِي الْوَصْفِ الْمُؤَنَّثُ «مُحَرِّكَةٌ»."
       ],
       "collocations": [
-        "مُحَرِّكُ السَّيَّارَةِ"
+        "مُحَرِّكُ السَّيَّارَةِ",
+        "مُحَرِّكُ الطَّائِرَةِ"
       ],
       "examples_ar": [
-        "يَحْتَاجُ الْمُحَرِّكُ إِلَى صِيَانَةٍ.",
-        "شَغَّلَ السَّائِقُ مُحَرِّكَ السَّيَّارَةِ."
+        "شَغَّلَ السَّائِقُ مُحَرِّكَ السَّيَّارَةِ.",
+        "تَعَطَّلَ مُحَرِّكُ الطَّائِرَةِ فِي الْمَطَارِ.",
+        "مَا الْمُحَرِّكُ الَّذِي جَعَلَكَ تَقُومُ بِهَذَا الْعَمَلِ؟",
+        "يَحْتَاجُ الْمُحَرِّكُ إِلَى صِيَانَةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بَاعِثٌ",
+        "دَافِعٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«مُحَرِّكٌ» بِكَسْرِ الرَّاءِ الْمُشَدَّدَةِ يُحَرِّكُ غَيْرَهُ. وَ«مُحَرَّكٌ» بِفَتْحِهَا اسْمُ مَفْعُولٍ، أَيْ مَا وَقَعَتْ عَلَيْهِ الْحَرَكَةُ بِفِعْلِ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "جِهَازٌ يُحْدِثُ حَرَكَةً، مِثْلُ جِهَازِ دَفْعِ السَّيَّارَةِ أَوِ الطَّائِرَةِ.",
+        "بَاعِثٌ أَوْ سَبَبٌ يَدْفَعُ إِلَى عَمَلٍ."
+      ],
+      "usage_note_ar": "«مُحَرِّكَ» فِي مِثَالِ «شَغَّلَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«مُحَرِّكُ» فِي مِثَالِ «تَعَطَّلَ» فَاعِلٌ وَهُوَ مُضَافٌ. وَ«مَا» فِي السُّؤَالِ اسْتِفْهَامٌ، وَالْمُحَرِّكُ هُنَا السَّبَبُ الدَّافِعُ لِلْعَمَلِ لَا الْجِهَازُ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3272,7 +3281,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=31",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرك"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحَرِّكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 307,
+        "pdf_page": 310,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u16_016",
