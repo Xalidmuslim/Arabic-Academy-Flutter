@@ -2011,25 +2011,30 @@
       "arabic": "مُعْتَمِدٌ",
       "meaning_ar": "مُسْتَنِدٌ إِلَى شَخْصٍ أَوْ شَيْءٍ وَمُتَّكِلٌ عَلَيْهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُفْتَعِلٍ» مِنْ «اِعْتَمَدَ يَعْتَمِدُ»، مِنْ «ع م د». الْمُؤَنَّثُ «مُعْتَمِدَةٌ»، وَيَرِدُ الْفِعْلُ مَعَ «عَلَى»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ مِنْ «اِعْتَمَدَ يَعْتَمِدُ» مِنْ «ع م د»، وَالْمُؤَنَّثُ «مُعْتَمِدَةٌ». وَيَرِدُ مَعَ «عَلَى» لِمَنْ أَوْ مَا يُسْتَنَدُ إِلَيْهِ."
       ],
       "examples_ar": [
+        "هَذَا الصَّبِيُّ مُعْتَمِدٌ عَلَى وَالِدَيْهِ فِي كُلِّ شَيْءٍ.",
         "أَنْجَزَ الطَّالِبُ عَمَلَهُ مُعْتَمِدًا عَلَى نَفْسِهِ."
       ],
-      "usage_note_ar": "«عَمَلَهُ» مَفْعُولٌ بِهِ، وَ«مُعْتَمِدًا» حَالٌ مَنْصُوبَةٌ، وَ«عَلَى نَفْسِهِ» مُتَعَلِّقٌ بِاسْمِ الْفَاعِلِ. وَ«مُعْتَمِدٌ» بِكَسْرِ الْمِيمِ الثَّانِيَةِ غَيْرُ «مُعْتَمَدٍ» بِفَتْحِهَا.",
+      "usage_note_ar": "فِي «هَذَا الصَّبِيُّ مُعْتَمِدٌ عَلَى وَالِدَيْهِ» «هَذَا» مُبْتَدَأٌ وَ«الصَّبِيُّ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«مُعْتَمِدٌ» خَبَرٌ. وَ«وَالِدَيْهِ» مَجْرُورٌ بِالْيَاءِ. وَفِي مِثَالِ الطَّالِبِ «مُعْتَمِدًا» حَالٌ مَنْصُوبَةٌ، وَ«عَلَى نَفْسِهِ» يُبَيِّنُ مَا يَسْتَنِدُ إِلَيْهِ. وَ«مُعْتَمَدٌ» بِفَتْحِ الْمِيمِ الثَّانِيَةِ اسْمُ مَفْعُولٍ، لَا مَنْ يَعْتَمِدُ عَلَى غَيْرِهِ.",
       "collocations": [
-        "مُعْتَمِدٌ عَلَى نَفْسِهِ"
+        "مُعْتَمِدٌ عَلَى نَفْسِهِ",
+        "مُعْتَمِدٌ عَلَى وَالِدَيْهِ"
       ],
       "synonyms": [
-        "مُسْتَنِدٌ إِلَى",
-        "مُتَّكِلٌ عَلَى"
+        "مُتَّكِلٌ: إِذَا اتَّكَلَ عَلَى غَيْرِهِ.",
+        "مُسْتَنِدٌ: إِذَا اتَّخَذَ شَيْئًا سَنَدًا."
       ],
       "antonyms": [
-        "مُسْتَغْنٍ عَنْهُ: فِي مُقَابَلَةِ الِاتِّكَالِ عَلَيْهِ."
+        "مُسْتَقِلٌّ: فِيمَنْ لَا يَعْتَمِدُ عَلَى غَيْرِهِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُتَّكِلٌ عَلَى غَيْرِهِ أَوْ مُسْتَنِدٌ إِلَى مَا يَعِينُهُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2068,7 +2073,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعْتَمِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u09_049",

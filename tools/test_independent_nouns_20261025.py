@@ -1490,6 +1490,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عيش",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura78-aya11.html",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_158":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["example_continuation_column"]), (326, 329, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/عجم"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

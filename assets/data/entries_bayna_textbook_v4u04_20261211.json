@@ -2298,19 +2298,22 @@
       "arabic": "مُعْتَمِرٌ",
       "meaning_ar": "مَنْ يُؤَدِّي نُسُكَ الْعُمْرَةِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «مُفْتَعِلٍ» مِنْ «اِعْتَمَرَ يَعْتَمِرُ»، مِنْ «ع م ر». الْمُؤَنَّثُ «مُعْتَمِرَةٌ»، وَالْمُثَنَّى «مُعْتَمِرَانِ» وَ«مُعْتَمِرَتَانِ» فِي الرَّفْعِ. وَالْجَمْعُ السَّالِمُ «مُعْتَمِرُونَ» وَ«مُعْتَمِرَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «مُفْتَعِلٍ» مِنْ «اِعْتَمَرَ يَعْتَمِرُ» مِنْ «ع م ر». الْمُؤَنَّثُ «مُعْتَمِرَةٌ»، وَالْجَمْعُ «مُعْتَمِرُونَ» وَ«مُعْتَمِرَاتٌ»."
       ],
       "synonyms": [],
       "antonyms": [],
       "collocations": [
         "وُصُولُ الْمُعْتَمِرِينَ",
-        "اِسْتِقْبَالُ الْمُعْتَمِرَاتِ"
+        "اِسْتِقْبَالُ الْمُعْتَمِرَاتِ",
+        "طَوَافُ الْمُعْتَمِرِ"
       ],
       "examples_ar": [
+        "يَكْثُرُ الْمُعْتَمِرُونَ فِي شَهْرِ رَمَضَانَ.",
+        "يَطُوفُ الْمُعْتَمِرُ بِالْكَعْبَةِ.",
         "وَصَلَ الْمُعْتَمِرُونَ إِلَى مَكَّةَ.",
         "اِسْتَقْبَلَ الْمُوَظَّفُ الْمُعْتَمِرَاتِ."
       ],
-      "usage_note_ar": "«الْمُعْتَمِرُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«مَكَّةَ» مَجْرُورَةٌ بِالْفَتْحَةِ لِمَنْعِهَا مِنَ الصَّرْفِ. «الْمُعْتَمِرَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. «الْحَاجُّ» مَنْ يُؤَدِّي الْحَجَّ؛ وَقَدْ يَجْمَعُ شَخْصٌ وَاحِدٌ بَيْنَ الْعُمْرَةِ وَالْحَجِّ، فَلَا يَتَضَادَّانِ.",
+      "usage_note_ar": "«الْمُعْتَمِرُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ فِي مِثَالَيِ الْكَثْرَةِ وَالْوُصُولِ. وَ«رَمَضَانَ» فِي «شَهْرِ رَمَضَانَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ. وَ«الْمُعْتَمِرُ» فَاعِلُ «يَطُوفُ»، وَالْبَاءُ فِي «بِالْكَعْبَةِ» تَدُلُّ عَلَى مَوْضِعِ الطَّوَافِ. وَ«الْمُعْتَمِرَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَلَا تَخْلِطْ بَيْنَ الْمُعْتَمِرِ وَالْحَاجِّ؛ فَلِكُلٍّ مِنْهُمَا نُسُكٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2352,9 +2355,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعْتَمِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 326,
+        "pdf_page": 329,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u04_046",
