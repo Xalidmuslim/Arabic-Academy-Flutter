@@ -7863,20 +7863,29 @@
     {
       "id": "l1u2_031",
       "arabic": "مَسْجِدٌ",
-      "meaning_ar": "مَكَانٌ يَجْتَمِعُ فِيهِ الْمُسْلِمُونَ لِأَدَاءِ الصَّلَاةِ.",
-      "synonyms": [],
+      "meaning_ar": "مَكَانٌ يَجْتَمِعُ فِيهِ الْمُسْلِمُونَ لِأَدَاءِ الصَّلَاةِ.",
+      "synonyms": [
+        "جَامِعٌ: إِذَا أُرِيدَ الْمَسْجِدُ الَّذِي تُقَامُ فِيهِ الْجُمُعَةُ.",
+        "مُصَلًّى: فِي أَصْلِ تَخْصِيصِ الْمَكَانِ لِلصَّلَاةِ، وَهُوَ أَعَمُّ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَسَاجِدُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «س ج د»، وَجَمْعُهُ «مَسَاجِدُ» عَلَى «مَفَاعِلَ». وَالْجَمْعُ مَمْنُوعٌ مِنَ الصَّرْفِ دُونَ إِضَافَةٍ أَوْ «أَلْ»."
       ],
       "collocations": [
-        "مَسْجِدُ الْحَيِّ"
+        "مَسْجِدُ الْحَيِّ",
+        "صَلَاةٌ فِي الْمَسْجِدِ",
+        "مَسَاجِدُ الْحَيِّ"
       ],
       "examples_ar": [
-        "ذَهَبْنَا إِلَى الْمَسْجِدِ لِصَلَاةِ الظُّهْرِ."
+        "أُصَلِّي الْفَجْرَ جَمَاعَةً فِي الْمَسْجِدِ.",
+        "بَنَى الطُّلَّابُ مَسْجِدًا كَبِيرًا فِي فِنَاءِ الْمَدْرَسَةِ.",
+        "ذَهَبْنَا إِلَى الْمَسْجِدِ لِصَلَاةِ الظُّهْرِ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْفَجْرَ» مَفْعُولٌ بِهِ، وَ«جَمَاعَةً» فِي مَعْنَى الْحَالِ، وَ«الْمَسْجِدِ» مَجْرُورٌ بِـ«فِي» أَوْ بِـ«إِلَى» فِي مِثَالِ الذَّهَابِ. وَ«مَسْجِدًا» مَفْعُولٌ بِهِ وَ«كَبِيرًا» نَعْتُهُ. وَالْمُصَلَّى أَعَمُّ إِذْ قَدْ يَكُونُ مَكَانًا مَخْصُوصًا لِصَلَاةٍ مُعَيَّنَةٍ وَلَا يُسَمَّى مَسْجِدًا.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُعَدٌّ لِلصَّلَاةِ."
+      ],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
         "source_type": "independent_secondary_vocabulary_glossary",
@@ -7915,8 +7924,39 @@
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سجد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 318,
+        "pdf_page": 321,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسْجِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 318,
+        "pdf_page": 321,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u2_032",
