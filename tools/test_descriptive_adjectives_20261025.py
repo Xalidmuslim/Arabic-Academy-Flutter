@@ -845,6 +845,23 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 provenance = entry["source_provenance"]
                 self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (309, 312, "left"))
                 self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص'])
+            elif entry["id"] in {
+                "ind_adjective_material_20261025_060",
+                "ind_adjective_character_20261025_048",
+                "ind_adjective_context_20261025_061",
+            }:
+                provenance = entry["source_provenance"]
+                expected = {
+                    "ind_adjective_material_20261025_060": ("right_top", ["ربع"]),
+                    "ind_adjective_character_20261025_048": ("right_tail", ["مرح"]),
+                    "ind_adjective_context_20261025_061": ("right_tail", ["رفع", "خفض"]),
+                }
+                segment, roots = expected[entry["id"]]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (313, 316, segment))
+                sources = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root for root in roots]
+                if segment == "right_top":
+                    sources += ["https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/تعريف-المربع"]
+                self.assertEqual(entry["sources"], sources)
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

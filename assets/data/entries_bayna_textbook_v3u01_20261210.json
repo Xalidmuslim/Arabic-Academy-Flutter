@@ -1285,22 +1285,29 @@
       "arabic": "مُرْتَدٌّ",
       "meaning_ar": "فِي الِاسْتِعْمَالِ الدِّينِيِّ: مَنْ رَجَعَ عَنِ الْإِسْلَامِ بَعْدَ الدُّخُولِ فِيهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مِنْ «اِرْتَدَّ يَرْتَدُّ»، وَجَذْرُهُ «ر د د». الْمُؤَنَّثُ «مُرْتَدَّةٌ»، وَالْجَمْعَانِ «مُرْتَدُّونَ» وَ«مُرْتَدَّاتٌ»."
+        "اسْمُ فَاعِلٍ مِنْ «اِرْتَدَّ يَرْتَدُّ ارْتِدَادًا»، عَلَى «مُفْتَعِلٍ» قَبْلَ الْإِدْغَامِ. الْجَذْرُ «ر د د». الْمُؤَنَّثُ «مُرْتَدَّةٌ»، وَالْجَمْعُ «مُرْتَدُّونَ، مُرْتَدَّاتٌ». يَرِدُ «عَنْ» لِمَا رَجَعَ عَنْهُ وَ«إِلَى» لِمَا رَجَعَ إِلَيْهِ."
       ],
       "examples_ar": [
+        "سَمِعْنَا صَوْتًا مُرْتَدًّا عَنِ الْجِدَارِ.",
         "وَرَدَ لَفْظُ «مُرْتَدٍّ» فِي كِتَابٍ تَارِيخِيٍّ."
       ],
-      "usage_note_ar": "«لَفْظُ» فَاعِلٌ وَهُوَ مُضَافٌ. وَقَوْلُهُمْ «اِرْتَدَّ عَنِ الدِّينِ» غَيْرُ «اِرْتَدَّ إِلَى مَكَانِهِ» بِمَعْنَى رَجَعَ إِلَيْهِ.",
+      "usage_note_ar": "«مُرْتَدٍّ» فِي «لَفْظُ مُرْتَدٍّ» مُضَافٌ إِلَيْهِ. وَ«مُرْتَدًّا» فِي مِثَالِ الصَّوْتِ نَعْتٌ مَنْصُوبٌ، وَ«عَنِ الْجِدَارِ» يُبَيِّنُ مَا رَجَعَ الصَّوْتُ عَنْهُ. فَالِارْتِدَادُ لَيْسَ دِينِيًّا فِي كُلِّ سِيَاقٍ.",
       "collocations": [
-        "اِرْتَدَّ عَنِ الدِّينِ"
+        "اِرْتَدَّ عَنِ الدِّينِ",
+        "اِرْتَدَّ عَنْ شَيْءٍ",
+        "صَوْتٌ مُرْتَدٌّ"
       ],
       "synonyms": [
-        "رَاجِعٌ عَنْ دِينِهِ: فِي الْمَعْنَى الدِّينِيِّ."
+        "رَاجِعٌ عَنْ: فِي الِاسْتِعْمَالِ الْعَامِّ.",
+        "رَاجِعٌ عَنِ الْإِسْلَامِ: تَوْضِيحٌ لِلْمَعْنَى الدِّينِيِّ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "وَفِي الِاسْتِعْمَالِ الْعَامِّ: رَاجِعٌ بَعْدَ ذَهَابٍ أَوْ حَرَكَةٍ فِي اتِّجَاهٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1339,7 +1346,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ردد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُرْتَدٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "print_example_policy": "لِلْمَدْخَلِ فِي الْمَطْبُوعِ سُؤَالٌ فِقْهِيٌّ وَمِثَالٌ تَارِيخِيٌّ؛ وَالْمِثَالُ الْمُسْتَعْمَلُ هُنَا لُغَوِيٌّ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u01_030",

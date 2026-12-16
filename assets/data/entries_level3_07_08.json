@@ -2496,20 +2496,32 @@
     {
       "id": "l3u08_008",
       "arabic": "مَرَحٌ",
-      "meaning_ar": "شُعُورٌ بِالْخِفَّةِ وَالْفَرَحِ وَالرَّغْبَةِ فِي اللَّعِبِ.",
+      "meaning_ar": "شُعُورٌ بِالْخِفَّةِ وَالْفَرَحِ وَالرَّغْبَةِ فِي اللَّعِبِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ عَلَى «فَعَلٍ» مِنْ «مَرِحَ يَمْرَحُ»، وَالْجَذْرُ «م ر ح». وَ«مَرِحٌ» بِكَسْرِ الرَّاءِ صِفَةٌ، لَا مَصْدَرٌ."
       ],
       "collocations": [
-        "جَوٌّ مِنَ الْمَرَحِ"
+        "جَوٌّ مِنَ الْمَرَحِ",
+        "مَرَحُ الْأَطْفَالِ"
       ],
       "examples_ar": [
+        "قَضَى الْأَطْفَالُ أَيَّامَ الْعِيدِ فِي مَرَحٍ.",
+        "لَا بُدَّ بَعْدَ الْجِدِّ مِنَ الْمَرَحِ.",
         "لَعِبَ الْأَطْفَالُ فِي مَرَحٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "فَرَحٌ، سُرُورٌ: فِي السِّيَاقِ الْمَحْمُودِ.",
+        "اِخْتِيَالٌ: فِي سِيَاقِ الذَّمِّ."
+      ],
+      "antonyms": [
+        "حُزْنٌ: فِي مُقَابَلَةِ السُّرُورِ.",
+        "تَوَاضُعٌ: فِي مُقَابَلَةِ الِاخْتِيَالِ."
+      ],
+      "usage_note_ar": "«الْأَطْفَالُ» فَاعِلٌ وَ«أَيَّامَ» ظَرْفُ زَمَانٍ مُضَافٌ، وَ«مَرَحٍ» بَعْدَ «فِي» مَجْرُورٌ فِي الْمِثَالَيْنِ. وَ«بَعْدَ» ظَرْفٌ مُضَافٌ فِي «لَا بُدَّ بَعْدَ الْجِدِّ مِنَ الْمَرَحِ». وَقَدْ يَدُلُّ الْمَرَحُ فِي سِيَاقِ الذَّمِّ عَلَى الِاخْتِيَالِ، لَا عَلَى مُجَرَّدِ السُّرُورِ.",
+      "additional_meanings_ar": [
+        "فَرَحٌ وَنَشَاطٌ ظَاهِرَانِ، وَهُوَ الْمَعْنَى الَّذِي تَدُلُّ عَلَيْهِ أَمْثِلَةُ الْمَطْبُوعِ.",
+        "الْعُجْبُ وَالِاخْتِيَالُ فِي سِيَاقِ الذَّمِّ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2552,7 +2564,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=43",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرح"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرَحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_009",

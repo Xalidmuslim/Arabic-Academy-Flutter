@@ -4063,18 +4063,29 @@
       "arabic": "مَرْتَبَةٌ",
       "meaning_ar": "مَوْضِعُ شَخْصٍ فِي تَرْتِيبٍ بَيْنَ الْمُتَنَافِسِينَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَرَاتِبُ"
+        "اسْمٌ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنَ الْجَذْرِ «ر ت ب». جَمْعُهُ «مَرَاتِبُ» عَلَى «مَفَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ إِذَا لَمْ يُضَفْ وَلَمْ تُعَرِّفْهُ «أَلْ»."
       ],
       "collocations": [
-        "الْمَرْتَبَةُ الْأُولَى"
+        "الْمَرْتَبَةُ الْأُولَى",
+        "مَرْتَبَةُ الشَّرَفِ",
+        "مَرْتَبَةُ السَّرِيرِ"
       ],
       "examples_ar": [
+        "حَصَلَ الْبَاحِثُ عَلَى مَرْتَبَةِ الشَّرَفِ.",
+        "نَامَ عَلَى مَرْتَبَةٍ مُرِيحَةٍ.",
         "حَصَلَ عَلَى الْمَرْتَبَةِ الْأُولَى."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "رُتْبَةٌ، دَرَجَةٌ: فِي التَّرْتِيبِ.",
+        "مَنْزِلَةٌ: فِي مَعْنَى الْمَكَانَةِ.",
+        "فِرَاشٌ مَحْشُوٌّ: فِي سِيَاقِ النَّوْمِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَرْتَبَةِ» مَجْرُورَةٌ بِـ«عَلَى»، وَ«الشَّرَفِ» مُضَافٌ إِلَيْهِ. وَ«مَرْتَبَةٍ» فِي مِثَالِ النَّوْمِ مَجْرُورَةٌ بِـ«عَلَى»، وَ«مُرِيحَةٍ» نَعْتٌ. وَفِي «حَصَلَ عَلَى الْمَرْتَبَةِ الْأُولَى» «الْأُولَى» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ. اسْتِعْمَالُ «مَرْتَبَةٍ» لِمَا يُنَامُ عَلَيْهِ ثَابِتٌ فِي الْمَعَاجِمِ الْحَدِيثَةِ، وَلَا يُخْلَطُ بِـ«مُرَتَّبَةٍ»، صِفَةِ مَا نُظِّمَ.",
+      "additional_meanings_ar": [
+        "مَنْزِلَةٌ أَوْ دَرَجَةٌ فِي تَرْتِيبٍ، وَإِنْ لَمْ يَكُنْ هُنَاكَ تَنَافُسٌ.",
+        "فِرَاشٌ مَحْشُوٌّ يُنَامُ عَلَيْهِ، وَهُوَ مَعْنًى آخَرُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -4098,7 +4109,38 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/رتب",
+        "https://www.islamarchive.cc/maagem?search=مُرَتَّبٌ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَرْتَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 313,
+        "pdf_page": 316,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u08_022",
