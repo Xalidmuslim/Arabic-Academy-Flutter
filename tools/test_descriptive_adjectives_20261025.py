@@ -482,10 +482,14 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (4, 2, 14))
                 self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"],
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]), (28, 219, 355, 139))
+                self.assertEqual(entry["source_provenance"]["printed_page"], 317)
                 self.assertEqual(entry["sources"], [
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقل",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثبت",
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرب",
                 ])
             elif entry["id"] == "ind_adjective_material_20261025_084":
                 ref, = entry["book_references"]
@@ -887,6 +891,14 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/روح",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/تعب",
                 ])
+            elif entry["id"] in {"ind_adjective_context_20261025_159", "ind_adjective_material_20261025_049"}:
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (317, 320, "left"))
+                academy = "https://www.arabicacademy.gov.eg/ar/search_engine/roots/"
+                roots = ([academy + "قلل", academy + "تبع", academy + "عمر"]
+                         if entry["id"].endswith("_159") else
+                         [academy + "قوم", "https://quran.ksu.edu.sa/tafseer/tabary/sura1-aya6.html", academy + "عوج"])
+                self.assertEqual(entry["sources"], roots)
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
