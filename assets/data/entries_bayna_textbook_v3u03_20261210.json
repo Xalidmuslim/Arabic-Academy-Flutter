@@ -1363,25 +1363,35 @@
       "arabic": "مَشْرُوطٌ",
       "meaning_ar": "مُعَلَّقٌ حُصُولُهُ أَوْ قَبُولُهُ عَلَى تَحَقُّقِ شَرْطٍ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «شَرَطَ»، وَجَذْرُهُ «ش ر ط». الْمُؤَنَّثُ «مَشْرُوطَةٌ»."
+        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «شَرَطَ» مِنْ «ش ر ط». وَالْمُؤَنَّثُ «مَشْرُوطَةٌ». وَيَقْتَرِنُ بِالْبَاءِ لِذِكْرِ الشَّرْطِ فِي مَعْنَى التَّعْلِيقِ."
       ],
       "examples_ar": [
+        "خَاطَ ثَوْبَهُ الْمَشْرُوطَ.",
+        "قَبُولُهُ فِي الْجَامِعَةِ مَشْرُوطٌ بِحُصُولِهِ عَلَى دَرَجَاتٍ عَالِيَةٍ فِي الِاخْتِبَارَاتِ.",
         "الْقَبُولُ مَشْرُوطٌ بِإِتْمَامِ الطَّلَبِ."
       ],
-      "usage_note_ar": "«الْقَبُولُ» مُبْتَدَأٌ، وَ«مَشْرُوطٌ» خَبَرٌ مَرْفُوعٌ، وَتَدْخُلُ الْبَاءُ عَلَى الشَّرْطِ. وَ«غَيْرُ مَشْرُوطٍ» نَفْيُ تَعْلِيقِهِ بِشَرْطٍ.",
+      "usage_note_ar": "«ثَوْبَهُ» مَفْعُولٌ بِهِ، وَ«الْمَشْرُوطَ» نَعْتٌ مَنْصُوبٌ لَهُ؛ أَيْ ذَا الشَّقِّ. وَفِي مِثَالَيِ الْقَبُولِ «مَشْرُوطٌ» خَبَرٌ مَرْفُوعٌ، وَ«بِحُصُولِهِ» أَوْ «بِإِتْمَامِ» يُبَيِّنُ الشَّرْطَ. وَ«عَالِيَةٍ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ مَجْرُورٌ لِـ«دَرَجَاتٍ».",
       "collocations": [
         "قَبُولٌ مَشْرُوطٌ",
-        "مَشْرُوطٌ بِـ"
+        "مَشْرُوطٌ بِـ",
+        "ثَوْبٌ مَشْرُوطٌ"
       ],
       "synonyms": [
-        "مُقَيَّدٌ بِشَرْطٍ: فِي سِيَاقِ تَعْلِيقِ الْقَبُولِ."
+        "مَشْقُوقٌ: فِي وَصْفِ الثَّوْبِ وَنَحْوِهِ.",
+        "مُقَيَّدٌ بِشَرْطٍ، مُعَلَّقٌ عَلَى شَرْطٍ: فِي الْمَعْنَى الثَّانِي."
       ],
       "antonyms": [
-        "غَيْرُ مَشْرُوطٍ: فِي نَفْيِ الشَّرْطِ."
+        "سَلِيمٌ: لِلثَّوْبِ الَّذِي لَا شَقَّ فِيهِ.",
+        "غَيْرُ مَشْرُوطٍ: فِي سِيَاقِ الْقُيُودِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُعَلَّقٌ حُصُولُهُ عَلَى تَحَقُّقِ شَرْطٍ؛ وَيُقَالُ أَيْضًا لِثَوْبٍ شُقَّ.",
+        "مَشْقُوقٌ، كَالثَّوْبِ الَّذِي بِهِ شَقٌّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1420,7 +1430,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=69",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شرط"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَشْرُوطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continues_in_left_column": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 320,
+        "pdf_page": 323,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u03_039",
