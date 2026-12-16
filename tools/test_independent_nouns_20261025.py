@@ -1382,6 +1382,18 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         provenance = entry["source_provenance"]
                         self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (308, 311, "right_top"))
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل'])
+                    elif entry["id"] == "ind_noun_environment_20261026_039":
+                        self.assertEqual(entry["source_provenance"]["print_segment"], "right_tail")
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوط'])
+                    elif entry["id"] == "ind_noun_health_20261025_068":
+                        self.assertEqual(entry["source_provenance"]["print_segment"], "left")
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/مخخ', 'https://khzanah.com/books/7517/text/ar/54'])
+                    elif entry["id"] == "ind_noun_health_20261025_003":
+                        self.assertEqual(entry["source_provenance"]["print_segment"], "left")
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/خبر'])
+                    elif entry["id"] == "ind_noun_community_20261026_218":
+                        self.assertEqual(entry["source_provenance"]["print_segment"], "left")
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلف'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

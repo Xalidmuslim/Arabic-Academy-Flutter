@@ -1494,24 +1494,65 @@
     {
       "id": "ind_noun_environment_20261026_039",
       "arabic": "مُحِيطٌ",
-      "meaning_ar": "مُسَطَّحٌ مَائِيٌّ مَالِحٌ شَدِيدُ الِاتِّسَاعِ بَيْنَ الْقَارَّاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُسَطَّحٌ مَائِيٌّ مَالِحٌ شَدِيدُ الِاتِّسَاعِ بَيْنَ الْقَارَّاتِ.",
+      "additional_meanings_ar": [
+        "مُسَطَّحٌ مَائِيٌّ مَالِحٌ وَاسِعٌ جِدًّا، يُحِيطُ بِأَجْزَاءٍ مِنَ الْيَابِسَةِ وَيَتَّصِلُ بِبِحَارٍ.",
+        "الْوَسَطُ أَوِ الْبِيئَةُ الَّتِي يَعِيشُ فِيهَا الْإِنْسَانُ وَيَتَأَثَّرُ بِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُحِيطَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ اسْمِ الْفَاعِلِ مِنْ «أَحَاطَ يُحِيطُ إِحَاطَةً» مِنْ «ح و ط». أَصْلُ وَزْنِهِ «مُفْعِلٌ» قَبْلَ الْإِعْلَالِ، وَالْجَمْعُ فِي مَعْنَى الْمَاءِ «مُحِيطَاتٌ»."
       ],
       "collocations": [
-        "الْمُحِيطُ الْأَطْلَسِيُّ"
+        "الْمُحِيطُ الْأَطْلَسِيُّ",
+        "الْمُحِيطُ الْهِنْدِيُّ",
+        "الْمُحِيطُ الْهَادِي",
+        "الْمُحِيطُ الِاجْتِمَاعِيُّ"
       ],
       "examples_ar": [
-        "عَبَرَتِ السَّفِينَةُ جُزْءًا مِنَ الْمُحِيطِ."
+        "مِنَ الْمُحِيطَاتِ: الْمُحِيطُ الْهِنْدِيُّ، وَالْمُحِيطُ الْأَطْلَسِيُّ، وَالْمُحِيطُ الْهَادِي.",
+        "يَتَأَثَّرُ الْإِنْسَانُ بِالْمُحِيطِ الَّذِي يَعِيشُ فِيهِ.",
+        "عَبَرَتِ السَّفِينَةُ جُزْءًا مِنَ الْمُحِيطِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِطُولِ الْخَطِّ الَّذِي يُحِيطُ بِشَكْلٍ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي قَائِمَةِ الْمُحِيطَاتِ «الْهِنْدِيُّ» وَ«الْأَطْلَسِيُّ» وَ«الْهَادِي» نُعُوتٌ؛ وَضَمَّةُ «الْهَادِي» مُقَدَّرَةٌ عَلَى الْيَاءِ. وَ«الْإِنْسَانُ» فَاعِلٌ، وَ«الْمُحِيطِ» مَجْرُورٌ بِالْبَاءِ، وَ«الَّذِي» نَعْتٌ. وَفِي أَمْثِلَةِ السُّفُنِ الْمُحِيطُ مَاءٌ، لَا وَسَطٌ اجْتِمَاعِيٌّ؛ وَ«جُزْءًا» مَفْعُولٌ بِهِ فِي مِثَالِ الْعُبُورِ.",
+      "synonyms": [
+        "الْبِيئَةُ: فِي مَعْنَى الْوَسَطِ الَّذِي يَعِيشُ فِيهِ الْإِنْسَانُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حوط"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 308,
+        "pdf_page": 311,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُحِيطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continues_in": "left_top"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 308,
+        "pdf_page": 311,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_040",
