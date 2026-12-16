@@ -289,23 +289,66 @@
       "id": "editorial_institution_20261025_b_011",
       "arabic": "مَصْلَحَةٌ",
       "meaning_ar": "مَنْفَعَةٌ يَحْصُلُ عَلَيْهَا شَخْصٌ أَوْ جَمَاعَةٌ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْفَعَةٌ تَعُودُ عَلَى شَخْصٍ أَوْ جَمَاعَةٍ.",
+        "وَحْدَةٌ إِدَارِيَّةٌ تَقُومُ بِخِدْمَةٍ مُعَيَّنَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَصَالِحُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «ص ل ح»، وَجَمْعُهُ «مَصَالِحُ» عَلَى «مَفَاعِلَ». وَيَرِدُ مُضَافًا فِي الْمَعْنَيَيْنِ."
       ],
       "collocations": [
-        "الْمَصْلَحَةُ الْعَامَّةُ"
+        "الْمَصْلَحَةُ الْعَامَّةُ",
+        "مَصْلَحَةُ الْبَرِيدِ"
       ],
       "examples_ar": [
+        "لَيْسَ لِي مَصْلَحَةٌ فِي هَذَا الْأَمْرِ.",
+        "أَعْمَلُ فِي مَصْلَحَةِ الْبَرِيدِ.",
         "وَازَنَ الْمَسْؤُولُ بَيْنَ الْمَصَالِحِ."
       ],
-      "usage_note_ar": "قَدْ تَكُونُ شَخْصِيَّةً أَوْ عَامَّةً.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «لَيْسَ لِي مَصْلَحَةٌ» «لِي» خَبَرٌ مُقَدَّمٌ، وَ«مَصْلَحَةٌ» اسْمٌ مُؤَخَّرٌ مَرْفُوعٌ. وَفِي «فِي مَصْلَحَةِ الْبَرِيدِ» «مَصْلَحَةِ» مَجْرُورَةٌ وَمُضَافَةٌ إِلَى «الْبَرِيدِ». وَالْمَعْنَى الثَّانِي وَحْدَةٌ إِدَارِيَّةٌ، لَا مَنْفَعَةٌ. وَفِي مِثَالِ الْمُوَازَنَةِ «بَيْنَ» ظَرْفٌ مُضَافٌ وَ«الْمَصَالِحِ» مُضَافٌ إِلَيْهِ.",
+      "synonyms": [
+        "مَنْفَعَةٌ: فِي الْمَعْنَى الْأَوَّلِ.",
+        "وَحْدَةٌ إِدَارِيَّةٌ: فِي مَعْنَى الْجِهَةِ الْمُخْتَصَّةِ."
+      ],
+      "antonyms": [
+        "مَفْسَدَةٌ: فِي مُقَابَلَةِ الْمَنْفَعَةِ فَقَطْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المصلحة"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَصْلَحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_in_print_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_institution_20261025_b_012",
