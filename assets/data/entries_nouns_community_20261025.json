@@ -5915,24 +5915,69 @@
     {
       "id": "ind_noun_community_20261026_186",
       "arabic": "مَعَاشٌ",
-      "meaning_ar": "مَبْلَغٌ دَوْرِيٌّ يُدْفَعُ لِشَخْصٍ فِي نِظَامٍ لِلْتَّقَاعُدِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَبْلَغٌ دَوْرِيٌّ يُدْفَعُ لِشَخْصٍ فِي نِظَامٍ لِلْتَّقَاعُدِ.",
+      "additional_meanings_ar": [
+        "مَا يَعِيشُ بِهِ الْإِنْسَانُ مِنْ طَعَامٍ وَشَرَابٍ وَغَيْرِهِمَا.",
+        "الزَّمَانُ الَّذِي يَسْعَى فِيهِ النَّاسُ لِطَلَبِ مَعِيشَتِهِمْ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَعَاشَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ع ي ش» وَجَمْعُهُ «مَعَايِشُ». وَيَرِدُ لِوَسِيلَةِ الْعَيْشِ أَوْ لِزَمَانِهِ، وَمِنَ اسْتِعْمَالِهِ الْمَالِيِّ «مَعَاشُ التَّقَاعُدِ»."
       ],
       "collocations": [
-        "مَعَاشٌ تَقَاعُدِيٌّ"
+        "مَعَاشٌ تَقَاعُدِيٌّ",
+        "مَصْدَرُ الْمَعَاشِ",
+        "مَعَاشُ التَّقَاعُدِ"
       ],
       "examples_ar": [
-        "تَسَلَّمَ الْمُتَقَاعِدُ مَعَاشَهُ."
+        "كَيْفَ تَحْصُلُ عَلَى مَعَاشِكَ؟",
+        "يَحْصُلُ الصِّغَارُ عَلَى مَعَاشِهِمْ مِنْ أَهْلِهِمْ.",
+        "وَجَعَلْنَا النَّهَارَ مَعَاشًا",
+        "تَسَلَّمَ الْمُتَقَاعِدُ مَعَاشَهُ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِمَا يَعِيشُ بِهِ الْإِنْسَانُ.",
-      "synonyms": [],
+      "usage_note_ar": "«كَيْفَ» اسْمُ اسْتِفْهَامٍ، وَ«مَعَاشِكَ» مَجْرُورٌ بِـ«عَلَى» وَمُضَافٌ. وَ«الصِّغَارُ» فَاعِلٌ، وَ«مَعَاشِهِمْ» مَجْرُورٌ بِـ«عَلَى». وَفِي الْآيَةِ «النَّهَارَ» مَفْعُولٌ بِهِ أَوَّلٌ وَ«مَعَاشًا» ثَانٍ؛ وَالْمُرَادُ وَقْتُ الْكَسْبِ وَطَلَبِ الْعَيْشِ. وَفِي مِثَالِ الْمُتَقَاعِدِ «مَعَاشَهُ» مَفْعُولٌ بِهِ، وَهُوَ مَالُ التَّقَاعُدِ لَا وَقْتُ الْعَيْشِ.",
+      "synonyms": [
+        "رِزْقٌ: فِي سِيَاقِ مَا يَعِيشُ بِهِ الْإِنْسَانُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عيش",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura78-aya11.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعَاشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "78:11",
+        "example_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "example_continuation_column": "left"
+      }
     },
     {
       "id": "ind_noun_community_20261026_187",

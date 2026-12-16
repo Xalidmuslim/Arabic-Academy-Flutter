@@ -1483,6 +1483,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://mc.dlib.nyu.edu/files/books/princeton_aco000112/princeton_aco000112_hi.pdf#page=121",
                             "https://khzanah.com/books/86/text/ar/204",
                         ])
+                    elif entry["id"] == "ind_noun_community_20261026_186":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["example_continuation_column"]), (325, 328, "left"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عيش",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura78-aya11.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
