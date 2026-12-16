@@ -331,6 +331,10 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 source = entry["source_provenance"]
                 self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (316, 319, "right"))
                 self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/زلج', 'https://www.arabicacademy.gov.eg/ar/محرك-البحث/Bolt', 'https://www.arabicacademy.gov.eg/ar/search_engine/roots/ترباس'])
+            elif entry["id"] == "editorial_architecture_20261026_093":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (319, 322, "left"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سمر"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

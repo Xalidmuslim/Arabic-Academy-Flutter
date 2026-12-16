@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print319_left_rest_20261217_1289",
+      "arabic": "مَسِيرَةٌ",
+      "meaning_ar": "خُرُوجُ جَمَاعَةٍ تَسِيرُ لِلتَّعْبِيرِ عَنْ مَطَالِبَ أَوْ لِغَرَضٍ آخَرَ تَجْتَمِعُ عَلَيْهِ.",
+      "additional_meanings_ar": [
+        "مِقْدَارُ مَا يُقْطَعُ مِنَ الطَّرِيقِ فِي مُدَّةٍ مَعْلُومَةٍ."
+      ],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «س ي ر»، وَجَمْعُهُ «مَسِيرَاتٌ». فِي «مَسِيرَةُ شَهْرٍ» تُضَافُ إِلَى مُدَّةٍ لِيُعْرَفَ بِهَا مِقْدَارُ السَّيْرِ."
+      ],
+      "usage_note_ar": "«رِجَالُ» فَاعِلٌ مُضَافٌ وَ«الْمَسِيرَةَ» مَفْعُولٌ بِهِ، وَ«مِنْ دُخُولِ الْجَامِعَةِ» يُبَيِّنُ مَا مُنِعَتْ مِنْهُ. وَفِي مِثَالِ الشَّامِ «مَسِيرَةُ» اسْمُ «كَانَ» مُؤَخَّرٌ وَهُوَ مُضَافٌ، وَ«بَيْنَ» ظَرْفٌ فِي مَوْضِعِ الْخَبَرِ الْمُقَدَّمِ. وَ«مَسِيرَةُ شَهْرٍ» لَا تَدُلُّ عَلَى مُظَاهَرَةٍ، بَلْ عَلَى مِقْدَارِ الْمَسَافَةِ حَسَبَ مُدَّةِ السَّيْرِ.",
+      "synonyms": [
+        "مُظَاهَرَةٌ: فِي سِيَاقِ الْمَطَالِبِ إِذَا سَارَ النَّاسُ مَعًا.",
+        "مَسَافَةُ سَيْرٍ: فِي مَعْنَى مِقْدَارِ الطَّرِيقِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَسِيرَةٌ سِلْمِيَّةٌ",
+        "مَسِيرَةُ شَهْرٍ"
+      ],
+      "examples_ar": [
+        "مَنَعَ رِجَالُ الْأَمْنِ الْمَسِيرَةَ مِنْ دُخُولِ الْجَامِعَةِ.",
+        "كَانَ بَيْنَ الْمَدِينَةِ وَالشَّامِ مَسِيرَةُ شَهْرٍ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "left",
+        "print_segment": "rest",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَسِيرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continued_on_printed_page": 320,
+        "continued_on_pdf_page": 323
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 319,
+        "pdf_page": 322,
+        "print_column": "left",
+        "print_segment": "rest",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سير"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page319_left_rest_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "rest",
+  "printed_page": 319,
+  "pdf_page": 322
+}
