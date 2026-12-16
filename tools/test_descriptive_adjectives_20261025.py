@@ -783,6 +783,23 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "ind_adjective_context_20261025_074": ("قلب", []),
                 }[entry["id"]]
                 self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}", *secondary])
+            elif entry["id"] == "ind_adjective_character_20261025_029":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]),
+                                 (304, 307, "right"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هور"])
+            elif entry["id"] == "ind_adjective_character_20261025_001":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (304, 307, "left"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع'])
+            elif entry["id"] == "ind_adjective_context_20261025_024":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (304, 307, "left"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع'])
+            elif entry["id"] == "ind_adjective_material_20261025_017":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (304, 307, "left"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/متن', 'https://quran.com/51/58'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]

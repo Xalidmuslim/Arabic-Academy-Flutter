@@ -3942,21 +3942,28 @@
       "arabic": "مِثَالٌ",
       "meaning_ar": "شَيْءٌ نَذْكُرُهُ لِنُوَضِّحَ بِهِ فِكْرَةً أَوْ قَاعِدَةً.",
       "synonyms": [
-        "نَمُوذَجٌ"
+        "نَمُوذَجٌ: فِي مَا يُحْتَذَى أَوْ يُذْكَرُ لِلتَّوْضِيحِ.",
+        "قُدْوَةٌ: فِي وَصْفِ شَخْصٍ يُقْتَدَى بِهِ."
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «م ث ل»، وَمِنْ جَمْعِهِ «أَمْثِلَةٌ»."
+        "اِسْمٌ عَلَى «فِعَالٍ» مِنْ «م ث ل»، وَمِنْ جَمْعِهِ «أَمْثِلَةٌ» كَمَا فِي الْمَطْبُوعِ."
       ],
       "collocations": [
         "مِثَالٌ وَاضِحٌ",
-        "عَلَى سَبِيلِ الْمِثَالِ"
+        "عَلَى سَبِيلِ الْمِثَالِ",
+        "مِثَالٌ تَوْضِيحِيٌّ",
+        "مِثَالُ الْخُلُقِ الْحَسَنِ"
       ],
       "examples_ar": [
+        "فَاطِمَةُ مِثَالُ الْخُلُقِ وَالْأَدَبِ.",
+        "لِكُلِّ تَدْرِيبٍ فِي الْكِتَابِ أَمْثِلَةٌ.",
         "أَعْطَانَا الْمُدَرِّسُ مِثَالًا."
       ],
-      "usage_note_ar": "«مِثَالًا» مَفْعُولٌ بِهِ مَنْصُوبٌ فِي «أَعْطَانَا الْمُدَرِّسُ مِثَالًا». وَفِي «عَلَى سَبِيلِ الْمِثَالِ» «سَبِيلِ» مَجْرُورٌ بِـ«عَلَى»، وَ«الْمِثَالِ» مُضَافٌ إِلَيْهِ. لَا يَلْزَمُ أَنْ يَكُونَ الْمِثَالُ قَوْلًا مَأْثُورًا كَالْمَثَلِ السَّائِرِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«فَاطِمَةُ» مُبْتَدَأٌ مَرْفُوعٌ بِغَيْرِ تَنْوِينٍ، وَ«مِثَالُ» خَبَرٌ مُضَافٌ. وَفِي «لِكُلِّ تَدْرِيبٍ فِي الْكِتَابِ أَمْثِلَةٌ» «أَمْثِلَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«مِثَالٌ» غَيْرُ «مَثَلٍ» الَّذِي قَدْ يَكُونُ قَوْلًا سَائِرًا كَـ«الرَّفِيقُ قَبْلَ الطَّرِيقِ».",
+      "additional_meanings_ar": [
+        "نَمُوذَجٌ يُقْتَدَى بِهِ أَوْ شَيْءٌ مُعَيَّنٌ يُذْكَرُ لِتَوْضِيحِ فِكْرَةٍ أَوْ قَاعِدَةٍ."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
@@ -3992,7 +3999,35 @@
           "printed_lesson_page": 47,
           "pdf_lesson_page": 65
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِثَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "level1_topic1_027",
@@ -13732,18 +13767,26 @@
       "arabic": "مَتَى",
       "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنْ وَقْتِ حُدُوثِ شَيْءٍ.",
       "grammar": [
-        "اِسْمُ اِسْتِفْهَامٍ"
+        "اِسْمٌ مَبْنِيٌّ عَلَى السُّكُونِ فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ الزَّمَانِيَّةِ. يَكُونُ اِسْتِفْهَامِيًّا، أَوْ اِسْمَ شَرْطٍ جَازِمًا."
       ],
       "collocations": [
-        "مَتَى تَسْتَيْقِظُ؟"
+        "مَتَى تَسْتَيْقِظُ؟",
+        "مَتَى تَزُورُ؟"
       ],
       "examples_ar": [
+        "مَتَى تَزُورُ أَخَاكَ؟",
+        "مَتَى تُكْرِمِ الْفُقَرَاءَ، أُكْرِمْكَ.",
         "مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "فِي أَيِّ وَقْتٍ: فِي الِاسْتِفْهَامِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي السُّؤَالِ «تَزُورُ» مَضَارِعٌ مَرْفُوعٌ، وَ«أَخَاكَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْأَلِفِ. وَفِي الشَّرْطِ «تُكْرِمْ» فِعْلُ الشَّرْطِ، وَحُرِّكَتِ الْمِيمُ بِالْكَسْرِ عِنْدَ الْوَصْلِ لِالْتِقَاءِ السَّاكِنَيْنِ، وَ«أُكْرِمْكَ» جَوَابُ الشَّرْطِ مَجْزُومٌ.",
+      "additional_meanings_ar": [
+        "اِسْمٌ يُسْأَلُ بِهِ عَنْ زَمَنِ الْفِعْلِ أَوِ الْحَادِثَةِ.",
+        "اِسْمُ شَرْطٍ يَرْبِطُ وَقْتَ حُصُولِ الْجَوَابِ بِوَقْتِ حُصُولِ الشَّرْطِ وَيَجْزِمُ فِعْلَيْنِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -13775,8 +13818,38 @@
       "sources": [
         "https://www.isalkini.com/6842/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=104",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/متى",
+        "https://ablibrary.net/book_content/b/5484/32?lang=ar"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَتَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_025",
@@ -46189,21 +46262,30 @@
     {
       "id": "l2u02_008",
       "arabic": "مُتَنَزَّهٌ",
-      "meaning_ar": "مَكَانٌ مَفْتُوحٌ فِيهِ أَشْجَارٌ وَمَمَرَّاتٌ لِرَاحَةِ الزَّائِرِينَ.",
+      "meaning_ar": "مَكَانٌ مَفْتُوحٌ فِيهِ أَشْجَارٌ وَمَمَرَّاتٌ لِرَاحَةِ الزَّائِرِينَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُتَنَزَّهَاتٌ"
+        "اِسْمُ مَكَانٍ عَلَى «مُتَفَعَّلٍ» مِنْ «تَنَزَّهَ يَتَنَزَّهُ»، وَجَمْعُهُ «مُتَنَزَّهَاتٌ»."
       ],
       "collocations": [
-        "مُتَنَزَّهٌ عَامٌّ"
+        "مُتَنَزَّهٌ عَامٌّ",
+        "مُتَنَزَّهَاتُ الْمَدِينَةِ"
       ],
       "examples_ar": [
-        "ذَهَبْنَا إِلَى الْمُتَنَزَّهِ يَوْمَ الْجُمُعَةِ."
+        "فِي مَدِينَتِنَا مُتَنَزَّهَاتٌ يَقْضِي النَّاسُ فِيهَا أَوْقَاتًا سَعِيدَةً.",
+        "ذَهَبْنَا إِلَى الْمُتَنَزَّهِ يَوْمَ الْجُمُعَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "حَدِيقَةٌ عَامَّةٌ: إِذَا كَانَ الْمَكَانُ حَدِيقَةً مُهَيَّأَةً لِلتَّنَزُّهِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَكَانٌ يُقْصَدُ لِلتَّنَزُّهِ وَالْمَشْيِ وَالرَّاحَةِ."
+      ],
+      "usage_note_ar": "«فِي مَدِينَتِنَا» خَبَرٌ مُقَدَّمٌ وَ«مُتَنَزَّهَاتٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«النَّاسُ» فَاعِلٌ لِـ«يَقْضِي»، وَ«أَوْقَاتًا» مَفْعُولٌ بِهِ، وَ«سَعِيدَةً» نَعْتٌ. وَ«مُتَنَزَّهٌ» بِفَتْحِ الزَّايِ الْمُشَدَّدَةِ مَكَانٌ، وَ«مُتَنَزِّهٌ» بِالْكَسْرِ شَخْصٌ يَتَنَزَّهُ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزه",
+        "https://sina.birzeit.edu/qabas/lemma/2022216500"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -46226,7 +46308,34 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَنَزَّهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u02_009",

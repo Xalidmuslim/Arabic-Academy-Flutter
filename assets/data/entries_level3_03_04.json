@@ -2343,20 +2343,33 @@
     {
       "id": "l3u04_004",
       "arabic": "مَتْنٌ",
-      "meaning_ar": "الْكَلَامُ الَّذِي يَنْتَهِي إِلَيْهِ سَنَدُ الْحَدِيثِ.",
+      "meaning_ar": "الْكَلَامُ الَّذِي يَنْتَهِي إِلَيْهِ سَنَدُ الْحَدِيثِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُتُونٌ"
+        "اِسْمٌ عَلَى «فَعْلٍ». فِي مَعْنَى الظَّهْرِ يُذَكَّرُ وَيُؤَنَّثُ، وَمِنْ جَمْعِهِ «مُتُونٌ» وَ«مِتَانٌ»."
       ],
       "collocations": [
-        "مَتْنُ الْحَدِيثِ"
+        "مَتْنُ الْحَدِيثِ",
+        "مَتْنُ الْكِتَابِ",
+        "عَلَى مَتْنِ السَّفِينَةِ"
       ],
       "examples_ar": [
-        "قَرَأَ الطَّالِبُ مَتْنَ الْحَدِيثِ."
+        "قَفَزَ الْفَارِسُ عَلَى مَتْنِ الْحِصَانِ.",
+        "رَكِبْنَا عَلَى مَتْنِ السَّفِينَةِ.",
+        "تَتَأَلَّفُ كُتُبُ الْقُدَمَاءِ مِنَ الْمَتْنِ، ثُمَّ الشَّرْحِ وَالْحَاشِيَةِ.",
+        "كَانَ الطَّالِبُ فِي الْمَاضِي يَحْفَظُ مُتُونَ الْكُتُبِ.",
+        "قَرَأَ الطَّالِبُ مَتْنَ الْحَدِيثِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "ظَهْرٌ: فِي مَعْنَى ظَهْرِ الدَّابَّةِ.",
+        "النَّصُّ الْأَصْلِيُّ: فِي سِيَاقِ الْكُتُبِ وَشُرُوحِهَا."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي مِثَالَيِ الرُّكُوبِ «مَتْنِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ. وَفِي مِثَالِ الْكُتُبِ «الشَّرْحِ» مَعْطُوفٌ عَلَى «الْمَتْنِ»، وَالْحَاشِيَةِ مَعْطُوفَةٌ عَلَى الشَّرْحِ. وَ«مُتُونَ» مَفْعُولٌ بِهِ لِـ«يَحْفَظُ». وَمَتْنُ الْكِتَابِ غَيْرُ الشَّرْحِ وَالْحَاشِيَةِ، وَمَتْنُ الْحَدِيثِ غَيْرُ سَنَدِهِ.",
+      "additional_meanings_ar": [
+        "ظَهْرُ الدَّابَّةِ، وَيُقَالُ «عَلَى مَتْنِ السَّفِينَةِ» أَيْ عَلَيْهَا أَوْ فِيهَا فِي حَالِ الرُّكُوبِ.",
+        "أَصْلُ نَصِّ الْكِتَابِ الَّذِي يُشْرَحُ وَتُوضَعُ عَلَيْهِ الْحَوَاشِي.",
+        "فِي عِلْمِ الْحَدِيثِ: الْكَلَامُ الَّذِي يَنْتَهِي إِلَيْهِ السَّنَدُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2380,7 +2393,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/متن",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المتن"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَتْنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u04_005",

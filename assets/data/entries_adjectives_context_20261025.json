@@ -861,24 +861,63 @@
     {
       "id": "ind_adjective_context_20261025_024",
       "arabic": "مُتَوَقَّعٌ",
-      "meaning_ar": "تَدُلُّ الْمَعْلُومَاتُ عَلَى أَنَّهُ سَيَحْدُثُ أَوْ يُمْكِنُ حُدُوثُهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَدُلُّ الْمَعْلُومَاتُ عَلَى أَنَّهُ سَيَحْدُثُ أَوْ يُمْكِنُ حُدُوثُهُ.",
+      "additional_meanings_ar": [
+        "مَا يُرَجَّحُ حُدُوثُهُ أَوْ يُنْتَظَرُ وُقُوعُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتَوَقَّعَةٌ"
+        "صِفَةٌ، وَهِيَ اِسْمُ مَفْعُولٍ عَلَى «مُتَفَعَّلٍ» مِنْ «تَوَقَّعَ يَتَوَقَّعُ»؛ وَالْمُؤَنَّثُ «مُتَوَقَّعَةٌ»."
       ],
       "collocations": [
-        "تَغَيُّرٌ مُتَوَقَّعٌ"
+        "تَغَيُّرٌ مُتَوَقَّعٌ",
+        "حَدَثٌ مُتَوَقَّعٌ"
       ],
       "examples_ar": [
-        "كَانَ وُصُولُ الشُّحْنَةِ مُتَوَقَّعًا الْيَوْمَ."
+        "مَا حَدَثَ لَهُ كَانَ أَمْرًا مُتَوَقَّعًا.",
+        "كَانَ وُصُولُ الشُّحْنَةِ مُتَوَقَّعًا الْيَوْمَ."
       ],
-      "usage_note_ar": "لَا يَعْنِي التَّوَقُّعُ أَنَّ الْحَدَثَ مَضْمُونٌ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مَا» اِسْمٌ مَوْصُولٌ مُبْتَدَأٌ، وَ«حَدَثَ لَهُ» صِلَتُهُ، وَجُمْلَةُ «كَانَ أَمْرًا مُتَوَقَّعًا» خَبَرُهُ، وَ«مُتَوَقَّعًا» نَعْتٌ مَنْصُوبٌ. وَ«مُتَوَقَّعٌ» بِالْفَتْحِ لِلْأَمْرِ، أَمَّا «مُتَوَقِّعٌ» بِالْكَسْرِ فَلِلشَّخْصِ الَّذِي يَتَوَقَّعُهُ.",
+      "synonyms": [
+        "مُنْتَظَرٌ",
+        "مُرَجَّحُ الْحُدُوثِ: عِنْدَ قِيَامِ دَلِيلٍ عَلَى رُجْحَانِهِ."
+      ],
+      "antonyms": [
+        "غَيْرُ مُتَوَقَّعٍ",
+        "مُفَاجِئٌ: إِذَا وَقَعَ دُونَ تَوَقُّعٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَوَقَّعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_025",
@@ -1676,23 +1715,32 @@
     {
       "id": "ind_adjective_context_20261025_045",
       "arabic": "مُتَوَفِّرٌ",
-      "meaning_ar": "يُمْكِنُ الْحُصُولُ عَلَيْهِ فِي الْوَقْتِ الْحَاضِرِ لِوُجُودِ كَمِّيَّةٍ مِنْهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُمْكِنُ الْحُصُولُ عَلَيْهِ فِي الْوَقْتِ الْحَاضِرِ لِوُجُودِ كَمِّيَّةٍ مِنْهُ.",
+      "additional_meanings_ar": [
+        "مَوْجُودٌ يُمْكِنُ الْحُصُولُ عَلَيْهِ، أَوْ مُتَحَقِّقٌ فِي الشَّخْصِ أَوِ الشَّيْءِ."
+      ],
       "grammar": [
-        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَوَفَّرَ يَتَوَفَّرُ تَوَفُّرًا»، وَالْجَذْرُ «و ف ر»، وَالْمُؤَنَّثُ «مُتَوَفِّرَةٌ»."
+        "صِفَةٌ، وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَوَفَّرَ يَتَوَفَّرُ»؛ وَالْمُؤَنَّثُ «مُتَوَفِّرَةٌ»."
       ],
       "collocations": [
-        "مُنْتَجٌ مُتَوَفِّرٌ"
+        "مُنْتَجٌ مُتَوَفِّرٌ",
+        "سِلَعٌ مُتَوَفِّرَةٌ",
+        "صِفَاتٌ مُتَوَفِّرَةٌ"
       ],
       "examples_ar": [
-        "كَانَ الْمَقَاسُ الْمَطْلُوبُ مُتَوَفِّرًا فِي الْمَتْجَرِ."
+        "جَمِيعُ السِّلَعِ مُتَوَفِّرَةٌ فِي الْأَسْوَاقِ.",
+        "الصِّفَاتُ الَّتِي تَطْلُبُهَا، مُتَوَفِّرَةٌ فِي الْفَتَاةِ.",
+        "كَانَ الْمَقَاسُ الْمَطْلُوبُ مُتَوَفِّرًا فِي الْمَتْجَرِ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ فِي الْمَتَاجِرِ وَالْمَوَارِدِ وَالْخِدْمَاتِ. فِي «أَنَّهَا مُتَوَفِّرَةٌ» الْوَصْفُ خَبَرٌ مَرْفُوعٌ. لَيْسَ كُلُّ مُتَوَفِّرٍ وَافِرًا؛ وَفِي الدَّرْسِ أُفِيدَتِ الْكَثْرَةُ بِقَوْلِهِ «بِكَمِّيَّاتٍ كَبِيرَةٍ». «غَيْرُ مُتَاحٍ» مُقَابِلٌ فِي سِيَاقِ الْحُصُولِ عَلَى الشَّيْءِ.",
+      "usage_note_ar": "«جَمِيعُ» مُبْتَدَأٌ وَ«السِّلَعِ» مُضَافٌ إِلَيْهِ، وَ«مُتَوَفِّرَةٌ» خَبَرٌ. وَ«الصِّفَاتُ» مُبْتَدَأٌ وَجُمْلَةُ «تَطْلُبُهَا» صِلَةُ «الَّتِي»، وَ«مُتَوَفِّرَةٌ» خَبَرٌ. وَتَوَفُّرُ السِّلْعَةِ فِي السُّوقِ غَيْرُ تَحَقُّقِ صِفَةٍ فِي شَخْصٍ.",
       "synonyms": [
-        "مُتَاحٌ: فِيمَا يُمْكِنُ الْحُصُولُ عَلَيْهِ.",
-        "وَافِرٌ: فِيمَا يُوصَفُ بِكَثْرَةِ الْمِقْدَارِ فَقَطْ."
+        "مُتَاحٌ: فِي السِّلَعِ وَالْمَوَارِدِ الَّتِي يُمْكِنُ الْحُصُولُ عَلَيْهَا.",
+        "مُتَحَقِّقٌ: فِي الصِّفَاتِ وَالشُّرُوطِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "غَيْرُ مُتَاحٍ: فِي الْمَوَارِدِ.",
+        "غَيْرُ مُتَحَقِّقٍ: فِي الصِّفَاتِ وَالشُّرُوطِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -1716,7 +1764,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفر"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَوَفِّرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_046",

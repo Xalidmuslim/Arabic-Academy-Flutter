@@ -568,25 +568,72 @@
     },
     {
       "id": "ind_adjective_material_20261025_017",
-      "arabic": "مُتِينٌ",
-      "meaning_ar": "قَوِيُّ التَّرْكِيبِ وَصَعْبُ التَّمَزُّقِ أَوِ التَّلَفِ بِالِاسْتِعْمَالِ.",
-      "additional_meanings_ar": [],
+      "arabic": "مَتِينٌ",
+      "meaning_ar": "قَوِيُّ التَّرْكِيبِ وَصَعْبُ التَّمَزُّقِ أَوِ التَّلَفِ بِالِاسْتِعْمَالِ.",
+      "additional_meanings_ar": [
+        "شَدِيدُ الْقُوَّةِ وَالتَّمَاسُكِ، وَيُوصَفُ بِهِ الْحَبْلُ وَالْبِنَاءُ وَنَحْوُهُمَا.",
+        "رَاسِخٌ أَوْ قَوِيٌّ: فِي نَحْوِ الْعَلَاقَةِ وَالْحُجَّةِ.",
+        "«الْمَتِينُ»: مِنْ أَسْمَاءِ اللَّهِ الْحُسْنَى، أَيْ ذُو الْقُوَّةِ التَّامَّةِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَتِينَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «مَتُنَ يَمْتُنُ»؛ وَالْمُؤَنَّثُ «مَتِينَةٌ»، وَالْجَمْعُ «مِتَانٌ»."
       ],
       "collocations": [
-        "حَبْلٌ مَتِينٌ"
+        "حَبْلٌ مَتِينٌ",
+        "عَلَاقَةٌ مَتِينَةٌ"
       ],
       "examples_ar": [
+        "إِنَّ اللَّهَ هُوَ الرَّزَّاقُ ذُو الْقُوَّةِ الْمَتِينُ",
+        "رَبَطَتْ بَيْنَ الصَّدِيقَيْنِ عَلَاقَاتٌ مَتِينَةٌ.",
+        "هَذَا حَبْلٌ مَتِينٌ، لَا يُمْكِنُ قَطْعُهُ.",
         "اِشْتَرَى الْعَامِلُ حَبْلًا مَتِينًا."
       ],
-      "usage_note_ar": "تَرِدُ فِي الْأَدَوَاتِ وَالْأَقْمِشَةِ وَالْبِنَاءِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْآيَةِ «الْمَتِينُ» مَرْفُوعٌ وَهُوَ مِنْ أَسْمَاءِ اللَّهِ، وَلَا يُحْمَلُ عَلَى تَمَاسُكِ الْمَوَادِّ. وَ«عَلَاقَاتٌ» فَاعِلٌ مُؤَخَّرٌ لِـ«رَبَطَتْ»، وَ«مَتِينَةٌ» نَعْتٌ. وَفِي مِثَالِ الْحَبْلِ «حَبْلٌ» خَبَرٌ وَ«مَتِينٌ» نَعْتٌ.",
+      "synonyms": [
+        "قَوِيٌّ: فِي مَعْنَى الْمَتَانَةِ.",
+        "رَاسِخٌ: فِي الْعَلَاقَةِ أَوِ الْحُجَّةِ."
+      ],
+      "antonyms": [
+        "ضَعِيفٌ: فِي وَصْفِ الْمَخْلُوقِ وَأَشْيَائِهِ.",
+        "هَشٌّ: فِي بَعْضِ الْمَوَادِّ الَّتِي تَنْكَسِرُ بِسُهُولَةٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/متن",
+        "https://quran.com/51/58"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_quran_full_verse",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَتِينٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "51:58"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_018",

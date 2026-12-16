@@ -5,24 +5,64 @@
     {
       "id": "ind_adjective_character_20261025_001",
       "arabic": "مُتَوَاضِعٌ",
-      "meaning_ar": "لَا يَرَى نَفْسَهُ أَفْضَلَ مِنَ النَّاسِ وَلَا يَتَكَبَّرُ عَلَيْهِمْ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَا يَرَى نَفْسَهُ أَفْضَلَ مِنَ النَّاسِ وَلَا يَتَكَبَّرُ عَلَيْهِمْ.",
+      "additional_meanings_ar": [
+        "مَنْ لَا يَتَكَبَّرُ عَلَى النَّاسِ وَلَا يَتَعَالَى عَلَيْهِمْ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتَوَاضِعَةٌ"
+        "صِفَةٌ، وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُتَفَاعِلٍ» مِنْ «تَوَاضَعَ يَتَوَاضَعُ»؛ وَالْمُؤَنَّثُ «مُتَوَاضِعَةٌ»."
       ],
       "collocations": [
-        "شَخْصٌ مُتَوَاضِعٌ"
+        "شَخْصٌ مُتَوَاضِعٌ",
+        "إِنْسَانٌ مُتَوَاضِعٌ"
       ],
       "examples_ar": [
-        "يُحِبُّ النَّاسُ الْمُعَلِّمَ الْمُتَوَاضِعَ."
+        "أَحَبَّهُ النَّاسُ لِأَنَّهُ مُتَوَاضِعٌ لَا يُمَيِّزُ نَفْسَهُ عَنْهُمْ.",
+        "كُنْ مِنَ الْمُتَوَاضِعِينَ، لَا مِنَ الْمُتَكَبِّرِينَ.",
+        "يُحِبُّ النَّاسُ الْمُعَلِّمَ الْمُتَوَاضِعَ."
       ],
-      "usage_note_ar": "تَظْهَرُ هَذِهِ الصِّفَةُ فِي الْكَلَامِ وَالْمُعَامَلَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«النَّاسُ» فَاعِلٌ لِـ«أَحَبَّهُ»، وَالْهَاءُ مَفْعُولٌ بِهِ. وَ«مُتَوَاضِعٌ» خَبَرُ «أَنَّ» فِي «لِأَنَّهُ». وَ«الْمُتَوَاضِعِينَ» وَ«الْمُتَكَبِّرِينَ» مَجْرُورَانِ بِـ«مِنَ» وَعَلَامَةُ جَرِّهِمَا الْيَاءُ. وَالتَّوَاضُعُ لَا يَعْنِي قِلَّةَ الْمَهَارَةِ أَوْ ضَعْفَ الثِّقَةِ بِالنَّفْسِ.",
+      "synonyms": [
+        "غَيْرُ مُتَكَبِّرٍ: فِي التَّعَامُلِ مَعَ النَّاسِ."
+      ],
+      "antonyms": [
+        "مُتَكَبِّرٌ",
+        "مُسْتَعْلٍ: فِيمَنْ يَتَعَالَى عَلَى غَيْرِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَوَاضِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "upper",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_002",
@@ -1134,23 +1174,61 @@
       "id": "ind_adjective_character_20261025_029",
       "arabic": "مُتَهَوِّرٌ",
       "meaning_ar": "يُقْدِمُ عَلَى الْخَطَرِ دُونَ تَفْكِيرٍ كَافٍ فِي الْعَوَاقِبِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يُقْدِمُ عَلَى أَمْرٍ دُونَ تَرَوٍّ وَدُونَ نَظَرٍ كَافٍ فِي عَاقِبَتِهِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُتَهَوِّرَةٌ"
+        "صِفَةٌ وَهِيَ اِسْمُ فَاعِلٍ عَلَى «مُتَفَعِّلٍ» مِنْ «تَهَوَّرَ يَتَهَوَّرُ»؛ وَالْمُؤَنَّثُ «مُتَهَوِّرَةٌ»، وَالْمَصْدَرُ «تَهَوُّرٌ»."
       ],
       "collocations": [
-        "سَائِقٌ مُتَهَوِّرٌ"
+        "سَائِقٌ مُتَهَوِّرٌ",
+        "تَصَرُّفٌ مُتَهَوِّرٌ"
       ],
       "examples_ar": [
-        "تَجَنَّبَ الْوَلَدُ تَقْلِيدَ السَّائِقِ الْمُتَهَوِّرِ."
+        "ابْتَعِدْ عَنْ هَذَا الشَّخْصِ الْمُتَهَوِّرِ.",
+        "تَجَنَّبَ الْوَلَدُ تَقْلِيدَ السَّائِقِ الْمُتَهَوِّرِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ الشَّجَاعَةِ الْمَقْرُونَةِ بِالْحِكْمَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«ابْتَعِدْ» فِعْلُ أَمْرٍ؛ وَ«هَذَا» فِي مَحَلِّ جَرٍّ بِـ«عَنْ»، وَ«الشَّخْصِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«الْمُتَهَوِّرِ» نَعْتٌ مَجْرُورٌ. وَالتَّهَوُّرُ إِقْدَامٌ بِغَيْرِ حِسَابٍ، بَيْنَمَا الشَّجَاعَةُ لَا تَنْفِي النَّظَرَ فِي الْعَوَاقِبِ.",
+      "synonyms": [
+        "مُنْدَفِعٌ: فِي الْإِقْدَامِ دُونَ تَرَوٍّ."
+      ],
+      "antonyms": [
+        "مُتَرَوٍّ",
+        "مُتَأَنٍّ: فِي تَقْدِيرِ الْعَاقِبَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هور"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُتَهَوِّرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "right",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_030",

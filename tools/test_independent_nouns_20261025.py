@@ -1328,6 +1328,16 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (302, 305, "right"))
                         root = "تبع" if entry["id"] == "ind_noun_health_20261025_115" else "تحف"
                         self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
+                    elif entry["id"] == "ind_noun_community_20261026_208":
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]),
+                                         (304, 307, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزه",
+                                                            "https://sina.birzeit.edu/qabas/lemma/2022216500"])
+                    elif entry["id"] == "ind_noun_education_20261025_048":
+                        provenance = entry["source_provenance"]
+                        self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (304, 307, "left"))
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل'])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

@@ -7,18 +7,31 @@
       "arabic": "مَثَلٌ",
       "meaning_ar": "قَوْلٌ قَصِيرٌ مَشْهُورٌ يُسْتَعْمَلُ لِبَيَانِ حِكْمَةٍ أَوْ حَالٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَمْثَالٌ"
+        "اِسْمٌ عَلَى «فَعَلٍ» مِنْ «م ث ل»؛ وَجَمْعُهُ «أَمْثَالٌ». وَيَخْتَلِفُ فِي الضَّبْطِ عَنْ «مِثْلٍ» وَ«مِثَالٍ»."
       ],
       "collocations": [
-        "مَثَلٌ عَرَبِيٌّ"
+        "مَثَلٌ عَرَبِيٌّ",
+        "ضَرَبَ مَثَلًا",
+        "مَثَلٌ سَائِرٌ"
       ],
       "examples_ar": [
-        "ذَكَرَ الْمُعَلِّمُ مَثَلًا عَرَبِيًّا."
+        "لِلْعَرَبِ أَمْثَالٌ كَثِيرَةٌ مِنْهَا: الرَّفِيقُ قَبْلَ الطَّرِيقِ.",
+        "وَجَعَلْنَاهُ مَثَلًا لِبَنِي إِسْرَائِيلَ",
+        "هُوَ مَثَلُكَ فِي الْأَدَبِ.",
+        "ذَكَرَ الْمُعَلِّمُ مَثَلًا عَرَبِيًّا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَوْلٌ سَائِرٌ: فِي الْمَثَلِ الْمَأْثُورِ.",
+        "عِبْرَةٌ: فِي سِيَاقِ الِاعْتِبَارِ.",
+        "نَظِيرٌ: فِي مَعْنَى الشَّبِيهِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لِلْعَرَبِ» خَبَرٌ مُقَدَّمٌ وَ«أَمْثَالٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«مَثَلًا» فِي الْآيَةِ مَفْعُولٌ بِهِ ثَانٍ لِـ«جَعَلْنَاهُ». وَ«مَثَلُكَ» خَبَرٌ مُضَافٌ. وَقَوْلُهُمْ «الرَّفِيقُ قَبْلَ الطَّرِيقِ» مَثَلٌ سَائِرٌ، أَمَّا فِي الْآيَةِ فَالْمَعْنَى الْعِبْرَةُ.",
+      "additional_meanings_ar": [
+        "قَوْلٌ مَأْثُورٌ يُسْتَعْمَلُ فِي مَوْقِفٍ يُشْبِهُ الْمَوْقِفَ الَّذِي قِيلَ فِيهِ.",
+        "عِبْرَةٌ يُنْتَفَعُ بِهَا.",
+        "شَبِيهٌ أَوْ نَظِيرٌ فِي صِفَةٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -42,7 +55,44 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مثل",
+        "https://quran.com/43/59"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "middle_and_lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَثَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "43:59",
+        "continued_on": {
+          "printed_page": 305,
+          "pdf_page": 308
+        }
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 304,
+        "pdf_page": 307,
+        "print_column": "left",
+        "print_segment": "middle_and_lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u11_002",
