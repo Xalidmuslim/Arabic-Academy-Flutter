@@ -2627,24 +2627,28 @@
       "arabic": "مُعَانَاةٌ",
       "meaning_ar": "مُكَابَدَةُ مَشَقَّةٍ أَوْ أَلَمٍ وَتَحَمُّلُهُ.",
       "grammar": [
-        "مَصْدَرُ عَانَى يُعَانِي؛ الْجَذْرُ ع ن ي، وَالْوَزْنُ مُفَاعَلَةٌ قَبْلَ الْإِعْلَالِ.",
-        "تُضَافُ إِلَى مَنْ يُعَانِي أَوْ مَا يُعَانِيهِ بِحَسَبِ السِّيَاقِ، وَيَرِدُ ذِكْرُ السَّبَبِ مَعَ «مِنْ»."
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «عَانَى يُعَانِي» مِنْ «ع ن ي». وَالْفِعْلُ نَاقِصٌ يَائِيٌّ، يَرِدُ مَعَ مَفْعُولٍ بِهِ أَوْ مَعَ «مِنْ» لِبَيَانِ سَبَبِ الْمُعَانَاةِ."
       ],
       "examples_ar": [
+        "رَفَعَ عَنْهُ مُعَانَاةَ الْفَقْرِ.",
+        "كَفَاهُ اللَّهُ شَرَّ مُعَانَاةِ الظُّلْمِ.",
         "خَفَّفَ الدَّعْمُ مِنْ مُعَانَاةِ الْأُسْرَةِ.",
         "طَالَتْ مُعَانَاتُهُ مِنْ نَقْصِ الْمَاءِ."
       ],
       "collocations": [
         "تَخْفِيفُ الْمُعَانَاةِ",
-        "مُعَانَاةٌ مِنَ الْعَطَشِ"
+        "مُعَانَاةٌ مِنَ الْعَطَشِ",
+        "مُعَانَاةُ الْفَقْرِ",
+        "مُعَانَاةٌ مِنَ الْأَلَمِ"
       ],
       "synonyms": [
-        "مُكَابَدَةٌ، وَمُقَاسَاةٌ: فِي تَحَمُّلِ الْمَشَقَّةِ."
+        "مُكَابَدَةٌ",
+        "مُقَاسَاةٌ"
       ],
       "antonyms": [
-        "رَاحَةٌ: فِي سِيَاقِ زَوَالِ الْمَشَقَّةِ أَوِ الْأَلَمِ."
+        "رَاحَةٌ: فِي مُقَابَلَةِ الْمَشَقَّةِ."
       ],
-      "usage_note_ar": "تُفِيدُ الْمُعَانَاةُ تَحَمُّلَ مَا يَشُقُّ، لَا مُجَرَّدَ وُجُودِ مُشْكِلَةٍ. «مُعَانَاةِ» فِي الْمِثَالِ الْأَوَّلِ مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ إِلَى «الْأُسْرَةِ». وَ«مُعَانَاتُهُ» فِي الثَّانِي فَاعِلٌ مَرْفُوعٌ، وَتَبْرُزُ التَّاءُ عِنْدَ الْإِضَافَةِ إِلَى الضَّمِيرِ.",
+      "usage_note_ar": "فِي «رَفَعَ عَنْهُ مُعَانَاةَ الْفَقْرِ» «مُعَانَاةَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَفِي «كَفَاهُ اللَّهُ» الْهَاءُ مَفْعُولٌ أَوَّلٌ وَ«شَرَّ» ثَانٍ وَ«اللَّهُ» فَاعِلٌ. وَفِي مِثَالِ الدَّعْمِ «مُعَانَاةِ» مَجْرُورٌ بِـ«مِنْ»، وَفِي مِثَالِ الْمَاءِ «مُعَانَاتُهُ» فَاعِلٌ وَ«مِنْ نَقْصِ» لِبَيَانِ السَّبَبِ. وَالْمُعَانَاةُ مَا يَقَاسِيهِ الْإِنْسَانُ؛ وَالْفَقْرُ أَوِ الظُّلْمُ قَدْ يَكُونُ سَبَبًا لَهَا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2686,9 +2690,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُعَانَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u09_055",

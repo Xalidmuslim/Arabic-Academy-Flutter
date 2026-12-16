@@ -2221,23 +2221,24 @@
       "id": "bayna_textbook_v2u05_056",
       "arabic": "مَعَاهِدُ",
       "meaning_ar": "مُؤَسَّسَاتٌ تُقَدِّمُ تَعْلِيمًا أَوْ تَدْرِيبًا فِي مَجَالٍ أَوْ مَجَالَاتٍ مُحَدَّدَةٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جَمْعُ «مَعْهَدٍ». وَفِي التَّعْلِيمِ هِيَ مُؤَسَّسَاتٌ لِلدِّرَاسَةِ أَوِ التَّدْرِيبِ."
+      ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» لِـ«مَعْهَدٍ» عَلَى «مَفْعَلٍ» مِنْ «ع ه د». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «ع ه د»، وَمُفْرَدُهُ «مَعْهَدٌ». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
-      "synonyms": [
-        "مُؤَسَّسَاتٌ تَعْلِيمِيَّةٌ: وَصْفٌ أَعَمُّ فِي هٰذَا السِّيَاقِ، لَا مُرَادِفٌ تَامٌّ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
         "مَعَاهِدُ اللُّغَاتِ",
-        "الِالْتِحَاقُ بِالْمَعَاهِدِ"
+        "الِالْتِحَاقُ بِالْمَعَاهِدِ",
+        "مَعَاهِدُ التَّدْرِيبِ"
       ],
       "examples_ar": [
         "يَدْرُسُ الطُّلَّابُ فِي مَعَاهِدَ مُتَخَصِّصَةٍ.",
         "تُقَدِّمُ مَعَاهِدُ اللُّغَاتِ دُرُوسًا لِلْمُبْتَدِئِينَ."
       ],
-      "usage_note_ar": "«مَعَاهِدُ» بِفَتْحِ الْمِيمِ جَمْعُ «مَعْهَدٍ». وَ«مُعَاهِدٌ» بِضَمِّ الْمِيمِ اِسْمُ فَاعِلٍ مِنْ «عَاهَدَ»، لَا جَمْعٌ.",
+      "usage_note_ar": "«مَعَاهِدَ» مَجْرُورٌ بِالْفَتْحَةِ مَا لَمْ يُضَفْ أَوْ يُعَرَّفْ بِـ«أَلْ»، وَ«مُتَخَصِّصَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي «تُقَدِّمُ مَعَاهِدُ اللُّغَاتِ دُرُوسًا» «مَعَاهِدُ» فَاعِلٌ مُضَافٌ وَ«دُرُوسًا» مَفْعُولٌ بِهِ. وَالْمَطْبُوعُ يُحِيلُ إِلَى «مَعْهَدٍ»، وَالْمِثَالَانِ مِنَ التَّحْرِيرِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -2275,7 +2276,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=139",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عهد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعَاهِدُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَعْهَدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 325,
+        "pdf_page": 328,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u05_057",
