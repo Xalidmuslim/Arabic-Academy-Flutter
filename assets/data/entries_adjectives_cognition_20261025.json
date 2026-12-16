@@ -383,24 +383,66 @@
     {
       "id": "ind_adjective_cognition_20261025_009",
       "arabic": "مُخْتَصَرٌ",
-      "meaning_ar": "قَلِيلُ الْأَلْفَاظِ مَعَ الْحِفَاظِ عَلَى الْمَعَانِي الْأَسَاسِيَّةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَلِيلُ الْأَلْفَاظِ مَعَ الْحِفَاظِ عَلَى الْمَعَانِي الْأَسَاسِيَّةِ.",
+      "additional_meanings_ar": [
+        "مُوجَزٌ؛ قَلِيلُ الْأَلْفَاظِ بِالنِّسْبَةِ إِلَى مَا يُمْكِنُ بَسْطُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُخْتَصَرَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ عَلَى «مُفْتَعَلٍ» مِنْ «اخْتَصَرَ يَخْتَصِرُ اخْتِصَارًا» مِنْ «ق ص ر». الْمُؤَنَّثُ «مُخْتَصَرَةٌ». وَيَرِدُ اسْمًا لِنَصٍّ مُوجَزٍ، وَجَمْعُهُ حِينَئِذٍ «مُخْتَصَرَاتٌ»."
       ],
       "collocations": [
-        "نَصٌّ مُخْتَصَرٌ"
+        "نَصٌّ مُخْتَصَرٌ",
+        "شَرْحٌ مُخْتَصَرٌ",
+        "خُطْبَةٌ مُخْتَصَرَةٌ"
       ],
       "examples_ar": [
-        "قَرَأَ الطَّالِبُ شَرْحًا مُخْتَصَرًا."
+        "أَلْقَى الْإِمَامُ خُطْبَةً مُخْتَصَرَةً.",
+        "خَيْرُ الْكَلَامِ الْمُخْتَصَرُ الْمُفِيدُ.",
+        "أُرِيدُ كِتَابًا مُخْتَصَرًا فِي النَّحْوِ.",
+        "قَرَأَ الطَّالِبُ شَرْحًا مُخْتَصَرًا."
       ],
-      "usage_note_ar": "هِيَ صِفَةٌ لِلنُّصُوصِ وَالْعُرُوضِ الْقَصِيرَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«خُطْبَةً» وَ«كِتَابًا» وَ«شَرْحًا» مَفْعُولَاتٌ بِهَا فِي جُمَلِهَا، وَمَا بَعْدَهَا مِنَ الصِّفَةِ نَعْتٌ مَنْصُوبٌ. وَفِي «خَيْرُ الْكَلَامِ الْمُخْتَصَرُ الْمُفِيدُ» «خَيْرُ» مُبْتَدَأٌ، وَ«الْمُخْتَصَرُ» خَبَرٌ؛ لِذَلِكَ لَا يُجَرُّ تَبَعًا لِـ«الْكَلَامِ». وَ«مُخْتَصِرٌ» بِكَسْرِ الصَّادِ مَنْ يَخْتَصِرُ.",
+      "synonyms": [
+        "مُوجَزٌ"
+      ],
+      "antonyms": [
+        "مُطَوَّلٌ: فِي وَصْفِ النَّصِّ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصر"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُخْتَصَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_010",

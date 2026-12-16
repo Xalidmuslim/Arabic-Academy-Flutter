@@ -4139,24 +4139,68 @@
     {
       "id": "ind_adjective_context_20261025_124",
       "arabic": "مُخَصَّصٌ",
-      "meaning_ar": "جُعِلَ لِغَرَضٍ أَوْ لِشَخْصٍ مُعَيَّنٍ دُونَ غَيْرِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُعِلَ لِغَرَضٍ أَوْ لِشَخْصٍ مُعَيَّنٍ دُونَ غَيْرِهِ.",
+      "additional_meanings_ar": [
+        "مَا جُعِلَ لِشَخْصٍ أَوْ فِئَةٍ أَوْ غَرَضٍ مُعَيَّنٍ دُونَ غَيْرِهِ.",
+        "الْمُخَصَّصَاتُ: مَزَايَا مَالِيَّةٌ تُعْطَى لِلشَّخْصِ زِيَادَةً عَلَى رَاتِبِهِ فِي السِّيَاقِ الْوَظِيفِيِّ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُخَصَّصَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ عَلَى «مُفَعَّلٍ» مِنْ «خَصَّصَ يُخَصِّصُ تَخْصِيصًا» مِنْ «خ ص ص». الْمُؤَنَّثُ «مُخَصَّصَةٌ». وَ«مُخَصَّصَاتٌ» جَمْعٌ يُسْتَعْمَلُ اسْمًا لِلْمَبَالِغِ وَالْمَزَايَا الْمَالِيَّةِ."
       ],
       "collocations": [
-        "مَكَانٌ مُخَصَّصٌ"
+        "مَكَانٌ مُخَصَّصٌ",
+        "مَقْعَدٌ مُخَصَّصٌ",
+        "مُخَصَّصَاتٌ مَالِيَّةٌ"
       ],
       "examples_ar": [
-        "هَذَا الْمَدْخَلُ مُخَصَّصٌ لِلْعُمَّالِ."
+        "هَذِهِ الْمَقَاعِدُ مُخَصَّصَةٌ لِلْوُزَرَاءِ.",
+        "لِمُدِيرِ الشَّرِكَةِ مُخَصَّصَاتٌ كَثِيرَةٌ.",
+        "الْوَظِيفَةُ رَاتِبُهَا كَبِيرٌ، وَلَكِنْ لَيْسَ لَهَا مُخَصَّصَاتٌ.",
+        "هَذَا الْمَدْخَلُ مُخَصَّصٌ لِلْعُمَّالِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِاللَّامِ إِلَى الْغَرَضِ أَوِ الْمُسْتَفِيدِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمَقَاعِدُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«مُخَصَّصَةٌ» خَبَرٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي مِثَالِ الْمُدِيرِ «مُخَصَّصَاتٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«كَثِيرَةٌ» نَعْتٌ. وَفِي «لَيْسَ لَهَا مُخَصَّصَاتٌ» «مُخَصَّصَاتٌ» اسْمُ «لَيْسَ» مُؤَخَّرٌ. وَفِي مِثَالِ الْمَدْخَلِ «مُخَصَّصٌ» خَبَرٌ يَدُلُّ عَلَى حَصْرِ الِاسْتِعْمَالِ.",
+      "synonyms": [
+        "مَحْجُوزٌ: فِي سِيَاقِ حَصْرِ الِاسْتِعْمَالِ.",
+        "بَدَلَاتٌ مَالِيَّةٌ: إِذَا كَانَ الْمَقْصُودُ زِيَادَاتِ الرَّاتِبِ."
+      ],
+      "antonyms": [
+        "عَامٌّ: فِي مُقَابَلَةِ مَا خُصِّصَ لِفِئَةٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُخَصَّصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_125",

@@ -3554,18 +3554,24 @@
       "arabic": "مُخْتَرِعٌ",
       "meaning_ar": "شَخْصٌ يُوَجِدُ جِهَازًا أَوْ طَرِيقَةً جَدِيدَةً.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُخْتَرِعُونَ"
+        "اسْمُ فَاعِلٍ عَلَى «مُفْتَعِلٍ» مِنْ «اخْتَرَعَ يَخْتَرِعُ اخْتِرَاعًا»، مِنْ «خ ر ع». الْمُؤَنَّثُ «مُخْتَرِعَةٌ»، وَالْجَمْعُ «مُخْتَرِعُونَ»."
       ],
       "collocations": [
-        "مُخْتَرِعٌ مَاهِرٌ"
+        "مُخْتَرِعٌ مَاهِرٌ",
+        "مُخْتَرِعُ آلَةٍ"
       ],
       "examples_ar": [
-        "صَمَّمَ الْمُخْتَرِعُ آلَةً جَدِيدَةً."
+        "هِيَ مُخْتَرِعَةُ طَرِيقَةٍ جَدِيدَةٍ لِتَرْشِيدِ اسْتِهْلَاكِ الْمَاءِ.",
+        "صَمَّمَ الْمُخْتَرِعُ آلَةً جَدِيدَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُبْتَكِرٌ: فِيمَا يُنْشِئُهُ مِنْ شَيْءٍ جَدِيدٍ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "شَخْصٌ يَبْتَكِرُ شَيْئًا أَوْ طَرِيقَةً جَدِيدَةً لَمْ تَكُنْ مَعْرُوفَةً مِنْ قَبْلُ."
+      ],
+      "usage_note_ar": "«الْمُخْتَرِعُ» فَاعِلٌ، وَ«آلَةً» مَفْعُولٌ بِهِ، وَ«جَدِيدَةً» نَعْتٌ. وَفِي مِثَالِ الطَّرِيقَةِ «مُخْتَرِعَةٌ» خَبَرٌ مَرْفُوعٌ، وَ«طَرِيقَةٍ» مُضَافٌ إِلَيْهِ. وَ«مُخْتَرَعٌ» بِفَتْحِ الرَّاءِ هُوَ الشَّيْءُ الْمُبْتَكَرُ، لَا صَاحِبُهُ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -3589,7 +3595,36 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خرع"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُخْتَرِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_gloss"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_gloss",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u16_021",

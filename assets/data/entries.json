@@ -49139,23 +49139,25 @@
     {
       "id": "l2u03_006",
       "arabic": "مَخْطُوبَةٌ",
-      "meaning_ar": "امْرَأَةٌ طَلَبَ رَجُلٌ الزَّوَاجَ مِنْهَا وَوَافَقَتْ.",
+      "meaning_ar": "امْرَأَةٌ طَلَبَ رَجُلٌ الزَّوَاجَ مِنْهَا وَوَافَقَتْ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ مُؤَنَّثٌ عَلَى «مَفْعُولَةٍ» مِنْ «خَطَبَ الْمَرْأَةَ»، وَجَذْرُهُ «خ ط ب». جَمْعُهُ «مَخْطُوبَاتٌ»."
+        "اسْمُ مَفْعُولٍ مُؤَنَّثٌ عَلَى «مَفْعُولَةٍ» مِنْ «خَطَبَ فُلَانَةَ خِطْبَةً»، مِنْ «خ ط ب». وَجَمْعُهُ «مَخْطُوبَاتٌ»."
       ],
       "collocations": [
         "فَتَاةٌ مَخْطُوبَةٌ",
         "الْخَاطِبُ وَالْمَخْطُوبَةُ"
       ],
       "examples_ar": [
-        "تَتَحَدَّثُ الْمَخْطُوبَةُ مَعَ أُسْرَتِهَا."
+        "ظَلَّتْ زَيْنَبُ مَخْطُوبَةً ثَلَاثَ سَنَوَاتٍ، دُونَ أَنْ يَتِمَّ الزَّوَاجُ.",
+        "لَيْلَى مَخْطُوبَةٌ لِابْنِ عَمِّهَا.",
+        "تَتَحَدَّثُ الْمَخْطُوبَةُ مَعَ أُسْرَتِهَا."
       ],
-      "synonyms": [
-        "مَنْ تَمَّتْ خِطْبَتُهَا: عِبَارَةٌ مُسَاوِيَةٌ فِي هَذَا السِّيَاقِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«الْمَخْطُوبَةُ» فَاعِلٌ مَرْفُوعٌ فِي الْمِثَالِ، وَ«مَعَ» ظَرْفٌ مَنْصُوبٌ وَهُوَ مُضَافٌ. الْخِطْبَةُ لَا تَجْعَلُ الْمَخْطُوبَةَ زَوْجَةً؛ فَعَقْدُ الزَّوَاجِ أَمْرٌ آخَرُ.",
+      "additional_meanings_ar": [
+        "فَتَاةٌ طُلِبَتْ لِلزَّوَاجِ وَهِيَ فِي فَتْرَةِ الْخِطْبَةِ."
+      ],
+      "usage_note_ar": "«زَيْنَبُ» اسْمُ «ظَلَّتْ» مَرْفُوعٌ بِلَا تَنْوِينٍ، وَ«مَخْطُوبَةً» خَبَرُهَا. وَ«ثَلَاثَ» ظَرْفُ زَمَانٍ مُضَافٌ. وَ«لَيْلَى» مُبْتَدَأٌ وَ«مَخْطُوبَةٌ» خَبَرٌ، وَفِي الْمِثَالِ الْآخَرِ «الْمَخْطُوبَةُ» فَاعِلٌ. وَالْخِطْبَةُ غَيْرُ عَقْدِ الزَّوَاجِ؛ فَلَا تُسْتَعْمَلُ «زَوْجَةٌ» مُرَادِفًا لَهَا.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
@@ -49198,7 +49200,35 @@
           "printed_lesson_page": 47,
           "pdf_lesson_page": 65
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَخْطُوبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u03_007",

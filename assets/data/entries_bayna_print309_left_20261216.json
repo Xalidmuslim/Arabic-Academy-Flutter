@@ -1,0 +1,63 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print309_left_20261216_1209",
+      "arabic": "مِخْلَبٌ",
+      "meaning_ar": "ظُفْرٌ مُقَوَّسٌ فِي طَرَفِ إِصْبَعِ الطَّائِرِ أَوْ بَعْضِ الْحَيَوَانَاتِ، كَالْقِطِّ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اسْمٌ مُذَكَّرٌ عَلَى «مِفْعَلٍ» مِنْ «خ ل ب»، وَالْجَمْعُ «مَخَالِبُ». وَهُوَ جَمْعُ تَكْسِيرٍ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
+      ],
+      "usage_note_ar": "«لِلْقِطِّ» خَبَرٌ مُقَدَّمٌ، وَ«مَخَالِبُ» مُبْتَدَأٌ مُؤَخَّرٌ لَا يُنَوَّنُ، وَ«قَوِيَّةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَ«ظُفْرٌ» أَعَمُّ مِنْ «مِخْلَبٍ»، فَلَا يُسَمَّى كُلُّ ظُفْرٍ مِخْلَبًا فِي الِاسْتِعْمَالِ الدَّقِيقِ.",
+      "synonyms": [
+        "ظُفْرٌ: فِي وَصْفِ الْقِطِّ أَوِ الطَّائِرِ، لَا عَلَى وَجْهِ التَّطَابُقِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "مَخَالِبُ الْقِطِّ",
+        "مِخْلَبُ الطَّائِرِ"
+      ],
+      "examples_ar": [
+        "لِلْقِطِّ مَخَالِبُ قَوِيَّةٌ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِخْلَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خلب"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page309_left_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left",
+  "printed_page": 309,
+  "pdf_page": 312
+}

@@ -2084,25 +2084,32 @@
       "arabic": "مُخْطِئٌ",
       "meaning_ar": "مَنْ يَقَعُ فِي خَطَإٍ أَوْ لَا يُصِيبُ الصَّوَابَ.",
       "grammar": [
-        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفْعِلٍ» مِنْ «أَخْطَأَ يُخْطِئُ»، وَجَذْرُهُ «خ ط أ». الْمُؤَنَّثُ «مُخْطِئَةٌ»، وَالْجَمْعُ «مُخْطِئُونَ» وَ«مُخْطِئَاتٌ»."
+        "اسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَخْطَأَ يُخْطِئُ إِخْطَاءً»، مِنْ «خ ط أ». الْمُؤَنَّثُ «مُخْطِئَةٌ» وَالْجَمْعُ «مُخْطِئُونَ»."
       ],
       "examples_ar": [
+        "عَاقَبَ الْقَاضِي الْمُخْطِئَ.",
+        "أَظُنُّكَ مُخْطِئًا فِي كَلَامِكَ.",
         "صَحَّحَ الطَّالِبُ الْمُخْطِئُ جَوَابَهُ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ وَ«الْمُخْطِئُ» نَعْتٌ مَرْفُوعٌ، وَ«جَوَابَهُ» مَفْعُولٌ بِهِ. وَقَدْ يُخْطِئُ الشَّخْصُ دُونَ قَصْدٍ؛ فَلَا يَلْزَمُ مِنْ «مُخْطِئٍ» أَنَّهُ تَعَمَّدَ.",
+      "usage_note_ar": "«الْقَاضِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الْمُخْطِئَ» مَفْعُولٌ بِهِ. وَ«مُخْطِئًا» فِي مِثَالِ الظَّنِّ مَفْعُولٌ ثَانٍ. وَفِي مِثَالِ الطَّالِبِ «الْمُخْطِئُ» نَعْتٌ مَرْفُوعٌ. وَهَمْزَتُهُ عَلَى نَبْرَةٍ لِكَسْرِ الطَّاءِ. وَ«مُخْطِئٌ» لَا يَقْتَضِي تَعَمُّدَ الْخَطَأِ.",
       "collocations": [
         "مُخْطِئٌ فِي الْحِسَابِ",
-        "اعْتِرَافُ الْمُخْطِئِ"
+        "اعْتِرَافُ الْمُخْطِئِ",
+        "مُخْطِئٌ فِي الْجَوَابِ"
       ],
       "synonyms": [
-        "غَالِطٌ: فِيمَنْ لَمْ يُصِبِ الصَّوَابَ."
+        "مُجَانِبٌ لِلصَّوَابِ"
       ],
       "antonyms": [
         "مُصِيبٌ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الشَّخْصُ الَّذِي وَقَعَ فِي خَطَأٍ أَوْ جَانَبَ الصَّوَابَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2139,9 +2146,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أخطأ"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/أخطأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خطأ",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صوب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُخْطِئٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u12_048",

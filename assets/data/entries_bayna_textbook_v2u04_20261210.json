@@ -1646,9 +1646,11 @@
       "id": "bayna_textbook_v2u04_043",
       "arabic": "مُخَدِّرَاتٌ",
       "meaning_ar": "مَوَادُّ تُؤَثِّرُ فِي الْجِهَازِ الْعَصَبِيِّ، وَيُرَادُ بِهَا فِي هَذَا الدَّرْسِ مَا يَقْتَرِنُ تَعَاطِيهِ بِالضَّرَرِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَوَادُّ تُؤَثِّرُ فِي الْجِهَازِ الْعَصَبِيِّ، وَيَشِيعُ اللَّفْظُ فِي سِيَاقِ التَّعَاطِي وَالْوِقَايَةِ مِنْ أَضْرَارِهِ."
+      ],
       "grammar": [
-        "جَمْعٌ بِالْأَلِفِ وَالتَّاءِ لِـ«مُخَدِّرٍ» فِي تَسْمِيَةِ هَذِهِ الْمَوَادِّ. وَ«مُخَدِّرٌ» اسْمُ فَاعِلٍ مِنْ «خَدَّرَ» عَلَى وَزْنِ «مُفَعِّلٍ»، وَجَذْرُهُ «خ د ر»."
+        "جَمْعُ مُؤَنَّثٍ سَالِمٌ مِنْ «مُخَدِّرَةٍ»، وَالْمُذَكَّرُ «مُخَدِّرٌ»، اسْمُ فَاعِلٍ مِنْ «خَدَّرَ يُخَدِّرُ تَخْدِيرًا»، مِنْ «خ د ر»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1657,10 +1659,12 @@
         "الْوِقَايَةُ مِنَ الْمُخَدِّرَاتِ"
       ],
       "examples_ar": [
+        "انْتَشَرَتِ الْمُخَدِّرَاتُ بَيْنَ بَعْضِ الشَّبَابِ.",
+        "لِلْمُخَدِّرَاتِ أَضْرَارٌ عَظِيمَةٌ عَلَى الْفَرْدِ وَالْمُجْتَمَعِ.",
         "تَحَدَّثَ الطَّبِيبُ عَنْ أَضْرَارِ الْمُخَدِّرَاتِ.",
         "قَرَأَ الطُّلَّابُ عَنِ الْوِقَايَةِ مِنَ الْمُخَدِّرَاتِ."
       ],
-      "usage_note_ar": "«الْمُخَدِّرَاتُ» فِي دَرْسِ الْمَدِينَةِ مُشْكِلَةٌ اجْتِمَاعِيَّةٌ. أَمَّا «التَّخْدِيرُ الطِّبِّيُّ» فَاسْتِعْمَالٌ طِبِّيٌّ مُخْتَلِفٌ.",
+      "usage_note_ar": "«الْمُخَدِّرَاتُ» فَاعِلٌ فِي مِثَالِ الِانْتِشَارِ، وَ«بَعْضِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَيْنَ». وَ«أَضْرَارٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«عَظِيمَةٌ» نَعْتٌ. وَ«أَضْرَارِ» مَجْرُورٌ بِـ«عَنْ» فِي مِثَالِ الطَّبِيبِ، وَ«الْوِقَايَةِ» مَجْرُورَةٌ بِهَا فِي مِثَالِ الطُّلَّابِ. وَيُسْتَعْمَلُ الْمُفْرَدُ أَيْضًا فِي «مُخَدِّرٌ مَوْضِعِيٌّ» فِي سِيَاقٍ طِبِّيٍّ مُخْتَلِفٍ عَنْ سِيَاقِ التَّعَاطِي.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -1698,7 +1702,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=113",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خدر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُخَدِّرَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 309,
+        "pdf_page": 312,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-16",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u04_044",

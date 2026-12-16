@@ -170,6 +170,9 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 1, 6))
                 self.assertEqual((textbook_position(ref), ref["pdf_glossary_page"], ref["pdf_lesson_page"]), (pos, 229, 148))
+                if entry["id"] == "ind_adjective_material_20261025_104":
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 309)
+                    self.assertIn("https://quran.com/51/8", entry["sources"])
             elif entry["id"] == "ind_adjective_cognition_20261025_031":
                 self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/رسم", entry["sources"])
                 ref, = entry["book_references"]
@@ -342,6 +345,8 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     f"https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page={pdf}",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root,
+                    *(["https://corpus.quran.com/qurandictionary.jsp?q=xlS", "https://quran.com/98/5"]
+                      if entry["id"] == "ind_adjective_character_20261025_013" else []),
                 ])
             elif entry["id"] == "ind_adjective_cognition_20261025_034":
                 ref, = entry["book_references"]
@@ -832,6 +837,14 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                 provenance = entry["source_provenance"]
                 self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (308, 311, "right_top"))
                 self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/حلل'])
+            elif entry["id"] == "ind_adjective_cognition_20261025_009":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (309, 312, "right"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصر'])
+            elif entry["id"] == "ind_adjective_context_20261025_124":
+                provenance = entry["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_segment"]), (309, 312, "left"))
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/خصص'])
             else:
                 self.assertEqual(entry["sources"], [], word)
             arabic_content = [word, entry["meaning_ar"], entry["usage_note_ar"]]
