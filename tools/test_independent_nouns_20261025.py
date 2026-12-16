@@ -1451,6 +1451,17 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صدر",
                             "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المصدر",
                         ])
+                    elif entry["id"] in {"ind_noun_education_20261025_045", "ind_noun_commerce_20261026_038", "ind_noun_commerce_20261026_052"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (322, 325, "right"))
+                        root = "صلح" if entry["id"].endswith("_045") else "صرف"
+                        links = [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"]
+                        if entry["id"].endswith("_052"):
+                            links.extend([
+                                "https://almougem.com/search.php?mdatabase=lmougem&query=صرف",
+                                "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَصْرَفُ?exact_search=true",
+                            ])
+                        self.assertEqual(entry["sources"], links)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

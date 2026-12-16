@@ -1302,18 +1302,25 @@
       "arabic": "مَصْرُوفٌ",
       "meaning_ar": "مَالٌ يُدْفَعُ لِشِرَاءِ شَيْءٍ أَوْ أَدَاءِ خِدْمَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَصْرُوفَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «صَرَفَ يَصْرِفُ» مِنْ «ص ر ف». جَمْعُهُ الْمَطْبُوعُ «مَصَارِيفُ»، وَيَرِدُ أَيْضًا «مَصْرُوفَاتٌ»."
       ],
       "collocations": [
-        "الْمَصْرُوفَاتُ الشَّهْرِيَّةُ"
+        "الْمَصْرُوفَاتُ الشَّهْرِيَّةُ",
+        "زِيَادَةُ الْمَصْرُوفِ",
+        "مَصْرُوفَاتُ الشَّرِكَةِ"
       ],
       "examples_ar": [
-        "قَلَّلَتِ الشَّرِكَةُ مَصْرُوفَاتِهَا."
+        "طَلَبْتُ مِنْ وَالِدِي زِيَادَةَ الْمَصْرُوفِ.",
+        "قَلَّلَتِ الشَّرِكَةُ مَصْرُوفَاتِهَا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَفَقَةٌ: فِيمَا يُنْفَقُ أَوْ يُخَصَّصُ لِلْإِنْفَاقِ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَبْلَغٌ مِنَ الْمَالِ يُخَصَّصُ لِلْإِنْفَاقِ أَوْ يُنْفَقُ فِي حَاجَةٍ."
+      ],
+      "usage_note_ar": "تَاءُ الْمُتَكَلِّمِ فَاعِلٌ فِي «طَلَبْتُ»، وَ«زِيَادَةَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْمَصْرُوفِ» مُضَافٌ إِلَيْهِ. وَقَدْ يَدُلُّ اللَّفْظُ عَلَى مَا خُصِّصَ لِلْإِنْفَاقِ قَبْلَ صَرْفِهِ، فَلَا يَسْتَلْزِمُ كُلُّ مَصْرُوفٍ أَنَّ الْمَالَ قَدْ أُنْفِقَ. وَفِي مِثَالِ الشَّرِكَةِ «مَصْرُوفَاتِهَا» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ وَمُضَافٌ إِلَى الضَّمِيرِ.",
       "book_references": [
         {
           "source_type": "original_editorial_theme_unverified",
@@ -1337,7 +1344,36 @@
         "attribution_note": "Independent learner explanations. Neither unit title nor headword presence checked with official level 4 books."
       },
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صرف"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَصْرُوفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u10_005",

@@ -1275,27 +1275,65 @@
     {
       "id": "l4independent_20261025_a_044",
       "arabic": "مُصْطَلَحٌ",
-      "meaning_ar": "لَفْظٌ اتَّفَقَ أَهْلُ عِلْمٍ أَوْ مِهْنَةٍ عَلَى مَعْنًى خَاصٍّ لَهُ.",
+      "meaning_ar": "لَفْظٌ اتَّفَقَ أَهْلُ عِلْمٍ أَوْ مِهْنَةٍ عَلَى مَعْنًى خَاصٍّ لَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُصْطَلَحَاتٌ",
-        "الْجَذْرُ: ص ـ ل ـ ح"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مُفْتَعَلٍ» مِنْ «اِصْطَلَحَ يَصْطَلِحُ»، وَجَذْرُهُ «ص ل ح». قُلِبَتْ تَاءُ الِافْتِعَالِ طَاءً بَعْدَ الصَّادِ. وَهُوَ بِفَتْحِ اللَّامِ، وَالْجَمْعُ «مُصْطَلَحَاتٌ»."
       ],
       "collocations": [
-        "مُصْطَلَحٌ عِلْمِيٌّ"
+        "مُصْطَلَحٌ عِلْمِيٌّ",
+        "عَادَةٌ مُصْطَلَحٌ عَلَيْهَا"
       ],
       "examples_ar": [
+        "هُنَاكَ تَقَالِيدُ وَعَادَاتٌ مُصْطَلَحٌ عَلَيْهَا فِي كُلِّ مُجْتَمَعٍ.",
+        "تُوجَدُ مَعَاجِمُ لِلْمُصْطَلَحَاتِ الْعِلْمِيَّةِ الْحَدِيثَةِ.",
         "يَخْتَلِفُ مَعْنَى الْمُصْطَلَحِ بِاخْتِلَافِ الْمَجَالِ."
       ],
       "synonyms": [
-        "لَفْظٌ فَنِّيٌّ"
+        "مُتَّفَقٌ عَلَيْهِ: عِنْدَ وَصْفِ عَادَةٍ أَوْ أَمْرٍ.",
+        "لَفْظٌ اِصْطِلَاحِيٌّ: فِي لُغَةِ التَّخَصُّصِ."
       ],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "قَدْ يَكُونُ لِلْمُصْطَلَحِ مَعْنًى خَاصٌّ فِي الْعِلْمِ غَيْرَ مَعْنَاهُ الْعَامِّ.",
+      "antonyms": [
+        "مُخْتَلَفٌ فِيهِ: فِي مُقَابَلَةِ الْمُتَّفَقِ عَلَيْهِ فَقَطْ."
+      ],
+      "additional_meanings_ar": [
+        "لَفْظٌ يَتَّفِقُ أَهْلُ مَجَالٍ عَلَى مَعْنًى خَاصٍّ لَهُ.",
+        "مَا اصْطَلَحَ عَلَيْهِ النَّاسُ مِنْ أَمْرٍ أَوْ عَادَةٍ."
+      ],
+      "usage_note_ar": "«هُنَاكَ» خَبَرٌ مُقَدَّمٌ، وَ«تَقَالِيدُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«عَادَاتٌ» مَعْطُوفٌ. وَ«مُصْطَلَحٌ عَلَيْهَا» نَعْتٌ يُبَيِّنُ وُقُوعَ الِاتِّفَاقِ. وَ«مَعَاجِمُ» نَائِبُ فَاعِلٍ لِـ«تُوجَدُ». وَيُفَرَّقُ بَيْنَ الشَّيْءِ الْمُتَّفَقِ عَلَيْهِ وَاللَّفْظِ الَّذِي حُمِّلَ مَعْنًى خَاصًّا. وَفِي مِثَالِ اخْتِلَافِ الْمَعْنَى «مَعْنَى» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ وَهُوَ مُضَافٌ.",
       "book_references": [],
       "editorial_level_hint": 4,
       "source_group": "independent_advanced_lexicon_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلح"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُصْطَلَحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 322,
+        "pdf_page": 325,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4independent_20261025_a_045",
