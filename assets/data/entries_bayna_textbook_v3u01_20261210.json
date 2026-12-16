@@ -1436,23 +1436,30 @@
       "arabic": "مَعْنَوِيٌّ",
       "meaning_ar": "مُتَعَلِّقٌ بِالْمَعْنَى أَوْ بِمَا لَا يَقَعُ تَحْتَ الْحِسِّ.",
       "grammar": [
-        "صِفَةُ نَسَبٍ إِلَى «مَعْنًى» مِنْ «ع ن ي». الْمُؤَنَّثُ «مَعْنَوِيَّةٌ»."
+        "صِفَةُ نِسْبَةٍ إِلَى «مَعْنًى» مِنْ «ع ن ي». الْمُؤَنَّثُ «مَعْنَوِيَّةٌ»."
       ],
       "examples_ar": [
+        "أَحْمَدُ يَحْتَاجُ إِلَى التَّشْجِيعِ الْمَعْنَوِيِّ.",
         "تَلَقَّى الطَّالِبُ دَعْمًا مَعْنَوِيًّا مِنْ مُعَلِّمِهِ."
       ],
-      "usage_note_ar": "«دَعْمًا» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«مَعْنَوِيًّا» نَعْتٌ مَنْصُوبٌ. وَالدَّعْمُ بِالتَّشْجِيعِ مَعْنَوِيٌّ، لَا مَالِيٌّ.",
+      "usage_note_ar": "«أَحْمَدُ» مُبْتَدَأٌ وَجُمْلَةُ «يَحْتَاجُ» خَبَرٌ، وَ«التَّشْجِيعِ» مَجْرُورٌ بِـ«إِلَى» وَ«الْمَعْنَوِيِّ» نَعْتٌ. وَفِي مِثَالِ الدَّعْمِ «دَعْمًا» مَفْعُولٌ بِهِ وَ«مَعْنَوِيًّا» نَعْتٌ. وَالدَّعْمُ الْمَعْنَوِيُّ يَكُونُ بِالتَّشْجِيعِ وَنَحْوِهِ، فَلَا يُشْتَرَطُ أَنْ يَكُونَ مَالًا أَوْ شَيْئًا مَلْمُوسًا.",
       "collocations": [
         "دَعْمٌ مَعْنَوِيٌّ",
-        "قِيمَةٌ مَعْنَوِيَّةٌ"
+        "قِيمَةٌ مَعْنَوِيَّةٌ",
+        "تَشْجِيعٌ مَعْنَوِيٌّ"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "غَيْرُ مَادِّيٍّ: فِيمَا لَا يُدْرَكُ بِالْحِسِّ."
+      ],
       "antonyms": [
-        "مَادِّيٌّ: فِي التَّقَابُلِ بَيْنَ الْمَعْنَوِيِّ وَالْمَادِّيِّ."
+        "مَادِّيٌّ: فِي مُقَابَلَةِ الْمَعْنَوِيِّ غَيْرِ الْمَلْمُوسِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُتَعَلِّقٌ بِالْمَعْنَى أَوْ بِمَا لَا يَقَعُ تَحْتَ الْحِسِّ، خِلَافَ الْمَادِّيِّ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1486,7 +1493,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عني"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَعْنَوِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u01_036",
