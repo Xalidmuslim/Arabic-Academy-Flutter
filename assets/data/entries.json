@@ -47888,21 +47888,29 @@
     {
       "id": "l2u02_010",
       "arabic": "مَلْعَبٌ",
-      "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِمُمَارَسَةِ الْأَلْعَابِ وَالرِّيَاضَةِ.",
+      "meaning_ar": "مَكَانٌ مُخَصَّصٌ لِمُمَارَسَةِ الْأَلْعَابِ وَالرِّيَاضَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَلَاعِبُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ل ع ب»، وَجَمْعُهُ «مَلَاعِبُ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "مَلْعَبُ كُرَةِ الْقَدَمِ"
+        "مَلْعَبُ كُرَةِ الْقَدَمِ",
+        "مَلْعَبٌ رِيَاضِيٌّ"
       ],
       "examples_ar": [
-        "اِجْتَمَعَ اللَّاعِبُونَ فِي الْمَلْعَبِ."
+        "نَلْعَبُ كُرَةَ الْقَدَمِ فِي الْمَلْعَبِ الْكَبِيرِ.",
+        "اِجْتَمَعَ اللَّاعِبُونَ فِي الْمَلْعَبِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَاحَةُ اللَّعِبِ: فِيمَا كَانَ الْمَلْعَبُ سَاحَةً."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "مَكَانٌ مُعَدٌّ لِلَّعِبِ أَوْ لِمُمَارَسَةِ الرِّيَاضَةِ."
+      ],
+      "usage_note_ar": "وَفِي «نَلْعَبُ كُرَةَ الْقَدَمِ» «كُرَةَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الْقَدَمِ». وَ«الْمَلْعَبِ» مَجْرُورٌ بِـ«فِي»، وَ«الْكَبِيرِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالَيِ الِاجْتِمَاعِ «اللَّاعِبُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«الْأَطْفَالُ» فَاعِلٌ مَرْفُوعٌ بِالضَّمَّةِ. وَ«مَلْعَبٌ» اسْمٌ لِلْمَكَانِ، أَمَّا «لَعِبٌ» فَاسْمٌ لِلنَّشَاطِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعب"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -47925,7 +47933,34 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَلْعَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u02_011",

@@ -1481,6 +1481,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         source = entry["source_provenance"]
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (336, 339, "right"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لخص"])
+                    elif entry["id"] in {"ind_noun_technology_20261026_045", "ind_noun_community_20261026_079"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (336, 339, "left"))
+                        if entry["id"] == "ind_noun_technology_20261026_045":
+                            self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفف", "https://www.bookleaks.com/files/fhrst7/106.pdf#page=166"])
+                        else:
+                            self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعب"])
                     elif entry["id"] == "ind_noun_environment_20261026_017":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (324, 327, "right"))

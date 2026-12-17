@@ -858,24 +858,63 @@
     {
       "id": "editorial_daily_education_20261025_019",
       "arabic": "مِلَفٌّ",
-      "meaning_ar": "مَجْمُوعَةٌ مِنَ الْأَوْرَاقِ أَوِ الْبَيَانَاتِ الْمُنَظَّمَةِ وَالْمَحْفُوظَةِ مَعًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَجْمُوعَةٌ مِنَ الْأَوْرَاقِ أَوِ الْبَيَانَاتِ الْمُنَظَّمَةِ وَالْمَحْفُوظَةِ مَعًا.",
+      "additional_meanings_ar": [
+        "وِعَاءٌ أَوْ غِلَافٌ يُجْمَعُ فِيهِ الْوَرَقُ وَالْوَثَائِقُ، وَيُطْلَقُ كَذَلِكَ عَلَى مَجْمُوعَتِهَا.",
+        "وَحْدَةُ بَيَانَاتٍ تُحْفَظُ بِاسْمٍ مُعَيَّنٍ عَلَى جِهَازٍ رَقْمِيٍّ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَلٍ» قَبْلَ الْإِدْغَامِ، مِنَ الْجَذْرِ الْمُضَعَّفِ «ل ف ف». وَالْجَمْعُ «مِلَفَّاتٌ» فِي «الْوَسِيطِ» وَفِي هَذِهِ الْمَادَّةِ التَّعْلِيمِيَّةِ. وَأَمَّا الْمَطْبُوعُ فَفَتَحَ الْمِيمَ فِي الْعُنْوَانِ، وَيُحْفَظُ فِي حَقْلِ نَقْلِ الْمَصْدَرِ دُونَ اعْتِمَادِهِ ضَبْطًا لِلْبِطَاقَةِ."
       ],
       "collocations": [
-        "مِلَفُّ الطَّالِبِ"
+        "مِلَفُّ الطَّالِبِ",
+        "مِلَفُّ الْوَثَائِقِ",
+        "مِلَفٌّ إِلِكْتُرُونِيٌّ"
       ],
       "examples_ar": [
-        "حَفِظَ الْمُدَرِّسُ أَوْرَاقَ الطَّالِبِ فِي مِلَفٍّ."
+        "تُوضَعُ الطَّلَبَاتُ وَالشَّهَادَةُ فِي مِلَفَّاتٍ، يُكْتَبُ عَلَيْهَا اسْمُ الشَّخْصِ.",
+        "حَفِظَ الْمُدَرِّسُ أَوْرَاقَ الطَّالِبِ فِي مِلَفٍّ."
       ],
-      "usage_note_ar": "يَكُونُ وَرَقِيًّا أَوْ رَقْمِيًّا بِحَسَبِ وَسِيلَةِ الْحِفْظِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الطَّلَبَاتُ» نَائِبُ فَاعِلٍ مَرْفُوعٌ، وَ«الشَّهَادَةُ» مَعْطُوفَةٌ عَلَيْهِ، وَ«اسْمُ» نَائِبُ فَاعِلٍ لِـ«يُكْتَبُ». وَ«فِي مِلَفَّاتٍ» جَارٌّ وَمَجْرُورٌ فِي الصِّيَاغَةِ التَّعْلِيمِيَّةِ، وَكَسْرُ الْمِيمِ فِيهَا عَلَى ضَبْطِ «الْوَسِيطِ»؛ وَحُفِظَ ضَبْطُ الْمَطْبُوعِ فِي نَقْلِ الْمَصْدَرِ. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «أَوْرَاقَ» وَ«الْمِلَفَّ» مَفْعُولَاتٌ بِهَا فِي سِيَاقَاتِهَا، وَ«الْمُدَرِّسُ» وَ«الطَّالِبُ» فَاعِلَانِ. وَالْمِلَفُّ فِي الْحَاسُوبِ وَحْدَةُ بَيَانَاتٍ، وَالْمُجَلَّدُ قَدْ يَضُمُّ مِلَفَّاتٍ مُتَعَدِّدَةً.",
+      "synonyms": [
+        "إِضْبَارَةٌ: فِي مَعْنَى غِلَافِ الْوَثَائِقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفف",
+        "https://www.bookleaks.com/files/fhrst7/106.pdf#page=166"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_normalization_with_original_in_provenance",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَلَفٌّ",
+        "text_status": "printed_vocalization_conflict_requires_review",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_example_ar": "تُوضَعُ الطَّلَبَاتُ وَالشَّهَادَةُ فِي مَلَفَّاتٍ، يُكْتَبُ عَلَيْهَا اسْمُ الشَّخْصِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_vocalization_conflict_requires_review",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_example_retained_in_provenance_educational_vocalization_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_020",
