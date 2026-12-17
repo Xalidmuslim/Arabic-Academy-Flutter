@@ -535,24 +535,68 @@
     {
       "id": "ind_adjective_cognition_20261025_014",
       "arabic": "مُوجَزٌ",
-      "meaning_ar": "قَلِيلُ الْكَلِمَاتِ وَيُوَصِّلُ الْفِكْرَةَ بِغَيْرِ إِطَالَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَلِيلُ الْكَلِمَاتِ وَيُوَصِّلُ الْفِكْرَةَ بِغَيْرِ إِطَالَةٍ.",
+      "additional_meanings_ar": [
+        "خُلَاصَةُ كَلَامٍ أَوْ مَقَالٍ، وَيُسْتَعْمَلُ اللَّفْظُ وَصْفًا أَيْضًا لِمَا قَلَّتْ كَلِمَاتُهُ مَعَ أَدَاءِ الْمَقْصُودِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُوجَزَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مُفْعَلٍ» مِنْ «أَوْجَزَ يُوجِزُ إِيجَازًا»، وَالْجَذْرُ «و ج ز». الْمُؤَنَّثُ «مُوجَزَةٌ»، وَفِي الِاسْتِعْمَالِ الِاسْمِيِّ يُقَالُ «مُوجَزَاتٌ»."
       ],
       "collocations": [
-        "شَرْحٌ مُوجَزٌ"
+        "شَرْحٌ مُوجَزٌ",
+        "مُوجَزُ الْأَنْبَاءِ",
+        "جَوَابٌ مُوجَزٌ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْمُتَحَدِّثُ جَوَابًا مُوجَزًا."
+        "اسْتَمَعْتُ إِلَى مُوجَزِ الْأَنْبَاءِ.",
+        "قَدَّمَ الْمُتَحَدِّثُ جَوَابًا مُوجَزًا."
       ],
-      "usage_note_ar": "يَتَقَارَبُ مَعَ الْمُخْتَصَرِ فِي الْإِيجَازِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«إِلَى» حَرْفُ جَرٍّ، وَ«مُوجَزِ» مَجْرُورٌ مُضَافٌ، وَ«الْأَنْبَاءِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «الْمُتَحَدِّثُ» فَاعِلٌ، وَ«جَوَابًا» مَفْعُولٌ بِهِ، وَ«مُوجَزًا» نَعْتٌ مَنْصُوبٌ. وَفِي «مُوجَزُ الْأَنْبَاءِ» اللَّفْظُ اِسْمٌ لِلْخُلَاصَةِ، وَفِي «جَوَابٌ مُوجَزٌ» وَصْفٌ لِلْجَوَابِ.",
+      "synonyms": [
+        "خُلَاصَةٌ: فِي الِاسْتِعْمَالِ الِاسْمِيِّ.",
+        "مُخْتَصَرٌ: فِي وَصْفِ الْكَلَامِ."
+      ],
+      "antonyms": [
+        "مُطَوَّلٌ: فِي وَصْفِ الْكَلَامِ.",
+        "النَّصُّ الْكَامِلُ: مُقَابِلٌ سِيَاقِيٌّ لِلْمُلَخَّصِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجز"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُوجَزٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_image_caption_contrast": [
+          "مُوجَزٌ",
+          "مُطَوَّلٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_015",

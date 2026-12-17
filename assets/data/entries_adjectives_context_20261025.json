@@ -1772,27 +1772,32 @@
     {
       "id": "ind_adjective_context_20261025_044",
       "arabic": "مَوْجُودٌ",
-      "meaning_ar": "لَهُ وُجُودٌ حَقِيقِيٌّ أَوْ هُوَ حَاضِرٌ فِي مَكَانٍ مَعْلُومٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَهُ وُجُودٌ حَقِيقِيٌّ أَوْ هُوَ حَاضِرٌ فِي مَكَانٍ مَعْلُومٍ.",
+      "additional_meanings_ar": [
+        "حَاضِرٌ فِي مَكَانٍ، أَوْ ثَابِتُ الْوُجُودِ فِي مُقَابَلَةِ الْعَدَمِ."
+      ],
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «و ج د»، وَالْمُؤَنَّثُ «مَوْجُودَةٌ»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «و ج د». الْمُؤَنَّثُ «مَوْجُودَةٌ»، وَمِنَ الْجَمْعِ «مَوْجُودُونَ» وَ«مَوْجُودَاتٌ»."
       ],
       "collocations": [
         "شَيْءٌ مَوْجُودٌ",
-        "مَوْجُودٌ عَلَى الرَّفِّ"
+        "مَوْجُودٌ عَلَى الرَّفِّ",
+        "مَوْجُودٌ فِي الْمَكَانِ",
+        "مَوْجُودٌ حَقًّا"
       ],
       "examples_ar": [
+        "عِنْدَمَا وَصَلْتُ إِلَى الْمَوْقِفِ، كَانَتِ الْحَافِلَةُ مَوْجُودَةً.",
         "كَانَ الْكِتَابُ مَوْجُودًا عَلَى الرَّفِّ.",
         "هَلِ الْكُتُبُ مَوْجُودَةٌ فِي الْمَكْتَبَةِ؟"
       ],
-      "usage_note_ar": "الْوُجُودُ فِي مَكَانٍ لَا يَعْنِي دَائِمًا الْإِتَاحَةَ لِلِاسْتِعْمَالِ. وَ«مَوْجُودَةٌ» خَبَرٌ مُفْرَدٌ مُؤَنَّثٌ عَنْ جَمْعٍ غَيْرِ عَاقِلٍ فِي الْمِثَالِ.",
+      "usage_note_ar": "فِي مِثَالِ الْمَوْقِفِ «وَصَلْتُ» فِعْلٌ وَفَاعِلٌ، وَ«الْحَافِلَةُ» اسْمُ «كَانَ»، وَ«مَوْجُودَةً» خَبَرُهَا مَنْصُوبٌ. وَفِي مِثَالِ الرَّفِّ «الْكِتَابُ» اسْمُ «كَانَ» وَ«مَوْجُودًا» خَبَرُهَا. وَفِي سُؤَالِ الْمَكْتَبَةِ «الْكُتُبُ» مُبْتَدَأٌ وَ«مَوْجُودَةٌ» خَبَرٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي سِيَاقِ الْحُضُورِ ضِدُّهُ «غَائِبٌ»، وَفِي سِيَاقِ ثُبُوتِ الشَّيْءِ ضِدُّهُ «مَعْدُومٌ»؛ فَالْغَائِبُ قَدْ يَكُونُ مَوْجُودًا فِي مَكَانٍ آخَرَ.",
       "synonyms": [
-        "حَاضِرٌ: فِيمَا يُقْصَدُ أَنَّهُ فِي مَكَانٍ مُعَيَّنٍ.",
-        "مُتَاحٌ: فِيمَا يُمْكِنُ الْحُصُولُ عَلَيْهِ."
+        "حَاضِرٌ: فِي الْمَكَانِ الْمَعْنِيِّ.",
+        "مُتَوَفِّرٌ: فِي سِيَاقِ إِمْكَانِ الْحُصُولِ عَلَى شَيْءٍ."
       ],
       "antonyms": [
-        "مَعْدُومٌ: فِي مُقَابَلَةِ الْوُجُودِ.",
-        "غَائِبٌ: فِي مُقَابَلَةِ الْحُضُورِ فِي مَكَانٍ."
+        "غَائِبٌ: فِي مُقَابَلَةِ الْحُضُورِ.",
+        "مَعْدُومٌ: فِي مُقَابَلَةِ الْوُجُودِ."
       ],
       "book_references": [
         {
@@ -1818,7 +1823,40 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عدم"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْجُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_image_caption_contrast": [
+          "مَوْجُودُونَ",
+          "غَائِبٌ"
+        ],
+        "unconfirmed_bottom_example_status": "partly_clipped_in_control_scan_not_transcribed_as_verified"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_045",
