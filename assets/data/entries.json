@@ -47883,27 +47883,40 @@
     {
       "id": "l2u01_043",
       "arabic": "نَقَصَ",
-      "meaning_ar": "أَصْبَحَ أَقَلَّ مِقْدَارًا أَوْ عَدَدًا مِنْ قَبْلُ.",
+      "meaning_ar": "أَصْبَحَ أَقَلَّ مِقْدَارًا أَوْ عَدَدًا مِنْ قَبْلُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْقُصُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ق ص» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَنْقُصُ»، وَالْأَمْرُ «اُنْقُصْ»، وَالْمَصْدَرُ «نَقْصٌ» وَ«نُقْصَانٌ»، وَاسْمُ الْفَاعِلِ «نَاقِصٌ». وَيَكُونُ لَازِمًا فِي مَعْنَى قَلَّ وَمُتَعَدِّيًا فِي مَعْنَى قَلَّلَ، وَمَفْعُولُهُ «مَنْقُوصٌ»."
       ],
       "collocations": [
-        "نَقَصَ الْوَزْنُ"
+        "نَقَصَ الْوَزْنُ",
+        "نَقَصَ الْعَدَدُ"
       ],
       "examples_ar": [
+        "يَنْقُصُ مَالُ التَّاجِرِ الَّذِي لَا يُزَكِّي.",
+        "مَا نَقَصَ مَالٌ مِنْ صَدَقَةٍ",
         "نَقَصَ وَزْنُهُ بَعْدَ مَرَضِهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "قَلَّ: فِي مَعْنَى الِانْخِفَاضِ.",
+        "قَلَّلَ: فِي الِاسْتِعْمَالِ الْمُتَعَدِّي."
+      ],
+      "antonyms": [
+        "زَادَ"
+      ],
+      "additional_meanings_ar": [
+        "قَلَّ الشَّيْءُ عَنْ قَدْرِهِ السَّابِقِ.",
+        "أَخَذَ مِنَ الشَّيْءِ فَقَلَّلَهُ."
+      ],
+      "usage_note_ar": "«مَالُ» فَاعِلٌ وَ«التَّاجِرِ» مُضَافٌ إِلَيْهِ، وَ«الَّذِي» نَعْتٌ لِلتَّاجِرِ. وَفِي مِثَالِ الْوَزْنِ «وَزْنُهُ» فَاعِلٌ، وَ«بَعْدَ» ظَرْفٌ. وَ«مَالٌ» فَاعِلٌ فِي الشَّاهِدِ الْمَطْبُوعِ؛ وَهَذَا اللَّفْظُ وَارِدٌ فِي رِوَايَةِ الْبَزَّارِ، أَمَّا لَفْظُ صَحِيحِ مُسْلِمٍ فَفِيهِ «مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ». وَفِي «نَقَصَ الْعَدَدُ» الْعَدَدُ فَاعِلٌ، أَمَّا فِي «نَقَصَ مِنَ الْعَدَدِ وَاحِدًا» فَـ«وَاحِدًا» مَفْعُولٌ بِهِ.",
       "sources": [
         "https://arabvocab.com/book/2",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقص",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=36",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=44",
+        "https://dorar.net/h/zfkTKhVF/osoul",
+        "https://sunnah.com/muslim/45/90"
       ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -47932,7 +47945,35 @@
           "printed_lesson_page": 7,
           "pdf_lesson_page": 35
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt_matching_al_bazzar_variant",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَقَصَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u02_001",

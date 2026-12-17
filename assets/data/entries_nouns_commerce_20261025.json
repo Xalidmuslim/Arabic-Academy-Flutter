@@ -3045,24 +3045,66 @@
     {
       "id": "ind_noun_commerce_20261026_091",
       "arabic": "نَقْصٌ",
-      "meaning_ar": "قِلَّةُ الْكَمِّيَّةِ عَنِ الْقَدْرِ الْمَطْلُوبِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قِلَّةُ الْكَمِّيَّةِ عَنِ الْقَدْرِ الْمَطْلُوبِ.",
+      "additional_meanings_ar": [
+        "قِلَّةٌ عَنْ قَدْرٍ سَابِقٍ أَوْ عَنِ الْقَدْرِ الْمَطْلُوبِ.",
+        "حُدُوثُ انْخِفَاضٍ فِي الْمِقْدَارِ بَعْدَ أَنْ كَانَ أَكْثَرَ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «نَقَصَ يَنْقُصُ». الْجَذْرُ «ن ق ص». وَيُسْتَعْمَلُ مَعَ «فِي» لِبَيَانِ مَا قَلَّ."
       ],
       "collocations": [
-        "نَقْصُ الْبِضَاعَةِ"
+        "نَقْصُ الْبِضَاعَةِ",
+        "نَقْصٌ فِي الْمَخْزُونِ",
+        "نَقْصُ الْوَزْنِ"
       ],
       "examples_ar": [
-        "أَبْلَغَ الْمُوَظَّفُ عَنْ نَقْصٍ فِي الْمَخْزُونِ."
+        "ظَهَرَ نَقْصٌ فِي الْمَخْزُونِ.",
+        "أَبْلَغَ الْمُوَظَّفُ عَنْ نَقْصٍ فِي الْمَخْزُونِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الْمَوَارِدِ وَالْمُهَارَاتِ وَالْبَيَانَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «قَدْ يُؤَثِّرُ النَّقْصُ» «النَّقْصُ» فَاعِلٌ، وَفِي مِثَالِ الْمَخْزُونِ «نَقْصٍ» مَجْرُورٌ بِـ«عَنْ». وَفِي «ظَهَرَ نَقْصٌ فِي الْمَخْزُونِ» «نَقْصٌ» فَاعِلٌ. وَقَدْ يَدُلُّ اللَّفْظُ عَلَى حُدُوثِ انْخِفَاضٍ أَوْ عَلَى عَدَمِ كِفَايَةِ الْمَوْجُودِ، وَلَا يَلْزَمُ أَنْ يَجْتَمِعَ الْمَعْنَيَانِ.",
+      "synonyms": [
+        "قِلَّةٌ: فِيمَا كَانَ دُونَ الْقَدْرِ الْمَطْلُوبِ.",
+        "اِنْخِفَاضٌ: فِي تَغَيُّرِ الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "زِيَادَةٌ: فِي تَغَيُّرِ الْمِقْدَارِ.",
+        "كِفَايَةٌ: مُقَابِلٌ سِيَاقِيٌّ فِي مَعْنَى عَدَمِ الْكِفَايَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقص"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَقْصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَقَصَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_092",
