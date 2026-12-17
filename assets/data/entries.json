@@ -39132,20 +39132,24 @@
     {
       "id": "l1u14_010",
       "arabic": "مِنًى",
-      "meaning_ar": "مَوْضِعٌ قَرِيبٌ مِنْ مَكَّةَ يُقِيمُ فِيهِ الْحُجَّاجُ أَيَّامًا مِنَ الْحَجِّ.",
+      "meaning_ar": "مَوْضِعٌ قَرِيبٌ مِنْ مَكَّةَ يُقِيمُ فِيهِ الْحُجَّاجُ أَيَّامًا مِنَ الْحَجِّ.",
       "grammar": [
-        "عَلَمُ مَكَانٍ مَقْصُورٌ. وَفِي نَحْوِ «بِمِنًى» تُقَدَّرُ حَرَكَةُ الْجَرِّ عَلَى الْأَلِفِ."
+        "عَلَمُ مَكَانٍ مَقْصُورٌ، وَالضَّبْطُ الْمَطْبُوعُ «مِنًى» بِكَسْرِ الْمِيمِ وَالتَّنْوِينِ. وَيَرِدُ بِغَيْرِ تَنْوِينٍ عَلَى تَأْنِيثِ الْبُقْعَةِ. لَا جَمْعَ لَهُ بِهَذَا الْمَعْنَى."
       ],
       "collocations": [
-        "الْمَبِيتُ بِمِنًى"
+        "الْمَبِيتُ بِمِنًى",
+        "مَشْعَرُ مِنًى"
       ],
       "examples_ar": [
-        "يَبِيتُ الْحُجَّاجُ بِمِنًى."
+        "يَنْزِلُ الْحُجَّاجُ فِي مِنًى لِرَمْيِ الْجِمَارِ.",
+        "يَبِيتُ الْحُجَّاجُ بِمِنًى."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«مِنًى» بِكَسْرِ الْمِيمِ عَلَمٌ لِمَوْضِعٍ، وَ«مُنًى» بِضَمِّهَا جَمْعُ «مُنْيَةٍ» بِمَعْنَى الْأُمْنِيَّةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْحُجَّاجُ» فَاعِلٌ، وَ«فِي مِنًى» جَارٌّ وَمَجْرُورٌ بِحَرَكَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ. وَاللَّامُ فِي «لِرَمْيِ» لِلتَّعْلِيلِ، وَ«الْجِمَارِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْمَبِيتِ «الْحُجَّاجُ» فَاعِلٌ وَ«بِمِنًى» جَارٌّ وَمَجْرُورٌ. وَ«مِنًى» بِكَسْرِ الْمِيمِ غَيْرُ «مُنًى» بِضَمِّهَا، وَهِيَ جَمْعُ «مُنْيَةٍ».",
+      "additional_meanings_ar": [
+        "مَشْعَرٌ مِنْ مَشَاعِرِ الْحَجِّ بِمَكَّةَ، وَفِيهِ مَوْضِعُ رَمْيِ الْجِمَارِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -39179,8 +39183,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://saudipedia.com/المشاعر-المقدسة",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
+        "https://saudipedia.com/مشعر-منى",
+        "https://acikerisim.erbakan.edu.tr/bitstreams/247e3bd3-ef20-463d-8b96-f753125bebc9/download#page=17"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِنًى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u14_011",
