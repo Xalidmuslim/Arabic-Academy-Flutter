@@ -1636,12 +1636,14 @@
       "arabic": "نَوَاحٍ",
       "meaning_ar": "جَوَانِبُ شَيْءٍ أَوْ جِهَاتُ مَكَانٍ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِلَ» لِـ«نَاحِيَةٍ». وَيُنْسَبُ إِلَى الْجَذْرِ «ن ح و»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِلَ» مِنْ «ن ح و». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ وَمَنْقُوصٌ، فَتُحْذَفُ يَاؤُهُ فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَ نَكِرَةً وَيُعَوَّضُ عَنْهَا بِالتَّنْوِينِ، وَتَثْبُتُ فِي النَّصْبِ وَمَعَ «أَلْ» أَوِ الْإِضَافَةِ."
       ],
       "examples_ar": [
-        "بَحَثْنَا فِي نَوَاحٍ مُخْتَلِفَةٍ مِنَ الْمَوْضُوعِ."
+        "بَحَثْنَا فِي نَوَاحٍ مُخْتَلِفَةٍ مِنَ الْمَوْضُوعِ.",
+        "زُرْنَا نَوَاحِيَ مُخْتَلِفَةً.",
+        "سِرْنَا فِي نَوَاحِي الْمَدِينَةِ."
       ],
-      "usage_note_ar": "«نَوَاحٍ» مَجْرُورٌ بِـ«فِي»، وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ. وَتُحْذَفُ الْيَاءُ فِي الرَّفْعِ وَالْجَرِّ إِذَا تَجَرَّدَتِ الْكَلِمَةُ مِنْ «أَلْ» وَالْإِضَافَةِ، وَتَثْبُتُ فِي «نَوَاحِي الْحَيَاةِ».",
+      "usage_note_ar": "«نَوَاحِيَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ فِي «زُرْنَا نَوَاحِيَ مُخْتَلِفَةً»، وَ«مُخْتَلِفَةً» نَعْتٌ. وَفِي «فِي نَوَاحِي الْمَدِينَةِ» تَثْبُتُ الْيَاءُ لِلْإِضَافَةِ. وَيَرِدُ «النَّوَاحِي» مُعَرَّفًا بَعْدَ رَأْسِ الْمَادَّةِ فِي الْمَطْبُوعِ. «نَوَاحٍ» مَجْرُورٌ بِـ«فِي»، وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ. وَتُحْذَفُ الْيَاءُ فِي الرَّفْعِ وَالْجَرِّ إِذَا تَجَرَّدَتِ الْكَلِمَةُ مِنْ «أَلْ» وَالْإِضَافَةِ، وَتَثْبُتُ فِي «نَوَاحِي الْحَيَاةِ».",
       "collocations": [
         "نَوَاحِي الْحَيَاةِ",
         "نَوَاحِي الْمَدِينَةِ"
@@ -1653,7 +1655,9 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1692,7 +1696,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=89",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَوَاحٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَاحِيَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u04_046",
