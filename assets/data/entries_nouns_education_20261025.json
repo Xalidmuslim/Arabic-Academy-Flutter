@@ -1027,24 +1027,58 @@
     {
       "id": "ind_noun_education_20261025_027",
       "arabic": "نَاشِرٌ",
-      "meaning_ar": "شَخْصٌ أَوْ مُؤَسَّسَةٌ تُعِدُّ الْكُتُبَ لِلنَّشْرِ وَتُوَزِّعُهَا.",
+      "meaning_ar": "شَخْصٌ أَوْ مُؤَسَّسَةٌ تُعِدُّ الْكُتُبَ لِلنَّشْرِ وَتُوَزِّعُهَا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَاشِرُونَ"
+        "اِسْمٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ «فَاعِلٍ» مِنْ «نَشَرَ يَنْشُرُ»، جَذْرُهُ «ن ش ر». الْمُؤَنَّثُ «نَاشِرَةٌ»، وَإِذَا كَانَ الْمُرَادُ أَشْخَاصًا فَمِنَ الْجَمْعِ «نَاشِرُونَ» وَ«نَاشِرَاتٌ»."
       ],
       "collocations": [
-        "نَاشِرٌ عِلْمِيٌّ"
+        "نَاشِرٌ عِلْمِيٌّ",
+        "نَاشِرُ الْكِتَابِ",
+        "اتِّحَادُ النَّاشِرِينَ"
       ],
       "examples_ar": [
-        "وَافَقَ النَّاشِرُ عَلَى طِبَاعَةِ الْكِتَابِ."
+        "اِجْتَمَعَ اتِّحَادُ النَّاشِرِينَ الْعَرَبِ بِالْقَاهِرَةِ، لِمُنَاقَشَةِ مُشْكِلَةِ تَوْزِيعِ الْكُتُبِ.",
+        "وَافَقَ النَّاشِرُ عَلَى طِبَاعَةِ الْكِتَابِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي حُقُوقِ النَّشْرِ وَإِنْتَاجِ الْكُتُبِ.",
-      "synonyms": [],
+      "usage_note_ar": "«اتِّحَادُ» فَاعِلٌ مُضَافٌ، وَ«النَّاشِرِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ، وَ«الْعَرَبِ» نَعْتٌ مَجْرُورٌ. وَاللَّامُ فِي «لِمُنَاقَشَةِ» لِلتَّعْلِيلِ. وَالنَّاشِرُ غَيْرُ الْمُؤَلِّفِ، وَقَدْ يَكُونُ الْمُوَزِّعُ جِهَةً أُخْرَى. وَفِي مِثَالِ الْمُوَافَقَةِ «النَّاشِرُ» فَاعِلٌ، وَ«الْكِتَابِ» مُضَافٌ إِلَيْهِ.",
+      "synonyms": [
+        "جِهَةُ النَّشْرِ: إِذَا كَانَ الْمُرَادُ مُؤَسَّسَةً."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَاشِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_028",

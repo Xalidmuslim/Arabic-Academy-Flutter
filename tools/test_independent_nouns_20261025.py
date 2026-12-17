@@ -1636,6 +1636,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_transport_20261026_088":
                         self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/وني', 'https://www.islamweb.com/ar/library/content/122/9198/وني', 'https://www.mofradat.com/1759/مِينَاء'])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 347)
+                    elif entry["id"] == "ind_noun_education_20261025_027":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر"])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 349)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
