@@ -949,24 +949,63 @@
     {
       "id": "editorial_daily_food_20261025_031",
       "arabic": "مِكْيَالٌ",
-      "meaning_ar": "إِنَاءٌ أَوْ وَسِيلَةٌ لِقِيَاسِ مِقْدَارٍ مُحَدَّدٍ مِنْ مَادَّةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ أَوْ وَسِيلَةٌ لِقِيَاسِ مِقْدَارٍ مُحَدَّدٍ مِنْ مَادَّةٍ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ أَوْ أَدَاةٌ يُقَاسُ بِهَا مِقْدَارُ مَادَّةٍ بِالْكَيْلِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ آلَةٍ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «ك ي ل»، وَفِعْلُهُ «كَالَ يَكِيلُ كَيْلًا». وَجَمْعُهُ «مَكَايِيلُ» وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "مِكْيَالُ الْحُبُوبِ"
+        "مِكْيَالُ الْحُبُوبِ",
+        "الْمِكْيَالُ وَالْمِيزَانُ"
       ],
       "examples_ar": [
+        "هَذَا التَّاجِرُ لَا يَظْلِمُ فِي الْمِكْيَالِ.",
+        "وَلَا تَنْقُصُوا الْمِكْيَالَ وَالْمِيزَانَ",
         "اِسْتَعْمَلَ مِكْيَالًا لِضَبْطِ الْمِقْدَارِ."
       ],
-      "usage_note_ar": "يَكْثُرُ فِي قِيَاسِ السَّوَائِلِ وَالْحُبُوبِ.",
-      "synonyms": [],
+      "usage_note_ar": "«هَذَا» مُبْتَدَأٌ، وَ«التَّاجِرُ» بَدَلٌ مِنْهُ أَوْ عَطْفُ بَيَانٍ، وَجُمْلَةُ «لَا يَظْلِمُ» خَبَرٌ. وَفِي الشَّاهِدِ «لَا» نَاهِيَةٌ، وَ«تَنْقُصُوا» مَجْزُومٌ بِحَذْفِ النُّونِ، وَ«الْمِكْيَالَ» مَفْعُولٌ بِهِ، وَ«الْمِيزَانَ» مَعْطُوفٌ عَلَيْهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «مِكْيَالًا» مَفْعُولٌ بِهِ وَاللَّامُ فِي «لِضَبْطِ» لِلتَّعْلِيلِ. وَالْمِكْيَالُ لِلْكَيْلِ، وَالْمِيزَانُ لِلْوَزْنِ؛ وَقَدْ يُرَادُ بِالْمِكْيَالِ الْمِقْدَارُ الَّذِي يُكَالُ.",
+      "synonyms": [
+        "إِنَاءُ الْكَيْلِ: فِيمَا كَانَ الْمِكْيَالُ إِنَاءً."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كيل",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya84.html"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 334,
+        "pdf_page": 337,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِكْيَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "11:84"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 334,
+        "pdf_page": 337,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_032",
