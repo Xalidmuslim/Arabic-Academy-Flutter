@@ -1550,26 +1550,26 @@
     {
       "id": "bayna_textbook_v4u14_035",
       "arabic": "وَدَاعٌ",
-      "meaning_ar": "تَشْيِيعُ مَنْ يُغَادِرُ، أَوْ تَبَادُلُ التَّحِيَّةِ عِنْدَ الْفِرَاقِ.",
+      "meaning_ar": "تَشْيِيعُ مَنْ يُغَادِرُ أَوْ تَبَادُلُ التَّحِيَّةِ عِنْدَ الْفِرَاقِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «و د ع»، يَدُلُّ عَلَى مَعْنَى «التَّوْدِيعِ» مِنْ «وَدَّعَ يُوَدِّعُ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «و د ع». يُسْتَعْمَلُ فِي مَعْنَى «تَوْدِيعٍ»، وَمِنْهُ «حَفْلُ وَدَاعٍ»."
       ],
       "synonyms": [
-        "تَوْدِيعٌ: فِي تَحِيَّةِ مَنْ يُغَادِرُ.",
-        "فِرَاقٌ: مُقَارِبٌ إِذَا أُرِيدَ وَقْتُ الْمُفَارَقَةِ."
+        "تَوْدِيعٌ",
+        "تَشْيِيعٌ: فِي سِيَاقِ الْمُسَافِرِ، لَا عَلَى إِطْلَاقِهِ."
       ],
       "antonyms": [
-        "اسْتِقْبَالٌ: مُقَابِلٌ عِنْدَ حُضُورِ الشَّخْصِ بَدَلَ مُغَادَرَتِهِ."
+        "اِسْتِقْبَالٌ: فِي مُقَابَلَةِ تَشْيِيعِ الْمُسَافِرِ."
       ],
       "collocations": [
-        "خُطْبَةُ الْوَدَاعِ",
         "حَفْلُ وَدَاعٍ",
-        "لَحْظَةُ الْوَدَاعِ"
+        "وَدَاعُ الْمُسَافِرِ"
       ],
       "examples_ar": [
+        "ذَهَبْتُ إِلَى الْمَطَارِ لِوَدَاعِ صَدِيقِي الْمُسَافِرِ.",
         "حَضَرَ الْأَصْدِقَاءُ حَفْلَ وَدَاعٍ لِلزَّمِيلِ الْمُسَافِرِ."
       ],
-      "usage_note_ar": "«الْوَدَاعِ» فِي «خُطْبَةِ الْوَدَاعِ» مُضَافٌ إِلَيْهِ. وَ«حَفْلَ» فِي الْمِثَالِ مَفْعُولٌ بِهِ، وَ«وَدَاعٍ» مُضَافٌ إِلَيْهِ. «وَدَاعًا» تَحِيَّةٌ عِنْدَ الْفِرَاقِ، وَ«وَدِيعَةٌ» أَمَانَةٌ تُتْرَكُ لِلْحِفْظِ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ التَّاءُ فِي «ذَهَبْتُ» فَاعِلٌ، وَ«وَدَاعِ» مَجْرُورٌ بِلَامِ التَّعْلِيلِ وَمُضَافٌ إِلَى «صَدِيقِي»، وَ«الْمُسَافِرِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الْحَفْلِ «الْأَصْدِقَاءُ» فَاعِلٌ وَ«حَفْلَ» مَفْعُولٌ بِهِ وَ«وَدَاعٍ» مُضَافٌ إِلَيْهِ. وَالْوَدَاعُ قَبْلَ الْمُغَادَرَةِ، أَمَّا الِاسْتِقْبَالُ فَعِنْدَ الْقُدُومِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1606,12 +1606,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=139",
-        "https://books.islam-db.com/book/المعجم_الوسيط/1025"
+        "https://books.islam-db.com/book/المعجم_الوسيط/1025",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ودع"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 376,
+        "pdf_page": 379,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَدَاعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 376,
+        "pdf_page": 379,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }
