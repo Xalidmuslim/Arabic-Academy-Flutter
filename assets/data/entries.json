@@ -34564,22 +34564,25 @@
       "arabic": "هُنَاكَ",
       "meaning_ar": "كَلِمَةٌ تُشِيرُ إِلَى مَكَانٍ بَعِيدٍ عَنِ الْمُتَكَلِّمِ.",
       "grammar": [
-        "اِسْمُ إِشَارَةٍ إِلَى الْمَكَانِ فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ، وَالْكَافُ لِلْخِطَابِ."
+        "اِسْمُ إِشَارَةٍ لِلْمَكَانِ، وَالْكَافُ حَرْفُ خِطَابٍ؛ وَ«هُنَالِكَ» بِزِيَادَةِ لَامِ الْبُعْدِ. يَقَعُ ظَرْفَ مَكَانٍ، وَقَدْ يَتَعَلَّقُ بِخَبَرٍ مُقَدَّمٍ مَحْذُوفٍ."
       ],
       "collocations": [
         "هُنَاكَ بَيْتٌ"
       ],
       "examples_ar": [
+        "يَقِفُ الطُّلَّابُ هُنَاكَ أَمَامَ الْمَدْرَسَةِ.",
         "أَصْدِقَائِي هُنَاكَ."
       ],
       "synonyms": [
-        "هُنَالِكَ: فِي الْإِشَارَةِ إِلَى الْمَكَانِ."
+        "هُنَالِكَ: فِي الْإِشَارَةِ إِلَى مَكَانٍ بَعِيدٍ فِي هَذَا السِّيَاقِ."
       ],
       "antonyms": [
-        "هُنَا: فِي مُقَابَلَةِ الْمَكَانِ الْقَرِيبِ بِالْبَعِيدِ."
+        "هُنَا: فِي تَقَابُلِ الْقَرِيبِ وَالْبَعِيدِ."
       ],
-      "usage_note_ar": "فِي «لِي أَصْدِقَاءُ هُنَاكَ» إِشَارَةٌ إِلَى مَكَانٍ مَعْلُومٍ. وَفِي «هُنَاكَ مُشْكِلَةٌ» يُرَادُ وُجُودُ مُشْكِلَةٍ، وَلَا يَلْزَمُ أَنْ يَكُونَ الْمَقْصُودُ مَكَانًا بَعِيدًا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «يَقِفُ الطُّلَّابُ هُنَاكَ أَمَامَ الْمَدْرَسَةِ» «الطُّلَّابُ» فَاعِلٌ، وَ«هُنَاكَ» ظَرْفُ مَكَانٍ. وَ«أَمَامَ» ظَرْفٌ مَنْصُوبٌ يُبَيِّنُ الْمَكَانَ، وَ«الْمَدْرَسَةِ» مُضَافٌ إِلَيْهِ. وَفِي «أَصْدِقَائِي هُنَاكَ» «أَصْدِقَاءُ» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«هُنَاكَ» يَتَعَلَّقُ بِالْخَبَرِ الْمَحْذُوفِ. الْمُقَابَلَةُ بِـ«هُنَا» لِلْمَكَانِ لَا لِمُجَرَّدِ إِثْبَاتِ الْوُجُودِ.",
+      "additional_meanings_ar": [
+        "يُسْتَعْمَلُ فِي صَدْرِ الْجُمْلَةِ لِلدَّلَالَةِ عَلَى وُجُودِ شَيْءٍ، مِنْ غَيْرِ لُزُومِ قَصْدِ مَكَانٍ بَعِيدٍ."
+      ],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -34613,8 +34616,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=78",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=79",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/اسم_الإشارة"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هُنَاكَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_equivalent": "هُنَالِكَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed"
+      }
     },
     {
       "id": "l1u11_029",

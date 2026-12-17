@@ -4640,19 +4640,25 @@
     {
       "id": "l2u08_025",
       "arabic": "هَنَّأَ",
-      "meaning_ar": "قَالَ لِشَخْصٍ كَلَامًا جَمِيلًا بِمُنَاسَبَةِ نَجَاحِهِ.",
+      "meaning_ar": "قَالَ لِشَخْصٍ مَا يُسِرُّهُ وَيُنَاسِبُ فَرَحَهُ بِأَمْرٍ حَسَنٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُهَنِّئُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ عَلَى «فَعَّلَ»، مَهْمُوزُ اللَّامِ، جَذْرُهُ «ه ن أ»: «هَنَّأَ يُهَنِّئُ تَهْنِئَةً»، وَالْأَمْرُ «هَنِّئْ»، وَاسْمُ الْفَاعِلِ «مُهَنِّئٌ»، وَاسْمُ الْمَفْعُولِ «مُهَنَّأٌ». يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ وَإِلَى الْمُنَاسَبَةِ بِالْبَاءِ، وَوَرَدَتْ «عَلَى» فِي الِاسْتِعْمَالِ الْمُعَاصِرِ."
       ],
       "collocations": [
-        "هَنَّأَ بِالنَّجَاحِ"
+        "هَنَّأَ فُلَانًا بِالنَّجَاحِ",
+        "هَنَّأَهُ عَلَى فَوْزِهِ"
       ],
       "examples_ar": [
-        "هَنَّأْتُ صَدِيقِي بِالنَّجَاحِ."
+        "هَنَّأَ النَّاجِحُونَ بَعْضُهُمْ بَعْضًا.",
+        "هَنَّأْتُ صَدِيقِي بِالنَّجَاحِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "بَارَكَ لَهُ: فِي مُنَاسَبَةٍ سَارَّةٍ."
+      ],
+      "antonyms": [
+        "عَزَّاهُ: فِي مُقَابَلَةِ مُشَارَكَةِ الْفَرَحِ بِمُشَارَكَةِ الْمُصِيبَةِ، لَا عَلَى سَبِيلِ التَّضَادِّ الْمُطْلَقِ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الطَّبْعِ «النَّاجِحُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«بَعْضُهُمْ» بَدَلُ بَعْضٍ مِنْ كُلٍّ، وَ«بَعْضًا» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَفِي مِثَالِ التَّحْرِيرِ «صَدِيقِي» مَفْعُولٌ بِهِ، وَالْبَاءُ تَدْخُلُ عَلَى سَبَبِ التَّهْنِئَةِ. لَا تَخْلِطْ بَيْنَ «هَنَّأَ صَدِيقَهُ» وَ«هَنِئَ بِعَيْشِهِ» أَيْ فَرِحَ بِهِ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -4677,7 +4683,35 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هنأ",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=هنأ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَنَّأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed"
+      }
     },
     {
       "id": "l2u08_026",

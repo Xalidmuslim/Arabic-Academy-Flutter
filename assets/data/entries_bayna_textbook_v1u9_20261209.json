@@ -855,7 +855,7 @@
       "meaning_ar": "اِسْمٌ يُشَارُ بِهِ إِلَى مَكَانٍ قَرِيبٍ مِنَ الْمُتَكَلِّمِ أَوْ حَاضِرٍ فِي مَقَامِ التَّخَاطُبِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمُ إِشَارَةٍ مَبْنِيٌّ عَلَى السُّكُونِ، يُسْتَعْمَلُ ظَرْفَ مَكَانٍ أَوْ يَأْتِي بَعْدَ حَرْفِ جَرٍّ، كَمَا فِي «مِنْ هُنَا»."
+        "اِسْمُ إِشَارَةٍ لِلْمَكَانِ الْقَرِيبِ، مَبْنِيٌّ عَلَى السُّكُونِ. يَكُونُ فِي مَحَلِّ نَصْبٍ عَلَى الظَّرْفِيَّةِ، أَوْ فِي مَحَلِّ جَرٍّ بِحَرْفِ الْجَرِّ، كَمَا فِي «مِنْ هُنَا»."
       ],
       "synonyms": [
         "هَاهُنَا"
@@ -868,10 +868,11 @@
         "إِلَى هُنَا"
       ],
       "examples_ar": [
+        "اِجْلِسْ هُنَا بِقُرْبِ النَّافِذَةِ.",
         "اِجْلِسْ هُنَا بِجَانِبِي.",
         "مَرَرْنَا مِنْ هُنَا أَمْسِ."
       ],
-      "usage_note_ar": "«هَاهُنَا» فِيهَا هَاءُ التَّنْبِيهِ. وَتُقَابِلُ «هُنَاكَ» كَلِمَةَ «هُنَا» عِنْدَ التَّفْرِيقِ بَيْنَ الْمَكَانِ الْقَرِيبِ وَالْبَعِيدِ.",
+      "usage_note_ar": "فِي «اِجْلِسْ هُنَا بِقُرْبِ النَّافِذَةِ» «اِجْلِسْ» أَمْرٌ مَبْنِيٌّ عَلَى السُّكُونِ، وَالْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ، وَ«هُنَا» ظَرْفٌ، وَ«قُرْبِ النَّافِذَةِ» إِضَافَةٌ. وَفِي «بِجَانِبِي» «جَانِبِ» مَجْرُورٌ مُضَافٌ. وَفِي «مَرَرْنَا مِنْ هُنَا أَمْسِ» «هُنَا» فِي مَحَلِّ جَرٍّ بِـ«مِنْ»، وَ«أَمْسِ» ظَرْفُ زَمَانٍ مَبْنِيٌّ عَلَى الْكَسْرِ فِي هَذَا الِاسْتِعْمَالِ. وَفِي «هَاهُنَا» هَاءُ التَّنْبِيهِ. وَإِنَّمَا تُقَابِلُهُ «هُنَاكَ» عِنْدَ الْإِشَارَةِ إِلَى الْمَكَانِ، لَا فِي اسْتِعْمَالِ الْوُجُودِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -908,9 +909,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=28",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/هنا",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=29",
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/اسم_الإشارة"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هُنَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed"
+      }
     }
   ]
 }
