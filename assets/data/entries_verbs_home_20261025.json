@@ -1006,24 +1006,66 @@
     {
       "id": "editorial_verbs_home_20261025_023",
       "arabic": "هَمَسَ",
-      "meaning_ar": "تَكَلَّمَ بِصَوْتٍ خَافِتٍ لَا يَسْمَعُهُ إِلَّا مَنْ هُوَ قَرِيبٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَكَلَّمَ بِصَوْتٍ خَافِتٍ لَا يَسْمَعُهُ إِلَّا مَنْ هُوَ قَرِيبٌ.",
+      "additional_meanings_ar": [
+        "تَكَلَّمَ بِصَوْتٍ خَافِتٍ لَا يَكَادُ يُسْمَعُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَهْمِسُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ لَازِمٌ مِنْ «ه م س». الْمَاضِي «هَمَسَ»، وَالْمُضَارِعُ «يَهْمِسُ»، وَالْمَصْدَرُ «هَمْسٌ». الْأَمْرُ «اِهْمِسْ»، وَاسْمُ الْفَاعِلِ «هَامِسٌ». يُقَالُ «هَمَسَ إِلَى فُلَانٍ» أَوْ «فِي أُذُنِهِ»، وَتَدْخُلُ الْبَاءُ عَلَى مَا أَسَرَّهُ إِلَيْهِ."
       ],
       "collocations": [
-        "هَمَسَ فِي أُذُنِهِ"
+        "هَمَسَ فِي أُذُنِهِ",
+        "هَمَسَ إِلَى صَدِيقِهِ",
+        "هَمَسَ بِالسِّرِّ"
       ],
       "examples_ar": [
-        "هَمَسَ الطِّفْلُ لِأَخِيهِ بِالْخَبَرِ."
+        "هَمَسَ فِي أُذُنِ صَدِيقِهِ بِسِرِّ سَفَرِهِ.",
+        "وَخَشَعَتِ الْأَصْوَاتُ لِلرَّحْمَٰنِ فَلَا تَسْمَعُ إِلَّا هَمْسًا",
+        "هَمَسَ الطِّفْلُ لِأَخِيهِ بِالْخَبَرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ مَعَ الْكَلَامِ السِّرِّيِّ وَالْهَادِئِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ فَاعِلُ «هَمَسَ» مُسْتَتِرٌ، وَ«فِي أُذُنِ» تُبَيِّنُ الْمَوْضِعَ، وَ«بِسِرِّ سَفَرِهِ» تُبَيِّنُ مَا هَمَسَ بِهِ. وَفِي الشَّاهِدِ «الْأَصْوَاتُ» فَاعِلُ «خَشَعَتْ»، وَ«هَمْسًا» مَفْعُولٌ بِهِ بَعْدَ اسْتِثْنَاءٍ مُفَرَّغٍ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «الطِّفْلُ» فَاعِلٌ، وَاللَّامُ لِمَنْ وُجِّهَ إِلَيْهِ الْكَلَامُ، وَ«بِالْخَبَرِ» لِمَضْمُونِهِ. وَالْهَمْسُ فِي الشَّاهِدِ صَوْتٌ خَفِيٌّ، وَمِنْ تَفْسِيرِهِ وَطْءُ الْأَقْدَامِ.",
+      "synonyms": [
+        "أَسَرَّ إِلَيْهِ بِالْكَلَامِ: فِي إِخْفَاءِ الصَّوْتِ."
+      ],
+      "antonyms": [
+        "جَهَرَ بِكَلَامِهِ: فِي مُقَابَلَةِ خَفْضِ الصَّوْتِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همس",
+        "https://quran.com/ar/taha/108/tafsirs/ar-tafsir-al-tabari"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَمَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "20:108"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_024",

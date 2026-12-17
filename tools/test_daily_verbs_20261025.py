@@ -1417,6 +1417,14 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://dorar.net/h/euQJWF5U/osoul",
                     "https://dorar.net/h/QUoDZ4gs/osoul",
                 ])
+            elif e["id"] == "editorial_verbs_home_20261025_023":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"], p["quran_reference"]),
+                                 (371, 374, "right", "20:108"))
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همس",
+                    "https://quran.com/ar/taha/108/tafsirs/ar-tafsir-al-tabari",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):
