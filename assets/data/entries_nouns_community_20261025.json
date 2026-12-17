@@ -1780,24 +1780,59 @@
     {
       "id": "ind_noun_community_20261026_045",
       "arabic": "نِقَابَةٌ",
-      "meaning_ar": "هَيْئَةٌ تَجْمَعُ أَصْحَابَ مِهْنَةٍ أَوْ عُمَّالًا لِلدِّفَاعِ عَنْ مَصَالِحِهِمْ.",
+      "meaning_ar": "هَيْئَةٌ تَجْمَعُ أَصْحَابَ مِهْنَةٍ أَوْ عُمَّالًا لِلدِّفَاعِ عَنْ مَصَالِحِهِمْ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نِقَابَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ن ق ب»، وَجَمْعُهُ «نِقَابَاتٌ». وَيُسَمَّى مَنْ يَرْأَسُهَا «نَقِيبًا» فِي الِاسْتِعْمَالِ الْمَذْكُورِ."
       ],
       "collocations": [
-        "نِقَابَةٌ مِهْنِيَّةٌ"
+        "نِقَابَةٌ مِهْنِيَّةٌ",
+        "نِقَابَةُ الْمُعَلِّمِينَ",
+        "نِقَابَةٌ عُمَّالِيَّةٌ"
       ],
       "examples_ar": [
-        "نَاقَشَتِ النِّقَابَةُ ظُرُوفَ الْعَمَلِ."
+        "تَكْثُرُ النِّقَابَاتُ الْمِهْنِيَّةُ وَالْعُمَّالِيَّةُ فِي الْمُدُنِ الصِّنَاعِيَّةِ الْكُبْرَى.",
+        "نَاقَشَتِ النِّقَابَةُ ظُرُوفَ الْعَمَلِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَحْكَامُهَا بِحَسَبِ الْبَلَدِ.",
-      "synonyms": [],
+      "usage_note_ar": "«النِّقَابَاتُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْمِهْنِيَّةُ» وَ«الْعُمَّالِيَّةُ» وَصْفَانِ، وَالْوَاوُ لِلْعَطْفِ. وَفِي «الْمُدُنِ الصِّنَاعِيَّةِ الْكُبْرَى» الْوَصْفَانِ مُفْرَدَانِ مُؤَنَّثَانِ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَفِي مِثَالِ الْعَمَلِ «النِّقَابَةُ» فَاعِلٌ وَ«ظُرُوفَ» مَفْعُولٌ بِهِ. وَالنِّقَابَةُ تُمَثِّلُ فِئَةً وَتَرْعَى شُؤُونَهَا؛ فَلَيْسَتْ كُلُّ جَمْعِيَّةٍ نِقَابَةً.",
+      "synonyms": [
+        "مُنَظَّمَةٌ مِهْنِيَّةٌ: تَقْرِيبٌ إِذَا كَانَتْ تُمَثِّلُ أَصْحَابَ الْمِهْنَةِ.",
+        "اِتِّحَادٌ عُمَّالِيٌّ: مُقَارِبٌ فِي سِيَاقِ تَمْثِيلِ الْعُمَّالِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقب"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِقَابَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_046",
@@ -3389,24 +3424,62 @@
     {
       "id": "ind_noun_community_20261026_095",
       "arabic": "نِقَاشٌ",
-      "meaning_ar": "تَبَادُلُ الْآرَاءِ وَالْحُجَجِ حَوْلَ مَوْضُوعٍ مُعَيَّنٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَبَادُلُ الْآرَاءِ وَالْحُجَجِ حَوْلَ مَوْضُوعٍ مُعَيَّنٍ.",
+      "additional_meanings_ar": [
+        "حِوَارٌ يُتَبَادَلُ فِيهِ الرَّأْيُ وَتُبْحَثُ فِيهِ الْحُجَجُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نِقَاشَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «نَاقَشَ يُنَاقِشُ»، وَمِنْ مَصَادِرِهِ «مُنَاقَشَةٌ». وَيُجْمَعُ عِنْدَ تَعَدُّدِ الْمَوَاضِيعِ أَوِ الْمَجَالِسِ عَلَى «نِقَاشَاتٍ». وَالْجَذْرُ «ن ق ش»."
       ],
       "collocations": [
-        "نِقَاشٌ بَنَّاءٌ"
+        "نِقَاشٌ بَنَّاءٌ",
+        "نِقَاشٌ هَادِئٌ",
+        "اِشْتَدَّ النِّقَاشُ"
       ],
       "examples_ar": [
-        "شَارَكَ الطُّلَّابُ فِي نِقَاشٍ مُفِيدٍ."
+        "اِشْتَدَّ النِّقَاشُ بَيْنَ الْمُجْتَمِعِينَ.",
+        "شَارَكَ الطُّلَّابُ فِي نِقَاشٍ مُفِيدٍ."
       ],
-      "usage_note_ar": "يَقْتَرِبُ مِنَ الْحِوَارِ وَقَدْ يَكُونُ أَشَدَّ جِدَالًا.",
-      "synonyms": [],
+      "usage_note_ar": "«النِّقَاشُ» فَاعِلُ «اِشْتَدَّ»، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ، وَ«الْمُجْتَمِعِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَفِي «شَارَكَ الطُّلَّابُ فِي نِقَاشٍ مُفِيدٍ» النَّعْتُ مَجْرُورٌ. وَفِي «كَانَ النِّقَاشُ هَادِئًا وَمُفِيدًا» «النِّقَاشُ» اِسْمُ «كَانَ»، وَ«هَادِئًا» خَبَرُهَا، وَ«مُفِيدًا» مَعْطُوفٌ عَلَيْهِ. وَالْجِدَالُ أَقْرَبُ إِلَى الْمُحَاجَّةِ، وَالنِّقَاشُ قَدْ يَكُونُ هَادِئًا وَلَا يَسْتَلْزِمُ خِصَامًا.",
+      "synonyms": [
+        "مُنَاقَشَةٌ",
+        "حِوَارٌ: فِي تَبَادُلِ الْآرَاءِ.",
+        "جِدَالٌ: فِي النِّقَاشِ الَّذِي تَشْتَدُّ فِيهِ الْمُحَاجَّةُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقش"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِقَاشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_096",

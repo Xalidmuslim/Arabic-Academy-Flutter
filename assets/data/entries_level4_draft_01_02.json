@@ -3136,18 +3136,27 @@
       "arabic": "نِقَاشٌ",
       "meaning_ar": "تَبَادُلُ الْآرَاءِ وَالْحُجَجِ لِفَهْمِ مَوْضُوعٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «نَاقَشَ يُنَاقِشُ»، وَمِنْ مَصَادِرِهِ «مُنَاقَشَةٌ». وَيُجْمَعُ عِنْدَ تَعَدُّدِ الْمَوَاضِيعِ أَوِ الْمَجَالِسِ عَلَى «نِقَاشَاتٍ». وَالْجَذْرُ «ن ق ش»."
       ],
       "collocations": [
-        "نِقَاشٌ مُثْمِرٌ"
+        "نِقَاشٌ مُثْمِرٌ",
+        "نِقَاشٌ هَادِئٌ",
+        "اِشْتَدَّ النِّقَاشُ"
       ],
       "examples_ar": [
-        "كَانَ النِّقَاشُ هَادِئًا وَمُفِيدًا."
+        "اِشْتَدَّ النِّقَاشُ بَيْنَ الْمُجْتَمِعِينَ.",
+        "كَانَ النِّقَاشُ هَادِئًا وَمُفِيدًا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُنَاقَشَةٌ",
+        "حِوَارٌ: فِي تَبَادُلِ الْآرَاءِ.",
+        "جِدَالٌ: فِي النِّقَاشِ الَّذِي تَشْتَدُّ فِيهِ الْمُحَاجَّةُ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "حِوَارٌ يُتَبَادَلُ فِيهِ الرَّأْيُ وَتُبْحَثُ فِيهِ الْحُجَجُ."
+      ],
+      "usage_note_ar": "«النِّقَاشُ» فَاعِلُ «اِشْتَدَّ»، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ، وَ«الْمُجْتَمِعِينَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَفِي «شَارَكَ الطُّلَّابُ فِي نِقَاشٍ مُفِيدٍ» النَّعْتُ مَجْرُورٌ. وَفِي «كَانَ النِّقَاشُ هَادِئًا وَمُفِيدًا» «النِّقَاشُ» اِسْمُ «كَانَ»، وَ«هَادِئًا» خَبَرُهَا، وَ«مُفِيدًا» مَعْطُوفٌ عَلَيْهِ. وَالْجِدَالُ أَقْرَبُ إِلَى الْمُحَاجَّةِ، وَالنِّقَاشُ قَدْ يَكُونُ هَادِئًا وَلَا يَسْتَلْزِمُ خِصَامًا.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3171,7 +3180,36 @@
           "attribution_note": "Independent pedagogical thematic collection. Neither chapter title nor headword presence is confirmed with publisher."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقش"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِقَاشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft02_016",
