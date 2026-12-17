@@ -2997,24 +2997,61 @@
     {
       "id": "editorial_arts_20261026_127",
       "arabic": "نَغْمَةٌ",
-      "meaning_ar": "صَوْتٌ ذُو دَرَجَةٍ مُعَيَّنَةٍ يُسْتَعْمَلُ فِي اللَّحْنِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صَوْتٌ ذُو دَرَجَةٍ مُعَيَّنَةٍ يُسْتَعْمَلُ فِي اللَّحْنِ.",
+      "additional_meanings_ar": [
+        "صَوْتٌ مُوَقَّعٌ فِي الْعَزْفِ وَنَحْوِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَغَمَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ن غ م». وَمِنْ جَمْعِهِ «أَنْغَامٌ» وَ«أَنَاغِيمُ». وَيَرِدُ مَجْرُورًا بِبَاءِ الْمُلَابَسَةِ فِي «قَرَأَ بِنَغْمَةٍ»."
       ],
       "collocations": [
-        "نَغْمَةٌ عَالِيَةٌ"
+        "نَغْمَةٌ عَالِيَةٌ",
+        "جَرْسُ النَّغْمَةِ",
+        "قَرَأَ بِنَغْمَةٍ"
       ],
       "examples_ar": [
-        "عَزَفَ الطِّفْلُ نَغْمَةً جَدِيدَةً."
+        "يَقْرَأُ هَذَا الْقَارِئُ الْقُرْآنَ بِنَغْمَةٍ مُتَمَيِّزَةٍ.",
+        "عَزَفَ الطِّفْلُ نَغْمَةً جَدِيدَةً."
       ],
-      "usage_note_ar": "تَخْتَلِفُ بِالِارْتِفَاعِ وَالْمُدَّةِ وَالشِّدَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«هَذَا» فَاعِلٌ، وَ«الْقَارِئُ» بَدَلٌ مِنْهُ أَوْ عَطْفُ بَيَانٍ، وَ«الْقُرْآنَ» مَفْعُولٌ بِهِ، وَ«مُتَمَيِّزَةٍ» نَعْتٌ مَجْرُورٌ لِـ«نَغْمَةٍ». وَفِي مِثَالِ الْعَزْفِ «نَغْمَةً» مَفْعُولٌ بِهِ وَ«جَدِيدَةً» نَعْتُهُ. وَكُلُّ نَغْمَةٍ صَوْتٌ، وَلَيْسَ كُلُّ صَوْتٍ نَغْمَةً. وَ«النُّغْمَةُ» بِضَمِّ النُّونِ جُرْعَةٌ، وَلَا تَدُلُّ عَلَى جَرْسِ الصَّوْتِ.",
+      "synonyms": [
+        "جَرْسٌ: فِي صَوْتِ الْكَلِمَةِ.",
+        "نَبْرَةٌ: فِي تَلَوُّنِ الصَّوْتِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نغم"
+      ],
       "source_group": "independently_written_arabic_arts_glossary",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَغْمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_arts_20261026_128",

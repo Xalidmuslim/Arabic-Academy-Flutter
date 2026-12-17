@@ -316,6 +316,11 @@ class NewDomainNounsTest(unittest.TestCase):
                         "https://www.arabdict.com/ar/عربي-عربي/مَوْعِد",
                     ])
                     self.assertEqual(entry["source_provenance"]["printed_page"], 346)
+                elif entry["id"] == "editorial_arts_20261026_127":
+                    self.assertEqual(entry["book_references"], [])
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نغم"])
+                    p = entry["source_provenance"]
+                    self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (359, 362, "right"))
                 else:
                     self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar",
