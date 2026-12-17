@@ -1174,24 +1174,62 @@
     {
       "id": "ind_adjective_cognition_20261025_035",
       "arabic": "مَنْطُوقٌ",
-      "meaning_ar": "تَمَّ التَّعْبِيرُ عَنْهُ بِالصَّوْتِ وَالْكَلَامِ الْمَسْمُوعِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "تَمَّ التَّعْبِيرُ عَنْهُ بِالصَّوْتِ وَالْكَلَامِ الْمَسْمُوعِ.",
+      "additional_meanings_ar": [
+        "مَا قِيلَ بِاللِّسَانِ، خِلَافُ مَا كُتِبَ فِي هَذَا السِّيَاقِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَنْطُوقَةٌ"
+        "صِفَةٌ مُذَكَّرَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «نَطَقَ»، بِجَذْرِ «ن ط ق». الْمُؤَنَّثُ «مَنْطُوقَةٌ». وَيَرِدُ تَرْكِيبُ «مَنْطُوقٌ بِهِ»."
       ],
       "collocations": [
-        "لَفْظٌ مَنْطُوقٌ"
+        "لَفْظٌ مَنْطُوقٌ",
+        "كَلَامٌ مَنْطُوقٌ",
+        "مَنْطُوقُ الْحُكْمِ"
       ],
       "examples_ar": [
-        "قَارَنَ الْمُدَرِّسُ الْكَلَامَ الْمَنْطُوقَ بِالْمَكْتُوبِ."
+        "اللُّغَةُ مَنْطُوقَةٌ أَوْ مَكْتُوبَةٌ.",
+        "قَارَنَ الْمُدَرِّسُ الْكَلَامَ الْمَنْطُوقَ بِالْمَكْتُوبِ."
       ],
-      "usage_note_ar": "هُوَ اسْمُ الْمَفْعُولِ مِنْ فِعْلِ نَطَقَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اللُّغَةُ» مُبْتَدَأٌ، وَ«مَنْطُوقَةٌ» خَبَرٌ مَرْفُوعٌ، وَ«مَكْتُوبَةٌ» مَعْطُوفٌ عَلَيْهِ بِـ«أَوْ». وَفِي الْمِثَالِ الثَّانِي «الْكَلَامَ» مَفْعُولٌ بِهِ، وَ«الْمَنْطُوقَ» نَعْتٌ مَنْصُوبٌ، وَ«بِالْمَكْتُوبِ» جَارٌّ وَمَجْرُورٌ. وَ«مَنْطُوقُ الْحُكْمِ» تَرْكِيبٌ يَدُلُّ عَلَى مَا قُضِيَ بِهِ صَرَاحَةً، وَهُوَ غَيْرُ الْمُقَابَلَةِ بَيْنَ الشَّفَوِيِّ وَالْمَكْتُوبِ.",
+      "synonyms": [
+        "شَفَوِيٌّ: فِي مُقَابَلَةِ الْمَكْتُوبِ."
+      ],
+      "antonyms": [
+        "مَكْتُوبٌ: فِي سِيَاقِ وَسِيلَةِ التَّعْبِيرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نطق"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنْطُوقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_036",

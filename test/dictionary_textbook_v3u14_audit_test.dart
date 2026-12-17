@@ -341,11 +341,17 @@ void main() {
                       id == 'bayna_textbook_v3u14_062' ||
                       id == 'bayna_textbook_v3u14_064' ||
                       id == 'bayna_textbook_v3u14_065' ||
-                      id == 'bayna_textbook_v3u14_066'
+                      id == 'bayna_textbook_v3u14_066' ||
+                      id == 'bayna_textbook_v3u14_071'
                 ? 3
                 : 2,
           ),
         );
+        if (id == 'bayna_textbook_v3u14_071') {
+          expect(card.examples.first, startsWith('تَحْتَاجُ الْغُرْفَةُ'));
+          expect(card.examples, anyElement(contains('ضَغْطَ الْغَازِ')));
+          expect(card.examples, anyElement(contains('بَرْنَامَجَ الْجَلَسَاتِ')));
+        }
         if (id == 'bayna_textbook_v3u14_066') {
           expect(card.examples.first, 'التَّدْخِينُ مُضِرٌّ بِصِحَّةِ الْإِنْسَانِ.');
         }
