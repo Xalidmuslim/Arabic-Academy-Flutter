@@ -48088,21 +48088,35 @@
     {
       "id": "l2u02_005",
       "arabic": "نَشَاطٌ",
-      "meaning_ar": "عَمَلٌ يَقُومُ بِهِ الْإِنْسَانُ بِحَرَكَةٍ وَهِمَّةٍ.",
+      "meaning_ar": "عَمَلٌ يَقُومُ بِهِ الْإِنْسَانُ بِحَرَكَةٍ وَهِمَّةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْشِطَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ن ش ط». وَهُوَ مَصْدَرُ «نَشِطَ» فِي مَعْنَى الْحَيَوِيَّةِ، وَيُجْمَعُ عَلَى «أَنْشِطَةٍ» عَلَى وَزْنِ «أَفْعِلَةٍ» إِذَا أُرِيدَتِ الْأَعْمَالُ الْمُتَنَوِّعَةُ."
       ],
       "collocations": [
-        "نَشَاطٌ رِيَاضِيٌّ"
+        "نَشَاطٌ رِيَاضِيٌّ",
+        "أَنْشِطَةٌ رِيَاضِيَّةٌ",
+        "عَمِلَ بِنَشَاطٍ"
       ],
       "examples_ar": [
-        "تُنَظِّمُ الْمَدْرَسَةُ أَنْشِطَةً مُتَنَوِّعَةً."
+        "يَقُومُ التَّلَامِيذُ بِالْأَنْشِطَةِ الرِّيَاضِيَّةِ كُلَّ صَبَاحٍ.",
+        "نَقُومُ بِعَمَلِنَا بِنَشَاطٍ.",
+        "تُنَظِّمُ الْمَدْرَسَةُ أَنْشِطَةً مُتَنَوِّعَةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "synonyms": [
+        "عَمَلٌ: فِي مَعْنَى الْمُمَارَسَةِ.",
+        "حَيَوِيَّةٌ: فِي الْأَدَاءِ بِهِمَّةٍ."
+      ],
+      "antonyms": [
+        "خُمُولٌ: فِي مُقَابَلَةِ الْحَيَوِيَّةِ.",
+        "كَسَلٌ: فِي مُقَابَلَةِ الْهِمَّةِ."
+      ],
+      "additional_meanings_ar": [
+        "هِمَّةٌ وَحَيَوِيَّةٌ فِي الْحَرَكَةِ وَأَدَاءِ الْعَمَلِ."
+      ],
+      "usage_note_ar": "«التَّلَامِيذُ» فَاعِلٌ وَ«الْأَنْشِطَةِ» مَجْرُورٌ بِالْبَاءِ، وَ«الرِّيَاضِيَّةِ» نَعْتُهُ. وَ«كُلَّ» ظَرْفُ زَمَانٍ مُضَافٌ. وَفِي «نَقُومُ بِعَمَلِنَا بِنَشَاطٍ» تُبَيِّنُ الْبَاءُ الثَّانِيَةُ كَيْفِيَّةَ الْعَمَلِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «أَنْشِطَةً» مَفْعُولٌ بِهِ، وَ«الْأَنْشِطَةِ» بَعْدَ «بَيْنَ» مُضَافٌ إِلَيْهِ، وَ«النَّشَاطِ» بَعْدَ الْبَاءِ مَجْرُورٌ. وَالنَّشَاطُ إِمَّا عَمَلٌ يُمَارَسُ وَإِمَّا حَيَوِيَّةٌ فِي أَدَائِهِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشط"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -48125,7 +48139,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "lower",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَشَاطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "lower",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u02_006",
