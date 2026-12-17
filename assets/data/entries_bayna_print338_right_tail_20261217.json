@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print338_right_tail_20261217_1461",
+      "arabic": "مُمْسِكٌ",
+      "meaning_ar": "آخِذٌ بِشَيْءٍ وَمُتَمَسِّكٌ بِهِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفْعِلٍ» مِنْ «أَمْسَكَ يُمْسِكُ إِمْسَاكًا»، وَالْجَذْرُ «م س ك». الْمُؤَنَّثُ «مُمْسِكَةٌ»، وَمِنْ جَمْعِهِ «مُمْسِكُونَ» وَ«مُمْسِكَاتٌ». وَيَرِدُ «مُمْسِكٌ بِشَيْءٍ» فِي سِيَاقِ الْأَخْذِ."
+      ],
+      "usage_note_ar": "«مُمْسِكًا» حَالٌ مَنْصُوبَةٌ مِنْ فَاعِلِ «جَاءَ»، وَ«بِيَدِ» جَارٌّ وَمَجْرُورٌ. وَفِي شَاهِدِ الْكِتَابِ «مَنْزِلَةً» تَمْيِيزٌ، وَ«مُمْسِكٌ» نَعْتٌ لِـ«رَجُلٌ»، وَ«بِعِنَانِ» مُتَعَلِّقٌ بِهِ. وَ«يَمُوتَ» مَنْصُوبٌ بَعْدَ «حَتَّى»، وَ«يُقْتَلَ» مَعْطُوفٌ عَلَيْهِ وَهُوَ مَبْنِيٌّ لِلْمَجْهُولِ. وَهَذَا لَفْظُ الِاقْتِبَاسِ فِي الْمَطْبُوعِ؛ أَلْفَاظُ الرِّوَايَاتِ الْمُسْتَشْهَدِ بِهَا تَخْتَلِفُ فِي بَعْضِ تَفَاصِيلِهِ.",
+      "synonyms": [
+        "آخِذٌ بِـ",
+        "مُتَمَسِّكٌ بِـ: فِي مَعْنَى الْقَبْضِ عَلَى الشَّيْءِ."
+      ],
+      "antonyms": [
+        "مُفْلِتٌ لِلشَّيْءِ: فِي سِيَاقِ تَرْكِ الْقَبْضِ عَلَيْهِ."
+      ],
+      "collocations": [
+        "مُمْسِكٌ بِيَدِهِ"
+      ],
+      "examples_ar": [
+        "جَاءَ مُمْسِكًا بِيَدِ وَالِدِهِ.",
+        "أَلَا أُخْبِرُكُمْ بِخَيْرِ النَّاسِ مَنْزِلَةً؟ رَجُلٌ مُمْسِكٌ بِعِنَانِ فَرَسِهِ فِي سَبِيلِ اللَّهِ حَتَّى يَمُوتَ أَوْ يُقْتَلَ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt_wording_variants"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُمْسِكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "example_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مسك",
+        "https://diwanalsunnah.com/ar/hadith/tirmidhi/1576",
+        "https://dorar.net/h/8jXxerYs/osoul"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page338_right_tail_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "tail",
+  "printed_page": 338,
+  "pdf_page": 341
+}

@@ -459,24 +459,67 @@
     {
       "id": "ind_adjective_material_20261025_012",
       "arabic": "مَمْدُودٌ",
-      "meaning_ar": "بُسِطَ عَلَى طُولِهِ وَقُلِّلَ مَا فِيهِ مِنَ الِانْثِنَاءِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "بُسِطَ عَلَى طُولِهِ وَقُلِّلَ مَا فِيهِ مِنَ الِانْثِنَاءِ.",
+      "additional_meanings_ar": [
+        "مَبْسُوطٌ عَلَى طُولِهِ، وَيُقَالُ أَيْضًا لِمَا كَثُرَ أَوِ اسْتَمَرَّ مِنَ الْخَيْرِ أَوِ الْمَالِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَمْدُودَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ مُذَكَّرٌ عَلَى «مَفْعُولٍ» مِنْ «مَدَّ يَمُدُّ مَدًّا»، وَالْجَذْرُ «م د د». الْمُؤَنَّثُ «مَمْدُودَةٌ»، وَمِنْ جَمْعِهِ «مَمْدُودُونَ» وَ«مَمْدُودَاتٌ»."
       ],
       "collocations": [
-        "حَبْلٌ مَمْدُودٌ"
+        "حَبْلٌ مَمْدُودٌ",
+        "مَالٌ مَمْدُودٌ"
       ],
       "examples_ar": [
-        "ثَبَّتَ الْعَامِلُ حَبْلًا مَمْدُودًا."
+        "كَانَ الْخَيْرُ فِي الْبِلَادِ قَدِيمًا مَمْدُودًا، لَا مَقْطُوعًا.",
+        "وَجَعَلْتُ لَهُ مَالًا مَمْدُودًا",
+        "ثَبَّتَ الْعَامِلُ حَبْلًا مَمْدُودًا."
       ],
-      "usage_note_ar": "يَرِدُ لِلْخُطُوطِ وَالْأَجْسَامِ وَالْأَوْقَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْخَيْرُ» اسْمُ «كَانَ» مَرْفُوعٌ، وَ«مَمْدُودًا» خَبَرٌ مَنْصُوبٌ، وَ«مَقْطُوعًا» مَعْطُوفٌ بِـ«لَا». وَفِي الشَّاهِدِ «مَالًا» مَفْعُولٌ بِهِ، وَ«مَمْدُودًا» نَعْتٌ مَنْصُوبٌ. وَفِي مِثَالِ الْحَبْلِ «حَبْلًا» مَفْعُولٌ بِهِ وَ«مَمْدُودًا» نَعْتُهُ. وَالْمَعْنَى لِلْحَبْلِ حِسِّيٌّ، وَلِلْخَيْرِ وَالْمَالِ يَدُلُّ عَلَى الْكَثْرَةِ أَوِ الِاسْتِمْرَارِ.",
+      "synonyms": [
+        "مَبْسُوطٌ: فِيمَا مُدَّ حِسِّيًّا.",
+        "وَافِرٌ: فِي مَعْنَى كَثْرَةِ الْمَالِ أَوِ الْخَيْرِ."
+      ],
+      "antonyms": [
+        "مَقْطُوعٌ: فِي سِيَاقِ اسْتِمْرَارِ الْخَيْرِ.",
+        "مَطْوِيٌّ: فِيمَا يُبْسَطُ وَيُطْوَى."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد",
+        "https://quran.com/74/12"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَمْدُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "74:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_013",

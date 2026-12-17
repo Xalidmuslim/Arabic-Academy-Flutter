@@ -224,24 +224,60 @@
     {
       "id": "ind_noun_health_20261025_009",
       "arabic": "مُمَرِّضٌ",
-      "meaning_ar": "مُخْتَصٌّ يُقَدِّمُ الرِّعَايَةَ وَيُتَابِعُ حَالَةَ الْمَرِيضِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مُخْتَصٌّ يُقَدِّمُ الرِّعَايَةَ وَيُتَابِعُ حَالَةَ الْمَرِيضِ.",
+      "additional_meanings_ar": [
+        "مُخْتَصٌّ يَرْعَى الْمَرِيضَ وَيُتَابِعُ حَالَتَهُ، وَيَعْمَلُ مَعَ فَرِيقِ الرِّعَايَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُمَرِّضُونَ"
+        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفَعِّلٍ» مِنْ «مَرَّضَ يُمَرِّضُ تَمْرِيضًا»، وَجَذْرُهُ «م ر ض». الْمُؤَنَّثُ «مُمَرِّضَةٌ»، وَمِنْ جَمْعِهِ «مُمَرِّضُونَ» وَ«مُمَرِّضَاتٌ»."
       ],
       "collocations": [
-        "مُمَرِّضٌ مَنَاوِبٌ"
+        "مُمَرِّضٌ مَنَاوِبٌ",
+        "مُمَرِّضُ الْمُسْتَشْفَى",
+        "مُمَرِّضَةٌ تُرَاعِي الْمَرِيضَ"
       ],
       "examples_ar": [
-        "قَاسَ الْمُمَرِّضُ دَرَجَةَ حَرَارَةِ الْمَرِيضِ."
+        "الْمُمَرِّضُ يُسَاعِدُ الطَّبِيبَ.",
+        "تُعْطِي الْمُمَرِّضَةُ الدَّوَاءَ لِلْمَرِيضَةِ.",
+        "قَاسَ الْمُمَرِّضُ دَرَجَةَ حَرَارَةِ الْمَرِيضِ."
       ],
-      "usage_note_ar": "الْمُؤَنَّثُ مُمَرِّضَةٌ وَهِيَ شَائِعَةٌ فِي الِاسْتِعْمَالِ.",
+      "usage_note_ar": "فِي «الْمُمَرِّضُ يُسَاعِدُ الطَّبِيبَ» «الْمُمَرِّضُ» مُبْتَدَأٌ وَجُمْلَةُ الْفِعْلِ خَبَرٌ، وَ«الطَّبِيبَ» مَفْعُولٌ بِهِ. وَ«الْمُمَرِّضَةُ» فَاعِلٌ فِي مِثَالِ الْإِعْطَاءِ، وَ«الدَّوَاءَ» مَفْعُولٌ بِهِ، وَ«لِلْمَرِيضَةِ» جَارٌّ وَمَجْرُورٌ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «دَرَجَةَ» وَ«حَالَةَ» مَفْعُولَانِ فِي سِيَاقَيْهِمَا، وَ«مُمَرِّضًا» حَالٌ مِنْ خَالِدٍ. وَالْمُمَرِّضُ صَاحِبُ مِهْنَةٍ، لَا اسْمٌ لِكُلِّ مَنْ يُسَاعِدُ الطَّبِيبَ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُمَرِّضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_010",

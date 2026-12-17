@@ -1488,6 +1488,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لفف", "https://www.bookleaks.com/files/fhrst7/106.pdf#page=166"])
                         else:
                             self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/لعب"])
+                    elif entry["id"] == "ind_noun_health_20261025_009":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (338, 341, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض"])
                     elif entry["id"] == "ind_noun_environment_20261026_017":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (324, 327, "right"))

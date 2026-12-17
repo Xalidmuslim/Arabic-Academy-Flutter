@@ -832,24 +832,63 @@
     {
       "id": "editorial_daily_travel_20261025_024",
       "arabic": "مَمَرٌّ",
-      "meaning_ar": "مَسَاحَةٌ ضَيِّقَةٌ أَوْ مُحَدَّدَةٌ يُمْكِنُ الْمُرُورُ مِنْ خِلَالِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَسَاحَةٌ ضَيِّقَةٌ أَوْ مُحَدَّدَةٌ يُمْكِنُ الْمُرُورُ مِنْ خِلَالِهَا.",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُعَدٌّ لِلْمُرُورِ بَيْنَ مَوْضِعَيْنِ أَوْ دَرْبٌ يُسْلَكُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» قَبْلَ الْإِدْغَامِ، وَالْجَذْرُ «م ر ر». وَمِنْ جَمْعِهِ «مَمَرَّاتٌ»."
       ],
       "collocations": [
-        "مَمَرُّ الطَّائِرَةِ"
+        "مَمَرُّ الطَّائِرَةِ",
+        "مَمَرُّ الْمُشَاةِ",
+        "مَمَرٌّ ضَيِّقٌ"
       ],
       "examples_ar": [
-        "مَشَى الْمُسَافِرُ فِي الْمَمَرِّ."
+        "مَمَرُّ الْمُشَاةِ فِي وَسَطِ الشَّارِعِ.",
+        "يُوجَدُ مَمَرٌّ فِي وَسَطِ الْمَزْرَعَةِ.",
+        "مَشَى الْمُسَافِرُ فِي الْمَمَرِّ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ بَيْنَ الْمَقَاعِدِ أَوِ الْغُرَفِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَمَرُّ» مُبْتَدَأٌ مَرْفُوعٌ مُضَافٌ إِلَى «الْمُشَاةِ». وَ«فِي وَسَطِ الشَّارِعِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ. وَفِي مِثَالِ الْمَزْرَعَةِ «مَمَرٌّ» نَائِبُ فَاعِلٍ لِـ«يُوجَدُ». وَفِي مِثَالِ الْعُبُورِ «مَمَرَّ» مَفْعُولٌ بِهِ، وَفِي مِثَالِ السَّفَرِ «الْمَمَرِّ» مَجْرُورٌ بِـ«فِي».",
+      "synonyms": [
+        "دَرْبٌ: فِي وَصْفِ الْمَسْلَكِ.",
+        "مَسْلَكٌ: فِيمَا يُمَرُّ فِيهِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرر"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَمَرٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_travel_20261025_025",
