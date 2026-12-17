@@ -2372,18 +2372,25 @@
       "arabic": "نِزَاعٌ",
       "meaning_ar": "خِلَافٌ شَدِيدٌ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نِزَاعَاتٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «نَازَعَ يُنَازِعُ»، وَالْجَذْرُ «ن ز ع». وَمِنْ مَصَادِرِ الْفِعْلِ «مُنَازَعَةٌ»، وَيُقَالُ «نِزَاعَاتٌ» فِي تَعْدِيدِ الْخُصُومَاتِ."
       ],
       "collocations": [
-        "حَلُّ النِّزَاعِ"
+        "حَلُّ النِّزَاعِ",
+        "تَسْوِيَةُ النِّزَاعِ",
+        "نِزَاعٌ بَيْنَ طَرَفَيْنِ"
       ],
       "examples_ar": [
-        "انْتَهَى النِّزَاعُ بَعْدَ الْوِسَاطَةِ."
+        "انْتَهَى النِّزَاعُ بَعْدَ الْوِسَاطَةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "خُصُومَةٌ",
+        "خِلَافٌ: فِي سِيَاقِ الْمُعَارَضَةِ."
+      ],
+      "antonyms": [
+        "وِفَاقٌ: فِي مُقَابَلَةِ الْخُصُومَةِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «نَازَعَ» وَلَمْ يَذْكُرْ مِثَالًا هُنَا. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «نِزَاعًا» مَفْعُولٌ بِهِ لِـ«حَلَّ»، وَ«النِّزَاعُ» فَاعِلٌ لِـ«اسْتَمَرَّ» وَ«انْتَهَى»، وَ«النِّزَاعِ» مُضَافٌ إِلَيْهِ بَعْدَ «تَسْوِيَةِ». وَ«النِّزَاعُ» يَصِفُ الْخُصُومَةَ وَلَا يَشْتَرِطُ الْقِتَالَ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -2407,7 +2414,36 @@
         }
       ],
       "source_group": "level4_editorial_draft_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزع"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِزَاعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَازَعَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u16_024",
