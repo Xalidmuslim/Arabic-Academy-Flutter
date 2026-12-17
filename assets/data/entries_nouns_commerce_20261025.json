@@ -1302,24 +1302,63 @@
     {
       "id": "ind_noun_commerce_20261026_043",
       "arabic": "مِيزَانِيَّةٌ",
-      "meaning_ar": "خُطَّةٌ تَضَعُ مَبَالِغَ لِلْإِيرَادَاتِ وَالْمَصْرُوفَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "خُطَّةٌ تَضَعُ مَبَالِغَ لِلْإِيرَادَاتِ وَالْمَصْرُوفَاتِ.",
+      "additional_meanings_ar": [
+        "خُطَّةٌ مَالِيَّةٌ تُقَدِّرُ الْإِيرَادَاتِ وَالنَّفَقَاتِ لِمُدَّةٍ مُعَيَّنَةٍ.",
+        "تُسْتَعْمَلُ فِي بَعْضِ سِيَاقَاتِ الْمُحَاسَبَةِ لِبَيَانٍ مَالِيٍّ، لَا لِخُطَّةٍ مُسْتَقْبَلِيَّةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مِيزَانِيَّاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ صِيغَ مِنَ النِّسْبَةِ إِلَى «مِيزَانٍ»، بِجَذْرِ «و ز ن»، وَجَمْعُهُ «مِيزَانِيَّاتٌ»."
       ],
       "collocations": [
-        "مِيزَانِيَّةُ الْمَشْرُوعِ"
+        "مِيزَانِيَّةُ الْمَشْرُوعِ",
+        "مِيزَانِيَّةُ الدَّوْلَةِ",
+        "مِيزَانِيَّةٌ سَنَوِيَّةٌ"
       ],
       "examples_ar": [
-        "أَعَدَّ الْمُدِيرُ مِيزَانِيَّةً سَنَوِيَّةً."
+        "تَضَمَّنَتْ مِيزَانِيَّةُ الدَّوْلَةِ تَخْفِيضَ الضَّرَائِبِ.",
+        "أَعَدَّ الْمُدِيرُ مِيزَانِيَّةً سَنَوِيَّةً."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِبَيَانِ الْوَضْعِ الْمَالِيِّ.",
-      "synonyms": [],
+      "usage_note_ar": "«مِيزَانِيَّةُ» فَاعِلٌ مُضَافٌ، وَ«الدَّوْلَةِ» مُضَافٌ إِلَيْهِ. وَ«تَخْفِيضَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الضَّرَائِبِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْمُدِيرِ «الْمُدِيرُ» فَاعِلٌ وَ«مِيزَانِيَّةً» مَفْعُولٌ بِهِ وَ«سَنَوِيَّةً» نَعْتٌ. وَ«الْمِيزَانِيَّةُ» خُطَّةٌ فِي مِثَالِ الْمَطْبُوعِ؛ أَمَّا فِي بَعْضِ اسْتِعْمَالَاتِ الْمُحَاسَبَةِ فَيُرَادُ بِهَا بَيَانٌ لِلْحِسَابَاتِ، فَلَا يُخْلَطُ بَيْنَ تَقْدِيرِ الْمُسْتَقْبَلِ وَبَيَانِ الْحَالِ الْمَالِيَّةِ.",
+      "synonyms": [
+        "خُطَّةٌ مَالِيَّةٌ: فِي مَعْنَى التَّقْدِيرِ وَالتَّخْطِيطِ.",
+        "مُوَازَنَةٌ: فِي سِيَاقِ التَّقْدِيرِ، وَقَدْ يَخْتَلِفُ الِاسْتِعْمَالُ الِاصْطِلَاحِيُّ بَيْنَهُمَا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن",
+        "https://www.mof.gov.sa/ar/financial-and-economic-dictionary"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِيزَانِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_044",

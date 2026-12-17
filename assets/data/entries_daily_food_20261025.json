@@ -927,24 +927,66 @@
     {
       "id": "editorial_daily_food_20261025_030",
       "arabic": "مِيزَانٌ",
-      "meaning_ar": "أَدَاةٌ تُقَاسُ بِهَا كُتْلَةُ الْمَوَادِّ أَوْ أَوْزَانُهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَدَاةٌ تُقَاسُ بِهَا كُتْلَةُ الْمَوَادِّ أَوْ أَوْزَانُهَا.",
+      "additional_meanings_ar": [
+        "آلَةٌ يُوزَنُ بِهَا الشَّيْءُ.",
+        "مِعْيَارٌ يُرْجَعُ إِلَيْهِ فِي الْحُكْمِ، عَلَى سَبِيلِ الْمَجَازِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ آلَةٍ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «و ز ن»، أُبْدِلَتْ وَاوُهُ يَاءً بَعْدَ الْكَسْرَةِ، وَجَمْعُهُ «مَوَازِينُ»."
       ],
       "collocations": [
-        "مِيزَانُ الْمَطْبَخِ"
+        "مِيزَانُ الْمَطْبَخِ",
+        "مِيزَانُ التَّاجِرِ",
+        "وَزَنَ بِالْمِيزَانِ"
       ],
       "examples_ar": [
-        "وَزَنَ الدَّقِيقَ بِمِيزَانٍ صَغِيرٍ."
+        "يَزِنُ التَّاجِرُ السُّكَّرَ بِالْمِيزَانِ.",
+        "وَأَوْفُوا الْكَيْلَ وَالْمِيزَانَ بِالْقِسْطِ",
+        "وَزَنَ الدَّقِيقَ بِمِيزَانٍ صَغِيرٍ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا مَجَازًا لِلْعَدْلِ وَالْإِنْصَافِ.",
-      "synonyms": [],
+      "usage_note_ar": "«التَّاجِرُ» فَاعِلٌ، وَ«السُّكَّرَ» مَفْعُولٌ بِهِ، وَ«بِالْمِيزَانِ» تُبَيِّنُ الْآلَةَ. وَفِي الشَّاهِدِ «أَوْفُوا» أَمْرٌ، وَوَاوُ الْجَمَاعَةِ فَاعِلٌ، وَ«الْكَيْلَ» مَفْعُولٌ بِهِ، وَ«الْمِيزَانَ» مَعْطُوفٌ عَلَيْهِ، وَ«بِالْقِسْطِ» أَيْ بِالْعَدْلِ. وَالْمَعْنَى إِيفَاءُ النَّاسِ حَقَّهُمْ فِي الْكَيْلِ وَالْوَزْنِ، لَا أَنَّ الْمِيزَانَ هُوَ الْقِسْطُ فِي هَذَا السِّيَاقِ. وَفِي مِثَالِ الدَّقِيقِ «الدَّقِيقَ» مَفْعُولٌ بِهِ، وَ«صَغِيرٍ» نَعْتٌ مَجْرُورٌ.",
+      "synonyms": [
+        "آلَةُ الْوَزْنِ: فِي مَعْنَى الْجِهَازِ.",
+        "مِعْيَارٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya152.html"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِيزَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:152"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_031",

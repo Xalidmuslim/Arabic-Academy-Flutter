@@ -759,6 +759,12 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabdict.com/ar/عربي-عربي/مَوْعِد",
                 ])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 346)
+            elif entry["id"] == "editorial_daily_food_20261025_030":
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن', 'https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya152.html'])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 347)
+            elif entry["id"] == "editorial_daily_society_20261025_044":
+                self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن', 'https://www.mof.gov.sa/ar/financial-and-economic-dictionary'])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 347)
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

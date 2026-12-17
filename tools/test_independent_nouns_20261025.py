@@ -1630,6 +1630,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabdict.com/ar/عربي-عربي/مَوْعِد",
                         ])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 346)
+                    elif entry["id"] == "ind_noun_commerce_20261026_043":
+                        self.assertEqual(entry["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن', 'https://www.mof.gov.sa/ar/financial-and-economic-dictionary'])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 347)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
