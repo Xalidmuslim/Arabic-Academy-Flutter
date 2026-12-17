@@ -1395,6 +1395,11 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هبب",
                     "https://almougem.com/search.php?mdatabase=lmougem&query=هبّ",
                 ])
+            elif e["id"] == "editorial_verbs_nature_20261025_053":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (367, 370, "left"))
+                self.assertEqual(p["text_status"], "printed_example_ending_requires_review")
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدأ"])
             elif e["id"] == "editorial_verbs_home_20261025_002":
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (363, 366, "left"))
