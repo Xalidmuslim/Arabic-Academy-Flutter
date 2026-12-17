@@ -195,23 +195,61 @@
       "id": "editorial_home_20261025_008",
       "arabic": "مِفْتَاحٌ",
       "meaning_ar": "أَدَاةٌ تُسْتَعْمَلُ لِفَتْحِ قُفْلٍ أَوْ تَشْغِيلِ جِهَازٍ بِحَسَبِ نَوْعِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَدَاةٌ يُفْتَحُ بِهَا مَا أُغْلِقَ بِقُفْلٍ، كَبَابٍ أَوْ حَقِيبَةٍ.",
+        "أَدَاةٌ يُتَحَكَّمُ بِهَا فِي تَشْغِيلِ جِهَازٍ أَوْ إِطْفَائِهِ.",
+        "وَسِيلَةُ بُلُوغِ غَايَةٍ عَلَى سَبِيلِ الْمَجَازِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ آلَةٍ عَلَى «مِفْعَالٍ» مِنْ «ف ت ح». وَجَمْعُهُ فِي الْمَطْبُوعِ «مَفَاتِيحُ»، وَذَكَرَ «الْوَسِيطُ» «مَفَاتِحُ» أَيْضًا."
       ],
       "collocations": [
-        "مِفْتَاحُ الْبَابِ"
+        "مِفْتَاحُ الْبَابِ",
+        "مِفْتَاحُ النَّجَاحِ"
       ],
       "examples_ar": [
+        "أَيْنَ مِفْتَاحُ الْبَابِ؟",
         "وَضَعَ الْمِفْتَاحَ فِي الْقُفْلِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أَيْنَ» ظَرْفُ مَكَانٍ لِلِاسْتِفْهَامِ مُتَعَلِّقٌ بِخَبَرٍ مُقَدَّمٍ مَحْذُوفٍ، وَ«مِفْتَاحُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«الْبَابِ» مُضَافٌ إِلَيْهِ. «الْمِفْتَاحَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْقُفْلِ. وَيُمَيَّزُ بَيْنَ مِفْتَاحِ الْقُفْلِ وَمِفْتَاحِ التَّشْغِيلِ وَمِفْتَاحِ النَّجَاحِ الْمَجَازِيِّ.",
+      "synonyms": [
+        "زِرُّ تَشْغِيلٍ: فِي بَعْضِ الْأَجْهِزَةِ.",
+        "وَسِيلَةٌ: فِيمَا يُتَوَصَّلُ بِهِ إِلَى غَايَةٍ مَجَازًا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتح"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِفْتَاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_009",
