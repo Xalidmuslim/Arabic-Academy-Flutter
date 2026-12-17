@@ -1679,25 +1679,27 @@
       "arabic": "مُيُولٌ",
       "meaning_ar": "مَا يَتَّجِهُ إِلَيْهِ الشَّخْصُ بِرَغْبَتِهِ وَيَجِدُ نَفْسَهُ مُقْبِلَةً عَلَيْهِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» لِـ«مَيْلٍ»، مِنْ «م ي ل». وَيُقَالُ «مَيْلٌ إِلَى الْعَمَلِ» وَ«مُيُولُ الشَّخْصِ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «م ي ل». وَمُفْرَدُهُ فِي إِحَالَةِ الْمَطْبُوعِ «مَيْلٌ» بِفَتْحِ الْمِيمِ."
       ],
       "synonyms": [
-        "نَزَعَاتٌ: فِي سِيَاقِ اتِّجَاهِ النَّفْسِ إِلَى شَيْءٍ.",
-        "اهْتِمَامَاتٌ: فِي سِيَاقِ مَا يُقْبِلُ عَلَيْهِ الشَّخْصُ."
+        "رَغَبَاتٌ: فِي سِيَاقِ الْمُيُولِ الشَّخْصِيَّةِ.",
+        "نَزَعَاتٌ: فِي مَعْنَى الِاتِّجَاهَاتِ الرَّاسِخَةِ."
       ],
-      "antonyms": [
-        "نُفُورٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْمَيْلِ لَا لِمُجَرَّدِ غِيَابِهِ."
-      ],
+      "antonyms": [],
       "collocations": [
         "مُيُولٌ مِهْنِيَّةٌ",
-        "اكْتِشَافُ الْمُيُولِ"
+        "اكْتِشَافُ الْمُيُولِ",
+        "مُيُولٌ فَنِّيَّةٌ",
+        "مُيُولُ الطَّالِبَةِ"
       ],
       "examples_ar": [
         "لِلطَّالِبِ مُيُولٌ فَنِّيَّةٌ.",
         "تَحَقَّقَتِ الْمُرْشِدَةُ مِنْ مُيُولِ الطَّالِبَةِ."
       ],
-      "usage_note_ar": "«مُيُولٌ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ فِي الْأَوَّلِ وَ«فَنِّيَّةٌ» نَعْتُهُ. وَ«مُيُولِ» اِسْمٌ مَجْرُورٌ بِـ«مِنْ» فِي الثَّانِي، وَهُوَ مُضَافٌ. الْمَيْلُ اتِّجَاهٌ قَدْ يَدُومُ، وَلَيْسَ كُلُّ رَغْبَةٍ عَابِرَةٍ مَيْلًا ثَابِتًا.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«لِلطَّالِبِ» خَبَرٌ مُقَدَّمٌ، وَ«مُيُولٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«فَنِّيَّةٌ» نَعْتٌ. وَفِي مِثَالِ الْمُرْشِدَةِ «الْمُرْشِدَةُ» فَاعِلٌ، وَ«مُيُولِ» مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ إِلَى «الطَّالِبَةِ». وَالْإِحَالَةُ هُنَا لِلرَّغَبَاتِ، وَإِنْ ذَكَرَ «الْوَسِيطُ» «مُيُولًا» أَيْضًا تَحْتَ «مِيلٍ» بِالْكَسْرِ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «مَيْلٍ»، أَيْ رَغَبَاتٌ أَوْ نَزَعَاتٌ تَدْفَعُ الشَّخْصَ إِلَى مَا يَرْغَبُ فِيهِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1737,9 +1739,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُيُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَيْلٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }

@@ -2888,25 +2888,28 @@
       "arabic": "مِيعَادٌ",
       "meaning_ar": "وَقْتٌ مُعَيَّنٌ لِأَمْرٍ وُعِدَ بِهِ أَوْ لِلِقَاءٍ مُتَّفَقٍ عَلَيْهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» فِي الْأَصْلِ مِنْ «و ع د». أُبْدِلَتِ الْوَاوُ يَاءً لِسُكُونِهَا بَعْدَ الْكَسْرَةِ. وَالْجَمْعُ «مَوَاعِيدُ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «و ع د»، أُبْدِلَتْ وَاوُهُ يَاءً بَعْدَ الْكَسْرَةِ، وَجَمْعُهُ «مَوَاعِيدُ»."
       ],
       "examples_ar": [
         "حَضَرَ الطَّالِبُ فِي الْمِيعَادِ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«الْمِيعَادِ» مَجْرُورٌ بِـ«فِي». وَيَدُلُّ «الْمِيعَادُ» فِي هَذَا الْمِثَالِ عَلَى الْوَقْتِ الْمُتَّفَقِ عَلَيْهِ، لَا عَلَى الْوَعْدِ الْمُجَرَّدِ مِنْ تَحْدِيدِ وَقْتٍ.",
+      "usage_note_ar": "فِي مِثَالِ الطَّالِبِ «الطَّالِبُ» فَاعِلٌ، وَ«الْمِيعَادِ» مَجْرُورٌ بِـ«فِي»، وَالْمَعْنَى زَمَنِيٌّ. وَجَمَعَ الْمَطْبُوعُ «مِيعَادًا» وَ«مَوْعِدًا» فِي سَطْرِ إِحَالَةٍ وَاحِدٍ، وَاشْتَرَكَا فِي «مَوَاعِيدُ». وَقَدْ يَدُلُّ اللَّفْظُ عَلَى الْمَكَانِ أَيْضًا إِذَا بَيَّنَهُ السِّيَاقُ.",
       "collocations": [
         "مِيعَادُ اللِّقَاءِ",
-        "خُلْفُ الْمِيعَادِ"
+        "خُلْفُ الْمِيعَادِ",
+        "فِي الْمِيعَادِ"
       ],
       "synonyms": [
-        "مَوْعِدٌ: فِي الْوَقْتِ الْمُحَدَّدِ."
+        "مَوْعِدٌ: فِي الْوَقْتِ أَوِ الْمَكَانِ بِحَسَبِ السِّيَاقِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "وَقْتٌ مُعَيَّنٌ لِوَعْدٍ أَوْ لِقَاءٍ.",
+        "مَوْضِعُ الْوَعْدِ أَوِ اللِّقَاءِ.",
         "مَكَانٌ مُتَّفَقٌ عَلَيْهِ لِلِقَاءِ، فِي بَعْضِ الِاسْتِعْمَالَاتِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2945,7 +2948,32 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِيعَادٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَوْعِدٌ",
+        "printed_parallel_headword": "مَوْعِدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u11_052",

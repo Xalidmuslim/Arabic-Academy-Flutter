@@ -2649,24 +2649,63 @@
     {
       "id": "ind_noun_transport_20261026_088",
       "arabic": "مِينَاءٌ",
-      "meaning_ar": "مَكَانٌ عَلَى السَّاحِلِ تَرْسُو فِيهِ السُّفُنُ وَتُفْرَغُ الْحُمُولَاتُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ عَلَى السَّاحِلِ تَرْسُو فِيهِ السُّفُنُ وَتُفْرَغُ الْحُمُولَاتُ.",
+      "additional_meanings_ar": [
+        "مَرْفَأُ السُّفُنِ وَمَوْضِعُ رُسُوِّهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَانِئُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ، وَوَزَنَهُ الْجَوْهَرِيُّ «مِفْعَالًا» مِنَ «الْوَنَى». وَفِي الْمَطْبُوعِ «مَوَانٍ» وَمَعَ «أَلْ» «الْمَوَانِي». وَيُسْتَعْمَلُ الْجَمْعُ «مَوَانِئُ» أَيْضًا."
       ],
       "collocations": [
-        "مِينَاءٌ تِجَارِيٌّ"
+        "مِينَاءٌ تِجَارِيٌّ",
+        "مِينَاءٌ بَحْرِيٌّ",
+        "وَصَلَتِ السَّفِينَةُ إِلَى الْمِينَاءِ"
       ],
       "examples_ar": [
-        "وَصَلَتِ السَّفِينَةُ إِلَى الْمِينَاءِ."
+        "فِي بِلَادِنَا خَمْسَةُ مَوَانٍ.",
+        "وَصَلَتِ السَّفِينَةُ إِلَى الْمِينَاءِ."
       ],
-      "usage_note_ar": "يَرْتَبِطُ بِالْمِلَاحَةِ وَالتِّجَارَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«فِي بِلَادِنَا» خَبَرٌ مُقَدَّمٌ، وَ«خَمْسَةُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ، وَ«مَوَانٍ» مُضَافٌ إِلَيْهِ؛ وَالْيَاءُ مَحْذُوفَةٌ فِي هَذِهِ الصِّيغَةِ النَّكِرَةِ الْمَجْرُورَةِ. وَفِي مِثَالِ الْوُصُولِ «السَّفِينَةُ» فَاعِلٌ، وَ«الْمِينَاءِ» مَجْرُورٌ بِـ«إِلَى». وَالْمِينَاءُ مَرْفَأٌ مَائِيٌّ فِي الْمَطْبُوعِ، أَمَّا «الْمِينَاءُ الْجَوِّيُّ» فَتَرْكِيبٌ يَدُلُّ عَلَى الْمَطَارِ.",
+      "synonyms": [
+        "مَرْفَأٌ",
+        "مَرْسًى: فِي سِيَاقِ رُسُوِّ السُّفُنِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وني",
+        "https://www.islamweb.com/ar/library/content/122/9198/وني",
+        "https://www.mofradat.com/1759/مِينَاء"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِينَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_transport_20261026_089",
