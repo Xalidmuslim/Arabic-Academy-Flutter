@@ -2702,26 +2702,68 @@
     {
       "id": "editorial_textiles_20261025_068",
       "arabic": "نَسَجَ",
-      "meaning_ar": "أَدْخَلَ خُيُوطًا فِي خُيُوطٍ أُخْرَى بِطَرِيقَةٍ مُنَظَّمَةٍ لِيَصْنَعَ قُمَاشًا.",
+      "meaning_ar": "أَدْخَلَ خُيُوطًا فِي خُيُوطٍ أُخْرَى بِطَرِيقَةٍ مُنَظَّمَةٍ لِيَصْنَعَ قُمَاشًا.",
       "additional_meanings_ar": [
-        "أَلَّفَ حَدِيثًا وَرَتَّبَ أَجْزَاءَهُ."
+        "قَلَّدَ غَيْرَهُ وَحَاكَاهُ فِي قَوْلٍ أَوْ عَمَلٍ.",
+        "أَلَّفَ حَدِيثًا وَرَتَّبَ أَجْزَاءَهُ."
       ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْسُجُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ فِي حِيَاكَةِ الثَّوْبِ، مِنْ «ن س ج». الْمُضَارِعُ فِي الْمَطْبُوعِ «يَنْسِجُ»، وَ«يَنْسُجُ» صِيغَةٌ مَرْوِيَّةٌ أَيْضًا. الْمَصْدَرُ «نَسْجٌ»، وَالْأَمْرُ مِنْ «يَنْسِجُ» «اِنْسِجْ»، وَاسْمُ الْفَاعِلِ «نَاسِجٌ»، وَاسْمُ الْمَفْعُولِ «مَنْسُوجٌ»."
       ],
       "collocations": [
-        "نَسَجَ الْقُمَاشَ"
+        "نَسَجَ الْقُمَاشَ",
+        "نَسَجَ الثَّوْبَ",
+        "نَسَجَ عَلَى مِنْوَالِهِ"
       ],
       "examples_ar": [
+        "نَسَجَتِ الْأُمُّ ثَوْبًا لِطِفْلِهَا.",
+        "نَسَجَ عَلَى مِنْوَالِهِ.",
         "نَسَجَ الْعَامِلُ قُمَاشًا جَدِيدًا."
       ],
-      "usage_note_ar": "يَرِدُ مَجَازًا لِتَأْلِيفِ قِصَّةٍ أَوْ حَدِيثٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْأُمُّ» فَاعِلٌ وَ«ثَوْبًا» مَفْعُولٌ بِهِ، وَ«لِطِفْلِهَا» تُبَيِّنُ مَنْ صُنِعَ لَهُ الثَّوْبُ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «قُمَاشًا» مَفْعُولٌ بِهِ وَ«جَدِيدًا» نَعْتُهُ. وَ«مِنْوَالِ» مَجْرُورٌ مُضَافٌ، وَ«نَسَجَ عَلَى مِنْوَالِهِ» تَعْبِيرٌ مَجَازِيٌّ يَعْنِي اتَّبَعَ طَرِيقَتَهُ، لَا أَنَّهُ اسْتَعْمَلَ آلَتَهُ فِي هَذَا السِّيَاقِ.",
+      "synonyms": [
+        "حَاكَ: فِي صُنْعِ النَّسِيجِ.",
+        "حَاكَى وَقَلَّدَ: فِي مَعْنَى اتِّبَاعِ طَرِيقَةِ الْغَيْرِ."
+      ],
+      "antonyms": [
+        "فَكَّ النَّسِيجَ: مُقَابِلٌ سِيَاقِيٌّ لِجَمْعِ الْخُيُوطِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسج",
+        "https://www.islamweb.net/ar/library/content/122/8214/نسج",
+        "https://download.almohsinlibrary.com/ARAB/ARAB022.pdf#page=15"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَسَجَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_textiles_20261025_069",
