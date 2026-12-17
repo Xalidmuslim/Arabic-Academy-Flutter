@@ -4291,24 +4291,65 @@
     {
       "id": "ind_noun_education_20261025_115",
       "arabic": "مَهَارَةٌ",
-      "meaning_ar": "قُدْرَةٌ مُكْتَسَبَةٌ عَلَى أَدَاءِ عَمَلٍ بِصُورَةٍ جَيِّدَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قُدْرَةٌ مُكْتَسَبَةٌ عَلَى أَدَاءِ عَمَلٍ بِصُورَةٍ جَيِّدَةٍ.",
+      "additional_meanings_ar": [
+        "قُدْرَةٌ عَلَى أَدَاءِ عَمَلٍ بِحِذْقٍ وَإِتْقَانٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَهَارَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «مَهَرَ»، بِجَذْرِ «م ه ر». وَجَمْعُهُ «مَهَارَاتٌ» عِنْدَ تَعَدُّدِ أَنْوَاعِ الْمَهَارَةِ."
       ],
       "collocations": [
-        "مَهَارَةُ الْقِرَاءَةِ"
+        "مَهَارَةُ الْقِرَاءَةِ",
+        "مَهَارَةٌ خَاصَّةٌ"
       ],
       "examples_ar": [
-        "طَوَّرَتِ الطَّالِبَةُ مَهَارَةَ الْكِتَابَةِ."
+        "هَذَا الْعَمَلُ يَحْتَاجُ إِلَى مَهَارَةٍ خَاصَّةٍ.",
+        "مَهَارَاتُ اللُّغَةِ أَرْبَعٌ: الِاسْتِمَاعُ، وَالْكَلَامُ، وَالْقِرَاءَةُ، وَالْكِتَابَةُ.",
+        "طَوَّرَتِ الطَّالِبَةُ مَهَارَةَ الْكِتَابَةِ."
       ],
-      "usage_note_ar": "تَنْمُو بِالتَّدْرِيبِ وَالْمُمَارَسَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «هَذَا الْعَمَلُ يَحْتَاجُ» «هَذَا» مُبْتَدَأٌ وَ«الْعَمَلُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَ«مَهَارَةٍ» مَجْرُورَةٌ بِـ«إِلَى» وَ«خَاصَّةٍ» نَعْتٌ. وَفِي مِثَالِ الْمَهَارَاتِ «مَهَارَاتُ» مُبْتَدَأٌ مُضَافٌ وَ«أَرْبَعٌ» خَبَرٌ. وَفِي أَمْثِلَةِ الْقِرَاءَةِ وَالْكِتَابَةِ تَجِيءُ «مَهَارَةِ» مَجْرُورَةً بِـ«فِي»، أَوْ «مَهَارَةَ» مَفْعُولًا بِهِ بَعْدَ «طَوَّرَتْ»، أَوْ «مَهَارَتُهُ» فَاعِلًا بَعْدَ «تَحَسَّنَتْ». وَفِي مِثَالِ الْمُحَادَثَةِ «مُمَارَسَةٍ» مَجْرُورَةٌ بِـ«إِلَى»، وَالْمُمَارَسَةُ وَسِيلَةٌ لِاكْتِسَابِ الْمَهَارَةِ، لَا الْمَهَارَةُ نَفْسُهَا. وَضَبْطُ «مَهَارَةٍ» فِي مَعْنَى الْحِذْقِ بِفَتْحِ الْمِيمِ.",
+      "synonyms": [
+        "حِذْقٌ",
+        "إِتْقَانٌ: فِي مَعْنَى إِحْكَامِ الْعَمَلِ."
+      ],
+      "antonyms": [
+        "قِلَّةُ الْمَهَارَةِ: فِي مُقَابَلَةِ الْحِذْقِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مهر",
+        "https://www.islamweb.net/ar/library/content/125/2936/%D9%85-%D9%87-%D8%B1"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَهَارَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_116",
