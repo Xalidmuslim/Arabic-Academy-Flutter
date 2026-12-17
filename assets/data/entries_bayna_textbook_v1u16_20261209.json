@@ -1916,24 +1916,28 @@
       "id": "bayna_textbook_v1u16_043",
       "arabic": "مَكَانٌ",
       "meaning_ar": "مَوْضِعٌ يُوجَدُ فِيهِ شَخْصٌ أَوْ شَيْءٌ، أَوْ يَحْدُثُ فِيهِ أَمْرٌ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَوْضِعٌ يُوجَدُ فِيهِ شَخْصٌ أَوْ شَيْءٌ أَوْ يَقَعُ فِيهِ أَمْرٌ."
+      ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ؛ تَذْكُرُ مَعَاجِمُ مَجْمَعِ الْقَاهِرَةِ أَنَّ جَذْرَهُ «ك و ن». وَزْنُهُ «مَفْعَلٌ» قَبْلَ الْإِعْلَالِ، وَمِنْ جُمُوعِهِ «أَمْكِنَةٌ» وَ«أَمَاكِنُ»."
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ك و ن». وَمِنْ جَمْعِهِ فِي الْمَطْبُوعِ «أَمَاكِنُ» وَ«أَمْكِنَةٌ»."
       ],
       "synonyms": [
-        "مَوْضِعٌ",
-        "مَحَلٌّ: فِي مَعْنَى الْمَوْضِعِ."
+        "مَوْضِعٌ"
       ],
       "antonyms": [],
       "collocations": [
         "مَكَانٌ هَادِئٌ",
-        "فِي مَكَانٍ قَرِيبٍ"
+        "فِي مَكَانٍ قَرِيبٍ",
+        "مَكَانٌ وَاسِعٌ"
       ],
       "examples_ar": [
+        "جَلَسْنَا فِي مَكَانٍ وَاسِعٍ.",
+        "فَحَمَلَتْهُ فَانْتَبَذَتْ بِهِ مَكَانًا قَصِيًّا",
         "اخْتَرْنَا مَكَانًا هَادِئًا لِلْقِرَاءَةِ.",
         "وَضَعْتُ الْكِتَابَ فِي مَكَانِهِ."
       ],
-      "usage_note_ar": "«مَكَانٌ» يَدُلُّ هُنَا عَلَى مَوْضِعٍ. وَ«مَكَانَةٌ» فِي نَحْوِ «مَكَانَةٌ عِلْمِيَّةٌ» تَدُلُّ عَلَى مَنْزِلَةٍ.",
+      "usage_note_ar": "«مَكَانٍ» مَجْرُورٌ بِـ«فِي»، وَ«وَاسِعٍ» نَعْتٌ مَجْرُورٌ. وَ«مَكَانًا» فِي الشَّاهِدِ ظَرْفُ مَكَانٍ مَنْصُوبٌ، وَ«قَصِيًّا» نَعْتٌ. وَفِي مِثَالِ الْقِرَاءَةِ «مَكَانًا» مَفْعُولٌ بِهِ، وَفِي مِثَالِ الْكِتَابِ «مَكَانِهِ» مَجْرُورٌ بِـ«فِي». وَ«مَكَانَةٌ» فِي الدَّلَالَةِ عَلَى الْمَنْزِلَةِ أَخَصُّ مِنْ «مَكَانٍ» فِي اسْتِعْمَالِهِ الْمَكَانِيِّ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1970,9 +1974,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=216",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمَكَانُ?exact_search=true",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كون",
+        "https://quran.com/19/22"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَكَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "19:22"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v1u16_044",
