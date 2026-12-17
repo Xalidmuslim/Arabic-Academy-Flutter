@@ -20831,19 +20831,27 @@
     {
       "id": "l1u6_028",
       "arabic": "نَشِيطٌ",
-      "meaning_ar": "شَخْصٌ يَعْمَلُ بِهِمَّةٍ وَحَيَوِيَّةٍ.",
+      "meaning_ar": "شَخْصٌ يَعْمَلُ بِهِمَّةٍ وَحَيَوِيَّةٍ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ نَشِيطَةٌ"
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «نَشِطَ»، وَالْجَذْرُ «ن ش ط». الْمُؤَنَّثُ «نَشِيطَةٌ»، وَالْجَمْعُ الْمَطْبُوعُ «نُشَطَاءُ»، وَتُجْمَعُ الْمُؤَنَّثَةُ عَلَى «نَشِيطَاتٍ»."
       ],
       "collocations": [
-        "طَالِبٌ نَشِيطٌ"
+        "طَالِبٌ نَشِيطٌ",
+        "طُلَّابٌ نُشَطَاءُ"
       ],
       "examples_ar": [
-        "هَذَا الطَّالِبُ نَشِيطٌ."
+        "أَحْمَدُ أَحَدُ الطُّلَّابِ النُّشَطَاءِ بِالْمَدْرَسَةِ.",
+        "هَذَا الطَّالِبُ نَشِيطٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "حَيَوِيٌّ: فِي كَثْرَةِ الْحَيَوِيَّةِ.",
+        "مُجِدٌّ: فِي النَّشَاطِ فِي الْعَمَلِ."
+      ],
+      "antonyms": [
+        "كَسُولٌ",
+        "خَامِلٌ: فِي مُقَابَلَةِ الْحَيَوِيَّةِ."
+      ],
+      "usage_note_ar": "«أَحْمَدُ» مُبْتَدَأٌ وَ«أَحَدُ» خَبَرٌ مُضَافٌ. وَ«النُّشَطَاءِ» نَعْتٌ مَجْرُورٌ لِـ«الطُّلَّابِ»، وَالْكَسْرَةُ لِدُخُولِ «أَلْ» مَعَ أَنَّ «نُشَطَاءَ» مَمْنُوعٌ مِنَ الصَّرْفِ. وَفِي مِثَالِ الطِّفْلِ «النَّشِيطُ» نَعْتٌ مَرْفُوعٌ، وَفِي مِثَالِ الطَّالِبِ «نَشِيطٌ» خَبَرٌ. وَالضِّدُّ فِي رَسْمِ الْمَطْبُوعِ «كَسُولٌ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
@@ -20866,7 +20874,37 @@
           "order_note": "curated noun verb prayer terms order"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشط",
+        "https://www.arabdict.com/ar/عربي-عربي/نشيط"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَشِيطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u6_029",
