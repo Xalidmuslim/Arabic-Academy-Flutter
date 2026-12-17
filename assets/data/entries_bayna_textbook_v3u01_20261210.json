@@ -1614,20 +1614,30 @@
       "arabic": "نَاقَةٌ",
       "meaning_ar": "أُنْثَى الْجَمَلِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ن و ق»، وَأَلِفُهُ مُنْقَلِبَةٌ عَنْ وَاوٍ. يُقَالُ فِي التَّثْنِيَةِ «نَاقَتَانِ»، وَمِنْ جُمُوعِهِ «نُوقٌ» وَ«نِيَاقٌ»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ن و ق»، أُعِلَّتْ عَيْنُهُ فَصَارَتْ أَلِفًا. مِنْ جُمُوعِ التَّكْسِيرِ الْمَطْبُوعَةِ «نُوقٌ» وَ«نِيَاقٌ». وَالْمُثَنَّى «نَاقَتَانِ» فِي الرَّفْعِ وَ«نَاقَتَيْنِ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "examples_ar": [
+        "هَلْ شَرِبْتَ حَلِيبَ النَّاقَةِ؟",
+        "كَانَتِ النَّاقَةُ أَهَمَّ حَيَوَانٍ عِنْدَ الْعَرَبِ قَدِيمًا.",
+        "فَقَالَ لَهُمْ رَسُولُ اللَّهِ نَاقَةَ اللَّهِ وَسُقْيَاهَا",
         "رَأَيْنَا نَاقَةً وَفَصِيلَهَا."
       ],
-      "usage_note_ar": "«نَاقَةً» مَفْعُولٌ بِهِ، وَ«فَصِيلَهَا» مَعْطُوفٌ عَلَيْهِ وَهُوَ مُضَافٌ. وَ«الْإِبِلُ» لِلْجَمَاعَةِ عُمُومًا، وَ«النَّاقَةُ» لِلْأُنْثَى الْوَاحِدَةِ.",
+      "usage_note_ar": "«حَلِيبَ» مَفْعُولٌ بِهِ وَ«النَّاقَةِ» مُضَافٌ إِلَيْهِ. وَفِي «كَانَتِ النَّاقَةُ» هِيَ اسْمُ «كَانَ»، وَ«أَهَمَّ» خَبَرُهَا، وَ«حَيَوَانٍ» مُضَافٌ إِلَيْهِ. وَفِي الْآيَةِ «نَاقَةَ» مَنْصُوبَةٌ عَلَى التَّحْذِيرِ، وَ«سُقْيَاهَا» مَعْطُوفَةٌ عَلَيْهَا. وَفِي «رَأَيْنَا نَاقَةً وَفَصِيلَهَا» «فَصِيلَ» مَعْطُوفٌ مَنْصُوبٌ، وَهُوَ وَلَدُهَا، لَا اسْمٌ آخَرُ لَهَا.",
       "collocations": [
-        "نَاقَةٌ وَفَصِيلُهَا"
+        "نَاقَةٌ وَفَصِيلُهَا",
+        "حَلِيبُ النَّاقَةِ",
+        "فَصِيلُ النَّاقَةِ"
       ],
       "synonyms": [],
-      "antonyms": [],
+      "antonyms": [
+        "الْجَمَلُ الذَّكَرُ: مُقَابِلٌ فِي الْجِنْسِ، لَا ضِدٌّ مُطْلَقٌ."
+      ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1664,9 +1674,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=28",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوق",
+        "https://quran.com/91/13",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura91-aya13.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَاقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "91:13"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u01_038",
