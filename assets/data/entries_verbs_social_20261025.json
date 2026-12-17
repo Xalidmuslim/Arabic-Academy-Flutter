@@ -5206,24 +5206,65 @@
     {
       "id": "editorial_verbs_social_20261025_102",
       "arabic": "وَاصَلَ",
-      "meaning_ar": "اِسْتَمَرَّ فِي عَمَلٍ دُونَ أَنْ يَتَوَقَّفَ عَنْهُ نِهَائِيًّا.",
+      "meaning_ar": "دَاوَمَ عَلَى عَمَلٍ أَوْ مَضَى فِيهِ بَعْدَ أَنْ بَدَأَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُوَاصِلُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ»، مِنْ «و ص ل»: الْمَاضِي «وَاصَلَ»، وَالْمُضَارِعُ «يُوَاصِلُ»، وَالْمَصْدَرُ «مُوَاصَلَةٌ». الْأَمْرُ «وَاصِلْ»، وَاسْمُ الْفَاعِلِ «مُوَاصِلٌ»، وَاسْمُ الْمَفْعُولِ «مُوَاصَلٌ» فِي مَعْنَى التَّعَدِّي. يَتَعَدَّى إِلَى الْعَمَلِ مُبَاشَرَةً فِي نَحْوِ «وَاصَلَ الْقِرَاءَةَ»."
       ],
       "collocations": [
-        "وَاصَلَ الدِّرَاسَةَ"
+        "وَاصَلَ الْقِرَاءَةَ",
+        "وَاصَلَ الدِّرَاسَةَ"
       ],
       "examples_ar": [
-        "وَاصَلَ الْعَامِلُ عَمَلَهُ بَعْدَ الرَّاحَةِ."
+        "وَاصَلَ الطَّالِبُ الْقِرَاءَةَ حَتَّى الصَّبَاحِ.",
+        "وَاصَلَ الْعَامِلُ عَمَلَهُ بَعْدَ الرَّاحَةِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْأَعْمَالِ الْمُمْتَدَّةِ فِي الزَّمَنِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «وَاصَلَ الطَّالِبُ الْقِرَاءَةَ حَتَّى الصَّبَاحِ» «الطَّالِبُ» فَاعِلٌ، وَ«الْقِرَاءَةَ» مَفْعُولٌ بِهِ، وَ«الصَّبَاحِ» مَجْرُورٌ بِـ«حَتَّى» الْغَائِيَّةِ. وَفِي مِثَالِ الْعَامِلِ «الْعَامِلُ» فَاعِلٌ وَ«عَمَلَهُ» مَفْعُولٌ بِهِ، وَ«بَعْدَ» ظَرْفٌ مُضَافٌ. يُقَالُ «وَاصَلَ عَمَلَهُ» وَلَا يُشْتَرَطُ أَلَّا تَسْبِقَ الْمُوَاصَلَةَ اسْتِرَاحَةٌ؛ وَ«وَاظَبَ عَلَيْهِ» يُبْرِزُ الِانْتِظَامَ فِيهِ. لَا يُخْلَطُ «وَاصَلَ الْعَمَلَ» بِـ«وَصَلَ إِلَى الْمَكَانِ».",
+      "synonyms": [
+        "اِسْتَمَرَّ فِي",
+        "دَاوَمَ عَلَى",
+        "وَاظَبَ عَلَى: فِي سِيَاقِ الِانْتِظَامِ."
+      ],
+      "antonyms": [
+        "تَوَقَّفَ عَنْ: فِي مُقَابَلَةِ الِاسْتِمْرَارِ.",
+        "قَطَعَ الْعَمَلَ: إِذَا وَقَفَ عَنْهُ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
+        "https://sina.birzeit.edu/qabas/lemma/202002000"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَاصَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يُوَاصِلُ",
+        "printed_masdar": "مُوَاصَلَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_103",
