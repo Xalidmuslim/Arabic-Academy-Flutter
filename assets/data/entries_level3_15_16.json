@@ -63,18 +63,27 @@
       "arabic": "نَصِيحَةٌ",
       "meaning_ar": "كَلَامٌ يَقُولُهُ شَخْصٌ لِغَيْرِهِ لِيُرْشِدَهُ إِلَى الْخَيْرِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَصَائِحُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ن ص ح». وَجَمْعُهُ «نَصَائِحُ» عَلَى «فَعَائِلَ». وَيَرِدُ التَّرْكِيبُ «عَمِلَ بِنَصِيحَةٍ» لِلدَّلَالَةِ عَلَى اتِّبَاعِهَا."
       ],
       "collocations": [
-        "نَصِيحَةٌ صَادِقَةٌ"
+        "نَصِيحَةٌ صَادِقَةٌ",
+        "نَصِيحَةٌ قَيِّمَةٌ",
+        "عَمِلَ بِنَصِيحَةٍ"
       ],
       "examples_ar": [
+        "يَا لَهَا مِنْ نَصِيحَةٍ قَيِّمَةٍ!",
+        "الدِّينُ النَّصِيحَةُ.",
         "حَفِظَ الْوَلَدُ نَصِيحَةَ أَبِيهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "إِرْشَادٌ: فِي تَوْجِيهِ الشَّخْصِ إِلَى الصَّلَاحِ.",
+        "مَشُورَةٌ: فِي إِبْدَاءِ رَأْيٍ نَافِعٍ."
+      ],
+      "antonyms": [
+        "غِشٌّ: مُقَابِلٌ سِيَاقِيٌّ لِإِخْلَاصِ النُّصْحِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«يَا لَهَا مِنْ نَصِيحَةٍ» تَعْبِيرٌ لِلتَّعَجُّبِ، وَ«نَصِيحَةٍ» مَجْرُورَةٌ بِـ«مِنْ»، وَ«قَيِّمَةٍ» نَعْتُهَا. وَفِي الْحَدِيثِ «الدِّينُ» مُبْتَدَأٌ وَ«النَّصِيحَةُ» خَبَرٌ. وَالنَّصِيحَةُ فِي شَرْحِ الْحَدِيثِ مَعْنَاهَا أَوْسَعُ مِنْ مُجَرَّدِ إِبْدَاءِ الْمَشُورَةِ؛ فَتَشْمَلُ الْإِخْلَاصَ وَإِرَادَةَ الْخَيْرِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «نَصِيحَةً» وَ«نَصِيحَةَ» كُلٌّ مِنْهُمَا مَفْعُولٌ بِهِ فِي جُمْلَتِهِ، وَ«نَصِيحَةِ» بَعْدَ الْبَاءِ مَجْرُورَةٌ.",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -98,7 +107,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصح",
+        "https://sunnah.com/muslim:55a",
+        "https://ablibrary.net/book_content/b/5510/37"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt_sahih_muslim_55a",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَصِيحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u15_003",
