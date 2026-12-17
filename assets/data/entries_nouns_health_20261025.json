@@ -4091,24 +4091,65 @@
     {
       "id": "ind_noun_health_20261025_117",
       "arabic": "مُلَاحَظَةٌ",
-      "meaning_ar": "مَا يُسَجِّلُهُ شَخْصٌ بَعْدَ مُرَاقَبَةٍ أَوْ فَحْصٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَا يُسَجِّلُهُ شَخْصٌ بَعْدَ مُرَاقَبَةٍ أَوْ فَحْصٍ.",
+      "additional_meanings_ar": [
+        "مُرَاقَبَةُ شَيْءٍ وَمُتَابَعَتُهُ، أَوْ تَعْلِيقٌ يُقَالُ أَوْ يُكْتَبُ فِي شَأْنِهِ.",
+        "مُرَاقَبَةُ شَيْءٍ وَمُتَابَعَةُ مَا يَقَعُ فِيهِ.",
+        "تَعْلِيقٌ مَكْتُوبٌ أَوْ شَفَهِيٌّ يُبْدَى حَوْلَ مَوْضُوعٍ أَوْ رَأْيٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُلاحَظَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «لَاحَظَ يُلَاحِظُ»، وَالْجَذْرُ «ل ح ظ». وَالْجَمْعُ فِي مَعْنَى التَّعْلِيقَاتِ «مُلَاحَظَاتٌ»."
       ],
       "collocations": [
-        "مُلَاحَظَةٌ سَرِيرِيَّةٌ"
+        "مُلَاحَظَةٌ سَرِيرِيَّةٌ",
+        "مُلَاحَظَةُ الْأَبْنَاءِ",
+        "مُلَاحَظَةٌ عَلَى التَّقْرِيرِ"
       ],
       "examples_ar": [
+        "عَلَيْكَ مُلَاحَظَةُ أَبْنَائِكَ الصِّغَارِ بَعْدَ خُرُوجِهِمْ مِنَ الْبَيْتِ.",
+        "كَتَبَ الْمُدِيرُ مُلَاحَظَةً حَوْلَ تَقْرِيرِ اللَّجْنَةِ.",
         "كَتَبَ الطَّبِيبُ مُلَاحَظَةً فِي الْمَلَفِّ."
       ],
-      "usage_note_ar": "قَدْ تَكُونُ رَأْيًا أَوْ وَصْفًا لِحَقِيقَةٍ مَلْحُوظَةٍ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي «عَلَيْكَ مُلَاحَظَةُ أَبْنَائِكَ» شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«مُلَاحَظَةُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«أَبْنَائِكَ» مُضَافٌ إِلَيْهِ وَ«الصِّغَارِ» نَعْتُهُ. وَفِي مِثَالِ الْمُدِيرِ «الْمُدِيرُ» فَاعِلٌ وَ«مُلَاحَظَةً» مَفْعُولٌ بِهِ. وَفِي أَمْثِلَةِ التَّدْوِينِ «مُلَاحَظَةً» مَفْعُولٌ بِهِ، وَ«مُلَاحَظَاتِهِ» مَنْصُوبَةٌ بِالْكَسْرَةِ لِأَنَّهَا جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَالتَّعْلِيقُ قَدْ يَكُونُ شَفَهِيًّا، فَلَا يُشْتَرَطُ فِيهِ التَّدْوِينُ.",
+      "synonyms": [
+        "مُرَاقَبَةٌ: فِي مَعْنَى الْمُتَابَعَةِ.",
+        "تَعْلِيقٌ: فِي مَعْنَى مَا يُبْدِيهِ الْمُتَكَلِّمُ أَوِ الْكَاتِبُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحظ"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلَاحَظَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_118",

@@ -1216,23 +1216,59 @@
       "id": "editorial_daily_travel_20261025_033",
       "arabic": "مَلَّاحٌ",
       "meaning_ar": "شَخْصٌ يَقُودُ سَفِينَةً أَوْ يَسْتَعِينُ بِالْمَعْلُومَاتِ لِتَحْدِيدِ طَرِيقِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ يَعْمَلُ فِي السَّفِينَةِ، وَلَا سِيَّمَا فِي قِيَادَتِهَا أَوْ تَوْجِيهِ مَسَارِهَا."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مِهْنَةٍ مُذَكَّرٌ عَلَى «فَعَّالٍ» مِنْ «م ل ح». الْمُؤَنَّثُ «مَلَّاحَةٌ»، وَمِنْ جَمْعِهِ «مَلَّاحُونَ». وَتُعْرَفُ دَلَالَتُهُ الْمِهْنِيَّةُ مِنْ سِيَاقِ الْمِلَاحَةِ."
       ],
       "collocations": [
-        "مَلَّاحُ السَّفِينَةِ"
+        "مَلَّاحُ السَّفِينَةِ"
       ],
       "examples_ar": [
-        "عَرَفَ الْمَلَّاحُ اتِّجَاهَ الرِّيحِ."
+        "يَقُودُ الْمَلَّاحُ السَّفِينَةَ وَسَطَ الْبَحْرِ.",
+        "أَنْقَذَ الْمَلَّاحُ السَّفِينَةَ مِنَ الْغَرَقِ.",
+        "عَرَفَ الْمَلَّاحُ اتِّجَاهَ الرِّيحِ."
       ],
-      "usage_note_ar": "يَرْتَبِطُ عَمَلُهُ بِمَعْرِفَةِ الْمَوَاقِعِ وَالِاتِّجَاهَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمَلَّاحُ» فَاعِلٌ فِي «يَقُودُ» وَ«أَنْقَذَ»، وَ«السَّفِينَةَ» مَفْعُولٌ بِهِ فِي الْمِثَالَيْنِ. وَ«وَسَطَ» ظَرْفُ مَكَانٍ مُضَافٌ إِلَى «الْبَحْرِ»، وَ«الْغَرَقِ» مَجْرُورٌ بِـ«مِنَ». وَفِي مِثَالَيِ التَّعْلِيمِ «اتِّجَاهَ» وَ«مَوْقِعَ» مَفْعُولَانِ فِي سِيَاقَيْهِمَا. وَ«بَحَّارٌ» أَقْرَبُ إِلَيْهِ فِي مَعْنَى عَامِلِ السَّفِينَةِ، وَلَيْسَ كُلُّ بَحَّارٍ قَائِدًا لَهَا.",
+      "synonyms": [
+        "بَحَّارٌ: فِي مَعْنَى مَنْ يَعْمَلُ فِي السَّفِينَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملح"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَلَّاحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_travel_20261025_034",

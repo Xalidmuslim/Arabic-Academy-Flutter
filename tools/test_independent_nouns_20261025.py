@@ -1472,6 +1472,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         else:
                             sources = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"]
                         self.assertEqual(entry["sources"], sources)
+                    elif entry["id"] in {"ind_noun_transport_20261026_126", "ind_noun_health_20261025_117"}:
+                        source = entry["source_provenance"]
+                        self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (335, 338, "left"))
+                        root = {"ind_noun_transport_20261026_126": "ملح", "ind_noun_health_20261025_117": "لحظ"}[entry["id"]]
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root])
                     elif entry["id"] == "ind_noun_environment_20261026_017":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (324, 327, "right"))
