@@ -5883,25 +5883,29 @@
     {
       "id": "level1_topic1_051",
       "arabic": "هِيَ",
-      "meaning_ar": "كَلِمَةٌ نَذْكُرُهَا بَدَلًا مِنِ اسْمِ شَخْصٍ مُؤَنَّثٍ غَائِبَةٍ.",
+      "meaning_ar": "ضَمِيرٌ يَدُلُّ عَلَى مُفْرَدٍ مُؤَنَّثٍ غَائِبٍ، لِعَاقِلٍ أَوْ غَيْرِ عَاقِلٍ.",
       "synonyms": [],
-      "antonyms": [
-        "هُوَ"
-      ],
+      "antonyms": [],
       "grammar": [
-        "ضَمِيرٌ مُنْفَصِلٌ لِلْغَائِبَةِ الْمُؤَنَّثَةِ"
+        "ضَمِيرُ رَفْعٍ مُنْفَصِلٌ، مَبْنِيٌّ عَلَى الْفَتْحِ. يَقَعُ مُبْتَدَأً، وَيَرِدُ ضَمِيرَ فَصْلٍ بَيْنَ مَعْرِفَتَيْنِ أَوْ مَا يُشْبِهُهُمَا حَسَبَ التَّرْكِيبِ."
       ],
       "collocations": [
+        "هِيَ طَالِبَةٌ",
         "هِيَ مُدَرِّسَةٌ"
       ],
       "examples_ar": [
-        "فَاطِمَةُ طَبِيبَةٌ وَهِيَ تَعْمَلُ."
+        "هِيَ طَالِبَةٌ جَامِعِيَّةٌ.",
+        "فَأَلْقَى عَصَاهُ فَإِذَا هِيَ ثُعْبَانٌ مُبِينٌ",
+        "فَاطِمَةُ طَبِيبَةٌ، وَهِيَ تَعْمَلُ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «هِيَ طَالِبَةٌ جَامِعِيَّةٌ» «هِيَ» مُبْتَدَأٌ وَ«طَالِبَةٌ» خَبَرٌ وَ«جَامِعِيَّةٌ» نَعْتٌ. وَفِي الْآيَةِ «إِذَا» لِلْمُفَاجَأَةِ، وَ«هِيَ» مُبْتَدَأٌ يَعُودُ عَلَى الْعَصَا، وَ«ثُعْبَانٌ» خَبَرٌ وَ«مُبِينٌ» نَعْتُهُ. وَفِي «فَاطِمَةُ طَبِيبَةٌ، وَهِيَ تَعْمَلُ» ضَمِيرُ «هِيَ» مُبْتَدَأٌ، وَجُمْلَةُ «تَعْمَلُ» خَبَرُهُ. «هُوَ» نَظِيرُهُ لِلْمُذَكَّرِ، لَا ضِدُّهُ.",
       "additional_meanings_ar": [],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29",
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/النكرة_والمعرفة",
+        "https://quran.com/7/107",
+        "https://quranpedia.net/tafsir/al-araf/107/book-64"
       ],
       "book_reference": {
         "book": 1,
@@ -5927,7 +5931,35 @@
           "pdf_lesson_page": 29,
           "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 372,
+        "pdf_page": 375,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هِيَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 372,
+        "pdf_page": 375,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "level1_topic1_052",
