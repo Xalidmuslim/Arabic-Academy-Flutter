@@ -3521,26 +3521,29 @@
       "arabic": "مُنْكَرٌ",
       "meaning_ar": "مَا يُسْتَقْبَحُ وَيُرْفَضُ مِنْ قَوْلٍ أَوْ فِعْلٍ.",
       "grammar": [
-        "اسْمُ مَفْعُولٍ مُذَكَّرٌ عَلَى «مُفْعَلٍ» مِنْ «أَنْكَرَ يُنْكِرُ»، وَجَذْرُهُ «ن ك ر». الْمُؤَنَّثُ «مُنْكَرَةٌ»، وَجَمْعُ الْأَفْعَالِ الْمُنْكَرَةِ «مُنْكَرَاتٌ»."
+        "اِسْمُ مَفْعُولٍ عَلَى «مُفْعَلٍ» مِنْ «أَنْكَرَ يُنْكِرُ إِنْكَارًا»، بِجَذْرِ «ن ك ر». الْمُؤَنَّثُ «مُنْكَرَةٌ»، وَمِنْ جَمْعِهِ «مُنْكَرَاتٌ»."
       ],
       "examples_ar": [
+        "وَتَأْتُونَ فِي نَادِيكُمُ الْمُنْكَرَ",
         "نَهَى الْمُعَلِّمُ عَنِ الْمُنْكَرِ."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ، وَ«الْمُنْكَرِ» مَجْرُورٌ بِـ«عَنْ». وَ«مُنْكَرٌ» بِفَتْحِ الْكَافِ مَا يُنْكَرُ، وَ«مُنْكِرٌ» بِكَسْرِهَا مَنْ يُنْكِرُ.",
+      "usage_note_ar": "فِي الشَّاهِدِ الْوَاوُ فَاعِلُ «تَأْتُونَ»، وَ«فِي نَادِيكُمْ» جَارٌّ وَمَجْرُورٌ، وَ«الْمُنْكَرَ» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَفِي مِثَالِ الْمُعَلِّمِ «الْمُعَلِّمُ» فَاعِلٌ وَ«الْمُنْكَرِ» مَجْرُورٌ بِـ«عَنْ». وَ«مُنْكَرٌ» بِفَتْحِ الْكَافِ لِمَا يُنْكَرُ، وَ«مُنْكِرٌ» بِكَسْرِهَا لِمَنْ يُنْكِرُ.",
       "collocations": [
         "النَّهْيُ عَنِ الْمُنْكَرِ",
         "فِعْلٌ مُنْكَرٌ"
       ],
       "synonyms": [
-        "قَبِيحٌ: فِيمَا يُسْتَقْبَحُ.",
-        "مَرْفُوضٌ: فِيمَا لَا يُقْبَلُ."
+        "قَبِيحٌ: فِي سِيَاقِ مَا يُذَمُّ فِعْلُهُ شَرْعًا."
       ],
       "antonyms": [
-        "مَعْرُوفٌ: فِي السِّيَاقِ الدِّينِيِّ."
+        "مَعْرُوفٌ: فِي سِيَاقِ التَّقَابُلِ الشَّرْعِيِّ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "فِعْلٌ قَبِيحٌ تَرْفُضُهُ الشَّرِيعَةُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3577,9 +3580,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نكر"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نكر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura29-aya29.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنْكَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "29:29"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_065",
