@@ -2233,24 +2233,63 @@
     {
       "id": "editorial_time_20261026_074",
       "arabic": "مُوَاظَبَةٌ",
-      "meaning_ar": "اسْتِمْرَارُ الشَّخْصِ فِي عَمَلٍ بِانْتِظَامٍ دُونَ انْقِطَاعٍ كَثِيرٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اسْتِمْرَارُ الشَّخْصِ فِي عَمَلٍ بِانْتِظَامٍ دُونَ انْقِطَاعٍ كَثِيرٍ.",
+      "additional_meanings_ar": [
+        "مُدَاوَمَةٌ عَلَى عَمَلٍ أَوْ حُضُورٍ بِانْتِظَامٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «وَاظَبَ يُوَاظِبُ مُوَاظَبَةً»، وَالْجَذْرُ «و ظ ب». وَيَتَعَدَّى الْفِعْلُ إِلَى الْعَمَلِ بِـ«عَلَى»."
       ],
       "collocations": [
-        "مُوَاظَبَةٌ عَلَى الدِّرَاسَةِ"
+        "مُوَاظَبَةٌ عَلَى الدِّرَاسَةِ",
+        "الْمُوَاظَبَةُ عَلَى الدُّرُوسِ",
+        "الْمُوَاظَبَةُ عَلَى التَّدْرِيبِ"
       ],
       "examples_ar": [
-        "نَجَحَ الطَّالِبُ بِسَبَبِ مُوَاظَبَتِهِ."
+        "الْمُوَاظَبَةُ عَلَى حُضُورِ الدُّرُوسِ تَدُلُّ عَلَى النَّجَاحِ.",
+        "نَجَحَ الطَّالِبُ بِسَبَبِ مُوَاظَبَتِهِ."
       ],
-      "usage_note_ar": "تَرْتَبِطُ بِالتَّكْرَارِ وَالصَّبْرِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُوَاظَبَةُ» مُبْتَدَأٌ، وَ«عَلَى حُضُورِ الدُّرُوسِ» مُتَعَلِّقٌ بِالْمَصْدَرِ، وَ«تَدُلُّ» وَفَاعِلُهَا جُمْلَةٌ فِي مَحَلِّ رَفْعٍ خَبَرٌ. وَفِي مِثَالِ الطَّالِبِ «بِسَبَبِ» جَارٌّ وَمَجْرُورٌ وَ«مُوَاظَبَتِهِ» مُضَافٌ إِلَيْهِ. وَالْحُضُورُ مَرَّةً وَاحِدَةً لَيْسَ مُوَاظَبَةً؛ فَاللَّفْظُ يَدُلُّ عَلَى التَّكْرَارِ الْمُنْتَظِمِ.",
+      "synonyms": [
+        "مُدَاوَمَةٌ",
+        "مُثَابَرَةٌ: فِيمَا يُوَاصَلُ بِجِدٍّ."
+      ],
+      "antonyms": [
+        "انْقِطَاعٌ: فِي سِيَاقِ الْحُضُورِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وظب"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُوَاظَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_075",

@@ -1600,6 +1600,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["book_references"], [])
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصف"])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 344)
+                    elif entry["id"] == "ind_noun_community_20261026_002":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وطن"])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 344)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

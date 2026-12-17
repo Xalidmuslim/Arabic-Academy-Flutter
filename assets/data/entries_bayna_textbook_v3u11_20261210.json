@@ -2797,23 +2797,26 @@
       "arabic": "مَوَاعِيدُ",
       "meaning_ar": "أَوْقَاتٌ أَوْ لِقَاءَاتٌ يُتَّفَقُ عَلَيْهَا.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِيلُ» لِـ«مِيعَادٍ»، وَجَذْرُهُ «و ع د». وَفِي «الْوَسِيطِ» جَمْعُ «مَوْعِدٍ» أَيْضًا «مَوَاعِدُ». وَ«مَوَاعِيدُ» مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِيلَ» مِنْ «و ع د»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ. وَفِي «الْمُعْجَمِ الْوَسِيطِ» «مَوَاعِيدُ» جَمْعُ «مِيعَادٍ»، وَ«مَوَاعِدُ» جَمْعُ «مَوْعِدٍ»."
       ],
       "examples_ar": [
         "حَدَّدْنَا مَوَاعِيدَ الدُّرُوسِ."
       ],
-      "usage_note_ar": "«نَا» فَاعِلٌ، وَ«مَوَاعِيدَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «الدُّرُوسِ». وَيُقَالُ «خُلْفُ الْمَوَاعِيدِ» إِذَا لَمْ يَفِ الشَّخْصُ بِمَا وَاعَدَ عَلَيْهِ.",
+      "usage_note_ar": "«حَدَّدْنَا» فِعْلٌ مَاضٍ وَفَاعِلٌ، وَ«مَوَاعِيدَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الدُّرُوسِ» مُضَافٌ إِلَيْهِ. وَالْمَطْبُوعُ هُنَا يُحِيلُ مِنْ «مَوَاعِيدُ» إِلَى «مَوْعِدٍ»؛ وَهَذِهِ إِحَالَةُ الْكِتَابِ، أَمَّا «الْوَسِيطُ» وَ«مُعْجَمُ اللُّغَةِ الْعَرَبِيَّةِ الْمُعَاصِرَةِ» فَيُفَرِّقَانِ بَيْنَ الْجَمْعَيْنِ عَلَى النَّحْوِ الْمُبَيَّنِ فِي التَّحْلِيلِ الصَّرْفِيِّ.",
       "collocations": [
         "مَوَاعِيدُ الدُّرُوسِ",
-        "خُلْفُ الْمَوَاعِيدِ"
+        "خُلْفُ الْمَوَاعِيدِ",
+        "تَحْدِيدُ الْمَوَاعِيدِ"
       ],
       "synonyms": [
-        "أَوْقَاتٌ مُحَدَّدَةٌ: فِي مَوَاعِيدِ اللِّقَاءِ."
+        "أَوْقَاتٌ مُحَدَّدَةٌ: فِي الِاسْتِعْمَالِ الزَّمَنِيِّ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَوْقَاتٌ مُحَدَّدَةٌ لِمَوْعِدٍ أَوْ لِقَاءٍ أَوْ عَمَلٍ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2850,9 +2853,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعد",
+        "https://www.arabdict.com/ar/عربي-عربي/مَوْعِد",
+        "https://www.arabdict.com/ar/عربي-عربي/مواعيد"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوَاعِيدُ",
+        "text_status": "printed_cross_reference_verified_differs_from_academic_plural",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَوْعِدٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u11_050",
