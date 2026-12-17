@@ -4844,24 +4844,62 @@
     {
       "id": "editorial_culinary_20261026_174",
       "arabic": "نَكْهَةٌ",
-      "meaning_ar": "صِفَةُ الطَّعَامِ الْحِسِّيَّةُ النَّاتِجَةُ عَنِ الطَّعْمِ وَالرَّائِحَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صِفَةُ الطَّعَامِ الْحِسِّيَّةُ النَّاتِجَةُ عَنِ الطَّعْمِ وَالرَّائِحَةِ.",
+      "additional_meanings_ar": [
+        "رَائِحَةٌ مُمَيِّزَةٌ لِطَعَامٍ أَوْ شَرَابٍ، وَقَدْ يُرَادُ بِهَا مَا يُحَسُّ مِنْ طَعْمِهِ وَرَائِحَتِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَكْهَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ن ك ه»، وَجَمْعُهُ «نَكَهَاتٌ» وَ«نَكْهَاتٌ». وَمِنْ مُشْتَقَّاتِهِ «نَكَّهَ الطَّعَامَ» أَيْ أَكْسَبَهُ نَكْهَةً."
       ],
       "collocations": [
-        "نَكْهَةٌ مُتَوَازِنَةٌ"
+        "نَكْهَةٌ مُتَوَازِنَةٌ",
+        "نَكْهَةُ الْبُرْتُقَالِ",
+        "نَكْهَةٌ مُنْعِشَةٌ"
       ],
       "examples_ar": [
-        "أَضَافَ الطَّبَّاخُ الْأَعْشَابَ لِزِيَادَةِ النَّكْهَةِ."
+        "لِلْبُرْتُقَالِ نَكْهَةٌ تَخْتَلِفُ عَنْ نَكْهَةِ التُّفَّاحِ.",
+        "أَضَافَ الطَّبَّاخُ الْأَعْشَابَ لِزِيَادَةِ النَّكْهَةِ."
       ],
-      "usage_note_ar": "قَدْ تَكُونُ حُلْوَةً أَوْ حَامِضَةً أَوْ مُرَّةً.",
-      "synonyms": [],
+      "usage_note_ar": "«لِلْبُرْتُقَالِ» خَبَرٌ مُقَدَّمٌ، وَ«نَكْهَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَجُمْلَةُ «تَخْتَلِفُ» نَعْتٌ. وَفِي مِثَالِ اللَّيْمُونِ «الطَّبَقَ» مَفْعُولٌ أَوَّلُ وَ«نَكْهَةً» ثَانٍ. وَفِي مِثَالِ الطَّبَّاخِ «لِزِيَادَةِ» لَامُ التَّعْلِيلِ وَمَجْرُورُهَا، وَ«النَّكْهَةِ» مُضَافٌ إِلَيْهِ. وَالنَّكْهَةُ قَدْ تَجْمَعُ الطَّعْمَ وَالرَّائِحَةَ، لَكِنَّ «رَائِحَةٌ» لَا تَدُلُّ عَلَى الذَّوْقِ وَحْدَهَا.",
+      "synonyms": [
+        "رَائِحَةٌ مُمَيِّزَةٌ: فِي الْمَعْنَى الْمَطْبُوعِ.",
+        "مَذَاقٌ: مُقَارِبٌ فِي سِيَاقِ التَّذَوُّقِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نكه",
+        "https://www.arabicterminology.com/content/نَكْهَة-مفرد"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 362,
+        "pdf_page": 365,
+        "print_column": "right",
+        "print_segment": "end",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَكْهَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 362,
+        "pdf_page": 365,
+        "print_column": "right",
+        "print_segment": "end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_culinary_20261026_175",

@@ -5486,18 +5486,30 @@
       "arabic": "نَمَا",
       "meaning_ar": "زَادَ فِي الْحَجْمِ أَوِ الْقُدْرَةِ مَعَ الْوَقْتِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْمُو"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ مِنْ «ن م و». الْمُضَارِعُ «يَنْمُو»، وَالْأَمْرُ «اُنْمُ»، وَالْمَصْدَرُ «نُمُوٌّ» وَ«نَمَاءٌ»، وَاسْمُ الْفَاعِلِ «نَامٍ». وَهُوَ لَازِمٌ فِي مَعْنَى الزِّيَادَةِ. وَفِي «الْوَسِيطِ» لُغَةُ «نَمَى يَنْمِي» أَيْضًا، وَلَا تَحُلُّ مَحَلَّ الضَّبْطِ الْمَطْبُوعِ."
       ],
       "collocations": [
-        "نَمَا الْعَقْلُ"
+        "نَمَا الْعَقْلُ",
+        "نَمَا النَّبَاتُ",
+        "نُمُوُّ الْمَهَارَاتِ"
       ],
       "examples_ar": [
-        "نَمَتْ مَهَارَاتُهُ بِالتَّدْرِيبِ."
+        "الزَّرْعُ يَنْمُو بَعْدَ سَقْيِهِ بِالْمَاءِ.",
+        "لَا يَنْمُو الْأَطْفَالُ سَرِيعًا فِي هَذِهِ الْبِلَادِ بِسَبَبِ الْمَرَضِ.",
+        "نَمَتْ مَهَارَاتُهُ بِالتَّدْرِيبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "زَادَ: فِي الزِّيَادَةِ.",
+        "تَطَوَّرَ: فِي نُمُوِّ الْمَهَارَةِ وَنَحْوِهَا."
+      ],
+      "antonyms": [
+        "نَقَصَ: فِي مُقَابَلَةِ الزِّيَادَةِ.",
+        "تَوَقَّفَ عَنِ النُّمُوِّ: مُقَابِلٌ سِيَاقِيٌّ فِي الصُّورَةِ."
+      ],
+      "usage_note_ar": "«الزَّرْعُ» مُبْتَدَأٌ وَجُمْلَةُ «يَنْمُو» خَبَرُهُ. وَ«سَقْيِهِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «الْأَطْفَالُ» فَاعِلٌ وَ«سَرِيعًا» يَدُلُّ عَلَى سُرْعَةِ النُّمُوِّ، وَ«بِسَبَبِ» لِلتَّعْلِيلِ. وَفِي مِثَالِ النَّبَاتِ «النَّبَاتُ» فَاعِلٌ، وَفِي «نَمَتْ مَهَارَاتُهُ» «مَهَارَاتُ» فَاعِلٌ وَالتَّاءُ لِلتَّأْنِيثِ. وَ«نَمَا» يَصِفُ مَا ازْدَادَ، وَ«نَمَّى» يَصِفُ فِعْلَ مَنْ زَادَهُ.",
+      "additional_meanings_ar": [
+        "زَادَ الشَّيْءُ أَوْ تَطَوَّرَ تَدْرِيجِيًّا."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -5521,7 +5533,37 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نمو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 362,
+        "pdf_page": 365,
+        "print_column": "right",
+        "print_segment": "end",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَمَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 362,
+        "pdf_page": 365,
+        "print_column": "right",
+        "print_segment": "end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u12_029",
