@@ -6,23 +6,66 @@
       "id": "ind_noun_transport_20261026_001",
       "arabic": "نَقْلٌ",
       "meaning_ar": "تَحْرِيكُ أَشْخَاصٍ أَوْ بَضَائِعَ مِنْ مَكَانٍ إِلَى آخَرَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَحْوِيلُ شَخْصٍ أَوْ شَيْءٍ مِنْ مَكَانٍ إِلَى آخَرَ.",
+        "إِبْلَاغُ خَبَرٍ عَنْ صَاحِبِهِ.",
+        "نَسْخُ نَصٍّ أَوْ تَرْجَمَتُهُ حَسَبَ السِّيَاقِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «نَقَلَ يَنْقُلُ». الْجَذْرُ «ن ق ل». وَيُضَافُ إِلَى مَا يُنْقَلُ، مِثْلُ «نَقْلِ الْبَضَائِعِ»."
       ],
       "collocations": [
-        "وَسَائِلُ النَّقْلِ"
+        "وَسَائِلُ النَّقْلِ",
+        "نَقْلُ الْخَبَرِ",
+        "نَقْلُ الْبَضَائِعِ"
       ],
       "examples_ar": [
-        "تَتَنَوَّعُ وَسَائِلُ النَّقْلِ فِي الْمَدِينَةِ."
+        "تَتَنَوَّعُ وَسَائِلُ النَّقْلِ فِي الْمَدِينَةِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِنَقْلِ الْكَلَامِ وَالْمَعْلُومَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «تَتَنَوَّعُ وَسَائِلُ النَّقْلِ» «وَسَائِلُ» فَاعِلٌ وَ«النَّقْلِ» مُضَافٌ إِلَيْهِ. وَفِي «تَسْتَعْمِلُ الْمَدِينَةُ وَسَائِلَ نَقْلٍ مُتَنَوِّعَةً» «وَسَائِلَ» مَفْعُولٌ بِهِ وَ«مُتَنَوِّعَةً» نَعْتُهُ. وَفِي مِثَالِ الْبَضَائِعِ «نَقْلَ» مَفْعُولٌ بِهِ، وَفِي مِثَالِ الصُّحُفِيِّ «نَقْلِ» مُضَافٌ إِلَيْهِ. وَنَقْلُ الْخَبَرِ لَا يَقْتَضِي نَقْلَ شَيْءٍ مَادِّيٍّ.",
+      "synonyms": [
+        "تَحْوِيلٌ: فِي تَغْيِيرِ الْمَكَانِ.",
+        "إِبْلَاغٌ: فِي الْخَبَرِ.",
+        "نَسْخٌ: فِي إِعَادَةِ الْكِتَابَةِ.",
+        "تَرْجَمَةٌ: فِي النَّقْلِ إِلَى لُغَةٍ أُخْرَى."
+      ],
+      "antonyms": [
+        "إِبْقَاءٌ: فِي مُقَابَلَةِ تَغْيِيرِ الْمَكَانِ.",
+        "كَتْمٌ: مُقَابِلٌ سِيَاقِيٌّ لِإِبْلَاغِ الْخَبَرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقل"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "right",
+        "print_segment": "end",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَقْلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَقَلَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "right",
+        "print_segment": "end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_transport_20261026_002",
