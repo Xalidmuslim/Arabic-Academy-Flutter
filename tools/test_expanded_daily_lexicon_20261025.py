@@ -751,6 +751,14 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/محرك-البحث/دَائِرَةُ-المَعَارِف?exact_search=true",
                 ])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 345)
+            elif entry["id"] == "editorial_daily_travel_20261025_028":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعد",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya81.html",
+                    "https://www.arabdict.com/ar/عربي-عربي/مَوْعِد",
+                ])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 346)
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}

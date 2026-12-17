@@ -1622,6 +1622,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     elif entry["id"] == "ind_noun_commerce_20261026_095":
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وظف"])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 346)
+                    elif entry["id"] == "ind_noun_health_20261025_113":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعد",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura11-aya81.html",
+                            "https://www.arabdict.com/ar/عربي-عربي/مَوْعِد",
+                        ])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 346)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

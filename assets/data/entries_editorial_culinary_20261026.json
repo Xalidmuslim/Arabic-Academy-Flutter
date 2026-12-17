@@ -1639,24 +1639,59 @@
     {
       "id": "editorial_culinary_20261026_054",
       "arabic": "مَوْقِدٌ",
-      "meaning_ar": "جِهَازٌ أَوْ مَوْضِعٌ تُوَلَّدُ فِيهِ الْحَرَارَةُ لِلطَّهْيِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جِهَازٌ أَوْ مَوْضِعٌ تُوَلَّدُ فِيهِ الْحَرَارَةُ لِلطَّهْيِ.",
+      "additional_meanings_ar": [
+        "مَوْضِعٌ تُوقَدُ فِيهِ النَّارُ، أَوْ جِهَازٌ يُسْتَعْمَلُ لِلطَّهْيِ أَوِ التَّدْفِئَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاقِدُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «و ق د»، وَجَمْعُهُ «مَوَاقِدُ» عَلَى «مَفَاعِلَ». وَيَرِدُ اسْمَ مَكَانٍ أَوْ اسْمًا لِلْأَدَاةِ بِحَسَبِ السِّيَاقِ."
       ],
       "collocations": [
-        "مَوْقِدُ الْغَازِ"
+        "مَوْقِدُ الْغَازِ",
+        "مَوْقِدُ الْحَطَبِ"
       ],
       "examples_ar": [
-        "وَضَعَ الطَّبَّاخُ الْقِدْرَ عَلَى الْمَوْقِدِ."
+        "ضَعِ الْحَطَبَ فِي الْمَوْقِدِ وَأَشْعِلْهُ.",
+        "وَضَعَ الطَّبَّاخُ الْقِدْرَ عَلَى الْمَوْقِدِ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ فِيهِ وَسَائِلُ تَسْخِينٍ مُخْتَلِفَةٌ.",
-      "synonyms": [],
+      "usage_note_ar": "«ضَعِ» فِعْلُ أَمْرٍ وَكُسِرَتِ الْعَيْنُ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ، وَ«الْحَطَبَ» مَفْعُولٌ بِهِ، وَ«فِي الْمَوْقِدِ» يُبَيِّنُ الْمَكَانَ، وَ«أَشْعِلْهُ» فِعْلُ أَمْرٍ وَالْهَاءُ مَفْعُولٌ بِهِ يَعُودُ عَلَى الْحَطَبِ. وَفِي مِثَالِ الْقِدْرِ «الطَّبَّاخُ» فَاعِلٌ وَ«الْقِدْرَ» مَفْعُولٌ بِهِ، وَفِي مِثَالِ الطَّبْخِ «الْمَوْقِدَ» مَفْعُولُ «أَطْفَأَ». وَالْمَوْقِدُ فِي الطَّهْيِ لَيْسَ كُلَّ فُرْنٍ؛ فَقَدْ يَكُونُ سَطْحًا تُوضَعُ عَلَيْهِ الْقُدُورُ.",
+      "synonyms": [
+        "مَوْضِعُ إِيقَادِ النَّارِ: فِي الْمَعْنَى الْمَكَانِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقد"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْقِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_culinary_20261026_055",
