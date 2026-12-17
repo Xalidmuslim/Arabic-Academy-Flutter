@@ -3514,10 +3514,11 @@
       "arabic": "مَنْسُوجٌ",
       "meaning_ar": "مَصْنُوعٌ مِنْ خُيُوطٍ تَدَاخَلَ بَعْضُهَا فِي بَعْضٍ لِتَكْوِينِ نَسِيجٍ.",
       "additional_meanings_ar": [
-        "مُؤَلَّفٌ عَلَى سَبِيلِ الْخَيَالِ أَوِ الِاخْتِلَاقِ."
+        "مَا صُنِعَ بِالنَّسْجِ، كَالْقُمَاشِ وَالْبُسُطِ.",
+        "مُؤَلَّفٌ عَلَى سَبِيلِ الْخَيَالِ أَوِ الِاخْتِلَاقِ."
       ],
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «نَسَجَ»، وَجَذْرُهُ «ن س ج». الْمُؤَنَّثُ «مَنْسُوجَةٌ»، وَ«مَنْسُوجَاتٌ» جَمْعٌ يُسْتَعْمَلُ لِلْمَوَادِّ الْمَنْسُوجَةِ."
+        "اِسْمُ مَفْعُولٍ مُذَكَّرٌ عَلَى «مَفْعُولٍ» مِنْ «نَسَجَ»، بِجَذْرِ «ن س ج». مُؤَنَّثُهُ «مَنْسُوجَةٌ»، وَ«مَنْسُوجَاتٌ» اسْمٌ لِجُمْلَةِ الْأَشْيَاءِ الْمَنْسُوجَةِ."
       ],
       "collocations": [
         "قُمَاشٌ مَنْسُوجٌ",
@@ -3525,12 +3526,12 @@
         "مَنْسُوجَاتٌ قُطْنِيَّةٌ"
       ],
       "examples_ar": [
-        "عَرَضَ الْمَتْحَفُ بُسُطًا مَنْسُوجَةً يَدَوِيًّا."
+        "يُنْتِجُ هَذَا الْمَصْنَعُ مَنْسُوجَاتٍ قُطْنِيَّةً وَصُوفِيَّةً.",
+        "عَرَضَ الْمَتْحَفُ بُسُطًا مَنْسُوجَةً يَدَوِيًّا."
       ],
-      "usage_note_ar": "«بُسُطًا» مَفْعُولٌ بِهِ، وَ«مَنْسُوجَةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«الْمَنْسُوجَاتُ» فِي سِيَاقِ الصِّنَاعَةِ اِسْمٌ لِلْمُنْتَجَاتِ، وَلَا تَحْمِلُ الْمَعْنَى الْمَجَازِيَّ الَّذِي فِي «حِكَايَةٌ مَنْسُوجَةٌ».",
+      "usage_note_ar": "«هَذَا» فِي مَحَلِّ رَفْعٍ فَاعِلٌ، وَ«الْمَصْنَعُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«مَنْسُوجَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَ«قُطْنِيَّةً» نَعْتٌ، وَ«صُوفِيَّةً» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ الْمَتْحَفِ «بُسُطًا» مَفْعُولٌ بِهِ وَ«مَنْسُوجَةً» نَعْتٌ. وَالنَّسْجُ غَيْرُ الْخِيَاطَةِ؛ فَقَدْ يُنْسَجُ الْقُمَاشُ ثُمَّ تُخَاطُ مِنْهُ الْمَلَابِسُ.",
       "synonyms": [
-        "مَحُوكٌ: فِيمَا صُنِعَ بِنَسْجِ الْخُيُوطِ.",
-        "مُخْتَلَقٌ: فِي الْحِكَايَةِ الَّتِي لَمْ تَقَعْ."
+        "نَسِيجٌ: فِيمَا يُرَادُ بِهِ مَا نُسِجَ."
       ],
       "antonyms": [],
       "book_references": [
@@ -3556,7 +3557,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسج"
       ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنْسُوجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_textiles_20261025_089",

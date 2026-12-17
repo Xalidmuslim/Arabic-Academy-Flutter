@@ -1273,25 +1273,30 @@
       "arabic": "مَنْزِلٌ",
       "meaning_ar": "مَكَانٌ يَسْكُنُ فِيهِ الْإِنْسَانُ.",
       "additional_meanings_ar": [
+        "مَكَانٌ يَسْكُنُ فِيهِ الْإِنْسَانُ؛ وَمِنْهُ الْبَيْتُ وَالدَّارُ.",
         "مَوْضِعٌ يَنْزِلُ فِيهِ الْمُسَافِرُ فِي طَرِيقِهِ."
       ],
       "grammar": [
-        "اسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «ن ز ل»، وَجَمْعُهُ «مَنَازِلُ» عَلَى «مَفَاعِلَ»."
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «نَزَلَ يَنْزِلُ»، بِجَذْرِ «ن ز ل». وَجَمْعُهُ «مَنَازِلُ» عَلَى «مَفَاعِلَ»."
       ],
       "synonyms": [
-        "مَسْكَنٌ: فِي الْإِقَامَةِ.",
-        "بَيْتٌ: فِي مَعْنَى مَكَانِ السَّكَنِ."
+        "بَيْتٌ",
+        "دَارٌ",
+        "مَسْكَنٌ"
       ],
       "antonyms": [],
       "collocations": [
         "مَنَازِلُ الْقَرْيَةِ",
-        "مَنْزِلُ الْأُسْرَةِ"
+        "مَنْزِلُ الْأُسْرَةِ",
+        "مَنْزِلٌ فِي وَسَطِ الْقَرْيَةِ"
       ],
       "examples_ar": [
+        "أَسْكُنُ فِي مَنْزِلٍ فِي وَسَطِ الْقَرْيَةِ.",
+        "كَمْ غُرْفَةً فِي مَنْزِلِكَ؟",
         "عَادَتْ مَرْيَمُ إِلَى مَنْزِلِهَا قَبْلَ الْمَغْرِبِ.",
         "نَزَلَ الرَّكْبُ فِي مَنْزِلٍ قَرِيبٍ مِنَ الْمَاءِ."
       ],
-      "usage_note_ar": "فِي «إِلَى مَنْزِلِهَا» جُرَّ «مَنْزِلِ» بِحَرْفِ الْجَرِّ، وَالضَّمِيرُ مُضَافٌ إِلَيْهِ؛ وَ«قَرِيبٍ» فِي الثَّانِي نَعْتٌ مَجْرُورٌ. سِيَاقُ السَّفَرِ قَدْ يَدُلُّ عَلَى النُّزُولِ الْمُؤَقَّتِ. لَا ضِدَّ لَفْظِيًّا لِاسْمِ الْمَكَانِ فِي الْمَعْنَيَيْنِ.",
+      "usage_note_ar": "فِي «أَسْكُنُ فِي مَنْزِلٍ» «مَنْزِلٍ» مَجْرُورٌ بِـ«فِي»، وَ«وَسَطِ» مَجْرُورٌ بِـ«فِي» الثَّانِيَةِ وَمُضَافٌ. وَفِي السُّؤَالِ «كَمْ» اسْتِفْهَامِيَّةٌ، وَ«غُرْفَةً» تَمْيِيزٌ مَنْصُوبٌ. وَفِي مِثَالِ مَرْيَمَ «مَرْيَمُ» فَاعِلٌ وَ«مَنْزِلِهَا» مَجْرُورٌ بِـ«إِلَى». وَفِي مِثَالِ الرَّكْبِ «الرَّكْبُ» فَاعِلٌ، وَ«قَرِيبٍ» نَعْتٌ مَجْرُورٌ؛ وَالْمُرَادُ مَكَانُ النُّزُولِ وَلَا يَلْزَمُ أَنْ يَكُونَ دَارًا ثَابِتَةً. وَ«مَنْزِلٌ» لِلْمَكَانِ، وَ«مَنْزِلَةٌ» تَدُلُّ فِي الْمَعْنَى الْمَطْبُوعِ التَّالِي عَلَى الْمَكَانَةِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -1331,9 +1336,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنْزِلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u16_048",
