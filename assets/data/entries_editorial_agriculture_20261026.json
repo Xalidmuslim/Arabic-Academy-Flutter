@@ -3515,24 +3515,56 @@
     {
       "id": "editorial_agriculture_20261026_122",
       "arabic": "نَخِيلٌ",
-      "meaning_ar": "أَشْجَارٌ طَوِيلَةٌ مِنَ النَّخْلِ تَنْتِجُ التُّمُورَ فِي بَعْضِ الْأَصْنَافِ.",
+      "meaning_ar": "أَشْجَارٌ طَوِيلَةٌ مِنَ النَّخْلِ تَنْتِجُ التُّمُورَ فِي بَعْضِ الْأَصْنَافِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ جِنْسٍ جَمْعِيٌّ عَلَى «فَعِيلٍ» مِنْ «ن خ ل». وَالْوَاحِدَةُ «نَخْلَةٌ». وَعَبَّرَ الْمَطْبُوعُ عَنْ هَذِهِ الصِّيغَةِ بِـ«جَمْعُ نَخْلَةٍ»."
       ],
       "collocations": [
-        "بُسْتَانُ النَّخِيلِ"
+        "بُسْتَانُ النَّخِيلِ",
+        "أَشْجَارُ النَّخِيلِ"
       ],
       "examples_ar": [
-        "زَارَ الطِّفْلُ بُسْتَانَ النَّخِيلِ."
+        "زَارَ الطِّفْلُ بُسْتَانَ النَّخِيلِ."
       ],
-      "usage_note_ar": "يَرِدُ جَمْعًا لِشَجَرِ النَّخْلِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ وَ«بُسْتَانَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«النَّخِيلِ» مُضَافٌ إِلَيْهِ. وَ«النَّخِيلُ» وَ«النَّخْلُ» لِلشَّجَرِ، وَ«التَّمْرُ» لِلثَّمَرَةِ، فَلَا تُسْتَعْمَلُ الْأَلْفَاظُ مَكَانَ بَعْضِهَا فِي كُلِّ سِيَاقٍ.",
+      "synonyms": [
+        "نَخْلٌ: فِي مَعْنَى الشَّجَرِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخل"
+      ],
       "source_group": "independently_written_arabic_agriculture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَخِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَخْلَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_agriculture_20261026_123",

@@ -379,6 +379,10 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (353, 356, "left"))
                 self.assertEqual(p["evidence_scope"], "standalone_headword_and_cross_reference_botanical_sense_only")
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخل"])
+            elif entry["id"] == "editorial_agriculture_20261026_122":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (354, 357, "right"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخل"])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):
