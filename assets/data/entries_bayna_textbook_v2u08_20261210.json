@@ -1617,24 +1617,27 @@
       "arabic": "نَالَ",
       "meaning_ar": "حَصَلَ عَلَى شَيْءٍ أَوْ بَلَغَ مَا يَطْلُبُهُ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مِنْ «ن ي ل»، فِي «نَالَ يَنَالُ نَلْ». الْمَصْدَرُ «نَيْلٌ»، وَاسْمُ الْفَاعِلِ «نَائِلٌ»، وَيَتَعَدَّى فِي هَذَا الْمَعْنَى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ يَائِيٌّ مُتَعَدٍّ مِنْ «ن ي ل». الْمُضَارِعُ «يَنَالُ»، وَالْأَمْرُ «نَلْ»، وَالْمَصْدَرُ «نَيْلٌ» وَ«مَنَالٌ»، وَاسْمُ الْفَاعِلِ «نَائِلٌ»، وَاسْمُ الْمَفْعُولِ «مَنِيلٌ». وَمَعَ تَاءِ الْفَاعِلِ «نِلْتُ»."
       ],
       "synonyms": [
-        "حَصَلَ عَلَى: فِي مَعْنَى الْحُصُولِ عَلَى الْمَطْلُوبِ.",
-        "ظَفِرَ بِـ: إِذَا كَانَ فِي الْمَقَامِ فَوْزٌ."
+        "حَصَلَ عَلَى",
+        "أَدْرَكَ: فِي بُلُوغِ الْمَطْلُوبِ."
       ],
       "antonyms": [
-        "أَخْفَقَ فِي نَيْلِهِ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ عَدَمِ بُلُوغِ الْمَطْلُوبِ."
+        "حُرِمَ: مُقَابِلٌ سِيَاقِيٌّ إِذَا لَمْ يُعْطَ الْمَطْلُوبَ."
       ],
       "collocations": [
         "نَالَ جَائِزَةً",
-        "نَالَ مَا يَطْلُبُ"
+        "نَالَ مَا يَطْلُبُ",
+        "نَالَ اسْتِقْلَالَهُ"
       ],
       "examples_ar": [
+        "نَالَ الْأَدِيبُ جَائِزَةَ الدَّوْلَةِ.",
+        "نَالَتِ الْبِلَادُ اسْتِقْلَالَهَا مُنْذُ سِنِينَ عَدِيدَةٍ.",
         "نَالَتِ الْبَاحِثَةُ جَائِزَةً.",
         "يَسْعَى الطَّالِبُ إِلَى نَيْلِ الشَّهَادَةِ."
       ],
-      "usage_note_ar": "نَقُولُ «نَالَ الْجَائِزَةَ» بِغَيْرِ حَرْفِ جَرٍّ، وَ«حَصَلَ عَلَى الْجَائِزَةِ» بِـ«عَلَى». وَ«نَالَ مِنْ فُلَانٍ» قَدْ يَدُلُّ عَلَى إِلْحَاقِ الْأَذَى بِهِ أَوِ الِانْتِقَاصِ مِنْهُ، فَلَا يُقَاسُ عَلَيْهِ هَذَا الِاسْتِعْمَالُ.",
+      "usage_note_ar": "«الْأَدِيبُ» فَاعِلٌ وَ«جَائِزَةَ» مَفْعُولٌ بِهِ. وَ«الْبِلَادُ» فَاعِلٌ وَ«اسْتِقْلَالَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«عَدِيدَةٍ» نَعْتٌ مَجْرُورٌ لِـ«سِنِينَ». وَفِي مِثَالِ الْبَاحِثَةِ «جَائِزَةً» مَفْعُولٌ بِهِ، وَفِي «نَيْلِ الشَّهَادَةِ» «الشَّهَادَةِ» مُضَافٌ إِلَيْهِ. وَيَتَعَدَّى «نَالَ» بِنَفْسِهِ فِي هَذَا الْمَعْنَى، بِخِلَافِ «حَصَلَ عَلَى».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1674,7 +1677,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نيل",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=212"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَالَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u08_050",

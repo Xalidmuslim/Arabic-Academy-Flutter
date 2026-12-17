@@ -1770,19 +1770,28 @@
     {
       "id": "l3u07_028",
       "arabic": "نَامَ",
-      "meaning_ar": "أَغْمَضَ عَيْنَيْهِ وَدَخَلَ فِي حَالَةِ النَّوْمِ.",
+      "meaning_ar": "دَخَلَ فِي حَالَةِ النَّوْمِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنَامُ"
+        "فِعْلٌ ثُلَاثِيٌّ أَجْوَفُ وَاوِيٌّ لَازِمٌ مِنْ «ن و م». الْمُضَارِعُ «يَنَامُ»، وَالْأَمْرُ «نَمْ»، وَالْمَصْدَرُ «نَوْمٌ»، وَاسْمُ الْفَاعِلِ «نَائِمٌ». وَمَعَ تَاءِ الْفَاعِلِ «نِمْتُ»."
       ],
       "collocations": [
-        "نَامَ مُبَكِّرًا"
+        "نَامَ مُبَكِّرًا",
+        "نَامَ الطِّفْلُ",
+        "نَامَ عَنِ الصَّلَاةِ"
       ],
       "examples_ar": [
-        "نَامَ الطِّفْلُ بَعْدَ الْعِشَاءِ."
+        "مَتَى تَنَامُ عَادَةً؟",
+        "يَنَامُ الطِّفْلُ كَثِيرًا.",
+        "إِذَا نَسِيَ أَحَدُكُمْ صَلَاةً أَوْ نَامَ عَنْهَا فَلْيُصَلِّهَا إِذَا ذَكَرَهَا.",
+        "نَامَ الطِّفْلُ بَعْدَ الْعِشَاءِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "رَقَدَ: إِذَا أُرِيدَ النَّوْمُ."
+      ],
+      "antonyms": [
+        "اِسْتَيْقَظَ: لِلِانْتِقَالِ مِنَ النَّوْمِ إِلَى الْيَقَظَةِ."
+      ],
+      "usage_note_ar": "«مَتَى» اسْتِفْهَامٌ عَنِ الزَّمَانِ، وَ«الطِّفْلُ» فَاعِلٌ فِي «يَنَامُ الطِّفْلُ». وَفِي شَاهِدِ الْحَدِيثِ «أَحَدُ» فَاعِلٌ وَ«صَلَاةً» مَفْعُولٌ بِهِ لِـ«نَسِيَ». وَ«نَامَ عَنْهَا» تُفِيدُ فَوَاتَهَا بِسَبَبِ النَّوْمِ، وَ«فَلْيُصَلِّهَا» مُضَارِعٌ مَجْزُومٌ بِلَامِ الْأَمْرِ. وَفِي مِثَالِ الطِّفْلِ الْآخَرِ «الطِّفْلُ» فَاعِلٌ مَرْفُوعٌ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1807,7 +1816,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوم",
+        "https://sunnah.com/tirmidhi:177"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_hadith_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَامَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l3u07_029",
