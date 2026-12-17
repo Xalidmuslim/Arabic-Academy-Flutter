@@ -4920,24 +4920,63 @@
     {
       "id": "ind_adjective_context_20261025_141",
       "arabic": "مَقْصُودٌ",
-      "meaning_ar": "أُرِيدَ بِهِ مَعْنًى أَوْ غَرَضٌ مُحَدَّدٌ وَتُوُجِّهَ إِلَيْهِ عَمْدًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أُرِيدَ بِهِ مَعْنًى أَوْ غَرَضٌ مُحَدَّدٌ وَتُوُجِّهَ إِلَيْهِ عَمْدًا.",
+      "additional_meanings_ar": [
+        "مَا أُرِيدَ وَتَوَجَّهَ إِلَيْهِ الْقَصْدُ.",
+        "مُرَادُ الشَّخْصِ وَغَايَتُهُ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَقْصُودَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٌ» مِنْ «قَصَدَ يَقْصِدُ» مِنْ «ق ص د». وَالْمُؤَنَّثُ «مَقْصُودَةٌ». وَيَرِدُ اسْمًا بِمَعْنَى الْمُرَادِ أَوِ الْغَايَةِ."
       ],
       "collocations": [
-        "مَعْنًى مَقْصُودٌ"
+        "مَعْنًى مَقْصُودٌ",
+        "الْمَعْنَى الْمَقْصُودُ"
       ],
       "examples_ar": [
-        "فَسَّرَ الْمُدَرِّسُ الْمَعْنَى الْمَقْصُودَ."
+        "مَقْصُودِي أَنْ يَعُمَّ الْخَيْرُ جَمِيعَ النَّاسِ.",
+        "فَسَّرَ الْمُدَرِّسُ الْمَعْنَى الْمَقْصُودَ."
       ],
-      "usage_note_ar": "يُقَابِلُ الْعَرَضِيَّ وَغَيْرَ الْمُتَعَمَّدِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مَقْصُودِي» مُبْتَدَأٌ وَهُوَ مُضَافٌ إِلَى يَاءِ الْمُتَكَلِّمِ. وَالْمَصْدَرُ الْمُؤَوَّلُ مِنْ «أَنْ يَعُمَّ» خَبَرٌ. وَ«الْخَيْرُ» فَاعِلٌ وَ«جَمِيعَ» مَفْعُولٌ بِهِ. وَفِي مِثَالِ الْمُدَرِّسِ «الْمَقْصُودَ» نَعْتٌ مَنْصُوبٌ لِـ«الْمَعْنَى».",
+      "synonyms": [
+        "مُرَادٌ",
+        "غَايَةٌ: إِذَا اسْتُعْمِلَ اسْمًا لِلْهَدَفِ."
+      ],
+      "antonyms": [
+        "غَيْرُ مَقْصُودٍ: فِي وَصْفِ مَا لَمْ يُرَدْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصد"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَقْصُودٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_142",
