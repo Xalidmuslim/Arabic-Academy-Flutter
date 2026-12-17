@@ -494,23 +494,67 @@
       "id": "editorial_verbs_learning_20261025_009",
       "arabic": "نَسِيَ",
       "meaning_ar": "غَابَتْ عَنْ ذَاكِرَتِهِ مَعْلُومَةٌ كَانَ يَعْرِفُهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَرَكَ الشَّيْءَ فِي مَكَانٍ غَفْلَةً وَلَمْ يَأْخُذْهُ مَعَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْسَى"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ مُتَعَدٍّ. الْمُضَارِعُ «يَنْسَى»، وَالْأَمْرُ «اِنْسَ»، وَالْمَصْدَرُ الْمَطْبُوعُ «نِسْيَانٌ»، وَاسْمُ الْفَاعِلِ «نَاسٍ»، وَاسْمُ الْمَفْعُولِ «مَنْسِيٌّ». وَيَرِدُ فِي «الْمُعْجَمِ الْوَسِيطِ» فِي مَادَّةِ «ن س و»."
       ],
       "collocations": [
-        "نَسِيَ الْمَوْعِدَ"
+        "نَسِيَ الْمَوْعِدَ",
+        "نَسِيَ مَعْنَى الْكَلِمَةِ",
+        "نَسِيَ قَلَمَهُ فِي الْبَيْتِ"
       ],
       "examples_ar": [
-        "نَسِيَ الطِّفْلُ مَكَانَ دَفْتَرِهِ."
+        "نَسِيتُ قَلَمِي فِي الْبَيْتِ.",
+        "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا",
+        "نَسِيَ الطِّفْلُ مَكَانَ دَفْتَرِهِ."
       ],
-      "usage_note_ar": "يُقَابِلُهُ التَّذَكُّرُ فِي مَجَالِ الذَّاكِرَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "التَّاءُ فِي «نَسِيتُ» فَاعِلٌ، وَ«قَلَمِي» مَفْعُولٌ بِهِ، وَ«فِي الْبَيْتِ» يُبَيِّنُ مَكَانَ تَرْكِهِ. وَفِي الشَّاهِدِ «رَبَّنَا» مُنَادًى مُضَافٌ، وَ«إِنْ» شَرْطِيَّةٌ، وَ«نَا» فِي «نَسِينَا» فَاعِلٌ. وَ«مَعْنَى» وَ«مَكَانَ» مَفْعُولَانِ بِهِ فِي مِثَالَيْنِ تَعْلِيمِيَّيْنِ. وَ«نَسِيتُ قَلَمِي» تَعْنِي أَنِّي تَرَكْتُهُ غَفْلَةً، وَ«نَسِيتُ مَعْنَى الْكَلِمَةِ» تَعْنِي أَنِّي لَمْ أَسْتَحْضِرْ ذَلِكَ الْمَعْنَى.",
+      "synonyms": [
+        "لَمْ يَتَذَكَّرْ",
+        "تَرَكَ غَفْلَةً: فِي مِثَالِ تَرْكِ الْقَلَمِ."
+      ],
+      "antonyms": [
+        "تَذَكَّرَ: فِي مُقَابَلَةِ فُقْدَانِ الذِّكْرَى.",
+        "حَفِظَ: فِي مُقَابَلَةِ ذَهَابِ الْمَعْلُومَةِ مِنَ الذَّاكِرَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسو",
+        "https://quran.com/2/286"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَسِيَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:286"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_010",
