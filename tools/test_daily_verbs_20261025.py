@@ -1432,6 +1432,17 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
                     "https://sina.birzeit.edu/qabas/lemma/202002000",
                 ])
+            elif e["id"] in {"editorial_verbs_nature_20261025_009", "editorial_verbs_social_20261025_036"}:
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (375, 378, "right"))
+                if e["id"] == "editorial_verbs_nature_20261025_009":
+                    expected = ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وثب"]
+                else:
+                    expected = [
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وثق",
+                        "https://ablibrary.net/book_content/b/3498/371?lang=ar",
+                    ]
+                self.assertEqual(e["sources"], expected)
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

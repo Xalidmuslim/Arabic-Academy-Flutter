@@ -1568,24 +1568,64 @@
     {
       "id": "editorial_verbs_social_20261025_036",
       "arabic": "وَثِقَ",
-      "meaning_ar": "اِطْمَأَنَّ إِلَى صِدْقِ شَخْصٍ أَوْ قُدْرَتِهِ عَلَى فِعْلِ شَيْءٍ.",
+      "meaning_ar": "اطْمَأَنَّ إِلَى صِدْقِ شَخْصٍ أَوْ إِلَى قُدْرَتِهِ، أَوِ اطْمَأَنَّ إِلَى أَمْرٍ وَلَمْ يَشُكَّ فِيهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَثِقُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، مِثَالٌ وَاوِيٌّ مِنْ «و ث ق» عَلَى «فَعِلَ يَفْعِلُ». الْمُضَارِعُ «يَثِقُ»، وَالْمَصْدَرُ فِي الطَّبْعِ «ثِقَةٌ». الْأَمْرُ «ثِقْ»، وَاسْمُ الْفَاعِلِ «وَاثِقٌ»، وَيُقَالُ «مَوْثُوقٌ بِهِ». وَيَصِلُ الْفِعْلُ إِلَى الْمَوْثُوقِ بِهِ بِالْبَاءِ."
       ],
       "collocations": [
-        "وَثِقَ بِصَدِيقِهِ"
+        "وَثِقَ بِصَدِيقِهِ",
+        "وَثِقَ بِالْوَعْدِ"
       ],
       "examples_ar": [
+        "يَثِقُ الْمُجَاهِدُ بِنَصْرِ اللَّهِ لَهُ.",
         "وَثِقَ الْأَبُ بِوَعْدِ ابْنِهِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِالْبَاءِ إِلَى الْمَوْثُوقِ بِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «يَثِقُ الْمُجَاهِدُ بِنَصْرِ اللَّهِ لَهُ» «الْمُجَاهِدُ» فَاعِلٌ، وَ«نَصْرِ» مَجْرُورٌ بِالْبَاءِ مُضَافٌ إِلَى لَفْظِ الْجَلَالَةِ، وَ«لَهُ» يَتَبَيَّنُ بِهِ مَنْ يَنَالُ النَّصْرَ. وَفِي مِثَالِ الْأَبِ «الْأَبُ» فَاعِلٌ، وَ«وَعْدِ» مَجْرُورٌ وَهُوَ مُضَافٌ إِلَى «ابْنِهِ». وَالثِّقَةُ بِشَخْصٍ غَيْرُ تَوْثِيقِ وَثِيقَةٍ؛ فَالثَّانِي مِنْ «وَثَّقَ».",
+      "synonyms": [
+        "اطْمَأَنَّ إِلَى: فِي الثِّقَةِ بِأَمْرٍ.",
+        "ائْتَمَنَ: فِي الثِّقَةِ بِشَخْصٍ عَلَى أَمْرٍ."
+      ],
+      "antonyms": [
+        "شَكَّ فِي: فِي مُقَابَلَةِ الثِّقَةِ بِأَمْرٍ.",
+        "ارْتَابَ فِي: فِي مُقَابَلَةِ الثِّقَةِ بِشَخْصٍ أَوْ قَوْلِهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وثق",
+        "https://ablibrary.net/book_content/b/3498/371?lang=ar"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَثِقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَثِقُ",
+        "printed_masdar": "ثِقَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_037",
