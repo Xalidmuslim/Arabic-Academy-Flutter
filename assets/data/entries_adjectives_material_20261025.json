@@ -1364,25 +1364,29 @@
     {
       "id": "ind_adjective_material_20261025_040",
       "arabic": "مُلَوَّنٌ",
-      "meaning_ar": "لَهُ لَوْنٌ وَاحِدٌ أَوْ أَلْوَانٌ مُتَعَدِّدَةٌ ظَاهِرَةٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَهُ لَوْنٌ وَاحِدٌ أَوْ أَلْوَانٌ مُتَعَدِّدَةٌ ظَاهِرَةٌ.",
+      "additional_meanings_ar": [
+        "ذُو لَوْنٍ ظَاهِرٍ أَوْ أَلْوَانٍ مُتَعَدِّدَةٍ، وَفِي مِثَالِ الْمَطْبُوعِ يَدُلُّ عَلَى كَثْرَةِ الْأَلْوَانِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُلَوَّنَةٌ. وَهِيَ اسْمُ الْمَفْعُولِ مِنْ «لَوَّنَ يُلَوِّنُ»، مِنْ «ل و ن» عَلَى «مُفَعَّلٍ»."
+        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ عَلَى «مُفَعَّلٍ» مِنْ «لَوَّنَ يُلَوِّنُ تَلْوِينًا»، وَالْجَذْرُ «ل و ن». الْمُؤَنَّثُ «مُلَوَّنَةٌ»، وَمِنْ جَمْعِهِ «مُلَوَّنَاتٌ»."
       ],
       "collocations": [
         "وَرَقٌ مُلَوَّنٌ",
-        "صُورَةٌ مُلَوَّنَةٌ"
+        "صُورَةٌ مُلَوَّنَةٌ",
+        "ثِيَابٌ مُلَوَّنَةٌ"
       ],
       "examples_ar": [
-        "صَنَعَ الْأَطْفَالُ أَشْكَالًا مِنْ وَرَقٍ مُلَوَّنٍ."
+        "يُحِبُّ الْأَطْفَالُ الثِّيَابَ الْمُلَوَّنَةَ.",
+        "صَنَعَ الْأَطْفَالُ أَشْكَالًا مِنْ وَرَقٍ مُلَوَّنٍ."
       ],
-      "usage_note_ar": "«الْأَطْفَالُ» فَاعِلٌ وَ«أَشْكَالًا» مَفْعُولٌ بِهِ، وَ«مُلَوَّنٍ» نَعْتٌ مَجْرُورٌ لِـ«وَرَقٍ». وَ«مُلَوَّنٌ» لَا يَقْتَضِي تَعَدُّدَ الْأَلْوَانِ، أَمَّا «مُتَعَدِّدُ الْأَلْوَانِ» فَيَقْتَضِيهِ.",
+      "usage_note_ar": "«الْأَطْفَالُ» فَاعِلٌ وَ«الثِّيَابَ» مَفْعُولٌ بِهِ، وَ«الْمُلَوَّنَةَ» نَعْتٌ مَنْصُوبٌ جَاءَ مُفْرَدًا مُؤَنَّثًا لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«مُلَوَّنٌ» بِفَتْحِ الْوَاوِ الْمُشَدَّدَةِ لِمَا اتَّصَفَ بِاللَّوْنِ، وَ«مُلَوِّنٌ» بِكَسْرِهَا لِمَنْ يُعْطِي الشَّيْءَ لَوْنًا أَوْ لِمَادَّةِ التَّلْوِينِ. وَفِي مِثَالِ الْوَرَقِ «أَشْكَالًا» مَفْعُولٌ بِهِ وَ«مُلَوَّنٍ» نَعْتٌ مَجْرُورٌ.",
       "synonyms": [
-        "مَصْبُوغٌ: فِيمَا أُضِيفَ إِلَيْهِ اللَّوْنُ بِالصِّبَاغَةِ."
+        "ذُو أَلْوَانٍ: فِي مَعْنَى تَعَدُّدِ الْأَلْوَانِ."
       ],
       "antonyms": [
-        "غَيْرُ مُلَوَّنٍ: فِي وَصْفِ الْوَرَقِ.",
-        "بِالْأَسْوَدِ وَالْأَبْيَضِ: مُقَابِلٌ سِيَاقِيٌّ فِي الصُّوَرِ."
+        "غَيْرُ مُلَوَّنٍ: فِي سِيَاقِ إِضَافَةِ اللَّوْنِ.",
+        "أَحَادِيُّ اللَّوْنِ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ قَصْدِ تَعَدُّدِ الْأَلْوَانِ."
       ],
       "book_references": [
         {
@@ -1404,7 +1408,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لون"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلَوَّنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_041",

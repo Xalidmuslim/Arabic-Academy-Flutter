@@ -2263,23 +2263,27 @@
       "id": "bayna_textbook_v2u04_050",
       "arabic": "مِلْيَارٌ",
       "meaning_ar": "أَلْفُ مِلْيُونٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَلْفُ مِلْيُونٍ، أَيْ ١٬٠٠٠٬٠٠٠٬٠٠٠."
+      ],
       "grammar": [
-        "اِسْمُ عَدَدٍ مُذَكَّرٌ مُعَرَّبٌ، وَجَمْعُهُ «مِلْيَارَاتٌ». فِي نَحْوِ «مِلْيَارُ شَخْصٍ» يَرِدُ الْمَعْدُودُ مُفْرَدًا مَجْرُورًا."
+        "اِسْمُ عَدَدٍ مُذَكَّرٌ، وَمِنْ جَمْعِهِ «مِلْيَارَاتٌ». لَفْظٌ مُعَرَّبٌ؛ فَلَا يُفْتَرَضُ لَهُ جَذْرٌ ثُلَاثِيٌّ."
       ],
       "synonyms": [
-        "أَلْفُ مِلْيُونٍ: مُسَاوٍ فِي الْقِيمَةِ."
+        "أَلْفُ مِلْيُونٍ"
       ],
       "antonyms": [],
       "collocations": [
         "مِلْيَارُ شَخْصٍ",
-        "مِلْيَارُ وَحْدَةٍ"
+        "مِلْيَارُ وَحْدَةٍ",
+        "مِلْيَارُ نَسَمَةٍ"
       ],
       "examples_ar": [
+        "يَزِيدُ عَدَدُ الْمُسْلِمِينَ فِي الْعَالَمِ عَلَى مِلْيَارِ نَسَمَةٍ.",
         "الْمِلْيَارُ أَلْفُ مِلْيُونٍ.",
         "يَعْدِلُ نِصْفُ الْمِلْيَارِ خَمْسَ مِئَةِ مِلْيُونٍ."
       ],
-      "usage_note_ar": "«مِلْيَارٌ» يُسَاوِي أَلْفًا مِنَ الْمَلَايِينِ، وَلَيْسَ مِلْيُونًا وَاحِدًا.",
+      "usage_note_ar": "«عَدَدُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ إِلَى «الْمُسْلِمِينَ»، وَ«مِلْيَارِ» مَجْرُورٌ بِـ«عَلَى»، وَ«نَسَمَةٍ» مُضَافٌ إِلَيْهِ. وَرَدَ «بِلْيُونٌ» فِي الْمَطْبُوعِ بِمَعْنَى أَلْفِ مِلْيُونٍ؛ وَيُفَضَّلُ ذِكْرُ الْقِيمَةِ بِالْأَرْقَامِ عِنْدَ اخْتِلَافِ أَسَالِيبِ التَّسْمِيَةِ. وَالْمِثَالُ نَصٌّ مَطْبُوعٌ لَا تَقْدِيرٌ سُكَّانِيٌّ مُحَدَّثٌ. وَفِي مِثَالِ التَّعْرِيفِ «أَلْفُ» خَبَرٌ، وَفِي مِثَالِ الْمُقَارَنَةِ «نِصْفُ» فَاعِلٌ وَ«خَمْسَ» مَفْعُولٌ بِهِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -2317,7 +2321,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=105",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مليار"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِلْيَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u04_051",

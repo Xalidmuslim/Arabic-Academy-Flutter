@@ -1296,23 +1296,28 @@
       "arabic": "مِلْيُونٌ",
       "meaning_ar": "عَدَدٌ يُسَاوِي أَلْفَ أَلْفٍ.",
       "grammar": [
-        "اِسْمُ عَدَدٍ مُذَكَّرٌ مُعَرَّبٌ. الْجَمْعُ «مَلَايِينُ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ. وَيَأْتِي تَمْيِيزُ «مِلْيُونٍ» مُفْرَدًا مَجْرُورًا بِالْإِضَافَةِ."
+        "اِسْمُ عَدَدٍ مُذَكَّرٌ، لَفْظٌ مُعَرَّبٌ، وَجَمْعُهُ «مَلَايِينُ» عَلَى صُورَةٍ تُمْنَعُ مِنَ الصَّرْفِ. وَلَا يُفْتَرَضُ لَهُ جَذْرٌ ثُلَاثِيٌّ."
       ],
       "synonyms": [
-        "أَلْفُ أَلْفٍ: تَعْبِيرٌ عَنِ الْعَدَدِ نَفْسِهِ."
+        "أَلْفُ أَلْفٍ"
       ],
       "antonyms": [],
       "collocations": [
         "مِلْيُونُ نَسَمَةٍ",
         "ثَلَاثَةُ مَلَايِينَ",
-        "مَلَايِينُ الْحُجَّاجِ"
+        "مَلَايِينُ الْحُجَّاجِ",
+        "مِلْيُونُ شَخْصٍ",
+        "مَلَايِينُ السُّكَّانِ"
       ],
       "examples_ar": [
+        "بَلَغَ سُكَّانُ الْمَدِينَةِ مِلْيُونَ شَخْصٍ.",
         "قُدِّرَ عَدَدُ السُّكَّانِ بِمِلْيُونِ نَسَمَةٍ.",
         "تَجَاوَزَتِ الْمَبِيعَاتُ ثَلَاثَةَ مَلَايِينِ نُسْخَةٍ."
       ],
-      "usage_note_ar": "نَقُولُ «مِلْيُونُ نَسَمَةٍ» بِالْإِضَافَةِ، فَلَا نُنَوِّنُ «مِلْيُونَ» فِي هَذَا التَّرْكِيبِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«سُكَّانُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ إِلَى «الْمَدِينَةِ»، وَ«مِلْيُونَ» مَفْعُولٌ بِهِ مَنْصُوبٌ وَهُوَ مُضَافٌ إِلَى «شَخْصٍ». وَالْمَعْدُودُ بَعْدَ «مِلْيُونٍ» مُفْرَدٌ مَجْرُورٌ. وَ«الْمِلْيُونُ» أَلْفُ أَلْفٍ، أَمَّا «الْمِلْيَارُ» فَأَلْفُ مِلْيُونٍ. وَفِي مِثَالِ التَّقْدِيرِ «عَدَدُ» نَائِبُ فَاعِلٍ، وَفِي مِثَالِ الْمَبِيعَاتِ «ثَلَاثَةَ» مَفْعُولٌ بِهِ وَ«مَلَايِينِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِلْإِضَافَةِ.",
+      "additional_meanings_ar": [
+        "أَلْفُ أَلْفٍ، أَيْ ١٬٠٠٠٬٠٠٠."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
@@ -1368,7 +1373,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=87",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مليون"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِلْيُونٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u07_050",

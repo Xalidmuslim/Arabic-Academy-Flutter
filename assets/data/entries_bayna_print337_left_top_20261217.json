@@ -1,0 +1,61 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print337_left_top_20261217_1455",
+      "arabic": "مُلُوكٌ",
+      "meaning_ar": "جَمْعُ «مَلِكٍ»، أَيْ حُكَّامٌ يَحْمِلُونَ لَقَبَ الْمُلْكِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعُولٍ» مِنْ «م ل ك»، وَمُفْرَدُهُ «مَلِكٌ» بِكَسْرِ اللَّامِ. وَهُوَ مُنْصَرِفٌ فَيَقْبَلُ التَّنْوِينَ وَيُجَرُّ بِالْكَسْرَةِ."
+      ],
+      "usage_note_ar": "«مُلُوكٌ» فَاعِلٌ مَرْفُوعٌ مُنَوَّنٌ، وَ«مَمَالِكَ» مَجْرُورَةٌ بِـ«مِنْ» بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَ«مُلُوكٌ» لِلْحُكَّامِ، وَ«مُلَّاكٌ» لِمَنْ يَمْلِكُونَ شَيْئًا، وَ«مَلَائِكَةٌ» جَمْعُ «مَلَكٍ».",
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "مُلُوكُ الْبِلَادِ"
+      ],
+      "examples_ar": [
+        "اجْتَمَعَ مُلُوكٌ مِنْ مَمَالِكَ مُخْتَلِفَةٍ."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلُوكٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَلِكٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملك"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page337_left_top_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "top",
+  "printed_page": 337,
+  "pdf_page": 340
+}
