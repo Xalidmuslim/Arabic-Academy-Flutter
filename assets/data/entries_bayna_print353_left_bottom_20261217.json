@@ -1,0 +1,124 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_reviewed_with_documented_form_mismatch",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print353_left_top_20261217_1637",
+      "arabic": "نَخِرَ",
+      "meaning_ar": "بَلِيَ الشَّيْءُ وَتَفَتَّتَ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن خ ر». الْمُضَارِعُ «يَنْخَرُ»، وَالْأَمْرُ «اِنْخَرْ»، وَالْمَصْدَرُ «نَخَرٌ» فِي «الْوَسِيطِ»، وَالصِّفَةُ «نَخِرٌ» وَمُؤَنَّثُهَا «نَخِرَةٌ»، وَيَرِدُ «نَاخِرٌ» أَيْضًا."
+      ],
+      "usage_note_ar": "«عَظْمُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«بَعْدَ» ظَرْفٌ. وَفِي الشَّاهِدِ «عِظَامًا» خَبَرُ «كَانَ» وَ«نَخِرَةً» نَعْتٌ مَنْصُوبٌ. وَفِي مِثَالِ السُّوسِ «السُّوسُ» مُبْتَدَأٌ وَجُمْلَةُ «يَنْخَرُ» خَبَرٌ وَ«الْخَشَبَ» مَفْعُولٌ بِهِ؛ وَالْمُتَعَدِّي مِنْ «نَخَرَ» بِالْفَتْحِ. وَالْمَصْدَرُ بِسُكُونِ الْخَاءِ ظَاهِرٌ فِي الْمَطْبُوعِ؛ أَمَّا فِي الْوَسِيطِ فَالْمَصْدَرُ اللَّازِمُ بِالْفَتْحِ.",
+      "synonyms": [
+        "بَلِيَ",
+        "تَفَتَّتَ: فِي تَفَرُّقِ الْأَجْزَاءِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "نَخِرَ الْعَظْمُ",
+        "عِظَامٌ نَخِرَةٌ"
+      ],
+      "examples_ar": [
+        "يَنْخَرُ عَظْمُ الْإِنْسَانِ بَعْدَ الْمَوْتِ.",
+        "السُّوسُ يَنْخَرُ الْخَشَبَ.",
+        "أَإِذَا كُنَّا عِظَامًا نَخِرَةً"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_example_of_distinct_transitive_form",
+        "printed_quran_full_verse_adjectival_parallel"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَخِرَ",
+        "text_status": "printed_vocalization_conflict_requires_review",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "79:11",
+        "printed_masdar_candidate": "نَخْرًا",
+        "additional_printed_example_lemma": "نَخَرَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_vocalization_conflict_requires_review",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخر",
+        "https://quran.com/79/11",
+        "https://islamweb.net/ar/library/content/122/8153/نخر"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page353_left_bottom_editorial"
+    },
+    {
+      "id": "bayna_print353_left_top_20261217_1638",
+      "arabic": "نَخَسَ",
+      "meaning_ar": "وَخَزَ الدَّابَّةَ لِتَنْشَطَ فِي السَّيْرِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ن خ س». الْمُضَارِعُ «يَنْخَسُ» فِي الْمَطْبُوعِ وَ«يَنْخُسُ» أَيْضًا فِي الْوَسِيطِ، وَالْأَمْرُ عَلَى الْفَتْحِ «اِنْخَسْ»، وَالْمَصْدَرُ «نَخْسٌ»، وَاسْمُ الْفَاعِلِ «نَاخِسٌ» وَاسْمُ الْمَفْعُولِ «مَنْخُوسٌ»."
+      ],
+      "usage_note_ar": "«الْخَيَّالُ» فَاعِلٌ وَ«الْفَرَسَ» مَفْعُولٌ بِهِ. وَاللَّامُ فِي «لِتُسْرِعَ» لِلتَّعْلِيلِ، وَ«عَدْوِهَا» مَجْرُورٌ بِـ«فِي». وَ«النَّخْسُ» نَوْعٌ مِنَ الْوَخْزِ فِي هَذَا السِّيَاقِ، وَلَا يُرَادِفُ «الطَّعْنَ» فِي كُلِّ مَعَانِيهِ.",
+      "synonyms": [
+        "وَخَزَ: فِي سِيَاقِ تَحْرِيكِ الدَّابَّةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "نَخَسَ الْفَرَسَ"
+      ],
+      "examples_ar": [
+        "نَخَسَ الْخَيَّالُ الْفَرَسَ لِتُسْرِعَ فِي عَدْوِهَا."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَخَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نخس"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page353_left_bottom_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "bottom",
+  "printed_page": 353,
+  "pdf_page": 356
+}
