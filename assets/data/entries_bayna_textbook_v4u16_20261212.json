@@ -1492,20 +1492,22 @@
       "arabic": "نَاعُورَةٌ",
       "meaning_ar": "دُولَابٌ يَدُورُ فَيَرْفَعُ الْمَاءَ مِنَ النَّهْرِ وَنَحْوِهِ، وَمِنَ النَّوَاعِيرِ مَا يُدِيرُهُ جَرَيَانُ الْمَاءِ.",
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ عَلَى «فَاعُولَةٍ» مِنْ «ن ع ر»، وَجَمْعُهُ «نَوَاعِيرُ» عَلَى «فَوَاعِيلَ»."
+        "اِسْمُ آلَةٍ مُؤَنَّثٌ عَلَى «فَاعُولَةٍ» مِنْ «ن ع ر»، وَجَمْعُهُ «نَوَاعِيرُ» عَلَى «فَوَاعِيلَ»."
       ],
       "synonyms": [
-        "سَاقِيَةٌ: إِذَا أُرِيدَتْ آلَةُ رَفْعِ الْمَاءِ، لَا مَجْرَاهُ."
+        "سَاقِيَةٌ: فِي مَعْنَى آلَةِ رَفْعِ الْمَاءِ."
       ],
       "antonyms": [],
       "collocations": [
         "دَوَرَانُ النَّاعُورَةِ",
-        "نَوَاعِيرُ النَّهْرِ"
+        "نَوَاعِيرُ النَّهْرِ",
+        "صَوْتُ النَّاعُورَةِ"
       ],
       "examples_ar": [
+        "أَسْتَمْتِعُ بِصَوْتِ النَّوَاعِيرِ عِنْدَ الصَّبَاحِ.",
         "دَارَتِ النَّاعُورَةُ قُرْبَ الْحَقْلِ."
       ],
-      "usage_note_ar": "«النَّاعُورَةُ» فَاعِلٌ مَرْفُوعٌ فِي الْمِثَالِ، وَ«النَّوَاعِيرَ» مَفْعُولٌ بِهِ فِي الدَّرْسِ. وَالنَّاعُورَةُ لِرَفْعِ الْمَاءِ، أَمَّا الطَّاحُونَةُ فَلِلطَّحْنِ؛ وَلَيْسَ أَحَدُ الِاسْمَيْنِ ضِدًّا لِلْآخَرِ.",
+      "usage_note_ar": "فِي مِثَالِ الصَّبَاحِ «بِصَوْتِ» جَارٌّ وَمَجْرُورٌ وَ«النَّوَاعِيرِ» مُضَافٌ إِلَيْهِ، وَ«عِنْدَ» ظَرْفُ زَمَانٍ. وَفِي مِثَالِ الْحَقْلِ «النَّاعُورَةُ» فَاعِلٌ وَ«قُرْبَ» ظَرْفُ مَكَانٍ مُضَافٌ. وَقَدْ تُسَمَّى «سَاقِيَةً» فِي سِيَاقِ الْآلَةِ الدَّوَّارَةِ، لَا فِي مَعْنَى مَجْرَى الْمَاءِ. وَتَرْفَعُ الْمَاءَ مِنَ الْبِئْرِ أَوِ النَّهْرِ، بِخِلَافِ الطَّاحُونَةِ الَّتِي تُسْتَعْمَلُ لِلطَّحْنِ. وَ«النَّوَاعِيرَ» مَفْعُولٌ بِهِ فِي الدَّرْسِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1543,12 +1545,37 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/النّاعُورَةُ?exact_search=true",
-        "https://arab-ency.com.sy/details/9397"
+        "https://arab-ency.com.sy/details/9397",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعر"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَاعُورَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }
