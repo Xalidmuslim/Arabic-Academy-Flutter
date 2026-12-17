@@ -2203,23 +2203,31 @@
       "arabic": "هَلَّا",
       "meaning_ar": "حَرْفٌ لِلْحَثِّ عَلَى الْفِعْلِ، وَلِلتَّوْبِيخِ عَلَى تَرْكِهِ فِي بَعْضِ السِّيَاقَاتِ.",
       "grammar": [
-        "حَرْفُ تَحْضِيضٍ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ، وَلَا يُغَيِّرُ إِعْرَابَ الْفِعْلِ. وَيَدْخُلُ عَلَى الْفِعْلِ دُونَ الِاسْمِ."
+        "حَرْفُ تَحْضِيضٍ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. لَا يَنْصِبُ الْمُضَارِعَ وَلَا يَجْزِمُهُ، وَيَخْتَصُّ بِالْجُمْلَةِ الْفِعْلِيَّةِ."
       ],
       "examples_ar": [
+        "هَلَّا آمَنْتَ!",
+        "هَلَّا تُؤْمِنُ؟",
         "هَلَّا تَسْمَعُ قَوْلَهُ؟"
       ],
-      "usage_note_ar": "«تَسْمَعُ» فِعْلٌ مُضَارِعٌ مَرْفُوعٌ، وَ«قَوْلَهُ» مَفْعُولٌ بِهِ. وَ«هَلَّا تَفْعَلُ» لِلْحَثِّ، وَ«هَلَّا فَعَلْتَ» قَدْ تَدُلُّ عَلَى لَوْمٍ عَلَى تَرْكِ مَا مَضَى.",
+      "usage_note_ar": "فِي «هَلَّا آمَنْتَ» «آمَنْتَ» فِعْلٌ مَاضٍ مَبْنِيٌّ عَلَى السُّكُونِ وَالتَّاءُ فَاعِلٌ، وَالْمَعْنَى اللَّوْمُ عَلَى التَّرْكِ فِي الْمَاضِي. وَفِي «هَلَّا تُؤْمِنُ» «تُؤْمِنُ» مُضَارِعٌ مَرْفُوعٌ، وَالْمَعْنَى الْحَثُّ. وَفِي مِثَالِ الدَّرْسِ «تَسْمَعُ» مَرْفُوعٌ وَ«قَوْلَهُ» مَفْعُولٌ بِهِ. «هَلْ» تَطْلُبُ جَوَابًا فِي السُّؤَالِ الْحَقِيقِيِّ، أَمَّا «هَلَّا» فَتَطْلُبُ الْفِعْلَ أَوْ تَلُومُ عَلَى تَرْكِهِ، وَلَوْ خُتِمَ الْمِثَالُ بِعَلَامَةِ اسْتِفْهَامٍ.",
       "collocations": [
         "هَلَّا تَسْمَعُ؟",
-        "هَلَّا قُلْتَ؟"
+        "هَلَّا قُلْتَ؟",
+        "هَلَّا فَعَلْتَ؟",
+        "هَلَّا تَفْعَلُ؟"
       ],
       "synonyms": [
-        "أَلَّا: فِي التَّحْضِيضِ."
+        "أَلَّا وَلَوْلَا: فِي التَّحْضِيضِ أَوِ التَّوْبِيخِ إِذَا دَلَّ السِّيَاقُ عَلَيْهِ، لَا فِي جَمِيعِ اسْتِعْمَالَاتِهِمَا."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَعَ الْمَاضِي تَدُلُّ عَلَى اللَّوْمِ عَلَى تَرْكِهِ فِي مِثَالِ الْمَطْبُوعِ؛ وَمَعَ الْمُضَارِعِ تَحُثُّ عَلَى الْفِعْلِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2257,9 +2265,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://ablibrary.net/book_content/b/3447/74?lang=ar",
-        "https://books.rafed.net/view/1870/page/394"
+        "https://books.rafed.net/view/1870/page/394",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلل",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/هَلّا?exact_search=true"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَلَّا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u09_052",

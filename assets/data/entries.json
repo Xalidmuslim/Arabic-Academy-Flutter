@@ -14763,18 +14763,25 @@
       "arabic": "هَلْ",
       "meaning_ar": "أَدَاةٌ نَسْأَلُ بِهَا سُؤَالًا جَوَابُهُ نَعَمْ أَوْ لَا.",
       "grammar": [
-        "حَرْفُ اِسْتِفْهَامٍ"
+        "حَرْفُ اسْتِفْهَامٍ مَبْنِيٌّ عَلَى السُّكُونِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. يَدْخُلُ عَلَى الْجُمْلَةِ وَلَا يَعْمَلُ فِي الْفِعْلِ بَعْدَهُ."
       ],
       "collocations": [
-        "هَلْ تَسْتَيْقِظُ؟"
+        "هَلْ تَسْتَيْقِظُ؟",
+        "هَلْ تُسَافِرُ؟"
       ],
       "examples_ar": [
+        "هَلْ تُسَافِرُ غَدًا؟ لَا، أُسَافِرُ الْيَوْمَ. نَعَمْ، أُسَافِرُ غَدًا إِنْ شَاءَ اللَّهُ.",
+        "هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ",
         "هَلْ تَذْهَبُ إِلَى الْمَدْرَسَةِ؟"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "هَمْزَةُ الِاسْتِفْهَامِ: فِي طَلَبِ التَّصْدِيقِ فَقَطْ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي سُؤَالِ السَّفَرِ «تُسَافِرُ» مُضَارِعٌ مَرْفُوعٌ وَ«غَدًا» ظَرْفُ زَمَانٍ. وَ«لَا» وَ«نَعَمْ» حَرْفَا جَوَابٍ، وَ«الْيَوْمَ» ظَرْفٌ. وَفِي الشَّاهِدِ «أَتَى» فِعْلٌ مَاضٍ، وَالْكَافُ مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«حَدِيثُ» فَاعِلٌ مُؤَخَّرٌ مُضَافٌ. وَفِي مِثَالِ الْمَدْرَسَةِ «تَذْهَبُ» مَرْفُوعٌ وَ«إِلَى» لِلْوِجْهَةِ. تُشَارِكُهَا هَمْزَةُ الِاسْتِفْهَامِ فِي سُؤَالِ التَّصْدِيقِ، وَتَنْفَرِدُ الْهَمْزَةُ عَنْهَا بِسُؤَالِ التَّعْيِينِ بَيْنَ شَيْئَيْنِ.",
+      "additional_meanings_ar": [
+        "حَرْفٌ لِلسُّؤَالِ عَنْ ثُبُوتِ أَمْرٍ أَوْ عَدَمِ ثُبُوتِهِ، وَالْجَوَابُ فِي الِاسْتِفْهَامِ الْحَقِيقِيِّ «نَعَمْ» أَوْ «لَا»."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -14812,8 +14819,39 @@
       "source_group": "book1_chapter4_secondary",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=26"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=26",
+        "https://ablibrary.net/book_content/b/11479/13?lang=ar",
+        "https://quran.com/88/1"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَلْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "88:1"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_029",

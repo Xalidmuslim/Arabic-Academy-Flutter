@@ -863,24 +863,63 @@
     {
       "id": "editorial_astronomy_20261025_021",
       "arabic": "هِلَالٌ",
-      "meaning_ar": "الشَّكْلُ الرَّفِيعُ الْمُضِيءُ مِنَ الْقَمَرِ فِي بَدَايَةِ دَوْرَتِهِ أَوْ نِهَايَتِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "الشَّكْلُ الرَّفِيعُ الْمُضِيءُ مِنَ الْقَمَرِ فِي بَدَايَةِ دَوْرَتِهِ أَوْ نِهَايَتِهَا.",
+      "additional_meanings_ar": [
+        "الْجُزْءُ الْمُضِيءُ الرَّقِيقُ الْمُنْحَنِي مِنَ الْقَمَرِ عِنْدَ بَدَايَةِ دَوْرَتِهِ أَوْ نِهَايَتِهَا. وَفِي الْمَطْبُوعِ ذُكِرَ أَوَّلُ الْقَمَرِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَهِلَّةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ه ل ل». الْمُثَنَّى «هِلَالَانِ» رَفْعًا وَ«هِلَالَيْنِ» نَصْبًا وَجَرًّا. جَمْعُ التَّكْسِيرِ «أَهِلَّةٌ» عَلَى «أَفْعِلَةٍ» بَعْدَ الْإِدْغَامِ."
       ],
       "collocations": [
-        "رُؤْيَةُ الْهِلَالِ"
+        "رُؤْيَةُ الْهِلَالِ",
+        "هِلَالُ الشَّهْرِ",
+        "هِلَالٌ رَقِيقٌ"
       ],
       "examples_ar": [
-        "رَاقَبَ النَّاسُ هِلَالَ الشَّهْرِ."
+        "اُنْظُرْ إِلَى الْهِلَالِ فِي السَّمَاءِ.",
+        "يَسْأَلُونَكَ عَنِ الْأَهِلَّةِ",
+        "رَاقَبَ النَّاسُ هِلَالَ الشَّهْرِ."
       ],
-      "usage_note_ar": "تَتَغَيَّرُ أَطْوَارُ الْقَمَرِ بِحَسَبِ مَوْقِعِهِ مِنَ الْأَرْضِ وَالشَّمْسِ.",
+      "usage_note_ar": "«اُنْظُرْ» فِعْلُ أَمْرٍ، وَ«الْهِلَالِ» مَجْرُورٌ بِـ«إِلَى». وَفِي الْآيَةِ وَاوُ «يَسْأَلُونَ» فَاعِلٌ، وَالْكَافُ مَفْعُولٌ بِهِ، وَ«الْأَهِلَّةِ» مَجْرُورٌ بِـ«عَنْ». وَفِي مِثَالِ الْمُرَاقَبَةِ «النَّاسُ» فَاعِلٌ وَ«هِلَالَ» مَفْعُولٌ بِهِ مُضَافٌ. «الْقَمَرُ» اسْمٌ عَامٌّ، وَ«الْبَدْرُ» وَ«الْهِلَالُ» يَدُلَّانِ عَلَى طَوْرَيْنِ مُخْتَلِفَيْنِ، وَلَيْسَا ضِدَّيْنِ لَفْظِيَّيْنِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلل",
+        "https://www.islamweb.net/ar/library/content/122/8750/هلل",
+        "https://quran.com/2/189"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هِلَالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:189"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261025_022",
