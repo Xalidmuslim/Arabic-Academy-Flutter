@@ -2484,24 +2484,59 @@
     {
       "id": "editorial_architecture_20261026_098",
       "arabic": "مِنْشَارٌ",
-      "meaning_ar": "أَدَاةٌ ذَاتُ أَسْنَانٍ تُسْتَعْمَلُ لِقَطْعِ الْخَشَبِ وَالْمَوَادِّ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَدَاةٌ ذَاتُ أَسْنَانٍ تُسْتَعْمَلُ لِقَطْعِ الْخَشَبِ وَالْمَوَادِّ.",
+      "additional_meanings_ar": [
+        "أَدَاةُ قَطْعٍ بِهَا أَسْنَانٌ، تُسْتَعْمَلُ لِقَطْعِ الْخَشَبِ وَغَيْرِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَنَاشِيرُ"
+        "اِسْمُ آلَةٍ مُذَكَّرٌ عَلَى «مِفْعَالٍ» مِنْ «نَشَرَ» فِي مَعْنَى الْقَطْعِ، بِجَذْرِ «ن ش ر». وَجَمْعُهُ «مَنَاشِيرُ» عَلَى «مَفَاعِيلَ»."
       ],
       "collocations": [
-        "مِنْشَارٌ يَدَوِيٌّ"
+        "مِنْشَارٌ يَدَوِيٌّ",
+        "مِنْشَارُ النَّجَّارِ"
       ],
       "examples_ar": [
-        "قَطَعَ النَّجَّارُ اللَّوْحَ بِالْمِنْشَارِ."
+        "يَقْطَعُ النَّجَّارُ الْخَشَبَ بِالْمِنْشَارِ.",
+        "قَطَعَ النَّجَّارُ اللَّوْحَ بِالْمِنْشَارِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ أَشْكَالُهُ وَشَفَرَاتُهُ.",
-      "synonyms": [],
+      "usage_note_ar": "«النَّجَّارُ» فَاعِلٌ، وَ«الْخَشَبَ» مَفْعُولٌ بِهِ، وَالْبَاءُ فِي «بِالْمِنْشَارِ» لِلِاسْتِعَانَةِ. وَفِي الْمِثَالِ الْآخَرِ «اللَّوْحَ» مَفْعُولٌ بِهِ. وَ«مَنَاشِيرُ» قَدْ تَكُونُ جَمْعَ «مِنْشَارٍ» أَوْ «مَنْشُورٍ»، فَالسِّيَاقُ يُبَيِّنُ الْمُرَادَ.",
+      "synonyms": [
+        "أَدَاةُ نَشْرٍ: وَصْفٌ لِآلَةِ الْقَطْعِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر"
+      ],
       "source_group": "independently_written_arabic_architecture_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِنْشَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 341,
+        "pdf_page": 344,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_architecture_20261026_099",
