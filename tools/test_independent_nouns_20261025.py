@@ -1577,6 +1577,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "ind_noun_education_20261025_075": ("نقش", []),
                         }[entry["id"]]
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, *extra])
+                    elif entry["id"] == "ind_noun_education_20261025_131":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (341, 344, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصب"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
