@@ -5,26 +5,30 @@
     {
       "id": "ind_adjective_cognition_20261025_001",
       "arabic": "وَاضِحٌ",
-      "meaning_ar": "يَسْهُلُ فَهْمُهُ أَوْ رُؤْيَتُهُ وَلَا يَحْتَاجُ إِلَى بَيَانٍ كَثِيرٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "ظَاهِرٌ يَسْهُلُ أَنْ يُرَى أَوْ يُدْرَكَ أَثَرُهُ، خِلَافُ الْخَفِيِّ.",
+      "additional_meanings_ar": [
+        "بَيِّنٌ يَسْهُلُ فَهْمُهُ، كَشَرْحٍ لَا يَحْتَاجُ إِلَى مَزِيدٍ مِنَ الْبَيَانِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ وَاضِحَةٌ. وَهُوَ اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «و ض ح»."
+        "صِفَةٌ هِيَ اسْمُ فَاعِلٍ مِنْ «وَضَحَ يَضِحُ وُضُوحًا»، عَلَى «فَاعِلٍ» مِنْ «و ض ح». الْمُؤَنَّثُ «وَاضِحَةٌ»، وَيَجُوزُ جَمْعُهَا عَلَى «وَاضِحَاتٍ» فِي الْجَرِّ وَالنَّصْبِ وَ«وَاضِحَاتٌ» فِي الرَّفْعِ."
       ],
       "collocations": [
         "شَرْحٌ وَاضِحٌ",
         "تَحَوُّلٌ وَاضِحٌ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْمُعَلِّمُ تَفْسِيرًا وَاضِحًا."
+        "شَرَحَ الْمُدَرِّسُ الدَّرْسَ شَرْحًا وَاضِحًا.",
+        "قَدَّمَ الْمُعَلِّمُ تَفْسِيرًا وَاضِحًا."
       ],
-      "usage_note_ar": "«الْمُعَلِّمُ» فَاعِلٌ وَ«تَفْسِيرًا» مَفْعُولٌ بِهِ وَ«وَاضِحًا» نَعْتٌ مَنْصُوبٌ. وَوُضُوحُ التَّحَوُّلِ ظُهُورُهُ، وَوُضُوحُ الشَّرْحِ سُهُولَةُ فَهْمِهِ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «الْمُدَرِّسُ» فَاعِلٌ، وَ«الدَّرْسَ» مَفْعُولٌ بِهِ، وَ«شَرْحًا» مَفْعُولٌ مُطْلَقٌ مُبَيِّنٌ لِلنَّوْعِ، وَ«وَاضِحًا» نَعْتُهُ. وَفِي مِثَالِ التَّفْسِيرِ «الْمُعَلِّمُ» فَاعِلٌ، وَ«تَفْسِيرًا» مَفْعُولٌ بِهِ، وَ«وَاضِحًا» نَعْتُهُ. وَوُضُوحُ التَّحَوُّلِ ظُهُورُ أَثَرِهِ، وَوُضُوحُ الشَّرْحِ سُهُولَةُ فَهْمِهِ.",
       "synonyms": [
-        "جَلِيٌّ: فِي سُهُولَةِ الْإِدْرَاكِ.",
-        "بَيِّنٌ: فِي سُهُولَةِ الْفَهْمِ."
+        "ظَاهِرٌ: فِيمَا يُدْرَكُ أَثَرُهُ.",
+        "بَيِّنٌ: فِي سُهُولَةِ الْفَهْمِ.",
+        "جَلِيٌّ: فِي سُهُولَةِ الْإِدْرَاكِ."
       ],
       "antonyms": [
-        "غَامِضٌ: فِي وَصْفِ الْمَعْنَى.",
-        "خَافٍ: فِي وَصْفِ مَا لَا يَظْهَرُ."
+        "خَفِيٌّ: فِيمَا لَا يَظْهَرُ.",
+        "غَامِضٌ: فِي وَصْفِ الْمَعْنَى."
       ],
       "book_references": [
         {
@@ -49,7 +53,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضح"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَاضِحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_002",

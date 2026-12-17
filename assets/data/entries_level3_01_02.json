@@ -4733,19 +4733,28 @@
     {
       "id": "l3u02_032",
       "arabic": "وَاظَبَ",
-      "meaning_ar": "اسْتَمَرَّ فِي عَمَلٍ عَلَى نَحْوٍ مُنْتَظَمٍ.",
+      "meaning_ar": "دَاوَمَ عَلَى عَمَلٍ وَاسْتَمَرَّ فِيهِ بِنِظَامٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُوَاظِبُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالْأَلِفِ عَلَى «فَاعَلَ» مِنْ «و ظ ب». الْمُضَارِعُ «يُوَاظِبُ»، وَالْمَصْدَرُ «مُوَاظَبَةٌ»، وَالْأَمْرُ «وَاظِبْ»، وَاسْمُ الْفَاعِلِ «مُوَاظِبٌ». يَتَعَلَّقُ بِهِ الْجَارُّ وَالْمَجْرُورُ بِـ«عَلَى» فِي مَعْنَى الْمُدَاوَمَةِ عَلَى الشَّيْءِ."
       ],
       "collocations": [
-        "وَاظَبَ عَلَى الْقِرَاءَةِ"
+        "وَاظَبَ عَلَى الْقِرَاءَةِ",
+        "وَاظَبَ عَلَى حُضُورِ الدُّرُوسِ"
       ],
       "examples_ar": [
-        "يُوَاظِبُ النَّاشِئُ عَلَى الصَّلَاةِ."
+        "يُوَاظِبُ الطَّالِبُ عَلَى حُضُورِ الدُّرُوسِ.",
+        "يُوَاظِبُ النَّاشِئُ عَلَى الصَّلَاةِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "دَاوَمَ عَلَى",
+        "ثَابَرَ عَلَى",
+        "اِسْتَمَرَّ فِي: مَعَ دَلَالَةِ السِّيَاقِ عَلَى الِانْتِظَامِ."
+      ],
+      "antonyms": [
+        "اِنْقَطَعَ عَنْ: فِي مُقَابَلَةِ الْمُدَاوَمَةِ.",
+        "تَخَلَّفَ عَنْ: فِي سِيَاقِ الْحُضُورِ كَمَا فِي الرَّسْمِ."
+      ],
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «الطَّالِبُ» فَاعِلٌ مَرْفُوعٌ، وَ«حُضُورِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ، وَ«الدُّرُوسِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الصَّلَاةِ «النَّاشِئُ» فَاعِلٌ، وَ«الصَّلَاةِ» مَجْرُورَةٌ بِـ«عَلَى». وَالْمُوَاظَبَةُ عَلَى الْحُضُورِ لَيْسَتْ حُضُورًا مَرَّةً وَاحِدَةً. وَ«تَخَلَّفَ» فِي الرَّسْمِ مُقَابِلٌ فِي سِيَاقِ حُضُورِ الدُّرُوسِ، لَا فِي كُلِّ عَمَلٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -4770,7 +4779,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وظب",
+        "https://sina.birzeit.edu/qabas/lemma/2020960400"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَاظَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يُوَاظِبُ",
+        "printed_masdar": "مُوَاظَبَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l3u02_033",
