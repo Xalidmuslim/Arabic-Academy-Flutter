@@ -687,23 +687,60 @@
       "id": "editorial_earth_20261025_b_018",
       "arabic": "هَضْبَةٌ",
       "meaning_ar": "أَرْضٌ مُرْتَفِعَةٌ وَاسِعَةٌ يَكُونُ سَطْحُهَا مُسْتَوِيًا أَوْ قَرِيبًا مِنْهُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُرْتَفَعٌ طَبِيعِيٌّ وَاسِعُ السَّطْحِ، وَسَطْحُهُ مُنْبَسِطٌ أَوْ قَرِيبٌ مِنَ الِانْبِسَاطِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ هِضَابٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ه ض ب». جَمْعُ التَّكْسِيرِ «هِضَابٌ» عَلَى «فِعَالٍ». يُضْبَطُ الْمُفْرَدُ بِسُكُونِ الضَّادِ فِي «الْوَسِيطِ» وَ«تَاجِ الْعَرُوسِ»."
       ],
       "collocations": [
-        "هَضْبَةٌ وَاسِعَةٌ"
+        "هَضْبَةٌ وَاسِعَةٌ",
+        "هَضْبَةٌ مُنْبَسِطَةُ السَّطْحِ"
       ],
       "examples_ar": [
-        "بَنَى السُّكَّانُ بُيُوتَهُمْ عَلَى الْهَضْبَةِ."
+        "مَا أَجْمَلَ تِلْكَ الْهَضْبَةَ!",
+        "بَنَى السُّكَّانُ بُيُوتَهُمْ عَلَى الْهَضْبَةِ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مَا» تَعَجُّبِيَّةٌ، وَ«أَجْمَلَ» فِعْلُ التَّعَجُّبِ وَفَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَ«تِلْكَ» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْهَضْبَةَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَفِي مِثَالِ الْبِنَاءِ «السُّكَّانُ» فَاعِلٌ وَ«بُيُوتَ» مَفْعُولٌ بِهِ مُضَافٌ. الْهَضْبَةُ تَرْتَفِعُ عَمَّا حَوْلَهَا، وَلَا يَكْفِي انْبِسَاطُ السَّطْحِ لِتَسْمِيَةِ كُلِّ سَهْلٍ هَضْبَةً. فِي الْمَطْبُوعِ فَتْحُ الضَّادِ فِي رَأْسِ الْمَادَّةِ، وَلَمْ يُعْتَمَدْ هَذَا الضَّبْطُ هُنَا.",
       "synonyms": [],
-      "antonyms": [],
+      "antonyms": [
+        "مُنْخَفَضٌ: مُقَابِلٌ سِيَاقِيٌّ فِي الِارْتِفَاعِ، لَا ضِدٌّ لِكُلِّ أَوْصَافِ الْهَضْبَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هضب",
+        "https://ar.wikisource.org/wiki/صفحة:تاج_العروس1.pdf/515"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example_normative_vocalization_annotated",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَضَبَةٌ",
+        "text_status": "printed_vocalization_conflict_requires_review",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_example_vocalization_note": "الضَّبْطُ بِسُكُونِ الضَّادِ تَحْرِيرِيٌّ فِي الْمِثَالِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_vocalization_conflict_requires_review",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_earth_20261025_b_019",
