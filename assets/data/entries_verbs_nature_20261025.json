@@ -4443,24 +4443,73 @@
     {
       "id": "editorial_verbs_nature_20261025_093",
       "arabic": "نَفَذَ",
-      "meaning_ar": "مَرَّ مِنْ خِلَالِ شَيْءٍ أَوْ وَصَلَ إِلَى دَاخِلِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَرَّ مِنْ خِلَالِ شَيْءٍ أَوْ وَصَلَ إِلَى دَاخِلِهِ.",
+      "additional_meanings_ar": [
+        "وَصَلَ إِلَى جِهَةٍ أُخْرَى بَعْدَ الْمُرُورِ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْفُذُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ف ذ» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَنْفُذُ»، وَالْأَمْرُ «اُنْفُذْ»، وَالْمَصْدَرُ «نَفَاذٌ» وَ«نُفُوذٌ»، وَاسْمُ الْفَاعِلِ «نَافِذٌ». وَيَرِدُ لَازِمًا فِي الْمُضِيِّ، وَمَعَ «مِنْ» أَوْ «فِي» فِي مُرُورِ الشَّيْءِ، وَمَعَ «إِلَى» فِي الْوُصُولِ."
       ],
       "collocations": [
-        "نَفَذَ الضَّوْءُ"
+        "نَفَذَ الضَّوْءُ",
+        "نَفَذَ الْحُكْمُ",
+        "نَفَذَ الضَّوْءُ مِنَ النَّافِذَةِ"
       ],
       "examples_ar": [
-        "نَفَذَ ضَوْءُ الشَّمْسِ مِنَ النَّافِذَةِ."
+        "نَفَذَ مَا أَرَادَهُ اللَّهُ.",
+        "نَفَذَ الْحُكْمُ الَّذِي أَصْدَرَهُ الْقَاضِي.",
+        "رَمَى الْغَزَالَ بِسَهْمٍ نَفَذَ مِنْ جَسَدِهِ.",
+        "إِنِ اسْتَطَعْتُمْ أَنْ تَنْفُذُوا مِنْ أَقْطَارِ السَّمَاوَاتِ وَالْأَرْضِ فَانْفُذُوا",
+        "نَفَذَ ضَوْءُ الشَّمْسِ مِنَ النَّافِذَةِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِمِنْ أَوْ إِلَى فِي سِيَاقِ الْمُرُورِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مَا» فِي «نَفَذَ مَا أَرَادَهُ اللَّهُ» فَاعِلٌ مَوْصُولٌ، وَ«اللَّهُ» فَاعِلُ «أَرَادَ» وَالْهَاءُ مَفْعُولُهُ. وَ«الْحُكْمُ» فَاعِلٌ وَ«الَّذِي» نَعْتُهُ. وَفِي مِثَالِ الْغَزَالِ «بِسَهْمٍ» جَارٌّ وَمَجْرُورٌ وَجُمْلَةُ «نَفَذَ مِنْ جَسَدِهِ» نَعْتٌ لِلسَّهْمِ. وَفِي الشَّاهِدِ «تَنْفُذُوا» مَنْصُوبٌ بِأَنْ وَعَلَامَةُ نَصْبِهِ حَذْفُ النُّونِ، وَ«فَانْفُذُوا» جَوَابُ الشَّرْطِ. وَفِي مِثَالِ الضَّوْءِ «ضَوْءُ» فَاعِلٌ. وَ«نَفَّذَ» بِالتَّشْدِيدِ يَدُلُّ عَلَى مَنْ أَجْرَى الْأَمْرَ.",
+      "synonyms": [
+        "مَضَى: فِي الْحُكْمِ.",
+        "تَحَقَّقَ: فِي مَا وَقَعَ.",
+        "اِخْتَرَقَ: فِي الْمُرُورِ مِنْ شَيْءٍ."
+      ],
+      "antonyms": [
+        "تَعَطَّلَ: فِي مُقَابَلَةِ مُضِيِّ الْأَمْرِ.",
+        "تَوَقَّفَ: فِي مُقَابَلَةِ الْمُرُورِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفذ",
+        "https://quran.com/55/33"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفَذَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "55:33"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_nature_20261025_094",

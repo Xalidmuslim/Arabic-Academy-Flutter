@@ -1,0 +1,334 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print359_left_20261217_1693",
+      "arabic": "نَفَخَ",
+      "meaning_ar": "أَخْرَجَ الْهَوَاءَ مِنْ فَمِهِ بِدَفْعٍ.",
+      "additional_meanings_ar": [
+        "أَذْكَى النَّارَ بِدَفْعِ الْهَوَاءِ نَحْوَهَا."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ف خ» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَنْفُخُ»، وَالْأَمْرُ «اُنْفُخْ»، وَالْمَصْدَرُ «نَفْخٌ»، وَاسْمُ الْفَاعِلِ «نَافِخٌ» وَاسْمُ الْمَفْعُولِ «مَنْفُوخٌ» فِي الْمَعْنَى الْمُتَعَدِّي. وَيَرِدُ مَعَ «فِي» فِي نَحْوِ «نَفَخَ فِي الْبُوقِ»."
+      ],
+      "usage_note_ar": "«النَّارَ» مَفْعُولٌ بِهِ، وَاللَّامُ فِي «لِتَشْتَعِلَ» لِلتَّعْلِيلِ وَالْفِعْلُ مَنْصُوبٌ بِأَنْ مُضْمَرَةٍ. وَفِي الشَّاهِدِ «بَيْنَ» ظَرْفٌ مُضَافٌ وَ«الصَّدَفَيْنِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ. وَ«اُنْفُخُوا» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى حَذْفِ النُّونِ. وَ«نَفَخَ» فِعْلُ فَاعِلٍ أَخْرَجَ هَوَاءً، وَ«اِنْتَفَخَ» يَصِفُ شَيْئًا امْتَلَأَ أَوِ ارْتَفَعَ.",
+      "synonyms": [
+        "دَفَعَ الْهَوَاءَ بِفَمِهِ: فِي مَعْنَى النَّفْخِ.",
+        "أَذْكَى النَّارَ: فِي سِيَاقِ إِشْعَالِهَا."
+      ],
+      "antonyms": [
+        "اِمْتَصَّ الْهَوَاءَ: مُقَابِلٌ سِيَاقِيٌّ فِي اتِّجَاهِ الْهَوَاءِ.",
+        "أَطْفَأَ: فِي مُقَابَلَةِ إِذْكَاءِ النَّارِ، لَا النَّفْخِ فِي كُلِّ سِيَاقٍ."
+      ],
+      "collocations": [
+        "نَفَخَ فِي الْبُوقِ",
+        "نَفَخَ النَّارَ"
+      ],
+      "examples_ar": [
+        "نَفَخَ النَّارَ لِتَشْتَعِلَ.",
+        "حَتَّى إِذَا سَاوَى بَيْنَ الصَّدَفَيْنِ قَالَ انْفُخُوا"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفَخَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:96"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفخ",
+        "https://quran.com/18/96"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page359_left_editorial"
+    },
+    {
+      "id": "bayna_print359_left_20261217_1694",
+      "arabic": "نَفِدَ",
+      "meaning_ar": "فَنِيَ الشَّيْءُ وَلَمْ يَبْقَ مِنْهُ شَيْءٌ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن ف د» عَلَى «فَعِلَ يَفْعَلُ». الْمُضَارِعُ «يَنْفَدُ»، وَالْمَصْدَرُ «نَفَادٌ» وَ«نَفَدٌ»، وَاسْمُ الْفَاعِلِ «نَافِدٌ»، وَقِيَاسُ الْأَمْرِ «اِنْفَدْ». وَيَتَعَدَّى بِالْهَمْزَةِ فِي «أَنْفَدَهُ»."
+      ],
+      "usage_note_ar": "«نُقُودِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَالتَّاءُ فِي «نَفِدَتْ» لِلتَّأْنِيثِ، وَ«وَأَنَا فِي السُّوقِ» جُمْلَةٌ حَالِيَّةٌ. وَفِي الشَّاهِدِ الْأَوَّلِ «مَا» مَوْصُولَةٌ، وَ«يَنْفَدُ» خَبَرٌ عَنْهَا بِجُمْلَتِهِ، وَ«بَاقٍ» خَبَرٌ فِي الْجُمْلَةِ الثَّانِيَةِ. وَفِي «مَا لَهُ مِنْ نَفَادٍ» «مَا» نَافِيَةٌ وَ«نَفَادٍ» مَجْرُورٌ لَفْظًا بِـ«مِنْ» مَرْفُوعٌ مَحَلًّا عَلَى الِابْتِدَاءِ الْمُؤَخَّرِ. وَ«نَفِدَ» بِالدَّالِ لِلِانْتِهَاءِ، وَ«نَفَذَ» بِالذَّالِ لِلْمُضِيِّ أَوِ الِاخْتِرَاقِ.",
+      "synonyms": [
+        "فَنِيَ",
+        "اِنْتَهَى: إِذَا لَمْ يَبْقَ شَيْءٌ."
+      ],
+      "antonyms": [
+        "بَقِيَ"
+      ],
+      "collocations": [
+        "نَفِدَ الزَّادُ",
+        "نَفَادُ الْمَخْزُونِ"
+      ],
+      "examples_ar": [
+        "نَفِدَتْ نُقُودِي وَأَنَا فِي السُّوقِ.",
+        "مَا عِنْدَكُمْ يَنْفَدُ وَمَا عِنْدَ اللَّهِ بَاقٍ",
+        "إِنَّ هَذَا لَرِزْقُنَا مَا لَهُ مِنْ نَفَادٍ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_full_verse_masdar"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفِدَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "16:96",
+          "38:54"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفد",
+        "https://quran.com/16/96",
+        "https://quran.com/38/54"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page359_left_editorial"
+    },
+    {
+      "id": "bayna_print359_left_20261217_1695",
+      "arabic": "نَفَرَ",
+      "meaning_ar": "كَرِهَ الشَّيْءَ وَانْقَبَضَ عَنْهُ.",
+      "additional_meanings_ar": [
+        "هَرَبَ وَابْتَعَدَ فَزَعًا.",
+        "أَسْرَعَ فِي الْخُرُوجِ.",
+        "خَرَجَ أَوْ رَحَلَ لِمَهَمَّةٍ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ف ر». الْمُضَارِعُ «يَنْفِرُ» وَ«يَنْفُرُ» فِي «الْوَسِيطِ» وَالْأَمْرُ «اِنْفِرْ» أَوْ «اُنْفُرْ» تَبَعًا لِلضَّبْطِ. وَالْمَصْدَرُ «نُفُورٌ» وَ«نِفَارٌ» فِي الْكَرَاهَةِ، وَ«نَفْرٌ» فِي الْخُرُوجِ، وَاسْمُ الْفَاعِلِ «نَافِرٌ». وَيَرِدُ مَعَ «مِنْ» فِي الِابْتِعَادِ، وَمَعَ «إِلَى» فِي بَيَانِ الْجِهَةِ."
+      ],
+      "usage_note_ar": "«نَفْسُهُ» فَاعِلٌ وَ«الْقَوْلِ» مُضَافٌ إِلَيْهِ. وَفِي «وَزَادَهُمْ نُفُورًا» الضَّمِيرُ مَفْعُولٌ بِهِ، وَ«نُفُورًا» يُبَيِّنُ مَا زَادَ. وَ«الْحِصَانُ» فَاعِلٌ، وَ«صَوْتَ» مَفْعُولُ «سَمِعَ». وَ«الْمُجَاهِدُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي «فَلَوْلَا نَفَرَ» «لَوْلَا» لِلتَّحْضِيضِ، وَ«طَائِفَةٌ» فَاعِلٌ مُؤَخَّرٌ.",
+      "synonyms": [
+        "كَرِهَ: فِي مَعْنَى النُّفُورِ.",
+        "فَرَّ: فِي الْهَرَبِ.",
+        "بَادَرَ: فِي سُرْعَةِ الْخُرُوجِ.",
+        "رَحَلَ: فِي مَعْنَى الْخُرُوجِ لِمَهَمَّةٍ."
+      ],
+      "antonyms": [
+        "أَلِفَ: فِي مُقَابَلَةِ النُّفُورِ.",
+        "ثَبَتَ: فِي مُقَابَلَةِ الْفِرَارِ.",
+        "بَقِيَ: فِي مُقَابَلَةِ الْخُرُوجِ."
+      ],
+      "collocations": [
+        "نَفَرَ مِنَ الْقَوْلِ",
+        "نَفَرَ الْحِصَانُ"
+      ],
+      "examples_ar": [
+        "تَنْفِرُ نَفْسُهُ مِنْ قَبِيحِ الْقَوْلِ.",
+        "وَزَادَهُمْ نُفُورًا",
+        "نَفَرَ الْحِصَانُ عِنْدَمَا سَمِعَ صَوْتَ الطَّائِرَةِ.",
+        "نَفَرَ الْمُجَاهِدُونَ لِقِتَالِ الْعَدُوِّ.",
+        "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt_masdar",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "25:60",
+          "9:122"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفر",
+        "https://quran.com/25/60",
+        "https://quran.com/9/122"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page359_left_editorial"
+    },
+    {
+      "id": "bayna_print359_left_20261217_1696",
+      "arabic": "نَفَرٌ",
+      "meaning_ar": "جَمَاعَةٌ مِنَ النَّاسِ، وَيَرِدُ فِي اللُّغَةِ غَالِبًا لِلْعَدَدِ الْقَلِيلِ.",
+      "additional_meanings_ar": [
+        "فَرْدٌ مِنَ الرِّجَالِ فِي بَعْضِ اسْتِعْمَالَاتِ الْعَدَدِ."
+      ],
+      "grammar": [
+        "اِسْمُ جَمْعٍ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ن ف ر». لَا وَاحِدَ لَهُ مِنْ لَفْظِهِ فِي مَعْنَى الْجَمَاعَةِ. وَمِنْ جَمْعِهِ «أَنْفَارٌ»."
+      ],
+      "usage_note_ar": "«الضَّيْفَ» مَفْعُولٌ بِهِ مُقَدَّمٌ وَ«نَفَرٌ» فَاعِلٌ مُؤَخَّرٌ. وَفِي الشَّاهِدِ الْأَوَّلِ «نَفَرًا» تَمْيِيزٌ مَنْصُوبٌ لِـ«أَعَزُّ»، وَفِي الشَّاهِدِ الثَّانِي هُوَ مَفْعُولٌ بِهِ لِـ«صَرَفْنَا»، وَ«مِنَ الْجِنِّ» بَيَانٌ لِهَذَا النَّفَرِ. وَ«نَفَرٌ» بِالتَّنْوِينِ اسْمٌ لِلْجَمَاعَةِ وَ«نَفَرَ» بِالْفَتْحِ فِعْلٌ. وَفِي الِاسْتِعْمَالِ الْعَدَدِيِّ يُقَالُ «نَفَرٌ» لِلْفَرْدِ أَيْضًا، نَحْوَ «ثَلَاثَةُ نَفَرٍ».",
+      "synonyms": [
+        "جَمَاعَةٌ: فِي مَعْنَى الْفِئَةِ.",
+        "فَرْدٌ: فِي اسْتِعْمَالِ الْعَدَدِ."
+      ],
+      "antonyms": [
+        "فَرْدٌ: مُقَابِلٌ لِلْجَمَاعَةِ مِنْ جِهَةِ الْعَدَدِ فَقَطْ."
+      ],
+      "collocations": [
+        "نَفَرٌ مِنْ أَهْلِ الْقَرْيَةِ",
+        "نَفَرٌ مِنَ الْجِنِّ"
+      ],
+      "examples_ar": [
+        "اِسْتَقْبَلَ الضَّيْفَ نَفَرٌ مِنْ أَهْلِ الْقَرْيَةِ.",
+        "وَكَانَ لَهُ ثَمَرٌ فَقَالَ لِصَاحِبِهِ وَهُوَ يُحَاوِرُهُ أَنَا أَكْثَرُ مِنْكَ مَالًا وَأَعَزُّ نَفَرًا",
+        "وَإِذْ صَرَفْنَا إِلَيْكَ نَفَرًا مِنَ الْجِنِّ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفَرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "18:34",
+          "46:29"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفر",
+        "https://quran.com/18/34",
+        "https://quran.com/46/29"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page359_left_editorial"
+    },
+    {
+      "id": "bayna_print359_left_20261217_1697",
+      "arabic": "نَفَسٌ",
+      "meaning_ar": "الْهَوَاءُ الَّذِي يَدْخُلُ وَيَخْرُجُ عِنْدَ التَّنَفُّسِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ن ف س»، وَجَمْعُهُ «أَنْفَاسٌ» عَلَى «أَفْعَالٍ». وَيُضَافُ إِلَى مَنْ يَتَنَفَّسُ: «نَفَسُ الْعَدَّاءِ»."
+      ],
+      "usage_note_ar": "«الْعَدَّاءُ» فَاعِلُ «جَرَى»، وَ«كَثِيرًا» نَائِبٌ عَنِ الْمَفْعُولِ الْمُطْلَقِ. وَ«أَنْفَاسُهُ» فَاعِلُ «تَقَطَّعَتْ»، وَجَاءَ الْفِعْلُ مُؤَنَّثًا لِجَمْعِ غَيْرِ الْعَاقِلِ. وَتَقَطُّعُ الْأَنْفَاسِ فِي مِثَالِ الْجَرْيِ هُوَ تَتَابُعُ الْأَنْفَاسِ مَعَ وَقَفَاتٍ مِنَ التَّعَبِ، لَا انْقِطَاعُ التَّنَفُّسِ بِالْكُلِّيَّةِ. وَ«نَفْسٌ» بِسُكُونِ الْفَاءِ لِلذَّاتِ أَوِ الرُّوحِ، وَهِيَ غَيْرُ «نَفَسٍ» بِفَتْحِهَا.",
+      "synonyms": [
+        "هَوَاءُ التَّنَفُّسِ"
+      ],
+      "antonyms": [],
+      "collocations": [
+        "اِلْتَقَطَ أَنْفَاسَهُ",
+        "تَقَطَّعَتْ أَنْفَاسُهُ"
+      ],
+      "examples_ar": [
+        "جَرَى الْعَدَّاءُ كَثِيرًا حَتَّى تَقَطَّعَتْ أَنْفَاسُهُ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفَسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 359,
+        "pdf_page": 362,
+        "print_column": "left",
+        "print_segment": "full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفس"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page359_left_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "full",
+  "printed_page": 359,
+  "pdf_page": 362
+}
