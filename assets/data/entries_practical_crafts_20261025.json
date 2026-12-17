@@ -696,26 +696,62 @@
     {
       "id": "editorial_crafts_20261025_023",
       "arabic": "مِفْصَلٌ",
-      "meaning_ar": "مَوْضِعٌ يَتَّصِلُ فِيهِ جُزْآنِ مَعَ إِمْكَانِ حَرَكَةِ أَحَدِهِمَا بِالنِّسْبَةِ إِلَى الْآخَرِ.",
+      "meaning_ar": "مَوْضِعٌ يَتَّصِلُ فِيهِ جُزْآنِ مَعَ إِمْكَانِ حَرَكَةِ أَحَدِهِمَا بِالنِّسْبَةِ إِلَى الْآخَرِ.",
       "additional_meanings_ar": [
-        "مَوْضِعُ اتِّصَالِ عَظْمَيْنِ يَسْمَحُ بِحَرَكَةِ الْعُضْوِ."
+        "أَدَاةُ وَصْلٍ بَيْنَ جُزْأَيْنِ تُتِيحُ حَرَكَةَ أَحَدِهِمَا، كَمَا فِي الْبَابِ.",
+        "مَوْضِعُ اتِّصَالِ عَظْمَيْنِ يَسْمَحُ بِحَرَكَةِ الْعُضْوِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَفَاصِلُ"
+        "اِسْمُ آلَةٍ عَلَى «مِفْعَلٍ» مِنْ «ف ص ل» فِي ضَبْطِ الْمَطْبُوعِ، وَجَمْعُهُ «مَفَاصِلُ»."
       ],
       "collocations": [
         "مِفْصَلُ الْبَابِ"
       ],
       "examples_ar": [
-        "تَحَرَّكَ الْبَابُ عَلَى مِفْصَلِهِ."
+        "لِلْبَابِ مَفَاصِلُ كَبِيرَةٌ.",
+        "كُسِرَ مِفْصَلُ الْبَابِ.",
+        "تَحَرَّكَ الْبَابُ عَلَى مِفْصَلِهِ."
       ],
-      "usage_note_ar": "يُطْلَقُ أَيْضًا عَلَى مَوَاضِعِ اتِّصَالِ الْعِظَامِ.",
-      "synonyms": [],
+      "usage_note_ar": "«لِلْبَابِ» خَبَرٌ مُقَدَّمٌ، وَ«مَفَاصِلُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«كَبِيرَةٌ» نَعْتٌ. وَ«مِفْصَلُ» نَائِبُ فَاعِلٍ بَعْدَ «كُسِرَ». وَفِي مِثَالِ الْحَرَكَةِ «الْبَابُ» فَاعِلٌ وَ«مِفْصَلِهِ» مَجْرُورٌ بِـ«عَلَى». وَ«مِفْصَلُ الْبَابِ» لَا يُخْلَطُ بِـ«مَفْصِلِ الرُّكْبَةِ» فِي ضَبْطِ «الْوَسِيطِ».",
+      "synonyms": [
+        "مِفْصَلَةٌ: لِوَصْلَةِ الْبَابِ الْمُتَحَرِّكَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+        "https://www.arabdict.com/en/عربي-عربي/مفصلات"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِفْصَلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_crafts_20261025_024",

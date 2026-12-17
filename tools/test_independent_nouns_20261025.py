@@ -1511,6 +1511,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (328, 331, "right"))
                         root = "عير" if entry["id"].endswith("_052") else "عني"
                         self.assertEqual(entry["sources"], [f"https://www.arabicacademy.gov.eg/ar/search_engine/roots/{root}"])
+                    elif entry["id"] == "ind_noun_health_20261025_062":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["printed_headword"]), (330, 333, "مِفْصَلٌ"))
+                        self.assertEqual(entry["arabic"], "مَفْصِلٌ")
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+                            "https://lib.rafed.net/view.php?b_id=3078&page=104&type=c_fbook",
+                            "https://islamweb.net/ar/library/content/122/6259/فصل",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
