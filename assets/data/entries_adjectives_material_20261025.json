@@ -2942,24 +2942,64 @@
     {
       "id": "ind_adjective_material_20261025_091",
       "arabic": "مُقَاوِمٌ",
-      "meaning_ar": "يَحْتَمِلُ تَأْثِيرَ شَيْءٍ وَيُقَلِّلُ مِنْ ضَرَرِهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يَحْتَمِلُ تَأْثِيرَ شَيْءٍ وَيُقَلِّلُ مِنْ ضَرَرِهِ.",
+      "additional_meanings_ar": [
+        "مَنْ يُوَاجِهُ عَدُوًّا أَوْ اِحْتِلَالًا. وَيَرِدُ وَصْفًا لِمَا يَحْتَمِلُ عَامِلًا مُؤَثِّرًا.",
+        "مَنْ يَرُدُّ عُدْوَانًا أَوْ يَرْفُضُ التَّسْلِيمَ لِمُحْتَلٍّ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُقَاوِمَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ «مُفَاعِلٌ» مِنْ «قَاوَمَ يُقَاوِمُ» مِنْ «ق و م». وَالْمُؤَنَّثُ «مُقَاوِمَةٌ». وَجَمْعُ الْمُذَكَّرِ «مُقَاوِمُونَ» فِي الرَّفْعِ."
       ],
       "collocations": [
-        "قُمَاشٌ مُقَاوِمٌ لِلْمَاءِ"
+        "قُمَاشٌ مُقَاوِمٌ لِلْمَاءِ",
+        "مُقَاوِمٌ لِلْبَلَلِ"
       ],
       "examples_ar": [
+        "حَمَلَ الْمُقَاوِمُونَ السِّلَاحَ؛ لِلدِّفَاعِ عَنْ بِلَادِهِمْ.",
         "اِشْتَرَى الْعَامِلُ قُمَاشًا مُقَاوِمًا لِلْبَلَلِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى بِاللَّامِ لِلْمَؤَثِّرِ الَّذِي يُقَاوِمُهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُقَاوِمُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ وَ«السِّلَاحَ» مَفْعُولٌ بِهِ. وَ«لِلدِّفَاعِ» جَارٌّ وَمَجْرُورٌ لِلتَّعْلِيلِ. وَفِي مِثَالِ الْقُمَاشِ «مُقَاوِمًا» نَعْتٌ مَنْصُوبٌ وَ«لِلْبَلَلِ» يُعَيِّنُ الْعَامِلَ الَّذِي تُقَاوِمُهُ الْمَادَّةُ. وَمُقَاوَمَةُ الْبَلَلِ لَا تَعْنِي امْتِنَاعَ نُفُوذِ الْمَاءِ بِالْكُلِّيَّةِ.",
+      "synonyms": [
+        "مُدَافِعٌ: فِي سِيَاقِ الدِّفَاعِ ضِدَّ عَدُوٍّ.",
+        "مُحْتَمِلٌ لِلتَّأْثِيرِ: فِي وَصْفِ الْمَادَّةِ."
+      ],
+      "antonyms": [
+        "مُسْتَسْلِمٌ: فِي مُقَابَلَةِ مَنْ يُوَاجِهُ عَدُوًّا.",
+        "سَرِيعُ التَّأَثُّرِ: مُقَابِلٌ سِيَاقِيٌّ فِي وَصْفِ الْمَادَّةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَاوِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_092",
