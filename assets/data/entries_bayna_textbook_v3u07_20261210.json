@@ -1469,26 +1469,30 @@
     {
       "id": "bayna_textbook_v3u07_043",
       "arabic": "وَتِيرَةٌ",
-      "meaning_ar": "نَسَقٌ يَتَكَرَّرُ عَلَيْهِ عَمَلٌ، أَوْ إِيقَاعُ سَيْرِهِ وَتَتَابُعِهِ.",
+      "meaning_ar": "طَرِيقَةٌ ثَابِتَةٌ أَوْ نَسَقٌ مُنْتَظِمٌ يَجْرِي عَلَيْهِ الْعَمَلُ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «و ت ر»، وَجَمْعُهُ «وَتَائِرُ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «و ت ر»، وَجَمْعُهُ «وَتَائِرُ» عَلَى «فَعَائِلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "examples_ar": [
+        "كَانَ الْعَمَلُ يَسِيرُ عَلَى وَتِيرَةٍ وَاحِدَةٍ.",
         "تَزْدَادُ وَتِيرَةُ الْعَمَلِ قَبْلَ الْمَوْعِدِ."
       ],
-      "usage_note_ar": "«وَتِيرَةُ» فَاعِلٌ وَهُوَ مُضَافٌ إِلَى «الْعَمَلِ»، وَ«قَبْلَ» ظَرْفٌ. وَفِي «عَلَى وَتِيرَةٍ وَاحِدَةٍ» الْمَقْصُودُ ثَبَاتُ النَّسَقِ، أَمَّا «وَتِيرَةٌ سَرِيعَةٌ» فَتَصِفُ سُرْعَةَ التَّتَابُعِ.",
+      "usage_note_ar": "فِي «كَانَ الْعَمَلُ يَسِيرُ عَلَى وَتِيرَةٍ وَاحِدَةٍ» «الْعَمَلُ» اسْمُ «كَانَ»، وَجُمْلَةُ «يَسِيرُ» خَبَرُهَا، وَ«وَاحِدَةٍ» نَعْتٌ مَجْرُورٌ. وَفِي الْمِثَالِ الثَّانِي «وَتِيرَةُ» فَاعِلٌ مُضَافٌ إِلَى «الْعَمَلِ»، وَ«قَبْلَ» ظَرْفٌ مُضَافٌ إِلَى «الْمَوْعِدِ». ثَبَاتُ النَّسَقِ فِي «وَتِيرَةٍ وَاحِدَةٍ» لَا يَدُلُّ بِنَفْسِهِ عَلَى سُرْعَةٍ أَوْ بُطْءٍ.",
       "collocations": [
         "عَلَى وَتِيرَةٍ وَاحِدَةٍ",
         "وَتِيرَةُ الْعَمَلِ"
       ],
       "synonyms": [
-        "نَسَقٌ: فِي اِنْتِظَامِ التَّكْرَارِ.",
-        "إِيقَاعٌ: فِي سِيَاقِ تَتَابُعِ الْأَحْدَاثِ."
+        "نَسَقٌ: فِي انْتِظَامِ التَّكْرَارِ.",
+        "إِيقَاعٌ: فِي تَتَابُعِ الْأَحْدَاثِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "إِيقَاعُ سَيْرِ الْعَمَلِ أَوْ سُرْعَةُ تَتَابُعِهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1528,7 +1532,30 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وتر",
         "https://www.arabicterminology.com/content/الْوَتِيرَةُ"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "right",
+        "print_segment": "right_middle_lexemes",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَتِيرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "right",
+        "print_segment": "right_middle_lexemes",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u07_044",
