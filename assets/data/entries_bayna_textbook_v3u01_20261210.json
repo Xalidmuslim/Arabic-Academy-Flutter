@@ -1709,27 +1709,36 @@
       "arabic": "نُزُولٌ",
       "meaning_ar": "اِنْتِقَالٌ مِنْ مَكَانٍ أَعْلَى إِلَى مَكَانٍ أَدْنَى.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «نَزَلَ يَنْزِلُ»، وَجَذْرُهُ «ن ز ل»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «نَزَلَ يَنْزِلُ»، وَالْجَذْرُ «ن ز ل». وَمَصْدَرُ الْمَزِيدِ «أَنْزَلَ» هُوَ «إِنْزَالٌ»، وَمَصْدَرُ «نَزَّلَ» هُوَ «تَنْزِيلٌ»."
       ],
       "examples_ar": [
+        "أَضَرَّ نُزُولُ أَسْعَارِ الْعُمْلَةِ الْمُسْتَمِرُّ بِاقْتِصَادِ الْبِلَادِ.",
+        "كَانَتْ حَرَارَةُ الْمَرِيضِ فِي صُعُودٍ وَنُزُولٍ.",
         "بَدَأَ نُزُولُ الْمَطَرِ بَعْدَ الْعَصْرِ."
       ],
-      "usage_note_ar": "«نُزُولُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«الْمَطَرِ» مُضَافٌ إِلَيْهِ. وَ«نُزُولٌ» مَصْدَرُ «نَزَلَ»، أَمَّا «إِنْزَالٌ» فَمَصْدَرُ «أَنْزَلَ».",
+      "usage_note_ar": "«نُزُولُ» فَاعِلُ «أَضَرَّ» وَهُوَ مُضَافٌ، وَ«الْمُسْتَمِرُّ» نَعْتُ «نُزُولُ»، لَا نَعْتُ «الْعُمْلَةِ». وَالْفِعْلُ «أَضَرَّ» يَتَعَدَّى بِالْبَاءِ. وَ«حَرَارَةُ» اسْمُ «كَانَتْ»، وَ«فِي صُعُودٍ وَنُزُولٍ» خَبَرُهَا. وَفِي مِثَالِ الْمَطَرِ «نُزُولُ» فَاعِلُ «بَدَأَ». وَيَخْتَلِفُ «نُزُولُ السِّعْرِ» عَنْ «تَنْزِيلِ السِّعْرِ»؛ فَالْأَوَّلُ يَصِفُ انْخِفَاضَهُ، وَالثَّانِي فِعْلُ مَنْ يُخَفِّضُهُ.",
       "collocations": [
         "نُزُولُ الْمَطَرِ",
-        "نُزُولُ الْقُرْآنِ"
+        "نُزُولُ الْقُرْآنِ",
+        "نُزُولُ سِعْرِ الْعُمْلَةِ",
+        "صُعُودٌ وَنُزُولٌ"
       ],
       "synonyms": [
-        "هُبُوطٌ: فِي الِانْتِقَالِ مِنْ أَعْلَى إِلَى أَسْفَلَ."
+        "هُبُوطٌ: فِي الِانْتِقَالِ مِنْ أَعْلَى إِلَى أَسْفَلَ.",
+        "انْخِفَاضٌ: فِي السِّعْرِ أَوْ دَرَجَةِ الْحَرَارَةِ."
       ],
       "antonyms": [
-        "صُعُودٌ: فِي حَرَكَةِ الْمَكَانِ."
+        "صُعُودٌ: فِي حَرَكَةِ الْمَكَانِ.",
+        "ارْتِفَاعٌ: فِي السِّعْرِ أَوْ دَرَجَةِ الْحَرَارَةِ."
       ],
       "additional_meanings_ar": [
+        "انْخِفَاضُ قِيمَةٍ أَوْ دَرَجَةٍ.",
         "وُرُودُ الْوَحْيِ عَلَى النَّبِيِّ فِي نَحْوِ «نُزُولِ الْقُرْآنِ»."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1768,7 +1777,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُزُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u01_040",
