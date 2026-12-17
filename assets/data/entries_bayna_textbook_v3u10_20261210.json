@@ -2245,18 +2245,22 @@
       "arabic": "نَصِيبٌ",
       "meaning_ar": "جُزْءٌ مُخَصَّصٌ لِأَحَدٍ مِنْ شَيْءٍ مَشْتَرَكٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ن ص ب». وَمِنْ جُمُوعِهِ «أَنْصِبَاءُ» وَ«أَنْصِبَةٌ». وَيُقَالُ «نَصِيبُهُ مِنْ كَذَا»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ن ص ب». الْجَمْعُ الْمَطْبُوعُ «أَنْصِبَةٌ» عَلَى «أَفْعِلَةٍ». وَيَرِدُ مَعَ «مِنْ» لِبَيَانِ الشَّيْءِ الَّذِي تُؤْخَذُ مِنْهُ الْحِصَّةُ."
       ],
       "examples_ar": [
+        "لِكُلِّ وَاحِدٍ مِنَ الْأَوْلَادِ نَصِيبٌ فِي الْمِيرَاثِ.",
+        "لِلرِّجَالِ نَصِيبٌ مِمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ وَلِلنِّسَاءِ نَصِيبٌ مِمَّا تَرَكَ الْوَالِدَانِ وَالْأَقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرَ نَصِيبًا مَفْرُوضًا",
         "أَخَذَ كُلُّ شَرِيكٍ نَصِيبَهُ مِنَ الرِّبْحِ."
       ],
-      "usage_note_ar": "«كُلُّ» فَاعِلٌ مُضَافٌ إِلَى «شَرِيكٍ»، وَ«نَصِيبَهُ» مَفْعُولٌ بِهِ، وَ«مِنَ الرِّبْحِ» تُبَيِّنُ مَصْدَرَ النَّصِيبِ. وَ«الْحِصَّةُ» أَقْرَبُ فِي الْقِسْمَةِ، وَ«الْحَظُّ» فِيمَا يَقَعُ لِلْمَرْءِ.",
+      "usage_note_ar": "«لِكُلِّ وَاحِدٍ» خَبَرٌ مُقَدَّمٌ، وَ«نَصِيبٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي الْآيَةِ «لِلرِّجَالِ» وَ«لِلنِّسَاءِ» خَبَرَانِ مُقَدَّمَانِ فِي جُمْلَتَيْنِ، وَ«نَصِيبٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي كُلٍّ مِنْهُمَا. وَفِي مِثَالِ الشَّرِيكِ «نَصِيبَهُ» مَفْعُولٌ بِهِ. وَ«نَصِيبٌ» قَدْ يَدُلُّ عَلَى حِصَّةٍ مُقَدَّرَةٍ أَوْ عَلَى مَا يَقَعُ لِلْمَرْءِ، فَلَا يُرَادُ بِهِ الْمِيرَاثُ دَائِمًا.",
       "collocations": [
         "نَصِيبٌ مِنَ الرِّبْحِ",
-        "نَصِيبٌ مِنَ الْخَيْرِ"
+        "نَصِيبٌ مِنَ الْخَيْرِ",
+        "نَصِيبٌ فِي الْمِيرَاثِ"
       ],
       "synonyms": [
-        "حِصَّةٌ: فِي الْقِسْمَةِ.",
+        "حِصَّةٌ",
+        "سَهْمٌ: فِي قِسْمَةِ شَيْءٍ.",
         "حَظٌّ: فِيمَا يَقَعُ لِلْمَرْءِ."
       ],
       "antonyms": [],
@@ -2264,7 +2268,9 @@
         "مَا يَقَعُ لِلْمَرْءِ مِنْ خَيْرٍ أَوْ شَرٍّ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_full_verse_spanning_columns",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2301,9 +2307,35 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=43",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصب",
+        "https://quran.com/4/7"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَصِيبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:7",
+        "print_example_continues_in": "left_column_top"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_050",

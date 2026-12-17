@@ -963,10 +963,10 @@
       "meaning_ar": "جُزْءٌ وَاحِدٌ مِنْ جُزْأَيْنِ مُتَسَاوِيَيْنِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فِعْلٍ» مِنْ «ن ص ف». وَالْجَمْعُ «أَنْصَافٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعْلٍ» مِنْ «ن ص ف». الْجَمْعُ «أَنْصَافٌ» عَلَى «أَفْعَالٍ». وَيَرِدُ مُضَافًا لِبَيَانِ الشَّيْءِ الْمَقْسُومِ، أَوْ مُعَرَّفًا بِـ«أَلْ» إِذَا عُلِمَ الشَّيْءُ مِنَ السِّيَاقِ."
       ],
       "synonyms": [
-        "شَطْرٌ: فِي مَعْنَى النِّصْفِ، لَا فِي كُلِّ اسْتِعْمَالَاتِهِ."
+        "شَطْرٌ: فِي مَعْنَى إِحْدَى الْحِصَّتَيْنِ الْمُتَسَاوِيَتَيْنِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -974,10 +974,14 @@
         "نِصْفُ الرَّغِيفِ"
       ],
       "examples_ar": [
+        "تَنَاوَلَ نِصْفَ الرَّغِيفِ.",
+        "نِصْفُ السَّاعَةِ ثَلَاثُونَ دَقِيقَةً.",
+        "نِصْفُ الْعَشَرَةِ خَمْسَةٌ.",
+        "وَإِنْ كَانَتْ وَاحِدَةً فَلَهَا النِّصْفُ",
         "اِنْتَظَرْتُ نِصْفَ سَاعَةٍ.",
         "أَكَلَ الطِّفْلُ نِصْفَ الرَّغِيفِ."
       ],
-      "usage_note_ar": "«نِصْفُ سَاعَةٍ» ثَلَاثُونَ دَقِيقَةً، وَقَدْ يُقَالُ «نِصْفُ السَّاعَةِ» بِالتَّعْرِيفِ كَمَا فِي الدَّرْسِ. وَ«النِّصْفُ» يَقْتَضِي التَّسَاوِيَ، بِخِلَافِ «الْجُزْءِ».",
+      "usage_note_ar": "«نِصْفَ» فِي مِثَالِ الرَّغِيفِ مَفْعُولٌ بِهِ، وَفِي مِثَالَيِ السَّاعَةِ وَالْعَشَرَةِ «نِصْفُ» مُبْتَدَأٌ. وَ«ثَلَاثُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ، وَ«دَقِيقَةً» تَمْيِيزٌ مَنْصُوبٌ. وَفِي الشَّاهِدِ «فَلَهَا» خَبَرٌ مُقَدَّمٌ وَ«النِّصْفُ» مُبْتَدَأٌ مُؤَخَّرٌ. وَ«نِصْفَ» فِي مِثَالِ الِانْتِظَارِ ظَرْفُ زَمَانٍ مُضَافٌ. وَ«شَطْرٌ» يُرَادِفُ «نِصْفٌ» إِذَا تَسَاوَى الْجُزْآنِ، لَا فِي كُلِّ اسْتِعْمَالٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
@@ -1014,9 +1018,42 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=259",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصف",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
+        "https://quran.com/4/11"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِصْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:11"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v1u11_041",
