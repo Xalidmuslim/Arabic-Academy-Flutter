@@ -1524,6 +1524,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (330, 333, "left"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"])
+                    elif entry["id"] == "ind_noun_education_20261025_007":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (331, 334, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"])
+                    elif entry["id"] == "ind_noun_education_20261025_033":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (331, 334, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

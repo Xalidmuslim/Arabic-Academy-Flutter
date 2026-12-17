@@ -1,0 +1,69 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print331_left_tail_20261217_1401",
+      "arabic": "مُقَدَّسٌ",
+      "meaning_ar": "مُعَظَّمٌ تُنْسَبُ إِلَيْهِ قَدَاسَةٌ دِينِيَّةٌ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مُفَعَّلٌ» مِنْ «قَدَّسَ يُقَدِّسُ تَقْدِيسًا» مِنْ «ق د س». وَالْمُؤَنَّثُ «مُقَدَّسَةٌ»."
+      ],
+      "usage_note_ar": "«الْقُرْآنُ» مُبْتَدَأٌ وَ«كِتَابُ» خَبَرٌ مُضَافٌ. وَفِي الشَّاهِدِ «الْأَرْضَ» مَفْعُولٌ بِهِ وَ«الْمُقَدَّسَةَ» نَعْتٌ مَنْصُوبٌ. وَ«خَاسِرِينَ» حَالٌ مَنْصُوبَةٌ بِالْيَاءِ. وَ«مُبَارَكٌ» مُقَارِبٌ فِي بَعْضِ السِّيَاقَاتِ، وَلَيْسَ مُرَادِفًا تَامًّا فِي كُلِّ مَوْضِعٍ.",
+      "synonyms": [
+        "مُعَظَّمٌ: فِي السِّيَاقِ الدِّينِيِّ.",
+        "مُبَارَكٌ: مُقَارِبٌ سِيَاقِيٌّ."
+      ],
+      "antonyms": [
+        "غَيْرُ مُقَدَّسٍ: لِنَفْيِ صِفَةِ الْقَدَاسَةِ."
+      ],
+      "collocations": [
+        "أَرْضٌ مُقَدَّسَةٌ"
+      ],
+      "examples_ar": [
+        "الْقُرْآنُ كِتَابُ اللَّهِ الْمُقَدَّسُ.",
+        "يَا قَوْمِ ادْخُلُوا الْأَرْضَ الْمُقَدَّسَةَ الَّتِي كَتَبَ اللَّهُ لَكُمْ وَلَا تَرْتَدُّوا عَلَى أَدْبَارِكُمْ فَتَنْقَلِبُوا خَاسِرِينَ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَدَّسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:21"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدس",
+        "https://quran.com/5/21"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page331_left_tail_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "tail",
+  "printed_page": 331,
+  "pdf_page": 334
+}

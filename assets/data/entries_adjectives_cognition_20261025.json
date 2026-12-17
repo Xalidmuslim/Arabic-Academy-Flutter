@@ -1227,24 +1227,63 @@
     {
       "id": "ind_adjective_cognition_20261025_038",
       "arabic": "مَقْرُوءٌ",
-      "meaning_ar": "يُمْكِنُ قِرَاءَتُهُ وَفَهْمُ حُرُوفِهِ أَوْ أَنَّهُ قَدْ قُرِئَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُمْكِنُ قِرَاءَتُهُ وَفَهْمُ حُرُوفِهِ أَوْ أَنَّهُ قَدْ قُرِئَ.",
+      "additional_meanings_ar": [
+        "مَا قُرِئَ، أَوْ مَا يُمْكِنُ قِرَاءَتُهُ، بِحَسَبِ السِّيَاقِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَقْرُوءَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٌ» مِنْ «قَرَأَ يَقْرَأُ» مِنْ «ق ر أ»، وَالْمُؤَنَّثُ «مَقْرُوءَةٌ»."
       ],
       "collocations": [
-        "نَصٌّ مَقْرُوءٌ"
+        "نَصٌّ مَقْرُوءٌ",
+        "فَهْمُ الْمَقْرُوءِ"
       ],
       "examples_ar": [
-        "كَانَ الْخَطُّ مَقْرُوءًا وَوَاضِحًا."
+        "كِتَابُ «فِي ظِلَالِ الْقُرْآنِ» مِنَ الْكُتُبِ الْمَقْرُوءَةِ.",
+        "نَجَحْتُ فِي اِخْتِبَارِ فَهْمِ الْمَقْرُوءِ.",
+        "كَانَ الْخَطُّ مَقْرُوءًا وَوَاضِحًا."
       ],
-      "usage_note_ar": "هُوَ اسْمُ الْمَفْعُولِ مِنْ فِعْلِ قَرَأَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«كِتَابُ» مُبْتَدَأٌ، وَالْعُنْوَانُ بَعْدَهُ يُعَيِّنُهُ، وَ«مِنَ الْكُتُبِ» خَبَرٌ. وَ«الْمَقْرُوءَةِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الِاخْتِبَارِ «فَهْمِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْمَقْرُوءِ». وَ«مَقْرُوءًا» فِي مِثَالِ الْخَطِّ خَبَرُ «كَانَ» وَيَدُلُّ عَلَى إِمْكَانِ الْقِرَاءَةِ، لَا عَلَى وُقُوعِهَا.",
+      "synonyms": [
+        "وَاضِحُ الْخَطِّ: إِذَا كَانَ الْمُرَادُ إِمْكَانَ الْقِرَاءَةِ."
+      ],
+      "antonyms": [
+        "غَيْرُ مَقْرُوءٍ: بِحَسَبِ السِّيَاقِ قَدْ يَنْفِي وُقُوعَ الْقِرَاءَةِ أَوْ إِمْكَانَهَا."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرأ"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَقْرُوءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_039",

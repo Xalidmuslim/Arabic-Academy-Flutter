@@ -27,24 +27,67 @@
     {
       "id": "editorial_daily_education_20261025_002",
       "arabic": "مُقَرَّرٌ",
-      "meaning_ar": "مَادَّةٌ دِرَاسِيَّةٌ مُحَدَّدَةٌ يَلْتَزِمُ الطَّالِبُ بِتَعَلُّمِهَا فِي مُدَّةٍ مَعْلُومَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَادَّةٌ دِرَاسِيَّةٌ مُحَدَّدَةٌ يَلْتَزِمُ الطَّالِبُ بِتَعَلُّمِهَا فِي مُدَّةٍ مَعْلُومَةٍ.",
+      "additional_meanings_ar": [
+        "مَا حُدِّدَ أَوْ أُقِرَّ مِنْ مَوْعِدٍ أَوْ أَمْرٍ. وَيَرِدُ اسْمًا لِمَادَّةٍ دِرَاسِيَّةٍ أَوْ لِمَوْضُوعَاتِهَا الْمُعْتَمَدَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اسْمُ مَفْعُولٍ عَلَى «مُفَعَّلٍ» مِنْ «قَرَّرَ يُقَرِّرُ» مِنْ «ق ر ر»، وَالْمُؤَنَّثُ «مُقَرَّرَةٌ». وَجَمْعُ الْمَادَّةِ الدِّرَاسِيَّةِ «مُقَرَّرَاتٌ»."
       ],
       "collocations": [
-        "مُقَرَّرٌ دِرَاسِيٌّ"
+        "مُقَرَّرٌ دِرَاسِيٌّ",
+        "الْمَوْعِدُ الْمُقَرَّرُ",
+        "مُقَرَّرُ التَّارِيخِ"
       ],
       "examples_ar": [
-        "أَنْهَى الطَّالِبُ الْمُقَرَّرَ قَبْلَ الِاخْتِبَارِ."
+        "زُرْتُهُ فِي الْمَوْعِدِ الْمُقَرَّرِ.",
+        "دَعَا الْمُدِيرُ إِلَى اِجْتِمَاعٍ لَمْ يَكُنْ مُقَرَّرًا مِنْ قَبْلُ.",
+        "مَنْ يَقُومُ بِتَدْرِيسِ مُقَرَّرِ التَّارِيخِ؟",
+        "أَنْهَى الطَّالِبُ الْمُقَرَّرَ قَبْلَ الِاخْتِبَارِ."
       ],
-      "usage_note_ar": "قَدْ يَكُونُ الْمُقَرَّرُ كِتَابًا أَوْ مَجْمُوعَةَ دُرُوسٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُقَرَّرِ» نَعْتٌ مَجْرُورٌ لِـ«الْمَوْعِدِ». وَ«مُقَرَّرًا» خَبَرُ «يَكُنْ» مَنْصُوبٌ. وَ«تَدْرِيسِ» مَجْرُورٌ بِالْبَاءِ وَمُضَافٌ إِلَى «مُقَرَّرِ»، وَهُوَ مُضَافٌ إِلَى «التَّارِيخِ». «الْمُقَرَّرَ» مَفْعُولٌ بِهِ فِي مِثَالِ إِنْهَاءِ الْمَادَّةِ.",
+      "synonyms": [
+        "مُحَدَّدٌ: فِي الْمَوْعِدِ وَنَحْوِهِ.",
+        "مَادَّةٌ دِرَاسِيَّةٌ: فِي مَعْنَى الْمُقَرَّرِ التَّعْلِيمِيِّ."
+      ],
+      "antonyms": [
+        "غَيْرُ مُحَدَّدٍ: فِي مَعْنَى الْمَوْعِدِ فَقَطْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَرَّرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_003",

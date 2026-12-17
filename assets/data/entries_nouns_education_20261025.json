@@ -337,24 +337,67 @@
     {
       "id": "ind_noun_education_20261025_007",
       "arabic": "مُقَرَّرٌ",
-      "meaning_ar": "مَادَّةٌ دِرَاسِيَّةٌ لَهَا أَهْدَافٌ وَمَوْضُوعَاتٌ وَوَاجِبَاتٌ مُحَدَّدَةٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَادَّةٌ دِرَاسِيَّةٌ لَهَا أَهْدَافٌ وَمَوْضُوعَاتٌ وَوَاجِبَاتٌ مُحَدَّدَةٌ.",
+      "additional_meanings_ar": [
+        "مَا حُدِّدَ أَوْ أُقِرَّ مِنْ مَوْعِدٍ أَوْ أَمْرٍ. وَيَرِدُ اسْمًا لِمَادَّةٍ دِرَاسِيَّةٍ أَوْ لِمَوْضُوعَاتِهَا الْمُعْتَمَدَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُقَرَّرَاتٌ"
+        "اسْمُ مَفْعُولٍ عَلَى «مُفَعَّلٍ» مِنْ «قَرَّرَ يُقَرِّرُ» مِنْ «ق ر ر»، وَالْمُؤَنَّثُ «مُقَرَّرَةٌ». وَجَمْعُ الْمَادَّةِ الدِّرَاسِيَّةِ «مُقَرَّرَاتٌ»."
       ],
       "collocations": [
-        "مُقَرَّرُ اللُّغَةِ"
+        "مُقَرَّرُ اللُّغَةِ",
+        "الْمَوْعِدُ الْمُقَرَّرُ",
+        "مُقَرَّرُ التَّارِيخِ"
       ],
       "examples_ar": [
-        "سَجَّلَ الطَّالِبُ فِي مُقَرَّرٍ جَدِيدٍ."
+        "زُرْتُهُ فِي الْمَوْعِدِ الْمُقَرَّرِ.",
+        "دَعَا الْمُدِيرُ إِلَى اِجْتِمَاعٍ لَمْ يَكُنْ مُقَرَّرًا مِنْ قَبْلُ.",
+        "مَنْ يَقُومُ بِتَدْرِيسِ مُقَرَّرِ التَّارِيخِ؟",
+        "سَجَّلَ الطَّالِبُ فِي مُقَرَّرٍ جَدِيدٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا بِمَعْنَى الشَّيْءِ الَّذِي تَقَرَّرَ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُقَرَّرِ» نَعْتٌ مَجْرُورٌ لِـ«الْمَوْعِدِ». وَ«مُقَرَّرًا» خَبَرُ «يَكُنْ» مَنْصُوبٌ. وَ«تَدْرِيسِ» مَجْرُورٌ بِالْبَاءِ وَمُضَافٌ إِلَى «مُقَرَّرِ»، وَهُوَ مُضَافٌ إِلَى «التَّارِيخِ». «مُقَرَّرٍ» مَجْرُورٌ بِـ«فِي» فِي مِثَالِ التَّسْجِيلِ، وَ«جَدِيدٍ» نَعْتٌ.",
+      "synonyms": [
+        "مُحَدَّدٌ: فِي الْمَوْعِدِ وَنَحْوِهِ.",
+        "مَادَّةٌ دِرَاسِيَّةٌ: فِي مَعْنَى الْمُقَرَّرِ التَّعْلِيمِيِّ."
+      ],
+      "antonyms": [
+        "غَيْرُ مُحَدَّدٍ: فِي مَعْنَى الْمَوْعِدِ فَقَطْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرر"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَرَّرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_008",
@@ -1076,24 +1119,66 @@
     {
       "id": "ind_noun_education_20261025_033",
       "arabic": "مُقَدِّمَةٌ",
-      "meaning_ar": "جُزْءٌ فِي أَوَّلِ الْكِتَابِ يَشْرَحُ مَوْضُوعَهُ وَهَدَفَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "جُزْءٌ فِي أَوَّلِ الْكِتَابِ يَشْرَحُ مَوْضُوعَهُ وَهَدَفَهُ.",
+      "additional_meanings_ar": [
+        "الْجُزْءُ الَّذِي يَتَقَدَّمُ غَيْرَهُ؛ وَمِنْهُ مَا يَمْهَدُ بِهِ الْمُؤَلِّفُ لِكِتَابِهِ.",
+        "أَوَّلُ الشَّيْءِ أَوْ مَا يَتَقَدَّمُ مِنْهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُقَدِّمَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مُفَعِّلَةٍ» مِنْ «ق د م»، وَالْجَمْعُ «مُقَدِّمَاتٌ». وَلِلَّفْظِ اسْتِعْمَالٌ اصْطِلَاحِيٌّ فِي الِاسْتِدْلَالِ، لَا يَلْزَمُ مِنْ كُلِّ مُقَدِّمَةِ كِتَابٍ."
       ],
       "collocations": [
-        "مُقَدِّمَةُ الْكِتَابِ"
+        "مُقَدِّمَةُ الْكِتَابِ",
+        "مُقَدِّمَةُ الْجَيْشِ"
       ],
       "examples_ar": [
-        "قَرَأَ الطَّالِبُ الْمُقَدِّمَةَ أَوَّلًا."
+        "يَسِيرُ الْقَائِدُ فِي مُقَدِّمَةِ الْجَيْشِ.",
+        "عَرَضَ الْمُؤَلِّفُ فِي الْمُقَدِّمَةِ هَدَفَ الْكِتَابِ وَخُطَّتَهُ.",
+        "قَرَأَ الطَّالِبُ الْمُقَدِّمَةَ أَوَّلًا."
       ],
-      "usage_note_ar": "تَرِدُ أَيْضًا لِبِدَايَةِ الْخِطَابِ وَالْحُجَّةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْقَائِدُ» فَاعِلٌ، وَ«مُقَدِّمَةِ» مَجْرُورَةٌ بِـ«فِي» وَمُضَافَةٌ. وَ«الْمُؤَلِّفُ» فَاعِلٌ وَ«هَدَفَ» مَفْعُولٌ بِهِ وَ«خُطَّتَهُ» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ الطَّالِبِ «الْمُقَدِّمَةَ» مَفْعُولٌ بِهِ، وَ«أَوَّلًا» لِبَيَانِ التَّرْتِيبِ.",
+      "synonyms": [
+        "صَدْرٌ: فِي مَعْنَى الْجُزْءِ الْمُتَقَدِّمِ.",
+        "تَمْهِيدٌ: فِي سِيَاقِ الْكِتَابِ."
+      ],
+      "antonyms": [
+        "مُؤَخِّرَةٌ: فِي تَرْتِيبِ الْأَجْزَاءِ.",
+        "خَاتِمَةٌ: فِي مُقَابَلَةِ مُقَدِّمَةِ الْكِتَابِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قدم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَدِّمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_034",
