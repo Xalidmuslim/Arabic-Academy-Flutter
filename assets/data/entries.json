@@ -14401,18 +14401,26 @@
       "arabic": "مَنْ",
       "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنْ شَخْصٍ.",
       "grammar": [
-        "اِسْمُ اِسْتِفْهَامٍ"
+        "اِسْمٌ مَبْنِيٌّ عَلَى السُّكُونِ، يَتَغَيَّرُ مَحَلُّهُ الْإِعْرَابِيُّ تَبَعًا لِوَظِيفَتِهِ وَمَوْقِعِهِ. وَلَا جَذْرَ تَصْرِيفِيًّا يُفْتَرَضُ لَهُ فِي هَذَا التَّحْلِيلِ. وَيَخْتَلِفُ فِي اللَّفْظِ وَالْعَمَلِ عَنْ حَرْفِ الْجَرِّ «مِنْ»."
       ],
       "collocations": [
-        "مَنْ هَذَا؟"
+        "مَنْ هَذَا؟",
+        "مَنْ فَعَلَ هَذَا؟"
       ],
       "examples_ar": [
+        "مَنْ فَعَلَ هَذَا؟",
+        "شَكَرْتُ مَنْ سَاعَدَنِي.",
+        "مَنْ سَارَ عَلَى الدَّرْبِ وَصَلَ.",
         "مَنْ يَغْسِلُ الْأَطْبَاقَ؟"
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «مَنْ فَعَلَ هَذَا؟» «مَنْ» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ، وَجُمْلَةُ الْفِعْلِ خَبَرٌ. وَفِي «شَكَرْتُ مَنْ سَاعَدَنِي» «مَنْ» مَوْصُولَةٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ وَجُمْلَةُ «سَاعَدَنِي» صِلَتُهَا. وَفِي «مَنْ سَارَ عَلَى الدَّرْبِ وَصَلَ» «مَنْ» اسْمُ شَرْطٍ جَازِمٌ، وَ«سَارَ» وَ«وَصَلَ» مَاضِيَانِ مَبْنِيَّانِ فِي مَحَلِّ جَزْمٍ: فِعْلُ الشَّرْطِ وَجَوَابُهُ. وَفِي مِثَالِ الْأَطْبَاقِ «مَنْ» اسْمُ اسْتِفْهَامٍ وَجُمْلَةُ «يَغْسِلُ» خَبَرٌ، وَ«الْأَطْبَاقَ» مَفْعُولٌ بِهِ. وَالْمِثَالُ الثَّالِثُ مُكَمَّلٌ فِي الصَّفْحَةِ التَّالِيَةِ.",
+      "additional_meanings_ar": [
+        "اِسْمٌ يُسْتَفْهَمُ بِهِ عَنِ الْعَاقِلِ غَالِبًا، وَيَرِدُ اسْمًا مَوْصُولًا أَوْ اسْمَ شَرْطٍ.",
+        "اِسْمٌ مَوْصُولٌ يُرَادُ بِهِ مَنْ عَيَّنَتْهُ الصِّلَةُ.",
+        "اِسْمُ شَرْطٍ يَرْبِطُ وَقُوعَ الْجَوَابِ بِتَحَقُّقِ الشَّرْطِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -14451,8 +14459,41 @@
       "source_group": "book1_chapter4_secondary",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=50"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=50",
+        "https://www.m-a-arabia.com/site/45835.html"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "example_continuation_pdf_page": 342,
+        "example_continuation_printed_page": 339,
+        "example_continuation_column": "right"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_028",
