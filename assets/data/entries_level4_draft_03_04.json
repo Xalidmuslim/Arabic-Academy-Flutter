@@ -2016,18 +2016,28 @@
       "arabic": "نُمُوٌّ",
       "meaning_ar": "زِيَادَةٌ فِي الْحَجْمِ أَوِ الْقِيمَةِ أَوِ الْقُدْرَةِ مَعَ الْوَقْتِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ مِنْ «نَمَا يَنْمُو»، وَالْجَذْرُ «ن م و». وَهُوَ عَلَى «فُعُولٍ» مَعَ إِدْغَامِ الْوَاوَيْنِ، وَمِنَ الْمَصَادِرِ أَيْضًا «نَمَاءٌ»."
       ],
       "collocations": [
-        "النُّمُوُّ الْاقْتِصَادِيُّ"
+        "النُّمُوُّ الْاقْتِصَادِيُّ",
+        "نُمُوُّ النَّبَاتِ",
+        "نُمُوٌّ اِقْتِصَادِيٌّ"
       ],
       "examples_ar": [
-        "سَاعَدَ الِاسْتِثْمَارُ عَلَى النُّمُوِّ."
+        "سَاعَدَ الِاسْتِثْمَارُ عَلَى النُّمُوِّ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "نَمَاءٌ",
+        "زِيَادَةٌ: فِي الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "نُقْصَانٌ: فِي مُقَابَلَةِ الزِّيَادَةِ.",
+        "رُكُودٌ: مُقَابِلٌ سِيَاقِيٌّ لِلنُّمُوِّ الِاقْتِصَادِيِّ."
+      ],
+      "additional_meanings_ar": [
+        "زِيَادَةُ الشَّيْءِ أَوْ تَطَوُّرُهُ تَدْرِيجِيًّا."
+      ],
+      "usage_note_ar": "«الِاسْتِثْمَارُ» فَاعِلٌ فِي مِثَالِ الِاسْتِثْمَارِ، وَ«النُّمُوِّ» مَجْرُورٌ بِـ«عَلَى». وَ«نُمُوٌّ» مَصْدَرٌ يَصِفُ مَا يَقَعُ لِلشَّيْءِ، أَمَّا «تَنْمِيَةٌ» فَمَصْدَرٌ لِمَا يَفْعَلُهُ مَنْ يُنَمِّي الشَّيْءَ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2065,7 +2075,36 @@
           "attribution_note": "Headword and in-context sense verified visually against the second-edition textbook. Dictionary exposition is independently edited."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نمو"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 362,
+        "pdf_page": 365,
+        "print_column": "left",
+        "print_segment": "end",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُمُوٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَمَا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 362,
+        "pdf_page": 365,
+        "print_column": "left",
+        "print_segment": "end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft04_005",
