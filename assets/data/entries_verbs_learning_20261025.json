@@ -2827,24 +2827,61 @@
     {
       "id": "editorial_verbs_learning_20261025_054",
       "arabic": "نَقَّحَ",
-      "meaning_ar": "رَاجَعَ نَصًّا وَأَصْلَحَ أَخْطَاءَهُ وَحَسَّنَ صِيَاغَتَهُ.",
+      "meaning_ar": "رَاجَعَ نَصًّا وَأَصْلَحَ أَخْطَاءَهُ وَحَسَّنَ صِيَاغَتَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُنَقِّحُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «ن ق ح». الْمُضَارِعُ «يُنَقِّحُ»، وَالْأَمْرُ «نَقِّحْ»، وَالْمَصْدَرُ «تَنْقِيحٌ»، وَاسْمُ الْفَاعِلِ «مُنَقِّحٌ» وَاسْمُ الْمَفْعُولِ «مُنَقَّحٌ». وَيَتَعَدَّى إِلَى النَّصِّ."
       ],
       "collocations": [
-        "نَقَّحَ الْمَقَالَ"
+        "نَقَّحَ الْمَقَالَ",
+        "نَقَّحَ الْكِتَابَ",
+        "طَبْعَةٌ مُنَقَّحَةٌ"
       ],
       "examples_ar": [
-        "نَقَّحَ الْكَاتِبُ مَقَالَهُ قَبْلَ النَّشْرِ."
+        "نَقَّحَ الْمُؤَلِّفُ الْكِتَابَ فِي الطَّبْعَةِ الثَّانِيَةِ.",
+        "نَقَّحَ الْكَاتِبُ مَقَالَهُ قَبْلَ النَّشْرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ خَاصَّةً فِي الْكِتَابَةِ وَالتَّحْرِيرِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الْمُؤَلِّفُ» فَاعِلٌ وَ«الْكِتَابَ» مَفْعُولٌ بِهِ، وَ«الثَّانِيَةِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الْمَقَالِ «مَقَالَهُ» مَفْعُولٌ بِهِ وَ«قَبْلَ» ظَرْفٌ مُضَافٌ. وَالتَّنْقِيحُ يَتَضَمَّنُ إِصْلَاحًا؛ أَمَّا الْمُرَاجَعَةُ فَقَدْ تَقِفُ عِنْدَ الْفَحْصِ.",
+      "synonyms": [
+        "هَذَّبَ",
+        "أَصْلَحَ: فِي تَحْسِينِ النَّصِّ."
+      ],
+      "antonyms": [
+        "أَفْسَدَ: مُقَابِلٌ فِي أَثَرِ التَّغْيِيرِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقح"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "end",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَقَّحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "left",
+        "print_segment": "end",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_learning_20261025_055",

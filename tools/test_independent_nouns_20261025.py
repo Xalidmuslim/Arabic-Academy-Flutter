@@ -1690,6 +1690,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (360, 363, "left"))
                         root = "نقب" if entry["id"].endswith("_045") else "نقش"
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root])
+                    elif entry["id"] == "ind_noun_commerce_20261026_048":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (360, 363, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقد"])
                     elif entry["id"] == "ind_noun_health_20261025_137":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (358, 361, "left"))
