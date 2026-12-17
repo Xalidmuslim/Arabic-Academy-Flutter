@@ -27302,21 +27302,23 @@
       "arabic": "مِلْحٌ",
       "meaning_ar": "مَادَّةٌ مَعْدِنِيَّةٌ تُضَافُ إِلَى الطَّعَامِ لِتَطْيِيبِهِ، وَتُسْتَعْمَلُ أَيْضًا فِي حِفْظِ بَعْضِ الْأَطْعِمَةِ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ عَلَى وَزْنِ «فِعْلٍ»، مِنَ الْجَذْرِ «م ل ح». وَ«أَمْلَاحٌ» جَمْعٌ يُسْتَعْمَلُ عِنْدَ تَعَدُّدِ الْأَنْوَاعِ."
+        "اِسْمُ مَادَّةٍ عَلَى «فِعْلٍ»، وَالْجَذْرُ «م ل ح». وَ«الْمِلْحُ» مُؤَنَّثٌ وَقَدْ يُذَكَّرُ، وَمِنْ جَمْعِهِ «أَمْلَاحٌ» عِنْدَ تَعَدُّدِ الْأَنْوَاعِ."
       ],
-      "synonyms": [
-        "مِلْحُ الطَّعَامِ: تَقْيِيدٌ لِلْمَعْنَى فِي سِيَاقِ الطَّبْخِ."
-      ],
+      "synonyms": [],
       "antonyms": [],
       "collocations": [
-        "قَلِيلٌ مِنَ الْمِلْحِ"
+        "قَلِيلٌ مِنَ الْمِلْحِ",
+        "مِلْحُ الطَّعَامِ"
       ],
       "examples_ar": [
+        "ضَعْ قَلِيلًا مِنَ الْمِلْحِ فِي طَعَامِكَ.",
         "ضَعْ قَلِيلًا مِنَ الْمِلْحِ.",
         "أَضَفْتُ مِلْحًا إِلَى الْحَسَاءِ."
       ],
-      "usage_note_ar": "لَا يُعَدُّ السُّكَّرُ ضِدًّا لِلْمِلْحِ؛ فَهُمَا مَادَّتَانِ مُخْتَلِفَتَانِ. وَيُقَالُ «حَبَّةُ مِلْحٍ» إِذَا أُرِيدَتْ وَاحِدَةٌ مِنْ حَبَّاتِهِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«ضَعْ» فِعْلُ أَمْرٍ، وَ«قَلِيلًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْمِلْحِ» جَارٌّ وَمَجْرُورٌ يُبَيِّنَانِ الْقَدْرَ الْمَقْصُودَ، وَ«فِي طَعَامِكَ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِـ«ضَعْ». وَفِي لُغَةِ الطَّهْيِ يُرَادُ بِـ«الْمِلْحِ» عَادَةً مِلْحُ الطَّعَامِ، وَفِي لُغَةِ الْكِيمِيَاءِ «الْأَمْلَاحُ» أَعَمُّ مِنْ ذَلِكَ.",
+      "additional_meanings_ar": [
+        "مَادَّةٌ تَأْتِي مِنَ الْبَحْرِ أَوْ مِنْ مَصَادِرَ أُخْرَى، وَتُسْتَعْمَلُ فِي تَطْيِيبِ الطَّعَامِ وَحِفْظِ بَعْضِهِ."
+      ],
       "source_group": "book1_chapter9_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -27354,7 +27356,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=27",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=40",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=47"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِلْحٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u9_024",
