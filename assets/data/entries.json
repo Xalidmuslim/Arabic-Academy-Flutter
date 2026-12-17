@@ -33144,24 +33144,31 @@
     {
       "id": "l1u11_013",
       "arabic": "نَقِيٌّ",
-      "meaning_ar": "مَا كَانَ خَالِيًا مِنَ الْأَوْسَاخِ وَالْمَوَادِّ الضَّارَّةِ.",
+      "meaning_ar": "مَا كَانَ خَالِيًا مِنَ الْأَوْسَاخِ وَالْمَوَادِّ الضَّارَّةِ.",
       "grammar": [
-        "صِفَةٌ عَلَى وَزْنِ «فَعِيلٍ» مِنْ «ن ق ي». الْمُؤَنَّثُ «نَقِيَّةٌ»."
+        "صِفَةٌ مُشَبَّهَةٌ عَلَى «فَعِيلٍ» مِنْ «ن ق و» فِي «الْوَسِيطِ». الْمُؤَنَّثُ «نَقِيَّةٌ»، وَالْجَمْعُ «أَنْقِيَاءُ». وَمِنْ مَصَادِرِ الْفِعْلِ «نَقَاءٌ» وَ«نَقَاوَةٌ»."
       ],
       "collocations": [
-        "هَوَاءٌ نَقِيٌّ"
+        "هَوَاءٌ نَقِيٌّ",
+        "مَاءٌ نَقِيٌّ"
       ],
       "examples_ar": [
-        "الْهَوَاءُ نَقِيٌّ فِي الْقَرْيَةِ."
+        "اِشْرَبْ هَذَا الْمَاءَ، فَهُوَ نَقِيٌّ.",
+        "الْهَوَاءُ نَقِيٌّ فِي الْقَرْيَةِ."
       ],
       "synonyms": [
-        "صَافٍ: فِي وَصْفِ الْهَوَاءِ أَوِ الْمَاءِ."
+        "خَالِصٌ: فِي مَعْنَى عَدَمِ الِاخْتِلَاطِ.",
+        "صَافٍ: فِي وَصْفِ الْمَاءِ."
       ],
       "antonyms": [
-        "مُلَوَّثٌ: فِي وَصْفِ الْبِيئَةِ."
+        "مُشَابٌ: فِي مُقَابَلَةِ الْخُلُوصِ.",
+        "مُعَكَّرٌ: فِي سِيَاقِ الْمَاءِ.",
+        "مُلَوَّثٌ: فِي سِيَاقِ الْهَوَاءِ أَوِ الْمَاءِ."
       ],
-      "usage_note_ar": "نَقُولُ «هَوَاءٌ نَقِيٌّ» لِخُلُوِّهِ مِنَ الْمُلَوِّثَاتِ، وَ«هَوَاءٌ بَارِدٌ» لِدَرَجَةِ حَرَارَتِهِ، فَهَاتَانِ صِفَتَانِ مُخْتَلِفَتَانِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«اِشْرَبْ» فِعْلُ أَمْرٍ وَ«هَذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْمَاءَ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ. وَ«نَقِيٌّ» خَبَرُ «هُوَ». وَفِي مِثَالِ الْمُسَافِرِ «هَوَاءً» مَفْعُولٌ بِهِ وَ«نَقِيًّا» نَعْتُهُ. وَفِي مِثَالِ الْقَرْيَةِ «نَقِيٌّ» خَبَرٌ مَرْفُوعٌ. وَ«نَقِيٌّ» وَصْفٌ لِلشَّيْءِ، أَمَّا «مُنَقًّى» فَيَدُلُّ عَلَى أَنَّ عَمَلًا أُجْرِيَ لِإِزَالَةِ الشَّوَائِبِ.",
+      "additional_meanings_ar": [
+        "خَالِصٌ مِمَّا يُكَدِّرُهُ أَوْ يُخَالِطُهُ مِنْ شَوَائِبَ."
+      ],
       "source_group": "book1_chapter11_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -33196,8 +33203,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقي",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=83",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=84"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=84",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَقِيٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 361,
+        "pdf_page": 364,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u11_014",

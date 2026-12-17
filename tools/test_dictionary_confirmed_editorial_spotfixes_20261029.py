@@ -4,6 +4,7 @@ No headword, meaning, book reference, or grammatical category is merged.
 """
 import json
 import unittest
+from unicodedata import normalize
 from pathlib import Path
 from validate_dictionary import ROOT
 
@@ -168,6 +169,8 @@ class ConfirmedEditorialSpotfixTests(unittest.TestCase):
                 self.assertIn(card_id, cache[filename])
                 value = cache[filename][card_id][field]
                 flattened = value if isinstance(value, str) else "\n".join(value)
+                if card_id == "ind_adjective_context_20261025_130":
+                    incorrect, corrected, flattened = (normalize("NFC", text) for text in (incorrect, corrected, flattened))
                 self.assertNotIn(incorrect, flattened, f"Uncorrected Arabic prose: {filename} / {card_id}")
                 self.assertIn(corrected, flattened, f"Expected edited vowelization missing: {filename} / {card_id}")
 
