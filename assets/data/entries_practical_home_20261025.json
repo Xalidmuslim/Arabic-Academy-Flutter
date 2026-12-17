@@ -754,24 +754,59 @@
     {
       "id": "editorial_home_20261025_020",
       "arabic": "مِقْلَاةٌ",
-      "meaning_ar": "إِنَاءٌ لَهُ قَاعٌ عَرِيضٌ يُسْتَعْمَلُ لِقَلْيِ الطَّعَامِ عَلَى الْمَوْقِدِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِنَاءٌ لَهُ قَاعٌ عَرِيضٌ يُسْتَعْمَلُ لِقَلْيِ الطَّعَامِ عَلَى الْمَوْقِدِ.",
+      "additional_meanings_ar": [
+        "إِنَاءٌ يُقْلَى فِيهِ الطَّعَامُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ آلَةٍ مُؤَنَّثٌ مِنْ «ق ل ي». وَجَمْعُهُ فِي الْمَطْبُوعِ «مَقَالٍ»، وَبِالتَّعْرِيفِ «الْمَقَالِي»."
       ],
       "collocations": [
-        "مِقْلَاةُ الْبَيْضِ"
+        "مِقْلَاةُ الْبَيْضِ",
+        "مِقْلَاةُ السَّمَكِ"
       ],
       "examples_ar": [
-        "سَخَّنَ الزَّيْتَ فِي الْمِقْلَاةِ."
+        "اِشْتَرَتْ فَاطِمَةُ مِقْلَاةً جَدِيدَةً؛ لِقَلْيِ السَّمَكِ.",
+        "سَخَّنَ الزَّيْتَ فِي الْمِقْلَاةِ."
       ],
-      "usage_note_ar": "يَتَحَدَّدُ اسْتِعْمَالُ هَذِهِ الْكَلِمَةِ بِحَسَبِ السِّيَاقِ وَنَوْعِ الشَّيْءِ الْمَوْصُوفِ.",
-      "synonyms": [],
+      "usage_note_ar": "«فَاطِمَةُ» فَاعِلٌ، وَ«مِقْلَاةً» مَفْعُولٌ بِهِ، وَ«جَدِيدَةً» نَعْتٌ مَنْصُوبٌ. وَ«قَلْيِ» مَجْرُورٌ بِلَامِ التَّعْلِيلِ وَمُضَافٌ. «الزَّيْتَ» مَفْعُولٌ بِهِ فِي مِثَالِ التَّسْخِينِ. وَجَمْعُ «مِقْلَاةٍ» «مَقَالٍ» غَيْرُ «مَقَالٍ» فِي مَعْنَى الْمَقَالَةِ.",
+      "synonyms": [
+        "إِنَاءُ الْقَلْيِ: تَعْبِيرٌ مُفَسِّرٌ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلي"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِقْلَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_021",

@@ -770,24 +770,64 @@
     {
       "id": "editorial_daily_travel_20261025_023",
       "arabic": "مَقْعَدٌ",
-      "meaning_ar": "مَكَانٌ مُعَدٌّ لِجُلُوسِ شَخْصٍ فِي وَسِيلَةِ نَقْلٍ أَوْ غَيْرِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ مُعَدٌّ لِجُلُوسِ شَخْصٍ فِي وَسِيلَةِ نَقْلٍ أَوْ غَيْرِهَا.",
+      "additional_meanings_ar": [
+        "مَكَانُ الْجُلُوسِ أَوْ مَا يُجْلَسُ عَلَيْهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَكَانٍ عَلَى «مَفْعَلٍ» مِنْ «قَعَدَ يَقْعُدُ» مِنْ «ق ع د»، وَجَمْعُهُ «مَقَاعِدُ»."
       ],
       "collocations": [
-        "رَقْمُ الْمَقْعَدِ"
+        "رَقْمُ الْمَقْعَدِ",
+        "مَقْعَدٌ بِجَانِبِ النَّافِذَةِ",
+        "مَقَاعِدُ الْقَاعَةِ"
       ],
       "examples_ar": [
-        "جَلَسَ فِي مَقْعَدِهِ بِجَانِبِ النَّافِذَةِ."
+        "جَلَسَ التَّلَامِيذُ عَلَى الْمَقَاعِدِ.",
+        "فِي مَقْعَدِ صِدْقٍ",
+        "جَلَسَ فِي مَقْعَدِهِ بِجَانِبِ النَّافِذَةِ."
       ],
-      "usage_note_ar": "قَدْ يَدُلُّ عَلَى مَنْصِبٍ أَوْ مَرْتَبَةٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«التَّلَامِيذُ» فَاعِلٌ وَ«الْمَقَاعِدِ» مَجْرُورٌ بِـ«عَلَى». وَ«مَقْعَدِ» مَجْرُورٌ بِـ«فِي» وَهُوَ مُضَافٌ إِلَى «صِدْقٍ» فِي الشَّاهِدِ. وَفِي مِثَالِ النَّافِذَةِ «مَقْعَدِهِ» مَجْرُورٌ بِـ«فِي». وَ«مَقْعَدُ صِدْقٍ» لَيْسَ مُقَيَّدًا بِمَعْنَى الْكُرْسِيِّ الْمَحْسُوسِ.",
+      "synonyms": [
+        "كُرْسِيٌّ: فِيمَا كَانَ مَقْعَدًا مُنْفَصِلًا لِلْجُلُوسِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قعد",
+        "https://quran.com/54/55"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَقْعَدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "54:55"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_travel_20261025_024",
