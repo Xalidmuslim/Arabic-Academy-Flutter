@@ -3218,23 +3218,31 @@
     {
       "id": "ind_adjective_cognition_20261025_097",
       "arabic": "مُفِيدٌ",
-      "meaning_ar": "يُقَدِّمُ نَفْعًا أَوْ مَعْلُومَةً تَسَاعِدُ عَلَى فَهْمٍ أَوْ عَمَلٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُقَدِّمُ نَفْعًا أَوْ مَعْلُومَةً تَسَاعِدُ عَلَى فَهْمٍ أَوْ عَمَلٍ.",
+      "additional_meanings_ar": [
+        "مَا فِيهِ فَائِدَةٌ أَوْ نَفْعٌ."
+      ],
       "grammar": [
-        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ مِنْ «أَفَادَ»، وَأَصْلُ وَزْنِهِ «مُفْعِلٌ» قَبْلَ الْإِعْلَالِ. الْمُؤَنَّثُ «مُفِيدَةٌ»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ مِنْ «أَفَادَ يُفِيدُ إِفَادَةً». وَالْمُؤَنَّثُ «مُفِيدَةٌ»."
       ],
       "collocations": [
-        "كِتَابٌ مُفِيدٌ"
+        "كِتَابٌ مُفِيدٌ",
+        "غِذَاءٌ مُفِيدٌ",
+        "مُفِيدٌ لِلْجِسْمِ"
       ],
       "examples_ar": [
-        "وَجَدَ الطَّالِبُ نَصِيحَةً مُفِيدَةً."
+        "زَوَّدَ الْأَبُ أَوْلَادَهُ بِنَصَائِحَ مُفِيدَةٍ.",
+        "هَذَا غِذَاءٌ مُفِيدٌ لِلْجِسْمِ.",
+        "عَلَيْكَ بِالْمُفِيدِ مِنَ الْكَلَامِ.",
+        "وَجَدَ الطَّالِبُ نَصِيحَةً مُفِيدَةً."
       ],
-      "usage_note_ar": "نَقُولُ «كِتَابٌ مُفِيدٌ» وَ«هِوَايَةٌ مُفِيدَةٌ». وَ«غَيْرُ مُفِيدٍ» أَعَمُّ مِنْ «ضَارٍّ»، إِذْ قَدْ يَنْعَدِمُ النَّفْعُ وَلَا يَقَعُ ضَرَرٌ.",
+      "usage_note_ar": "«الْأَبُ» فَاعِلٌ وَ«أَوْلَادَهُ» مَفْعُولٌ بِهِ، وَ«بِنَصَائِحَ» مَجْرُورٌ بِالْفَتْحَةِ، وَ«مُفِيدَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي مِثَالِ الْغِذَاءِ «مُفِيدٌ» نَعْتٌ، وَ«لِلْجِسْمِ» يُعَيِّنُ جِهَةَ النَّفْعِ. وَ«عَلَيْكَ» اسْمُ فِعْلِ أَمْرٍ بِمَعْنَى «اِلْزَمْ». وَفِي مِثَالِ الطَّالِبِ «مُفِيدَةً» نَعْتٌ مَنْصُوبٌ لِـ«نَصِيحَةً».",
       "synonyms": [
         "نَافِعٌ"
       ],
       "antonyms": [
-        "ضَارٌّ: فِي مُقَابَلَةِ النَّفْعِ بِالضَّرَرِ."
+        "غَيْرُ مُفِيدٍ: لِنَفْيِ النَّفْعِ.",
+        "ضَارٌّ: إِذَا قُوبِلَ النَّفْعُ بِالضَّرَرِ، لَا بِمُجَرَّدِ غِيَابِ النَّفْعِ."
       ],
       "book_references": [
         {
@@ -3260,7 +3268,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=105"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُفِيدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_098",

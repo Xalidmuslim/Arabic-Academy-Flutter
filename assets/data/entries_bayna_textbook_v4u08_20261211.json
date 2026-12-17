@@ -1814,23 +1814,26 @@
       "arabic": "مُفَوَّهٌ",
       "meaning_ar": "فَصِيحٌ بَلِيغٌ يُحْسِنُ الْبَيَانَ فِي الْكَلَامِ.",
       "grammar": [
-        "صِفَةٌ عَلَى «مُفَعَّلٍ» مِنْ مَادَّةِ «ف و ه»، بِوَاوٍ مُشَدَّدَةٍ مَفْتُوحَةٍ. الْمُؤَنَّثُ «مُفَوَّهَةٌ»."
+        "صِفَةٌ عَلَى «مُفَعَّلٍ» مِنْ «ف و ه»، بِشَدِّ الْوَاوِ. وَالْمُؤَنَّثُ «مُفَوَّهَةٌ»."
       ],
       "collocations": [
         "خَطِيبٌ مُفَوَّهٌ"
       ],
       "examples_ar": [
+        "هُوَ كَاتِبٌ بَارِعٌ، وَخَطِيبٌ مُفَوَّهٌ.",
         "تَحَدَّثَ خَطِيبٌ مُفَوَّهٌ أَمَامَ الْجُمْهُورِ."
       ],
       "synonyms": [
-        "بَلِيغٌ: فِي حُسْنِ الْبَيَانِ.",
-        "فَصِيحٌ: فِي وَضُوحِ اللَّفْظِ وَسَلَامَةِ الْعِبَارَةِ."
+        "فَصِيحٌ",
+        "بَلِيغٌ: فِي حُسْنِ الْبَيَانِ."
       ],
       "antonyms": [
-        "عَيِيٌّ: فِي وَصْفِ مَنْ يَعْجِزُ عَنِ الْإِفْصَاحِ."
+        "عَيِيٌّ: فِي مُقَابَلَةِ الْقُدْرَةِ عَلَى الْبَيَانِ."
       ],
-      "usage_note_ar": "«مُفَوَّهٌ» نَعْتٌ مَرْفُوعٌ لِـ«خَطِيبٌ» فِي الْمِثَالِ وَفِي الدَّرْسِ. يَغْلِبُ اسْتِعْمَالُ هَذَا الْوَصْفِ فِي الْخِطَابِ الشَّفَهِيِّ، وَ«بَلِيغٌ» يُسْتَعْمَلُ فِي الْكَلَامِ وَالْكِتَابَةِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«كَاتِبٌ» خَبَرٌ وَ«بَارِعٌ» نَعْتُهُ، وَ«خَطِيبٌ» مَعْطُوفٌ عَلَى «كَاتِبٌ» وَ«مُفَوَّهٌ» نَعْتُ «خَطِيبٌ». وَفِي مِثَالِ الْجُمْهُورِ «خَطِيبٌ» فَاعِلٌ مَرْفُوعٌ وَ«مُفَوَّهٌ» نَعْتٌ مَرْفُوعٌ. وَحُسْنُ الْخِطَابَةِ لَا يَسْتَلْزِمُ كَثْرَةَ الْكَلَامِ.",
+      "additional_meanings_ar": [
+        "حَسَنُ الْبَيَانِ، يُحْسِنُ الْكَلَامَ وَالْخَطَابَةَ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1870,8 +1873,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُفَوَّهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u08_046",
