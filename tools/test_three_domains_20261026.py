@@ -329,6 +329,10 @@ class NewDomainNounsTest(unittest.TestCase):
                         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدف",
                         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الهدف",
                     ])
+                elif entry["id"] == "editorial_sports_20261026_018":
+                    provenance = entry["source_provenance"]
+                    self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (369, 372, "left"))
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هزم"])
                 else:
                     self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar",
