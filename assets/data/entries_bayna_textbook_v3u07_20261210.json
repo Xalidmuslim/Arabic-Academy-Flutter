@@ -1279,25 +1279,26 @@
       "arabic": "نَاقِضٌ",
       "meaning_ar": "مُبْطِلٌ لِمَا ثَبَتَ أَوْ مُزِيلٌ لِأَثَرِهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «نَقَضَ يَنْقُضُ نَقْضًا»، مِنْ «ن ق ض». الْمُؤَنَّثُ «نَاقِضَةٌ»، وَمِنْ جُمُوعِهِ «نَوَاقِضُ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «نَقَضَ يَنْقُضُ»، وَالْجَذْرُ «ن ق ض». الْمُؤَنَّثُ «نَاقِضَةٌ»، وَجَمْعُ التَّكْسِيرِ الْمَطْبُوعُ «نَوَاقِضُ»."
       ],
       "examples_ar": [
+        "النَّوْمُ نَاقِضٌ مِنْ نَوَاقِضِ الْوُضُوءِ.",
         "هَذَا الْفِعْلُ نَاقِضٌ لِلْعَهْدِ."
       ],
-      "usage_note_ar": "«الْفِعْلُ» بَدَلٌ مِنِ اسْمِ الْإِشَارَةِ أَوْ عَطْفُ بَيَانٍ، وَ«نَاقِضٌ» خَبَرٌ. وَ«نَاقِضٌ» مِنْ «نَقَضَ»، أَمَّا «نَاقِصٌ» فَمِنْ «نَقَصَ» وَيَدُلُّ عَلَى عَدَمِ التَّمَامِ.",
+      "usage_note_ar": "«النَّوْمُ» مُبْتَدَأٌ وَ«نَاقِضٌ» خَبَرٌ. وَ«نَوَاقِضِ» مَجْرُورَةٌ بِـ«مِنْ» وَعَلَامَةُ جَرِّهَا الْكَسْرَةُ لِلْإِضَافَةِ. وَفِي الْمِثَالِ الثَّانِي «الْفِعْلُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«نَاقِضٌ» خَبَرٌ. وَشَاهِدُ الْوُضُوءِ لِبَيَانِ اللَّفْظِ، لَا لِتَفْصِيلِ أَحْكَامِ النَّوْمِ.",
       "collocations": [
         "نَاقِضٌ لِلْعَهْدِ",
         "نَوَاقِضُ الْوُضُوءِ"
       ],
       "synonyms": [
-        "مُبْطِلٌ: فِي سِيَاقِ زَوَالِ الْأَثَرِ."
+        "مُبْطِلٌ",
+        "مُفْسِدٌ: إِذَا أَزَالَ صِحَّةَ الشَّيْءِ."
       ],
-      "antonyms": [
-        "مُبْرِمٌ: فِي سِيَاقِ الْعَهْدِ أَوِ الْعَقْدِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1336,7 +1337,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقض"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَاقِضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 350,
+        "pdf_page": 353,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u07_041",
