@@ -2088,20 +2088,29 @@
     {
       "id": "l2u13_027",
       "arabic": "نَسَّقَ",
-      "meaning_ar": "رَتَّبَ الْأَعْمَالَ بَيْنَ أَطْرَافٍ لِتَجْرِيَ بِانْتِظَامٍ.",
+      "meaning_ar": "رَتَّبَ الْأَعْمَالَ بَيْنَ أَطْرَافٍ لِتَجْرِيَ بِانْتِظَامٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُنَسِّقُ"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ «ن س ق». الْمُضَارِعُ «يُنَسِّقُ»، وَالْأَمْرُ «نَسِّقْ»، وَالْمَصْدَرُ «تَنْسِيقٌ»، وَاسْمُ الْفَاعِلِ «مُنَسِّقٌ»، وَاسْمُ الْمَفْعُولِ «مُنَسَّقٌ». وَيَرِدُ «بَيْنَ» عِنْدَ تَنْسِيقِ الْأَعْمَالِ بَيْنَ أَطْرَافٍ."
       ],
       "collocations": [
-        "نَسَّقَ الْجُهُودَ"
+        "نَسَّقَ الْجُهُودَ",
+        "نَسَّقَ الْحَدِيقَةَ",
+        "نَسَّقَ الْعَمَلَ بَيْنَ الْفِرَقِ"
       ],
       "examples_ar": [
-        "نَسَّقَ الْمُدِيرُ الْعَمَلَ بَيْنَ الْفِرَقِ."
+        "نَسَّقَ الْبُسْتَانِيُّ الْحَدِيقَةَ.",
+        "نَسَّقَ الطَّالِبُ وَاجِبَاتِهِ.",
+        "نَسَّقَ الْمُدِيرُ الْعَمَلَ بَيْنَ الْفِرَقِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "نَظَّمَ",
+        "رَتَّبَ"
+      ],
+      "antonyms": [
+        "بَعْثَرَ: مُقَابِلٌ سِيَاقِيٌّ فِي تَرْتِيبِ الْأَشْيَاءِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْبُسْتَانِيُّ» وَ«الطَّالِبُ» فَاعِلَانِ فِي مِثَالَيْنِ، وَ«الْحَدِيقَةَ» وَ«وَاجِبَاتِهِ» مَفْعُولَانِ بِهِ، وَنَصْبُ «وَاجِبَاتِ» بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَفِي مِثَالِ الْمُدِيرِ «الْعَمَلَ» مَفْعُولٌ بِهِ وَ«بَيْنَ» ظَرْفٌ مُضَافٌ. وَقَدْ يَتَضَمَّنُ التَّنْسِيقُ مُوَاءَمَةَ الْأَجْزَاءِ، فَلَا يَقْتَصِرُ دَائِمًا عَلَى وَضْعِهَا فِي تَرْتِيبٍ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2125,7 +2134,37 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسق"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَسَّقَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u13_028",
