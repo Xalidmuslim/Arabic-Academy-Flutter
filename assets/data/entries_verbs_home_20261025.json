@@ -1493,23 +1493,64 @@
       "id": "editorial_verbs_home_20261025_038",
       "arabic": "نَظَّفَ",
       "meaning_ar": "أَزَالَ الْغُبَارَ وَالْأَوْسَاخَ عَنْ شَيْءٍ لِيَصِيرَ نَظِيفًا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "صَانَ قَلْبَهُ عَمَّا يُدَنِّسُهُ، فِي اسْتِعْمَالٍ مَجَازِيٍّ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُنَظِّفُ"
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «ن ظ ف». الْمُضَارِعُ «يُنَظِّفُ»، وَالْأَمْرُ «نَظِّفْ»، وَالْمَصْدَرُ «تَنْظِيفٌ»، وَاسْمُ الْفَاعِلِ «مُنَظِّفٌ»، وَاسْمُ الْمَفْعُولِ «مُنَظَّفٌ». وَهُوَ مُتَعَدٍّ، وَتَدْخُلُ الْبَاءُ عَلَى مَا يُسْتَعَانُ بِهِ."
       ],
       "collocations": [
-        "نَظَّفَ الْغُرْفَةَ"
+        "نَظَّفَ الْغُرْفَةَ",
+        "نَظَّفَ الثَّوْبَ",
+        "نَظَّفَ أَسْنَانَهُ"
       ],
       "examples_ar": [
-        "نَظَّفَتِ الْأُمُّ الطَّاوِلَةَ بَعْدَ الطَّعَامِ."
+        "نَظَّفَ أَحْمَدُ ثَوْبَهُ بِالْمَاءِ وَالصَّابُونِ.",
+        "كَمْ مَرَّةً تُنَظِّفُ أَسْنَانَكَ فِي الْيَوْمِ؟",
+        "نَظَّفَتِ الْأُمُّ الطَّاوِلَةَ بَعْدَ الطَّعَامِ."
       ],
-      "usage_note_ar": "يَتَعَدَّى إِلَى الْمَكَانِ أَوِ الشَّيْءِ الْمُنَظَّفِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«أَحْمَدُ» فَاعِلٌ، وَ«ثَوْبَهُ» مَفْعُولٌ بِهِ، وَ«بِالْمَاءِ» لِلِاسْتِعَانَةِ، وَ«الصَّابُونِ» مَعْطُوفٌ مَجْرُورٌ. وَ«كَمْ» اسْمُ اسْتِفْهَامٍ عَنِ الْعَدَدِ، وَ«مَرَّةً» تَمْيِيزٌ مَنْصُوبٌ، وَ«أَسْنَانَكَ» مَفْعُولٌ بِهِ. وَفِي «نَظَّفَتِ الطَّالِبَةُ مَكْتَبَهَا» «مَكْتَبَهَا» مَفْعُولٌ بِهِ، وَكَسْرُ التَّاءِ لِلتَّخَلُّصِ مِنَ الْتِقَاءِ السَّاكِنَيْنِ. وَ«نَظُفَ الشَّيْءُ» فِعْلٌ لَازِمٌ يَدُلُّ عَلَى حَالِ الشَّيْءِ، بِخِلَافِ «نَظَّفَهُ».",
+      "synonyms": [
+        "نَقَّى: فِي إِزَالَةِ الْوَسَخِ.",
+        "صَانَ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
+      "antonyms": [
+        "وَسَّخَ: فِي مُقَابَلَةِ إِزَالَةِ الْوَسَخِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظف"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَظَّفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_home_20261025_039",

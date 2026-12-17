@@ -115,6 +115,7 @@ class SemanticDisambiguationTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر",
+                    "https://almougem.com/search.php?mdatabase=lmougem&query=نظر",
                 ])
             elif e["id"] == "semantic_polysemy_20261025_035":
                 ref, = e["book_references"]

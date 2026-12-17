@@ -1933,24 +1933,62 @@
     {
       "id": "editorial_daily_education_20261025_042",
       "arabic": "نُطْقٌ",
-      "meaning_ar": "إِخْرَاجُ الْأَصْوَاتِ الْكَلَامِيَّةِ مِنْ مَخَارِجِهَا بِصُورَةٍ مَسْمُوعَةٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "إِخْرَاجُ الْأَصْوَاتِ الْكَلَامِيَّةِ مِنْ مَخَارِجِهَا بِصُورَةٍ مَسْمُوعَةٍ.",
+      "additional_meanings_ar": [
+        "الْفَهْمُ وَإِدْرَاكُ الْكُلِّيَّاتِ فِي اصْطِلَاحٍ آخَرَ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «نَطَقَ يَنْطِقُ». وَمِنْ مَصَادِرِهِ أَيْضًا «نَطْقٌ» وَ«مَنْطِقٌ». وَيَكُونُ مُضَافًا إِلَى الْمَلْفُوظِ بِهِ، نَحْوَ «نُطْقُ الْحُرُوفِ»."
       ],
       "collocations": [
-        "نُطْقٌ صَحِيحٌ"
+        "نُطْقٌ صَحِيحٌ",
+        "وُضُوحُ النُّطْقِ",
+        "نُطْقُ الْحُرُوفِ"
       ],
       "examples_ar": [
-        "تَدَرَّبَ عَلَى نُطْقِ الْحُرُوفِ الصَّعْبَةِ."
+        "تَدَرَّبَ عَلَى نُطْقِ الْحُرُوفِ الصَّعْبَةِ."
       ],
-      "usage_note_ar": "يَتَأَثَّرُ بِالْمَخَارِجِ وَالصِّفَاتِ وَالْحَرَكَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْمَطْبُوعِ تَعْرِيفُهُ بِأَنَّهُ مَصْدَرٌ وَإِحَالَةٌ إِلَى «نَطَقَ». وَ«النُّطْقُ» فَاعِلُ «يَتَحَسَّنُ». وَفِي التَّرْكِيبِ «تَدَرَّبَ عَلَى نُطْقِ الْحُرُوفِ» يُجَرُّ «نُطْقٌ» بِـ«عَلَى»، وَتُجَرُّ «الْحُرُوفِ» بِالْإِضَافَةِ. وَ«النُّطْقُ» يُسْتَعْمَلُ فِي مَخَارِجِ الْحُرُوفِ، أَمَّا «الْمَنْطِقُ» فَقَدْ يُرَادُ بِهِ عِلْمُ قَوَانِينِ التَّفْكِيرِ. وَفِي اصْطِلَاحٍ آخَرَ يَرِدُ «النُّطْقُ» بِمَعْنَى إِدْرَاكِ الْكُلِّيَّاتِ.",
+      "synonyms": [
+        "تَلَفُّظٌ: فِي إِخْرَاجِ الْكَلَامِ.",
+        "إِدْرَاكٌ: فِي الْمَعْنَى الِاصْطِلَاحِيِّ."
+      ],
+      "antonyms": [
+        "صَمْتٌ: فِي مُقَابَلَةِ التَّكَلُّمِ لَا الْإِدْرَاكِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نطق"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُطْقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَطَقَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_043",

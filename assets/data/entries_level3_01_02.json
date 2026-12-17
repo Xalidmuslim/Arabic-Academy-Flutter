@@ -4252,18 +4252,32 @@
       "arabic": "نِظَامٌ",
       "meaning_ar": "تَرْتِيبٌ وَاضِحٌ لِلْأَعْمَالِ وَالْأَشْيَاءِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْظِمَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فِعَالٍ» مِنْ «ن ظ م». وَالْجَمْعُ فِي الْمَطْبُوعِ «نُظُمٌ» وَ«أَنْظِمَةٌ»، وَفِي «الْوَسِيطِ» أَيْضًا «أَنَاظِيمُ»."
       ],
       "collocations": [
-        "النِّظَامُ الْيَوْمِيُّ"
+        "النِّظَامُ الْيَوْمِيُّ",
+        "نِظَامُ الْأُسْرَةِ",
+        "نِظَامٌ دَقِيقٌ"
       ],
       "examples_ar": [
-        "يُسَاعِدُ النِّظَامُ عَلَى اسْتِخْدَامِ الْوَقْتِ."
+        "هَذَا نِظَامٌ جَيِّدٌ لِلْغُرْفَةِ.",
+        "هَذِهِ الْآلَةُ تَعْمَلُ بِنِظَامٍ دَقِيقٍ.",
+        "يُسَاعِدُ النِّظَامُ عَلَى اسْتِخْدَامِ الْوَقْتِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَرْتِيبٌ: فِي اتِّسَاقِ الْأَجْزَاءِ.",
+        "نَسَقٌ: فِي هَيْئَةِ التَّرْتِيبِ.",
+        "طَرِيقَةٌ: فِي الْمَعْنَى الثَّانِي.",
+        "مَنْظُومَةٌ: فِي الْمَعْنَى الثَّالِثِ."
+      ],
+      "antonyms": [
+        "فَوْضَى: فِي مُقَابَلَةِ التَّرْتِيبِ."
+      ],
+      "usage_note_ar": "«هَذَا» مُبْتَدَأٌ، وَ«نِظَامٌ» خَبَرٌ، وَ«جَيِّدٌ» نَعْتٌ لَهُ. وَفِي «هَذِهِ الْآلَةُ تَعْمَلُ بِنِظَامٍ دَقِيقٍ» الْجُمْلَةُ الْفِعْلِيَّةُ خَبَرٌ، وَ«دَقِيقٍ» نَعْتٌ مَجْرُورٌ. وَفِي «نِظَامُ الْأُسْرَةِ» إِضَافَةٌ تُعَيِّنُ الْمَجَالَ. وَالنِّظَامُ يَدُلُّ عَلَى التَّرْتِيبِ الْحَاصِلِ أَوِ الطَّرِيقَةِ، بِخِلَافِ «التَّنْظِيمِ» الَّذِي يَدُلُّ فِي أَصْلِهِ عَلَى عَمَلِ التَّرْتِيبِ.",
+      "additional_meanings_ar": [
+        "طَرِيقَةٌ مُتَّبَعَةٌ فِي الْعَمَلِ.",
+        "مَجْمُوعَةُ أَجْزَاءٍ تَرْتَبِطُ لِأَدَاءِ مُهِمَّةٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -4287,7 +4301,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظم"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِظَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u02_027",

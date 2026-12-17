@@ -435,18 +435,27 @@
       "arabic": "نُطْقٌ",
       "meaning_ar": "إِخْرَاجُ الْحُرُوفِ وَالْكَلِمَاتِ مِنَ الْفَمِ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «نَطَقَ يَنْطِقُ». وَمِنْ مَصَادِرِهِ أَيْضًا «نَطْقٌ» وَ«مَنْطِقٌ». وَيَكُونُ مُضَافًا إِلَى الْمَلْفُوظِ بِهِ، نَحْوَ «نُطْقُ الْحُرُوفِ»."
       ],
       "collocations": [
-        "النُّطْقُ الصَّحِيحُ"
+        "النُّطْقُ الصَّحِيحُ",
+        "وُضُوحُ النُّطْقِ",
+        "نُطْقُ الْحُرُوفِ"
       ],
       "examples_ar": [
-        "يَتَحَسَّنُ النُّطْقُ بِالتَّدْرِيبِ."
+        "يَتَحَسَّنُ النُّطْقُ بِالتَّدْرِيبِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "تَلَفُّظٌ: فِي إِخْرَاجِ الْكَلَامِ.",
+        "إِدْرَاكٌ: فِي الْمَعْنَى الِاصْطِلَاحِيِّ."
+      ],
+      "antonyms": [
+        "صَمْتٌ: فِي مُقَابَلَةِ التَّكَلُّمِ لَا الْإِدْرَاكِ."
+      ],
+      "usage_note_ar": "فِي الْمَطْبُوعِ تَعْرِيفُهُ بِأَنَّهُ مَصْدَرٌ وَإِحَالَةٌ إِلَى «نَطَقَ». وَ«النُّطْقُ» فَاعِلُ «يَتَحَسَّنُ». وَفِي التَّرْكِيبِ «تَدَرَّبَ عَلَى نُطْقِ الْحُرُوفِ» يُجَرُّ «نُطْقٌ» بِـ«عَلَى»، وَتُجَرُّ «الْحُرُوفِ» بِالْإِضَافَةِ. وَ«النُّطْقُ» يُسْتَعْمَلُ فِي مَخَارِجِ الْحُرُوفِ، أَمَّا «الْمَنْطِقُ» فَقَدْ يُرَادُ بِهِ عِلْمُ قَوَانِينِ التَّفْكِيرِ. وَفِي اصْطِلَاحٍ آخَرَ يَرِدُ «النُّطْقُ» بِمَعْنَى إِدْرَاكِ الْكُلِّيَّاتِ.",
+      "additional_meanings_ar": [
+        "الْفَهْمُ وَإِدْرَاكُ الْكُلِّيَّاتِ فِي اصْطِلَاحٍ آخَرَ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -470,7 +479,36 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نطق"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُطْقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَطَقَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u07_006",
