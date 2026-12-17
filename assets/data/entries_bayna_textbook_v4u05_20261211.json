@@ -1989,10 +1989,10 @@
       "arabic": "مَلَاعِبُ",
       "meaning_ar": "أَمَاكِنُ تُخَصَّصُ لِلَّعِبِ أَوْ لِمُمَارَسَةِ الرِّيَاضَةِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» لِـ«مَلْعَبٍ»، اسْمِ مَكَانٍ مِنْ «لَعِبَ يَلْعَبُ»، وَجَذْرُهُ «ل ع ب». مُثَنَّى الْمُفْرَدِ «مَلْعَبَانِ» وَ«مَلْعَبَيْنِ». «مَلَاعِبُ» مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «ل ع ب»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "سَاحَاتُ اللَّعِبِ: فِي سِيَاقِ الْأَمَاكِنِ الْمُعَدَّةِ لِلَّعِبِ."
+        "سَاحَاتُ اللَّعِبِ: فِيمَا كَانَ مَكَانُ اللَّعِبِ سَاحَةً."
       ],
       "antonyms": [],
       "collocations": [
@@ -2003,8 +2003,10 @@
         "تَدَرَّبَ الْفَرِيقُ فِي مَلَاعِبَ مُخْتَلِفَةٍ.",
         "لَعِبَ الطُّلَّابُ فِي مَلَاعِبِ الْمَدْرَسَةِ."
       ],
-      "usage_note_ar": "«مَلَاعِبَ» فِي الْأَوَّلِ مَجْرُورَةٌ بِالْفَتْحَةِ لِمَنْعِهَا مِنَ الصَّرْفِ، وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي الثَّانِي «مَلَاعِبِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِأَنَّهَا مُضَافَةٌ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «فِي مَلَاعِبَ مُخْتَلِفَةٍ» تُجَرُّ «مَلَاعِبَ» بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«مُخْتَلِفَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي «فِي مَلَاعِبِ الْمَدْرَسَةِ» جُرَّتْ «مَلَاعِبِ» بِالْكَسْرَةِ لِأَنَّهَا مُضَافَةٌ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «مَلْعَبٍ»، أَيْ أَمَاكِنُ يُلْعَبُ فِيهَا أَوْ تُمَارَسُ فِيهَا الرِّيَاضَةُ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -2044,9 +2046,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَلَاعِبُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَلْعَبٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     }
   ]
 }

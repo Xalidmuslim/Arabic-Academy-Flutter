@@ -1908,22 +1908,25 @@
       "arabic": "مَلْبَسٌ",
       "meaning_ar": "مَا يَلْبَسُهُ الْإِنْسَانُ مِنْ ثِيَابٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ل ب س»، وَجَمْعُهُ «مَلَابِسُ» عَلَى «مَفَاعِلَ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ل ب س»، وَجَمْعُهُ «مَلَابِسُ» عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "لِبَاسٌ: فِي الدَّلَالَةِ عَلَى مَا يُلْبَسُ.",
-        "ثِيَابٌ: فِي سِيَاقِ الْمَلْبَسِ الْمُرَادِ بِهِ جُمْلَةُ مَا يُلْبَسُ."
+        "ثَوْبٌ: حِينَ يُرَادُ شَيْءٌ مُفْرَدٌ مِمَّا يُلْبَسُ."
       ],
       "antonyms": [],
       "collocations": [
         "نَظَافَةُ الْمَلْبَسِ",
-        "مَلَابِسُ الشِّتَاءِ"
+        "مَلَابِسُ الشِّتَاءِ",
+        "مَلَابِسُ جَاهِزَةٌ",
+        "مَحَلُّ مَلَابِسَ"
       ],
       "examples_ar": [
+        "أَشْتَرِي مَلَابِسِي عَادَةً مِنْ هَذَا الْمَحَلِّ.",
+        "تَكْثُرُ فِي السُّوقِ مَحَلَّاتُ الْمَلَابِسِ الْجَاهِزَةِ.",
         "يَهْتَمُّ خَالِدٌ بِنَظَافَةِ مَلْبَسِهِ.",
         "اِشْتَرَتْ هِنْدٌ مَلَابِسَ شِتَوِيَّةً."
       ],
-      "usage_note_ar": "«مَلْبَسٌ» اسْمٌ لِمَا يُلْبَسُ، وَ«لُبْسٌ» بِضَمِّ اللَّامِ قَدْ يَدُلُّ عَلَى فِعْلِ ارْتِدَاءِ الثَّوْبِ. وَ«شِتَوِيَّةً» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِـ«مَلَابِسَ».",
+      "usage_note_ar": "«مَلَابِسِي» مَفْعُولٌ بِهِ، وَالْيَاءُ مُضَافٌ إِلَيْهِ؛ وَ«عَادَةً» تُفِيدُ التَّكْرَارَ. وَفِي الْمِثَالِ الثَّانِي «مَحَلَّاتُ» فَاعِلٌ مُؤَخَّرٌ وَهُوَ مُضَافٌ إِلَى «الْمَلَابِسِ»، وَ«الْجَاهِزَةِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ خَالِدٍ «خَالِدٌ» فَاعِلٌ وَ«مَلْبَسِهِ» مُضَافٌ إِلَيْهِ، وَفِي مِثَالِ هِنْدٍ «مَلَابِسَ» مَفْعُولٌ بِهِ وَ«شِتَوِيَّةً» نَعْتُهُ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1963,7 +1966,36 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لبس",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثوب"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَلْبَسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 335,
+        "pdf_page": 338,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u10_048",
