@@ -4656,24 +4656,65 @@
     {
       "id": "ind_adjective_context_20261025_129",
       "arabic": "مُلَوَّثٌ",
-      "meaning_ar": "دَخَلَتْ فِيهِ مَوَادُّ غَرِيبَةٌ ضَارَّةٌ أَوْ غَيْرُ مَرْغُوبٍ فِيهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "دَخَلَتْ فِيهِ مَوَادُّ غَرِيبَةٌ ضَارَّةٌ أَوْ غَيْرُ مَرْغُوبٍ فِيهَا.",
+      "additional_meanings_ar": [
+        "مُلَطَّخٌ أَوْ مُتَّسِخٌ، وَيُقَالُ عَنِ الْمَاءِ وَالْهَوَاءِ وَنَحْوِهِمَا إِذَا خَالَطَهُمَا مَا يُفْسِدُهُمَا."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُلَوَّثَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ عَلَى «مُفَعَّلٍ» مِنْ «لَوَّثَ يُلَوِّثُ تَلْوِيثًا»، وَالْجَذْرُ «ل و ث». الْمُؤَنَّثُ «مُلَوَّثَةٌ»، وَمِنْ جَمْعِهِ «مُلَوَّثُونَ» وَ«مُلَوَّثَاتٌ». وَيَرِدُ «مُلَوَّثٌ بِشَيْءٍ»."
       ],
       "collocations": [
-        "مَاءٌ مُلَوَّثٌ"
+        "مَاءٌ مُلَوَّثٌ",
+        "ثَوْبٌ مُلَوَّثٌ بِالْحِبْرِ"
       ],
       "examples_ar": [
-        "مُنِعَ الشُّرْبُ مِنَ الْمَاءِ الْمُلَوَّثِ."
+        "عَادَ الطَّالِبُ مِنَ الْمَدْرَسَةِ، وَثَوْبُهُ مُلَوَّثٌ بِالْحِبْرِ.",
+        "صَارَتْ مِيَاهُ الْأَنْهَارِ وَالْبِحَارِ فِي الدُّوَلِ الصِّنَاعِيَّةِ مُلَوَّثَةً.",
+        "مُنِعَ الشُّرْبُ مِنَ الْمَاءِ الْمُلَوَّثِ."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِالْهَوَاءِ وَالْمَاءِ وَالتُّرْبَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ لِـ«عَادَ»، وَالْوَاوُ فِي «وَثَوْبُهُ» لِلْحَالِ، وَ«ثَوْبُهُ» مُبْتَدَأٌ وَ«مُلَوَّثٌ» خَبَرٌ. وَفِي مِثَالِ الْمِيَاهِ «مِيَاهُ» اسْمُ «صَارَتْ» وَ«مُلَوَّثَةً» خَبَرُهَا، وَجَاءَ الْخَبَرُ مُفْرَدًا مُؤَنَّثًا لِجَمْعِ غَيْرِ الْعَاقِلِ. وَالْمِثَالُ الْمَطْبُوعُ يُوَضِّحُ وَصْفَ الْمَاءِ، وَلَا يُسْتَخْدَمُ دَلِيلًا عَلَى حَالِ الْمِيَاهِ فِي كُلِّ بَلَدٍ. الْمُلَوَّثُ يَقَعُ عَلَيْهِ التَّلْوِيثُ، أَمَّا الْمُلَوِّثُ فَيُسَبِّبُهُ. وَفِي مِثَالِ الشُّرْبِ «الشُّرْبُ» نَائِبُ فَاعِلٍ، وَ«الْمُلَوَّثِ» نَعْتٌ مَجْرُورٌ.",
+      "synonyms": [
+        "مُلَطَّخٌ: فِيمَا عَلَيْهِ بُقَعٌ.",
+        "مُتَّسِخٌ: فِي وَصْفِ الثَّوْبِ وَمَا نَحَا نَحْوَهُ."
+      ],
+      "antonyms": [
+        "نَظِيفٌ: فِي وَصْفِ الثَّوْبِ.",
+        "غَيْرُ مُلَوَّثٍ: فِي وَصْفِ الْبِيئَةِ أَوِ الْمَاءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوث"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلَوَّثٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_context_20261025_130",

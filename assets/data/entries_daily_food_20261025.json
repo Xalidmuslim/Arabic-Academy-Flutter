@@ -1795,24 +1795,63 @@
     {
       "id": "editorial_daily_food_20261025_051",
       "arabic": "مُلُوحَةٌ",
-      "meaning_ar": "صِفَةُ الطَّعْمِ الَّتِي يَشْعُرُ بِهَا الْإِنْسَانُ عِنْدَ تَذَوُّقِ الْمِلْحِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "صِفَةُ الطَّعْمِ الَّتِي يَشْعُرُ بِهَا الْإِنْسَانُ عِنْدَ تَذَوُّقِ الْمِلْحِ.",
+      "additional_meanings_ar": [
+        "مِقْدَارُ الْمِلْحِ فِي الْمَاءِ أَوْ غَيْرِهِ، وَتُطْلَقُ كَذَلِكَ عَلَى صِفَةِ الطَّعْمِ الَّتِي يُحَسُّ بِهَا عِنْدَ وُجُودِ الْمِلْحِ.",
+        "مِقْدَارُ الْأَمْلَاحِ فِي الْمَاءِ أَوِ التُّرْبَةِ.",
+        "صِفَةُ طَعْمِ الْمِلْحِ فِي الطَّعَامِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ عَلَى «فُعُولَةٍ» مِنْ «مَلُحَ يَمْلُحُ»، وَالْجَذْرُ «م ل ح»."
       ],
       "collocations": [
-        "مُلُوحَةُ الطَّعَامِ"
+        "مُلُوحَةُ الطَّعَامِ",
+        "مُلُوحَةُ الْمَاءِ"
       ],
       "examples_ar": [
+        "مَاءُ الْبَحْرِ أَشَدُّ مُلُوحَةً مِنْ مِيَاهِ النَّهْرِ.",
         "زَادَتْ مُلُوحَةُ الْحَسَاءِ عَنِ الْمُعْتَادِ."
       ],
-      "usage_note_ar": "تَزْدَادُ بِزِيَادَةِ الْمِلْحِ فِي الْغَالِبِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مَاءُ» مُبْتَدَأٌ وَ«الْبَحْرِ» مُضَافٌ إِلَيْهِ، وَ«أَشَدُّ» خَبَرٌ، وَ«مُلُوحَةً» تَمْيِيزٌ مَنْصُوبٌ. وَ«مِيَاهِ» مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ إِلَى «النَّهْرِ». وَالْمُلُوحَةُ فِي وَصْفِ الْمَاءِ قَدْ تَدُلُّ عَلَى مِقْدَارٍ يُقَاسُ، أَمَّا فِي الطَّعَامِ فَقَدْ يُرَادُ بِهَا الطَّعْمُ الْمَحْسُوسُ. وَفِي مِثَالِ الْحَسَاءِ «مُلُوحَةُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْحَسَاءِ» مُضَافٌ إِلَيْهِ، وَ«الْمُعْتَادِ» مَجْرُورٌ بِـ«عَنْ».",
+      "synonyms": [
+        "طَعْمُ الْمِلْحِ: فِي سِيَاقِ التَّذَوُّقِ."
+      ],
+      "antonyms": [
+        "عُذُوبَةٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ مُقَارَنَةِ الْمَاءِ الْمَالِحِ وَالْعَذْبِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملح"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلُوحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_food_20261025_052",

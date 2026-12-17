@@ -3041,20 +3041,30 @@
     {
       "id": "l3u14_020",
       "arabic": "مُلُوحَةٌ",
-      "meaning_ar": "مِقْدَارُ الْمِلْحِ الْمَوْجُودِ فِي الْمَاءِ أَوِ التُّرْبَةِ.",
+      "meaning_ar": "مِقْدَارُ الْمِلْحِ الْمَوْجُودِ فِي الْمَاءِ أَوِ التُّرْبَةِ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ وَمَصْدَرٌ عَلَى «فُعُولَةٍ» مِنْ «مَلُحَ يَمْلُحُ»، وَالْجَذْرُ «م ل ح»."
       ],
       "collocations": [
-        "مُلُوحَةُ الْمَاءِ"
+        "مُلُوحَةُ الْمَاءِ",
+        "مُلُوحَةُ الطَّعَامِ"
       ],
       "examples_ar": [
+        "مَاءُ الْبَحْرِ أَشَدُّ مُلُوحَةً مِنْ مِيَاهِ النَّهْرِ.",
         "مُلُوحَةُ الْبَحْرِ مُرْتَفِعَةٌ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "طَعْمُ الْمِلْحِ: فِي سِيَاقِ التَّذَوُّقِ."
+      ],
+      "antonyms": [
+        "عُذُوبَةٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ مُقَارَنَةِ الْمَاءِ الْمَالِحِ وَالْعَذْبِ."
+      ],
+      "usage_note_ar": "«مَاءُ» مُبْتَدَأٌ وَ«الْبَحْرِ» مُضَافٌ إِلَيْهِ، وَ«أَشَدُّ» خَبَرٌ، وَ«مُلُوحَةً» تَمْيِيزٌ مَنْصُوبٌ. وَ«مِيَاهِ» مَجْرُورَةٌ بِـ«مِنْ» وَهِيَ مُضَافَةٌ إِلَى «النَّهْرِ». وَالْمُلُوحَةُ فِي وَصْفِ الْمَاءِ قَدْ تَدُلُّ عَلَى مِقْدَارٍ يُقَاسُ، أَمَّا فِي الطَّعَامِ فَقَدْ يُرَادُ بِهَا الطَّعْمُ الْمَحْسُوسُ. وَفِي «مُلُوحَةُ الْبَحْرِ مُرْتَفِعَةٌ» «مُلُوحَةُ» مُبْتَدَأٌ وَ«مُرْتَفِعَةٌ» خَبَرٌ.",
+      "additional_meanings_ar": [
+        "مِقْدَارُ الْمِلْحِ فِي الْمَاءِ أَوْ غَيْرِهِ، وَتُطْلَقُ كَذَلِكَ عَلَى صِفَةِ الطَّعْمِ الَّتِي يُحَسُّ بِهَا عِنْدَ وُجُودِ الْمِلْحِ.",
+        "مِقْدَارُ الْأَمْلَاحِ فِي الْمَاءِ أَوِ التُّرْبَةِ.",
+        "صِفَةُ طَعْمِ الْمِلْحِ فِي الطَّعَامِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3078,7 +3088,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملح"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلُوحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u14_021",
