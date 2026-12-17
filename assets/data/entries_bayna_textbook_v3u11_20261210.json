@@ -3073,25 +3073,31 @@
       "arabic": "نَدِمَ",
       "meaning_ar": "تَأَسَّفَ عَلَى مَا فَعَلَ أَوْ عَلَى مَا لَمْ يَفْعَلْ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ن د م»، عَلَى «فَعِلَ يَفْعَلُ». الْمَصْدَرُ «نَدَمٌ» وَ«نَدَامَةٌ»، وَالْأَمْرُ «اِنْدَمْ»، وَاسْمُ الْفَاعِلِ «نَادِمٌ». وَيَرِدُ مَعَ «عَلَى»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن د م». الْمُضَارِعُ «يَنْدَمُ»، وَالْأَمْرُ «اِنْدَمْ»، وَالْمَصْدَرُ «نَدَمٌ» وَ«نَدَامَةٌ»، وَاسْمُ الْفَاعِلِ «نَادِمٌ». وَيَرِدُ مَعَ «عَلَى» لِبَيَانِ مَا يُؤْسَفُ عَلَيْهِ."
       ],
       "examples_ar": [
+        "نَدِمَ عَلَى كُلِّ مَا وَقَعَ مِنْهُ.",
+        "نَدِمَ بَعْدَ فَوَاتِ الْأَوَانِ.",
         "نَدِمَ الطَّالِبُ عَلَى تَأْخِيرِ وَاجِبِهِ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«تَأْخِيرِ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ. وَالنَّدَمُ يَتَّجِهُ إِلَى مَا مَضَى؛ أَمَّا الْخَوْفُ فَقَدْ يَتَعَلَّقُ بِمَا سَيَأْتِي.",
+      "usage_note_ar": "«كُلِّ» مَجْرُورٌ بِـ«عَلَى» وَهُوَ مُضَافٌ. وَفِي مِثَالِ فَوَاتِ الْأَوَانِ «بَعْدَ» ظَرْفٌ مُضَافٌ وَ«فَوَاتِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الطَّالِبِ «تَأْخِيرِ» مَجْرُورٌ بِـ«عَلَى». وَ«التَّوْبَةُ» فِي سِيَاقِهَا تَتَضَمَّنُ النَّدَمَ وَلَا تَسَاوِيهِ فِي كُلِّ اسْتِعْمَالٍ.",
       "collocations": [
         "نَدِمَ عَلَى فِعْلِهِ",
-        "نَدَامَةٌ عَلَى التَّأْخِيرِ"
+        "نَدَامَةٌ عَلَى التَّأْخِيرِ",
+        "نَدِمَ بَعْدَ فَوَاتِ الْأَوَانِ"
       ],
       "synonyms": [
-        "تَأَسَّفَ: فِي مَعْنَى النَّدَمِ عَلَى الْفِعْلِ."
+        "أَسِفَ عَلَى",
+        "تَحَسَّرَ عَلَى: فِي النَّدَمِ عَلَى مَا فَاتَ."
       ],
       "antonyms": [
-        "رَضِيَ بِمَا فَعَلَ: مُقَابَلَةٌ سِيَاقِيَّةٌ."
+        "رَضِيَ بِمَا فَعَلَ: مُقَابِلٌ سِيَاقِيٌّ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3130,7 +3136,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=62",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَدِمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u11_054",
