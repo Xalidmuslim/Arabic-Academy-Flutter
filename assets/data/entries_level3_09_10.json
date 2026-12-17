@@ -794,25 +794,25 @@
     {
       "id": "l3u09_012",
       "arabic": "مَكَانَةٌ",
-      "meaning_ar": "مَنْزِلَةٌ أَوْ قَدْرٌ لِلشَّخْصِ عِنْدَ غَيْرِهِ.",
+      "meaning_ar": "مَنْزِلَةٌ أَوْ قَدْرٌ لِلشَّخْصِ عِنْدَ غَيْرِهِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، يُذْكَرُ فِي مَادَّةِ «م ك ن». وَيُجْمَعُ عَلَى «مَكَانَاتٍ» إِذَا أُرِيدَتْ مَنَازِلُ مُتَعَدِّدَةٌ."
+        "اِسْمٌ مُؤَنَّثٌ فِي مَعْنَى الْمَنْزِلَةِ. وَمِنْ جَمْعِهِ «مَكَانَاتٌ». وَلَا يُجْعَلُ مُجَرَّدُ التَّشَابُهِ مَعَ «مَكَانٍ» دَلِيلًا عَلَى تَسَاوِي الْمَعْنَيَيْنِ."
       ],
       "collocations": [
         "مَكَانَةٌ عَالِيَةٌ",
-        "مَكَانَةٌ مَرْمُوقَةٌ"
+        "مَكَانَةٌ مَرْمُوقَةٌ",
+        "مَكَانَةٌ رَفِيعَةٌ"
       ],
       "examples_ar": [
+        "أَوْصَلَهُ عِلْمُهُ إِلَى مَكَانَةٍ رَفِيعَةٍ.",
         "حَصَلَ الْعَالِمُ عَلَى مَكَانَةٍ عَالِيَةٍ."
       ],
       "synonyms": [
         "مَنْزِلَةٌ",
-        "قَدْرٌ: فِي مَعْنَى التَّقْدِيرِ."
+        "مَرْتَبَةٌ: فِيمَا يَتَعَلَّقُ بِمَوْقِعِ الشَّخْصِ بَيْنَ غَيْرِهِ."
       ],
-      "antonyms": [
-        "ضَعَةٌ: فِي مُقَابَلَةِ الْمَنْزِلَةِ الرَّفِيعَةِ، لَا فِي كُلِّ سِيَاقٍ."
-      ],
-      "usage_note_ar": "«الْعَالِمُ» فَاعِلٌ وَ«مَكَانَةٍ» مَجْرُورَةٌ بِـ«عَلَى»، وَ«عَالِيَةٍ» نَعْتٌ. وَ«الْمَكَانَةُ» مَنْزِلَةٌ أَوْ قَدْرٌ، أَمَّا «الْمَكَانُ» فَيَدُلُّ فِي الْأَصْلِ عَلَى الْمَوْضِعِ.",
+      "antonyms": [],
+      "usage_note_ar": "الْهَاءُ فِي «أَوْصَلَهُ» مَفْعُولٌ بِهِ، وَ«عِلْمُهُ» فَاعِلٌ مَرْفُوعٌ. وَ«مَكَانَةٍ» مَجْرُورَةٌ بِـ«إِلَى» فِي الْمَطْبُوعِ وَبِـ«عَلَى» فِي مِثَالِ الْعَالِمِ، وَ«رَفِيعَةٍ» وَ«عَالِيَةٍ» نَعْتَانِ فِي سِيَاقَيْهِمَا.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -856,7 +856,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 333,
+        "pdf_page": 336,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَكَانَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 333,
+        "pdf_page": 336,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u09_013",
