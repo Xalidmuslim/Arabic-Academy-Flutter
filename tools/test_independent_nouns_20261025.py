@@ -1608,6 +1608,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["book_references"], [])
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق"])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 345)
+                    elif entry["id"] == "ind_noun_environment_20261026_047":
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موج",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura10-aya22.html",
+                            "https://science.nasa.gov/ems/02_anatomy/",
+                        ])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 345)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
