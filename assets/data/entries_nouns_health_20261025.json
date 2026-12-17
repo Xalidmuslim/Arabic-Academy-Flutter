@@ -1600,24 +1600,58 @@
     {
       "id": "ind_noun_health_20261025_051",
       "arabic": "نَبْضٌ",
-      "meaning_ar": "حَرَكَةٌ مُنْتَظِمَةٌ تَنْتُجُ عَنْ انْقِبَاضِ الْقَلْبِ وَتَدَفُّقِ الدَّمِ.",
+      "meaning_ar": "حَرَكَةٌ مُنْتَظِمَةٌ تَنْتُجُ عَنْ انْقِبَاضِ الْقَلْبِ وَتَدَفُّقِ الدَّمِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَبَضَاتٌ"
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «ن ب ض». وَالْوَاحِدَةُ «نَبْضَةٌ»، وَجَمْعُهَا «نَبَضَاتٌ»."
       ],
       "collocations": [
-        "نَبْضُ الْقَلْبِ"
+        "نَبْضُ الْقَلْبِ",
+        "قِيَاسُ النَّبْضِ",
+        "نَبْضُ الْمَرِيضِ"
       ],
       "examples_ar": [
-        "قَاسَ الطَّبِيبُ نَبْضَ الْمَرِيضِ."
+        "قَاسَ الطَّبِيبُ نَبْضَ الْمَرِيضِ.",
+        "أَخَذَ قَلْبُ الْمَرِيضِ يَنْبِضُ نَبْضًا خَفِيفًا."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْحَرَكَةِ الْمُتَكَرِّرَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ وَ«نَبْضَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَ«قَلْبُ» اسْمُ «أَخَذَ»، وَجُمْلَةُ «يَنْبِضُ» خَبَرُهَا. وَ«نَبْضًا» مَفْعُولٌ مُطْلَقٌ وَ«خَفِيفًا» نَعْتٌ لَهُ. وَالْمَنْبِضُ شِرْيَانٌ يُجَسُّ فِيهِ النَّبْضُ، لَا النَّبْضُ نَفْسُهُ.",
+      "synonyms": [
+        "خَفَقَانٌ: فِيمَا يُنْسَبُ إِلَى حَرَكَةِ الْقَلْبِ، لَا فِي كُلِّ سِيَاقٍ طِبِّيٍّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبض"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَبْضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_052",

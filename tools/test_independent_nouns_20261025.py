@@ -1640,6 +1640,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["book_references"], [])
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشر"])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 349)
+                    elif entry["id"] == "ind_noun_health_20261025_051":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبض"])
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (351, 354, "left"))
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
