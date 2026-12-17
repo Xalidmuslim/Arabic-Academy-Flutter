@@ -795,24 +795,65 @@
     {
       "id": "editorial_daily_education_20261025_018",
       "arabic": "مُلَخَّصٌ",
-      "meaning_ar": "نَصٌّ قَصِيرٌ يَجْمَعُ الْأَفْكَارَ الرَّئِيسِيَّةَ مِنْ نَصٍّ أَطْوَلَ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "نَصٌّ قَصِيرٌ يَجْمَعُ الْأَفْكَارَ الرَّئِيسِيَّةَ مِنْ نَصٍّ أَطْوَلَ.",
+      "additional_meanings_ar": [
+        "كَلَامٌ مُوجَزٌ يَجْمَعُ أَهَمَّ مَعَانِي نَصٍّ أَوْ مَوْضُوعٍ أَطْوَلَ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمُ مَفْعُولٍ مُذَكَّرٌ عَلَى «مُفَعَّلٍ» مِنْ «لَخَّصَ يُلَخِّصُ تَلْخِيصًا»، وَالْجَذْرُ «ل خ ص». وَيُسْتَعْمَلُ اسْمًا لِحَاصِلِ التَّلْخِيصِ، وَمِنْ جَمْعِهِ «مُلَخَّصَاتٌ»."
       ],
       "collocations": [
-        "مُلَخَّصُ الدَّرْسِ"
+        "مُلَخَّصُ الدَّرْسِ",
+        "مُلَخَّصُ الْمُحَاضَرَةِ",
+        "مُلَخَّصَاتُ الدُّرُوسِ"
       ],
       "examples_ar": [
-        "كَتَبَ مُلَخَّصًا لِلْفَصْلِ الْأَوَّلِ."
+        "اسْتَمَعْتُ إِلَى مُلَخَّصِ الْمُحَاضَرَةِ.",
+        "اقْرَأْ مُلَخَّصَاتِ الدُّرُوسِ فِي أَيَّامِ الِاخْتِبَارَاتِ.",
+        "كَتَبَ مُلَخَّصًا لِلْفَصْلِ الْأَوَّلِ."
       ],
-      "usage_note_ar": "يَنْبَغِي أَنْ يَحْفَظَ الْمَعْنَى الْأَسَاسِيَّ دُونَ تَفَاصِيلَ كَثِيرَةٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُلَخَّصِ» مَجْرُورٌ بِـ«إِلَى» وَهُوَ مُضَافٌ إِلَى «الْمُحَاضَرَةِ». وَ«اقْرَأْ» أَمْرٌ، وَ«مُلَخَّصَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ لِجَمْعِ الْمُؤَنَّثِ السَّالِمِ، وَ«الدُّرُوسِ» مُضَافٌ إِلَيْهِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «مُلَخَّصًا» مَفْعُولٌ بِهِ؛ وَ«الطَّالِبَةُ» وَ«الْبَاحِثُ» فَاعِلَانِ فِي سِيَاقَيْهِمَا، وَاللَّامُ فِي «لِلدَّرْسِ» وَ«لِعَمَلِهِ» وَ«لِلْفَصْلِ» لِلصِّلَةِ بِمَوْضُوعِ التَّلْخِيصِ. وَ«مُلَخَّصٌ» بِفَتْحِ الْخَاءِ الْمُشَدَّدَةِ لِلْمَادَّةِ الْمُخْتَصَرَةِ، وَ«مُلَخِّصٌ» بِكَسْرِهَا لِمَنْ يُلَخِّصُ. وَقَوْلُنَا «النَّصُّ الْكَامِلُ» مُقَابَلَةٌ فِي طُولِ الْمَادَّةِ لَا ضِدٌّ لَازِمٌ فِي كُلِّ سِيَاقٍ.",
+      "synonyms": [
+        "خُلَاصَةٌ",
+        "مُوجَزٌ"
+      ],
+      "antonyms": [
+        "النَّصُّ الْكَامِلُ: مُقَابِلٌ سِيَاقِيٌّ فِي مِقْدَارِ التَّفْصِيلِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لخص"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُلَخَّصٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 336,
+        "pdf_page": 339,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_019",
