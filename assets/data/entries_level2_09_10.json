@@ -2656,18 +2656,24 @@
       "arabic": "مَنْدِيلٌ",
       "meaning_ar": "قِطْعَةٌ مِنْ وَرَقٍ أَوْ قُمَاشٍ نَسْتَعْمِلُهَا لِلْمَسْحِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَنَادِيلُ"
+        "اِسْمٌ مُذَكَّرٌ، يَرِدُ بِفَتْحِ الْمِيمِ «مَنْدِيلٌ» وَبِكَسْرِهَا «مِنْدِيلٌ»، وَزْنُهُ «مَفْعِيلٌ» أَوْ «مِفْعِيلٌ» عَلَى تَحْلِيلِهِ فِي جَذْرِ «ن د ل». وَجَمْعُهُ «مَنَادِيلُ»."
       ],
       "collocations": [
-        "مَنْدِيلٌ نَظِيفٌ"
+        "مَنْدِيلٌ نَظِيفٌ",
+        "مَنْدِيلٌ وَرَقِيٌّ"
       ],
       "examples_ar": [
-        "مَسَحْتُ يَدَيَّ بِمَنْدِيلٍ."
+        "مَسَحَ وَجْهَهُ مِنَ الْعَرَقِ بِالْمَنْدِيلِ.",
+        "مَسَحْتُ يَدَيَّ بِمَنْدِيلٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "خِرْقَةٌ لِلْمَسْحِ: وَصْفٌ لِلنَّوْعِ الْقُمَاشِيِّ دُونَ الْوَرَقِيِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«وَجْهَهُ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى ضَمِيرٍ، وَ«بِالْمَنْدِيلِ» جَارٌّ وَمَجْرُورٌ لِلْآلَةِ. وَفِي الْمِثَالِ الْآخَرِ «يَدَيَّ» مَفْعُولٌ بِهِ وَعَلَامَةُ نَصْبِهِ الْيَاءُ لِأَنَّهُ مُثَنَّى. طُبِعَ اللَّفْظُ بِفَتْحِ الْمِيمِ، وَأَثْبَتَ «الْوَسِيطُ» الْفَتْحَ وَالْكَسْرَ. وَالْمَادَّةُ لَا تَقْتَصِرُ فِي الِاسْتِعْمَالِ الْمُعَاصِرِ عَلَى الْقُطْنِ وَالْحَرِيرِ.",
+      "additional_meanings_ar": [
+        "قِطْعَةٌ مِنْ قُمَاشٍ أَوْ وَرَقٍ تُسْتَعْمَلُ لِلْمَسْحِ أَوِ التَّجْفِيفِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2691,7 +2697,38 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندل",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَنْدِيلُ?exact_search=true",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=%D9%85%D9%86%D8%AF%D9%84"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 340,
+        "pdf_page": 343,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنْدِيلٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 340,
+        "pdf_page": 343,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u10_006",
