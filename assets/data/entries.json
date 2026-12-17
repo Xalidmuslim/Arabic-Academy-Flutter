@@ -14837,20 +14837,25 @@
     {
       "id": "l1u4_032",
       "arabic": "مِنْ",
-      "meaning_ar": "حَرْفٌ يَدُلُّ عَلَى الْبِدَايَةِ أَوِ الْمَصْدَرِ بِحَسَبِ الْجُمْلَةِ.",
+      "meaning_ar": "حَرْفٌ يَدُلُّ عَلَى الْبِدَايَةِ أَوِ الْمَصْدَرِ بِحَسَبِ الْجُمْلَةِ.",
       "grammar": [
-        "حَرْفُ جَرٍّ"
+        "حَرْفُ جَرٍّ مَبْنِيٌّ عَلَى السُّكُونِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. وَتُفْتَحُ النُّونُ فِي «مِنَ الْبَيْتِ» لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَلَا جَذْرَ تَصْرِيفِيًّا يُفْتَرَضُ لَهُ فِي هَذَا التَّحْلِيلِ."
       ],
       "collocations": [
-        "مِنَ الْبَيْتِ"
+        "مِنَ الْبَيْتِ",
+        "مِنْ يَوْمِ الْأَحَدِ"
       ],
       "examples_ar": [
+        "مَشَيْتُ مِنَ الْبَيْتِ إِلَى الْجَامِعَةِ.",
+        "الْعُطْلَةُ مِنْ يَوْمِ الْأَحَدِ إِلَى يَوْمِ الْجُمُعَةِ.",
         "خَرَجْتُ مِنَ الْبَيْتِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «مِنَ الْبَيْتِ إِلَى الْجَامِعَةِ» «الْبَيْتِ» مَجْرُورٌ بِـ«مِنَ»، وَ«الْجَامِعَةِ» مَجْرُورَةٌ بِـ«إِلَى»؛ وَالسِّيَاقُ مَكَانِيٌّ. وَفِي مِثَالِ الْعُطْلَةِ «الْعُطْلَةُ» مُبْتَدَأٌ، وَ«مِنْ يَوْمِ الْأَحَدِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ، وَ«يَوْمِ» مَجْرُورٌ وَمُضَافٌ. وَفِي مِثَالِ الْخُرُوجِ «التَّاءُ» فَاعِلٌ وَ«الْبَيْتِ» مَجْرُورٌ بِـ«مِنَ». وَأَثْبَتَ الْكُوفِيُّونَ وَبَعْضُ الْبَصْرِيِّينَ ابْتِدَاءَ الْغَايَةِ الزَّمَانِيَّةِ بِـ«مِنْ»، وَتَأَوَّلَ جُمْهُورُ الْبَصْرِيِّينَ شَوَاهِدَهَا؛ وَالْمِثَالُ الْمَطْبُوعُ مِنَ الِاسْتِعْمَالِ الْمُعْتَمَدِ هُنَا. وَ«مِنْ» غَيْرُ «مَنْ» الَّتِي تَرِدُ لِلِاسْتِفْهَامِ أَوِ الشَّرْطِ أَوِ الْوَصْلِ.",
+      "additional_meanings_ar": [
+        "حَرْفُ جَرٍّ يَدُلُّ عَلَى ابْتِدَاءِ الْغَايَةِ فِي الْمَكَانِ أَوِ الزَّمَانِ، وَتَتَعَدَّدُ مَعَانِيهِ بِحَسَبِ السِّيَاقِ."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -14888,8 +14893,38 @@
       "source_group": "book1_chapter4_secondary",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=26"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=26",
+        "https://lib.rafed.net/view.php?b_id=1870&page=6&type=c_fbook",
+        "https://books.islamway.net/1/1064/549_03_aoudhh_almsalk_ila_Alfeyyat_Ibn_Malek.pdf#page=23"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِنْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u4_033",

@@ -3187,20 +3187,25 @@
     {
       "id": "l4draft04_023",
       "arabic": "مُنَاخٌ",
-      "meaning_ar": "حَالَةُ الْجَوِّ الْمُعْتَادَةُ فِي مَكَانٍ خِلَالَ زَمَنٍ طَوِيلٍ.",
+      "meaning_ar": "حَالَةُ الْجَوِّ الْمُعْتَادَةُ فِي مَكَانٍ خِلَالَ زَمَنٍ طَوِيلٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ، يُضْبَطُ بِضَمِّ الْمِيمِ وَفَتْحِ النُّونِ: «مُنَاخٌ». وَيَرِدُ جَمْعُهُ «مُنَاخَاتٌ» عِنْدَ الْحَدِيثِ عَنْ أَنْوَاعٍ أَوْ مَنَاطِقَ مُتَعَدِّدَةٍ."
       ],
       "collocations": [
-        "تَغَيُّرُ الْمُنَاخِ"
+        "تَغَيُّرُ الْمُنَاخِ",
+        "مُنَاخٌ مُعْتَدِلٌ",
+        "مُنَاخُ الْمِنْطَقَةِ"
       ],
       "examples_ar": [
-        "تَخْتَلِفُ النُّظُمُ الزِّرَاعِيَّةُ بِاخْتِلَافِ الْمُنَاخِ."
+        "مِصْرُ مُنَاخُهَا مُعْتَدِلٌ.",
+        "تَخْتَلِفُ النُّظُمُ الزِّرَاعِيَّةُ بِاخْتِلَافِ الْمُنَاخِ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "الْأَحْوَالُ الْجَوِّيَّةُ الْمُعْتَادَةُ فِي مَكَانٍ عَلَى مُدَّةٍ طَوِيلَةٍ، كَحَالَاتِ الْحَرَارَةِ وَالرِّيَاحِ وَالرُّطُوبَةِ."
+      ],
+      "usage_note_ar": "«مِصْرُ» مُبْتَدَأٌ، وَ«مُنَاخُهَا» مُبْتَدَأٌ ثَانٍ، وَ«مُعْتَدِلٌ» خَبَرُهُ، وَجُمْلَةُ «مُنَاخُهَا مُعْتَدِلٌ» خَبَرُ الْمُبْتَدَأِ الْأَوَّلِ. وَفِي مِثَالِ الزِّرَاعَةِ «النُّظُمُ» فَاعِلٌ وَ«الزِّرَاعِيَّةُ» نَعْتٌ. وَفِي مِثَالَيِ الِاخْتِلَافِ «الْمُنَاخُ» فَاعِلٌ، وَ«آخَرَ» مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«السَّاحِلِ» مُضَافٌ إِلَيْهِ وَ«الْجَبَلِ» مَعْطُوفٌ عَلَيْهِ. وَالْمُنَاخُ لِلْأَحْوَالِ الْمُعْتَادَةِ عَلَى مُدَّةٍ طَوِيلَةٍ، وَالطَّقْسُ حَالُ الْجَوِّ فِي وَقْتٍ مُعَيَّنٍ. وَمِثَالُ الْمَطْبُوعِ لِتَوْضِيحِ اللَّفْظِ، وَلَا يَصِفُ بِالتَّفْصِيلِ جَمِيعَ مَنَاطِقِ مِصْرَ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -3224,7 +3229,37 @@
           "attribution_note": "Independently authored thematic candidate for level four; chapter number and word selection NOT verified in publisher book."
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوخ",
+        "https://wmo.int/ar/almwdwat/almnakh"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَاخٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft04_024",
