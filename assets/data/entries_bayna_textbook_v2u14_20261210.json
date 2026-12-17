@@ -1713,22 +1713,25 @@
       "arabic": "نَهَارٌ",
       "meaning_ar": "الْجُزْءُ الْمُضِيءُ مِنَ الْيَوْمِ، وَهُوَ مُقَابِلُ اللَّيْلِ.",
       "grammar": [
-        "اسْمُ زَمَانٍ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ن ه ر». وَيَأْتِي مَنْصُوبًا عَلَى الظَّرْفِيَّةِ نَحْوَ «نَهَارًا»."
+        "اِسْمُ زَمَانٍ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «ن ه ر». وَمِنْ جَمْعِهِ فِي «الْوَسِيطِ» «أَنْهُرٌ» وَ«نُهُرٌ». وَيَأْتِي مَنْصُوبًا عَلَى الظَّرْفِيَّةِ كَمَا فِي «نَهَارًا»."
       ],
       "synonyms": [],
       "antonyms": [
-        "لَيْلٌ: فِي تَقْسِيمِ الْيَوْمِ إِلَى نَهَارٍ وَلَيْلٍ."
+        "لَيْلٌ"
       ],
       "collocations": [
-        "فِي وَضَحِ النَّهَارِ"
+        "فِي وَضَحِ النَّهَارِ",
+        "طُولَ النَّهَارِ"
       ],
       "examples_ar": [
+        "وَاللَّهُ يُقَدِّرُ اللَّيْلَ وَالنَّهَارَ",
         "يَفْتَحُ الْمَتْجَرُ نَهَارًا وَيُغْلِقُ لَيْلًا."
       ],
-      "usage_note_ar": "«نَهَارًا» وَ«لَيْلًا» ظَرْفَا زَمَانٍ مَنْصُوبَانِ. وَ«يَوْمٌ» لَفْظٌ أَوْسَعُ؛ فَقَدْ يَشْمَلُ اللَّيْلَ وَالنَّهَارَ مَعًا.",
+      "usage_note_ar": "«اللَّهُ» مُبْتَدَأٌ وَجُمْلَةُ «يُقَدِّرُ» خَبَرُهُ، وَ«اللَّيْلَ» مَفْعُولٌ بِهِ وَ«النَّهَارَ» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ الْمَتْجَرِ «الْمَتْجَرُ» فَاعِلٌ وَ«نَهَارًا» وَ«لَيْلًا» ظَرْفَا زَمَانٍ. وَيَبْدَأُ النَّهَارُ فِي تَعْرِيفِ الْمَطْبُوعِ وَ«الْوَسِيطِ» مِنْ طُلُوعِ الْفَجْرِ، وَقَدْ يُرَادُ بِهِ فِي الْعُرْفِ مَا بَيْنَ طُلُوعِ الشَّمْسِ وَغُرُوبِهَا. وَ«الْيَوْمُ» قَدْ يَشْمَلُ اللَّيْلَ وَالنَّهَارَ مَعًا.",
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1766,9 +1769,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهر",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ليل"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ليل",
+        "https://quran.com/73/20",
+        "https://www.islamweb.net/ar/library/content/45/4455/النون-مع-الهاء-وما-يثلثهما"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَهَارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "73:20"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u14_060",

@@ -2946,18 +2946,28 @@
       "arabic": "نِهَايَةٌ",
       "meaning_ar": "آخِرُ شَيْءٍ أَوْ عَمَلٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نِهَايَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ن ه ي»، وَجَمْعُهُ «نِهَايَاتٌ». وَمِنْ صِيَغِ الْمَادَّةِ «اِنْتَهَى» وَ«مُنْتَهًى»."
       ],
       "collocations": [
-        "نِهَايَةُ الْيَوْمِ"
+        "نِهَايَةُ الْيَوْمِ",
+        "نِهَايَةُ الْحَفْلِ"
       ],
       "examples_ar": [
+        "شَهِدْنَا بِدَايَةَ الْحَفْلِ وَلَمْ نَشْهَدْ نِهَايَتَهُ.",
+        "يَعُودُ الطُّلَّابُ إِلَى مَنَازِلِهِمْ بَعْدَ نِهَايَةِ الْيَوْمِ الدِّرَاسِيِّ.",
+        "لِكُلِّ بِدَايَةٍ نِهَايَةٌ.",
+        "الْمَوْتُ نِهَايَةُ كُلِّ حَيٍّ.",
         "رَاجَعَ وَلِيدٌ مَا فَعَلَهُ فِي نِهَايَةِ الْيَوْمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "آخِرٌ",
+        "مُنْتَهًى: فِي مَا يَقِفُ عِنْدَهُ الشَّيْءُ."
+      ],
+      "antonyms": [
+        "بِدَايَةٌ"
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«بِدَايَةَ» وَ«نِهَايَتَهُ» مَفْعُولَانِ لِفِعْلَيْ شُهُودٍ مُخْتَلِفَيْنِ، وَ«نَشْهَدْ» مَجْزُومٌ بِـ«لَمْ». وَفِي مِثَالِ الطُّلَّابِ «بَعْدَ» ظَرْفٌ، وَ«نِهَايَةِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْيَوْمِ»، وَ«الدِّرَاسِيِّ» نَعْتٌ. وَفِي «لِكُلِّ بِدَايَةٍ نِهَايَةٌ» الْخَبَرُ مُقَدَّمٌ وَالْمُبْتَدَأُ مُؤَخَّرٌ. وَ«الْمَوْتُ» مُبْتَدَأٌ وَ«نِهَايَةُ» خَبَرٌ مُضَافٌ. وَفِي مِثَالِ وَلِيدٍ «فِي نِهَايَةِ» يُبَيِّنُ وَقْتَ الْمُرَاجَعَةِ إِذَا تَعَلَّقَ بِـ«رَاجَعَ».",
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -2981,7 +2991,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهي"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِهَايَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u16_016",

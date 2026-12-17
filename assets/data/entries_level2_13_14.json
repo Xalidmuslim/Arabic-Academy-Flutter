@@ -2284,20 +2284,28 @@
     {
       "id": "l2u13_029",
       "arabic": "نَمَّى",
-      "meaning_ar": "جَعَلَ الشَّيْءَ يَزْدَادُ وَيَتَحَسَّنُ.",
+      "meaning_ar": "جَعَلَ الشَّيْءَ يَزْدَادُ وَيَتَحَسَّنُ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُنَمِّي"
+        "فِعْلٌ مُتَعَدٍّ عَلَى «فَعَّلَ» مِنْ مَادَّةِ النُّمُوِّ؛ الْمُضَارِعُ «يُنَمِّي»، وَالْأَمْرُ «نَمِّ»، وَالْمَصْدَرُ «تَنْمِيَةٌ»، وَاسْمُ الْفَاعِلِ «مُنَمٍّ»، وَاسْمُ الْمَفْعُولِ «مُنَمًّى»."
       ],
       "collocations": [
-        "نَمَّى الِاقْتِصَادَ"
+        "نَمَّى الِاقْتِصَادَ",
+        "نَمَّى مَوَارِدَهُ",
+        "تَنْمِيَةُ الْمَهَارَاتِ"
       ],
       "examples_ar": [
-        "نَمَّتِ الدَّوْلَةُ مَوَارِدَهَا."
+        "يُنَمِّي الْمُوَاطِنُ وَطَنَهُ بِالْعَمَلِ وَالْعِلْمِ.",
+        "نَمَّتِ الدَّوْلَةُ مَوَارِدَهَا."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "أَنْمَى",
+        "زَادَ: إِذَا تَعَدَّى إِلَى الشَّيْءِ."
+      ],
+      "antonyms": [
+        "أَنْقَصَ: فِي مَعْنَى إِحْدَاثِ النَّقْصِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«الْمُوَاطِنُ» فَاعِلٌ، وَ«وَطَنَهُ» مَفْعُولٌ بِهِ، وَ«الْعِلْمِ» مَعْطُوفٌ عَلَى «الْعَمَلِ» الْمَجْرُورِ بِالْبَاءِ. وَفِي مِثَالِ الدَّوْلَةِ «الدَّوْلَةُ» فَاعِلٌ، وَ«مَوَارِدَهَا» مَفْعُولٌ بِهِ، وَكُسِرَتْ تَاءُ التَّأْنِيثِ فِي الْوَصْلِ. لَا تُسْقَطُ شَدَّةُ الْمِيمِ؛ فَهِيَ تُفَرِّقُ بَيْنَ هَذِهِ الصِّيغَةِ وَالثُّلَاثِيِّ.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -2321,7 +2329,36 @@
         }
       ],
       "source_group": "level2_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نمو"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "right",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَمَّى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "right",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u13_030",
