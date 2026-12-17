@@ -3423,28 +3423,34 @@
       "arabic": "مَنَامٌ",
       "meaning_ar": "حَالُ النَّوْمِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنْ «ن و م». وَهُوَ مَصْدَرٌ مِيمِيٌّ لِـ«نَامَ يَنَامُ» فِي مَعْنَى النَّوْمِ، وَوَزْنُهُ «مَفْعَلٌ» فِي الْأَصْلِ قَبْلَ الْإِعْلَالِ."
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ن و م»، عَلَى «مَفْعَلٍ» قَبْلَ الْإِعْلَالِ، وَهُوَ فِي هَذَا الْمَعْنَى مَصْدَرٌ مِيمِيٌّ مِنْ «نَامَ يَنَامُ»."
       ],
       "examples_ar": [
+        "وَجَدْتُهُ غَارِقًا فِي مَنَامِهِ.",
+        "إِنِّي أَرَى فِي الْمَنَامِ أَنِّي أَذْبَحُكَ",
         "رَأَى الطِّفْلُ طَيْرًا فِي الْمَنَامِ."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«طَيْرًا» مَفْعُولٌ بِهِ، وَ«الْمَنَامِ» مَجْرُورٌ بِـ«فِي». وَ«فِي الْمَنَامِ» فِي حَالِ النَّوْمِ، أَمَّا «رَأَى مَنَامًا» فَالْمُرَادُ مَا رَآهُ.",
+      "usage_note_ar": "«غَارِقًا» مَفْعُولٌ بِهِ ثَانٍ لِـ«وَجَدَ» إِذَا كَانَتْ بِمَعْنَى «عَلِمَ»، وَيَجُوزُ الْحَالُ إِذَا كَانَ الْمُرَادُ الْعُثُورَ عَلَيْهِ. وَ«فِي مَنَامِهِ» جَارٌّ وَمَجْرُورٌ. وَفِي الشَّاهِدِ الْيَاءُ اسْمُ «إِنَّ»، وَجُمْلَةُ «أَرَى» خَبَرُهَا، وَ«أَنِّي أَذْبَحُكَ» مَصْدَرٌ مُؤَوَّلٌ يَدُلُّ عَلَى مَضْمُونِ الرُّؤْيَا. وَفِي مِثَالِ الطِّفْلِ «الطِّفْلُ» فَاعِلٌ وَ«طَيْرًا» مَفْعُولٌ بِهِ. وَ«الْمَنَامُ» فِي «رَآهُ فِي الْمَنَامِ» حَالُ النَّوْمِ، وَ«الرُّؤْيَا» مَا رَآهُ النَّائِمُ.",
       "collocations": [
         "فِي الْمَنَامِ",
-        "رَأَى مَنَامًا"
+        "رَأَى مَنَامًا",
+        "رَأَى فِي الْمَنَامِ",
+        "غَارِقٌ فِي مَنَامِهِ"
       ],
       "synonyms": [
-        "نَوْمٌ: فِي الْحَالِ.",
-        "رُؤْيَا: فِيمَا يُرَى."
+        "نَوْمٌ: فِي الْمَعْنَى الْمَطْبُوعِ."
       ],
       "antonyms": [
-        "يَقَظَةٌ: فِي مُقَابَلَةِ النَّوْمِ."
+        "يَقَظَةٌ: فِي مُقَابَلَةِ حَالِ النَّوْمِ."
       ],
       "additional_meanings_ar": [
+        "نَوْمٌ، وَمِنْهُ «فِي الْمَنَامِ» أَيْ فِي حَالِ النَّوْمِ.",
         "مَا يَرَاهُ النَّائِمُ فِي نَوْمِهِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3481,9 +3487,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوم",
+        "https://quran.ksu.edu.sa/tafseer/saadi/sura37-aya102.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنَامٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:102"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_064",

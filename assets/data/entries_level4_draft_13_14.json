@@ -541,25 +541,30 @@
     {
       "id": "l4u13_012",
       "arabic": "مُنَاقَشَةٌ",
-      "meaning_ar": "تَبَادُلُ الْآرَاءِ وَالْأَدِلَّةِ فِي مَوْضُوعٍ.",
+      "meaning_ar": "تَبَادُلُ الْآرَاءِ وَالْأَدِلَّةِ فِي مَوْضُوعٍ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «نَاقَشَ يُنَاقِشُ»، وَجَذْرُهُ «ن ق ش». جَمْعُهُ «مُنَاقَشَاتٌ». وَيُضَافُ إِلَى الْمَوْضُوعِ الَّذِي يُنَاقَشُ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «نَاقَشَ يُنَاقِشُ»، بِجَذْرِ «ن ق ش». وَجَمْعُهُ «مُنَاقَشَاتٌ»."
       ],
       "collocations": [
         "مُنَاقَشَةٌ عَلَنِيَّةٌ",
         "مُنَاقَشَةُ الْأَسْبَابِ",
-        "مُنَاقَشَةُ مَسْأَلَةٍ"
+        "مُنَاقَشَةُ مَسْأَلَةٍ",
+        "مُنَاقَشَةُ الرِّسَالَةِ",
+        "دَارَتْ مُنَاقَشَةٌ حَوْلَ الْمَوْضُوعِ"
       ],
       "examples_ar": [
-        "جَرَتْ مُنَاقَشَةٌ هَادِئَةٌ بَيْنَ الطُّلَّابِ."
+        "دَارَتْ مُنَاقَشَاتٌ كَثِيرَةٌ حَوْلَ الْمَوْضُوعَاتِ الْمَطْرُوحَةِ.",
+        "جَرَتْ مُنَاقَشَةٌ هَادِئَةٌ بَيْنَ الطُّلَّابِ."
       ],
       "synonyms": [
-        "حِوَارٌ: عِنْدَ تَبَادُلِ الْآرَاءِ.",
-        "مُبَاحَثَةٌ: فِي تَدَارُسِ مَوْضُوعٍ."
+        "نِقَاشٌ",
+        "حِوَارٌ: فِي سِيَاقِ تَبَادُلِ الْآرَاءِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«مُنَاقَشَةٌ» فَاعِلٌ، وَ«هَادِئَةٌ» نَعْتٌ، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ. وَالْمُنَاقَشَةُ لَا تَقْتَضِي خِصَامًا؛ فَقَدْ يُنَاقِشُ النَّاسُ مَسْأَلَةً وَهُمْ مُتَّفِقُونَ فِي أَصْلِهَا.",
+      "additional_meanings_ar": [
+        "تَبَادُلُ الْآرَاءِ فِي مَوْضُوعٍ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ، لِفَهْمِهِ أَوِ الْوُصُولِ إِلَى حَلٍّ."
+      ],
+      "usage_note_ar": "«مُنَاقَشَاتٌ» فَاعِلٌ مَرْفُوعٌ، وَ«كَثِيرَةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ، وَ«حَوْلَ» ظَرْفٌ مُضَافٌ، وَ«الْمَطْرُوحَةِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الرِّسَالَةِ «مُنَاقَشَةَ» مَفْعُولٌ بِهِ مُضَافٌ، وَفِي مِثَالَيِ الْفَصْلِ وَالطُّلَّابِ «مُنَاقَشَةٌ» فَاعِلٌ وَ«هَادِئَةٌ» نَعْتٌ. وَلَا يَلْزَمُ أَنْ تَكُونَ كُلُّ مُنَاقَشَةٍ مُنَاظَرَةً بَيْنَ مُتَخَالِفَيْنِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -602,31 +607,62 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=82",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقش"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَاقَشَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u13_013",
       "arabic": "مُنَاظَرَةٌ",
-      "meaning_ar": "حِوَارٌ مُنَظَّمٌ يَعْرِضُ فِيهِ طَرَفَانِ حُجَجَهُمَا.",
+      "meaning_ar": "حِوَارٌ مُنَظَّمٌ يَعْرِضُ فِيهِ طَرَفَانِ حُجَجَهُمَا.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «نَاظَرَ» وَجَذْرُهُ «ن ظ ر». وَيُسْتَعْمَلُ اسْمًا لِلْحِوَارِ الْمُنَظَّمِ؛ مُثَنَّاهُ «مُنَاظَرَتَانِ» وَجَمْعُهُ «مُنَاظَرَاتٌ»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «نَاظَرَ يُنَاظِرُ»، بِجَذْرِ «ن ظ ر». وَجَمْعُهُ «مُنَاظَرَاتٌ»."
       ],
       "collocations": [
         "مُنَاظَرَةٌ عِلْمِيَّةٌ",
         "عَقَدَ مُنَاظَرَةً",
-        "مُنَاظَرَةٌ بَيْنَ بَاحِثَيْنِ"
+        "مُنَاظَرَةٌ بَيْنَ بَاحِثَيْنِ",
+        "جَرَتْ مُنَاظَرَةٌ"
       ],
       "examples_ar": [
+        "جَرَتْ مُنَاظَرَةٌ بَيْنَ الْعَالِمَيْنِ، شَهِدَهَا عُلَمَاءُ الْمَدِينَةِ.",
         "شَاهَدْتُ مُنَاظَرَةً عَنْ التَّعْلِيمِ.",
         "عَقَدَ النَّادِي مُنَاظَرَاتٍ بَيْنَ الطُّلَّابِ."
       ],
       "synonyms": [
-        "مُجَادَلَةٌ: فِي تَبَادُلِ الْحُجَجِ.",
-        "حِوَارٌ مُنَظَّمٌ: فِي صُورَةِ اللِّقَاءِ، لَا كُلُّ حِوَارٍ مُنَاظَرَةً."
+        "جِدَالٌ: فِي مَعْنَى تَبَادُلِ الْحُجَجِ.",
+        "نِقَاشٌ: إِذَا كَانَ فِيهِ احْتِجَاجٌ بَيْنَ طَرَفَيْنِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«مُنَاظَرَةً» فِي الْمِثَالِ الْأَوَّلِ مَفْعُولٌ بِهِ بِالْفَتْحَةِ، وَ«مُنَاظَرَاتٍ» فِي الثَّانِي وَفِي الدَّرْسِ مَفْعُولٌ بِهِ بِالْكَسْرَةِ. تُرَكِّزُ الْمُنَاظَرَةُ عَلَى عَرْضِ الْحُجَجِ، وَلَا تَعْنِي خُصُومَةً شَخْصِيَّةً.",
+      "additional_meanings_ar": [
+        "حِوَارٌ يَعْرِضُ فِيهِ كُلُّ طَرَفٍ حُجَّتَهُ وَيُنَاقِشُ حُجَّةَ الطَّرَفِ الْآخَرِ."
+      ],
+      "usage_note_ar": "«مُنَاظَرَةٌ» فَاعِلٌ فِي «جَرَتْ مُنَاظَرَةٌ»، وَ«بَيْنَ» ظَرْفٌ مُضَافٌ إِلَى «الْعَالِمَيْنِ»، وَالْيَاءُ عَلَامَةُ جَرِّ الْمُثَنَّى. وَالْهَاءُ فِي «شَهِدَهَا» مَفْعُولٌ بِهِ، وَ«عُلَمَاءُ» فَاعِلٌ. وَفِي مِثَالِ الْمُشَاهَدَةِ «مُنَاظَرَةً» مَفْعُولٌ بِهِ، وَفِي مِثَالِ النَّادِي «مُنَاظَرَاتٍ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَالْمُنَاظَرَةُ أَخَصُّ مِنَ الْحِوَارِ لِأَنَّ فِيهَا احْتِجَاجًا وَمُقَابَلَةً بَيْنَ الْآرَاءِ.",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
         "book": 4,
@@ -669,7 +705,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=187",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نظر"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَاظَرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4u13_014",

@@ -3086,24 +3086,64 @@
     {
       "id": "ind_noun_health_20261025_086",
       "arabic": "مَنَاعَةٌ",
-      "meaning_ar": "قُدْرَةُ الْجِسْمِ عَلَى التَّعَرُّفِ إِلَى بَعْضِ الْمُسَبِّبَاتِ الضَّارَّةِ وَمُقَاوَمَتِهَا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قُدْرَةُ الْجِسْمِ عَلَى التَّعَرُّفِ إِلَى بَعْضِ الْمُسَبِّبَاتِ الضَّارَّةِ وَمُقَاوَمَتِهَا.",
+      "additional_meanings_ar": [
+        "قُدْرَةُ الْجِسْمِ عَلَى الدِّفَاعِ عَنْ نَفْسِهِ فِي مُوَاجَهَةِ عَوَامِلَ تُسَبِّبُ بَعْضَ الْأَمْرَاضِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعَالَةٍ» مِنْ «م ن ع»، وَيُسْتَعْمَلُ غَالِبًا مُفْرَدًا فِي الْمَعْنَى الطِّبِّيِّ."
       ],
       "collocations": [
-        "جِهَازُ الْمَنَاعَةِ"
+        "جِهَازُ الْمَنَاعَةِ",
+        "مَنَاعَةُ الْجِسْمِ"
       ],
       "examples_ar": [
-        "دَرَسَ الطَّالِبُ دَوْرَ الْمَنَاعَةِ."
+        "زَوَّدَ اللَّهُ الْجِسْمَ بِمَنَاعَةٍ تَحْمِيهِ مِنْ أَمْرَاضٍ كَثِيرَةٍ.",
+        "إِذَا فَقَدَ الْجِسْمُ الْمَنَاعَةَ، حَلَّتْ بِهِ أَمْرَاضٌ كَثِيرَةٌ.",
+        "دَرَسَ الطَّالِبُ دَوْرَ الْمَنَاعَةِ."
       ],
-      "usage_note_ar": "تَتَعَلَّقُ بِآلِيَّاتِ دِفَاعٍ مُتَعَدِّدَةٍ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي «زَوَّدَ اللَّهُ الْجِسْمَ بِمَنَاعَةٍ» «الْجِسْمَ» مَفْعُولٌ بِهِ وَ«بِمَنَاعَةٍ» جَارٌّ وَمَجْرُورٌ، وَجُمْلَةُ «تَحْمِيهِ» نَعْتٌ لِـ«مَنَاعَةٍ». وَفِي الْمِثَالِ الثَّانِي «الْمَنَاعَةَ» مَفْعُولٌ بِهِ وَ«أَمْرَاضٌ» فَاعِلٌ مُؤَخَّرٌ. وَفِي الْأَمْثِلَةِ الْأُخْرَى «دَوْرَ» مَفْعُولٌ بِهِ، وَ«جِهَازُ» فَاعِلٌ، وَ«صِحَّةِ» مَجْرُورَةٌ بِـ«عَلَى». الْمَنَاعَةُ وَصْفٌ لِقُدْرَةِ الدِّفَاعِ، وَ«جِهَازُ الْمَنَاعَةِ» اسْمٌ لِلْجِهَازِ الَّذِي يُؤَدِّي وَظِيفَةَ الدِّفَاعِ. وَلَا تَعْنِي الْمَنَاعَةُ أَنَّ الْجِسْمَ لَا يُصَابُ بِأَيِّ مَرَضٍ.",
+      "synonyms": [
+        "حَصَانَةٌ: فِي الْمَعْنَى الطِّبِّيِّ."
+      ],
+      "antonyms": [
+        "ضَعْفُ الْمَنَاعَةِ: مُقَابِلٌ سِيَاقِيٌّ لِقُوَّتِهَا."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/منع",
+        "https://www.who.int/ar/news-room/feature-stories/detail/how-do-vaccines-work"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنَاعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_087",

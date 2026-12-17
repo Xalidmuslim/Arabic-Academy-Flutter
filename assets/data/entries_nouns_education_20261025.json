@@ -3087,23 +3087,60 @@
       "id": "ind_noun_education_20261025_075",
       "arabic": "مُنَاقَشَةٌ",
       "meaning_ar": "حِوَارٌ تُعْرَضُ فِيهِ الْأَفْكَارُ وَتُفْحَصُ حُجَجُهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "تَبَادُلُ الْآرَاءِ فِي مَوْضُوعٍ بَيْنَ طَرَفَيْنِ أَوْ أَكْثَرَ، لِفَهْمِهِ أَوِ الْوُصُولِ إِلَى حَلٍّ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُنَاقَشَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «نَاقَشَ يُنَاقِشُ»، بِجَذْرِ «ن ق ش». وَجَمْعُهُ «مُنَاقَشَاتٌ»."
       ],
       "collocations": [
-        "مُنَاقَشَةُ رِسَالَةٍ"
+        "مُنَاقَشَةُ رِسَالَةٍ",
+        "مُنَاقَشَةُ الرِّسَالَةِ",
+        "دَارَتْ مُنَاقَشَةٌ حَوْلَ الْمَوْضُوعِ"
       ],
       "examples_ar": [
-        "حَضَرَ الْبَاحِثُ مُنَاقَشَةَ الرِّسَالَةِ."
+        "دَارَتْ مُنَاقَشَاتٌ كَثِيرَةٌ حَوْلَ الْمَوْضُوعَاتِ الْمَطْرُوحَةِ.",
+        "حَضَرَ الْبَاحِثُ مُنَاقَشَةَ الرِّسَالَةِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الدُّرُوسِ وَالْعُلُومِ وَالِاجْتِمَاعَاتِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مُنَاقَشَاتٌ» فَاعِلٌ مَرْفُوعٌ، وَ«كَثِيرَةٌ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ، وَ«حَوْلَ» ظَرْفٌ مُضَافٌ، وَ«الْمَطْرُوحَةِ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الرِّسَالَةِ «مُنَاقَشَةَ» مَفْعُولٌ بِهِ مُضَافٌ، وَفِي مِثَالَيِ الْفَصْلِ وَالطُّلَّابِ «مُنَاقَشَةٌ» فَاعِلٌ وَ«هَادِئَةٌ» نَعْتٌ. وَلَا يَلْزَمُ أَنْ تَكُونَ كُلُّ مُنَاقَشَةٍ مُنَاظَرَةً بَيْنَ مُتَخَالِفَيْنِ.",
+      "synonyms": [
+        "نِقَاشٌ",
+        "حِوَارٌ: فِي سِيَاقِ تَبَادُلِ الْآرَاءِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نقش"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَاقَشَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_076",

@@ -1568,6 +1568,15 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (332, 335, "left"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم", "https://quran.com/9/21", "https://quran.com/14/40"])
+                    elif entry["id"] in {"ind_noun_health_20261025_086", "ind_noun_commerce_20261026_103", "ind_noun_education_20261025_075"}:
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (339, 342, "left"))
+                        root, extra = {
+                            "ind_noun_health_20261025_086": ("منع", ["https://www.who.int/ar/news-room/feature-stories/detail/how-do-vaccines-work"]),
+                            "ind_noun_commerce_20261026_103": ("نفس", []),
+                            "ind_noun_education_20261025_075": ("نقش", []),
+                        }[entry["id"]]
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/" + root, *extra])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
