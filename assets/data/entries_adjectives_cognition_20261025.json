@@ -2440,22 +2440,25 @@
       "id": "ind_adjective_cognition_20261025_077",
       "arabic": "مَقْبُولٌ",
       "meaning_ar": "وَافَقَ عَلَيْهِ مَنْ يَمْلِكُ الْقَبُولَ أَوْ وَافَقَ الْمِعْيَارَ الْمَطْلُوبَ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا وَافَقَ عَلَيْهِ شَخْصٌ أَوْ جِهَةٌ، أَوْ مَا وَافَقَ مِعْيَارًا مُعْتَمَدًا."
+      ],
       "grammar": [
-        "صِفَةٌ، وَهِيَ اسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «قَبِلَ يَقْبَلُ»، وَالْجَذْرُ «ق ب ل»، وَالْمُؤَنَّثُ «مَقْبُولَةٌ»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٌ» مِنْ «قَبِلَ يَقْبَلُ» مِنْ «ق ب ل». وَالْمُؤَنَّثُ «مَقْبُولَةٌ»."
       ],
       "collocations": [
         "جَوَابٌ مَقْبُولٌ"
       ],
       "examples_ar": [
+        "عَرَضَ الْكَاتِبُ أَفْكَارًا غَيْرَ مَقْبُولَةٍ مِنْ مُجْتَمَعِهِ.",
         "كَانَتِ الْإِجَابَةُ مَقْبُولَةً فِي الِاخْتِبَارِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ الْقَبُولُ بِحَسَبِ النِّظَامِ وَالْمَعْيَارِ. «مَقْبُولَةٍ» نَعْتٌ مَجْرُورٌ لِـ«صُورَةٍ» فِي الدَّرْسِ. وَهُنَا الْمَعْنَى أَنَّ الْأَدَاءَ يَفِي بِالْمَطْلُوبِ، لَا أَنَّ شَخْصًا وَافَقَ عَلَيْهِ.",
+      "usage_note_ar": "«الْكَاتِبُ» فَاعِلٌ وَ«أَفْكَارًا» مَفْعُولٌ بِهِ وَ«غَيْرَ» نَعْتٌ مَنْصُوبٌ. وَ«مَقْبُولَةٍ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الِاخْتِبَارِ «مَقْبُولَةً» خَبَرُ «كَانَ». وَقَدْ يَكُونُ الشَّيْءُ مَقْبُولًا لِاسْتِيفَاءِ الشَّرْطِ، دُونَ أَنْ يَكُونَ مُمْتَازًا.",
       "synonyms": [
-        "مُرْضٍ: فِي وَصْفِ أَدَاءٍ يَفِي بِالْمَطْلُوبِ."
+        "مَرْضِيٌّ: فِيمَا يَرْضَى بِهِ الشَّخْصُ."
       ],
       "antonyms": [
-        "مَرْفُوضٌ: فِيمَا يُقْبَلُ أَوْ يُرْفَضُ."
+        "مَرْفُوضٌ"
       ],
       "book_references": [
         {
@@ -2480,7 +2483,34 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَقْبُولٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_078",

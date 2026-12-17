@@ -313,23 +313,59 @@
       "id": "editorial_home_20261025_010",
       "arabic": "مِقْبَضٌ",
       "meaning_ar": "جُزْءٌ مِنْ شَيْءٍ يُمْسَكُ بِالْيَدِ لِفَتْحِهِ أَوْ حَمْلِهِ أَوْ تَحْرِيكِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "جُزْءٌ يُمْسَكُ بِالْيَدِ لِفَتْحِ شَيْءٍ أَوْ حَمْلِهِ أَوْ تَحْرِيكِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ق ب ض». ضَبْطُ الْمَطْبُوعِ «مِقْبَضٌ» عَلَى «مِفْعَلٍ»، وَجَمْعُهُ «مَقَابِضُ». وَأَثْبَتَ «الْوَسِيطُ» «مَقْبَضٌ» وَ«مَقْبِضٌ» أَيْضًا لِمَا يُمْسَكُ بِالْيَدِ."
       ],
       "collocations": [
         "مِقْبَضُ الْبَابِ"
       ],
       "examples_ar": [
+        "مِقْبَضُ الْبَابِ مَكْسُورٌ.",
+        "أَمْسَكَ الْفَارِسُ بِمِقْبَضِ السَّيْفِ.",
         "أَمْسَكَ مِقْبَضَ الْبَابِ وَفَتَحَهُ."
       ],
-      "usage_note_ar": "تَرِدُ فِي الْمَعَاجِمِ مَقْبَضٌ وَمِقْبَضٌ وَمَقْبِضٌ، وَالْمُرَادُ مَوْضِعُ إِمْسَاكِ الشَّيْءِ بِالْيَدِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مِقْبَضُ» مُبْتَدَأٌ مُضَافٌ وَ«مَكْسُورٌ» خَبَرٌ. وَ«الْفَارِسُ» فَاعِلٌ وَ«بِمِقْبَضِ» جَارٌّ وَمَجْرُورٌ. وَفِي مِثَالِ الْبَابِ «مِقْبَضَ» مَفْعُولٌ بِهِ. وَمِقْبَضُ الْبَابِ غَيْرُ الْقُفْلِ، فَكُلُّ وَاحِدٍ مِنْهُمَا يُسَمِّي جُزْءًا آخَرَ. وَالْأَوْجُهُ «مِقْبَضٌ» وَ«مَقْبَضٌ» وَ«مَقْبِضٌ» جَائِزَةٌ لِمَا يُمْسَكُ بِالْيَدِ.",
+      "synonyms": [
+        "مُمْسَكٌ: وَصْفٌ لِمَا تُمْسِكُ بِهِ الْيَدُ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبض"
+      ],
       "source_group": "independently_written_practical_arabic_lexicon",
-      "editorial_level_hint": 1
+      "editorial_level_hint": 1,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِقْبَضٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 331,
+        "pdf_page": 334,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_home_20261025_011",
