@@ -1011,23 +1011,63 @@
       "id": "editorial_time_20261026_031",
       "arabic": "مُنَبِّهٌ",
       "meaning_ar": "جِهَازٌ أَوْ وَظِيفَةٌ تُصْدِرُ صَوْتًا فِي وَقْتٍ مَضْبُوطٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "سَاعَةٌ أَوْ جِهَازٌ يُحْدِثُ صَوْتًا فِي وَقْتٍ مُحَدَّدٍ لِلْإِيقَاظِ أَوِ التَّذْكِيرِ.",
+        "مَا يُنَشِّطُ الْإِنْسَانَ وَيُزِيدُ يَقَظَتَهُ، وَهُوَ الْمَعْنَى الْأَوَّلُ فِي الْمَطْبُوعِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُنَبِّهَاتٌ"
+        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفَعِّلٍ» مِنْ «نَبَّهَ يُنَبِّهُ تَنْبِيهًا»، بِجَذْرِ «ن ب ه». وَجَمْعُهُ «مُنَبِّهَاتٌ» فِي مَعْنَى السَّاعَاتِ وَالْمَوَادِّ."
       ],
       "collocations": [
-        "ضَبْطُ الْمُنَبِّهِ"
+        "ضَبْطُ الْمُنَبِّهِ",
+        "ضَبَطَ الْمُنَبِّهَ",
+        "صَوْتُ الْمُنَبِّهِ"
       ],
       "examples_ar": [
-        "ضَبَطَ الطَّالِبُ الْمُنَبِّهَ قَبْلَ النَّوْمِ."
+        "يَتَنَاوَلُ بَعْضُ الطُّلَّابِ الْمُنَبِّهَاتِ فِي أَيَّامِ الِاخْتِبَارَاتِ.",
+        "أَيْقَظَنِي صَوْتُ الْمُنَبِّهِ.",
+        "ضَبَطَ الطَّالِبُ الْمُنَبِّهَ قَبْلَ النَّوْمِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِمَا يُزِيدُ الِانْتِبَاهَ.",
-      "synonyms": [],
+      "usage_note_ar": "«بَعْضُ» فَاعِلٌ مُضَافٌ فِي مِثَالِ الطُّلَّابِ، وَ«الْمُنَبِّهَاتِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْكَسْرَةِ. وَفِي مِثَالِ الصَّوْتِ الْيَاءُ مَفْعُولٌ بِهِ، وَ«صَوْتُ» فَاعِلٌ مُؤَخَّرٌ. وَ«الْمُنَبِّهَ» مَفْعُولٌ بِهِ فِي مِثَالَيِ الْوَضْعِ وَالضَّبْطِ، وَ«الْمُنَبِّهُ» فَاعِلٌ بَعْدَ «رَنَّ». الْمُرَادُ بِـ«تَنَاوَلَ الْمُنَبِّهَاتِ» مَوَادُّ تُزِيدُ الْيَقَظَةَ، وَبِـ«ضَبَطَ الْمُنَبِّهَ» جِهَازٌ يَصْدُرُ عَنْهُ صَوْتٌ. وَالْمِثَالُ الْأَوَّلُ يَصِفُ اسْتِعْمَالَ اللَّفْظِ وَلَا يُوصِي بِتَنَاوُلِ شَيْءٍ.",
+      "synonyms": [
+        "سَاعَةٌ مُنَبِّهَةٌ: فِي مَعْنَى السَّاعَةِ.",
+        "مُنَشِّطٌ: فِيمَا يُزِيدُ الْيَقَظَةَ، وَهُوَ أَعَمُّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبه"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 340,
+        "pdf_page": 343,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَبِّهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 340,
+        "pdf_page": 343,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_032",
