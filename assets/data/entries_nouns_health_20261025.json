@@ -4930,24 +4930,61 @@
     {
       "id": "ind_noun_health_20261025_137",
       "arabic": "نُعَاسٌ",
-      "meaning_ar": "رَغْبَةٌ شَدِيدَةٌ فِي النَّوْمِ مَعَ قِلَّةِ الِانْتِبَاهِ.",
+      "meaning_ar": "رَغْبَةٌ شَدِيدَةٌ فِي النَّوْمِ مَعَ قِلَّةِ الِانْتِبَاهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «نَعَسَ». وَمِنْ مَصَادِرِ الْفِعْلِ أَيْضًا «نَعْسٌ» وَ«نَعَسٌ». وَيَرِدُ «شَعَرَ بِالنُّعَاسِ» وَ«غَلَبَهُ النُّعَاسُ»."
       ],
       "collocations": [
-        "شُعُورٌ بِالنُّعَاسِ"
+        "شُعُورٌ بِالنُّعَاسِ",
+        "شَعَرَ بِالنُّعَاسِ",
+        "غَلَبَهُ النُّعَاسُ"
       ],
       "examples_ar": [
-        "شَعَرَ السَّائِقُ بِالنُّعَاسِ فَتَوَقَّفَ."
+        "شَعَرَ السَّائِقُ بِالنُّعَاسِ فَتَوَقَّفَ."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِالْيَقَظَةِ وَالِانْتِبَاهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي الْمَطْبُوعِ ذُكِرَ أَنَّهُ مَصْدَرٌ وَأُحِيلَ إِلَى «نَعَسَ». وَ«النُّعَاسِ» مَجْرُورٌ بِالْبَاءِ فِي مِثَالَيِ الطَّالِبِ وَالسَّائِقِ. وَالنُّعَاسُ مُقَارَبَةُ النَّوْمِ، فَلَا يُسَاوِي «النَّوْمَ» فِي كُلِّ سِيَاقٍ. وَ«الْوَسَنُ» قَرِيبٌ مِنْهُ، وَ«الْيَقَظَةُ» تُقَابِلُ حَالَ الْفُتُورِ.",
+      "synonyms": [
+        "وَسَنٌ",
+        "سِنَةٌ: فِي أَوَّلِ النَّوْمِ."
+      ],
+      "antonyms": [
+        "يَقَظَةٌ: فِي مُقَابَلَةِ الْفُتُورِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعس",
+        "https://lisan.digital/ar/kok/نعس/sozluk/tehzib"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُعَاسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَعَسَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_138",

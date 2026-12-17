@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print358_left_top_20261217_1682",
+      "arabic": "نَعَسَ",
+      "meaning_ar": "فَتَرَتْ حَوَاسُّهُ وَقَارَبَ النَّوْمَ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن ع س». الْمُضَارِعُ «يَنْعَسُ» فِي «الْوَسِيطِ»، وَ«يَنْعُسُ» فِي الْمَطْبُوعِ وَ«لِسَانِ الْعَرَبِ». وَصِيغَتَا الْأَمْرِ «اِنْعَسْ» وَ«اُنْعُسْ» تَبَعًا لِلْمُضَارِعِ. وَمِنْ مَصَادِرِهِ «نُعَاسٌ» وَ«نَعْسٌ» وَ«نَعَسٌ»، وَاسْمُ الْفَاعِلِ «نَاعِسٌ»، وَالْمُؤَنَّثُ «نَاعِسَةٌ». وَيُقَالُ أَيْضًا «نَعْسَانُ» وَ«نَعْسَى»."
+      ],
+      "usage_note_ar": "«زَمِيلِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«أَثْنَاءَ» ظَرْفُ زَمَانٍ مُضَافٌ إِلَى «الْمُحَاضَرَةِ». وَفِي الشَّاهِدِ الْقُرْآنِيِّ الْكَافُ مَفْعُولٌ بِهِ أَوَّلٌ وَ«النُّعَاسَ» مَفْعُولٌ بِهِ ثَانٍ، وَ«أَمَنَةً» اسْمٌ مَنْصُوبٌ يَدُلُّ عَلَى الْأَمْنِ الَّذِي صَاحَبَ النُّعَاسَ. وَالشَّاهِدُ يَذْكُرُ الْمَصْدَرَ، لَا الْفِعْلَ «نَعَسَ». وَ«صَحَا» فِي تَعْلِيقِ الصُّورَةِ مُقَابِلٌ سِيَاقِيٌّ، لَا يَلْزَمُ مِنْهُ أَنَّ النَّاعِسَ قَدْ نَامَ.",
+      "synonyms": [
+        "قَارَبَ النَّوْمَ",
+        "أَخَذَهُ الْوَسَنُ"
+      ],
+      "antonyms": [
+        "تَيَقَّظَ",
+        "صَحَا: مُقَابِلٌ سِيَاقِيٌّ فِي تَعْلِيقِ الصُّورَةِ."
+      ],
+      "collocations": [
+        "نَعَسَ أَثْنَاءَ الدَّرْسِ"
+      ],
+      "examples_ar": [
+        "لَا يَنْعُسُ زَمِيلِي إِلَّا أَثْنَاءَ الْمُحَاضَرَةِ.",
+        "إِذْ يُغَشِّيكُمُ النُّعَاسَ أَمَنَةً مِنْهُ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt_masdar_not_verb"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَعَسَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:11"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعس",
+        "https://lisan.digital/ar/kok/نعس/sozluk/lisan",
+        "https://quran.com/8/11"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page358_left_top_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "top",
+  "printed_page": 358,
+  "pdf_page": 361
+}

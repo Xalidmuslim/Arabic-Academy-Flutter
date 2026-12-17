@@ -68,9 +68,9 @@
     {
       "id": "l3u07_002",
       "arabic": "نُعَاسٌ",
-      "meaning_ar": "شُعُورٌ بِالرَّغْبَةِ فِي النَّوْمِ.",
+      "meaning_ar": "شُعُورٌ بِالرَّغْبَةِ فِي النَّوْمِ.",
       "grammar": [
-        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «نَعَسَ يَنْعَسُ»، وَجَذْرُهُ «ن ع س». وَيُقَالُ: «نَاعِسٌ» وَ«نَعْسَانُ»."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعَالٍ» مِنْ «نَعَسَ». وَمِنْ مَصَادِرِ الْفِعْلِ أَيْضًا «نَعْسٌ» وَ«نَعَسٌ». وَيَرِدُ «شَعَرَ بِالنُّعَاسِ» وَ«غَلَبَهُ النُّعَاسُ»."
       ],
       "collocations": [
         "شُعُورُ النُّعَاسِ",
@@ -78,16 +78,16 @@
         "غَلَبَهُ النُّعَاسُ"
       ],
       "examples_ar": [
-        "شَعَرَ الطَّالِبُ بِالنُّعَاسِ."
+        "شَعَرَ الطَّالِبُ بِالنُّعَاسِ."
       ],
       "synonyms": [
-        "وَسَنٌ: فِي أَوَّلِ النُّعَاسِ.",
-        "سِنَةٌ: فِي مَعْنَى أَوَائِلِ النَّوْمِ."
+        "وَسَنٌ",
+        "سِنَةٌ: فِي أَوَّلِ النَّوْمِ."
       ],
       "antonyms": [
-        "يَقَظَةٌ: فِي مُقَابَلَةِ الْمَيْلِ إِلَى النَّوْمِ، لَا عَلَى وَجْهِ التَّضَادِّ التَّامِّ."
+        "يَقَظَةٌ: فِي مُقَابَلَةِ الْفُتُورِ."
       ],
-      "usage_note_ar": "فِي «شَعَرَ الطَّالِبُ بِالنُّعَاسِ» «الطَّالِبُ» فَاعِلٌ، وَ«النُّعَاسِ» مَجْرُورٌ بِالْبَاءِ. وَالنُّعَاسُ مَيْلٌ إِلَى النَّوْمِ، فَلَا يَلْزَمُ مِنْهُ أَنَّ الْمَرْءَ قَدْ نَامَ. وَفِي «فَتَوَقَّفَ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ يَعُودُ إِلَى السَّائِقِ.",
+      "usage_note_ar": "فِي الْمَطْبُوعِ ذُكِرَ أَنَّهُ مَصْدَرٌ وَأُحِيلَ إِلَى «نَعَسَ». وَ«النُّعَاسِ» مَجْرُورٌ بِالْبَاءِ فِي مِثَالَيِ الطَّالِبِ وَالسَّائِقِ. وَالنُّعَاسُ مُقَارَبَةُ النَّوْمِ، فَلَا يُسَاوِي «النَّوْمَ» فِي كُلِّ سِيَاقٍ. وَ«الْوَسَنُ» قَرِيبٌ مِنْهُ، وَ«الْيَقَظَةُ» تُقَابِلُ حَالَ الْفُتُورِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -126,8 +126,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=155",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعس",
-        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html"
-      ]
+        "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
+        "https://lisan.digital/ar/kok/نعس/sozluk/tehzib"
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُعَاسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَعَسَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u07_003",
