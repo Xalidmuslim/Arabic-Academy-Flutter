@@ -234,24 +234,28 @@
     {
       "id": "semantic_polysemy_20261025_004",
       "arabic": "وَجْهٌ",
-      "meaning_ar": "الْجُزْءُ الْأَمَامِيُّ مِنَ الرَّأْسِ وَفِيهِ الْعَيْنَانِ وَالْفَمُ.",
+      "meaning_ar": "الْجُزْءُ الْأَمَامِيُّ مِنَ الرَّأْسِ، وَفِيهِ الْعَيْنَانِ وَالْأَنْفُ وَالْفَمُ.",
       "additional_meanings_ar": [
-        "جَانِبٌ مِنْ جَوَانِبِ الْمَوْضُوعِ أَوْ وَاحِدٌ مِنْ مَعَانِيهِ."
+        "جَانِبٌ مِنْ مَسْأَلَةٍ أَوْ طَرِيقَةٌ مِنْ طُرُقِ فَهْمِهَا."
       ],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «و ج ه». الْجَمْعُ «وُجُوهٌ» عَلَى «فُعُولٍ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «و ج ه». جَمْعَاهُ فِي الطَّبْعِ «وُجُوهٌ» وَ«أَوْجُهٌ»، عَلَى «فُعُولٍ» وَ«أَفْعُلٍ»."
       ],
       "collocations": [
-        "وَجْهٌ آخَرُ لِلْمَسْأَلَةِ",
-        "غَسْلُ الْوَجْهِ"
+        "وَجْهُ الْإِنْسَانِ",
+        "وَجْهٌ مِنْ وُجُوهِ الْمَسْأَلَةِ"
       ],
       "examples_ar": [
+        "وُجُوهٌ يَوْمَئِذٍ نَاضِرَةٌ",
         "لِلْمَسْأَلَةِ وَجْهٌ آخَرُ يَجِبُ فَهْمُهُ.",
         "غَسَلَ الطِّفْلُ وَجْهَهُ بِالْمَاءِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُحَيًّا: فِي مَعْنَى الْوَجْهِ الْبَشَرِيِّ.",
+        "جَانِبٌ: فِي «وَجْهِ الْمَسْأَلَةِ»."
+      ],
       "antonyms": [],
-      "usage_note_ar": "فِي «غَسَلَ الطِّفْلُ وَجْهَهُ» يُرَادُ الْجُزْءُ الْأَمَامِيُّ مِنَ الرَّأْسِ، وَ«وَجْهَهُ» مَفْعُولٌ بِهِ. وَفِي «وَجْهٌ مِنْ وُجُوهِ الْمَسْأَلَةِ» يُرَادُ جَانِبٌ مِنْهَا.",
+      "usage_note_ar": "فِي الشَّاهِدِ «وُجُوهٌ» مُبْتَدَأٌ، وَ«يَوْمَئِذٍ» ظَرْفٌ، وَ«نَاضِرَةٌ» خَبَرٌ. «نَاضِرَةٌ» بِالضَّادِ مِنَ النَّضَارَةِ، وَلَا تُخْلَطُ بِـ«نَاظِرَةٌ» بِالظَّاءِ فِي الْآيَةِ التَّالِيَةِ. وَفِي مِثَالِ الْمَسْأَلَةِ «وَجْهٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«آخَرُ» نَعْتٌ، وَفِي مِثَالِ الطِّفْلِ «وَجْهَهُ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى الْهَاءِ. وَالْوَجْهُ مِنَ الرَّأْسِ وَلَا يَشْمَلُ الرَّأْسَ كُلَّهُ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -272,10 +276,54 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجه",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura75-aya22.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura75-aya23.html"
       ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَجْهٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_pages_span": [
+          375,
+          376
+        ],
+        "pdf_pages_span": [
+          378,
+          379
+        ],
+        "printed_example_page": 376,
+        "quran_reference": "75:22",
+        "printed_plurals": [
+          "وُجُوهٌ",
+          "أَوْجُهٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "semantic_polysemy_20261025_005",
