@@ -1738,24 +1738,58 @@
     {
       "id": "editorial_culinary_20261026_059",
       "arabic": "مِفْرَمَةٌ",
-      "meaning_ar": "أَدَاةٌ تَجْزَأُ الْمُكَوِّنَاتِ إِلَى قِطَعٍ صَغِيرَةٍ بِالشَّفَرَاتِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَدَاةٌ تُجَزِّئُ الْمُكَوِّنَاتِ إِلَى قِطَعٍ صَغِيرَةٍ بِالشَّفَرَاتِ.",
+      "additional_meanings_ar": [
+        "آلَةٌ يُفْرَمُ بِهَا اللَّحْمُ أَوْ غَيْرُهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَفَارِمُ"
+        "اِسْمُ آلَةٍ مُؤَنَّثٌ عَلَى «مِفْعَلَةٍ» مِنْ «ف ر م»، وَجَمْعُهُ «مَفَارِمُ». وَالْفِعْلُ «فَرَمَ» وَالْمَصْدَرُ «فَرْمٌ»."
       ],
       "collocations": [
-        "مِفْرَمَةُ اللَّحْمِ"
+        "مِفْرَمَةُ اللَّحْمِ"
       ],
       "examples_ar": [
-        "اسْتَخْدَمَ الطَّاهِي الْمِفْرَمَةَ لِتَجْهِيزِ الْحَشْوِ."
+        "يَسْتَعْمِلُ الْجَزَّارُ مِفْرَمَةً كَبِيرَةً؛ لِفَرْمِ اللَّحْمِ.",
+        "اسْتَخْدَمَ الطَّاهِي الْمِفْرَمَةَ لِتَجْهِيزِ الْحَشْوِ."
       ],
-      "usage_note_ar": "تَتَنَوَّعُ إِلَى يَدَوِيَّةٍ وَكَهْرَبَائِيَّةٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْجَزَّارُ» فَاعِلٌ، وَ«مِفْرَمَةً» مَفْعُولٌ بِهِ، وَ«كَبِيرَةً» نَعْتٌ. وَفِي «لِفَرْمِ اللَّحْمِ» اللَّامُ لِلتَّعْلِيلِ وَ«فَرْمِ» مُضَافٌ. وَ«الطَّاهِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ فِي مِثَالِ الْحَشْوِ. وَآلَةُ الْفَرْمِ لَا تَدُلُّ عَلَى كُلِّ آلَةٍ تُقَطِّعُ الطَّعَامَ.",
+      "synonyms": [
+        "آلَةُ فَرْمِ اللَّحْمِ: فِي الْمَعْنَى الْخَاصِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرم"
+      ],
       "source_group": "independently_written_arabic_culinary_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِفْرَمَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_culinary_20261026_060",
