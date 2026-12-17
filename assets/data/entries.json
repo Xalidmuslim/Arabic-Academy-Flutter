@@ -59986,21 +59986,33 @@
     {
       "id": "l2u05_030",
       "arabic": "نَجَحَ",
-      "meaning_ar": "حَقَّقَ هَدَفًا أَوِ اجْتَازَ امْتِحَانًا.",
+      "meaning_ar": "حَقَّقَ هَدَفًا أَوِ اجْتَازَ امْتِحَانًا.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْجَحُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن ج ح». الْمُضَارِعُ «يَنْجَحُ»، وَالْأَمْرُ «اِنْجَحْ»، وَالْمَصْدَرُ «نَجَاحٌ»، وَاسْمُ الْفَاعِلِ «نَاجِحٌ»، وَمُؤَنَّثُهُ «نَاجِحَةٌ». وَيَرِدُ مَعَ «فِي» لِلْمَجَالِ وَ«بِـ» لِذِكْرِ الدَّرَجَةِ."
       ],
       "collocations": [
         "نَجَحَ فِي الِامْتِحَانِ",
-        "نَجَحَ فِي تَحْقِيقِ هَدَفِهِ"
+        "نَجَحَ فِي تَحْقِيقِ هَدَفِهِ",
+        "نَجَحَ فِي الِاخْتِبَارِ",
+        "تَجْرِبَةٌ نَاجِحَةٌ"
       ],
       "examples_ar": [
-        "نَجَحَ الطَّالِبُ بِدَرَجَةٍ عَالِيَةٍ."
+        "نَجَحَ التِّلْمِيذُ فِي الِاخْتِبَارِ.",
+        "نَجَحَ حَسَّانٌ فِي حَيَاتِهِ الْعَمَلِيَّةِ.",
+        "أَجْرَيْنَا تَجْرِبَةً نَاجِحَةً فِي الْمُخْتَبَرِ.",
+        "نَجَحَ الطَّالِبُ بِدَرَجَةٍ عَالِيَةٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "فَازَ",
+        "ظَفِرَ: فِي مَعْنَى بُلُوغِ الْمَطْلُوبِ.",
+        "اِجْتَازَ: فِي سِيَاقِ الِاخْتِبَارِ."
+      ],
+      "antonyms": [
+        "رَسَبَ: فِي الِامْتِحَانِ.",
+        "أَخْفَقَ: فِي السَّعْيِ إِلَى الْمَطْلُوبِ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": " «نَجَحَ فِي الْعَمَلِ» يَدُلُّ عَلَى تَحَقُّقِ غَايَةٍ، وَلَا يَخْتَصُّ بِالنَّجَاحِ فِي الِامْتِحَانِ.",
+      "usage_note_ar": "«التِّلْمِيذُ» وَ«حَسَّانٌ» فَاعِلَانِ فِي مِثَالَيْهِمَا، وَ«فِي الِاخْتِبَارِ» وَ«فِي حَيَاتِهِ» يُبَيِّنَانِ الْمَجَالَ. وَ«نَاجِحَةً» نَعْتٌ مَنْصُوبٌ لِـ«تَجْرِبَةً». وَفِي الْمِثَالِ التَّعْلِيمِيِّ يَرِدُ «بِدَرَجَةٍ» لِبَيَانِ الْمُسْتَوَى أَوْ «فِي الْمَادَّةِ» لِلْمَجَالِ. وَ«رَسَبَ» خِلَافُ «نَجَحَ» فِي الِامْتِحَانِ، لَا فِي كُلِّ سِيَاقٍ.",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=35",
@@ -60045,7 +60057,36 @@
           "printed_lesson_page": 7,
           "pdf_lesson_page": 35
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "left",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَجَحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "left",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l2u05_031",
@@ -61353,19 +61394,25 @@
       "arabic": "نَجَّارٌ",
       "meaning_ar": "شَخْصٌ يَصْنَعُ الْأَبْوَابَ وَالْأَثَاثَ مِنَ الْخَشَبِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَجَّارُونَ"
+        "اِسْمُ حِرْفَةٍ عَلَى «فَعَّالٍ» مِنْ «ن ج ر». الْمُؤَنَّثُ «نَجَّارَةٌ»، وَالْجَمْعُ «نَجَّارُونَ» فِي الرَّفْعِ وَ«نَجَّارِينَ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "collocations": [
-        "نَجَّارٌ مَاهِرٌ"
+        "نَجَّارٌ مَاهِرٌ",
+        "نَجَّارُ الْأَثَاثِ",
+        "عَمَلُ النَّجَّارِ"
       ],
       "examples_ar": [
-        "صَنَعَ النَّجَّارُ طَاوِلَةً."
+        "أَصْلَحَ النَّجَّارُ بَابَ بَيْتِنَا.",
+        "صَنَعَ النَّجَّارُونَ أَبْوَابَ الْعِمَارَةِ وَنَوَافِذَهَا.",
+        "صَنَعَ النَّجَّارُ طَاوِلَةً."
       ],
       "synonyms": [],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«النَّجَّارُ» فَاعِلٌ وَ«بَابَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي مِثَالِ الْعِمَارَةِ «النَّجَّارُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«أَبْوَابَ» مَفْعُولٌ بِهِ، وَ«نَوَافِذَ» مَعْطُوفٌ عَلَيْهِ. وَفِي صُنْعِ الطَّاوِلَةِ «طَاوِلَةً» مَفْعُولٌ بِهِ. وَصَاحِبَةُ الْحِرْفَةِ «نَجَّارَةٌ» غَيْرُ «نِجَارَةٍ» اسْمِ الْحِرْفَةِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجر"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -61388,7 +61435,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "left",
+        "print_segment": "right",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَجَّارٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "left",
+        "print_segment": "right",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u06_005",
