@@ -1356,10 +1356,10 @@
       "arabic": "نَصَارَى",
       "meaning_ar": "الْمَسِيحِيُّونَ؛ أَتْبَاعُ الدِّيَانَةِ الْمَسِيحِيَّةِ.",
       "grammar": [
-        "لَفْظُ جَمْعٍ، وَالْمُفْرَدُ فِي الِاسْتِعْمَالِ «نَصْرَانِيٌّ»، وَالْمُؤَنَّثُ «نَصْرَانِيَّةٌ». تَنْتَهِي صُورَةُ الْجَمْعِ بِأَلِفٍ مَقْصُورَةٍ."
+        "جَمْعٌ دَالٌّ عَلَى أَتْبَاعِ الدِّيَانَةِ، وَوَاحِدُهُ «نَصْرَانِيٌّ» وَمُؤَنَّثُ وَاحِدِهِ «نَصْرَانِيَّةٌ». وَأَحَالَ الْمَطْبُوعُ إِلَى الْمُفْرَدِ. وَآخِرُ «نَصَارَى» أَلِفٌ مَقْصُورَةٌ تُقَدَّرُ عَلَيْهَا حَرَكَاتُ الْإِعْرَابِ."
       ],
       "synonyms": [
-        "مَسِيحِيُّونَ: اسْمٌ مُعَاصِرٌ شَائِعٌ لِأَتْبَاعِ الدِّيَانَةِ."
+        "الْمَسِيحِيُّونَ"
       ],
       "antonyms": [],
       "collocations": [
@@ -1368,10 +1368,10 @@
       "examples_ar": [
         "قَرَأَتْ لَيْلَى عَنْ تَارِيخِ النَّصَارَى."
       ],
-      "usage_note_ar": "«النَّصَارَى» مُضَافٌ إِلَيْهِ فِي الْمِثَالِ، وَعَلَامَةُ الْجَرِّ الْكَسْرَةُ الْمُقَدَّرَةُ عَلَى الْأَلِفِ. وَلَيْسَ فِي اللَّفْظِ دَلَالَةٌ عَلَى لُغَةٍ أَوْ وَطَنٍ بِعَيْنِهِ.",
+      "usage_note_ar": "لَا يَرِدُ فِي هَذَا السَّطْرِ مِنَ الْمَطْبُوعِ مِثَالٌ مُسْتَقِلٌّ. وَفِي مِثَالِ الْقِرَاءَةِ «لَيْلَى» فَاعِلٌ وَالضَّمَّةُ مُقَدَّرَةٌ عَلَى أَلِفِهِ، وَ«تَارِيخِ» مَجْرُورٌ مُضَافٌ، وَ«النَّصَارَى» مُضَافٌ إِلَيْهِ بِكَسْرَةٍ مُقَدَّرَةٍ. وَ«الْمَسِيحِيُّونَ» تَسْمِيَةٌ لِأَتْبَاعِ هَذِهِ الدِّيَانَةِ فِي الِاسْتِعْمَالِ الْمُعَاصِرِ.",
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1410,7 +1410,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نصر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَصَارَى",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَصْرَانِيٌّ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 357,
+        "pdf_page": 360,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u13_047",
