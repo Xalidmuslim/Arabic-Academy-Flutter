@@ -115,6 +115,9 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=183",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دور",
                 ])
+            elif e["id"] == "editorial_astronomy_20261025_016":
+                self.assertEqual(e["source_provenance"]["printed_page"], 364)
+                self.assertIn("https://science.nasa.gov/solar-system/meteors-meteorites/", e["sources"])
             elif e["id"] == "editorial_astronomy_20261025_022":
                 self.assertEqual(e["book_references"], [])
                 self.assertEqual(e["source_provenance"]["printed_page"], 66)

@@ -370,6 +370,9 @@ class ExpandedDictionary20261026Tests(unittest.TestCase):
             elif entry["id"] == "editorial_culinary_20261026_054":
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقد"])
                 self.assertEqual(entry["source_provenance"]["printed_page"], 346)
+            elif entry["id"] == "editorial_astronomy_20261026_169":
+                self.assertEqual(entry["source_provenance"]["printed_page"], 364)
+                self.assertIn("https://science.nasa.gov/solar-system/meteors-meteorites/", entry["sources"])
             elif entry["id"] == "editorial_astronomy_20261026_013":
                 p = entry["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (352, 355, "left"))
