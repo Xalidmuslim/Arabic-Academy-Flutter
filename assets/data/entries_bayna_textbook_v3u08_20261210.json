@@ -2718,27 +2718,27 @@
       "arabic": "نَوَادِرُ",
       "meaning_ar": "حِكَايَاتٌ قَلِيلَةُ النَّظِيرِ، فِيهَا فُكَاهَةٌ أَوْ غَرَابَةٌ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِلَ» لِـ«نَادِرَةٍ»، مِنْ «ن د ر». وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فَوَاعِلَ» مِنْ «ن د ر»، مَمْنُوعٌ مِنَ الصَّرْفِ. مُفْرَدُهُ «نَادِرَةٌ»."
       ],
       "examples_ar": [
         "قَرَأْتُ نَوَادِرَ مِنْ أَدَبِ الْعَرَبِ."
       ],
-      "usage_note_ar": "التَّاءُ فِي «قَرَأْتُ» فَاعِلٌ، وَ«نَوَادِرَ» مَفْعُولٌ بِهِ بِلَا تَنْوِينٍ. وَ«النَّوَادِرُ» فِي الْكُتُبِ الْأَدَبِيَّةِ حِكَايَاتٌ طَرِيفَةٌ، وَقَدْ تَدُلُّ فِي سِيَاقٍ آخَرَ عَلَى أَشْيَاءَ قَلِيلَةِ الْوُجُودِ.",
+      "usage_note_ar": "«نَوَادِرَ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْفَتْحَةِ مِنْ غَيْرِ تَنْوِينٍ. وَفِي «نَوَادِرِ الْأَدَبِ» تَظْهَرُ الْكَسْرَةُ عِنْدَ الْجَرِّ لِأَنَّ الْجَمْعَ مُضَافٌ. وَالنَّادِرَةُ الْأَدَبِيَّةُ طُرْفَةٌ، وَلَيْسَ كُلُّ شَيْءٍ نَادِرٍ طُرْفَةً. وَالتَّاءُ فِي «قَرَأْتُ» فَاعِلٌ، وَ«مِنْ أَدَبِ الْعَرَبِ» يُبَيِّنُ مَصْدَرَ النَّوَادِرِ.",
       "collocations": [
         "نَوَادِرُ الْأَدَبِ",
         "نَوَادِرُ الْكُتُبِ"
       ],
       "synonyms": [
-        "طُرَفٌ: فِي سِيَاقِ الْفُكَاهَةِ."
+        "طُرَفٌ: فِي سِيَاقِ الْحِكَايَاتِ وَالْأَقْوَالِ."
       ],
       "antonyms": [
-        "شَوَائِعُ: فِي قِلَّةِ الْوُجُودِ وَكَثْرَتِهِ، لَا فِي الْفُكَاهَةِ."
+        "شَوَائِعُ: فِي مُقَابَلَةِ الْأَشْيَاءِ قَلِيلَةِ الْوُجُودِ، لَا الطُّرَفِ الْأَدَبِيَّةِ."
       ],
       "additional_meanings_ar": [
         "أَشْيَاءُ قَلِيلَةُ الْوُجُودِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2777,7 +2777,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَوَادِرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَادِرَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u08_056",
