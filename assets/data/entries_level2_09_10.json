@@ -2800,20 +2800,25 @@
     {
       "id": "l2u10_008",
       "arabic": "مَغْسَلَةٌ",
-      "meaning_ar": "مَكَانٌ عَامٌّ تُغْسَلُ فِيهِ الْمَلَابِسُ وَتُنَظَّفُ بِالْمَاءِ وَالْمُنَظِّفَاتِ.",
+      "meaning_ar": "مَكَانٌ عَامٌّ تُغْسَلُ فِيهِ الْمَلَابِسُ وَتُنَظَّفُ بِالْمَاءِ وَالْمُنَظِّفَاتِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَغَاسِلُ"
+        "اِسْمُ مَكَانٍ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «غ س ل»، وَجَمْعُهُ «مَغَاسِلُ». الْمِيمُ مَفْتُوحَةٌ فِي هَذَا الْمَعْنَى."
       ],
       "collocations": [
         "مَغْسَلَةُ الْمَلَابِسِ"
       ],
       "examples_ar": [
-        "أَرْسَلَ الرَّجُلُ ثِيَابَهُ إِلَى الْمَغْسَلَةِ لِتَنْظِيفِهَا."
+        "مَلَابِسِي مُتَّسِخَةٌ، فَخُذْهَا إِلَى الْمَغْسَلَةِ.",
+        "أَرْسَلَ الرَّجُلُ ثِيَابَهُ إِلَى الْمَغْسَلَةِ لِتَنْظِيفِهَا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَحَلُّ غَسْلِ الثِّيَابِ: إِذَا كَانَ الْمَكَانُ تِجَارِيًّا."
+      ],
       "antonyms": [],
-      "usage_note_ar": "تُسْتَعْمَلُ الْمَغْسَلَةُ لِمَكَانِ غَسْلِ الْمَلَابِسِ، أَمَّا الْمَغْسَلُ فَهُوَ مَوْضِعُ الْغَسْلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَلَابِسِي» مُبْتَدَأٌ وَ«مُتَّسِخَةٌ» خَبَرٌ. وَ«هَا» فِي «خُذْهَا» مَفْعُولٌ بِهِ، وَ«الْمَغْسَلَةِ» مَجْرُورَةٌ بِـ«إِلَى». وَفِي مِثَالِ الثِّيَابِ «ثِيَابَهُ» مَفْعُولٌ بِهِ، وَلَامُ «لِتَنْظِيفِهَا» لِلتَّعْلِيلِ. وَبِالْكَسْرِ «مِغْسَلَةٌ» اسْمٌ لِآلَةِ الْغَسْلِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ يُغْسَلُ فِيهِ اللِّبَاسُ أَوْ غَيْرُهُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2837,7 +2842,36 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غسل"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَغْسَلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u10_009",

@@ -41378,20 +41378,27 @@
     {
       "id": "l1u15_018",
       "arabic": "مَغْصٌ",
-      "meaning_ar": "أَلَمٌ يُصِيبُ الْبَطْنَ وَيَأْتِي عَلَى شَكْلِ تَقَلُّصَاتٍ.",
+      "meaning_ar": "أَلَمٌ يُصِيبُ الْبَطْنَ وَيَأْتِي عَلَى شَكْلِ تَقَلُّصَاتٍ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «م غ ص»، وَجَمْعُهُ «أَمْغَاصٌ». وَأَوْرَدَ «الْوَسِيطُ» «مَغْصٌ» وَ«مَغَصٌ»، وَالسُّكُونُ ضَبْطُ بِطَاقَتِنَا."
       ],
       "collocations": [
-        "مَغْصٌ شَدِيدٌ"
+        "مَغْصٌ شَدِيدٌ",
+        "مَغْصُ الْبَطْنِ",
+        "شِدَّةُ الْمَغْصِ"
       ],
       "examples_ar": [
+        "أَخَذَ الْمَرِيضُ يَصْرُخُ مِنْ شِدَّةِ الْمَغَصِ.",
         "أَشْعُرُ بِمَغْصٍ فِي بَطْنِي."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَجَعٌ مَعَوِيٌّ: إِذَا كَانَ فِي الْأَمْعَاءِ، وَهُوَ تَعْبِيرٌ أَعَمُّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أَخَذَ» مِنْ أَفْعَالِ الشُّرُوعِ، وَ«الْمَرِيضُ» اسْمُهُ، وَ«يَصْرُخُ» فِي خَبَرِهِ. وَ«الْمَغَصِ» مُضَافٌ إِلَيْهِ بِالْفَتْحِ الْوَارِدِ فِي الْمَطْبُوعِ. وَفِي «أَشْعُرُ بِمَغْصٍ فِي بَطْنِي» تُبَيِّنُ الْبَاءُ مَا يَشْعُرُ بِهِ الْمُتَكَلِّمُ. وَخَصَّ «الْوَسِيطُ» الْأَمْعَاءَ بِالذِّكْرِ؛ أَمَّا الْمَطْبُوعُ فَذَكَرَ الْكُلَى أَوِ الْأَمْعَاءَ، فَهُمَا نَقْلَانِ لَا تَعْرِيفٌ وَاحِدٌ.",
+      "additional_meanings_ar": [
+        "وَجَعٌ فِي الْأَمْعَاءِ يَصْحَبُهُ الْتِوَاءٌ أَوْ تَقَلُّصٌ."
+      ],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -41413,7 +41420,36 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مغص"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَغَصٌ",
+        "text_status": "printed_vowel_variant_and_definition_scope_documented",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_vowel_variant_and_definition_scope_documented",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u15_019",

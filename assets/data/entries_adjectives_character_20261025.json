@@ -3254,25 +3254,64 @@
     },
     {
       "id": "ind_adjective_character_20261025_078",
-      "arabic": "مُغْرُورٌ",
+      "arabic": "مَغْرُورٌ",
       "meaning_ar": "مُعْجَبٌ بِنَفْسِهِ إِعْجَابًا يَجْعَلُهُ يُبَالِغُ فِي تَقْدِيرِ قُدْرَاتِهِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَنْ خَدَعَهُ إِعْجَابُهُ بِنَفْسِهِ فَبَالَغَ فِي تَعْظِيمِهَا.",
+        "مَخْدُوعٌ بِشَيْءٍ يَظُنُّهُ عَلَى غَيْرِ حَقِيقَتِهِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُغْرُورَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٌ» مِنْ «غَرَّ يَغُرُّ» مِنْ «غ ر ر». الْمُؤَنَّثُ «مَغْرُورَةٌ»، وَفِي جَمْعِ الْمُذَكَّرِ «مَغْرُورُونَ»."
       ],
       "collocations": [
-        "شَابٌّ مُغْرُورٌ"
+        "شَابٌّ مَغْرُورٌ",
+        "مَغْرُورٌ بِنَفْسِهِ"
       ],
       "examples_ar": [
-        "تَعَلَّمَ الشَّابُّ الْمَغْرُورُ التَّوَاضُعَ."
+        "اِبْتَعِدْ عَنْ هَذَا الْمَغْرُورِ، إِنَّهُ لَا يَرَى غَيْرَ نَفْسِهِ.",
+        "تَعَلَّمَ الشَّابُّ الْمَغْرُورُ التَّوَاضُعَ."
       ],
-      "usage_note_ar": "تَدُلُّ فِي هَذَا السِّيَاقِ عَلَى الْغُرُورِ لَا مُجَرَّدِ الثِّقَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«اِبْتَعِدْ» فِعْلُ أَمْرٍ يَتَعَدَّى إِلَى الْمَبْعُودِ عَنْهُ بِـ«عَنْ»، وَ«الْمَغْرُورِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مَجْرُورٌ. وَ«غَيْرَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي مِثَالِ الشَّابِّ «الْمَغْرُورُ» نَعْتٌ مَرْفُوعٌ، وَ«التَّوَاضُعَ» مَفْعُولٌ بِهِ. وَقَدْ يَرِدُ «مَغْرُورٌ بِـ» فِي مَعْنَى الْمَخْدُوعِ بِشَيْءٍ، لَا الْمُعْجَبِ بِنَفْسِهِ فَقَطْ.",
+      "synonyms": [
+        "مُعْجَبٌ بِنَفْسِهِ: فِي مَعْنَى الْمَطْبُوعِ.",
+        "مَخْدُوعٌ: فِي مَعْنَى مَنْ غَرَّهُ شَيْءٌ."
+      ],
+      "antonyms": [
+        "مُتَوَاضِعٌ: فِي مُقَابَلَةِ الْمُبَالَغَةِ فِي تَعْظِيمِ الذَّاتِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرر"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَغْرُورٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_character_20261025_079",
