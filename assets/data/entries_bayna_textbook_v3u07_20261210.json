@@ -1084,22 +1084,30 @@
       "arabic": "مَهْمَا",
       "meaning_ar": "أَدَاةُ شَرْطٍ تَدُلُّ عَلَى الْعُمُومِ، أَيْ: أَيُّ شَيْءٍ يَكُنْ.",
       "grammar": [
-        "اِسْمُ شَرْطٍ جَازِمٌ عَلَى الرَّاجِحِ، مَبْنِيٌّ عَلَى السُّكُونِ، يَجْزِمُ فِعْلَ الشَّرْطِ وَجَوَابَهُ. وَمَحَلُّهُ مِنَ الْإِعْرَابِ بِحَسَبِ التَّرْكِيبِ."
+        "اِسْمُ شَرْطٍ مَبْنِيٌّ عَلَى السُّكُونِ، يَجْزِمُ فِعْلَ الشَّرْطِ وَجَوَابَهُ إِذَا كَانَا مُضَارِعَيْنِ يَصِحُّ جَزْمُهُمَا. لَيْسَ لَهُ هُنَا وَزْنٌ صَرْفِيٌّ وَلَا جِذْرٌ اشْتِقَاقِيٌّ مُعْتَمَدٌ."
       ],
       "examples_ar": [
+        "مَهْمَا تَزُرْنِي أُكْرِمْكَ.",
+        "مَهْمَا فَعَلْتَ، فَلَنْ تَفُوزَ بِرِضَاهَا.",
         "مَهْمَا تَقْرَأْ مِنْ كُتُبٍ تَزْدَدْ مَعْرِفَةً."
       ],
-      "usage_note_ar": "«تَقْرَأْ» فِعْلُ الشَّرْطِ، وَ«تَزْدَدْ» جَوَابُهُ، وَكِلَاهُمَا مَجْزُومٌ، وَ«مَعْرِفَةً» تَمْيِيزٌ. وَ«مَهْمَا» تُعَمِّمُ الشَّيْءَ أَوِ الْحَالَ، بِخِلَافِ «مَتَى» الَّتِي تَدُلُّ عَلَى الزَّمَنِ.",
+      "usage_note_ar": "فِي «مَهْمَا فَعَلْتَ» فِعْلُ الشَّرْطِ مَاضٍ فِي مَحَلِّ جَزْمٍ. وَالْفَاءُ تَرْبِطُ الْجَوَابَ الْمَبْدُوءَ بِـ«لَنْ»، وَ«تَفُوزَ» مَنْصُوبٌ بِهَا. وَفِي مِثَالِ الْكُتُبِ «تَقْرَأْ» وَ«تَزْدَدْ» مَجْزُومَانِ، وَ«مَعْرِفَةً» تَمْيِيزٌ. وَفِي مِثَالِ الزِّيَارَةِ «تَزُرْنِي» مَجْزُومٌ، وَالنُّونُ لِلْوِقَايَةِ، وَ«أُكْرِمْكَ» جَوَابٌ مَجْزُومٌ. وَعَدَّ الْمَطْبُوعُ هَذَا الْمِثَالَ زَمَنِيًّا؛ وَفِي الظَّرْفِيَّةِ خِلَافٌ: أَجَازَهَا ابْنُ مَالِكٍ وَرَدَّهَا ابْنُ هِشَامٍ. وَلِلتَّدْرِيبِ عَلَى الشَّرْطِ الزَّمَنِيِّ بِلَا خِلَافٍ يُقَالُ: «مَتَى تَزُرْنِي أُكْرِمْكَ».",
       "collocations": [
-        "مَهْمَا كَانَ الْأَمْرُ"
+        "مَهْمَا كَانَ الْأَمْرُ",
+        "مَهْمَا فَعَلْتَ",
+        "مَهْمَا يَحْدُثْ"
       ],
       "synonyms": [
-        "أَيُّ شَيْءٍ: تَقْرِيبٌ لِمَعْنَى الْعُمُومِ، لَا إِبْدَالٌ فِي كُلِّ تَرْكِيبٍ."
+        "أَيًّا مَا: فِي بَعْضِ سِيَاقَاتِ تَعْمِيمِ الشَّرْطِ."
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "اِسْمُ شَرْطٍ يُعَمِّمُ مَا يَقَعُ بِهِ الشَّرْطُ، وَيَرْبِطُ بِهِ الْجَوَابَ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1137,9 +1145,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
         "https://www.islamarchive.cc/ketab_content/493/p-2359",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya132.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya132.html",
+        "https://ablibrary.net/book_content/b/11423/171?lang=ar",
+        "https://books.rafed.net/view/1842/page/331"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَهْمَا",
+        "text_status": "printed_examples_verified_temporal_analysis_disputed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u07_037",
