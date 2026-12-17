@@ -1880,23 +1880,27 @@
       "arabic": "هَاتِفٌ",
       "meaning_ar": "جِهَازٌ يُسْتَعْمَلُ لِلتَّحَدُّثِ مَعَ شَخْصٍ بَعِيدٍ عَبْرَ شَبَكَةِ اتِّصَالٍ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «ه ت ف»، وَيُسْتَعْمَلُ اسْمًا لِلْجِهَازِ. وَمِنْ جُمُوعِهِ «هَوَاتِفُ» عَلَى «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنْ «هـ ت ف». وَالْجَمْعُ «هَوَاتِفُ» عَلَى «فَوَاعِلَ»، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ. وَيَرِدُ «هَاتِفٌ» اسْمَ فَاعِلٍ فِي مَعْنَى الْمُنَادِي، وَاسْمًا لِلْجِهَازِ."
       ],
       "synonyms": [
-        "تِلِفُونٌ: اِسْمٌ مُعَرَّبٌ لِلْجِهَازِ."
+        "تِلِفُونٌ: اِسْمٌ مُعَرَّبٌ لِلْجِهَازِ.",
+        "مُنَادٍ: فِي مَعْنَى صَاحِبِ الصَّوْتِ فَقَطْ."
       ],
       "antonyms": [],
       "collocations": [
         "هَاتِفٌ مَحْمُولٌ",
-        "رَقْمُ الْهَاتِفِ"
+        "رَقْمُ الْهَاتِفِ",
+        "هَاتِفٌ ثَابِتٌ"
       ],
       "examples_ar": [
+        "أَيْقَظَنِي صَوْتُ الْهَاتِفِ فِي مُنْتَصَفِ اللَّيْلِ.",
         "تَحَدَّثْتُ إِلَى صَدِيقِي بِالْهَاتِفِ.",
         "سَجَّلْتُ رَقْمَ هَاتِفِ الْمَكْتَبِ.",
         "سَمِعَ هَاتِفًا يُنَادِيهِ وَلَمْ يَرَ صَاحِبَ الصَّوْتِ."
       ],
-      "usage_note_ar": "«هَاتِفٌ مَحْمُولٌ» نَوْعٌ مِنَ الْهَاتِفِ، فَلَا يَشْمَلُ الْهَاتِفَ الثَّابِتَ. وَفِي الِاسْتِعْمَالِ الْقَدِيمِ قَدْ يَدُلُّ «هَاتِفٌ» عَلَى صَوْتٍ يُسْمَعُ وَلَا يُرَى صَاحِبُهُ.",
+      "usage_note_ar": "الْيَاءُ فِي «أَيْقَظَنِي» مَفْعُولٌ بِهِ، وَ«صَوْتُ» فَاعِلٌ مُضَافٌ إِلَى «الْهَاتِفِ». وَفِي «سَجَّلْتُ رَقْمَ هَاتِفِ الْمَكْتَبِ» «رَقْمَ» مَفْعُولٌ بِهِ وَبَعْدَهُ إِضَافَتَانِ، وَفِي «بِالْهَاتِفِ» الْبَاءُ لِلِاسْتِعَانَةِ. وَفِي الْمِثَالِ الْآخَرِ «هَاتِفًا» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يُنَادِيهِ» صِفَةٌ لَهُ؛ فَلَا يُرَادُ هُنَا الْجِهَازُ.",
       "additional_meanings_ar": [
+        "آلَةٌ لِنَقْلِ الْكَلَامِ وَالْأَصْوَاتِ إِلَى مَكَانٍ بَعِيدٍ.",
         "صَوْتُ مُنَادٍ يُسْمَعُ وَلَا يُرَى صَاحِبُهُ."
       ],
       "book_reference": {
@@ -1936,7 +1940,38 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=26",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هتف"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 365,
+        "pdf_page": 368,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَاتِفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "print_continuation_column": "left"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 365,
+        "pdf_page": 368,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true,
+        "print_continuation_column": "left"
+      }
     },
     {
       "id": "bayna_textbook_v2u09_067",
