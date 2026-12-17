@@ -334,6 +334,11 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                                                             "printed_lesson_page", "pdf_lesson_page")),
                                      (2, 2, 9, "print_textbook_index_position", 60, 228, 237, 31))
                     self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/ركب", entry["sources"])
+                elif entry["id"] == "ind_noun_health_20261025_135":
+                    self.assertEqual(lemma, "نَوْمٌ")
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوم"])
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 364)
+                    self.assertEqual(entry["source_provenance"]["cross_reference"], "نَامَ")
                 elif entry["id"] == "ind_noun_environment_20261026_090":
                     ref, = entry["book_references"]
                     self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (2, 2, 10))

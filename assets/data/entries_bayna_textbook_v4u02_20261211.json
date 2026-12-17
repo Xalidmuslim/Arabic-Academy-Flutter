@@ -2927,7 +2927,7 @@
       "arabic": "نُوقٌ",
       "meaning_ar": "إِنَاثُ الْإِبِلِ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «فُعْلٍ» لِـ«نَاقَةٍ» مِنْ «ن و ق»، وَمِنْ جُمُوعِهَا «نِيَاقٌ» وَ«أَيْنُقٌ»."
+        "جَمْعُ تَكْسِيرٍ عَلَى «فُعْلٍ» مِنْ «ن و ق»، مُفْرَدُهُ «نَاقَةٌ»، وَمِنْ جُمُوعِهَا أَيْضًا «نِيَاقٌ»."
       ],
       "synonyms": [
         "نِيَاقٌ: جَمْعٌ آخَرُ لِـ«نَاقَةٍ»."
@@ -2941,8 +2941,10 @@
         "وَصَلَتِ النُّوقُ إِلَى الْمَاءِ.",
         "شَرِبَ الْمُسَافِرُ مِنْ حَلِيبِ النُّوقِ."
       ],
-      "usage_note_ar": "«النُّوقُ» فَاعِلٌ مَرْفُوعٌ فِي الْأَوَّلِ، وَجَاءَ الْفِعْلُ مُؤَنَّثًا. وَ«النُّوقِ» مُضَافٌ إِلَيْهِ فِي الثَّانِي. «الْإِبِلُ» اسْمٌ أَعَمُّ، لَا يَخْتَصُّ بِالْإِنَاثِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«النُّوقُ» فَاعِلٌ لِـ«وَصَلَتِ»، وَأُنِّثَ الْفِعْلُ. وَفِي مِثَالِ الْحَلِيبِ «حَلِيبِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ، وَ«النُّوقِ» مُضَافٌ إِلَيْهِ. وَ«الْإِبِلُ» اسْمٌ أَعَمُّ، لَا يَخْتَصُّ بِالْإِنَاثِ.",
+      "additional_meanings_ar": [
+        "جَمْعُ «نَاقَةٍ»، وَهِيَ أُنْثَى الْإِبِلِ."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
@@ -2984,9 +2986,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نُوقٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَاقَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u02_066",
