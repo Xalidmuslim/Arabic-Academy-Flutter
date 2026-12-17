@@ -516,23 +516,61 @@
       "id": "ind_noun_technology_20261026_020",
       "arabic": "مَنْفَذٌ",
       "meaning_ar": "مَوْضِعٌ فِي الْجِهَازِ يُوصَلُ مِنْهُ كَابِلٌ أَوْ أَدَاةٌ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَمَرٌّ أَوْ مَوْضِعٌ يُمْكِنُ الْعُبُورُ مِنْهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَنَافِذُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعَلٍ» مِنْ «ن ف ذ»، وَجَمْعُهُ «مَنَافِذُ» عَلَى «مَفَاعِلَ»."
       ],
       "collocations": [
-        "مَنْفَذُ الشَّحْنِ"
+        "مَنْفَذُ الشَّحْنِ",
+        "مَنْفَذٌ حُدُودِيٌّ",
+        "مَنْفَذُ الْجِهَازِ"
       ],
       "examples_ar": [
-        "نَظَّفَ الْفَنِّيُّ مَنْفَذَ الْجِهَازِ."
+        "يَعْبُرُ الْمُسَافِرُونَ الْحُدُودَ مِنْ خِلَالِ مَنَافِذَ حُدُودِيَّةٍ مُعَيَّنَةٍ.",
+        "نَظَّفَ الْفَنِّيُّ مَنْفَذَ الْجِهَازِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْمَخَارِجِ وَالْمَعَابِرِ.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمُسَافِرُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ، وَ«الْحُدُودَ» مَفْعُولٌ بِهِ. وَ«مَنَافِذَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِأَنَّهُ مَمْنُوعٌ مِنَ الصَّرْفِ، وَ«حُدُودِيَّةٍ» وَ«مُعَيَّنَةٍ» نَعْتَانِ مَجْرُورَانِ. وَفِي مِثَالِ الْجِهَازِ «مَنْفَذَ» مَفْعُولٌ بِهِ. وَ«مَنْفَذٌ» بِفَتْحِ الْمِيمِ وَالْفَاءِ لِلْمَمَرِّ، وَ«مُنَفِّذٌ» بِضَمِّ الْمِيمِ وَكَسْرِ الْفَاءِ الْمُشَدَّدَةِ لِمَنْ يُنَفِّذُ شَيْئًا.",
+      "synonyms": [
+        "مَمَرٌّ",
+        "مَعْبَرٌ: إِذَا كَانَ مَكَانًا لِلْعُبُورِ.",
+        "مَجَازٌ: فِي مَعْنَى مَوْضِعِ الْعُبُورِ، لَا فِي مَعْنَاهُ الْبَلَاغِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفذ"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَنْفَذٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 342,
+        "pdf_page": 345,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_technology_20261026_021",
