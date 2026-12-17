@@ -290,19 +290,22 @@
     {
       "id": "l3u01_005",
       "arabic": "وَحْيٌ",
-      "meaning_ar": "مَا يُعْلِمُ اللَّهُ بِهِ نَبِيًّا مِنْ هُدًى وَأَمْرٍ.",
+      "meaning_ar": "مَا يُعْلِمُ اللَّهُ بِهِ أَنْبِيَاءَهُ وَرُسُلَهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ عَلَى «فَعْلٍ» مِنْ «و ح ي»، وَهُوَ مَصْدَرُ «وَحَى» فِي بَعْضِ الِاسْتِعْمَالِ. وَالْفِعْلُ الْمَزِيدُ «أَوْحَى يُوحِي إِيحَاءً»، وَمَضَارِعُهُ الْمَبْنِيُّ لِلْمَجْهُولِ «يُوحَى». وَأَثْبَتَ الْوَسِيطُ «وُحِيٌّ» جَمْعًا فِي الْمَادَّةِ."
       ],
       "collocations": [
-        "نُزُولُ الْوَحْيِ"
+        "نُزُولُ الْوَحْيِ",
+        "وَحْيٌ مِنَ اللَّهِ"
       ],
       "examples_ar": [
-        "نَزَلَ الْوَحْيُ عَلَى النَّبِيِّ."
+        "إِنْ هُوَ إِلَّا وَحْيٌ يُوحَى",
+        "نَزَلَ الْوَحْيُ عَلَى النَّبِيِّ ﷺ.",
+        "نَزَلَ الْوَحْيُ عَلَى النَّبِيِّ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الشَّاهِدِ «إِنْ» نَافِيَةٌ، وَ«هُوَ» مُبْتَدَأٌ وَ«وَحْيٌ» خَبَرٌ، وَجُمْلَةُ «يُوحَى» نَعْتٌ. فِي مِثَالِ النُّزُولِ «الْوَحْيُ» فَاعِلٌ، وَ«النَّبِيِّ» مَجْرُورٌ بِـ«عَلَى». لَا يُخْلَطُ بَيْنَ «الْوَحْيِ» بِسُكُونِ الْحَاءِ وَ«الْوَحِيِّ» بِكَسْرِهَا وَتَشْدِيدِ الْيَاءِ فِي وَصْفِ الشَّيْءِ السَّرِيعِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -327,7 +330,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وحي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura53-aya4.html"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَحْيٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "53:4"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 375,
+        "pdf_page": 378,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u01_006",
