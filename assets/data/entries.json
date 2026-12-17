@@ -3513,19 +3513,26 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُهَنْدِسُونَ؛ الْمُؤَنَّثُ مُهَنْدِسَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ «مُفَعْلِلٍ» مِنَ الرُّبَاعِيِّ «هَنْدَسَ يُهَنْدِسُ هَنْدَسَةً». وَالْمُؤَنَّثُ «مُهَنْدِسَةٌ»، وَمِنَ الْجَمْعِ «مُهَنْدِسُونَ» وَ«مُهَنْدِسَاتٌ»."
       ],
       "collocations": [
-        "مُهَنْدِسُ بِنَاءٍ"
+        "مُهَنْدِسُ بِنَاءٍ",
+        "مُهَنْدِسٌ مِعْمَارِيٌّ",
+        "مُهَنْدِسٌ كَهْرَبَائِيٌّ"
       ],
       "examples_ar": [
+        "أَخِي مُهَنْدِسٌ مِعْمَارِيٌّ.",
+        "أَصْلَحَ الْمُهَنْدِسُ الْكَهْرَبَائِيُّ الْعُطْلَ.",
         "أَخِي مُهَنْدِسٌ يَعْمَلُ فِي شَرِكَةٍ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«أَخِي» مُبْتَدَأٌ مُضَافٌ إِلَى يَاءِ الْمُتَكَلِّمِ، وَ«مُهَنْدِسٌ» خَبَرٌ، وَ«مِعْمَارِيٌّ» نَعْتٌ. وَ«الْمُهَنْدِسُ» فَاعِلُ «أَصْلَحَ»، وَ«الْكَهْرَبَائِيُّ» نَعْتٌ، وَ«الْعُطْلَ» مَفْعُولٌ بِهِ. وَجُمْلَةُ «يَعْمَلُ فِي شَرِكَةٍ» صِفَةٌ لِـ«مُهَنْدِسٌ» فِي الْمِثَالِ الْآخَرِ. وَ«مِعْمَارِيٌّ» وَ«كَهْرَبَائِيٌّ» يَدُلَّانِ عَلَى تَخَصُّصَيْنِ مُخْتَلِفَيْنِ.",
+      "additional_meanings_ar": [
+        "مَنْ تَخَصَّصَ فِي فَرْعٍ مِنْ فُرُوعِ الْهَنْدَسَةِ."
+      ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هندس"
       ],
       "book_reference": {
         "book": 1,
@@ -3560,7 +3567,35 @@
           "official_end_glossary_checked": false,
           "order_note": "curated education and work glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُهَنْدِسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "level1_topic1_018",
@@ -24148,25 +24183,32 @@
     {
       "id": "l1u8_008",
       "arabic": "مِهْنَةٌ",
-      "meaning_ar": "عَمَلٌ يَتَعَلَّمُهُ الشَّخْصُ وَيُمَارِسُهُ لِكَسْبِ الرِّزْقِ.",
+      "meaning_ar": "عَمَلٌ يَتَعَلَّمُهُ الشَّخْصُ وَيُمَارِسُهُ لِكَسْبِ الرِّزْقِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، جَذْرُهُ «م ه ن»، وَوَزْنُهُ «فِعْلَةٌ»، وَالْجَمْعُ «مِهَنٌ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «م ه ن»، وَجَمْعُهُ «مِهَنٌ» عَلَى «فِعَلٍ»، وَالنِّسْبَةُ «مِهْنِيٌّ»."
       ],
       "collocations": [
         "مِهْنَةُ الطِّبِّ",
-        "مِهَنُ الْآبَاءِ"
+        "مِهَنُ الْآبَاءِ",
+        "مِهْنَةُ التَّدْرِيسِ",
+        "مَارَسَ مِهْنَةً"
       ],
       "examples_ar": [
+        "مِهْنَتِي التَّدْرِيسُ.",
+        "مَا مِهْنَتُكَ؟",
         "اِخْتَارَ سَالِمٌ مِهْنَةَ التَّدْرِيسِ.",
         "تَحْتَاجُ هَذِهِ الْمِهْنَةُ إِلَى تَدْرِيبٍ.",
         "تَتَنَوَّعُ الْمِهَنُ فِي الْمَدِينَةِ."
       ],
       "synonyms": [
-        "حِرْفَةٌ: إِذَا كَانَ الْمَقْصُودُ عَمَلًا مَأْلُوفًا يُمَارِسُهُ الشَّخْصُ لِكَسْبِ رِزْقِهِ."
+        "عَمَلٌ: أَعَمُّ مِنَ الْمِهْنَةِ.",
+        "حِرْفَةٌ: فِي سِيَاقِ الْعَمَلِ الْحِرَفِيِّ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«مِهْنَةٌ» تَدُلُّ عَلَى نَوْعِ عَمَلٍ يُمَارِسُهُ الشَّخْصُ. وَقَدْ يَنْتَقِلُ مِنْ وَظِيفَةٍ إِلَى أُخْرَى وَيَبْقَى فِي الْمِهْنَةِ نَفْسِهَا. «مِهْنَةَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَ«الْمِهْنَةُ» بَدَلٌ مَرْفُوعٌ مِنْ «هَذِهِ» فِي الثَّانِي، وَ«الْمِهَنُ» فَاعِلٌ مَرْفُوعٌ فِي الثَّالِثِ. ضَبْطُ الْجَمْعِ «مِهَنٌ» بِكَسْرِ الْمِيمِ وَفَتْحِ الْهَاءِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مِهْنَتِي» مُبْتَدَأٌ مُضَافٌ إِلَى يَاءِ الْمُتَكَلِّمِ، وَ«التَّدْرِيسُ» خَبَرٌ. وَفِي «مَا مِهْنَتُكَ؟» «مَا» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ مُقَدَّمٌ، وَ«مِهْنَةُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ، وَالْكَافُ مُضَافٌ إِلَيْهِ. وَتَرِدُ «مِهْنَةً» مَفْعُولًا بِهِ بَعْدَ «اخْتَارَ»، وَ«الْمِهَنُ» فَاعِلًا بَعْدَ «تَتَنَوَّعُ». وَالْمِهْنَةُ غَالِبًا نَوْعُ الْعَمَلِ الَّذِي يَتَّخِذُهُ الشَّخْصُ، وَالْوَظِيفَةُ قَدْ تَدُلُّ عَلَى مَنْصِبٍ مُعَيَّنٍ فِي جِهَةٍ مُعَيَّنَةٍ.",
+      "additional_meanings_ar": [
+        "عَمَلٌ يُمَارِسُهُ الشَّخْصُ بِصِفَةٍ مُعْتَادَةٍ، وَخُصُوصًا مَا يَحْتَاجُ إِلَى خِبْرَةٍ أَوْ مَهَارَةٍ."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -24217,7 +24259,38 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مهن",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=143"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِهْنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "related_printed_cross_reference_page": 343
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u8_009",

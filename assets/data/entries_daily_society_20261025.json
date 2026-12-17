@@ -1180,23 +1180,63 @@
       "id": "editorial_daily_society_20261025_028",
       "arabic": "مِهْنَةٌ",
       "meaning_ar": "عَمَلٌ يَحْتَاجُ إِلَى مَهَارَةٍ وَخِبْرَةٍ وَيَمَارِسُهُ الشَّخْصُ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "عَمَلٌ يُمَارِسُهُ الشَّخْصُ بِصِفَةٍ مُعْتَادَةٍ، وَخُصُوصًا مَا يَحْتَاجُ إِلَى خِبْرَةٍ أَوْ مَهَارَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعْلَةٍ» مِنْ «م ه ن»، وَجَمْعُهُ «مِهَنٌ» عَلَى «فِعَلٍ»، وَالنِّسْبَةُ «مِهْنِيٌّ»."
       ],
       "collocations": [
-        "مِهْنَةُ الطِّبِّ"
+        "مِهْنَةُ الطِّبِّ",
+        "مِهْنَةُ التَّدْرِيسِ",
+        "مَارَسَ مِهْنَةً"
       ],
       "examples_ar": [
+        "مِهْنَتِي التَّدْرِيسُ.",
+        "مَا مِهْنَتُكَ؟",
         "اِخْتَارَ مِهْنَةً تَتَنَاسَبُ مَعَ مَهَارَاتِهِ."
       ],
-      "usage_note_ar": "قَدْ تَحْتَاجُ بَعْضُ الْمِهَنِ إِلَى تَدْرِيبٍ طَوِيلٍ.",
-      "synonyms": [],
+      "usage_note_ar": "«مِهْنَتِي» مُبْتَدَأٌ مُضَافٌ إِلَى يَاءِ الْمُتَكَلِّمِ، وَ«التَّدْرِيسُ» خَبَرٌ. وَفِي «مَا مِهْنَتُكَ؟» «مَا» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ مُقَدَّمٌ، وَ«مِهْنَةُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ، وَالْكَافُ مُضَافٌ إِلَيْهِ. وَتَرِدُ «مِهْنَةً» مَفْعُولًا بِهِ بَعْدَ «اخْتَارَ»، وَ«الْمِهَنُ» فَاعِلًا بَعْدَ «تَتَنَوَّعُ». وَالْمِهْنَةُ غَالِبًا نَوْعُ الْعَمَلِ الَّذِي يَتَّخِذُهُ الشَّخْصُ، وَالْوَظِيفَةُ قَدْ تَدُلُّ عَلَى مَنْصِبٍ مُعَيَّنٍ فِي جِهَةٍ مُعَيَّنَةٍ.",
+      "synonyms": [
+        "عَمَلٌ: أَعَمُّ مِنَ الْمِهْنَةِ.",
+        "حِرْفَةٌ: فِي سِيَاقِ الْعَمَلِ الْحِرَفِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مهن"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِهْنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "related_printed_cross_reference_page": 343
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 344,
+        "pdf_page": 347,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_society_20261025_029",

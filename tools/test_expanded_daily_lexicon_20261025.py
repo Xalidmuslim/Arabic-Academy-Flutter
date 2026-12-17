@@ -736,6 +736,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مهر",
                     "https://www.islamweb.net/ar/library/content/125/2936/%D9%85-%D9%87-%D8%B1",
                 ])
+            elif entry["id"] == "editorial_daily_society_20261025_028":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/مهن"])
+                self.assertEqual(entry["source_provenance"]["printed_page"], 344)
             else:
                 self.assertEqual(entry["sources"], [], lemma)
         indexed = {entry["arabic"] for entry in load_corpus()["entries"]}
