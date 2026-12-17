@@ -4527,24 +4527,61 @@
     {
       "id": "ind_noun_commerce_20261026_151",
       "arabic": "مُقَاوَلَةٌ",
-      "meaning_ar": "اتِّفَاقٌ عَلَى تَنْفِيذِ عَمَلٍ أَوْ مَشْرُوعٍ مُقَابِلَ مَالٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "اتِّفَاقٌ عَلَى تَنْفِيذِ عَمَلٍ أَوْ مَشْرُوعٍ مُقَابِلَ مَالٍ.",
+      "additional_meanings_ar": [
+        "اِتِّفَاقٌ عَلَى أَنْ يُنْجِزَ أَحَدُ الطَّرَفَيْنِ عَمَلًا وَأَنْ يَدْفَعَ الْآخَرُ أَجْرَهُ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُقَاوَلَاتٌ"
+        "مَصْدَرٌ عَلَى «مُفَاعَلَةٍ» مِنْ «قَاوَلَ يُقَاوِلُ» مِنْ «ق و ل»، وَمِنْ جَمْعِهِ «مُقَاوَلَاتٌ». وَمَنْ يُنْجِزُ الْعَمَلَ فِي هَذَا الْعَقْدِ «مُقَاوِلٌ»."
       ],
       "collocations": [
-        "عَقْدُ مُقَاوَلَةٍ"
+        "عَقْدُ مُقَاوَلَةٍ",
+        "شَرِكَةُ مُقَاوَلَاتٍ"
       ],
       "examples_ar": [
-        "وَقَّعَ الطَّرَفَانِ عَقْدَ مُقَاوَلَةٍ."
+        "فَازَتْ شَرِكَتُنَا بِمُقَاوَلَةِ بِنَاءِ الْمُسْتَشْفَى الْجَدِيدِ.",
+        "يَعْمَلُ أَخِي فِي شَرِكَةِ مُقَاوَلَاتٍ كَبِيرَةٍ.",
+        "وَقَّعَ الطَّرَفَانِ عَقْدَ مُقَاوَلَةٍ."
       ],
-      "usage_note_ar": "تَرِدُ فِي الْمَشَارِيعِ الْإِنْشَائِيَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«شَرِكَتُنَا» فَاعِلٌ مَضْمُومٌ، وَ«مُقَاوَلَةِ» مَجْرُورَةٌ بِالْبَاءِ وَمُضَافَةٌ. وَفِي «شَرِكَةِ مُقَاوَلَاتٍ كَبِيرَةٍ» يَجُوزُ مِنْ جِهَةِ اللَّفْظِ أَنْ تَعُودَ «كَبِيرَةٍ» عَلَى «شَرِكَةِ» أَوْ عَلَى جَمْعِ غَيْرِ الْعَاقِلِ، وَالسِّيَاقُ يُرَجِّحُ الشَّرِكَةَ. وَفِي مِثَالِ الْعَقْدِ «الطَّرَفَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«عَقْدَ» مَفْعُولٌ بِهِ.",
+      "synonyms": [
+        "عَقْدُ إِنْجَازِ عَمَلٍ بِأُجْرَةٍ: تَعْبِيرٌ مُفَسِّرٌ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَاوَلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_commerce_20261026_152",

@@ -142,6 +142,10 @@ class PracticalCraftCorpusTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
                     "https://www.arabdict.com/en/عربي-عربي/مفصلات",
                 ])
+            elif item["id"] == "editorial_crafts_20261025_038":
+                p = item["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (330, 333, "left"))
+                self.assertEqual(item["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"])
             else:
                 self.assertEqual(item["sources"], [], item["arabic"])
             self.assertEqual(item["editorial_level_hint"], 4)

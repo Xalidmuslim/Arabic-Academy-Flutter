@@ -1520,6 +1520,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://lib.rafed.net/view.php?b_id=3078&page=104&type=c_fbook",
                             "https://islamweb.net/ar/library/content/122/6259/فصل",
                         ])
+                    elif entry["id"] == "ind_noun_commerce_20261026_151":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (330, 333, "left"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/قول"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
