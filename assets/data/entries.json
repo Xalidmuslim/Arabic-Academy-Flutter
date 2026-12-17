@@ -39773,18 +39773,24 @@
       "arabic": "هَدْيٌ",
       "meaning_ar": "مَا يُهْدَى إِلَى الْحَرَمِ مِنَ النَّعَمِ قُرْبَةً لِلَّهِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مِنَ «ه د ي» عَلَى وَزْنِ «فَعْلٍ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ه د ي». فِي هَذَا الِاسْتِعْمَالِ يَدُلُّ عَلَى مَا يُسَاقُ مِنَ الْأَنْعَامِ لِلنُّسُكِ."
       ],
       "collocations": [
-        "ذَبْحُ الْهَدْيِ"
+        "ذَبْحُ الْهَدْيِ",
+        "نَحْرُ الْهَدْيِ",
+        "مَحِلُّ الْهَدْيِ"
       ],
       "examples_ar": [
-        "يَذْبَحُ الْحَاجُّ الْهَدْيَ."
+        "نَحَرْنَا الْهَدْيَ فِي مَكَّةَ.",
+        "فَإِنْ أُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِ وَلَا تَحْلِقُوا رُءُوسَكُمْ حَتَّى يَبْلُغَ الْهَدْيُ مَحِلَّهُ",
+        "يَذْبَحُ الْحَاجُّ الْهَدْيَ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْهَدْيُ» فِي «ذَبْحُ الْهَدْيِ» يَدُلُّ عَلَى مَا يُهْدَى إِلَى الْحَرَمِ، وَلَا يُرَادُ بِهِ «الْهُدَى» بِمَعْنَى الرَّشَادِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «نَحَرْنَا الْهَدْيَ فِي مَكَّةَ» «نَا» فَاعِلٌ، وَ«الْهَدْيَ» مَفْعُولٌ بِهِ، وَ«مَكَّةَ» مَجْرُورَةٌ بِالْفَتْحَةِ لِمَنْعِهَا مِنَ الصَّرْفِ. وَفِي الْآيَةِ «تَحْلِقُوا» مَجْزُومٌ بِحَذْفِ النُّونِ، وَ«الْهَدْيُ» فَاعِلُ «يَبْلُغَ»، وَ«مَحِلَّهُ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الْحَاجُّ» فَاعِلٌ وَ«الْهَدْيَ» مَفْعُولٌ بِهِ. «الْهَدْيُ» هُنَا لِلنُّسُكِ، لَا «الْهُدَى» لِلرَّشَادِ، وَلَا «الْهَدْيُ» بِمَعْنَى السِّيرَةِ.",
+      "additional_meanings_ar": [
+        "مَا يُهْدَى إِلَى الْبَيْتِ الْحَرَامِ مِنَ الْأَنْعَامِ لِيُذْبَحَ قُرْبَةً لِلَّهِ."
+      ],
       "source_group": "book1_chapter14_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -39818,8 +39824,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدي",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=163",
+        "https://quran.com/2/196",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الهدي"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 368,
+        "pdf_page": 371,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَدْيٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:196"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 368,
+        "pdf_page": 371,
+        "print_column": "right",
+        "print_segment": "right_middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u14_013",
