@@ -2290,20 +2290,21 @@
       "arabic": "نَتْفٌ",
       "meaning_ar": "نَزْعُ الشَّعْرِ أَوِ الرِّيشِ مِنْ أَصْلِهِ.",
       "grammar": [
-        "مَصْدَرُ «نَتَفَ يَنْتِفُ» عَلَى «فَعْلٍ» مِنْ «ن ت ف»، وَفِعْلُهُ مُتَعَدٍّ. وَيُقَالُ «نُتْفَةٌ» لِلْقَلِيلِ مِمَّا يُنْتَفُ."
+        "مَصْدَرٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «نَتَفَ يَنْتِفُ». وَالْجَذْرُ «ن ت ف». وَهُوَ اسْمٌ لِلْعَمَلِ، لَا لِلْقِطْعَةِ الْمَنْزُوعَةِ الَّتِي يُقَالُ لَهَا «نُتْفَةٌ»."
       ],
       "synonyms": [
-        "نَزْعٌ: فِيمَا يُنْزَعُ مِنَ الشَّعْرِ أَوِ الرِّيشِ."
+        "نَزْعٌ بِالْجَذْبِ"
       ],
       "antonyms": [],
       "collocations": [
         "نَتْفُ الْإِبْطِ",
-        "نَتْفُ الرِّيشِ"
+        "نَتْفُ الرِّيشِ",
+        "نَتْفُ الشَّعْرِ"
       ],
       "examples_ar": [
         "وَصَفَ الطَّبِيبُ النَّتْفَ بِأَنَّهُ نَزْعٌ لِلشَّعْرِ مِنْ أَصْلِهِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ «النَّتْفُ» عَنِ «الْقَصِّ»؛ فَالْقَصُّ قَطْعٌ، وَالنَّتْفُ نَزْعٌ. وَهُمَا طَرِيقَتَانِ مُخْتَلِفَتَانِ، لَا ضِدَّانِ. فِي «نَتْفُ الْإِبْطِ» الْمَصْدَرُ مُضَافٌ، وَفِي مِثَالِ الْبِطَاقَةِ «النَّتْفَ» مَفْعُولٌ بِهِ، وَ«نَزْعٌ» خَبَرُ «أَنَّ» مَرْفُوعٌ.",
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ، وَ«النَّتْفَ» مَفْعُولٌ بِهِ، وَ«نَزْعٌ» خَبَرُ «أَنَّ». وَالنَّتْفُ جَذْبٌ مِنَ الْمَنْبَتِ، بِخِلَافِ الْقَصِّ الَّذِي لَا يَقْتَضِي ذَلِكَ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2345,8 +2346,32 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَتْفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَتَفَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u10_043",

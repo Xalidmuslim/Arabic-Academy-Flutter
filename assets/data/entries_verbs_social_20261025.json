@@ -4392,24 +4392,61 @@
     {
       "id": "editorial_verbs_social_20261025_086",
       "arabic": "أَنْتَجَ",
-      "meaning_ar": "صَنَعَ شَيْئًا أَوْ أَوْجَدَ مَنْفَعَةً مِنْ عَمَلٍ وَمَوَادَّ.",
+      "meaning_ar": "صَنَعَ شَيْئًا أَوْ أَوْجَدَ مَنْفَعَةً مِنْ عَمَلٍ وَمَوَادَّ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُنْتِجُ"
+        "فِعْلٌ عَلَى «أَفْعَلَ» مِنْ «ن ت ج». الْمُضَارِعُ «يُنْتِجُ»، وَالْأَمْرُ «أَنْتِجْ»، وَالْمَصْدَرُ «إِنْتَاجٌ»، وَاسْمُ الْفَاعِلِ «مُنْتِجٌ» وَاسْمُ الْمَفْعُولِ «مُنْتَجٌ». يَتَعَدَّى إِلَى مَا يُنْتَجُ."
       ],
       "collocations": [
-        "أَنْتَجَ سِلْعَةً"
+        "أَنْتَجَ سِلْعَةً",
+        "يُنْتِجُ الْمَصْنَعُ",
+        "تُنْتِجُ الْمَزْرَعَةُ"
       ],
       "examples_ar": [
+        "تُنْتِجُ مَزْرَعَتُنَا أَنْوَاعًا مُخْتَلِفَةً مِنَ الْفَاكِهَةِ.",
+        "هَذِهِ أَرْضٌ قَاحِلَةٌ لَا تُنْتِجُ شَيْئًا.",
         "أَنْتَجَ الْمَصْنَعُ أَدَوَاتٍ جَدِيدَةً."
       ],
-      "usage_note_ar": "يَرِدُ لِلْبَضَائِعِ وَالْمَعْرِفَةِ وَالطَّاقَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَزْرَعَتُنَا» فَاعِلٌ وَ«أَنْوَاعًا» مَفْعُولٌ بِهِ وَ«مُخْتَلِفَةً» نَعْتُهُ. وَفِي الْمِثَالِ الثَّانِي «شَيْئًا» مَفْعُولٌ بِهِ، وَالْجُمْلَةُ بَعْدَ «قَاحِلَةٌ» تَصِفُ الْأَرْضَ. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «النَّخْلَةُ» وَ«الْمَصْنَعُ» فَاعِلَانِ، وَمَا بَعْدَهُمَا مِنَ الْمُنْتَجَاتِ مَفْعُولٌ بِهِ. وَفِعْلَا «تُنْتِجُ» شَاهِدَانِ تَحْتَ رَأْسِ «نَتَجَ» فِي الْمَطْبُوعِ؛ أَمَّا فِي اللُّغَةِ فَهُمَا مِنْ «أَنْتَجَ».",
+      "synonyms": [
+        "صَنَعَ: فِي سِيَاقِ الْمَصْنَعِ.",
+        "أَثْمَرَ: فِي سِيَاقِ الثِّمَارِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_example_under_different_headword",
+        "printed_example_under_different_headword",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَتَجَ",
+        "text_status": "printed_examples_verified_under_different_headword",
+        "evidence_scope": "printed_examples_only_not_standalone_headword"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_examples_verified_under_different_headword",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "printed_examples_only_not_standalone_headword",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_087",
