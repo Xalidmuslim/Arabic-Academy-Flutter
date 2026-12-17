@@ -1149,26 +1149,30 @@
       "arabic": "نَعَمْ",
       "meaning_ar": "حَرْفُ جَوَابٍ يُسْتَعْمَلُ لِلْإِثْبَاتِ فِي جَوَابِ سُؤَالٍ مُثْبَتٍ.",
       "additional_meanings_ar": [
+        "يُسْتَعْمَلُ لِتَصْدِيقِ خَبَرٍ أَوْ لِلْوَعْدِ فِي جَوَابِ طَلَبٍ.",
         "وَيَأْتِي لِتَصْدِيقِ خَبَرٍ، أَوْ لِلْوَعْدِ بِالِاسْتِجَابَةِ لِطَلَبٍ."
       ],
       "grammar": [
-        "حَرْفُ جَوَابٍ مَبْنِيٌّ عَلَى السُّكُونِ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. يَصِحُّ أَنْ يَسْتَقِلَّ بِالْجَوَابِ، أَوْ أَنْ تَأْتِيَ بَعْدَهُ جُمْلَةٌ تُوَضِّحُهُ."
+        "حَرْفُ جَوَابٍ مَبْنِيٌّ عَلَى السُّكُونِ، لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. وَلَا جَمْعَ وَلَا تَصْرِيفَ لَهُ."
       ],
       "synonyms": [
-        "أَجَلْ: فِي سِيَاقِ التَّصْدِيقِ."
+        "أَجَلْ: فِي تَصْدِيقِ جَوَابٍ مُثْبَتٍ."
       ],
       "antonyms": [
-        "لَا: فِي جَوَابِ السُّؤَالِ الْمُثْبَتِ إِذَا أُرِيدَ النَّفْيُ."
+        "لَا: فِي جَوَابِ سُؤَالٍ مُثْبَتٍ."
       ],
       "collocations": [
         "نَعَمْ، فَهِمْتُ",
-        "نَعَمْ، أَنَا طَالِبٌ"
+        "نَعَمْ، أَنَا طَالِبٌ",
+        "قَالَ: نَعَمْ"
       ],
       "examples_ar": [
+        "هَلْ وَصَلَتِ الْحَافِلَةُ؟ نَعَمْ، وَصَلَتْ.",
+        "فَهَلْ وَجَدْتُمْ مَا وَعَدَ رَبُّكُمْ حَقًّا قَالُوا نَعَمْ",
         "أَفَهِمْتَ السُّؤَالَ؟ نَعَمْ، فَهِمْتُ.",
         "قُلْتُ لِصَدِيقِي: اِحْفَظِ الْعَهْدَ. فَقَالَ: نَعَمْ."
       ],
-      "usage_note_ar": "«نَعَمْ» بِفَتْحِ النُّونِ وَالْعَيْنِ لِلْجَوَابِ، وَ«نِعَمٌ» جَمْعُ «نِعْمَةٍ». إِذَا أَرَدْتَ إِبْطَالَ النَّفْيِ فِي «أَلَمْ تَفْهَمْ؟» فَقُلْ «بَلَى، فَهِمْتُ».",
+      "usage_note_ar": "«الْحَافِلَةُ» فَاعِلُ «وَصَلَتْ» فِي السُّؤَالِ، وَفَاعِلُهُ فِي الْجَوَابِ ضَمِيرٌ مُسْتَتِرٌ يَعُودُ عَلَيْهَا. وَفِي الْآيَةِ «هَلْ» لِلسُّؤَالِ، وَ«رَبُّكُمْ» فَاعِلُ «وَعَدَ»، وَ«نَعَمْ» جَوَابُ «فَهَلْ وَجَدْتُمْ». وَفِي جَوَابِ الطَّلَبِ يُفِيدُ الْوَعْدَ بِالِامْتِثَالِ. وَ«بَلَى» تَرْفَعُ النَّفْيَ فِي جَوَابِ السُّؤَالِ الْمَنْفِيِّ، فَلَا تُسْتَبْدَلُ بِـ«نَعَمْ» فِي كُلِّ سِيَاقٍ. وَفِي «نَعَمْ، فَهِمْتُ» «السُّؤَالَ» مَفْعُولٌ بِهِ فِي السُّؤَالِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
@@ -1203,9 +1207,40 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=26",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعم",
-        "https://shamela.ws/book/6978"
+        "https://shamela.ws/book/6978",
+        "https://quran.com/7/44"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَعَمْ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "7:44"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 358,
+        "pdf_page": 361,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v1u1_043",
