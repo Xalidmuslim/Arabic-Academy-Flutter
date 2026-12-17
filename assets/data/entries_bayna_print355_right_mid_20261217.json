@@ -1,0 +1,70 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print355_right_mid_20261217_1651",
+      "arabic": "نَسَبَ",
+      "meaning_ar": "ذَكَرَ أَصْلَ الشَّخْصِ أَوْ أُسْرَتِهِ وَبَيَّنَ إِلَى مَنْ يَنْتَسِبُ.",
+      "additional_meanings_ar": [
+        "عَزَا قَوْلًا أَوْ عَمَلًا إِلَى مَنْ جَعَلَهُ صَاحِبَهُ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ن س ب». الْمُضَارِعُ فِي الْمَطْبُوعِ «يَنْسُبُ» وَيَرِدُ «يَنْسِبُ» أَيْضًا. الْمَصْدَرُ فِي الْمَطْبُوعِ «نَسَبٌ» بِفَتْحِ السِّينِ، وَيَذْكُرُ «الْمُعْجَمُ الْوَسِيطُ» «نِسْبَةً» أَيْضًا فِي ذِكْرِ النَّسَبِ، وَالْأَمْرُ مِنْ «يَنْسُبُ» «اُنْسُبْ»، وَاسْمُ الْفَاعِلِ «نَاسِبٌ»، وَاسْمُ الْمَفْعُولِ «مَنْسُوبٌ». وَيَأْتِي مَعَ «إِلَى» لِبَيَانِ مَنْ أُسْنِدَ إِلَيْهِ النَّسَبُ أَوِ الْقَوْلُ."
+      ],
+      "usage_note_ar": "«أُسْرَتَهُ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«إِلَى رَجُلٍ» لِبَيَانِ مَنْ أُلْحِقَتْ بِهِ الْأُسْرَةُ. وَ«النَّجَاحَ» مَفْعُولٌ بِهِ، وَفِي الْمِثَالِ الثَّالِثِ «وَكَالَةُ» فَاعِلٌ مُضَافٌ وَ«الْخَبَرَ» مَفْعُولٌ بِهِ. وَ«نَسَبَ الْخَبَرَ إِلَى فُلَانٍ» يَدُلُّ عَلَى الْعَزْوِ، لَا عَلَى ثُبُوتِ صِحَّةِ الْخَبَرِ.",
+      "synonyms": [
+        "عَزَا إِلَى: فِي نِسْبَةِ قَوْلٍ أَوْ عَمَلٍ.",
+        "أَسْنَدَ إِلَى: فِي مَعْنَى الْعَزْوِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "نَسَبَ الْقَوْلَ إِلَى صَاحِبِهِ",
+        "نَسَبَ النَّجَاحَ إِلَى نَفْسِهِ"
+      ],
+      "examples_ar": [
+        "نَسَبَ الرَّجُلُ أُسْرَتَهُ إِلَى رَجُلٍ عَظِيمٍ.",
+        "نَسَبَ النَّجَاحَ إِلَى نَفْسِهِ.",
+        "نَسَبَتْ وَكَالَةُ الْأَنْبَاءِ الْخَبَرَ إِلَى الْوَزِيرِ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَسَبَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page355_right_mid_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "middle",
+  "printed_page": 355,
+  "pdf_page": 358
+}

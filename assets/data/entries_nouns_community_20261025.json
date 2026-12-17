@@ -495,24 +495,59 @@
     {
       "id": "ind_noun_community_20261026_014",
       "arabic": "نَسَبٌ",
-      "meaning_ar": "رَابِطَةٌ تَتَّصِلُ بِهَا الْأُسَرُ وَالْأَفْرَادُ عَبْرَ الْأَصْلِ وَالْآبَاءِ.",
+      "meaning_ar": "رَابِطَةٌ تَتَّصِلُ بِهَا الْأُسَرُ وَالْأَفْرَادُ عَبْرَ الْأَصْلِ وَالْآبَاءِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْسَابٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ «ن س ب». الْجَمْعُ «أَنْسَابٌ» عَلَى «أَفْعَالٍ»، وَهُوَ جَمْعُ تَكْسِيرٍ. وَ«النَّسَّابَةُ» الْعَالِمُ بِالْأَنْسَابِ."
       ],
       "collocations": [
-        "إِثْبَاتُ النَّسَبِ"
+        "إِثْبَاتُ النَّسَبِ",
+        "شَجَرَةُ النَّسَبِ",
+        "الْعِلْمُ بِالْأَنْسَابِ"
       ],
       "examples_ar": [
+        "كَانَ أَبُو بَكْرٍ يَحْفَظُ نَسَبَ الرَّسُولِ ﷺ وَكُلَّ أَنْسَابِ الْقَبَائِلِ الْعَرَبِيَّةِ.",
         "دَرَسَ الْبَاحِثُ تَارِيخَ الْأَنْسَابِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي شُؤُونِ الْأُسْرَةِ وَالتَّارِيخِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أَبُو» اسْمُ «كَانَ» مَرْفُوعٌ بِالْوَاوِ، وَ«بَكْرٍ» مُضَافٌ إِلَيْهِ. وَ«نَسَبَ» مَفْعُولٌ بِهِ لِـ«يَحْفَظُ»، وَ«كُلَّ» مَعْطُوفٌ عَلَيْهِ وَهُوَ مُضَافٌ. وَهَذَا مِثَالُ الْمَطْبُوعِ لَا نَصُّ حَدِيثٍ؛ وَفِي «صَحِيحِ مُسْلِمٍ» شَاهِدٌ عَلَى عِلْمِ أَبِي بَكْرٍ بِأَنْسَابِ قُرَيْشٍ خُصُوصًا. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «تَارِيخَ» وَ«أَسْمَاءَ» مَفْعُولَانِ بِهِ فِي جُمْلَتَيْنِ، وَ«خُلُقُ» نَائِبُ فَاعِلٍ فِي «لَا يُقَاسُ». وَ«النَّسَبُ» قَرَابَةُ الْوِلَادَةِ، وَالْمُصَاهَرَةُ تَنْشَأُ مِنَ الزَّوَاجِ.",
+      "synonyms": [
+        "قَرَابَةٌ: إِذَا أُرِيدَتْ قَرَابَةُ الْوِلَادَةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب",
+        "https://sunnah.com/muslim:2490"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَسَبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_015",

@@ -3240,23 +3240,24 @@
       "meaning_ar": "جَمَاعَةٌ مِنَ الْإِنَاثِ الْبَالِغَاتِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ دَالٌّ عَلَى الْجَمْعِ، لَا وَاحِدَ لَهُ مِنْ لَفْظِهِ، وَوَاحِدُهُ فِي الْمَعْنَى «امْرَأَةٌ». وَيَرِدُ أَيْضًا «نِسْوَةٌ»."
+        "لَفْظٌ دَالٌّ عَلَى الْجَمْعِ، لَا وَاحِدَ لَهُ مِنْ لَفْظِهِ، وَوَاحِدُهُ فِي الْمَعْنَى «امْرَأَةٌ»، وَمُثَنَّاهَا «امْرَأَتَانِ». وَيَرِدُ «نِسْوَةٌ» أَيْضًا. وَضَبْطُهُ «نِسَاءٌ» بِكَسْرِ النُّونِ وَبِالتَّنْوِينِ حَيْثُ يَجُوزُ."
       ],
       "synonyms": [
         "نِسْوَةٌ: فِي الدَّلَالَةِ عَلَى جَمَاعَةٍ مِنَ النِّسَاءِ."
       ],
       "antonyms": [
-        "رِجَالٌ: مُقَابِلٌ سِيَاقِيٌّ فِي الْمُقَابَلَةِ بَيْنَ الْبَالِغِينَ مِنَ الذُّكُورِ وَالْإِنَاثِ."
+        "رِجَالٌ: مُقَابِلٌ سِيَاقِيٌّ."
       ],
       "collocations": [
         "نِسَاءٌ عَامِلَاتٌ",
-        "بَعْضُ النِّسَاءِ"
+        "بَعْضُ النِّسَاءِ",
+        "نِسَاءُ الْمَدِينَةِ"
       ],
       "examples_ar": [
         "شَارَكَتْ نِسَاءٌ عَامِلَاتٌ فِي اللِّقَاءِ.",
         "تَحَدَّثَتْ بَعْضُ النِّسَاءِ عَنْ تَجَارِبِهِنَّ."
       ],
-      "usage_note_ar": "نَقُولُ «النِّسَاءُ شَارَكْنَ» فَيَعُودُ الضَّمِيرُ إِلَى جَمْعِ الْمُؤَنَّثِ. وَ«بَنَاتٌ» قَدْ تَدُلُّ عَلَى النَّسَبِ بِغَيْرِ نَظَرٍ إِلَى السِّنِّ، فَلَا تُسْتَبْدَلُ بِـ«نِسَاءٍ» فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «امْرَأَةٌ» وَلَمْ يَذْكُرْ مِثَالًا هُنَا. وَفِي مِثَالِ اللِّقَاءِ «نِسَاءٌ» فَاعِلٌ وَ«عَامِلَاتٌ» نَعْتُهُ، وَفِي الثَّانِي «بَعْضُ» فَاعِلٌ وَ«النِّسَاءِ» مُضَافٌ إِلَيْهِ، وَضَمِيرُ «هِنَّ» فِي «تَجَارِبِهِنَّ» لِجَمْعِ الْمُؤَنَّثِ. وَ«رِجَالٌ» مُقَابِلٌ عِنْدَ الْمُقَارَنَةِ، لَا نَفْيٌ لِمَعْنَى «نِسَاءٌ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -3295,7 +3296,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرا",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسو"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِسَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "امْرَأَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 355,
+        "pdf_page": 358,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }
