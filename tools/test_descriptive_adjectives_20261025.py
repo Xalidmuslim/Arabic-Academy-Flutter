@@ -350,6 +350,8 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                       if entry["id"] == "ind_adjective_character_20261025_013" else []),
                 ])
             elif entry["id"] == "ind_adjective_cognition_20261025_034":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (333, 336, "right"))
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"], textbook_position(ref),
                                   ref["printed_lesson_page"], ref["pdf_lesson_page"]),

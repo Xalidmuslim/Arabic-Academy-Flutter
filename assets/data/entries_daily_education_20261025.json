@@ -861,24 +861,63 @@
     {
       "id": "editorial_daily_education_20261025_021",
       "arabic": "مَكْتَبَةٌ",
-      "meaning_ar": "مَكَانٌ تُجْمَعُ فِيهِ الْكُتُبُ وَتُنَظَّمُ لِلْقِرَاءَةِ أَوِ الِاسْتِعَارَةِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "مَكَانٌ تُجْمَعُ فِيهِ الْكُتُبُ وَتُنَظَّمُ لِلْقِرَاءَةِ أَوِ الِاسْتِعَارَةِ.",
+      "additional_meanings_ar": [
+        "مَكَانٌ تُنَظَّمُ فِيهِ الْكُتُبُ لِلْمُطَالَعَةِ أَوِ الِاسْتِعَارَةِ.",
+        "مَحَلٌّ تُبَاعُ فِيهِ الْكُتُبُ وَالْأَدَوَاتُ الْمَكْتَبِيَّةُ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعَلَةٍ» مِنْ «ك ت ب»، وَجَمْعُهُ «مَكْتَبَاتٌ». وَلَيْسَ مُرَادِفًا لِـ«مَكْتَبٍ» الَّذِي يَدُلُّ عَلَى طَاوِلَةِ الْكِتَابَةِ أَوْ غُرْفَةِ الْعَمَلِ."
       ],
       "collocations": [
-        "مَكْتَبَةٌ عَامَّةٌ"
+        "مَكْتَبَةٌ عَامَّةٌ",
+        "مَكْتَبَةُ الْجَامِعَةِ"
       ],
       "examples_ar": [
+        "اشْتَرَيْتُ الْمُعْجَمَ مِنَ الْمَكْتَبَةِ الْكُبْرَى.",
+        "يُمَارِسُ الطُّلَّابُ الْقِرَاءَةَ فِي مَكْتَبَةِ الْجَامِعَةِ.",
         "اِسْتَعَارَ كِتَابًا مِنَ الْمَكْتَبَةِ."
       ],
-      "usage_note_ar": "قَدْ تُطْلَقُ عَلَى مَحَلِّ بَيْعِ الْكُتُبِ أَيْضًا.",
-      "synonyms": [],
+      "usage_note_ar": "«الْمُعْجَمَ» مَفْعُولٌ بِهِ، وَ«الْكُبْرَى» نَعْتٌ مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ الْمَقْصُورَةِ. وَ«الطُّلَّابُ» فَاعِلٌ وَ«الْقِرَاءَةَ» مَفْعُولٌ بِهِ. وَ«مَكْتَبَةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«الْجَامِعَةِ» مُضَافٌ إِلَيْهِ. وَيَدُلُّ الشِّرَاءُ عَلَى مَعْنَى الْبَيْعِ، وَتَدُلُّ الِاسْتِعَارَةُ وَالْمُطَالَعَةُ عَلَى مَعْنَى دَارِ الْكُتُبِ. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ تَجُرُّ «مِنْ» مَا يَلِيهَا، وَ«كِتَابًا» مَفْعُولٌ بِهِ، وَفِي «قَرَأَتْ سَلْمَى» الْفَاعِلُ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ.",
+      "synonyms": [
+        "دَارُ كُتُبٍ: فِي مَعْنَى الْمُطَالَعَةِ وَالْإِعَارَةِ.",
+        "مَحَلُّ بَيْعِ الْكُتُبِ: فِي الْمَعْنَى التِّجَارِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كتب"
+      ],
       "source_group": "independently_written_everyday_arabic_lexicon",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 333,
+        "pdf_page": 336,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَكْتَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 333,
+        "pdf_page": 336,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_daily_education_20261025_022",
