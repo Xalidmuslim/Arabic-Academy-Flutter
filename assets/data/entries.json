@@ -5805,25 +5805,28 @@
     {
       "id": "level1_topic1_050",
       "arabic": "هُوَ",
-      "meaning_ar": "كَلِمَةٌ نَذْكُرُهَا بَدَلًا مِنِ اسْمِ شَخْصٍ مُذَكَّرٍ غَائِبٍ.",
+      "meaning_ar": "ضَمِيرٌ يَدُلُّ عَلَى مُفْرَدٍ مُذَكَّرٍ غَيْرِ الْمُتَكَلِّمِ وَغَيْرِ الْمُخَاطَبِ.",
       "synonyms": [],
-      "antonyms": [
-        "هِيَ"
-      ],
+      "antonyms": [],
       "grammar": [
-        "ضَمِيرٌ مُنْفَصِلٌ لِلْغَائِبِ الْمُذَكَّرِ"
+        "ضَمِيرُ رَفْعٍ مُنْفَصِلٌ لِلْغَائِبِ الْمُفْرَدِ الْمُذَكَّرِ، مَبْنِيٌّ عَلَى الْفَتْحِ. يُسْتَعْمَلُ لِلْعَاقِلِ وَغَيْرِ الْعَاقِلِ حَسَبَ الْمَرْجِعِ."
       ],
       "collocations": [
-        "هُوَ طَالِبٌ"
+        "هُوَ الَّذِي",
+        "هُوَ يَعْمَلُ"
       ],
       "examples_ar": [
+        "هُوَ الَّذِي خَلَقَ لَكُمْ مَا فِي الْأَرْضِ جَمِيعًا",
         "أَحْمَدُ طَبِيبٌ وَهُوَ يَعْمَلُ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي الشَّاهِدِ «هُوَ» مُبْتَدَأٌ وَ«الَّذِي» خَبَرٌ، وَجُمْلَةُ «خَلَقَ» صِلَةُ الْمَوْصُولِ، وَ«مَا» مَفْعُولٌ بِهِ، وَ«جَمِيعًا» حَالٌ بِمَعْنَى «مُجْتَمِعًا». وَفِي «أَحْمَدُ طَبِيبٌ وَهُوَ يَعْمَلُ» «أَحْمَدُ» مُبْتَدَأٌ وَ«طَبِيبٌ» خَبَرٌ؛ وَ«هُوَ» مُبْتَدَأٌ ثَانٍ وَجُمْلَةُ «يَعْمَلُ» خَبَرُهُ. «هِيَ» لِلْمُفْرَدَةِ الْمُؤَنَّثَةِ، وَلَيْسَتْ ضِدًّا لِـ«هُوَ».",
       "additional_meanings_ar": [],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29",
+        "https://khzanah.com/books/22916/text/ar/6",
+        "https://www.islamweb.net/ar/library/content/69/20",
+        "https://quran.com/2/29"
       ],
       "book_reference": {
         "book": 1,
@@ -5849,7 +5852,33 @@
           "pdf_lesson_page": 29,
           "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_mid",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هُوَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:29"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed"
+      }
     },
     {
       "id": "level1_topic1_051",
@@ -24983,19 +25012,26 @@
       "arabic": "هَنْدَسَةٌ",
       "meaning_ar": "عِلْمٌ يُسْتَعْمَلُ لِتَصْمِيمِ الْمَبَانِي وَالْآلَاتِ وَحَلِّ الْمَشْكِلَاتِ.",
       "grammar": [
-        "مَصْدَرُ «هَنْدَسَ يُهَنْدِسُ» عَلَى وَزْنِ «فَعْلَلَةٍ»، مِنَ الْجَذْرِ الرُّبَاعِيِّ «ه ن د س». وَيُسْتَعْمَلُ اسْمًا لِلتَّخَصُّصِ. وَاسْمُ الْفَاعِلِ «مُهَنْدِسٌ»."
+        "مَصْدَرُ «هَنْدَسَ يُهَنْدِسُ» عَلَى وَزْنِ «فَعْلَلَةٍ»، مِنَ الْجَذْرِ الرُّبَاعِيِّ «ه ن د س»، وَيُسْتَعْمَلُ اسْمًا مُؤَنَّثًا لِلتَّخَصُّصِ. وَاسْمُ الْفَاعِلِ «مُهَنْدِسٌ»، وَالْمُؤَنَّثُ «مُهَنْدِسَةٌ»."
       ],
       "collocations": [
-        "كُلِّيَّةُ الْهَنْدَسَةِ"
+        "الْهَنْدَسَةُ الْمَدَنِيَّةُ",
+        "كُلِّيَّةُ الْهَنْدَسَةِ",
+        "هَنْدَسَةٌ رِيَاضِيَّةٌ"
       ],
       "examples_ar": [
+        "أَخِي طَالِبٌ فِي كُلِّيَّةِ الْهَنْدَسَةِ.",
         "دَرَسَ خَالِدٌ الْهَنْدَسَةَ الْمَدَنِيَّةَ.",
         "تَدْرُسُ سَلْمَى الْهَنْدَسَةَ فِي الْجَامِعَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عِلْمُ الْهَنْدَسَةِ: تَسْمِيَةٌ لِلْفَرْعِ الرِّيَاضِيِّ فِي هَذَا السِّيَاقِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "فِي هَذَا الدَّرْسِ «الْهَنْدَسَةُ» اسْمٌ لِتَخَصُّصٍ تَطْبِيقِيٍّ، وَ«مُهَنْدِسٌ» اسْمٌ لِمَنْ يُمَارِسُهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي «أَخِي طَالِبٌ فِي كُلِّيَّةِ الْهَنْدَسَةِ» «أَخِي» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«طَالِبٌ» خَبَرٌ، وَ«الْهَنْدَسَةِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ خَالِدٍ «الْهَنْدَسَةَ» مَفْعُولٌ بِهِ وَ«الْمَدَنِيَّةَ» نَعْتُهُ. وَفِي مِثَالِ سَلْمَى «سَلْمَى» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ، وَ«الْهَنْدَسَةَ» مَفْعُولٌ بِهِ. فَرِّقْ بَيْنَ هَنْدَسَةِ الْأَشْكَالِ فِي الرِّيَاضِيَّاتِ وَالْهَنْدَسَةِ التَّطْبِيقِيَّةِ فِي «كُلِّيَّةِ الْهَنْدَسَةِ».",
+      "additional_meanings_ar": [
+        "فَرْعٌ مِنَ الرِّيَاضِيَّاتِ يُعْنَى بِدِرَاسَةِ الْخُطُوطِ وَالْأَبْعَادِ وَالزَّوَايَا وَالسُّطُوحِ."
+      ],
       "source_group": "book1_chapter8_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -25030,7 +25066,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=214",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هندس",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=215"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_mid",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَنْدَسَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_gloss_domain": "هَنْدَسَةُ الْأَشْكَالِ",
+        "printed_example_domain": "الْهَنْدَسَةُ التَّطْبِيقِيَّةُ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed"
+      }
     },
     {
       "id": "l1u8_016",
