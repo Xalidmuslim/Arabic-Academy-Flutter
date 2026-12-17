@@ -863,27 +863,65 @@
     {
       "id": "l4independent_20261025_a_030",
       "arabic": "هَامِشٌ",
-      "meaning_ar": "الْمَسَاحَةُ الْخَالِيَةُ عِنْدَ طَرَفِ الصَّفْحَةِ، وَقَدْ يَعْنِي جُزْءًا صَغِيرًا.",
+      "meaning_ar": "الْمَسَاحَةُ الْخَالِيَةُ عِنْدَ طَرَفِ الصَّفْحَةِ، وَقَدْ يَعْنِي جُزْءًا صَغِيرًا.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ هَوَامِشُ",
-        "الْجَذْرُ: ه ـ م ـ ش"
+        "اسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «فَاعِلٍ»، جَذْرُهُ «هـ م ش»، وَجَمْعُهُ «هَوَامِشُ» عَلَى وَزْنِ «فَوَاعِلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "هَامِشُ الصَّفْحَةِ"
+        "هَامِشُ الصَّفْحَةِ",
+        "عَلَى هَامِشِ الِاجْتِمَاعِ"
       ],
       "examples_ar": [
-        "كَتَبَ الطَّالِبُ مُلَاحَظَةً عَلَى الْهَامِشِ."
+        "اِقْرَأِ التَّعْلِيقَ فِي الْهَامِشِ.",
+        "كَتَبَ الطَّالِبُ مُلَاحَظَةً عَلَى الْهَامِشِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "حَاشِيَةٌ: فِي وَصْفِ الصَّفْحَةِ.",
+        "جَانِبٌ ثَانَوِيٌّ: فِي وَصْفِ جُزْءٍ قَلِيلِ الْأَهَمِّيَّةِ."
+      ],
+      "antonyms": [
+        "صُلْبُ الْمَوْضُوعِ: مُقَابِلٌ سِيَاقِيٌّ لِلْجَانِبِ الثَّانَوِيِّ، لَا لِحَاشِيَةِ الصَّفْحَةِ."
+      ],
       "additional_meanings_ar": [
-        "جُزْءٌ قَلِيلُ الْأَهَمِّيَّةِ بِالْمُقَارَنَةِ مَعَ الْمَوْضُوعِ الْأَسَاسِيِّ."
+        "حَاشِيَةُ الصَّفْحَةِ الَّتِي تُكْتَبُ فِيهَا التَّعْلِيقَاتُ أَوْ تُتْرَكُ خَالِيَةً.",
+        "جُزْءٌ ثَانَوِيٌّ بِالنِّسْبَةِ إِلَى الْمَوْضُوعِ الْأَسَاسِيِّ.",
+        "جُزْءٌ قَلِيلُ الْأَهَمِّيَّةِ بِالْمُقَارَنَةِ مَعَ الْمَوْضُوعِ الْأَسَاسِيِّ."
       ],
-      "usage_note_ar": "«هَامِشُ الصَّفْحَةِ» مَكَانٌ، وَ«عَلَى هَامِشِ الِاجْتِمَاعِ» أَمْرٌ جَانِبِيٌّ.",
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «التَّعْلِيقَ» مَفْعُولٌ بِهِ، وَ«الْهَامِشِ» مَجْرُورٌ بِـ«فِي». وَكُسِرَتِ الْهَمْزَةُ السَّاكِنَةُ فِي آخِرِ «اِقْرَأْ» عِنْدَ الْوَصْلِ لِالْتِقَاءِ السَّاكِنَيْنِ. وَفِي مِثَالِ الطَّالِبِ «الطَّالِبُ» فَاعِلٌ، وَ«مُلَاحَظَةً» مَفْعُولٌ بِهِ، وَ«الْهَامِشِ» مَجْرُورٌ بِـ«عَلَى». وَفِي «عَلَى هَامِشِ الِاجْتِمَاعِ» الْمُرَادُ أَمْرٌ جَانِبِيٌّ، لَا حَاشِيَةُ صَفْحَةٍ.",
       "book_references": [],
       "editorial_level_hint": 4,
       "source_group": "independent_advanced_lexicon_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همش",
+        "https://almougem.com/search.php?mdatabase=lmougem&query=هامش"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 366,
+        "pdf_page": 369,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَامِشٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 366,
+        "pdf_page": 369,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4independent_20261025_a_031",

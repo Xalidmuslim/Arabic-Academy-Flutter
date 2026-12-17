@@ -1714,6 +1714,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعس",
                             "https://lisan.digital/ar/kok/نعس/sozluk/tehzib",
                         ])
+                    elif entry["id"] == "ind_noun_education_20261025_035":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (366, 369, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همش",
+                            "https://almougem.com/search.php?mdatabase=lmougem&query=هامش",
+                        ])
                     elif entry["id"] == "ind_noun_environment_20261026_051":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (363, 366, "left"))
