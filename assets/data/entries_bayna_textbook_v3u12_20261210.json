@@ -2575,27 +2575,30 @@
       "arabic": "مَيَّالٌ",
       "meaning_ar": "كَثِيرُ الْمَيْلِ إِلَى شَخْصٍ أَوْ شَيْءٍ أَوْ نَشَاطٍ.",
       "grammar": [
-        "صِفَةُ مُبَالَغَةٍ مُذَكَّرَةٌ عَلَى «فَعَّالٍ» مِنْ «مَالَ يَمِيلُ»، وَجَذْرُهُ «م ي ل». الْمُؤَنَّثُ «مَيَّالَةٌ»، وَيَرِدُ مَعَ «إِلَى»."
+        "صِفَةُ مُبَالَغَةٍ عَلَى «فَعَّالٍ» مِنْ «مَالَ يَمِيلُ»، بِجَذْرِ «م ي ل». مُؤَنَّثُهَا «مَيَّالَةٌ»، وَالْمَيْلُ إِلَى الشَّيْءِ يُبَيَّنُ بِـ«إِلَى»."
       ],
       "examples_ar": [
+        "هُوَ مَيَّالٌ إِلَى الْحَقِّ.",
         "كَانَ الصَّبِيُّ مَيَّالًا إِلَى الْقِرَاءَةِ."
       ],
-      "usage_note_ar": "«الصَّبِيُّ» اسْمُ «كَانَ»، وَ«مَيَّالًا» خَبَرُهَا، وَ«الْقِرَاءَةِ» مَجْرُورَةٌ بِـ«إِلَى». وَ«مَيَّالٌ» أَقْوَى دَلَالَةً عَلَى الْمَيْلِ مِنْ «مَائِلٍ»، وَقَدْ يَدُلُّ عَلَى عَادَةٍ.",
+      "usage_note_ar": "«هُوَ» مُبْتَدَأٌ، وَ«مَيَّالٌ» خَبَرٌ مَرْفُوعٌ، وَ«إِلَى الْحَقِّ» تُبَيِّنُ جِهَةَ مَيْلِهِ. وَفِي مِثَالِ الْقِرَاءَةِ «الصَّبِيُّ» اسْمُ «كَانَ» وَ«مَيَّالًا» خَبَرُهَا الْمَنْصُوبُ. وَ«مَيَّالٌ» أَبْلَغُ مِنْ «مَائِلٍ» إِذَا دَلَّ السِّيَاقُ عَلَى عَادَةٍ أَوْ مَيْلٍ قَوِيٍّ.",
       "collocations": [
         "مَيَّالٌ إِلَى الْقِرَاءَةِ",
-        "مَيَّالٌ إِلَى جَانِبٍ"
+        "مَيَّالٌ إِلَى جَانِبٍ",
+        "مَيَّالٌ إِلَى الْحَقِّ"
       ],
       "synonyms": [
-        "رَاغِبٌ: فِي نَشَاطٍ يَمِيلُ إِلَيْهِ.",
-        "مُنْحَازٌ: إِذَا كَانَ الْمَيْلُ لِطَرَفٍ دُونَ آخَرَ."
+        "كَثِيرُ النُّزُوعِ إِلَى"
       ],
       "antonyms": [
-        "نَافِرٌ: فِي سِيَاقِ الرَّغْبَةِ.",
-        "مُحَايِدٌ: فِي مُقَابَلَةِ الْمَيْلِ لِطَرَفٍ."
+        "نَافِرٌ مِنْ: فِي سِيَاقِ النُّفُورِ مِنَ الشَّيْءِ نَفْسِهِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "كَثِيرُ الْمَيْلِ إِلَى شَيْءٍ، أَوْ قَوِيُّ النُّزُوعِ إِلَيْهِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2634,7 +2637,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ميل"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَيَّالٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u12_057",

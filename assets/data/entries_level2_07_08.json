@@ -3781,20 +3781,29 @@
     {
       "id": "l2u08_015",
       "arabic": "مَوْهُوبٌ",
-      "meaning_ar": "شَخْصٌ لَهُ قُدْرَةٌ مُمَيَّزَةٌ فِي مَجَالٍ.",
+      "meaning_ar": "شَخْصٌ لَهُ قُدْرَةٌ مُمَيَّزَةٌ فِي مَجَالٍ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مَوْهُوبَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «وَهَبَ يَهَبُ»، بِجَذْرِ «و ه ب». مُؤَنَّثُهَا «مَوْهُوبَةٌ»، وَمِنْ جَمْعِ الْوَصْفِ لِلْعَاقِلِ «مَوْهُوبُونَ» وَ«مَوْهُوبَاتٌ»."
       ],
       "collocations": [
-        "طَالِبٌ مَوْهُوبٌ"
+        "طَالِبٌ مَوْهُوبٌ",
+        "شَاعِرٌ مَوْهُوبٌ",
+        "مَوْهُوبٌ فِي الْخَطِّ"
       ],
       "examples_ar": [
-        "الطَّالِبُ مَوْهُوبٌ فِي الْخَطِّ."
+        "هَذَا شَاعِرٌ مَوْهُوبٌ.",
+        "الطَّالِبُ مَوْهُوبٌ فِي الْخَطِّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "ذُو مَوْهِبَةٍ: فِي وَصْفِ الْإِنْسَانِ.",
+        "مُعْطًى هِبَةً: فِي الْمَعْنَى الثَّانِي."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«هَذَا» مُبْتَدَأٌ، وَ«شَاعِرٌ» خَبَرٌ، وَ«مَوْهُوبٌ» نَعْتٌ مَرْفُوعٌ. وَفِي مِثَالِ الْخَطِّ «الطَّالِبُ» مُبْتَدَأٌ، وَ«مَوْهُوبٌ» خَبَرٌ، وَ«فِي الْخَطِّ» تُحَدِّدُ مَجَالَ الْمَوْهِبَةِ. وَالْمَوْهِبَةُ غَيْرُ الْمَهَارَةِ الْمُكْتَسَبَةِ بِالتَّدْرِيبِ وَحْدَهُ. وَيَخْتَلِفُ «شَخْصٌ مَوْهُوبٌ» عَنْ «مَالٌ مَوْهُوبٌ»؛ فَالثَّانِي مَالٌ أُعْطِيَ هِبَةً.",
+      "additional_meanings_ar": [
+        "ذُو مَوْهَبَةٍ وَقُدْرَةٍ مُتَمَيِّزَةٍ فِي عَمَلٍ أَوْ فَنٍّ.",
+        "مَا أُعْطِيَ هِبَةً، مِثْلُ «مَالٌ مَوْهُوبٌ»."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -3818,7 +3827,36 @@
           "attribution_note": "Independent learner explanations; topical candidate awaiting print collation"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وهب"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْهُوبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u08_016",
