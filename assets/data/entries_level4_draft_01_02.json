@@ -1360,9 +1360,9 @@
     {
       "id": "l4draft01_029",
       "arabic": "مُقَارَنَةٌ",
-      "meaning_ar": "دِرَاسَةُ شَيْئَيْنِ أَوْ أَكْثَرَ لِمَعْرِفَةِ أَوْجُهِ الشَّبَهِ وَالِاخْتِلَافِ.",
+      "meaning_ar": "دِرَاسَةُ شَيْئَيْنِ أَوْ أَكْثَرَ لِمَعْرِفَةِ أَوْجُهِ الشَّبَهِ وَالِاخْتِلَافِ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ لِـ«قَارَنَ يُقَارِنُ»، عَلَى وَزْنِ «مُفَاعَلَةٍ»، مِنْ «ق ر ن»."
+        "مَصْدَرُ «قَارَنَ يُقَارِنُ» عَلَى «مُفَاعَلَةٍ» مِنْ «ق ر ن»، وَيُجْمَعُ عَلَى «مُقَارَنَاتٍ» عِنْدَ تَعَدُّدِهَا."
       ],
       "collocations": [
         "مُقَارَنَةُ النَّتَائِجِ",
@@ -1370,12 +1370,18 @@
         "مُقَارَنَةً بِغَيْرِهِ"
       ],
       "examples_ar": [
+        "تَمَّتِ الْمُقَارَنَةُ بَيْنَ التَّعْلِيمِ فِي الْمَاضِي وَالْحَاضِرِ.",
+        "الْمُقَارَنَةُ أُسْلُوبٌ لِمَعْرِفَةِ أَوْجُهِ الِاتِّفَاقِ أَوِ الِاخْتِلَافِ بَيْنَ شَيْئَيْنِ.",
         "أَجْرَى الْبَاحِثُ مُقَارَنَةً بَيْنَ الْمَجْمُوعَتَيْنِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مُوَازَنَةٌ"
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "يُقَالُ «مُقَارَنَةٌ بَيْنَ شَيْئَيْنِ» لِدِرَاسَةِ أَوْجُهِ الشَّبَهِ وَالِاخْتِلَافِ، وَ«مُقَارَنَةً بِغَيْرِهِ» لِبَيَانِ مَا يُتَّخَذُ مِقْيَاسًا.",
+      "additional_meanings_ar": [
+        "مُوَازَنَةٌ بَيْنَ شَيْئَيْنِ أَوْ أَكْثَرَ لِمَعْرِفَةِ أَوْجُهِ الِاتِّفَاقِ وَالِاخْتِلَافِ."
+      ],
+      "usage_note_ar": "«الْمُقَارَنَةُ» فَاعِلُ «تَمَّتْ» فِي الْمِثَالِ الْأَوَّلِ، وَمُبْتَدَأٌ فِي الثَّانِي، وَ«أُسْلُوبٌ» خَبَرٌ. وَفِي مِثَالِ «أَجْرَى» «مُقَارَنَةً» مَفْعُولٌ بِهِ، وَ«بَيْنَ الْمَجْمُوعَتَيْنِ» يُبَيِّنُ الْمُقَارَنَ بَيْنَهُمَا. وَمَعْرِفَةُ أَوْجُهِ الِاتِّفَاقِ وَالِاخْتِلَافِ غَيْرُ افْتِرَاضِ تَطَابُقِ الشَّيْئَيْنِ.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -1418,7 +1424,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=144",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرن"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقَارَنَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 330,
+        "pdf_page": 333,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft01_030",
