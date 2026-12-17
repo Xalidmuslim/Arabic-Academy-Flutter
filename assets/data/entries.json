@@ -20151,24 +20151,35 @@
     {
       "id": "l1u6_024",
       "arabic": "مَغْرِبٌ",
-      "meaning_ar": "وَقْتُ غُرُوبِ الشَّمْسِ وَدُخُولِ اللَّيْلِ.",
+      "meaning_ar": "وَقْتُ غُرُوبِ الشَّمْسِ وَدُخُولِ اللَّيْلِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى وَزْنِ «مَفْعِلٍ»، مِنَ الْجَذْرِ «غ ر ب». يُسْتَعْمَلُ اسْمًا لِلْوَقْتِ وَلِلصَّلَاةِ فِي سِيَاقِهَا."
+        "اِسْمُ زَمَانٍ أَوْ مَكَانٍ عَلَى «مَفْعِلٍ» مِنْ «غ ر ب». وَجَمْعُهُ فِي الْمَطْبُوعِ «مَغَارِبُ»."
       ],
       "collocations": [
-        "صَلَاةُ الْمَغْرِبِ"
+        "صَلَاةُ الْمَغْرِبِ",
+        "جِهَةُ الْمَغْرِبِ"
       ],
       "examples_ar": [
+        "رَجَعْنَا مِنَ الْمَدِينَةِ بَعْدَ الْمَغْرِبِ.",
+        "سِرْنَا جِهَةَ الْمَغْرِبِ.",
+        "حَتَّى إِذَا بَلَغَ مَغْرِبَ الشَّمْسِ وَجَدَهَا تَغْرُبُ فِي عَيْنٍ حَمِئَةٍ",
         "أُفْطِرُ عِنْدَ الْمَغْرِبِ.",
         "صَلَّيْتُ الْمَغْرِبَ فِي الْمَسْجِدِ.",
         "مَرَرْنَا بِالسُّوقِ بَعْدَ الْمَغْرِبِ."
       ],
       "synonyms": [
-        "صَلَاةُ الْمَغْرِبِ: إِذَا أُرِيدَتِ الصَّلَاةُ، لَا الْوَقْتُ."
+        "غُرُوبٌ: فِي الدَّلَالَةِ عَلَى وَقْتِ غُرُوبِ الشَّمْسِ.",
+        "غَرْبٌ: فِي الدَّلَالَةِ عَلَى الْجِهَةِ."
       ],
-      "antonyms": [],
-      "usage_note_ar": "«صَلَّيْتُ الْمَغْرِبَ» لِلصَّلَاةِ، وَ«عِنْدَ الْمَغْرِبِ» لِلْوَقْتِ. وَلِـ«الْمَغْرِبِ» اسْتِعْمَالٌ آخَرُ اسْمًا لِجِهَةِ الْغُرُوبِ، وَلَيْسَ هُوَ الْمُرَادَ فِي هَذَا الدَّرْسِ.",
+      "antonyms": [
+        "مَشْرِقٌ: فِي الدَّلَالَةِ عَلَى الْجِهَةِ.",
+        "شُرُوقٌ: فِي مُقَابَلَةِ وَقْتِ الْغُرُوبِ."
+      ],
+      "usage_note_ar": "«الْمَغْرِبِ» مَجْرُورٌ بِالْإِضَافَةِ بَعْدَ «بَعْدَ» وَ«جِهَةَ» وَ«عِنْدَ». وَ«جِهَةَ» ظَرْفُ مَكَانٍ. وَفِي الشَّاهِدِ «مَغْرِبَ» مَفْعُولُ «بَلَغَ» وَ«الشَّمْسِ» مُضَافٌ إِلَيْهِ، وَ«حَمِئَةٍ» نَعْتُ «عَيْنٍ». وَفِي «صَلَّيْتُ الْمَغْرِبَ» يُرَادُ اسْمُ الصَّلَاةِ، وَ«الْمَغْرِبَ» مَفْعُولٌ بِهِ. وَ«بِالسُّوقِ» مُتَعَلِّقٌ بِـ«مَرَرْنَا».",
       "additional_meanings_ar": [
+        "وَقْتُ غُرُوبِ الشَّمْسِ.",
+        "الْجِهَةُ الَّتِي تَغْرُبُ فِيهَا الشَّمْسُ.",
+        "الصَّلَاةُ الْمَفْرُوضَةُ الَّتِي يَدْخُلُ وَقْتُهَا عِنْدَ غُرُوبِ الشَّمْسِ.",
         "صَلَاةٌ مَفْرُوضَةٌ يُقَالُ لَهَا «صَلَاةُ الْمَغْرِبِ»."
       ],
       "source_group": "book1_chapter6_secondary",
@@ -20203,8 +20214,43 @@
         "https://www.isalkini.com/6846/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المغرب"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المغرب",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرب",
+        "https://quran.com/18/86",
+        "https://quran.ksu.edu.sa/tafseer/qortobi/sura18-aya86.html"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَغْرِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "18:86"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 328,
+        "pdf_page": 331,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u6_025",
