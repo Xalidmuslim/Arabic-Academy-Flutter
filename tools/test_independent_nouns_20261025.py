@@ -1709,6 +1709,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نعس",
                             "https://lisan.digital/ar/kok/نعس/sozluk/tehzib",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_051":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (363, 366, "left"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهر",
+                            "https://quran.com/18/33",
+                            "https://quran.com/71/12",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

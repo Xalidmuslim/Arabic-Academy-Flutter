@@ -2094,24 +2094,67 @@
     {
       "id": "ind_noun_environment_20261026_051",
       "arabic": "نَهْرٌ",
-      "meaning_ar": "مَجْرًى طَبِيعِيٌّ لِلْمِيَاهِ يَسِيرُ نَحْوَ بَحْرٍ أَوْ بُحَيْرَةٍ.",
+      "meaning_ar": "مَجْرًى طَبِيعِيٌّ لِلْمِيَاهِ يَسِيرُ نَحْوَ بَحْرٍ أَوْ بُحَيْرَةٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْهَارٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ن ه ر». وَمِنْ جَمْعِهِ «أَنْهَارٌ» وَ«أَنْهُرٌ» كَمَا فِي الْمَطْبُوعِ، وَ«نُهُرٌ» فِي «الْوَسِيطِ». وَيَرِدُ الْمُفْرَدُ بِفَتْحِ الْهَاءِ أَيْضًا: «نَهَرٌ»."
       ],
       "collocations": [
-        "ضِفَّةُ النَّهْرِ"
+        "ضِفَّةُ النَّهْرِ",
+        "جَرَيَانُ النَّهْرِ"
       ],
       "examples_ar": [
-        "جَلَسَ الْمُسَافِرُ عَلَى ضِفَّةِ النَّهْرِ."
+        "نَهْرُ النِّيلِ أَطْوَلُ أَنْهَارِ الْعَالَمِ.",
+        "كِلْتَا الْجَنَّتَيْنِ آتَتْ أُكُلَهَا وَلَمْ تَظْلِمْ مِنْهُ شَيْئًا وَفَجَّرْنَا خِلَالَهُمَا نَهَرًا",
+        "وَيَجْعَلْ لَكُمْ جَنَّاتٍ وَيَجْعَلْ لَكُمْ أَنْهَارًا",
+        "جَلَسَ الْمُسَافِرُ عَلَى ضِفَّةِ النَّهْرِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ الْأَنْهَارُ فِي طُولِهَا وَتَدَفُّقِهَا.",
-      "synonyms": [],
+      "usage_note_ar": "«نَهْرُ» مُبْتَدَأٌ وَ«النِّيلِ» مُضَافٌ إِلَيْهِ وَ«أَطْوَلُ» خَبَرٌ مُضَافٌ إِلَى «أَنْهَارِ». وَفِي آيَةِ الْكَهْفِ «كِلْتَا» مُبْتَدَأٌ وَجُمْلَةُ «آتَتْ» خَبَرٌ، وَ«نَهَرًا» مَفْعُولٌ بِهِ لِـ«فَجَّرْنَا» فِي ضَبْطِ حَفْصٍ. وَفِي آيَةِ نُوحٍ «جَنَّاتٍ» وَ«أَنْهَارًا» مَفْعُولَانِ لِفِعْلَيْ جَعْلٍ مُخْتَلِفَيْنِ، وَنَصْبُ «جَنَّاتٍ» بِالْكَسْرَةِ. وَفِي الْأَمْثِلَةِ الْأُخْرَى «النَّهْرُ» فَاعِلُ «يَمُرُّ»، وَ«ضِفَّةِ» مَجْرُورَةٌ بِـ«عَلَى» وَمُضَافَةٌ إِلَى «النَّهْرِ». وَمِثَالُ النِّيلِ شَاهِدٌ لُغَوِيٌّ مَطْبُوعٌ، لَا تَرْتِيبٌ جُغْرَافِيٌّ مُعْتَمَدٌ هُنَا.",
+      "synonyms": [
+        "مَجْرًى مَائِيٌّ: وَصْفٌ أَعَمُّ فِي مَعْنَى الْمَجْرَى."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهر",
+        "https://quran.com/18/33",
+        "https://quran.com/71/12"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَهْرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "18:33",
+          "71:12"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_052",

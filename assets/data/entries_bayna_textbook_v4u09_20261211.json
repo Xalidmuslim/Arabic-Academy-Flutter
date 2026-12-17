@@ -3122,26 +3122,27 @@
         "مَرَّةٌ مِنَ النُّهُوضِ وَالْقِيَامِ."
       ],
       "grammar": [
-        "اسْمٌ مُؤَنَّثٌ عَلَى وَزْنِ فَعْلَةٍ مِنْ نَهَضَ؛ الْجَذْرُ ن ه ض.",
-        "جَمْعُهُ نَهْضَاتٌ عِنْدَ تَعَدُّدِ حَالَاتِ النَّهْضَةِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ن ه ض». يُسْتَعْمَلُ لِلْمَرَّةِ مِنَ الْقِيَامِ وَلِلتَّقَدُّمِ، وَجَمْعُهُ «نَهْضَاتٌ»."
       ],
       "examples_ar": [
+        "كَانَ الْعَصْرُ الْعَبَّاسِيُّ عَصْرَ النَّهْضَةِ الْعِلْمِيَّةِ عِنْدَ الْمُسْلِمِينَ.",
         "شَهِدَتِ الْبِلَادُ نَهْضَةً عِلْمِيَّةً.",
         "بَعْدَ نَهْضَةٍ سَرِيعَةٍ مِنْ مَقْعَدِهِ اتَّجَهَ إِلَى الْبَابِ."
       ],
       "collocations": [
         "نَهْضَةٌ شَامِلَةٌ",
-        "نَهْضَةٌ عِلْمِيَّةٌ"
+        "نَهْضَةٌ عِلْمِيَّةٌ",
+        "عَصْرُ النَّهْضَةِ"
       ],
       "synonyms": [
-        "ازْدِهَارٌ: فِي مَعْنَى التَّقَدُّمِ وَالنَّشَاطِ.",
-        "قَوْمَةٌ: حِينَ يُرَادُ الْقِيَامُ مَرَّةً وَاحِدَةً."
+        "تَقَدُّمٌ: فِي مَجَالٍ مِنَ الْحَيَاةِ.",
+        "قِيَامٌ: فِي النَّهْضَةِ مِنَ الْمَقْعَدِ."
       ],
       "antonyms": [
-        "رُكُودٌ: فِي سِيَاقِ نَشَاطِ الْمُجْتَمَعِ.",
-        "جَلْسَةٌ: فِي مُقَابَلَةِ الْقِيَامِ بِالْجُلُوسِ."
+        "تَرَاجُعٌ: فِي مَعْنَى التَّقَدُّمِ الْحَضَارِيِّ.",
+        "قُعُودٌ: فِي مَعْنَى الْحَرَكَةِ."
       ],
-      "usage_note_ar": "النَّهْضَةُ الْعِلْمِيَّةُ تَقَدُّمٌ وَنَشَاطٌ، لَا حَرَكَةُ الْقِيَامِ مِنَ الْمَجْلِسِ. فِي الْمِثَالِ الْأَوَّلِ «نَهْضَةً» مَفْعُولٌ بِهِ وَ«عِلْمِيَّةً» نَعْتٌ مَنْصُوبٌ، وَفِي الثَّانِي «نَهْضَةٍ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ» وَ«سَرِيعَةٍ» نَعْتٌ مَجْرُورٌ.",
+      "usage_note_ar": "«الْعَصْرُ» اِسْمُ «كَانَ»، وَ«الْعَبَّاسِيُّ» نَعْتُهُ، وَ«عَصْرَ» خَبَرُ «كَانَ» وَهُوَ مُضَافٌ إِلَى «النَّهْضَةِ». وَفِي مِثَالِ الْبِلَادِ «نَهْضَةً» مَفْعُولٌ بِهِ وَ«عِلْمِيَّةً» نَعْتٌ. وَفِي مِثَالِ الْمَقْعَدِ «نَهْضَةٍ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ»، وَ«سَرِيعَةٍ» نَعْتٌ. وَلَا يُقْصَدُ بِـ«نَهْضَةٍ عِلْمِيَّةٍ» قِيَامٌ مِنْ مَقْعَدٍ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -3181,9 +3182,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَهْضَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 363,
+        "pdf_page": 366,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }
