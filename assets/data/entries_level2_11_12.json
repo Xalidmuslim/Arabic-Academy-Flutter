@@ -1760,20 +1760,29 @@
     {
       "id": "l2u11_021",
       "arabic": "مَغْفِرَةٌ",
-      "meaning_ar": "عَفْوُ اللَّهِ عَنِ الذَّنْبِ وَسَتْرُهُ.",
+      "meaning_ar": "عَفْوُ اللَّهِ عَنِ الذَّنْبِ وَسَتْرُهُ.",
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مَفْعِلَةٍ» مِنْ «غَفَرَ يَغْفِرُ» مِنْ «غ ف ر». يُقَالُ: «غَفَرَ اللَّهُ لَهُ ذَنْبَهُ»."
       ],
       "collocations": [
-        "طَلَبُ الْمَغْفِرَةِ"
+        "طَلَبُ الْمَغْفِرَةِ",
+        "مَغْفِرَةُ الذُّنُوبِ"
       ],
       "examples_ar": [
-        "نَطْلُبُ الْمَغْفِرَةَ مِنَ اللَّهِ."
+        "يَسْأَلُ الْمُذْنِبُ اللَّهَ الْمَغْفِرَةَ.",
+        "وَاللَّهُ يَعِدُكُمْ مَغْفِرَةً مِنْهُ وَفَضْلًا",
+        "نَطْلُبُ الْمَغْفِرَةَ مِنَ اللَّهِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "عَفْوٌ: فِي سِيَاقِ التَّجَاوُزِ عَنِ الذَّنْبِ."
+      ],
+      "antonyms": [
+        "مُؤَاخَذَةٌ: مُقَابِلٌ سِيَاقِيٌّ حِينَ يُذْكَرُ الذَّنْبُ."
+      ],
+      "usage_note_ar": "«الْمُذْنِبُ» فَاعِلٌ، وَ«اللَّهَ» وَ«الْمَغْفِرَةَ» مَفْعُولَانِ لِـ«يَسْأَلُ». وَفِي الشَّاهِدِ «مَغْفِرَةً» مَفْعُولٌ ثَانٍ لِـ«يَعِدُ»، وَ«فَضْلًا» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ الطَّلَبِ «الْمَغْفِرَةَ» مَفْعُولٌ بِهِ. وَالِاسْتِغْفَارُ طَلَبُ الْمَغْفِرَةِ، فَلَيْسَ مُرَادِفًا لَهَا.",
+      "additional_meanings_ar": [
+        "عَفْوٌ عَنِ الذَّنْبِ وَسَتْرٌ لَهُ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -1797,7 +1806,39 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غفر",
+        "https://quran.com/2/268"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَغْفِرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:268"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u11_022",
