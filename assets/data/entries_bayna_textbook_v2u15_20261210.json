@@ -1025,23 +1025,29 @@
       "arabic": "نَبَاتٌ",
       "meaning_ar": "اسْمٌ يُطْلَقُ عَلَى مَا يَنْبُتُ مِنَ الْأَشْجَارِ وَالْأَعْشَابِ وَنَحْوِهَا.",
       "grammar": [
-        "اسْمُ جِنْسٍ عَلَى «فَعَالٍ» مِنْ «ن ب ت»؛ وَيُقَالُ لِلنَّبَاتِ الْوَاحِدِ «نَبْتَةٌ». وَ«نَبَاتَاتٌ» تُسْتَعْمَلُ لِأَفْرَادٍ أَوْ أَنْوَاعٍ."
+        "اِسْمُ جِنْسٍ عَلَى «فَعَالٍ» مِنْ «ن ب ت» فِي هَذَا الْمَعْنَى. وَيُقَالُ «نَبَاتَاتٌ» لِلْأَنْوَاعِ أَوِ الْأَفْرَادِ. وَيَأْتِي «نَبَاتٌ» أَيْضًا مَصْدَرًا لِـ«نَبَتَ يَنْبُتُ»."
       ],
       "examples_ar": [
+        "يَكْثُرُ النَّبَاتُ فِي هَذِهِ الْأَرْضِ.",
+        "لِنُخْرِجَ بِهِ حَبًّا وَنَبَاتًا",
         "نَمَا النَّبَاتُ فِي تُرْبَةٍ خَصْبَةٍ."
       ],
-      "usage_note_ar": "«النَّبَاتُ» فَاعِلٌ، وَ«خَصْبَةٍ» نَعْتٌ مَجْرُورٌ لِـ«تُرْبَةٍ». وَ«الزَّرْعُ» يُسْتَعْمَلُ كَثِيرًا لِمَا زَرَعَهُ الْإِنْسَانُ، أَمَّا «النَّبَاتُ» فَأَعَمُّ.",
+      "usage_note_ar": "«النَّبَاتُ» فَاعِلٌ فِي «يَكْثُرُ النَّبَاتُ»، وَ«الْأَرْضِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مَجْرُورٌ. وَفِي الْآيَةِ «حَبًّا» مَفْعُولٌ بِهِ وَ«نَبَاتًا» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ النُّمُوِّ «تُرْبَةٍ» مَجْرُورَةٌ بِـ«فِي»، وَ«خَصْبَةٍ» نَعْتٌ لَهَا.",
       "collocations": [
         "نَبَاتٌ بَرِّيٌّ",
-        "أَنْوَاعُ النَّبَاتِ"
+        "أَنْوَاعُ النَّبَاتِ",
+        "نَبَاتُ الْأَرْضِ",
+        "نَبَاتَاتٌ بَرِّيَّةٌ"
       ],
       "synonyms": [
-        "نَبْتٌ"
+        "نَبْتٌ: فِيمَا يَخْرُجُ مِنَ الْأَرْضِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1078,9 +1084,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=175",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبت"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبت",
+        "https://quran.com/78/15"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَبَاتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "78:15"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     }
   ]
 }

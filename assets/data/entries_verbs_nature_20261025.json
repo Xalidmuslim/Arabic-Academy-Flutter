@@ -2880,24 +2880,59 @@
     {
       "id": "editorial_verbs_nature_20261025_061",
       "arabic": "نَبَتَ",
-      "meaning_ar": "خَرَجَ النَّبَاتُ مِنَ الْأَرْضِ وَبَدَأَ بِالنُّمُوِّ.",
+      "meaning_ar": "خَرَجَ النَّبَاتُ مِنَ الْأَرْضِ وَبَدَأَ بِالنُّمُوِّ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْبُتُ"
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن ب ت» عَلَى «فَعَلَ يَفْعُلُ». الْمُضَارِعُ «يَنْبُتُ»، وَالْأَمْرُ «اُنْبُتْ»، وَالْمَصْدَرُ «نَبَاتٌ» وَ«نَبْتٌ»، وَاسْمُ الْفَاعِلِ «نَابِتٌ»."
       ],
       "collocations": [
-        "نَبَتَ الزَّرْعُ"
+        "نَبَتَ الزَّرْعُ",
+        "تَنْبُتُ الْأَشْجَارُ"
       ],
       "examples_ar": [
+        "تَنْبُتُ أَشْجَارُ الْبُرْتُقَالِ فِي مَزْرَعَتِي.",
+        "يَنْزِلُ الْمَطَرُ فَيَنْبُتُ الزَّرْعُ.",
         "نَبَتَتِ الْبُذُورُ بَعْدَ الْمَطَرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِنُمُوِّ الشَّعْرِ وَغَيْرِهِ.",
-      "synonyms": [],
+      "usage_note_ar": "«أَشْجَارُ» فَاعِلٌ مُضَافٌ وَ«الْبُرْتُقَالِ» مُضَافٌ إِلَيْهِ. وَ«تَنْبُتُ» مُفْرَدَةٌ مُؤَنَّثَةٌ لِأَنَّ «أَشْجَارًا» جَمْعُ غَيْرِ عَاقِلٍ. وَفِي الْمِثَالِ الثَّانِي «الْمَطَرُ» فَاعِلُ «يَنْزِلُ»، وَ«الزَّرْعُ» فَاعِلُ «يَنْبُتُ»، وَالْفَاءُ لِلْعَطْفِ. وَ«أَنْبَتَتِ الْأَرْضُ الزَّرْعَ» مَعْنًى مُتَعَدٍّ، بِخِلَافِ «نَبَتَ الزَّرْعُ». وَفِي مِثَالِ الْبُذُورِ «الْبُذُورُ» فَاعِلٌ وَ«بَعْدَ» ظَرْفُ زَمَانٍ. وَيُسْتَعْمَلُ الْفِعْلُ خَارِجَ سِيَاقِ الزَّرْعِ أَيْضًا، مِثْلَ «نَبَتَ الشَّعْرُ».",
+      "synonyms": [
+        "نَشَأَ وَظَهَرَ: فِي سِيَاقِ خُرُوجِ النَّبَاتِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبت"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَبَتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_nature_20261025_062",

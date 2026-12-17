@@ -2980,25 +2980,30 @@
       "arabic": "نَبَحَ",
       "meaning_ar": "أَصْدَرَ الْكَلْبُ صَوْتَهُ الْمَعْرُوفَ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ صَحِيحٌ لَازِمٌ مِنْ «ن ب ح»، عَلَى «فَعَلَ يَفْعَلُ» فِي زَوْجِ الْفِعْلِ الْمَذْكُورِ. مِنْ مَصَادِرِهِ «نَبْحٌ» وَ«نُبَاحٌ»، وَالْأَمْرُ «اِنْبَحْ»، وَاسْمُ الْفَاعِلِ «نَابِحٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ب ح»، يَرِدُ لَازِمًا، وَيُقَالُ «نَبَحَ عَلَيْهِ». الْمُضَارِعُ «يَنْبَحُ» فِي الْمَطْبُوعِ؛ وَيُثْبِتُ «الْوَسِيطُ» «يَنْبِحُ» أَيْضًا. وَالْأَمْرُ «اِنْبَحْ» عَلَى وَجْهِ الْفَتْحِ، وَالْمَصْدَرُ الْمَطْبُوعُ «نُبَاحٌ»، وَاسْمُ الْفَاعِلِ «نَابِحٌ»."
       ],
       "examples_ar": [
+        "الْكِلَابُ تَنْبَحُ لَيْلًا.",
+        "نَبَحَ الْكَلْبُ عِنْدَمَا رَأَى اللِّصَّ.",
         "نَبَحَ الْكَلْبُ عِنْدَ الْبَابِ."
       ],
-      "usage_note_ar": "«الْكَلْبُ» فَاعِلٌ، وَ«عِنْدَ» ظَرْفُ مَكَانٍ مُضَافٌ. وَ«نُبَاحٌ» اسْمٌ لِلصَّوْتِ، وَ«نَبَحَ» فِعْلُ إِصْدَارِهِ. وَ«عَوَى» يَدُلُّ عَلَى صَوْتٍ آخَرَ.",
+      "usage_note_ar": "«الْكِلَابُ» مُبْتَدَأٌ وَجُمْلَةُ «تَنْبَحُ» خَبَرٌ، وَ«لَيْلًا» ظَرْفُ زَمَانٍ. وَفِي مِثَالِ اللِّصِّ «الْكَلْبُ» فَاعِلٌ وَ«اللِّصَّ» مَفْعُولٌ بِهِ لِـ«رَأَى»، لَا لِـ«نَبَحَ». وَفِي مِثَالِ الْبَابِ «عِنْدَ» ظَرْفٌ مُضَافٌ. وَ«عَوَى» يُشِيرُ إِلَى صَوْتٍ مُمْتَدٍّ، فَلَا يُسْتَعْمَلُ مَكَانَ «نَبَحَ» فِي كُلِّ سِيَاقٍ.",
       "collocations": [
         "نَبَحَ الْكَلْبُ",
-        "نُبَاحُ الْكِلَابِ"
+        "نُبَاحُ الْكِلَابِ",
+        "نَبَحَ الْكَلْبُ عَلَيْهِ"
       ],
       "synonyms": [
-        "صَوَّتَ: بَيَانٌ عَامٌّ، وَالنُّبَاحُ أَخَصُّ."
+        "صَاحَ: فِي وَصْفِ صَوْتِ الْكَلْبِ."
       ],
       "antonyms": [
-        "سَكَتَ: فِي مُقَابَلَةِ إِصْدَارِ الصَّوْتِ."
+        "سَكَتَ: مُقَابِلٌ سِيَاقِيٌّ فِي انْقِطَاعِ النُّبَاحِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3035,9 +3040,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=64",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبح"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبح",
+        "https://islamweb.net/ar/library/content/122/8064/نبح"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "right",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَبَحَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "right",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u11_053",
