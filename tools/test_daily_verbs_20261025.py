@@ -1404,6 +1404,10 @@ class VerbLexiconTests(unittest.TestCase):
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (363, 366, "left"))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهض"])
+            elif e["id"] == "editorial_verbs_nature_20261025_005":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (369, 372, "right"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هرول"])
             elif e["id"] == "editorial_verbs_social_20261025_089":
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (368, 371, "right"))

@@ -344,21 +344,56 @@
       "meaning_ar": "مَشَى بِسُرْعَةٍ تَقْرُبُ مِنَ الْجَرْيِ مَعَ تَقَارُبِ الْخُطُوَاتِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يُهَرْوِلُ"
+        "فِعْلٌ رُبَاعِيٌّ مُجَرَّدٌ لَازِمٌ عَلَى «فَعْلَلَ»: الْمَاضِي «هَرْوَلَ»، وَالْمُضَارِعُ «يُهَرْوِلُ»، وَالْمَصْدَرُ «هَرْوَلَةٌ». وَالْأَمْرُ «هَرْوِلْ»، وَاسْمُ الْفَاعِلِ «مُهَرْوِلٌ». وَتُذْكَرُ الْوِجْهَةُ مَعَ «إِلَى» أَوْ «نَحْوَ»."
       ],
       "collocations": [
-        "هَرْوَلَ نَحْوَ الْبَابِ"
+        "هَرْوَلَ نَحْوَ الْبَابِ",
+        "هَرْوَلَ إِلَى الْمَحَطَّةِ"
       ],
       "examples_ar": [
-        "هَرْوَلَ الرَّجُلُ نَحْوَ الْمَوْقِفِ."
+        "رَأَيْتُ الرَّجُلَ يُهَرْوِلُ لِيُدْرِكَ الْقِطَارَ.",
+        "هَرْوَلَ الرَّجُلُ نَحْوَ الْمَوْقِفِ."
       ],
-      "usage_note_ar": "تَدُلُّ عَلَى حَرَكَةٍ أَسْرَعَ مِنَ الْمَشْيِ الْمُعْتَادِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«رَأَيْتُ» هُنَا مِنَ الرُّؤْيَةِ الْبَصَرِيَّةِ، وَ«الرَّجُلَ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يُهَرْوِلُ» حَالٌ. وَ«يُدْرِكَ» مَنْصُوبٌ بِأَنْ مُضْمَرَةً بَعْدَ لَامِ التَّعْلِيلِ، وَ«الْقِطَارَ» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «الرَّجُلُ» فَاعِلٌ، وَ«نَحْوَ الْمَوْقِفِ» ظَرْفُ مَكَانٍ مُضَافٌ. الْهَرْوَلَةُ أَسْرَعُ مِنَ الْمَشْيِ الْمُعْتَادِ.",
+      "synonyms": [
+        "أَسْرَعَ فِي مَشْيِهِ"
+      ],
+      "antonyms": [
+        "أَبْطَأَ فِي مَشْيِهِ: فِي مُقَابَلَةِ سُرْعَةِ الْمَشْيِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هرول"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 369,
+        "pdf_page": 372,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَرْوَلَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 369,
+        "pdf_page": 372,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_nature_20261025_006",
