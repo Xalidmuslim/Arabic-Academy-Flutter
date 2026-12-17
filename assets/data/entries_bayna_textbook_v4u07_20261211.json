@@ -1165,25 +1165,28 @@
       "arabic": "مَفَاخِرُ",
       "meaning_ar": "أَعْمَالٌ أَوْ خِصَالٌ يُعْتَزُّ بِهَا وَيَفْتَخِرُ بِهَا أَصْحَابُهَا.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «ف خ ر»، وَمُفْرَدُهُ «مَفْخَرَةٌ» وَيُقَالُ «مَفْخَرٌ». وَهُوَ عَلَى صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ فَيُمْنَعُ مِنَ الصَّرْفِ، وَيُجَرُّ بِالْكَسْرَةِ مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «ف خ ر»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "synonyms": [
-        "مَآثِرُ: فِي الْأَعْمَالِ الَّتِي يُفْتَخَرُ بِهَا.",
-        "مَنَاقِبُ: فِي الْخِصَالِ الْمَحْمُودَةِ."
+        "مَآثِرُ: فِي سِيَاقِ الْأَعْمَالِ الْجَلِيلَةِ الْمَأْثُورَةِ."
       ],
       "antonyms": [
-        "مَثَالِبُ: فِي مُقَابَلَةِ الْخِصَالِ الْمَحْمُودَةِ بِالْمَعَايِبِ."
+        "مَخَازٍ: مُقَابِلٌ سِيَاقِيٌّ إِذَا قُوبِلَ مَا يُفْتَخَرُ بِهِ بِمَا يُسْتَحْيَا مِنْهُ."
       ],
       "collocations": [
         "مَفَاخِرُ الْأُمَّةِ",
-        "مَفَاخِرُ اللِّسَانِ"
+        "مَفَاخِرُ اللِّسَانِ",
+        "مَفَاخِرُ الْآبَاءِ"
       ],
       "examples_ar": [
+        "تَرَكَ لَنَا الْآبَاءُ مَفَاخِرَ لَا تُنْسَى.",
         "كَتَبَ الْمُؤَرِّخُ عَنْ مَفَاخِرَ كَثِيرَةٍ.",
         "تَحَدَّثَ الْبَاحِثُ عَنْ مَفَاخِرِ اللِّسَانِ الْعَرَبِيِّ."
       ],
-      "usage_note_ar": "«مَفَاخِرَ» مَجْرُورَةٌ بِالْفَتْحَةِ فِي الْأَوَّلِ، وَ«كَثِيرَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَ«مَفَاخِرِ» مَجْرُورَةٌ بِالْكَسْرَةِ فِي الثَّانِي لِأَنَّهَا مُضَافَةٌ. وَلَا تَخْلِطْ بَيْنَ «مَفَاخِرُ» الْجَمْعِ وَ«مُفَاخِرٌ» اسْمِ الْفَاعِلِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«الْآبَاءُ» فَاعِلٌ وَ«مَفَاخِرَ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «لَا تُنْسَى» نَعْتٌ. وَ«مَفَاخِرَ» مَجْرُورٌ بِالْفَتْحَةِ فِي «عَنْ مَفَاخِرَ كَثِيرَةٍ»، وَمَجْرُورٌ بِالْكَسْرَةِ فِي «عَنْ مَفَاخِرِ اللِّسَانِ» لِأَنَّهُ مُضَافٌ.",
+      "additional_meanings_ar": [
+        "أُمُورٌ يَفْتَخِرُ بِهَا الْإِنْسَانُ، وَمُفْرَدُهَا «مَفْخَرَةٌ»."
+      ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1223,9 +1226,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَفَاخِرُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_cross_reference_and_printed_example",
+        "cross_reference": "مَفْخَرَةٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_cross_reference_and_printed_example",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u07_029",

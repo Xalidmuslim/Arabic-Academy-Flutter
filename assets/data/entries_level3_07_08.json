@@ -3254,20 +3254,29 @@
     {
       "id": "l3u08_017",
       "arabic": "مُفَاجَأَةٌ",
-      "meaning_ar": "حَدَثٌ غَيْرُ مُتَوَقَّعٍ يَأْتِي دُونَ اسْتِعْدَادٍ.",
+      "meaning_ar": "حَدَثٌ غَيْرُ مُتَوَقَّعٍ يَأْتِي دُونَ اسْتِعْدَادٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُفَاجَآتٌ"
+        "مَصْدَرُ «فَاجَأَ يُفَاجِئُ» مِنْ «ف ج أ» عَلَى «مُفَاعَلَةٍ»، وَجَمْعُ الْحَادِثَةِ «مُفَاجَآتٌ»."
       ],
       "collocations": [
-        "مُفَاجَأَةٌ سَارَّةٌ"
+        "مُفَاجَأَةٌ سَارَّةٌ",
+        "حَدَثَ عَلَى سَبِيلِ الْمُفَاجَأَةِ"
       ],
       "examples_ar": [
-        "أَعَدَّ الْأَصْدِقَاءُ مُفَاجَأَةً."
+        "كَانَ حُضُورُ الرَّئِيسِ لِلْحَفْلِ مُفَاجَأَةً لِلْجَمِيعِ.",
+        "مِنَ الْمُفَاجَآتِ السَّارُّ وَمِنْهَا الْمُحْزِنُ.",
+        "أَعَدَّ الْأَصْدِقَاءُ مُفَاجَأَةً."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "أَمْرٌ غَيْرُ مُتَوَقَّعٍ: تَعْبِيرٌ مُفَسِّرٌ."
+      ],
+      "antonyms": [
+        "أَمْرٌ مُتَوَقَّعٌ: فِي مُقَابَلَةِ عَدَمِ التَّوَقُّعِ."
+      ],
+      "usage_note_ar": "«حُضُورُ» اسْمُ «كَانَ» مُضَافٌ إِلَى «الرَّئِيسِ»، وَ«مُفَاجَأَةً» خَبَرُهَا. وَفِي الْمِثَالِ الثَّانِي «السَّارُّ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«الْمُحْزِنُ» كَذَلِكَ. «الْأَصْدِقَاءُ» فَاعِلٌ وَ«مُفَاجَأَةً» مَفْعُولٌ بِهِ فِي الْمِثَالِ الْآخَرِ. وَعَدَمُ التَّوَقُّعِ هُوَ الْمَعْنَى الْمُشْتَرَكُ، سَوَاءٌ سَرَّ الْأَمْرُ أَمْ أَحْزَنَ.",
+      "additional_meanings_ar": [
+        "أَمْرٌ يَحْدُثُ عَلَى غَيْرِ تَوَقُّعٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -3291,7 +3300,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فجأ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُفَاجَأَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_018",

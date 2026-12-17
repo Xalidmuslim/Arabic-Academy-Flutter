@@ -1261,27 +1261,30 @@
       "arabic": "مَفَاتِيحُ",
       "meaning_ar": "أَدَوَاتٌ يُفْتَحُ بِهَا مَا أُغْلِقَ بِقُفْلٍ.",
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِيلَ» لِـ«مِفْتَاحٍ»، وَجَذْرُهُ «ف ت ح». وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْفَتْحَةِ إِلَّا مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِيلَ» مِنْ «ف ت ح». وَجَاءَ «مَفَاتِحُ» أَيْضًا فِي الْوَسِيطِ، أَمَّا هَذَا الْمَوْضِعُ فَبِإِثْبَاتِ الْيَاءِ."
       ],
       "examples_ar": [
+        "عَلَى الْمَكْتَبِ مَفَاتِيحُ السَّيَّارَةِ.",
         "وَضَعْتُ مَفَاتِيحَ الْبَيْتِ عَلَى الطَّاوِلَةِ."
       ],
-      "usage_note_ar": "التَّاءُ فِي «وَضَعْتُ» فَاعِلٌ، وَ«مَفَاتِيحَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ. وَفِي «مَفَاتِيحُ الْمَعْرِفَةِ» لَا يُرَادُ فَتْحُ قُفْلٍ، بَلْ يُرَادُ مَا يُيَسِّرُ طَلَبَ الْمَعْرِفَةِ.",
+      "usage_note_ar": "«مَفَاتِيحَ الْبَيْتِ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي مِثَالِ الْمَكْتَبِ «مَفَاتِيحُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ. وَقَدْ يُرَادُ بِالْمَفَاتِيحِ مَجَازًا وَسَائِلُ الْبُلُوغِ إِلَى غَايَةٍ، لَا مَفَاتِيحُ الْأَبْوَابِ.",
       "collocations": [
         "مَفَاتِيحُ الْبَيْتِ",
-        "مَفَاتِيحُ الْمَعْرِفَةِ"
+        "مَفَاتِيحُ الْمَعْرِفَةِ",
+        "مَفَاتِيحُ النَّجَاحِ"
       ],
       "synonyms": [
-        "وَسَائِلُ الْوُصُولِ: فِي الْمَعْنَى الْمَجَازِيِّ."
+        "وَسَائِلُ الْوُصُولِ: فِي الِاسْتِعْمَالِ الْمَجَازِيِّ."
       ],
-      "antonyms": [
-        "عَوَائِقُ: مُقَابِلٌ سِيَاقِيٌّ لِوَسَائِلِ الْوُصُولِ."
-      ],
+      "antonyms": [],
       "additional_meanings_ar": [
+        "جَمْعُ «مِفْتَاحٍ»، أَيْ أَدَوَاتٌ يُفْتَحُ بِهَا مَا أُغْلِقَ.",
+        "وَسَائِلُ يُتَوَصَّلُ بِهَا إِلَى غَايَةٍ عَلَى سَبِيلِ الْمَجَازِ.",
         "وَسَائِلُ تُيَسِّرُ الْوُصُولَ إِلَى غَايَةٍ، مَجَازًا."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1320,7 +1323,31 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=114",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فتح"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَفَاتِيحُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مِفْتَاحٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 329,
+        "pdf_page": 332,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v3u05_036",
