@@ -43,6 +43,9 @@ class AdvancedSemanticExpansionTests(unittest.TestCase):
                     provenance = e["source_provenance"]
                     self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (304, 307, "right"))
                     self.assertEqual(e["sources"], ['https://www.arabicacademy.gov.eg/ar/search_engine/roots/متن', 'https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/المتن'])
+                elif e["id"] == "editorial_reasoning_20261025_025":
+                    self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"])
+                    self.assertEqual(e["source_provenance"]["printed_page"], 346)
                 else:
                     self.assertEqual(e.get("sources"), [])
                 self.assertGreaterEqual(len(e["meaning_ar"]), 35, e["arabic"])

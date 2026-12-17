@@ -1409,23 +1409,29 @@
     {
       "id": "l3u05_022",
       "arabic": "مَوْضُوعٌ",
-      "meaning_ar": "أَمْرٌ يَتَحَدَّثُ عَنْهُ النَّصُّ أَوْ يَبْحَثُ فِيهِ النَّاسُ.",
+      "meaning_ar": "أَمْرٌ يَتَحَدَّثُ عَنْهُ النَّصُّ أَوْ يَبْحَثُ فِيهِ النَّاسُ.",
       "grammar": [
-        "اِسْمٌ عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «وَضَعَ»، مِنْ «و ض ع». وَمِنْ جَمْعِهِ فِي مَعْنَى مَا يُتَحَدَّثُ عَنْهُ «مَوَاضِيعُ» وَ«مَوْضُوعَاتٌ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى صُورَةِ «مَفْعُولٍ» مِنْ «و ض ع». وَجَمْعُهُ فِي مَعْنَى الْمَسْأَلَةِ «مَوَاضِيعُ» عَلَى «مَفَاعِيلَ» وَ«مَوْضُوعَاتٌ» بِالْأَلِفِ وَالتَّاءِ، وَهُمَا فِي الْمَطْبُوعِ."
       ],
       "collocations": [
         "مَوْضُوعُ الْقِرَاءَةِ",
-        "مَوْضُوعُ النِّقَاشِ"
+        "مَوْضُوعُ النِّقَاشِ",
+        "مَوْضُوعُ الْقِصَّةِ",
+        "مَوَاضِيعُ الدِّرَاسَةِ"
       ],
       "examples_ar": [
-        "مَوْضُوعُ الْقِصَّةِ عَنِ الصَّدَاقَةِ."
+        "اكْتُبْ مَوْضُوعًا بِعُنْوَانٍ: بَيْنَ الْحَقِّ وَالْبَاطِلِ.",
+        "مَوْضُوعُ الْقِصَّةِ عَنِ الصَّدَاقَةِ."
       ],
       "synonyms": [
-        "مَسْأَلَةٌ: فِيمَا يُبْحَثُ فِيهِ."
+        "مَسْأَلَةٌ: فِي سِيَاقِ الْبَحْثِ.",
+        "مَادَّةُ الْكَلَامِ"
       ],
       "antonyms": [],
-      "usage_note_ar": "«مَوْضُوعُ النِّقَاشِ» هُوَ مَا يَدُورُ عَلَيْهِ النِّقَاشُ. وَ«حَدِيثٌ مَوْضُوعٌ» سِيَاقٌ آخَرُ يَدُلُّ فِيهِ اللَّفْظُ عَلَى الِاخْتِلَاقِ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«اكْتُبْ» فِعْلُ أَمْرٍ، وَ«مَوْضُوعًا» مَفْعُولٌ بِهِ، وَ«بِعُنْوَانٍ» يُبَيِّنُ وَصْفَ الْمَوْضُوعِ، وَعِبَارَةُ «بَيْنَ الْحَقِّ وَالْبَاطِلِ» مَحْكِيَّةٌ عَلَى أَنَّهَا عُنْوَانٌ. وَفِي مِثَالِ الْقِصَّةِ «مَوْضُوعُ» مُبْتَدَأٌ مُضَافٌ وَ«عَنِ الصَّدَاقَةِ» شِبْهُ جُمْلَةٍ خَبَرٌ. وَالْمَعْنَى هُنَا مَادَّةُ الْحَدِيثِ، لَا وَصْفُ «حَدِيثٍ مَوْضُوعٍ» أَيْ مُخْتَلَقٍ.",
+      "additional_meanings_ar": [
+        "أَمْرٌ أَوْ مَسْأَلَةٌ يَتَنَاوَلُهَا الْمُتَحَدِّثُ أَوِ الْكَاتِبُ فِي كَلَامِهِ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1467,8 +1473,37 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=105",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع",
+        "https://www.alburaq.net/meaning/الموضوع",
+        "https://www.islamarchive.cc/ketab_content/21104"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْضُوعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u05_023",

@@ -2483,26 +2483,30 @@
       "arabic": "مَوْضِعٌ",
       "meaning_ar": "مَكَانُ الشَّيْءِ أَوِ الْمَوْقِعُ الَّذِي يَكُونُ فِيهِ.",
       "grammar": [
-        "اسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «وَضَعَ يَضَعُ»، وَجَذْرُهُ «و ض ع». جَمْعُ التَّكْسِيرِ «مَوَاضِعُ»."
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «وَضَعَ يَضَعُ»، وَالْجَذْرُ «و ض ع». جَمْعُهُ «مَوَاضِعُ» عَلَى «مَفَاعِلَ»."
       ],
       "examples_ar": [
+        "ضَعِ الْحَقِيبَةَ فِي هَذَا الْمَوْضِعِ.",
         "كَانَ تَصَرُّفُهُ مَوْضِعَ تَقْدِيرٍ."
       ],
-      "usage_note_ar": "«تَصَرُّفُهُ» اسْمُ «كَانَ»، وَ«مَوْضِعَ» خَبَرُهَا وَهُوَ مُضَافٌ. وَفِي «مَوْضِعَ تَقْدِيرٍ» لَا يُرَادُ مَكَانٌ حِسِّيٌّ بَلْ مَا يَقَعُ عَلَيْهِ التَّقْدِيرُ.",
+      "usage_note_ar": "«ضَعْ» فِعْلُ أَمْرٍ، وَ«الْحَقِيبَةَ» مَفْعُولٌ بِهِ، وَ«هَذَا» فِي مَحَلِّ جَرٍّ بِـ«فِي»، وَ«الْمَوْضِعِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مَجْرُورٌ. وَفِي مِثَالِ التَّقْدِيرِ «تَصَرُّفُهُ» اسْمُ «كَانَ» وَ«مَوْضِعَ» خَبَرُهَا. وَ«مَوْضِعٌ» مَكَانٌ أَوْ مَحَلٌّ، أَمَّا «مَوْضُوعٌ» فَقَدْ يَدُلُّ عَلَى مَا يَدُورُ حَوْلَهُ الْكَلَامُ.",
       "collocations": [
         "مَوْضِعُ الْكِتَابِ",
-        "مَوْضِعُ تَقْدِيرٍ"
+        "مَوْضِعُ تَقْدِيرٍ",
+        "مَوْضِعُ الْحَقِيبَةِ"
       ],
       "synonyms": [
-        "مَكَانٌ: فِي الْمَوْقِعِ الْحِسِّيِّ.",
-        "مَحَلٌّ: فِي «مَحَلِّ تَقْدِيرٍ»."
+        "مَكَانٌ: فِي الدَّلَالَةِ الْحِسِّيَّةِ.",
+        "مَحَلٌّ: فِي الْمَعْنَيَيْنِ بِحَسَبِ السِّيَاقِ."
       ],
       "antonyms": [],
       "additional_meanings_ar": [
+        "مَكَانٌ يَكُونُ فِيهِ شَيْءٌ أَوْ يُوضَعُ فِيهِ، وَقَدْ يُرَادُ بِهِ مَحَلُّ أَمْرٍ مَعْنَوِيٍّ.",
         "مَحَلٌّ يَتَوَجَّهُ إِلَيْهِ حُكْمٌ أَوْ شُعُورٌ، نَحْوَ «مَوْضِعُ ثِقَةٍ»."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2541,7 +2545,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْضِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u12_056",

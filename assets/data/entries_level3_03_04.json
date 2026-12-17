@@ -323,20 +323,29 @@
     {
       "id": "l3u03_006",
       "arabic": "مَوْطِنٌ",
-      "meaning_ar": "الْمَكَانُ الَّذِي يَنْتَمِي إِلَيْهِ الْإِنْسَانُ أَوْ يَعِيشُ فِيهِ.",
+      "meaning_ar": "الْمَكَانُ الَّذِي يَنْتَمِي إِلَيْهِ الْإِنْسَانُ أَوْ يَعِيشُ فِيهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاطِنُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «و ط ن». وَالْجَمْعُ «مَوَاطِنُ» عَلَى «مَفَاعِلَ»."
       ],
       "collocations": [
-        "الْمَوْطِنُ الْأَصْلِيُّ"
+        "الْمَوْطِنُ الْأَصْلِيُّ",
+        "مَوْطِنُ الْإِنْسَانِ",
+        "مَوَاطِنُ كَثِيرَةٌ"
       ],
       "examples_ar": [
-        "يَذْكُرُ الْمُهَاجِرُ مَوْطِنَهُ بِمَحَبَّةٍ."
+        "مَا مَوْطِنُ الْهُنُودِ الْحُمْرِ؟",
+        "لَقَدْ نَصَرَكُمُ اللَّهُ فِي مَوَاطِنَ كَثِيرَةٍ",
+        "يَذْكُرُ الْمُهَاجِرُ مَوْطِنَهُ بِمَحَبَّةٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "وَطَنٌ: فِي مَعْنَى بَلَدِ الِانْتِمَاءِ.",
+        "مَوْضِعٌ: فِي مَعْنَى الْمَكَانِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "فِي السُّؤَالِ «مَا» اسْمُ اسْتِفْهَامٍ خَبَرٌ مُقَدَّمٌ، وَ«مَوْطِنُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ، وَ«الْحُمْرِ» نَعْتٌ مَجْرُورٌ. وَذَلِكَ التَّعْبِيرُ التَّارِيخِيُّ فِي الْمَطْبُوعِ، وَالْأَدَقُّ فِي اللُّغَةِ الْمُعَاصِرَةِ «الشُّعُوبُ الْأَصْلِيَّةُ فِي الْأَمْرِيكَتَيْنِ». وَفِي الشَّاهِدِ «مَوَاطِنَ» مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«كَثِيرَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي مِثَالِ الْمُهَاجِرِ «مَوْطِنَهُ» مَفْعُولٌ بِهِ. وَ«مَوْطِنٌ» مَكَانٌ، وَلَيْسَ «مُوَاطِنٌ» الَّذِي يَدُلُّ عَلَى شَخْصٍ.",
+      "additional_meanings_ar": [
+        "الْمَكَانُ الَّذِي يَنْتَمِي إِلَيْهِ الْإِنْسَانُ أَوْ يَسْتَقِرُّ فِيهِ، وَقَدْ يَدُلُّ عَلَى مَوْضِعٍ أَوْ مَحَلٍّ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -360,7 +369,39 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وطن",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya25.html"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْطِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "9:25"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u03_007",
