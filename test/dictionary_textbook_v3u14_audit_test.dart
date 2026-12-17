@@ -342,11 +342,16 @@ void main() {
                       id == 'bayna_textbook_v3u14_064' ||
                       id == 'bayna_textbook_v3u14_065' ||
                       id == 'bayna_textbook_v3u14_066' ||
-                      id == 'bayna_textbook_v3u14_071'
+                      id == 'bayna_textbook_v3u14_071' ||
+                      id == 'bayna_textbook_v3u14_072'
                 ? 3
                 : 2,
           ),
         );
+        if (id == 'bayna_textbook_v3u14_072') {
+          expect(card.examples.first, startsWith('مِنْ نُطْفَةٍ خَلَقَهُ'));
+          expect(card.examples, anyElement(contains('عَلَى الْوَرَقَةِ')));
+        }
         if (id == 'bayna_textbook_v3u14_071') {
           expect(card.examples.first, startsWith('تَحْتَاجُ الْغُرْفَةُ'));
           expect(card.examples, anyElement(contains('ضَغْطَ الْغَازِ')));
