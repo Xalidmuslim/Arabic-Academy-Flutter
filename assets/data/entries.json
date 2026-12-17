@@ -34795,17 +34795,19 @@
       "arabic": "هِوَايَةٌ",
       "meaning_ar": "عَمَلٌ يُحِبُّ الْإِنْسَانُ أَنْ يَفْعَلَهُ فِي وَقْتِ فَرَاغِهِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «ه و ي»، وَجَمْعُهُ «هِوَايَاتٌ»."
+        "اسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «ه و ي»، جَمْعُهُ بِالْأَلِفِ وَالتَّاءِ «هِوَايَاتٌ». وَلِمَنْ يُمَارِسُهَا يُقَالُ «هَاوٍ»، وَالْجَمْعُ «هُوَاةٌ»."
       ],
       "collocations": [
-        "هِوَايَةُ الْقِرَاءَةِ"
+        "هِوَايَةُ الْقِرَاءَةِ",
+        "مُمَارَسَةُ هِوَايَةٍ"
       ],
       "examples_ar": [
+        "مَا هِوَايَتُكَ؟",
         "هِوَايَتِي الْقِرَاءَةُ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«الْهِوَايَةُ» عَمَلٌ يُمَارَسُ فِي وَقْتِ الْفَرَاغِ عَادَةً، وَ«الْمِهْنَةُ» عَمَلٌ يَتَّخِذُهُ الْإِنْسَانُ لِكَسْبِ رِزْقِهِ. وَقَدْ يَتَحَوَّلُ النَّشَاطُ نَفْسُهُ مِنْ هِوَايَةٍ إِلَى مِهْنَةٍ.",
+      "usage_note_ar": "فِي «مَا هِوَايَتُكَ؟» «مَا» اسْمُ اسْتِفْهَامٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ مُقَدَّمٌ، وَ«هِوَايَتُكَ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي «هِوَايَتِي الْقِرَاءَةُ» الْأَوَّلُ مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«الْقِرَاءَةُ» خَبَرٌ. وَالْهِوَايَةُ مَا يُمَارَسُ فِي وَقْتِ الْفَرَاغِ عَادَةً، وَالْمِهْنَةُ عَمَلٌ يُتَّخَذُ لِكَسْبِ الرِّزْقِ. وَقَدْ يَتَحَوَّلُ النَّشَاطُ نَفْسُهُ مِنْ هِوَايَةٍ إِلَى مِهْنَةٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter12_secondary",
       "book_reference": {
@@ -34841,7 +34843,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=104",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هوي",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=105"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هِوَايَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "continues_on_printed_page": 372,
+        "continues_on_pdf_page": 375,
+        "printed_examples_page": 372
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 371,
+        "pdf_page": 374,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed"
+      }
     },
     {
       "id": "l1u12_002",
