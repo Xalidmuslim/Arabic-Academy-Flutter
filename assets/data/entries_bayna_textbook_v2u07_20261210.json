@@ -1511,22 +1511,29 @@
       "arabic": "نَشَأَ",
       "meaning_ar": "وُجِدَ وَبَدَأَ بَعْدَ أَنْ لَمْ يَكُنْ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مَهْمُوزُ اللَّامِ مِنْ «ن ش أ»، عَلَى «فَعَلَ يَفْعَلُ»: «نَشَأَ يَنْشَأُ اِنْشَأْ». مِنْ مَصَادِرِهِ «نُشُوءٌ» وَ«نَشْأَةٌ»، وَاسْمُ الْفَاعِلِ «نَاشِئٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ن ش أ»؛ هَمْزَتُهُ لَامُ الْفِعْلِ. الْمُضَارِعُ «يَنْشَأُ»، وَالْأَمْرُ «اِنْشَأْ»، وَالْمَصَادِرُ الْمَطْبُوعَةُ «نَشْءٌ» وَ«نُشُوءٌ» وَ«نَشْأَةٌ»، وَاسْمُ الْفَاعِلِ «نَاشِئٌ». وَ«فِي» لِلْبِيئَةِ، وَ«عَنْ» لِلسَّبَبِ فِي نَحْوِ «نَشَأَ عَنْهُ»."
       ],
       "synonyms": [
         "ظَهَرَ: فِي ابْتِدَاءِ الْوُجُودِ.",
-        "تَرَعْرَعَ: فِي نُمُوِّ الطِّفْلِ."
+        "تَرَعْرَعَ: فِي نُمُوِّ الطِّفْلِ.",
+        "نَتَجَ عَنْ: فِي الدَّلَالَةِ عَلَى السَّبَبِ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "زَالَ: فِي سِيَاقِ بَدْءِ الْوُجُودِ وَانْتِهَائِهِ."
+      ],
       "collocations": [
         "نَشَأَ فِي بِيئَةٍ",
-        "نَشَأَ عَنْ سَبَبٍ"
+        "نَشَأَ عَنْ سَبَبٍ",
+        "نَشَأَ فِي بَيْتٍ"
       ],
       "examples_ar": [
+        "نَشَأَ فِي بَيْتِ عِلْمٍ وَدِينٍ.",
+        "نَشَأَ نَشْأَةً طَيِّبَةً.",
+        "وَلَقَدْ عَلِمْتُمُ النَّشْأَةَ الْأُولَى",
         "نَشَأَتِ الْقَرْيَةُ قُرْبَ النَّهْرِ.",
         "نَشَأَ الطِّفْلُ فِي بَيْتٍ يُحِبُّ أَهْلُهُ الْقِرَاءَةَ."
       ],
-      "usage_note_ar": "«نَشَأَ فِي» تَدُلُّ عَلَى بِيئَةِ النَّشْأَةِ، وَ«نَشَأَ عَنْ» تُبَيِّنُ السَّبَبَ. وَ«أَنْشَأَ مَدْرَسَةً» فِعْلٌ مُتَعَدٍّ يَدُلُّ عَلَى التَّأْسِيسِ، لَا عَلَى مُجَرَّدِ الظُّهُورِ.",
+      "usage_note_ar": "«بَيْتِ» مَجْرُورٌ مُضَافٌ إِلَى «عِلْمٍ»، وَ«دِينٍ» مَعْطُوفٌ عَلَيْهِ. وَ«نَشْأَةً» فِي الْمِثَالِ الثَّانِي مَفْعُولٌ مُطْلَقٌ، وَ«طَيِّبَةً» نَعْتُهُ. وَفِي الشَّاهِدِ «النَّشْأَةَ» مَفْعُولٌ بِهِ لِـ«عَلِمْتُمْ»، وَ«الْأُولَى» نَعْتُهُ، وَهُوَ شَاهِدٌ عَلَى الْمَصْدَرِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «الْقَرْيَةُ» وَ«الطِّفْلُ» فَاعِلَانِ فِي جُمْلَتَيْنِ. وَ«نَشَأَ» غَيْرُ «نَشَّأَ» لِلتَّرْبِيَةِ وَغَيْرُ «أَنْشَأَ» لِلتَّأْسِيسِ.",
       "additional_meanings_ar": [
         "نَمَا وَتَرَعْرَعَ فِي بِيئَةٍ.",
         "حَدَثَ نَتِيجَةً لِسَبَبٍ."
@@ -1567,9 +1574,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=179",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نشأ",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=185"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=185",
+        "https://quran.com/56/62"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَشَأَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "56:62"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u07_053",

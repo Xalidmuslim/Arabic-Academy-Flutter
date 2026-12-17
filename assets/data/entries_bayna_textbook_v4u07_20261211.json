@@ -1427,7 +1427,7 @@
         "نُمُوُّ الشَّخْصِ وَتَكَوُّنُهُ أَوْ حَالُهُ فِي أَوَائِلِ حَيَاتِهِ."
       ],
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «نَشَأَ يَنْشَأُ»، مِنْ «ن ش أ». وَتُكْتَبُ هَمْزَتُهُ عَلَى أَلِفٍ لِأَنَّهَا مَفْتُوحَةٌ بَعْدَ سَاكِنٍ."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «نَشَأَ يَنْشَأُ»، وَالْجَذْرُ «ن ش أ». وَتُكْتَبُ هَمْزَتُهُ عَلَى أَلِفٍ لِأَنَّهَا مَفْتُوحَةٌ بَعْدَ سَاكِنٍ."
       ],
       "synonyms": [
         "بِدَايَةٌ: فِي ظُهُورِ الشَّيْءِ.",
@@ -1438,13 +1438,15 @@
       ],
       "collocations": [
         "نَشْأَةُ الْعُلُومِ",
-        "نَشْأَةٌ حَسَنَةٌ"
+        "نَشْأَةٌ حَسَنَةٌ",
+        "نَشْأَةُ الْعِلْمِ",
+        "نَشْأَةُ الطِّفْلِ"
       ],
       "examples_ar": [
         "دَرَسْنَا نَشْأَةَ عِلْمِ النَّحْوِ.",
         "كَانَتْ نَشْأَةُ الطِّفْلِ فِي بَيْئَةٍ آمِنَةٍ."
       ],
-      "usage_note_ar": "«نَشْأَةَ» مَفْعُولٌ بِهِ فِي الْأَوَّلِ، وَ«نَشْأَةُ» اسْمُ «كَانَتْ» فِي الثَّانِي، وَكِلْتَاهُمَا مُضَافَةٌ. «النَّشْأَةُ» مِنْ «نَشَأَ»، وَ«الْإِنْشَاءُ» مِنْ «أَنْشَأَ» وَيَدُلُّ عَلَى إِحْدَاثِ الشَّيْءِ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «نَشَأَ» وَلَمْ يَذْكُرْ مِثَالًا هُنَا. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «نَشْأَةَ» مَفْعُولٌ بِهِ لِـ«دَرَسْنَا»، وَ«نَشْأَةُ» اسْمُ «كَانَتْ». وَكِلْتَاهُمَا مُضَافَةٌ. وَ«النَّشْأَةُ» تَدُلُّ عَلَى الْبِدَايَةِ أَوْ حَالِ النُّمُوِّ؛ أَمَّا «التَّنْشِئَةُ» فَتَدُلُّ عَلَى عَمَلِ مَنْ يُرَبِّي.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=219",
@@ -1484,9 +1486,33 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَشْأَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "نَشَأَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v4u07_033",
