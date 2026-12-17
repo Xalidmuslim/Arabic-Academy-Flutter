@@ -51011,21 +51011,31 @@
     {
       "id": "l2u03_009",
       "arabic": "مَهْرٌ",
-      "meaning_ar": "مَالٌ أَوْ شَيْءٌ يَلْتَزِمُ الزَّوْجُ بِتَقْدِيمِهِ لِزَوْجَتِهِ عِنْدَ الزَّوَاجِ.",
+      "meaning_ar": "مَالٌ أَوْ شَيْءٌ يَلْتَزِمُ الزَّوْجُ بِتَقْدِيمِهِ لِزَوْجَتِهِ عِنْدَ الزَّوَاجِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُهُورٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «م ه ر»، وَجَمْعُهُ «مُهُورٌ» عَلَى «فُعُولٍ»."
       ],
       "collocations": [
-        "مَهْرُ الزَّوْجَةِ"
+        "مَهْرُ الزَّوْجَةِ",
+        "مَهْرٌ مُؤَجَّلٌ"
       ],
       "examples_ar": [
-        "اتَّفَقَتِ الْأُسْرَتَانِ عَلَى الْمَهْرِ."
+        "دَفَعَ الْمَهْرَ لِوَالِدِ الزَّوْجَةِ.",
+        "اتَّفَقَتِ الْأُسْرَتَانِ عَلَى الْمَهْرِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "صَدَاقٌ"
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "صَدَاقٌ يُعْطِيهِ الزَّوْجُ لِلزَّوْجَةِ فِي الزَّوَاجِ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «دَفَعَ» فِعْلٌ مَاضٍ وَفَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَ«الْمَهْرَ» مَفْعُولٌ بِهِ، وَ«لِوَالِدِ» جَارٌّ وَمَجْرُورٌ. وَلَا يَدُلُّ ذَلِكَ عَلَى أَنَّ الْأَبَ صَاحِبُ الْمَهْرِ؛ فَالْمَهْرُ لِلزَّوْجَةِ. وَفِي الْمِثَالِ الثَّانِي «الْأُسْرَتَانِ» فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَ«الْمَهْرِ» مَجْرُورٌ بِـ«عَلَى». وَ«مَهْرٌ» بِفَتْحِ الْمِيمِ غَيْرُ «مُهْرٌ» بِضَمِّهَا. وَنَسَبَ الْمَطْبُوعُ إِلَى الْحَدِيثِ لَفْظَ «خَيْرُهُنَّ أَقَلُّهُنَّ مُهُورًا»، وَلَمْ يَتَحَقَّقْ نَقْلُ هَذَا اللَّفْظِ بِعَيْنِهِ فِي الْمَصْدَرِ الْمُقَارَنِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مهر",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya4.html",
+        "https://dorar.net/h/1kkUVk76/osoul"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -51048,7 +51058,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَهْرٌ",
+        "text_status": "printed_headword_verified_hadith_wording_open",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "unconfirmed_printed_attribution": "خَيْرُهُنَّ أَقَلُّهُنَّ مُهُورًا"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u03_010",
