@@ -1526,20 +1526,31 @@
     {
       "id": "l3u07_022",
       "arabic": "هَادِئٌ",
-      "meaning_ar": "مَا كَانَ قَلِيلَ الصَّوْتِ وَالْحَرَكَةِ.",
+      "meaning_ar": "مَا كَانَ قَلِيلَ الصَّوْتِ وَالْحَرَكَةِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ هَادِئَةٌ"
+        "اسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «هَدَأَ يَهْدَأُ»، جَذْرُهُ «هـ د أ». مُؤَنَّثُهُ «هَادِئَةٌ»، وَيُقَالُ فِي جَمْعِ الْمُذَكَّرِ الْعَاقِلِ «هَادِئُونَ». وَتُكْتَبُ هَمْزَتُهُ عَلَى نَبْرَةٍ لِكَسْرِ الدَّالِ قَبْلَهَا."
       ],
       "collocations": [
         "غُرْفَةٌ هَادِئَةٌ"
       ],
       "examples_ar": [
-        "يَسْهُلُ النَّوْمُ فِي مَكَانٍ هَادِئٍ."
+        "تَسِيرُ السُّفُنُ فِي الْبَحْرِ مَا دَامَ هَادِئًا.",
+        "أَصْبَحَ الْجَوُّ هَادِئًا بَعْدَ الْعَوَاصِفِ.",
+        "يَسْهُلُ النَّوْمُ فِي مَكَانٍ هَادِئٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "سَاكِنٌ: فِي قِلَّةِ الْحَرَكَةِ.",
+        "مُطْمَئِنٌّ: فِي وَصْفِ النَّفْسِ."
+      ],
+      "antonyms": [
+        "هَائِجٌ: فِي وَصْفِ الْبَحْرِ كَمَا فِي الْمَطْبُوعِ.",
+        "صَاخِبٌ: فِي وَصْفِ الْمَكَانِ كَثِيرِ الضَّوْضَاءِ.",
+        "مُضْطَرِبٌ: فِي وَصْفِ النَّفْسِ أَوِ الْحَرَكَةِ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ السُّفُنِ «هَادِئًا» خَبَرُ «دَامَ»، وَاسْمُهَا ضَمِيرٌ يَعُودُ إِلَى الْبَحْرِ. وَفِي مِثَالِ الْجَوِّ «الْجَوُّ» اسْمُ «أَصْبَحَ»، وَ«هَادِئًا» خَبَرُهَا، وَ«الْعَوَاصِفِ» مُضَافٌ إِلَيْهِ. فِي مِثَالِ النَّوْمِ «النَّوْمُ» فَاعِلٌ، وَ«هَادِئٍ» نَعْتٌ مَجْرُورٌ.",
+      "additional_meanings_ar": [
+        "سَاكِنٌ غَيْرُ مُضْطَرِبٍ، أَوْ مُطْمَئِنٌّ غَيْرُ مُنْفَعِلٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1563,7 +1574,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدأ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 366,
+        "pdf_page": 369,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَادِئٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 366,
+        "pdf_page": 369,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u07_023",
