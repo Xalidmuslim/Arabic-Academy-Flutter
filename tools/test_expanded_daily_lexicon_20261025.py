@@ -776,6 +776,10 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                 p = entry["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (358, 361, "right"))
                 self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نطق"])
+            elif entry["id"] == "editorial_daily_travel_20261025_015":
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["cross_reference"]), (366, 369, "هَبَطَ"))
+                self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هبط"])
             elif entry["id"] == "editorial_daily_food_20261025_049":
                 p = entry["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (362, 365, "right"))

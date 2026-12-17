@@ -177,6 +177,10 @@ class AdvancedAstronomyCorpusTests(unittest.TestCase):
             elif e["id"] == "editorial_astronomy_20261025_027":
                 self.assertEqual(e["source_provenance"]["printed_page"], 316)
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوف"])
+            elif e["id"] == "editorial_astronomy_20261025_052":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["cross_reference"]), (366, 369, "هَبَطَ"))
+                self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/هبط"])
             elif e["id"] == "editorial_astronomy_20261025_037":
                 self.assertEqual(e["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موج",

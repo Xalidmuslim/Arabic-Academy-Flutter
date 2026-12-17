@@ -2010,24 +2010,62 @@
       "arabic": "هُبُوطٌ",
       "meaning_ar": "انْتِقَالُ الْجِسْمِ مِنْ مَكَانٍ أَعْلَى إِلَى مَكَانٍ أَخْفَضَ.",
       "additional_meanings_ar": [
+        "نُزُولٌ مِنْ أَعْلَى إِلَى أَسْفَلَ.",
+        "انْخِفَاضُ مِقْدَارٍ، كَهُبُوطِ السِّعْرِ.",
         "انْخِفَاضُ مِقْدَارٍ أَوْ سِعْرٍ أَوْ مُسْتَوًى."
       ],
       "grammar": [
-        "اِسْمٌ"
+        "مَصْدَرُ «هَبَطَ يَهْبِطُ»، عَلَى وَزْنِ «فُعُولٍ». وَتَصِحُّ إِضَافَتُهُ إِلَى اسْمِ مَا يَهْبِطُ: «هُبُوطُ الطَّائِرَةِ»."
       ],
       "collocations": [
-        "هُبُوطُ الْمَرْكَبَةِ"
+        "هُبُوطُ الْمَرْكَبَةِ",
+        "هُبُوطُ السِّعْرِ"
       ],
       "examples_ar": [
         "نَجَحَ هُبُوطُ الْمَرْكَبَةِ عَلَى الْقَمَرِ."
       ],
-      "usage_note_ar": "يَرِدُ مَجَازًا لِانْخِفَاضِ سِعْرٍ أَوْ مُسْتَوًى.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«هُبُوطُ» فَاعِلٌ لِـ«نَجَحَ» وَهُوَ مُضَافٌ، وَ«الْمَرْكَبَةِ» مُضَافٌ إِلَيْهِ، وَ«عَلَى الْقَمَرِ» لِمَكَانِ الْهُبُوطِ. وَيُقَالُ «هُبُوطُ السِّعْرِ» لِانْخِفَاضِ الْمِقْدَارِ لَا لِانْتِقَالِ جِسْمٍ.",
+      "synonyms": [
+        "نُزُولٌ: فِي الْمَكَانِ.",
+        "انْخِفَاضٌ: فِي الْمِقْدَارِ."
+      ],
+      "antonyms": [
+        "صُعُودٌ: فِي الْمَكَانِ.",
+        "ارْتِفَاعٌ: فِي الْمِقْدَارِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هبط"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 366,
+        "pdf_page": 369,
+        "print_column": "left",
+        "print_segment": "left_full",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هُبُوطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "هَبَطَ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 366,
+        "pdf_page": 369,
+        "print_column": "left",
+        "print_segment": "left_full",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261025_053",
