@@ -344,24 +344,61 @@
     {
       "id": "editorial_astronomy_20261026_013",
       "arabic": "نَجْمٌ",
-      "meaning_ar": "جِسْمٌ فَلَكِيٌّ غَازِيٌّ يُشِعُّ الطَّاقَةَ نَتِيجَةَ تَفَاعُلَاتٍ فِي دَاخِلِهِ.",
+      "meaning_ar": "جِسْمٌ فَلَكِيٌّ غَازِيٌّ يُشِعُّ الطَّاقَةَ نَتِيجَةَ تَفَاعُلَاتٍ فِي دَاخِلِهِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نُجُومٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ن ج م». وَمِنْ جُمُوعِهِ «نُجُومٌ» وَ«أَنْجُمٌ»، وَهُمَا جَمْعَا تَكْسِيرٍ."
       ],
       "collocations": [
-        "نَجْمٌ سَاطِعٌ"
+        "نَجْمٌ سَاطِعٌ",
+        "نُجُومُ السَّمَاءِ",
+        "نَجْمٌ مُضِيءٌ"
       ],
       "examples_ar": [
-        "رَأَى الطِّفْلُ نَجْمًا فِي السَّمَاءِ."
+        "تَظْهَرُ النُّجُومُ فِي السَّمَاءِ لَيْلًا.",
+        "وَالنُّجُومُ مُسَخَّرَاتٌ بِأَمْرِهِ",
+        "رَأَى الطِّفْلُ نَجْمًا فِي السَّمَاءِ."
       ],
-      "usage_note_ar": "تُعَدُّ الشَّمْسُ نَجْمًا قَرِيبًا مِنَ الْأَرْضِ.",
+      "usage_note_ar": "«النُّجُومُ» فَاعِلٌ فِي «تَظْهَرُ النُّجُومُ» وَ«لَيْلًا» ظَرْفُ زَمَانٍ. وَفِي الشَّاهِدِ «النُّجُومُ» مُبْتَدَأٌ وَ«مُسَخَّرَاتٌ» خَبَرٌ. وَفِي مِثَالِ الشَّمْسِ «نَجْمٌ» خَبَرٌ، وَفِي مِثَالِ الرُّؤْيَةِ وَالْمُشَاهَدَةِ «نَجْمًا» أَوْ «النُّجُومَ» مَفْعُولٌ بِهِ. وَظُهُورُ النُّجُومِ لَيْلًا لَا يَعْنِي أَنَّ الشَّمْسَ لَيْسَتْ نَجْمًا.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجم",
+        "https://quran.com/16/12",
+        "https://science.nasa.gov/universe/stars/"
+      ],
       "source_group": "independently_written_arabic_astronomy_lexicon",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَجْمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:12"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "left",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_astronomy_20261026_014",
