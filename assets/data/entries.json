@@ -6478,21 +6478,24 @@
     {
       "id": "l1u2_003",
       "arabic": "وَالِدٌ",
-      "meaning_ar": "رَجُلٌ لَهُ ابْنٌ أَوِ ابْنَةٌ، وَهُوَ أَبُوهُمَا.",
+      "meaning_ar": "أَبٌ لَهُ وَلَدٌ، ذَكَرًا كَانَ أَوْ أُنْثَى.",
       "synonyms": [
         "أَبٌ"
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَالِدُونَ"
+        "اِسْمٌ عَلَى صِيغَةِ «فَاعِلٍ» مِنْ «و ل د». مُثَنَّاهُ «وَالِدَانِ» وَ«وَالِدَيْنِ»، وَجَمْعُهُ «وَالِدُونَ». وَيُطْلَقُ «الْوَالِدَانِ» عَلَى الْأَبِ وَالْأُمِّ مَعًا."
       ],
       "collocations": [
-        "وَالِدِي الْعَزِيزُ"
+        "وَالِدِي الْعَزِيزُ",
+        "بِرُّ الْوَالِدَيْنِ"
       ],
       "examples_ar": [
+        "يُطِيعُ الْوَلَدُ وَالِدَهُ.",
+        "وَوَالِدٍ وَمَا وَلَدَ",
         "هَذَا وَالِدِي، وَهُوَ مُهَنْدِسٌ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ لِلْأَبِ.",
+      "usage_note_ar": "فِي «يُطِيعُ الْوَلَدُ وَالِدَهُ» «الْوَلَدُ» فَاعِلٌ، وَ«وَالِدَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى الْهَاءِ. الْوَاوُ الْأُولَى فِي الشَّاهِدِ لِلْقَسَمِ، وَ«وَالِدٍ» مَجْرُورٌ بِهَا، وَالْوَاوُ قَبْلَ «مَا» عَاطِفَةٌ. وَفِي مِثَالِ التَّعْرِيفِ «هَذَا» مُبْتَدَأٌ وَ«وَالِدِي» خَبَرٌ، وَ«هُوَ مُهَنْدِسٌ» جُمْلَةٌ اسْمِيَّةٌ. لَا تَخْلِطْ بَيْنَ «وَالِدٍ» وَ«وَلَدٍ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -6523,27 +6526,61 @@
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura90-aya3.html"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَالِدٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "90:3"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u2_004",
       "arabic": "وَالِدَةٌ",
-      "meaning_ar": "اِمْرَأَةٌ لَهَا ابْنٌ أَوِ ابْنَةٌ، وَهِيَ أُمُّهُمَا.",
+      "meaning_ar": "أُمٌّ لَهَا وَلَدٌ، ذَكَرًا كَانَ أَوْ أُنْثَى.",
       "synonyms": [
-        "أُمٌّ"
+        "أُمٌّ"
       ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَالِدَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «و ل د». الْمُثَنَّى «وَالِدَتَانِ» وَ«وَالِدَتَيْنِ»، وَالْجَمْعُ «وَالِدَاتٌ»."
       ],
       "collocations": [
         "وَالِدَتِي الْكَرِيمَةُ"
       ],
       "examples_ar": [
+        "الْبِنْتُ تُسَاعِدُ وَالِدَتَهَا.",
+        "مَرْيَمُ وَالِدَةُ عِيسَى عَلَيْهِ السَّلَامُ.",
+        "لَا تُضَارَّ وَالِدَةٌ بِوَلَدِهَا",
         "وَالِدَتِي طَبِيبَةٌ."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ لِلْأُمِّ.",
+      "usage_note_ar": "فِي مِثَالِ الْبِنْتِ «الْبِنْتُ» مُبْتَدَأٌ، وَجُمْلَةُ «تُسَاعِدُ وَالِدَتَهَا» خَبَرُهُ، وَ«وَالِدَتَ» مَفْعُولٌ بِهِ مُضَافٌ إِلَى «هَا». «مَرْيَمُ» مُبْتَدَأٌ، وَ«وَالِدَةُ» خَبَرٌ مُضَافٌ إِلَى «عِيسَى»، وَجَرُّهُ مُقَدَّرٌ عَلَى الْأَلِفِ. وَفِي الشَّاهِدِ «تُضَارَّ» مَجْزُومٌ بِلَا النَّاهِيَةِ فِي هَذَا الضَّبْطِ، وَالرَّاءُ مَفْتُوحَةٌ مَعَ الْإِدْغَامِ. وَ«وَالِدَةٌ» مَرْفُوعَةٌ: تُعْرَبُ فَاعِلًا عَلَى وَجْهِ الْبِنَاءِ لِلْفَاعِلِ، وَنَائِبَ فَاعِلٍ عَلَى وَجْهِ الْبِنَاءِ لِلْمَفْعُولِ. وَفِي «وَالِدَتِي طَبِيبَةٌ» «وَالِدَتِي» مُبْتَدَأٌ وَ«طَبِيبَةٌ» خَبَرٌ. وَلَيْسَ «مَوْلُودَةٌ» مُرَادِفًا لِـ«وَالِدَةٍ».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -6574,8 +6611,41 @@
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=51",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya233.html",
+        "https://mc.dlib.nyu.edu/files/books/columbia_aco001649/columbia_aco001649_lo.pdf#page=179"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَالِدَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:233"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u2_005",

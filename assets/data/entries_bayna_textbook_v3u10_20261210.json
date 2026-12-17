@@ -2562,29 +2562,37 @@
     {
       "id": "bayna_textbook_v3u10_053",
       "arabic": "وَاقِفٌ",
-      "meaning_ar": "قَائِمٌ عَلَى قَدَمَيْهِ، أَوْ غَيْرُ مُتَحَرِّكٍ بَعْدَ سَيْرٍ.",
+      "meaning_ar": "مُنْتَصِبٌ عَلَى قَدَمَيْهِ.",
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «وَقَفَ يَقِفُ»، وَجَذْرُهُ «و ق ف». مُؤَنَّثُهُ «وَاقِفَةٌ»، وَمِنْ جَمْعِهِ «وَاقِفُونَ»، وَالْمُؤَنَّثُ «وَاقِفَاتٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «وَقَفَ يَقِفُ»، جَذْرُهُ «و ق ف». مُؤَنَّثُهُ «وَاقِفَةٌ»، وَجَمْعُهُ «وَاقِفُونَ» وَ«وَاقِفَاتٌ» لِلْمُؤَنَّثِ."
       ],
       "examples_ar": [
+        "رَأَيْتُهُ وَاقِفًا أَمَامَ بَابِ مَنْزِلِهِ.",
+        "ظَلَّ الْأَبُ وَاقِفًا سَاعَةً أَمَامَ الْمَنْزِلِ.",
         "تَحَدَّثَ الْحَارِسُ وَاقِفًا عِنْدَ الْبَابِ."
       ],
-      "usage_note_ar": "«الْحَارِسُ» فَاعِلٌ، وَ«وَاقِفًا» حَالٌ مَنْصُوبَةٌ، وَ«عِنْدَ» ظَرْفُ مَكَانٍ. وَفِي «قِطَارٌ وَاقِفٌ» يُرَادُ التَّوَقُّفُ لَا الْقِيَامُ عَلَى الْقَدَمَيْنِ.",
+      "usage_note_ar": "فِي «رَأَيْتُهُ وَاقِفًا» الْهَاءُ مَفْعُولٌ بِهِ، وَ«وَاقِفًا» حَالٌ، وَ«أَمَامَ بَابِ مَنْزِلِهِ» ظَرْفٌ تَلِيهِ إِضَافَتَانِ. وَفِي مِثَالِ الْأَبِ «الْأَبُ» اسْمُ «ظَلَّ»، وَ«وَاقِفًا» خَبَرُهَا، وَ«سَاعَةً» ظَرْفُ زَمَانٍ، وَ«أَمَامَ» ظَرْفُ مَكَانٍ مُضَافٌ. وَفِي مِثَالِ الْحَارِسِ «الْحَارِسُ» فَاعِلٌ، وَ«وَاقِفًا» حَالٌ، وَ«عِنْدَ» ظَرْفٌ مُضَافٌ إِلَى «الْبَابِ». وَلَيْسَ كُلُّ وَاقِفٍ مُنْتَظِرًا.",
       "collocations": [
         "وَاقِفٌ عَلَى قَدَمَيْهِ",
         "قِطَارٌ وَاقِفٌ"
       ],
       "synonyms": [
         "قَائِمٌ: فِي الْقِيَامِ عَلَى الْقَدَمَيْنِ.",
-        "مُتَوَقِّفٌ: فِي وَصْفِ مَا لَا يَسِيرُ."
+        "مُتَوَقِّفٌ: فِي وَصْفِ مَا لَا يَسِيرُ.",
+        "مُنْتَظِرٌ: إِذَا دَلَّ السِّيَاقُ عَلَى الِانْتِظَارِ."
       ],
       "antonyms": [
         "جَالِسٌ: فِي مُقَابَلَةِ الْقِيَامِ.",
         "سَائِرٌ: فِي مُقَابَلَةِ التَّوَقُّفِ."
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُنْتَظِرٌ، إِذَا دَلَّ الْمَقَامُ عَلَى أَنَّهُ يَتَرَقَّبُ شَيْئًا.",
+        "غَيْرُ مُتَحَرِّكٍ بَعْدَ سَيْرٍ، مِثْلُ «قِطَارٌ وَاقِفٌ»."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2623,7 +2631,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقف"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَاقِفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u10_054",
