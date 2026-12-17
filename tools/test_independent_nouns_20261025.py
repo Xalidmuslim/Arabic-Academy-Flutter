@@ -1615,6 +1615,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://science.nasa.gov/ems/02_anatomy/",
                         ])
                         self.assertEqual(entry["source_provenance"]["printed_page"], 345)
+                    elif entry["id"] == "ind_noun_environment_20261026_142":
+                        self.assertEqual(entry["book_references"], [])
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسم"])
+                        self.assertEqual(entry["source_provenance"]["printed_page"], 345)
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

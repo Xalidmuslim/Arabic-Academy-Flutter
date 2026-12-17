@@ -5183,24 +5183,60 @@
     {
       "id": "ind_noun_environment_20261026_142",
       "arabic": "مَوْسِمٌ",
-      "meaning_ar": "فَتْرَةٌ مِنَ السَّنَةِ تَتَكَرَّرُ فِيهَا ظَاهِرَةٌ أَوْ نَشَاطٌ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "فَتْرَةٌ مِنَ السَّنَةِ تَتَكَرَّرُ فِيهَا ظَاهِرَةٌ أَوْ نَشَاطٌ.",
+      "additional_meanings_ar": [
+        "وَقْتٌ مُعَيَّنٌ يَخْتَصُّ بِعَمَلٍ أَوْ حَدَثٍ، وَقَدْ يَتَكَرَّرُ فِي كُلِّ سَنَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاسِمُ"
+        "اِسْمُ زَمَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «و س م»، وَجَمْعُهُ الْمَطْبُوعُ «مَوَاسِمُ» عَلَى «مَفَاعِلَ»."
       ],
       "collocations": [
-        "مَوْسِمُ الْمَطَرِ"
+        "مَوْسِمُ الْمَطَرِ",
+        "مَوْسِمُ الْحَصَادِ",
+        "مَوْسِمُ الْإِجَازَاتِ"
       ],
       "examples_ar": [
+        "اقْتَرَبَ مَوْسِمُ الْإِجَازَاتِ.",
         "بَدَأَ مَوْسِمُ الْحَصَادِ فِي الْقَرْيَةِ."
       ],
-      "usage_note_ar": "يَرِدُ فِي الزِّرَاعَةِ وَالطَّقْسِ وَالتِّجَارَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "«مَوْسِمُ» فَاعِلُ «اقْتَرَبَ» وَهُوَ مُضَافٌ، وَ«الْإِجَازَاتِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «مَوْسِمُ» فَاعِلُ «بَدَأَ»، وَ«الْحَصَادِ» مُضَافٌ إِلَيْهِ. وَ«فَصْلٌ» يَدُلُّ غَالِبًا عَلَى جُزْءٍ مِنْ فُصُولِ السَّنَةِ، أَمَّا «مَوْسِمٌ» فَيُنْسَبُ إِلَى نَشَاطٍ أَوْ حَدَثٍ خَاصٍّ.",
+      "synonyms": [
+        "وَقْتٌ مُعَيَّنٌ: فِي سِيَاقِ حَدَثٍ أَوْ نَشَاطٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسم"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْسِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_143",
