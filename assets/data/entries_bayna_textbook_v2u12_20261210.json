@@ -1835,25 +1835,34 @@
       "arabic": "نَفَعَ",
       "meaning_ar": "أَوْصَلَ إِلَى غَيْرِهِ فَائِدَةً أَوْ خَيْرًا.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ف ع». الْمُضَارِعُ «يَنْفَعُ»، وَالْمَصْدَرُ «نَفْعٌ»، وَالْأَمْرُ «اِنْفَعْ»، وَاسْمُ الْفَاعِلِ «نَافِعٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ف ع» عَلَى «فَعَلَ يَفْعَلُ». الْمُضَارِعُ «يَنْفَعُ»، وَالْأَمْرُ «اِنْفَعْ»، وَالْمَصْدَرُ «نَفْعٌ»، وَاسْمُ الْفَاعِلِ «نَافِعٌ»، وَمِنْ صِيَغِ الْمُبَالَغَةِ «نَفَّاعٌ». وَيَتَعَدَّى إِلَى الْمُنْتَفِعِ بِنَفْسِهِ، وَتُبَيِّنُ الْبَاءُ مَا يَقَعُ بِهِ النَّفْعُ."
       ],
       "synonyms": [
-        "أَفَادَ: فِي مَعْنَى إِيصَالِ الْفَائِدَةِ."
+        "أَفَادَ",
+        "أَجْدَى: فِي مَعْنَى حُصُولِ النَّفْعِ."
       ],
       "antonyms": [
-        "ضَرَّ."
+        "ضَرَّ"
       ],
       "collocations": [
         "نَفَعَهُ عِلْمُهُ",
-        "نَفَعَ النَّاسَ"
+        "نَفَعَ النَّاسَ",
+        "نَفَعَهُ بِعِلْمِهِ",
+        "نَفَعَ صَاحِبَهُ"
       ],
       "examples_ar": [
+        "نَفَعَكَ اللَّهُ بِعِلْمِكَ.",
+        "يَعْبُدُ بَعْضُ النَّاسِ أَشْيَاءَ لَا تَنْفَعُ وَلَا تَضُرُّ.",
+        "يَوْمَ لَا يَنْفَعُ مَالٌ وَلَا بَنُونَ",
         "نَفَعَ الْعِلْمُ صَاحِبَهُ."
       ],
-      "usage_note_ar": "«الْعِلْمُ» فَاعِلٌ وَ«صَاحِبَهُ» مَفْعُولٌ بِهِ. فَفَاعِلُ «نَفَعَ» هُوَ سَبَبُ الْمَنْفَعَةِ، أَمَّا فَاعِلُ «اِنْتَفَعَ» فَهُوَ مَنْ حَصَلَتْ لَهُ الْفَائِدَةُ.",
+      "usage_note_ar": "فِي «نَفَعَكَ اللَّهُ» الْكَافُ مَفْعُولٌ بِهِ، وَلَفْظُ الْجَلَالَةِ فَاعِلٌ، وَالتَّرْكِيبُ دُعَاءٌ. وَفِي مِثَالِ الْعِبَادَةِ «بَعْضُ» فَاعِلٌ وَ«أَشْيَاءَ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «لَا تَنْفَعُ وَلَا تَضُرُّ» تَصِفُهَا. وَفِي الشَّاهِدِ «مَالٌ» فَاعِلٌ وَ«بَنُونَ» مَعْطُوفٌ عَلَيْهِ مَرْفُوعٌ بِالْوَاوِ. وَفِي مِثَالِ الْعِلْمِ «صَاحِبَهُ» مَفْعُولٌ بِهِ. وَ«نَفَعَهُ» دَلَّ عَلَى إِيصَالِ الْمَنْفَعَةِ، وَ«انْتَفَعَ بِهِ» دَلَّ عَلَى تَلَقِّيهَا.",
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1890,9 +1899,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=96",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفع",
+        "https://quran.com/26/88"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:88"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v2u12_053",

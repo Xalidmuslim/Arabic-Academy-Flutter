@@ -1074,21 +1074,26 @@
     {
       "id": "l2u13_014",
       "arabic": "نَفْطٌ",
-      "meaning_ar": "سَائِلٌ طَبِيعِيٌّ يُسْتَخْرَجُ مِنْ بَاطِنِ الْأَرْضِ وَيُسْتَعْمَلُ لِلطَّاقَةِ.",
+      "meaning_ar": "سَائِلٌ طَبِيعِيٌّ يُسْتَخْرَجُ مِنْ بَاطِنِ الْأَرْضِ وَيُسْتَعْمَلُ لِلطَّاقَةِ.",
       "grammar": [
-        "اِسْمُ مَادَّةٍ مُذَكَّرٌ مِنْ «ن ف ط». وَيَرِدُ «نِفْطٌ» بِالْكَسْرِ وَ«نَفْطٌ» بِالْفَتْحِ."
+        "اِسْمُ مَادَّةٍ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ن ف ط». وَيُسْتَعْمَلُ مُفْرَدًا فِي الْمَعْنَى الْعَامِّ، وَالنِّسْبَةُ إِلَيْهِ «نَفْطِيٌّ». وَأَثْبَتَ «الْوَسِيطُ» «النَّفْطَ» وَ«النِّفْطَ» لِلْمَادَّةِ نَفْسِهَا."
       ],
       "collocations": [
         "إِنْتَاجُ النَّفْطِ",
-        "نِفْطٌ خَامٌّ"
+        "نِفْطٌ خَامٌّ",
+        "النَّفْطُ الْخَامُ",
+        "أَسْعَارُ النَّفْطِ"
       ],
       "examples_ar": [
-        "يُسْتَخْرَجُ النَّفْطُ مِنَ الْأَرْضِ."
+        "اِرْتَفَعَتْ أَسْعَارُ النَّفْطِ؛ لِكَثْرَةِ الطَّلَبِ عَلَيْهِ.",
+        "يُسْتَخْرَجُ النَّفْطُ مِنَ الْأَرْضِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "بِتْرُولٌ"
+      ],
       "antonyms": [],
       "additional_meanings_ar": [],
-      "usage_note_ar": "ضُبِطَتِ النُّونُ بِالْكَسْرِ فِي فِهْرِسِ الْكِتَابِ. وَيَرِدُ الْفَتْحُ أَيْضًا فِي الْمَعْجَمِ، وَلَا يَجْعَلُهُمَا ذَلِكَ مَادَّتَيْنِ مُخْتَلِفَتَيْنِ.",
+      "usage_note_ar": "«أَسْعَارُ» فَاعِلٌ وَ«النَّفْطِ» مُضَافٌ إِلَيْهِ. وَاللَّامُ فِي «لِكَثْرَةِ» سَبَبِيَّةٌ، وَالضَّمِيرُ فِي «عَلَيْهِ» يَعُودُ عَلَى النَّفْطِ. وَفِي مِثَالِ الِاسْتِخْرَاجِ «النَّفْطُ» نَائِبُ فَاعِلٍ. وَ«زَيْتُ الْوَقُودِ» تَقْرِيبٌ فِي الْمَطْبُوعِ؛ أَمَّا فِي الِاسْتِعْمَالِ الْفَنِّيِّ فَالنَّفْطُ الْخَامُ مَادَّةٌ تُنْتَجُ مِنْهَا أَنْوَاعٌ مِنَ الْوَقُودِ وَلَا يُطَابِقُ كُلَّ نَوْعٍ مِنْهَا.",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
         "source_url": "https://arabvocab.com/book/2",
@@ -1131,7 +1136,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=135",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نفط"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَفْطٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 360,
+        "pdf_page": 363,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u13_015",
