@@ -3280,21 +3280,61 @@
       "meaning_ar": "قَلِيلُ الْوُجُودِ أَوِ الْحُدُوثِ بِالْمُقَارَنَةِ بِمَا حَوْلَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ نَادِرَةٌ"
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْفَاعِلِ «فَاعِلٍ» مِنْ «نَدَرَ يَنْدُرُ»، جَذْرُهُ «ن د ر». الْمُؤَنَّثُ «نَادِرَةٌ»، وَفِي وَصْفِ الْعَاقِلِ يُقَالُ «نَادِرُونَ»."
       ],
       "collocations": [
-        "لَفْظٌ نَادِرٌ"
+        "لَفْظٌ نَادِرٌ",
+        "نَادِرُ الْمِثَالِ",
+        "عُمْلَةٌ نَادِرَةٌ"
       ],
       "examples_ar": [
-        "وَجَدَ الطَّالِبُ كَلِمَةً نَادِرَةً فِي النَّصِّ."
+        "هَذَا إِنْسَانٌ نَادِرُ الْمِثَالِ.",
+        "الْأَخْلَاقُ الْفَاضِلَةُ عُمْلَةٌ نَادِرَةٌ هَذِهِ الْأَيَّامَ.",
+        "وَجَدَ الطَّالِبُ كَلِمَةً نَادِرَةً فِي النَّصِّ."
       ],
-      "usage_note_ar": "يُقَابِلُ الشَّائِعَ وَالْكَثِيرَ الِاسْتِعْمَالِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«إِنْسَانٌ» خَبَرٌ وَ«نَادِرُ» نَعْتٌ مُضَافٌ إِلَى «الْمِثَالِ». وَ«الْأَخْلَاقُ» مُبْتَدَأٌ وَ«الْفَاضِلَةُ» نَعْتٌ، وَ«عُمْلَةٌ» خَبَرٌ وَ«نَادِرَةٌ» نَعْتُهُ، وَ«هَذِهِ الْأَيَّامَ» تَدُلُّ عَلَى الزَّمَانِ. وَ«نَادِرَةٌ» هُنَا صِفَةٌ، لَا اسْمٌ لِقِصَّةٍ طَرِيفَةٍ. وَفِي مِثَالِ الطَّالِبِ «كَلِمَةً» مَفْعُولٌ بِهِ وَ«نَادِرَةً» نَعْتُهُ.",
+      "synonyms": [
+        "قَلِيلُ الْوُجُودِ",
+        "قَلِيلُ الْوُقُوعِ: فِي وَصْفِ الْحَدَثِ."
+      ],
+      "antonyms": [
+        "شَائِعٌ: فِيمَا كَثُرَ اِنْتِشَارُهُ أَوِ اسْتِعْمَالُهُ.",
+        "كَثِيرٌ: فِي مُقَابَلَةِ قِلَّةِ الْوُجُودِ، كَمَا فِي صُورَةِ الْمَطْبُوعِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندر"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَادِرٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_092",

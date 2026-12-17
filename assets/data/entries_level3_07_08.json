@@ -2020,17 +2020,24 @@
       "arabic": "نَادِرَةٌ",
       "meaning_ar": "حِكَايَةٌ قَصِيرَةٌ طَرِيفَةٌ أَوْ حَدَثٌ غَيْرُ مَأْلُوفٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَوَادِرُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ن د ر»، وَجَمْعُهُ «نَوَادِرُ» عَلَى «فَوَاعِلَ»."
       ],
       "collocations": [
-        "نَادِرَةٌ مُضْحِكَةٌ"
+        "نَادِرَةٌ مُضْحِكَةٌ",
+        "نَوَادِرُ الْأَدَبِ",
+        "رِوَايَةُ نَادِرَةٍ"
       ],
       "examples_ar": [
-        "رَوَى الْجَدُّ نَادِرَةً طَرِيفَةً."
+        "يَحْتَوِي الْكِتَابُ عَلَى مِئَةِ نَادِرَةٍ.",
+        "يَحْفَظُ جَدِّي كَثِيرًا مِنَ النَّوَادِرِ.",
+        "رَوَى الْجَدُّ نَادِرَةً طَرِيفَةً."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "طُرْفَةٌ",
+        "حِكَايَةٌ طَرِيفَةٌ: فِي سِيَاقِ الْقِصَّةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مِئَةِ» مَجْرُورَةٌ بِـ«عَلَى» وَهِيَ مُضَافَةٌ، وَ«نَادِرَةٍ» تَمْيِيزٌ مَجْرُورٌ بِالْإِضَافَةِ. وَ«كَثِيرًا» مَفْعُولٌ بِهِ وَ«مِنَ النَّوَادِرِ» تُبَيِّنُ الْمَحْفُوظَ. وَفِي مِثَالِ الرِّوَايَةِ «نَادِرَةً» مَفْعُولٌ بِهِ وَ«طَرِيفَةً» نَعْتٌ. وَلَا تُسَمَّى كُلُّ شَيْءٍ قَلِيلِ الْوُجُودِ «نَادِرَةً» بِهَذَا الْمَعْنَى؛ فَقَوْلُنَا «عُمْلَةٌ نَادِرَةٌ» وَصْفٌ فَقَطْ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2055,7 +2062,37 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندر"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَادِرَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 349,
+        "pdf_page": 352,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u08_002",
