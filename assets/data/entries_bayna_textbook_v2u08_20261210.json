@@ -1322,25 +1322,27 @@
       "arabic": "مُكَافَأَةٌ",
       "meaning_ar": "مَا يُعْطَى لِشَخْصٍ تَقْدِيرًا لِعَمَلٍ أَوْ نَجَاحٍ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «كَافَأَ يُكَافِئُ»، وَالْجَذْرُ «ك ف أ». وَيَرِدُ اِسْمًا لِمَا يُعْطَى، وَالْجَمْعُ «مُكَافَآتٌ»."
+        "مَصْدَرُ «كَافَأَ يُكَافِئُ» مِنْ «ك ف أ» عَلَى «مُفَاعَلَةٍ». وَيَرِدُ اسْمًا لِلْعَطِيَّةِ نَفْسِهَا، وَجَمْعُهُ «مُكَافَآتٌ»."
       ],
       "synonyms": [
-        "جَائِزَةٌ: فِي سِيَاقِ تَكْرِيمِ الْفَائِزِ.",
-        "جَزَاءٌ حَسَنٌ: فِيمَا يُعْطَى عَلَى إِحْسَانٍ."
+        "جَائِزَةٌ: إِذَا أُعْطِيَتْ تَقْدِيرًا لِنَجَاحٍ.",
+        "جَزَاءٌ: فِي سِيَاقِ التَّقْدِيرِ."
       ],
       "antonyms": [
-        "عُقُوبَةٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ الْحَدِيثِ عَنْ جَزَاءِ الْإِحْسَانِ وَجَزَاءِ الْإِسَاءَةِ."
+        "عُقُوبَةٌ: مُقَابِلٌ سِيَاقِيٌّ إِذَا قُوبِلَ الْجَزَاءُ الْإِيجَابِيُّ بِالسَّلْبِيِّ."
       ],
       "collocations": [
         "مُكَافَأَةٌ مَالِيَّةٌ",
         "مَنْحُ مُكَافَأَةٍ"
       ],
       "examples_ar": [
+        "حَصَلَ الْعَامِلُ عَلَى مُكَافَأَةٍ مَالِيَّةٍ.",
         "مَنَحَتِ الْمُؤَسَّسَةُ الْفَائِزَ مُكَافَأَةً مَالِيَّةً.",
         "كَانَتْ مُكَافَأَةُ الْمُجْتَهِدِينَ جُزْءًا مِنَ الْحَفْلِ."
       ],
-      "usage_note_ar": "تَدُلُّ «مُكَافَأَةٌ» عَلَى عَمَلِيَّةِ الْجَزَاءِ أَوْ عَلَى مَا يُعْطَى. وَفِي «مُكَافَأَةٌ مَالِيَّةٌ» الْمَقْصُودُ مَا يُعْطَى مِنَ الْمَالِ. وَتُكْتَبُ هَمْزَتُهَا عَلَى أَلِفٍ فِي الْمُفْرَدِ.",
+      "usage_note_ar": "«الْعَامِلُ» فَاعِلٌ وَ«مُكَافَأَةٍ» مَجْرُورَةٌ بِـ«عَلَى» وَ«مَالِيَّةٍ» نَعْتٌ مَجْرُورٌ. وَ«الْفَائِزَ» مَفْعُولٌ أَوَّلُ وَ«مُكَافَأَةً» مَفْعُولٌ ثَانٍ فِي مِثَالِ الْمَنْحِ. وَ«مُكَافَأَةُ الْمُجْتَهِدِينَ» اسْمُ «كَانَتْ»، وَ«جُزْءًا» خَبَرُهَا. وَتُحْفَظُ الْهَمْزَةُ عِنْدَ الْجَمْعِ فِي «مُكَافَآتٌ».",
       "additional_meanings_ar": [
+        "مَا يُعْطَى تَقْدِيرًا لِعَمَلٍ أَوْ نَجَاحٍ، كَجَائِزَةٍ أَوْ مَبْلَغٍ.",
         "جَزَاءُ شَخْصٍ عَلَى مَا قَدَّمَ."
       ],
       "book_reference": {
@@ -1381,7 +1383,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كفأ",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=210"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُكَافَأَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u08_047",

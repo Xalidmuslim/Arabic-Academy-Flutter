@@ -84,24 +84,77 @@
     {
       "id": "ind_noun_community_20261026_003",
       "arabic": "مُقِيمٌ",
-      "meaning_ar": "شَخْصٌ يَعِيشُ فِي مَكَانٍ مُدَّةً وَقَدْ لَا يَحْمِلُ جِنْسِيَّتَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "شَخْصٌ يَعِيشُ فِي مَكَانٍ مُدَّةً وَقَدْ لَا يَحْمِلُ جِنْسِيَّتَهُ.",
+      "additional_meanings_ar": [
+        "مَنْ يَسْكُنُ فِي مَكَانٍ وَيَمْكُثُ فِيهِ مُدَّةً.",
+        "دَائِمٌ أَوْ مُسْتَمِرٌّ.",
+        "مُؤَدٍّ لِلصَّلَاةِ إِذَا أُضِيفَ إِلَيْهَا."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُقِيمُونَ"
+        "اِسْمُ فَاعِلٍ مِنْ «أَقَامَ يُقِيمُ إِقَامَةً» مِنْ «ق و م»، وَالْمُؤَنَّثُ «مُقِيمَةٌ»، وَفِي جَمْعِ الْمُذَكَّرِ «مُقِيمُونَ». وَتَخْتَلِفُ دَلَالَتُهُ بِاخْتِلَافِ السِّيَاقِ وَالتَّعَدِّي."
       ],
       "collocations": [
-        "مُقِيمٌ أَجْنَبِيٌّ"
+        "مُقِيمٌ أَجْنَبِيٌّ",
+        "نَعِيمٌ مُقِيمٌ",
+        "مُقِيمُ الصَّلَاةِ"
       ],
       "examples_ar": [
-        "جَدَّدَ الْمُقِيمُ وَثِيقَةَ إِقَامَتِهِ."
+        "يُبَشِّرُهُمْ رَبُّهُمْ بِرَحْمَةٍ مِنْهُ وَرِضْوَانٍ وَجَنَّاتٍ لَهُمْ فِيهَا نَعِيمٌ مُقِيمٌ",
+        "صَدِيقِي مُقِيمٌ فِي الْهِنْدِ مُنْذُ عِشْرِينَ سَنَةً.",
+        "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ",
+        "جَدَّدَ الْمُقِيمُ وَثِيقَةَ إِقَامَتِهِ."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ الْمُوَاطِنِ فِي الْوَضْعِ الْقَانُونِيِّ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُقِيمٌ» نَعْتٌ مَرْفُوعٌ لِـ«نَعِيمٌ» فِي الشَّاهِدِ الْأَوَّلِ، وَخَبَرٌ لِـ«صَدِيقِي» فِي مِثَالِ الْهِنْدِ. وَ«مُقِيمَ» مَفْعُولٌ ثَانٍ لِـ«اجْعَلْ» فِي الشَّاهِدِ الثَّانِي، وَهُوَ مُضَافٌ إِلَى «الصَّلَاةِ». وَفِي مِثَالِ الْوَثِيقَةِ «الْمُقِيمُ» فَاعِلٌ وَ«وَثِيقَةَ» مَفْعُولٌ بِهِ. وَالْإِقَامَةُ فِي بَلَدٍ لَا تَدُلُّ بِذَاتِهَا عَلَى الْجِنْسِيَّةِ.",
+      "synonyms": [
+        "سَاكِنٌ: فِي مَعْنَى الْمُقِيمِ فِي بَلَدٍ.",
+        "دَائِمٌ: فِي نَحْوِ «نَعِيمٌ مُقِيمٌ».",
+        "مُؤَدٍّ: فِي مَعْنَى إِقَامَةِ الصَّلَاةِ."
+      ],
+      "antonyms": [
+        "مُسَافِرٌ: فِي مُقَابَلَةِ الْمَاكِثِ فِي بَلَدٍ.",
+        "مُنْقَطِعٌ: فِي مُقَابَلَةِ الدَّوَامِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قوم",
+        "https://quran.com/9/21",
+        "https://quran.com/14/40"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_quran_full_verse_9_21",
+        "printed_source_example",
+        "printed_quran_excerpt_14_40",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُقِيمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "9:21",
+          "14:40"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_004",
