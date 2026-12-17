@@ -3560,24 +3560,61 @@
     {
       "id": "editorial_verbs_nature_20261025_077",
       "arabic": "نَحَتَ",
-      "meaning_ar": "أَزَالَ أَجْزَاءً مِنْ حَجَرٍ أَوْ خَشَبٍ لِيُكَوِّنَ شَكْلًا مُحَدَّدًا.",
+      "meaning_ar": "أَزَالَ أَجْزَاءً مِنْ حَجَرٍ أَوْ خَشَبٍ لِيُكَوِّنَ شَكْلًا مُحَدَّدًا.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْحِتُ"
+        "فِعْلٌ مُتَعَدٍّ مِنْ «ن ح ت». الْمُضَارِعُ «يَنْحِتُ» فِي الْمَطْبُوعِ، وَيَرِدُ «يَنْحَتُ» أَيْضًا فِي الْوَسِيطِ. وَالْأَمْرُ عَلَى الْكَسْرِ «اِنْحِتْ»، وَالْمَصْدَرُ «نَحْتٌ»، وَاسْمُ الْفَاعِلِ «نَاحِتٌ» وَاسْمُ الْمَفْعُولِ «مَنْحُوتٌ»."
       ],
       "collocations": [
-        "نَحَتَ الْحَجَرَ"
+        "نَحَتَ الْحَجَرَ",
+        "نَحَتَ صُورَةً"
       ],
       "examples_ar": [
-        "نَحَتَ الْفَنَّانُ صُورَةً فِي الْخَشَبِ."
+        "نَحَتَ النَّحَّاتُ الْحَجَرَ.",
+        "قَالَ أَتَعْبُدُونَ مَا تَنْحِتُونَ",
+        "نَحَتَ الْفَنَّانُ صُورَةً فِي الْخَشَبِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ أَيْضًا لِتَأْثِيرِ الرِّيَاحِ وَالْمِيَاهِ فِي الصُّخُورِ.",
-      "synonyms": [],
+      "usage_note_ar": "«النَّحَّاتُ» فَاعِلٌ وَ«الْحَجَرَ» مَفْعُولٌ بِهِ. وَفِي الشَّاهِدِ الْوَاوُ فَاعِلُ «تَنْحِتُونَ»، وَ«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ لِـ«تَعْبُدُونَ». وَفِي الْمِثَالِ الْآخَرِ «صُورَةً» مَفْعُولٌ بِهِ، وَالْخَشَبُ مَادَّةُ النَّحْتِ.",
+      "synonyms": [
+        "بَرَى: فِي تَسْوِيَةِ الْمَادَّةِ وَقَشْرِهَا."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحت",
+        "https://quran.com/37/95"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَحَتَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "37:95"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_nature_20261025_078",

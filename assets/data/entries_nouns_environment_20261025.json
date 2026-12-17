@@ -4499,24 +4499,60 @@
     {
       "id": "ind_noun_environment_20261026_120",
       "arabic": "نَحْلَةٌ",
-      "meaning_ar": "حَشَرَةٌ تَجْمَعُ الرَّحِيقَ وَتُسَاعِدُ فِي تَلْقِيحِ الْأَزْهَارِ.",
+      "meaning_ar": "حَشَرَةٌ تَجْمَعُ الرَّحِيقَ وَتُسَاعِدُ فِي تَلْقِيحِ الْأَزْهَارِ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَحْلَاتٌ"
+        "اِسْمُ وَاحِدَةٍ مُؤَنَّثٌ عَلَى «فَعْلَةٍ» مِنْ «ن ح ل». «نَحْلٌ» اسْمُ جِنْسٍ جَمْعِيٌّ، وَيُقَالُ «نَحْلَاتٌ» فِي عَدِّ الْآحَادِ."
       ],
       "collocations": [
-        "نَحْلَةٌ عَامِلَةٌ"
+        "نَحْلَةٌ عَامِلَةٌ",
+        "نَحْلَةُ الْعَسَلِ",
+        "مَنْحَلُ النَّحْلِ"
       ],
       "examples_ar": [
-        "انْتَقَلَتِ النَّحْلَةُ بَيْنَ الْأَزْهَارِ."
+        "نُرَبِّي النَّحْلَ فِي هَذَا الْمَنْحَلِ.",
+        "وَأَوْحَى رَبُّكَ إِلَى النَّحْلِ أَنِ اتَّخِذِي مِنَ الْجِبَالِ بُيُوتًا",
+        "انْتَقَلَتِ النَّحْلَةُ بَيْنَ الْأَزْهَارِ."
       ],
-      "usage_note_ar": "يَنْتُجُ بَعْضُ أَنْوَاعِهَا الْعَسَلَ.",
+      "usage_note_ar": "«النَّحْلَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْمَنْحَلِ. وَفِي الشَّاهِدِ «رَبُّكَ» فَاعِلٌ وَ«بُيُوتًا» مَفْعُولٌ بِهِ. وَفِي الْمِثَالِ الْآخَرِ «النَّحْلَةُ» فَاعِلٌ وَ«بَيْنَ» ظَرْفٌ. وَذِكْرُ الْعَسَلِ وَالشَّمْعِ فِي الْمَطْبُوعِ يَنْصَرِفُ إِلَى نَحْلِ الْعَسَلِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحل",
+        "https://quran.com/16/68"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَحْلَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "16:68"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_121",

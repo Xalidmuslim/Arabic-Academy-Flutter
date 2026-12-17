@@ -1,0 +1,68 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_reviewed_with_documented_grammar_mismatch",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print353_right_end_20261217_1632",
+      "arabic": "نَحَرَ",
+      "meaning_ar": "ذَبَحَ جَمَلًا أَوْ نَحْوَهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ن ح ر». الْمُضَارِعُ «يَنْحَرُ»، وَالْأَمْرُ «اِنْحَرْ»، وَالْمَصْدَرُ «نَحْرٌ»، وَاسْمُ الْفَاعِلِ «نَاحِرٌ» وَاسْمُ الْمَفْعُولِ «مَنْحُورٌ»."
+      ],
+      "usage_note_ar": "«الْحَاجُّ» فَاعِلٌ وَ«جَمَلًا» مَفْعُولٌ بِهِ وَ«كَفَّارَةً» مَفْعُولٌ لِأَجْلِهِ. وَ«انْحَرْ» فِعْلُ أَمْرٍ مَعْطُوفٌ عَلَى «صَلِّ». وَهَذَا بَيَانٌ لِلَّفْظِ فِي سِيَاقِهِ، لَا بَيَانٌ لِأَحْكَامِ النُّسُكِ.",
+      "synonyms": [
+        "ذَبَحَ: مُقَارِبٌ فِي سِيَاقِ الذَّبِيحَةِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "نَحَرَ جَمَلًا",
+        "يَوْمُ النَّحْرِ"
+      ],
+      "examples_ar": [
+        "نَحَرَ الْحَاجُّ جَمَلًا كَفَّارَةً.",
+        "فَصَلِّ لِرَبِّكَ وَانْحَرْ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَحَرَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "108:2"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحر",
+        "https://quran.com/108/2",
+        "https://www.islamweb.net/ar/library/content/122/8137/نحر"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page353_right_end_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "bottom",
+  "printed_page": 353,
+  "pdf_page": 356
+}
