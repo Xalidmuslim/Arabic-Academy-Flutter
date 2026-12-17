@@ -1733,6 +1733,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://quran.com/18/33",
                             "https://quran.com/71/12",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_065":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (373, 376, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.almougem.com/search.php?query=واحة",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):

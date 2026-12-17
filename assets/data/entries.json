@@ -53373,21 +53373,32 @@
     {
       "id": "l2u03_022",
       "arabic": "وَاجِبٌ",
-      "meaning_ar": "عَمَلٌ يَنْبَغِي لِلْإِنْسَانِ أَنْ يُؤَدِّيَهُ لِأَنَّهُ مَطْلُوبٌ مِنْهُ.",
+      "meaning_ar": "عَمَلٌ يَلْزَمُ الْإِنْسَانَ أَنْ يَقُومَ بِهِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَاجِبَاتٌ"
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «وَجَبَ يَجِبُ وُجُوبًا» فِي مَعْنَى «لَزِمَ»، وَالْجَذْرُ «و ج ب». يُسْتَعْمَلُ اسْمًا لِلْعَمَلِ اللَّازِمِ، وَجَمْعُهُ «وَاجِبَاتٌ»، وَصِفَةً نَحْوَ «عَمَلٌ وَاجِبٌ»، وَالْمُؤَنَّثُ فِي الْوَصْفِ «وَاجِبَةٌ»."
       ],
       "collocations": [
-        "وَاجِبَاتُ الْأُسْرَةِ"
+        "عَلَيْهِ وَاجِبَاتٌ",
+        "وَاجِبٌ مَدْرَسِيٌّ"
       ],
       "examples_ar": [
-        "يُؤَدِّي الْأَبُ وَاجِبَهُ."
+        "لَكَ حُقُوقٌ، وَعَلَيْكَ وَاجِبَاتٌ.",
+        "يُؤَدِّي الْأَبُ وَاجِبَهُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "«الْأَبُ» فَاعِلٌ، وَ«وَاجِبَهُ» مَفْعُولٌ بِهِ، وَالْهَاءُ مُضَافٌ إِلَيْهِ. وَ«الْوَاجِبَاتُ الْيَوْمِيَّةُ» مَهَامُّ تُؤَدَّى كُلَّ يَوْمٍ؛ وَقَدْ يَكُونُ الْوَاجِبُ الْمَدْرَسِيُّ تَمْرِينًا يُكَلَّفُ بِهِ الطَّالِبُ.",
-      "sources": [],
+      "synonyms": [
+        "لَازِمٌ: فِي الْوَصْفِ بِالْإِلْزَامِ.",
+        "فَرْضٌ: فِي الْمَعْنَى الْعَامِّ لِمَا يُفْرَضُ عَلَى الْإِنْسَانِ."
+      ],
+      "antonyms": [
+        "اِخْتِيَارِيٌّ: فِي مُقَابَلَةِ الْوَصْفِ بِالْوُجُوبِ."
+      ],
+      "additional_meanings_ar": [
+        "فِي السِّيَاقِ الْمَدْرَسِيِّ: مُهِمَّةٌ أَوْ تَمْرِينٌ يُكَلَّفُ بِهِ الطَّالِبُ."
+      ],
+      "usage_note_ar": "فِي «لَكَ حُقُوقٌ، وَعَلَيْكَ وَاجِبَاتٌ» «لَكَ» وَ«عَلَيْكَ» شِبْهَا جُمْلَةٍ، كُلٌّ مِنْهُمَا خَبَرٌ مُقَدَّمٌ، وَ«حُقُوقٌ» وَ«وَاجِبَاتٌ» مُبْتَدَآنِ مُؤَخَّرَانِ. وَفِي «يُؤَدِّي الْأَبُ وَاجِبَهُ» «الْأَبُ» فَاعِلٌ وَ«وَاجِبَهُ» مَفْعُولٌ بِهِ، وَالْهَاءُ مُضَافٌ إِلَيْهِ. «حَقٌّ» وَ«وَاجِبٌ» مُتَقَابِلَانِ فِي «لَكَ» وَ«عَلَيْكَ»، وَلَيْسَا ضِدَّيْنِ عَلَى الْإِطْلَاقِ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وجب"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -53410,7 +53421,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 373,
+        "pdf_page": 376,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَاجِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural_in_example": "وَاجِبَاتٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 373,
+        "pdf_page": 376,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u03_023",

@@ -2688,24 +2688,59 @@
     {
       "id": "ind_noun_environment_20261026_065",
       "arabic": "وَاحَةٌ",
-      "meaning_ar": "بُقْعَةٌ فِي الصَّحْرَاءِ يَتَوَفَّرُ فِيهَا الْمَاءُ وَالنَّبَاتُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "بُقْعَةٌ خَصْبَةٌ فِي الصَّحْرَاءِ يَتَوَفَّرُ فِيهَا الْمَاءُ وَالنَّبَاتُ.",
+      "additional_meanings_ar": [
+        "يُسْتَعَارُ اللَّفْظُ لِمَكَانٍ يَجِدُ فِيهِ الْمَرْءُ الرَّاحَةَ أَوِ الْأَمَانَ، نَحْوَ «وَاحَةُ سَلَامٍ»."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَاحَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «وَاحَاتٌ»؛ تَزُولُ التَّاءُ الْمَرْبُوطَةُ فِي صُورَةِ الْجَمْعِ بِالْأَلِفِ وَالتَّاءِ."
       ],
       "collocations": [
-        "وَاحَةُ نَخِيلٍ"
+        "وَاحَةٌ صَحْرَاوِيَّةٌ",
+        "وَاحَةُ سَلَامٍ"
       ],
       "examples_ar": [
-        "اسْتَرَاحَ الْمُسَافِرُونَ فِي الْوَاحَةِ."
+        "هَيَّا نَتَنَزَّهُ فِي تِلْكَ الْوَاحَةِ.",
+        "اِسْتَرَاحَ الْمُسَافِرُونَ فِي الْوَاحَةِ."
       ],
-      "usage_note_ar": "تَتَمَيَّزُ بِوُجُودِ الْمَاءِ فِي الْمَنْطِقَةِ الْجَافَّةِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي «هَيَّا نَتَنَزَّهُ فِي تِلْكَ الْوَاحَةِ» «هَيَّا» لِلْحَثِّ، وَ«نَتَنَزَّهُ» مُضَارِعٌ مَرْفُوعٌ فِي الطَّبْعِ. وَ«تِلْكَ» فِي مَحَلِّ جَرٍّ بِـ«فِي»، وَ«الْوَاحَةِ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ مَجْرُورٌ. وَفِي مِثَالِ الِاسْتِرَاحَةِ «الْمُسَافِرُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. الصَّحْرَاءُ مَكَانٌ أَعَمُّ قَدْ يَشْتَمِلُ عَلَى وَاحَةٍ؛ فَلَا تَكُونُ ضِدًّا لَهَا عَلَى الْإِطْلَاقِ.",
+      "synonyms": [
+        "بُقْعَةٌ خَضْرَاءُ فِي الصَّحْرَاءِ: عِبَارَةٌ شَارِحَةٌ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.almougem.com/search.php?query=واحة"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 373,
+        "pdf_page": 376,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَاحَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 373,
+        "pdf_page": 376,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_environment_20261026_066",
