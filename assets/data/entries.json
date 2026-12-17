@@ -42729,19 +42729,26 @@
     {
       "id": "l1u15_028",
       "arabic": "نَزَفَ",
-      "meaning_ar": "خَرَجَ الدَّمُ مِنْ جِسْمِهِ بِسَبَبِ جُرْحٍ أَوْ غَيْرِهِ.",
+      "meaning_ar": "خَرَجَ الدَّمُ مِنْ جِسْمِهِ بِسَبَبِ جُرْحٍ أَوْ غَيْرِهِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَنْزِفُ"
+        "فِعْلٌ ثُلَاثِيٌّ مِنْ «ن ز ف». الْمُضَارِعُ «يَنْزِفُ»، وَالْأَمْرُ «اِنْزِفْ» مِنْ حَيْثُ الصِّيغَةُ، وَالْمَصْدَرُ «نَزْفٌ»، وَاسْمُ الْفَاعِلِ «نَازِفٌ». وَمِنْ تَرَاكِيبِهِ «نَزَفَ الْجُرْحُ» بِلَا مَفْعُولٍ بِهِ."
       ],
       "collocations": [
-        "نَزَفَ الْجُرْحُ"
+        "نَزَفَ الْجُرْحُ",
+        "نَزْفُ الدَّمِ"
       ],
       "examples_ar": [
+        "نَزَفَ الْجُرْحُ كَثِيرًا مِنَ الدَّمِ.",
+        "نَزَفَ الدَّمُ مِنَ الْجُرْحِ.",
         "نَزَفَ الْجُرْحُ قَلِيلًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "سَالَ: فِي سَيَلَانِ الدَّمِ."
+      ],
+      "antonyms": [
+        "تَوَقَّفَ النَّزْفُ: مُقَابِلٌ سِيَاقِيٌّ لِاسْتِمْرَارِ السَّيَلَانِ."
+      ],
+      "usage_note_ar": "«الْجُرْحُ» فَاعِلٌ، وَ«كَثِيرًا مِنَ الدَّمِ» لِبَيَانِ مِقْدَارِ الدَّمِ الَّذِي خَرَجَ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الدَّمُ» فَاعِلٌ، وَ«مِنَ الْجُرْحِ» لِبَيَانِ مَصْدَرِ سَيَلَانِهِ. وَ«قَلِيلًا» فِي مِثَالِ الْجُرْحِ تُبَيِّنُ قِلَّةَ النَّزْفِ. وَالسَّيَلَانُ هُوَ الْمَعْنَى الْمَقْصُودُ فِي هَذَا السِّيَاقِ، وَلَا يُشْتَرَطُ نُفَادُ الدَّمِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter15_secondary",
       "book_reference": {
@@ -42764,7 +42771,37 @@
           "order_note": "curated health lesson lexicon"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزف"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَزَفَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "l1u15_029",

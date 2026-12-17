@@ -1,0 +1,80 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print354_left_top_20261217_1644",
+      "arabic": "نَزَعَ",
+      "meaning_ar": "أَخْرَجَ الشَّيْءَ مِنْ مَكَانِهِ، أَوْ قَلَعَهُ إِذَا كَانَ ثَابِتًا فِيهِ.",
+      "additional_meanings_ar": [
+        "خَلَعَ لِبَاسًا عَمَّنْ يَلْبَسُهُ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ن ز ع» فِي هَذِهِ الْمَعَانِي. الْمُضَارِعُ «يَنْزِعُ»، وَالْأَمْرُ «اِنْزِعْ»، وَالْمَصْدَرُ «نَزْعٌ»، وَاسْمُ الْفَاعِلِ «نَازِعٌ» وَاسْمُ الْمَفْعُولِ «مَنْزُوعٌ». وَتُبَيِّنُ «مِنْ» الْمَكَانَ الَّذِي أُخْرِجَ مِنْهُ الشَّيْءُ."
+      ],
+      "usage_note_ar": "«الْمِسْمَارَ» مَفْعُولٌ بِهِ وَ«مِنَ الْخَشَبَةِ» لِبَيَانِ مَوْضِعِهِ. وَ«الْأُمُّ» فَاعِلٌ وَ«ثَوْبَ» مَفْعُولٌ بِهِ مُضَافٌ. وَفِي الشَّاهِدِ «يَدَهُ» مَفْعُولٌ بِهِ، وَ«إِذَا» لِلْمُفَاجَأَةِ وَ«بَيْضَاءُ» خَبَرٌ. وَفِي الرَّسْمِ التَّعْلِيمِيِّ يُقَابِلُ نَزْعَ الْمِسْمَارِ تَثْبِيتُهُ. وَلَا يُحْمَلُ مَعْنَى إِخْرَاجِ الشَّيْءِ مِنْ مَكَانِهِ عَلَى كُلِّ اسْتِعْمَالٍ لِلْفِعْلِ.",
+      "synonyms": [
+        "قَلَعَ: فِي إِخْرَاجِ الشَّيْءِ الثَّابِتِ.",
+        "خَلَعَ: فِي اللِّبَاسِ.",
+        "أَخْرَجَ: فِي الْإِخْرَاجِ مِنَ الْمَكَانِ."
+      ],
+      "antonyms": [
+        "ثَبَّتَ: فِي مُقَابَلَةِ قَلْعِ شَيْءٍ ثَابِتٍ.",
+        "أَلْبَسَ: فِي مُقَابَلَةِ نَزْعِ اللِّبَاسِ عَنِ الشَّخْصِ."
+      ],
+      "collocations": [
+        "نَزَعَ الْمِسْمَارَ",
+        "نَزَعَ الثَّوْبَ"
+      ],
+      "examples_ar": [
+        "نَزَعْتُ الْمِسْمَارَ مِنَ الْخَشَبَةِ.",
+        "نَزَعَتِ الْأُمُّ ثَوْبَ طِفْلِهَا.",
+        "وَنَزَعَ يَدَهُ فَإِذَا هِيَ بَيْضَاءُ لِلنَّاظِرِينَ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَزَعَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "7:108",
+          "26:33"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 354,
+        "pdf_page": 357,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزع",
+        "https://quran.com/7/108",
+        "https://quran.com/26/33"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page354_left_top_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "top",
+  "printed_page": 354,
+  "pdf_page": 357
+}
