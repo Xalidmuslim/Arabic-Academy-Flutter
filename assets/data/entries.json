@@ -17316,21 +17316,27 @@
     {
       "id": "l1u5_024",
       "arabic": "نَحِيفٌ",
-      "meaning_ar": "شَخْصٌ أَوْ حَيَوَانٌ قَلِيلُ اللَّحْمِ وَالدُّهُونِ.",
+      "meaning_ar": "شَخْصٌ أَوْ حَيَوَانٌ قَلِيلُ اللَّحْمِ وَالدُّهُونِ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ نَحِيفَةٌ"
+        "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «ن ح ف»، مُؤَنَّثُهَا «نَحِيفَةٌ»، وَمِنْ جَمْعِ التَّكْسِيرِ «نُحَفَاءُ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "نَحِيلٌ",
+        "هَزِيلٌ: إِذَا صَحِبَتِ النَّحَافَةَ شِدَّةٌ أَوْ ضَعْفٌ."
+      ],
       "antonyms": [
-        "سَمِينٌ: فِي وَصْفِ الْجِسْمِ."
+        "سَمِينٌ",
+        "بَدِينٌ"
       ],
       "collocations": [
-        "جِسْمٌ نَحِيفٌ"
+        "جِسْمٌ نَحِيفٌ",
+        "نَحِيفُ الْجِسْمِ"
       ],
       "examples_ar": [
-        "الطِّفْلُ نَحِيفٌ."
+        "مَا أَعْظَمَ الْفَرْقَ بَيْنَ النَّحِيفِ وَالسَّمِينِ!",
+        "الطِّفْلُ نَحِيفٌ."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "«مَا» تَعَجُّبِيَّةٌ، وَ«أَعْظَمَ» فِعْلُ التَّعَجُّبِ، وَ«الْفَرْقَ» مَفْعُولٌ بِهِ. وَ«النَّحِيفِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَيْنَ» وَ«السَّمِينِ» مَعْطُوفٌ عَلَيْهِ. وَفِي مِثَالِ الطِّفْلِ «نَحِيفٌ» خَبَرٌ. وَالنَّحَافَةُ وَصْفٌ لِبِنْيَةِ الْجِسْمِ، لَا حُكْمٌ عَلَى الصِّحَّةِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -17362,8 +17368,36 @@
       "sources": [
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138"
-      ]
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نحف"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَحِيفٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 353,
+        "pdf_page": 356,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l1u5_025",
