@@ -1585,6 +1585,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (355, 358, "right"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب", "https://sunnah.com/muslim:2490"])
+                    elif entry["id"] == "ind_noun_health_20261025_083":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (356, 359, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسج", "https://un.uobasrah.edu.iq/lectures/5019.pdf#page=8", "https://openstax.org/books/anatomy-and-physiology/pages/1-2-structural-organization-of-the-human-body"])
                     elif entry["id"] == "ind_noun_community_20261026_098":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"], p["cross_reference"]), (354, 357, "right", "نَازَعَ"))

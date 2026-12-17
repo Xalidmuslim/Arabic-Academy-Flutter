@@ -3097,21 +3097,54 @@
       "meaning_ar": "مَجْمُوعَةُ خَلَايَا تَتَشَابَهُ فِي الْبِنْيَةِ وَتَشْتَرِكُ فِي وَظِيفَةٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَنْسِجَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ن س ج». الْجَمْعُ «أَنْسِجَةٌ» عَلَى «أَفْعِلَةٍ». وَيَرِدُ «نَسِيجٌ» بِمَعْنَى الْقُمَاشِ أَيْضًا، وَالسِّيَاقُ يُعَيِّنُ الْمُرَادَ."
       ],
       "collocations": [
-        "نَسِيجٌ عَضَلِيٌّ"
+        "نَسِيجٌ عَضَلِيٌّ",
+        "أَنْسِجَةُ الْجِسْمِ"
       ],
       "examples_ar": [
-        "دَرَسَ الْمُتَعَلِّمُ أَنْسِجَةَ الْجِسْمِ."
+        "أَنْسِجَةُ الْعَضَلَاتِ تَخْتَلِفُ عَنْ أَنْسِجَةِ الْقَلْبِ.",
+        "دَرَسَ الْمُتَعَلِّمُ أَنْسِجَةَ الْجِسْمِ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا لِلْقُمَاشِ الْمَنْسُوجِ.",
+      "usage_note_ar": "«أَنْسِجَةُ» الْأُولَى مُبْتَدَأٌ وَجُمْلَةُ «تَخْتَلِفُ» خَبَرُهُ، وَ«أَنْسِجَةِ» الثَّانِيَةُ مَجْرُورَةٌ بِـ«عَنْ». وَفِي مِثَالِ الدِّرَاسَةِ «أَنْسِجَةَ» مَفْعُولٌ بِهِ. وَالْمُقَابَلَةُ فِي مِثَالِ الْمَطْبُوعِ تُفْهَمُ عَلَى أَنَّهَا بَيْنَ الْعَضَلَاتِ الْهَيْكَلِيَّةِ وَعَضَلَةِ الْقَلْبِ؛ فَنَسِيجُ الْقَلْبِ الْعَضَلِيُّ نَوْعٌ مِنَ النَّسِيجِ الْعَضَلِيِّ، وَلَيْسَ خَارِجًا عَنْهُ. وَلَا يُشْتَرَطُ تَمَاثُلُ جَمِيعِ خَلَايَا النَّسِيجِ فِي الشَّكْلِ وَالْحَجْمِ.",
       "synonyms": [],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسج",
+        "https://un.uobasrah.edu.iq/lectures/5019.pdf#page=8",
+        "https://openstax.org/books/anatomy-and-physiology/pages/1-2-structural-organization-of-the-human-body"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَسِيجٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 356,
+        "pdf_page": 359,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_084",
