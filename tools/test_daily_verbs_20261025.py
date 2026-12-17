@@ -1404,6 +1404,15 @@ class VerbLexiconTests(unittest.TestCase):
                 p = e["source_provenance"]
                 self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (363, 366, "left"))
                 self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نهض"])
+            elif e["id"] == "editorial_verbs_social_20261025_089":
+                p = e["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (368, 371, "right"))
+                self.assertTrue(p["hadith_parallel_wording_differs"])
+                self.assertEqual(e["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدم",
+                    "https://dorar.net/h/euQJWF5U/osoul",
+                    "https://dorar.net/h/QUoDZ4gs/osoul",
+                ])
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

@@ -4496,23 +4496,67 @@
       "id": "editorial_verbs_social_20261025_089",
       "arabic": "هَدَمَ",
       "meaning_ar": "أَزَالَ بِنَاءً أَوْ جِدَارًا بِتَفْكِيكِ أَجْزَائِهِ أَوْ إِسْقَاطِهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "أَسْقَطَ بِنَاءً أَوْ نَقَضَهُ."
+      ],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَهْدِمُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ مُتَعَدٍّ عَلَى «فَعَلَ يَفْعِلُ»: الْمُضَارِعُ «يَهْدِمُ»، وَالْمَصْدَرُ «هَدْمٌ». الْأَمْرُ «اِهْدِمْ»، وَاسْمُ الْفَاعِلِ «هَادِمٌ»، وَاسْمُ الْمَفْعُولِ «مَهْدُومٌ»."
       ],
       "collocations": [
-        "هَدَمَ الْجِدَارَ"
+        "هَدَمَ الْجِدَارَ",
+        "هَدَمَ الْبِنَاءَ",
+        "هَدْمُ الْجِدَارِ"
       ],
       "examples_ar": [
-        "هَدَمَ الْعُمَّالُ الْبِنَاءَ الْقَدِيمَ."
+        "لِمَاذَا تَهْدِمُ الْجِدَارَ وَقَدْ بَنَاهُ أَبُوكَ؟",
+        "اِسْتَمْتِعُوا مِنْ هَذَا الْبَيْتِ فَإِنَّهُ قَدْ هُدِمَ مَرَّتَيْنِ، وَيُرْفَعُ فِي الثَّالِثَةِ.",
+        "هَدَمَ الْعُمَّالُ الْبِنَاءَ الْقَدِيمَ."
       ],
-      "usage_note_ar": "يَرِدُ مَجَازًا لِإِبْطَالِ أَمْرٍ أَوْ نَقْضِهِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "فِي مِثَالِ الْجِدَارِ «الْجِدَارَ» مَفْعُولٌ بِهِ، وَالْوَاوُ لِلْحَالِ، وَ«أَبُوكَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي الشَّاهِدِ «هُدِمَ» وَ«يُرْفَعُ» مَبْنِيَّانِ لِلْمَجْهُولِ، وَ«مَرَّتَيْنِ» نَائِبٌ عَنِ الْمَفْعُولِ الْمُطْلَقِ لِبَيَانِ الْعَدَدِ. وَفِي مِثَالِ الْعُمَّالِ «الْعُمَّالُ» فَاعِلٌ، وَ«الْقَدِيمَ» نَعْتٌ لِـ«الْبِنَاءَ». «هَدَمَ الْجِدَارَ» مُتَعَدٍّ، وَ«انْهَدَمَ الْجِدَارُ» لَازِمٌ. وَفِي نَصِّ الْمَطْبُوعِ «فِي الثَّالِثَةِ»، وَتَخْتَلِفُ أَلْفَاظُ الرِّوَايَاتِ.",
+      "synonyms": [
+        "أَسْقَطَ: فِي إِيزَالَةِ الْبِنَاءِ بِإِسْقَاطِهِ.",
+        "نَقَضَ: فِي تَفْكِيكِ بِنَاءٍ وَنَحْوِهِ."
+      ],
+      "antonyms": [
+        "بَنَى: فِي مُقَابَلَةِ هَدْمِ الْبِنَاءِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدم",
+        "https://dorar.net/h/euQJWF5U/osoul",
+        "https://dorar.net/h/QUoDZ4gs/osoul"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_quotation_wording_variants_documented",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 368,
+        "pdf_page": 371,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَدَمَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_parallel_wording_differs": true
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 368,
+        "pdf_page": 371,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "editorial_verbs_social_20261025_090",
