@@ -3792,19 +3792,23 @@
     {
       "id": "l2u10_019",
       "arabic": "وَبَاءٌ",
-      "meaning_ar": "مَرَضٌ يَنْتَشِرُ بَيْنَ أَعْدَادٍ كَبِيرَةٍ مِنَ النَّاسِ.",
+      "meaning_ar": "مَرَضٌ يَتَفَشَّى وَيَصِيبُ عَدَدًا كَبِيرًا فِي بِيئَةٍ أَوْ مِنْطَقَةٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوْبِئَةٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَالٍ» مِنْ «و ب أ». جَمْعُ «وَبَاءٍ» بِالْمَدِّ «أَوْبِئَةٌ» عَلَى «أَفْعِلَةٍ». وَفِي الْوَسِيطِ صِيغَةُ «وَبَأٍ» بِالْقَصْرِ، وَجَمْعُهَا «أَوْبَاءٌ»."
       ],
       "collocations": [
-        "اِنْتِشَارُ الْوَبَاءِ"
+        "اِنْتِشَارُ الْوَبَاءِ",
+        "تَفَشَّى الْوَبَاءُ"
       ],
       "examples_ar": [
-        "تَعْمَلُ الْمُؤَسَّسَاتُ عَلَى مَنْعِ الْوَبَاءِ."
+        "الْكُولِيرَا مِنْ أَخْطَرِ الْأَوْبِئَةِ الَّتِي تَحْصُدُ الْأَرْوَاحَ.",
+        "تَعْمَلُ الْمُؤَسَّسَاتُ عَلَى مَنْعِ الْوَبَاءِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَرَضٌ فَاشٍ: فِي مَعْنَى الدَّاءِ الَّذِي يَعُمُّ كَثِيرًا مِنَ النَّاسِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي مِثَالِ الطَّبْعِ «الْكُولِيرَا» مُبْتَدَأٌ، وَ«مِنْ أَخْطَرِ الْأَوْبِئَةِ» فِي مَوْضِعِ الْخَبَرِ. جُرَّ «أَخْطَرِ» بِالْكَسْرَةِ لِلْإِضَافَةِ، وَ«الَّتِي» نَعْتٌ لِـ«الْأَوْبِئَةِ» وَهِيَ جَمْعُ غَيْرِ عَاقِلٍ، وَ«الْأَرْوَاحَ» مَفْعُولُ «تَحْصُدُ». وَفِي الْمِثَالِ الْآخَرِ «الْمُؤَسَّسَاتُ» فَاعِلٌ، وَ«مَنْعِ» مَجْرُورٌ وَهُوَ مُضَافٌ إِلَى «الْوَبَاءِ». وَالطَّاعُونُ نَوْعٌ مِنَ الْوَبَاءِ، فَلَا يُرَادِفُهُ فِي كُلِّ سِيَاقٍ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -3847,8 +3851,38 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=21",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وبأ"
-      ]
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وبأ",
+        "https://www.arabicterminology.com/content/%D9%88%D9%8E%D8%A8%D8%A7%D8%A1-%D9%85%D9%81%D8%B1%D8%AF"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَبَاءٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "أَوْبِئَةٌ",
+        "printed_gloss": "الْمَرَضُ شَدِيدُ الْعَدْوَى، سَرِيعُ الِانْتِشَارِ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 374,
+        "pdf_page": 377,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u10_020",
