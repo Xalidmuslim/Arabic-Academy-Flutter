@@ -2302,24 +2302,68 @@
     {
       "id": "ind_noun_environment_20261026_056",
       "arabic": "وَادٍ",
-      "meaning_ar": "مُنْخَفَضٌ طَوِيلٌ بَيْنَ جِبَالٍ أَوْ مُرْتَفَعَاتٍ.",
+      "meaning_ar": "مُنْخَفَضٌ مِنَ الْأَرْضِ بَيْنَ جِبَالٍ أَوْ مُرْتَفَعَاتٍ، يَجْرِي فِيهِ السَّيْلُ أَوْ تَتَجَمَّعُ فِيهِ الْمِيَاهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوْدِيَةٌ"
+        "اِسْمٌ مُذَكَّرٌ مَنْقُوصٌ عَلَى «فَاعِلٍ» مِنْ «و د ي»، وَتَثْبُتُ الْيَاءُ فِي «الْوَادِي» وَ«وَادِي الْقَرْيَةِ». وَتُحْذَفُ مِنَ الْمُنَكَّرِ الْمَرْفُوعِ وَالْمَجْرُورِ: «وَادٍ»، وَتَثْبُتُ فِي النَّصْبِ: «وَادِيًا». وَجَمْعُ التَّكْسِيرِ فِي الطَّبْعِ «أَوْدِيَةٌ» وَ«وِدْيَانٌ»."
       ],
       "collocations": [
+        "وَادٍ بَيْنَ الْجِبَالِ",
+        "وَادِي الْقَرْيَةِ",
         "وَادٍ عَمِيقٌ"
       ],
       "examples_ar": [
-        "مَرَّتِ الْقَافِلَةُ بِوَادٍ أَخْضَرَ."
+        "أَمَامَ الْقَرْيَةِ وَادٍ تَتَجَمَّعُ فِيهِ الْمِيَاهُ.",
+        "رَبَّنَا إِنِّي أَسْكَنْتُ مِنْ ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ",
+        "عَبَرَ الْمُسَافِرُ وَادِيًا وَاسِعًا.",
+        "مَرَّتِ الْقَافِلَةُ بِوَادٍ أَخْضَرَ."
       ],
-      "usage_note_ar": "قَدْ يَجْرِي فِيهِ الْمَاءُ فِي بَعْضِ الْفُصُولِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي «أَمَامَ الْقَرْيَةِ وَادٍ» «أَمَامَ» ظَرْفٌ مُضَافٌ وَشِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«وَادٍ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ عَلَى الْيَاءِ الْمَحْذُوفَةِ. وَ«تَتَجَمَّعُ فِيهِ الْمِيَاهُ» جُمْلَةٌ فِي مَحَلِّ رَفْعٍ نَعْتٌ. فِي الْآيَةِ «وَادٍ» مَجْرُورٌ بِالْبَاءِ، وَ«غَيْرِ» نَعْتٌ مُضَافٌ، وَ«ذِي» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْيَاءِ وَهُوَ مُضَافٌ إِلَى «زَرْعٍ». وَفِي مِثَالِ الْعُبُورِ «وَادِيًا» مَفْعُولٌ بِهِ وَ«وَاسِعًا» نَعْتٌ. الْوَادِي لَيْسَ النَّهْرَ؛ فَقَدْ يَخْلُو مِنَ الْمَاءِ. وَفِي «مَرَّتِ الْقَافِلَةُ بِوَادٍ أَخْضَرَ» «الْقَافِلَةُ» فَاعِلٌ مَرْفُوعٌ، وَ«أَخْضَرَ» نَعْتٌ مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِهِ مِنَ الصَّرْفِ.",
+      "synonyms": [
+        "مَجْرَى السَّيْلِ: عِبَارَةٌ شَارِحَةٌ حِينَ يُرَادُ مَسَارُ الْمَاءِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=وديان",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura14-aya37.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 373,
+        "pdf_page": 376,
+        "print_column": "left",
+        "print_segment": "left",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "وَادٍ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plurals": [
+          "أَوْدِيَةٌ",
+          "وِدْيَانٌ"
+        ],
+        "quran_reference": "14:37"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 373,
+        "pdf_page": 376,
+        "print_column": "left",
+        "print_segment": "left",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "ind_noun_environment_20261026_057",
