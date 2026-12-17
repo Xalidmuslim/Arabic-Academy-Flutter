@@ -281,6 +281,10 @@ class NewDomainNounsTest(unittest.TestCase):
                     p = entry["source_provenance"]
                     self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (319, 322, "right"))
                     self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرح"])
+                elif entry["id"] == "editorial_sports_20261026_190":
+                    self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نزه"])
+                    p = entry["source_provenance"]
+                    self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (354, 357, "left"))
                 elif entry["id"] == "editorial_sports_20261026_075":
                     p = entry["source_provenance"]
                     self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (323, 326, "right"))
