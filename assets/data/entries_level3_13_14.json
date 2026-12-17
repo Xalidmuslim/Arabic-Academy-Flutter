@@ -2108,17 +2108,25 @@
       "arabic": "نَبْعٌ",
       "meaning_ar": "مَكَانٌ يَخْرُجُ مِنْهُ الْمَاءُ مِنْ دَاخِلِ الْأَرْضِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ يَنَابِيعُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ن ب ع». وَيَرِدُ «نَبْعٌ» مَصْدَرًا لِـ«نَبَعَ». وَذَكَرَ الْمَطْبُوعُ «يَنَابِيعُ» لِلْجَمْعِ فِي مَعْنَى عُيُونِ الْمَاءِ؛ وَلَفْظُ «يَنَابِيعُ» جَمْعُ «يَنْبُوعٍ» فِي «الْوَسِيطِ» وَ«لِسَانِ الْعَرَبِ»."
       ],
       "collocations": [
-        "نَبْعٌ طَبِيعِيٌّ"
+        "نَبْعٌ طَبِيعِيٌّ",
+        "نَبْعٌ عَذْبٌ",
+        "نَبْعُ مَاءٍ"
       ],
       "examples_ar": [
+        "فِي هَذِهِ الْأَرْضِ نَبْعٌ عَذْبٌ.",
+        "أَلَمْ تَرَ أَنَّ اللَّهَ أَنْزَلَ مِنَ السَّمَاءِ مَاءً فَسَلَكَهُ يَنَابِيعَ فِي الْأَرْضِ",
         "شَرِبْنَا مِنْ نَبْعٍ صَافٍ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عَيْنُ مَاءٍ",
+        "يَنْبُوعٌ",
+        "مَنْبَعُ الْمَاءِ"
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "«فِي هَذِهِ الْأَرْضِ» خَبَرٌ مُقَدَّمٌ، وَ«نَبْعٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«عَذْبٌ» نَعْتُهُ. وَفِي الشَّاهِدِ «مَاءً» مَفْعُولٌ بِهِ، وَالْهَاءُ فِي «فَسَلَكَهُ» تَعُودُ عَلَيْهِ. وَفِي مِثَالِ الشُّرْبِ «نَبْعٍ» مَجْرُورٌ، وَ«صَافٍ» نَعْتُهُ. وَذِكْرُ الْبِئْرِ فِي الْمَطْبُوعِ لِلتَّمْثِيلِ بِمَوْضِعِ الْمَاءِ؛ فَلَيْسَتْ كُلُّ بِئْرٍ عَيْنًا طَبِيعِيَّةً.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -2143,7 +2151,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبع",
+        "https://quran.com/39/21",
+        "https://islamweb.net/ar/library/content/122/8076/نبع"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "left",
+        "print_segment": "middle",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَبْعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "39:21"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 351,
+        "pdf_page": 354,
+        "print_column": "left",
+        "print_segment": "middle",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u14_005",
