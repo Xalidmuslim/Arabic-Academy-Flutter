@@ -2373,20 +2373,30 @@
       "id": "ind_adjective_cognition_20261025_073",
       "arabic": "مُمْكِنٌ",
       "meaning_ar": "يُمْكِنُ وُقُوعُهُ أَوْ إِنْجَازُهُ دُونَ تَنَاقُضٍ أَوْ مَانِعٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مَا يُمْكِنُ وُقُوعُهُ أَوْ إِنْجَازُهُ، وَلَا يَلْزَمُ أَنْ يَكُونَ سَهْلًا فِي كُلِّ سِيَاقٍ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُمْكِنَةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ عَلَى «مُفْعِلٍ» مِنْ «أَمْكَنَ يُمْكِنُ إِمْكَانًا»، وَالْجَذْرُ «م ك ن». الْمُؤَنَّثُ «مُمْكِنَةٌ»، وَمِنْ جَمْعِ الْمُؤَنَّثِ «مُمْكِنَاتٌ»."
       ],
       "collocations": [
         "حَلٌّ مُمْكِنٌ",
-        "هَذَا مُمْكِنٌ"
+        "هَذَا مُمْكِنٌ",
+        "مِنَ الْمُمْكِنِ"
       ],
       "examples_ar": [
-        "وَجَدَ الْفَرِيقُ حَلًّا مُمْكِنًا."
+        "أَصْبَحَ السَّفَرُ لِجَمِيعِ أَنْحَاءِ الْعَالَمِ الْيَوْمَ مُمْكِنًا.",
+        "هَلْ وُصُولُ الْإِنْسَانِ إِلَى كَوْكَبِ الْمِرِّيخِ مُمْكِنٌ؟",
+        "وَجَدَ الْفَرِيقُ حَلًّا مُمْكِنًا."
       ],
-      "usage_note_ar": "يَخْتَلِفُ عَنِ الْمُحَقَّقِ الَّذِي ثَبَتَ وُقُوعُهُ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«السَّفَرُ» اسْمُ «أَصْبَحَ» مَرْفُوعٌ، وَ«مُمْكِنًا» خَبَرٌ مَنْصُوبٌ، وَ«الْيَوْمَ» ظَرْفُ زَمَانٍ. وَفِي سُؤَالِ الْمِرِّيخِ «وُصُولُ» مُبْتَدَأٌ وَ«مُمْكِنٌ» خَبَرٌ، وَ«الْمِرِّيخِ» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الْفَرِيقِ «الْفَرِيقُ» فَاعِلٌ، وَ«حَلًّا» مَفْعُولٌ بِهِ، وَ«مُمْكِنًا» نَعْتٌ مَنْصُوبٌ. وَإِمْكَانُ الْأَمْرِ يَتَعَلَّقُ بِقَابِلِيَّةِ وُقُوعِهِ، أَمَّا يُسْرُهُ فَيَتَعَلَّقُ بِقِلَّةِ الْمَشَقَّةِ؛ فَيُمْكِنُ أَنْ يَكُونَ الشَّيْءُ مُمْكِنًا وَصَعْبًا.",
+      "synonyms": [
+        "مُسْتَطَاعٌ: فِيمَا يُمْكِنُ إِنْجَازُهُ.",
+        "مُتَيَسِّرٌ: فِي السِّيَاقِ الَّذِي تَتَوَفَّرُ فِيهِ الْوَسَائِلُ."
+      ],
+      "antonyms": [
+        "مُسْتَحِيلٌ: حِينَ يَمْتَنِعُ وُقُوعُ الشَّيْءِ."
+      ],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -2410,7 +2420,35 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكن"
       ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُمْكِنٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_074",
@@ -3262,24 +3300,61 @@
     {
       "id": "ind_adjective_cognition_20261025_094",
       "arabic": "مُمِلٌّ",
-      "meaning_ar": "يُسَبِّبُ الْمَلَلَ لِقِلَّةِ التَّجْدِيدِ أَوْ طُولِ الْعَرْضِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "يُسَبِّبُ الْمَلَلَ لِقِلَّةِ التَّجْدِيدِ أَوْ طُولِ الْعَرْضِ.",
+      "additional_meanings_ar": [
+        "مَا يُشْعِرُ الْإِنْسَانَ بِالضَّجَرِ وَالْمَلَلِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ مُمِلَّةٌ"
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ مُذَكَّرٌ مِنَ الْمُضَعَّفِ «أَمَلَّ يُمِلُّ إِمْلَالًا»، عَلَى «مُفْعِلٍ» قَبْلَ الْإِدْغَامِ، وَالْجَذْرُ «م ل ل». الْمُؤَنَّثُ «مُمِلَّةٌ»، وَمِنْ جَمْعِهِ «مُمِلُّونَ» وَ«مُمِلَّاتٌ»."
       ],
       "collocations": [
-        "حَدِيثٌ مُمِلٌّ"
+        "حَدِيثٌ مُمِلٌّ"
       ],
       "examples_ar": [
-        "وَجَدَ الْمُسْتَمِعُونَ الشَّرْحَ مُمِلًّا."
+        "أَلَا تَكُفُّ عَنْ هَذَا الْحَدِيثِ الْمُمِلِّ؟",
+        "وَجَدَ الْمُسْتَمِعُونَ الشَّرْحَ مُمِلًّا."
       ],
-      "usage_note_ar": "يَتَعَلَّقُ بِالِانْطِبَاعِ وَقَدْ يَخْتَلِفُ بَيْنَ النَّاسِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "الْهَمْزَةُ فِي «أَلَا تَكُفُّ» لِلِاسْتِفْهَامِ وَ«لَا» لِلنَّفْيِ، وَ«تَكُفُّ» فِعْلٌ مُضَارِعٌ مَرْفُوعٌ. وَ«الْحَدِيثِ» بَدَلٌ مِنِ اسْمِ الْإِشَارَةِ أَوْ عَطْفُ بَيَانٍ، وَ«الْمُمِلِّ» نَعْتٌ مَجْرُورٌ. وَفِي مِثَالِ الِاسْتِمَاعِ «الْمُسْتَمِعُونَ» فَاعِلٌ، وَ«الشَّرْحَ» وَ«مُمِلًّا» مَفْعُولَانِ لِـ«وَجَدَ» بِمَعْنَى رَأَى. وَفِي مِثَالِ الْقِصَّةِ «الطِّفْلُ» فَاعِلٌ وَ«الْقِصَّةَ» مَفْعُولٌ بِهِ وَ«الْمُمِلَّةَ» نَعْتٌ. وَ«مُمِلٌّ» لِمَا يُسَبِّبُ الْمَلَلَ، وَ«مَلُولٌ» لِمَنْ يَكْثُرُ مِنْهُ الْمَلَلُ.",
+      "synonyms": [
+        "مُسَبِّبٌ لِلضَّجَرِ"
+      ],
+      "antonyms": [
+        "مُمْتِعٌ: فِي وَصْفِ الْحَدِيثِ وَالنَّشَاطِ.",
+        "شَائِقٌ: عِنْدَ الْمُقَابَلَةِ فِي شَدِّ الِانْتِبَاهِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملل"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُمِلٌّ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 338,
+        "pdf_page": 341,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_cognition_20261025_095",
