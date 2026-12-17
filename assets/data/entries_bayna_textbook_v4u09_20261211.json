@@ -3022,12 +3022,12 @@
       "arabic": "مَوَاقِفُ",
       "meaning_ar": "آرَاءٌ أَوْ تَصَرُّفَاتٌ تُبَيِّنُ الْقَبُولَ أَوِ الرَّفْضَ أَوْ غَيْرَ ذَلِكَ تُجَاهَ قَضِيَّةٍ.",
       "additional_meanings_ar": [
+        "جَمْعُ «مَوْقِفٍ»، وَيُسْتَعْمَلُ لِلْآرَاءِ، وَلِلْحَالَاتِ الَّتِي يَمُرُّ بِهَا الْإِنْسَانُ، وَلِأَمَاكِنِ التَّوَقُّفِ.",
         "ظُرُوفٌ أَوْ حَالَاتٌ يَمُرُّ بِهَا الشَّخْصُ وَيَتَصَرَّفُ فِيهَا.",
         "أَمَاكِنُ تُوقَفُ فِيهَا وَسَائِلُ النَّقْلِ."
       ],
       "grammar": [
-        "جَمْعُ تَكْسِيرٍ لِـ«مَوْقِفٍ» عَلَى وَزْنِ مَفَاعِلَ؛ الْجَذْرُ و ق ف.",
-        "مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ؛ يُجَرُّ بِالْكَسْرَةِ مَعَ «أَلْ» أَوِ الْإِضَافَةِ."
+        "جَمْعُ تَكْسِيرٍ عَلَى «مَفَاعِلَ» مِنْ «و ق ف». وَمُفْرَدُهُ «مَوْقِفٌ» عَلَى «مَفْعِلٍ». وَيُجَرُّ بِالْفَتْحَةِ دُونَ إِضَافَةٍ أَوْ «أَلْ»، وَبِالْكَسْرَةِ مَعَ إِحْدَاهُمَا."
       ],
       "examples_ar": [
         "تَبَايَنَتْ مَوَاقِفُ الْأَعْضَاءِ مِنَ الْقَرَارِ.",
@@ -3039,12 +3039,12 @@
         "مَوَاقِفُ السَّيَّارَاتِ"
       ],
       "synonyms": [
-        "آرَاءٌ: عِنْدَ الدَّلَالَةِ عَلَى الرَّأْيِ فِي قَضِيَّةٍ.",
-        "حَالَاتٌ: عِنْدَ الدَّلَالَةِ عَلَى الظُّرُوفِ.",
-        "أَمَاكِنُ الْوُقُوفِ: فِي سِيَاقِ وَسَائِلِ النَّقْلِ."
+        "آرَاءٌ: فِيمَا يُبَيِّنُ وَجْهَةَ النَّظَرِ.",
+        "أَحْوَالٌ: فِيمَا يَمُرُّ بِهِ الْإِنْسَانُ.",
+        "أَمَاكِنُ تَوَقُّفٍ: فِي سِيَاقِ النَّقْلِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "فِي الدَّرْسِ «الْمَوَاقِفِ» مَجْرُورَةٌ بِالْكَسْرَةِ لِدُخُولِ «أَلْ»، وَ«الْمُؤَيِّدَةِ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ. وَفِي الْمِثَالِ الْأَوَّلِ «مَوَاقِفُ» فَاعِلٌ، وَفِي الثَّانِي مَجْرُورَةٌ بِالْفَتْحَةِ، وَفِي الثَّالِثِ مَجْرُورَةٌ بِالْكَسْرَةِ لِلْإِضَافَةِ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «مَوَاقِفُ» فَاعِلٌ مُضَافٌ. وَفِي «مِنْ مَوَاقِفَ صَعْبَةٍ» «مَوَاقِفَ» مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«صَعْبَةٍ» نَعْتٌ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي «فِي مَوَاقِفِ الْمَحَطَّةِ» جُرَّ بِالْكَسْرَةِ لِإِضَافَتِهِ. وَ«مَوَاقِفُ الْأَعْضَاءِ» آرَاءٌ أَوْ تَصَرُّفَاتٌ، لَا مَوَاقِعُهُمُ الْجُغْرَافِيَّةُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=218",
@@ -3085,10 +3085,34 @@
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example",
-        "independently_written_example",
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوَاقِفُ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "cross_reference": "مَوْقِفٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "editorial_case_ending_not_printed": false
+      }
     },
     {
       "id": "bayna_textbook_v4u09_061",

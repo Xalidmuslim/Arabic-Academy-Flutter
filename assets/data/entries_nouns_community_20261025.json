@@ -4233,24 +4233,65 @@
     {
       "id": "ind_noun_community_20261026_120",
       "arabic": "مُوَافَقَةٌ",
-      "meaning_ar": "قَبُولُ رَأْيٍ أَوْ إِجْرَاءٍ بَعْدَ النَّظَرِ فِيهِ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "قَبُولُ رَأْيٍ أَوْ إِجْرَاءٍ بَعْدَ النَّظَرِ فِيهِ.",
+      "additional_meanings_ar": [
+        "قَبُولُ طَلَبٍ أَوْ قَرَارٍ أَوْ رَأْيٍ مِنْ شَخْصٍ أَوْ جِهَةٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُوَافَقَاتٌ"
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «وَافَقَ يُوَافِقُ مُوَافَقَةً»، وَالْجَذْرُ «و ف ق». وَيُقَالُ «وَافَقَ عَلَى الطَّلَبِ»، وَالْجَمْعُ «مُوَافَقَاتٌ» عِنْدَ تَعَدُّدِ حَالَاتِ الْقَبُولِ أَوْ وَثَائِقِهِ."
       ],
       "collocations": [
-        "مُوَافَقَةٌ رَسْمِيَّةٌ"
+        "مُوَافَقَةٌ رَسْمِيَّةٌ",
+        "مُوَافَقَةٌ عَلَى قَرَارٍ",
+        "حَصَلَ عَلَى الْمُوَافَقَةِ"
       ],
       "examples_ar": [
+        "تَمَّتْ مُوَافَقَةُ الرَّئِيسِ عَلَى الْقَرَارِ.",
+        "وَجَدَتِ الْفِكْرَةُ مُوَافَقَةً مِنْ أَغْلَبِ الْمُوَاطِنِينَ.",
         "حَصَلَ الْمَشْرُوعُ عَلَى الْمُوَافَقَةِ."
       ],
-      "usage_note_ar": "تَرِدُ فِي الْعُقُودِ وَالطَّلَبَاتِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مُوَافَقَةُ» فَاعِلُ «تَمَّتْ» وَهِيَ مُضَافَةٌ إِلَى «الرَّئِيسِ»، وَ«عَلَى الْقَرَارِ» مُتَعَلِّقٌ بِالْمَصْدَرِ. وَفِي مِثَالِ الْفِكْرَةِ «الْفِكْرَةُ» فَاعِلٌ وَ«مُوَافَقَةً» مَفْعُولٌ بِهِ وَ«أَغْلَبِ» مَجْرُورٌ مُضَافٌ. وَفِي أَمْثِلَةِ الْحُصُولِ «عَلَى الْمُوَافَقَةِ» جَارٌّ وَمَجْرُورٌ، وَالْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ أَوْ اِسْمٌ ظَاهِرٌ بِحَسَبِ الْمِثَالِ، وَ«قَبْلَ الْعَمَلِ» ظَرْفُ زَمَانٍ مُضَافٌ. وَفِي مِثَالِ الطَّرَفَيْنِ «مُوَافَقَةِ» مُضَافٌ إِلَيْهِ بَعْدَ «بَعْدَ» وَهُوَ مُضَافٌ. وَ«الْإِذْنُ» يَدُلُّ عَلَى السَّمَاحِ، أَمَّا قَبُولُ رَأْيٍ فَلَا يَسْتَلْزِمُ إِذْنًا إِدَارِيًّا.",
+      "synonyms": [
+        "قَبُولٌ",
+        "إِقْرَارٌ: فِيمَا تُجِيزُهُ جِهَةٌ مُخْتَصَّةٌ."
+      ],
+      "antonyms": [
+        "رَفْضٌ"
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفق"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُوَافَقَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 345,
+        "pdf_page": 348,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_121",
