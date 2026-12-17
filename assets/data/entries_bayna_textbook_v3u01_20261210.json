@@ -1523,22 +1523,29 @@
       "arabic": "مَوْقِعَةٌ",
       "meaning_ar": "وَقْعَةٌ حَرْبِيَّةٌ تُذْكَرُ عَلَى أَنَّهَا حَادِثَةٌ مُعَيَّنَةٌ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعِلَةٍ» مِنْ «و ق ع». جَمْعُهُ «مَوَاقِعُ»."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مَفْعِلَةٍ» مِنْ «و ق ع»، وَجَمْعُهُ «مَوَاقِعُ» فِي «الْمُعْجَمِ الْوَسِيطِ». وَأَثْبَتَ الْوَسِيطُ الْفَتْحَ وَالْكَسْرَ فِي الْقَافِ، وَالْكَسْرُ هُوَ الْمَطْبُوعُ هُنَا."
       ],
       "examples_ar": [
+        "انْتَهَتِ الْمَوْقِعَةُ بِانْتِصَارِ جَيْشِنَا.",
         "قَرَأَ الطَّالِبُ عَنْ مَوْقِعَةٍ قَدِيمَةٍ."
       ],
-      "usage_note_ar": "«الطَّالِبُ» فَاعِلٌ، وَ«مَوْقِعَةٍ» مَجْرُورَةٌ بِـ«عَنْ»، وَ«قَدِيمَةٍ» نَعْتٌ لَهَا. وَ«مَوْقِعُ الْمَوْقِعَةِ» يَدُلُّ عَلَى مَكَانِهَا، لَا عَلَى الْحَادِثَةِ نَفْسِهَا.",
+      "usage_note_ar": "«الْمَوْقِعَةُ» فَاعِلُ «انْتَهَتْ»، وَ«بِانْتِصَارِ» جَارٌّ وَمَجْرُورٌ، وَ«جَيْشِنَا» مُضَافٌ إِلَيْهِ. وَفِي مِثَالِ الطَّالِبِ «مَوْقِعَةٍ» مَجْرُورَةٌ بِـ«عَنْ» وَ«قَدِيمَةٍ» نَعْتٌ. وَ«مَوْقِعُ الْمَوْقِعَةِ» مَكَانُهَا، لَا الْمَوْقِعَةُ نَفْسُهَا فِي هَذَا السِّيَاقِ. وَيَرِدُ «مَوْقِعَةٌ» بِمَعْنَى الْمَكَانِ أَيْضًا فِي الْوَسِيطِ، فَالسِّيَاقُ يُعَيِّنُ الْمُرَادَ.",
       "collocations": [
-        "ذِكْرُ الْمَوْقِعَةِ"
+        "ذِكْرُ الْمَوْقِعَةِ",
+        "مَوْقِعَةٌ قَدِيمَةٌ",
+        "انْتَهَتِ الْمَوْقِعَةُ"
       ],
       "synonyms": [
-        "مَعْرَكَةٌ: فِي سِيَاقِ الْحَادِثَةِ الْحَرْبِيَّةِ."
+        "مَعْرَكَةٌ",
+        "وَقْعَةٌ حَرْبِيَّةٌ"
       ],
       "antonyms": [],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "حَادِثَةُ قِتَالٍ مُعَيَّنَةٌ، أَيْ مَعْرَكَةٌ أَوْ وَقْعَةٌ حَرْبِيَّةٌ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1577,7 +1584,30 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْقِعَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u01_037",

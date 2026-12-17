@@ -1,0 +1,68 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print346_right_tail_20261217_1558",
+      "arabic": "مَوْقُوتٌ",
+      "meaning_ar": "مَا عُيِّنَ لَهُ وَقْتٌ أَوْ أَوْقَاتٌ مَعْلُومَةٌ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «وَقَتَ»، وَالْجَذْرُ «و ق ت». وَالْمُؤَنَّثُ «مَوْقُوتَةٌ» وَمِنَ الْجَمْعِ «مَوْقُوتَاتٌ»."
+      ],
+      "usage_note_ar": "«الصَّلَاةَ» اسْمُ «إِنَّ»، وَجُمْلَةُ «كَانَتْ» خَبَرُهَا، وَاسْمُ «كَانَتْ» ضَمِيرٌ يَعُودُ عَلَى الصَّلَاةِ، وَ«كِتَابًا» خَبَرٌ مَنْصُوبٌ، وَ«مَوْقُوتًا» نَعْتٌ مَنْصُوبٌ. وَالْوَصْفُ يَدُلُّ عَلَى تَعْيِينِ الْوَقْتِ؛ وَفِي مَقَامِ الْآيَةِ ذَكَرَ الْمُفَسِّرُونَ الْفَرْضَ وَالْأَوْقَاتَ الْمَعْلُومَةَ. وَلَا يَلْزَمُ أَنْ يَكُونَ «مَوْقُوتٌ» بِمَعْنَى مَا سَيَزُولُ بَعْدَ انْقِضَاءِ مُدَّةٍ.",
+      "synonyms": [
+        "مُحَدَّدُ الْوَقْتِ"
+      ],
+      "antonyms": [
+        "غَيْرُ مُحَدَّدِ الْوَقْتِ: فِي سِيَاقِ تَعْيِينِ الْوَقْتِ."
+      ],
+      "collocations": [
+        "كِتَابٌ مَوْقُوتٌ",
+        "وَاجِبٌ مَوْقُوتٌ"
+      ],
+      "examples_ar": [
+        "إِنَّ الصَّلَاةَ كَانَتْ عَلَى الْمُؤْمِنِينَ كِتَابًا مَوْقُوتًا"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْقُوتٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "4:103"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقت",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya103.html",
+        "https://quran.ksu.edu.sa/tafseer/baghawy/sura4-aya103.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page346_right_tail_editorial"
+    }
+  ],
+  "print_column": "right",
+  "print_segment": "tail",
+  "printed_page": 346,
+  "pdf_page": 349
+}

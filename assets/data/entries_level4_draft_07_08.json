@@ -2043,20 +2043,29 @@
     {
       "id": "l4draft08_006",
       "arabic": "مَوْقِعٌ",
-      "meaning_ar": "مَكَانٌ مُحَدَّدٌ تَقَعُ فِيهِ مَعَالِمُ أَوْ آثَارٌ.",
+      "meaning_ar": "مَكَانٌ مُحَدَّدٌ تَقَعُ فِيهِ مَعَالِمُ أَوْ آثَارٌ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَوَاقِعُ"
+        "اِسْمُ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «و ق ع»، وَالْجَمْعُ «مَوَاقِعُ» عَلَى «مَفَاعِلَ»، وَهُوَ مِنْ صِيَغِ مُنْتَهَى الْجُمُوعِ."
       ],
       "collocations": [
-        "مَوْقِعٌ أَثَرِيٌّ"
+        "مَوْقِعٌ أَثَرِيٌّ",
+        "مَوْقِعُ حَدَثٍ"
       ],
       "examples_ar": [
-        "زَارَ الطُّلَّابُ مَوْقِعًا أَثَرِيًّا."
+        "هَذَا هُوَ الْمَوْقِعُ الَّذِي جَرَتْ فِيهِ الْمَعْرَكَةُ.",
+        "أَيْنَ سَيَكُونُ مَوْقِعُ الْمَسْجِدِ الْجَدِيدِ؟",
+        "فَلَا أُقْسِمُ بِمَوَاقِعِ النُّجُومِ",
+        "زَارَ الطُّلَّابُ مَوْقِعًا أَثَرِيًّا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَكَانٌ",
+        "مَوْضِعٌ"
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
+      "additional_meanings_ar": [
+        "مَكَانٌ مُحَدَّدٌ يَكُونُ فِيهِ شَيْءٌ أَوْ يَحْدُثُ فِيهِ أَمْرٌ."
+      ],
+      "usage_note_ar": "فِي «هَذَا هُوَ الْمَوْقِعُ» «هَذَا» مُبْتَدَأٌ، وَ«هُوَ» يَجُوزُ تَحْلِيلُهُ ضَمِيرَ فَصْلٍ، وَ«الَّذِي» نَعْتٌ، وَ«الْمَعْرَكَةُ» فَاعِلُ «جَرَتْ». وَفِي مِثَالِ الْمَسْجِدِ «أَيْنَ» خَبَرُ «يَكُونُ» مُقَدَّمٌ بِتَعَلُّقِ الظَّرْفِ، وَ«مَوْقِعُ» اسْمُهَا مُؤَخَّرٌ مُضَافٌ. وَفِي الْآيَةِ «مَوَاقِعِ» مَجْرُورٌ بِالْكَسْرَةِ لِلْإِضَافَةِ، وَنَقَلَ الطَّبَرِيُّ فِي «مَوَاقِعِ النُّجُومِ» أَكْثَرَ مِنْ تَفْسِيرٍ، فَلَا يُحْصَرُ الشَّاهِدُ فِي مَعْنَى الْمَكَانِ الْحِسِّيِّ وَحْدَهُ. وَفِي مِثَالِ الْبَلَدِ «الْبَلَدُ» فَاعِلٌ وَ«بِمَوْقِعِهِ» جَارٌّ وَمَجْرُورٌ. وَفِي مِثَالِ الزِّيَارَةِ «الطُّلَّابُ» فَاعِلٌ وَ«مَوْقِعًا» مَفْعُولٌ بِهِ وَ«أَثَرِيًّا» نَعْتٌ. وَالْمَوْقِعُ مَكَانُ الْحَدَثِ، أَمَّا «مَوْقِعَةٌ» فَتَدُلُّ عَلَى الْوَقْعَةِ نَفْسِهَا.",
       "source_group": "level4_independent_editorial_draft",
       "book_reference": {
         "source_type": "original_editorial_theme_unverified",
@@ -2080,7 +2089,40 @@
           "attribution_note": "Level-four independent teaching dictionary draft; not checked against publisher's printed unit vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura56-aya75.html"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَوْقِعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "56:75"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 346,
+        "pdf_page": 349,
+        "print_column": "right",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l4draft08_007",
