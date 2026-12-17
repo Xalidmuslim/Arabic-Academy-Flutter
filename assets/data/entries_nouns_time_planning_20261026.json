@@ -1654,25 +1654,69 @@
     },
     {
       "id": "editorial_time_20261026_053",
-      "arabic": "مَهَمَّةٌ",
-      "meaning_ar": "عَمَلٌ مُحَدَّدٌ يُطْلَبُ مِنْ شَخْصٍ إِنْجَازُهُ.",
-      "additional_meanings_ar": [],
+      "arabic": "مُهِمَّةٌ",
+      "meaning_ar": "عَمَلٌ مُحَدَّدٌ يُطْلَبُ مِنْ شَخْصٍ إِنْجَازُهُ.",
+      "additional_meanings_ar": [
+        "عَمَلٌ مُحَدَّدٌ يُعْهَدُ إِلَى شَخْصٍ بِأَدَائِهِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَهَامُّ"
+        "اِسْمٌ مُؤَنَّثٌ بِجَذْرِ «ه م م»، مَنْقُولٌ مِنْ مُؤَنَّثِ «مُهِمٍّ» عَلَى «مُفْعِلَةٍ» قَبْلَ الْإِدْغَامِ. وَمِنْ جَمْعِهِ «مُهِمَّاتٌ»، وَوَرَدَ «مَهَامُّ» فِي مَعْنَى الْأَعْمَالِ وَالْمَسْؤُولِيَّاتِ."
       ],
       "collocations": [
-        "مَهَمَّةٌ عَاجِلَةٌ"
+        "مَهَمَّةٌ عَاجِلَةٌ",
+        "أَدَّى مُهِمَّةً",
+        "مُهِمَّةٌ سِرِّيَّةٌ"
       ],
       "examples_ar": [
-        "أَكْمَلَتِ الطَّالِبَةُ مَهَمَّتَهَا فِي الْوَقْتِ."
+        "قَامَ السَّفِيرُ بِمُهِمَّةٍ سِرِّيَّةٍ، لَمْ تَكْشِفْهَا وَسَائِلُ الْإِعْلَامِ.",
+        "أَكْمَلَتِ الطَّالِبَةُ مُهِمَّتَهَا فِي الْوَقْتِ."
       ],
-      "usage_note_ar": "تَخْتَلِفُ عَنِ الْهَدَفِ الَّذِي قَدْ يَضُمُّ مَهَامَّ.",
-      "synonyms": [],
+      "usage_note_ar": "«السَّفِيرُ» فَاعِلُ «قَامَ»، وَ«بِمُهِمَّةٍ» جَارٌّ وَمَجْرُورٌ، وَ«سِرِّيَّةٍ» نَعْتٌ مَجْرُورٌ. وَفِي «لَمْ تَكْشِفْهَا» الْفِعْلُ مَجْزُومٌ، وَالْهَاءُ مَفْعُولٌ بِهِ، وَ«وَسَائِلُ» فَاعِلٌ. وَفِي مِثَالِ الطَّالِبَةِ «الطَّالِبَةُ» فَاعِلٌ، وَ«مُهِمَّتَهَا» مَفْعُولٌ بِهِ. وَضَبَطَ الْمَطْبُوعُ اسْمَ التَّكْلِيفِ «مُهِمَّةٌ»، وَهُوَ الضَّبْطُ الَّذِي اخْتَارَهُ مَجْمَعُ الْقَاهِرَةِ لِهَذَا الْمَعْنَى. وَأَجَازَ «مُعْجَمُ الصَّوَابِ اللُّغَوِيِّ» «مَهَمَّةً» فِي هَذَا السِّيَاقِ أَيْضًا. وَ«مُهِمَّةٌ» تَكُونُ اِسْمًا فِي «أَدَّى مُهِمَّةً» وَصِفَةً فِي «قَضِيَّةٌ مُهِمَّةٌ».",
+      "synonyms": [
+        "تَكْلِيفٌ: لِلْعَمَلِ الْمُكَلَّفِ بِهِ.",
+        "عَمَلٌ مَوْكُولٌ إِلَى شَخْصٍ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همم",
+        "https://www.nu.edu.ye/wp-content/uploads/2014/01/قرارات-مجمع-اللغة-العربية-بالقاهرة.pdf#page=27",
+        "https://www.islamarchive.cc/maagem?search=مُهِمَّة",
+        "https://almustashar.ksaa.gov.sa/bank/5488",
+        "https://khzanah.com/books/2219?pageIndex=30"
+      ],
       "source_group": "independently_written_arabic_time_planning_glossary",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُهِمَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "old_editorial_headword": "مَهَمَّةٌ",
+        "verified_vocalization_alternative": "مَهَمَّةٌ",
+        "previous_editorial_example": "أَكْمَلَتِ الطَّالِبَةُ مَهَمَّتَهَا فِي الْوَقْتِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "editorial_time_20261026_054",

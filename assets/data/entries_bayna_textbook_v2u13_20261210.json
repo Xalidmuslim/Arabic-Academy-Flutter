@@ -1259,24 +1259,31 @@
       "arabic": "مَهْمُومٌ",
       "meaning_ar": "مَنْ غَلَبَ عَلَيْهِ الْهَمُّ وَشَغَلَ فِكْرَهُ.",
       "grammar": [
-        "اِسْمُ مَفْعُولٍ عَلَى «مَفْعُولٍ» مِنْ «هَمَّهُ الْأَمْرُ»، مِنْ «ه م م». مُؤَنَّثُهُ «مَهْمُومَةٌ»، وَجَمْعُهُ «مَهْمُومُونَ» وَ«مَهْمُومَاتٌ»."
+        "صِفَةٌ عَلَى صِيغَةِ اسْمِ الْمَفْعُولِ «مَفْعُولٍ» مِنْ «هَمَّهُ الْأَمْرُ» أَيْ أَقْلَقَهُ وَأَحْزَنَهُ، بِجَذْرِ «ه م م». مُؤَنَّثُهَا «مَهْمُومَةٌ»، وَمِنَ الْجَمْعِ «مَهْمُومُونَ» وَ«مَهْمُومَاتٌ»."
       ],
       "synonyms": [
-        "قَلِقٌ: إِذَا كَانَ الْهَمُّ مِمَّا يُخْشَى حُدُوثُهُ."
+        "مَحْزُونٌ: فِي سِيَاقِ الْأَسَى.",
+        "قَلِقٌ: فِي سِيَاقِ الْخَوْفِ مِمَّا قَدْ يَقَعُ."
       ],
       "antonyms": [
-        "مُطْمَئِنٌّ: فِي سِيَاقِ قَلَقِ النَّفْسِ."
+        "فَرِحٌ: فِي سِيَاقِ الْحُزْنِ.",
+        "مُطْمَئِنٌّ: فِي سِيَاقِ الْقَلَقِ."
       ],
       "collocations": [
-        "عَادَ مَهْمُومًا"
+        "عَادَ مَهْمُومًا",
+        "صَارَ مَهْمُومًا"
       ],
       "examples_ar": [
+        "صَارَ مَهْمُومًا بَعْدَ وَفَاةِ أُمِّهِ.",
         "عَادَ خَالِدٌ مِنَ الْعَمَلِ مَهْمُومًا."
       ],
-      "usage_note_ar": "«مَهْمُومًا» حَالٌ مَنْصُوبَةٌ تُبَيِّنُ حَالَ خَالِدٍ عِنْدَ عَوْدَتِهِ. وَ«مَهْمُومٌ» وَصْفٌ لِمَنْ بِهِ هَمٌّ، لَا لِمَنْ يَشْغَلُ غَيْرَهُ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَهْمُومًا» خَبَرُ «صَارَ» مَنْصُوبٌ، وَاسْمُهَا ضَمِيرٌ مُسْتَتِرٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مُضَافٌ. وَفِي «عَادَ خَالِدٌ» تَأْتِي «مَهْمُومًا» حَالًا. وَقَدْ يَنْشَغِلُ الْمَهْمُومُ بِمَا يَخْشَى حُدُوثَهُ، وَالْمَحْزُونُ يُسْتَعْمَلُ فِي سِيَاقِ الْأَسَى، فَلَا يَتَطَابَقُ اللَّفْظَانِ فِي كُلِّ سِيَاقٍ.",
+      "additional_meanings_ar": [
+        "مَنْ يَشْغَلُهُ الْهَمُّ أَوْ يَغْلِبُ عَلَيْهِ الْحُزْنُ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1315,7 +1322,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=131",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَهْمُومٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_image_caption_contrast": [
+          "مَهْمُومٌ",
+          "فَرِحٌ"
+        ]
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 343,
+        "pdf_page": 346,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u13_045",

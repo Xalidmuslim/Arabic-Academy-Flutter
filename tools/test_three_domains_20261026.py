@@ -290,6 +290,16 @@ class NewDomainNounsTest(unittest.TestCase):
                     p = entry["source_provenance"]
                     self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (340, 343, "right"))
                     self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبه"])
+                elif entry["id"] == "editorial_time_20261026_053":
+                    self.assertEqual(entry["book_references"], [])
+                    self.assertEqual(entry["sources"], [
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همم",
+                        "https://www.nu.edu.ye/wp-content/uploads/2014/01/قرارات-مجمع-اللغة-العربية-بالقاهرة.pdf#page=27",
+                        "https://www.islamarchive.cc/maagem?search=مُهِمَّة",
+                        "https://almustashar.ksaa.gov.sa/bank/5488",
+                        "https://khzanah.com/books/2219?pageIndex=30",
+                    ])
+                    self.assertEqual(entry["source_provenance"]["printed_page"], 343)
                 else:
                     self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar", "collocations", "examples_ar", "additional_meanings_ar",
