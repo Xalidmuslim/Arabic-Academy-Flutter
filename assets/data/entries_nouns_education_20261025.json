@@ -2110,24 +2110,63 @@
     {
       "id": "ind_noun_education_20261025_053",
       "arabic": "مِقْيَاسٌ",
-      "meaning_ar": "أَدَاةٌ أَوْ نِظَامٌ يُحَدِّدُ مِقْدَارَ شَيْءٍ أَوْ دَرَجَتَهُ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "أَدَاةٌ أَوْ نِظَامٌ يُحَدِّدُ مِقْدَارَ شَيْءٍ أَوْ دَرَجَتَهُ.",
+      "additional_meanings_ar": [
+        "مَا يُقَاسُ بِهِ الشَّيْءُ، مِنْ آلَةٍ أَوْ مِعْيَارٍ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَقَايِيسُ"
+        "اِسْمٌ مُذَكَّرٌ مِنْ «ق ي س»، عَلَى وَزْنِ «مِفْعَالٍ» قَبْلَ الْإِعْلَالِ، وَجَمْعُهُ «مَقَايِيسُ»."
       ],
       "collocations": [
-        "مِقْيَاسُ الْمُسْتَوَى"
+        "مِقْيَاسُ الْمُسْتَوَى",
+        "مِقْيَاسُ الْحَرَارَةِ",
+        "مَقَايِيسُ النَّجَاحِ"
       ],
       "examples_ar": [
+        "ضَعْ مِقْيَاسَ الْحَرَارَةِ تَحْتَ لِسَانِكَ.",
+        "حَلُّ الْمُعَادَلَاتِ الرِّيَاضِيَّةِ أَهَمُّ مَقَايِيسِ النَّجَاحِ فِي اِخْتِبَارِ الرِّيَاضِيَّاتِ.",
         "اِسْتَعْمَلَ الْبَاحِثُ مِقْيَاسًا لِلْفَهْمِ."
       ],
-      "usage_note_ar": "يَرِدُ لِلْقِيَاسِ الْمَادِّيِّ وَالْمَعْنَوِيِّ.",
-      "synonyms": [],
+      "usage_note_ar": "«مِقْيَاسَ» مَفْعُولُ «ضَعْ» وَهُوَ مُضَافٌ، وَ«تَحْتَ» ظَرْفٌ. وَ«حَلُّ» مُبْتَدَأٌ مُضَافٌ وَ«أَهَمُّ» خَبَرٌ مُضَافٌ إِلَى «مَقَايِيسِ»، وَهُوَ مُضَافٌ إِلَى «النَّجَاحِ». وَفِي مِثَالِ الْبَاحِثِ «مِقْيَاسًا» مَفْعُولٌ بِهِ مَنْصُوبٌ. وَالْمِقْيَاسُ مَا يُسْتَعْمَلُ فِي الْقِيَاسِ، وَالْمِقْدَارُ مَبْلَغُ الشَّيْءِ الْمَقِيسِ.",
+      "synonyms": [
+        "آلَةُ قِيَاسٍ: فِي مَعْنَى الْأَدَاةِ.",
+        "مِعْيَارٌ: فِي مَعْنَى الضَّابِطِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قيس"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مِقْيَاسٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 332,
+        "pdf_page": 335,
+        "print_column": "left",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_education_20261025_054",
