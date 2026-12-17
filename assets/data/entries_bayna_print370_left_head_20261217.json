@@ -1,0 +1,302 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed_with_documented_variant",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print370_left_head_20261217_1842",
+      "arabic": "هَلَكَ",
+      "meaning_ar": "مَاتَ؛ وَقَدْ يُقَالُ خَاصَّةً فِي مِيتَةِ سُوءٍ أَوْ فِي شِدَّةٍ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ لَازِمٌ مِنْ «ه ل ك». «هَلَكَ يَهْلِكُ هَلَاكًا». الْأَمْرُ «اِهْلِكْ»، وَاسْمُ الْفَاعِلِ «هَالِكٌ». وَ«أَهْلَكَ» مَزِيدٌ مُتَعَدٍّ."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «كَثِيرٌ» فَاعِلٌ وَ«مِنْهُمْ» يُبَيِّنُ الْجَمَاعَةَ الَّتِي مِنْهَا الْكَثِيرُ. وَفِي الشَّاهِدِ اللَّامُ لِلتَّعْلِيلِ، وَ«يَهْلِكَ» مَنْصُوبٌ بِأَنْ مُضْمَرَةٍ، وَ«مَنْ» اسْمٌ مَوْصُولٌ فِي مَحَلِّ رَفْعٍ فَاعِلٌ. وَ«يَحْيَى» مَعْطُوفٌ عَلَيْهِ فِي النَّصْبِ بِفَتْحَةٍ مُقَدَّرَةٍ. لَفْظُ «مَاتَ» أَعَمُّ، وَقَدْ يَرِدُ «هَلَكَ» فِي سِيَاقِ الْفَنَاءِ أَوِ الْخُسْرَانِ، فَيُعْرَفُ الْمَعْنَى مِنَ السِّيَاقِ.",
+      "synonyms": [
+        "مَاتَ: فِي سِيَاقِ الْوَفَاةِ؛ وَهُوَ أَعَمُّ."
+      ],
+      "antonyms": [
+        "نَجَا: فِي مُقَابَلَةِ الْهَلَاكِ عِنْدَ الْخَطَرِ.",
+        "حَيِيَ: فِي مُقَابَلَةِ الْهَلَاكِ فِي الشَّاهِدِ."
+      ],
+      "collocations": [
+        "هَلَكَ مِنَ الْعَطَشِ",
+        "هَلَكَ وَنَجَا"
+      ],
+      "examples_ar": [
+        "هَلَكَ كَثِيرٌ مِنْهُمْ فِي الْحَرْبِ.",
+        "لِيَهْلِكَ مَنْ هَلَكَ عَنْ بَيِّنَةٍ وَيَحْيَى مَنْ حَيَّ عَنْ بَيِّنَةٍ"
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَلَكَ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "8:42"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلك",
+        "https://quran.com/8/42"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page370_left_head_editorial"
+    },
+    {
+      "id": "bayna_print370_left_head_20261217_1843",
+      "arabic": "هَلْوَسَةٌ",
+      "meaning_ar": "يُقَالُ فِي سِيَاقِ الْكَلَامِ: كَلَامٌ مُضْطَرِبٌ يَرَاهُ قَائِلُهُ مُفِيدًا وَلَا يَظْهَرُ لِلسَّامِعِ نَفْعُهُ.",
+      "additional_meanings_ar": [
+        "فِي الِاسْتِعْمَالِ الْمُخْتَصِّ: إِدْرَاكٌ حِسِّيٌّ لِشَيْءٍ لَا يُوجَدُ لَهُ مُؤَثِّرٌ خَارِجِيٌّ مُوَافِقٌ."
+      ],
+      "grammar": [
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «فَعْلَلَةٍ» مِنَ الْفِعْلِ الرُّبَاعِيِّ «هَلْوَسَ يُهَلْوِسُ». اسْمُ الْفَاعِلِ «مُهَلْوِسٌ»، وَيُقَالُ فِي جَمْعِ الْمَرَّاتِ «هَلْوَسَاتٌ»."
+      ],
+      "usage_note_ar": "فِي مِثَالِ الْمَطْبُوعِ «مَا» اسْمٌ مَوْصُولٌ مُبْتَدَأٌ، وَ«أَسْمَعُهُ» صِلَتُهُ، وَهَاءُ الْمَفْعُولِ عَائِدَةٌ إِلَيْهِ. وَ«هَلْوَسَةٌ» خَبَرٌ، وَ«لَا» نَافِيَةٌ لِلْجِنْسِ وَ«نَفْعَ» اسْمُهَا. وَفِي الْمِثَالِ التَّحْرِيرِيِّ «هَلْوَسَةً» خَبَرُ «كَانَ». لَا يَلْزَمُ مِنِ اضْطِرَابِ كَلَامٍ أَنْ يَكُونَ هَلْوَسَةً بِالْمَعْنَى الْمُخْتَصِّ.",
+      "synonyms": [
+        "هَذَيَانٌ: قَرِيبٌ فِي سِيَاقِ اضْطِرَابِ الْكَلَامِ فَقَطْ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "هَلْوَسَةٌ سَمْعِيَّةٌ"
+      ],
+      "examples_ar": [
+        "مَا أَسْمَعُهُ هَلْوَسَةٌ لَا نَفْعَ فِيهِ.",
+        "كَانَ مَا سَمِعَهُ هَلْوَسَةً سَمْعِيَّةً."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَلْوَسَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_and_attributed_example_with_editorial_sense_distinction"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicterminology.com/content/هَلْوَسَة-مفرد-0",
+        "https://www.ncbi.nlm.nih.gov/medgen/6709"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page370_left_head_editorial"
+    },
+    {
+      "id": "bayna_print370_left_head_20261217_1844",
+      "arabic": "هَلُوعٌ",
+      "meaning_ar": "شَدِيدُ الْجَزَعِ وَالْخَوْفِ، لَا يَثْبُتُ لِمَا يَكْرَهُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "صِفَةٌ عَلَى «فَعُولٍ» لِلْمُبَالَغَةِ مِنْ «ه ل ع»، وَيَرِدُ اللَّفْظُ لِلْمُذَكَّرِ وَالْمُؤَنَّثِ فِي مَعْنَى كَثْرَةِ الْجَزَعِ، نَحْوَ «رَجُلٌ هَلُوعٌ» وَ«امْرَأَةٌ هَلُوعٌ»."
+      ],
+      "usage_note_ar": "«الْإِنْسَانَ» اسْمُ «إِنَّ»، وَجُمْلَةُ «خُلِقَ هَلُوعًا» خَبَرُهَا. وَ«خُلِقَ» مَبْنِيٌّ لِلْمَجْهُولِ، وَنَائِبُ فَاعِلِهِ ضَمِيرٌ يَعُودُ إِلَى الْإِنْسَانِ. وَ«هَلُوعًا» حَالٌ مِنْ ذَلِكَ الضَّمِيرِ؛ وَسَمَّاهَا النَّحَّاسُ حَالًا مُقَدَّرَةً. وَفِي السُّورَةِ بَيَانُ الْجَزَعِ عِنْدَ الشَّرِّ وَالْمَنْعِ عِنْدَ الْخَيْرِ، وَلَا يُخْتَزَلُ السِّيَاقُ فِي الْخَوْفِ الْعَابِرِ.",
+      "synonyms": [
+        "شَدِيدُ الْجَزَعِ",
+        "جَزُوعٌ: فِي شِدَّةِ الْجَزَعِ."
+      ],
+      "antonyms": [
+        "صَبُورٌ: فِي مُقَابَلَةِ الْجَزَعِ عِنْدَ الشِّدَّةِ."
+      ],
+      "collocations": [
+        "طَبْعٌ هَلُوعٌ"
+      ],
+      "examples_ar": [
+        "إِنَّ الْإِنْسَانَ خُلِقَ هَلُوعًا"
+      ],
+      "example_evidence": [
+        "printed_quran_full_verse"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَلُوعٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "70:19"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هلع",
+        "https://quran.com/70/19",
+        "https://www.islamweb.net/ar/library/content/232/3981/"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page370_left_head_editorial"
+    },
+    {
+      "id": "bayna_print370_left_head_20261217_1845",
+      "arabic": "هَمٌّ",
+      "meaning_ar": "حُزْنٌ أَوْ قَلَقٌ يَشْغَلُ النَّفْسَ.",
+      "additional_meanings_ar": [
+        "مَا يَشْغَلُ الْقَلْبَ مِنْ أَمْرٍ يَعْنِي صَاحِبَهُ."
+      ],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» بِالْإِدْغَامِ مِنْ «ه م م»، وَجَمْعُ التَّكْسِيرِ «هُمُومٌ» عَلَى «فُعُولٍ». نَكِرَتُهُ الْمَرْفُوعَةُ «هَمٌّ»، بِخِلَافِ الْفِعْلِ «هَمَّ»."
+      ],
+      "usage_note_ar": "«الْهُمُومُ» فَاعِلٌ مُؤَخَّرٌ، وَأُنِّثَ فِعْلُهُ «حَلَّتْ» لِأَنَّهُ جَمْعُ غَيْرِ عَاقِلٍ. وَ«بَعْدَ» ظَرْفٌ مُضَافٌ إِلَى الْمَصْدَرِ الْمُؤَوَّلِ مِنْ «أَنْ فَارَقَ»، وَ«أَهْلَهُ» مَفْعُولٌ بِهِ. وَهَمُّ الْمَعَادِ فِي النَّقْلِ قَصْدٌ يَشْغَلُ الْقَلْبَ، وَلَا يَنْحَصِرُ فِي الْحُزْنِ.",
+      "synonyms": [
+        "غَمٌّ، قَلَقٌ: فِي سِيَاقِ الْحُزْنِ وَالضِّيقِ.",
+        "شَاغِلٌ: فِي مَا يَعْنِي الْقَلْبَ وَيَشْغَلُهُ."
+      ],
+      "antonyms": [
+        "طُمَأْنِينَةٌ: مُقَابِلٌ سِيَاقِيٌّ لِلْقَلَقِ، لَا لِمُطْلَقِ الِاهْتِمَامِ."
+      ],
+      "collocations": [
+        "حَلَّ بِهِ هَمٌّ",
+        "هُمُومُ الدُّنْيَا"
+      ],
+      "examples_ar": [
+        "حَلَّتْ بِهِ الْهُمُومُ، بَعْدَ أَنْ فَارَقَ أَهْلَهُ."
+      ],
+      "example_evidence": [
+        "printed_source_example"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَمٌّ",
+        "text_status": "printed_hadith_wording_requires_separate_review",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_hadith_note": "لَفْظُ النَّقْلِ فِي الْمَطْبُوعِ لَا يُطَابِقُ نَصَّ ابْنِ مَاجَهْ فِي جَمِيعِ أَلْفَاظِهِ؛ لَمْ يُدْرَجْ ضِمْنَ الْأَمْثِلَةِ الْمُوَثَّقَةِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_hadith_wording_requires_separate_review",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همم",
+        "https://sunnah.com/ibnmajah:4106"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page370_left_head_editorial"
+    },
+    {
+      "id": "bayna_print370_left_head_20261217_1846",
+      "arabic": "هَمَّ",
+      "meaning_ar": "قَصَدَ الْأَمْرَ وَعَزَمَ عَلَى فِعْلِهِ، وَلَا يَلْزَمُ مِنَ الْعَزْمِ أَنْ يَقَعَ الْفِعْلُ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مُضَعَّفٌ مِنْ «ه م م». «هَمَّ يَهُمُّ هَمًّا». وَالْأَمْرُ «هُمَّ» أَوْ «اُهْمُمْ» بِفَكِّ الْإِدْغَامِ، وَاسْمُ الْفَاعِلِ «هَامٌّ». يَرِدُ مَعَ الْبَاءِ «هَمَّ بِأَمْرٍ» وَمَعَ «أَنْ» الْمَصْدَرِيَّةِ."
+      ],
+      "usage_note_ar": "«إِذْ» ظَرْفٌ لِمَا مَضَى، وَ«قَوْمٌ» فَاعِلُ «هَمَّ». وَ«يَبْسُطُوا» مَنْصُوبٌ بِـ«أَنْ»، وَعَلَامَةُ نَصْبِهِ حَذْفُ النُّونِ، وَ«أَيْدِيَهُمْ» مَفْعُولٌ بِهِ. وَفَاعِلُ «كَفَّ» ضَمِيرٌ يَعُودُ إِلَى اللَّهِ فِي سِيَاقِ الْآيَةِ. وَلَا يُخْلَطُ «هَمَّ بِالْأَمْرِ» بِـ«هَمَّهُ الْأَمْرُ»؛ فَالثَّانِي بِمَعْنَى أَقْلَقَهُ.",
+      "synonyms": [
+        "عَزَمَ عَلَيْهِ",
+        "قَصَدَ فِعْلَهُ"
+      ],
+      "antonyms": [
+        "عَدَلَ عَنْهُ: مُقَابِلٌ سِيَاقِيٌّ لِلْعَزْمِ، لَا ضِدٌّ لِجَمِيعِ الْمَعَانِي."
+      ],
+      "collocations": [
+        "هَمَّ بِالرَّحِيلِ",
+        "هَمَّ أَنْ يَفْعَلَ"
+      ],
+      "examples_ar": [
+        "إِذْ هَمَّ قَوْمٌ أَنْ يَبْسُطُوا إِلَيْكُمْ أَيْدِيَهُمْ فَكَفَّ أَيْدِيَهُمْ عَنْكُمْ"
+      ],
+      "example_evidence": [
+        "printed_quran_excerpt"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "هَمَّ",
+        "text_status": "printed_hadith_wording_requires_separate_review",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "5:11",
+        "printed_hadith_note": "عِبَارَةُ الْحَدِيثِ فِي الْمَطْبُوعِ لَيْسَتْ نَصَّ الرِّوَايَةِ فِي الْبُخَارِيِّ وَمُسْلِمٍ بِهَذَا اللَّفْظِ؛ لِذَلِكَ لَمْ تُدْرَجْ ضِمْنَ الْأَمْثِلَةِ الْمُوَثَّقَةِ."
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 370,
+        "pdf_page": 373,
+        "print_column": "right",
+        "print_segment": "right_head",
+        "status": "printed_hadith_wording_requires_separate_review",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/همم",
+        "https://quran.com/5/11",
+        "https://sunnah.com/bukhari:6491",
+        "https://sunnah.com/muslim:131a"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page370_left_head_editorial"
+    }
+  ],
+  "print_column": "left",
+  "print_segment": "left_head",
+  "printed_page": 370,
+  "pdf_page": 373
+}
