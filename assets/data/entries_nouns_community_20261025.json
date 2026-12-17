@@ -2868,24 +2868,62 @@
     {
       "id": "ind_noun_community_20261026_086",
       "arabic": "مُنَاسَبَةٌ",
-      "meaning_ar": "حَدَثٌ أَوْ وَقْتٌ يَجْتَمِعُ النَّاسُ فِيهِ لِغَرَضٍ مُعَيَّنٍ.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "حَدَثٌ أَوْ وَقْتٌ يَجْتَمِعُ النَّاسُ فِيهِ لِغَرَضٍ مُعَيَّنٍ.",
+      "additional_meanings_ar": [
+        "حَدَثٌ أَوْ مَوْقِفٌ يَدْعُو إِلَى الِاحْتِفَالِ أَوِ الِاجْتِمَاعِ أَوْ يَكُونُ سَبَبًا لِفِعْلِ شَيْءٍ، كَالتَّهْنِئَةِ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُنَاسَبَاتٌ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ»، مِنْ «نَاسَبَ» وَجَذْرِهِ «ن س ب». وَجَمْعُهُ «مُنَاسَبَاتٌ»."
       ],
       "collocations": [
-        "مُنَاسَبَةٌ عَائِلِيَّةٌ"
+        "مُنَاسَبَةٌ عَائِلِيَّةٌ",
+        "مُنَاسَبَةُ الزَّوَاجِ",
+        "بِمُنَاسَبَةِ الْعِيدِ"
       ],
       "examples_ar": [
+        "أَرْسَلْتُ لَهُ تَهْنِئَةً بِمُنَاسَبَةِ زَوَاجِهِ.",
+        "حَضَرَ مُنَاسَبَةَ الزَّوَاجِ الْأَهْلُ وَالْأَصْدِقَاءُ.",
         "اجْتَمَعَ الْأَقَارِبُ فِي مُنَاسَبَةٍ."
       ],
-      "usage_note_ar": "تَرِدُ أَيْضًا لِلْمُلَاءَمَةِ بَيْنَ أَمْرَيْنِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي «أَرْسَلْتُ لَهُ تَهْنِئَةً» «تَهْنِئَةً» مَفْعُولٌ بِهِ، وَ«بِمُنَاسَبَةِ» جَارٌّ وَمَجْرُورٌ، وَ«زَوَاجِهِ» مُضَافٌ إِلَيْهِ. وَفِي الْمِثَالِ الثَّانِي «مُنَاسَبَةَ» مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«الْأَهْلُ» فَاعِلٌ مُؤَخَّرٌ، وَ«الْأَصْدِقَاءُ» مَعْطُوفٌ عَلَيْهِ. وَفِي الْأَمْثِلَةِ التَّعْلِيمِيَّةِ «الْأَصْدِقَاءُ» وَ«الْأَقَارِبُ» فَاعِلَانِ فِي سِيَاقَاتِهِمَا، وَ«الْمُنَاسَبَةَ» مَفْعُولٌ بِهِ لِـ«حَضَرَ»، وَ«مُنَاسَبَةٍ» مَجْرُورَةٌ بِـ«فِي». وَيَدُلُّ «حَفْلٌ» عَلَى نَوْعٍ مِنَ الْمُنَاسَبَاتِ لَا عَلَى كُلِّ مُنَاسَبَةٍ.",
+      "synonyms": [
+        "حَفْلٌ: فِي الْمُنَاسَبَةِ الِاحْتِفَالِيَّةِ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "mid",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَاسَبَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_community_20261026_087",

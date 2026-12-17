@@ -1496,6 +1496,10 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         source = entry["source_provenance"]
                         self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (339, 342, "right"))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوخ", "https://wmo.int/ar/almwdwat/almnakh"])
+                    elif entry["id"] == "ind_noun_community_20261026_086":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (339, 342, "right"))
+                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب"])
                     elif entry["id"] == "ind_noun_environment_20261026_017":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (324, 327, "right"))

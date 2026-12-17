@@ -1483,26 +1483,31 @@
     {
       "id": "l3u05_024",
       "arabic": "مُنَاسِبٌ",
-      "meaning_ar": "مَا يَصْلُحُ لِشَخْصٍ أَوْ لِغَرَضٍ مُعَيَّنٍ.",
+      "meaning_ar": "مَا يَصْلُحُ لِشَخْصٍ أَوْ لِغَرَضٍ مُعَيَّنٍ.",
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ «مُنَاسِبَةٌ». وَهُوَ اسْمُ فَاعِلٍ مِنْ «نَاسَبَ يُنَاسِبُ» عَلَى «مُفَاعِلٍ» مِنْ «ن س ب»."
+        "صِفَةٌ، وَهِيَ اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «مُفَاعِلٍ» مِنْ «نَاسَبَ يُنَاسِبُ مُنَاسَبَةً»، وَالْجَذْرُ «ن س ب». الْمُؤَنَّثُ «مُنَاسِبَةٌ»، وَمِنْ جَمْعِهِ «مُنَاسِبُونَ» وَ«مُنَاسِبَاتٌ»."
       ],
       "collocations": [
         "كِتَابٌ مُنَاسِبٌ",
-        "أَجْرٌ مُنَاسِبٌ لِلْعَمَلِ"
+        "أَجْرٌ مُنَاسِبٌ لِلْعَمَلِ",
+        "مَوْعِدٌ مُنَاسِبٌ"
       ],
       "examples_ar": [
+        "وَصَلْتُ فِي مَوْعِدٍ مُنَاسِبٍ.",
+        "هَذَا الثَّوْبُ غَيْرُ مُنَاسِبٍ لَكَ.",
         "هَذَا الْكِتَابُ مُنَاسِبٌ لِلْأَطْفَالِ."
       ],
       "synonyms": [
-        "مُلَائِمٌ",
-        "صَالِحٌ لِـ: فِي سِيَاقِ تَحْقِيقِ غَرَضٍ."
+        "مُلَائِمٌ"
       ],
       "antonyms": [
+        "غَيْرُ مُنَاسِبٍ",
         "غَيْرُ مُلَائِمٍ"
       ],
-      "usage_note_ar": "«مُنَاسِبٌ» خَبَرٌ مَرْفُوعٌ فِي «هَذَا الْكِتَابُ مُنَاسِبٌ لِلْأَطْفَالِ»، وَاللَّامُ تُبَيِّنُ مَا تُقَاسُ بِهِ الْمُلَاءَمَةُ. وَالْمُنَاسِبُ لِغَرَضٍ قَدْ لَا يُنَاسِبُ غَرَضًا آخَرَ.",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«مَوْعِدٍ» مَجْرُورٌ بِـ«فِي»، وَ«مُنَاسِبٍ» نَعْتٌ. وَفِي مِثَالِ الثَّوْبِ «هَذَا» مُبْتَدَأٌ وَ«الثَّوْبُ» بَدَلٌ أَوْ عَطْفُ بَيَانٍ، وَ«غَيْرُ» خَبَرٌ مُضَافٌ إِلَى «مُنَاسِبٍ». وَفِي مِثَالِ الْكِتَابِ «مُنَاسِبٌ» خَبَرٌ مَرْفُوعٌ، وَ«لِلْأَطْفَالِ» جَارٌّ وَمَجْرُورٌ مُتَعَلِّقَانِ بِهِ. وَتُفِيدُ اللَّامُ فِي «لَكَ» مَنْ تُقَاسُ الْمُلَاءَمَةُ بِالنِّسْبَةِ إِلَيْهِ.",
+      "additional_meanings_ar": [
+        "مَا يَصْلُحُ لِشَخْصٍ أَوْ لِغَرَضٍ أَوْ لِوَقْتٍ مُعَيَّنٍ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1545,7 +1550,35 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=135",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "mid",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُنَاسِبٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 339,
+        "pdf_page": 342,
+        "print_column": "right",
+        "print_segment": "mid",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u05_025",
