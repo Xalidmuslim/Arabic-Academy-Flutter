@@ -3955,20 +3955,27 @@
     {
       "id": "l3u02_024",
       "arabic": "مُمَارَسَةٌ",
-      "meaning_ar": "الْقِيَامُ بِعَمَلٍ مَرَّاتٍ مُتَكَرِّرَةً لِتَعَلُّمِهِ أَوْ إِتْقَانِهِ.",
+      "meaning_ar": "الْقِيَامُ بِعَمَلٍ مَرَّاتٍ مُتَكَرِّرَةً لِتَعَلُّمِهِ أَوْ إِتْقَانِهِ.",
       "grammar": [
-        "مَصْدَرُ «مَارَسَ يُمَارِسُ» مِنْ «م ر س» عَلَى وَزْنِ «مُفَاعَلَةٍ»."
+        "مَصْدَرٌ مُؤَنَّثٌ عَلَى «مُفَاعَلَةٍ» مِنْ «مَارَسَ يُمَارِسُ»، وَالْجَذْرُ «م ر س». وَيَرِدُ جَمْعُهُ «مُمَارَسَاتٌ» لِأَفْعَالٍ مُعَيَّنَةٍ."
       ],
       "collocations": [
         "مُمَارَسَةُ الرِّيَاضَةِ"
       ],
       "examples_ar": [
-        "تُحَسِّنُ الْمُمَارَسَةُ الْمَهَارَةَ."
+        "عَلَيْكَ بِمُمَارَسَةِ الرِّيَاضَةِ صَبَاحًا وَمَسَاءً.",
+        "تُحَسِّنُ الْمُمَارَسَةُ الْمَهَارَةَ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "«مُمَارَسَةُ الرِّيَاضَةِ» الْقِيَامُ بِهَا، وَلَا يَلْزَمُ أَنْ يَكُونَ ذَلِكَ لِتَعَلُّمِهَا.",
+      "synonyms": [
+        "مُبَاشَرَةٌ: فِي مَعْنَى الْقِيَامِ بِالنَّشَاطِ.",
+        "تَدَرُّبٌ: عِنْدَ قَصْدِ تَحْسِينِ الْمَهَارَةِ."
+      ],
+      "antonyms": [
+        "تَرْكٌ: مُقَابِلٌ سِيَاقِيٌّ عِنْدَ تَرْكِ النَّشَاطِ."
+      ],
+      "usage_note_ar": "«عَلَيْكَ بِـ» تَرْكِيبٌ يُفِيدُ الْحَثَّ وَالْإِغْرَاءَ، وَ«مُمَارَسَةِ» مَجْرُورَةٌ لَفْظًا بِالْبَاءِ، وَ«الرِّيَاضَةِ» مُضَافٌ إِلَيْهِ، وَ«صَبَاحًا» وَ«مَسَاءً» ظَرْفَا زَمَانٍ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ «الْمُمَارَسَةُ» فَاعِلٌ مَرْفُوعٌ، وَ«الْمَهَارَةَ» مَفْعُولٌ بِهِ. وَالْمُمَارَسَةُ مُبَاشَرَةُ الْفِعْلِ، وَلَا يَلْزَمُ أَنْ تَكُونَ دَائِمًا تَدَرُّبًا أَوْ تَكْرَارًا.",
       "additional_meanings_ar": [
+        "مُبَاشَرَةُ عَمَلٍ أَوْ نَشَاطٍ، وَقَدْ تَكُونُ بِالتَّكْرَارِ لِلتَّدَرُّبِ عَلَيْهِ.",
         "الْقِيَامُ بِنَشَاطٍ أَوْ عَمَلٍ، نَحْوُ «مُمَارَسَةُ الرِّيَاضَةِ»."
       ],
       "book_reference": {
@@ -4013,7 +4020,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=190",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرس"
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "tail",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مُمَارَسَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 337,
+        "pdf_page": 340,
+        "print_column": "left",
+        "print_segment": "tail",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l3u02_025",
