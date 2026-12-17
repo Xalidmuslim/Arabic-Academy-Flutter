@@ -395,21 +395,61 @@
       "meaning_ar": "مَعْلُومَةٌ أَوْ حُكْمٌ يَظْهَرُ بَعْدَ فَحْصٍ أَوْ عَمَلٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نَتَائِجُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «ن ت ج». وَجَمْعُ التَّكْسِيرِ «نَتَائِجُ» عَلَى «فَعَائِلَ». وَمُثَنَّاهُ «نَتِيجَتَانِ» فِي الرَّفْعِ وَ«نَتِيجَتَيْنِ» فِي النَّصْبِ وَالْجَرِّ."
       ],
       "collocations": [
-        "نَتِيجَةُ التَّحْلِيلِ"
+        "نَتِيجَةُ التَّحْلِيلِ",
+        "نَتِيجَةُ الْفَحْصِ",
+        "النَّتِيجَةُ الْمُنْتَظَرَةُ"
       ],
       "examples_ar": [
-        "وَصَلَتْ نَتِيجَةُ التَّحْلِيلِ مَسَاءً."
+        "ظَهَرَتْ نَتَائِجُ قَبُولِ الطُّلَّابِ لِلْجَامِعَةِ فِي الصُّحُفِ الْيَوْمِيَّةِ.",
+        "حَقَّقَتِ الْبِلَادُ نَتَائِجَ طَيِّبَةً فِي تَحْقِيقِ الْعَدْلِ.",
+        "لَمْ يُحَقِّقْ فَرِيقُنَا النَّتِيجَةَ الْمُنْتَظَرَةَ مِنْهُ.",
+        "وَصَلَتْ نَتِيجَةُ التَّحْلِيلِ مَسَاءً."
       ],
-      "usage_note_ar": "تُسْتَعْمَلُ فِي الطِّبِّ وَالدِّرَاسَةِ وَالْعَمَلِ.",
-      "synonyms": [],
+      "usage_note_ar": "«نَتَائِجُ» فَاعِلٌ فِي مِثَالِ الْقَبُولِ، وَ«نَتَائِجَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْبِلَادِ، وَ«طَيِّبَةً» نَعْتُهُ. وَ«النَّتِيجَةَ» مَفْعُولٌ بِهِ فِي مِثَالِ الْفَرِيقِ، وَ«الْمُنْتَظَرَةَ» نَعْتٌ. وَفِي مِثَالِ الْفَحْصِ أَوِ الِاخْتِبَارِ أَوِ التَّحْلِيلِ «نَتِيجَةُ» فَاعِلٌ مُضَافٌ. وَالنَّتِيجَةُ قَدْ تَكُونُ ضَارَّةً؛ فَلَا تُسَاوِي «فَائِدَةً» إِلَّا فِي سِيَاقِ الْأَثَرِ النَّافِعِ.",
+      "synonyms": [
+        "حَصِيلَةٌ",
+        "ثَمَرَةٌ: فِيمَا يَتَرَتَّبُ عَلَى الْعَمَلِ.",
+        "فَائِدَةٌ: فِي النَّتِيجَةِ النَّافِعَةِ فَقَطْ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نتج"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَتِيجَةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_noun_health_20261025_016",

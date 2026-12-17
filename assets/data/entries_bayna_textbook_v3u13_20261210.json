@@ -3614,26 +3614,32 @@
       "arabic": "نَجَاةٌ",
       "meaning_ar": "خَلَاصٌ مِنْ خَطَرٍ أَوْ شَرٍّ.",
       "grammar": [
-        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «نَجَا يَنْجُو»، وَجَذْرُهُ «ن ج و». يَرِدُ مَعَ «مِنْ» لِبَيَانِ مَا خَلَصَ مِنْهُ الشَّخْصُ."
+        "مَصْدَرٌ مُؤَنَّثٌ مِنْ «نَجَا يَنْجُو» وَجَذْرُهُ «ن ج و». وَيَرِدُ مَعَ «مِنْ» لِلْأَذَى الَّذِي يَزُولُ."
       ],
       "examples_ar": [
+        "سَعَى الطَّبِيبُ إِلَى نَجَاةِ الْمَرِيضِ، وَلَكِنَّ اللَّهَ أَرَادَ غَيْرَ ذَلِكَ.",
+        "وَيَا قَوْمِ مَا لِي أَدْعُوكُمْ إِلَى النَّجَاةِ وَتَدْعُونَنِي إِلَى النَّارِ",
         "فَرِحَ الْأَبُ بِنَجَاةِ ابْنِهِ مِنَ الْخَطَرِ."
       ],
-      "usage_note_ar": "«الْأَبُ» فَاعِلٌ، وَ«نَجَاةِ» مَجْرُورَةٌ بِالْبَاءِ وَهِيَ مُضَافَةٌ، وَ«ابْنِهِ» مُضَافٌ إِلَيْهِ. وَالنَّجَاةُ خَلَاصٌ مِنْ خَطَرٍ، أَمَّا النَّجَاحُ فَبُلُوغُ مَطْلَبٍ.",
+      "usage_note_ar": "«الطَّبِيبُ» فَاعِلٌ وَ«نَجَاةِ» مَجْرُورَةٌ بِـ«إِلَى» وَهِيَ مُضَافَةٌ إِلَى «الْمَرِيضِ». وَ«اللَّهَ» اسْمُ «لَكِنَّ»، وَ«غَيْرَ» مَفْعُولٌ بِهِ لِـ«أَرَادَ». وَفِي الْآيَةِ «إِلَى النَّجَاةِ» وَ«إِلَى النَّارِ» غَايَتَانِ مُخْتَلِفَتَانِ لِلدَّعْوَةِ. وَفِي مِثَالِ الْأَبِ «بِنَجَاةِ ابْنِهِ» جَارٌّ وَمَجْرُورٌ وَإِضَافَةٌ.",
       "collocations": [
         "النَّجَاةُ مِنَ الْغَرَقِ",
-        "نَجَاةُ الْمُسَافِرِ"
+        "نَجَاةُ الْمُسَافِرِ",
+        "النَّجَاةُ مِنَ الضَّرَرِ",
+        "سَعَى إِلَى نَجَاةِ الْمَرِيضِ"
       ],
       "synonyms": [
-        "خَلَاصٌ",
-        "سَلَامَةٌ: فِي الْخُرُوجِ مِنَ الْخَطَرِ."
+        "سَلَامَةٌ: مِنَ الْأَذَى.",
+        "خَلَاصٌ"
       ],
       "antonyms": [
-        "هَلَاكٌ: فِي الْخَطَرِ الْمُهْلِكِ."
+        "هَلَاكٌ: فِي مُقَابَلَةِ السَّلَامَةِ مِنْ خَطَرٍ مُهْلِكٍ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3670,9 +3676,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجو",
+        "https://quran.com/40/41"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَجَاةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "40:41"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v3u13_066",

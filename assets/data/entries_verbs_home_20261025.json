@@ -3970,21 +3970,64 @@
       "meaning_ar": "خَرَجَ سَالِمًا مِنْ خَطَرٍ أَوْ مِحْنَةٍ كَانَ يُمْكِنُ أَنْ تُصِيبَهُ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ مَاضٍ؛ الْمُضَارِعُ يَنْجُو"
+        "فِعْلٌ ثُلَاثِيٌّ نَاقِصٌ وَاوِيٌّ لَازِمٌ مِنْ «ن ج و». الْمُضَارِعُ «يَنْجُو»، وَالْأَمْرُ «اُنْجُ»، وَالْمَصْدَرُ «نَجَاةٌ»، وَاسْمُ الْفَاعِلِ «نَاجٍ». وَيَرِدُ مَعَ «مِنْ» لِلْخَطَرِ."
       ],
       "collocations": [
-        "نَجَا مِنَ الْخَطَرِ"
+        "نَجَا مِنَ الْخَطَرِ",
+        "نَجَا مِنَ الْمَوْتِ",
+        "نَجَا بِأُعْجُوبَةٍ"
       ],
       "examples_ar": [
-        "نَجَا الطِّفْلُ مِنَ السُّقُوطِ."
+        "نَجَا مِنَ الْمَوْتِ بِأُعْجُوبَةٍ.",
+        "نَجَا رُكَّابُ الطَّائِرَةِ بَعْدَ سُقُوطِهَا فِي الْبَحْرِ.",
+        "وَقَالَ الَّذِي نَجَا مِنْهُمَا وَادَّكَرَ بَعْدَ أُمَّةٍ",
+        "نَجَا الطِّفْلُ مِنَ السُّقُوطِ."
       ],
-      "usage_note_ar": "غَالِبًا يَتَعَدَّى بِمِنْ عِنْدَ ذِكْرِ مَصْدَرِ الْخَطَرِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«مِنَ الْمَوْتِ» يُبَيِّنُ الْخَطَرَ وَ«بِأُعْجُوبَةٍ» يُبَيِّنُ الْكَيْفِيَّةَ. وَ«رُكَّابُ» فَاعِلٌ وَ«الطَّائِرَةِ» مُضَافٌ إِلَيْهِ، وَالْهَاءُ فِي «سُقُوطِهَا» لِلطَّائِرَةِ. وَفِي الشَّاهِدِ «مِنْهُمَا» لِلشَّخْصَيْنِ، وَ«أُمَّةٍ» هُنَا مُدَّةٌ. وَفِي مِثَالِ الطِّفْلِ «الطِّفْلُ» فَاعِلٌ وَ«مِنَ السُّقُوطِ» يُبَيِّنُ الْخَطَرَ. وَ«أَنْجَى» مُتَعَدٍّ بِخِلَافِ «نَجَا».",
+      "synonyms": [
+        "سَلِمَ مِنْ",
+        "خَلَصَ مِنْ"
+      ],
+      "antonyms": [
+        "هَلَكَ: فِي مُقَابَلَةِ النَّجَاةِ مِنْ خَطَرٍ مُهْلِكٍ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نجو",
+        "https://quran.com/12/45"
+      ],
       "source_group": "independent_daily_verbs_not_book_collated",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَجَا",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:45"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 352,
+        "pdf_page": 355,
+        "print_column": "right",
+        "print_segment": "bottom",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": false
+      }
     }
   ]
 }
