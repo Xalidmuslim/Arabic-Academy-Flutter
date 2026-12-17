@@ -3042,24 +3042,26 @@
       "meaning_ar": "مَنْ هُوَ فِي حَالَةِ نَوْمٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "اسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى وَزْنِ «فَاعِلٍ» مِنْ «نَامَ يَنَامُ»، وَجَذْرُهُ «ن و م». الْمُؤَنَّثُ «نَائِمَةٌ»، وَالْجَمْعُ «نَائِمُونَ» وَ«نِيَامٌ» وَ«نُوَّمٌ»."
+        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «نَامَ يَنَامُ» بِجَذْرِ «ن و م». مُؤَنَّثُهُ «نَائِمَةٌ»، وَفِي الْمَطْبُوعِ «نُوَّامٌ» وَ«نِيَامٌ»، وَفِي الْآيَةِ «نَائِمُونَ»."
       ],
       "synonyms": [
-        "مُسْتَغْرِقٌ فِي النَّوْمِ: عِنْدَ عُمْقِ النَّوْمِ، لَا فِي كُلِّ سِيَاقٍ."
+        "رَاقِدٌ: إِذَا دَلَّ السِّيَاقُ عَلَى النَّوْمِ."
       ],
       "antonyms": [
-        "مُسْتَيْقِظٌ",
-        "يَقِظٌ"
+        "مُسْتَيْقِظٌ"
       ],
       "collocations": [
         "طِفْلٌ نَائِمٌ",
-        "وَجَدَهُ نَائِمًا"
+        "وَجَدَهُ نَائِمًا",
+        "نَائِمٌ فِي غُرْفَتِهِ"
       ],
       "examples_ar": [
+        "أَخِي نَائِمٌ الْآنَ فِي غُرْفَةِ النَّوْمِ.",
+        "فَطَافَ عَلَيْهَا طَائِفٌ مِنْ رَبِّكَ وَهُمْ نَائِمُونَ",
         "الطِّفْلُ نَائِمٌ فِي غُرْفَتِهِ.",
         "وَجَدَ الْأَبُ الطِّفْلَيْنِ نَائِمَيْنِ."
       ],
-      "usage_note_ar": "«نَائِمٌ» يَدُلُّ عَلَى مَنْ دَخَلَ فِي النَّوْمِ، أَمَّا «نَاعِسٌ» فَقَدْ يَدُلُّ عَلَى مَنْ غَلَبَهُ النُّعَاسُ قَبْلَ أَنْ يَنَامَ.",
+      "usage_note_ar": "«أَخِي» مُبْتَدَأٌ وَ«نَائِمٌ» خَبَرٌ، وَ«الْآنَ» ظَرْفُ زَمَانٍ. وَفِي الشَّاهِدِ «طَائِفٌ» فَاعِلٌ، وَ«هُمْ نَائِمُونَ» جُمْلَةٌ حَالِيَّةٌ، وَخَبَرُهَا مَرْفُوعٌ بِالْوَاوِ. وَفِي مِثَالِ الطِّفْلِ «نَائِمٌ» خَبَرٌ. وَفِي مِثَالِ الْأَبِ «الطِّفْلَيْنِ» مَفْعُولٌ بِهِ، وَ«نَائِمَيْنِ» حَالٌ بِالْيَاءِ. وَ«نُوَّامٌ» جَمْعٌ فِي سَطْرِ الْمَطْبُوعِ؛ أَمَّا «نَوَّامٌ» بِفَتْحِ النُّونِ فَيُوصَفُ بِهِ كَثِيرُ النَّوْمِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
@@ -3096,9 +3098,41 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=93",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوم",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura68-aya19.html",
+        "https://lisan.digital/ar/kok/نوم/sozluk/lisan"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_full_verse",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 348,
+        "pdf_page": 351,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَائِمٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "68:19"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 348,
+        "pdf_page": 351,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "bayna_textbook_v2u03_065",
