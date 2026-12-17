@@ -56003,21 +56003,35 @@
     {
       "id": "l2u04_030",
       "arabic": "مَيْدَانٌ",
-      "meaning_ar": "مَكَانٌ وَاسِعٌ مَفْتُوحٌ فِي الْمَدِينَةِ يَجْتَمِعُ فِيهِ النَّاسُ.",
+      "meaning_ar": "مَكَانٌ وَاسِعٌ مَفْتُوحٌ فِي الْمَدِينَةِ يَجْتَمِعُ فِيهِ النَّاسُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مَيَادِينُ"
+        "اِسْمٌ مُذَكَّرٌ جَمْعُهُ «مَيَادِينُ». وَمِنْ تَوْجِيهِ وَزْنِهِ «فَعْلَانُ» عَلَى اشْتِقَاقِهِ مِنْ «مَادَ يَمِيدُ»، وَنَقَلَ «تَاجُ الْعَرُوسِ» تَوْجِيهَاتٍ أُخْرَى. وَفِي الْمَطْبُوعِ «مَيْدَانٌ»، وَيُثْبِتُ «الْوَسِيطُ» وَ«تَاجُ الْعَرُوسِ» الْكَسْرَ أَيْضًا: «مِيدَانٌ»."
       ],
       "collocations": [
-        "مَيْدَانٌ رَئِيسِيٌّ"
+        "مَيْدَانٌ رَئِيسِيٌّ",
+        "مَيْدَانُ الْكُرَةِ",
+        "مَيْدَانُ سِبَاقِ الْخَيْلِ",
+        "مَيْدَانُ الْبَحْثِ"
       ],
       "examples_ar": [
+        "نَلْعَبُ الْكُرَةَ فِي مَيْدَانٍ خَلْفَ الْمَدْرَسَةِ.",
+        "هَذَا مَيْدَانُ سِبَاقِ الْخَيْلِ.",
         "يَقَعُ الْمَيْدَانُ فِي وَسَطِ الْمَدِينَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "سَاحَةٌ: فِي مَعْنَى الْمَكَانِ الْمَفْتُوحِ.",
+        "مَجَالٌ: فِي الْمَعْنَى الْمَجَازِيِّ."
+      ],
       "antonyms": [],
-      "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "additional_meanings_ar": [
+        "أَرْضٌ وَاسِعَةٌ مَفْتُوحَةٌ، قَدْ تُعَدُّ لِلسِّبَاقِ أَوِ الرِّيَاضَةِ أَوِ اجْتِمَاعِ النَّاسِ.",
+        "مَجَالُ نَشَاطٍ أَوْ عَمَلٍ، مِثْلُ «مَيْدَانُ الْبَحْثِ»."
+      ],
+      "usage_note_ar": "«الْكُرَةَ» مَفْعُولٌ بِهِ، وَ«مَيْدَانٍ» مَجْرُورٌ بِـ«فِي»، وَ«خَلْفَ» ظَرْفُ مَكَانٍ مُضَافٌ. وَفِي «هَذَا مَيْدَانُ سِبَاقِ الْخَيْلِ» «هَذَا» مُبْتَدَأٌ وَ«مَيْدَانُ» خَبَرٌ مُضَافٌ، وَ«سِبَاقِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ. وَفِي مِثَالِ الْمَدِينَةِ «الْمَيْدَانُ» فَاعِلٌ وَ«وَسَطِ» مَجْرُورٌ. وَقَدْ يَكُونُ الْمَيْدَانُ أَرْضًا تُرَى، وَقَدْ يَكُونُ مَجَالًا لِلْعَمَلِ مَجَازًا.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ميد",
+        "https://lisan.digital/ar/kok/ميد/sozluk/tac"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -56040,7 +56054,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Topic alignment from academic curriculum reference; candidate lexemes, not verified printed glossary"
         }
-      ]
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "right",
+        "print_segment": "top",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "مَيْدَانٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 347,
+        "pdf_page": 350,
+        "print_column": "right",
+        "print_segment": "top",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u04_031",
