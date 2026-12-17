@@ -763,6 +763,7 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
                     "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=42",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ملأ",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura7-aya18.html",
                 ])
             elif e["id"] == "editorial_verbs_learning_20261025_037":
                 ref, = e["book_references"]
