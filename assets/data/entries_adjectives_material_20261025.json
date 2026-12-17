@@ -2620,24 +2620,67 @@
     {
       "id": "ind_adjective_material_20261025_082",
       "arabic": "نِيءٌ",
-      "meaning_ar": "لَمْ يُطْبَخْ وَلَمْ يَتَعَرَّضْ لِحَرَارَةٍ تَجْعَلُهُ نَاضِجًا.",
-      "additional_meanings_ar": [],
+      "meaning_ar": "لَمْ يُطْبَخْ وَلَمْ يَتَعَرَّضْ لِحَرَارَةٍ تَجْعَلُهُ نَاضِجًا.",
+      "additional_meanings_ar": [
+        "طَعَامٌ لَمْ يَنْضَجْ بِالطَّبْخِ."
+      ],
       "grammar": [
-        "صِفَةٌ؛ الْمُؤَنَّثُ نِيئَةٌ"
+        "صِفَةٌ مِنْ «ن ي أ»؛ فِي «الْمُعْجَمِ الْوَسِيطِ» «نِيءٌ» وَ«نَيِّئٌ». الْمُؤَنَّثُ «نِيئَةٌ» أَوْ «نَيِّئَةٌ» حَسَبَ الصِّيغَةِ. وَاللَّفْظُ فِي عُنْوَانِ الْمَطْبُوعِ «نَيِّئٌ»."
       ],
       "collocations": [
-        "لَحْمٌ نِيءٌ"
+        "لَحْمٌ نِيءٌ",
+        "لَحْمٌ نَيِّئٌ"
       ],
       "examples_ar": [
-        "وَضَعَ الطَّبَّاخُ اللَّحْمَ النِّيئَ فِي الْقِدْرِ."
+        "بَعْضُ النَّاسِ يَأْكُلُونَ اللَّحْمَ نَيِّئًا.",
+        "وَضَعَ الطَّبَّاخُ اللَّحْمَ النِّيئَ فِي الْقِدْرِ."
       ],
-      "usage_note_ar": "يُسْتَعْمَلُ خَاصَّةً لِلْأَطْعِمَةِ غَيْرِ الْمَطْبُوخَةِ.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "«بَعْضُ» مُبْتَدَأٌ وَجُمْلَةُ «يَأْكُلُونَ» خَبَرُهُ. وَ«اللَّحْمَ» مَفْعُولٌ بِهِ، وَ«نَيِّئًا» حَالٌ مَنْصُوبَةٌ مِنْهُ. وَفِي مِثَالِ الطَّبَّاخِ «النِّيئَ» نَعْتٌ مَنْصُوبٌ. وَهَاتَانِ صِيغَتَانِ لِلْمَعْنَى نَفْسِهِ، وَلَيْسَتَا كَلِمَتَيْنِ مُخْتَلِفَتَيْ الْمَعْنَى.",
+      "synonyms": [
+        "غَيْرُ مَطْبُوخٍ: إِذَا لَمْ يُطْبَخْ أَصْلًا."
+      ],
+      "antonyms": [
+        "نَاضِجٌ",
+        "مَطْبُوخٌ: فِي مُقَابَلَةِ مَا لَمْ يُطْبَخْ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/نَاءَ?exact_search=true",
+        "https://lisan.digital/ar/kok/نيأ/sozluk/lisan"
+      ],
       "source_group": "independent_adjective_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "left",
+        "print_segment": "left_variant",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نَيِّئٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_variant_headwords": [
+          "نَيِّئٌ"
+        ],
+        "editorial_lemma_variant": "نِيءٌ"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "left",
+        "print_segment": "left_variant",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "ind_adjective_material_20261025_084",

@@ -494,6 +494,16 @@ class DescriptiveAdjectiveBatchTest(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثبت",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ضرب",
                 ])
+            elif entry["id"] == "ind_adjective_material_20261025_082":
+                self.assertEqual(entry["book_references"], [])
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/نَاءَ?exact_search=true",
+                    "https://lisan.digital/ar/kok/نيأ/sozluk/lisan",
+                ])
+                p = entry["source_provenance"]
+                self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (364, 367, "left"))
+                self.assertEqual(p["editorial_lemma_variant"], word)
+                self.assertEqual(p["printed_headword"], normalize("NFC", "نَيِّئٌ"))
             elif entry["id"] == "ind_adjective_material_20261025_084":
                 ref, = entry["book_references"]
                 self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (4, 2, 15))

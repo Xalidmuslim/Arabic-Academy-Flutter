@@ -2449,18 +2449,25 @@
       "arabic": "نِيَّةٌ",
       "meaning_ar": "قَصْدُ الْقَلْبِ إِلَى فِعْلِ شَيْءٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ نِيَّاتٌ"
+        "مَصْدَرٌ لِلْفِعْلِ «نَوَى يَنْوِي» مِنْ «ن و ي»، وَهُوَ مُؤَنَّثٌ. وَالْجَمْعُ «نِيَّاتٌ» وَ«نَوَايَا»."
       ],
       "collocations": [
-        "النِّيَّةُ الصَّالِحَةُ"
+        "النِّيَّةُ الصَّالِحَةُ",
+        "نِيَّةُ الْعَمَلِ"
       ],
       "examples_ar": [
-        "نَوَيْتُ الْعَمَلَ الصَّالِحَ."
+        "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+        "نَوَيْتُ الْعَمَلَ الصَّالِحَ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "قَصْدٌ",
+        "عَزْمٌ: عِنْدَ تَأَكُّدِ الْقَصْدِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«إِنَّمَا» أَدَاةُ حَصْرٍ، وَ«الْأَعْمَالُ» مُبْتَدَأٌ، وَ«بِالنِّيَّاتِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ الْخَبَرِ. وَفِي «لِكُلِّ امْرِئٍ مَا نَوَى» شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«مَا» اسْمٌ مَوْصُولٌ فِي مَحَلِّ رَفْعٍ مُبْتَدَأٌ مُؤَخَّرٌ. وَالتَّاءُ فِي «نَوَيْتُ» فَاعِلٌ، وَ«الْعَمَلَ» مَفْعُولٌ بِهِ وَ«الصَّالِحَ» نَعْتٌ. النِّيَّةُ قَصْدٌ، وَلَيْسَتْ هِيَ الْعَمَلَ نَفْسَهُ.",
+      "additional_meanings_ar": [
+        "قَصْدُ الْقَلْبِ إِلَى الْعَمَلِ وَعَزْمُهُ عَلَيْهِ."
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -2484,7 +2491,37 @@
           "attribution_note": "Original Arabic definitions, thematic candidates, not publisher-verified vocabulary"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نوي",
+        "https://sunnah.com/bukhari:1"
+      ],
+      "example_evidence": [
+        "printed_hadith_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "left",
+        "print_segment": "left_variant",
+        "source": "المعجم العربي بين يديك",
+        "printed_headword": "نِيَّةٌ",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "visual_verification": {
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "printed_page": 364,
+        "pdf_page": 367,
+        "print_column": "left",
+        "print_segment": "left_variant",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-17",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "editorial_case_ending_not_printed": true
+      }
     },
     {
       "id": "l2u11_029",
