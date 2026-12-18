@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "source_status": "printed_headwords_reviewed_one_example_ending_open",
+  "source_status": "printed_headwords_reviewed_example_final_nasb_verified",
   "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
   "entries": [
     {
@@ -188,10 +188,10 @@
         "لَا سِيَّمَا"
       ],
       "examples_ar": [
-        "أُحِبُّ كُلَّ أَبْنَائِي، لَا سِيَّمَا الْأَصْغَر مِنْهُمْ.",
+        "أُحِبُّ كُلَّ أَبْنَائِي، لَا سِيَّمَا الْأَصْغَرَ مِنْهُمْ.",
         "أُحِبُّ الْفَوَاكِهَ، لَا سِيَّمَا الْعِنَبِ."
       ],
-      "usage_note_ar": "فِي صَدْرِ الْمِثَالِ الْمَطْبُوعِ «كُلَّ» مَفْعُولٌ بِهِ مُضَافٌ. لَمْ نُثْبِتْ حَرَكَةَ آخِرِ «الْأَصْغَر» فِي النَّقْلِ. يَجُوزُ جَرُّ الْمَعْرِفَةِ بَعْدَ «لَا سِيَّمَا» بِالْإِضَافَةِ بِاعْتِبَارِ «مَا» زَائِدَةً، وَيَجُوزُ رَفْعُهَا عَلَى أَنَّهَا خَبَرُ مُبْتَدَأٍ مَحْذُوفٍ، وَفِي نَصْبِهَا خِلَافٌ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ اخْتِيرَ الْجَرُّ فِي «الْعِنَبِ». وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذَا التَّرْكِيبِ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْمَطْبُوعِ «كُلَّ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«أَبْنَائِي» مُضَافٌ إِلَيْهِ. وَعَلَى رَاءِ «الْأَصْغَرَ» فَتْحَةٌ فِي النُّسْخَتَيْنِ، وَأُكْمِلَ ضَبْطُ الْغَيْنِ تَعْلِيمِيًّا. وَمِنْ أَوْجُهِ النَّصْبِ تَقْدِيرُ فِعْلٍ، نَحْوَ «أَخُصُّ». وَيَجُوزُ «الْأَصْغَرِ» بِالْجَرِّ عَلَى الْإِضَافَةِ إِذَا كَانَتْ «مَا» زَائِدَةً، وَ«الْأَصْغَرُ» بِالرَّفْعِ عَلَى أَنَّهُ خَبَرُ مُبْتَدَأٍ مَحْذُوفٍ. وَفِي نَصْبِ الْمَعْرِفَةِ خِلَافٌ. وَفِي الْمِثَالِ التَّعْلِيمِيِّ اخْتِيرَ الْجَرُّ فِي «الْعِنَبِ». وَلَا ضِدَّ لَفْظِيًّا خَاصًّا لِهَذَا التَّرْكِيبِ.",
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -200,8 +200,10 @@
         "print_column": "left",
         "print_segment": "left_top",
         "printed_headword": "سِيَّمَا",
-        "text_status": "printed_headword_verified_example_final_case_ending_unresolved",
-        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+        "text_status": "printed_headword_verified_example_final_nasb_verified",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "witness_final_case": "fatha_on_final_ra_in_both_scans",
+        "printed_example_partial_vocalization": "الْأَصْغرَ"
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -209,19 +211,22 @@
         "pdf_page": 189,
         "print_column": "left",
         "print_segment": "left_top",
-        "status": "printed_headword_verified_example_final_case_ending_unresolved",
-        "checked_on": "2026-12-15",
-        "examples_status": "printed_example_final_case_ending_unresolved_editorial_example_checked",
+        "status": "printed_headword_verified_example_final_nasb_verified",
+        "checked_on": "2026-12-18",
+        "examples_status": "printed_example_final_nasb_verified_editorial_example_checked",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
-        "editorial_case_ending_not_printed": true
+        "editorial_internal_ghayn_vowel_completed": true
       },
       "example_evidence": [
-        "printed_example_final_case_ending_unresolved",
+        "printed_source_example_nasb_verified",
         "editorial_example_i3rab_reviewed"
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوي",
-        "https://ablibrary.net/book_content/b/5484/166?lang=ar"
+        "https://ablibrary.net/book_content/b/5484/166?lang=ar",
+        "https://turath.io/book/1046984?page=189",
+        "https://najafdesertlibrary.com/index.php/book/شرح_ابن_عقيل/v/1/p/166",
+        "https://www.quranicthought.com/wp-content/uploads/post_attachments/5fa40ea212ddd.pdf#page=136"
       ],
       "book_references": [],
       "source_group": "original_printed_bayna_page185_left_top_editorial"
