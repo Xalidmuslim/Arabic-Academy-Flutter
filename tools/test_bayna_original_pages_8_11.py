@@ -50,7 +50,9 @@ class PrintedPagesEightToEleven(unittest.TestCase):
                 self.assertEqual(proof["pdf_page"], e["source_provenance"]["pdf_page"])
                 self.assertEqual(proof["printed_page"], proof["pdf_page"] - 4)
                 self.assertEqual(proof["examples_status"],
-                                 "independently_authored_pending_separate_i3rab_review")
+                                 "independently_authored_and_i3rab_reviewed"
+                                 if e["id"] == "bayna_scan_v1_227"
+                                 else "independently_authored_pending_separate_i3rab_review")
                 if e["id"] == "bayna_scan_v1_223":
                     self.assertEqual(proof["status"], "printed_form_attested_within_article")
                     self.assertEqual(proof["printed_headword"], "أَرْمَل")

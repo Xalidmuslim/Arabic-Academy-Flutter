@@ -39,5 +39,8 @@ class RecheckPageThreePartTwo(unittest.TestCase):
                                 and r.get('printed_glossary_position') == 2
                                 for r in raw['book_references']
                             ))
-                            expected.append('عَرَضَ الْبَائِعُ أَثْوَابًا طَوِيلَةً.')
+                            self.assertIn('عَرَضَ الْبَائِعُ أَثْوَابًا طَوِيلَةً.', expected)
+                            self.assertEqual(len(expected), 2)
+                            self.assertEqual(raw['visual_verification']['examples_status'],
+                                             'independently_authored_and_i3rab_reviewed')
                         self.assertEqual(raw[left], expected)

@@ -96,6 +96,8 @@ class FirstPrintedPagesOriginalAudit(unittest.TestCase):
                     evidence["examples_status"],
                     "independently_authored_examples_i3rab_reviewed_20261205"
                     if page == 7 and x["arabic"] == "أُجُورٌ"
+                    else "independently_authored_and_i3rab_reviewed"
+                    if x["id"] == "bayna_scan_v1_036"
                     else "independently_authored_pending_separate_i3rab_review",
                 )
                 y = self.overlay[norm(x["arabic"])]

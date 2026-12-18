@@ -26,7 +26,10 @@ class RecheckPageElevenPartThree(unittest.TestCase):
                 self.assertIn(marker, ' '.join(raw[field]))
                 expected_examples = [r['ar'] for r in overlay[word]['examples']]
                 if word == "أَرْوِقَةٌ":
-                    expected_examples += ["سَكَنَ بَعْضُ الطُّلَّابِ فِي أَرْوِقَةِ الْأَزْهَرِ."]
+                    self.assertIn("سَكَنَ بَعْضُ الطُّلَّابِ فِي أَرْوِقَةِ الْأَزْهَرِ.", expected_examples)
+                    self.assertEqual(len(expected_examples), 3)
+                    self.assertEqual(raw["visual_verification"]["examples_status"],
+                                     "independently_authored_and_i3rab_reviewed")
                     ref, = raw['book_references']
                     self.assertEqual((ref['pdf_glossary_page'], ref['printed_glossary_position'],
                                       ref['pdf_lesson_page']), (219, 3, 119))
