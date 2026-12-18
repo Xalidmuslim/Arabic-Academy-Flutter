@@ -48443,19 +48443,31 @@
       "arabic": "وَقَى",
       "meaning_ar": "حَمَى شَخْصًا أَوْ شَيْئًا مِنَ الضَّرَرِ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَقِي"
+        "فِعْلٌ ثُلَاثِيٌّ لَفِيفٌ مَفْرُوقٌ مِنْ «و ق ي»: وَقَى يَقِي وِقَايَةً، وَالْأَمْرُ «قِ»، وَاسْمُ الْفَاعِلِ «وَاقٍ». يَتَعَدَّى إِلَى مَفْعُولَيْنِ أَوْ يُذْكَرُ الضَّرَرُ بَعْدَ «مِنْ»."
       ],
       "collocations": [
         "وَقَى مِنَ الْمَرَضِ"
       ],
       "examples_ar": [
-        "تَقِي النَّظَافَةُ مِنْ بَعْضِ الْأَمْرَاضِ."
+        "تَقِي النَّظَافَةُ مِنْ بَعْضِ الْأَمْرَاضِ.",
+        "وَقَاهُ اللَّهُ مِنَ الْمَكْرُوهِ.",
+        "فَوَقَاهُمُ اللَّهُ شَرَّ ذَلِكَ الْيَوْمِ."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "حَمَى",
+        "صَانَ",
+        "حَفِظَ: فِي مَعْنَى الْحِمَايَةِ."
+      ],
+      "antonyms": [
+        "عَرَّضَ لِلضَّرَرِ: مُقَابِلٌ سِيَاقِيٌّ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "فِي «وَقَاهُ اللَّهُ مِنَ الْمَكْرُوهِ» الْهَاءُ مَفْعُولٌ بِهِ، وَفِي الْآيَةِ «هُمْ» مَفْعُولٌ بِهِ أَوَّلُ وَ«شَرَّ» مَفْعُولٌ بِهِ ثَانٍ. وَفِي «تَقِي النَّظَافَةُ مِنْ بَعْضِ الْأَمْرَاضِ» «النَّظَافَةُ» فَاعِلٌ وَالْمَفْعُولُ بِهِ مَحْذُوفٌ لِعُمُومِ الْمَعْنَى.",
+      "sources": [
+        "https://turath.io/book/1046984?page=386",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وقي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura76-aya11.html"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -48478,6 +48490,35 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions; topic alignment only; not independently verified against print glossary"
         }
+      ],
+      "source_provenance": {
+        "printed_page": 382,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "76:11",
+        "scan_copy": "KTB_0126132",
+        "printed_headword": "وَقَى"
+      },
+      "visual_verification": {
+        "printed_page": 382,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
       ]
     },
     {
