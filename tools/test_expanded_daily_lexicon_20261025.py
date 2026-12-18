@@ -643,6 +643,7 @@ class ExpandedDailyLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سوي",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قبل",
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نسب",
+                    "https://turath.io/book/1046984?page=322",
                 ])
             elif entry["id"] == "editorial_daily_education_20261025_049":
                 p = entry["source_provenance"]
