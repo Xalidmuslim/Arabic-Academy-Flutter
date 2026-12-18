@@ -129,7 +129,7 @@
         "وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُودٌ",
         "حَسِبْتُ الْبَابَ مَفْتُوحًا."
       ],
-      "usage_note_ar": "«الْبَابَ» مَفْعُولٌ أَوَّلُ، وَ«مَفْتُوحًا» ثَانٍ. فِي الشَّاهِدِ «هُمْ» مَفْعُولٌ أَوَّلُ وَ«أَيْقَاظًا» ثَانٍ، وَ«وَهُمْ رُقُودٌ» جُمْلَةُ حَالٍ. «حَسِبَ» بِكَسْرِ السِّينِ غَيْرُ «حَسَبَ» بِفَتْحِهَا فِي الْعَدِّ.",
+      "usage_note_ar": "«الْبَابَ» مَفْعُولٌ أَوَّلُ، وَ«مَفْتُوحًا» ثَانٍ. فِي الشَّاهِدِ «هُمْ» مَفْعُولٌ أَوَّلُ وَ«أَيْقَاظًا» ثَانٍ، وَ«وَهُمْ رُقُودٌ» جُمْلَةُ حَالٍ. وَحَكَى ابْنُ دُرُسْتَوَيْهِ فِي مَعْنَى الظَّنِّ لُغَةَ «حَسَبَ يَحْسِبُ» عَلَى مِثَالِ «ضَرَبَ يَضْرِبُ»، وَهُوَ الضَّبْطُ الْوَارِدُ فِي قَائِمَةِ الْمُفْرَدَاتِ. وَلَا يُخْلَطُ بَيْنَهُ وَبَيْنَ «حَسَبَ يَحْسُبُ» فِي الْعَدِّ، أَوِ الِاسْمِ «حَسَبٌ» فِي «لِحَسَبِهَا».",
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -157,9 +157,27 @@
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حسب",
         "https://quran.com/18/18",
-        "https://islamweb.net/ar/library/content/122/1737/حسب"
+        "https://islamweb.net/ar/library/content/122/1737/حسب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=226",
+        "https://arabic-keyboard.info/books/ar/read-book/تصحيح-الفصيح-وشرحه",
+        "https://www.islamarchive.cc/ketab_content/4865/p-73"
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_index_position",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
+          "book": 4,
+          "part": 1,
+          "chapter": 3,
+          "index": 103,
+          "printed_glossary_position": 19,
+          "printed_glossary_page": 200,
+          "pdf_glossary_page": 218,
+          "printed_headword": "حَسَب / يَحْسِبُ",
+          "attribution_note": "Thematic and alphabetical lists print past sin with fatha and present sin with kasra. Ibn Durustawayh records this historical paradigm under supposing; Ibn Zanjala discusses the present vowel in the same sense. The lesson reads the distinct noun حَسَب in لِحَسَبِهَا; no lesson witness attributed."
+        }
+      ],
       "source_group": "original_printed_bayna_page117_editorial"
     },
     {

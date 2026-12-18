@@ -33,6 +33,7 @@ void main() {
       ('bayna_textbook_v4u03_016', 16, 'جَلَال', true),
       ('bayna_textbook_v4u03_017', 17, 'حَافِظَاتُ', true),
       ('bayna_textbook_v4u03_018', 18, 'حَتَّى', true),
+      ('bayna_print117_20261213_008', 19, 'حَسَب / يَحْسِبُ', false),
       ('l2u05_039', 20, 'حَفِظ / يَحْفَظُ', true),
       ('l2u03_005', 21, 'خَاطِبِ', true),
       ('l2u03_034', 22, 'خَطَب / يَخْطُبُ', true),
@@ -112,9 +113,6 @@ void main() {
             .map((ref) => ref['printed_glossary_position'] as int)
             .toList()
           ..sort();
-    expect(positions, [
-      for (var pos = 1; pos <= 68; pos++)
-        if (pos != 19) pos,
-    ]);
+    expect(positions, [for (var pos = 1; pos <= 68; pos++) pos]);
   });
 }
