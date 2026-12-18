@@ -193,7 +193,7 @@
         "السُّلْطَةُ أَوِ الْقُدْرَةُ عَلَى التَّصَرُّفِ فِي أَمْرٍ."
       ],
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ. مُثَنَّاهُ «يَدَانِ» رَفْعًا وَ«يَدَيْنِ» نَصْبًا وَجَرًّا. مِنْ جُمُوعِهِ «أَيْدٍ»، وَمَعَ «أَلْ» «الْأَيْدِي»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «ي د ي». التَّثْنِيَةُ «يَدَانِ» وَ«يَدَيْنِ»، وَمِنْ جُمُوعِهِ «أَيْدٍ» وَ«أَيَادٍ»."
       ],
       "collocations": [
         "فِي يَدِ الْمَدِيرِ",
@@ -201,11 +201,13 @@
       ],
       "examples_ar": [
         "هَذَا الْقَرَارُ فِي يَدِ الْمَدِيرِ.",
-        "غَسَلَ الطِّفْلُ يَدَيْهِ."
+        "غَسَلَ الطِّفْلُ يَدَيْهِ.",
+        "كُلْ بِيَدِكَ الْيُمْنَى.",
+        "تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«يَدَيْهِ» فِي الْمِثَالِ مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ؛ حُذِفَتْ نُونُ الْمُثَنَّى لِلْإِضَافَةِ. وَ«الْأَمْرُ فِي يَدِهِ» تَعْبِيرٌ عَنِ الْقُدْرَةِ عَلَى التَّصَرُّفِ، لَا عَنِ الْعُضْوِ.",
+      "usage_note_ar": "«يَدَيْهِ» فِي الْمِثَالِ مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ؛ حُذِفَتْ نُونُ الْمُثَنَّى لِلْإِضَافَةِ. وَ«الْأَمْرُ فِي يَدِهِ» تَعْبِيرٌ عَنِ الْقُدْرَةِ عَلَى التَّصَرُّفِ، لَا عَنِ الْعُضْوِ. «الْيُمْنَى» نَعْتٌ لِـ«يَدِ» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ. وَ«يَدَا» فِي الشَّاهِدِ فَاعِلٌ مَرْفُوعٌ بِالْأَلِفِ، وَحُذِفَتِ النُّونُ لِلْإِضَافَةِ. وَحَدُّ الْيَدِ فِي هَذَا الْكِتَابِ مِنَ الْمَنْكِبِ إِلَى أَطْرَافِ الْأَصَابِعِ؛ وَيُفْهَمُ الْمُرَادُ مِنْهَا بِالسِّيَاقِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -226,10 +228,41 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/اليد"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/اليد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يدى",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura111-aya1.html"
       ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "111:1",
+        "printed_headword": "يَدٌ"
+      },
+      "visual_verification": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "previous_editorial_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_004",
