@@ -580,28 +580,64 @@
     {
       "id": "editorial_linguistics_20261025_026",
       "arabic": "وَصْلٌ",
-      "meaning_ar": "مُتَابَعَةُ الْقِرَاءَةِ مِنْ كَلِمَةٍ إِلَى الَّتِي بَعْدَهَا دُونَ قَطْعِ الصَّوْتِ.",
+      "meaning_ar": "مُتَابَعَةُ الْقِرَاءَةِ مِنْ كَلِمَةٍ إِلَى الَّتِي بَعْدَهَا دُونَ قَطْعِ الصَّوْتِ.",
       "additional_meanings_ar": [
-        "رَبْطُ شَيْئَيْنِ بِبَعْضِهِمَا لِيَصِيرَا مُتَّصِلَيْنِ."
+        "رَبْطُ شَيْئَيْنِ بِبَعْضِهِمَا لِيَصِيرَا مُتَّصِلَيْنِ.",
+        "مَفْصِلٌ، أَيْ مَوْضِعٌ تَلْتَقِي فِيهِ عَظْمَتَانِ أَوْ أَكْثَرُ."
       ],
       "grammar": [
-        "اِسْمٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «و ص ل». يَأْتِي مَصْدَرًا لِـ«وَصَلَ»، وَيَأْتِي اِسْمًا لِلْمَفْصِلِ، وَفِي هَذَا الْمَعْنَى جَمْعُهُ «أَوْصَالٌ» عَلَى «أَفْعَالٍ»."
       ],
       "collocations": [
-        "الْوَصْلُ فِي الْقِرَاءَةِ"
+        "الْوَصْلُ فِي الْقِرَاءَةِ",
+        "أَوْصَالُ الشَّاةِ"
       ],
       "examples_ar": [
-        "قَرَأَ الطَّالِبُ الْجُمْلَةَ بِالْوَصْلِ."
+        "قَرَأَ الطَّالِبُ الْجُمْلَةَ بِالْوَصْلِ.",
+        "قَطَعَ الْجَزَّارُ أَوْصَالَ الشَّاةِ."
       ],
-      "usage_note_ar": "فِي التَّجْوِيدِ يَقَابِلُ الْوَصْلُ الْوَقْفَ، وَفِي الْحَيَاةِ يُسْتَعْمَلُ لِرَبْطِ الْأَشْيَاءِ.",
-      "synonyms": [],
+      "usage_note_ar": "فِي التَّجْوِيدِ يَقَابِلُ الْوَصْلُ الْوَقْفَ. أَمَّا فِي شَاهِدِ الْكِتَابِ فَالْمُرَادُ بِالْأَوْصَالِ الْمَفَاصِلُ: «الْجَزَّارُ» فَاعِلٌ، وَ«أَوْصَالَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الشَّاةِ» مُضَافٌ إِلَيْهِ. وَلَا يَدُلُّ «وَصْلٌ» فِي هَذَا الْمَعْنَى عَلَى وُصُولِ الْمُسَافِرِ.",
+      "synonyms": [
+        "رَبْطٌ: فِي وَصْلِ الشَّيْئَيْنِ.",
+        "مَفْصِلٌ: فِي مَعْنَى مَوْضِعِ الْتِقَاءِ الْعِظَامِ."
+      ],
       "antonyms": [
-        "وَقْفٌ"
+        "وَقْفٌ: فِي الْقِرَاءَةِ.",
+        "فَصْلٌ: فِي رَبْطِ الشَّيْئَيْنِ."
       ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل"
+      ],
       "source_group": "independently_written_advanced_arabic_lexicon",
-      "editorial_level_hint": 4
+      "editorial_level_hint": 4,
+      "source_provenance": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_anatomical_sense_and_its_example_only",
+        "printed_headword": "وَصْلٌ"
+      },
+      "visual_verification": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_anatomical_sense_and_its_example_only"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example"
+      ]
     },
     {
       "id": "editorial_linguistics_20261025_027",

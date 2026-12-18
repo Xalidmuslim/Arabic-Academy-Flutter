@@ -38,6 +38,14 @@ class AdvancedEditorialBatchTests(unittest.TestCase):
                     elif e["id"] == "editorial_methods_20261025_009":
                         self.assertEqual(e["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"])
                         self.assertEqual(e["source_provenance"]["printed_page"], 346)
+                    elif e["id"] == "editorial_linguistics_20261025_026":
+                        self.assertEqual(e["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وصل",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فصل",
+                        ])
+                        self.assertEqual(e["source_provenance"]["printed_page"], 380)
+                        self.assertEqual(e["source_provenance"]["evidence_scope"],
+                                         "standalone_headword_anatomical_sense_and_its_example_only")
                     else:
                         self.assertFalse(e["sources"], e["arabic"])
                 self.assertGreater(len(e["meaning_ar"]), 30)
