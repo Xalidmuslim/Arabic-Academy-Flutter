@@ -3212,26 +3212,61 @@
     {
       "id": "semantic_polysemy_20261025_058",
       "arabic": "وَزْنٌ",
-      "meaning_ar": "مِقْدَارٌ يَدُلُّ عَلَى ثِقَلِ الْجِسْمِ.",
+      "meaning_ar": "مِقْدَارٌ يَدُلُّ عَلَى ثِقَلِ الْجِسْمِ.",
       "additional_meanings_ar": [
-        "صِيغَةٌ تَتَكَوَّنُ عَلَى مِثَالِهَا الْكَلِمَةُ فِي عِلْمِ الصَّرْفِ."
+        "صِيغَةٌ تَتَكَوَّنُ عَلَى مِثَالِهَا الْكَلِمَةُ فِي عِلْمِ الصَّرْفِ.",
+        "عَمَلِيَّةُ تَقْدِيرِ ثِقَلِ شَيْءٍ بِالْمِيزَانِ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوْزَانٌ"
+        "اِسْمٌ مُذَكَّرٌ وَمَصْدَرٌ عَلَى «فَعْلٍ» مِنْ «و ز ن». يُقَالُ فِي الْمَقَادِيرِ وَالْمَوَازِينِ الصَّرْفِيَّةِ «أَوْزَانٌ». وَالطَّبْعُ يُحِيلُ فِي هَذَا الْمَوْضِعِ إِلَى «وَزَنَ»."
       ],
       "collocations": [
-        "الْوَزْنُ الصَّرْفِيُّ"
+        "الْوَزْنُ الصَّرْفِيُّ",
+        "وَزْنُ الْفَاكِهَةِ"
       ],
       "examples_ar": [
-        "وَزْنُ «كَاتِبٍ» هُوَ «فَاعِلٌ»."
+        "وَزْنُ «كَاتِبٍ» هُوَ «فَاعِلٌ».",
+        "رَأَيْتُ الْبَائِعَ يَزِنُ الْفَاكِهَةَ لِمَعْرِفَةِ وَزْنِهَا."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "ثِقَلٌ: مُقَارِبٌ فِي السِّيَاقِ الْمَادِّيِّ، لَا فِي الصَّرْفِ.",
+        "مِيزَانٌ صَرْفِيٌّ: فِي السِّيَاقِ الصَّرْفِيِّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "فِي الْمِيزَانِ نَقِيسُ الْوَزْنَ الْمَادِّيَّ، وَفِي الصَّرْفِ نَدْرُسُ أَوْزَانَ الْكَلِمَاتِ.",
+      "usage_note_ar": "فِي الْمِيزَانِ نَقِيسُ الْوَزْنَ الْمَادِّيَّ، وَفِي الصَّرْفِ نَدْرُسُ أَوْزَانَ الْكَلِمَاتِ. فِي مِثَالِ «كَاتِبٍ» «وَزْنُ» مُبْتَدَأٌ مُضَافٌ إِلَى اسْمِ اللَّفْظِ، وَ«هُوَ» ضَمِيرُ فَصْلٍ أَوْ مُبْتَدَأٌ ثَانٍ. وَبِنَاءُ «فَاعِلٌ» مَحْكِيٌّ عَلَى صُورَتِهِ. فِي مِثَالِ السُّوقِ «الْبَائِعَ» مَفْعُولٌ بِهِ، وَجُمْلَةُ «يَزِنُ الْفَاكِهَةَ» فِي مَحَلِّ نَصْبٍ حَالٌ.",
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزن"
+      ],
       "editorial_level_hint": 4,
-      "source_group": "independent_arabic_polysemy_unverified"
+      "source_group": "independent_arabic_polysemy_unverified",
+      "source_provenance": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "printed_cross_reference_with_editorial_expansion",
+        "printed_cross_reference": "وَزَنَ",
+        "printed_headword": "وَزْنٌ"
+      },
+      "visual_verification": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "printed_cross_reference_with_editorial_expansion"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "semantic_polysemy_20261025_059",
