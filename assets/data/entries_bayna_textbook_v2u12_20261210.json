@@ -1940,21 +1940,28 @@
         "أَدْبَرَ: فِي سِيَاقِ الْإِعْرَاضِ."
       ],
       "antonyms": [
-        "عَزَلَهُ: فِي مُقَابَلَةِ تَوْلِيَتِهِ."
+        "عَزَلَهُ: فِي مُقَابَلَةِ تَوْلِيَتِهِ.",
+        "أَقْبَلَ: فِي مُقَابَلَةِ الْإِدْبَارِ."
       ],
       "collocations": [
         "وَلَّاهُ إِدَارَةَ الْمَكْتَبِ",
         "وَلَّى عَنِ الطَّرِيقِ"
       ],
       "examples_ar": [
-        "وَلَّى الْمُدِيرُ خَالِدًا إِدَارَةَ الْمَكْتَبِ."
+        "وَلَّى الْمُدِيرُ خَالِدًا إِدَارَةَ الْمَكْتَبِ.",
+        "وَلَّى الظَّالِمُ مَدْحُورًا.",
+        "فَسَقَى لَهُمَا ثُمَّ تَوَلَّى إِلَى الظِّلِّ.",
+        "وَلَّاهُ النَّاسُ خَلِيفَةً عَلَيْهِمْ."
       ],
-      "usage_note_ar": "«خَالِدًا» وَ«إِدَارَةَ» مَفْعُولَانِ فِي الْمِثَالِ. وَ«وَلَّاهُ الْعَمَلَ» غَيْرُ «تَوَلَّى الْعَمَلَ»: فَالْأَوَّلُ أَسْنَدَ الْعَمَلَ إِلَى غَيْرِهِ، وَالثَّانِي قَامَ بِالْعَمَلِ نَفْسِهِ.",
+      "usage_note_ar": "«خَالِدًا» وَ«إِدَارَةَ» مَفْعُولَانِ فِي الْمِثَالِ. وَ«وَلَّاهُ الْعَمَلَ» غَيْرُ «تَوَلَّى الْعَمَلَ»: فَالْأَوَّلُ أَسْنَدَ الْعَمَلَ إِلَى غَيْرِهِ، وَالثَّانِي قَامَ بِالْعَمَلِ نَفْسِهِ. «مَدْحُورًا» حَالٌ، وَ«خَلِيفَةً» مَفْعُولٌ ثَانٍ. وَ«تَوَلَّى إِلَى الظِّلِّ» فِي الْآيَةِ مَعْنَاهُ انْصَرَفَ إِلَيْهِ، فَهُوَ شَاهِدٌ لِمَعْنَى الِانْصِرَافِ بِصِيغَةٍ أُخْرَى، لَا مِثَالٌ لِتَصْرِيفِ «وَلَّى».",
       "additional_meanings_ar": [
         "أَعْرَضَ أَوْ أَدْبَرَ، نَحْوَ «وَلَّى عَنْهُ»."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example",
+        "printed_quran_excerpt_related_derived_verb",
+        "printed_source_example"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1991,9 +1998,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=101",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولي",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya24.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 383,
+        "pdf_page": 385,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "28:24",
+        "printed_headword": "وَلَّى"
+      },
+      "visual_verification": {
+        "printed_page": 383,
+        "pdf_page": 385,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     }
   ]
 }

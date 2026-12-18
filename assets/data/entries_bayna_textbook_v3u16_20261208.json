@@ -3385,9 +3385,11 @@
       ],
       "examples_ar": [
         "حَمَلَ الْأَبُ وَلِيدَهُ بَيْنَ ذِرَاعَيْهِ.",
-        "نَامَ الْوَلِيدُ فِي سَرِيرِهِ."
+        "نَامَ الْوَلِيدُ فِي سَرِيرِهِ.",
+        "وَضَعَتِ الْأُمُّ وَلِيدَهَا بِجَانِبِهَا.",
+        "قَالَ أَلَمْ نُرَبِّكَ فِينَا وَلِيدًا."
       ],
-      "usage_note_ar": "«وَلَدٌ» أَعَمُّ مِنْ «وَلِيدٍ»؛ فَقَدْ يُقَالُ «وَلَدُهُ» لِمَنْ كَبِرَ. وَفِي عَنَاوِينِ التَّمْرِينِ «الْوَلِيدُ» وَصْفٌ لِلطِّفْلِ، وَلَيْسَ اسْمَهُ الشَّخْصِيَّ.",
+      "usage_note_ar": "«وَلَدٌ» أَعَمُّ مِنْ «وَلِيدٍ»؛ فَقَدْ يُقَالُ «وَلَدُهُ» لِمَنْ كَبِرَ. وَفِي عَنَاوِينِ التَّمْرِينِ «الْوَلِيدُ» وَصْفٌ لِلطِّفْلِ، وَلَيْسَ اسْمَهُ الشَّخْصِيَّ. «وَلِيدَهَا» مَفْعُولٌ بِهِ فِي الْمِثَالِ، وَ«وَلِيدًا» حَالٌ مِنَ الْكَافِ فِي «نُرَبِّكَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
@@ -3422,9 +3424,39 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=180",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الوليد"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الوليد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya18.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 383,
+        "pdf_page": 385,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "26:18",
+        "printed_headword": "وَلِيدٌ"
+      },
+      "visual_verification": {
+        "printed_page": 383,
+        "pdf_page": 385,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "previous_editorial_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ]
     },
     {
       "id": "bayna_textbook_v3u16_027",

@@ -2811,9 +2811,11 @@
         "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «و ل م»، وَجَمْعُهُ «وَلَائِمُ»."
       ],
       "examples_ar": [
-        "دَعَا الْمُضِيفُ أَصْدِقَاءَهُ إِلَى وَلِيمَةٍ."
+        "دَعَا الْمُضِيفُ أَصْدِقَاءَهُ إِلَى وَلِيمَةٍ.",
+        "أَقَامَ نَاصِرٌ وَلِيمَةً بِمُنَاسَبَةِ زَوَاجِهِ.",
+        "ضَمَّتِ الْوَلِيمَةُ كُلَّ مَا لَذَّ وَطَابَ مِنَ الطَّعَامِ."
       ],
-      "usage_note_ar": "«الْمُضِيفُ» فَاعِلٌ، وَ«أَصْدِقَاءَهُ» مَفْعُولٌ بِهِ، وَ«وَلِيمَةٍ» مَجْرُورٌ بِـ«إِلَى». وَالْوَلِيمَةُ طَعَامٌ تَكُونُ لَهُ دَعْوَةٌ، فَلَا تُسَمَّى كُلُّ وَجْبَةٍ وَلِيمَةً.",
+      "usage_note_ar": "«الْمُضِيفُ» فَاعِلٌ، وَ«أَصْدِقَاءَهُ» مَفْعُولٌ بِهِ، وَ«وَلِيمَةٍ» مَجْرُورٌ بِـ«إِلَى». وَالْوَلِيمَةُ طَعَامٌ تَكُونُ لَهُ دَعْوَةٌ، فَلَا تُسَمَّى كُلُّ وَجْبَةٍ وَلِيمَةً. «وَلِيمَةً» مَفْعُولٌ بِهِ لِـ«أَقَامَ». وَ«الْوَلِيمَةُ» فَاعِلٌ لِـ«ضَمَّتْ»، وَ«كُلَّ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ.",
       "collocations": [
         "وَلِيمَةُ الْعُرْسِ",
         "دَعْوَةٌ إِلَى وَلِيمَةٍ"
@@ -2824,7 +2826,9 @@
       "antonyms": [],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example",
+        "printed_source_example"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2863,7 +2867,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=174",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 383,
+        "pdf_page": 385,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "وَلِيمَةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 383,
+        "pdf_page": 385,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     }
   ]
 }
