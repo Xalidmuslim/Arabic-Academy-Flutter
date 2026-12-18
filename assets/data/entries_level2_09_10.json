@@ -1028,17 +1028,23 @@
       "arabic": "وَسِيلَةٌ",
       "meaning_ar": "شَيْءٌ نَسْتَعْمِلُهُ لِنَصِلَ إِلَى هَدَفٍ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَسَائِلُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِيلَةٍ» مِنْ «و س ل». جَمْعُهُ الْمَطْبُوعُ «وَسَائِلُ» عَلَى «فَعَائِلَ»، وَتَذْكُرُ الْمَعَاجِمُ أَيْضًا «وُسُلًا». وَ«وَسَائِلُ» مَمْنُوعٌ مِنَ الصَّرْفِ، فَيُجَرُّ بِالْكَسْرَةِ إِذَا أُضِيفَ، نَحْوَ «بِوَسَائِلِ النَّقْلِ»."
       ],
       "collocations": [
-        "وَسِيلَةُ اتِّصَالٍ"
+        "وَسِيلَةُ اتِّصَالٍ",
+        "وَسِيلَةُ النَّقْلِ",
+        "وَسِيلَةُ الْكِتَابَةِ"
       ],
       "examples_ar": [
-        "الْهَاتِفُ وَسِيلَةُ اتِّصَالٍ."
+        "الْهَاتِفُ وَسِيلَةُ اتِّصَالٍ.",
+        "أَيَّ وَسَائِلِ النَّقْلِ تَسْتَخْدِمُ؟"
       ],
-      "synonyms": [],
+      "synonyms": [
+        "طَرِيقَةٌ: إِذَا أُرِيدَ نَهْجٌ يُتَّبَعُ لِبُلُوغِ غَايَةٍ.",
+        "أَدَاةٌ: إِذَا أُرِيدَ شَيْءٌ يُسْتَعَانُ بِهِ فِي الْعَمَلِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "الْوَسِيلَةُ مَا يُسْتَعَانُ بِهِ، وَالْغَايَةُ مَا يُرَادُ بُلُوغُهُ؛ فَهُمَا طَرَفَانِ فِي الْمَعْنَى، وَلَيْسَا ضِدَّيْنِ. وَفِي السُّؤَالِ «أَيَّ» مَفْعُولٌ بِهِ مُقَدَّمٌ، وَ«وَسَائِلِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ، وَ«النَّقْلِ» مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -1063,7 +1069,41 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسل",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طريق",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هدف"
+      ],
+      "source_provenance": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_fragments": [
+          "وَسِيلَةُ النَّقْلِ",
+          "وَوَسِيلَةُ الْكِتَابَةِ"
+        ],
+        "printed_headword": "وَسِيلَةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example"
+      ]
     },
     {
       "id": "l2u09_013",
