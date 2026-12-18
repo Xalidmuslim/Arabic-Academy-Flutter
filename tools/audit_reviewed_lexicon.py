@@ -156,6 +156,14 @@ def main():
             assert proof["printed_headword"] == "أَجْرٌ"
             assert prov["text_status"] == "plural_attested_under_singular_headword_not_separate_headword"
             assert article["visual_verification"] == proof
+        elif proof.get("status") == "attested_print_kasra_modern_dictionary_fatha_retained":
+            assert entry["id"] == "bayna_scan_v1_287"
+            assert (prov["pdf_page"], prov["printed_page"]) == (18, 14)
+            assert entry["arabic"] == "إِسْمَنْتٌ"
+            assert proof["printed_headword"] == prov["printed_headword"] == "إِسْمِنْت"
+            assert proof["examples_status"] == "independently_authored_and_i3rab_reviewed"
+            assert article["visual_verification"] == proof
+            assert prov["text_status"] == proof["status"]
         elif prov["pdf_page"] >= 14:
             assert prov["text_status"] == "arabic_first_pass_page_inspected_pending_independent_proofread"
         assert entry["arabic"] in original

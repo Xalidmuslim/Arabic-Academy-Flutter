@@ -51,6 +51,12 @@ class OriginalPrintedPages12To15(unittest.TestCase):
                     self.assertEqual(proof["previous_standalone_attribution"]["printed_headword"], "أُسَر")
                     self.assertEqual(self.overlays[canon(e["arabic"])]["visual_verification"], proof)
                     continue
+                if e["id"] == "bayna_scan_v1_287":
+                    self.assertEqual(proof["status"], "attested_print_kasra_modern_dictionary_fatha_retained")
+                    self.assertEqual(proof["printed_headword"], canon("إِسْمِنْت"))
+                    self.assertEqual(proof["examples_status"], "independently_authored_and_i3rab_reviewed")
+                    self.assertEqual(self.overlays[canon(e["arabic"])]["visual_verification"], proof)
+                    continue
                 self.assertEqual(proof["examples_status"],"independently_authored_pending_separate_i3rab_review")
                 if e["arabic"]=="أَسْمَعَ":
                     self.assertEqual(proof["status"],MISMATCH_STATUS)
