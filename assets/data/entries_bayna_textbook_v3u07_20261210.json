@@ -1650,26 +1650,30 @@
       "arabic": "وَفَاةٌ",
       "meaning_ar": "مَوْتُ الشَّخْصِ وَانْقِضَاءُ حَيَاتِهِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ مِنْ «و ف ي» عَلَى «فَعَلَةٍ» فِي الْأَصْلِ، وَقَدْ أُعِلَّتْ لَامُهُ، وَجَمْعُهُ «وَفَيَاتٌ». وَيُقَالُ لِلْمَوْتِ: «تُوُفِّيَ فُلَانٌ»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «و ف ي». جَمْعُهُ «وَفَيَاتٌ»، بِفَتْحِ الْفَاءِ، لَا «وَفِيَّاتٌ»."
       ],
       "examples_ar": [
-        "نَشَرَتِ الصَّحِيفَةُ خَبَرَ وَفَاةِ الْكَاتِبِ."
+        "نَشَرَتِ الصَّحِيفَةُ خَبَرَ وَفَاةِ الْكَاتِبِ.",
+        "أُعْلِنَتْ وَفَاةُ الرَّئِيسِ لَيْلَةَ أَمْسِ.",
+        "رَدَّ حُقُوقَ النَّاسِ قَبْلَ وَفَاتِهِ."
       ],
-      "usage_note_ar": "«الصَّحِيفَةُ» فَاعِلٌ، وَ«خَبَرَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«وَفَاةِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْكَاتِبِ». وَالْوَفَاةُ فِي الْأَخْبَارِ مَوْتٌ؛ أَمَّا اِتِّصَالُ لَفْظِ «التَّوَفِّي» بِالنَّوْمِ فَلَهُ سِيَاقُهُ الْخَاصُّ.",
+      "usage_note_ar": "«الصَّحِيفَةُ» فَاعِلٌ، وَ«خَبَرَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«وَفَاةِ» مُضَافٌ إِلَيْهِ وَهُوَ مُضَافٌ إِلَى «الْكَاتِبِ». وَالْوَفَاةُ فِي الْأَخْبَارِ مَوْتٌ؛ أَمَّا اِتِّصَالُ لَفْظِ «التَّوَفِّي» بِالنَّوْمِ فَلَهُ سِيَاقُهُ الْخَاصُّ. فِي «أُعْلِنَتْ وَفَاةُ الرَّئِيسِ» الْفِعْلُ مَبْنِيٌّ لِلْمَجْهُولِ وَ«وَفَاةُ» نَائِبُ فَاعِلٍ. وَفِي «قَبْلَ وَفَاتِهِ» «وَفَاتِهِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ.",
       "collocations": [
         "خَبَرُ الْوَفَاةِ",
-        "تَارِيخُ الْوَفَاةِ"
+        "تَارِيخُ الْوَفَاةِ",
+        "وَفَاةُ الرَّئِيسِ"
       ],
       "synonyms": [
-        "مَوْتٌ: فِي الِاسْتِعْمَالِ الْمُعْتَادِ.",
-        "رَحِيلٌ: عَلَى سَبِيلِ التَّلَطُّفِ فِي النَّعْيِ."
+        "مَوْتٌ: فِي مَعْنَى انْقِضَاءِ حَيَاةِ الشَّخْصِ."
       ],
       "antonyms": [
         "حَيَاةٌ: فِي مُقَابَلَةِ الْمَوْتِ."
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example",
+        "printed_source_example"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1706,9 +1710,32 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_1.pdf#page=154",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وفي",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/موت"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 381,
+        "pdf_page": 384,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "وَفَاةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 381,
+        "pdf_page": 384,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     }
   ]
 }
