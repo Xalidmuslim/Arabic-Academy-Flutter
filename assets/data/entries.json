@@ -26360,19 +26360,22 @@
       "collocations": [
         "وَظِيفَةٌ جَدِيدَةٌ",
         "تَقَدَّمَ لِوَظِيفَةٍ",
-        "وَظِيفَةُ الْقَلْبِ"
+        "وَظِيفَةُ الْقَلْبِ",
+        "وَظِيفَةُ الْوَالِدِ"
       ],
       "examples_ar": [
         "وَجَدْتُ وَظِيفَةً فِي الْمُسْتَشْفَى.",
         "حَصَلَتِ الْمُهَنْدِسَةُ عَلَى وَظِيفَةٍ فِي الشَّرِكَةِ.",
-        "مِنْ وَظَائِفِ الْقَلْبِ ضَخُّ الدَّمِ."
+        "مِنْ وَظَائِفِ الْقَلْبِ ضَخُّ الدَّمِ.",
+        "مَا وَظِيفَةُ وَالِدِكَ؟"
       ],
       "synonyms": [
         "عَمَلٌ: فِي مَا يُؤَدِّيهِ الْمُوَظَّفُ.",
-        "مَهَمَّةٌ: فِيمَا يُنَاطُ بِشَخْصٍ أَوْ شَيْءٍ."
+        "مَهَمَّةٌ: فِيمَا يُنَاطُ بِشَخْصٍ أَوْ شَيْءٍ.",
+        "مِهْنَةٌ: فِي سِيَاقِ جِنْسِ الْعَمَلِ الَّذِي يُمَارِسُهُ الشَّخْصُ."
       ],
       "antonyms": [],
-      "usage_note_ar": "قَدْ تَدُلُّ «وَظِيفَةٌ» عَلَى عَمَلٍ مَأْجُورٍ، وَقَدْ تَدُلُّ عَلَى دَوْرٍ أَوْ مَهَمَّةٍ. وَفِي مَوْضِعِهَا فِي دَرْسِ عَمَلِ الْمَرْأَةِ يَرِدُ اللَّفْظُ فِي عَرْضِ رَأْيٍ، وَلَا يَلْزَمُ مِنْهُ ذِكْرُ أَجْرٍ.",
+      "usage_note_ar": "قَدْ تَدُلُّ «وَظِيفَةٌ» عَلَى عَمَلٍ مَأْجُورٍ، وَقَدْ تَدُلُّ عَلَى دَوْرٍ أَوْ مَهَمَّةٍ. وَفِي مَوْضِعِهَا فِي دَرْسِ عَمَلِ الْمَرْأَةِ يَرِدُ اللَّفْظُ فِي عَرْضِ رَأْيٍ، وَلَا يَلْزَمُ مِنْهُ ذِكْرُ أَجْرٍ. فِي «مَا وَظِيفَةُ وَالِدِكَ؟» «مَا» اسْمُ اسْتِفْهَامٍ، وَ«وَظِيفَةُ» رَأْسُ إِضَافَةٍ، وَ«وَالِدِكَ» مُضَافٌ إِلَيْهِ.",
       "additional_meanings_ar": [
         "دَوْرٌ أَوْ مَهَمَّةٌ يُؤَدِّيهَا شَخْصٌ أَوْ شَيْءٌ، وَلَوْ لَمْ تَكُنْ عَمَلًا مَأْجُورًا."
       ],
@@ -26416,6 +26419,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=229",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=153",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وظف"
+      ],
+      "source_provenance": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_profession_sense_and_its_example_only",
+        "printed_headword": "وَظِيفَةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_profession_sense_and_its_example_only"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example"
       ]
     },
     {
@@ -64474,21 +64505,30 @@
     {
       "id": "l2u06_026",
       "arabic": "وَظَّفَ",
-      "meaning_ar": "جَعَلَ شَخْصًا يَعْمَلُ فِي مُؤَسَّسَةٍ مُقَابِلَ أَجْرٍ.",
+      "meaning_ar": "جَعَلَ شَخْصًا يَعْمَلُ فِي مُؤَسَّسَةٍ مُقَابِلَ أَجْرٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يُوَظِّفُ"
+        "فِعْلٌ مُزِيدٌ بِالتَّضْعِيفِ عَلَى «فَعَّلَ» مِنْ «و ظ ف». «وَظَّفَ يُوَظِّفُ تَوْظِيفًا» وَأَمْرُهُ «وَظِّفْ»، وَاسْمُ الْفَاعِلِ «مُوَظِّفٌ»، وَاسْمُ الْمَفْعُولِ «مُوَظَّفٌ». يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ."
       ],
       "collocations": [
-        "وَظَّفَ عَامِلًا"
+        "وَظَّفَ عَامِلًا",
+        "وَظَّفَ مُحَاسِبًا جَدِيدًا"
       ],
       "examples_ar": [
-        "وَظَّفَتِ الشَّرِكَةُ مُحَاسِبًا."
+        "وَظَّفَتِ الشَّرِكَةُ مُحَاسِبًا.",
+        "وَظَّفَتِ الشَّرِكَةُ مُحَاسِبًا جَدِيدًا."
       ],
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "عَيَّنَ: فِي مَعْنَى إِسْنَادِ وَظِيفَةٍ إِلَى شَخْصٍ."
+      ],
+      "antonyms": [
+        "فَصَلَ مِنَ الْعَمَلِ: فِي مُقَابَلَةِ التَّعْيِينِ فِي وَظِيفَةٍ."
+      ],
       "additional_meanings_ar": [],
-      "usage_note_ar": "",
-      "sources": [],
+      "usage_note_ar": "«مُوَظِّفٌ» بِكَسْرِ الظَّاءِ الْمُشَدَّدَةِ لِمَنْ يُسْنِدُ الْعَمَلَ، وَ«مُوَظَّفٌ» بِفَتْحِهَا لِمَنْ أُسْنِدَ إِلَيْهِ. «الشَّرِكَةُ» فَاعِلٌ، وَ«مُحَاسِبًا» مَفْعُولٌ بِهِ، وَ«جَدِيدًا» نَعْتٌ مَنْصُوبٌ.",
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وظف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عين"
+      ],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
         "source_type": "curated_topic_candidate_unverified",
@@ -64511,6 +64551,32 @@
           "official_end_glossary_checked": false,
           "attribution_note": "Original Arabic definitions, topic-guided candidate, not a copied licensed glossary"
         }
+      ],
+      "source_provenance": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "وَظَّفَ"
+      },
+      "visual_verification": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "left",
+        "print_segment": "left_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example"
       ]
     },
     {
