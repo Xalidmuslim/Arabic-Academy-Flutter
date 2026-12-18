@@ -2258,21 +2258,24 @@
       "arabic": "وُضُوءٌ",
       "meaning_ar": "طَهَارَةٌ بِالْمَاءِ تُغْسَلُ فِيهَا أَعْضَاءٌ مُعَيَّنَةٌ وَيُمْسَحُ فِيهَا الرَّأْسُ، وَهِيَ مَعْرُوفَةٌ فِي سِيَاقِ الصَّلَاةِ.",
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «و ض أ»، وَهُوَ اسْمٌ لِفِعْلِ التَّوَضُّؤِ. يُكْتَبُ بِهَمْزَةٍ مُفْرَدَةٍ بَعْدَ وَاوِ الْمَدِّ."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «و ض أ». «الْوُضُوءُ» بِضَمِّ الْوَاوِ لِفِعْلِ التَّطَهُّرِ، وَ«التَّوَضُّؤُ» مَصْدَرُ «تَوَضَّأَ»."
       ],
       "synonyms": [
-        "تَوَضُّؤٌ: فِي الدَّلَالَةِ عَلَى الْفِعْلِ."
+        "تَوَضُّؤٌ: فِي مَعْنَى فِعْلِ الطَّهَارَةِ الْمَخْصُوصَةِ."
       ],
       "antonyms": [],
       "collocations": [
         "مَاءُ الْوُضُوءِ",
-        "أَعْضَاءُ الْوُضُوءِ"
+        "أَعْضَاءُ الْوُضُوءِ",
+        "إِسْبَاغُ الْوُضُوءِ"
       ],
       "examples_ar": [
         "قَرَأَ الطَّالِبُ بَابَ الْوُضُوءِ.",
-        "يَغْسِلُ الْمُتَوَضِّئُ وَجْهَهُ بِالْمَاءِ."
+        "يَغْسِلُ الْمُتَوَضِّئُ وَجْهَهُ بِالْمَاءِ.",
+        "لَا صَلَاةَ بِلَا وُضُوءٍ.",
+        "إِسْبَاغُ الْوُضُوءِ عَلَى الْمَكَارِهِ."
       ],
-      "usage_note_ar": "يُفَرَّقُ فِي الِاسْتِعْمَالِ الْمَشْهُورِ بَيْنَ «وُضُوءٍ» بِالضَّمِّ لِلْفِعْلِ وَ«وَضُوءٍ» بِالْفَتْحِ لِلْمَاءِ الَّذِي يُتَوَضَّأُ بِهِ. وَ«الْغُسْلُ» لَيْسَ مُرَادِفًا لِلْوُضُوءِ وَلَا ضِدًّا لَهُ.",
+      "usage_note_ar": "فِي الِاسْتِعْمَالِ الْمَشْهُورِ، الضَّمُّ فِي «الْوُضُوءِ» لِلْفِعْلِ، وَالْفَتْحُ فِي «الْوَضُوءِ» لِلْمَاءِ الَّذِي يُتَوَضَّأُ بِهِ. وَنُقِلَ الْفَتْحُ أَيْضًا فِي مَعْنَى الْفِعْلِ فِي «لِسَانِ الْعَرَبِ». «صَلَاةَ» اسْمُ «لَا» النَّافِيَةِ لِلْجِنْسِ، وَ«وُضُوءٍ» مَجْرُورٌ بِالْبَاءِ فِي «بِلَا وُضُوءٍ». وَ«الْوُضُوءِ» مُضَافٌ إِلَيْهِ فِي «إِسْبَاغُ الْوُضُوءِ».",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2309,9 +2312,40 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=53",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضأ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضأ",
+        "https://www.islamweb.com/ar/library/content/122/9060/وضأ",
+        "https://sunnah.com/muslim:251a"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "Muslim 251a",
+        "printed_headword": "وُضُوءٌ"
+      },
+      "visual_verification": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example",
+        "printed_hadith_excerpt_primary_compared"
+      ]
     }
   ]
 }
