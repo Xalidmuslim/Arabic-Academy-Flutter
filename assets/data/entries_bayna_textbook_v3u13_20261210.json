@@ -3710,15 +3710,18 @@
       "arabic": "وَعَظَ",
       "meaning_ar": "نَصَحَ وَذَكَّرَ بِمَا يَحْمِلُ عَلَى الْخَيْرِ وَيَصْرِفُ عَنِ الشَّرِّ.",
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مِثَالٌ وَاوِيٌّ مِنْ «و ع ظ». الْمُضَارِعُ «يَعِظُ» وَحُذِفَتْ مِنْهُ الْوَاوُ، وَالْمَصْدَرُ «وَعْظٌ» وَ«مَوْعِظَةٌ»، وَالْأَمْرُ «عِظْ»، وَاسْمُ الْفَاعِلِ «وَاعِظٌ»، وَاسْمُ الْمَفْعُولِ «مَوْعُوظٌ». يَتَعَدَّى بِنَفْسِهِ."
+        "فِعْلٌ ثُلَاثِيٌّ مِثَالٌ وَاوِيٌّ عَلَى «فَعَلَ يَفْعِلُ» مِنْ «و ع ظ»: «وَعَظَ يَعِظُ وَعْظًا وَعِظَةً»، وَالْأَمْرُ «عِظْ»، وَاسْمُ الْفَاعِلِ «وَاعِظٌ»، وَاسْمُ الْمَفْعُولِ «مَوْعُوظٌ». يَتَعَدَّى إِلَى الشَّخْصِ بِنَفْسِهِ وَإِلَى مَضْمُونِ الْوَعْظِ بِالْبَاءِ."
       ],
       "examples_ar": [
-        "وَعَظَ الْأَبُ ابْنَهُ بِرِفْقٍ."
+        "وَعَظَ الْأَبُ ابْنَهُ بِرِفْقٍ.",
+        "يَعِظُنَا إِمَامُ الْمَسْجِدِ بِمَا يُصْلِحُ دِينَنَا وَدُنْيَانَا.",
+        "وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ وَهُوَ يَعِظُهُ."
       ],
-      "usage_note_ar": "«الْأَبُ» فَاعِلٌ، وَ«ابْنَهُ» مَفْعُولٌ بِهِ، وَ«رِفْقٍ» مَجْرُورٌ بِالْبَاءِ. وَالْوَعْظُ نُصْحٌ فِيهِ تَذْكِيرٌ، وَلَا يَسْتَلْزِمُ تَوْبِيخًا.",
+      "usage_note_ar": "«الْأَبُ» فَاعِلٌ، وَ«ابْنَهُ» مَفْعُولٌ بِهِ، وَ«رِفْقٍ» مَجْرُورٌ بِالْبَاءِ. وَالْوَعْظُ نُصْحٌ فِيهِ تَذْكِيرٌ، وَلَا يَسْتَلْزِمُ تَوْبِيخًا. وَفِي «يَعِظُنَا إِمَامُ الْمَسْجِدِ» «نَا» مَفْعُولٌ بِهِ، وَ«إِمَامُ» فَاعِلٌ. وَفِي الْآيَةِ جُمْلَةُ «وَهُوَ يَعِظُهُ» حَالٌ مِنْ «لُقْمَانَ».",
       "collocations": [
         "وَعَظَهُ بِرِفْقٍ",
-        "وَعَظَهُ مَوْعِظَةً"
+        "وَعَظَهُ مَوْعِظَةً",
+        "وَعَظَ النَّاسَ بِالْخَيْرِ"
       ],
       "synonyms": [
         "نَصَحَهُ",
@@ -3729,7 +3732,9 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3766,9 +3771,33 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=201",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=108",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعظ"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وعظ",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura31-aya13.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 381,
+        "pdf_page": 384,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "31:13",
+        "printed_headword": "وَعَظَ"
+      },
+      "visual_verification": {
+        "printed_page": 381,
+        "pdf_page": 384,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     }
   ]
 }
