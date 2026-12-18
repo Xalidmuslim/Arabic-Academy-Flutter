@@ -10516,19 +10516,27 @@
       "id": "l1u3_024",
       "arabic": "يَوْمٌ",
       "meaning_ar": "وَقْتٌ يَشْمَلُ النَّهَارَ وَاللَّيْلَ، وَمُدَّتُهُ أَرْبَعٌ وَعِشْرُونَ سَاعَةً.",
-      "synonyms": [],
-      "antonyms": [],
+      "synonyms": [
+        "نَهَارٌ: فِي مُقَابَلَةِ اللَّيْلِ دُونَ الْيَوْمِ التَّقْوِيمِيِّ."
+      ],
+      "antonyms": [
+        "لَيْلٌ: فِي السِّيَاقِ الَّذِي يُرَادُ فِيهِ النَّهَارُ فَقَطْ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَيَّامٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ي و م». مُثَنَّاهُ «يَوْمَانِ» وَ«يَوْمَيْنِ»، وَجَمْعُهُ «أَيَّامٌ». وَيَرِدُ ظَرْفَ زَمَانٍ."
       ],
       "collocations": [
         "يَوْمُ الْجُمُعَةِ"
       ],
       "examples_ar": [
-        "نَذْهَبُ إِلَى الْجَامِعَةِ كُلَّ يَوْمٍ."
+        "نَذْهَبُ إِلَى الْجَامِعَةِ كُلَّ يَوْمٍ.",
+        "الْجُمُعَةُ أَفْضَلُ أَيَّامِ الْأُسْبُوعِ.",
+        "فِي الْأُسْبُوعِ سَبْعَةُ أَيَّامٍ."
       ],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "يَخْتَلِفُ الْيَوْمُ التَّقْوِيمِيُّ عَنِ النَّهَارِ؛ وَتَذْكُرُ الْمَعَاجِمُ أَيْضًا طُلُوعَ الشَّمْسِ فِي تَعْرِيفِ النَّهَارِ. «الْجُمُعَةُ» مُبْتَدَأٌ وَ«أَفْضَلُ» خَبَرٌ مُضَافٌ، وَ«سَبْعَةُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«أَيَّامٍ» تَمْيِيزٌ مَجْرُورٌ بِالْإِضَافَةِ.",
+      "additional_meanings_ar": [
+        "فَتْرَةُ النَّهَارِ، وَعَبَّرَ عَنْهَا الْكِتَابُ بِالْوَقْتِ مِنْ طُلُوعِ الْفَجْرِ إِلَى غُرُوبِ الشَّمْسِ."
+      ],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -10566,7 +10574,36 @@
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يوم",
+        "https://ablibrary.net/book_content/b/2652/515?lang=ar"
+      ],
+      "source_provenance": {
+        "printed_page": 385,
+        "pdf_page": 387,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "يَوْمٌ"
+      },
+      "visual_verification": {
+        "printed_page": 385,
+        "pdf_page": 387,
+        "print_column": "right",
+        "print_segment": "right_tail",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "printed_source_example",
+        "printed_source_example"
       ]
     },
     {

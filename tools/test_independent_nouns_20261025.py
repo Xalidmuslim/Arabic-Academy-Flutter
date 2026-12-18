@@ -1770,6 +1770,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يبس",
                             "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya43.html",
                         ])
+                    elif entry["id"] == "ind_noun_environment_20261026_054":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (385, 387, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبع",
+                            "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya90.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
