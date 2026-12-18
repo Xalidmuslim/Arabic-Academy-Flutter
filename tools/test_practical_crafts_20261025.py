@@ -43,6 +43,14 @@ class PracticalCraftCorpusTests(unittest.TestCase):
                     "https://quran.ksu.edu.sa/tafseer/katheer/sura3-aya28.html",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya30.html",
                 ])
+            elif item["id"] == "editorial_crafts_20261025_002":
+                provenance = item["source_provenance"]
+                self.assertEqual((provenance["printed_page"], provenance["pdf_page"], provenance["print_column"]), (377, 380, "right"))
+                self.assertEqual(item["sources"], [
+                    "https://www.arabicterminology.com/content/وَرْشَة-مفرد",
+                    "https://almustashar.ksaa.gov.sa/bank/6862",
+                ])
+                self.assertEqual(item["example_evidence"], ["printed_source_example", "editorial_example_i3rab_reviewed"])
             elif item["id"] == "editorial_crafts_20261025_060":
                 self.assertEqual(item["sources"], [
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لصق",

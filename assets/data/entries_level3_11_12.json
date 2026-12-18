@@ -1912,18 +1912,32 @@
       "arabic": "وَرَدَ",
       "meaning_ar": "جَاءَ ذِكْرُ شَيْءٍ فِي كَلَامٍ أَوْ كِتَابٍ.",
       "grammar": [
-        "فِعْلٌ؛ الْمُضَارِعُ يَرِدُ"
+        "فِعْلٌ ثُلَاثِيٌّ مُجَرَّدٌ، مِثَالٌ وَاوِيٌّ مِنْ «و ر د». «وَرَدَ يَرِدُ وُرُودًا»، وَالْأَمْرُ «رِدْ»، وَاسْمُ الْفَاعِلِ «وَارِدٌ» وَالْمَفْعُولِ عِنْدَ التَّعَدِّي «مَوْرُودٌ». يَتَعَدَّى بِنَفْسِهِ فِي «وَرَدَ الْمَاءَ»، وَتُذْكَرُ جِهَةُ الْوُصُولِ بِـ«إِلَى»، وَمَوْضِعُ الذِّكْرِ بِـ«فِي»."
       ],
       "collocations": [
-        "وَرَدَ فِي الْمَثَلِ"
+        "وَرَدَ فِي الْمَثَلِ",
+        "وَرَدَ الْمَاءَ",
+        "وَرَدَتْ إِلَيْنَا رِسَالَةٌ"
       ],
       "examples_ar": [
+        "وَرَدَتْ إِلَيْنَا مَجْمُوعَةٌ مِنَ الرَّسَائِلِ.",
+        "وَلَمَّا وَرَدَ مَاءَ مَدْيَنَ وَجَدَ عَلَيْهِ أُمَّةً مِنَ النَّاسِ يَسْقُونَ",
         "وَرَدَ هَذَا الْمَثَلُ فِي كِتَابٍ قَدِيمٍ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "synonyms": [
+        "ذُكِرَ: فِي سِيَاقِ النُّصُوصِ.",
+        "جَاءَ وَوَصَلَ: فِي مَعْنَى الْوُصُولِ.",
+        "بَلَغَ الْمَاءَ: فِي شَاهِدِ مَدْيَنَ."
+      ],
+      "antonyms": [
+        "غَادَرَ: فِي مُقَابَلَةِ الْوُصُولِ إِلَى مَكَانٍ، لَا فِي سِيَاقِ النُّصُوصِ.",
+        "صَدَرَ عَنِ الْمَاءِ: فِي مُقَابَلَةِ وُرُودِهِ."
+      ],
+      "usage_note_ar": "«مَجْمُوعَةٌ» فَاعِلٌ مُؤَخَّرٌ فِي مِثَالِ الرَّسَائِلِ، وَ«إِلَيْنَا» جَارٌّ وَمَجْرُورٌ. وَفِي الشَّاهِدِ «مَاءَ» مَفْعُولٌ بِهِ، وَ«مَدْيَنَ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْفَتْحَةِ لِمَنْعِ الصَّرْفِ، وَ«أُمَّةً» مَفْعُولٌ بِهِ لِـ«وَجَدَ». وَ«هَذَا» فَاعِلٌ فِي مِثَالِ الْمَثَلِ، وَ«الْمَثَلُ» بَدَلٌ، وَ«قَدِيمٍ» نَعْتٌ مَجْرُورٌ. «أَوْرَدَ الْمَثَلَ» أَيْ ذَكَرَهُ، وَ«وَرَدَ الْمَثَلُ» أَيْ جَاءَ ذِكْرُهُ.",
+      "additional_meanings_ar": [
+        "وَصَلَ شَخْصٌ أَوْ شَيْءٌ إِلَى مَكَانٍ أَوْ إِلَى جِهَةٍ.",
+        "بَلَغَ الْمَاءَ أَوْ مَوْضِعَهُ."
+      ],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
         "source_url": "https://dokumen.pub/arabic-between-your-hands-textbook-al-arabiya-bayn-yadayk-3-9960415333.html",
@@ -1947,7 +1961,40 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ورد",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura28-aya23.html"
+      ],
+      "source_provenance": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "right",
+        "print_segment": "right",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_present": "يَرِدُ",
+        "printed_masdar": "وُرُودٌ",
+        "quran_reference": "28:23",
+        "printed_headword": "وَرَدَ"
+      },
+      "visual_verification": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "right",
+        "print_segment": "right",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u11_028",

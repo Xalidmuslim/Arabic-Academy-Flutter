@@ -1254,7 +1254,7 @@
       "examples_ar": [
         "صُنِعَ الْوَرَقُ مِنْ أَلْيَافٍ نَبَاتِيَّةٍ."
       ],
-      "usage_note_ar": "«الْوَرَقِ» فِي «صِنَاعَةُ الْوَرَقِ» مُضَافٌ إِلَيْهِ، وَ«الْوَرَقُ» فِي الْمِثَالِ نَائِبُ فَاعِلٍ مَرْفُوعٌ. «وَرَقَةٌ» وَاحِدَةٌ تُعَدُّ، وَ«وَرَقٌ» يُطْلَقُ عَلَى الْمَادَّةِ أَوْ عَلَى جِنْسِ الْأَوْرَاقِ. وَ«وَرِقٌ» بِكَسْرِ الرَّاءِ مِنْ أَسْمَاءِ الْفِضَّةِ، لَا هَذِهِ الْمَادَّةُ. لَا ضِدَّ لَفْظِيًّا لِلْوَرَقِ وَلَا مُرَادِفَ تَامًّا لِوَرَقِ الشَّجَرِ.",
+      "usage_note_ar": "«الْوَرَقِ» فِي «صِنَاعَةُ الْوَرَقِ» مُضَافٌ إِلَيْهِ، وَ«الْوَرَقُ» فِي الْمِثَالِ نَائِبُ فَاعِلٍ مَرْفُوعٌ. «وَرَقَةٌ» وَاحِدَةٌ تُعَدُّ، وَ«وَرَقٌ» يُطْلَقُ عَلَى الْمَادَّةِ أَوْ عَلَى جِنْسِ الْأَوْرَاقِ. وَ«وَرِقٌ» بِكَسْرِ الرَّاءِ مِنْ أَسْمَاءِ الْفِضَّةِ، لَا هَذِهِ الْمَادَّةُ. لَا ضِدَّ لَفْظِيًّا لِلْوَرَقِ وَلَا مُرَادِفَ تَامًّا لِوَرَقِ الشَّجَرِ. وَيُحِيلُ الْمُعْجَمُ الْمَطْبُوعُ مِنْ «وَرَقٍ» إِلَى «وَرَقَةٍ». وَلَا يُخْلَطُ «وَرَقٌ» بِـ«وُرْقٍ» جَمْعِ «أَوْرَقَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=219",
@@ -1292,12 +1292,36 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_2.pdf#page=117",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْوَرَقُ?exact_search=true",
         "https://www.islamweb.net/ar/library/content/122/7218/كغد",
-        "https://www.mofradat.com/app/كاغد"
+        "https://www.mofradat.com/app/كاغد",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ورق"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
-        "independently_written_example"
-      ]
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "right",
+        "print_segment": "right",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "printed_cross_reference_with_existing_textbook_meanings",
+        "printed_cross_reference": "وَرَقَةٌ",
+        "printed_headword": "وَرَقٌ"
+      },
+      "visual_verification": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "right",
+        "print_segment": "right",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "printed_cross_reference_with_existing_textbook_meanings"
+      }
     }
   ]
 }
