@@ -15325,18 +15325,24 @@
       "arabic": "يَا",
       "meaning_ar": "حَرْفٌ نُنَادِي بِهِ شَخْصًا أَوْ نَلْفِتُ بِهِ اِنْتِبَاهَهُ.",
       "grammar": [
-        "حَرْفُ نِدَاءٍ"
+        "حَرْفُ نِدَاءٍ مَبْنِيٌّ لَا مَحَلَّ لَهُ مِنَ الْإِعْرَابِ. وَيَدْخُلُ فِي تَرَاكِيبِ التَّعَجُّبِ وَالتَّحَسُّرِ."
       ],
       "collocations": [
         "يَا أَحْمَدُ"
       ],
       "examples_ar": [
-        "يَا أَحْمَدُ، تَعَالَ هُنَا."
+        "يَا أَحْمَدُ، تَعَالَ هُنَا.",
+        "تَعَالَ هُنَا يَا حَامِدُ.",
+        "يَا لَكَ مِنْ رَجُلٍ كَرِيمٍ!",
+        "يَا لَلشَّقَاءِ!"
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "",
-      "additional_meanings_ar": [],
+      "usage_note_ar": "«حَامِدُ» مُنَادًى عَلَمٌ مَبْنِيٌّ عَلَى الضَّمِّ فِي مَحَلِّ نَصْبٍ. وَفِي «يَا لَكَ مِنْ رَجُلٍ كَرِيمٍ» «رَجُلٍ» مَجْرُورٌ بِـ«مِنْ» وَ«كَرِيمٍ» نَعْتُهُ. وَ«الشَّقَاءِ» مَجْرُورٌ بِاللَّامِ الْمَفْتُوحَةِ فِي تَرْكِيبِ التَّحَسُّرِ.",
+      "additional_meanings_ar": [
+        "تَرِدُ فِي صِيغَةِ التَّعَجُّبِ، نَحْوَ «يَا لَكَ مِنْ رَجُلٍ كَرِيمٍ».",
+        "تَرِدُ فِي التَّحَسُّرِ وَالتَّوَجُّعِ، نَحْوَ «يَا لَلشَّقَاءِ»."
+      ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -15376,6 +15382,34 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54"
+      ],
+      "source_provenance": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "يَا"
+      },
+      "visual_verification": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
       ]
     },
     {

@@ -3424,9 +3424,11 @@
         "فِعْلٌ ثُلَاثِيٌّ مِثَالٌ يَائِيٌّ مَهْمُوزُ الْعَيْنِ مِنْ «ي أ س». الْمُضَارِعُ «يَيْأَسُ»، وَجَاءَ «يَيْئِسُ». الْمَصْدَرُ «يَأْسٌ»، وَأَمْرُ «يَيْأَسُ» «اِيْأَسْ» بِهَمْزَةِ وَصْلٍ، وَاسْمُ الْفَاعِلِ «يَائِسٌ». وَيَرِدُ مَعَ «مِنْ» أَوْ «مِنْ أَنْ»."
       ],
       "examples_ar": [
-        "يَئِسَ الْمُسَافِرُ مِنْ إِدْرَاكِ الْقِطَارِ."
+        "يَئِسَ الْمُسَافِرُ مِنْ إِدْرَاكِ الْقِطَارِ.",
+        "يَئِسَ مِنْ تَحْقِيقِ آمَالِهِ.",
+        "كَمَا يَئِسَ الْكُفَّارُ مِنْ أَصْحَابِ الْقُبُورِ."
       ],
-      "usage_note_ar": "«الْمُسَافِرُ» فَاعِلٌ، وَ«إِدْرَاكِ» اسْمٌ مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَالْيَأْسُ اِنْقِطَاعُ الْأَمَلِ، لَا مُجَرَّدُ تَأَخُّرِ النَّتِيجَةِ.",
+      "usage_note_ar": "«الْمُسَافِرُ» فَاعِلٌ، وَ«إِدْرَاكِ» اسْمٌ مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَالْيَأْسُ اِنْقِطَاعُ الْأَمَلِ، لَا مُجَرَّدُ تَأَخُّرِ النَّتِيجَةِ. فِي الشَّاهِدِ «الْكُفَّارُ» فَاعِلٌ، وَ«أَصْحَابِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ. وَفِي الْمِثَالِ «تَحْقِيقِ» مَجْرُورٌ بِـ«مِنْ» وَهُوَ مُضَافٌ إِلَى «آمَالِ».",
       "collocations": [
         "يَئِسَ مِنَ الْوُصُولِ",
         "لَمْ يَيْأَسْ"
@@ -3441,7 +3443,9 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3479,9 +3483,34 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يأس",
-        "https://makteb.org/api/book/al-tatbiq-al-sarfi/pdf#page=50"
+        "https://makteb.org/api/book/al-tatbiq-al-sarfi/pdf#page=50",
+        "https://www.islamweb.net/ar/library/content/122/9233/يأس",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura60-aya13.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "60:13",
+        "printed_headword": "يَئِسَ"
+      },
+      "visual_verification": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     },
     {
       "id": "bayna_textbook_v3u11_058",

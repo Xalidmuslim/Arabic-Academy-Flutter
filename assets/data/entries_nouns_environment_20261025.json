@@ -1589,23 +1589,64 @@
       "id": "ind_noun_environment_20261026_038",
       "arabic": "يَابِسَةٌ",
       "meaning_ar": "أَرْضٌ غَيْرُ مَغْمُورَةٍ بِمِيَاهِ الْبِحَارِ وَالْبُحَيْرَاتِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الَّتِي فَقَدَتْ رُطُوبَتَهَا وَجَفَّتْ."
+      ],
       "grammar": [
-        "اِسْمٌ"
+        "صِفَةٌ مُؤَنَّثَةٌ عَلَى «فَاعِلَةٍ» مِنْ «ي ب س»، وَمُذَكَّرُهَا «يَابِسٌ» وَجَمْعُ الْمُؤَنَّثِ «يَابِسَاتٌ». وَتُسْتَعْمَلُ «الْيَابِسَةُ» بِوَصْفِهَا اسْمًا لِلْبَرِّ."
       ],
       "collocations": [
         "مَسَاحَةُ الْيَابِسَةِ"
       ],
       "examples_ar": [
-        "رَأَى الْمُسَافِرُ الْيَابِسَةَ مِنَ السَّفِينَةِ."
+        "رَأَى الْمُسَافِرُ الْيَابِسَةَ مِنَ السَّفِينَةِ.",
+        "وَسَبْعَ سُنْبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ.",
+        "أَبْحَرْنَا لَيْلًا وَوَصَلْنَا إِلَى الْيَابِسَةِ نَهَارًا."
       ],
-      "usage_note_ar": "تُقَابِلُ الْمِسَاحَاتِ الْمَائِيَّةَ فِي الْجُغْرَافِيَا.",
-      "synonyms": [],
-      "antonyms": [],
+      "usage_note_ar": "يُفْصَلُ بَيْنَ «الْيَابِسَةِ» فِي الْجُغْرَافِيَا وَ«يَابِسَةٍ» صِفَةً. «يَابِسَاتٍ» فِي الشَّاهِدِ نَعْتٌ لِـ«أُخَرَ»، مَنْصُوبٌ بِالْكَسْرَةِ لِأَنَّهُ جَمْعُ مُؤَنَّثٍ سَالِمٌ. وَ«لَيْلًا» وَ«نَهَارًا» ظَرْفَا زَمَانٍ.",
+      "synonyms": [
+        "الْبَرُّ: فِي الْجُغْرَافِيَا.",
+        "جَافَّةٌ: فِي الصِّفَةِ."
+      ],
+      "antonyms": [
+        "الْبَحْرُ: فِي السِّيَاقِ الْجُغْرَافِيِّ.",
+        "رَطْبَةٌ: فِي الصِّفَةِ."
+      ],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يبس",
+        "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya43.html"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 3
+      "editorial_level_hint": 3,
+      "source_provenance": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "12:43",
+        "printed_headword": "يَابِسَةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 384,
+        "pdf_page": 386,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "printed_quran_excerpt",
+        "printed_source_example"
+      ]
     },
     {
       "id": "ind_noun_environment_20261026_039",

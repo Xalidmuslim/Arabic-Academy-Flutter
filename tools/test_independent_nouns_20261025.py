@@ -1763,6 +1763,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://ablibrary.net/book_content/b/3499/178?lang=ar",
                         ])
                         self.assertEqual(entry["visual_verification"]["status"], "printed_form_verified_open_gloss_discrepancy")
+                    elif entry["id"] == "ind_noun_environment_20261026_038":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (384, 386, "right"))
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يبس",
+                            "https://quran.ksu.edu.sa/tafseer/katheer/sura12-aya43.html",
+                        ])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
