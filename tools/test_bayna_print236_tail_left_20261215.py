@@ -29,7 +29,11 @@ class Print236TailLeft(unittest.TestCase):
             self.assertEqual((batch['printed_page'],batch['pdf_page'],batch['print_segment']),(236,241,col))
             self.assertEqual([x['arabic'] for x in batch['entries']],list(map(n,heads)))
         feed=read(PRINT_L)['entries'][0]
-        self.assertEqual(feed['source_provenance']['print_present_vowel_status'],'uncertain_in_scan_academic_kasra_retained')
+        self.assertEqual(feed['source_provenance']['print_present_vowel_status'], 'kasra_on_lam_confirmed_in_second_scan')
+        self.assertEqual(feed['source_provenance']['second_scan_witness']['pdf_page'], 240)
+        self.assertEqual(feed['id'], 'bayna_print236_left_20261215_475')
+        self.assertIn('يَعْلِفُ', ' '.join(feed['grammar']))
+        self.assertEqual(feed['examples_ar'], ['هَلْ عَلَفْتَ الْبَقَرَةَ؟'])
 
     def test_old_ids_and_text_boundaries(self):
         cause=card('entries_semantic_disambiguation_20261025.json','semantic_polysemy_20261025_068')

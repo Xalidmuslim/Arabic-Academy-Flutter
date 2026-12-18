@@ -9,11 +9,12 @@
       "meaning_ar": "أَطْعَمَ الْحَيَوَانَ الْعَلَفَ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ع ل ف» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْلِفُ»، وَالْمَصْدَرُ «عَلْفٌ»، وَالْأَمْرُ «اِعْلِفْ»، وَاسْمُ الْفَاعِلِ «عَالِفٌ»."
+        "فِعْلٌ ثُلَاثِيٌّ مُتَعَدٍّ مِنْ «ع ل ف» عَلَى «فَعَلَ يَفْعِلُ». الْمُضَارِعُ «يَعْلِفُ»، وَالْمَصْدَرُ «عَلْفٌ»، وَالْأَمْرُ «اِعْلِفْ»، وَاسْمُ الْفَاعِلِ «عَالِفٌ»، وَاسْمُ الْمَفْعُولِ «مَعْلُوفٌ»."
       ],
-      "usage_note_ar": "التَّاءُ فِي «عَلَفْتَ» فَاعِلٌ، وَ«الْبَقَرَةَ» مَفْعُولٌ بِهِ. وَ«عَلْفٌ» بِسُكُونِ اللَّامِ مَصْدَرٌ، وَ«عَلَفٌ» بِفَتْحِهَا اسْمٌ لِطَعَامِ الْحَيَوَانِ.",
+      "usage_note_ar": "التَّاءُ فِي «عَلَفْتَ» فَاعِلٌ، وَ«الْبَقَرَةَ» مَفْعُولٌ بِهِ. وَ«عَلْفٌ» بِسُكُونِ اللَّامِ مَصْدَرٌ، وَ«عَلَفٌ» بِفَتْحِهَا اسْمٌ لِطَعَامِ الْحَيَوَانِ. وَ«اِعْتَلَفَ الْحَيَوَانُ» أَيْ أَكَلَ الْعَلَفَ؛ فَالْحَيَوَانُ فِيهِ فَاعِلٌ، لَا مَفْعُولٌ بِهِ.",
       "synonyms": [
-        "أَطْعَمَ: فِي سِيَاقِ إِطْعَامِ الْحَيَوَانِ."
+        "أَطْعَمَ: فِي سِيَاقِ إِطْعَامِ الْحَيَوَانِ.",
+        "أَعْلَفَ: بِمَعْنَى قَدَّمَ الْعَلَفَ لِلْحَيَوَانِ."
       ],
       "antonyms": [],
       "collocations": [
@@ -36,7 +37,13 @@
         "printed_headword": "عَلَفَ",
         "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
-        "print_present_vowel_status": "uncertain_in_scan_academic_kasra_retained"
+        "print_present_vowel_status": "kasra_on_lam_confirmed_in_second_scan",
+        "second_scan_witness": {
+          "source_url": "https://turath.io/book/1046984?page=240",
+          "pdf_page": 240,
+          "printed_page": 236,
+          "confirmed_form": "يَعْلِفُ"
+        }
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -44,15 +51,18 @@
         "pdf_page": 241,
         "print_column": "left",
         "print_segment": "left",
-        "status": "printed_headword_verified_present_vowel_requires_review",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
         "checked_on": "2026-12-15",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
-        "editorial_case_ending_not_printed": false
+        "editorial_case_ending_not_printed": false,
+        "print_present_vowel_status": "kasra_on_lam_confirmed_in_second_scan"
       },
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/علف",
-        "https://www.islamweb.net/ar/library/content/122/5676/علف"
+        "https://www.islamweb.net/ar/library/content/122/5676/علف",
+        "https://turath.io/book/1046984?page=240",
+        "https://abulhasanalinadwi.org/books/Al-Qir%60atur.Rashida%20%281-2%29.pdf#page=155"
       ],
       "book_references": [],
       "source_group": "original_printed_bayna_page236_left_editorial"
