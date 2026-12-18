@@ -1746,6 +1746,14 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["sources"], [
                             "https://www.almougem.com/search.php?query=واحة",
                         ])
+                    elif entry["id"] == "ind_noun_community_20261026_070":
+                        p = entry["source_provenance"]
+                        self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"], p["scan_copy"]), (382, 386, "left", "KTB_0126132"))
+                        self.assertEqual(entry["sources"], [
+                            "https://turath.io/book/1046984?page=386",
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وكل",
+                            "https://quran.com/ar/6%3A66/tafsirs/ar-tafsir-al-tabari",
+                        ])
                     elif entry["id"] == "ind_noun_health_20261025_064":
                         p = entry["source_provenance"]
                         self.assertEqual((p["printed_page"], p["pdf_page"], p["print_column"]), (375, 378, "right"))

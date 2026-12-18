@@ -2601,23 +2601,66 @@
       "id": "ind_noun_community_20261026_070",
       "arabic": "وَكِيلٌ",
       "meaning_ar": "شَخْصٌ يَتَصَرَّفُ نِيَابَةً عَنْ غَيْرِهِ بِإِذْنٍ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "مُعِينٌ فِي شَأْنٍ، كَمَا فِي تَعْرِيفِ الْكِتَابِ.",
+        "حَفِيظٌ أَوْ رَقِيبٌ، كَمَا فِي تَفْسِيرِ الشَّاهِدِ الْقُرْآنِيِّ."
+      ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وُكَلَاءُ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «و ك ل»، وَمُؤَنَّثُهُ «وَكِيلَةٌ»، وَجَمْعُهُ «وُكَلَاءُ». يُقَالُ «وَكِيلٌ عَنْ فُلَانٍ» فِي النِّيَابَةِ وَ«وَكِيلٌ عَلَيْهِ» فِي الْحِفْظِ وَالرِّقَابَةِ."
       ],
       "collocations": [
-        "وَكِيلٌ قَانُونِيٌّ"
+        "وَكِيلٌ قَانُونِيٌّ",
+        "وَكِيلٌ فِي الشَّرِكَةِ",
+        "وَكِيلٌ عَنْ صَاحِبِ الْأَمْرِ"
       ],
       "examples_ar": [
-        "قَدَّمَ الْوَكِيلُ الْمُسْتَنَدَاتِ الْمَطْلُوبَةَ."
+        "قَدَّمَ الْوَكِيلُ الْمُسْتَنَدَاتِ الْمَطْلُوبَةَ.",
+        "هَذَا هُوَ وَكِيلِي فِي الشَّرِكَةِ.",
+        "لَسْتُ عَلَيْكُمْ بِوَكِيلٍ."
       ],
-      "usage_note_ar": "يَرِدُ أَيْضًا فِي التِّجَارَةِ وَالتَّقْنِيَةِ.",
-      "synonyms": [],
+      "usage_note_ar": "يَرِدُ أَيْضًا فِي التِّجَارَةِ وَالتَّقْنِيَةِ. فِي «قَدَّمَ الْوَكِيلُ» الْوَكِيلُ فَاعِلٌ، وَفِي «هَذَا هُوَ وَكِيلِي» «وَكِيلِي» خَبَرٌ. وَفِي «لَسْتُ عَلَيْكُمْ بِوَكِيلٍ» «وَكِيلٍ» خَبَرُ «لَيْسَ» مَجْرُورٌ لَفْظًا بِالْبَاءِ وَمَنْصُوبٌ مَحَلًّا.",
+      "synonyms": [
+        "نَائِبٌ: فِي التَّصَرُّفِ عَنْ غَيْرِهِ.",
+        "حَفِيظٌ: فِي مَعْنَى الشَّاهِدِ الْقُرْآنِيِّ."
+      ],
       "antonyms": [],
       "book_references": [],
-      "sources": [],
+      "sources": [
+        "https://turath.io/book/1046984?page=386",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وكل",
+        "https://quran.com/ar/6%3A66/tafsirs/ar-tafsir-al-tabari"
+      ],
       "source_group": "independent_arabic_noun_lexicon_unverified",
-      "editorial_level_hint": 2
+      "editorial_level_hint": 2,
+      "source_provenance": {
+        "printed_page": 382,
+        "pdf_page": 386,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "6:66",
+        "scan_copy": "KTB_0126132",
+        "printed_headword": "وَكِيلٌ"
+      },
+      "visual_verification": {
+        "printed_page": 382,
+        "pdf_page": 386,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "scan_sha256": "af6729510f9a1c6076952542909a38859f87a8577cb6171b0b9c17e54c6d94f6",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "previous_editorial_example",
+        "printed_source_example",
+        "printed_quran_excerpt"
+      ]
     },
     {
       "id": "ind_noun_community_20261026_071",
