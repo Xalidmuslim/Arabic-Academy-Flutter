@@ -10,7 +10,8 @@ class Print183RightTopTest(unittest.TestCase):
         n = lambda s: unicodedata.normalize('NFC', s)
         f = 'entries_bayna_print183_right_top_20261215.json'
         self.assertIn(f, (d/'corpus_manifest.json').read_text())
-        hump, = json.loads((d/f).read_text())['entries']
+        hump = next(r for r in json.loads((d/f).read_text())['entries']
+                    if r['id'] == 'bayna_print183_20261215_002')
         self.assertEqual(hump['arabic'], n('سَنَامٌ'))
         self.assertIn(n('أَسْنِمَةٌ'), hump['grammar'][0])
         grain = next(r for r in json.loads((d/'entries_editorial_agriculture_20261026.json').read_text())['entries']
