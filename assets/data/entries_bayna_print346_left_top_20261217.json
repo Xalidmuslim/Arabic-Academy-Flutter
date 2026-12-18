@@ -121,7 +121,7 @@
       "grammar": [
         "اِسْمُ زَمَانٍ أَوْ مَكَانٍ مُذَكَّرٌ عَلَى «مَفْعِلٍ» مِنْ «و ل د»، وَجَمْعُهُ «مَوَالِدُ» عَلَى «مَفَاعِلَ»."
       ],
-      "usage_note_ar": "«مَوْلِدُهُ» اسْمُ «كَانَ» فِي الْمِثَالِ الْأَوَّلِ، وَ«فِي قَرْيَةٍ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ نَصْبٍ خَبَرٌ، وَ«صَغِيرَةٍ» نَعْتٌ، وَ«شَمَالِ» مَجْرُورٌ بِـ«فِي» وَمُضَافٌ. الْمِثَالُ الْأَوَّلُ بِصِيَاغَةٍ تَحْرِيرِيَّةٍ؛ إِذْ لَا يَتَّضِحُ ضَبْطُ آخِرِ «شَمَالِي» فِي الصُّورَةِ. وَفِي الثَّانِي «مَوْلِدُ» اسْمُ «كَانَ» مُضَافٌ، وَ«فِي عَامِ الْفِيلِ» خَبَرٌ بِشِبْهِ الْجُمْلَةِ. وَالْأَوَّلُ يَدُلُّ عَلَى الْمَكَانِ وَالثَّانِي عَلَى الزَّمَانِ. وَ«مَوْلِدٌ» غَيْرُ «مُوَلِّدٍ» أَيِ الْجِهَازِ الَّذِي يُوَلِّدُ الطَّاقَةَ، وَ«مَوْلُودٌ» غَيْرُ الْوَقْتِ أَوِ الْمَكَانِ.",
+      "usage_note_ar": "«مَوْلِدُهُ» اسْمُ «كَانَ» فِي الْمِثَالِ الْأَوَّلِ، وَ«فِي قَرْيَةٍ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ نَصْبٍ خَبَرٌ، وَ«صَغِيرَةٍ» نَعْتٌ مَجْرُورٌ. وَ«شَمَالِيَّ» نَائِبُ ظَرْفِ مَكَانٍ مَنْصُوبٌ، وَهُوَ مُضَافٌ، وَ«الْبِلَادِ» مُضَافٌ إِلَيْهِ. وَهَذَا ضَبْطٌ تَحْرِيرِيٌّ؛ فَفِي الْمَطْبُوعِ «شَمَالِيْ»، وَيَجُوزُ أَنْ يُقَالَ: «فِي شَمَالِ الْبِلَادِ». وَفِي الثَّانِي «مَوْلِدُ» اسْمُ «كَانَ» وَهُوَ مُضَافٌ إِلَى «النَّبِيِّ»، وَ«فِي عَامِ الْفِيلِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ نَصْبٍ خَبَرٌ. وَالْأَوَّلُ يَدُلُّ عَلَى الْمَكَانِ وَالثَّانِي عَلَى الزَّمَانِ. وَ«مَوْلِدٌ» غَيْرُ «مُوَلِّدٍ» أَيِ الْجِهَازِ الَّذِي يُوَلِّدُ الطَّاقَةَ، وَ«مَوْلُودٌ» غَيْرُ الْوَقْتِ أَوِ الْمَكَانِ.",
       "synonyms": [
         "مَكَانُ الْوِلَادَةِ: فِي السِّيَاقِ الْمَكَانِيِّ.",
         "وَقْتُ الْوِلَادَةِ: فِي السِّيَاقِ الزَّمَنِيِّ."
@@ -132,7 +132,7 @@
         "عَامُ الْمَوْلِدِ"
       ],
       "examples_ar": [
-        "كَانَ مَوْلِدُهُ فِي قَرْيَةٍ صَغِيرَةٍ فِي شَمَالِ الْبِلَادِ.",
+        "كَانَ مَوْلِدُهُ فِي قَرْيَةٍ صَغِيرَةٍ شَمَالِيَّ الْبِلَادِ.",
         "كَانَ مَوْلِدُ النَّبِيِّ ﷺ فِي عَامِ الْفِيلِ."
       ],
       "example_evidence": [
@@ -149,8 +149,13 @@
         "printed_headword": "مَوْلِدٌ",
         "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
-        "open_printed_fragment_ar": "شَمَالِي الْبِلَادِ",
-        "open_reason_ar": "لَمْ تَتَّضِحْ عَلَامَةُ الضَّبْطِ عَلَى الْيَاءِ الْأَخِيرَةِ فِي الصُّورَةِ."
+        "printed_first_example_ar": "كَانَ مَوْلِدُهُ فِي قَرْيَةٍ صَغِيرَةٍ شَمَالِيْ الْبِلَادِ.",
+        "second_scan_witness": {
+          "source_url": "https://turath.io/book/1046984?page=350",
+          "printed_page": 346,
+          "pdf_page": 350,
+          "role": "printed_sukun_on_final_ya"
+        }
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -158,14 +163,18 @@
         "pdf_page": 349,
         "print_column": "left",
         "print_segment": "top",
-        "status": "printed_headword_verified_one_printed_example_vocalization_open",
+        "status": "printed_first_example_ending_verified_editorial_vocalization_separate",
         "checked_on": "2026-12-17",
-        "examples_status": "one_printed_example_checked_one_ending_open_editorial_alternative_reviewed",
+        "examples_status": "both_printed_examples_compared_editorial_case_distinguished",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       },
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ولد",
+        "https://turath.io/book/1046984?page=350",
+        "https://books.rafed.net/view/1949/page/244",
+        "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry1/Term1/StudentBook/naho_general_TR1_1sec.pdf#page=92",
+        "https://www.islamweb.org/ar/library/index.php?ID=186&bk_no=58&flag=1&page=bookcontents"
       ],
       "book_references": [],
       "source_group": "original_printed_bayna_page346_left_top_editorial"
