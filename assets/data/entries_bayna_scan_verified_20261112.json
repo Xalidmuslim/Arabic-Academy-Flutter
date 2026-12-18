@@ -16247,15 +16247,19 @@
       "collocations": [],
       "examples_ar": [
         "غَسَلَ الطَّاوِلَةَ بِالْإِسْفَنْجِ.",
-        "مَسَحْتُ الزُّجَاجَ بِإِسْفَنْجَةٍ نَظِيفَةٍ."
+        "مَسَحْتُ الزُّجَاجَ بِإِسْفَنْجَةٍ نَظِيفَةٍ.",
+        "يَعِيشُ الْإِسْفَنْجُ الْبَحْرِيُّ فِي الْمَاءِ."
       ],
-      "usage_note_ar": "فِي الْمَعَاجِمِ الْمُعَاصِرَةِ «إِسْفَنْجٌ» بِفَتْحِ الْفَاءِ. وَفِي عُنْوَانِ هَذِهِ الطَّبْعَةِ ظَهَرَتْ كَسْرَةٌ تَحْتَ الْفَاءِ؛ فَلَا يُنْسَبُ ضَبْطُ الْبِطَاقَةِ إِلَى الْمَطْبُوعِ.",
+      "usage_note_ar": "وَرَدَ «إِسْفِنْجٌ» بِكَسْرِ الْفَاءِ فِي عُنْوَانِ الْمَطْبُوعِ وَفِي مَعْجَمَيْنِ ثُنَائِيَّيِ اللُّغَةِ بِمَعْنَى مَادَّةِ التَّنْظِيفِ. وَجَاءَ «إِسْفَنْجٌ» بِفَتْحِ الْفَاءِ فِي مَتْنِ التَّعْرِيفِ اسْمًا لِلْحَيَوَانِ، وَبِالْفَتْحِ أَثْبَتَتْ بَعْضُ الْمَعَاجِمِ الْعَرَبِيَّةِ الْمَعْنَيَيْنِ. وَاللِّيفَةُ أَدَاةُ تَنْظِيفٍ أَيْضًا، وَلَيْسَتْ مُرَادِفَةً لِلْإِسْفَنْجِ.",
       "book_references": [],
       "sources": [
         "https://saaid.org/book/open.php?book=11997",
         "https://khzanah.com/books/7028/text/ar/4",
         "https://www.arabicterminology.com/content/إسْفَنْج-جمع",
-        "https://www.arabicterminology.com/content/إِسْفَنْجٌ"
+        "https://www.arabicterminology.com/content/إِسْفَنْجٌ",
+        "https://dictionary.cambridge.org/us/dictionary/english-arabic/sponge",
+        "https://www.cyber-islam.eu/wp-content/uploads/2021/07/Arabic-English-bilingual-visual-dictionary-PDFDrive-.pdf#page=68",
+        "https://turath.io/book/1046984?page=17"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -16263,20 +16267,27 @@
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 17,
         "printed_page": 13,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "text_status": "attested_print_kasra_and_definition_fatha_both_recorded"
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 17,
         "printed_page": 13,
-        "status": "print_headword_and_visible_vowels_compared_examples_unchecked",
-        "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "checked_on": "2026-11-14",
-        "evidence_scope": "printed_lemma_spelling_and_visible_harakat_only_not_independently_created_sentences",
+        "status": "print_headword_and_definition_vowels_compared",
+        "examples_status": "independently_authored_and_i3rab_reviewed",
+        "checked_on": "2026-12-18",
+        "evidence_scope": "both_print_vowel_patterns_and_independently_reviewed_examples",
         "printed_headword": "إِسْفِنْج",
         "editorial_headword": "إِسْفَنْجٌ",
-        "vowel_resolution": "printed_kasra_on_fa_modern_fatha_verified_pending_second_scholarly_attestation_for_kasra"
-      }
+        "vowel_resolution": "printed_kasra_attested_for_cleaning_material_and_editorial_fatha_attested_for_both_senses",
+        "printed_definition_name": "الْإِسْفَنْج",
+        "second_copy_pdf_page": 17
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_scan_v1_273",

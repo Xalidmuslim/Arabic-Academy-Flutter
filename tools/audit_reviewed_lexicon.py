@@ -64,6 +64,7 @@ def main():
         earlier_contained_plural,
         "visual_check_of_user_supplied_scan_12383_pdf",
         "scan_page_inspected_first_pass_pending_linguistic_proofread",
+        "attested_print_kasra_and_definition_fatha_both_recorded",
         "source_headword_mismatch_requires_relocation",
     }
     indexed_articles = {e["arabic"]: e for e in reviewed["entries"]
@@ -164,6 +165,14 @@ def main():
             assert proof["examples_status"] == "independently_authored_and_i3rab_reviewed"
             assert article["visual_verification"] == proof
             assert prov["text_status"] == proof["status"]
+        elif proof.get("status") == "print_headword_and_definition_vowels_compared":
+            assert entry["id"] == "bayna_scan_v1_272" and entry["arabic"] == "إِسْفَنْجٌ"
+            assert (prov["pdf_page"], prov["printed_page"]) == (17, 13)
+            assert proof["printed_headword"] == "إِسْفِنْج"
+            assert proof["printed_definition_name"] == "الْإِسْفَنْج"
+            assert proof["examples_status"] == "independently_authored_and_i3rab_reviewed"
+            assert article["visual_verification"] == proof
+            assert prov["text_status"] == article["source_review"] == "attested_print_kasra_and_definition_fatha_both_recorded"
         elif prov["pdf_page"] >= 14:
             assert prov["text_status"] == "arabic_first_pass_page_inspected_pending_independent_proofread"
         assert entry["arabic"] in original
@@ -214,6 +223,9 @@ def main():
             elif article["source_review"] == contained_form:
                 assert word in {"أَرَامِلُ", "أَسْرٌ"}
                 assert article["visual_verification"]["status"] == contained_form
+            elif article["source_review"] == "attested_print_kasra_and_definition_fatha_both_recorded":
+                assert word == "إِسْفَنْجٌ"
+                assert article["visual_verification"]["status"] == "print_headword_and_definition_vowels_compared"
             elif article["source_review"] == "scan_page_inspected_first_pass_pending_linguistic_proofread":
                 first_pass += 1
             else:

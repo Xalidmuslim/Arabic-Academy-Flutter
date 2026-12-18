@@ -31,4 +31,4 @@ class RecheckPageThirteenPartThree(unittest.TestCase):
         self.assertEqual(sponge['arabic'], 'إِسْفَنْجٌ')
         self.assertEqual(sponge['visual_verification']['printed_headword'], 'إِسْفِنْج')
         self.assertEqual(sponge['visual_verification'], overlay['إِسْفَنْجٌ']['visual_verification'])
-        self.assertRegex(ledger, r'إِسْفَنْجٌ\t[^\n]*\t13/17\tyes\tpending\n')
+        self.assertRegex(ledger, r'إِسْفَنْجٌ\t[^\n]*\t13/17\tyes\tchecked_2026-12-18\n')
