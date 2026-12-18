@@ -2302,9 +2302,10 @@
         "صِفَةٌ عَلَى «فَعِيلٍ» مِنْ «و ض ع». الْمُؤَنَّثُ «وَضِيعَةٌ»، وَمِنْ جُمُوعِهِ «وُضَعَاءُ»."
       ],
       "examples_ar": [
-        "كَانَ صَنِيعُهُ وَضِيعًا."
+        "كَانَ صَنِيعُهُ وَضِيعًا.",
+        "إِيَّاكَ وَمُخَالَطَةَ الْوَضِيعِ."
       ],
-      "usage_note_ar": "«صَنِيعُهُ» اسْمُ «كَانَ»، وَ«وَضِيعًا» خَبَرُهَا. وَ«وَضِيعُ الْمَكَانَةِ» وَصْفٌ لِلْمَنْزِلَةِ، وَلَا يَلْزَمُ مِنْهُ «وَضِيعُ الْخُلُقِ».",
+      "usage_note_ar": "«صَنِيعُهُ» اسْمُ «كَانَ»، وَ«وَضِيعًا» خَبَرُهَا. وَ«وَضِيعُ الْمَكَانَةِ» وَصْفٌ لِلْمَنْزِلَةِ، وَلَا يَلْزَمُ مِنْهُ «وَضِيعُ الْخُلُقِ». وَفِي شَاهِدِ الْكِتَابِ «إِيَّاكَ» ضَمِيرٌ فِي مَحَلِّ نَصْبٍ لِلتَّحْذِيرِ، وَ«مُخَالَطَةَ» مَنْصُوبَةٌ وَهِيَ مُضَافَةٌ.",
       "collocations": [
         "وَضِيعُ الْمَكَانَةِ",
         "صَنِيعٌ وَضِيعٌ"
@@ -2319,7 +2320,8 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2358,7 +2360,29 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=23",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_conduct_sense_and_its_example_only",
+        "printed_headword": "وَضِيعٌ"
+      },
+      "visual_verification": {
+        "printed_page": 380,
+        "pdf_page": 383,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_conduct_sense_and_its_example_only"
+      }
     }
   ]
 }
