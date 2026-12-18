@@ -11,6 +11,13 @@ def data(f):
 def row(f,k):
     return next(x for x in data(f)['entries'] if x['id']==k)
 class Print228RightTest(unittest.TestCase):
+    def test_ajaf_separates_legacy_morphology_from_print(self):
+        x=row('entries_bayna_print228_right_20261215.json','bayna_print228_20261215_372')
+        self.assertIn(n('عَجُفَ يَعْجُفُ'),x['grammar'][0])
+        self.assertIn(n('عَجِفَ يَعْجَفُ عَجَفًا'),x['grammar'][0])
+        self.assertEqual(x['source_provenance']['printed_headword'],n('عَجَفَ'))
+        self.assertEqual(x['visual_verification']['status'],'printed_vocalization_conflict_requires_review')
+        self.assertIn('https://www.masaha.org/book/view/3706/page/221',x['sources'])
     def test_exact_print_and_existing_card_ids(self):
         chunk='entries_bayna_print228_right_20261215.json'
         self.assertIn(f'assets/data/{chunk}',data('corpus_manifest.json')['files'])
