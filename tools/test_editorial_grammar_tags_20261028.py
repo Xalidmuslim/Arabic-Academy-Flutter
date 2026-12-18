@@ -48,6 +48,12 @@ class EditorialGrammarTagTests(unittest.TestCase):
                         self.assertEqual((proven["printed_page"], proven["pdf_page"]), (326, 329))
                         self.assertTrue(actual.startswith(unicodedata.normalize("NFC", "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعِلَةٍ»")), actual)
                         continue
+                    if item["id"] == "editorial_health_anatomy_20261027_029":
+                        proven = item["source_provenance"]
+                        self.assertEqual((proven["printed_page"], proven["pdf_page"]), (377, 380))
+                        prefix = unicodedata.normalize("NFC", "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ»")
+                        self.assertTrue(actual.startswith(prefix), actual)
+                        continue
                     self.assertTrue(
                         actual == normalized_expected
                         or actual.startswith(normalized_expected + "؛"),

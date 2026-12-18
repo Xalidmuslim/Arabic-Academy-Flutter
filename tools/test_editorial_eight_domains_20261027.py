@@ -125,6 +125,13 @@ class EightDomainEditorialBatchTests(unittest.TestCase):
                     "https://www.islamweb.net/ar/fatwa/7372/",
                     "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
                 ])
+            elif entry["id"] == "editorial_health_anatomy_20261027_029":
+                source = entry["source_provenance"]
+                self.assertEqual((source["printed_page"], source["pdf_page"], source["print_column"]), (377, 380, "left"))
+                self.assertEqual(entry["sources"], [
+                    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ورد",
+                    "https://quran.ksu.edu.sa/tafseer/tabary/sura50-aya16.html",
+                ])
             else:
                 self.assertEqual(entry["sources"], [], word)
             for field in ("additional_meanings_ar", "grammar", "collocations", "examples_ar", "synonyms", "antonyms"):

@@ -1953,9 +1953,10 @@
         "اِسْمٌ مُؤَنَّثٌ مِنْ «و ز ر» عَلَى «فِعَالَةٍ»، وَجَمْعُهُ «وِزَارَاتٌ». وَجَاءَ بِالْفَتْحِ «وَزَارَةٌ» أَيْضًا، وَالْكَسْرُ أَعْلَى عِنْدَ «الْوَسِيطِ» فِي مَعْنَى الْجِهَةِ."
       ],
       "examples_ar": [
+        "وَرَدَ الْخِطَابُ مِنْ وِزَارَةِ الْخَارِجِيَّةِ.",
         "أَعْلَنَتْ وِزَارَةُ التَّعْلِيمِ مَوْعِدَ الدِّرَاسَةِ."
       ],
-      "usage_note_ar": "«وِزَارَةُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«مَوْعِدَ» مَفْعُولٌ بِهِ. الْوَزِيرُ شَخْصٌ، وَالْوِزَارَةُ جِهَةٌ أَوْ مَنْصِبٌ بِحَسَبِ السِّيَاقِ.",
+      "usage_note_ar": "«وِزَارَةُ» فَاعِلٌ وَهُوَ مُضَافٌ، وَ«مَوْعِدَ» مَفْعُولٌ بِهِ. الْوَزِيرُ شَخْصٌ، وَالْوِزَارَةُ جِهَةٌ أَوْ مَنْصِبٌ بِحَسَبِ السِّيَاقِ. وَفِي مِثَالِ الْمُعْجَمِ «الْخِطَابُ» فَاعِلٌ مَرْفُوعٌ، وَ«وِزَارَةِ» مَجْرُورَةٌ بِـ«مِنْ»، وَ«الْخَارِجِيَّةِ» مُضَافٌ إِلَيْهِ. «وَزِيرٌ» لِلشَّخْصِ، وَ«وِزَارَةٌ» لِلْجِهَةِ أَوْ لِلْمَنْصِبِ بِحَسَبِ السِّيَاقِ. «هَيْئَةٌ حُكُومِيَّةٌ» أَعَمُّ مِنْ «وِزَارَةٍ».",
       "collocations": [
         "وِزَارَةُ التَّعْلِيمِ",
         "وِزَارَاتُ الدَّوْلَةِ"
@@ -1966,7 +1967,8 @@
         "مَنْصِبُ الْوَزِيرِ."
       ],
       "example_evidence": [
-        "independently_written_example"
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -2006,7 +2008,29 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وزر",
         "https://islamicbook.ws/adab/la/lsan-alarb-032.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "وِزَارَةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 377,
+        "pdf_page": 380,
+        "print_column": "left",
+        "print_segment": "left_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     },
     {
       "id": "bayna_textbook_v3u03_049",
