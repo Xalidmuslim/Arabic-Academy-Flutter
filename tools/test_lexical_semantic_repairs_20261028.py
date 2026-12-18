@@ -81,6 +81,11 @@ class ReviewedLexicalRepairs(unittest.TestCase):
                 note = normalized(note)
                 self.assertIn(contrast, note)
                 note = note.replace(contrast, "", 1)
+            if entry_id in {"ind_noun_technology_20261026_045", "semantic_polysemy_20261025_054"}:
+                # Permit only the documented printed variant, not a fatha in canonical prose.
+                contrast = normalized("وَرَدَ «مَلَفٌّ» وَ«مَلَفَّاتٌ» بِفَتْحِ الْمِيمِ فِي الْمَطْبُوعِ")
+                self.assertIn(contrast, normalized(note))
+                note = normalized(note).replace(contrast, "", 1)
             context.append(note)
             text = normalized(" ".join(context))
             with self.subTest(entry_id=entry_id):

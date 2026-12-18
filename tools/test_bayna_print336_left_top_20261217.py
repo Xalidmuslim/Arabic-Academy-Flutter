@@ -14,7 +14,7 @@ class Print336LeftTop(unittest.TestCase):
             e = get(f,key)
             self.assertEqual(norm(e['arabic']),norm('مِلَفٌّ'))
             self.assertEqual(e['source_provenance']['printed_headword'],norm('مَلَفٌّ'))
-            self.assertEqual(e['visual_verification']['status'],'printed_vocalization_conflict_requires_review')
+            self.assertEqual(e['visual_verification']['status'],'attested_print_fatha_academic_kasra_retained')
             self.assertIn(norm('مِلَفَّاتٍ'),e['examples_ar'][0])
             self.assertIn(norm('مَلَفَّاتٍ'),e['source_provenance']['printed_example_ar'])
 

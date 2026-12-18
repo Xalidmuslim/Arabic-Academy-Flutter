@@ -16,7 +16,7 @@ class VerifiedEducationAndPrintConflictTest(unittest.TestCase):
         self.assertNotIn('source_printed_page',file)
         self.assertEqual(file['print_vocalization_discrepancy']['printed_form'],'مَلَفّ')
         self.assertEqual(file['print_vocalization_discrepancy']['pdf_page'],339)
-        self.assertEqual(file['source_text_status'], 'existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review')
+        self.assertEqual(file['source_text_status'], 'editorial_article_reviewed_with_documented_print_vocalization')
         self.assertTrue(any('مِلَفَّاتٌ' in x['ar'] for x in file['grammar']))
         rows=[s.split('\t') for s in (ROOT/'docs/DICTIONARY_RECHECK_QUEUE_20261205.tsv').read_text().splitlines()]
-        self.assertTrue(any(line[0]=='مِلَفٌّ' and line[-1]=='pending' for line in rows))
+        self.assertTrue(any(line[0]=='مِلَفٌّ' and line[2]=='336/339' and line[-1]=='checked_2026-12-18' for line in rows))

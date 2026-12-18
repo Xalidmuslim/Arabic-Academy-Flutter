@@ -37,6 +37,8 @@ class NewEducationalArticles(unittest.TestCase):
                 self.assertGreaterEqual(len(a["important"]),1)
                 self.assertTrue(a["source_urls"])
                 expected_status = "printed_headword_verified_editorial_enrichment_reviewed" if k in {canonical(x) for x in ("اِخْتِبَارٌ","اِمْتِحَانٌ","اِسْتِثْنَاءٌ","تَعْرِيفٌ","تَمْرِينٌ","حِصَّةٌ","دَرَجَةٌ","شَهَادَةٌ","قَاعِدَةٌ","قَامُوسٌ","مَكْتَبَةٌ","مَنْهَجٌ","مَوْسُوعَةٌ","مُتَقَدِّمٌ","مُحَاضَرَةٌ","مُدَرِّسٌ","مُرَاجَعَةٌ","مُصْطَلَحٌ","مُعْجَمٌ","مُقَرَّرٌ","مُلَخَّصٌ","مِثَالٌ","نَتِيجَةٌ","نَدْوَةٌ","وَاجِبٌ","وَرْشَةٌ")} else "existing_corpus_editorial_enrichment_final_i3rab_review_no_print_attribution" if k in {canonical("فِهْرِسٌ"), canonical("مَرْجِعٌ"),canonical("مُبْتَدِئٌ"),canonical("مُتَعَلِّمٌ"),canonical("مُفْرَدَةٌ")} else "existing_corpus_editorial_enrichment_pending_independent_final_i3rab_review"
+                if k == canonical("مِلَفٌّ"):
+                    expected_status = "editorial_article_reviewed_with_documented_print_vocalization"
                 self.assertEqual(a.get("source_text_status"),expected_status)
                 if expected_status.startswith("printed_"):
                     self.assertIn("visual_verification",a)
