@@ -1672,9 +1672,12 @@
         "صِفَةٌ مُؤَنَّثَةٌ عَلَى «فُعْلَى» مِنَ الْجَذْرِ «ي م ن». مُذَكَّرُهَا «أَيْمَنُ»، وَالْحَرَكَاتُ مُقَدَّرَةٌ عَلَى أَلِفِهَا."
       ],
       "examples_ar": [
-        "رَفَعَ الطَّالِبُ يَدَهُ الْيُمْنَى."
+        "رَفَعَ الطَّالِبُ يَدَهُ الْيُمْنَى.",
+        "اِرْفَعْ يَدَكَ الْيُمْنَى.",
+        "سِرْتُ نَحْوَ الْجِهَةِ الْيُمْنَى.",
+        "كُلْ بِيَدِكَ الْيُمْنَى، لَا الْيُسْرَى."
       ],
-      "usage_note_ar": "«يَدَهُ» مَفْعُولٌ بِهِ، وَ«الْيُمْنَى» نَعْتٌ مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ. وَفِي وَصْفِ الْجَنْبِ نَقُولُ «الْأَيْمَنُ» لِأَنَّهُ مُذَكَّرٌ.",
+      "usage_note_ar": "«يَدَهُ» مَفْعُولٌ بِهِ، وَ«الْيُمْنَى» نَعْتٌ مَنْصُوبٌ بِفَتْحَةٍ مُقَدَّرَةٍ. وَفِي وَصْفِ الْجَنْبِ نَقُولُ «الْأَيْمَنُ» لِأَنَّهُ مُذَكَّرٌ. «الْيُمْنَى» فِي الْمِثَالِ الْأَوَّلِ نَعْتٌ مَنْصُوبٌ، وَفِي الثَّانِي وَالثَّالِثِ نَعْتٌ مَجْرُورٌ، وَالْحَرَكَةُ مُقَدَّرَةٌ فِي الْمَوَاضِعِ الثَّلَاثَةِ.",
       "collocations": [
         "الْيَدُ الْيُمْنَى",
         "الرِّجْلُ الْيُمْنَى"
@@ -1685,7 +1688,10 @@
       ],
       "additional_meanings_ar": [],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_source_example",
+        "printed_source_example",
+        "printed_source_example"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -1725,7 +1731,29 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يمن",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يسر"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 385,
+        "pdf_page": 387,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_headword": "يُمْنَى"
+      },
+      "visual_verification": {
+        "printed_page": 385,
+        "pdf_page": 387,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     }
   ]
 }

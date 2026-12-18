@@ -3520,9 +3520,12 @@
         "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنْ «ي ق ن»، وَيُسْتَعْمَلُ مَصْدَرًا. وَيَرِدُ أَيْضًا نَعْتًا فِي «خَبَرٌ يَقِينٌ»، أَيْ خَبَرٌ ثَابِتٌ."
       ],
       "examples_ar": [
-        "عَلِمَ الْبَاحِثُ ذَلِكَ عَلَى وَجْهِ الْيَقِينِ."
+        "عَلِمَ الْبَاحِثُ ذَلِكَ عَلَى وَجْهِ الْيَقِينِ.",
+        "وَعِنْدَ جُهَيْنَةَ الْخَبَرُ الْيَقِينُ.",
+        "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ.",
+        "وَاعْبُدْ رَبَّكَ حَتَّى يَأْتِيَكَ الْيَقِينُ."
       ],
-      "usage_note_ar": "«الْبَاحِثُ» فَاعِلٌ، وَ«ذَلِكَ» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْيَقِينِ» مُضَافٌ إِلَيْهِ. وَ«الظَّنُّ» قَدْ يَدُلُّ عَلَى رُجْحَانٍ دُونَ يَقِينٍ، وَالشَّكُّ لَا يَدُلُّ عَلَى ثُبُوتِ الْأَمْرِ.",
+      "usage_note_ar": "«الْبَاحِثُ» فَاعِلٌ، وَ«ذَلِكَ» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْيَقِينِ» مُضَافٌ إِلَيْهِ. وَ«الظَّنُّ» قَدْ يَدُلُّ عَلَى رُجْحَانٍ دُونَ يَقِينٍ، وَالشَّكُّ لَا يَدُلُّ عَلَى ثُبُوتِ الْأَمْرِ. فِي الْمَثَلِ «الْخَبَرُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«الْيَقِينُ» نَعْتُهُ؛ وَفِي رِوَايَةٍ «جُفَيْنَةَ» بِالْفَاءِ. وَ«عِلْمَ» فِي آيَةِ التَّكَاثُرِ مَصْدَرٌ مَنْصُوبٌ. وَ«الْيَقِينُ» فِي آيَةِ الْحِجْرِ فَاعِلُ «يَأْتِيَكَ» وَالْمُرَادُ بِهِ الْمَوْتُ؛ لَا يُعَمَّمُ هَذَا التَّفْسِيرُ عَلَى كُلِّ مَوْضِعٍ.",
       "collocations": [
         "خَبَرٌ يَقِينٌ",
         "عَلَى وَجْهِ الْيَقِينِ"
@@ -3535,9 +3538,14 @@
         "شَكٌّ",
         "رَيْبٌ"
       ],
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "الْمَوْتُ فِي سِيَاقِ آيَةِ الْحِجْرِ."
+      ],
       "example_evidence": [
-        "independently_written_example"
+        "independently_written_example",
+        "printed_proverb",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt"
       ],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -3574,9 +3582,39 @@
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=200",
         "https://archive.org/download/lis_ln13/lisanerab_ln1303_2.pdf#page=63",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقن"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يقن",
+        "https://islamport.com/l/adb/5494/2452.htm",
+        "https://ablibrary.net/book_content/b/4497/468",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura102-aya5.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura15-aya99.html"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "source_provenance": {
+        "printed_page": 385,
+        "pdf_page": 387,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_references": [
+          "102:5",
+          "15:99"
+        ],
+        "printed_headword": "يَقِينٌ"
+      },
+      "visual_verification": {
+        "printed_page": 385,
+        "pdf_page": 387,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      }
     }
   ]
 }
