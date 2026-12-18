@@ -1,0 +1,134 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print378_right_tail_left_head_20261218_1942",
+      "arabic": "وَسَّدَ",
+      "meaning_ar": "جَعَلَ وِسَادَةً تَحْتَ رَأْسِ شَخْصٍ.",
+      "additional_meanings_ar": [
+        "أَسْنَدَ أَمْرًا أَوْ مُهِمَّةً إِلَى شَخْصٍ."
+      ],
+      "grammar": [
+        "فِعْلٌ ثُلَاثِيٌّ مَزِيدٌ بِتَضْعِيفِ الْعَيْنِ، مِنْ «و س د»، عَلَى «فَعَّلَ». الْمَاضِي «وَسَّدَ»، وَالْمُضَارِعُ «يُوَسِّدُ»، وَالْمَصْدَرُ «تَوْسِيدٌ»، وَالْأَمْرُ «وَسِّدْ»، وَاسْمُ الْفَاعِلِ «مُوَسِّدٌ»، وَاسْمُ الْمَفْعُولِ «مُوَسَّدٌ».",
+        "يَتَعَدَّى إِلَى شَخْصٍ، وَقَدْ يُذْكَرُ الشَّيْءُ الْمَجْعُولُ تَحْتَ رَأْسِهِ مَفْعُولًا ثَانِيًا. وَفِي الْإِسْنَادِ يُقَالُ: «وَسَّدَ الْأَمْرَ إِلَى فُلَانٍ»."
+      ],
+      "usage_note_ar": "لَا تَخْلِطْ بَيْنَ «وَسَّدَتِ الْأُمُّ طِفْلَهَا» وَ«تَوَسَّدَ الطِّفْلُ وِسَادَتَهُ»؛ فَالْفَاعِلُ فِي الثَّانِي مَنْ جَعَلَ الْوِسَادَةَ تَحْتَ رَأْسِهِ. وَجَاءَتِ اللَّامُ فِي نَقْلِ الْمُعْجَمِ، وَجَاءَتْ «إِلَى» فِي رِوَايَةِ الْبُخَارِيِّ.",
+      "synonyms": [
+        "أَسْنَدَ إِلَيْهِ: فِي تَفْوِيضِ الْأَمْرِ.",
+        "عَهِدَ إِلَيْهِ بِالْأَمْرِ: فِي مَعْنَى التَّكْلِيفِ بِهِ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "وَسَّدَتِ الْأُمُّ طِفْلَهَا",
+        "وَسَّدَ الْأَمْرَ إِلَى فُلَانٍ"
+      ],
+      "examples_ar": [
+        "وَسَّدَتِ الْأُمُّ طِفْلَهَا.",
+        "إِذَا وُسِّدَ الْأَمْرُ لِغَيْرِ أَهْلِهِ، فَانْتَظِرِ السَّاعَةَ.",
+        "وَسَّدَ الْمُدِيرُ الْمُهِمَّةَ إِلَى أَحَدِ مُسَاعِدِيهِ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_hadith_excerpt_variant_checked",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "right",
+        "print_segment": "right_tail_left_head",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "hadith_reference": "صحيح البخاري 59",
+        "printed_hadith_preposition": "لِـ",
+        "hadith_reference_preposition": "إِلَى",
+        "printed_headword": "وَسَّدَ"
+      },
+      "visual_verification": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "right",
+        "print_segment": "right_tail_left_head",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسد",
+        "https://alssunnah.com/ar/hadith/513/59"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page378_right_tail_left_head_editorial"
+    },
+    {
+      "id": "bayna_print378_right_tail_left_head_20261218_1943",
+      "arabic": "وُسْعٌ",
+      "meaning_ar": "قَدْرُ مَا يُطِيقُهُ الْمَرْءُ وَيَقْدِرُ عَلَيْهِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فُعْلٍ» مِنْ «و س ع». وَهُوَ فِي هَذَا الْمَعْنَى اِسْمٌ لِلطَّاقَةِ، فَيُسْتَعْمَلُ مُفْرَدًا. وَيَجُوزُ فِي اللُّغَةِ فَتْحُ الْوَاوِ وَكَسْرُهَا أَيْضًا فِي هَذَا الْمَعْنَى."
+      ],
+      "usage_note_ar": "فِي «لَيْسَ فِي وُسْعِ هَذَا الصَّبِيِّ حَمْلُ الْكِيسِ» تَقَدَّمَ خَبَرُ «لَيْسَ»، وَ«حَمْلُ» اِسْمُهَا الْمُؤَخَّرُ. وَ«فِي وُسْعِهِ» لِمَا يَسْتَطِيعُهُ، لَا لِعَرْضِ الْمَكَانِ.",
+      "synonyms": [
+        "طَاقَةٌ",
+        "قُدْرَةٌ"
+      ],
+      "antonyms": [
+        "عَجْزٌ: مِنْ جِهَةِ عَدَمِ الْقُدْرَةِ."
+      ],
+      "collocations": [
+        "فِي وُسْعِهِ",
+        "خَارِجٌ عَنْ وُسْعِهِ"
+      ],
+      "examples_ar": [
+        "لَيْسَ فِي وُسْعِ هَذَا الصَّبِيِّ حَمْلُ الْكِيسِ.",
+        "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا.",
+        "فِي وُسْعِي أَنْ أُسَاعِدَكَ."
+      ],
+      "example_evidence": [
+        "printed_source_example",
+        "printed_quran_excerpt",
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "left",
+        "print_segment": "right_tail_left_head",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "quran_reference": "2:286",
+        "printed_headword": "وُسْعٌ"
+      },
+      "visual_verification": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "left",
+        "print_segment": "right_tail_left_head",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسع",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya286.html"
+      ],
+      "book_references": [],
+      "source_group": "original_printed_bayna_page378_right_tail_left_head_editorial"
+    }
+  ],
+  "printed_page": 378,
+  "pdf_page": 381,
+  "print_column": "right_and_left",
+  "print_segment": "right_tail_left_head"
+}

@@ -80,6 +80,13 @@ void main() {
           expect(card.examples.first, contains('الْكَأْسَ'));
           expect(card.examples[1], contains('الطِّفْلُ'));
           expect(card.examples.last, contains('عَنِ الْأَذَى'));
+        } else if (id == 'bayna_textbook_v3u16_062') {
+          expect(card.examples, [
+            'يَسَعُ الْإِنَاءُ لِتْرًا مِنَ الْمَاءِ.',
+            'لَا يَسَعُكَ أَنْ تَتَجَاوَزَ هَذَا الْحَدَّ.',
+            'وَسِعَ الْمَكَانُ جَمِيعَ الْحَاضِرِينَ.',
+            'وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ.',
+          ]);
         } else {
           expect(card.examples, hasLength(2));
         }

@@ -2537,19 +2537,26 @@
     {
       "id": "l2u10_002",
       "arabic": "وَسَخٌ",
-      "meaning_ar": "مَادَّةٌ غَيْرُ نَظِيفَةٍ تَكُونُ عَلَى الْجِسْمِ أَوِ الثَّوْبِ.",
+      "meaning_ar": "مَا يَعْلُو الْجِلْدَ أَوِ الثَّوْبَ أَوْ غَيْرَهُمَا مِنَ الْقَذَارَةِ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ أَوْسَاخٌ"
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنَ الْجَذْرِ «و س خ»، وَجَمْعُهُ «أَوْسَاخٌ» عَلَى «أَفْعَالٍ». وَهُوَ أَيْضًا مَصْدَرُ «وَسِخَ يَوْسَخُ»."
       ],
       "collocations": [
+        "أَوْسَاخُ الثِّيَابِ",
         "إِزَالَةُ الْوَسَخِ"
       ],
       "examples_ar": [
-        "نَظَّفْتُ الْوَسَخَ مِنَ الطَّاوِلَةِ."
+        "نَظَّفْتُ الْوَسَخَ مِنَ الطَّاوِلَةِ.",
+        "تَتَجَمَّعُ الْأَوْسَاخُ فَتَكْثُرُ الْأَوْبِئَةُ وَالْأَمْرَاضُ."
       ],
-      "synonyms": [],
-      "antonyms": [],
-      "usage_note_ar": "",
+      "synonyms": [
+        "قَذَارَةٌ",
+        "دَرَنٌ: خُصُوصًا مَا يَعْلُو الْجِلْدَ أَوِ الثَّوْبَ."
+      ],
+      "antonyms": [
+        "نَظَافَةٌ: فِي تَقَابُلِ الْحَالَيْنِ."
+      ],
+      "usage_note_ar": "«وَسَخٌ» بِفَتْحِ السِّينِ اِسْمٌ لِمَا يَعْلُو الشَّيْءَ، وَ«وَسِخٌ» بِكَسْرِهَا صِفَةٌ لِلشَّيْءِ نَفْسِهِ. وَ«النَّظَافَةُ» تُقَابِلُهُ مِنْ حَيْثُ الْحَالُ، لَا عَلَى أَنَّهَا اِسْمُ مَادَّةٍ تُقَابِلُ مَادَّةً.",
       "additional_meanings_ar": [],
       "source_group": "level2_topic_curated_unverified",
       "book_reference": {
@@ -2574,7 +2581,37 @@
           "attribution_note": "Original Arabic explanations; provisional thematic membership"
         }
       ],
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسخ",
+        "https://www.islamweb.net/ar/library/content/122/9021/وسخ"
+      ],
+      "source_provenance": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "right",
+        "print_segment": "right_tail_left_head",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "image_caption_has_verb_clean_contrast": true,
+        "printed_headword": "وَسَخٌ"
+      },
+      "visual_verification": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "right",
+        "print_segment": "right_tail_left_head",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "printed_source_example"
+      ]
     },
     {
       "id": "l2u10_003",
