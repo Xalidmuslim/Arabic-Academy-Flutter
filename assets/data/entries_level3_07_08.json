@@ -1746,19 +1746,23 @@
     {
       "id": "l3u07_025",
       "arabic": "وِسَادَةٌ",
-      "meaning_ar": "شَيْءٌ لَيِّنٌ يَضَعُ عَلَيْهِ النَّائِمُ رَأْسَهُ.",
+      "meaning_ar": "شَيْءٌ لَيِّنٌ يَضَعُ عَلَيْهِ النَّائِمُ رَأْسَهُ.",
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ وَسَائِدُ"
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فِعَالَةٍ» مِنْ «و س د». الْمُثَنَّى «وِسَادَتَانِ»، وَالْجَمْعُ «وَسَائِدُ» وَ«وِسَادَاتٌ»."
       ],
       "collocations": [
         "وِسَادَةٌ نَاعِمَةٌ"
       ],
       "examples_ar": [
+        "ضَعِ الْوِسَادَةَ تَحْتَ رَأْسِكَ.",
         "وَضَعَ رَأْسَهُ عَلَى الْوِسَادَةِ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مِخَدَّةٌ: فِي مَعْنَى مَا يُوضَعُ تَحْتَ الرَّأْسِ.",
+        "وِسَادٌ: اِسْمٌ لِلْمِخَدَّةِ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "",
+      "usage_note_ar": "فِي «ضَعِ الْوِسَادَةَ» «ضَعْ» أَمْرٌ، وَحُرِّكَتِ الْعَيْنُ بِالْكَسْرِ لِالْتِقَاءِ السَّاكِنَيْنِ. «الْوِسَادَةَ» مَفْعُولٌ بِهِ، وَ«تَحْتَ» ظَرْفٌ مُضَافٌ إِلَى «رَأْسِكَ». وَفِي مِثَالِ النَّائِمِ «رَأْسَهُ» مَفْعُولٌ بِهِ وَ«الْوِسَادَةِ» مَجْرُورَةٌ بِـ«عَلَى». فِي الِاسْتِعْمَالِ «تَوَسَّدَ» أَيْ اتَّخَذَ الشَّيْءَ وِسَادَةً.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "topic_headings_cross_checked_lexemes_unverified",
@@ -1783,7 +1787,36 @@
         }
       ],
       "source_group": "level3_topic_curated_unverified",
-      "sources": []
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وسد"
+      ],
+      "source_provenance": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
+        "printed_plural": "وَسَائِدُ",
+        "printed_headword": "وِسَادَةٌ"
+      },
+      "visual_verification": {
+        "printed_page": 378,
+        "pdf_page": 381,
+        "print_column": "right",
+        "print_segment": "right_top",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
+      },
+      "example_evidence": [
+        "printed_source_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "l3u07_026",
