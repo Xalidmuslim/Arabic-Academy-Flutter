@@ -1,0 +1,60 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print20_anatomy_label_20261218_2016",
+      "arabic": "سُرَّةٌ",
+      "meaning_ar": "مَوْضِعُ اتِّصَالِ الْحَبْلِ السُّرِّيِّ بِالْجَنِينِ، وَيَبْقَى أَثَرُهُ عَلَى الْبَطْنِ بَعْدَ الْوِلَادَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فُعْلَةٍ» بِإِدْغَامِ الرَّاءَيْنِ، مِنْ «س ر ر». جَمْعُهُ «سُرَرٌ»."
+      ],
+      "usage_note_ar": "«سُرَّةٌ» بِضَمِّ السِّينِ فِي هَذَا الْمَعْنَى. وَهِيَ مَوْضِعُ اتِّصَالِ الْحَبْلِ السُّرِّيِّ، وَلَيْسَتِ الْحَبْلَ نَفْسَهُ. وَفِي الْمِثَالِ «سُرَّةُ» مُبْتَدَأٌ مُضَافٌ، وَ«الطِّفْلِ» مُضَافٌ إِلَيْهِ.",
+      "synonyms": [],
+      "antonyms": [],
+      "collocations": [
+        "سُرَّةُ الْبَطْنِ",
+        "الْحَبْلُ السُّرِّيُّ"
+      ],
+      "examples_ar": [
+        "سُرَّةُ الطِّفْلِ فِي وَسَطِ بَطْنِهِ."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "printed_page": 20,
+        "pdf_page": 24,
+        "print_column": "illustration",
+        "print_segment": "anatomy_label",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_illustration_label_visually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "illustration_label_and_independently_reviewed_article",
+        "printed_illustration_label": "سرة"
+      },
+      "visual_verification": {
+        "printed_page": 20,
+        "pdf_page": 24,
+        "print_column": "illustration",
+        "print_segment": "anatomy_label",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_illustration_label_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "illustration_label_and_independently_reviewed_article"
+      },
+      "sources": [
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سرر"
+      ],
+      "book_references": [],
+      "source_group": "original_bayna_illustration_print20_editorial"
+    }
+  ],
+  "printed_page": 20,
+  "pdf_page": 24,
+  "print_column": "illustration",
+  "print_segment": "anatomy_label"
+}

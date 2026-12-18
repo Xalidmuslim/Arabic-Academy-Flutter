@@ -1,0 +1,63 @@
+{
+  "schema_version": 3,
+  "source_status": "printed_headwords_and_editorial_articles_reviewed",
+  "original_scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+  "entries": [
+    {
+      "id": "bayna_print21_anatomy_label_20261218_2017",
+      "arabic": "زَائِدَةٌ دُودِيَّةٌ",
+      "meaning_ar": "بِنْيَةٌ أُنْبُوبِيَّةٌ صَغِيرَةٌ تَتَّصِلُ بِالْأَعْوَرِ عِنْدَ بِدَايَةِ الْأَمْعَاءِ الْغَلِيظَةِ.",
+      "additional_meanings_ar": [],
+      "grammar": [
+        "تَرْكِيبٌ وَصْفِيٌّ مُؤَنَّثٌ مِنْ «زَائِدَةٍ» وَ«دُودِيَّةٍ». الْأُولَى مِنْ «ز ي د»، وَالثَّانِيَةُ نِسْبَةٌ إِلَى «دُودٍ». وَيُقَالُ فِي الْجَمْعِ «زَوَائِدُ دُودِيَّةٌ»."
+      ],
+      "usage_note_ar": "تَسْمِيَةُ الرَّسْمِ هِيَ «زَائِدَةٌ»، وَأُكْمِلَ الِاسْمُ هُنَا إِلَى «زَائِدَةٌ دُودِيَّةٌ» لِتَعْيِينِ الْعُضْوِ؛ فَلَا تَعْنِي كُلُّ زَائِدَةٍ فِي الْجِسْمِ هَذَا الْعُضْوَ. وَ«دُودِيَّةٌ» نَعْتٌ يَتْبَعُ «زَائِدَةٌ» فِي الْإِعْرَابِ.",
+      "synonyms": [
+        "الزَّائِدَةُ: اِخْتِصَارٌ عِنْدَ اتِّضَاحِ السِّيَاقِ التَّشْرِيحِيِّ."
+      ],
+      "antonyms": [],
+      "collocations": [
+        "الْأَعْوَرُ",
+        "مَوْضِعُ الزَّائِدَةِ الدُّودِيَّةِ"
+      ],
+      "examples_ar": [
+        "تَتَّصِلُ الزَّائِدَةُ الدُّودِيَّةُ بِالْأَعْوَرِ."
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed"
+      ],
+      "source_provenance": {
+        "printed_page": 21,
+        "pdf_page": 25,
+        "print_column": "illustration",
+        "print_segment": "anatomy_label",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "source": "المعجم العربي بين يديك",
+        "text_status": "printed_illustration_label_visually_verified_editorial_arabic_reviewed",
+        "evidence_scope": "illustration_label_specific_anatomical_expansion_and_independent_editorial_example",
+        "printed_illustration_label": "زائدة"
+      },
+      "visual_verification": {
+        "printed_page": 21,
+        "pdf_page": 25,
+        "print_column": "illustration",
+        "print_segment": "anatomy_label",
+        "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
+        "status": "printed_illustration_label_visually_verified_editorial_article_reviewed",
+        "checked_on": "2026-12-18",
+        "examples_status": "examples_distinguished_and_i3rab_reviewed",
+        "evidence_scope": "illustration_label_specific_anatomical_expansion_and_independent_editorial_example"
+      },
+      "sources": [
+        "https://spu.edu.sy/downloads/files/1774938747_6.pdf#page=16",
+        "https://www.uoanbar.edu.iq/eStoreImages/Bank/7013.pdf#page=14"
+      ],
+      "book_references": [],
+      "source_group": "original_bayna_illustration_print21_editorial"
+    }
+  ],
+  "printed_page": 21,
+  "pdf_page": 25,
+  "print_column": "illustration",
+  "print_segment": "anatomy_label"
+}
