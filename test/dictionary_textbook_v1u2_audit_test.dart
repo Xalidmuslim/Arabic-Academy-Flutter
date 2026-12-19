@@ -16,6 +16,21 @@ void main() {
           .toList(),
     );
     final unit = filterWordsByChapter(words, 1, 2);
+    const lessonIds = [
+      'bayna_textbook_v1u1_021',
+      'level1_topic1_016',
+      'demo6',
+      'demo_new0',
+      'bayna_textbook_v1u1_lesson_102',
+      'demo4',
+      'bayna_textbook_v1u1_020',
+    ];
+    expect(
+      unit.where((w) => w.bookReferences.any((ref) =>
+          ref['book'] == 1 && ref['chapter'] == 2 &&
+          ref['source_type'] == 'print_textbook_lesson_word')).map((w) => w.id),
+      containsAll(lessonIds),
+    );
     final indexed = unit
         .expand((word) => word.bookReferences)
         .where((ref) =>

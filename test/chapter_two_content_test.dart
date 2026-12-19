@@ -15,6 +15,7 @@ void main() {
       for (final raw in refs) {
         final ref = raw as Map<String, dynamic>;
         if (ref['book'] != 1 || ref['chapter'] != 2) continue;
+        if (ref['source_type'] == 'print_textbook_lesson_word') continue;
         final index = ref['index'] as int;
         if (entry['id'] == 'l1u6_021' || entry['id'] == 'l1u7_029') {
           final isDawn = entry['id'] == 'l1u6_021';
