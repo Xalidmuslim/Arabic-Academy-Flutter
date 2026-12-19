@@ -49,6 +49,11 @@ bool isVerifiedTextbookReference(Map<String, dynamic> ref) {
       source.endsWith('.pdf#page=$pdf');
 }
 
+// Printed positions remain evidence even when the headword is a phrase.
+const _nonLexicalGlossaryPositions = <(int, int), Set<int>>{
+  (1, 2): {6, 22, 33, 42},
+};
+
 /// A read-only view over the merged corpus. Card IDs and content are unchanged.
 class TextbookCatalog {
   final Map<int, Map<int, List<Word>>> _topics = {};
@@ -62,7 +67,6 @@ class TextbookCatalog {
       for (final ref in word.bookReferences.where(
         isVerifiedTextbookReference,
       )) {
-        included = true;
         final book = ref['book'] as int;
         final chapter = ref['chapter'] as int;
         final glossaryPosition = ref['printed_glossary_position'] as int?;
@@ -71,6 +75,13 @@ class TextbookCatalog {
               .putIfAbsent((book, chapter), () => {})
               .add(glossaryPosition);
         }
+        if (_nonLexicalGlossaryPositions[(book, chapter)]?.contains(
+              glossaryPosition,
+            ) ??
+            false) {
+          continue;
+        }
+        included = true;
         final position =
             glossaryPosition ??
             (expectedTextbookPositions(book, chapter)! + (ref['index'] as int));

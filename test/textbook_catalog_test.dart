@@ -53,6 +53,25 @@ void main() {
       isFalse,
     );
 
+    const familyFormulaPositions = {6, 22, 33, 42};
+    const familyFormulaIds = {
+      'bayna_textbook_v1u2_006',
+      'bayna_textbook_v1u2_022',
+      'bayna_textbook_v1u2_033',
+      'bayna_textbook_v1u2_042',
+    };
+    expect(catalog.topic(1, 2), hasLength(59));
+    expect(
+      catalog
+          .topic(1, 2)
+          .map((w) => w.id)
+          .toSet()
+          .intersection(familyFormulaIds),
+      isEmpty,
+    );
+    expect(words.map((w) => w.id), containsAll(familyFormulaIds));
+    expect(catalog.coveredPositions(1, 2), 45);
+
     final seenPositions = <String>{};
     for (final volume in catalog.chapters.entries) {
       for (final chapter in volume.value) {
@@ -70,7 +89,12 @@ void main() {
               (ref) =>
                   isVerifiedTextbookReference(ref) &&
                   ref['book'] == volume.key &&
-                  ref['chapter'] == chapter,
+                  ref['chapter'] == chapter &&
+                  !(volume.key == 1 &&
+                      chapter == 2 &&
+                      familyFormulaPositions.contains(
+                        ref['printed_glossary_position'],
+                      )),
             ))
               w.id,
         };
@@ -83,7 +107,12 @@ void main() {
                     (ref) =>
                         isVerifiedTextbookReference(ref) &&
                         ref['book'] == volume.key &&
-                        ref['chapter'] == chapter,
+                        ref['chapter'] == chapter &&
+                        !(volume.key == 1 &&
+                            chapter == 2 &&
+                            familyFormulaPositions.contains(
+                              ref['printed_glossary_position'],
+                            )),
                   )
                   .map((ref) => ref['printed_glossary_position'] as int?)
                   .whereType<int>()
@@ -98,6 +127,6 @@ void main() {
         }
       }
     }
-    expect(seenPositions.length, greaterThanOrEqualTo(3265));
+    expect(seenPositions.length, greaterThanOrEqualTo(3261));
   });
 }
