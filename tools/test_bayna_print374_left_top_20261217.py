@@ -26,4 +26,5 @@ class Print374LeftTopTest(unittest.TestCase):
             self.assertEqual(p.get("quran_reference"), q)
             self.assertEqual(len(r["examples_ar"]), len(r["example_evidence"]))
             if q:
-                self.assertEqual(r["example_evidence"].count("printed_quran_excerpt"), 1)
+                label = "printed_quran_full_verse" if q == "90:3" else "printed_quran_excerpt"
+                self.assertEqual(r["example_evidence"].count(label), 1)
