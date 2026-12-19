@@ -9,11 +9,13 @@ SPECS = {'bayna_textbook_v1u1_021': (31, 59), 'level1_topic1_016': (38, 60),
          'demo4': (39, 64), 'bayna_textbook_v1u1_020': (39, 65),
          'demo1': (37, 66), 'demo11': (38, 67), 'l1u2_006': (38, 68),
          'level1_topic1_048': (39, 69), 'level1_topic1_049': (39, 70),
-         'demo15': (46, 71), 'demo16': (46, 72)}
+         'demo15': (46, 71), 'demo16': (46, 72),
+         'level1_topic1_052': (39, 73), 'bayna_print32_20261206_013': (39, 74),
+         'level1_topic1_050': (39, 75), 'level1_topic1_051': (39, 76)}
 
 class TopicTwoLessonWords(unittest.TestCase):
     def test_exact_lesson_refs(self):
-        names = ('entries.json','entries_bayna_textbook_v1u1_20261208.json')
+        names = ('entries.json','entries_bayna_textbook_v1u1_20261208.json','entries_bayna_print32_20261206.json')
         cards = {e['id']:e for name in names
                  for e in json.loads((Path('assets/data')/name).read_text())['entries']}
         for key,(page,index) in SPECS.items():

@@ -24,12 +24,23 @@ void main() {
       'bayna_textbook_v1u1_lesson_102',
       'demo4',
       'bayna_textbook_v1u1_020',
+      'demo1',
+      'demo11',
+      'l1u2_006',
+      'level1_topic1_048',
+      'level1_topic1_049',
+      'demo15',
+      'demo16',
+      'level1_topic1_052',
+      'bayna_print32_20261206_013',
+      'level1_topic1_050',
+      'level1_topic1_051',
     ];
     expect(
       unit.where((w) => w.bookReferences.any((ref) =>
           ref['book'] == 1 && ref['chapter'] == 2 &&
           ref['source_type'] == 'print_textbook_lesson_word')).map((w) => w.id),
-      containsAll(lessonIds),
+      unorderedEquals(lessonIds),
     );
     final indexed = unit
         .expand((word) => word.bookReferences)
