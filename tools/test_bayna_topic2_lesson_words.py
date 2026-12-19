@@ -6,7 +6,10 @@ import unicodedata
 SPECS = {'bayna_textbook_v1u1_021': (31, 59), 'level1_topic1_016': (38, 60),
          'demo6': (38, 61), 'demo_new0': (38, 62),
          'bayna_textbook_v1u1_lesson_102': (39, 63),
-         'demo4': (39, 64), 'bayna_textbook_v1u1_020': (39, 65)}
+         'demo4': (39, 64), 'bayna_textbook_v1u1_020': (39, 65),
+         'demo1': (37, 66), 'demo11': (38, 67), 'l1u2_006': (38, 68),
+         'level1_topic1_048': (39, 69), 'level1_topic1_049': (39, 70),
+         'demo15': (46, 71), 'demo16': (46, 72)}
 
 class TopicTwoLessonWords(unittest.TestCase):
     def test_exact_lesson_refs(self):
@@ -25,5 +28,6 @@ class TopicTwoLessonWords(unittest.TestCase):
                 self.assertTrue(r['source_url'].endswith(f'.pdf#page={page+22}'))
                 self.assertNotIn('printed_glossary_position',r)
                 self.assertNotIn(' ',e['arabic'])
-                self.assertEqual(e['antonyms'],[])
+                if key not in ('demo11','demo15'):
+                    self.assertEqual(e['antonyms'],[])
                 self.assertEqual(e['arabic'],unicodedata.normalize('NFC',e['arabic']))
