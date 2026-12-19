@@ -57,6 +57,26 @@ void main() {
     expect(find.byKey(const Key('volume-list')), findsOneWidget);
   });
 
+  testWidgets('Arabic topic title stays visible when opening a topic', (tester) async {
+    await tester.pumpWidget(DictionaryApp(previewWords: [
+      referenceWord('water', 3, 14),
+      referenceWord('other', 3, 15),
+    ]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('volume-3')));
+    await tester.pumpAndSettle();
+
+    const title = 'الْمَاءُ أَصْلُ الْحَيَاةِ وَسِرُّهَا';
+    expect(find.text(title), findsOneWidget);
+    expect(tester.widget<Text>(find.text(title)).textDirection, TextDirection.rtl);
+    await tester.tap(find.byKey(const Key('chapter-3-14')));
+    await tester.pumpAndSettle();
+    expect(find.text(title), findsOneWidget);
+    expect(find.text('Том 3 · Тема 14'), findsWidgets);
+    expect(find.text('كَلِمَةٌ water'), findsOneWidget);
+    expect(find.text('كَلِمَةٌ other'), findsNothing);
+  });
+
   testWidgets('Search results find a vocalized word without switching book', (tester) async {
     await tester.pumpWidget(DictionaryApp(previewWords: [
       referenceWord('first', 1, 1),

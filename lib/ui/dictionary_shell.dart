@@ -10,6 +10,7 @@ import '../core/dictionary_backup.dart';
 import '../core/dictionary_search.dart';
 import '../core/reviewed_lexicon.dart';
 import '../core/lexical_relations.dart';
+import '../core/textbook_topic_titles.dart';
 import 'review_screen.dart';
 
 const emerald = Color(0xFF25776D);
@@ -545,6 +546,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
     final books = _bookChapters;
     if (showAllWords || (selectedBook != null && selectedChapter != null)) {
       final words = visibleWords(all);
+      final topicTitle = showAllWords ? null : textbookTopicTitle(selectedBook, selectedChapter);
       return CustomScrollView(
         key: const Key('dictionary-scroll-list'),
         controller: wordScroll,
@@ -565,6 +567,12 @@ class _DictionaryHomeState extends State<DictionaryHome> {
                   showAllWords ? 'Весь словарь' : 'Том $selectedBook · Тема $selectedChapter',
                   style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800))),
               ]),
+              if (topicTitle != null)
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: Text(topicTitle,
+                    textDirection: TextDirection.rtl,
+                    style: TextStyle(fontSize: widget.font + 2, fontWeight: FontWeight.w700))),
               const SizedBox(height: 4),
               Text('${words.length} слов', style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant)),
               if (!showAllWords) Padding(
@@ -608,16 +616,24 @@ class _DictionaryHomeState extends State<DictionaryHome> {
             child: Text('Выберите тему. Отображаются только темы с привязками слов.',
               style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant, fontSize: 13))),
           for (final chapter in numbers)
-            Material(color: Colors.transparent, child: ListTile(
-              key: ValueKey('chapter-$selectedBook-$chapter'),
-              leading: const Icon(Icons.folder_open_outlined),
-              title: Text('Тема $chapter'),
-              subtitle: Text('${all.where((word) => word.isInChapter(selectedBook!, chapter)).length} слов'),
-              trailing: const Icon(Icons.chevron_right_rounded),
-              onTap: () => updateDictionaryLocation(() {
-                selectedChapter = chapter;
-                if (wordScroll.hasClients) wordScroll.jumpTo(0);
-              }))),
+            Builder(builder: (context) {
+              final title = textbookTopicTitle(selectedBook, chapter);
+              final count = all.where((word) => word.isInChapter(selectedBook!, chapter)).length;
+              return Material(color: Colors.transparent, child: ListTile(
+                key: ValueKey('chapter-$selectedBook-$chapter'),
+                leading: const Icon(Icons.folder_open_outlined),
+                title: title == null
+                    ? Text('Тема $chapter')
+                    : Text(title, textDirection: TextDirection.rtl,
+                        textAlign: TextAlign.right,
+                        style: TextStyle(fontSize: widget.font, fontWeight: FontWeight.w600)),
+                subtitle: Text(title == null ? '$count слов' : 'Тема $chapter · $count слов'),
+                trailing: const Icon(Icons.chevron_right_rounded),
+                onTap: () => updateDictionaryLocation(() {
+                  selectedChapter = chapter;
+                  if (wordScroll.hasClients) wordScroll.jumpTo(0);
+                })));
+            }),
         ],
       );
     }
