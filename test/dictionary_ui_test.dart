@@ -78,10 +78,12 @@ void main() {
   testWidgets('Family topic opens only its words', (tester) async {
     final first = Word('only1', 'تَحِيَّةٌ', 'كَلِمَةٌ لِلسَّلَامِ',
         const [], const [], const ['اِسْمٌ'], const [], const [], '',
-        const [], bookNumber: 1, chapterNumber: 1, chapterOrder: 1);
+        const [], bookReferences: const [{'book': 1, 'chapter': 1, 'index': 1,
+          'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1}]);
     final second = Word('only2', 'وَالِدٌ', 'أَبٌ لِطِفْلٍ',
         const [], const [], const ['اِسْمٌ'], const [], const [], '',
-        const [], bookNumber: 1, chapterNumber: 2, chapterOrder: 1);
+        const [], bookReferences: const [{'book': 1, 'chapter': 2, 'index': 1,
+          'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1}]);
     await tester.pumpWidget(DictionaryApp(previewWords: [first, second]));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('volume-1')));
@@ -95,10 +97,12 @@ void main() {
   testWidgets('Housing topic opens only its words', (tester) async {
     final family = Word('family', 'وَالِدٌ', 'أَبٌ',
       const [], const [], const ['اِسْمٌ'], const [], const [], '',
-      const [], bookNumber: 1, chapterNumber: 2, chapterOrder: 1);
+      const [], bookReferences: const [{'book': 1, 'chapter': 2, 'index': 1,
+          'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1}]);
     final housing = Word('housing', 'شَقَّةٌ', 'جُزْءٌ مِنْ مَبْنًى',
       const [], const [], const ['اِسْمٌ'], const [], const [], '',
-      const [], bookNumber: 1, chapterNumber: 3, chapterOrder: 5);
+      const [], bookReferences: const [{'book': 1, 'chapter': 3, 'index': 1,
+          'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1}]);
     await tester.pumpWidget(DictionaryApp(previewWords: [family, housing]));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('volume-1')));
@@ -109,16 +113,19 @@ void main() {
     expect(find.text('شَقَّةٌ'), findsWidgets);
   });
 
-  testWidgets('A modern chapter-reference-only word displays its chapter tag',
+  testWidgets('A confirmed reference displays its chapter tag',
       (tester) async {
     final modern = Word('modern', 'كِتَابٌ', 'مَجْمُوعَةٌ مِنَ الصَّفَحَاتِ',
       const [], const [], const ['اِسْمٌ'], const [], const [], '', const [],
       bookReferences: const [
-        {'book': 1, 'chapter': 3, 'index': 7},
+        {'book': 1, 'chapter': 3, 'index': 7,
+          'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1},
       ]);
     await tester.pumpWidget(DictionaryApp(previewWords: [modern]));
     await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const Key('all-words-tile')));
+    await tester.tap(find.byKey(const Key('volume-1')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('chapter-1-3')));
     await tester.pumpAndSettle();
     expect(find.text('كِتَابٌ'), findsWidgets);
     expect(find.descendant(
@@ -132,7 +139,8 @@ void main() {
     addTearDown(() => tester.binding.setSurfaceSize(null));
     final entry = Word('compact', 'كِتَابٌ', 'مَعْنًى',
         const [], const [], const [], const [], const [], '', const [],
-        bookNumber: 1, chapterNumber: 1);
+        bookReferences: const [{'book': 1, 'chapter': 1, 'index': 1,
+          'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1}]);
     await tester.pumpWidget(DictionaryApp(previewWords: [entry]));
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('volume-1')), findsOneWidget);

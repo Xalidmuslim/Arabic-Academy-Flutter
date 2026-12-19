@@ -11,6 +11,7 @@ import '../core/dictionary_search.dart';
 import '../core/reviewed_lexicon.dart';
 import '../core/lexical_relations.dart';
 import '../core/textbook_topic_titles.dart';
+import '../core/textbook_catalog.dart';
 import 'review_screen.dart';
 
 const emerald = Color(0xFF25776D);
@@ -176,7 +177,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
   int tab = 0;
   int? selectedBook;
   int? selectedChapter;
-  bool showAllWords = false;
+  bool showExtras = false;
   bool showFavorites = false;
   List<String> recentWords = [];
   List<String> recentSearches = [];
@@ -186,6 +187,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
   List<Word>? _orderedWords;
   List<Word>? _visibleWords;
   Map<int, List<int>> _bookChapters = {};
+  late TextbookCatalog _catalog;
   Map<String, ReviewedArticle> _reviewedByWordId = const {};
   Map<String, LexicalRelations> _relationsByWordId = const {};
   int? _visibleBook;
@@ -195,7 +197,8 @@ class _DictionaryHomeState extends State<DictionaryHome> {
     if (!identical(_cachedSource, all)) {
       _cachedSource = all;
       _orderedWords = sortWordsByBookOrder(all);
-      _bookChapters = availableBookChapters(all);
+      _catalog = TextbookCatalog(_orderedWords!);
+      _bookChapters = _catalog.chapters;
       _visibleWords = null;
     }
     if (_visibleWords != null &&
@@ -203,13 +206,11 @@ class _DictionaryHomeState extends State<DictionaryHome> {
         selectedChapter == _visibleChapter) {
       return _visibleWords!;
     }
-    final source = _orderedWords!;
     final visible = selectedBook == null
-        ? source.toList(growable: false)
+        ? _catalog.extras
         : selectedChapter == null
-            ? source.where((word) => word.isInBook(selectedBook!))
-                .toList(growable: false)
-            : filterWordsByChapter(source, selectedBook!, selectedChapter!);
+            ? _catalog.volume(selectedBook!)
+            : _catalog.topic(selectedBook!, selectedChapter!);
     _visibleBook = selectedBook;
     _visibleChapter = selectedChapter;
     _visibleWords = visible;
@@ -254,7 +255,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
       tab = (p.getInt('dictionary_last_tab_v3') ?? 0).clamp(0, 2);
       selectedBook = p.getInt('dictionary_last_book_v3');
       selectedChapter = p.getInt('dictionary_last_chapter_v3');
-      showAllWords = p.getBool('dictionary_all_words_v3') ?? false;
+      showExtras = p.getBool('dictionary_show_extras_v1') ?? false;
       });
     }
     return words;
@@ -330,7 +331,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
   void saveNavigation() {
     SharedPreferences.getInstance().then((p) async {
       await p.setInt('dictionary_last_tab_v3', tab);
-      await p.setBool('dictionary_all_words_v3', showAllWords);
+      await p.setBool('dictionary_show_extras_v1', showExtras);
       if (selectedBook == null) {
         await p.remove('dictionary_last_book_v3');
       } else {
@@ -464,7 +465,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
   @override Widget build(BuildContext context) {
     final color = Theme.of(context).colorScheme;
     return PopScope(
-      canPop: tab == 0 && selectedBook == null && !showAllWords,
+      canPop: tab == 0 && selectedBook == null && !showExtras,
       onPopInvokedWithResult: (didPop, result) {
         if (didPop) return;
         if (tab != 0) {
@@ -473,10 +474,10 @@ class _DictionaryHomeState extends State<DictionaryHome> {
         } else if (selectedChapter != null) {
           setState(() => selectedChapter = null);
           saveNavigation();
-        } else if (selectedBook != null || showAllWords) {
+        } else if (selectedBook != null || showExtras) {
           setState(() {
             selectedBook = null;
-            showAllWords = false;
+            showExtras = false;
           });
           saveNavigation();
         } else {
@@ -544,9 +545,11 @@ class _DictionaryHomeState extends State<DictionaryHome> {
     // Initialize sorted words and chapter references once per corpus.
     visibleWords(all);
     final books = _bookChapters;
-    if (showAllWords || (selectedBook != null && selectedChapter != null)) {
+    if (showExtras || (selectedBook != null && selectedChapter != null)) {
       final words = visibleWords(all);
-      final topicTitle = showAllWords ? null : textbookTopicTitle(selectedBook, selectedChapter);
+      final topicTitle = showExtras ? null : textbookTopicTitle(selectedBook, selectedChapter);
+      final expected = showExtras ? null : expectedTextbookPositions(
+          selectedBook!, selectedChapter!);
       return CustomScrollView(
         key: const Key('dictionary-scroll-list'),
         controller: wordScroll,
@@ -557,14 +560,14 @@ class _DictionaryHomeState extends State<DictionaryHome> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 IconButton(
-                  tooltip: showAllWords ? 'К томам' : 'К темам',
+                  tooltip: showExtras ? 'К томам' : 'К темам',
                   icon: const Icon(Icons.arrow_back_rounded),
                   onPressed: () => updateDictionaryLocation(() {
-                    if (showAllWords) showAllWords = false;
+                    if (showExtras) showExtras = false;
                     selectedChapter = null;
                   })),
                 Expanded(child: Text(
-                  showAllWords ? 'Весь словарь' : 'Том $selectedBook · Тема $selectedChapter',
+                  showExtras ? 'Дополнительные слова' : 'Том $selectedBook · Тема $selectedChapter',
                   style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w800))),
               ]),
               if (topicTitle != null)
@@ -574,11 +577,11 @@ class _DictionaryHomeState extends State<DictionaryHome> {
                     textDirection: TextDirection.rtl,
                     style: TextStyle(fontSize: widget.font + 2, fontWeight: FontWeight.w700))),
               const SizedBox(height: 4),
-              Text('${words.length} слов', style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant)),
-              if (!showAllWords) Padding(
-                padding: EdgeInsets.only(top: 8),
-                child: Text('Привязки к учебнику требуют сверки с оригиналом.',
-                  style: TextStyle(fontSize: 11, color: Theme.of(context).colorScheme.onSurfaceVariant))),
+              Text('${words.length} карточек', style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant)),
+              if (expected != null)
+                Text('${_catalog.coveredPositions(selectedBook!, selectedChapter!)} из $expected позиций в списке учебника',
+                  style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant)),
+
             ]))),
           SliverList.builder(
             addAutomaticKeepAlives: false,
@@ -613,12 +616,12 @@ class _DictionaryHomeState extends State<DictionaryHome> {
           ]),
           Padding(
             padding: const EdgeInsets.fromLTRB(9, 0, 9, 12),
-            child: Text('Выберите тему. Отображаются только темы с привязками слов.',
+            child: Text('Выберите тему. В списках только подтверждённая лексика учебника.',
               style: TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant, fontSize: 13))),
           for (final chapter in numbers)
             Builder(builder: (context) {
               final title = textbookTopicTitle(selectedBook, chapter);
-              final count = all.where((word) => word.isInChapter(selectedBook!, chapter)).length;
+              final count = _catalog.topic(selectedBook!, chapter).length;
               return Material(color: Colors.transparent, child: ListTile(
                 key: ValueKey('chapter-$selectedBook-$chapter'),
                 leading: const Icon(Icons.folder_open_outlined),
@@ -660,7 +663,7 @@ class _DictionaryHomeState extends State<DictionaryHome> {
               textDirection: TextDirection.rtl,
               style: TextStyle(fontSize: widget.font + 6,
                 height: 1.6, fontWeight: FontWeight.bold)),
-            Text('${all.length} статей · Офлайн',
+            Text('${all.length - _catalog.extras.length} учебных статей · Офлайн',
               style: TextStyle(fontSize: 13, color: Theme.of(context).colorScheme.onSurfaceVariant)),
           ])),
         const SizedBox(height: 6),
@@ -681,18 +684,6 @@ class _DictionaryHomeState extends State<DictionaryHome> {
             saveNavigation();
           },
         ),
-        Material(color: Colors.transparent, child: ListTile(
-          key: const Key('all-words-tile'),
-          leading: const Icon(Icons.auto_stories_outlined),
-          title: const Text('Весь словарь'),
-          subtitle: Text('${all.length} слов, включая новые тематические разделы'),
-          trailing: const Icon(Icons.chevron_right_rounded),
-          onTap: () => updateDictionaryLocation(() {
-            showAllWords = true;
-            selectedBook = null;
-            selectedChapter = null;
-            if (wordScroll.hasClients) wordScroll.jumpTo(0);
-          }))),
         const Padding(
           padding: EdgeInsets.fromLTRB(5, 10, 5, 5),
           child: Text('Тома учебника',
@@ -711,8 +702,20 @@ class _DictionaryHomeState extends State<DictionaryHome> {
             onTap: () => updateDictionaryLocation(() {
               selectedBook = book;
               selectedChapter = null;
-              showAllWords = false;
+              showExtras = false;
             }))),
+        Material(color: Colors.transparent, child: ListTile(
+          key: const Key('all-words-tile'),
+          leading: const Icon(Icons.auto_stories_outlined),
+          title: const Text('Дополнительные слова'),
+          subtitle: Text('${_catalog.extras.length} карточек без подтверждённой учебной темы'),
+          trailing: const Icon(Icons.chevron_right_rounded),
+          onTap: () => updateDictionaryLocation(() {
+            showExtras = true;
+            selectedBook = null;
+            selectedChapter = null;
+            if (wordScroll.hasClients) wordScroll.jumpTo(0);
+          }))),
       ],
     );
   }
@@ -720,8 +723,10 @@ class _DictionaryHomeState extends State<DictionaryHome> {
   Widget searchTab(List<Word> all) {
     final query = normalizeArabic(search.text);
     visibleWords(all);
-    final visible = searchDictionary(_orderedWords!, query,
-      book: searchBook);
+    final searchSource = searchBook == null
+        ? _orderedWords!
+        : searchBook == 0 ? _catalog.extras : _catalog.volume(searchBook!);
+    final visible = searchDictionary(searchSource, query);
     final matches = visible;
     return Column(children: [
       Padding(
@@ -754,10 +759,12 @@ class _DictionaryHomeState extends State<DictionaryHome> {
               isDense: true,
               items: [
                 const DropdownMenuItem<int?>(
-                  value: null, child: Text('Все тома')),
+                  value: null, child: Text('Весь словарь')),
                 for (final book in _bookChapters.keys.toList()..sort())
                   DropdownMenuItem<int?>(
                     value: book, child: Text('Том $book')),
+                const DropdownMenuItem<int?>(
+                    value: 0, child: Text('Дополнительные слова')),
               ],
               onChanged: (value) => setState(() => searchBook = value),
             ),
@@ -983,10 +990,9 @@ class WordTile extends StatelessWidget {
 
   @override Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final reference =
-        word.bookReferences.isEmpty ? null : word.bookReferences.first;
-    final displayBook = word.bookNumber ?? reference?['book'] as int?;
-    final displayChapter = word.chapterNumber ?? reference?['chapter'] as int?;
+    final reference = word.bookReferences.where(isVerifiedTextbookReference).firstOrNull;
+    final displayBook = reference?['book'] as int?;
+    final displayChapter = reference?['chapter'] as int?;
     final rounding = BorderRadius.circular(12);
     final content = Padding(
       padding: const EdgeInsets.symmetric(vertical: 11, horizontal: 2),

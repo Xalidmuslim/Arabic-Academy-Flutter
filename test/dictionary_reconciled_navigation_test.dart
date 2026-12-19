@@ -4,15 +4,47 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Word referenceWord(String id, int book, int chapter) => Word(
+Word referenceWord(String id, int book, int chapter, {bool verified = true}) => Word(
   id, 'كَلِمَةٌ $id', 'مَعْنًى $id', const [], const [], const ['اِسْمٌ'],
   const [], const [], '', const [], bookReferences: [
-    {'book': book, 'chapter': chapter, 'index': 1},
+    {'book': book, 'chapter': chapter, 'index': 1,
+      if (verified) 'source_type': 'print_textbook_index_position',
+      if (verified) 'printed_glossary_position': 1},
   ],
 );
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
+
+
+  testWidgets('Unverified topic links appear only in the extra section', (tester) async {
+    await tester.pumpWidget(DictionaryApp(previewWords: [
+      referenceWord('verified', 1, 1),
+      referenceWord('extra', 1, 1, verified: false),
+      referenceWord('other', 2, 1),
+    ]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('volume-1')));
+    await tester.pumpAndSettle();
+    expect(find.text('Тема 1 · 1 слов'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('chapter-1-1')));
+    await tester.pumpAndSettle();
+    expect(find.text('كَلِمَةٌ verified'), findsOneWidget);
+    expect(find.text('كَلِمَةٌ extra'), findsNothing);
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    final extras = find.byKey(const Key('all-words-tile'));
+    expect(tester.getTopLeft(extras).dy,
+        greaterThan(tester.getTopLeft(find.byKey(const Key('volume-2'))).dy));
+    await tester.tap(extras);
+    await tester.pumpAndSettle();
+    expect(find.text('Дополнительные слова'), findsOneWidget);
+    expect(find.text('كَلِمَةٌ extra'), findsOneWidget);
+    expect(find.text('كَلِمَةٌ verified'), findsNothing);
+    expect(find.text('Том 1 · Тема 1'), findsNothing);
+  });
 
   testWidgets('Bottom bar has dedicated search and combined saved words', (tester) async {
     await tester.pumpWidget(DictionaryApp(previewWords: [referenceWord('a', 1, 1)]));

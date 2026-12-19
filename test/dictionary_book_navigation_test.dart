@@ -8,7 +8,8 @@ Word lessonWord(String id, int book, int chapter) => Word(
   id, 'كَلِمَةٌ $id', 'مَعْنًى', const [], const [], const ['اِسْمٌ'],
   const [], const [], '', const [],
   bookReferences: [
-    {'book': book, 'chapter': chapter, 'index': 1},
+    {'book': book, 'chapter': chapter, 'index': 1,
+      'source_type': 'print_textbook_index_position', 'printed_glossary_position': 1},
   ],
 );
 

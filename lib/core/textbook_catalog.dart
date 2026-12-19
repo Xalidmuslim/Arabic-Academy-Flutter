@@ -1,0 +1,98 @@
+import 'dictionary_data.dart';
+
+/// Counts transcribed from the second-edition chapter indices (see audit).
+/// Keep in sync with TEXTBOOK_INDEX_PAGES in tools/validate_dictionary.py.
+const _expectedPositions = <int, List<int>>{
+  1: [48, 45, 52, 36, 55, 37, 42, 29, 38, 42, 41, 39, 27, 56, 51, 47],
+  2: [69, 60, 71, 57, 60, 65, 53, 50, 68, 58, 61, 53, 48, 60, 52, 61],
+  3: [41, 39, 49, 48, 42, 46, 45, 56, 52, 54, 58, 63, 66, 76, 52, 65],
+  4: [64, 67, 68, 53, 44, 38, 33, 50, 61, 45, 46, 58, 40, 35, 32, 50],
+};
+
+int? expectedTextbookPositions(int book, int chapter) {
+  final counts = _expectedPositions[book];
+  return counts == null || chapter < 1 || chapter > counts.length
+      ? null
+      : counts[chapter - 1];
+}
+
+/// Printed chapter positions are the only evidence for a course placement.
+bool isVerifiedTextbookReference(Map<String, dynamic> ref) {
+  final book = ref['book'];
+  final chapter = ref['chapter'];
+  final position = ref['printed_glossary_position'];
+  return ref['source_type'] == 'print_textbook_index_position' &&
+      book is int &&
+      book >= 1 &&
+      book <= 4 &&
+      chapter is int &&
+      chapter >= 1 &&
+      chapter <= 16 &&
+      position is int &&
+      position > 0;
+}
+
+/// A read-only view over the merged corpus. Card IDs and content are unchanged.
+class TextbookCatalog {
+  final Map<int, Map<int, List<Word>>> _topics = {};
+  final List<Word> extras = [];
+  final Map<(int, int), Set<int>> _coveredPositions = {};
+
+  TextbookCatalog(Iterable<Word> words) {
+    final positions = <int, Map<int, Map<String, int>>>{};
+    for (final word in words) {
+      var included = false;
+      for (final ref in word.bookReferences.where(
+        isVerifiedTextbookReference,
+      )) {
+        included = true;
+        final book = ref['book'] as int;
+        final chapter = ref['chapter'] as int;
+        final position = ref['printed_glossary_position'] as int;
+        _coveredPositions.putIfAbsent((book, chapter), () => {}).add(position);
+        final order = positions
+            .putIfAbsent(book, () => {})
+            .putIfAbsent(chapter, () => {});
+        final previous = order[word.id];
+        if (previous == null || position < previous) order[word.id] = position;
+        if (previous == null) {
+          _topics
+              .putIfAbsent(book, () => {})
+              .putIfAbsent(chapter, () => [])
+              .add(word);
+        }
+      }
+      if (!included) extras.add(word);
+    }
+    for (final book in _topics.entries) {
+      for (final chapter in book.value.entries) {
+        final order = positions[book.key]![chapter.key]!;
+        chapter.value.sort((a, b) {
+          final cmp = order[a.id]!.compareTo(order[b.id]!);
+          return cmp != 0 ? cmp : a.id.compareTo(b.id);
+        });
+      }
+    }
+  }
+
+  Map<int, List<int>> get chapters => {
+    for (final book in _topics.entries)
+      book.key: book.value.keys.toList()..sort(),
+  };
+
+  int coveredPositions(int book, int chapter) =>
+      _coveredPositions[(book, chapter)]?.length ?? 0;
+
+  List<Word> topic(int book, int chapter) =>
+      _topics[book]?[chapter] ?? const [];
+
+  List<Word> volume(int book) {
+    final seen = <String>{};
+    final chapterNumbers = _topics[book]?.keys.toList() ?? <int>[];
+    chapterNumbers.sort();
+    return [
+      for (final chapter in chapterNumbers)
+        ...topic(book, chapter).where((word) => seen.add(word.id)),
+    ];
+  }
+}
