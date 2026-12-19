@@ -94,7 +94,8 @@ class Printed85Test(unittest.TestCase):
         for r, ref in [(separate, "فَرَّقَ"), (explain, "فَسَّرَ"), (detail, "فَصَّلَ")]:
             self.assertEqual(r["source_provenance"]["cross_reference"], N(ref))
             self.assertNotIn("printed_source_example", r["example_evidence"])
-        self.assertEqual(give["examples_ar"][0], N("تَفَضَّلَ مُحَمَّدٌ عَلَى الْفُقَرَاءِ بِجُزْءٍ مِنْ مَالِهِ."))
-        self.assertIn(N("قَالَ الْمُؤَجِّرُ: تَفَضَّلْ، اُدْخُلْ."), give["examples_ar"])
+        witnesses = dict(zip(give["examples_ar"], give["example_evidence"], strict=True))
+        self.assertEqual(witnesses[N("تَفَضَّلَ مُحَمَّدٌ عَلَى الْفُقَرَاءِ بِجُزْءٍ مِنْ مَالِهِ.")], "printed_source_example")
+        self.assertEqual(witnesses[N("تَفَضَّلْ، اُدْخُلْ.")], "textbook_source_example")
         for r in [explain, detail, give]:
             self.assertTrue(r["book_references"])
