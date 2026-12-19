@@ -16,20 +16,37 @@ int? expectedTextbookPositions(int book, int chapter) {
       : counts[chapter - 1];
 }
 
-/// Printed chapter positions are the only evidence for a course placement.
+/// A lesson-page witness belongs to the course without occupying a glossary slot.
 bool isVerifiedTextbookReference(Map<String, dynamic> ref) {
   final book = ref['book'];
   final chapter = ref['chapter'];
+  if (book is! int ||
+      chapter is! int ||
+      expectedTextbookPositions(book, chapter) == null) {
+    return false;
+  }
   final position = ref['printed_glossary_position'];
-  return ref['source_type'] == 'print_textbook_index_position' &&
-      book is int &&
-      book >= 1 &&
-      book <= 4 &&
-      chapter is int &&
-      chapter >= 1 &&
-      chapter <= 16 &&
-      position is int &&
-      position > 0;
+  if (ref['source_type'] == 'print_textbook_index_position') {
+    return position is int && position > 0;
+  }
+  final printed = ref['printed_lesson_page'];
+  final pdf = ref['pdf_lesson_page'];
+  final source = ref['source_url'];
+  final index = ref['index'];
+  final part = ref['part'];
+  return ref['source_type'] == 'print_textbook_lesson_word' &&
+      (part == 1 || part == 2) &&
+      !ref.containsKey('printed_glossary_position') &&
+      !ref.containsKey('printed_glossary_page') &&
+      !ref.containsKey('pdf_glossary_page') &&
+      index is int &&
+      index > 0 &&
+      printed is int &&
+      printed > 0 &&
+      pdf is int &&
+      pdf > 0 &&
+      source is String &&
+      source.endsWith('.pdf#page=$pdf');
 }
 
 /// A read-only view over the merged corpus. Card IDs and content are unchanged.
@@ -48,8 +65,15 @@ class TextbookCatalog {
         included = true;
         final book = ref['book'] as int;
         final chapter = ref['chapter'] as int;
-        final position = ref['printed_glossary_position'] as int;
-        _coveredPositions.putIfAbsent((book, chapter), () => {}).add(position);
+        final glossaryPosition = ref['printed_glossary_position'] as int?;
+        if (glossaryPosition != null) {
+          _coveredPositions
+              .putIfAbsent((book, chapter), () => {})
+              .add(glossaryPosition);
+        }
+        final position =
+            glossaryPosition ??
+            (expectedTextbookPositions(book, chapter)! + (ref['index'] as int));
         final order = positions
             .putIfAbsent(book, () => {})
             .putIfAbsent(chapter, () => {});

@@ -763,7 +763,9 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمهر"])
                     elif entry["id"] == "ind_noun_community_20261026_004":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (107, 111))
-                        self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنس"])
+                        self.assertIn("https://www.arabicacademy.gov.eg/ar/search_engine/roots/جنس", entry["sources"])
+                        self.assertIn("https://www.arabicacademy.gov.eg/ar/محرك-البحث/الجنسية", entry["sources"])
+                        self.assertEqual(entry["example_evidence"][-1], "printed_source_example")
                     elif entry["id"] == "ind_noun_community_20261026_025":
                         self.assertEqual((entry["source_provenance"]["printed_page"], entry["source_provenance"]["pdf_page"]), (106, 110))
                         self.assertEqual(entry["sources"], ["https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع"])

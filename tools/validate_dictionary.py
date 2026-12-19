@@ -370,6 +370,18 @@ def validate() -> dict:
                 pos = textbook_position(ref)
                 assert pos not in textbook_positions[key], (key, pos, word)
                 textbook_positions[key].add(pos)
+            elif ref.get("source_type") == "print_textbook_lesson_word":
+                assert not any(k in ref for k in (
+                    "printed_glossary_position", "printed_glossary_page", "pdf_glossary_page")), ref
+                part = ref.get("part")
+                printed, pdf = ref.get("printed_lesson_page"), ref.get("pdf_lesson_page")
+                assert (book, part, chapter) in TEXTBOOK_INDEX_PAGES, ref
+                assert type(printed) is int and printed > 0, ref
+                assert type(pdf) is int and pdf > 0, ref
+                assert ref["source_url"].endswith(f".pdf#page={pdf}"), ref
+                assert bool(ref["attribution_note"]), ref
+                if (book, part, chapter) == (1, 1, 1):
+                    assert 1 <= printed <= 26 and pdf == printed + 22, ref
 
     for (book, chapter), values in sorted(positions.items()):
         validate_unit_indices(book, chapter, values, textbook_positions[book, chapter])

@@ -25,6 +25,34 @@ void main() {
     expect(courseIds.intersection(extraIds), isEmpty);
     expect(courseIds.union(extraIds), words.map((w) => w.id).toSet());
     expect(catalog.topic(3, 14), hasLength(76));
+    final firstTopic = catalog.topic(1, 1).map((w) => w.id);
+    expect(
+      firstTopic,
+      containsAll([
+        for (final n in [55, 56, 57, 58]) 'level1_topic1_0$n',
+        'ch1_59',
+        'ch1_60',
+        'ch1_61',
+        'ch1_62',
+        for (final n in [95, 96, 97, 98]) 'bayna_textbook_v1u1_lesson_$n',
+      ]),
+    );
+    expect(catalog.coveredPositions(1, 1), 48);
+    expect(
+      isVerifiedTextbookReference({
+        'source_type': 'print_textbook_lesson_word',
+        'book': 1,
+        'part': 1,
+        'chapter': 1,
+        'printed_lesson_page': 5,
+        'pdf_lesson_page': 27,
+        'index': 59,
+        'source_url': 'https://example.test/book.pdf#page=27',
+        'printed_glossary_position': 49,
+      }),
+      isFalse,
+    );
+
     final seenPositions = <String>{};
     for (final volume in catalog.chapters.entries) {
       for (final chapter in volume.value) {
@@ -57,9 +85,11 @@ void main() {
                         ref['book'] == volume.key &&
                         ref['chapter'] == chapter,
                   )
-                  .map((ref) => ref['printed_glossary_position'] as int)
+                  .map((ref) => ref['printed_glossary_position'] as int?)
+                  .whereType<int>()
                   .toList()
                 ..sort();
+          if (positions.isEmpty) continue;
           expect(positions.first, greaterThanOrEqualTo(previous));
           previous = positions.first;
           seenPositions.addAll(

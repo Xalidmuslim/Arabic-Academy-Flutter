@@ -31,4 +31,4 @@ class RecheckPageSevenPartOne(unittest.TestCase):
                 self.assertRegex(ledger, rf'{word}\t[^\n]*\t7/11\tyes\tchecked_2026-12-05\n')
         alias = index('entries','id')['demo16']
         self.assertIn('أُخْتَانِ', ' '.join(alias['grammar']))
-        self.assertEqual(alias['examples_ar'], ['أُخْتِي طَالِبَةٌ.'])
+        self.assertEqual(alias['examples_ar'][0], 'أُخْتِي طَالِبَةٌ.')

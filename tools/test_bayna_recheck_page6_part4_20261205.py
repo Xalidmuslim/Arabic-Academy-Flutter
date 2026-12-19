@@ -31,7 +31,7 @@ class RecheckPageSixPartFour(unittest.TestCase):
                 self.assertRegex(ledger, rf'{word}\t[^\n]*\t6/10\tyes\tchecked_2026-12-05\n')
         alias = index('entries','id')['demo15']
         self.assertIn('أَخَاكَ', ' '.join(alias['grammar']))
-        self.assertEqual(alias['examples_ar'], ['أَخِي يَدْرُسُ فِي الْمَدْرَسَةِ.'])
+        self.assertEqual(alias['examples_ar'][0], 'أَخِي يَدْرُسُ فِي الْمَدْرَسَةِ.')
         alias = index('entries_level3_09_10','id')['l3u09_024']
         self.assertIn('عَدَاوَةٌ', ' '.join(alias['antonyms']))
         self.assertEqual(sum('\t6/10\tyes\tchecked_2026-12-05' in r for r in ledger.splitlines()), 29)
