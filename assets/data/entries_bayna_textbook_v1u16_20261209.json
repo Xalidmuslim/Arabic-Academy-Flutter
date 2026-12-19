@@ -1856,10 +1856,11 @@
     {
       "id": "bayna_textbook_v1u16_041",
       "arabic": "الْمُحَرَّمُ",
-      "meaning_ar": "الشَّهْرُ الْأَوَّلُ مِنَ السَّنَةِ الْهِجْرِيَّةِ، يَأْتِي قَبْلَ صَفَرٍ.",
+      "meaning_ar": "أَوَّلُ شُهُورِ السَّنَةِ الْهِجْرِيَّةِ، وَهُوَ مِنَ الْأَشْهُرِ الْحُرُمِ، وَيَأْتِي قَبْلَ صَفَرٍ.",
       "additional_meanings_ar": [],
       "grammar": [
-        "عَلَمٌ مُذَكَّرٌ، عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مُفَعَّلٌ» مِنْ «ح ر م»."
+        "عَلَمٌ مُذَكَّرٌ، عَلَى صُورَةِ اسْمِ الْمَفْعُولِ «مُفَعَّلٌ» مِنْ «ح ر م».",
+        "صِيغَةُ الِاسْمِ عَلَى «مُفَعَّلٍ»؛ وَهِيَ صُورَةُ اسْمِ الْمَفْعُولِ مِنْ «حَرَّمَ يُحَرِّمُ تَحْرِيمًا». وَالْمَقْصُودُ فِي الْبِطَاقَةِ عَلَمُ الشَّهْرِ، لَا الصِّفَةُ."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -1871,7 +1872,7 @@
         "يَبْدَأُ التَّقْوِيمُ الْهِجْرِيُّ بِشَهْرِ الْمُحَرَّمِ.",
         "يَأْتِي صَفَرٌ بَعْدَ الْمُحَرَّمِ."
       ],
-      "usage_note_ar": "الْمُرَادُ هُنَا اسْمُ شَهْرٍ. وَفِي «فِعْلٌ مُحَرَّمٌ» يَدُلُّ اللَّفْظُ عَلَى الْمَنْعِ، لَا عَلَى شَهْرٍ.",
+      "usage_note_ar": "ضَبَطَ الْمُعْجَمُ الْوَسِيطُ اسْمَ الشَّهْرِ بِأَلْ: «الْمُحَرَّمُ»، وَجَاءَ عُنْوَانُ التَّقْوِيمِ فِي الدَّرْسِ «مُحَرَّم» بِغَيْرِ أَلْ. وَفِي «فِعْلٌ مُحَرَّمٌ» وَصْفٌ لِمَا مُنِعَ، وَ«مُحْرِمٌ» اسْمُ فَاعِلٍ لِمَنْ دَخَلَ فِي الْإِحْرَامِ. وَفِي الْمِثَالِ الْأَوَّلِ «التَّقْوِيمُ» فَاعِلٌ وَ«الْمُحَرَّمِ» مُضَافٌ إِلَيْهِ، وَفِي الثَّانِي «صَفَرٌ» فَاعِلٌ وَ«بَعْدَ» ظَرْفُ زَمَانٍ مُضَافٌ إِلَى «الْمُحَرَّمِ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1902,15 +1903,34 @@
           "pdf_lesson_page": 219,
           "printed_headword": "مُحَرَّم",
           "attribution_note": "Printed index uses no article here; the calendar table and exercise also show الْمُحَرَّم. Not the adjective forbidden."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
+          "book": 1,
+          "part": 1,
+          "chapter": 3,
+          "index": 73,
+          "printed_lesson_page": 63,
+          "pdf_lesson_page": 85,
+          "printed_headword": "مُحَرَّم",
+          "attribution_note": "Calendar heading printed without the article. The dictionary headword retains the form with the article used by Al-Wasit; the note distinguishes the printed heading."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=219",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حرم",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=235"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=235",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمُحَرَّمُ",
+        "https://ablibrary.net/book_content/b/3500/121?lang=ar",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u16_043",

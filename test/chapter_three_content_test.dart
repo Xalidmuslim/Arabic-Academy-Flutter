@@ -16,6 +16,13 @@ void main() {
       for (final raw in refs) {
         final ref = raw as Map<String, dynamic>;
         if (ref['book'] != 1 || ref['chapter'] != 3) continue;
+        // The 52 historical positions are distinct from later lesson witnesses.
+        if (ref['source_type'] == 'print_textbook_lesson_word') {
+          expect(entry['id'], 'l1u2_026');
+          expect(ref['printed_lesson_page'], 62);
+          expect(ref.containsKey('printed_glossary_position'), isFalse);
+          continue;
+        }
         final index = ref['index'] as int;
         const addedLinks = {
           'l1u9_015': (9, 54),

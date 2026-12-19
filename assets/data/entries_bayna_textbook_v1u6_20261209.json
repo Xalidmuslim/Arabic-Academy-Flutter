@@ -644,9 +644,10 @@
         "شَهْرُ رَجَبٍ هُوَ الشَّهْرُ السَّابِعُ وَفْقَ التَّقْوِيمِ الْهِجْرِيِّ الْقَمَرِيِّ.",
         "يَنْتَهِي الْبَرْنَامَجُ فِي الْيَوْمِ السَّابِعِ.",
         "دَرَسْنَا الْوَحْدَةَ السَّابِعَةَ.",
-        "حَضَرَ الْمُتَسَابِقُ السَّابِعُ."
+        "حَضَرَ الْمُتَسَابِقُ السَّابِعُ.",
+        "فِي الدَّوْرِ السَّابِعِ سَبْعُ غُرَفٍ."
       ],
-      "usage_note_ar": "يُفَرَّقُ بَيْنَ «سَابِعٍ» لِلتَّرْتِيبِ وَ«سَبْعَةٍ» لِلْعَدِّ. وَصِيغَةُ «سَابِعُ سَبْعَةٍ» تَعْنِي أَحَدَ السَّبْعَةِ. «السَّابِعُ» فِي الْمِثَالِ نَعْتٌ مَرْفُوعٌ، وَ«الْهِجْرِيِّ الْقَمَرِيِّ» نَعْتَانِ مَجْرُورَانِ لِـ«التَّقْوِيمِ».",
+      "usage_note_ar": "يُفَرَّقُ بَيْنَ «سَابِعٍ» لِلتَّرْتِيبِ وَ«سَبْعَةٍ» لِلْعَدِّ. وَصِيغَةُ «سَابِعُ سَبْعَةٍ» تَعْنِي أَحَدَ السَّبْعَةِ. «السَّابِعُ» فِي الْمِثَالِ نَعْتٌ مَرْفُوعٌ، وَ«الْهِجْرِيِّ الْقَمَرِيِّ» نَعْتَانِ مَجْرُورَانِ لِـ«التَّقْوِيمِ». «السَّابِعِ» نَعْتٌ مَجْرُورٌ لِـ«الدَّوْرِ»، وَ«سَبْعُ» مُبْتَدَأٌ مُؤَخَّرٌ مُضَافٌ إِلَى «غُرَفٍ». وَفِي الْأَمْثِلَةِ السَّابِقَةِ «السَّابِعِ» نَعْتٌ لِـ«الْيَوْمِ»، وَ«السَّابِعَةَ» نَعْتٌ مَنْصُوبٌ لِـ«الْوَحْدَةِ»، وَ«السَّابِعُ» نَعْتٌ مَرْفُوعٌ لِـ«الْمُتَسَابِقِ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -677,13 +678,27 @@
           "pdf_lesson_page": 165,
           "printed_headword": "سَابِعٌ",
           "attribution_note": "In the enlarged lesson illustration, this ordinal is printed in definite form beside the digit 7. The index has the indefinite headword. The examples are editorial."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=94",
+          "book": 1,
+          "part": 1,
+          "chapter": 3,
+          "index": 79,
+          "printed_lesson_page": 72,
+          "pdf_lesson_page": 94,
+          "printed_headword": "السابع",
+          "attribution_note": "The floor-number exercise explicitly teaches this ordinal. This is a lesson witness, not a glossary position."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=165",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/السابع",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=94",
+        "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726"
       ],
       "source_group": "print_textbook_index_independent_article",
       "source_provenance": {
@@ -713,6 +728,7 @@
         "printed_source_example",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
       ]
     },
@@ -720,7 +736,9 @@
       "id": "bayna_textbook_v1u6_014",
       "arabic": "سَادِسٌ",
       "meaning_ar": "وَصْفٌ لِمَا يَأْتِي فِي الْمَرْتَبَةِ السَّادِسَةِ؛ أَيْ قَبْلَ السَّابِعِ وَبَعْدَ الْخَامِسِ.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "«سَادِسُ سِتَّةٍ»: وَاحِدٌ مِنْ سِتَّةٍ، وَلَا يُرَادُ بِهِ التَّرْتِيبُ بِالضَّرُورَةِ."
+      ],
       "grammar": [
         "عَدَدٌ تَرْتِيبِيٌّ عَلَى وَزْنِ «فَاعِلٍ»، مِنَ الْجَذْرِ «س د س»، وَمُؤَنَّثُهُ «سَادِسَةٌ».",
         "إِذَا وَقَعَ نَعْتًا لِلِاسْمِ تَبِعَهُ فِي التَّذْكِيرِ وَالتَّأْنِيثِ، وَالتَّعْرِيفِ وَالتَّنْكِيرِ، وَالْإِعْرَابِ."
@@ -734,9 +752,10 @@
       "examples_ar": [
         "وَصَلْنَا إِلَى الدَّرْسِ السَّادِسِ.",
         "لَخَّصَتْ مَرْيَمُ الْفِقْرَةَ السَّادِسَةَ.",
-        "أَخَذَ اللَّاعِبُ السَّادِسُ دَوْرَهُ."
+        "أَخَذَ اللَّاعِبُ السَّادِسُ دَوْرَهُ.",
+        "يَسْكُنُ أَخِي فِي الدَّوْرِ السَّادِسِ."
       ],
-      "usage_note_ar": "«سَادِسٌ» يَدُلُّ عَلَى التَّرْتِيبِ، أَمَّا «سُدُسٌ» فَهُوَ جُزْءٌ وَاحِدٌ مِنْ سِتَّةِ أَجْزَاءٍ مُتَسَاوِيَةٍ.",
+      "usage_note_ar": "«سَادِسٌ» يَدُلُّ عَلَى التَّرْتِيبِ، أَمَّا «سُدُسٌ» فَهُوَ جُزْءٌ وَاحِدٌ مِنْ سِتَّةِ أَجْزَاءٍ مُتَسَاوِيَةٍ. «أَخِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«السَّادِسِ» نَعْتٌ مَجْرُورٌ. وَفِي أَمْثِلَةِ الدَّرْسِ وَالْفِقْرَةِ وَاللَّاعِبِ يَتْبَعُ النَّعْتُ الْمَوْصُوفَ فِي الْجَرِّ وَالنَّصْبِ وَالرَّفْعِ عَلَى التَّرْتِيبِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -767,6 +786,18 @@
           "pdf_lesson_page": 165,
           "printed_headword": "سَادِسٌ",
           "attribution_note": "In the enlarged lesson illustration, this ordinal is printed in definite form beside the digit 6. The index has the indefinite headword. The examples are editorial."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=94",
+          "book": 1,
+          "part": 1,
+          "chapter": 3,
+          "index": 78,
+          "printed_lesson_page": 72,
+          "pdf_lesson_page": 94,
+          "printed_headword": "السادس",
+          "attribution_note": "The floor-number exercise explicitly teaches this ordinal. This is a lesson witness, not a glossary position."
         }
       ],
       "sources": [
@@ -774,9 +805,18 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=165",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/السابع",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/السادس?exact_search=true",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدس"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سدس",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=94",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/السادس",
+        "https://alnahwalkafi.com/mutun/ibn_aqil/alfiyya_0726"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u6_020",
