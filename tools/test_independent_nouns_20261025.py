@@ -175,6 +175,7 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                     self.assertEqual(entry["sources"], [
                         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
                         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80",
+                        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أجر",
                     ])
                     ref, = entry["book_references"]
                     self.assertEqual(ref["source_type"], "print_textbook_index_position")
