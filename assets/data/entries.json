@@ -382,21 +382,23 @@
     {
       "id": "demo4",
       "arabic": "مُدَرِّسَةٌ",
-      "meaning_ar": "امْرَأَةٌ تُعَلِّمُ الطُّلَّابَ وَتَشْرَحُ لَهُمُ الدُّرُوسَ.",
+      "meaning_ar": "امْرَأَةٌ تُدَرِّسُ مَادَّةً أَوْ تُعَلِّمُ الطُّلَّابَ فِي مَدْرَسَةٍ أَوْ مَعْهَدٍ أَوْ نَحْوِهِمَا.",
       "antonyms": [],
       "synonyms": [
-        "مُعَلِّمَةٌ"
+        "مُعَلِّمَةٌ: فِي مَعْنَى مَنْ تَقُومُ بِالتَّدْرِيسِ."
       ],
       "collocations": [
         "مُدَرِّسَةُ الْعَرَبِيَّةِ"
       ],
       "examples_ar": [
+        "هِيَ مُدَرِّسَةٌ.",
         "مُدَرِّسَتِي تَشْرَحُ الدَّرْسَ."
       ],
       "grammar": [
-        "اِسْمٌ؛ الْجَمْعُ مُدَرِّسَاتٌ"
+        "اِسْمُ فَاعِلٍ مُؤَنَّثٌ عَلَى «مُفَعِّلَةٍ» مِنَ الْجَذْرِ «د ر س»: «دَرَّسَ يُدَرِّسُ تَدْرِيسًا». الْمُذَكَّرُ «مُدَرِّسٌ».",
+        "الْمُثَنَّى «مُدَرِّسَتَانِ» رَفْعًا وَ«مُدَرِّسَتَيْنِ» نَصْبًا وَجَرًّا، وَجَمْعُ الْمُؤَنَّثِ السَّالِمُ «مُدَرِّسَاتٌ». يُقَالُ: «دَرَّسَتِ الْعَرَبِيَّةَ» وَ«دَرَّسَتِ الطُّلَّابَ الْعَرَبِيَّةَ»."
       ],
-      "usage_note_ar": "",
+      "usage_note_ar": "لَا تَخْلِطْ بَيْنَ «مُدَرِّسَةٍ» وَهِيَ الَّتِي تُعَلِّمُ، وَ«مَدْرَسَةٍ» وَهِيَ مَكَانُ التَّعْلِيمِ. فِي مِثَالِ التَّدْرِيبِ «هِيَ» مُبْتَدَأٌ وَ«مُدَرِّسَةٌ» خَبَرٌ. وَفِي «مُدَرِّسَتِي تَشْرَحُ الدَّرْسَ» الْمُبْتَدَأُ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«الدَّرْسَ» مَفْعُولٌ بِهِ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "book": 1,
@@ -406,7 +408,35 @@
       "source_group": "book1_chapter1_secondary",
       "source_chapter_number": 1,
       "source_chapter_order": 13,
-      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book"
+      "source_verification": "secondary_vocabulary_list_not_verified_in_official_book",
+      "book_references": [
+        {
+          "book": 1,
+          "chapter": 1,
+          "index": 13
+        },
+        {
+          "book": 1,
+          "part": 1,
+          "chapter": 1,
+          "index": 101,
+          "source_type": "print_textbook_lesson_word",
+          "printed_lesson_page": 11,
+          "pdf_lesson_page": 33,
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=33",
+          "attribution_note": "Illustrated label on PDF 33 and complete sentence in exercise 6 on PDF 44."
+        }
+      ],
+      "sources": [
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=33",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=35",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=44",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/درس"
+      ],
+      "example_evidence": [
+        "printed_textbook_lesson_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "demo5",
@@ -577,8 +607,9 @@
       "meaning_ar": "شَخْصٌ يَدْرُسُ وَيَتَعَلَّمُ فِي مَدْرَسَةٍ أَوْ جَامِعَةٍ.",
       "antonyms": [],
       "synonyms": [
-        "دَارِسٌ: فِيمَنْ يَطْلُبُ الْعِلْمَ.",
-        "سَاعٍ إِلَى: فِي طَلَبِ الْأُمُورِ."
+        "دَارِسٌ: فِي سِيَاقِ الدِّرَاسَةِ.",
+        "تِلْمِيذٌ: فِي سِيَاقِ التَّعْلِيمِ الْمَدْرَسِيِّ.",
+        "سَاعٍ إِلَى: فِي سِيَاقِ طَلَبِ أَمْرٍ."
       ],
       "collocations": [
         "طَالِبٌ مُجْتَهِدٌ",
@@ -589,15 +620,16 @@
         "مُحَمَّدٌ طَالِبٌ مِثَالِيٌّ.",
         "ضَعُفَ الطَّالِبُ وَالْمَطْلُوبُ",
         "أَنَا طَالِبٌ فِي الْجَامِعَةِ.",
-        "يَدْرُسُ طُلَّابٌ كَثِيرُونَ فِي هَذِهِ الْكُلِّيَّةِ."
+        "يَدْرُسُ طُلَّابٌ كَثِيرُونَ فِي هَذِهِ الْكُلِّيَّةِ.",
+        "هُوَ طَالِبٌ."
       ],
       "grammar": [
-        "اِسْمُ فَاعِلٍ عَلَى «فَاعِلٍ» مِنْ «طَلَبَ»؛ مُؤَنَّثُهُ «طَالِبَةٌ»، وَمِنْ جُمُوعِهِ «طُلَّابٌ» وَ«طَلَبَةٌ». وَجَمْعُ الْمُؤَنَّثِ «طَالِبَاتٌ»."
+        "اِسْمُ فَاعِلٍ مُذَكَّرٌ عَلَى «فَاعِلٍ» مِنَ الْجَذْرِ «ط ل ب»: «طَلَبَ يَطْلُبُ طَلَبًا». مُؤَنَّثُهُ «طَالِبَةٌ».",
+        "الْمُثَنَّى «طَالِبَانِ» رَفْعًا وَ«طَالِبَيْنِ» نَصْبًا وَجَرًّا. وَمِنْ جُمُوعِهِ «طُلَّابٌ» وَ«طَلَبَةٌ»، وَجَمْعُ الْمُؤَنَّثِ «طَالِبَاتٌ»."
       ],
-      "usage_note_ar": "«مُحَمَّدٌ» مُبْتَدَأٌ، وَ«طَالِبٌ» خَبَرٌ، وَ«مِثَالِيٌّ» نَعْتٌ. وَفِي الْآيَةِ «الطَّالِبُ» فَاعِلٌ، وَ«الْمَطْلُوبُ» مَعْطُوفٌ عَلَيْهِ؛ وَالْمَعْنَى عَامٌّ لَا يَخْتَصُّ بِالدِّرَاسَةِ. وَفِي «يَدْرُسُ طُلَّابٌ كَثِيرُونَ» «طُلَّابٌ» فَاعِلٌ وَ«كَثِيرُونَ» نَعْتٌ.",
+      "usage_note_ar": "«مُحَمَّدٌ» مُبْتَدَأٌ، وَ«طَالِبٌ» خَبَرٌ، وَ«مِثَالِيٌّ» نَعْتٌ. وَفِي الْآيَةِ «الطَّالِبُ» فَاعِلٌ، وَ«الْمَطْلُوبُ» مَعْطُوفٌ عَلَيْهِ؛ وَالْمَعْنَى عَامٌّ لَا يَخْتَصُّ بِالدِّرَاسَةِ. وَفِي «يَدْرُسُ طُلَّابٌ كَثِيرُونَ» «طُلَّابٌ» فَاعِلٌ وَ«كَثِيرُونَ» نَعْتٌ. وَفِي مِثَالِ التَّدْرِيبِ «هُوَ» مُبْتَدَأٌ وَ«طَالِبٌ» خَبَرٌ مَرْفُوعٌ. وَفِي «أَنَا طَالِبٌ» الْإِعْرَابُ نَفْسُهُ. لَا يَلْزَمُ مِنْ «طَالِبِ عَمَلٍ» أَنْ يَكُونَ دَارِسًا فِي مَعْهَدٍ.",
       "additional_meanings_ar": [
-        "مَنْ يَطْلُبُ الْعِلْمَ أَوْ يَدْرُسُ.",
-        "وَيَرِدُ بِمَعْنَى كُلِّ مَنْ يَطْلُبُ شَيْئًا أَوْ يَسْعَى إِلَيْهِ."
+        "وَيُقَالُ أَيْضًا لِمَنْ يَسْعَى فِي طَلَبِ شَيْءٍ، كَطَالِبِ الْعَمَلِ."
       ],
       "book_reference": {
         "book": 1,
@@ -642,6 +674,17 @@
           "pdf_lesson_page": 235,
           "printed_headword": "طُلَّابٌ",
           "attribution_note": "The form is printed twice in spelling exercise 8: in the model (only the misspelt flight word is crossed out) and in item 1. The dialogue on PDF 214 uses the singular; it is not evidence for the plural."
+        },
+        {
+          "book": 1,
+          "part": 1,
+          "chapter": 1,
+          "index": 99,
+          "source_type": "print_textbook_lesson_word",
+          "printed_lesson_page": 13,
+          "pdf_lesson_page": 35,
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=35",
+          "attribution_note": "Singular masculine in the printed summary; an independent sentence is printed in exercise 6 on PDF 44."
         }
       ],
       "sources": [
@@ -650,7 +693,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=235",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طلب",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura22-aya73.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura22-aya73.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=35",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=44"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -680,7 +725,8 @@
         "printed_source_example",
         "printed_quran_excerpt",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example"
       ]
     },
     {
@@ -2669,10 +2715,14 @@
       "id": "demo_new0",
       "arabic": "طَبِيبٌ",
       "meaning_ar": "شَخْصٌ يَفْحَصُ الْمَرْضَى وَيُعَالِجُهُمْ.",
-      "synonyms": [],
+      "synonyms": [
+        "حَاذِقٌ، مَاهِرٌ: فِي مَعْنَى إِتْقَانِ الْعَمَلِ، لَا فِي اسْمِ الْمِهْنَةِ.",
+        "لَبِقٌ: فِي مَعْنَى حُسْنِ التَّصَرُّفِ، لَا فِي اسْمِ الْمِهْنَةِ."
+      ],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ عَلَى «فَعِيلٍ» مِنْ «ط ب ب». وَمُؤَنَّثُهُ «طَبِيبَةٌ»، وَمِنْ جَمْعِهِ «أَطِبَّاءُ»."
+        "اِسْمٌ مُذَكَّرٌ عَلَى «فَعِيلٍ» مِنَ الْجَذْرِ «ط ب ب». مُؤَنَّثُهُ فِي الْمِهْنَةِ «طَبِيبَةٌ».",
+        "الْمُثَنَّى «طَبِيبَانِ» رَفْعًا وَ«طَبِيبَيْنِ» نَصْبًا وَجَرًّا. وَمِنْ جُمُوعِهِ «أَطِبَّاءُ» وَ«أَطِبَّةٌ». وَجَمْعُ الْمُؤَنَّثِ فِي الْمِهْنَةِ «طَبِيبَاتٌ»."
       ],
       "collocations": [
         "طَبِيبُ الْأَطْفَالِ",
@@ -2680,13 +2730,14 @@
         "الطَّبِيبُ الْمُعَالِجُ"
       ],
       "examples_ar": [
+        "إِذَا شَعَرْتَ بِأَلَمٍ فِي الْأَسْنَانِ فَاذْهَبْ إِلَى طَبِيبِ الْأَسْنَانِ.",
         "زَارَ الطِّفْلُ طَبِيبَ الْأَسْنَانِ.",
         "ذَهَبَ الْمَرِيضُ إِلَى الطَّبِيبِ.",
         "تَعْمَلُ سَلْمَى طَبِيبَةً فِي مُسْتَشْفًى."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«طَبِيبَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْأَسْنَانِ». وَفِي «إِلَى الطَّبِيبِ» الْكَلِمَةُ مَجْرُورَةٌ، وَفِي «تَعْمَلُ سَلْمَى طَبِيبَةً» «طَبِيبَةً» حَالٌ. وَ«مُعَالِجٌ» أَعَمُّ لِأَنَّهُ لَا يَدُلُّ دَائِمًا عَلَى الْمِهْنَةِ الطِّبِّيَّةِ.",
+      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«طَبِيبَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْأَسْنَانِ». وَفِي «إِلَى الطَّبِيبِ» الْكَلِمَةُ مَجْرُورَةٌ، وَفِي «تَعْمَلُ سَلْمَى طَبِيبَةً» «طَبِيبَةً» حَالٌ. وَ«مُعَالِجٌ» أَعَمُّ لِأَنَّهُ لَا يَدُلُّ دَائِمًا عَلَى الْمِهْنَةِ الطِّبِّيَّةِ. وَفِي مِثَالِ الْمُعْجَمِ «شَعَرْتَ» فِعْلُ الشَّرْطِ، وَ«فَاذْهَبْ» جَوَابُهُ الْمَقْرُونُ بِالْفَاءِ، وَ«طَبِيبِ الْأَسْنَانِ» إِضَافَةٌ بَعْدَ «إِلَى». وَ«أَطِبَّاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ.",
       "additional_meanings_ar": [
-        "مَنْ يَتَخَصَّصُ فِي الطِّبِّ وَيُزَاوِلُ تَشْخِيصَ الْمَرَضِ وَمُعَالَجَةَ الْمَرْضَى."
+        "وَيُقَالُ «طَبِيبٌ» لِلْعَالِمِ بِالطِّبِّ، وَلِلْحَاذِقِ الْمَاهِرِ أَوِ الرَّفِيقِ اللَّبِقِ فِي اسْتِعْمَالَاتٍ أُخْرَى."
       ],
       "book_reference": {
         "book": 1,
@@ -2718,13 +2769,26 @@
           "pdf_lesson_page": 212,
           "printed_headword": "طَبِيبٌ",
           "attribution_note": "The first speaker says he works as a doctor; retain the historical unit 1 reference."
+        },
+        {
+          "book": 1,
+          "part": 1,
+          "chapter": 1,
+          "index": 100,
+          "source_type": "print_textbook_lesson_word",
+          "printed_lesson_page": 11,
+          "pdf_lesson_page": 33,
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=33",
+          "attribution_note": "The masculine occupation is an illustrated label on PDF 33 and appears in the printed summary on PDF 35."
         }
       ],
       "sources": [
         "https://www.isalkini.com/6851/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=212",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=33",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=35"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -2735,7 +2799,7 @@
         "print_segment": "left_top",
         "printed_headword": "طَبِيبٌ",
         "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
-        "evidence_scope": "standalone_headword_and_gloss"
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples"
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -2745,11 +2809,12 @@
         "print_segment": "left_top",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
         "checked_on": "2026-12-15",
-        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
-        "evidence_scope": "standalone_headword_and_gloss",
+        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       },
       "example_evidence": [
+        "printed_source_example",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed"
