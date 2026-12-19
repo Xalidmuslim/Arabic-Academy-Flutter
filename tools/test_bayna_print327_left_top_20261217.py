@@ -22,4 +22,7 @@ class PrintedPage327LeftTop(unittest.TestCase):
             x=by_id(f,i)
             self.assertEqual(x['source_provenance']['printed_page'],327)
             self.assertEqual(x['examples_ar'][1],n('فِي هَذَا الْمَحَلِّ مَعَاطِفُ حَدِيثَةٌ.'))
-            self.assertEqual(x['example_evidence'],['printed_source_example','printed_source_example','editorial_example_i3rab_reviewed'])
+            expected = ['printed_source_example','printed_source_example','editorial_example_i3rab_reviewed']
+            if i == 'l1u2_029':
+                expected += ['printed_textbook_lesson_example']
+            self.assertEqual(x['example_evidence'], expected)
