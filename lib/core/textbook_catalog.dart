@@ -52,6 +52,7 @@ bool isVerifiedTextbookReference(Map<String, dynamic> ref) {
 // Printed positions remain evidence even when the headword is a phrase.
 const _nonLexicalGlossaryPositions = <(int, int), Set<int>>{
   (1, 2): {6, 22, 33, 42},
+  (1, 3): {8, 36, 37, 39, 52},
 };
 
 /// A read-only view over the merged corpus. Card IDs and content are unchanged.

@@ -72,6 +72,29 @@ void main() {
     expect(words.map((w) => w.id), containsAll(familyFormulaIds));
     expect(catalog.coveredPositions(1, 2), 45);
 
+    const housingFormulaPositions = {8, 36, 37, 39, 52};
+    const housingFormulaIds = {
+      'bayna_textbook_v1u3_008',
+      'bayna_textbook_v1u3_036',
+      'bayna_textbook_v1u3_037',
+      'bayna_textbook_v1u3_039',
+      'bayna_textbook_v1u3_052',
+    };
+    expect(
+      catalog
+          .topic(1, 3)
+          .map((w) => w.id)
+          .toSet()
+          .intersection(housingFormulaIds),
+      isEmpty,
+    );
+    expect(words.map((w) => w.id), containsAll(housingFormulaIds));
+    expect(catalog.coveredPositions(1, 3), 52);
+    bool excluded(int volume, int chapter, Object? position) =>
+        volume == 1 &&
+        ((chapter == 2 && familyFormulaPositions.contains(position)) ||
+            (chapter == 3 && housingFormulaPositions.contains(position)));
+
     final seenPositions = <String>{};
     for (final volume in catalog.chapters.entries) {
       for (final chapter in volume.value) {
@@ -90,11 +113,11 @@ void main() {
                   isVerifiedTextbookReference(ref) &&
                   ref['book'] == volume.key &&
                   ref['chapter'] == chapter &&
-                  !(volume.key == 1 &&
-                      chapter == 2 &&
-                      familyFormulaPositions.contains(
-                        ref['printed_glossary_position'],
-                      )),
+                  !excluded(
+                    volume.key,
+                    chapter,
+                    ref['printed_glossary_position'],
+                  ),
             ))
               w.id,
         };
@@ -108,11 +131,11 @@ void main() {
                         isVerifiedTextbookReference(ref) &&
                         ref['book'] == volume.key &&
                         ref['chapter'] == chapter &&
-                        !(volume.key == 1 &&
-                            chapter == 2 &&
-                            familyFormulaPositions.contains(
-                              ref['printed_glossary_position'],
-                            )),
+                        !excluded(
+                          volume.key,
+                          chapter,
+                          ref['printed_glossary_position'],
+                        ),
                   )
                   .map((ref) => ref['printed_glossary_position'] as int?)
                   .whereType<int>()
@@ -127,6 +150,6 @@ void main() {
         }
       }
     }
-    expect(seenPositions.length, greaterThanOrEqualTo(3261));
+    expect(seenPositions.length, greaterThanOrEqualTo(3261 - housingFormulaPositions.length));
   });
 }
