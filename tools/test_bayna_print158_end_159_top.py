@@ -30,4 +30,11 @@ class BaynaPrint158End159TopTest(unittest.TestCase):
         self.assertEqual(a['example_evidence'][0],'printed_source_pedagogical_example_with_historical_parallel_not_hadith_quote')
         self.assertEqual(b['source_provenance']['printed_plurals'],['أَرْقَامٌ'])
         self.assertEqual(b['book_reference']['index'],28)
-        self.assertTrue(all(x=='editorial_example_i3rab_reviewed' for x in b['example_evidence']))
+        # The print article illustrates the definition, while the student book
+        # supplies a separate dialogue question. Neither is editorial prose.
+        self.assertFalse(any(x.startswith('printed_') for x in b['example_evidence']))
+        self.assertEqual(len(b['examples_ar']), len(b['example_evidence']))
+        examples=dict(zip(b['examples_ar'], b['example_evidence']))
+        self.assertEqual(examples.pop(n('مَا رَقْمُ شَقَّتِكَ؟')), 'textbook_source_example')
+        self.assertTrue(examples)
+        self.assertTrue(all(x=='editorial_example_i3rab_reviewed' for x in examples.values()))
