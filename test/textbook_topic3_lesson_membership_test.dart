@@ -6,7 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   test(
-    'Housing shows nine separately witnessed words without moving index positions',
+    'Housing shows separately witnessed words without moving index positions',
     () {
       final manifest =
           jsonDecode(
@@ -30,6 +30,8 @@ void main() {
         'bayna_textbook_v1u6_014',
         'bayna_textbook_v1u6_013',
         'bayna_textbook_v1u1_037',
+      'l1u6_031',
+      'l1u6_032',
       ];
       expect(
         catalog.topic(1, 3).map((w) => w.id),
@@ -40,7 +42,7 @@ void main() {
         containsAll(lessonIds),
       );
       expect(catalog.coveredPositions(1, 3), 52);
-    expect(catalog.topic(1, 3), hasLength(56));
+    expect(catalog.topic(1, 3), hasLength(58));
       for (final id in lessonIds) {
         expect(catalog.topic(1, 3).where((w) => w.id == id), hasLength(1));
       }
