@@ -34,6 +34,7 @@ void main() {
         'l1u6_032',
         'bayna_textbook_v1u1_013',
         'bayna_print09_13_restored_20261119_006',
+        'l1u3_044',
       ];
       expect(
         catalog.topic(1, 3).map((w) => w.id),
@@ -44,7 +45,7 @@ void main() {
         containsAll(lessonIds),
       );
       expect(catalog.coveredPositions(1, 3), 52);
-      expect(catalog.topic(1, 3), hasLength(60));
+      expect(catalog.topic(1, 3), hasLength(61));
       expect(
         catalog.topic(1, 1).where((w) => w.id == 'bayna_textbook_v1u1_013'),
         hasLength(1),

@@ -43,5 +43,13 @@ class TestPage37(unittest.TestCase):
         self.assertEqual(q['book_reference']['source_type'], 'independent_secondary_unit_glossary')
         self.assertEqual(q['source_provenance']['continued_on_printed_page'], 38)
         self.assertEqual(q['source_provenance']['continued_on_pdf_page'], 42)
-        self.assertEqual(len(q['examples_ar']), 6)
+        self.assertEqual(len(q['examples_ar']), 7)
+        self.assertEqual(len(q['examples_ar']), len(q['example_evidence']))
+        witness = q['book_references'][-1]
+        self.assertEqual((witness['source_type'], witness['printed_lesson_page'],
+                          witness['pdf_lesson_page'], witness['printed_headword']),
+                         ('print_textbook_lesson_word', 67, 89, 'أَيِّ'))
+        self.assertNotIn('printed_glossary_position', witness)
+        self.assertIn(nfc('الظَّرْفِيَّةِ'), q['usage_note_ar'])
+        self.assertEqual(q['example_evidence'][-1], 'printed_textbook_example')
         self.assertIn('عَلَيَّ', q['examples_ar'][3])

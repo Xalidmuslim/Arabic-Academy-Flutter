@@ -18,7 +18,7 @@ void main() {
         if (ref['book'] != 1 || ref['chapter'] != 3) continue;
         // The 52 historical positions are distinct from later lesson witnesses.
         if (ref['source_type'] == 'print_textbook_lesson_word') {
-          const lessons = {'l1u2_026': 62, 'l1u6_031': 65, 'l1u6_032': 65};
+          const lessons = {'l1u2_026': 62, 'l1u6_031': 65, 'l1u6_032': 65, 'l1u3_044': 67};
           expect(lessons.containsKey(entry['id']), isTrue);
           expect(ref['printed_lesson_page'], lessons[entry['id']]);
           expect(ref.containsKey('printed_glossary_position'), isFalse);
