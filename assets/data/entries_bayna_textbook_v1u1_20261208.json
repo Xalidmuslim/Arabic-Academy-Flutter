@@ -203,9 +203,10 @@
       "examples_ar": [
         "وَلَا تَقُولُوا ثَلَاثَةٌ انْتَهُوا",
         "فِي الْحَقِيبَةِ ثَلَاثَةُ أَقْلَامٍ.",
-        "قَرَأْتُ ثَلَاثَ صَفَحَاتٍ مِنَ الْكِتَابِ."
+        "قَرَأْتُ ثَلَاثَ صَفَحَاتٍ مِنَ الْكِتَابِ.",
+        "فِي الشَّقَّةِ ثَلَاثُ غُرَفٍ."
       ],
-      "usage_note_ar": "«تَقُولُوا» مَجْزُومٌ بِحَذْفِ النُّونِ. وَ«ثَلَاثَةٌ» فِي الْآيَةِ خَبَرٌ لِمُبْتَدَأٍ مَحْذُوفٍ فِي مَقُولِ الْقَوْلِ، وَلِذَلِكَ هِيَ مَرْفُوعَةٌ. وَ«ثَلَاثَةُ» فِي مِثَالِ الْحَقِيبَةِ مُبْتَدَأٌ مُؤَخَّرٌ، وَ«ثَلَاثَ» فِي مِثَالِ الْقِرَاءَةِ مَفْعُولٌ بِهِ. وَ«أَقْلَامٍ» وَ«صَفَحَاتٍ» مُضَافٌ إِلَيْهِمَا.",
+      "usage_note_ar": "«تَقُولُوا» مَجْزُومٌ بِحَذْفِ النُّونِ. وَ«ثَلَاثَةٌ» فِي الْآيَةِ خَبَرٌ لِمُبْتَدَأٍ مَحْذُوفٍ فِي مَقُولِ الْقَوْلِ، وَلِذَلِكَ هِيَ مَرْفُوعَةٌ. وَ«ثَلَاثَةُ» فِي مِثَالِ الْحَقِيبَةِ مُبْتَدَأٌ مُؤَخَّرٌ، وَ«ثَلَاثَ» فِي مِثَالِ الْقِرَاءَةِ مَفْعُولٌ بِهِ. وَ«أَقْلَامٍ» وَ«صَفَحَاتٍ» مُضَافٌ إِلَيْهِمَا. فِي مِثَالِ الشَّقَّةِ شِبْهُ الْجُمْلَةِ «فِي الشَّقَّةِ» خَبَرٌ مُقَدَّمٌ، وَ«ثَلَاثُ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ، وَ«غُرَفٍ» مُضَافٌ إِلَيْهِ مَجْرُورٌ. «ثُلُثٌ» جُزْءٌ مِنْ ثَلَاثَةِ أَجْزَاءٍ، وَ«ثَالِثٌ» لِلتَّرْتِيبِ؛ فَلَيْسَا مُرَادِفَيْنِ لِلْعَدَدِ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
@@ -249,6 +250,18 @@
           "pdf_lesson_page": 132,
           "attribution_note": "The form without tāʾ agrees with the counting rules for feminine وَجْبَةٌ. Reuses the existing cardinal card; preserves the printed form and earlier Unit 1 reference.",
           "printed_headword": "ثَلَاثٌ"
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=98",
+          "book": 1,
+          "part": 1,
+          "chapter": 3,
+          "index": 83,
+          "printed_lesson_page": 76,
+          "pdf_lesson_page": 98,
+          "printed_headword": "ثَلَاثُ",
+          "attribution_note": "The cardinal with a feminine counted noun is directly taught outside the final thematic list; the card preserves the existing ID. Exact form also occurs in the printed summary on page 67/PDF 89."
         }
       ],
       "sources": [
@@ -259,7 +272,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=31",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
-        "https://najafdesertlibrary.com/book/النحو-الوافي/v/4/p/527"
+        "https://najafdesertlibrary.com/book/النحو-الوافي/v/4/p/527",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=98",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=89"
       ],
       "source_group": "print_textbook_index_independent_article",
       "source_provenance": {
@@ -285,7 +300,8 @@
       "example_evidence": [
         "printed_source_example",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ]
     },
     {

@@ -30,8 +30,10 @@ void main() {
         'bayna_textbook_v1u6_014',
         'bayna_textbook_v1u6_013',
         'bayna_textbook_v1u1_037',
-      'l1u6_031',
-      'l1u6_032',
+        'l1u6_031',
+        'l1u6_032',
+        'bayna_textbook_v1u1_013',
+        'bayna_print09_13_restored_20261119_006',
       ];
       expect(
         catalog.topic(1, 3).map((w) => w.id),
@@ -42,7 +44,19 @@ void main() {
         containsAll(lessonIds),
       );
       expect(catalog.coveredPositions(1, 3), 52);
-    expect(catalog.topic(1, 3), hasLength(58));
+      expect(catalog.topic(1, 3), hasLength(60));
+      expect(
+        catalog.topic(1, 1).where((w) => w.id == 'bayna_textbook_v1u1_013'),
+        hasLength(1),
+      );
+      expect(
+        catalog.topic(1, 5).where((w) => w.id == 'bayna_textbook_v1u1_013'),
+        hasLength(1),
+      );
+      expect(
+        catalog.topic(1, 3).map((w) => w.id),
+        isNot(contains('bayna_scan_v1_179')),
+      );
       for (final id in lessonIds) {
         expect(catalog.topic(1, 3).where((w) => w.id == id), hasLength(1));
       }

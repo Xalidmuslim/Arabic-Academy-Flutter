@@ -51,8 +51,20 @@ class PrintedNineThirteenRestorations(unittest.TestCase):
                 self.assertEqual(proof["scan_sha256"], SOURCE_SHA)
                 self.assertEqual(prov["printed_page"], prov["pdf_page"] - 4)
                 self.assertEqual(proof["pdf_page"], prov["pdf_page"])
-                self.assertIn("pending", proof["examples_status"])
-                if x["id"] == "bayna_print09_13_restored_20261119_007":
+                four_rooms = x["id"] == "bayna_print09_13_restored_20261119_006"
+                if not four_rooms:
+                    self.assertIn("pending", proof["examples_status"])
+                if four_rooms:
+                    self.assertEqual(proof["examples_status"], "editorial_examples_i3rab_reviewed_separately")
+                    self.assertEqual(x["example_evidence"],
+                                     ["editorial_example_i3rab_reviewed"] * len(x["examples_ar"]))
+                    ref, = x["book_references"]
+                    self.assertEqual(tuple(ref[k] for k in ("book", "part", "chapter", "source_type",
+                                                            "printed_lesson_page", "pdf_lesson_page")),
+                                     (1, 1, 3, "print_textbook_lesson_word", 66, 88))
+                    self.assertNotIn("printed_glossary_position", ref)
+                    self.assertEqual(ref["printed_headword"], "أَرْبَعُ")
+                elif x["id"] == "bayna_print09_13_restored_20261119_007":
                     # Independent textbook index evidence, not lexicon scan provenance.
                     refs = x["book_references"]
                     self.assertEqual(len(refs), 1)
