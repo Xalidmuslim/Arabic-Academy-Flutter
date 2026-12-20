@@ -56,8 +56,15 @@ class Print16To19SeparateExampleAudit(unittest.TestCase):
                     self.assertFalse(CYRILLIC.search(line))
                 self.assertEqual(e["source_relationship"],
                                  "author_composed_example_not_verbatim_book_source")
-                self.assertEqual(original["editorial_review"]["status"],
-                                 "individual_arabic_draft_requires_independent_linguistic_review")
+                if original["id"] == "bayna_scan_v1_394":
+                    self.assertEqual(original["editorial_review"]["status"],
+                                     "individual_arabic_article_reviewed")
+                    index = original["examples_ar"].index(e["example_ar"])
+                    self.assertEqual(original["example_evidence"][index],
+                                     "editorial_example_i3rab_reviewed")
+                else:
+                    self.assertEqual(original["editorial_review"]["status"],
+                                     "individual_arabic_draft_requires_independent_linguistic_review")
 
     def test_forty_five_remaining_source_linked_examples(self):
         entries = self.remainder["examples"]

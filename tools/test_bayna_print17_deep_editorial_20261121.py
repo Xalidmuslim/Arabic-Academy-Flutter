@@ -39,8 +39,14 @@ class DeepEditorialPrint17(unittest.TestCase):
                 self.assertGreaterEqual(len(x["collocations"]),1)
                 self.assertNotIn(x["usage_note_ar"],notes)
                 notes.add(x["usage_note_ar"])
-                self.assertEqual(x["editorial_review"]["status"],"individual_arabic_draft_requires_independent_linguistic_review")
-                self.assertEqual(x["visual_verification"]["examples_status"],"independently_authored_pending_separate_i3rab_review")
+                if x["id"] == "bayna_scan_v1_394":
+                    self.assertEqual(x["editorial_review"]["status"],
+                                     "individual_arabic_article_reviewed")
+                    self.assertEqual(x["visual_verification"]["examples_status"],
+                                     "textbook_example_visually_checked_and_editorial_examples_i3rab_reviewed")
+                else:
+                    self.assertEqual(x["editorial_review"]["status"],"individual_arabic_draft_requires_independent_linguistic_review")
+                    self.assertEqual(x["visual_verification"]["examples_status"],"independently_authored_pending_separate_i3rab_review")
                 fields=[x["meaning_ar"],*x["additional_meanings_ar"],*x["grammar"],*x["examples_ar"],*x["collocations"],x["usage_note_ar"]]
                 for s in fields:self.assertEqual(s,norm(s))
                 y=self.review[norm(x["arabic"])]

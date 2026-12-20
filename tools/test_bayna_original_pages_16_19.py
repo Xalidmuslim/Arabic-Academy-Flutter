@@ -56,12 +56,17 @@ class PrintPages16To19(unittest.TestCase):
                     self.assertEqual(proof["printed_headword"], "أُضْحِيَّةٌ")
                     self.assertEqual(e["source_provenance"]["text_status"],
                                      "unmatched_printed_lemma_source_page_21_relocation_required")
+                elif e["id"] == "bayna_scan_v1_394":
+                    self.assertEqual(proof["status"],
+                                     "printed_headword_visually_verified_editorial_article_reviewed")
                 else:
                     self.assertEqual(proof["status"], SCAN_STATUS)
-                self.assertEqual(
-                    proof["examples_status"],
-                    "independently_authored_pending_separate_i3rab_review",
+                expected_examples = (
+                    "textbook_example_visually_checked_and_editorial_examples_i3rab_reviewed"
+                    if e["id"] == "bayna_scan_v1_394"
+                    else "independently_authored_pending_separate_i3rab_review"
                 )
+                self.assertEqual(proof["examples_status"], expected_examples)
                 self.assertEqual(self.review[norm(e["arabic"])]["visual_verification"], proof)
 
     def test_original_contains_distinct_comparative_aslah_not_just_verb(self):
