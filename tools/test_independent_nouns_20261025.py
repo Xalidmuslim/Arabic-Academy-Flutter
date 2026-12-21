@@ -41,7 +41,25 @@ class IndependentNounVocabularyTest(unittest.TestCase):
             for field in ("grammar","collocations","examples_ar"):
                 self.assertTrue(entry[field],lemma)
             for ref in entry["book_references"]:
-                textbook_position(ref)
+                if ref["source_type"] == "print_textbook_lesson_word":
+                    pages = {
+                        "ind_noun_education_20261025_123": 209,
+                        "ind_noun_education_20261025_124": 209,
+                        "ind_noun_education_20261025_125": 209,
+                        "ind_noun_education_20261025_126": 209,
+                        "ind_noun_education_20261025_128": 210,
+                    }
+                    page = pages[entry["id"]]
+                    self.assertEqual((ref["book"], ref["part"], ref["chapter"]), (1, 1, 7))
+                    self.assertEqual((ref["printed_lesson_page"], ref["pdf_lesson_page"]),
+                                     (page - 22, page))
+                    self.assertTrue(ref["source_url"].endswith(f".pdf#page={page}"))
+                    self.assertNotIn("printed_glossary_position", ref)
+                    self.assertEqual(ref["verified_textbook_witness_type"],
+                                     "explicit_orthography_column_label")
+                    self.assertTrue(ref["editorial_authority_urls"])
+                else:
+                    textbook_position(ref)
             if entry["id"] in {"ind_noun_health_20261025_047", "ind_noun_health_20261025_075"}:
                 self.assertTrue(any(url.startswith("https://www.arabicacademy.gov.eg/") for url in entry["sources"]))
                 self.assertEqual(entry["source_provenance"]["printed_page"], 30)
@@ -1780,6 +1798,12 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                             "https://www.arabicacademy.gov.eg/ar/search_engine/roots/نبع",
                             "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya90.html",
                         ])
+                    elif entry["id"] in {"ind_noun_education_20261025_123",
+                                         "ind_noun_education_20261025_125",
+                                         "ind_noun_education_20261025_128"}:
+                        ref, = entry["book_references"]
+                        self.assertEqual(entry["sources"],
+                                         [*ref["editorial_authority_urls"], ref["source_url"]])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
