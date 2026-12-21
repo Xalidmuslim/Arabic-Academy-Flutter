@@ -428,7 +428,9 @@
       "id": "bayna_print105_20261213_016",
       "arabic": "جُلُوسٌ",
       "meaning_ar": "اتِّخَاذُ هَيْئَةِ الْقُعُودِ أَوِ الْبَقَاءُ عَلَيْهَا.",
-      "additional_meanings_ar": [],
+      "additional_meanings_ar": [
+        "قَدْ يَرِدُ «جُلُوسٌ» جَمْعًا لِـ«جَالِسٍ» إِذَا أُرِيدَ الْأَشْخَاصُ، لَا الْحَدَثُ."
+      ],
       "grammar": [
         "مَصْدَرٌ مُذَكَّرٌ عَلَى «فُعُولٍ» مِنْ «ج ل س»: جَلَسَ يَجْلِسُ جُلُوسًا. وَيَرِدُ «جُلُوسٌ» أَيْضًا جَمْعًا لِـ«جَالِسٍ» فِي سِيَاقٍ آخَرَ."
       ],
@@ -444,9 +446,10 @@
       ],
       "examples_ar": [
         "طَالَ جُلُوسُهُ عَلَى الْكُرْسِيِّ.",
-        "انْتَظَرْنَا فِي غُرْفَةِ الْجُلُوسِ."
+        "انْتَظَرْنَا فِي غُرْفَةِ الْجُلُوسِ.",
+        "يَكْنُسُ غُرْفَةَ الْجُلُوسِ."
       ],
-      "usage_note_ar": "«جُلُوسُهُ» فَاعِلٌ مُضَافٌ إِلَى الضَّمِيرِ، وَ«الْجُلُوسِ» فِي «غُرْفَةِ الْجُلُوسِ» مُضَافٌ إِلَيْهِ. وَ«جُلُوسٌ» هُنَا اسْمٌ لِلْحَدَثِ لَا لِلْأَشْخَاصِ.",
+      "usage_note_ar": "«جُلُوسُهُ» فَاعِلٌ مُضَافٌ إِلَى الضَّمِيرِ، وَ«الْجُلُوسِ» فِي «غُرْفَةِ الْجُلُوسِ» مُضَافٌ إِلَيْهِ. وَ«جُلُوسٌ» هُنَا اسْمٌ لِلْحَدَثِ لَا لِلْأَشْخَاصِ. فِي تَدْرِيبِ الْقِرَاءَةِ «غُرْفَةَ» مَفْعُولٌ بِهِ مُضَافٌ، وَ«الْجُلُوسِ» مُضَافٌ إِلَيْهِ؛ فَهُوَ مَصْدَرٌ يُبَيِّنُ الْغَرَضَ مِنَ الْغُرْفَةِ.",
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -462,20 +465,36 @@
         "printed_page": 105,
         "pdf_page": 109,
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-13",
-        "examples_status": "editorial_examples_i3rab_reviewed_no_printed_examples",
+        "checked_on": "2026-12-21",
+        "examples_status": "textbook_and_editorial_examples_reviewed_no_printed_dictionary_examples",
         "evidence_scope": "standalone_headword_and_cross_reference",
         "editorial_case_ending_not_printed": false
       },
       "example_evidence": [
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جلس",
-        "https://islamweb.net/ar/library/content/122/1398/جلس"
+        "https://islamweb.net/ar/library/content/122/1398/جلس",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=124",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=114"
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=124",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 85,
+          "printed_lesson_page": 102,
+          "pdf_lesson_page": 124,
+          "printed_headword": "الْجُلُوسِ",
+          "attribution_note": "Single noun in the genitive within the living-room construction in reading exercise 5; no phrase entry."
+        }
+      ],
       "source_group": "original_printed_bayna_page105_editorial"
     },
     {

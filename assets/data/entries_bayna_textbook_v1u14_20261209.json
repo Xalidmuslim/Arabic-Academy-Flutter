@@ -2045,7 +2045,7 @@
       "arabic": "عِنْدَ",
       "meaning_ar": "ظَرْفٌ يَدُلُّ بِحَسَبِ السِّيَاقِ عَلَى وَقْتِ وُقُوعِ شَيْءٍ، أَوْ عَلَى مَوْضِعٍ قَرِيبٍ مِنْ شَيْءٍ.",
       "additional_meanings_ar": [
-        "ظَرْفٌ يُبَيِّنُ الْمَكَانَ أَوِ الزَّمَانَ، وَقَدْ يَدُلُّ عَلَى مَا يَمْلِكُهُ الشَّخْصُ."
+        "تَدُلُّ شِبْهُ الْجُمْلَةِ «عِنْدَ فُلَانٍ» عَلَى حُضُورِ الشَّيْءِ لَدَيْهِ أَوْ عَلَى مِلْكِهِ لَهُ بِحَسَبِ السِّيَاقِ."
       ],
       "grammar": [
         "اِسْمٌ ظَرْفِيٌّ عَلَى «فِعْلٍ» مِنْ «ع ن د». وَيَقَعُ مُضَافًا، مِثْلَ «عِنْدَ الْبَابِ» وَ«عِنْدَكَ»، وَيَرِدُ مَجْرُورًا بِـ«مِنْ» فِي سِيَاقٍ آخَرَ."
@@ -2064,9 +2064,10 @@
         "أَسْتَيْقِظُ كُلَّ يَوْمٍ عِنْدَ الْفَجْرِ.",
         "هَلْ عِنْدَكَ سَيَّارَةٌ؟",
         "اسْتَيْقَظَ الْمُسَافِرُ عِنْدَ الْفَجْرِ.",
-        "وَقَفَ الزَّائِرُ عِنْدَ الْبَابِ."
+        "وَقَفَ الزَّائِرُ عِنْدَ الْبَابِ.",
+        "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ."
       ],
-      "usage_note_ar": "«عِنْدَ الْبَابِ» ظَرْفُ مَكَانٍ، وَ«عِنْدَ الْفَجْرِ» ظَرْفُ زَمَانٍ. وَفِي «هَلْ عِنْدَكَ سَيَّارَةٌ؟» شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«سَيَّارَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ.",
+      "usage_note_ar": "«عِنْدَ الْبَابِ» ظَرْفُ مَكَانٍ، وَ«عِنْدَ الْفَجْرِ» ظَرْفُ زَمَانٍ. وَفِي «هَلْ عِنْدَكَ سَيَّارَةٌ؟» شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«سَيَّارَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ. فِي جَوَابِ الدَّرْسِ «أَسْتَيْقِظُ عِنْدَ الْفَجْرِ» «عِنْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ مُتَعَلِّقٌ بِـ«أَسْتَيْقِظُ»، وَ«الْفَجْرِ» مُضَافٌ إِلَيْهِ. وَلَا يُخْلَطُ الظَّرْفُ بِالْفِعْلِ «عَنَدَ».",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -2097,12 +2098,27 @@
           "pdf_lesson_page": 162,
           "printed_headword": "عِنْدَ",
           "attribution_note": "Temporal use at dawn; the spatial meaning is an editorial extension."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=120",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 80,
+          "printed_lesson_page": 98,
+          "pdf_lesson_page": 120,
+          "printed_headword": "عِنْدَ",
+          "attribution_note": "Temporal adjunct in the exact printed reply to the wake-up question."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=162",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عند"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عند",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=120",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=123",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=124"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
@@ -2110,7 +2126,8 @@
         "printed_source_example",
         "printed_source_example",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -2130,8 +2147,8 @@
         "print_column": "right",
         "print_segment": "right",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": false
       }
