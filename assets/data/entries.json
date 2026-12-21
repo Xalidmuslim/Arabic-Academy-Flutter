@@ -630,13 +630,15 @@
         "فِي الْمَدِينَةِ الْمُنَوَّرَةِ جَامِعَةٌ إِسْلَامِيَّةٌ.",
         "أَسْكُنُ فِي حَيِّ الْجَامِعَةِ.",
         "أَدْرُسُ فِي الْجَامِعَةِ.",
-        "تُشَجِّعُ الْجَامِعَةُ الْبَحْثَ."
+        "تُشَجِّعُ الْجَامِعَةُ الْبَحْثَ.",
+        "فِي أَيِّ جَامِعَةٍ تَدْرُسُ؟",
+        "فِي أَيِّ جَامِعَةٍ تَدْرُسِينَ؟"
       ],
       "grammar": [
         "اِسْمٌ مُؤَنَّثٌ عَلَى «فَاعِلَةٍ» مِنْ «ج م ع». مُثَنَّاهُ «جَامِعَتَانِ» وَ«جَامِعَتَيْنِ»، وَجَمْعُهُ «جَامِعَاتٌ».",
         "فِي «أَسْكُنُ فِي حَيِّ الْجَامِعَةِ» «حَيِّ» اسْمٌ مَجْرُورٌ بِـ«فِي»، وَ«الْجَامِعَةِ» مُضَافٌ إِلَيْهِ."
       ],
-      "usage_note_ar": "«الْكُلِّيَّةُ» جُزْءٌ مِنَ الْجَامِعَةِ فِي الْغَالِبِ، وَ«الْجَامِعُ» قَدْ يَدُلُّ عَلَى الْمَسْجِدِ. فِي مِثَالِ الْمُعْجَمِ شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«جَامِعَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«إِسْلَامِيَّةٌ» نَعْتٌ. وَفِي مِثَالِ الدِّرَاسَةِ «الْجَامِعَةِ» مَجْرُورَةٌ بِـ«فِي»، وَفِي الْمِثَالِ الْأَخِيرِ «الْجَامِعَةُ» فَاعِلٌ وَ«الْبَحْثَ» مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«الْكُلِّيَّةُ» جُزْءٌ مِنَ الْجَامِعَةِ فِي الْغَالِبِ، وَ«الْجَامِعُ» قَدْ يَدُلُّ عَلَى الْمَسْجِدِ. فِي مِثَالِ الْمُعْجَمِ شِبْهُ الْجُمْلَةِ خَبَرٌ مُقَدَّمٌ، وَ«جَامِعَةٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«إِسْلَامِيَّةٌ» نَعْتٌ. وَفِي مِثَالِ الدِّرَاسَةِ «الْجَامِعَةِ» مَجْرُورَةٌ بِـ«فِي»، وَفِي الْمِثَالِ الْأَخِيرِ «الْجَامِعَةُ» فَاعِلٌ وَ«الْبَحْثَ» مَفْعُولٌ بِهِ. فِي السُّؤَالَيْنِ «أَيِّ» اسْمُ اسْتِفْهَامٍ مَجْرُورٌ بِـ«فِي»، وَ«جَامِعَةٍ» مُضَافٌ إِلَيْهِ. وَفِي «تَدْرُسُ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنْتَ» فِي سِيَاقِ الْخِطَابِ، وَ«تَدْرُسِينَ» فِعْلٌ مَرْفُوعٌ بِثُبُوتِ النُّونِ وَيَاءُ الْمُخَاطَبَةِ فَاعِلٌ. وَ«كُلِّيَّةٌ» وَ«مَعْهَدٌ» لَيْسَا مُرَادِفَيْنِ تَامَّيْنِ لِلْمُؤَسَّسَةِ كُلِّهَا.",
       "additional_meanings_ar": [],
       "book_references": [
         {
@@ -654,6 +656,28 @@
           "printed_lesson_page": 56,
           "pdf_lesson_page": 78,
           "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=195",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 132,
+          "printed_lesson_page": 173,
+          "pdf_lesson_page": 195,
+          "printed_headword": "جَامِعَةٌ",
+          "printed_exercise_number": 4,
+          "printed_lesson_label": "جَامِعَة",
+          "verified_textbook_witness_type": "standalone_word_cue_in_conversion_exercise",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جمع",
+            "https://archive.org/download/12383/12383.pdf#page=104"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "verified_lesson_phrase": "فِي أَيِّ جَامِعَةٍ تَدْرُسُ؟",
+          "additional_verified_lesson_phrase": "فِي أَيِّ جَامِعَةٍ تَدْرُسِينَ؟",
+          "paired_prompt_verb": "تَدْرُس"
         }
       ],
       "book_reference": {
@@ -670,7 +694,9 @@
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الجامعة"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الجامعة",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=195",
+        "https://archive.org/download/12383/12383.pdf#page=104"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -695,7 +721,9 @@
         "printed_source_example",
         "textbook_source_example",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
+        "printed_textbook_lesson_example"
       ]
     },
     {
@@ -26758,7 +26786,8 @@
       "arabic": "جَدْوَلٌ",
       "meaning_ar": "تَرْتِيبٌ لِمَعْلُومَاتٍ أَوْ مَوَاعِيدَ أَوْ أَعْمَالٍ، وَقَدْ يُرَتَّبُ فِي صُفُوفٍ وَأَعْمِدَةٍ.",
       "grammar": [
-        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلَلٍ» فِي التَّحْلِيلِ الرُّبَاعِيِّ الْمُعَاصِرِ، وَتُفْرَدُ لَهُ مَادَّةُ «ج د و ل» فِي «الْوَسِيطِ». الْمُثَنَّى «جَدْوَلَانِ»، وَجَمْعُ التَّكْسِيرِ «جَدَاوِلُ»."
+        "اسْمٌ مُذَكَّرٌ عَلَى «فَعْلَلٍ» فِي التَّحْلِيلِ الرُّبَاعِيِّ الْمُعَاصِرِ، وَتُفْرَدُ لَهُ مَادَّةُ «ج د و ل» فِي «الْوَسِيطِ». الْمُثَنَّى «جَدْوَلَانِ»، وَجَمْعُ التَّكْسِيرِ «جَدَاوِلُ».",
+        "«جَدَاوِلُ» مِنْ صِيغَةِ مُنْتَهَى الْجُمُوعِ؛ فَيُجَرُّ بِالْفَتْحَةِ مِنْ غَيْرِ «أَلْ» وَلَا إِضَافَةٍ، وَبِالْكَسْرَةِ مَعَ «أَلْ» أَوِ الْإِضَافَةِ. وَمُثَنَّاهُ فِي النَّصْبِ وَالْجَرِّ «جَدْوَلَيْنِ»."
       ],
       "collocations": [
         "الْجَدْوَلُ الدِّرَاسِيُّ",
@@ -26770,14 +26799,15 @@
         "اُنْظُرْ إِلَى الْجَدْوَلِ الدِّرَاسِيِّ.",
         "وَضَعْتُ جَدْوَلًا لِلدِّرَاسَةِ.",
         "وَضَعَ الْبَاحِثُ الْأَرْقَامَ فِي جَدْوَلٍ.",
-        "مَرَرْنَا بِجَدْوَلٍ مَائِيٍّ صَغِيرٍ."
+        "مَرَرْنَا بِجَدْوَلٍ مَائِيٍّ صَغِيرٍ.",
+        "اِقْرَأِ الْجَدْوَلَ الدِّرَاسِيَّ."
       ],
       "synonyms": [
         "قَائِمَةٌ مُرَتَّبَةٌ: فِي جَدْوَلِ الْمَوَاعِيدِ.",
         "مَجْرًى مَائِيٌّ صَغِيرٌ: فِي الْمَاءِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْجَدْوَلُ» فَاعِلٌ وَ«الدِّرَاسِيُّ» نَعْتٌ. وَ«أَسْمَاءَ» مَفْعُولٌ بِهِ، وَ«الْحِصَصَ» وَ«زَمَنَ» وَ«غَيْرَ» مَعْطُوفَاتٌ عَلَيْهِ. وَ«جَدْوَلًا» مَفْعُولُ «وَضَعْتُ»، وَ«جَدْوَلٍ» مَجْرُورٌ بِحَرْفِ الْجَرِّ فِي مِثَالَيِ الْبَاحِثِ وَالْمَاءِ. لَا يَلْزَمُ أَنْ يَكُونَ كُلُّ جَدْوَلٍ دِرَاسِيٍّ مَطْبُوعًا عَلَى الْوَرَقِ.",
+      "usage_note_ar": "«الْجَدْوَلُ» فَاعِلٌ وَ«الدِّرَاسِيُّ» نَعْتٌ. وَ«أَسْمَاءَ» مَفْعُولٌ بِهِ، وَ«الْحِصَصَ» وَ«زَمَنَ» وَ«غَيْرَ» مَعْطُوفَاتٌ عَلَيْهِ. وَ«جَدْوَلًا» مَفْعُولُ «وَضَعْتُ»، وَ«جَدْوَلٍ» مَجْرُورٌ بِحَرْفِ الْجَرِّ فِي مِثَالَيِ الْبَاحِثِ وَالْمَاءِ. لَا يَلْزَمُ أَنْ يَكُونَ كُلُّ جَدْوَلٍ دِرَاسِيٍّ مَطْبُوعًا عَلَى الْوَرَقِ. فِي أَمْرِ الدَّرْسِ «اِقْرَأِ» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَحُرِّكَ آخِرُهُ بِالْكَسْرَةِ عِنْدَ الْوَصْلِ، وَ«الْجَدْوَلَ» مَفْعُولٌ بِهِ وَ«الدِّرَاسِيَّ» نَعْتٌ مَنْصُوبٌ. وَفِي «اُنْظُرْ إِلَى الْجَدْوَلِ الدِّرَاسِيِّ» «الْجَدْوَلِ» مَجْرُورٌ بِـ«إِلَى» وَ«الدِّرَاسِيِّ» نَعْتُهُ. لَيْسَ كُلُّ جَدْوَلٍ قَائِمَةً خَطِّيَّةً؛ فَقَدْ يَضُمُّ صُفُوفًا وَأَعْمِدَةً.",
       "additional_meanings_ar": [
         "مَجْرًى مَائِيٌّ صَغِيرٌ، وَمِنْهُ مَا يَتَفَرَّعُ مِنْ نَهْرٍ لِسَقْيِ الزَّرْعِ."
       ],
@@ -26800,10 +26830,39 @@
           "index": 3,
           "official_end_glossary_checked": false,
           "order_note": "curated independent glossary vocabulary order"
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=187",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 135,
+          "printed_lesson_page": 165,
+          "pdf_lesson_page": 187,
+          "printed_headword": "جَدْوَلٌ",
+          "printed_lesson_label": "جَدْوَلٌ دِرَاسِيٌّ",
+          "verified_textbook_witness_type": "illustrated_noun_confirmed_in_direct_dialogue_command",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدول",
+            "https://archive.org/download/12383/12383.pdf#page=106",
+            "https://ablibrary.net/book_content/b/11419/223?lang=en",
+            "https://ablibrary.net/book_content/b/11419/222?lang=ar"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "additional_verified_lesson_pdf_page": 186,
+          "additional_verified_lesson_printed_page": 164,
+          "printed_section": "illustrated_vocabulary_presentation",
+          "verified_lesson_phrase": "اِقْرَأِ الْجَدْوَلَ الدِّرَاسِيَّ."
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدول"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/جدول",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=187",
+        "https://archive.org/download/12383/12383.pdf#page=106",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://ablibrary.net/book_content/b/11419/223?lang=en",
+        "https://ablibrary.net/book_content/b/11419/222?lang=ar"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -26831,7 +26890,8 @@
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example"
       ]
     },
     {
@@ -26932,9 +26992,9 @@
     {
       "id": "l1u7_006",
       "arabic": "مَادَّةٌ",
-      "meaning_ar": "مَوْضُوعٌ يَدْرُسُهُ الطَّالِبُ فِي الْمَدْرَسَةِ.",
+      "meaning_ar": "عِلْمٌ أَوْ مَوْضُوعٌ دِرَاسِيٌّ يَدْرُسُهُ الطُّلَّابُ ضِمْنَ الْمَنْهَجِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ، وَجَمْعُهُ «مَوَادُّ»."
+        "اِسْمٌ مُؤَنَّثٌ مِنْ «م د د». صِيغَتُهُ «فَاعِلَةٌ» قَبْلَ الْإِدْغَامِ، وَمُثَنَّاهُ «مَادَّتَانِ» وَ«مَادَّتَيْنِ». وَجَمْعُهُ «مَوَادُّ» عَلَى «فَوَاعِلَ» قَبْلَ الْإِدْغَامِ، وَهُوَ مَمْنُوعٌ مِنَ الصَّرْفِ لِصِيغَةِ مُنْتَهَى الْجُمُوعِ؛ فَيُجَرُّ بِالْكَسْرَةِ إِذَا عُرِّفَ بِـ«أَلْ» أَوْ أُضِيفَ."
       ],
       "collocations": [
         "مَادَّةُ الرِّيَاضِيَّاتِ",
@@ -26945,16 +27005,16 @@
         "مِنْ أَيْنَ تَشْتَرِي الْمَوَادَّ الْغِذَائِيَّةَ؟",
         "تُبَاعُ مَوَادُّ الْبِنَاءِ فِي هَذَا الشَّارِعِ.",
         "مَا الْمَادَّةُ الدِّرَاسِيَّةُ الَّتِي تُحِبُّهَا؟",
-        "أُحِبُّ مَادَّةَ الْعَرَبِيَّةِ."
+        "أُحِبُّ مَادَّةَ الْعَرَبِيَّةِ.",
+        "اُكْتُبِ الْمَوَادَّ الدِّرَاسِيَّةَ."
       ],
       "synonyms": [
         "مُقَرَّرٌ دِرَاسِيٌّ: حِينَ يُرَادُ مَا تَقَرَّرَ تَدْرِيسُهُ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْمَوَادَّ» مَفْعُولٌ بِهِ، وَ«الْغِذَائِيَّةَ» نَعْتٌ. وَ«مَوَادُّ» نَائِبُ فَاعِلٍ بَعْدَ «تُبَاعُ». وَ«تُحِبُّهَا» صِلَةُ «الَّتِي» وَالضَّمِيرُ يَعُودُ عَلَى الْمَادَّةِ.",
+      "usage_note_ar": "«الْمَوَادَّ» مَفْعُولٌ بِهِ، وَ«الْغِذَائِيَّةَ» نَعْتٌ. وَ«مَوَادُّ» نَائِبُ فَاعِلٍ بَعْدَ «تُبَاعُ». وَ«تُحِبُّهَا» صِلَةُ «الَّتِي» وَالضَّمِيرُ يَعُودُ عَلَى الْمَادَّةِ. فِي أَمْرِ الدَّرْسِ «اُكْتُبِ» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَالْكَسْرَةُ لِلْوَصْلِ، وَ«الْمَوَادَّ» مَفْعُولٌ بِهِ مَنْصُوبٌ، وَ«الدِّرَاسِيَّةَ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعٍ لِغَيْرِ الْعَاقِلِ. وَفِي «مَوَادُّ الْبِنَاءِ» الْجَمْعُ مُضَافٌ، وَ«الْبِنَاءِ» مُضَافٌ إِلَيْهِ. وَ«مَادَّةَ» فِي «أُحِبُّ مَادَّةَ الْعَرَبِيَّةِ» مَفْعُولٌ بِهِ مُضَافٌ. الْمَادَّةُ الْمَدْرُوسَةُ مَوْضُوعٌ، وَالْمُقَرَّرُ مَا تَقَرَّرَ تَدْرِيسُهُ؛ يَتَقَارَبَانِ فِي سِيَاقِ الدِّرَاسَةِ دُونَ سَائِرِ الْمَعَانِي.",
       "additional_meanings_ar": [
-        "مَا يَتَكَوَّنُ مِنْهُ شَيْءٌ أَوْ يُسْتَعْمَلُ فِي صُنْعِهِ.",
-        "عِلْمٌ أَوْ مَوْضُوعٌ يَدْرُسُهُ الطُّلَّابُ ضِمْنَ الْمَنْهَجِ."
+        "مَا يَتَكَوَّنُ مِنْهُ شَيْءٌ أَوْ يُسْتَعْمَلُ فِي صُنْعِهِ."
       ],
       "source_group": "book1_chapter7_secondary",
       "book_reference": {
@@ -26975,16 +27035,46 @@
           "index": 6,
           "official_end_glossary_checked": false,
           "order_note": "curated independent glossary vocabulary order"
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=187",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 136,
+          "printed_lesson_page": 165,
+          "pdf_lesson_page": 187,
+          "printed_headword": "مَادَّةٌ",
+          "printed_lesson_label": "مَوَادُّ دِرَاسِيَّةٌ",
+          "verified_textbook_witness_type": "illustrated_noun_confirmed_in_direct_dialogue_command",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد",
+            "https://archive.org/download/12383/12383.pdf#page=302",
+            "https://ablibrary.net/book_content/b/11419/223?lang=en",
+            "https://ablibrary.net/book_content/b/11419/222?lang=ar"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "additional_verified_lesson_pdf_page": 186,
+          "additional_verified_lesson_printed_page": 164,
+          "printed_section": "illustrated_vocabulary_presentation",
+          "verified_lesson_phrase": "اُكْتُبِ الْمَوَادَّ الدِّرَاسِيَّةَ."
         }
       ],
       "sources": [
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مدد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=187",
+        "https://archive.org/download/12383/12383.pdf#page=302",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=186",
+        "https://ablibrary.net/book_content/b/11419/223?lang=en",
+        "https://ablibrary.net/book_content/b/11419/222?lang=ar"
       ],
       "example_evidence": [
         "printed_source_example",
         "printed_source_example",
         "printed_source_example",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -28070,15 +28160,17 @@
         "كُلِّيَّةُ التَّرْبِيَةِ"
       ],
       "examples_ar": [
-        "تَدْرُسُ أُخْتِي فِي كُلِّيَّةِ التَّرْبِيَةِ."
+        "تَدْرُسُ أُخْتِي فِي كُلِّيَّةِ التَّرْبِيَةِ.",
+        "مَرْيَمُ طَالِبَةٌ تُرْكِيَّةٌ، تَدْرُسُ فِي جَامِعَةِ أُمِّ الْقُرَى، فِي كُلِّيَّةِ التَّرْبِيَةِ."
       ],
       "synonyms": [
         "تَنْشِئَةٌ: فِي رِعَايَةِ النَّاشِئِ.",
         "تَهْذِيبٌ: فِي تَقْوِيمِ السُّلُوكِ.",
-        "رِعَايَةٌ: فِي تَرْبِيَةِ الْحَيَوَانِ وَتَعَهُّدِهِ."
+        "رِعَايَةٌ: فِي تَرْبِيَةِ الْحَيَوَانِ وَتَعَهُّدِهِ.",
+        "عِلْمُ التَّرْبِيَةِ: إِذَا أُرِيدَ التَّخَصُّصُ الْجَامِعِيُّ."
       ],
       "antonyms": [],
-      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «تَرَبَّى». وَمِنْ جِهَةِ الصِّيغَةِ «تَرْبِيَةٌ» مَصْدَرُ «رَبَّى»، وَ«تَرَبٍّ» مَصْدَرُ «تَرَبَّى». وَفِي الْمِثَالِ «أُخْتِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«كُلِّيَّةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«التَّرْبِيَةِ» مُضَافٌ إِلَيْهِ. وَالتَّعْلِيمُ جُزْءٌ مِنْ تَرْبِيَةِ الْإِنْسَانِ، لَا يُسَاوِيهَا فِي كُلِّ سِيَاقٍ.",
+      "usage_note_ar": "أَحَالَ الْمَطْبُوعُ إِلَى «تَرَبَّى». وَمِنْ جِهَةِ الصِّيغَةِ «تَرْبِيَةٌ» مَصْدَرُ «رَبَّى»، وَ«تَرَبٍّ» مَصْدَرُ «تَرَبَّى». وَفِي الْمِثَالِ «أُخْتِي» فَاعِلٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«كُلِّيَّةِ» مَجْرُورَةٌ بِـ«فِي»، وَ«التَّرْبِيَةِ» مُضَافٌ إِلَيْهِ. وَالتَّعْلِيمُ جُزْءٌ مِنْ تَرْبِيَةِ الْإِنْسَانِ، لَا يُسَاوِيهَا فِي كُلِّ سِيَاقٍ. فِي مِثَالِ الدَّرْسِ «مَرْيَمُ» مُبْتَدَأٌ مَرْفُوعٌ بِلَا تَنْوِينٍ، وَ«طَالِبَةٌ» خَبَرٌ وَ«تُرْكِيَّةٌ» نَعْتٌ. وَ«جَامِعَةِ» وَ«كُلِّيَّةِ» مَجْرُورَتَانِ بِـ«فِي». وَ«أُمِّ» مُضَافٌ إِلَيْهِ وَهِيَ مُضَافَةٌ، وَ«الْقُرَى» مُضَافٌ إِلَيْهِ بِكَسْرَةٍ مُقَدَّرَةٍ، وَ«التَّرْبِيَةِ» مُضَافٌ إِلَيْهِ، وَالْمُرَادُ بِهَا مَجَالُ الدِّرَاسَةِ لَا الْقِيَامُ بِتَنْشِئَةِ طِفْلٍ فِي الْكُلِّيَّةِ.",
       "additional_meanings_ar": [
         "رِعَايَةُ الْحَيَوَانَاتِ وَتَنْمِيَتُهَا.",
         "مَجَالُ دِرَاسَةِ أُسُسِ تَعْلِيمِ الْإِنْسَانِ وَتَنْشِئَتِهِ."
@@ -28102,12 +28194,34 @@
           "index": 18,
           "official_end_glossary_checked": false,
           "order_note": "curated independent glossary vocabulary order"
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=203",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 133,
+          "printed_lesson_page": 181,
+          "pdf_lesson_page": 203,
+          "printed_headword": "تَرْبِيَةٌ",
+          "printed_exercise_number": 5,
+          "printed_lesson_label": "التَّرْبِيَة",
+          "verified_textbook_witness_type": "standalone_specialty_cue_under_picture",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربو",
+            "https://archive.org/download/12383/12383.pdf#page=84"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "verified_lesson_phrase": "مَرْيَمُ طَالِبَةٌ تُرْكِيَّةٌ، تَدْرُسُ فِي جَامِعَةِ أُمِّ الْقُرَى، فِي كُلِّيَّةِ التَّرْبِيَةِ."
         }
       ],
       "sources": [
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربو",
         "https://www.arabdict.com/ar/عربي-عربي/تربى",
-        "https://www.almougem.com/search.php?mdatabase=lmougem&query=تربى"
+        "https://www.almougem.com/search.php?mdatabase=lmougem&query=تربى",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=203",
+        "https://archive.org/download/12383/12383.pdf#page=84"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -28131,7 +28245,8 @@
         "editorial_case_ending_not_printed": false
       },
       "example_evidence": [
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example"
       ]
     },
     {
@@ -28149,11 +28264,14 @@
         "تَقَدَّمَ الطِّبُّ كَثِيرًا فِي السَّنَوَاتِ الْأَخِيرَةِ.",
         "أَخِي يَدْرُسُ الطِّبَّ فِي كُلِّيَّةِ الطِّبِّ.",
         "يَدْرُسُ أَخِي الطِّبَّ.",
-        "يَهْتَمُّ الطِّبُّ بِالْوِقَايَةِ مِنَ الْأَمْرَاضِ."
+        "يَهْتَمُّ الطِّبُّ بِالْوِقَايَةِ مِنَ الْأَمْرَاضِ.",
+        "مَرْيَمُ تَدْرُسُ فِي كُلِّيَّةِ الطِّبِّ."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "عِلْمُ الطِّبِّ: إِذَا أُرِيدَ التَّخَصُّصُ الْعِلْمِيُّ."
+      ],
       "antonyms": [],
-      "usage_note_ar": "«الطِّبُّ» فَاعِلٌ فِي «تَقَدَّمَ الطِّبُّ» وَفِي «يَهْتَمُّ الطِّبُّ»، وَ«الطِّبَّ» مَفْعُولٌ بِهِ فِي جُمْلَةِ «يَدْرُسُ». وَفِي «كُلِّيَّةِ الطِّبِّ» «الطِّبِّ» مُضَافٌ إِلَيْهِ، وَالْفَرْقُ بَيْنَ «الطِّبِّ» وَ«الطَّبِيبِ» أَنَّ الْأَوَّلَ الْمِهْنَةُ وَالثَّانِي صَاحِبُهَا.",
+      "usage_note_ar": "«الطِّبُّ» فَاعِلٌ فِي «تَقَدَّمَ الطِّبُّ» وَفِي «يَهْتَمُّ الطِّبُّ»، وَ«الطِّبَّ» مَفْعُولٌ بِهِ فِي جُمْلَةِ «يَدْرُسُ». وَفِي «كُلِّيَّةِ الطِّبِّ» «الطِّبِّ» مُضَافٌ إِلَيْهِ، وَالْفَرْقُ بَيْنَ «الطِّبِّ» وَ«الطَّبِيبِ» أَنَّ الْأَوَّلَ الْمِهْنَةُ وَالثَّانِي صَاحِبُهَا. فِي جُمْلَةِ الْقِرَاءَةِ «مَرْيَمُ» مُبْتَدَأٌ، وَجُمْلَةُ «تَدْرُسُ» خَبَرُهُ. «كُلِّيَّةِ» مَجْرُورَةٌ بِـ«فِي» وَ«الطِّبِّ» مُضَافٌ إِلَيْهِ. لَا يُسَاوِي «الطِّبُّ» «الْعِلَاجَ» فِي هَذَا الْمَوْضِعِ؛ فَالْعِلَاجُ جَانِبٌ مِنَ الطِّبِّ، وَالتَّخَصُّصُ يَشْمَلُ التَّشْخِيصَ وَالْوِقَايَةَ أَيْضًا.",
       "additional_meanings_ar": [
         "عِلْمٌ وَمِهْنَةٌ يَتَّصِلَانِ بِحِفْظِ الصِّحَّةِ وَمُعَالَجَةِ الْمَرْضَى."
       ],
@@ -28191,12 +28309,38 @@
           "pdf_lesson_page": 214,
           "printed_headword": "طِبٌّ",
           "attribution_note": "Study of medicine, visible in the second student's standalone noun and faculty name. Keep the existing unit 7 reference."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=203",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 134,
+          "printed_lesson_page": 181,
+          "pdf_lesson_page": 203,
+          "printed_headword": "طِبٌّ",
+          "printed_exercise_number": 5,
+          "printed_lesson_label": "الطِّبّ",
+          "verified_textbook_witness_type": "standalone_specialty_cue_under_picture",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب",
+            "https://archive.org/download/12383/12383.pdf#page=217"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "additional_verified_lesson_pdf_page": 206,
+          "additional_verified_lesson_printed_page": 184,
+          "additional_exercise_number": 5,
+          "additional_verified_lesson_phrase": "مَرْيَمُ تَدْرُسُ فِي كُلِّيَّةِ الطِّبِّ."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=214",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=203",
+        "https://archive.org/download/12383/12383.pdf#page=217",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=206"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -28225,7 +28369,8 @@
         "printed_source_example",
         "printed_source_example",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example"
       ]
     },
     {
