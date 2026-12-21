@@ -37,7 +37,8 @@ class Printed89Test(unittest.TestCase):
         self.assertIn(N("فَتَلَعْثَمَ فِي جَوَابِهِ"), stammer["examples_ar"][0])
         self.assertEqual(tv["source_provenance"]["printed_definition_continues_in"], "top_of_left_column_same_page")
         self.assertEqual(tv["source_provenance"]["printed_illustration"], "television_set")
-        self.assertEqual(tv["example_evidence"], ["editorial_example_i3rab_reviewed"])
+        self.assertEqual(tv["example_evidence"], ["editorial_example_i3rab_reviewed", "printed_textbook_example"])
+        self.assertEqual(tv["examples_ar"][-1], N("أُشَاهِدُ التِّلْفَازَ."))
         self.assertTrue(tv["book_references"])
 
     def test_left_opening_keeps_the_two_distinct_receiving_verbs_and_the_quran_boundary(self):
