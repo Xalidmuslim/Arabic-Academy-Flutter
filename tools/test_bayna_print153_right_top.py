@@ -30,4 +30,10 @@ class BaynaPrint153RightTopTest(unittest.TestCase):
         self.assertEqual(word["source_provenance"]["printed_page"], 153)
         self.assertEqual(pl["source_provenance"]["cross_reference"], word["arabic"])
         self.assertEqual(pl["source_provenance"]["printed_page"], 152)
-        self.assertEqual(len(word["book_references"]), 2)
+        originals = [r for r in word["book_references"]
+                     if r["source_type"] == "print_textbook_index_position"]
+        self.assertEqual(
+            [(r["book"], r["part"], r["chapter"], r["printed_glossary_position"],
+              r["pdf_glossary_page"]) for r in originals],
+            [(1, 2, 14, 22, 260), (2, 1, 3, 26, 228)],
+        )

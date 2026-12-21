@@ -17,8 +17,13 @@ class Topic2Cards37To45(unittest.TestCase):
             self.assertTrue(any(x.get("printed_glossary_position") == pos and
                 (x["book"], x["chapter"]) == (1, 2) for x in r["book_references"]))
             self.assertEqual(len(r["examples_ar"]), len(r["example_evidence"]))
-            self.assertEqual(r["example_evidence"][-1],
-                "editorial_example_i3rab_reviewed" if pos == 37 else "printed_textbook_lesson_example")
+            if pos in (38, 45):
+                old_example = {38: "مَنْ هَذَا؟", 45: "هَذَا هُوَ الْمِعْطَفُ، يَا وَالِدِي."}[pos]
+                idx = r["examples_ar"].index(n(old_example))
+                self.assertEqual(r["example_evidence"][idx], "printed_textbook_lesson_example")
+            else:
+                self.assertEqual(r["example_evidence"][-1],
+                    "editorial_example_i3rab_reviewed" if pos == 37 else "printed_textbook_lesson_example")
         self.assertEqual(rows[ids[3]]["arabic"].split(" (")[0], "ـهُ")
         self.assertEqual(rows[ids[4]]["arabic"].split(" (")[0], "ـهَا")
         self.assertEqual(rows[ids[4]]["examples_ar"][-2:], [n("أَرْضُهَا"), n("عَرْضُهَا")])

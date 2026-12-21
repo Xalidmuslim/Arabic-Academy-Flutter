@@ -1097,9 +1097,10 @@
         "فَإِنْ لَمْ يَكُونَا رَجُلَيْنِ فَرَجُلٌ وَامْرَأَتَانِ.",
         "الرِّجَالُ قَوَّامُونَ عَلَى النِّسَاءِ.",
         "وَقَفَ رَجُلٌ عِنْدَ مَدْخَلِ الْمَدْرَسَةِ.",
-        "سَأَلْتُ رَجُلَيْنِ عَنِ الطَّرِيقِ."
+        "سَأَلْتُ رَجُلَيْنِ عَنِ الطَّرِيقِ.",
+        "مَاذَا يَفْعَلُ الرَّجُلُ؟"
       ],
-      "usage_note_ar": "«رَجُلٌ» بِفَتْحِ الرَّاءِ وَضَمِّ الْجِيمِ، وَ«رِجْلٌ» بِكَسْرِ الرَّاءِ وَسُكُونِ الْجِيمِ لِعُضْوِ الْجِسْمِ. فِي شَاهِدِ الْبَقَرَةِ «رَجُلَيْنِ» خَبَرُ «يَكُونَا» مَنْصُوبٌ بِالْيَاءِ، وَ«رَجُلٌ وَامْرَأَتَانِ» مَرْفُوعَانِ. وَفِي شَاهِدِ النِّسَاءِ «الرِّجَالُ» مُبْتَدَأٌ وَ«قَوَّامُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «رَجُلٌ» فَاعِلٌ، وَ«رَجُلَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ.",
+      "usage_note_ar": "«رَجُلٌ» بِفَتْحِ الرَّاءِ وَضَمِّ الْجِيمِ، وَ«رِجْلٌ» بِكَسْرِ الرَّاءِ وَسُكُونِ الْجِيمِ لِعُضْوِ الْجِسْمِ. فِي شَاهِدِ الْبَقَرَةِ «رَجُلَيْنِ» خَبَرُ «يَكُونَا» مَنْصُوبٌ بِالْيَاءِ، وَ«رَجُلٌ وَامْرَأَتَانِ» مَرْفُوعَانِ. وَفِي شَاهِدِ النِّسَاءِ «الرِّجَالُ» مُبْتَدَأٌ وَ«قَوَّامُونَ» خَبَرٌ مَرْفُوعٌ بِالْوَاوِ. وَفِي أَمْثِلَةِ التَّعْلِيمِ «رَجُلٌ» فَاعِلٌ، وَ«رَجُلَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ. فِي سُؤَالِ الصُّورَةِ «الرَّجُلُ» فَاعِلٌ مَرْفُوعٌ، وَالْفِعْلُ «يَفْعَلُ» مَرْفُوعٌ. وَالْأُنْثَى «اِمْرَأَةٌ» تَقَابُلٌ بِاعْتِبَارِ الْجِنْسِ، لَا تَضَادٌّ فِي سَائِرِ الْمَعَانِي.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_2.pdf#page=260",
@@ -1145,6 +1146,18 @@
           "attribution_note": "The reading contrasts الرَّجُل and الْمَرْأَة. Existing level-one link and card preserved.",
           "printed_lesson_page": 55,
           "pdf_lesson_page": 83
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=119",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 99,
+          "printed_lesson_page": 97,
+          "pdf_lesson_page": 119,
+          "printed_headword": "الرَّجُلُ",
+          "attribution_note": "Subject naming the man in an illustrated speaking question."
         }
       ],
       "sources": [
@@ -1155,7 +1168,11 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=83",
         "https://quran.com/2/282",
-        "https://quran.com/4/34"
+        "https://quran.com/4/34",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=119",
+        "https://archive.org/download/12383/12383.pdf#page=157",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya282.html",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya34.html"
       ],
       "source_group": "print_textbook_index_independent_article",
       "source_provenance": {
@@ -1181,16 +1198,17 @@
         "print_column": "right",
         "print_segment": "right_top",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-13",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       },
       "example_evidence": [
-        "printed_source_example",
-        "printed_source_example",
+        "printed_quran_excerpt",
+        "printed_quran_excerpt",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ]
     },
     {
