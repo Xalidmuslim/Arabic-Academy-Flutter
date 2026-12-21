@@ -16231,7 +16231,7 @@
     {
       "id": "l1u4_026",
       "arabic": "لِمَاذَا",
-      "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنْ سَبَبِ وُقُوعِ شَيْءٍ.",
+      "meaning_ar": "كَلِمَةٌ نَسْأَلُ بِهَا عَنْ سَبَبِ وُقُوعِ شَيْءٍ أَوْ عَنِ الْغَايَةِ مِنْهُ.",
       "grammar": [
         "تَرْكِيبٌ مِنْ لَامِ الْجَرِّ وَ«مَاذَا» الِاسْتِفْهَامِيَّةِ."
       ],
@@ -16241,16 +16241,15 @@
       ],
       "examples_ar": [
         "لِمَاذَا يَتَأَخَّرُ بَعْضُ الطُّلَّابِ عَنِ الدَّرْسِ؟",
-        "لِمَاذَا تَذْهَبُ مُبَكِّرًا؟"
+        "لِمَاذَا تَذْهَبُ مُبَكِّرًا؟",
+        "لِمَاذَا؟ أَنَا جَوْعَانُ."
       ],
       "synonyms": [
         "لِأَيِّ سَبَبٍ"
       ],
       "antonyms": [],
-      "usage_note_ar": "فِي «لِمَاذَا يَتَأَخَّرُ بَعْضُ الطُّلَّابِ» «بَعْضُ» فَاعِلٌ مُضَافٌ. وَيُجَابُ عَنِ السَّبَبِ بِـ«لِأَنَّ»، وَعَنِ الْغَايَةِ بِمَا يَدُلُّ عَلَى الْقَصْدِ.",
-      "additional_meanings_ar": [
-        "أَدَاةُ اسْتِفْهَامٍ عَنِ السَّبَبِ أَوِ الْغَايَةِ."
-      ],
+      "usage_note_ar": "فِي «لِمَاذَا يَتَأَخَّرُ بَعْضُ الطُّلَّابِ» «بَعْضُ» فَاعِلٌ مُضَافٌ. وَيُجَابُ عَنِ السَّبَبِ بِـ«لِأَنَّ»، وَعَنِ الْغَايَةِ بِمَا يَدُلُّ عَلَى الْقَصْدِ. فِي «لِمَاذَا تَذْهَبُ مُبَكِّرًا؟» «مُبَكِّرًا» حَالٌ. وَفِي حِوَارِ الدَّرْسِ اكْتُفِيَ بِـ«لِمَاذَا؟» لِأَنَّ الْمَسْؤُولَ عَنْ سَبَبِهِ مَعْلُومٌ مِمَّا قَبْلَ السُّؤَالِ. وَفِي «أَنَا جَوْعَانُ» «جَوْعَانُ» خَبَرٌ مَرْفُوعٌ بِلَا تَنْوِينٍ.",
+      "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6842/",
@@ -16282,17 +16281,23 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 114,
           "pdf_lesson_page": 136,
-          "attribution_note": "The husband asks why he should not eat. The prior link to Unit 4 remains."
+          "attribution_note": "The husband asks why he should not eat. The prior link to Unit 4 remains.",
+          "verified_textbook_lesson_page": 114,
+          "verified_textbook_pdf_page": 136,
+          "verified_textbook_witness_type": "dialogue_example",
+          "verified_lesson_phrase": "لِمَاذَا؟ أَنَا جَوْعَانُ."
         }
       ],
       "source_group": "book1_chapter4_secondary",
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136",
+        "https://archive.org/download/12383/12383.pdf#page=297"
       ],
       "example_evidence": [
         "printed_source_example",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -16312,8 +16317,8 @@
         "print_column": "right",
         "print_segment": "right",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-16",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": false
       }
@@ -17904,9 +17909,9 @@
     {
       "id": "l1u5_006",
       "arabic": "لَحْمٌ",
-      "meaning_ar": "طَعَامٌ نَحْصُلُ عَلَيْهِ مِنَ الْحَيَوَانَاتِ وَنَطْبُخُهُ لِلْأَكْلِ.",
+      "meaning_ar": "النَّسِيجُ الْعَضَلِيُّ فِي جِسْمِ الْحَيَوَانِ، وَيُطْلَقُ عَلَيْهِ فِي سِيَاقِ الطَّعَامِ إِذَا أُعِدَّ لِلْأَكْلِ أَوْ أُكِلَ.",
       "grammar": [
-        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فَعْلٍ»؛ جَمْعُهُ «لُحُومٌ»، وَالْقِطْعَةُ «لَحْمَةٌ»."
+        "اِسْمُ جِنْسٍ مُذَكَّرٌ عَلَى «فَعْلٍ»؛ جَمْعُهُ «لُحُومٌ»، وَالْقِطْعَةُ «لَحْمَةٌ». جَذْرُهُ «ل ح م»، وَمُثَنَّى «لَحْمَةٍ» «لَحْمَتَانِ» أَوْ «لَحْمَتَيْنِ»."
       ],
       "synonyms": [],
       "antonyms": [],
@@ -17920,10 +17925,8 @@
         "لَنْ يَنَالَ اللَّهَ لُحُومُهَا وَلَا دِمَاؤُهَا وَلَكِنْ يَنَالُهُ التَّقْوَى مِنْكُمْ",
         "أُحِبُّ اللَّحْمَ مَعَ الْأَرُزِّ."
       ],
-      "usage_note_ar": "«لَحْمُ» مُبْتَدَأٌ، وَ«أَبْيَضُ» خَبَرٌ. وَ«لُحُومُهَا» فَاعِلٌ مُؤَخَّرٌ فِي الشَّاهِدِ.",
-      "additional_meanings_ar": [
-        "النَّسِيجُ الْعَضَلِيُّ فِي جِسْمِ الْحَيَوَانِ؛ وَيُسْتَعْمَلُ اسْمًا لِهَذَا النَّسِيجِ حِينَ يُؤْكَلُ."
-      ],
+      "usage_note_ar": "«لَحْمُ» مُبْتَدَأٌ، وَ«أَبْيَضُ» خَبَرٌ. وَ«لُحُومُهَا» فَاعِلٌ مُؤَخَّرٌ فِي الشَّاهِدِ. فِي «أُحِبُّ اللَّحْمَ مَعَ الْأَرُزِّ» «اللَّحْمَ» مَفْعُولٌ بِهِ وَ«الْأَرُزِّ» مُضَافٌ إِلَيْهِ. وَفِي لِسَانِ الدَّرْسِ قَدْ يُذْكَرُ «اللَّحْمُ» وَ«الدَّجَاجُ» وَ«السَّمَكُ» أَصْنَافًا مُتَمَايِزَةً، مَعَ أَنَّ «لَحْمَ الدَّجَاجِ» تَرْكِيبٌ صَحِيحٌ. وَلَا ضِدَّ لَهُ فِي هَذَا الْمَعْنَى.",
+      "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -17947,7 +17950,11 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 115,
           "pdf_lesson_page": 137,
-          "attribution_note": "The lesson labels a dish of meat."
+          "attribution_note": "The lesson labels a dish of meat.",
+          "verified_textbook_lesson_page": 116,
+          "verified_textbook_pdf_page": 138,
+          "verified_textbook_witness_type": "illustrated_label",
+          "printed_lesson_label": "لَحْم"
         }
       ],
       "source_group": "book1_chapter5_secondary",
@@ -17956,7 +17963,11 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=137",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحم",
-        "https://quran.com/22/37"
+        "https://quran.com/22/37",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138",
+        "https://archive.org/download/12383/12383.pdf#page=296",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura22-aya37.html"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -17982,7 +17993,7 @@
         "print_column": "left",
         "print_segment": "left",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-16",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -18924,20 +18935,23 @@
       "arabic": "قَهْوَةٌ",
       "meaning_ar": "شَرَابٌ يُصْنَعُ مِنْ حُبُوبِ الْبُنِّ الْمَطْحُونَةِ.",
       "grammar": [
-        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ». وَتُسْتَعْمَلُ الْكَلِمَةُ هُنَا اسْمًا لِلشَّرَابِ."
+        "اِسْمٌ مُؤَنَّثٌ عَلَى «فَعْلَةٍ». وَتُسْتَعْمَلُ الْكَلِمَةُ هُنَا اسْمًا لِلشَّرَابِ. جَذْرُهَا «ق ه و». وَيُقَالُ «قَهْوَتَانِ» إِذَا أُرِيدَ فِنْجَانَانِ فِي سِيَاقِ الطَّلَبِ، وَالْأَوْضَحُ «فِنْجَانَا قَهْوَةٍ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "مَقْهًى: فِي مَعْنَى الْمَكَانِ فَقَطْ."
+      ],
       "antonyms": [],
       "collocations": [
         "فِنْجَانُ قَهْوَةٍ"
       ],
       "examples_ar": [
         "تَنَاوَلْتُ فِنْجَانًا مِنَ الْقَهْوَةِ.",
-        "يُحِبُّ أَبِي الْقَهْوَةَ فِي الصَّبَاحِ."
+        "يُحِبُّ أَبِي الْقَهْوَةَ فِي الصَّبَاحِ.",
+        "لَا، أُفَضِّلُ الْقَهْوَةَ."
       ],
-      "usage_note_ar": "«فِنْجَانًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْقَهْوَةِ» بَيَانٌ لِلشَّرَابِ. وَ«الْبُنُّ» اسْمٌ لِلْحَبِّ الَّذِي تُصْنَعُ مِنْهُ.",
+      "usage_note_ar": "«فِنْجَانًا» مَفْعُولٌ بِهِ، وَ«مِنَ الْقَهْوَةِ» بَيَانٌ لِلشَّرَابِ. وَ«الْبُنُّ» اسْمٌ لِلْحَبِّ الَّذِي تُصْنَعُ مِنْهُ. فِي مِثَالِ الدَّرْسِ «الْقَهْوَةَ» مَفْعُولٌ بِهِ لِـ«أُفَضِّلُ»، وَ«لَا» جَوَابٌ لَا نَهْيٌ. وَفِي «يُحِبُّ أَبِي الْقَهْوَةَ» «أَبِي» فَاعِلٌ وَ«الْقَهْوَةَ» مَفْعُولٌ بِهِ. وَالشَّايُ مَشْرُوبٌ آخَرُ وَلَيْسَ ضِدًّا.",
       "additional_meanings_ar": [
-        "شَرَابٌ يُصْنَعُ مِنَ الْبُنِّ."
+        "مَكَانٌ عَامٌّ تُقَدَّمُ فِيهِ الْقَهْوَةُ وَغَيْرُهَا مِنَ الْمَشْرُوبَاتِ، وَهُوَ «مَقْهًى»."
       ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -18962,7 +18976,11 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 112,
           "pdf_lesson_page": 134,
-          "attribution_note": "The passenger asks for coffee with milk. The existing beverage sense is appropriate."
+          "attribution_note": "The passenger asks for coffee with milk. The existing beverage sense is appropriate.",
+          "verified_textbook_lesson_page": 112,
+          "verified_textbook_pdf_page": 134,
+          "verified_textbook_witness_type": "dialogue_example",
+          "verified_lesson_phrase": "لَا، أُفَضِّلُ الْقَهْوَةَ."
         }
       ],
       "source_group": "book1_chapter5_secondary",
@@ -18970,11 +18988,14 @@
         "https://www.isalkini.com/6844/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=134",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قهو"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قهو",
+        "https://archive.org/download/12383/12383.pdf#page=281",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/بنن"
       ],
       "example_evidence": [
         "printed_source_example",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -18994,8 +19015,8 @@
         "print_column": "left",
         "print_segment": "left",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       }
@@ -19283,10 +19304,10 @@
       "arabic": "كَثِيرٌ",
       "meaning_ar": "مَا كَانَ عَدَدُهُ أَوْ مِقْدَارُهُ كَبِيرًا.",
       "grammar": [
-        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «كَثِيرَةٌ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «كَثِيرَةٌ». جَذْرُهُ «ك ث ر»، وَمُثَنَّاهُ «كَثِيرَانِ» أَوْ «كَثِيرَيْنِ». وَمِنْ جَمْعِهِ «كَثِيرُونَ» وَ«كَثِيرَاتٌ» فِي وَصْفِ الْعَاقِلِ."
       ],
       "synonyms": [
-        "وَفِيرٌ"
+        "وَفِيرٌ: فِي كَثْرَةِ الْقَدْرِ."
       ],
       "antonyms": [
         "قَلِيلٌ"
@@ -19298,11 +19319,12 @@
       "examples_ar": [
         "زَارَ مَعْرِضَ الْكِتَابِ عَدَدٌ كَثِيرٌ مِنَ الزُّوَّارِ.",
         "إِذْ يُرِيكَهُمُ اللَّهُ فِي مَنَامِكَ قَلِيلًا وَلَوْ أَرَاكَهُمْ كَثِيرًا لَفَشِلْتُمْ",
-        "هُنَاكَ طَعَامٌ كَثِيرٌ عَلَى الْمَائِدَةِ."
+        "هُنَاكَ طَعَامٌ كَثِيرٌ عَلَى الْمَائِدَةِ.",
+        "هَذَا كَثِيرٌ جِدًّا."
       ],
-      "usage_note_ar": "«عَدَدٌ» فَاعِلٌ مُؤَخَّرٌ، وَ«كَثِيرٌ» نَعْتٌ. وَ«كَثِيرًا» مَفْعُولٌ ثَانٍ لِـ«أَرَاكَهُمْ» فِي الشَّاهِدِ.",
+      "usage_note_ar": "«عَدَدٌ» فَاعِلٌ مُؤَخَّرٌ، وَ«كَثِيرٌ» نَعْتٌ. وَ«كَثِيرًا» مَفْعُولٌ ثَانٍ لِـ«أَرَاكَهُمْ» فِي الشَّاهِدِ. فِي جُمْلَةِ الدَّرْسِ «كَثِيرٌ» خَبَرٌ مَرْفُوعٌ، وَفِي «هُنَاكَ طَعَامٌ كَثِيرٌ» «طَعَامٌ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«كَثِيرٌ» نَعْتُهُ. وَالضِّدُّ فِي الْعَدَدِ وَالْقَدْرِ «قَلِيلٌ»، وَفِي التَّكَرُّرِ يُقَابِلُ «كَثِيرًا مَا» تَعْبِيرُ «نَادِرًا مَا».",
       "additional_meanings_ar": [
-        "وَفِيرٌ، أَوْ مَا زَادَ عَدَدُهُ أَوْ قَدْرُهُ؛ خِلَافُ الْقَلِيلِ."
+        "يُسْتَعْمَلُ مَنْصُوبًا فِي «كَثِيرًا مَا أَفْعَلُ» لِلدَّلَالَةِ عَلَى تَكَرُّرِ الْفِعْلِ."
       ],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
@@ -19327,7 +19349,12 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 116,
           "pdf_lesson_page": 138,
-          "attribution_note": "The worksheet explicitly pairs the quantity adjective with قَلِيلٌ."
+          "attribution_note": "The worksheet explicitly pairs the quantity adjective with قَلِيلٌ.",
+          "verified_textbook_lesson_page": 116,
+          "verified_textbook_pdf_page": 138,
+          "verified_textbook_witness_type": "antonym_exercise",
+          "printed_lesson_label": "كَثِير",
+          "verified_antonym": "قَلِيلٌ"
         }
       ],
       "source_group": "book1_chapter5_secondary",
@@ -19336,12 +19363,16 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كثر",
-        "https://quran.com/8/43"
+        "https://quran.com/8/43",
+        "https://archive.org/download/12383/12383.pdf#page=286",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura8-aya43.html"
       ],
       "example_evidence": [
         "printed_source_example",
         "printed_quran_excerpt",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -19362,8 +19393,8 @@
         "print_column": "left",
         "print_segment": "left",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       }
@@ -19373,9 +19404,11 @@
       "arabic": "قَلِيلٌ",
       "meaning_ar": "مَا كَانَ عَدَدُهُ أَوْ مِقْدَارُهُ صَغِيرًا.",
       "grammar": [
-        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «قَلِيلَةٌ»، وَمِنْ جَمْعِهِ «قَلَائِلُ»."
+        "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «قَلِيلَةٌ»، وَمِنْ جَمْعِهِ «قَلَائِلُ». جَذْرُهُ «ق ل ل»، وَمُثَنَّاهُ «قَلِيلَانِ» أَوْ «قَلِيلَيْنِ»."
       ],
-      "synonyms": [],
+      "synonyms": [
+        "يَسِيرٌ: فِي الْقَدْرِ وَالْكَمِّيَّةِ، لَا فِي مَعْنَى السُّهُولَةِ."
+      ],
       "antonyms": [
         "كَثِيرٌ"
       ],
@@ -19387,12 +19420,11 @@
         "فِي السَّلَّةِ قَلِيلٌ مِنَ الْفَاكِهَةِ.",
         "خُذِ الْقَلِيلَ، وَأَعْطِ الْكَثِيرَ.",
         "كَانُوا قَلِيلًا مِنَ اللَّيْلِ مَا يَهْجَعُونَ",
-        "بَقِيَ قَلِيلٌ مِنَ الْمَاءِ."
+        "بَقِيَ قَلِيلٌ مِنَ الْمَاءِ.",
+        "هَذَا قَلِيلٌ جِدًّا."
       ],
-      "usage_note_ar": "«قَلِيلٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«الْقَلِيلَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَلَا يَلْزَمُ أَنْ يَدُلَّ عَلَى صِغَرِ حَجْمِ الْوَاحِدِ.",
-      "additional_meanings_ar": [
-        "مَا قَلَّ عَدَدُهُ أَوْ قَدْرُهُ، خِلَافُ الْكَثِيرِ."
-      ],
+      "usage_note_ar": "«قَلِيلٌ» مُبْتَدَأٌ مُؤَخَّرٌ فِي الْمِثَالِ الْأَوَّلِ، وَ«الْقَلِيلَ» مَفْعُولٌ بِهِ فِي الثَّانِي. وَلَا يَلْزَمُ أَنْ يَدُلَّ عَلَى صِغَرِ حَجْمِ الْوَاحِدِ. فِي «هَذَا قَلِيلٌ جِدًّا» «هَذَا» مُبْتَدَأٌ وَ«قَلِيلٌ» خَبَرٌ وَ«جِدًّا» لِتَقْوِيَةِ الْوَصْفِ. وَفِي «بَقِيَ قَلِيلٌ» «قَلِيلٌ» فَاعِلٌ. وَفِي الشَّاهِدِ الْقُرْآنِيِّ «قَلِيلًا» مَنْصُوبٌ، وَفِي تَعْلِيقِهِ وَمَعْنَى «مَا» أَكْثَرُ مِنْ وَجْهٍ.",
+      "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "independent_secondary_unit_glossary",
         "source_url": "https://www.isalkini.com/6844/",
@@ -19416,7 +19448,12 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 116,
           "pdf_lesson_page": 138,
-          "attribution_note": "The worksheet explicitly pairs the quantity adjective with كَثِيرٌ."
+          "attribution_note": "The worksheet explicitly pairs the quantity adjective with كَثِيرٌ.",
+          "verified_textbook_lesson_page": 116,
+          "verified_textbook_pdf_page": 138,
+          "verified_textbook_witness_type": "antonym_exercise",
+          "printed_lesson_label": "قَلِيل",
+          "verified_antonym": "كَثِيرٌ"
         }
       ],
       "source_group": "book1_chapter5_secondary",
@@ -19425,13 +19462,17 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قلل",
-        "https://quran.com/51/17"
+        "https://quran.com/51/17",
+        "https://archive.org/download/12383/12383.pdf#page=280",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=132",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura51-aya17.html"
       ],
       "example_evidence": [
         "printed_source_example",
         "printed_source_example",
         "printed_quran_full_verse",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -19452,8 +19493,8 @@
         "print_column": "right",
         "print_segment": "right",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       }
@@ -20730,9 +20771,10 @@
         "هَلِ الْمَكْتَبُ مَفْتُوحٌ؟ لَا.",
         "لَا تَأْكُلْ حَتَّى يَحْضُرَ الضُّيُوفُ.",
         "لَا، أَسْكُنُ فِي شَقَّةٍ.",
-        "لَا، لَا أَنَامُ بَعْدَ الصَّلَاةِ."
+        "لَا، لَا أَنَامُ بَعْدَ الصَّلَاةِ.",
+        "لَا تَأْكُلْ ... لَا تَأْكُلْ. اِجْلِسْ."
       ],
-      "usage_note_ar": "بَعْدَ «لَا» فِي حِوَارِ السَّكَنِ جُمْلَةٌ مُثْبَتَةٌ؛ «أَسْكُنُ» مَرْفُوعٌ. وَكَذَلِكَ «هَذَا بَيْتُ جَارِي» بَعْدَ حَرْفِ الْجَوَابِ. وَفِي «هَلِ الْمَكْتَبُ مَفْتُوحٌ؟» «مَفْتُوحٌ» خَبَرٌ. «مَا حَدَثَ» مَفْعُولُ «أَعْلَمُ»، وَ«الْمُجْتَهِدُ» نَعْتٌ، وَ«الْقَهْوَةَ» مَفْعُولٌ بِهِ. «مَرَحًا» فِي الشَّاهِدِ مَصْدَرٌ فِي مَوْضِعِ الْحَالِ، وَ«يَحْضُرَ» مَنْصُوبٌ بِـ«أَنْ» مُضْمَرَةً بَعْدَ «حَتَّى». فِي جَوَابِ طَاهِرٍ «أَنَامُ» مُضَارِعٌ مَرْفُوعٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَ«الصَّلَاةِ» مُضَافٌ إِلَيْهِ. وَلَا تَخْلِطْ بَيْنَ «لَا أَنَامُ» خَبَرًا عَنْ نَفْسِي، وَ«لَا تَنَمْ» نَهْيًا لِمُخَاطَبٍ؛ «تَنَمْ» مَجْزُومٌ بِالسُّكُونِ، وَحُذِفَتْ أَلِفُ «تَنَامُ» لِالْتِقَاءِ السَّاكِنَيْنِ. وَ«تُهْمِلْ» تَتَعَلَّقُ بِهَا «فِي عَمَلِكَ»، وَفِي مِثَالِ الضُّيُوفِ «الضُّيُوفُ» فَاعِلُ «يَحْضُرَ».",
+      "usage_note_ar": "بَعْدَ «لَا» فِي حِوَارِ السَّكَنِ جُمْلَةٌ مُثْبَتَةٌ؛ «أَسْكُنُ» مَرْفُوعٌ. وَكَذَلِكَ «هَذَا بَيْتُ جَارِي» بَعْدَ حَرْفِ الْجَوَابِ. وَفِي «هَلِ الْمَكْتَبُ مَفْتُوحٌ؟» «مَفْتُوحٌ» خَبَرٌ. «مَا حَدَثَ» مَفْعُولُ «أَعْلَمُ»، وَ«الْمُجْتَهِدُ» نَعْتٌ، وَ«الْقَهْوَةَ» مَفْعُولٌ بِهِ. «مَرَحًا» فِي الشَّاهِدِ مَصْدَرٌ فِي مَوْضِعِ الْحَالِ، وَ«يَحْضُرَ» مَنْصُوبٌ بِـ«أَنْ» مُضْمَرَةً بَعْدَ «حَتَّى». فِي جَوَابِ طَاهِرٍ «أَنَامُ» مُضَارِعٌ مَرْفُوعٌ، وَ«بَعْدَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ وَ«الصَّلَاةِ» مُضَافٌ إِلَيْهِ. وَلَا تَخْلِطْ بَيْنَ «لَا أَنَامُ» خَبَرًا عَنْ نَفْسِي، وَ«لَا تَنَمْ» نَهْيًا لِمُخَاطَبٍ؛ «تَنَمْ» مَجْزُومٌ بِالسُّكُونِ، وَحُذِفَتْ أَلِفُ «تَنَامُ» لِالْتِقَاءِ السَّاكِنَيْنِ. وَ«تُهْمِلْ» تَتَعَلَّقُ بِهَا «فِي عَمَلِكَ»، وَفِي مِثَالِ الضُّيُوفِ «الضُّيُوفُ» فَاعِلُ «يَحْضُرَ». فِي حِوَارِ الْوَحْدَةِ الْخَامِسَةِ «لَا» نَاهِيَةٌ وَ«تَأْكُلْ» مَجْزُومٌ بِالسُّكُونِ. ثُمَّ جَاءَ الْأَمْرُ «اِجْلِسْ». وَفِي تَدْرِيبِ الْأَضْدَادِ قُوبِلَتْ «لَا» بِـ«نَعَمْ» بِوَصْفِهِمَا لَفْظَيِ الْجَوَابِ، لَا بِوَصْفِ «لَا» حَرْفَ نَهْيٍ.",
       "additional_meanings_ar": [
         "حَرْفُ جَوَابٍ لِرَدِّ مَضْمُونِ سُؤَالٍ مُثْبَتٍ.",
         "حَرْفُ نَفْيٍ فِي نَحْوِ «لَا أَعْلَمُ».",
@@ -20762,7 +20804,11 @@
           "printed_lesson_page": 114,
           "pdf_lesson_page": 136,
           "attribution_note": "The wife tells her husband not to eat before the guests arrive. The prohibition is explicitly specified in the index, rather than a negative answer.",
-          "printed_headword": "لَا (نَاهِيَةٌ)"
+          "printed_headword": "لَا (نَاهِيَةٌ)",
+          "verified_textbook_lesson_page": 114,
+          "verified_textbook_pdf_page": 136,
+          "verified_textbook_witness_type": "dialogue_example",
+          "verified_lesson_phrase": "لَا تَأْكُلْ ... لَا تَأْكُلْ. اِجْلِسْ."
         },
         {
           "source_type": "print_textbook_index_position",
@@ -20810,7 +20856,9 @@
         "https://quran.com/17/37",
         "https://arabic-keyboard.info/books/ar/read-book/النحو-الوافي",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya37.html",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=267"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=267",
+        "https://archive.org/download/12383/12383.pdf#page=294",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=138"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -20822,6 +20870,7 @@
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "textbook_source_example",
+        "printed_textbook_example",
         "printed_textbook_example"
       ],
       "source_provenance": {
