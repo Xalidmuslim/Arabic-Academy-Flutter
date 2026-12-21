@@ -15026,6 +15026,40 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 85,
           "attribution_note": "Printed headword and contextual sense collated. Existing dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 112,
+          "printed_lesson_page": 178,
+          "pdf_lesson_page": 200,
+          "printed_headword": "السَّبْتُ",
+          "printed_exercise_number": 4,
+          "verified_textbook_witness_type": "explicit_weekday_label",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبت",
+            "https://archive.org/download/12383/12383.pdf#page=177",
+            "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya65.html"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "weekday_position_in_panel": 1,
+          "calendar_choices_days": [
+            5,
+            6
+          ],
+          "printed_exercise_item": 4,
+          "normalized_illustration_label": "السبت",
+          "related_exercises": [
+            {
+              "printed_page": 254,
+              "pdf_page": 276,
+              "exercise_number": 4,
+              "evidence_scope": "number_of_study_days_not_day_names"
+            }
+          ]
         }
       ],
       "sources": [
@@ -15034,7 +15068,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سبت",
         "https://quran.com/2/65",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya65.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura2-aya65.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+        "https://archive.org/download/12383/12383.pdf#page=177"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -15074,7 +15110,7 @@
       "antonyms": [],
       "grammar": [
         "اِسْمٌ مُذَكَّرٌ عَلَى «فَعَلٍ» مِنْ مَادَّةِ «أ ح د» فِي «الْوَسِيطِ»، وَهُنَا اسْمُ يَوْمٍ.",
-        "مِنْ جُمْلَةِ الْجُمُوعِ الَّتِي يَذْكُرُهَا «الْوَسِيطُ» فِي مَادَّتِهِ «آحَادٌ». وَفِي «يَوْمَ الْأَحَدِ» «الْأَحَدِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ بِالْكَسْرَةِ."
+        "ذَكَرَ «الْوَسِيطُ» فِي جَمْعِ اسْمِ الْيَوْمِ «آحَادًا». وَفِي «أَذْهَبُ إِلَى الْمَدْرَسَةِ يَوْمَ الْأَحَدِ» «الْمَدْرَسَةِ» مَجْرُورَةٌ بِـ«إِلَى»، وَ«يَوْمَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ، وَ«الْأَحَدِ» مُضَافٌ إِلَيْهِ."
       ],
       "collocations": [
         "يَوْمُ الْأَحَدِ"
@@ -15110,13 +15146,47 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 85,
           "attribution_note": "Printed headword and contextual sense collated. Existing dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 113,
+          "printed_lesson_page": 178,
+          "pdf_lesson_page": 200,
+          "printed_headword": "الْأَحَدُ",
+          "printed_exercise_number": 4,
+          "verified_textbook_witness_type": "explicit_weekday_label",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أحد"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "weekday_position_in_panel": 2,
+          "calendar_choices_days": [
+            5,
+            6
+          ],
+          "printed_exercise_item": 4,
+          "normalized_illustration_label": "الأحد",
+          "related_exercises": [
+            {
+              "printed_page": 254,
+              "pdf_page": 276,
+              "exercise_number": 4,
+              "evidence_scope": "number_of_study_days_not_day_names"
+            }
+          ]
         }
       ],
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الأحد"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الأحد",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أحد"
       ],
       "example_evidence": [
         "independently_authored_example"
@@ -15138,7 +15208,7 @@
       "examples_ar": [
         "أَدْرُسُ يَوْمَ الِاثْنَيْنِ."
       ],
-      "usage_note_ar": "فِي تَقْوِيمِ الدَّرْسِ رُسِمَ اسْمُ الْيَوْمِ «الْإِثْنَيْنِ» بِهَمْزَةِ قَطْعٍ، وَفِي فِهْرِسِ الْوَحْدَةِ بِأَلِفِ وَصْلٍ. وَالْوَصْلُ يُوَافِقُ أَصْلَ لَفْظِ الْعَدَدِ. وَلَا تَدُلُّ الْكَلِمَةُ هُنَا عَلَى عَدَدِ شَيْئَيْنِ.",
+      "usage_note_ar": "«الِاثْنَيْنِ» عَلَمٌ عَلَى يَوْمٍ، وَلَا يَدُلُّ هُنَا عَلَى عَدَدِ شَيْئَيْنِ. وَرَسْمُهُ بِأَلِفِ الْوَصْلِ يُوَافِقُ أَصْلَ لَفْظِ الْعَدَدِ، وَوَرَدَ رَسْمُهُ بِهَمْزَةِ الْقَطْعِ «الْإِثْنَيْنِ» فِي «الْوَسِيطِ» أَيْضًا. وَهُمَا رَسْمَانِ لِاسْمِ الْيَوْمِ نَفْسِهِ، لَا اسْمَانِ لِيَوْمَيْنِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -15166,6 +15236,41 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 85,
           "attribution_note": "Printed headword and contextual sense collated. Existing dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 114,
+          "printed_lesson_page": 178,
+          "pdf_lesson_page": 200,
+          "printed_headword": "الِاثْنَيْنِ",
+          "printed_exercise_number": 4,
+          "verified_textbook_witness_type": "explicit_weekday_label",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني",
+            "https://faculty.ksu.edu.sa/ar/mfajjal/blog/258353",
+            "https://ablibrary.net/book_content/b/11402/53?lang=ar",
+            "https://www.khizanat.com/read/sibawayh-kitab-sibawayh/3/293"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "weekday_position_in_panel": 3,
+          "calendar_choices_days": [
+            5,
+            6
+          ],
+          "printed_exercise_item": 4,
+          "normalized_illustration_label": "الاثنين",
+          "related_exercises": [
+            {
+              "printed_page": 254,
+              "pdf_page": 276,
+              "exercise_number": 4,
+              "evidence_scope": "number_of_study_days_not_day_names"
+            }
+          ]
         }
       ],
       "sources": [
@@ -15173,7 +15278,12 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الاثنان",
-        "https://faculty.ksu.edu.sa/en/mfajjal/blog/258353"
+        "https://faculty.ksu.edu.sa/en/mfajjal/blog/258353",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثني",
+        "https://faculty.ksu.edu.sa/ar/mfajjal/blog/258353",
+        "https://ablibrary.net/book_content/b/11402/53?lang=ar",
+        "https://www.khizanat.com/read/sibawayh-kitab-sibawayh/3/293"
       ],
       "example_evidence": [
         "independently_authored_example"
@@ -15187,7 +15297,8 @@
       "antonyms": [],
       "grammar": [
         "اِسْمُ يَوْمٍ عَلَى «فُعَالَاءَ» مِنْ مَادَّةِ «ث ل ث». وَذَكَرَ «الْوَسِيطُ» فِي جَمْعِهِ «ثُلَاثَاوَاتٌ» وَ«أَثَالِثُ».",
-        "فِي مِثَالِ الذَّهَابِ «يَوْمَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ، وَ«الثُّلَاثَاءِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ."
+        "فِي مِثَالِ الذَّهَابِ «يَوْمَ» ظَرْفُ زَمَانٍ مَنْصُوبٌ، وَ«الثُّلَاثَاءِ» مُضَافٌ إِلَيْهِ مَجْرُورٌ.",
+        "«السُّوقِ» مَجْرُورَةٌ بِـ«إِلَى» فِي مِثَالِ الذَّهَابِ."
       ],
       "collocations": [
         "يَوْمُ الثُّلَاثَاءِ",
@@ -15224,6 +15335,39 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 85,
           "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 115,
+          "printed_lesson_page": 178,
+          "pdf_lesson_page": 200,
+          "printed_headword": "الثُّلَاثَاءُ",
+          "printed_exercise_number": 4,
+          "verified_textbook_witness_type": "explicit_weekday_label",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ثلث",
+            "https://archive.org/download/12383/12383.pdf#page=101"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "weekday_position_in_panel": 4,
+          "calendar_choices_days": [
+            5,
+            6
+          ],
+          "printed_exercise_item": 4,
+          "normalized_illustration_label": "الثلاثاء",
+          "related_exercises": [
+            {
+              "printed_page": 254,
+              "pdf_page": 276,
+              "exercise_number": 4,
+              "evidence_scope": "number_of_study_days_not_day_names"
+            }
+          ]
         }
       ],
       "sources": [
@@ -15231,7 +15375,9 @@
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الثلاثاء"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الثلاثاء",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+        "https://archive.org/download/12383/12383.pdf#page=101"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -15274,7 +15420,7 @@
       "examples_ar": [
         "أَعْمَلُ فِي الْبَيْتِ يَوْمَ الْأَرْبِعَاءِ."
       ],
-      "usage_note_ar": "ضَبْطُ الْبَاءِ بِالْكَسْرَةِ هُوَ الْمُخْتَارُ فِي الْكِتَابِ. وَذَكَرَ «الْوَسِيطُ» الْفَتْحَ وَالضَّمَّ أَيْضًا، وَعَدَّ الْكَسْرَ أَفْصَحَ. وَهَمْزَةُ «أَرْبِعَاءَ» هَمْزَةُ قَطْعٍ.",
+      "usage_note_ar": "ضَبْطُ الْبَاءِ بِالْكَسْرَةِ هُوَ الْمُخْتَارُ فِي الْكِتَابِ. وَذَكَرَ «الْوَسِيطُ» الْفَتْحَ وَالضَّمَّ أَيْضًا، وَعَدَّ الْكَسْرَ أَفْصَحَ. وَهَمْزَةُ «أَرْبِعَاءَ» هَمْزَةُ قَطْعٍ. وَالْمَقْصُودُ هَمْزَةُ أَوَّلِ الِاسْمِ، لَا هَمْزَتُهُ الْأَخِيرَةُ. «الْبَيْتِ» فِي الْمِثَالِ مَجْرُورٌ بِـ«فِي».",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -15302,6 +15448,38 @@
           "printed_lesson_page": 63,
           "pdf_lesson_page": 85,
           "attribution_note": "Printed headword and contextual sense collated. Existing dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 116,
+          "printed_lesson_page": 178,
+          "pdf_lesson_page": 200,
+          "printed_headword": "الْأَرْبِعَاءُ",
+          "printed_exercise_number": 4,
+          "verified_textbook_witness_type": "explicit_weekday_label",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربع"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "weekday_position_in_panel": 5,
+          "calendar_choices_days": [
+            5,
+            6
+          ],
+          "printed_exercise_item": 4,
+          "normalized_illustration_label": "الأربعاء",
+          "related_exercises": [
+            {
+              "printed_page": 254,
+              "pdf_page": 276,
+              "exercise_number": 4,
+              "evidence_scope": "number_of_study_days_not_day_names"
+            }
+          ]
         }
       ],
       "sources": [
@@ -15309,7 +15487,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ربع",
-        "https://www.islamweb.net/ar/library/content/122/3022/ربع"
+        "https://www.islamweb.net/ar/library/content/122/3022/ربع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200"
       ],
       "example_evidence": [
         "independently_authored_example"
@@ -15318,7 +15497,7 @@
     {
       "id": "l1u3_051",
       "arabic": "الْخَمِيسُ",
-      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ، يَأْتِي بَعْدَ الْأَرْبِعَاءِ وَقَبْلَ الْجُمُعَةِ.",
+      "meaning_ar": "يَوْمٌ مِنْ أَيَّامِ الْأُسْبُوعِ، يَأْتِي بَعْدَ الْأَرْبِعَاءِ وَقَبْلَ الْجُمُعَةِ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
@@ -15332,7 +15511,7 @@
         "سَنُشَاهِدُ الشَّقَّةَ يَوْمَ الْخَمِيسِ.",
         "مَوْعِدُنَا الْخَمِيسُ."
       ],
-      "usage_note_ar": "فِي الدَّرْسِ «الْخَمِيسُ» اسْمُ يَوْمٍ، وَلَيْسَ هُوَ «الْخَامِسَ» الَّذِي يَدُلُّ عَلَى التَّرْتِيبِ. وَتَرْتِيبُهُ السَّادِسُ فِي تَقْوِيمِ الدَّرْسِ الَّذِي يَبْدَأُ بِالسَّبْتِ. وَفِي «مَوْعِدُنَا الْخَمِيسُ» «الْخَمِيسُ» خَبَرٌ مَرْفُوعٌ. فِي الْفِقْرَةِ «سَيَذْهَبُ إِلَى الْمَدِينَةِ يَوْمَ الْخَمِيسِ»؛ «يَوْمَ» ظَرْفُ زَمَانٍ، وَ«الْخَمِيسِ» مُضَافٌ إِلَيْهِ. وَرَدَ الْيَوْمُ نَفْسُهُ فِي الِاسْتِمَاعِ مَعَ وَجْهَةٍ مُخْتَلِفَةٍ: مَكَّةَ، لَا الْمَدِينَةِ. لَا يُدْمَجُ الْمِثَالَانِ.",
+      "usage_note_ar": "فِي الدَّرْسِ «الْخَمِيسُ» اسْمُ يَوْمٍ، وَلَيْسَ هُوَ «الْخَامِسَ» الَّذِي يَدُلُّ عَلَى التَّرْتِيبِ. وَتَرْتِيبُهُ السَّادِسُ فِي تَقْوِيمِ الدَّرْسِ الَّذِي يَبْدَأُ بِالسَّبْتِ. وَفِي «مَوْعِدُنَا الْخَمِيسُ» «الْخَمِيسُ» خَبَرٌ مَرْفُوعٌ. فِي الْفِقْرَةِ «سَيَذْهَبُ إِلَى الْمَدِينَةِ يَوْمَ الْخَمِيسِ»؛ «يَوْمَ» ظَرْفُ زَمَانٍ، وَ«الْخَمِيسِ» مُضَافٌ إِلَيْهِ. وَرَدَ الْيَوْمُ نَفْسُهُ فِي الِاسْتِمَاعِ مَعَ وَجْهَةٍ مُخْتَلِفَةٍ: مَكَّةَ، لَا الْمَدِينَةِ. لَا يُدْمَجُ الْمِثَالَانِ. وَ«الْخَمِيسُ» ظَاهِرٌ فِي الصُّورَةِ الَّتِي تَضُمُّ سِتَّةَ أَيَّامٍ، دُونَ الصُّورَةِ الَّتِي تَضُمُّ خَمْسَةَ أَيَّامٍ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -15382,6 +15561,37 @@
               "exercise_number": 4
             }
           ]
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 117,
+          "printed_lesson_page": 178,
+          "pdf_lesson_page": 200,
+          "printed_headword": "الْخَمِيسُ",
+          "printed_exercise_number": 4,
+          "verified_textbook_witness_type": "explicit_weekday_label",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمس"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "weekday_position_in_panel": 6,
+          "calendar_choices_days": [
+            6
+          ],
+          "printed_exercise_item": 4,
+          "normalized_illustration_label": "الخميس",
+          "related_exercises": [
+            {
+              "printed_page": 254,
+              "pdf_page": 276,
+              "exercise_number": 4,
+              "evidence_scope": "number_of_study_days_not_day_names"
+            }
+          ]
         }
       ],
       "sources": [
@@ -15390,7 +15600,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=85",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/خمس",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=178",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=275"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=275",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=200"
       ],
       "example_evidence": [
         "editorial_example_i3rab_reviewed",
@@ -25468,14 +25679,15 @@
         "أُصَلِّي الْعِشَاءَ قَبْلَ النَّوْمِ.",
         "حَانَ وَقْتُ الْعِشَاءِ.",
         "أُصَلِّي الظُّهْرَ، وَالْعَصْرَ، وَالْمَغْرِبَ، وَالْعِشَاءَ فِي مَسْجِدِ بِلَالٍ.",
-        "تَنَاوَلْنَا الْعَشَاءَ بَعْدَ صَلَاةِ الْعِشَاءِ."
+        "تَنَاوَلْنَا الْعَشَاءَ بَعْدَ صَلَاةِ الْعِشَاءِ.",
+        "أَحْمَدُ يُصَلِّي الْفَجْرَ وَالْعِشَاءَ فِي الْمَسْجِدِ الْحَرَامِ."
       ],
       "synonyms": [
         "أَوَّلُ اللَّيْلِ: فِي مَعْنَى الْوَقْتِ.",
         "صَلَاةُ الْعِشَاءِ: إِذَا أُرِيدَتِ الصَّلَاةُ، لَا الْوَقْتُ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«عِشَاءً» ظَرْفُ زَمَانٍ مَنْصُوبٌ فِي الشَّاهِدِ الْأَوَّلِ. وَ«الْعِشَاءَ» مَفْعُولٌ بِهِ لِـ«صَلَّيْتُ»، وَ«الْعَشَاءَ» مَفْعُولٌ بِهِ لِـ«تَنَاوَلْتُ». وَفِي «صَلَاةِ الْعِشَاءِ» الْكَلِمَةُ مُضَافٌ إِلَيْهِ. فِي «حَانَ وَقْتُ الْعِشَاءِ» «وَقْتُ» فَاعِلٌ مَرْفُوعٌ مُضَافٌ. وَفِي «أُصَلِّي الْعِشَاءَ قَبْلَ النَّوْمِ» «قَبْلَ» ظَرْفٌ مَنْصُوبٌ وَ«النَّوْمِ» مُضَافٌ إِلَيْهِ. وَفَتْحُ الْعَيْنِ فِي «الْعَشَاءَ» فِي مِثَالَيِ الطَّعَامِ يُغَيِّرُ الْمَعْنَى وَلَا يُغَيِّرُ كَوْنَ الْكَلِمَةِ مَفْعُولًا بِهِ. وَ«الْعِشَاءِ» فِي آخِرِ الْمِثَالِ الثَّانِي لِلصَّلَاةِ وَهُوَ مَجْرُورٌ بِالْإِضَافَةِ. فِي جَوَابِ الدَّرْسِ «الْعِشَاءَ» بِكَسْرِ الْعَيْنِ لِلصَّلَاةِ، وَهُوَ مَعْطُوفٌ مَنْصُوبٌ. وَ«فِي مَسْجِدِ بِلَالٍ» يُبَيِّنُ مَكَانَ أَدَاءِ الصَّلَوَاتِ الْمَذْكُورَةِ؛ فَـ«مَسْجِدِ» مَجْرُورٌ، وَ«بِلَالٍ» مُضَافٌ إِلَيْهِ.",
+      "usage_note_ar": "«عِشَاءً» ظَرْفُ زَمَانٍ مَنْصُوبٌ فِي الشَّاهِدِ الْأَوَّلِ. وَ«الْعِشَاءَ» مَفْعُولٌ بِهِ لِـ«صَلَّيْتُ»، وَ«الْعَشَاءَ» مَفْعُولٌ بِهِ لِـ«تَنَاوَلْتُ». وَفِي «صَلَاةِ الْعِشَاءِ» الْكَلِمَةُ مُضَافٌ إِلَيْهِ. فِي «حَانَ وَقْتُ الْعِشَاءِ» «وَقْتُ» فَاعِلٌ مَرْفُوعٌ مُضَافٌ. وَفِي «أُصَلِّي الْعِشَاءَ قَبْلَ النَّوْمِ» «قَبْلَ» ظَرْفٌ مَنْصُوبٌ وَ«النَّوْمِ» مُضَافٌ إِلَيْهِ. وَفَتْحُ الْعَيْنِ فِي «الْعَشَاءَ» فِي مِثَالَيِ الطَّعَامِ يُغَيِّرُ الْمَعْنَى وَلَا يُغَيِّرُ كَوْنَ الْكَلِمَةِ مَفْعُولًا بِهِ. وَ«الْعِشَاءِ» فِي آخِرِ مِثَالِ «تَنَاوَلْنَا» لِلصَّلَاةِ وَهُوَ مَجْرُورٌ بِالْإِضَافَةِ. فِي جَوَابِ الدَّرْسِ «الْعِشَاءَ» بِكَسْرِ الْعَيْنِ لِلصَّلَاةِ، وَهُوَ مَعْطُوفٌ مَنْصُوبٌ. وَ«فِي مَسْجِدِ بِلَالٍ» يُبَيِّنُ مَكَانَ أَدَاءِ الصَّلَوَاتِ الْمَذْكُورَةِ؛ فَـ«مَسْجِدِ» مَجْرُورٌ، وَ«بِلَالٍ» مُضَافٌ إِلَيْهِ. فِي نَصِّ الْقِرَاءَةِ «أَحْمَدُ» مُبْتَدَأٌ مَرْفُوعٌ بِلَا تَنْوِينٍ، وَ«الْفَجْرَ» مَفْعُولٌ بِهِ، وَ«الْعِشَاءَ» مَعْطُوفٌ عَلَيْهِ، وَ«الْحَرَامِ» نَعْتٌ مَجْرُورٌ. وَذِكْرُ «الْمَسْجِدِ النَّبَوِيِّ» فِي الْعِبَارَةِ السَّابِعَةِ مُخَالِفٌ لِمَكَانِ الصَّلَاةِ فِي النَّصِّ. وَصَلَاةُ الْفَجْرِ صَلَاةٌ أُخْرَى، لَا ضِدٌّ لِصَلَاةِ الْعِشَاءِ.",
       "additional_meanings_ar": [
         "صَلَاةٌ مَفْرُوضَةٌ تَلِي صَلَاةَ الْمَغْرِبِ، وَيَدْخُلُ وَقْتُهَا بَعْدَ مَغِيبِ الشَّفَقِ."
       ],
@@ -25519,6 +25731,27 @@
           "pdf_lesson_page": 119,
           "printed_headword": "الْعِشَاء",
           "attribution_note": "A standalone prayer label below a mosque image in speaking lesson 34. This is a lesson witness, not a glossary position."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=206",
+          "book": 1,
+          "part": 1,
+          "chapter": 7,
+          "index": 119,
+          "printed_lesson_page": 184,
+          "pdf_lesson_page": 206,
+          "printed_headword": "عِشَاءٌ",
+          "printed_exercise_number": 6,
+          "verified_textbook_witness_type": "explicit_reading_prayer_target",
+          "editorial_authority_urls": [
+            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عشو",
+            "https://archive.org/download/12383/12383.pdf#page=237"
+          ],
+          "attribution_note": "Explicit learner exercise witness; not an end-glossary position. Editorial case endings may be supplied.",
+          "printed_lesson_label": "الْعِشَاءَ",
+          "verified_lesson_phrase": "أَحْمَدُ يُصَلِّي الْفَجْرَ وَالْعِشَاءَ فِي الْمَسْجِدِ الْحَرَامِ.",
+          "exercise_statement_not_true_to_passage": "أَحْمَدُ يُصَلِّي الْعِشَاءَ فِي الْمَسْجِدِ النَّبَوِيِّ."
         }
       ],
       "sources": [
@@ -25532,7 +25765,8 @@
         "https://quran.com/12/16",
         "https://quran.com/24/58",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=119",
-        "https://archive.org/download/12383/12383.pdf#page=237"
+        "https://archive.org/download/12383/12383.pdf#page=237",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=206"
       ],
       "example_evidence": [
         "printed_quran_full_verse",
@@ -25541,7 +25775,8 @@
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "printed_textbook_lesson_example",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
