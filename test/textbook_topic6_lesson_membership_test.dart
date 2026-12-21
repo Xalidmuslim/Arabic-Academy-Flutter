@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(81));
+    expect(ids, hasLength(90));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -216,6 +216,31 @@ void main() {
       if (e.key == 'ch1_61') {
         expect(ref['printed_listening_transcript'], isTrue);
       }
+    }
+    const questionsAnswers = <String, (int, int, String)>{
+      'l1u2_025': (174, 2, 'أَذَانُ'),
+      'bayna_print38_20261206_014': (176, 2, 'أَيْنَ'),
+      'l1u4_033': (176, 2, 'إِلَى'),
+      'l1u4_029': (178, 5, 'مَاذَا'),
+      'l1u4_024': (178, 5, 'مَتَى'),
+      'l1u4_026': (178, 5, 'لِمَاذَا'),
+      'l1u4_028': (177, 4, 'هَلْ'),
+      'l1u5_037': (177, 4, 'لَا'),
+      'bayna_textbook_v1u1_037': (177, 4, 'نَعَمْ'),
+    };
+    expect(ids, containsAll(questionsAnswers.keys));
+    for (final (offset, e) in questionsAnswers.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (ref) => ref['book'] == 1 && ref['chapter'] == 6 &&
+            ref['index'] == 105 + offset,
+      );
+      expect(ref['pdf_lesson_page'], e.value.$1);
+      expect(ref['printed_lesson_page'], e.value.$1 - 22);
+      expect(ref['printed_exercise_number'], e.value.$2);
+      expect(ref['printed_lesson_label'], e.value.$3);
+      expect(ref['verified_lesson_phrase'], isNotEmpty);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
     }
     final k = words.singleWhere((w) => w.id == 'l1u6_027');
     final kref = k.bookReferences.singleWhere(

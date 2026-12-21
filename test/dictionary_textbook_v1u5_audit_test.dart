@@ -189,8 +189,11 @@ void main() {
         if (position == 40) {
           expect(ref['printed_headword'], 'لَا (نَاهِيَةٌ)');
           expect(
-            word.bookReferences.where((r) => r['book'] == 1),
-            hasLength(3),
+            word.bookReferences.where(
+              (r) => r['book'] == 1 &&
+                  r['source_type'] == 'print_textbook_index_position',
+            ).map((r) => (r['chapter'], r['printed_glossary_position'])),
+            unorderedEquals([(3, 41), (4, 28), (5, 40)]),
           );
         }
         if (position == 43) {
