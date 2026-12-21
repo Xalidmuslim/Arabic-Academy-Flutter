@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(90));
+    expect(ids, hasLength(100));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -241,6 +241,37 @@ void main() {
       expect(ref['printed_lesson_label'], e.value.$3);
       expect(ref['verified_lesson_phrase'], isNotEmpty);
       expect(ref.containsKey('printed_glossary_position'), isFalse);
+    }
+    const transportAndPronouns = <String, (int, String)>{
+      'l1u6_016': (161, 'يَرْكَبُ'),
+      'l1u4_025': (160, 'كَيْفَ'),
+      'l1u5_029': (161, 'سَيُسَافِرُ'),
+      'level1_topic1_052': (167, 'أَنْتَ'),
+      'bayna_print32_20261206_013': (167, 'أَنْتِ'),
+      'level1_topic1_050': (167, 'هُوَ'),
+      'level1_topic1_051': (167, 'هِيَ'),
+      'bayna_print32_20261206_003': (168, 'أَنَا'),
+      'l1u4_027': (161, 'مَنْ'),
+      'l1u4_030': (159, 'مَا'),
+    };
+    expect(ids, containsAll(transportAndPronouns.keys));
+    for (final (offset, e) in transportAndPronouns.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (r) => r['book'] == 1 && r['chapter'] == 6 &&
+            r['index'] == 114 + offset,
+      );
+      expect(ref['pdf_lesson_page'], e.value.$1);
+      expect(ref['printed_lesson_page'], e.value.$1 - 22);
+      expect(ref['printed_lesson_label'], e.value.$2);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
+      if (const ['bayna_print32_20261206_013', 'level1_topic1_050',
+        'level1_topic1_051'].contains(e.key)) {
+        expect(ref.containsKey('verified_lesson_phrase'), isFalse);
+        expect(ref['verified_prompt_label'], isNotEmpty);
+      } else {
+        expect(ref['verified_lesson_phrase'], isNotEmpty);
+      }
     }
     final k = words.singleWhere((w) => w.id == 'l1u6_027');
     final kref = k.bookReferences.singleWhere(
