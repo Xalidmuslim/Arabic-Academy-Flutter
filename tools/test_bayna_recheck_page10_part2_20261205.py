@@ -31,4 +31,9 @@ class RecheckPageTenPartTwo(unittest.TestCase):
         rice = index('entries', 'id')['l1u5_008']
         self.assertEqual(rice['arabic'], 'أَرُزٌّ')
         self.assertIn('أُرْزٌ', ' '.join(rice['synonyms']))
-        self.assertEqual(rice['examples_ar'], ['آكُلُ الْأَرُزَّ مَعَ السَّمَكِ.'])
+        self.assertEqual(rice['examples_ar'], [
+            'آكُلُ الْأَرُزَّ مَعَ السَّمَكِ.', 'آكُلُ الْأَرُزَّ وَالْخُبْزَ.',
+        ])
+        self.assertEqual(rice['example_evidence'], [
+            'editorial_example_i3rab_reviewed', 'printed_textbook_example',
+        ])

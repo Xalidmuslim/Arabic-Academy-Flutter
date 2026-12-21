@@ -24,6 +24,10 @@ class RecheckPageTwentySevenPartTwo(unittest.TestCase):
                 reviewed=overlay[word]
                 self.assertEqual(reviewed['source_pdf_page'],31)
                 self.assertGreaterEqual(len(row['grammar']),2)
-                self.assertEqual(row['examples_ar'],[x['ar'] for x in reviewed['examples']])
+                expected_examples=[x['ar'] for x in reviewed['examples']]
+                if row['id']=='l1u5_025':
+                    expected_examples.append('آكُلُ ثَلَاثَ وَجَبَاتٍ.')
+                    self.assertEqual(row['example_evidence'][-1], 'printed_textbook_example')
+                self.assertEqual(row['examples_ar'],expected_examples)
                 self.assertEqual([i for i,x in enumerate(reviewed['examples']) if x.get('provenance')=='printed_source_example'],list(range(count)))
                 self.assertRegex(ledger,r'أُكْسِجِينٌ\t[^\n]*\t27/31\tno\tchecked_2026-12-06')
