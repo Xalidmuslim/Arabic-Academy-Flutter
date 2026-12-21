@@ -18,8 +18,14 @@ class Topic1StudentDoctorReviewTests(unittest.TestCase):
             self.assertEqual(link["printed_lesson_page"], 7)
             self.assertEqual(entry["antonyms"], [])
             self.assertNotIn("source_provenance", entry)
-            self.assertEqual(entry["example_evidence"],
-                ["editorial_example_i3rab_reviewed"] * len(entry["examples_ar"]))
+            self.assertEqual(len(entry["example_evidence"]), len(entry["examples_ar"]))
+            self.assertEqual(entry["example_evidence"][:2],
+                ["editorial_example_i3rab_reviewed"] * 2)
+            lesson59 = next(r for r in entry["book_references"]
+                if r.get("verified_textbook_witness_type") == "illustrated_profession_label")
+            self.assertEqual(lesson59["pdf_lesson_page"], 194)
+            quote_index = entry["examples_ar"].index(lesson59["additional_verified_lesson_phrase"])
+            self.assertEqual(entry["example_evidence"][quote_index], "printed_textbook_example")
         self.assertIn(n("تِلْمِيذَةٌ"), student["synonyms"][0])
         self.assertIn(n("تَطْلُبُ"), student["additional_meanings_ar"][0])
         self.assertIn(n("دُكْتُورَةٌ"), doctor["synonyms"][0])
