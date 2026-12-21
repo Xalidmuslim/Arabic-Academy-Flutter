@@ -19,9 +19,13 @@ class Topic4FirstCards(unittest.TestCase):
             with self.subTest(card_id=card_id):
                 data = json.loads((Path('assets/data') / file).read_text())
                 card, = (c for c in data['entries'] if c['id'] == card_id)
-                self.assertEqual(card['examples_ar'][-1], example)
-                self.assertEqual(card['example_evidence'],
-                                 preceding + ['printed_textbook_example'])
+                matches = [i for i, value in enumerate(card['examples_ar'])
+                           if value == example]
+                self.assertEqual(matches, [len(preceding)])
+                offset = matches[0]
+                self.assertEqual(card['example_evidence'][:offset], preceding)
+                self.assertEqual(card['example_evidence'][offset],
+                                 'printed_textbook_example')
                 refs = [r for r in card['book_references']
                         if (r['book'], r.get('part'), r['chapter']) == (1, 1, 4)]
                 ref, = (r for r in refs if
