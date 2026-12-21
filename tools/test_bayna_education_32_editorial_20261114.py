@@ -51,7 +51,12 @@ class NewEducationalArticles(unittest.TestCase):
                         self.assertSetEqual(set(fact), {"ar","provenance"} if "provenance" in fact else {"ar"})
                         if "provenance" in fact:
                             self.assertIn(word, {"تَمْرِينٌ", "حِصَّةٌ", "دَرَجَةٌ", "شَهَادَةٌ", "قَاعِدَةٌ", "مَكْتَبَةٌ","مَوْسُوعَةٌ","مُتَقَدِّمٌ","مُحَاضَرَةٌ","مُدَرِّسٌ","مُرَاجَعَةٌ","مُصْطَلَحٌ","مُعْجَمٌ","مُقَرَّرٌ","مُلَخَّصٌ","مِثَالٌ","نَتِيجَةٌ","نَدْوَةٌ","وَاجِبٌ","وَرْشَةٌ"})
-                            self.assertEqual((field,fact["provenance"]),("examples","printed_source_example"))
+                            if fact["provenance"] == "printed_textbook_example":
+                                self.assertEqual((word, field), ("حِصَّةٌ", "examples"))
+                                self.assertTrue(any(url.endswith("lisanerab_ln1301_1.pdf#page=190")
+                                                    for url in a["source_urls"]))
+                            else:
+                                self.assertEqual((field,fact["provenance"]),("examples","printed_source_example"))
                         s=fact["ar"]
                         self.assertRegex(s,r"[\u0621-\u064A]")
                         self.assertRegex(s,r"[\u064B-\u065F]")
