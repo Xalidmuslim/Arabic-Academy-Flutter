@@ -16,7 +16,9 @@
         "نَادِمٌ: إِذَا كَانَ الْأَسَفُ عَلَى فِعْلٍ صَدَرَ مِنْهُ.",
         "مُتَأَلِّمٌ: إِذَا كَانَ الْأَسَفُ لِمَا حَدَثَ مِنْ أَمْرٍ مُؤْلِمٍ."
       ],
-      "antonyms": [],
+      "antonyms": [
+        "فَرِحٌ: مُقَابِلٌ لَهُ عِنْدَ إِرَادَةِ الْحُزْنِ، لَا فِي صِيغَةِ الِاعْتِذَارِ."
+      ],
       "collocations": [
         "أَنَا آسِفٌ",
         "أَنَا آسِفَةٌ",
@@ -25,9 +27,10 @@
       "examples_ar": [
         "أَنَا آسِفٌ، فَقَدْ تَأَخَّرْتُ عَنِ الْمَوْعِدِ.",
         "هُوَ آسِفٌ عَلَى مَا فَاتَهُ مِنْ فُرَصٍ.",
+        "هَذَا صَحِيحٌ. آسِفٌ.",
         "أَنَا آسِفَةٌ لِمَا حَدَثَ لَكِ."
       ],
-      "usage_note_ar": "يَقُولُ الْمَرْءُ «آسِفٌ» مُعْتَذِرًا عَنْ فِعْلٍ صَدَرَ مِنْهُ، وَقَدْ يَقُولُهَا حُزْنًا لِمَا حَدَثَ لِغَيْرِهِ مِنْ غَيْرِ أَنْ يَكُونَ هُوَ السَّبَبَ.",
+      "usage_note_ar": "يَقُولُ الْمَرْءُ «آسِفٌ» مُعْتَذِرًا عَنْ فِعْلٍ صَدَرَ مِنْهُ، وَقَدْ يَقُولُهَا حُزْنًا لِمَا حَدَثَ لِغَيْرِهِ مِنْ غَيْرِ أَنْ يَكُونَ هُوَ السَّبَبَ. فِي حِوَارِ الدَّرْسِ «آسِفٌ» خَبَرٌ لِمُبْتَدَأٍ مَحْذُوفٍ تَقْدِيرُهُ «أَنَا»، وَالْمَعْنَى هُنَا الِاعْتِذَارُ. وَالْمَدَّةُ فِي «آسِفٌ» مِنِ اجْتِمَاعِ هَمْزَةِ الْجَذْرِ وَأَلِفِ «فَاعِلٍ». لَا يُشْتَرَطُ ذِكْرُ السَّبَبِ إِذَا دَلَّ عَلَيْهِ السِّيَاقُ.",
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -55,15 +58,28 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 140,
           "pdf_lesson_page": 162,
-          "attribution_note": "The speaker accepts the criticism and apologizes in the third dialogue. The Academy distinguishes regret and pain; the expressions and examples here are editorial."
+          "attribution_note": "The speaker accepts the criticism and apologizes in the third dialogue. The Academy distinguishes regret and pain; the expressions and examples here are editorial.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "هَذَا صَحِيحٌ. آسِفٌ.",
+          "lexical_support_note": "The printed dictionary shows the base verb أَسِفَ (print 13/PDF 17), not a standalone headword for this adjective."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/أسف"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/أسف",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/أسف",
+        "https://archive.org/download/12383/12383.pdf#page=17",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرح",
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ندم"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
+        "editorial_example_i3rab_reviewed"
+      ]
     },
     {
       "id": "bayna_textbook_v1u6_004",
