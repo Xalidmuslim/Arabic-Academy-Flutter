@@ -193,7 +193,10 @@ void main() {
           expect(unit.where((word) => word.id == 'l1u5_002'), hasLength(1));
         }
         if (position == 4) {
-          expect(word.meaning, startsWith('وَحْدَةٌ زَمَنِيَّةٌ'));
+          expect(
+            word.meaning,
+            'وَحْدَةٌ زَمَنِيَّةٌ تُعَادِلُ جُزْءًا مِنْ سِتِّينَ جُزْءًا مِنَ الدَّقِيقَةِ.',
+          );
           expect(word.additionalMeanings, anyElement(startsWith('صِفَةٌ')));
         }
         if (position == 6) {
