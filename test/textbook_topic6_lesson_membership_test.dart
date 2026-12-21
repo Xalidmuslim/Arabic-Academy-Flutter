@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(60));
+    expect(ids, hasLength(69));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -138,6 +138,35 @@ void main() {
       expect(ref['printed_exercise_number'], offset < 6 ? 5 : null);
       expect(ref.containsKey('printed_glossary_position'), isFalse);
       expect(ref.containsKey('verified_lesson_phrase'), isFalse);
+    }
+    const linkedExercises = <String, (int, int, String)>{
+      'l1u3_052': (169, 1, 'الْجُمُعَةَ'),
+      'demo_new0': (169, 2, 'الطَّبِيبِ'),
+      'l1u13_009': (176, 2, 'مُسَافِرٌ'),
+      'l1u4_035': (168, 5, 'مُبَكِّرًا'),
+      'l1u4_036': (177, 4, 'مُتَأَخِّرًا'),
+      'level1_topic1_058': (173, 1, 'باكستان'),
+      'l1u2_027': (174, 2, 'الْغُرْفَة'),
+      'demo7': (176, 1, 'الطَّالِب'),
+      'l1u2_026': (174, 3, 'الْحَمَّامِ'),
+    };
+    expect(ids, containsAll(linkedExercises.keys));
+    expect(ids, isNot(contains('editorial_daily_travel_20261025_039')));
+    expect(ids, isNot(contains('bayna_print123_20261213_017')));
+    for (final (offset, e) in linkedExercises.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (ref) => ref['book'] == 1 && ref['chapter'] == 6 &&
+            ref['index'] == 84 + offset,
+      );
+      expect(ref['pdf_lesson_page'], e.value.$1);
+      expect(ref['printed_lesson_page'], e.value.$1 - 22);
+      expect(ref['printed_exercise_number'], e.value.$2);
+      expect(ref['printed_lesson_label'], e.value.$3);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
+      if (e.key == 'l1u13_009') {
+        expect(ref['printed_alternate_form'], 'مُسَافِرَةٌ');
+      }
     }
     final k = words.singleWhere((w) => w.id == 'l1u6_027');
     final kref = k.bookReferences.singleWhere(
