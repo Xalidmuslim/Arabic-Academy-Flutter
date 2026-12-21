@@ -11,7 +11,7 @@
       "grammar": [
         "ضَمِيرُ رَفْعٍ مُنْفَصِلٌ مَبْنِيٌّ عَلَى السُّكُونِ. لِلْمُفْرَدِ الْغَائِبِ «هُوَ»، وَلِلْمُثَنَّى «هُمَا»، وَلِجَمْعِ الْمُؤَنَّثِ «هُنَّ»."
       ],
-      "usage_note_ar": "فِي «هُمْ أَصْدِقَائِي» «هُمْ» مُبْتَدَأٌ، وَ«أَصْدِقَائِي» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ. وَفِي الشَّاهِدِ الْأَوَّلُ مُبْتَدَأٌ وَ«أَقْرَبُ» خَبَرٌ. وَ«يَوْمَئِذٍ» ظَرْفُ زَمَانٍ، وَاللَّامَانِ فِي «لِلْكُفْرِ» وَ«لِلْإِيمَانِ» مُتَعَلِّقَتَانِ بِـ«أَقْرَبُ» عَلَى وَجْهَيْهِ فِي الْمُفَاضَلَةِ. «هُمْ» بِالسُّكُونِ ضَمِيرٌ، وَلَيْسَ «هَمٌّ» الِاسْمَ وَلَا «هَمَّ» الْفِعْلَ.",
+      "usage_note_ar": "فِي «هُمْ أَصْدِقَائِي» «هُمْ» مُبْتَدَأٌ، وَ«أَصْدِقَائِي» خَبَرٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ. وَفِي الشَّاهِدِ الْأَوَّلُ مُبْتَدَأٌ وَ«أَقْرَبُ» خَبَرٌ. وَ«يَوْمَئِذٍ» ظَرْفُ زَمَانٍ، وَاللَّامَانِ فِي «لِلْكُفْرِ» وَ«لِلْإِيمَانِ» مُتَعَلِّقَتَانِ بِـ«أَقْرَبُ» عَلَى وَجْهَيْهِ فِي الْمُفَاضَلَةِ. «هُمْ» بِالسُّكُونِ ضَمِيرٌ، وَلَيْسَ «هَمٌّ» الِاسْمَ وَلَا «هَمَّ» الْفِعْلَ. فِي «مَنْ هُمْ؟» يَجُوزُ إِعْرَابُ «مَنْ» خَبَرًا مُقَدَّمًا وَ«هُمْ» مُبْتَدَأً مُؤَخَّرًا. وَيُسْتَعْمَلُ ضَمِيرُ جَمْعِ الْمُذَكَّرِ أَيْضًا لِجَمَاعَةٍ فِيهَا ذُكُورٌ وَإِنَاثٌ، كَأَفْرَادِ الْأُسْرَةِ هُنَا.",
       "synonyms": [],
       "antonyms": [],
       "collocations": [
@@ -19,11 +19,13 @@
       ],
       "examples_ar": [
         "هُمْ أَصْدِقَائِي.",
-        "هُمْ لِلْكُفْرِ يَوْمَئِذٍ أَقْرَبُ مِنْهُمْ لِلْإِيمَانِ"
+        "هُمْ لِلْكُفْرِ يَوْمَئِذٍ أَقْرَبُ مِنْهُمْ لِلْإِيمَانِ",
+        "مَنْ هُمْ؟"
       ],
       "example_evidence": [
         "printed_source_example",
-        "printed_quran_excerpt"
+        "printed_quran_excerpt",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -44,17 +46,34 @@
         "print_column": "left",
         "print_segment": "left_tail",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-17",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": false
       },
       "sources": [
         "https://quran.com/3/167",
         "https://www.islamweb.net/ar/library/content/69/115/سورة-آل-عمران",
-        "https://lib.rafed.net/view.php?b_id=1857&type=c_fbook"
+        "https://lib.rafed.net/view.php?b_id=1857&type=c_fbook",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=107",
+        "https://archive.org/download/12383/12383.pdf#page=373",
+        "https://ar.wikisource.org/wiki/شرح_ابن_عقيل/المجلد_الأول/النكرة_والمعرفة",
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya167.html"
       ],
-      "book_references": [],
+      "book_references": [
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=107",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 105,
+          "printed_lesson_page": 85,
+          "pdf_lesson_page": 107,
+          "printed_headword": "هُمْ",
+          "attribution_note": "Detached plural third-person pronoun in review question 8."
+        }
+      ],
       "source_group": "original_printed_bayna_page370_left_tail_editorial"
     },
     {

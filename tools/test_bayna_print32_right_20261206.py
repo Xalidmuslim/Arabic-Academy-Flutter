@@ -7,7 +7,7 @@ ROOT=Path(__file__).resolve().parents[1]
 NAME='assets/data/entries_bayna_print32_20261206.json'
 
 class PrintThirtyTwoNewWork(unittest.TestCase):
-    def test_book_headwords_sources_and_hadith_gap(self):
+    def test_book_headwords_sources_and_hadith_excerpt(self):
         manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
         self.assertEqual(manifest.count(NAME),1)
         rows=[e for f in manifest for e in json.loads((ROOT/f).read_text())['entries']]
@@ -23,9 +23,12 @@ class PrintThirtyTwoNewWork(unittest.TestCase):
                     self.assertEqual(s,ud.normalize('NFC',s))
                     self.assertNotRegex(s,r'[\u0400-\u04ff]')
                 if word=='أَنَا':
-                    self.assertEqual(a['visual_verification']['unresolved_printed_example'],
-                                     'hadith_wording_not_matched_to_verified_transmission')
-                    self.assertFalse(any('وَلَدِ' in x for x in a['examples_ar']))
+                    self.assertNotIn('unresolved_printed_example', a['visual_verification'])
+                    excerpt=ud.normalize('NFC','أَنَا سَيِّدُ وَلَدِ آدَمَ وَلَا فَخْرَ.')
+                    position=a['examples_ar'].index(excerpt)
+                    self.assertEqual(a['example_evidence'][position],'printed_hadith_excerpt')
+                    self.assertIn('Ibn Majah 4308',a['source_provenance']['printed_hadith_reference'])
+                    self.assertTrue(any('mainId=113943' in url for url in a['sources']))
 
     def test_right_column_final_headwords_and_stable_id(self):
         manifest=json.loads((ROOT/'assets/data/corpus_manifest.json').read_text())['files']
