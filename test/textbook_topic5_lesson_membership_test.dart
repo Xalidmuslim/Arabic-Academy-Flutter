@@ -29,9 +29,13 @@ void main() {
         'bayna_textbook_v1u4_010',
         'l1u3_040',
         'l1u4_012',
+        'l1u4_017',
+        'l1u4_016',
+        'demo31',
+        'l1u3_033',
       ];
       expect(catalog.coveredPositions(1, 5), 55);
-      expect(ids, hasLength(61));
+      expect(ids, hasLength(65));
       expect(ids, containsAllInOrder(lessonIds));
       expect(ids.toSet(), hasLength(ids.length));
       expect(ids, isNot(contains('l1u5_032')));
