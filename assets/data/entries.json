@@ -150,7 +150,7 @@
         "اِسْمٌ مُذَكَّرٌ عَلَى «فَعْلٍ» مِنْ «ب ي ت». الْمُثَنَّى «بَيْتَانِ» وَ«بَيْتَيْنِ»، وَالْجَمْعُ «بُيُوتٌ» وَ«أَبْيَاتٌ». وَجَمْعُ الْجَمْعِ «بُيُوتَاتٌ»، وَيَغْلِبُ فِي بُيُوتِ الشَّرَفِ.",
         "فِي «هَلْ تَسْكُنُ فِي بَيْتٍ؟» «بَيْتٍ» مَجْرُورٌ بِـ«فِي»، وَفَاعِلُ «تَسْكُنُ» ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنْتَ»."
       ],
-      "usage_note_ar": "الْغَالِبُ «بُيُوتٌ» لِلْمَسَاكِنِ وَ«أَبْيَاتٌ» لِلشِّعْرِ. «بَيْتًا» فِي مِثَالِ الْبِنَاءِ وَمِثَالِ الْحِفْظِ مَفْعُولٌ بِهِ؛ وَ«كَبِيرًا» نَعْتٌ. وَفِي الشَّاهِدِ «بُيُوتٍ» مَجْرُورَةٌ بِـ«فِي»، وَ«تُرْفَعَ» مَبْنِيٌّ لِلْمَجْهُولِ وَمَنْصُوبٌ بِـ«أَنْ».",
+      "usage_note_ar": "الْغَالِبُ «بُيُوتٌ» لِلْمَسَاكِنِ وَ«أَبْيَاتٌ» لِلشِّعْرِ. «بَيْتًا» فِي مِثَالِ الْبِنَاءِ وَمِثَالِ الْحِفْظِ مَفْعُولٌ بِهِ؛ وَ«كَبِيرًا» نَعْتٌ. وَفِي الشَّاهِدِ «بُيُوتٍ» مَجْرُورَةٌ بِـ«فِي»، وَ«تُرْفَعَ» مَبْنِيٌّ لِلْمَجْهُولِ وَمَنْصُوبٌ بِـ«أَنْ». فِي تَدْرِيبِ الْوَحْدَةِ الرَّابِعَةِ الْبَيْتُ مَكَانُ الذَّهَابِ، وَ«الْوَاحِدَةُ» وَقْتُهُ؛ فَلَا تُعْرَبُ نَعْتًا لِلْبَيْتِ.",
       "additional_meanings_ar": [
         "«بَيْتُ اللَّهِ»: يُطْلَقُ عَلَى الْمَسْجِدِ فِي سِيَاقِ الْعِبَادَةِ، وَعَلَى الْكَعْبَةِ فِي سِيَاقٍ خَاصٍّ.",
         "جُزْءٌ مِنَ الشِّعْرِ يَتَكَوَّنُ مِنْ شَطْرَيْنِ."
@@ -182,6 +182,18 @@
           "pdf_lesson_page": 59,
           "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=59",
           "attribution_note": "Independent definite noun in the illustrated substitution prompt; the dwelling sense, not a line of poetry."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 66,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْبَيْت",
+          "attribution_note": "Independent noun label beside a time cue in exercise 1 of lesson 32; the hour is not a grammatical modifier of this noun."
         }
       ],
       "book_reference": {
@@ -199,7 +211,9 @@
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بيت"
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/بيت",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/البيت"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -215,7 +229,7 @@
         "pdf_page": 77,
         "printed_page": 73,
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": false
@@ -2881,9 +2895,9 @@
         "ذَهَبَ الْمَرِيضُ إِلَى الطَّبِيبِ.",
         "تَعْمَلُ سَلْمَى طَبِيبَةً فِي مُسْتَشْفًى."
       ],
-      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«طَبِيبَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْأَسْنَانِ». وَفِي «إِلَى الطَّبِيبِ» الْكَلِمَةُ مَجْرُورَةٌ، وَفِي «تَعْمَلُ سَلْمَى طَبِيبَةً» «طَبِيبَةً» حَالٌ. وَ«مُعَالِجٌ» أَعَمُّ لِأَنَّهُ لَا يَدُلُّ دَائِمًا عَلَى الْمِهْنَةِ الطِّبِّيَّةِ. وَفِي مِثَالِ الْمُعْجَمِ «شَعَرْتَ» فِعْلُ الشَّرْطِ، وَ«فَاذْهَبْ» جَوَابُهُ الْمَقْرُونُ بِالْفَاءِ، وَ«طَبِيبِ الْأَسْنَانِ» إِضَافَةٌ بَعْدَ «إِلَى». وَ«أَطِبَّاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ.",
+      "usage_note_ar": "«الطِّفْلُ» فَاعِلٌ، وَ«طَبِيبَ» مَفْعُولٌ بِهِ وَهُوَ مُضَافٌ إِلَى «الْأَسْنَانِ». وَفِي «إِلَى الطَّبِيبِ» الْكَلِمَةُ مَجْرُورَةٌ، وَفِي «تَعْمَلُ سَلْمَى طَبِيبَةً» «طَبِيبَةً» حَالٌ. وَ«مُعَالِجٌ» أَعَمُّ لِأَنَّهُ لَا يَدُلُّ دَائِمًا عَلَى الْمِهْنَةِ الطِّبِّيَّةِ. وَفِي مِثَالِ الْمُعْجَمِ «شَعَرْتَ» فِعْلُ الشَّرْطِ، وَ«فَاذْهَبْ» جَوَابُهُ الْمَقْرُونُ بِالْفَاءِ، وَ«طَبِيبِ الْأَسْنَانِ» إِضَافَةٌ بَعْدَ «إِلَى». وَ«أَطِبَّاءُ» مَمْنُوعٌ مِنَ الصَّرْفِ لِأَلِفِ التَّأْنِيثِ الْمَمْدُودَةِ. يَدُلُّ «الطَّبِيبُ» فِي تَدْرِيبِ الْوَحْدَةِ الرَّابِعَةِ عَلَى صَاحِبِ الْمِهْنَةِ، وَ«الثَّانِيَةُ» عَلَى السَّاعَةِ، لَا عَلَى تَرْتِيبِ الْأَطِبَّاءِ.",
       "additional_meanings_ar": [
-        "وَيُقَالُ «طَبِيبٌ» لِلْعَالِمِ بِالطِّبِّ، وَلِلْحَاذِقِ الْمَاهِرِ أَوِ الرَّفِيقِ اللَّبِقِ فِي اسْتِعْمَالَاتٍ أُخْرَى."
+        "الْحَاذِقُ فِي عَمَلِهِ، وَيُقَالُ أَيْضًا لِلرَّفِيقِ الْحَكِيمِ فِي حُسْنِ تَصَرُّفِهِ."
       ],
       "book_reference": {
         "book": 1,
@@ -2937,6 +2951,18 @@
           "pdf_lesson_page": 60,
           "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=60",
           "attribution_note": "Standalone occupation in the illustrated substitution prompts, lesson 14, exercise 3; final case vowels in the card are editorial."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 67,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الطَّبِيب",
+          "attribution_note": "Independent noun label beside a time cue in exercise 1 of lesson 32; the hour is not a grammatical modifier of this noun."
         }
       ],
       "sources": [
@@ -2945,7 +2971,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=212",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبب",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=33",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=35"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=35",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الطبيب"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -2965,7 +2993,7 @@
         "print_column": "left",
         "print_segment": "left_top",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -3062,7 +3090,7 @@
     {
       "id": "demo_new2",
       "arabic": "مَطْبَخٌ",
-      "meaning_ar": "غُرْفَةٌ فِي الْبَيْتِ نُعِدُّ فِيهَا الطَّعَامَ.",
+      "meaning_ar": "مَكَانٌ يُهَيَّأُ فِيهِ الطَّعَامُ وَيُطْبَخُ، فِي بَيْتٍ أَوْ غَيْرِهِ.",
       "synonyms": [],
       "antonyms": [],
       "grammar": [
@@ -3080,10 +3108,8 @@
         "تُعِدُّ أُمِّي الطَّعَامَ فِي الْمَطْبَخِ.",
         "وَمَاذَا تُرِيدُ لِلْمَطْبَخِ؟"
       ],
-      "usage_note_ar": "الْمَطْبَخُ مَكَانٌ، وَلَيْسَ الْفُرْنَ الَّذِي نَطْبُخُ فِيهِ، وَلَا الْمَطْعَمَ الَّذِي يُقَدَّمُ فِيهِ الطَّعَامُ. فِي «تَقْضِي الزَّوْجَةُ وَقْتًا طَوِيلًا» «وَقْتًا» مَفْعُولٌ بِهِ وَ«طَوِيلًا» نَعْتُهُ. وَفِي «تُعِدُّ أُمِّي الطَّعَامَ» «أُمِّي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الطَّعَامَ» مَفْعُولٌ بِهِ.",
-      "additional_meanings_ar": [
-        "مَكَانٌ يُطْبَخُ فِيهِ الطَّعَامُ وَيُهَيَّأُ."
-      ],
+      "usage_note_ar": "الْمَطْبَخُ مَكَانٌ، وَلَيْسَ الْفُرْنَ الَّذِي نَطْبُخُ فِيهِ، وَلَا الْمَطْعَمَ الَّذِي يُقَدَّمُ فِيهِ الطَّعَامُ. فِي «تَقْضِي الزَّوْجَةُ وَقْتًا طَوِيلًا» «وَقْتًا» مَفْعُولٌ بِهِ وَ«طَوِيلًا» نَعْتُهُ. وَفِي «تُعِدُّ أُمِّي الطَّعَامَ» «أُمِّي» فَاعِلٌ بِضَمَّةٍ مُقَدَّرَةٍ، وَ«الطَّعَامَ» مَفْعُولٌ بِهِ. فِي تَدْرِيبِ الْوَحْدَةِ الرَّابِعَةِ الْمَطْبَخُ مَكَانُ غَسْلِ الْأَطْبَاقِ، فَالِاسْمُ لِلْمَكَانِ وَلَا يَخْتَصُّ اسْتِعْمَالُ الْمَكَانِ بِالطَّبْخِ.",
+      "additional_meanings_ar": [],
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -3100,6 +3126,18 @@
           "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained.",
           "printed_lesson_page": 61,
           "pdf_lesson_page": 83
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 73,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْمَطْبَخ",
+          "attribution_note": "Independent noun label naming the illustrated location of an action in exercise 2 of lesson 32."
         }
       ],
       "book_reference": {
@@ -3116,7 +3154,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=83",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طبخ",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=82",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَطْبَخُ?exact_search=true"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -3142,7 +3182,7 @@
         "print_column": "left",
         "print_segment": "tail",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -3816,13 +3856,14 @@
         "أَصْلَحَ الْمُهَنْدِسُ الْكَهْرَبَائِيُّ الْعُطْلَ.",
         "أَخِي مُهَنْدِسٌ يَعْمَلُ فِي شَرِكَةٍ."
       ],
-      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «أَخِي» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«مُهَنْدِسٌ» خَبَرٌ وَ«مِعْمَارِيٌّ» نَعْتٌ مَرْفُوعٌ. وَفِي الثَّانِي «الْمُهَنْدِسُ» فَاعِلٌ وَ«الْكَهْرَبَائِيُّ» نَعْتٌ وَ«الْعُطْلَ» مَفْعُولٌ بِهِ. وَجُمْلَةُ «يَعْمَلُ فِي شَرِكَةٍ» نَعْتٌ فِي مَحَلِّ رَفْعٍ فِي الْمِثَالِ الثَّالِثِ. لَا يَلْزَمُ أَنْ يَعْمَلَ كُلُّ مُهَنْدِسٍ فِي الْبِنَاءِ؛ فَالْهِندَسَةُ تَخَصُّصَاتٌ.",
+      "usage_note_ar": "فِي الْمِثَالِ الْأَوَّلِ «أَخِي» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ قَبْلَ يَاءِ الْمُتَكَلِّمِ، وَ«مُهَنْدِسٌ» خَبَرٌ وَ«مِعْمَارِيٌّ» نَعْتٌ مَرْفُوعٌ. وَفِي الثَّانِي «الْمُهَنْدِسُ» فَاعِلٌ وَ«الْكَهْرَبَائِيُّ» نَعْتٌ وَ«الْعُطْلَ» مَفْعُولٌ بِهِ. وَجُمْلَةُ «يَعْمَلُ فِي شَرِكَةٍ» نَعْتٌ فِي مَحَلِّ رَفْعٍ فِي الْمِثَالِ الثَّالِثِ. لَا يَلْزَمُ أَنْ يَعْمَلَ كُلُّ مُهَنْدِسٍ فِي الْبِنَاءِ؛ فَالْهِندَسَةُ تَخَصُّصَاتٌ. فِي التَّدْرِيبِ يُذْكَرُ «الْمُهَنْدِسُ» لِلدَّلَالَةِ عَلَى الشَّخْصِ الَّذِي يُذْهَبُ إِلَيْهِ، وَتُذْكَرُ «الرَّابِعَةُ» لِلدَّلَالَةِ عَلَى وَقْتِ الذَّهَابِ.",
       "additional_meanings_ar": [],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=29",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/هندس",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=270"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=270",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112"
       ],
       "book_reference": {
         "book": 1,
@@ -3867,6 +3908,18 @@
           "pdf_lesson_page": 60,
           "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=60",
           "attribution_note": "Standalone occupation in the illustrated substitution prompts, lesson 14, exercise 3; final case vowels in the card are editorial."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 68,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْمُهَنْدِس",
+          "attribution_note": "Independent noun label beside a time cue in exercise 1 of lesson 32; the hour is not a grammatical modifier of this noun."
         }
       ],
       "example_evidence": [
@@ -3892,7 +3945,7 @@
         "print_column": "left",
         "print_segment": "top",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -7569,7 +7622,7 @@
       "synonyms": [],
       "antonyms": [],
       "grammar": [
-        "اِسْمٌ مُذَكَّرٌ مُضَعَّفٌ عَلَى «فَعْلٍ» مِنْ «ع م م»، وَالْجَمْعُ «أَعْمَامٌ» وَالْمُؤَنَّثُ «عَمَّةٌ».",
+        "اِسْمٌ مُذَكَّرٌ مُضَعَّفٌ عَلَى «فَعْلٍ» مِنْ «ع م م»، وَالْجَمْعُ «أَعْمَامٌ» وَالْمُؤَنَّثُ «عَمَّةٌ». وَمِنْ جُمُوعِهِ أَيْضًا «عُمُومٌ» وَ«عُمُومَةٌ»، وَجَمْعُ «عَمَّةٍ» «عَمَّاتٌ».",
         "الْمُثَنَّى «عَمَّانِ» رَفْعًا وَ«عَمَّيْنِ» نَصْبًا وَجَرًّا."
       ],
       "collocations": [
@@ -7585,7 +7638,7 @@
         "عَمِّي يَسْكُنُ فِي مَدِينَةٍ أُخْرَى.",
         "وَهَذَا عَمُّهُ الْعَبَّاسُ."
       ],
-      "usage_note_ar": "«أَبُو طَالِبٍ» مُبْتَدَأٌ وَ«عَمُّ» خَبَرٌ. وَفِي «رَبَّاهُ عَمُّهُ» الْهَاءُ الْمُلْحَقَةُ بِالْفِعْلِ مَفْعُولٌ بِهِ وَ«عَمُّ» فَاعِلٌ. وَ«أَعْمَامِكُمْ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ. وَالْعَمُّ أَخُو الْأَبِ وَالْخَالُ أَخُو الْأُمِّ، وَلَيْسَا ضِدَّيْنِ. فِي «لِي عَمٌّ وَعَمَّةٌ» «عَمٌّ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«عَمَّةٌ» مَعْطُوفَةٌ عَلَيْهِ. وَفِي «عَمِّي يَسْكُنُ» «عَمِّي» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ. وَفِي جُمْلَةِ الدَّرْسِ «عَمُّهُ» خَبَرٌ وَ«الْعَبَّاسُ» تَابِعٌ مَرْفُوعٌ. وَ«أَخُو الْأَبِ» تَفْسِيرٌ لِصِلَةِ الْقَرَابَةِ، لَا مُرَادِفٌ مُفْرَدٌ.",
+      "usage_note_ar": "«أَبُو طَالِبٍ» مُبْتَدَأٌ وَ«عَمُّ» خَبَرٌ. وَفِي «رَبَّاهُ عَمُّهُ» الْهَاءُ الْمُلْحَقَةُ بِالْفِعْلِ مَفْعُولٌ بِهِ وَ«عَمُّ» فَاعِلٌ. وَ«أَعْمَامِكُمْ» مُضَافٌ إِلَيْهِ فِي الشَّاهِدِ. وَالْعَمُّ أَخُو الْأَبِ وَالْخَالُ أَخُو الْأُمِّ، وَلَيْسَا ضِدَّيْنِ. فِي «لِي عَمٌّ وَعَمَّةٌ» «عَمٌّ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«عَمَّةٌ» مَعْطُوفَةٌ عَلَيْهِ. وَفِي «عَمِّي يَسْكُنُ» «عَمِّي» مُبْتَدَأٌ مَرْفُوعٌ بِضَمَّةٍ مُقَدَّرَةٍ. وَفِي جُمْلَةِ الدَّرْسِ «عَمُّهُ» خَبَرٌ وَ«الْعَبَّاسُ» تَابِعٌ مَرْفُوعٌ. وَ«أَخُو الْأَبِ» تَفْسِيرٌ لِصِلَةِ الْقَرَابَةِ، لَا مُرَادِفٌ مُفْرَدٌ. كَلِمَةُ «الْعَمِّ» فِي سِيَاقِ الذَّهَابِ تَدُلُّ عَلَى الشَّخْصِ، وَتُجَرُّ بَعْدَ «إِلَى». وَ«السَّادِسَةُ» وَقْتٌ مُسْتَقِلٌّ فِي التَّدْرِيبِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -7611,6 +7664,18 @@
           "printed_lesson_page": 31,
           "pdf_lesson_page": 53,
           "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 70,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْعَمّ",
+          "attribution_note": "Independent noun label beside a time cue in exercise 1 of lesson 32; the hour is not a grammatical modifier of this noun."
         }
       ],
       "sources": [
@@ -7620,7 +7685,9 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمم",
         "https://quran.com/24/61",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=52",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya61.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura24-aya61.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/العم"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -7649,7 +7716,7 @@
         "print_column": "right",
         "print_segment": "right",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -8599,7 +8666,7 @@
         "سَعْدٌ فِي الْحَمَّامِ يَتَوَضَّأُ.",
         "السَّخَّانُ فِي الْحَمَّامِ."
       ],
-      "usage_note_ar": "«حَمَّامَانِ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِالْأَلِفِ. «حَمَّامٌ» بِتَشْدِيدِ الْمِيمِ مَكَانٌ، وَ«حَمَامٌ» بِغَيْرِ تَشْدِيدٍ اسْمُ جِنْسِ طَيْرٍ. فِي مِثَالِ الْبَيْتِ «فِي بَيْتِنَا» خَبَرٌ مُقَدَّمٌ، وَ«مَطْبَخٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«حَمَّامٌ» وَ«غُرْفَتَانِ» مَعْطُوفَانِ عَلَيْهِ. وَ«الْحَمَّامِ» بَعْدَ «إِلَى» أَوْ «فِي» مَجْرُورٌ، وَ«سَعْدٌ» مُبْتَدَأٌ فِي جُمْلَةِ الدَّرْسِ. وَالْمَكَانُ لَا يَلْزَمُ أَنْ يَكُونَ فِي الْبَيْتِ. وَفِي نَصِّ الِاسْتِمَاعِ «السَّخَّانُ» مُبْتَدَأٌ، وَ«فِي الْحَمَّامِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ.",
+      "usage_note_ar": "«حَمَّامَانِ» مُبْتَدَأٌ مُؤَخَّرٌ مَرْفُوعٌ بِالْأَلِفِ. «حَمَّامٌ» بِتَشْدِيدِ الْمِيمِ مَكَانٌ، وَ«حَمَامٌ» بِغَيْرِ تَشْدِيدٍ اسْمُ جِنْسِ طَيْرٍ. فِي مِثَالِ الْبَيْتِ «فِي بَيْتِنَا» خَبَرٌ مُقَدَّمٌ، وَ«مَطْبَخٌ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«حَمَّامٌ» وَ«غُرْفَتَانِ» مَعْطُوفَانِ عَلَيْهِ. وَ«الْحَمَّامِ» بَعْدَ «إِلَى» أَوْ «فِي» مَجْرُورٌ، وَ«سَعْدٌ» مُبْتَدَأٌ فِي جُمْلَةِ الدَّرْسِ. وَالْمَكَانُ لَا يَلْزَمُ أَنْ يَكُونَ فِي الْبَيْتِ. وَفِي نَصِّ الِاسْتِمَاعِ «السَّخَّانُ» مُبْتَدَأٌ، وَ«فِي الْحَمَّامِ» شِبْهُ جُمْلَةٍ فِي مَحَلِّ رَفْعٍ خَبَرٌ. ذَكَرَ التَّدْرِيبُ الْحَمَّامَ مَكَانًا لِلْوُضُوءِ وَلِغَسْلِ الْمَلَابِسِ. وَهَذَانِ نَشَاطَانِ يُمْكِنُ فِعْلُهُمَا فِيهِ، لَا مَعْنَيَانِ جَدِيدَانِ لِلَّفْظِ.",
       "additional_meanings_ar": [
         "مَكَانٌ مُعَدٌّ لِقَضَاءِ الْحَاجَةِ؛ وَقَدْ يَجْمَعُ الْمَكَانُ بَيْنَ الِاسْتِعْمَالَيْنِ."
       ],
@@ -8639,6 +8706,18 @@
           "pdf_lesson_page": 84,
           "printed_headword": "حَمَّام",
           "attribution_note": "Explicit illustration label, also print p.74/PDF96. The example about the water heater is from the separate listening transcript, p.250/PDF272."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 74,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْحَمَّام",
+          "attribution_note": "Independent noun label naming the illustrated location of an action in exercise 2 of lesson 32."
         }
       ],
       "sources": [
@@ -8648,7 +8727,8 @@
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/حمم",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=96",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=272",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=84"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=84",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -8664,7 +8744,7 @@
         "printed_page": 123,
         "pdf_page": 127,
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-13",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -8702,7 +8782,7 @@
         "يَقْرَأُ سَعِيدٌ فِي غُرْفَتِهِ.",
         "سَعِيدٌ فِي الْغُرْفَةِ يَقْرَأُ الْقُرْآنَ."
       ],
-      "usage_note_ar": "الْغُرْفَةُ جُزْءٌ مِنَ الْبَيْتِ أَوِ الشَّقَّةِ. فِي مِثَالِ الْمُعْجَمِ «أَرْبَعُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«غُرَفٍ» مُضَافٌ إِلَيْهِ، وَأَسْمَاءُ الْغُرَفِ تَفْصِيلٌ لِلْمُجْمَلِ. وَفِي مِثَالَيِ الْقِرَاءَةِ «غُرْفَتِهِ» وَ«الْغُرْفَةِ» مَجْرُورَتَانِ بِـ«فِي»، وَ«الْقُرْآنَ» مَفْعُولُ «يَقْرَأُ».",
+      "usage_note_ar": "الْغُرْفَةُ جُزْءٌ مِنَ الْبَيْتِ أَوِ الشَّقَّةِ. فِي مِثَالِ الْمُعْجَمِ «أَرْبَعُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«غُرَفٍ» مُضَافٌ إِلَيْهِ، وَأَسْمَاءُ الْغُرَفِ تَفْصِيلٌ لِلْمُجْمَلِ. وَفِي مِثَالَيِ الْقِرَاءَةِ «غُرْفَتِهِ» وَ«الْغُرْفَةِ» مَجْرُورَتَانِ بِـ«فِي»، وَ«الْقُرْآنَ» مَفْعُولُ «يَقْرَأُ». فِي تَدْرِيبِ الْوَحْدَةِ الرَّابِعَةِ وَرَدَتْ «الْغُرْفَةُ» لِتَعْيِينِ مَكَانِ مُشَاهَدَةِ التِّلْفَازِ. وَ«غُرْفَةُ النَّوْمِ» تَخْصِيصٌ بِالْإِضَافَةِ، لَا لَفْظٌ مُفْرَدٌ آخَرُ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -8743,6 +8823,18 @@
           "pdf_lesson_page": 80,
           "attribution_note": "The printed headword is the plural already described under the existing singular article; the distinct chapter link is retained.",
           "printed_headword": "غُرَفٌ"
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 72,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْغُرْفَة",
+          "attribution_note": "Independent noun label naming the illustrated location of an action in exercise 2 of lesson 32."
         }
       ],
       "sources": [
@@ -8750,7 +8842,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=80",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرف"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/غرف",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -8777,7 +8870,7 @@
         "print_column": "left",
         "print_segment": "left",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
@@ -8805,7 +8898,7 @@
         "صَلَّتِ الْأُسْرَةُ فِي الْمُصَلَّى.",
         "سَعِيدَةُ فِي الْمُصَلَّى تُصَلِّي."
       ],
-      "usage_note_ar": "«تُؤَدَّى» مَضَارِعٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الصَّلَاةُ» نَائِبُ فَاعِلٍ. وَفِي مِثَالِ الْعِيدِ «صَلَاةَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«مُصَلَّى» مَجْرُورٌ بِـ«فِي» بِكَسْرَةٍ مُقَدَّرَةٍ عَلَى الْأَلِفِ فِي الْأَمْثِلَةِ. وَفِي مِثَالِ الْأُسْرَةِ «الْأُسْرَةُ» فَاعِلٌ. وَيُرِيدُ الْمَطْبُوعُ بِالْمُصَلَّى مَكَانَ الصَّلَاةِ غَيْرَ الْمَسْجِدِ الدَّائِمِ، وَلَا يُخْلَطُ بِـ«مُصَلٍّ» الَّذِي يُؤَدِّي الصَّلَاةَ. «الْمَدْرَسَةِ» وَ«الْعِيدِ» مُضَافٌ إِلَيْهِ فِي تَرْكِيبِ «مُصَلَّى» مَعَهُمَا. وَفِي جُمْلَةِ الدَّرْسِ «سَعِيدَةُ» مُبْتَدَأٌ، وَ«الْمُصَلَّى» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ، وَ«تُصَلِّي» مُضَارِعٌ مُؤَنَّثٌ يَدُلُّ عَلَى فِعْلِهَا.",
+      "usage_note_ar": "«تُؤَدَّى» مَضَارِعٌ مَبْنِيٌّ لِلْمَجْهُولِ، وَ«الصَّلَاةُ» نَائِبُ فَاعِلٍ. وَفِي مِثَالِ الْعِيدِ «صَلَاةَ» مَفْعُولٌ بِهِ مُضَافٌ. وَ«مُصَلَّى» مَجْرُورٌ بِـ«فِي» وَعَلَامَةُ جَرِّهِ الْكَسْرَةُ الْمُقَدَّرَةُ عَلَى الْأَلِفِ فِي الْأَمْثِلَةِ. وَفِي مِثَالِ الْأُسْرَةِ «الْأُسْرَةُ» فَاعِلٌ. وَيُرِيدُ الْمَطْبُوعُ بِالْمُصَلَّى مَكَانَ الصَّلَاةِ غَيْرَ الْمَسْجِدِ الدَّائِمِ، وَلَا يُخْلَطُ بِـ«مُصَلٍّ» الَّذِي يُؤَدِّي الصَّلَاةَ. «الْمَدْرَسَةِ» وَ«الْعِيدِ» مُضَافٌ إِلَيْهِ فِي تَرْكِيبِ «مُصَلَّى» مَعَهُمَا. وَفِي جُمْلَةِ الدَّرْسِ «سَعِيدَةُ» مُبْتَدَأٌ، وَ«الْمُصَلَّى» مَجْرُورٌ بِكَسْرَةٍ مُقَدَّرَةٍ، وَ«تُصَلِّي» مُضَارِعٌ مُؤَنَّثٌ يَدُلُّ عَلَى فِعْلِهَا. وَرَدَ «الْمُصَلَّى» فِي تَدْرِيبِ الْوَحْدَةِ الرَّابِعَةِ لِتَعْيِينِ مَكَانِ قِرَاءَةِ الْقُرْآنِ، فَاسْمُ الْمَكَانِ لَا يَقْتَضِي أَنْ يَكُونَ النَّشَاطُ الْمَذْكُورُ صَلَاةً.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter2_secondary",
       "book_reference": {
@@ -8831,13 +8924,26 @@
           "printed_lesson_page": 32,
           "pdf_lesson_page": 54,
           "attribution_note": "Printed headword and contextual sense collated. Existing independently verified dictionary article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 71,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الْمُصَلَّى",
+          "attribution_note": "Independent noun label naming the illustrated location of an action in exercise 2 of lesson 32."
         }
       ],
       "sources": [
         "https://www.isalkini.com/6837/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=54",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلي"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صلي",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -8863,7 +8969,7 @@
         "print_column": "left",
         "print_segment": "top",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": false
@@ -9723,7 +9829,7 @@
         "أَسْكُنُ فِي شَقَّةٍ.",
         "أُرِيدُ شَقَّةً فِي الدَّوْرِ الثَّانِي."
       ],
-      "usage_note_ar": "«الشَّقَّةُ» بِفَتْحِ الشِّينِ مَسْكَنٌ فِي الدَّرْسِ؛ وَ«الشُّقَّةُ» بِالضَّمِّ قَدْ تَكُونُ قِطْعَةً مِنَ الثَّوْبِ، وَ«الشِّقَّةُ» بِالْكَسْرِ قَدْ تَكُونُ قِطْعَةً انْشَقَّتْ، وَ«الشَّقُّ» صَدْعٌ. فِي مِثَالِ الْمُعْجَمِ «الشُّقَقُ» فَاعِلٌ وَ«السَّكَنِيَّةُ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«شَقَّةً» فِي مِثَالِ الطَّلَبِ مَفْعُولٌ بِهِ.",
+      "usage_note_ar": "«الشَّقَّةُ» بِفَتْحِ الشِّينِ مَسْكَنٌ فِي الدَّرْسِ؛ وَ«الشُّقَّةُ» بِالضَّمِّ قَدْ تَكُونُ قِطْعَةً مِنَ الثَّوْبِ، وَ«الشِّقَّةُ» بِالْكَسْرِ قَدْ تَكُونُ قِطْعَةً انْشَقَّتْ، وَ«الشَّقُّ» صَدْعٌ. فِي مِثَالِ الْمُعْجَمِ «الشُّقَقُ» فَاعِلٌ وَ«السَّكَنِيَّةُ» نَعْتٌ مُفْرَدٌ مُؤَنَّثٌ لِجَمْعِ غَيْرِ الْعَاقِلِ. وَ«شَقَّةً» فِي مِثَالِ الطَّلَبِ مَفْعُولٌ بِهِ. فِي تَدْرِيبِ الْوَحْدَةِ الرَّابِعَةِ «الْخَامِسَةُ» سَاعَةُ الذَّهَابِ إِلَى الشَّقَّةِ، وَلَيْسَتْ رَقْمَ الشَّقَّةِ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter3_secondary",
       "book_reference": {
@@ -9751,13 +9857,26 @@
           "printed_lesson_page": 56,
           "pdf_lesson_page": 78,
           "attribution_note": "Printed headword and contextual sense collated. Existing article and ID retained."
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 69,
+          "printed_lesson_page": 90,
+          "pdf_lesson_page": 112,
+          "printed_headword": "الشَّقَّة",
+          "attribution_note": "Independent noun label beside a time cue in exercise 1 of lesson 32; the hour is not a grammatical modifier of this noun."
         }
       ],
       "sources": [
         "https://www.isalkini.com/6840/",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=257",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=78",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/شقق",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=112"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -9777,7 +9896,7 @@
         "print_column": "right",
         "print_segment": "right_bottom",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-15",
+        "checked_on": "2026-12-21",
         "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
