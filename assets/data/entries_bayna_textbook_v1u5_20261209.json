@@ -846,12 +846,11 @@
         "فَإِنْ يَكُنْ مِنْكُمْ مِائَةٌ صَابِرَةٌ يَغْلِبُوا مِائَتَيْنِ",
         "فِي الْكِتَابِ مِئَةُ صَفْحَةٍ.",
         "قَرَأْتُ مِئَةَ صَفْحَةٍ.",
-        "تَحَدَّثَ الْمُعَلِّمُ إِلَى مِئَةِ طَالِبٍ."
+        "تَحَدَّثَ الْمُعَلِّمُ إِلَى مِئَةِ طَالِبٍ.",
+        "١٠٠ كِيلٍ."
       ],
-      "usage_note_ar": "«مِئَةُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«رَجُلٍ» مُضَافٌ إِلَيْهِ. وَ«مِائَتَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَالْأَلِفُ فِي الرَّسْمِ «مِائَةٌ» لَا تُنْطَقُ.",
-      "additional_meanings_ar": [
-        "عَدَدٌ يُسَاوِي عَشْرَ عَشَرَاتٍ، وَيُرْمَزُ إِلَيْهِ بِـ«١٠٠»."
-      ],
+      "usage_note_ar": "«مِئَةُ» مُبْتَدَأٌ مُؤَخَّرٌ وَ«رَجُلٍ» مُضَافٌ إِلَيْهِ. وَ«مِائَتَيْنِ» مَفْعُولٌ بِهِ مَنْصُوبٌ بِالْيَاءِ لِأَنَّهُ مُثَنًّى. وَالْأَلِفُ فِي الرَّسْمِ «مِائَةٌ» لَا تُنْطَقُ. فِي الدَّرْسِ رُسِمَ الْعَدَدُ «١٠٠» لَا بِالْحُرُوفِ، وَ«كِيلٍ» مُضَافٌ إِلَيْهِ. وَفِي أَمْثِلَةِ الْكِتَابِ وَالصَّفْحَةِ وَالطَّالِبِ تَتَغَيَّرُ حَرَكَةُ «مِئَةٍ» بِحَسَبِ الْمَوْقِعِ: «مِئَةُ صَفْحَةٍ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«مِئَةَ صَفْحَةٍ» مَفْعُولٌ بِهِ، وَ«مِئَةِ طَالِبٍ» مَجْرُورٌ بِـ«إِلَى».",
+      "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
         "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
@@ -864,7 +863,11 @@
         "pdf_glossary_page": 258,
         "printed_lesson_page": 110,
         "pdf_lesson_page": 132,
-        "attribution_note": "The index prints مِئَة. The lesson gives the number as digits ١٠٠ with the unit of mass; it does not spell the full number there."
+        "attribution_note": "The index prints مِئَة. The lesson gives the number as digits ١٠٠ with the unit of mass; it does not spell the full number there.",
+        "verified_textbook_lesson_page": 110,
+        "verified_textbook_pdf_page": 132,
+        "verified_textbook_witness_type": "numeric_dialogue_example",
+        "verified_numeric_witness": "١٠٠ كِيلٍ"
       },
       "book_references": [
         {
@@ -879,7 +882,11 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 110,
           "pdf_lesson_page": 132,
-          "attribution_note": "The index prints مِئَة. The lesson gives the number as digits ١٠٠ with the unit of mass; it does not spell the full number there."
+          "attribution_note": "The index prints مِئَة. The lesson gives the number as digits ١٠٠ with the unit of mass; it does not spell the full number there.",
+          "verified_textbook_lesson_page": 110,
+          "verified_textbook_pdf_page": 132,
+          "verified_textbook_witness_type": "numeric_dialogue_example",
+          "verified_numeric_witness": "١٠٠ كِيلٍ"
         }
       ],
       "sources": [
@@ -888,7 +895,10 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المِئَةُ?exact_search=true",
         "https://ablibrary.net/book_content/b/11419/511?lang=ar",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مئي",
-        "https://quran.com/8/66"
+        "https://quran.com/8/66",
+        "https://archive.org/download/12383/12383.pdf#page=300",
+        "https://quran.com/ar/al-anfal/66",
+        "https://www.arabicacademy.gov.eg/ar/محرك-البحث/الْمِئَةُ?exact_search=true"
       ],
       "source_group": "print_textbook_index_independent_article",
       "example_evidence": [
@@ -896,7 +906,8 @@
         "printed_quran_excerpt",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
-        "editorial_example_i3rab_reviewed"
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
       ],
       "source_provenance": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
@@ -917,8 +928,8 @@
         "print_column": "right",
         "print_segment": "right",
         "status": "printed_headword_visually_verified_editorial_article_reviewed",
-        "checked_on": "2026-12-16",
-        "examples_status": "printed_examples_visually_checked_and_editorial_examples_i3rab_reviewed",
+        "checked_on": "2026-12-21",
+        "examples_status": "printed_dictionary_textbook_and_editorial_examples_reviewed",
         "evidence_scope": "standalone_headword_gloss_and_attributed_examples",
         "editorial_case_ending_not_printed": true
       }
@@ -942,9 +953,10 @@
         "أَكَلْنَا الْغَدَاءَ فِي الْمَطْعَمِ.",
         "أَكْرَمَنَا الْمُضِيفُ.",
         "لَدَيْنَا ضُيُوفٌ الْيَوْمَ.",
-        "قَدَّمَ الْمُضِيفُ لَنَا طَعَامًا."
+        "قَدَّمَ الْمُضِيفُ لَنَا طَعَامًا.",
+        "لَدَيْنَا ضُيُوفٌ."
       ],
-      "usage_note_ar": "لَا تَأْتِي «نَا» وَحْدَهَا فِي الْجُمْلَةِ، بَلْ تَتَّصِلُ بِمَا قَبْلَهَا. وَيَخْتَلِفُ مَحَلُّهَا بِاخْتِلَافِ وَظِيفَتِهَا، فَلَا نُعْرِبُهَا فَاعِلًا فِي كُلِّ مَوْضِعٍ.",
+      "usage_note_ar": "لَا تَأْتِي «نَا» وَحْدَهَا فِي الْجُمْلَةِ، بَلْ تَتَّصِلُ بِمَا قَبْلَهَا. وَيَخْتَلِفُ مَحَلُّهَا بِاخْتِلَافِ وَظِيفَتِهَا، فَلَا نُعْرِبُهَا فَاعِلًا فِي كُلِّ مَوْضِعٍ. فِي «لَدَيْنَا ضُيُوفٌ» «لَدَى» ظَرْفٌ مُضَافٌ، وَ«نَا» فِي مَحَلِّ جَرٍّ بِالْإِضَافَةِ، وَ«ضُيُوفٌ» مُبْتَدَأٌ مُؤَخَّرٌ. وَفِي «أَكَلْنَا الْغَدَاءَ» «نَا» فَاعِلٌ وَ«الْغَدَاءَ» مَفْعُولٌ بِهِ. وَفِي «أَكْرَمَنَا الْمُضِيفُ» «نَا» مَفْعُولٌ بِهِ وَ«الْمُضِيفُ» فَاعِلٌ. وَفِي «قَدَّمَ الْمُضِيفُ لَنَا طَعَامًا» «نَا» مَجْرُورَةٌ بِاللَّامِ. وَ«نَحْنُ» ضَمِيرٌ مُنْفَصِلٌ لَا يَحِلُّ مَحَلَّ «نَا» فِي تَرْكِيبٍ وَاحِدٍ.",
       "additional_meanings_ar": [],
       "book_reference": {
         "source_type": "print_textbook_index_position",
@@ -958,7 +970,11 @@
         "pdf_glossary_page": 258,
         "printed_lesson_page": 114,
         "pdf_lesson_page": 136,
-        "attribution_note": "The wife says that they have guests: لَدَيْنَا. The source index specifies the attached first-person plural pronoun. Other lesson-like examples are editorial."
+        "attribution_note": "The wife says that they have guests: لَدَيْنَا. The source index specifies the attached first-person plural pronoun. Other lesson-like examples are editorial.",
+        "verified_textbook_lesson_page": 114,
+        "verified_textbook_pdf_page": 136,
+        "verified_textbook_witness_type": "dialogue_example",
+        "verified_lesson_phrase": "لَدَيْنَا ضُيُوفٌ."
       },
       "book_references": [
         {
@@ -973,15 +989,28 @@
           "pdf_glossary_page": 258,
           "printed_lesson_page": 114,
           "pdf_lesson_page": 136,
-          "attribution_note": "The wife says that they have guests: لَدَيْنَا. The source index specifies the attached first-person plural pronoun. Other lesson-like examples are editorial."
+          "attribution_note": "The wife says that they have guests: لَدَيْنَا. The source index specifies the attached first-person plural pronoun. Other lesson-like examples are editorial.",
+          "verified_textbook_lesson_page": 114,
+          "verified_textbook_pdf_page": 136,
+          "verified_textbook_witness_type": "dialogue_example",
+          "verified_lesson_phrase": "لَدَيْنَا ضُيُوفٌ."
         }
       ],
       "sources": [
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=136",
-        "https://ablibrary.net/book_content/b/11416/234"
+        "https://ablibrary.net/book_content/b/11416/234",
+        "https://archive.org/download/12383/12383.pdf#page=391",
+        "https://drive.uqu.edu.sa/_/samunshi/files/شرح%20ابن%20عقيل%20-%20الجزء%20الأول.pdf#page=93"
       ],
-      "source_group": "print_textbook_index_independent_article"
+      "source_group": "print_textbook_index_independent_article",
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_example"
+      ]
     }
   ]
 }
