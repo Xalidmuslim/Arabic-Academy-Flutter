@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(52));
+    expect(ids, hasLength(60));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -106,6 +106,36 @@ void main() {
       expect(ref['printed_lesson_page'], offset < 3 ? 145 : 146);
       expect(ref['pdf_lesson_page'], offset < 3 ? 167 : 168);
       expect(ref['printed_exercise_number'], offset < 3 ? 2 : 4);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
+      expect(ref.containsKey('verified_lesson_phrase'), isFalse);
+    }
+    const verbForms = <String, (String, String?)>{
+      'l1u4_012': ('يَسْتَيْقِظُ', 'اِسْتَيْقِظْ'),
+      'demo31': ('يَقْرَأُ', 'اِقْرَأْ'),
+      'l1u4_016': ('يَكْنُسُ', 'اُكْنُسْ'),
+      'l1u4_017': ('يَغْسِلُ', 'اِغْسِلْ'),
+      'l1u5_025': ('يَأْكُلُ', 'كُلْ'),
+      'l1u3_033': ('يُشَاهِدُ', 'شَاهِدْ'),
+      'level1_topic1_033': ('يَسْتَمِعُ', 'اِسْتَمِعْ'),
+      'l1u2_036': ('تُصَلِّي', null),
+    };
+    expect(ids, containsAll(verbForms.keys));
+    for (final (offset, e) in verbForms.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
+            ref['verified_textbook_witness_type'] ==
+                'verified_grammar_table_forms',
+      );
+      expect(ref['index'], 76 + offset);
+      expect(ref['printed_lesson_page'], 147);
+      expect(ref['pdf_lesson_page'], 169);
+      expect(ref['printed_grammar_table_row'], offset < 7 ? 5 : 1);
+      expect(ref['printed_present_form'], e.value.$1);
+      expect(ref['printed_imperative_form'], e.value.$2);
+      expect(ref['printed_exercise_number'], offset < 6 ? 5 : null);
       expect(ref.containsKey('printed_glossary_position'), isFalse);
       expect(ref.containsKey('verified_lesson_phrase'), isFalse);
     }

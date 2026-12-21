@@ -34,8 +34,9 @@ class Print48(unittest.TestCase):
             self.assertEqual(e["source_provenance"]["printed_page"],48)
             self.assertEqual(e["example_evidence"].count("printed_source_example"),3)
         legacy = next(x for x in self.rows("entries.json") if x["id"] == "level1_topic1_033")
-        old, ref = legacy["book_references"]
-        self.assertEqual(old, legacy["book_reference"])
+        self.assertIn(legacy["book_reference"], legacy["book_references"])
+        ref, = (r for r in legacy["book_references"] if
+                (r.get("book"), r.get("part"), r.get("chapter"), r.get("index")) == (2, 1, 3, 49))
         self.assertEqual(ref["source_type"], "print_textbook_index_position")
         self.assertEqual((ref["book"], ref["part"], ref["chapter"], ref["index"]), (2, 1, 3, 49))
         self.assertEqual((ref["printed_glossary_position"], ref["pdf_glossary_page"],
