@@ -5385,9 +5385,10 @@
         "وَضَعَ الْكِتَابَ عَلَى الطَّاوِلَةِ.",
         "وَضَعْتُ الْقَلَمَ فِي الْحَقِيبَةِ.",
         "ضَعِ الْهَاتِفَ بِجَانِبِ الْكِتَابِ.",
+        "ضَعِ الْمُنَبِّهَ بِجَانِبِكَ.",
         "وَضَعَتِ الْمَدْرَسَةُ قَوَاعِدَ بَسِيطَةً."
       ],
-      "usage_note_ar": "تُحْذَفُ الْوَاوُ فِي «يَضَعُ» وَ«ضَعْ». وَفِي «ضَعِ الْهَاتِفَ» كُسِرَ آخِرُ الْأَمْرِ عِنْدَ الْوَصْلِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَ«رَفَعَ» ضِدُّهُ عِنْدَ إِنْزَالِ الشَّيْءِ، لَا فِي كُلِّ مَعَانِيهِ.",
+      "usage_note_ar": "تُحْذَفُ الْوَاوُ فِي «يَضَعُ» وَ«ضَعْ». وَفِي «ضَعِ الْهَاتِفَ» كُسِرَ آخِرُ الْأَمْرِ عِنْدَ الْوَصْلِ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ. وَ«رَفَعَ» ضِدُّهُ عِنْدَ إِنْزَالِ الشَّيْءِ، لَا فِي كُلِّ مَعَانِيهِ. فِي حِوَارِ الدَّرْسِ «ضَعِ» فِعْلُ أَمْرٍ مَبْنِيٌّ عَلَى السُّكُونِ، وَالْكَسْرَةُ عَارِضَةٌ لِلتَّخَلُّصِ مِنِ الْتِقَاءِ السَّاكِنَيْنِ فِي الْوَصْلِ. «الْمُنَبِّهَ» مَفْعُولٌ بِهِ، وَالْبَاءُ حَرْفُ جَرٍّ، وَ«جَانِبِ» اسْمٌ مَجْرُورٌ مُضَافٌ إِلَى كَافِ الْخِطَابِ. وَفِي جَدْوَلِ الدَّرْسِ الْأَمْرُ مُفْرَدًا «ضَعْ». «جَعَلَ» مُرَادِفٌ هُنَا إِذَا ذُكِرَ تَعْيِينُ الْمَكَانِ، وَ«سَنَّ» يُنَاسِبُ وَضْعَ قَاعِدَةٍ لِيُعْمَلَ بِهَا، لَا وَضْعَ شَيْءٍ فِي مَكَانٍ.",
       "additional_meanings_ar": [
         "أَقَرَّ قَاعِدَةً أَوْ أَنْشَأَ نِظَامًا لِيُعْمَلَ بِهِ."
       ],
@@ -5397,7 +5398,9 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/وضع",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=218",
         "https://archive.org/download/lis_ln13/lisanerab_ln1304_1.pdf#page=65",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/وضع",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=167",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=169"
       ],
       "book_reference": {
         "book": 1,
@@ -5427,7 +5430,12 @@
           "printed_lesson_page": 136,
           "pdf_lesson_page": 158,
           "printed_headword": "وَضَعَ / يَضَعُ",
-          "attribution_note": "The speaker uses the imperative ضَعْ with the alarm clock. The index gives past and present; the earlier chapter reference stays."
+          "attribution_note": "The speaker uses the imperative ضَعْ with the alarm clock. The index gives past and present; the earlier chapter reference stays.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "ضَعِ الْمُنَبِّهَ بِجَانِبِكَ.",
+          "verified_additional_lesson_page": 147,
+          "verified_additional_pdf_page": 169,
+          "verified_grammar_table_imperative": "ضَعْ"
         },
         {
           "source_type": "print_textbook_index_position",
@@ -5444,6 +5452,13 @@
           "printed_lesson_page": 47,
           "pdf_lesson_page": 65
         }
+      ],
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
+        "editorial_example_i3rab_reviewed"
       ]
     },
     {
@@ -15425,6 +15440,7 @@
         "لِمِثْلِ هَذَا فَلْيَعْمَلِ الْعَامِلُونَ",
         "أَعْمَلُ فِي الْمُسْتَشْفَى.",
         "يَعْمَلُ أَخِي لَيْلًا.",
+        "أَعْمَلُ فِي اللَّيْلِ.",
         "عَمِلَتْ مَرْيَمُ خَيْرًا."
       ],
       "synonyms": [
@@ -15434,7 +15450,7 @@
       "antonyms": [
         "تَوَقَّفَ عَنِ الْعَمَلِ: فِي مُقَابَلَةِ الِاسْتِمْرَارِ."
       ],
-      "usage_note_ar": "«سَاعَةً» تَمْيِيزٌ لِـ«كَمْ»، وَ«فِي الْيَوْمِ» يُعَيِّنُ الْمُدَّةَ. وَ«مَاذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْآنَ» ظَرْفٌ. وَ«الْأُمُّ» فَاعِلٌ. وَ«الْعَامِلُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ فِي الشَّاهِدِ.",
+      "usage_note_ar": "«سَاعَةً» تَمْيِيزٌ لِـ«كَمْ»، وَ«فِي الْيَوْمِ» يُعَيِّنُ الْمُدَّةَ. وَ«مَاذَا» فِي مَحَلِّ نَصْبٍ مَفْعُولٌ بِهِ، وَ«الْآنَ» ظَرْفٌ. وَ«الْأُمُّ» فَاعِلٌ. وَ«الْعَامِلُونَ» فَاعِلٌ مَرْفُوعٌ بِالْوَاوِ فِي الشَّاهِدِ. فِي قَوْلِ الْمُتَكَلِّمِ «أَعْمَلُ فِي اللَّيْلِ» لَا مَفْعُولَ بِهِ مَذْكُورٌ؛ لِأَنَّ الْمُرَادَ الْإِخْبَارُ عَنْ زَمَنِ الْعَمَلِ. «فِي اللَّيْلِ» جَارٌّ وَمَجْرُورٌ. أَمَّا فِي «عَمِلَتْ مَرْيَمُ خَيْرًا» فَـ«خَيْرًا» مَفْعُولٌ بِهِ.",
       "additional_meanings_ar": [
         "قَامَ بِمَهَمَّةٍ أَوْ أَدَّى عَمَلًا."
       ],
@@ -15470,7 +15486,9 @@
           "printed_lesson_page": 136,
           "pdf_lesson_page": 158,
           "printed_headword": "عَمِلَ / يَعْمَلُ",
-          "attribution_note": "The speaker works at night. The index lists the past and present pair."
+          "attribution_note": "The speaker works at night. The index lists the past and present pair.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "أَعْمَلُ فِي اللَّيْلِ."
         }
       ],
       "source_group": "book1_chapter4_secondary",
@@ -15478,7 +15496,9 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=158",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/عمل",
-        "https://quran.com/37/61"
+        "https://quran.com/37/61",
+        "https://archive.org/download/12383/12383.pdf#page=242",
+        "https://archive.org/download/12383/12383.pdf#page=243"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -15487,6 +15507,7 @@
         "printed_quran_full_verse",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ],
       "source_provenance": {
@@ -23814,13 +23835,14 @@
         "سَافَرَتِ الْأُسْرَةُ إِلَى مَكَّةَ.",
         "تَقَعُ الْكَعْبَةُ فِي مَكَّةَ الْمُكَرَّمَةِ.",
         "هَذِهِ مَكَّةُ.",
+        "لِمَاذَا أَنْتَ مُسَافِرٌ إِلَى مَكَّةَ؟",
         "أَسْكُنُ فِي مَكَّةَ."
       ],
       "synonyms": [
         "بَكَّةُ: اسْمٌ مَذْكُورٌ فِي الْمَطْبُوعِ مَعَ اخْتِلَافِ التَّفْسِيرِ فِي مَدْلُولِهِ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«أَوَّلَ» اسْمُ «إِنَّ» وَهُوَ مُضَافٌ إِلَى «بَيْتٍ». وَجُمْلَةُ «وُضِعَ لِلنَّاسِ» نَعْتٌ لِـ«بَيْتٍ»، وَاللَّامُ فِي «لَلَّذِي» لِلتَّوْكِيدِ، وَ«بِبَكَّةَ» فِي صِلَةِ الْمَوْصُولِ. وَ«مَكَّةَ» مَجْرُورَةٌ بِالْفَتْحَةِ بَعْدَ «إِلَى» وَ«فِي»، وَ«مَكَّةُ» فِي الْجُمْلَةِ الْإِشَارِيَّةِ خَبَرٌ. وَالْمَطْبُوعُ يَذْكُرُ «بَكَّةَ» اسْمًا لَهَا، وَفِي التَّفْسِيرِ أَقْوَالٌ فِي تَعْيِينِ مَدْلُولِ «بَكَّةَ». وَفِي «مَكَّةَ الْمُكَرَّمَةِ» الْمَوْصُوفُ مَجْرُورٌ بِالْفَتْحَةِ وَالنَّعْتُ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي «أَسْكُنُ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنَا». وَمِنْ أَقْوَالِ التَّفْسِيرِ أَنَّ «بَكَّةَ» اسْمٌ لِمَوْضِعِ الْبَيْتِ لَا لِكُلِّ الْبَلَدِ.",
+      "usage_note_ar": "«أَوَّلَ» اسْمُ «إِنَّ» وَهُوَ مُضَافٌ إِلَى «بَيْتٍ». وَجُمْلَةُ «وُضِعَ لِلنَّاسِ» نَعْتٌ لِـ«بَيْتٍ»، وَاللَّامُ فِي «لَلَّذِي» لِلتَّوْكِيدِ، وَ«بِبَكَّةَ» فِي صِلَةِ الْمَوْصُولِ. وَ«مَكَّةَ» مَجْرُورَةٌ بِالْفَتْحَةِ بَعْدَ «إِلَى» وَ«فِي»، وَ«مَكَّةُ» فِي الْجُمْلَةِ الْإِشَارِيَّةِ خَبَرٌ. وَالْمَطْبُوعُ يَذْكُرُ «بَكَّةَ» اسْمًا لَهَا، وَفِي التَّفْسِيرِ أَقْوَالٌ فِي تَعْيِينِ مَدْلُولِ «بَكَّةَ». وَفِي «مَكَّةَ الْمُكَرَّمَةِ» الْمَوْصُوفُ مَجْرُورٌ بِالْفَتْحَةِ وَالنَّعْتُ مَجْرُورٌ بِالْكَسْرَةِ. وَفِي «أَسْكُنُ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنَا». وَمِنْ أَقْوَالِ التَّفْسِيرِ أَنَّ «بَكَّةَ» اسْمٌ لِمَوْضِعِ الْبَيْتِ لَا لِكُلِّ الْبَلَدِ. فِي سُؤَالِ الدَّرْسِ «مُسَافِرٌ» خَبَرٌ مَرْفُوعٌ، وَ«مَكَّةَ» اسْمٌ مَجْرُورٌ بِـ«إِلَى»، وَعَلَامَةُ جَرِّهِ الْفَتْحَةُ لِمَنْعِ الصَّرْفِ. وَفِي «مَكَّةَ الْمُكَرَّمَةِ» النَّعْتُ مَجْرُورٌ بِالْكَسْرَةِ مَعَ أَنَّ الْعَلَمَ مَجْرُورٌ بِالْفَتْحَةِ.",
       "additional_meanings_ar": [
         "مَدِينَةٌ فِي الْمَمْلَكَةِ الْعَرَبِيَّةِ السُّعُودِيَّةِ، فِيهَا الْكَعْبَةُ وَالْمَسْجِدُ الْحَرَامُ."
       ],
@@ -23849,7 +23871,11 @@
           "printed_lesson_page": 138,
           "pdf_lesson_page": 160,
           "printed_headword": "مَكَّةُ",
-          "attribution_note": "The traveller says he is going to Mecca; the name is governed by إِلَى in the dialogue."
+          "attribution_note": "The traveller says he is going to Mecca; the name is governed by إِلَى in the dialogue.",
+          "verified_textbook_witness_type": "verified_lesson_model",
+          "verified_lesson_phrase": "لِمَاذَا أَنْتَ مُسَافِرٌ إِلَى مَكَّةَ؟",
+          "verified_lesson_model_printed_page": 145,
+          "verified_lesson_model_pdf_page": 167
         },
         {
           "source_type": "print_textbook_lesson_word",
@@ -23871,13 +23897,17 @@
         "https://saudipedia.com/المسجد-الحرام",
         "https://quran.com/3/96",
         "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya96.html",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=87"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=87",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=167",
+        "https://archive.org/download/12383/12383.pdf#page=336",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=168"
       ],
       "example_evidence": [
         "printed_quran_excerpt",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ],
       "source_provenance": {
@@ -23920,13 +23950,14 @@
         "سَافَرْنَا إِلَى الْمَدِينَةِ.",
         "وَصَلَتِ الْحَافِلَةُ إِلَى الْمَدِينَةِ الْمُنَوَّرَةِ.",
         "فِي الْمَدِينَةِ الْمُنَوَّرَةِ الْمَسْجِدُ النَّبَوِيُّ.",
+        "أَنَا مُسَافِرٌ إِلَى الْمَدِينَةِ.",
         "أَسْكُنُ فِي الْمَدِينَةِ الْمُنَوَّرَةِ."
       ],
       "synonyms": [
         "طَابَةُ: اِسْمٌ آخَرُ لِلْمَدِينَةِ الْمُنَوَّرَةِ، ثَبَتَ فِي صَحِيحِ مُسْلِمٍ."
       ],
       "antonyms": [],
-      "usage_note_ar": "«الْمَدِينَةُ» عِنْدَ الْإِطْلَاقِ فِي هَذَا الدَّرْسِ اسْمُ الْمَدِينَةِ الْمُنَوَّرَةِ، وَلَيْسَتْ هِيَ «مَدِينَةٌ» بِالْمَعْنَى الْعَامِّ. وَ«يَثْرِبُ» تَسْمِيَةٌ تَارِيخِيَّةٌ وَرَدَتْ فِي الْقُرْآنِ؛ وَنَقَلَ الطَّبَرِيُّ أَنَّ الْمَدِينَةَ فِي نَاحِيَةٍ مِنْ يَثْرِبَ. فِي مِثَالَيِ السَّفَرِ وَالْوُصُولِ «الْمَدِينَةِ» مَجْرُورَةٌ بِـ«إِلَى»، وَفِي مِثَالَيِ الْمَسْجِدِ وَالسَّكَنِ بِـ«فِي»، وَ«الْمُنَوَّرَةِ» نَعْتٌ مَجْرُورٌ. «الْمَسْجِدُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«النَّبَوِيُّ» نَعْتٌ مَرْفُوعٌ، وَ«فِي الْمَدِينَةِ» خَبَرٌ مُقَدَّمٌ. وَفِي «أَسْكُنُ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنَا».",
+      "usage_note_ar": "«الْمَدِينَةُ» عِنْدَ الْإِطْلَاقِ فِي هَذَا الدَّرْسِ اسْمُ الْمَدِينَةِ الْمُنَوَّرَةِ، وَلَيْسَتْ هِيَ «مَدِينَةٌ» بِالْمَعْنَى الْعَامِّ. وَ«يَثْرِبُ» تَسْمِيَةٌ تَارِيخِيَّةٌ وَرَدَتْ فِي الْقُرْآنِ؛ وَنَقَلَ الطَّبَرِيُّ أَنَّ الْمَدِينَةَ فِي نَاحِيَةٍ مِنْ يَثْرِبَ. فِي مِثَالَيِ السَّفَرِ وَالْوُصُولِ «الْمَدِينَةِ» مَجْرُورَةٌ بِـ«إِلَى»، وَفِي مِثَالَيِ الْمَسْجِدِ وَالسَّكَنِ بِـ«فِي»، وَ«الْمُنَوَّرَةِ» نَعْتٌ مَجْرُورٌ. «الْمَسْجِدُ» مُبْتَدَأٌ مُؤَخَّرٌ، وَ«النَّبَوِيُّ» نَعْتٌ مَرْفُوعٌ، وَ«فِي الْمَدِينَةِ» خَبَرٌ مُقَدَّمٌ. وَفِي «أَسْكُنُ» الْفَاعِلُ ضَمِيرٌ مُسْتَتِرٌ تَقْدِيرُهُ «أَنَا». «مُسَافِرٌ» خَبَرٌ مَرْفُوعٌ، وَ«الْمَدِينَةِ» مَجْرُورَةٌ بِـ«إِلَى» وَعَلَامَةُ جَرِّهَا الْكَسْرَةُ. «الْمَدِينَةُ» فِي هَذَا الدَّرْسِ عَلَمٌ، وَلَيْسَ الْمُرَادُ أَيَّ مَدِينَةٍ. وَفِي التَّمْرِينِ تُطْلَقُ التَّسْمِيَةُ الْمُخْتَصَرَةُ عَلَى صُورَةِ الْمَسْجِدِ النَّبَوِيِّ.",
       "additional_meanings_ar": [],
       "source_group": "book1_chapter6_secondary",
       "book_reference": {
@@ -23953,7 +23984,9 @@
           "printed_lesson_page": 138,
           "pdf_lesson_page": 160,
           "printed_headword": "الْمَدِينَةُ (الْمُنَوَّرَةُ)",
-          "attribution_note": "The speaker says he is going to الْمَدِينَة in the dialogue; the index gives the longer proper name in parentheses."
+          "attribution_note": "The speaker says he is going to الْمَدِينَة in the dialogue; the index gives the longer proper name in parentheses.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "أَنَا مُسَافِرٌ إِلَى الْمَدِينَةِ."
         },
         {
           "source_type": "print_textbook_lesson_word",
@@ -23975,12 +24008,16 @@
         "https://saudipedia.com/المدينة-المنورة",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=87",
         "https://sunnah.com/muslim/15/561",
-        "https://quran.ksu.edu.sa/tafseer/tabary/sura33-aya13.html"
+        "https://quran.ksu.edu.sa/tafseer/tabary/sura33-aya13.html",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=167",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=168",
+        "https://saudipedia.com/المسجد-النبوي"
       ],
       "example_evidence": [
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ]
     },
