@@ -23,8 +23,8 @@ class Topic4TimeAndTransport(unittest.TestCase):
                 self.assertEqual((ref['printed_glossary_position'], ref['pdf_glossary_page'],
                                   ref['pdf_lesson_page'], ref['pdf_alphabetical_index_page']),
                                  (position, 257, lesson, 264))
-                self.assertEqual(e['examples_ar'][-1], N(sentence))
-                self.assertEqual(e['example_evidence'][-1], 'printed_textbook_example')
+                original = e['examples_ar'].index(N(sentence))
+                self.assertEqual(e['example_evidence'][original], 'printed_textbook_example')
                 self.assertEqual(len(e['examples_ar']), len(e['example_evidence']))
                 self.assertEqual(e['antonyms'], [])
                 for line in [e['meaning_ar'], e['usage_note_ar'], *e['grammar'],
