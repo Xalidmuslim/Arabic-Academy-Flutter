@@ -46,6 +46,10 @@ void main() {
           'l1u5_035',
           'bayna_textbook_v1u1_037',
           'bayna_textbook_v1u3_033',
+          'bayna_print37_20261206_008',
+          'bayna_textbook_v1u4_010',
+          'l1u3_040',
+          'l1u4_012',
         ]),
       );
       expect(
