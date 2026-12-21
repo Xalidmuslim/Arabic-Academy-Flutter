@@ -91,11 +91,35 @@ void main() {
     expect(words.map((w) => w.id), containsAll(housingFormulaIds));
     expect(catalog.coveredPositions(1, 3), 52);
     const prayerFormulaPositions = {4, 5, 7, 11, 24, 31, 32};
+    const studyFormulaPositions = {11, 13, 25, 31, 32, 33, 39, 42};
+    expect(catalog.topic(1, 7), hasLength(33));
+    expect(catalog.coveredPositions(1, 7), 42);
+    for (final position in studyFormulaPositions) {
+      final phrases = words.where(
+        (w) => w.bookReferences.any(
+          (ref) =>
+              isVerifiedTextbookReference(ref) &&
+              ref['book'] == 1 &&
+              ref['chapter'] == 7 &&
+              ref['printed_glossary_position'] == position,
+        ),
+      );
+      expect(phrases, isNotEmpty);
+      expect(
+        catalog
+            .topic(1, 7)
+            .map((w) => w.id)
+            .toSet()
+            .intersection(phrases.map((w) => w.id).toSet()),
+        isEmpty,
+      );
+    }
     bool excluded(int volume, int chapter, Object? position) =>
         volume == 1 &&
         ((chapter == 2 && familyFormulaPositions.contains(position)) ||
             (chapter == 3 && housingFormulaPositions.contains(position)) ||
-            (chapter == 6 && prayerFormulaPositions.contains(position)));
+            (chapter == 6 && prayerFormulaPositions.contains(position)) ||
+            (chapter == 7 && studyFormulaPositions.contains(position)));
 
     final seenPositions = <String>{};
     for (final volume in catalog.chapters.entries) {
@@ -155,7 +179,10 @@ void main() {
     expect(
       seenPositions.length,
       greaterThanOrEqualTo(
-        3261 - housingFormulaPositions.length - prayerFormulaPositions.length,
+        3261 -
+            housingFormulaPositions.length -
+            prayerFormulaPositions.length -
+            studyFormulaPositions.length,
       ),
     );
   });

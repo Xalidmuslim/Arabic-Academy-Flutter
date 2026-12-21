@@ -36,7 +36,16 @@ class Print45(unittest.TestCase):
             e=self.row(filename,k)
             self.assertEqual(e['source_provenance']['printed_page'],45)
             self.assertEqual(e['example_evidence'].count('printed_source_example'),int(is_verb))
-            self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed')
+            if k == 'l1u7_021':
+                self.assertEqual(e['example_evidence'][-2:], [
+                    'editorial_example_i3rab_reviewed', 'printed_textbook_example',
+                ])
+                lesson, = (r for r in e['book_references']
+                           if r['source_type'] == 'print_textbook_index_position')
+                self.assertEqual(lesson['pdf_lesson_page'], 190)
+                self.assertEqual(e['examples_ar'][-1], lesson['verified_lesson_phrase'])
+            else:
+                self.assertEqual(e['example_evidence'][-1],'editorial_example_i3rab_reviewed')
             if not is_verb:
                 self.assertEqual(e['source_provenance']['cross_reference'],'اسْتَرَاحَ')
 
