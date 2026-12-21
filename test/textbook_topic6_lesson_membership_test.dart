@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(100));
+    expect(ids, hasLength(111));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -272,6 +272,50 @@ void main() {
       } else {
         expect(ref['verified_lesson_phrase'], isNotEmpty);
       }
+    }
+    const lexicalExercise = <String, (int, int, String)>{
+      'l1u5_005': (3, 1, 'عَشَاء'),
+      'l1u5_004': (3, 3, 'غَدَاء'),
+      'l1u5_003': (3, 4, 'فَطُور'),
+      'demo6': (5, 4, 'مُدَرِّس'),
+      'l1u5_011': (6, 1, 'سَلَطَة'),
+      'l1u5_007': (6, 2, 'دَجَاج'),
+      'l1u5_006': (6, 3, 'لَحْم'),
+      'l1u5_010': (6, 4, 'سَمَك'),
+    };
+    expect(ids, containsAll(lexicalExercise.keys));
+    for (final (offset, e) in lexicalExercise.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (r) => r['book'] == 1 && r['chapter'] == 6 &&
+            r['index'] == 124 + offset,
+      );
+      expect(ref['pdf_lesson_page'], 164);
+      expect(ref['printed_lesson_page'], 142);
+      expect(ref['printed_exercise_number'], 2);
+      expect(ref['printed_exercise_row'], e.value.$1);
+      expect(ref['printed_column_from_right'], e.value.$2);
+      expect(ref['printed_lesson_label'], e.value.$3);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
+      expect(ref.containsKey('verified_lesson_phrase'), isFalse);
+    }
+    const finalParticles = <String, (int, String)>{
+      'l1u7_029': (176, 'فِي'),
+      'l1u4_032': (178, 'مِنْ'),
+      'l1u3_044': (178, 'أَيِّ'),
+    };
+    expect(ids, containsAll(finalParticles.keys));
+    for (final (offset, e) in finalParticles.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (r) => r['book'] == 1 && r['chapter'] == 6 &&
+            r['index'] == 132 + offset,
+      );
+      expect(ref['pdf_lesson_page'], e.value.$1);
+      expect(ref['printed_lesson_page'], e.value.$1 - 22);
+      expect(ref['printed_lesson_label'], e.value.$2);
+      expect(ref['verified_lesson_phrase'], isNotEmpty);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
     }
     final k = words.singleWhere((w) => w.id == 'l1u6_027');
     final kref = k.bookReferences.singleWhere(
