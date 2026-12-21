@@ -11,7 +11,7 @@ class Topic4LessonOrdinals(unittest.TestCase):
         cards = {e['id']:e for unit in (3,6) for e in json.loads(
             (ROOT / f'entries_bayna_textbook_v1u{unit}_20261209.json').read_text())['entries']}
         expected = (
-            ('bayna_textbook_v1u3_020',56,111,{3,5},'أَسْتَيْقِظُ السَّاعَةَ الْخَامِسَةَ.','printed_textbook_example'),
+            ('bayna_textbook_v1u3_020',56,111,{3,5,6},'أَسْتَيْقِظُ السَّاعَةَ الْخَامِسَةَ.','printed_textbook_example'),
             ('bayna_textbook_v1u6_014',57,115,{3,6},'أَذْهَبُ السَّاعَةَ السَّادِسَةَ.','editorial_example_i3rab_reviewed'),
             ('bayna_textbook_v1u6_020',58,118,{6},'أَذْهَبُ السَّاعَةَ الْعَاشِرَةَ.','textbook_source_example'),
         )
