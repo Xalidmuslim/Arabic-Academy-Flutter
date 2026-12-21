@@ -23,11 +23,19 @@ class Topic4LessonOrdinals(unittest.TestCase):
                                  (1,idx,pdf-22,pdf))
                 self.assertEqual(r['source_type'],'print_textbook_lesson_word')
                 self.assertFalse(any('glossary' in k for k in r))
-                self.assertEqual({q['chapter'] for q in e['book_references'] if q != r},previous)
+                other_topics = {q['chapter'] for q in e['book_references']
+                                if q['book'] == 1 and q != r}
+                self.assertTrue(previous <= other_topics)
+                study, = (q for q in e['book_references']
+                          if q['book'] == 1 and q['chapter'] == 7)
+                self.assertEqual(study['source_type'], 'print_textbook_lesson_word')
+                self.assertEqual(study['pdf_lesson_page'], 193)
                 self.assertEqual(e['example_evidence'][e['examples_ar'].index(normalize('NFC',sample))],example_source)
                 self.assertEqual(len(e['examples_ar']),len(e['example_evidence']))
                 for s in (*e['examples_ar'],*e['grammar'],*e['additional_meanings_ar'],e['meaning_ar'],e['usage_note_ar']):
                     self.assertEqual(normalize('NFC',s),s)
                     self.assertNotRegex(s,r'[А-Яа-яЁё]')
-        self.assertEqual(cards['bayna_textbook_v1u6_020']['book_references'][-1]['pdf_transcript_page'],273)
+        transcript, = (r for r in cards['bayna_textbook_v1u6_020']['book_references']
+                       if r['book'] == 1 and r['chapter'] == 4)
+        self.assertEqual(transcript['pdf_transcript_page'], 273)
         self.assertNotIn('source_provenance',cards['bayna_textbook_v1u6_014'])

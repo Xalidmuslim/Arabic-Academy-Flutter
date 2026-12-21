@@ -92,7 +92,17 @@ void main() {
     expect(catalog.coveredPositions(1, 3), 52);
     const prayerFormulaPositions = {4, 5, 7, 11, 24, 31, 32};
     const studyFormulaPositions = {11, 13, 25, 31, 32, 33, 39, 42};
-    expect(catalog.topic(1, 7), hasLength(33));
+    final studyIndexCards = catalog
+        .topic(1, 7)
+        .where(
+          (word) => word.bookReferences.any(
+            (ref) =>
+                ref['book'] == 1 &&
+                ref['chapter'] == 7 &&
+                ref['source_type'] == 'print_textbook_index_position',
+          ),
+        );
+    expect(studyIndexCards, hasLength(33));
     expect(catalog.coveredPositions(1, 7), 42);
     for (final position in studyFormulaPositions) {
       final phrases = words.where(

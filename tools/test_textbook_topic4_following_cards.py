@@ -30,8 +30,8 @@ class Topic4FollowingCards(unittest.TestCase):
                 self.assertEqual((ref["pdf_lesson_page"], ref["pdf_alphabetical_index_page"]),
                                  (lesson, al))
                 self.assertIn(f".pdf#page={witness}", "".join(e["sources"]))
-                self.assertEqual(N(e["examples_ar"][-1]), N(example))
-                self.assertEqual(e["example_evidence"][-1], "printed_textbook_example")
+                sample, = (i for i, t in enumerate(e["examples_ar"]) if N(t) == N(example))
+                self.assertEqual(e["example_evidence"][sample], "printed_textbook_example")
                 self.assertEqual(len(e["examples_ar"]), len(e["example_evidence"]))
                 self.assertEqual(bool(e["antonyms"]), pos == 12)
                 if pos == 15:
