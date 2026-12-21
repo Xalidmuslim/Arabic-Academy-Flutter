@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(111));
+    expect(ids, hasLength(112));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -156,7 +156,9 @@ void main() {
     for (final (offset, e) in linkedExercises.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (ref) => ref['book'] == 1 && ref['chapter'] == 6 &&
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
             ref['index'] == 84 + offset,
       );
       expect(ref['pdf_lesson_page'], e.value.$1);
@@ -180,7 +182,9 @@ void main() {
     for (final (offset, e) in readingAudio.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (ref) => ref['book'] == 1 && ref['chapter'] == 6 &&
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
             ref['index'] == 93 + offset,
       );
       expect(ref['pdf_lesson_page'], e.value.$1);
@@ -204,7 +208,9 @@ void main() {
     for (final (offset, e) in nationalityTime.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (ref) => ref['book'] == 1 && ref['chapter'] == 6 &&
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
             ref['index'] == 99 + offset,
       );
       expect(ref['pdf_lesson_page'], e.value.$1);
@@ -232,7 +238,9 @@ void main() {
     for (final (offset, e) in questionsAnswers.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (ref) => ref['book'] == 1 && ref['chapter'] == 6 &&
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
             ref['index'] == 105 + offset,
       );
       expect(ref['pdf_lesson_page'], e.value.$1);
@@ -258,15 +266,18 @@ void main() {
     for (final (offset, e) in transportAndPronouns.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (r) => r['book'] == 1 && r['chapter'] == 6 &&
-            r['index'] == 114 + offset,
+        (r) =>
+            r['book'] == 1 && r['chapter'] == 6 && r['index'] == 114 + offset,
       );
       expect(ref['pdf_lesson_page'], e.value.$1);
       expect(ref['printed_lesson_page'], e.value.$1 - 22);
       expect(ref['printed_lesson_label'], e.value.$2);
       expect(ref.containsKey('printed_glossary_position'), isFalse);
-      if (const ['bayna_print32_20261206_013', 'level1_topic1_050',
-        'level1_topic1_051'].contains(e.key)) {
+      if (const [
+        'bayna_print32_20261206_013',
+        'level1_topic1_050',
+        'level1_topic1_051',
+      ].contains(e.key)) {
         expect(ref.containsKey('verified_lesson_phrase'), isFalse);
         expect(ref['verified_prompt_label'], isNotEmpty);
       } else {
@@ -287,8 +298,8 @@ void main() {
     for (final (offset, e) in lexicalExercise.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (r) => r['book'] == 1 && r['chapter'] == 6 &&
-            r['index'] == 124 + offset,
+        (r) =>
+            r['book'] == 1 && r['chapter'] == 6 && r['index'] == 124 + offset,
       );
       expect(ref['pdf_lesson_page'], 164);
       expect(ref['printed_lesson_page'], 142);
@@ -308,8 +319,8 @@ void main() {
     for (final (offset, e) in finalParticles.entries.indexed) {
       final word = words.singleWhere((w) => w.id == e.key);
       final ref = word.bookReferences.singleWhere(
-        (r) => r['book'] == 1 && r['chapter'] == 6 &&
-            r['index'] == 132 + offset,
+        (r) =>
+            r['book'] == 1 && r['chapter'] == 6 && r['index'] == 132 + offset,
       );
       expect(ref['pdf_lesson_page'], e.value.$1);
       expect(ref['printed_lesson_page'], e.value.$1 - 22);
@@ -317,6 +328,22 @@ void main() {
       expect(ref['verified_lesson_phrase'], isNotEmpty);
       expect(ref.containsKey('printed_glossary_position'), isFalse);
     }
+    final morning = words.singleWhere((w) => w.id == 'l1u4_034');
+    expect(ids, contains(morning.id));
+    final timeCheck = morning.bookReferences.singleWhere(
+      (r) =>
+          r['book'] == 1 &&
+          r['chapter'] == 6 &&
+          r['verified_textbook_witness_type'] == 'explicit_dialogue_time_check',
+    );
+    expect(timeCheck['pdf_lesson_page'], 163);
+    expect(timeCheck['printed_lesson_page'], 141);
+    expect(timeCheck['printed_exercise_item'], 1);
+    expect(
+      timeCheck['verified_lesson_phrase'],
+      'هَذَا الْحِوَارُ فِي الصَّبَاحِ.',
+    );
+    expect(timeCheck.containsKey('printed_glossary_position'), isFalse);
     final k = words.singleWhere((w) => w.id == 'l1u6_027');
     final kref = k.bookReferences.singleWhere(
       (r) => r['chapter'] == 6 && r['printed_glossary_position'] == 26,

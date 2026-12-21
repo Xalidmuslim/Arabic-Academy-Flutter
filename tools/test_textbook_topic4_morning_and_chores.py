@@ -25,8 +25,10 @@ class Topic4MorningAndChores(unittest.TestCase):
                                  (position, 257, lesson, index))
                 self.assertEqual(ref.get('additional_example_pdf_page', lesson), evidence)
                 self.assertEqual(e['source_provenance']['printed_page'], print_lexicon)
-                self.assertEqual(e['examples_ar'][-1], normalize('NFC', sentence))
-                self.assertEqual(e['example_evidence'][-1], 'printed_textbook_example')
+                normalized = normalize('NFC', sentence)
+                self.assertEqual(e['examples_ar'].count(normalized), 1)
+                example_index = e['examples_ar'].index(normalized)
+                self.assertEqual(e['example_evidence'][example_index], 'printed_textbook_example')
                 self.assertEqual(len(e['examples_ar']), len(e['example_evidence']))
                 if antonym:
                     self.assertTrue(e['antonyms'][0].startswith(normalize('NFC', antonym)))

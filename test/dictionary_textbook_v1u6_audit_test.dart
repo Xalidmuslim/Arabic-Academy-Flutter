@@ -26,7 +26,7 @@ void main() {
       unorderedEquals(List.generate(37, (i) => i + 1)),
     );
     expect(unit.where((word) => word.bookReferences.any(isIndex)), hasLength(37));
-    expect(unit, hasLength(131));
+    expect(unit, hasLength(132));
     for (final (id, position, index, page) in const [
       ('l1u6_012', 1, 12, 158),
       ('bayna_textbook_v1u6_002', 2, 34, 162),
