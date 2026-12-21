@@ -1,6 +1,7 @@
 """Regressions: distinguish close Arabic meanings without deleting synonyms."""
 import json
 import unittest
+from unicodedata import normalize
 
 from validate_dictionary import ROOT
 
@@ -15,7 +16,8 @@ class DistinctLexicalSensesTests(unittest.TestCase):
         dialogue = card("entries_level3_07_08.json", "l3u08_021")
         conversation = card("entries_level2_07_08.json", "l2u07_030")
         self.assertNotEqual(dialogue["meaning_ar"], conversation["meaning_ar"])
-        self.assertIn("الْآرَاءِ", dialogue["meaning_ar"])
+        self.assertIn("الْآرَاءِ", dialogue["additional_meanings_ar"][0])
+        self.assertIn(normalize("NFC", "الشَّخْصِيَّاتُ"), dialogue["additional_meanings_ar"][1])
 
     def test_plural_winds_are_not_marked_as_collective_noun(self):
         winds = card("entries_level2_15_16.json", "l2u16_008")

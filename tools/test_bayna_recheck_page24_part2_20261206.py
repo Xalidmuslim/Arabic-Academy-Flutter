@@ -23,7 +23,11 @@ class RecheckPage24PartTwo(unittest.TestCase):
             with self.subTest(id=i):
                 row=original[f'bayna_scan_v1_{i}']; word=row['arabic']; view=overlay[word]
                 self.assertIn(nfc(marker),' '.join(row[field]))
-                self.assertEqual(row['examples_ar'], [e['ar'] for e in view['examples']])
+                expected_examples = [e['ar'] for e in view['examples']]
+                if i == 505:
+                    expected_examples.append(nfc('كَمْ أَفْرَادُ الْأُسْرَةِ؟'))
+                    self.assertEqual(row['example_evidence'][-1], 'printed_textbook_example')
+                self.assertEqual(row['examples_ar'], expected_examples)
                 self.assertEqual(ledger[word]['recheck_status'],'checked_2026-12-06')
                 if i == 503:
                     self.assertEqual(word,'أَفْحَشُ')

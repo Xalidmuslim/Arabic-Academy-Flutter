@@ -21,6 +21,9 @@ class Topic2Cards28To36(unittest.TestCase):
             if k == "l1u2_031":
                 original = r["examples_ar"].index(n("هَيَّا بِنَا إِلَى الْمَسْجِدِ."))
                 self.assertEqual(r["example_evidence"][original], "printed_textbook_lesson_example")
+            elif k == "l1u7_029":
+                original = r["examples_ar"].index(n("سَعِيدٌ فِي الْغُرْفَةِ يَقْرَأُ الْقُرْآنَ."))
+                self.assertEqual(r["example_evidence"][original], "printed_textbook_lesson_example")
             else:
                 self.assertEqual(r["example_evidence"][-1], "printed_textbook_lesson_example")
         self.assertIn(n("غُرْفَتَيْنِ"), " ".join(rows[ids[0]]["grammar"]))

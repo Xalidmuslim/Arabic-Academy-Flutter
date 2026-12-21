@@ -77,10 +77,20 @@ void main() {
         expect(entry.id, source['id']);
         expect(entry.meaning, source['meaning_ar']);
         expect(entry.examples, source['examples_ar']);
+        var lessonRefs = 0;
         for (final ref in entry.bookReferences) {
-          expect(ref['source_type'], 'print_textbook_index_position');
-          expect(ref['printed_glossary_position'], isA<int>());
+          if (entry.id == 'bayna_scan_v1_505' &&
+              ref['source_type'] == 'print_textbook_lesson_word') {
+            lessonRefs++;
+            expect((ref['book'], ref['part'], ref['chapter']), (1, 1, 4));
+            expect((ref['printed_lesson_page'], ref['pdf_lesson_page']), (85, 107));
+            expect(ref, isNot(contains('printed_glossary_position')));
+          } else {
+            expect(ref['source_type'], 'print_textbook_index_position');
+            expect(ref['printed_glossary_position'], isA<int>());
+          }
         }
+        if (entry.id == 'bayna_scan_v1_505') expect(lessonRefs, 1);
       } else {
         expect(entry.id, original.id);
       }

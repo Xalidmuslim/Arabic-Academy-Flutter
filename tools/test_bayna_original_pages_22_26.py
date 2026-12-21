@@ -46,10 +46,24 @@ class LastSourceBatchFromOriginal(unittest.TestCase):
                 self.assertEqual(provenance["scan_sha256"],SCAN)
                 self.assertEqual(provenance["pdf_page"],p)
                 self.assertEqual(provenance["printed_page"],p-4)
-                self.assertEqual(provenance["status"],STATUS)
-                self.assertEqual(provenance["examples_status"],
+                archived = self.review[canon(e["arabic"])]["visual_verification"]
+                self.assertEqual(archived["status"],STATUS)
+                self.assertEqual(archived["examples_status"],
                                  "independently_authored_pending_separate_i3rab_review")
-                self.assertEqual(provenance,self.review[canon(e["arabic"])]["visual_verification"])
+                if e["id"] == "bayna_scan_v1_505":
+                    self.assertEqual(provenance["status"],
+                                     "printed_headword_visually_verified_editorial_article_reviewed")
+                    self.assertEqual(provenance["examples_status"],
+                                     "textbook_academy_and_editorial_examples_i3rab_reviewed_no_printed_dictionary_examples")
+                    self.assertEqual(provenance["evidence_scope"],"standalone_headword_and_cross_reference")
+                    self.assertEqual(e["source_provenance"]["cross_reference"],"فَرْدٌ")
+                    self.assertEqual(e["example_evidence"],[
+                        "editorial_example_i3rab_reviewed",
+                        "academy_dictionary_example_i3rab_reviewed",
+                        "printed_textbook_example",
+                    ])
+                else:
+                    self.assertEqual(provenance,archived)
 
     def test_homographs_not_collapsed(self):
         for a,b in [

@@ -30022,9 +30022,10 @@
       ],
       "examples_ar": [
         "حَضَرَ أَفْرَادُ الْأُسْرَةِ.",
-        "عَدَدْتُ الْجَوْزَ أَفْرَادًا."
+        "عَدَدْتُ الْجَوْزَ أَفْرَادًا.",
+        "كَمْ أَفْرَادُ الْأُسْرَةِ؟"
       ],
-      "usage_note_ar": "«أَفْرَادٌ» جَمْعُ «فَرْدٍ»، أَمَّا «إِفْرَادٌ» بِكَسْرِ الْهَمْزَةِ فَمَصْدَرُ «أَفْرَدَ». وَ«أَفْرَادًا» فِي سِيَاقِ الْعَدِّ تَعْنِي «وَاحِدًا وَاحِدًا».",
+      "usage_note_ar": "«أَفْرَادٌ» جَمْعُ «فَرْدٍ»، أَمَّا «إِفْرَادٌ» بِكَسْرِ الْهَمْزَةِ فَمَصْدَرُ «أَفْرَدَ». وَ«أَفْرَادًا» فِي سِيَاقِ الْعَدِّ تَعْنِي «وَاحِدًا وَاحِدًا». فِي «حَضَرَ أَفْرَادُ الْأُسْرَةِ» «أَفْرَادُ» فَاعِلٌ مَرْفُوعٌ وَهُوَ مُضَافٌ. وَفِي سُؤَالِ الدَّرْسِ يَجُوزُ إِعْرَابُ «كَمْ» خَبَرًا مُقَدَّمًا وَ«أَفْرَادُ» مُبْتَدَأً مُؤَخَّرًا؛ وَفِي الْمِثَالَيْنِ «الْأُسْرَةِ» مُضَافٌ إِلَيْهِ.",
       "book_references": [
         {
           "source_type": "print_textbook_index_position",
@@ -30040,6 +30041,18 @@
           "attribution_note": "The reading has بَيْنَ أَفْرَادِ الْأُسْرَةِ and جَمِيعَ أَفْرَادِهَا; members, not odd numbers.",
           "printed_lesson_page": 63,
           "pdf_lesson_page": 91
+        },
+        {
+          "source_type": "print_textbook_lesson_word",
+          "source_url": "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=107",
+          "book": 1,
+          "part": 1,
+          "chapter": 4,
+          "index": 107,
+          "printed_lesson_page": 85,
+          "pdf_lesson_page": 107,
+          "printed_headword": "أَفْرَادُ",
+          "attribution_note": "Plural in the seventh comprehension question about the family in the dialogue."
         }
       ],
       "sources": [
@@ -30051,7 +30064,10 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=228",
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=91",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الفرد",
-        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=92"
+        "https://archive.org/download/lis_ln13/lisanerab_ln1302_1.pdf#page=92",
+        "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=107",
+        "https://archive.org/download/12383/12383.pdf#page=28",
+        "https://qurangallery.com/maktabah/book/10641/p/483"
       ],
       "source_group": "original_arabic_editorial_after_visual_review_of_scan",
       "source_provenance": {
@@ -30059,17 +30075,29 @@
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 28,
         "printed_page": 24,
-        "text_status": "arabic_first_pass_page_inspected_pending_independent_proofread"
+        "text_status": "printed_headword_manually_verified_editorial_arabic_reviewed",
+        "print_column": "right",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "printed_headword": "أَفْرَاد",
+        "cross_reference": "فَرْدٌ"
       },
       "visual_verification": {
         "scan_sha256": "a2d98cbf6cd309bac2ac072e09679260b1fa20dec0af4cfa7ddf82d7fae2f995",
         "pdf_page": 28,
         "printed_page": 24,
-        "checked_on": "2026-11-14",
-        "status": "printed_lemma_visible_vowels_checked_pedagogical_endings_not_literal_source",
-        "examples_status": "independently_authored_pending_separate_i3rab_review",
-        "evidence_scope": "printed_headword_and_visible_harakat_not_an_independent_validation_of_created_examples"
-      }
+        "checked_on": "2026-12-21",
+        "status": "printed_headword_visually_verified_editorial_article_reviewed",
+        "examples_status": "textbook_academy_and_editorial_examples_i3rab_reviewed_no_printed_dictionary_examples",
+        "evidence_scope": "standalone_headword_and_cross_reference",
+        "print_column": "right",
+        "editorial_case_ending_not_printed": true,
+        "academy_example_witness": "https://www.arabicacademy.gov.eg/ar/search_engine/roots/فرد"
+      },
+      "example_evidence": [
+        "editorial_example_i3rab_reviewed",
+        "academy_dictionary_example_i3rab_reviewed",
+        "printed_textbook_example"
+      ]
     },
     {
       "id": "bayna_scan_v1_506",
