@@ -1875,12 +1875,13 @@
         "لِي أَقَارِبُ فِي هَذِهِ الْمَدِينَةِ.",
         "الْمَدْرَسَةُ قَرِيبَةٌ.",
         "الْمَسْجِدُ قَرِيبٌ مِنَ الْبَيْتِ.",
+        "الْمَسْجِدُ قَرِيبٌ.",
         "سَنَلْتَقِي فِي وَقْتٍ قَرِيبٍ."
       ],
       "grammar": [
         "صِفَةٌ عَلَى «فَعِيلٍ»؛ الْمُؤَنَّثُ «قَرِيبَةٌ»، وَمِنَ الْجُمُوعِ فِي الْقَرَابَةِ «أَقْرِبَاءُ» وَ«أَقَارِبُ»."
       ],
-      "usage_note_ar": "«قَرِيبٌ» خَبَرُ «بَيْتِي»، وَ«قَرِيبِي» خَبَرُ «أَحْمَدُ». وَتُعَيِّنُ «مِنْ جِهَةِ الْأُمِّ» الدَّلَالَةَ الْأُسَرِيَّةَ.",
+      "usage_note_ar": "«قَرِيبٌ» خَبَرُ «بَيْتِي»، وَ«قَرِيبِي» خَبَرُ «أَحْمَدُ». وَتُعَيِّنُ «مِنْ جِهَةِ الْأُمِّ» الدَّلَالَةَ الْأُسَرِيَّةَ. فِي جَوَابِ الدَّرْسِ «الْمَسْجِدُ» مُبْتَدَأٌ وَ«قَرِيبٌ» خَبَرٌ مَرْفُوعٌ بِالضَّمَّةِ. يُقَابِلُهُ «الْمَسْجِدُ بَعِيدٌ» فِي الْحِوَارِ نَفْسِهِ. لَا يُحْمَلُ الْوَصْفُ هُنَا عَلَى الْقَرَابَةِ؛ فَالْمُرَادُ قِصَرُ الْمَسَافَةِ.",
       "additional_meanings_ar": [
         "غَيْرُ بَعِيدٍ فِي الْمَكَانِ أَوِ الزَّمَانِ. وَيُقَالُ لِمَنْ بَيْنَكَ وَبَيْنَهُ صِلَةُ قَرَابَةٍ.",
         "وَصْفٌ لِمَوْعِدٍ أَوْ حَدَثٍ لَا يَفْصِلُنَا عَنْهُ إِلَّا وَقْتٌ قَصِيرٌ."
@@ -1900,7 +1901,9 @@
           "printed_lesson_page": 140,
           "pdf_lesson_page": 162,
           "printed_headword": "قَرِيبٌ",
-          "attribution_note": "The mosque is called close in direct contrast to بَعِيدٌ."
+          "attribution_note": "The mosque is called close in direct contrast to بَعِيدٌ.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "الْمَسْجِدُ قَرِيبٌ."
         }
       ],
       "sources": [
@@ -1909,7 +1912,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=162",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/قرب",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/دنو",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قرب",
+        "https://archive.org/download/12383/12383.pdf#page=275"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -1917,6 +1921,7 @@
         "printed_source_example",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ],
       "source_provenance": {
@@ -21125,13 +21130,14 @@
         "وَالْفَجْرِ وَلَيَالٍ عَشْرٍ",
         "أَنَامُ فِي اللَّيْلِ.",
         "قَرَأْتُ كِتَابًا لَيْلًا.",
+        "أَعْمَلُ فِي اللَّيْلِ.",
         "مَرَّتْ ثَلَاثُ لَيَالٍ بَارِدَةٍ."
       ],
       "synonyms": [],
       "antonyms": [
         "نَهَارٌ"
       ],
-      "usage_note_ar": "«لَيْلًا» ظَرْفٌ مَنْصُوبٌ، وَ«لَيْلَةَ» ظَرْفٌ مُضَافٌ إِلَى «أَمْسِ». وَ«لَيْلَةً» فِي شَاهِدِ الْبَقَرَةِ تَمْيِيزٌ لِلْعَدَدِ. وَالصُّورَةُ تَقَابِلُ بَيْنَ اللَّيْلِ وَالنَّهَارِ.",
+      "usage_note_ar": "«لَيْلًا» ظَرْفٌ مَنْصُوبٌ، وَ«لَيْلَةَ» ظَرْفٌ مُضَافٌ إِلَى «أَمْسِ». وَ«لَيْلَةً» فِي شَاهِدِ الْبَقَرَةِ تَمْيِيزٌ لِلْعَدَدِ. وَالصُّورَةُ تَقَابِلُ بَيْنَ اللَّيْلِ وَالنَّهَارِ. «اللَّيْلِ» مَجْرُورٌ بِـ«فِي» فِي الدَّرْسِ، وَيَجُوزُ فِي التَّعْبِيرِ عَنِ الزَّمَانِ «أَعْمَلُ لَيْلًا» بِنَصْبِ الظَّرْفِ. «لَيْلَةٌ» تَدُلُّ عَلَى وَاحِدَةٍ، وَ«لَيَالٍ» يُحْذَفُ مِنْهَا حَرْفُ الْعِلَّةِ فِي الرَّفْعِ وَالْجَرِّ إِذَا كَانَتْ نَكِرَةً غَيْرَ مُضَافَةٍ، وَتَثْبُتُ فِي «لَيَالِيَ» فِي النَّصْبِ.",
       "additional_meanings_ar": [
         "الْوَقْتُ مِنْ غُرُوبِ الشَّمْسِ إِلَى طُلُوعِهَا فِي الِاسْتِعْمَالِ الْعَامِّ، وَقَدْ يَخْتَلِفُ مَبْدَأُ التَّحْدِيدِ وَنِهَايَتُهُ فِي سِيَاقٍ خَاصٍّ."
       ],
@@ -21160,7 +21166,9 @@
           "printed_lesson_page": 136,
           "pdf_lesson_page": 158,
           "printed_headword": "لَيْلٌ",
-          "attribution_note": "The first dialogue says that the speaker works at night; the index has the indefinite headword."
+          "attribution_note": "The first dialogue says that the speaker works at night; the index has the indefinite headword.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "أَعْمَلُ فِي اللَّيْلِ."
         }
       ],
       "sources": [
@@ -21170,7 +21178,8 @@
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الليل",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/ليل",
         "https://quran.com/2/51",
-        "https://quran.com/89/1-2"
+        "https://quran.com/89/1-2",
+        "https://archive.org/download/12383/12383.pdf#page=299"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -21180,6 +21189,7 @@
         "printed_quran_full_verse_pair",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ],
       "source_provenance": {
@@ -21566,11 +21576,12 @@
         "السَّفَرُ بِالطَّائِرَةِ أَسْرَعُ مِنَ السَّفَرِ بِالسَّفِينَةِ أَوِ السَّيَّارَةِ.",
         "أَرْكَبُ الطَّائِرَةَ إِلَى الْمَدِينَةِ.",
         "هَبَطَتِ الطَّائِرَةُ فِي الْمَطَارِ.",
+        "أَرْكَبُ الطَّائِرَةَ.",
         "سَافَرْنَا بِطَائِرَةٍ صَغِيرَةٍ."
       ],
       "synonyms": [],
       "antonyms": [],
-      "usage_note_ar": "«السَّفَرُ» مُبْتَدَأٌ وَ«أَسْرَعُ» خَبَرٌ. وَفِي «أَقْلَعَتِ الطَّائِرَةُ» وَ«هَبَطَتِ الطَّائِرَةُ» «الطَّائِرَةُ» فَاعِلٌ، وَفِي «أَرْكَبُ الطَّائِرَةَ» مَفْعُولٌ بِهِ. وَالْمُقَارَنَةُ فِي مِثَالِ الْمَطْبُوعِ فِي سُرْعَةِ السَّيْرِ عَامَّةً، لَا فِي زَمَنِ كُلِّ رِحْلَةٍ.",
+      "usage_note_ar": "«السَّفَرُ» مُبْتَدَأٌ وَ«أَسْرَعُ» خَبَرٌ. وَفِي «أَقْلَعَتِ الطَّائِرَةُ» وَ«هَبَطَتِ الطَّائِرَةُ» «الطَّائِرَةُ» فَاعِلٌ، وَفِي «أَرْكَبُ الطَّائِرَةَ» مَفْعُولٌ بِهِ. وَالْمُقَارَنَةُ فِي مِثَالِ الْمَطْبُوعِ فِي سُرْعَةِ السَّيْرِ عَامَّةً، لَا فِي زَمَنِ كُلِّ رِحْلَةٍ. «أَرْكَبُ» فِعْلٌ مُضَارِعٌ مَرْفُوعٌ، وَفَاعِلُهُ ضَمِيرٌ مُسْتَتِرٌ، وَ«الطَّائِرَةَ» مَفْعُولٌ بِهِ مَنْصُوبٌ. الْمَعْنَى هُنَا وَسِيلَةُ النَّقْلِ، لَا مُؤَنَّثُ «طَائِرٍ» فِي وَصْفِ حَيَوَانٍ يَطِيرُ. وَالْهَمْزَةُ فِي «طَائِرَةٍ» مُنْقَلِبَةٌ عَنْ يَاءِ الْجَذْرِ عِنْدَ الصِّيَاغَةِ عَلَى «فَاعِلَةٍ».",
       "additional_meanings_ar": [
         "مَرْكَبَةٌ جَوِّيَّةٌ تَنْقُلُ الرُّكَّابَ أَوِ الْبَضَائِعَ وَنَحْوَهَا."
       ],
@@ -21599,7 +21610,9 @@
           "printed_lesson_page": 138,
           "pdf_lesson_page": 160,
           "printed_headword": "طَائِرَةٌ",
-          "attribution_note": "The traveller says he takes the aeroplane in the last line of the second dialogue."
+          "attribution_note": "The traveller says he takes the aeroplane in the last line of the second dialogue.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "أَرْكَبُ الطَّائِرَةَ."
         }
       ],
       "sources": [
@@ -21607,7 +21620,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=258",
         "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=160",
         "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الطائرة",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير",
+        "https://archive.org/download/12383/12383.pdf#page=216"
       ],
       "source_provenance": {
         "source": "المعجم العربي بين يديك",
@@ -21636,6 +21650,7 @@
         "printed_source_example",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ]
     },
@@ -21657,6 +21672,7 @@
         "الطِّفْلُ مَرِيضٌ الْيَوْمَ.",
         "زَارَ الطَّبِيبُ الْمَرْضَى.",
         "عُدْتُ صَدِيقَتِي الْمَرِيضَةَ.",
+        "هَلْ أَنْتَ مَرِيضٌ؟",
         "أَصْبَحَ الْمَرْضَى فِي حَالٍ أَفْضَلَ."
       ],
       "synonyms": [
@@ -21665,7 +21681,7 @@
       "antonyms": [
         "صَحِيحٌ، سَلِيمٌ: فِي وَصْفِ الصِّحَّةِ مِنَ الْمَرَضِ."
       ],
-      "usage_note_ar": "«الْمَرِيضُ» فَاعِلٌ فِي مِثَالِ تَنَاوُلِ الدَّوَاءِ، وَ«الْمَرِيضَ» مَفْعُولٌ بِهِ فِي مِثَالِ الشِّفَاءِ. وَ«مَرِيضٌ» خَبَرٌ فِي مِثَالِ الطِّفْلِ. وَإِعْرَابُ «الْمَرْضَى» مُقَدَّرٌ عَلَى الْأَلِفِ؛ فَهُوَ مَفْعُولٌ بِهِ فِي مِثَالِ الزِّيَارَةِ وَاسْمُ «أَصْبَحَ» فِي الْمِثَالِ الْآخَرِ. وَ«الْمَرِيضَةَ» نَعْتٌ مَنْصُوبٌ لِـ«صَدِيقَتِي».",
+      "usage_note_ar": "«الْمَرِيضُ» فَاعِلٌ فِي مِثَالِ تَنَاوُلِ الدَّوَاءِ، وَ«الْمَرِيضَ» مَفْعُولٌ بِهِ فِي مِثَالِ الشِّفَاءِ. وَ«مَرِيضٌ» خَبَرٌ فِي مِثَالِ الطِّفْلِ. وَإِعْرَابُ «الْمَرْضَى» مُقَدَّرٌ عَلَى الْأَلِفِ؛ فَهُوَ مَفْعُولٌ بِهِ فِي مِثَالِ الزِّيَارَةِ وَاسْمُ «أَصْبَحَ» فِي الْمِثَالِ الْآخَرِ. وَ«الْمَرِيضَةَ» نَعْتٌ مَنْصُوبٌ لِـ«صَدِيقَتِي». فِي سُؤَالِ الدَّرْسِ «هَلْ» حَرْفُ اسْتِفْهَامٍ، وَ«أَنْتَ» ضَمِيرٌ فِي مَحَلِّ رَفْعِ مُبْتَدَأٍ، وَ«مَرِيضٌ» خَبَرٌ مَرْفُوعٌ. الْمَقْصُودُ السُّؤَالُ عَنِ الصِّحَّةِ؛ فَلَمْ يَحْكُمِ الْمُتَكَلِّمُ بِالْمَرَضِ. وَ«مَرِيضٌ» وَصْفٌ، أَمَّا «مَرَضٌ» فَاسْمُ الْحَالَةِ.",
       "additional_meanings_ar": [
         "مَنْ أَصَابَهُ مَرَضٌ."
       ],
@@ -21694,7 +21710,9 @@
           "printed_lesson_page": 140,
           "pdf_lesson_page": 162,
           "printed_headword": "مَرِيضٌ",
-          "attribution_note": "The speaker asks whether the other person is ill, not whether he is lazy."
+          "attribution_note": "The speaker asks whether the other person is ill, not whether he is lazy.",
+          "verified_textbook_witness_type": "verified_lesson_dialogue",
+          "verified_lesson_phrase": "هَلْ أَنْتَ مَرِيضٌ؟"
         },
         {
           "source_type": "print_textbook_index_position",
@@ -21721,7 +21739,8 @@
         "https://archive.org/download/lis_ln13/lisanerab_ln1302_2.pdf#page=39",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مرض",
         "https://www.arabicacademy.gov.eg/ar/search_engine/roots/صحح",
-        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سقم"
+        "https://www.arabicacademy.gov.eg/ar/search_engine/roots/سقم",
+        "https://archive.org/download/12383/12383.pdf#page=318"
       ],
       "example_evidence": [
         "printed_source_example",
@@ -21729,6 +21748,7 @@
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
         "editorial_example_i3rab_reviewed",
+        "printed_textbook_lesson_example",
         "editorial_example_i3rab_reviewed"
       ],
       "source_provenance": {
