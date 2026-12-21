@@ -90,10 +90,12 @@ void main() {
     );
     expect(words.map((w) => w.id), containsAll(housingFormulaIds));
     expect(catalog.coveredPositions(1, 3), 52);
+    const prayerFormulaPositions = {4, 5, 7, 11, 24, 31, 32};
     bool excluded(int volume, int chapter, Object? position) =>
         volume == 1 &&
         ((chapter == 2 && familyFormulaPositions.contains(position)) ||
-            (chapter == 3 && housingFormulaPositions.contains(position)));
+            (chapter == 3 && housingFormulaPositions.contains(position)) ||
+            (chapter == 6 && prayerFormulaPositions.contains(position)));
 
     final seenPositions = <String>{};
     for (final volume in catalog.chapters.entries) {
@@ -150,6 +152,11 @@ void main() {
         }
       }
     }
-    expect(seenPositions.length, greaterThanOrEqualTo(3261 - housingFormulaPositions.length));
+    expect(
+      seenPositions.length,
+      greaterThanOrEqualTo(
+        3261 - housingFormulaPositions.length - prayerFormulaPositions.length,
+      ),
+    );
   });
 }

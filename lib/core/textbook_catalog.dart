@@ -53,6 +53,7 @@ bool isVerifiedTextbookReference(Map<String, dynamic> ref) {
 const _nonLexicalGlossaryPositions = <(int, int), Set<int>>{
   (1, 2): {6, 22, 33, 42},
   (1, 3): {8, 36, 37, 39, 52},
+  (1, 6): {4, 5, 7, 11, 24, 31, 32},
 };
 
 /// A read-only view over the merged corpus. Card IDs and content are unchanged.
