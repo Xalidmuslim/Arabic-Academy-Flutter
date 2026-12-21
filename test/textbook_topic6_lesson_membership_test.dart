@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(44));
+    expect(ids, hasLength(52));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -80,6 +80,41 @@ void main() {
       expect(ref.containsKey('printed_glossary_position'), isFalse);
       expect(ref.containsKey('verified_lesson_phrase'), isFalse);
     }
+    const destinations = [
+      'level1_topic1_056',
+      'level1_topic1_055',
+      'level1_topic1_057',
+      'l1u2_031',
+      'l1u4_002',
+      'demo1',
+      'l1u3_005',
+      'l1u2_028',
+    ];
+    expect(ids, containsAll(destinations));
+    expect(ids, isNot(contains('bayna_print321_left_tail_20261217_1310')));
+    expect(ids, isNot(contains('demo4')));
+    for (final (offset, id) in destinations.indexed) {
+      final word = words.singleWhere((w) => w.id == id);
+      final ref = word.bookReferences.singleWhere(
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
+            ref['verified_textbook_witness_type'] ==
+                'illustrated_destination_option',
+      );
+      expect(ref['index'], 68 + offset);
+      expect(ref['printed_lesson_page'], offset < 3 ? 145 : 146);
+      expect(ref['pdf_lesson_page'], offset < 3 ? 167 : 168);
+      expect(ref['printed_exercise_number'], offset < 3 ? 2 : 4);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
+      expect(ref.containsKey('verified_lesson_phrase'), isFalse);
+    }
+    final k = words.singleWhere((w) => w.id == 'l1u6_027');
+    final kref = k.bookReferences.singleWhere(
+      (r) => r['chapter'] == 6 && r['printed_glossary_position'] == 26,
+    );
+    expect(kref['verified_lesson_phrase'], 'أَنْتَ كَسْلَانُ.');
+    expect(kref['pdf_lesson_page'], 162);
     final all = words.map((w) => w.id);
     for (final id in [
       'bayna_textbook_v1u6_004',
