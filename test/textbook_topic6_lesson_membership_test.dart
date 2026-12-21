@@ -18,7 +18,7 @@ void main() {
     final catalog = TextbookCatalog(words);
     final ids = catalog.topic(1, 6).map((w) => w.id).toList();
     expect(catalog.coveredPositions(1, 6), 37);
-    expect(ids, hasLength(36));
+    expect(ids, hasLength(44));
     expect(ids.toSet(), hasLength(ids.length));
     expect(ids, containsAll(['l1u4_001', 'l1u6_021', 'l1u6_032']));
     const ordinals = [
@@ -48,6 +48,36 @@ void main() {
       expect(ref['pdf_lesson_page'], 165);
       expect(ref.containsKey('printed_glossary_position'), offset >= 5);
       expect(ref['printed_lesson_label'], isNotEmpty);
+      expect(ref.containsKey('verified_lesson_phrase'), isFalse);
+    }
+    const pictureLabels = <String, String>{
+      'l2u11_007': 'الْقُرْآنَ',
+      'demo2': 'الْكِتَابَ',
+      'l1u4_009': 'الصَّحِيفَةَ',
+      'l1u5_012': 'الْفَاكِهَةَ',
+      'l1u5_016': 'الشَّايَ',
+      'l1u5_017': 'الْقَهْوَةَ',
+      'l1u5_013': 'الْمَاءَ',
+      'l1u2_030': 'النَّظَّارَةَ',
+    };
+    expect(ids, containsAll(pictureLabels.keys));
+    expect(ids, isNot(contains('l3u14_001')));
+    expect(ids, isNot(contains('bayna_print280_left_20261215_933')));
+    for (final (offset, e) in pictureLabels.entries.indexed) {
+      final word = words.singleWhere((w) => w.id == e.key);
+      final ref = word.bookReferences.singleWhere(
+        (ref) =>
+            ref['book'] == 1 &&
+            ref['chapter'] == 6 &&
+            ref['verified_textbook_witness_type'] ==
+                'illustrated_substitution_option',
+      );
+      expect(ref['index'], 60 + offset);
+      expect(ref['printed_lesson_page'], 145);
+      expect(ref['pdf_lesson_page'], 167);
+      expect(ref['printed_exercise_number'], 3);
+      expect(ref['printed_lesson_label'], e.value);
+      expect(ref.containsKey('printed_glossary_position'), isFalse);
       expect(ref.containsKey('verified_lesson_phrase'), isFalse);
     }
     final all = words.map((w) => w.id);
