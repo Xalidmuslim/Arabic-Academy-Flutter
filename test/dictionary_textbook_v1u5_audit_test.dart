@@ -30,9 +30,30 @@ void main() {
         unit.where((word) => word.bookReferences.any(isIndex)),
         hasLength(54),
       );
+      final outsideIndex =
+          unit.where((word) => !word.bookReferences.any(isIndex));
+      final lessonWords = outsideIndex.where(
+        (word) => word.bookReferences.any(
+          (ref) =>
+              ref['book'] == 1 &&
+              ref['chapter'] == 5 &&
+              ref['source_type'] == 'print_textbook_lesson_word',
+        ),
+      );
       expect(
-        unit.where((word) => !word.bookReferences.any(isIndex)),
-        hasLength(8),
+        lessonWords.map((word) => word.id),
+        unorderedEquals([
+          'l1u5_035',
+          'bayna_textbook_v1u1_037',
+          'bayna_textbook_v1u3_033',
+        ]),
+      );
+      expect(
+        outsideIndex.where((word) => !lessonWords.contains(word)).map((word) => word.id),
+        unorderedEquals([
+          'l1u5_026', 'l1u5_027', 'l1u5_029', 'l1u5_032', 'l1u5_033',
+          'l1u5_034', 'l1u5_036',
+        ]),
       );
       expect(
         indexed.map((ref) => ref['printed_glossary_position']),
