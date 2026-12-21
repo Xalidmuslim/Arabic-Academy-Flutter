@@ -18,5 +18,7 @@ class Print334LeftTail(unittest.TestCase):
         e = next(e for e in read('entries_bayna_textbook_v1u4_20261209.json') if e['id']=='bayna_textbook_v1u4_033')
         self.assertEqual(e['source_provenance']['cross_reference'],'مَلْبَسٌ')
         self.assertEqual(e['source_provenance']['printed_page'],334)
-        self.assertEqual(e['example_evidence'],['editorial_example_i3rab_reviewed']*2)
+        self.assertEqual(e['example_evidence'][:2],['editorial_example_i3rab_reviewed']*2)
+        self.assertNotIn('printed_source_example', e['example_evidence'])
+        self.assertEqual(len(e['example_evidence']), len(e['examples_ar']))
         self.assertTrue(e['book_references'])
