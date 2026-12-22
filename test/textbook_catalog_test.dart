@@ -92,6 +92,7 @@ void main() {
     expect(catalog.coveredPositions(1, 3), 52);
     const prayerFormulaPositions = {4, 5, 7, 11, 24, 31, 32};
     const studyFormulaPositions = {11, 13, 25, 31, 32, 33, 39, 42};
+    const workFormulaPositions = {4, 19, 20, 21, 22, 24, 25};
     final studyIndexCards = catalog
         .topic(1, 7)
         .where(
@@ -129,7 +130,8 @@ void main() {
         ((chapter == 2 && familyFormulaPositions.contains(position)) ||
             (chapter == 3 && housingFormulaPositions.contains(position)) ||
             (chapter == 6 && prayerFormulaPositions.contains(position)) ||
-            (chapter == 7 && studyFormulaPositions.contains(position)));
+            (chapter == 7 && studyFormulaPositions.contains(position)) ||
+            (chapter == 8 && workFormulaPositions.contains(position)));
 
     final seenPositions = <String>{};
     for (final volume in catalog.chapters.entries) {
@@ -192,7 +194,8 @@ void main() {
         3261 -
             housingFormulaPositions.length -
             prayerFormulaPositions.length -
-            studyFormulaPositions.length,
+            studyFormulaPositions.length -
+            workFormulaPositions.length,
       ),
     );
   });

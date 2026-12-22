@@ -1458,6 +1458,15 @@ class VerbLexiconTests(unittest.TestCase):
                     "https://www.arabicacademy.gov.eg/ar/search_engine/roots/يبس",
                     "https://quran.ksu.edu.sa/tafseer/tabary/sura6-aya59.html",
                 ])
+            elif e["id"] == "editorial_verbs_social_20261025_048":
+                self.assertEqual(e["sources"], [
+                    "https://archive.org/download/12383/12383.pdf#page=9",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=212",
+                    "https://archive.org/download/lis_ln13/lisanerab_ln1301_1.pdf#page=213",
+                    "https://www.islamweb.net/ar/library/content/122/1556/",
+                    "https://quran.ksu.edu.sa/tafseer/baghawy/sura89-aya20.html",
+                ])
+                self.assertIn("مُحَبٌّ", " ".join(e["grammar"]))
             else:
                 self.assertEqual(e["sources"], [], e["arabic"])
             for key in ("grammar", "collocations", "examples_ar"):

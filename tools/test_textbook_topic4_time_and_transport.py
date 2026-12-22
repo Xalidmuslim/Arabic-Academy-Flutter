@@ -32,7 +32,8 @@ class Topic4TimeAndTransport(unittest.TestCase):
                     self.assertIsNone(re.search(r'[А-Яа-яЁё]', line))
                     self.assertEqual(line, N(line))
         hour = entries['l1u8_004']
-        self.assertEqual(len(hour['additional_meanings_ar']), 4)
+        self.assertEqual(len(hour['additional_meanings_ar']), 5)
+        self.assertIn(N('الْوَقْتُ الْحَاضِرُ فِي «قَضِيَّةُ السَّاعَةِ».'), hour['additional_meanings_ar'])
         self.assertEqual(sum(m.startswith('آلَةٌ') for m in hour['additional_meanings_ar']), 1)
         self.assertIn(8, {r['chapter'] for r in hour['book_references']})
         self.assertIn(3, {r['chapter'] for r in entries['l1u3_033']['book_references']})
