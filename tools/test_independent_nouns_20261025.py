@@ -1804,6 +1804,13 @@ class IndependentNounVocabularyTest(unittest.TestCase):
                         ref, = entry["book_references"]
                         self.assertEqual(entry["sources"],
                                          [*ref["editorial_authority_urls"], ref["source_url"]])
+                    elif entry["id"] == "ind_noun_transport_20261026_099":
+                        # Topic 8 review checked this existing pilot alias independently;
+                        # no textbook reference or new ID was added.
+                        self.assertEqual(entry["sources"], [
+                            "https://www.arabicacademy.gov.eg/ar/search_engine/roots/طير",
+                        ])
+                        self.assertEqual(entry["example_evidence"], ["editorial_example_i3rab_reviewed"])
                     else:
                         self.assertEqual(entry["sources"], [], lemma)
             for field in ("grammar","collocations","examples_ar","synonyms","antonyms","additional_meanings_ar"):
